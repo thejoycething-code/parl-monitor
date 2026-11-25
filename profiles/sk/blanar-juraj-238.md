@@ -14,8 +14,14 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-- religious freedom (Národná rada): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-10-19; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/sk-5ca-*.csv).
+- abortion (Národná rada): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; consistent (2 items)).
+- free speech and civil liberties (Národná rada): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; thin (only 1 evidence item on record)).
+- marriage and family (Národná rada): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 years ago; thin (only 1 evidence item on record)).
+- parental rights and education (Národná rada): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-09-29; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Národná rada): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-09-29; weak (automatic verdict, not signed off)).
+- religious freedom (Národná rada): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; thin (only 1 evidence item on record)).
+- sex-based rights (Národná rada): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; consistent (5 items)).
+- From the sheets (data/5ca/sk-5ca-*.csv): 5 of these 7 rest on speech readings.
 
 ## Party history
 
@@ -26,7 +32,7 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 Recorded positions (458): “Z (za)” 199, “? (zdržal sa)” 134, “P (proti)” 103, “0 (neprítomný)” 22.
 By area (every vote): abortion: “? (zdržal sa)” 24, “Z (za)” 19, “P (proti)” 7, “0 (neprítomný)” 4; sex-based rights: “Z (za)” 16, “P (proti)” 7, “? (zdržal sa)” 6, “0 (neprítomný)” 2; parental rights and education: “Z (za)” 92, “? (zdržal sa)” 58, “P (proti)” 46, “0 (neprítomný)” 13; free speech and civil liberties: “Z (za)” 10, “P (proti)” 7, “? (zdržal sa)” 6; religious freedom: “Z (za)” 12, “P (proti)” 2, “0 (neprítomný)” 1, “? (zdržal sa)” 1; marriage and family: “Z (za)” 47, “? (zdržal sa)” 39, “P (proti)” 35, “0 (neprítomný)” 2; prostitution and trafficking: “Z (za)” 1; organ donation: “Z (za)” 7, “? (zdržal sa)” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 297 vote(s): with their party's majority 290, against it 7.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

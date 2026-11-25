@@ -14,12 +14,15 @@ Argentina, Senado. From the parliamentary monitor's store; positions are as the 
 
 ## 5CA placement
 
-- prostitution and trafficking (Senado): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/ar-5ca-*.csv).
+- free speech and civil liberties (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), this week; neutral (spoke, no stance)).
+- parental rights and education (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), this week; neutral (spoke, no stance)).
+- prostitution and trafficking (Senado): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
+- religious freedom (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 19 months ago; neutral (spoke, no stance)).
+- From the sheets (data/5ca/ar-5ca-*.csv): 3 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: FRENTE PRO (first 23 February 2024, last 29 October 2026).
+- Recorded at votes in the store: FRENTE PRO (first 23 February 2024, last 19 November 2026).
 
 ## Votes on our ground (6)
 
@@ -41,16 +44,16 @@ Every vote:
 
 ## Committees and groups (21)
 
-- **Committees:** Banca de la Mujer (Vocal); Bicameral Permanente del Defensor de los Derechos de Niñas, Niños y Adolescentes (Ley 26.061) (Vocal); De Coparticipación Federal de Impuestos (Vocal); De Economías Regionales, Economía Social, Micro, Pequeña y Mediana Empresa (Vocal); De Minería, Energía y Combustibles (Vocal); De Presupuesto y Hacienda (Vocal).
+- **Committees:** Banca de la Mujer (Vocal); Bicameral Permanente del Defensor de los Derechos de Niñas, Niños y Adolescentes (Ley 26.061) (Vocal); De Coparticipación Federal de Impuestos (Vocal); De Economías Regionales, Economía Social, Micro, Pequeña y Mediana Empresa (Vicepresidenta); De Minería, Energía y Combustibles (Vocal); De Presupuesto y Hacienda (Vocal).
 - **Cross-party groups:** Grupo de Amistad con Canadá (Integrante); Grupo de Amistad con Confederación Suiza (Integrante); Grupo de Amistad con Estado de Israel (Vicepresidencia); Grupo de Amistad con Estados Unidos de América (Integrante); Grupo de Amistad con Europea (Integrante); Grupo de Amistad con Nórdica (Integrante); Grupo de Amistad con Oceanía (Integrante); Grupo de Amistad con Reino de España (Integrante); Grupo de Amistad con Reino Unido de Gran Bretaña e Irlanda del Norte (Integrante); Grupo de Amistad con República de Polonia (Integrante); Grupo de Amistad con República del Paraguay (Integrante); Grupo de Amistad con República del Uruguay (Integrante); Grupo de Amistad con República Federal de Alemania (Integrante); Grupo de Amistad con República Italiana (Integrante); Grupo de Amistad con Ucrania (Integrante).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 158 of 183 recorded vote(s) (25 absent), 2025-12-26 to 2026-10-29.
+- **Plenary votes** (derived): cast a vote in 173 of 198 recorded vote(s) (25 absent), 2025-12-26 to 2026-11-19.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-10-29. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-11-19. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

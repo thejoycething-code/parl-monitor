@@ -15,11 +15,11 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 ## 5CA placement
 
 - Abortion (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 14 years ago; strong (recorded vote, human-confirmed reading)).
-- Assisted dying (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 17 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 14 years ago; strong (recorded vote, human-confirmed reading)).
+- Freedom of religion (House of Commons): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 15 years ago; thin (only 1 evidence item on record)).
 - Prostitution, trafficking and sexual exploitation (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 12 years ago; strong (recorded vote, human-confirmed reading)).
 - Sex based rights (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 16 years ago; strong (recorded vote, human-confirmed reading)).
-- From the sheets (data/5ca/ca-5ca-*.csv).
+- From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 
@@ -30,13 +30,13 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 Recorded positions (24): “Nay” 12, “Yea” 12.
 By area (every vote): abortion: “Nay” 2; assisted dying: “Yea” 3, “Nay” 1; sex-based rights: “Yea” 6; free speech and civil liberties: “Nay” 4; religious freedom: “Yea” 1; prostitution and trafficking: “Nay” 5, “Yea” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 23 vote(s): with their party's majority 23, against it 0.
-With us or against us, on the 15 recorded vote(s) with a verdict: with us 1, against us 14.
+With us or against us, on the 16 recorded vote(s) with a verdict: with us 1, against us 15 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 24 Feb 2015 | Yea | Independent (at the vote) | [Opposition Motion (Special committee on the Supreme Court of Canada decision in Carter v. Canada)](https://www.ourcommons.ca/Members/en/votes/41/2/340) · bill's areas · their vote meant: to adopt the opposition day motion (Special committee on the Supreme Court of Canada decision in Carter v. Canada) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 24 Feb 2015 | Yea | Independent (at the vote) | [Opposition Motion (Special committee on the Supreme Court of Canada decision in Carter v. Canada)](https://www.ourcommons.ca/Members/en/votes/41/2/340) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the opposition day motion (Special committee on the Supreme Court of Canada decision in Carter v. Canada) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 6 Oct 2014 | Nay | Liberal (at the vote) | [3rd reading and adoption of Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney Ge…](https://www.ourcommons.ca/Members/en/votes/41/2/249) · **watched** · **against us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 29 Sep 2014 | Nay | Liberal (at the vote) | [Concurrence at report stage of Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney…](https://www.ourcommons.ca/Members/en/votes/41/2/236) · **watched** · **against us** (confirmed reading) · their vote meant: against approving it at report stage (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 29 Sep 2014 | Yea | Liberal (at the vote) | [Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney General of Canada v. Bedford a…](https://www.ourcommons.ca/Members/en/votes/41/2/235) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt a report-stage amendment to Bill C-36 (Protection of Communities and Exploited Persons Act) (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |

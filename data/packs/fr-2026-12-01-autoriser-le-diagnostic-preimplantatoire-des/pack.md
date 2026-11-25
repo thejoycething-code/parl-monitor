@@ -1,6 +1,6 @@
 # Dossier de débat: Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une déma...
 
-*Préparé le 2026-11-14 à partir de la base ; rien n'a été téléchargé.*
+*Préparé le 2026-11-21 à partir de la base ; rien n'a été téléchargé.*
 
 **Date du débat:** 2026-12-01  
 **France**
@@ -16,7 +16,7 @@
 ## À l'ordre du jour
 
 - 2026-12-01 15:00, Séance publique: *Discussion de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la pro...* (Confirmé) https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31104
-- 2026-12-01 21:00, Séance publique: *Suite de la discussion de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médic...* (Confirmé) https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31105
+- 2026-12-01 21:30, Séance publique: *Suite de la discussion de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médic...* (Confirmé) https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31105
 - 2026-12-02 14:00, Séance publique: *Suite de la discussion de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médic...* (Confirmé) https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31106
 - 2026-12-02 21:30, Séance publique: *Suite de la discussion de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médic...* (Confirmé) https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31107
 
@@ -628,7 +628,7 @@ Tous les membres ayant une position enregistrée sur ce texte ou ce sujet. Les p
 | José Evrard | NI | - | Contre 2 | en attente de validation | [profil](../../../profiles/fr/jose-evrard-pa720664.md) |
 | Louis Aliot | NI | - | Contre 1 | en attente de validation | [profil](../../../profiles/fr/louis-aliot-pa720798.md) |
 | Ludovic Pajot | NI | - | Abstention 2 | en attente de validation | [profil](../../../profiles/fr/ludovic-pajot-pa720606.md) |
-| Marie-France Lorho | NI | - | Pour 1, Contre 3 | en attente de validation | [profil](../../../profiles/fr/marie-france-lorho-pa721932.md) |
+| Marie-France Lorho | NI | - | Pour 1, Contre 3 | 10: + | [profil](../../../profiles/fr/marie-france-lorho-pa721932.md) |
 | Marine Le Pen | NI | - | Contre 2 | en attente de validation | [profil](../../../profiles/fr/marine-le-pen-pa720614.md) |
 | Matthieu Orphelin | NI | - | Pour 2, Contre 1 | en attente de validation | [profil](../../../profiles/fr/matthieu-orphelin-pa720278.md) |
 | Myriane Houplain | NI | - | Contre 1 | en attente de validation | [profil](../../../profiles/fr/myriane-houplain-pa720610.md) |

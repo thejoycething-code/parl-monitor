@@ -686,7 +686,7 @@ KIND_WEIGHT = {"vote": 5, "debate": 4, "edm": 3, "edm-signed": 2, "pq": 1}
 
 
 def ensure_snapshot_table(conn):
-    conn.execute("CREATE TABLE IF NOT EXISTS ca_snapshots ("
+    conn.execute("CREATE TABLE IF NOT EXISTS cgo_snapshots ("
                  "area INTEGER, edition TEXT, counts TEXT, "
                  "PRIMARY KEY (area, edition))")
     conn.commit()
@@ -695,7 +695,7 @@ def ensure_snapshot_table(conn):
 def record_snapshot(conn, area, edition, counts):
     """Store one area's gradient counts for an edition (idempotent)."""
     ensure_snapshot_table(conn)
-    conn.execute("INSERT OR REPLACE INTO ca_snapshots (area, edition, counts) "
+    conn.execute("INSERT OR REPLACE INTO cgo_snapshots (area, edition, counts) "
                  "VALUES (?, ?, ?)", (area, edition, json.dumps(counts)))
     conn.commit()
 
@@ -708,7 +708,7 @@ def previous_snapshot(conn, area, before_edition):
     """
     ensure_snapshot_table(conn)
     row = conn.execute(
-        "SELECT counts FROM ca_snapshots WHERE area = ? AND edition < ? "
+        "SELECT counts FROM cgo_snapshots WHERE area = ? AND edition < ? "
         "ORDER BY edition DESC LIMIT 1", (area, before_edition)).fetchone()
     return json.loads(row["counts"]) if row else None
 
@@ -749,7 +749,7 @@ def based_on(kind, date, today=None):
 # -- per-member state: what moved, and whether the member or we moved ---------
 
 MEMBER_STATE = """
-CREATE TABLE IF NOT EXISTS ca_member_state (
+CREATE TABLE IF NOT EXISTS cgo_member_state (
   area INTEGER, member_id INTEGER, placement TEXT, decided_ref TEXT,
   changed_at TEXT, prev_placement TEXT, movement TEXT,
   PRIMARY KEY (area, member_id)
@@ -781,7 +781,7 @@ def update_member_state(conn, area, rows, today):
     ensure_member_state(conn)
     prior = {r["member_id"]: r for r in conn.execute(
         "SELECT member_id, placement, decided_ref, changed_at, movement, "
-        "prev_placement FROM ca_member_state WHERE area = ?", (area,))}
+        "prev_placement FROM cgo_member_state WHERE area = ?", (area,))}
     out = {}
     for r in rows:
         mid, placement, ref = r["member_id"], r["column"], r["decided_ref"]
@@ -808,7 +808,7 @@ def update_member_state(conn, area, rows, today):
         store_movement, store_prev = (stored if movement == UNCHANGED
                                       else (movement, prev))
         conn.execute(
-            "INSERT INTO ca_member_state (area, member_id, placement, decided_ref, "
+            "INSERT INTO cgo_member_state (area, member_id, placement, decided_ref, "
             "changed_at, prev_placement, movement) VALUES (?, ?, ?, ?, ?, ?, ?) "
             "ON CONFLICT(area, member_id) DO UPDATE SET placement=excluded.placement, "
             "decided_ref=excluded.decided_ref, changed_at=excluded.changed_at, "
@@ -829,7 +829,7 @@ def recent_moves(conn, area, since):
     ensure_member_state(conn)
     return [tuple(r) for r in conn.execute(
         "SELECT member_id, prev_placement, placement, movement, changed_at "
-        "FROM ca_member_state WHERE area = ? AND changed_at > ? "
+        "FROM cgo_member_state WHERE area = ? AND changed_at > ? "
         "AND movement != ? ORDER BY member_id", (area, since, UNCHANGED))]
 
 

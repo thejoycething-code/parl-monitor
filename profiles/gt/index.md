@@ -1,6 +1,6 @@
 # Guatemala: member profiles
 
-Store read 31 October 2026. 165 member(s) listed (sitting, or with a record), 164 with a record on our ground (a profile each); 40 vote(s) on our ground in the store.
+Store read 22 November 2026. 166 member(s) listed (sitting, or with a record), 164 with a record on our ground (a profile each); 40 vote(s) on our ground in the store.
 139 vote position(s) name someone not matched to exactly one listed member; they are shown under the printed name.
 
 | Member | Party | Chamber | Constituency or region | Votes | Authored | Questions |
@@ -117,6 +117,7 @@ Store read 31 October 2026. 165 member(s) listed (sitting, or with a record), 16
 | [Marleni Lineth Matías Santiago](marleni-lineth-matias-santiago-lineth-marleni-matias-santiago.md) | UNE | Congreso de la República | Baja Verapaz | 40 |  |  |
 | [Martín Nicolás Segundo](martin-nicolas-segundo.md) | UNE | Congreso de la República | Huehuetenango | 40 |  |  |
 | [Marvin Adrián Zepeda Zepeda](marvin-adrian-zepeda-zepeda-adrian-marvin-zepeda-zepeda.md) | TODOS | Congreso de la República | Jutiapa | 40 |  |  |
+| Marvin Esaú Rivas Castañeda | CABAL | Congreso de la República | Zacapa |  |  |  |
 | [Maynor Estuardo Castillo Y Castillo](maynor-estuardo-castillo-y-castillo-castillo-castillo-estuardo-maynor-y.md) | VAMOS | Congreso de la República | Jutiapa | 40 |  |  |
 | [Maynor Gabriel Mejía Popol](maynor-gabriel-mejia-popol-gabriel-maynor-mejia-popol.md) | VAMOS | Congreso de la República | Chimaltenango | 40 |  |  |
 | [Mercedes Cristabel Guardado Linares De Nájera](mercedes-cristabel-guardado-linares-de-najera-cristabel-de-guardado-linares-mercedes-n.md) | VALOR | Congreso de la República | Escuintla | 40 |  |  |
@@ -163,7 +164,7 @@ Store read 31 October 2026. 165 member(s) listed (sitting, or with a record), 16
 | [Victor Alfredo Valenzuela Argueta](victor-alfredo-valenzuela-argueta-alfredo-argueta-valenzuela-victor.md) | VAMOS | Congreso de la República | Lista Nacional | 40 |  |  |
 | [Victor Hugo Cifuentes Delgado](victor-hugo-cifuentes-delgado-cifuentes-delgado-hugo-victor.md) | UNE | Congreso de la República | Alta Verapaz | 40 |  |  |
 | [Víctor Vicente Bonilla González](victor-vicente-bonilla-gonzalez-bonilla-gonzalez-vicente-victor.md) | VIVA | Congreso de la República | Chimaltenango | 40 |  |  |
-| [Vivian Beatriz Preciado Navarijo](vivian-beatriz-preciado-navarijo-beatriz-navarijo-preciado-vivian.md) | INDEPENDIENTE | Congreso de la República | San Marcos | 40 |  |  |
+| [Vivian Beatriz Preciado-Navarijo](vivian-beatriz-preciado-navarijo-beatriz-navarijo-preciado-vivian.md) | INDEPENDIENTE | Congreso de la República | San Marcos | 40 |  |  |
 | Willy Ralda | CABAL | Congreso de la República | Retalhuleu |  |  |  |
 | [Cardona Arreaga de Pojoy Karla Betzaida](cardona-arreaga-de-pojoy-karla-betzaida-name-cardona-arreaga-de-pojoy-karla-betz.md) |  |  |  | 20 |  |  |
 | [De León De León de Pérez Greicy Domenica](de-leon-de-leon-de-perez-greicy-domenica-name-de-leon-de-leon-de-perez-greicy-dom.md) |  |  |  | 20 |  |  |

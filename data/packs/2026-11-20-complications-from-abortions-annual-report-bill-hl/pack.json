@@ -1,0 +1,356 @@
+{
+ "event_start": "2026-11-20T10:05:16+00:00",
+ "title": "Complications from Abortions  (Annual Report) Bill [HL]",
+ "house": "Lords",
+ "date": "2026-11-20",
+ "ext_id": "531F6DC9-0328-4E06-83BE-56716D1F5C46",
+ "event": "8f581755-ed30-4aed-9f77-9fadd16fe0b3",
+ "divisions": [],
+ "location": "Lords Chamber",
+ "manifest": "https://2F0F8Fc-az-westeurope-fsly.cdn.redbee.live/ukparliament/parliamentlive/assets/8f581755-ed30-4aed-9f77-9fadd16fe0b3_0D62A9b/materials/ilJuSczXdg_0D62A9b/vod-idx.ism/.m3u8",
+ "directions": {
+  "4883": {
+   "stance": 1,
+   "why": "Introduces Bill requiring annual abortion complications reporting, though says it does not alter access.",
+   "words": 2960,
+   "by": "session"
+  },
+  "347": {
+   "stance": 0,
+   "why": "Minister states Government neutrality on abortion and says legislation is unnecessary; procedural government position.",
+   "words": 1382,
+   "by": "session"
+  },
+  "4909": {
+   "stance": 1,
+   "why": "Front-bench speech backs reliable abortion complications data collection to improve patient safety.",
+   "words": 905,
+   "by": "session"
+  },
+  "5026": {
+   "stance": -1,
+   "why": "Argues abortion complications statistics are already comparatively good quality, undercutting the case for the Bill.",
+   "words": 849,
+   "by": "session"
+  },
+  "4241": {
+   "stance": -1,
+   "why": "Says she is not convinced by the Bill and defends existing abortion data arrangements.",
+   "words": 819,
+   "by": "session"
+  },
+  "4970": {
+   "stance": 2,
+   "why": "Supports the Bill, identifies as pro-life and says the current abortion law balance is not right.",
+   "words": 813,
+   "by": "session"
+  },
+  "1551": {
+   "stance": 2,
+   "why": "Supports the Bill, moved a similar amendment and challenges opponents resisting abortion complications data.",
+   "words": 746,
+   "by": "session"
+  },
+  "2501": {
+   "stance": -2,
+   "why": "Attacks anti-abortion campaigns, defends telemedicine abortion and calls the complications narrative false.",
+   "words": 741,
+   "by": "session"
+  },
+  "4719": {
+   "stance": -2,
+   "why": "Opposes the Bill, celebrates abortion decriminalisation and seeks full decriminalisation in Scotland.",
+   "words": 734,
+   "by": "session"
+  },
+  "4668": {
+   "stance": 1,
+   "why": "Supports the Bill, arguing complications reporting fails to capture at-home pill abortions.",
+   "words": 686,
+   "by": "session"
+  },
+  "4584": {
+   "stance": -1,
+   "why": "Unconvinced by the Bill, calls abortion very safe and warns it risks stigmatising women.",
+   "words": 682,
+   "by": "session"
+  },
+  "4965": {
+   "stance": 1,
+   "why": "Backs the Bill's aim, noting current abortion complications forms miss later complications.",
+   "words": 593,
+   "by": "session"
+  },
+  "1782": {
+   "stance": -2,
+   "why": "Opposes the Bill, praises at-home pill abortion and suspects stigmatising motives among supporters.",
+   "words": 585,
+   "by": "session"
+  },
+  "4699": {
+   "stance": 1,
+   "why": "Supports the Bill, saying pills by post leave complications under-recorded and need accurate reporting.",
+   "words": 564,
+   "by": "session"
+  }
+ },
+ "areas": [
+  1
+ ],
+ "speakers": [
+  {
+   "key": "4883",
+   "name": "Lord Moylan",
+   "party": null,
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-20T13:11:00+00:00",
+     "2026-11-20T13:11:09+00:00"
+    ],
+    [
+     "2026-11-20T13:11:09+00:00",
+     "2026-11-20T13:22:57+00:00"
+    ],
+    [
+     "2026-11-20T13:58:13.775510+00:00",
+     "2026-11-20T13:58:21.428571+00:00"
+    ],
+    [
+     "2026-11-20T14:29:42+00:00",
+     "2026-11-20T14:30:20+00:00"
+    ],
+    [
+     "2026-11-20T14:39:00+00:00",
+     "2026-11-20T14:42:59+00:00"
+    ],
+    [
+     "2026-11-20T14:43:08+00:00",
+     "2026-11-20T14:43:19+00:00"
+    ],
+    [
+     "2026-11-20T14:44:06+00:00",
+     "2026-11-20T14:45:46+00:00"
+    ],
+    [
+     "2026-11-20T14:46:35+00:00",
+     "2026-11-20T14:48:31+00:00"
+    ]
+   ],
+   "first": "2026-11-20T13:11:00+00:00"
+  },
+  {
+   "key": "347",
+   "name": "The Parliamentary Under-Secretary of State, Department of Health and Social Care",
+   "party": "Lab",
+   "seat": "Baroness Merron",
+   "spans": [
+    [
+     "2026-11-20T14:25:00+00:00",
+     "2026-11-20T14:29:42+00:00"
+    ],
+    [
+     "2026-11-20T14:30:20+00:00",
+     "2026-11-20T14:34:05+00:00"
+    ],
+    [
+     "2026-11-20T14:34:56+00:00",
+     "2026-11-20T14:35:09+00:00"
+    ],
+    [
+     "2026-11-20T14:35:41+00:00",
+     "2026-11-20T14:36:00+00:00"
+    ],
+    [
+     "2026-11-20T14:36:09+00:00",
+     "2026-11-20T14:36:50+00:00"
+    ]
+   ],
+   "first": "2026-11-20T14:25:00+00:00"
+  },
+  {
+   "key": "4909",
+   "name": "Lord Kamall",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-20T14:18:00+00:00",
+     "2026-11-20T14:24:08+00:00"
+    ]
+   ],
+   "first": "2026-11-20T14:18:00+00:00"
+  },
+  {
+   "key": "5026",
+   "name": "Baroness Freeman of Steventon",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-20T13:34:00+00:00",
+     "2026-11-20T13:39:00+00:00"
+    ],
+    [
+     "2026-11-20T14:42:59+00:00",
+     "2026-11-20T14:43:08+00:00"
+    ],
+    [
+     "2026-11-20T14:43:19+00:00",
+     "2026-11-20T14:44:06+00:00"
+    ]
+   ],
+   "first": "2026-11-20T13:34:00+00:00"
+  },
+  {
+   "key": "4241",
+   "name": "Baroness Brinton",
+   "party": "LD",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-20T13:29:00+00:00",
+     "2026-11-20T13:34:00+00:00"
+    ],
+    [
+     "2026-11-20T14:35:09+00:00",
+     "2026-11-20T14:35:41+00:00"
+    ]
+   ],
+   "first": "2026-11-20T13:29:00+00:00"
+  },
+  {
+   "key": "4970",
+   "name": "Lord Weir of Ballyholme",
+   "party": "DUP",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-20T13:43:00+00:00",
+     "2026-11-20T13:48:31+00:00"
+    ]
+   ],
+   "first": "2026-11-20T13:43:00+00:00"
+  },
+  {
+   "key": "1551",
+   "name": "Lord Jackson of Peterborough",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-20T14:09:00+00:00",
+     "2026-11-20T14:13:00+00:00"
+    ],
+    [
+     "2026-11-20T14:34:05+00:00",
+     "2026-11-20T14:34:56+00:00"
+    ],
+    [
+     "2026-11-20T14:36:00+00:00",
+     "2026-11-20T14:36:09+00:00"
+    ]
+   ],
+   "first": "2026-11-20T14:09:00+00:00"
+  },
+  {
+   "key": "2501",
+   "name": "Baroness Barker",
+   "party": "LD",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-20T14:13:00+00:00",
+     "2026-11-20T14:17:18+00:00"
+    ],
+    [
+     "2026-11-20T14:45:46+00:00",
+     "2026-11-20T14:46:35+00:00"
+    ]
+   ],
+   "first": "2026-11-20T14:13:00+00:00"
+  },
+  {
+   "key": "4719",
+   "name": "Baroness Bennett of Manor Castle",
+   "party": "GP",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-20T13:58:00+00:00",
+     "2026-11-20T13:58:13.775510+00:00"
+    ],
+    [
+     "2026-11-20T13:58:21.428571+00:00",
+     "2026-11-20T14:03:00+00:00"
+    ]
+   ],
+   "first": "2026-11-20T13:58:00+00:00"
+  },
+  {
+   "key": "4668",
+   "name": "Baroness Maclean of Redditch",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-20T13:53:00+00:00",
+     "2026-11-20T13:57:40+00:00"
+    ]
+   ],
+   "first": "2026-11-20T13:53:00+00:00"
+  },
+  {
+   "key": "4584",
+   "name": "Baroness Sugg",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-20T13:39:00+00:00",
+     "2026-11-20T13:43:00+00:00"
+    ]
+   ],
+   "first": "2026-11-20T13:39:00+00:00"
+  },
+  {
+   "key": "4965",
+   "name": "Baroness Lawlor",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-20T13:49:00+00:00",
+     "2026-11-20T13:53:00+00:00"
+    ]
+   ],
+   "first": "2026-11-20T13:49:00+00:00"
+  },
+  {
+   "key": "1782",
+   "name": "Baroness Thornton",
+   "party": "Lab",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-20T13:25:00+00:00",
+     "2026-11-20T13:29:00+00:00"
+    ]
+   ],
+   "first": "2026-11-20T13:25:00+00:00"
+  },
+  {
+   "key": "4699",
+   "name": "Baroness Meyer",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-20T14:03:00+00:00",
+     "2026-11-20T14:06:51+00:00"
+    ]
+   ],
+   "first": "2026-11-20T14:03:00+00:00"
+  }
+ ]
+}

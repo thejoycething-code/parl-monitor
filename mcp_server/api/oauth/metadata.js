@@ -2,10 +2,19 @@
 // Serves both discovery documents. Vercel can't route a directory literally
 // named ".well-known" from the api folder, so vercel.json rewrites the two
 // well-known paths here and passes ?doc= to say which one is wanted.
-const { originOf } = require('../../lib/oauth');
+const { originOf, issuerOf, resourceOf } = require('../../lib/oauth');
+const { withAudience, isAllies } = require('../../lib/audience');
 const { corsFor } = require('../../lib/origin');
 
+// ?aud=allies (from the /api/allies and /allies well-known rewrites in
+// vercel.json) serves the allies' documents: their resource, their issuer,
+// their authorize and token endpoints.
 module.exports = function handler(req, res) {
+  const ally = String((req.query && req.query.aud) || '') === 'allies';
+  return withAudience(ally ? 'allies' : 'staff', () => serve(req, res));
+};
+
+function serve(req, res) {
   const origin = originOf(req);
   const doc = (req.query && req.query.doc) || '';
 
@@ -22,8 +31,8 @@ module.exports = function handler(req, res) {
     // into Claude, path included, or discovery fails. It is also the audience
     // every issued token carries.
     res.status(200).json({
-      resource: `${origin}/api/mcp`,
-      authorization_servers: [origin],
+      resource: resourceOf(req),
+      authorization_servers: [issuerOf(req)],
       bearer_methods_supported: ['header'],
       scopes_supported: ['mcp'],
     });
@@ -32,9 +41,9 @@ module.exports = function handler(req, res) {
 
   // RFC 8414 authorization server metadata.
   res.status(200).json({
-    issuer: origin,
-    authorization_endpoint: `${origin}/api/oauth/authorize`,
-    token_endpoint: `${origin}/api/oauth/token`,
+    issuer: issuerOf(req),
+    authorization_endpoint: `${origin}/api/oauth/${isAllies() ? 'allies/' : ''}authorize`,
+    token_endpoint: `${origin}/api/oauth/${isAllies() ? 'allies/' : ''}token`,
     registration_endpoint: `${origin}/api/oauth/register`,
     response_types_supported: ['code'],
     grant_types_supported: ['authorization_code', 'refresh_token'],
@@ -48,4 +57,4 @@ module.exports = function handler(req, res) {
     // above; both are true here.
     client_id_metadata_document_supported: true,
   });
-};
+}

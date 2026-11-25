@@ -14,7 +14,10 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
+- free speech and civil liberties (Národná rada): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; thin (only 1 evidence item on record)).
+- marriage and family (Národná rada): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-03-23; weak (automatic verdict, not signed off)).
+- religious freedom (Národná rada): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-10-16; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/sk-5ca-*.csv): 1 of these 3 rest on speech readings.
 
 ## Party history
 
@@ -25,6 +28,7 @@ Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
 Recorded positions (322): “Z (za)” 131, “? (zdržal sa)” 100, “P (proti)” 63, “0 (neprítomný)” 23, “N (nehlasoval)” 5.
 By area (every vote): abortion: “? (zdržal sa)” 25, “0 (neprítomný)” 14, “Z (za)” 11, “N (nehlasoval)” 2; sex-based rights: “Z (za)” 7, “P (proti)” 6, “? (zdržal sa)” 5, “0 (neprítomný)” 2, “N (nehlasoval)” 1; parental rights and education: “Z (za)” 63, “? (zdržal sa)” 42, “P (proti)” 31, “0 (neprítomný)” 2, “N (nehlasoval)” 2; free speech and civil liberties: “Z (za)” 11, “P (proti)” 7, “? (zdržal sa)” 3, “0 (neprítomný)” 2; religious freedom: “Z (za)” 10, “? (zdržal sa)” 3, “0 (neprítomný)” 1, “P (proti)” 1; marriage and family: “Z (za)” 26, “? (zdržal sa)” 21, “P (proti)” 20, “0 (neprítomný)” 2; organ donation: “Z (za)” 7, “? (zdržal sa)” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 128 vote(s): with their party's majority 128, against it 0.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

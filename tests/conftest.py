@@ -1,0 +1,17 @@
+"""Shared test setup.
+
+TODAY_PAGE (src/today_feed.py) is exported as 1 by tools/mini_run.sh for every
+Mini job, and the deploy job's test gate inherits it. With it set, a
+non-urgent DM goes to the Today page instead of Slack, so every test that
+counts DMs failed on the Mini (deploy-tracker gate, 22 November 2026, 11
+failures) while passing on a laptop. Tests run as if off the Mini; the Today
+page's own tests set TODAY_PAGE themselves.
+"""
+import os
+
+import pytest
+
+
+@pytest.fixture(autouse=True)
+def _off_the_mini(monkeypatch):
+    monkeypatch.delenv("TODAY_PAGE", raising=False)

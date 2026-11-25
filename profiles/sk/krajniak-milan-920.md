@@ -14,7 +14,10 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
+- abortion (Národná rada): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; consistent (3 items)).
+- marriage and family (Národná rada): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; consistent (2 items)).
+- religious freedom (Národná rada): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; conflicting (2 items point the other way)).
+- From the sheets (data/5ca/sk-5ca-*.csv): 3 of these 3 rest on speech readings.
 
 ## Party history
 
@@ -25,6 +28,7 @@ Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
 Recorded positions (200): “Z (za)” 143, “? (zdržal sa)” 29, “0 (neprítomný)” 14, “P (proti)” 14.
 By area (every vote): abortion: “Z (za)” 6, “P (proti)” 2; sex-based rights: “Z (za)” 5, “P (proti)” 4, “0 (neprítomný)” 3; parental rights and education: “Z (za)” 62, “? (zdržal sa)” 19, “0 (neprítomný)” 5, “P (proti)” 5; free speech and civil liberties: “Z (za)” 13, “? (zdržal sa)” 5, “0 (neprítomný)” 4; religious freedom: “Z (za)” 11, “P (proti)” 1; marriage and family: “Z (za)” 43, “? (zdržal sa)” 4, “0 (neprítomný)” 2, “P (proti)” 2; organ donation: “Z (za)” 3, “? (zdržal sa)” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 153 vote(s): with their party's majority 152, against it 1.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

@@ -41,6 +41,7 @@ date, the printed form, the member and the evidence.
 from __future__ import annotations
 
 import copy
+import json
 import os
 import re
 import unicodedata
@@ -905,3 +906,64 @@ def split_name_run(lines, vocab):
 
 def vocab_tokens(vocab):
     return {tok for tup in vocab for tok in tup}
+
+
+# -- bill sponsors -------------------------------------------------------------
+
+_SPONSOR_SUFFIX = re.compile(r",?\s*\b(?:Q\.?\s?C|K\.?\s?C|E\.?C\.?A)\.?\s*$", re.I)
+_SPONSOR_PAREN = re.compile(r"\s*\([^()]*\)")
+
+
+def sponsor_label(printed):
+    """The printed sponsor as a label the Resolver reads: a trailing 'Q.C.' /
+    'K.C.' dropped ('Brian GALLANT, Q.C.') and any bracket dropped, since a
+    bill's sponsor line names no riding and a bracket there is a nickname
+    ('Stevens, Jennifer (Jennie)')."""
+    s = _SPONSOR_PAREN.sub("", printed or "")
+    s = _SPONSOR_SUFFIX.sub("", s.strip())
+    return s.strip(" ,")
+
+
+def first_reading(stages):
+    """The first-reading date of a bill's stages JSON, else its earliest date."""
+    try:
+        st = json.loads(stages) if isinstance(stages, str) else (stages or [])
+    except ValueError:
+        return None
+    dated = sorted(s["date"] for s in st if isinstance(s, dict) and s.get("date"))
+    first = sorted(s["date"] for s in st if isinstance(s, dict) and s.get("date")
+                   and s.get("stage") == "First Reading")
+    return (first or dated or [None])[0]
+
+
+def link_sponsors(conn, prov, log=print, resolver=None):
+    """Set prov_bills.sponsor_key where the printed sponsor names exactly one
+    member holding a term in the bill's legislature on its first-reading day
+    (the legislature alone when the bill carries no date). The same
+    unique-or-nothing rule as a vote: an ambiguous or unknown sponsor stays
+    NULL and is counted, never guessed. A key already set is never changed.
+    Returns {'sponsors_linked': n, 'sponsors_unlinked': m}."""
+    r = resolver or Resolver.from_conn(conn, prov).with_record(prov)
+    linked, unlinked, why = 0, 0, {}
+    rows = conn.execute(
+        "SELECT bill_key, legislature, sponsor, stages FROM prov_bills WHERE prov=? "
+        "AND sponsor_key IS NULL AND COALESCE(sponsor, '') != ''", (prov,)).fetchall()
+    for key, leg, sponsor, stages in rows:
+        label = sponsor_label(sponsor)
+        member, how = r.resolve(label, first_reading(stages), leg)
+        if member is None and first_reading(stages):
+            # a sponsor first read before a by-election, say, whose roster
+            # term in that legislature starts later: the legislature alone.
+            member, how = r.resolve(label, None, leg)
+        if member:
+            conn.execute("UPDATE prov_bills SET sponsor_key=? WHERE bill_key=?", (member, key))
+            linked += 1
+        else:
+            unlinked += 1
+            why.setdefault(sponsor, how)
+    if linked or unlinked:
+        log("  {0} sponsors: {1} bill(s) linked to a member, {2} not ({3} printed name(s))".format(
+            prov, linked, unlinked, len(why)))
+        for s, how in sorted(why.items())[:8]:
+            log("    not linked: {0!r} ({1})".format(s, how))
+    return {"sponsors_linked": linked, "sponsors_unlinked": unlinked}

@@ -11,6 +11,186 @@ from __future__ import annotations
 import os
 import sqlite3
 
+# Brief follow-through and member posts (22 November 2026, Chris: "Build 1",
+# "Build 2", "Do A and B"). Declared here, the single source; the tools that
+# write them execute these same statements so a test store needs no init_db.
+BRIEF_STAGE_WATCH_SQL = """CREATE TABLE IF NOT EXISTS brief_stage_watch (
+  -- A bill brief's subject as last seen (tools/brief_stage_updates.py): the
+  -- baseline its stage moves and its close are compared with.
+  slug TEXT PRIMARY KEY, bill_id INTEGER, stage TEXT, status TEXT,
+  next_key_date TEXT, first_seen TEXT, updated_at TEXT, last_comment TEXT
+)"""
+BRIEF_EVALUATE_SQL = """CREATE TABLE IF NOT EXISTS brief_evaluate (
+  -- A brief's Evaluate links (tools/brief_evaluate.py): its petition ids and
+  -- the Asana and Doc links, and when the pre-fill ran.
+  slug TEXT PRIMARY KEY, petitions TEXT, asana_project TEXT, evaluate_task TEXT,
+  copy_doc TEXT, closed_at TEXT, filled_at TEXT, commented_at TEXT
+)"""
+MEMBER_POSTS_SQL = """CREATE TABLE IF NOT EXISTS member_posts (
+  -- A member's public social post on our ground (tools/member_posts.py by
+  -- hand, tools/bluesky_posts.py from Bluesky). Never read by the 5CA: posts
+  -- feed src/on_record.py only.
+  url TEXT PRIMARY KEY, member_id INTEGER, platform TEXT NOT NULL,
+  account TEXT, posted TEXT, text TEXT, areas TEXT, matched_terms TEXT,
+  tier INTEGER, stance INTEGER, stance_why TEXT, stance_by TEXT,
+  source TEXT NOT NULL, added_by TEXT, first_seen TEXT NOT NULL
+)"""
+
+SOCIAL_SEEN_SQL = """CREATE TABLE IF NOT EXISTS social_seen (
+  -- Every X or Facebook post link tools/social_posts.py has found for a
+  -- member, read or not: the queue it drains one post at a time, and the
+  -- record of what each link held (kept into member_posts, not ours, gone).
+  url TEXT PRIMARY KEY, member_id INTEGER, platform TEXT NOT NULL,
+  account TEXT, post_id TEXT, found_via TEXT NOT NULL, found_on TEXT NOT NULL,
+  capture TEXT, posted TEXT, fetched_on TEXT, outcome TEXT
+)"""
+
+SOCIAL_SCAN_SQL = """CREATE TABLE IF NOT EXISTS social_scan (
+  -- Each X or Facebook account whose archive index tools/social_posts.py
+  -- has read back to `back_to`: the backfill's cursor, so it runs in batches
+  -- that each save (jobs/social-backfill.sh; 22 November 2026).
+  platform TEXT NOT NULL, account TEXT NOT NULL, member_id INTEGER,
+  back_to TEXT NOT NULL, scanned_on TEXT NOT NULL,
+  PRIMARY KEY (platform, account)
+)"""
+
+ON_RECORD_CHECKS_SQL = """CREATE TABLE IF NOT EXISTS on_record_checks (
+  -- A second reading of a said-versus-voted record (tools/on_record_check.py,
+  -- the free session judge; 22 November 2026, Chris: "Do 3"): do the words
+  -- and the vote really point opposite ways on the same question? 'not'
+  -- drops the record; 'real' marks it checked.
+  word_ref TEXT NOT NULL, vote_ref TEXT NOT NULL, member_id INTEGER,
+  verdict TEXT NOT NULL, why TEXT, checked_by TEXT, checked_on TEXT NOT NULL,
+  PRIMARY KEY (word_ref, vote_ref)
+)"""
+
+# Members' election ad spend (src/ad_spend.py, tools/pull_ad_spend.py; 24
+# November 2026, Chris: "members' political ad spend"): Google's political
+# ads report, an advertiser linked to a member by the FEC's committees.
+AD_SPEND_SQL = """CREATE TABLE IF NOT EXISTS ad_spend (
+    cc           TEXT NOT NULL,          -- 'us'
+    member_key   TEXT NOT NULL,          -- the member's key in that country (bioguide)
+    source       TEXT NOT NULL,          -- 'google'
+    advertiser_id TEXT NOT NULL,         -- 'AR17536331266041839617'
+    advertiser   TEXT,                   -- the advertiser's name as Google prints it
+    how          TEXT,                   -- 'fec-committee C00694323': why it is the member's
+    regions      TEXT,
+    creatives    INTEGER,
+    spend        TEXT,                   -- JSON {"USD": 4100}: total since Google began (2018)
+    recent       TEXT,                   -- JSON {"USD": 300}: the last RECENT_DAYS of weeks
+    last_week    TEXT,                   -- the latest week with spend
+    url          TEXT,
+    first_seen   TEXT,
+    last_seen    TEXT,
+    PRIMARY KEY (cc, member_key, source, advertiser_id)
+)"""
+
+
+# Members lobbied (src/lobbying.py, 24 November 2026, Chris: "financial
+# disclosures and lobbying meetings"): one row per member and lobbying return
+# that names them as lobbied. Ireland first (the Register of Lobbying).
+LOBBYING_SQL = """CREATE TABLE IF NOT EXISTS lobbying (
+    cc           TEXT NOT NULL,          -- 'ie'
+    member_key   TEXT NOT NULL,          -- the member's key in that country (Oireachtas member code)
+    source       TEXT NOT NULL,          -- 'lobbying.ie'
+    return_id    TEXT NOT NULL,          -- the register's own id for the return
+    lobbyist     TEXT,
+    client       TEXT,                   -- on whose behalf, when a client is named
+    period       TEXT,                   -- the return period as the register prints it
+    published    TEXT,                   -- ISO date the return was published
+    matter       TEXT,                   -- relevant matter
+    area         TEXT,                   -- public policy area
+    details      TEXT,                   -- specific details
+    intended     TEXT,                   -- intended results
+    activities   TEXT,                   -- JSON [[description, kind, count]]
+    lobbied_as   TEXT,                   -- the title the return gives the member ('TD', 'Minister')
+    url          TEXT,
+    first_seen   TEXT,
+    last_seen    TEXT,
+    PRIMARY KEY (cc, member_key, source, return_id)
+)"""
+
+
+MP_ADS_SQL = """CREATE TABLE IF NOT EXISTS mp_ads (
+  -- A member's own paid political or issue ad on Facebook or Instagram, from
+  -- Meta's Ad Library API (tools/mp_ads.py; 22 November 2026, Chris: "Add in
+  -- 5"). areas: the taxonomy areas its text is on ([] when none of ours).
+  ad_id TEXT PRIMARY KEY, member_id INTEGER, page_id TEXT, page_name TEXT,
+  started TEXT, stopped TEXT, body TEXT, snapshot_url TEXT,
+  spend_lower TEXT, spend_upper TEXT, bylines TEXT, areas TEXT, first_seen TEXT NOT NULL
+)"""
+
+MP_AD_PAGES_SQL = """CREATE TABLE IF NOT EXISTS mp_ad_pages (
+  -- The Facebook page IDs a member's ads were paid from, once matched by name.
+  member_id INTEGER NOT NULL, page_id TEXT NOT NULL, page_name TEXT, first_seen TEXT NOT NULL,
+  PRIMARY KEY (member_id, page_id)
+)"""
+
+TARGET_ASKS_SQL = """CREATE TABLE IF NOT EXISTS target_asks (
+  -- A drafted ask to one persuadable member on one live bill, in their own
+  -- words where they have any (tools/target_asks.py, the free session judge;
+  -- Chris, 22 November 2026: "build 2"). Drafts only: nothing sends them.
+  -- status draft | approved | rejected, set by Chris (tools/target_asks.py).
+  bill_id INTEGER NOT NULL, member_id INTEGER NOT NULL, ask TEXT NOT NULL,
+  status TEXT NOT NULL DEFAULT 'draft', drafted_by TEXT, drafted_on TEXT NOT NULL, decided_on TEXT,
+  PRIMARY KEY (bill_id, member_id)
+)"""
+
+TARGET_SNAPSHOTS_SQL = """CREATE TABLE IF NOT EXISTS target_snapshots (
+  -- Each live bill's target list as it stood, once a week (tools/
+  -- target_outcomes.py; Chris, 22 November 2026: "build 3"), so the next
+  -- division on the bill can say which openings foretold a vote with us.
+  -- kind persuadable | ally; openings: JSON list of opening kinds.
+  bill_id INTEGER NOT NULL, member_id INTEGER NOT NULL, snapped_on TEXT NOT NULL,
+  kind TEXT NOT NULL, score REAL, openings TEXT, record_with INTEGER, record_against INTEGER,
+  supporters INTEGER, campaigned INTEGER,
+  PRIMARY KEY (bill_id, member_id, snapped_on)
+)"""
+
+OPPOSITION_ITEMS_SQL = """CREATE TABLE IF NOT EXISTS opposition_items (
+  -- What the campaigns on the other side publish on our issues (tools/
+  -- opposition_watch.py; Chris, 22 November 2026: "build 4"): each item from
+  -- the feeds in config/opposition.yaml that the taxonomy keeps.
+  url TEXT PRIMARY KEY, org TEXT NOT NULL, title TEXT, published TEXT, summary TEXT,
+  areas TEXT, matched_terms TEXT, tier INTEGER, first_seen TEXT NOT NULL
+)"""
+
+# The 100,000 e-petition watch (tools/petition_watch.py; Chris, 22 November
+# 2026: "Build 3 ... petitions reaching 100k"): one row per petition and band
+# alerted, so each alert goes once.
+PETITION_ALERTS_SQL = """CREATE TABLE IF NOT EXISTS petition_alerts (
+  petition_id INTEGER NOT NULL,
+  band        TEXT NOT NULL,      -- 'on-course' | 'reached'
+  signatures  INTEGER NOT NULL,
+  sent_on     TEXT NOT NULL,
+  PRIMARY KEY (petition_id, band)
+)"""
+# Drafted responses to open consultations and calls for evidence on our issues
+# (src/response_drafts.py; Chris, 22 November 2026: "Definitely build 2, this
+# will be big for us"). Drafts only: Chris edits and submits.
+RESPONSE_DRAFTS_SQL = """CREATE TABLE IF NOT EXISTS response_drafts (
+  key         TEXT PRIMARY KEY,   -- 'govuk:<base_path>' | 'committee:<business id>'
+  kind        TEXT NOT NULL,      -- 'consultation' | 'evidence'
+  title       TEXT NOT NULL,
+  url         TEXT,
+  closes      TEXT,               -- YYYY-MM-DD; NULL = no deadline given
+  draft       TEXT NOT NULL,
+  status      TEXT NOT NULL DEFAULT 'draft',  -- draft | approved | rejected | submitted | skipped
+  drafted_by  TEXT, drafted_on TEXT NOT NULL,
+  notified_on TEXT, decided_on TEXT
+)"""
+RESPONSE_GUIDES_SQL = """CREATE TABLE IF NOT EXISTS response_guides (
+  -- Three points a supporter can make, written by the session judge with the
+  -- drafted response (tools/response_drafts.py; D4, 22 November 2026).
+  key TEXT PRIMARY KEY, guide TEXT NOT NULL, drafted_on TEXT NOT NULL
+)"""
+OPPOSITION_ECHOES_SQL = """CREATE TABLE IF NOT EXISTS opposition_echoes (
+  -- A member naming one of those organisations in Parliament (a speech,
+  -- question or motion held in mp_events): who carries their lines.
+  ref TEXT NOT NULL, member_id INTEGER, org TEXT NOT NULL, date TEXT, line TEXT,
+  first_seen TEXT NOT NULL, PRIMARY KEY (ref, org)
+)"""
+
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS items (
   id TEXT PRIMARY KEY,            -- '{feed}:{source_id}'
@@ -962,6 +1142,47 @@ CREATE TABLE IF NOT EXISTS committee_publications (
   url TEXT
 );
 CREATE INDEX IF NOT EXISTS committee_publications_business ON committee_publications (business_id);
+-- Written evidence to inquiries on our issues (G3, Chris 22 November 2026):
+-- who submitted it, from the Committees API's /WrittenEvidence for kept
+-- business (tools/pull_committees.py). organisations: json [names].
+CREATE TABLE IF NOT EXISTS committee_written_evidence (
+  id INTEGER PRIMARY KEY,
+  business_id INTEGER NOT NULL,
+  reference TEXT, published TEXT,
+  witnesses TEXT,                 -- json [names]
+  organisations TEXT,             -- json [names]
+  url TEXT
+);
+CREATE INDEX IF NOT EXISTS committee_written_evidence_business ON committee_written_evidence (business_id);
+-- Ministers' meetings with groups on our issues (G2, 22 November 2026):
+-- tools/ministers_meetings.py from each department's quarterly GOV.UK
+-- transparency release. Only meetings naming a group on our issues
+-- (src/issue_orgs) or with a purpose on our ground are kept.
+CREATE TABLE IF NOT EXISTS ministerial_meetings (
+  doc_path TEXT NOT NULL, n INTEGER NOT NULL,
+  department TEXT, minister TEXT, date TEXT,
+  organisation TEXT, purpose TEXT,
+  groups TEXT,                    -- json [[name, 'ours'|'other']]
+  areas TEXT,                     -- json [issue area ids]
+  url TEXT, first_seen TEXT,
+  PRIMARY KEY (doc_path, n)
+);
+CREATE TABLE IF NOT EXISTS ministerial_meeting_docs (
+  path TEXT PRIMARY KEY, title TEXT, department TEXT, published TEXT,
+  files TEXT, read_on TEXT, rows INTEGER
+);
+CREATE TABLE IF NOT EXISTS ministerial_meeting_seen (
+  key TEXT PRIMARY KEY, first_seen TEXT
+);
+-- Electoral Commission donations to regulated donees FROM groups on our
+-- issues (G4, 22 November 2026): tools/pull_ec_donations.py. member_id is
+-- the members row the donee's name matches once, else NULL.
+CREATE TABLE IF NOT EXISTS ec_donations (
+  ec_ref TEXT PRIMARY KEY,
+  donee TEXT, donee_type TEXT, member_id INTEGER,
+  donor TEXT, org TEXT, side TEXT,
+  value REAL, accepted TEXT, nature TEXT, url TEXT, seen TEXT
+);
 -- Westminster general election results by seat (tools/pull_seat_results.py,
 -- 25 October 2026): Parliament's results site for 2010 onwards (with its
 -- notional results on new boundaries), and each current seat's Wikipedia
@@ -1658,6 +1879,52 @@ CREATE TABLE IF NOT EXISTS brief_log (
   drive_file_id TEXT,
   followup_gid TEXT
 );
+CREATE TABLE IF NOT EXISTS campaign_performance (
+  -- EN GB campaign figures per petition, the RF#1 benchmark the Campaigns
+  -- Briefs score against. Written by tools/log_campaign_performance.py (hand
+  -- logs), tools/load_looker_campaigns.py and, from 19 October 2026,
+  -- tools/looker_live.py (live Looker figures before every brief run); read
+  -- by tools/make_briefs.py. The writers still create it at the point of
+  -- use; declaring it here puts the live pull's shared state in db.TABLES.
+  -- Columns match the live table exactly, so init_db is a no-op on every
+  -- store that already has it.
+  petition_id INTEGER PRIMARY KEY,
+  name TEXT,
+  launch_date TEXT,
+  last_activity TEXT,
+  new_members INTEGER,
+  reactivated INTEGER,
+  signatures INTEGER,
+  areas TEXT,
+  source TEXT,
+  logged_at TEXT,
+  raised_eur REAL,
+  donations_once INTEGER,
+  donations_monthly INTEGER,
+  monthly_12mo_eur REAL,
+  final INTEGER
+);
+CREATE TABLE IF NOT EXISTS looker_campaigns (
+  -- Looker campaign figures (signatures, new members, email-attributed EUR)
+  -- per Looker program key. Written by tools/load_looker_campaigns.py (the
+  -- hand export) and tools/looker_live.py (Bluebook 3.0 money, live); read
+  -- by tools/make_briefs.py for RF#1. Declared here for the same reason as
+  -- campaign_performance; columns in the live table's order.
+  program TEXT PRIMARY KEY,
+  list_name TEXT,
+  campaign_name TEXT,
+  bound TEXT,
+  looker_topic TEXT,
+  start_date TEXT,
+  signatures INTEGER,
+  new_members INTEGER,
+  otd_eur REAL,
+  md_eur REAL,
+  sent_emails INTEGER,
+  areas TEXT,
+  logged_at TEXT NOT NULL,
+  area_source TEXT
+);
 CREATE TABLE IF NOT EXISTS publish_log (
   -- Which Slack canvas and channel message carry which week's WESTMINSTER
   -- edition. Written by run_monday.py after a successful publish; read by
@@ -2184,6 +2451,27 @@ CREATE TABLE IF NOT EXISTS sec_leg_runs (
   PRIMARY KEY (cc, source, run_date)
 );
 """
+SCHEMA = SCHEMA + ";\n".join((BRIEF_STAGE_WATCH_SQL, BRIEF_EVALUATE_SQL, MEMBER_POSTS_SQL, SOCIAL_SEEN_SQL, SOCIAL_SCAN_SQL, ON_RECORD_CHECKS_SQL, MP_ADS_SQL, MP_AD_PAGES_SQL, AD_SPEND_SQL, LOBBYING_SQL, TARGET_ASKS_SQL, TARGET_SNAPSHOTS_SQL, OPPOSITION_ITEMS_SQL, OPPOSITION_ECHOES_SQL, PETITION_ALERTS_SQL, RESPONSE_DRAFTS_SQL, RESPONSE_GUIDES_SQL)) + ";\n"
+
+
+# NOT SENT IS NOT A GAP (22 November 2026, Chris: "Yes, quiet them"). A
+# request a client refused to send because this run's request cap was spent,
+# or because the host had already refused us and was closed (src/http.py
+# HostClosed: "<host> not asked: ..."; a job-wide close: "closed earlier in
+# this job"), is a deferral: the refusals that closed the host are recorded
+# as gaps themselves and the [breaker] line says it once. Recorded one by
+# one they buried real outages: 5,187 of November's 21,805 gap rows, 652 in
+# one day from Hungary's history backfill alone.
+_DEFERRED = __import__("re").compile(
+    r"not asked: (request cap \d+ reached for this run|refused \d+ request\(s\) in a row"
+    r"|closed earlier in this job|never requested by)"
+    r"|closed earlier in this job \(")
+
+
+def deferred(detail):
+    """True when `detail` is a request never sent (see _DEFERRED)."""
+    return bool(_DEFERRED.search(str(detail or "")))
+
 
 def record_gap(conn, feed, detail, edition=None):
     """Persist one gap AND print it. Returns the row's detail.
@@ -2200,6 +2488,9 @@ def record_gap(conn, feed, detail, edition=None):
     recoverable either.
     """
     import datetime as _dt
+    if deferred(detail):
+        print("  [deferred] {0}: {1}".format(feed, detail))
+        return detail
     conn.execute(
         "INSERT OR IGNORE INTO gaps (edition, feed, detail) VALUES (?, ?, ?)",
         (edition or _dt.date.today().isoformat(), feed, str(detail)))
@@ -2214,17 +2505,20 @@ def record_gaps(conn, feed, details, edition=None):
     The NI tools gather gaps as they go and report at the end, so they need
     the plural form; nothing else changes about how they read.
     """
-    for detail in details or []:
+    details = [d for d in details or [] if not deferred(d)]
+    for detail in details:
         conn.execute(
             "INSERT OR IGNORE INTO gaps (edition, feed, detail) VALUES (?, ?, ?)",
             (edition or __import__("datetime").date.today().isoformat(),
              feed, str(detail)))
     conn.commit()
-    return len(details or [])
+    return len(details)
 
 
 # Tables the schema is expected to create; used by init verification and tests.
 TABLES = (
+    "campaign_performance",
+    "looker_campaigns",
     "items",
     "sweep_log",
     "petitions",
@@ -2383,6 +2677,7 @@ TABLES = (
     # The week ahead (tools/us_schedule.py, 9 October 2026).
     "us_schedule",
     "us_meetings",
+    "us_witnesses",           # each House meeting's witnesses (24 November 2026)
     "us_schedule_weeks",
     "us_elections",           # the Elections page (29 October 2026, tools/us_elections.py)
     # The US executive and the Supreme Court (9 October 2026):
@@ -2659,6 +2954,7 @@ TABLES = (
     "do_sessions",
     "do_divisions",
     "do_votes",
+    "do_senate_actas",           # 19 November 2026: Senate actas read (tools/do_senate_actas.py)
     # El Salvador's Asamblea Legislativa (tools/sv_rollcalls.py), created by
     # src/sv_store.ensure_schema -- declared from day one.
     "sv_members",
@@ -2722,6 +3018,7 @@ TABLES = (
     "ar_divisions",
     "ar_votes",
     "ar_reads",                     # Orden del Día links, finished Senate years (21 October 2026)
+    "ar_news",                      # Parlamentario.com headlines (tools/ar_news.py, 19 November 2026)
     # Argentina's provincial layer (tools/ar_regions.py, 13 October 2026):
     # the 24 jurisdictions' laws (SAIJ) and four legislatures' bills,
     # created by src/ar_regions_store.ensure_schema.
@@ -2923,6 +3220,23 @@ TABLES = (
     "de_seat_list",
     "de_seat_events",
     "brief_log",
+    "brief_stage_watch",
+    "brief_evaluate",
+    "member_posts",
+    "social_seen",
+    "social_scan",
+    "on_record_checks",
+    "mp_ads",
+    "ad_spend",               # members' election ad spend, Google's report (src/ad_spend.py, 24 November 2026)
+    "lobbying",               # members named in lobbying returns, Ireland first (src/lobbying.py, 24 November 2026)
+    "mp_ad_pages",
+    "target_asks",
+    "target_snapshots",
+    "opposition_items",
+    "opposition_echoes",
+    "petition_alerts",
+    "response_drafts",
+    "response_guides",
     "publish_log",
     "stance",
     "pull_log",
@@ -2982,6 +3296,11 @@ TABLES = (
     "committee_sessions",
     "committee_witnesses",
     "committee_publications",
+    "committee_written_evidence",
+    "ministerial_meetings",
+    "ministerial_meeting_docs",
+    "ministerial_meeting_seen",
+    "ec_donations",
     "seat_results",
     "seat_info",
     "council",
@@ -3176,12 +3495,45 @@ def step_heartbeat(conn, source, last_run, note):
     return True
 
 
+# CitizenGO's UK campaign tables were named ca_* until 24 November 2026, which
+# read as Canada (every Canadian table is ca_*): a trap for staff and, once the
+# allies' connector existed, for allies too (Chris: "Fix the naming trap for
+# allies and CitizenGO"). cgo_ is used by no country.
+CAMPAIGN_RENAMES = (
+    ("ca_campaigns", "cgo_campaigns"), ("ca_predictions", "cgo_predictions"),
+    ("ca_outcomes", "cgo_outcomes"), ("ca_snapshots", "cgo_snapshots"),
+    ("ca_member_state", "cgo_member_state"),
+)
+
+
+def _migrate_campaign_names(conn):
+    """Rename the five ca_* campaign tables to cgo_*. Idempotent.
+
+    Where both names exist (a writer made the new table before this ran, or a
+    job's copy merged the old one back), the old rows are carried over without
+    overwriting newer ones and the old table is dropped."""
+    have = {r[0] for r in conn.execute("SELECT name FROM sqlite_master WHERE type = 'table'")}
+    for old, new in CAMPAIGN_RENAMES:
+        if old not in have:
+            continue
+        if new not in have:
+            conn.execute('ALTER TABLE "{0}" RENAME TO "{1}"'.format(old, new))
+            continue
+        cols = [r[1] for r in conn.execute('PRAGMA table_info("{0}")'.format(new))]
+        old_cols = {r[1] for r in conn.execute('PRAGMA table_info("{0}")'.format(old))}
+        shared = ", ".join('"{0}"'.format(c) for c in cols if c in old_cols)
+        if shared:
+            conn.execute('INSERT OR IGNORE INTO "{0}" ({1}) SELECT {1} FROM "{2}"'.format(new, shared, old))
+        conn.execute('DROP TABLE "{0}"'.format(old))
+
+
 def init_db(conn):
     """Create all tables if absent, and apply column migrations. Idempotent."""
     from src import vote_intern   # eu_votes and sp_votes are stored as numbers
     vote_intern.ensure_for(conn, SCHEMA)
     conn.executescript(SCHEMA)
     _migrate_gaps(conn)
+    _migrate_campaign_names(conn)
     # amendment_text gained reader_version on 16 October 2026, the day it was made.
     at_cols = {r[1] for r in conn.execute("PRAGMA table_info(amendment_text)")}
     if at_cols and "reader_version" not in at_cols:

@@ -14,7 +14,8 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
+- religious freedom (Národná rada): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-03-29; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/sk-5ca-*.csv).
 
 ## Party history
 
@@ -25,6 +26,7 @@ Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
 Recorded positions (87): “Z (za)” 35, “0 (neprítomný)” 26, “P (proti)” 11, “? (zdržal sa)” 8, “N (nehlasoval)” 7.
 By area (every vote): abortion: “Z (za)” 1; sex-based rights: “? (zdržal sa)” 3, “N (nehlasoval)” 3; parental rights and education: “Z (za)” 16, “0 (neprítomný)” 12, “? (zdržal sa)” 2, “P (proti)” 2; free speech and civil liberties: “0 (neprítomný)” 1; religious freedom: “0 (neprítomný)” 2, “Z (za)” 1; marriage and family: “Z (za)” 17, “P (proti)” 9, “0 (neprítomný)” 7, “N (nehlasoval)” 4, “? (zdržal sa)” 3; organ donation: “0 (neprítomný)” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 26 vote(s): with their party's majority 23, against it 3.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

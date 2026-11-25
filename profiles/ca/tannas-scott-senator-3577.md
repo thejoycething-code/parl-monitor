@@ -13,22 +13,21 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
-- Assisted dying (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
 - Marriage family (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 4 years ago; neutral (spoke, no stance)).
-- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
-- From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 4 rest on speech readings.
+- From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 3 rest on speech readings.
 
 ## Party history
 
 - Recorded at votes in the store: Conservative Party of Canada (first 8 June 2016, last 15 June 2017); Canadian Senators Group (first 9 February 2021, last 18 June 2026).
 
-## Votes on our ground (44)
+## Votes on our ground (47)
 
-Recorded positions (44): “Yea” 18, “Nay” 14, “Did not vote” 10, “Abstention” 2.
-By area (every vote): assisted dying: “Yea” 11, “Nay” 9, “Did not vote” 2, “Abstention” 1; sex-based rights: “Yea” 4, “Did not vote” 1; parental rights and education: “Yea” 1; free speech and civil liberties: “Did not vote” 7, “Nay” 5, “Yea” 3, “Abstention” 1; religious freedom: “Did not vote” 2, “Nay” 1.
+Recorded positions (47): “Yea” 18, “Nay” 17, “Did not vote” 10, “Abstention” 2.
+By area (every vote): assisted dying: “Yea” 11, “Nay” 9, “Did not vote” 2, “Abstention” 1; sex-based rights: “Yea” 4, “Did not vote” 1; parental rights and education: “Yea” 1; free speech and civil liberties: “Nay” 8, “Did not vote” 7, “Yea” 3, “Abstention” 1; religious freedom: “Did not vote” 2, “Nay” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 29 vote(s): with their party's majority 26, against it 3.
-With us or against us, on the 20 recorded vote(s) with a verdict: with us 9, against us 11.
+With us or against us, on the 23 recorded vote(s) with a verdict: with us 9, against us 14 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,7 +54,7 @@ The latest 20:
 | 17 Feb 2021 | Yea | Canadian Senators Group (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended; on: An Act to amend the Criminal Code (m…](https://sencanada.ca/en/in-the-chamber/votes/details/554941/43-2) · **watched** · **against us** (confirmed reading) · their vote meant: to pass Bill C-7 (medical assistance in dying) at third reading in the Senate, as amended (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 11 Feb 2021 | Did not vote | Canadian Senators Group (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Plett); on: An Act to a…](https://sencanada.ca/en/in-the-chamber/votes/details/554678/43-2) · **watched** | assisted dying, tier 1 |
 
-24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+27 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (11)
 
@@ -113,9 +112,10 @@ The register's own words; nothing here is a judgment of the interest.
 
 ## Attendance
 
+- **Plenary**: present at 79 of 88 sitting(s) (5 excused or with a reason given), 2025-05-26 to 2026-09-29.
 - **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 51 sitting(s) as a member (absences not recorded), 2025-09-24 to 2026-10-29.
 
-Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
+Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 
 ## Notes
 

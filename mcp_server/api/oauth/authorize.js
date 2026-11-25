@@ -8,6 +8,7 @@ const { corsFor } = require('../../lib/origin');
 const google = require('../../lib/google');
 const cimd = require('../../lib/cimd');
 const guard = require('../../lib/guard');
+const { isAllies } = require('../../lib/audience');
 
 // The consent page collects a password, so it must not be embeddable. Without a
 // framing header any site can overlay it transparently on a decoy control and
@@ -114,12 +115,12 @@ input[type=password]{width:100%;padding:.6rem .7rem;font-size:1rem;border:1px so
 @media(prefers-color-scheme:dark){input[type=password],.btn.alt{border-color:#444}.err{background:#3a1d1d;color:#f3b8b8;border-color:#5a2a2a}}
 </style></head><body>
 <h1>Connect the Parliamentary Monitor</h1>
-<p><strong>${esc(client.name)}</strong> is asking to read the Parliamentary Monitor: parliamentary records, scores, 5CA sheets and editions. This connection is <strong>read-only</strong>.${client.host ? ` You will be returned to <strong>${esc(client.host)}</strong>.` : ''}</p>
+<p><strong>${esc(client.name)}</strong> is asking to read the Parliamentary Monitor: ${isAllies() ? 'public parliamentary records, members and coverage' : 'parliamentary records, scores, 5CA sheets and editions'}. This connection is <strong>read-only</strong>.${client.host ? ` You will be returned to <strong>${esc(client.host)}</strong>.` : ''}</p>
 ${error ? `<div class="err">${esc(error)}</div>` : ''}
 ${withGoogle ? `<a class="btn" href="${esc(googleHref(params))}">Continue with Google</a>
 <p>Use your ${esc(google.allowedDomains().join(' or '))} account. Nothing to paste, nothing to remember.</p>` : ''}
 ${withGoogle ? '' : `<form method="POST">${hidden}
-<label for="t">Individual access token</label>
+<label for="t">${isAllies() ? 'Your access key' : 'Individual access token'}</label>
 <input id="t" name="team_token" type="password" autocomplete="off" autofocus required>
 <button type="submit" class="btn">Allow access</button>
 </form>`}

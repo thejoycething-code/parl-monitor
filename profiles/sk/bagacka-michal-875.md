@@ -14,7 +14,10 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
+- marriage and family (Národná rada): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-03-23; weak (automatic verdict, not signed off)).
+- parental rights and education (Národná rada): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-09-29; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Národná rada): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-09-29; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/sk-5ca-*.csv).
 
 ## Party history
 
@@ -25,6 +28,7 @@ Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
 Recorded positions (230): “Z (za)” 93, “? (zdržal sa)” 84, “P (proti)” 48, “0 (neprítomný)” 5.
 By area (every vote): abortion: “? (zdržal sa)” 2, “P (proti)” 1, “Z (za)” 1; sex-based rights: “Z (za)” 8, “? (zdržal sa)” 2, “P (proti)” 2; parental rights and education: “Z (za)” 49, “? (zdržal sa)” 39, “P (proti)” 27, “0 (neprítomný)” 2; free speech and civil liberties: “Z (za)” 9, “? (zdržal sa)” 5, “P (proti)” 5; religious freedom: “Z (za)” 4, “P (proti)” 2, “? (zdržal sa)” 1; marriage and family: “? (zdržal sa)” 35, “Z (za)” 18, “P (proti)” 11, “0 (neprítomný)” 3; prostitution and trafficking: “Z (za)” 1; organ donation: “Z (za)” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 141 vote(s): with their party's majority 141, against it 0.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

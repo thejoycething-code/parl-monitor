@@ -352,17 +352,11 @@ def fetch_day(ctx, day):
     return text, cover, leg, sess
 
 
-def store_cover(ctx, cover, legislature, current):
+def store_cover(ctx, cover, legislature, current, date):
+    """The day's members, under the keys holding their seats, dated to the
+    covers they were seen on (prov_store.store_cover_members)."""
     people = ([cover["speaker"]] if cover["speaker"] else []) + cover["members"]
-    if current:
-        ctx.conn.execute("UPDATE prov_members SET sitting=0 WHERE prov=?", (PROV,))
-    for m in people:
-        ps.upsert_member(ctx.conn, PROV, m["key"], name=m["name"], surname=m["surname"], given=m["given"],
-                         riding=m["riding"], party=None, sitting=1 if current else None)
-        ps.replace_terms(ctx.conn, PROV, m["key"], [{
-            "legislature": legislature, "party": None, "riding": m["riding"],
-            "start": None, "end": None, "party_dated": 0}], "hansard-cover", legislature=legislature)
-    return len(people)
+    return ps.store_cover_members(ctx.conn, PROV, people, legislature, date, current)
 
 
 def read_day(ctx, day, wl, newest, want=None):
@@ -376,7 +370,8 @@ def read_day(ctx, day, wl, newest, want=None):
     text, cover, leg, sess = got
     if want and (leg, sess) != want:
         return 0, 0
-    store_cover(ctx, cover, leg, current=(day["date"] == newest and leg == parse_session(CURRENT_SESSION)[0]))
+    store_cover(ctx, cover, leg, current=(day["date"] == newest and leg == parse_session(CURRENT_SESSION)[0]),
+                date=day["date"])
     resolver = SurnameResolver(cover)
     gaps = 0
     divisions = parse_votes(text)
@@ -427,4 +422,7 @@ def collect(ctx, session=None, roster=True, bills=True):
         divs += n
         gaps += g
     stats.update({"days_read": read, "divisions": divs, "tally_gaps": gaps})
+    # second keys for one seat, from covers read before keys were settled
+    # by seat (Janet Brewster, 22 November 2026)
+    stats["merged_keys"] = len(ps.merge_split_members(ctx.conn, PROV, log=ctx.log))
     return stats

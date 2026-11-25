@@ -1,0 +1,20 @@
+# Where each live bill would apply, for the target lists and drafted asks
+# (src/mp_brief.py; Chris, 22 November 2026). Parliament's Bills API carries
+# no extent, and publications.parliament.uk refuses our reader (HTTP 403), so
+# it is kept here by hand, from the bill's explanatory notes or extent clause.
+# A title that names its extent ("(England and Wales)") needs no entry.
+# Values: England and Wales | England | Wales | Scotland | Northern Ireland |
+# Great Britain | United Kingdom. Edit freely; a bill left out shows
+# "extent not recorded".
+#
+# Filled 22 November 2026 from what the sources say; the source is on each line.
+# Not yet found (no source we can read states it): 4156 Infants, Parents and
+# Carers; 4157 Terminally Ill Adults (End of Life); 4171 Relationships and Sex
+# Education (Further Education Sector); 4176 Child-like Sexual Abuse Dolls
+# (Offences). Their explanatory notes state it, on publications.parliament.uk,
+# which refuses our reader: add them once read by hand.
+extent:
+  4083: England and Wales   # Courts and Tribunals: long title "criminal courts in England and Wales"; Lords Library LLN-2026-0055
+  4124: England and Wales   # Health Bill: Commons Library CBP-10845, "most of the provisions ... extend to England and Wales only, and apply to England"
+  4144: England             # Complications from Abortions (Annual Report) [HL]: long title "complications from abortions in England"
+  4178: England             # Hospice Funding: long title, funding "by integrated care boards", which exist only in England

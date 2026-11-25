@@ -1,6 +1,26 @@
 {
   "rewrites": [
     {
+      "source": "/.well-known/oauth-protected-resource/api/allies",
+      "destination": "/api/oauth/metadata?doc=protected-resource&aud=allies"
+    },
+    {
+      "source": "/.well-known/oauth-authorization-server/allies",
+      "destination": "/api/oauth/metadata?doc=authorization-server&aud=allies"
+    },
+    {
+      "source": "/.well-known/openid-configuration/allies",
+      "destination": "/api/oauth/metadata?doc=authorization-server&aud=allies"
+    },
+    {
+      "source": "/allies/.well-known/oauth-authorization-server",
+      "destination": "/api/oauth/metadata?doc=authorization-server&aud=allies"
+    },
+    {
+      "source": "/allies/.well-known/openid-configuration",
+      "destination": "/api/oauth/metadata?doc=authorization-server&aud=allies"
+    },
+    {
       "source": "/.well-known/oauth-protected-resource/api/mcp",
       "destination": "/api/oauth/metadata?doc=protected-resource"
     },

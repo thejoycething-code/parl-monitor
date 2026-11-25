@@ -222,5 +222,26 @@ class Page(unittest.TestCase):
         self.assertEqual((text, cut), ("A" * 50, True))
 
 
+
+class WrittenEvidence(unittest.TestCase):
+    """G3 (Chris, 22 November 2026): who submitted written evidence, the other side first."""
+
+    def test_rows_stored_and_shown_with_the_other_side_flagged(self):
+        from src import committees_page as cp
+        items = [{"id": 101, "internalReference": "TIA0001", "publicationDate": "2026-11-01T00:00:00",
+                  "witnesses": [{"name": "Jane Doe", "organisations": [{"name": "Humanists UK"}]}]},
+                 {"id": 102, "publicationDate": "2026-11-02T00:00:00", "witnesses": [{"name": "John Roe", "organisations": []}]},
+                 {"internalReference": "no id"}]
+        rows = pc.written_of(items, 9955)
+        self.assertEqual([r[0] for r in rows], [101, 102])
+        self.assertEqual(rows[0][6], "https://committees.parliament.uk/writtenevidence/101/html/")
+        conn = filled()
+        pc.store_full(conn, 9955, None, [], [], [], "2026-11-03", rows)
+        got = cp.written_rows(conn, 9955, cp.opposition_names())
+        self.assertEqual([(w["n"], w["opp"]) for w in got], [("Humanists UK", "Humanists UK"), ("John Roe", "")])
+        # not read this time: what is stored stands
+        pc.store_full(conn, 9955, None, [], [], [], "2026-11-04", None)
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM committee_written_evidence").fetchone()[0], 2)
+
 if __name__ == "__main__":
     unittest.main()

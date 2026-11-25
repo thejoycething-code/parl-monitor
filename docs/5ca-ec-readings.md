@@ -6,7 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc ec --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/ec_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 0 proposed, 0 procedural (evidence only), 13 need reading, 0 confirmed (0 automatically). 20 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+Counts: 0 proposed, 0 procedural (evidence only), 28 need reading, 0 confirmed (0 automatically). 37 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Needs reading (no box: write the values first)
 
@@ -28,6 +28,34 @@ Counts: 0 proposed, 0 procedural (evidence only), 13 need reading, 0 confirmed (
 - `ec-1001498` 2018-09-13 Proyecto de Resolución para rechazar los delitos de violencia sexual cometidos en contra de los niños, niñas y [other]: The kind of vote could not be read from its wording ('Proyecto de Resolución para rechazar los delitos de violencia sexual cometidos en contra de los niños, niñas y adolescen'): read the question put, then write yea/nay.
   - Meaning: **Sí** = to adopt the resolution or decision “Proyecto de Resolución para rechazar los delitos de violencia sexual cometidos en contra…”; **No** = against adopting it. _(by rule, from the vote's wording and the bill)_
 - `ec-1001323` 2018-03-12 Juicio político al Ex Superintendente de la Información y Comunicación, Lcdo. Carlos Alberto Ochoa Hernández / [other]: The kind of vote could not be read from its wording ('Juicio político al Ex Superintendente de la Información y Comunicación, Lcdo. Carlos Alberto Ochoa Hernández / Moción pa'): read the question put, then write yea/nay.
+- `ec-1000927` 2016-07-13 Designación de los delegados para la selección y designación de las y los Consejeros principales y suplentes,  [other]: The kind of vote could not be read from its wording ('Designación de los delegados para la selección y designación de las y los Consejeros principales y suplentes, representa'): read the question put, then write yea/nay.
+- `ec-1000926` 2016-07-13 Designación de los delegados para la selección y designación de las y los Consejeros principales y suplentes,  [other]: The kind of vote could not be read from its wording ('Designación de los delegados para la selección y designación de las y los Consejeros principales y suplentes, representa'): read the question put, then write yea/nay.
+- `ec-1000464` 2013-06-14 Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / RECONSIDERACION DE LAS VOTACIONES DE L [other]: The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / RECONSIDERACION DE LAS VOTACIONES DE LA LEY DE C'): read the question put, then write yea/nay.
+  - Meaning: **Sí** = to approve the text “Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación” at its second debate (the Assembly's final vote); **No** = against approving it. _(by rule, from the vote's wording and the bill)_
+- `ec-1000463` 2013-06-14 Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / DISPOSICIONES DEROGATORIAS, TRANSITORI [other]: The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / DISPOSICIONES DEROGATORIAS, TRANSITORIAS Y FINAL'): read the question put, then write yea/nay.
+  - Meaning: **Sí** = to approve the text “Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación” at its second debate (the Assembly's final vote); **No** = against approving it. _(by rule, from the vote's wording and the bill)_
+- `ec-1000462` 2013-06-14 Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO VI [other]: The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO VI'): read the question put, then write yea/nay.
+  - Meaning: **Sí** = to approve the text “Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación” at its second debate (the Assembly's final vote); **No** = against approving it. _(by rule, from the vote's wording and the bill)_
+- `ec-1000461` 2013-06-14 Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO V [other]: The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO V'): read the question put, then write yea/nay.
+  - Meaning: **Sí** = to approve the text “Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación” at its second debate (the Assembly's final vote); **No** = against approving it. _(by rule, from the vote's wording and the bill)_
+- `ec-1000460` 2013-06-14 Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO IV [other]: The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO IV'): read the question put, then write yea/nay.
+  - Meaning: **Sí** = to approve the text “Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación” at its second debate (the Assembly's final vote); **No** = against approving it. _(by rule, from the vote's wording and the bill)_
+- `ec-1000459` 2013-06-14 Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO III [other]: The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO III'): read the question put, then write yea/nay.
+  - Meaning: **Sí** = to approve the text “Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación” at its second debate (the Assembly's final vote); **No** = against approving it. _(by rule, from the vote's wording and the bill)_
+- `ec-1000458` 2013-06-14 Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO II [other]: The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO II'): read the question put, then write yea/nay.
+  - Meaning: **Sí** = to approve the text “Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación” at its second debate (the Assembly's final vote); **No** = against approving it. _(by rule, from the vote's wording and the bill)_
+- `ec-1000457` 2013-06-14 Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / CONSIDERANDOS, DENOMINACION Y TITULO I [other]: The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / CONSIDERANDOS, DENOMINACION Y TITULO I'): read the question put, then write yea/nay.
+  - Meaning: **Sí** = to approve the text “Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación” at its second debate (the Assembly's final vote); **No** = against approving it. _(by rule, from the vote's wording and the bill)_
+- `ec-1000456` 2013-06-14 Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / VOTACION POR TÍTULOS [other]: The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / VOTACION POR TÍTULOS'): read the question put, then write yea/nay.
+  - Meaning: **Sí** = to approve the text “Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación” at its second debate (the Assembly's final vote); **No** = against approving it. _(by rule, from the vote's wording and the bill)_
+- `ec-1000455` 2013-06-14 Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / RECONSIDERACION DE LA VOTACION DE LA M [other]: The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / RECONSIDERACION DE LA VOTACION DE LA MOCION DEL '): read the question put, then write yea/nay.
+  - Meaning: **Sí** = to approve the text “Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación” at its second debate (the Assembly's final vote); **No** = against approving it. _(by rule, from the vote's wording and the bill)_
+- `ec-1000124` 2012-04-11 Segundo Debate del Proyecto de Ley Orgánica de Comunicación / Apelación de la Presidencia Pedido por Abdala Bu [other]: The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica de Comunicación / Apelación de la Presidencia Pedido por Abdala Bucarám'): read the question put, then write yea/nay.
+  - Meaning: **Sí** = to approve the text “Segundo Debate del Proyecto de Ley Orgánica de Comunicación” at its second debate (the Assembly's final vote); **No** = against approving it. _(by rule, from the vote's wording and the bill)_
+- `ec-1000122` 2012-04-11 Segundo Debate del Proyecto de Ley Orgánica de Comunicación / Moción que se vote Artículo por Artículo [other]: The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica de Comunicación / Moción que se vote Artículo por Artículo'): read the question put, then write yea/nay.
+  - Meaning: **Sí** = to approve the text “Segundo Debate del Proyecto de Ley Orgánica de Comunicación” at its second debate (the Assembly's final vote); **No** = against approving it. _(by rule, from the vote's wording and the bill)_
+- `ec-1000120` 2012-04-11 Segundo Debate del Proyecto de Ley Orgánica de Comunicación / Archivar el Proyecto de Ley Orgánica de Comunica [other]: The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica de Comunicación / Archivar el Proyecto de Ley Orgánica de Comunicación'): read the question put, then write yea/nay.
+  - Meaning: **Sí** = to approve the text “Segundo Debate del Proyecto de Ley Orgánica de Comunicación” at its second debate (the Assembly's final vote); **No** = against approving it. _(by rule, from the vote's wording and the bill)_
 
 ## Collated only (an area excluded from the 5CA; places nobody, needs no one)
 
@@ -51,6 +79,23 @@ Counts: 0 proposed, 0 procedural (evidence only), 13 need reading, 0 confirmed (
 - `ec-1001356` 2018-04-17 Proyecto de Resolución para convocar la comparecencia de los Ministros del Interior, Defensa y Relaciones Exte
 - `ec-1001171` 2017-09-14 Proyecto de Resolución de apoyo a Hermanos Migrantes en España perjudicados por Créditos Hipotecarios / Aproba
 - `ec-1001088` 2017-06-27 Proyecto de Resolución de respaldo a nuestros hermanos migrantes deportados desde Estados Unidos / Aprobación 
+- `ec-1001007` 2017-01-09 Segundo debate del Proyecto de Código Orgánico Administrativo / Moción que autoriza a la Secretaría General a 
+- `ec-1001005` 2017-01-09 Informe de la Comisión Especializada Permanente de Soberanía, Integración, Relaciones Internacionales y Seguri
+- `ec-1001004` 2017-01-05 Segundo debate del Proyecto de Ley Orgánica de Movilidad Humana / Aprobación del Proyecto de Ley Orgánica de M
+- `ec-1000894` 2016-05-31 Proyecto de Resolución que exhorta al Gobierno Nacional a solicitar al Gobierno de los Estados Unidos de Norte
+- `ec-1000840` 2015-12-10 Proyecto de Resolución para exhortar al Parlamento Italiano, la aprobación de un proyecto de ley con el fin de
+- `ec-1000819` 2015-10-01 Proyecto de Resolución a favor de las familias migrantes ecuatorianas y sus hijas e hijos en la República Ital
+- `ec-1000664` 2014-09-11 Proyecto de Resolución relativa a la protección de niñas, niños y adolescentes migrantes que viajan en condici
+- `ec-1000655` 2014-07-17 Proyecto de Resolución que Exhorta a los Estados Unidos de Norteamérica, los países de la Unión Europea, Canad
+- `ec-1000550` 2013-10-22 Informe de la Comisión Especializada Permanente de Soberanía, Integración, Relaciones Internacionales y Seguri
+- `ec-1000498` 2013-07-18 Proyecto de Resolución de Respaldo y Solidaridad con la Comunidad Migrante ante la Reforma Migratoria en Estad
+- `ec-1000480` 2013-07-04 Informe para Segundo Debate del Proyecto de Ley Reformatoria a la Ley de Extranjería / Archivar el Proyecto de
+- `ec-1000318` 2012-11-14 Primer Debate del Proyecto de Ley Reformatoria a la Ley de Extranjería / Solicitud de archivo del Proyecto de 
+- `ec-1000317` 2012-11-14 Primer Debate del Proyecto de Ley que Garantiza la Repatriación de Restos Mortales de Migrantes Ecuatorianos F
+- `ec-1000241` 2012-09-13 Himno Nacional de la República del Ecuador / Cambio de Orden del Día: Proyecto de Resolución que insta al Gobi
+- `ec-1000234` 2012-09-06 Himno Nacional de la República del Ecuador / SOLICITUD DE CAMBIO DEL ORDEN DEL DÍA: CONOCIMIENTO Y APROBACIÓN 
+- `ec-1000175` 2012-06-14 Informe de la Comisión Especializada de Soberanía, Integración, Relaciones Internacionales y Seguridad Integra
+- `ec-1000147` 2012-04-24 Informe de la Comisión Especializada de Justicia y Estructura del Estado respecto del Indulto solicitado a fav
 
 ## Bill directions on file (inputs to the drafts; they place nobody)
 

@@ -128,7 +128,8 @@ SCHEMA = (
     # Every legislator's position. Rewritten whole each time its vote is
     # read. person_id is NULL where Open States could not link the name
     # (Colorado links 18%, New Hampshire 56%; see the scope doc): the name
-    # is kept, never matched to a person by guesswork. Alaska and Missouri
+    # is kept; tools/us_states.py link_named_voters links it only on an exact
+    # first-and-last-name match with one legislator (Chris, 24 November 2026). Alaska and Missouri
     # give vote totals with no positions at all; Alabama, Arkansas, Kansas
     # and New Jersey give no votes.
     """CREATE TABLE IF NOT EXISTS uss_vote_people (

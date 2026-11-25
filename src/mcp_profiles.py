@@ -139,6 +139,27 @@ def render(person, chamber, today):
             out.append('- {0}, {1}: "{2}"'.format(_cell(d), _cell(topic), _cell(text)[:400]))
         out.append("")
 
+    if p.get("on_record"):
+        from src import on_record
+        out += ["## Said versus voted", "",
+                "_Words and the nearest vote on the same subject read as pointing opposite ways "
+                "(src/on_record.py). Draft readings: a lead to check, never a charge. "
+                + on_record.COVERAGE_NOTE + "_", ""]
+        out += on_record.lines(p["on_record"])
+        out.append("")
+    if p.get("ads"):
+        from src import on_record
+        out += ["## Paid political ads", ""] + on_record.ad_lines(p["ads"]) + [""]
+    if p.get("ad_spend"):
+        from src import ad_spend
+        out += ["## Election ad spend", ""] + ad_spend.lines(p["ad_spend"]) + [""]
+    if p.get("fec_media"):
+        from src import ad_spend
+        out += ["## Campaign advertising", ""] + ad_spend.fec_lines(p["fec_media"]) + [""]
+    if p.get("lobbying"):
+        from src import lobbying
+        out += ["## Lobbied", ""] + lobbying.lines(p["lobbying"]) + [""]
+
     com, grp = f.get("com") or [], f.get("grp") or []
     if com or grp:
         out += ["## Committees and groups", ""]
@@ -178,10 +199,64 @@ def gather(conn, today, site_dir):
     return got
 
 
+def _replace(folder, files):
+    """Write {name: text} as folder/, all at once."""
+    tmp = folder + ".tmp"
+    shutil.rmtree(tmp, ignore_errors=True)
+    os.makedirs(tmp)
+    for name, text in files.items():
+        with open(os.path.join(tmp, name), "w", encoding="utf-8") as fh:
+            fh.write(text)
+    shutil.rmtree(folder, ignore_errors=True)
+    os.replace(tmp, folder)
+
+
+def write_briefs(out_dir, conn, chambers, today, log=print):
+    """The one-page briefings (uk-brief/) and the live bills' target lists
+    (uk-targets/) for MPs and peers (src/mp_brief.py; 22 November 2026).
+    Same file names as the profiles, so a key finds both."""
+    from src import mp_brief
+    uk = [ch for ch, _people in chambers if ch.get("slug") in ("mps", "peers")]
+    mp_brief.attach(conn, uk)
+    briefs = {file_name(ch["slug"], p["key"]): mp_brief.brief(p, ch, today) for ch in uk for p in ch["people"]}
+    _replace(os.path.join(out_dir, "uk-brief"), briefs)
+    lists = {"bill-{0}.md".format(bid): text for bid, (_t, text) in mp_brief.target_lists(conn, uk, today).items()}
+    from src import target_outcomes
+    lists["outcomes.md"] = target_outcomes.report(conn)
+    _replace(os.path.join(out_dir, "uk-targets"), lists)
+    from src import target_asks
+    _replace(os.path.join(out_dir, "uk-asks"), {"bill-{0}.md".format(bid): text
+                                                for bid, text in target_asks.pages(conn, uk).items()})
+    from src import response_drafts
+    _replace(os.path.join(out_dir, "uk-responses"), response_drafts.pages(conn, today))
+    log("mcp-profiles uk: {0} briefing(s), {1} target list(s)".format(len(briefs), len(lists)))
+    return len(briefs), len(lists)
+
+
+def write_us_targets(out_dir, conn, chambers, today, log=print):
+    """The US bills' target lists (us-targets/; src/bill_targets.py, 24 November 2026)."""
+    from src import bill_targets
+    lists = bill_targets.us_lists(conn, chambers, today)
+    _replace(os.path.join(out_dir, "us-targets"), lists)
+    log("mcp-profiles us: {0} target list(s)".format(len(lists) - 1))
+    return len(lists) - 1
+
+
 def write(out_dir, conn, today, site_dir, log=print):
     """Rewrite out_dir/<cc>/ for every MCP country; {cc: profiles written}."""
     done = {}
-    for cc, chambers in gather(conn, today, site_dir).items():
+    got = gather(conn, today, site_dir)
+    if got.get("uk"):
+        try:
+            write_briefs(out_dir, conn, got["uk"], today, log)
+        except Exception as exc:                            # noqa: BLE001
+            log("  [gap] mcp-profiles uk: briefings not built ({0}); the MCP keeps the last".format(exc))
+    if got.get("us"):
+        try:
+            write_us_targets(out_dir, conn, [ch for ch, _people in got["us"]], today, log)
+        except Exception as exc:                            # noqa: BLE001
+            log("  [gap] mcp-profiles us: target lists not built ({0}); the MCP keeps the last".format(exc))
+    for cc, chambers in got.items():
         folder = os.path.join(out_dir, cc)
         tmp = folder + ".tmp"
         shutil.rmtree(tmp, ignore_errors=True)

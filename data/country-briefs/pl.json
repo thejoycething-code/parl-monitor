@@ -10,6 +10,17 @@
   "sha": "8380fa596e7893eb3f9d904aea5ef656f20b25a81d7d14a43d8fa70977d3a8d2",
   "title": "Informacja na temat roli kultury, mediów i edukacji kulturalnej w przeciwdziałaniu mowie nienawiści oraz budowaniu odpowiedzialnej debaty publicznej"
  },
+ "pl-poselski-projekt-ustawy-o-zmianie-niektorych-ust-10-3367": {
+  "changelog": [
+   "2026-11-22 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "d3ce30931767ddfbd9ada89f7aae6c84318c9097876e7d2b1de77f07adb3416e",
+  "generated": "2026-11-22",
+  "key": "10/3367",
+  "ready": false,
+  "sha": "f0c559391b0f26408cc6948a53abed1366620cf578868990f0c0f145c43eccdd",
+  "title": "Poselski projekt ustawy o zmianie niektórych ustaw w celu likwidacji Funduszu Kościelnego"
+ },
  "pl-poselski-projekt-ustawy-o-zmianie-ustawy-kodeks-10-611": {
   "changelog": [
    "2026-10-11 tools/country_briefs.py drafted every cell",

@@ -6,7 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc br --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/br_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 0 proposed, 11 procedural (evidence only), 24 need reading, 6 confirmed (5 automatically).
+Counts: 0 proposed, 11 procedural (evidence only), 26 need reading, 6 confirmed (5 automatically). 1 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Procedural (evidence only once confirmed)
 
@@ -118,7 +118,11 @@ Counts: 0 proposed, 11 procedural (evidence only), 24 need reading, 6 confirmed 
   - Meaning: **Sim** = to adopt amendment 142 to PL 2630/2020 (platform regulation); **Não** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `senado-6147` 2020-06-30 Votação da Emenda 153 (Subst.) ao PL 2630/2020, com os ajustes propostos pelo Relator, ressalvados os destaque [amendment]: An amendment, an article or one point ('Votação da Emenda 153 (Subst.) ao PL 2630/2020, com os ajustes propostos pelo Relator, ressalvados os destaques.'): which side is ours depends on its text, which the store does not
   - Meaning: **Sim** = to adopt amendment 153 to PL 2630/2020 (platform regulation); **Não** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camara-2208720-68` 2019-10-15 Rejeitada a Emenda n° 72. Sim 114, não 284, total 398. [amendment]: An amendment, an article or one point ('Rejeitada a Emenda n° 72. Sim 114, não 284, total 398.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Sim** = to adopt amendment 72 to the text “Altera a Lei nº 13.844, de 18 junho de 2019, a Lei nº 8.171, de 17 de janeiro de 1991, a…”; **Não** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `senado-5692` 2017-04-19 Votação que torna inelegível agente público denunciado por envolvimento com prostituição infantil. [other]: The kind of vote could not be read from its wording ('Votação que torna inelegível agente público denunciado por envolvimento com prostituição infantil.'): read the question put, then write yea/nay.
+- `camara-340812-208` 2016-04-27 Mantido o texto. Sim: 259; não: 122; abstenção: 5; total: 386. [amendment]: An amendment, an article or one point ('Mantido o texto. Sim: 259; não: 122; abstenção: 5; total: 386.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Sim** = to keep the challenged part of the text “Cria, no âmbito da Câmara dos Deputados, a Comissão da Mulher, do Idoso, da Criança e do…” as drafted; **Não** = to strike the challenged part out. _(by rule, from the vote's wording and the bill)_
 - `camara-597005-101` 2015-09-24 Aprovado o Parecer com Complementação de Voto, ressalvados os destaques, contra os votos dos Deputados Maria d [amendment]: An amendment, an article or one point ('Aprovado o Parecer com Complementação de Voto, ressalvados os destaques, contra os votos dos Deputados Maria do Rosário,'): which side is ours depends on its text, which the store 
   - Meaning: **Sim** = to adopt the amendment or part put to the vote (“Aprovado o Parecer com Complementação de Voto, ressalvados os…”) on PL 6583/2013 (defines the family entity); **Não** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `senado-4758` 2010-07-07 Votação da PEC nº 28, de 2009 (2º turno) - Dá nova redação ao § 6º do art. 226 da Constituição Federal, que di [amendment]: An amendment, an article or one point ('Votação da PEC nº 28, de 2009 (2º turno) - Dá nova redação ao § 6º do art. 226 da Constituição Federal, que dispõe sobre'): which side is ours depends on its text, which the store 
@@ -156,6 +160,10 @@ Counts: 0 proposed, 11 procedural (evidence only), 24 need reading, 6 confirmed 
 
 - Sim +2 / Não -2; confirmed by Christopher Joyce on 2026-10-28
 - Meaning: **Sim** = to approve the committee's opinion on a constitutional amendment rewording the opening paragraph of article 5, which concerns protecting the right to life from conception; **Não** = to reject that committee opinion on the constitutional amendment, so the committee would not adopt the opinion as its position. _(read by the free session judge)_
+
+## Collated only (an area excluded from the 5CA; places nobody, needs no one)
+
+- `camara-1672576-141` 2019-03-20 Mantido o texto. Sim: 301; não: 115; abstenção: 5; total: 421.
 
 ## Bill directions on file (inputs to the drafts; they place nobody)
 

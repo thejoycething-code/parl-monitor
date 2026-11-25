@@ -16,31 +16,33 @@ Party spells, as the source dates them: Conservative (23 January 2006 to now).
 
 ## 5CA placement
 
-- Abortion (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
-- Assisted dying (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 weeks ago; strong (recorded vote, human-confirmed reading)).
+- Abortion (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 weeks ago; strong (recorded vote, human-confirmed reading)).
 - Conversion practices (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 5 years ago; strong (recorded vote, human-confirmed reading)).
-- Free speech, privacy and civil liberties (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, human-confirmed reading)).
-- Freedom of religion (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, human-confirmed reading)).
-- Parental rights education (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
-- Prostitution, trafficking and sexual exploitation (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 12 years ago; strong (recorded vote, human-confirmed reading)).
-- Sex based rights (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
+- Free speech, privacy and civil liberties (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, human-confirmed reading)).
+- Freedom of religion (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, human-confirmed reading)).
+- Parental rights education (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
+- Prostitution, trafficking and sexual exploitation (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 12 years ago; strong (recorded vote, human-confirmed reading)).
+- Sex based rights (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Conservative (first 21 April 2010, last 7 October 2026).
+- Recorded at votes in the store: Conservative (first 21 April 2010, last 17 November 2026).
 
-## Votes on our ground (103)
+## Votes on our ground (105)
 
-Recorded positions (103): “Yea” 57, “Nay” 45, “Paired” 1.
-By area (every vote): abortion: “Yea” 5; assisted dying: “Nay” 22, “Yea” 15; conversion practices: “Yea” 2; sex-based rights: “Nay” 12, “Yea” 1; parental rights and education: “Yea” 5, “Nay” 4; free speech and civil liberties: “Yea” 17, “Nay” 11; religious freedom: “Yea” 10, “Nay” 6, “Paired” 1; prostitution and trafficking: “Yea” 7; organ donation: “Yea” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 102 vote(s): with their party's majority 100, against it 2.
-With us or against us, on the 44 recorded vote(s) with a verdict: with us 43, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (105): “Yea” 58, “Nay” 46, “Paired” 1.
+By area (every vote): abortion: “Yea” 5; assisted dying: “Nay” 23, “Yea” 16; conversion practices: “Yea” 2; sex-based rights: “Nay” 12, “Yea” 1; parental rights and education: “Yea” 5, “Nay” 4; free speech and civil liberties: “Yea” 17, “Nay” 11; religious freedom: “Yea” 10, “Nay” 6, “Paired” 1; prostitution and trafficking: “Yea” 7; organ donation: “Yea” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 104 vote(s): with their party's majority 101, against it 3.
+With us or against us, on the 45 recorded vote(s) with a verdict: with us 44, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 17 Nov 2026 | Yea | Conservative (at the vote) | [2nd reading of Bill C-41, An Act to amend the Criminal Code and An Act to amend the Criminal Code (medical assistance in dying) and to make…](https://www.ourcommons.ca/Members/en/votes/45/1/193) · **against their party's majority** (derived from the roll call) · their vote meant: to give Bill C-41 (Medical Assistance in Dying Safeguards Act) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 16 Nov 2026 | Nay | Conservative (at the vote) | [Time allocation for Bill C-41, An Act to amend the Criminal Code and An Act to amend the Criminal Code (medical assistance in dying) and to…](https://www.ourcommons.ca/Members/en/votes/45/1/191) · their vote meant: against limiting the debate (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 7 Oct 2026 | Yea | Conservative (at the vote) | [2nd reading of Bill C-218, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the Criminal Code (medical…](https://www.ourcommons.ca/Members/en/votes/45/1/177) · **watched** · **with us** (confirmed reading) · their vote meant: to give Bill C-218 (medical assistance in dying) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 17 Jun 2026 | Nay | Conservative (at the vote) | [Motion respecting Senate amendments to Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or…](https://www.ourcommons.ca/Members/en/votes/45/1/168) · **watched** · their vote meant: against that motion (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
 | 17 Jun 2026 | Yea | Conservative (at the vote) | [Motion respecting Senate amendments to Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or…](https://www.ourcommons.ca/Members/en/votes/45/1/167) · **watched** · **with us** (confirmed reading) · their vote meant: to amend the motion responding to the Senate's amendments to Bill C-9 (hate propaganda, hate crime and access to religious or cultural places) (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
@@ -59,10 +61,8 @@ The latest 20:
 | 19 Jun 2024 | Yea | Conservative (at the vote) | [Bill S-224, An Act to amend the Criminal Code (trafficking in persons) (report stage amendment); on: An Act to amend the Criminal Code (tra…](https://www.ourcommons.ca/Members/en/votes/44/1/853) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt a report-stage amendment to Bill S-224 (trafficking in persons) (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 8 May 2024 | Yea | Conservative (at the vote) | [2nd reading of Bill C-270, An Act to amend the Criminal Code (pornographic material); on: An Act to amend the Criminal Code (pornographic m…](https://www.ourcommons.ca/Members/en/votes/44/1/758) · **watched** · their vote meant: to give Bill C-270 (pornographic material) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | parental rights and education, free speech and civil liberties, tier 2 |
 | 15 Feb 2024 | Yea | Conservative (at the vote) | [3rd reading and adoption of Bill C-62, An Act to amend An Act to amend the Criminal Code (medical assistance in dying), No. 2; on: An Act t…](https://www.ourcommons.ca/Members/en/votes/44/1/646) · **watched** · their vote meant: to pass Bill C-62 (medical assistance in dying) at third reading in the House of Commons (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 15 Feb 2024 | Yea | Conservative (at the vote) | [3rd reading and adoption of Bill, (previous question); on: An Act to amend An Act to amend the Criminal Code (medical assistance in dying),…](https://www.ourcommons.ca/Members/en/votes/44/1/645) · **watched** · bill's areas · their vote meant: to put the question now on the third reading of Bill C-62 (medical assistance in dying) (the previous question), with no further amendment (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 14 Feb 2024 | Yea | Conservative (at the vote) | [2nd reading of Bill C-62, An Act to amend An Act to amend the Criminal Code (medical assistance in dying), No. 2; on: An Act to amend An Ac…](https://www.ourcommons.ca/Members/en/votes/44/1/641) · **watched** · their vote meant: to give Bill C-62 (medical assistance in dying) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-83 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+85 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (10)
 

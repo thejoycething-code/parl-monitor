@@ -84,7 +84,8 @@ def build_board_rows(client, run_date, closed_bill_ids=None, wl=None):
     closures = board.discover_closures(candidates, session, run_date,
                                        closed_bill_ids=closed_bill_ids or set())
     closures = [decorate(row, candidate_specs.get(row.bill_id, {})) for row in closures]
-    return rows + closures, closures
+    # Closed live bills are recorded too (24 November 2026, board.split_board_rows).
+    return board.split_board_rows(rows, closures, closed_bill_ids)
 
 
 def holyrood_rows(client, watchlist):
@@ -1637,8 +1638,20 @@ def countdown_from_store(conn, edition, wl=None):
     # ONLY last week's divisions (Mon-Sun before the edition), Westminster
     # and devolved, grouped by debate (src/countdown.recorded_votes).
     edition.recorded_votes = cd.recorded_votes(conn, edition.week_commencing, tracker)
+    edition.tracker = tracker
     edition.key_questions = cd.key_questions(conn, edition.week_commencing)
     return edition
+
+
+def _settings_flag(name, default=None):
+    """One key of config/settings.yaml, or the default."""
+    try:
+        import yaml
+        with open(os.path.join(ROOT, "config", "settings.yaml"), encoding="utf-8") as handle:
+            got = (yaml.safe_load(handle) or {}).get(name)
+    except (OSError, ValueError):
+        return default
+    return default if got is None else got
 
 
 def queue_path(week_commencing):
@@ -1882,6 +1895,9 @@ def render_edition(week_commencing, db_name, draft=False, with_edition=False, wh
                               (week_commencing,)).fetchone()[0]
     edition = digest.Edition(week_commencing=week_commencing, number=number,
                              mode=mode)
+    # B5 (22 November 2026): a recess edition renders short unless
+    # config/settings.yaml says short_recess_editions: false.
+    edition.short_recess = bool(_settings_flag("short_recess_editions", True))
     edition.taxonomy_version = filt.load_taxonomy(
         os.path.join(ROOT, "config", "taxonomy.yaml")).version
 

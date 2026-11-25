@@ -1129,10 +1129,19 @@ def secondary_leg_block(conn, ccs, since, today, limit=SECONDARY_LEG_MAX, names=
 
 # --- the bills board -------------------------------------------------------------
 
-def render_board(wl, rows, got):
+SITE = "https://parliamentary-monitor.vercel.app"
+FOLD_MIN = 3      # B1: fold the quiet rows only when there are at least this many
+
+
+def render_board(wl, rows, got, cc=None):
     """Bills we track: each watchlist entry with Where (the tag of its rows
     in this edition), Next (its first row in the tables), Issue, Why, and
-    Movement (its items in this edition's window)."""
+    Movement (its items in this edition's window).
+
+    B1 (Chris, 22 November 2026, "Fold the no change rows"): entries with
+    nothing next and no movement collapse into one line under the table,
+    "31 bills, no change", linking the full table on the site. Fewer than
+    FOLD_MIN quiet entries stay as rows."""
     if not wl:
         return None
     nxt, where = {}, {}
@@ -1155,7 +1164,12 @@ def render_board(wl, rows, got):
             ["| Bill or item | Where | Next | Issue | Why we track it |", "|---|---|---|---|---|"])
     def order(k):
         return (k not in nxt, k not in moved, str(k))
-    for k in sorted(wl, key=order):
+    keys = sorted(wl, key=order)
+    quiet = [k for k in keys if k not in nxt and k not in moved]
+    folded = len(quiet) >= FOLD_MIN
+    if folded:
+        keys = [k for k in keys if k in nxt or k in moved]
+    for k in keys:
         e = wl[k] if isinstance(wl[k], dict) else {}
         n = nxt.get(k)
         why = ce.clip(ce.first_sentence(ce.clean(e.get("why") or "")), 200) or "-"
@@ -1166,6 +1180,13 @@ def render_board(wl, rows, got):
         if movement:
             cells.append("{0} item(s) this edition".format(moved[k]) if k in moved else "no change")
         out.append("| " + " | ".join(cells) + " |")
+    if folded:
+        if not keys:
+            out = out[:2]
+        link = "{0}/{1}/bills.html".format(SITE, cc) if cc else None
+        out += ["", "*{0} more {1}, no change{2}.*".format(
+            len(quiet), "entry" if len(quiet) == 1 else "entries",
+            ": [the full table on the site]({0})".format(link) if link else "")]
     out.append("")
     return "\n".join(out)
 
@@ -1200,6 +1221,9 @@ def render(conn, country, today, since=None, sample=False, config_dir=None, dire
     out = list(parts["header"])
     if line:
         out += ["*Sitting this week:* {0}".format(line), ""]
+    block = cd.render_do_this_week(rows, ws.isoformat(), we.isoformat(), names=ce.AREA_LABELS)   # B2
+    if block:
+        out.append(block)
     block = cd.render_big_dates(big, ce.AREA_LABELS)
     if block:
         out.append(block)
@@ -1236,7 +1260,7 @@ def render(conn, country, today, since=None, sample=False, config_dir=None, dire
         out.append(block)
 
     out += ["## Reference", ""]
-    board = render_board(wl, rows, got)
+    board = render_board(wl, rows, got, cc=country.cc)
     body = list(parts["body"])
     if body and body[0].startswith("**A quiet"):
         body = ["## In brief", ""] + body

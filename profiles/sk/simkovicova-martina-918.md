@@ -14,7 +14,10 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
+- marriage and family (Národná rada): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-03-23; weak (automatic verdict, not signed off)).
+- religious freedom (Národná rada): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-10-16; weak (automatic verdict, not signed off)).
+- sex-based rights (Národná rada): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; consistent (3 items)).
+- From the sheets (data/5ca/sk-5ca-*.csv): 1 of these 3 rest on speech readings.
 
 ## Party history
 
@@ -25,6 +28,7 @@ Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
 Recorded positions (183): “Z (za)” 98, “? (zdržal sa)” 52, “P (proti)” 19, “0 (neprítomný)” 14.
 By area (every vote): abortion: “? (zdržal sa)” 3, “0 (neprítomný)” 1, “P (proti)” 1, “Z (za)” 1; sex-based rights: “Z (za)” 6, “P (proti)” 5, “? (zdržal sa)” 1; parental rights and education: “Z (za)” 35, “? (zdržal sa)” 30, “0 (neprítomný)” 9, “P (proti)” 6; free speech and civil liberties: “Z (za)” 10, “? (zdržal sa)” 4, “P (proti)” 4, “0 (neprítomný)” 2; religious freedom: “Z (za)” 9, “? (zdržal sa)” 2; marriage and family: “Z (za)” 33, “? (zdržal sa)” 12, “P (proti)” 3, “0 (neprítomný)” 2; organ donation: “Z (za)” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -45,7 +49,7 @@ The latest 20:
 | 16 Oct 2019 | Z (za) | - (as listed, not at the vote) | [Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - body 1 až 4. Návrh poslancov Národnej rady Slovenskej republiky Róberta M…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43154) | marriage and family, tier 1 |
 | 16 Oct 2019 | Z (za) | - (as listed, not at the vote) | [Hlasovanie o návrhu zákona ako o celku. Návrh poslancov Národnej rady Slovenskej republiky Róberta MADEJA, Roberta FICA, Erika TOMÁŠA a Jur…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43156) | marriage and family, tier 1 |
 | 16 Oct 2019 | Z (za) | - (as listed, not at the vote) | [Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - body 1 až 4. Vládny návrh zákona o finančnej podpore činnosti cirkví a ná…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43092) | religious freedom, tier 2 |
-| 16 Oct 2019 | Z (za) | - (as listed, not at the vote) | [Hlasovanie o návrhu zákona ako o celku. Vládny návrh zákona o finančnej podpore činnosti cirkví a náboženských spoločností (tlač 1597) - tr…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43094) | religious freedom, tier 2 |
+| 16 Oct 2019 | Z (za) | - (as listed, not at the vote) | [Hlasovanie o návrhu zákona ako o celku. Vládny návrh zákona o finančnej podpore činnosti cirkví a náboženských spoločností (tlač 1597) - tr…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43094) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 2 |
 | 25 Sep 2019 | ? (zdržal sa) | - (as listed, not at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie z…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=42998) | abortion, tier 1 |
 | 25 Sep 2019 | ? (zdržal sa) | - (as listed, not at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Milana KRAJNIAKA a J…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=42997) | abortion, tier 1 |
 | 25 Sep 2019 | Z (za) | - (as listed, not at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Mariana KOTLEBU, Ras…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=42996) · their vote meant: to pass the text “Návrh poslancov Národnej rady Slovenskej republiky Mariana KOTLEBU, Rastislava SCHLOSÁRA…” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |

@@ -13,20 +13,20 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
-- Assisted dying (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
+- Free speech, privacy and civil liberties (Senate): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 9 years ago; conflicting (4 items point the other way)).
 - Sex based rights (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
-- From the sheets (data/5ca/ca-5ca-*.csv).
+- From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 2 rest on speech readings.
 
 ## Party history
 
 - Recorded at votes in the store: Conservative Party of Canada (first 8 June 2016, last 31 May 2022); Canadian Senators Group (first 25 October 2022, last 27 April 2023).
 
-## Votes on our ground (40)
+## Votes on our ground (44)
 
-Recorded positions (40): “Yea” 18, “Nay” 12, “Did not vote” 6, “Abstention” 4.
-By area (every vote): assisted dying: “Yea” 13, “Nay” 8, “Abstention” 2; sex-based rights: “Yea” 3, “Abstention” 1; free speech and civil liberties: “Did not vote” 6, “Nay” 4, “Yea” 2, “Abstention” 1.
+Recorded positions (44): “Yea” 18, “Nay” 16, “Did not vote” 6, “Abstention” 4.
+By area (every vote): assisted dying: “Yea” 13, “Nay” 8, “Abstention” 2; sex-based rights: “Yea” 3, “Abstention” 1; free speech and civil liberties: “Nay” 8, “Did not vote” 6, “Yea” 2, “Abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 28 vote(s): with their party's majority 22, against it 6.
-With us or against us, on the 18 recorded vote(s) with a verdict: with us 10, against us 8.
+With us or against us, on the 22 recorded vote(s) with a verdict: with us 10, against us 12 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -53,7 +53,7 @@ The latest 20:
 | 10 Feb 2021 | Yea | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Wallin); on: An Act to…](https://sencanada.ca/en/in-the-chamber/votes/details/554432/43-2) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt Senator Wallin's amendment to Bill C-7 (medical assistance in dying) at third reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 10 Feb 2021 | Yea | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Plett); on: An Act to a…](https://sencanada.ca/en/in-the-chamber/votes/details/554408/43-2) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt Senator Plett's amendment to Bill C-7 (medical assistance in dying) at third reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (4)
 
@@ -65,6 +65,12 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 30 May 2017 | [The Conservative Party of Canada - Election of Andrew Sheer as Leader](https://sencanada.ca/en/content/sen/chamber/421/debates/124db_2017-05-30-e) | Senate | 1 | free speech and civil liberties |
 | 18 Jun 2013 | [Canadian Human Rights Act - Bill to Amend - Second Reading - Debate Continued (Bill C-304)](https://sencanada.ca/en/content/sen/chamber/411/debates/176db_2013-06-18-e) | Senate | 1 | free speech and civil liberties |
 | 7 Mar 2012 | [Involvement of Foreign Foundations in Canada's Domestic Affairs - Inquiry - Debate Continued](https://sencanada.ca/en/content/sen/chamber/411/debates/058db_2012-03-07-e) | Senate | 1 | free speech and civil liberties |
+
+## Attendance
+
+- **Plenary**: present at 67 of 67 sitting(s), 2025-05-26 to 2026-04-23.
+
+Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 
 ## Notes
 

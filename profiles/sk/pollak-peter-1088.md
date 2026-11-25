@@ -25,7 +25,7 @@ Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
 Recorded positions (925): “Z (za)” 449, “0 (neprítomný)” 238, “? (zdržal sa)” 151, “P (proti)” 72, “N (nehlasoval)” 15.
 By area (every vote): abortion: “? (zdržal sa)” 36, “Z (za)” 27, “P (proti)” 22, “0 (neprítomný)” 4; sex-based rights: “? (zdržal sa)” 24, “Z (za)” 10, “N (nehlasoval)” 8, “0 (neprítomný)” 7, “P (proti)” 3; parental rights and education: “Z (za)” 109, “? (zdržal sa)” 65, “P (proti)” 31, “0 (neprítomný)” 14, “N (nehlasoval)” 8; free speech and civil liberties: “0 (neprítomný)” 51, “? (zdržal sa)” 15, “Z (za)” 12, “P (proti)” 3; religious freedom: “Z (za)” 21, “0 (neprítomný)” 18, “? (zdržal sa)” 16, “P (proti)” 1; marriage and family: “Z (za)” 337, “0 (neprítomný)” 155, “? (zdržal sa)” 74, “P (proti)” 36, “N (nehlasoval)” 12; surrogacy and embryology: “N (nehlasoval)” 7, “? (zdržal sa)” 6, “Z (za)” 3, “0 (neprítomný)” 2, “P (proti)” 1; prostitution and trafficking: “? (zdržal sa)” 3, “0 (neprítomný)” 1; organ donation: “? (zdržal sa)” 13, “Z (za)” 10, “0 (neprítomný)” 3, “N (nehlasoval)” 1, “P (proti)” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 533 vote(s): with their party's majority 524, against it 9.
-With us or against us, on the 10 recorded vote(s) with a verdict: with us 9, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 14 recorded vote(s) with a verdict: with us 12, against us 2 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

@@ -4,13 +4,23 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:at-row-3a30b7f166-20261118@parl-monitor
-DTSTAMP:20261116T060000Z
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
-SUMMARY:Date: Bericht des Rechnungshofausschusses über den Bericht des Rechnungshofes betreffend Leistungen nach dem Kinderbetreuungsgeldgesetz\; Follow-up-Überprüfung - Reihe BUND 2024/31 (III-54 /673 d.B.)
+UID:at-row-0879f33e9f-20261124@parl-monitor
+DTSTAMP:20261123T060000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Date: Dringliche Anfrage: Bildungsschlusslicht und Budgetkürzung: Wie will die Landesregierung den Rückstand bei der Kinderbetreuung aufholen?
 CATEGORIES:Marriage family
-DESCRIPTION:Nationalrat\, plenary
-URL:https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/105/TO_16770204.html
+DESCRIPTION:Urgent question in the Styrian Landtag asks the state government how it will close its childcare backlog\, its title citing a last-place education ranking and a budget cut\, which bears on family policy.
+URL:https://pallast2.stmk.gv.at/pallast-p/pub/document?ref=ea36f0ee-d162-4e56-bf7a-f8af607daa52
+END:VEVENT
+BEGIN:VEVENT
+UID:at-row-ed06f5e678-20261124@parl-monitor
+DTSTAMP:20261123T060000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Date: Treffsichere Sozialpolitik statt sozialromantischem Gießkannenprinzip
+CATEGORIES:Marriage family
+DESCRIPTION:Chamber business\, landtag
+URL:https://pallast2.stmk.gv.at/pallast-p/pub/document?ref=9c1630f5-d3f7-433b-9fc9-0bd0dc05ede2
 END:VEVENT
 END:VCALENDAR

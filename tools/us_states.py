@@ -808,6 +808,21 @@ def zip_through(stamp):
     return (datetime.date.fromisoformat(day) - datetime.timedelta(days=ZIP_LAG_DAYS)).isoformat()
 
 
+# The health DM's words when a bulk file answers with a sign-in page instead
+# of a zip (22 November 2026: Open States is now Plural's, and its bulk
+# downloads page asks for a login; the files themselves did not yet).
+BULK_LOGIN = "Open States bulk files now need a login"
+
+
+def bulk_login_page(raw):
+    """True when a bulk file's bytes are a web page (a sign-in form, or where
+    a redirect to one ended) rather than a zip."""
+    if not raw or raw[:2] == b"PK":
+        return False
+    head = raw[:4096].lower()
+    return b"<html" in head or b"<!doctype html" in head or b"login" in head
+
+
 def bulk_url(url):
     """A bulk file's URL made safe to request. Open States names some
     files after the session's display name, spaces and all ('CA_20252026
@@ -836,6 +851,11 @@ def bulk_read(conn, client, tax, wl, s, today, tally, since=None, log=print):
         _gap(conn, today, "{0} {1}: bulk file refused ({2})".format(
             st.upper(), s["session"], getattr(exc.cause, "code", exc.cause)))
         log("  [gap] {0} {1}: bulk file refused".format(st.upper(), s["session"]))
+        return False
+    if bulk_login_page(raw):
+        _gap(conn, today, "{0} {1}: {2}".format(st.upper(), s["session"], BULK_LOGIN))
+        log("  [gap] {0}: {1} {2} answered with a web page, not a zip".format(
+            BULK_LOGIN, st.upper(), s["session"]))
         return False
     known = known_ids(conn, st)
 
@@ -1183,6 +1203,57 @@ def summary(conn, log=print):
             n("SELECT COUNT(*) FROM uss_votes WHERE positions_ok = 0")))
 
 
+# Open States links each voter to a person only where its own matcher could
+# (New Hampshire 56%, Colorado 18%). Chris, 24 November 2026: link the rest
+# by exact first and last name when exactly one of the state's legislators
+# carries both. Middle names and initials in the vote ('Wendy Ellen N
+# Thomas'), 'Last, First' order and Jr/Sr/II/III are read; an initial alone
+# ('J. Hinojosa') or a surname alone ('Fischer') never links.
+NAME_SUFFIXES = {"jr", "sr", "ii", "iii", "iv"}
+
+
+def _name_words(name):
+    import re
+    import unicodedata
+    n = unicodedata.normalize("NFKD", name or "").encode("ascii", "ignore").decode().lower()
+    if "," in n:
+        last, first = n.split(",", 1)
+        if first.strip() not in NAME_SUFFIXES:
+            n = first + " " + last
+    return [w for w in re.split(r"[^a-z'\-]+", n) if w and w not in NAME_SUFFIXES]
+
+
+def link_named_voters(conn):
+    """Give a person to each unlinked position whose name has one exact
+    first-and-last match among the state's legislators (the chamber decides
+    between two). Returns how many positions were linked."""
+    people = {}
+    for pid, st, name, given, family, chamber in conn.execute(
+            "SELECT person_id, state, name, given_name, family_name, chamber FROM uss_people"):
+        g, f = _name_words(given), _name_words(family)
+        words = _name_words(name)
+        first = g[0] if g else (words[0] if len(words) > 1 else None)
+        last = f[-1] if f else (words[-1] if len(words) > 1 else None)
+        if first and last:
+            people.setdefault((st, first, last), []).append((pid, chamber))
+    rows = conn.execute(
+        "SELECT p.vote_id, p.seq, p.voter_name, v.state, v.chamber FROM uss_vote_people p "
+        "JOIN uss_votes v ON v.vote_id = p.vote_id WHERE p.person_id IS NULL").fetchall()
+    n = 0
+    for vote_id, seq, voter, st, chamber in rows:
+        words = _name_words(voter)
+        if len(words) < 2 or len(words[0]) < 2 or len(words[-1]) < 2:
+            continue
+        hits = people.get((st, words[0], words[-1]), [])
+        if len(hits) > 1:
+            hits = [h for h in hits if h[1] == chamber]
+        if len(hits) == 1:
+            conn.execute("UPDATE uss_vote_people SET person_id=? WHERE vote_id=? AND seq=?",
+                         (hits[0][0], vote_id, seq))
+            n += 1
+    return n
+
+
 def stamp_heartbeat(conn, today):
     db.step_heartbeat(conn, HEARTBEAT, today,
                       "step heartbeat: tools/us_states.py")
@@ -1235,6 +1306,8 @@ def main(argv=None):
     if args.reclassify:
         conn = db.init_db(db.connect(args.db))
         reclassify(conn)
+        print("us-states: {0} position(s) linked by name".format(link_named_voters(conn)))
+        conn.commit()
         summary(conn)
         return 0
     key = openstates_key()
@@ -1343,6 +1416,11 @@ def main(argv=None):
         print("  [gap] " + api.refused)
     gaps = conn.execute("SELECT COUNT(*) FROM gaps WHERE edition=? AND feed=?",
                         (today, FEED)).fetchone()[0]
+    linked = link_named_voters(conn)
+    if linked:
+        print("us-states: {0} position(s) linked to a legislator by exact first and last "
+              "name".format(linked))
+    conn.commit()
     stamp_heartbeat(conn, today)
     print("us-states: {0} of {1} state(s) read; {2} bill(s) read, {3} kept, {4} on our ground; "
           "{5} vote(s) with {6} position(s); {7} legislator(s); {8} keyed request(s) this run, "

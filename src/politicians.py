@@ -155,6 +155,10 @@ def westminster_facts(conn):
             spells.append([party, started, ended])
     for mid, n in conn.execute("SELECT member_id, COUNT(*) FROM member_interest GROUP BY member_id"):
         at(mid)["int"] = [n, "https://members.parliament.uk/member/{0}/registeredinterests".format(mid)]
+    # G4 (22 November 2026): donations, gifts and visits from groups on our
+    # issues, either side, named in the register entry. The rest stays a count.
+    for mid, rows in donations_from_groups(conn).items():
+        at(mid)["don"] = rows
     for mid, since in conn.execute("SELECT id, since FROM members"):
         if since:
             at(mid)["since"] = since[:4]
@@ -507,7 +511,99 @@ def gather(conn, today, site_dir):
         out.append({"slug": slug, "label": label, "code": code, "chamber": chamber, "title": title,
                     "parliament": parliament, "people": people,
                     "live": _live_bills(tracker, parliament, today)})
+    _attach_on_record(conn, out)
     return out
+
+
+def _on_record_card(person):
+    """The said-versus-voted panel: words and the nearest vote on the same
+    subject pointing opposite ways (src/on_record.py). A lead to check."""
+    recs = person.get("on_record") or []
+    if not recs:
+        return ""
+    from src import on_record
+    rows = "".join(
+        '<div class="pp-q"><b>{0}</b> on {1}{7}<br>{2}, {3}: \u201c{4}\u201d<br>Vote, {5}: {6}</div>'.format(
+            e(r["label"]), e(r["area_name"]), e(on_record.word_label(r["word"])), e(_day(r["word"]["date"])),
+            e(r["word"]["line"]), e(_day(r["vote"]["date"])), e(r["vote"]["line"]),
+            " (checked on a second reading)" if r.get("checked") else "")
+        for r in recs)
+    return ('<div class="pp-panel pp-rec"><h3>Said versus voted</h3>{0}<p class="pp-note">Words and the nearest '
+            'vote on the same subject, read as pointing opposite ways. The readings are drafts: a lead to check '
+            'against the record, never a charge to publish. {1}</p></div>').format(rows, e(on_record.COVERAGE_NOTE))
+
+
+def _ads_card(person):
+    """Members' own paid political ads (tools/mp_ads.py, Meta's Ad Library)."""
+    a = person.get("ads")
+    if not a:
+        return ""
+    rows = "".join('<div class="pp-q">{0}: \u201c{1}\u201d <a href="{2}">Ad Library</a></div>'.format(
+        e(_day(d)), e((b or "")[:200]), e(u)) for d, b, u in a["latest"])
+    return ('<div class="pp-panel pp-ads"><h3>Paid political ads</h3><p>{0} on Facebook and Instagram since {1}, '
+            '{2} on our issues.</p>{3}</div>').format(a["ads"], e(_day(a["since"])), a["ours"], rows)
+
+
+def _ad_spend_card(person):
+    """Election ad spend on Google and YouTube by the member's own campaign committees (src/ad_spend.py)."""
+    s = person.get("ad_spend")
+    if not s:
+        return ""
+    rows = "".join('<div class="pp-q"><b>{0}</b>: {1}{2} <a href="{3}">Ads Transparency</a></div>'.format(
+        e(name), e(spend), ", latest week {0}".format(e(_day(last))) if last else "", e(url))
+        for name, spend, _rec, last, url in s["advertisers"])
+    return ('<div class="pp-panel pp-ads"><h3>Election ad spend</h3><p>{0} on Google and YouTube since 2018, {1} in '
+            'the last 90 days.</p>{2}<p class="pp-note">Google\'s political ads report, for the committees the FEC links '
+            'to the member. Spend as Google reports it, never converted.</p></div>').format(
+        e(s["total"]), e(s["recent"]), rows)
+
+
+def _fec_media_card(person):
+    """Campaign advertising from the member's own committees' FEC filings (src/ad_spend.py)."""
+    s = person.get("fec_media")
+    if not s:
+        return ""
+    rows = "".join('<div class="pp-q"><b>{0} cycle</b>: {1} ({2})</div>'.format(
+        e(cyc), e(money), ", ".join('<a href="{0}">{1}</a>'.format(e(u), e(c)) for c, u in cmtes))
+        for cyc, money, cmtes in s["cycles"])
+    return ('<div class="pp-panel pp-ads"><h3>Campaign advertising</h3><p>{0} spent on advertising by the member\'s '
+            'own campaign committees.</p>{1}<p class="pp-note">FEC filings: disbursements filed as advertising, '
+            'every medium (television, radio, mail, digital).</p></div>').format(e(s["total"]), rows)
+
+
+def _lobbying_card(person):
+    """Lobbying returns that name the member as lobbied (src/lobbying.py; Ireland's Register of Lobbying)."""
+    s = person.get("lobbying")
+    if not s:
+        return ""
+    rows = "".join('<div class="pp-q">{0}, <b>{1}</b>{2}: {3} <a href="{4}">Return</a></div>'.format(
+        e(_day(pub) if pub else "undated"), e(who), ", " + e(area) if area else "", e(" ".join((d or "").split())[:160]),
+        e(url)) for pub, who, area, d, url in s["latest"])
+    return ('<div class="pp-panel pp-lobby"><h3>Lobbied</h3><p>Named in {0} lobbying return(s), {1} in the last year, '
+            'from {2} lobbyist(s); {3} report a meeting.</p>{4}<p class="pp-note">The Register of Lobbying: what '
+            'lobbyists report, by four-month period. It says who was lobbied, not what the member said or '
+            'did.</p></div>').format(s["total"], s["recent"], s["lobbyists"], s["meetings"], rows)
+
+
+def _attach_on_record(conn, chambers):
+    """Each Westminster member's said-versus-voted records (src/on_record.py;
+    22 November 2026, Chris: "Do A and B"). Only the chambers whose keys are
+    Members API ids, the ids mp_events and member_posts carry."""
+    from src import on_record
+    try:
+        found = on_record.contradictions(conn)
+    except Exception as exc:                                # noqa: BLE001
+        print("  [gap] on the record: not built ({0})".format(exc))
+        return
+    for ch in chambers:
+        if ch.get("slug") not in ("mps", "peers"):
+            continue
+        for p in ch["people"]:
+            recs = found.get(int(p["key"])) if str(p.get("key", "")).isdigit() else None
+            for r in recs or []:
+                r["area_name"] = _area_name(r["area"])
+            p["on_record"] = recs or []
+            p["ads"] = on_record.ads_summary(conn, int(p["key"])) if str(p.get("key", "")).isdigit() else None
 
 
 LIVE_WORDS = {"House of Commons": ("commons",), "House of Lords": ("lords",), "Scottish Parliament": ("holyrood", "scottish parliament"),
@@ -1092,14 +1188,56 @@ def _committees_card(person, ch=None):
             '</div>')
 
 
+def donations_from_groups(conn, orgs=None):
+    """{member id: [[group, side, category, date, summary]]}: register entries
+    for donations, gifts and visits that name a group on our issues (G4)."""
+    from src import issue_orgs
+    import json as _json
+    orgs = issue_orgs.load() if orgs is None else orgs
+    out = {}
+    try:
+        rows = conn.execute(
+            "SELECT member_id, category, summary, registered, fields FROM member_interest "
+            "WHERE category LIKE '%onation%' OR category LIKE '%ift%' OR category LIKE '%isit%' "
+            "ORDER BY registered DESC").fetchall()
+    except Exception:                                       # noqa: BLE001
+        return out
+    for mid, cat, summary, registered, fields in rows:
+        try:
+            vals = [str(f.get("value")) for f in (_json.loads(fields or "[]") or [])
+                    if isinstance(f, dict) and isinstance(f.get("value"), str)]
+        except (ValueError, TypeError, AttributeError):
+            vals = []
+        for name, side in issue_orgs.match(" | ".join([summary or ""] + vals), orgs):
+            out.setdefault(mid, []).append([name, side, cat or "", (registered or "")[:10], summary or ""])
+    # The Electoral Commission's register (tools/pull_ec_donations.py).
+    try:
+        for mid, org, side, value, accepted, nature, donor in conn.execute(
+                "SELECT member_id, org, side, value, accepted, nature, donor FROM ec_donations "
+                "WHERE member_id IS NOT NULL ORDER BY accepted DESC"):
+            what = "{0}{1} from {2} (Electoral Commission)".format(
+                "£{0:,.0f} ".format(value) if value else "", (nature or "donation").lower(), donor)
+            out.setdefault(mid, []).append([org, side, "Donation", accepted or "", what])
+    except Exception:                                       # noqa: BLE001
+        pass
+    for rows_ in out.values():
+        rows_.sort(key=lambda r: r[3] or "", reverse=True)
+    return out
+
+
 def _interests_card(person, ch):
     f = person.get("facts") or {}
     i = f.get("int")
     if not i:
         return ""
+    don = f.get("don") or []
+    rows = "".join('<li><b>{0}</b> <span class="pp-note">{1}{2}</span><br><small>{3}</small></li>'.format(
+        e(g), "the other side · " if side == "other" else "", e(_day(d) if d else cat), e(s if len(s) < 200 else s[:199] + "…"))
+        for g, side, cat, d, s in don[:6])
     return ('<div class="pp-panel pp-low"><h3>Interests and money <a href="{1}" target="_blank" rel="noopener">Register ↗</a></h3>'
-            '<p>{0} entr{2} {3}.</p></div>').format(i[0], e(i[1]), "y" if i[0] == 1 else "ies",
-                                                   e(ch.get("interests_where") or "on the Register of Members' Financial Interests"))
+            '<p>{0} entr{2} {3}.</p>{4}</div>').format(i[0], e(i[1]), "y" if i[0] == 1 else "ies",
+                                                   e(ch.get("interests_where") or "on the Register of Members' Financial Interests"),
+                                                   '<p><b>From groups on our issues:</b></p><ul>' + rows + '</ul>' if rows else "")
 
 
 
@@ -1130,12 +1268,13 @@ def profile_page(person, ch, vdb=None):
                 '<div class="pp-panel"><h3>Positions <button data-go="votes">Votes →</button></h3>{0}</div>'
                 '<div class="pp-panel"><h3>Recent activity <button data-go="timeline">Full timeline →</button></h3>{1}</div>'
                 '<div class="pp-panel"><h3>What they\'ve said{2}</h3>{3}</div></div>'
-                '<div>{4}{5}{6}</div></div></section>').format(
+                '<div>{7}{4}{5}{6}</div></div></section>').format(
         pos_html or '<p class="pp-empty">No scored vote on our issues yet.</p>',
         '<div class="pp-ev">' + recent + '</div>' if recent else '<p class="pp-empty">Nothing on our issues recorded yet.</p>',
         " · {0}".format(len(person["said"])) if person["said"] else "",
         said or '<p class="pp-empty">No quote from a debate pack yet.</p>',
-        _loyalty_card(person, ch), _committees_card(person, ch), _interests_card(person, ch))
+        _loyalty_card(person, ch), _committees_card(person, ch), _interests_card(person, ch),
+        _on_record_card(person) + _ads_card(person) + _ad_spend_card(person) + _fec_media_card(person) + _lobbying_card(person))
     if person.get("archive"):
         # A former member no vote page shows (src/country_politicians.py,
         # 19 November 2026): their record as the weekly wrote it.

@@ -1,0 +1,4926 @@
+{
+"politicians": {
+"aaron-gunn": [
+"123586",
+"Conservative",
+{}
+],
+"abdelhaq-sari": [
+"122533",
+"Liberal",
+{}
+],
+"adam-chambers": [
+"110649",
+"Conservative",
+{}
+],
+"adam-van-koeverden": [
+"105242",
+"Liberal",
+{}
+],
+"adam-vaughan": [
+"54434",
+"Liberal",
+{
+"/politicians/memberships/4169/": "Liberal",
+"/politicians/memberships/4283/": "Liberal"
+}
+],
+"ahmed-hussen": [
+"89020",
+"Liberal",
+{}
+],
+"alain-giguere": [
+"425",
+"NDP",
+{
+"/politicians/memberships/4060/": "NDP"
+}
+],
+"alain-rayes": [
+"88600",
+"Independent",
+{
+"/politicians/memberships/4446/": "Conservative",
+"/politicians/memberships/4652/": "Independent"
+}
+],
+"alain-therrien": [
+"104783",
+"Bloc Québécois",
+{
+"/politicians/memberships/4507/": "Bloc Québécois"
+}
+],
+"alaina-lockhart": [
+"openparliament:alaina-lockhart",
+"Liberal",
+{
+"/politicians/memberships/4296/": "Liberal"
+}
+],
+"alana-hirtle": [
+"122419",
+"Liberal",
+{}
+],
+"alex-atamanenko": [
+"30903",
+"NDP",
+{
+"/politicians/memberships/322/": "NDP"
+}
+],
+"alex-nuttall": [
+"openparliament:alex-nuttall",
+"Conservative",
+{
+"/politicians/memberships/4193/": "Conservative"
+}
+],
+"alex-ruff": [
+"105070",
+"Conservative",
+{}
+],
+"alexandra-mendes": [
+"58621",
+"Liberal",
+{}
+],
+"alexandre-boulerice": [
+"58775",
+"Independent",
+{
+"/politicians/memberships/4145/": "NDP",
+"/politicians/memberships/4863/": "Independent"
+}
+],
+"alexandrine-latendresse": [
+"58705",
+"NDP",
+{
+"/politicians/memberships/4058/": "NDP"
+}
+],
+"alexis-brunelle-duceppe": [
+"104786",
+"Bloc Québécois",
+{}
+],
+"alexis-deschenes": [
+"122579",
+"Bloc Québécois",
+{}
+],
+"ali-ehsassi": [
+"89010",
+"Liberal",
+{}
+],
+"alice-wong": [
+"30812",
+"Conservative",
+{
+"/politicians/memberships/1229/": "Conservative",
+"/politicians/memberships/4393/": "Conservative"
+}
+],
+"alistair-macgregor": [
+"89269",
+"NDP",
+{
+"/politicians/memberships/4409/": "NDP"
+}
+],
+"alupa-clarke": [
+"openparliament:alupa-clarke",
+"Conservative",
+{
+"/politicians/memberships/4414/": "Conservative"
+}
+],
+"amandeep-sodhi": [
+"122801",
+"Liberal",
+{}
+],
+"amanpreet-gill": [
+"123418",
+"Conservative",
+{
+"/politicians/memberships/4812/": "Conservative"
+}
+],
+"amarjeet-gill": [
+"122825",
+"Conservative",
+{}
+],
+"amarjeet-sohi": [
+"openparliament:amarjeet-sohi",
+"Liberal",
+{
+"/politicians/memberships/4381/": "Liberal"
+}
+],
+"andre-bellavance": [
+"25474",
+"Independent",
+{
+"/politicians/memberships/1507/": "Bloc Québécois",
+"/politicians/memberships/4174/": "Independent"
+}
+],
+"andreanne-larouche": [
+"104973",
+"Bloc Québécois",
+{}
+],
+"andrew-cash": [
+"71611",
+"NDP",
+{
+"/politicians/memberships/4075/": "NDP"
+}
+],
+"andrew-lawton": [
+"122913",
+"Conservative",
+{}
+],
+"andrew-leslie": [
+"openparliament:andrew-leslie",
+"Liberal",
+{
+"/politicians/memberships/4262/": "Liberal"
+}
+],
+"andrew-saxton": [
+"59287",
+"Conservative",
+{
+"/politicians/memberships/1183/": "Conservative"
+}
+],
+"andrew-scheer": [
+"25454",
+"Conservative",
+{}
+],
+"andy-fillmore": [
+"88325",
+"Liberal",
+{
+"/politicians/memberships/4204/": "Liberal"
+}
+],
+"angelo-iacono": [
+"71337",
+"Liberal",
+{}
+],
+"anita-anand": [
+"96081",
+"Liberal",
+{}
+],
+"anita-vandenbeld": [
+"71738",
+"Liberal",
+{}
+],
+"anju-dhillon": [
+"88453",
+"Liberal",
+{}
+],
+"anna-gainey": [
+"115736",
+"Liberal",
+{}
+],
+"anna-roberts": [
+"105191",
+"Conservative",
+{}
+],
+"anne-marie-day": [
+"58626",
+"NDP",
+{
+"/politicians/memberships/4131/": "NDP"
+}
+],
+"anne-minh-thu-quach": [
+"71350",
+"NDP",
+{
+"/politicians/memberships/4125/": "NDP",
+"/politicians/memberships/4347/": "NDP"
+}
+],
+"annick-papillon": [
+"71499",
+"NDP",
+{
+"/politicians/memberships/4068/": "NDP"
+}
+],
+"annie-koutrakis": [
+"105009",
+"Liberal",
+{}
+],
+"anthony-housefather": [
+"88558",
+"Liberal",
+{}
+],
+"anthony-rota": [
+"25452",
+"Liberal",
+{
+"/politicians/memberships/1399/": "Liberal",
+"/politicians/memberships/4404/": "Liberal"
+}
+],
+"arielle-kayabaga": [
+"110502",
+"Liberal",
+{}
+],
+"arif-virani": [
+"88910",
+"Liberal",
+{
+"/politicians/memberships/4435/": "Liberal"
+}
+],
+"arnold-viersen": [
+"89211",
+"Conservative",
+{}
+],
+"arpan-khanna": [
+"105052",
+"Conservative",
+{}
+],
+"aslam-rana": [
+"122946",
+"Liberal",
+{}
+],
+"bal-gosal": [
+"35535",
+"Conservative",
+{
+"/politicians/memberships/4072/": "Conservative"
+}
+],
+"bardish-chagger": [
+"89000",
+"Liberal",
+{}
+],
+"barry-devolin": [
+"25497",
+"Conservative",
+{
+"/politicians/memberships/1371/": "Conservative"
+}
+],
+"ben-carr": [
+"115744",
+"Liberal",
+{}
+],
+"ben-lobb": [
+"35600",
+"Conservative",
+{}
+],
+"bernadette-jordan": [
+"88340",
+"Liberal",
+{
+"/politicians/memberships/4241/": "Liberal"
+}
+],
+"bernard-genereux": [
+"63908",
+"Conservative",
+{}
+],
+"bernard-trottier": [
+"71627",
+"Conservative",
+{
+"/politicians/memberships/4079/": "Conservative"
+}
+],
+"bernard-valcourt": [
+"40463",
+"Conservative",
+{
+"/politicians/memberships/4042/": "Conservative"
+}
+],
+"bev-shipley": [
+"31664",
+"Conservative",
+{
+"/politicians/memberships/567/": "Conservative"
+}
+],
+"bienvenu-olivier-ntumba": [
+"122668",
+"Liberal",
+{}
+],
+"bill-blair": [
+"88961",
+"Liberal",
+{
+"/politicians/memberships/4346/": "Liberal"
+}
+],
+"bill-casey": [
+"51",
+"Liberal",
+{
+"/politicians/memberships/1337/": "Conservative",
+"/politicians/memberships/2541/": "Progressive Conservative",
+"/politicians/memberships/368/": "Independent",
+"/politicians/memberships/4029/": "Conservative",
+"/politicians/memberships/4406/": "Liberal"
+}
+],
+"bill-siksay": [
+"1592",
+"NDP",
+{
+"/politicians/memberships/1264/": "NDP"
+}
+],
+"billy-morin": [
+"123447",
+"Conservative",
+{}
+],
+"blaine-calkins": [
+"35897",
+"Conservative",
+{}
+],
+"blake-desjarlais": [
+"110889",
+"NDP",
+{
+"/politicians/memberships/4616/": "NDP"
+}
+],
+"blake-richards": [
+"59235",
+"Conservative",
+{}
+],
+"bob-benzen": [
+"96361",
+"Conservative",
+{
+"/politicians/memberships/4454/": "Conservative"
+}
+],
+"bob-bratina": [
+"openparliament:bob-bratina",
+"Liberal",
+{
+"/politicians/memberships/4307/": "Liberal"
+}
+],
+"bob-dechert": [
+"31086",
+"Conservative",
+{
+"/politicians/memberships/1011/": "Conservative",
+"/politicians/memberships/4083/": "Conservative"
+}
+],
+"bob-nault": [
+"openparliament:bob-nault",
+"Liberal",
+{
+"/politicians/memberships/3185/": "Liberal",
+"/politicians/memberships/4445/": "Liberal"
+}
+],
+"bob-saroya": [
+"58878",
+"Conservative",
+{
+"/politicians/memberships/4319/": "Conservative"
+}
+],
+"bob-zimmer": [
+"72035",
+"Conservative",
+{}
+],
+"bobby-morrissey": [
+"88308",
+"Liberal",
+{
+"/politicians/memberships/4337/": "Liberal"
+}
+],
+"bonita-zarrillo": [
+"105837",
+"NDP",
+{
+"/politicians/memberships/4651/": "NDP"
+}
+],
+"brad-butt": [
+"30314",
+"Conservative",
+{
+"/politicians/memberships/4120/": "Conservative"
+}
+],
+"brad-redekopp": [
+"105598",
+"Conservative",
+{}
+],
+"brad-vis": [
+"89289",
+"Conservative",
+{}
+],
+"bradley-trost": [
+"25462",
+"Conservative",
+{
+"/politicians/memberships/1536/": "Conservative",
+"/politicians/memberships/4315/": "Conservative"
+}
+],
+"braeden-caley": [
+"142764",
+"Liberal",
+{}
+],
+"braedon-clark": [
+"122437",
+"Liberal",
+{}
+],
+"branden-leslie": [
+"108395",
+"Conservative",
+{}
+],
+"brenda-shanahan": [
+"88442",
+"Liberal",
+{
+"/politicians/memberships/4229/": "Liberal",
+"/politicians/memberships/4609/": "Liberal"
+}
+],
+"brendan-hanley": [
+"111109",
+"Liberal",
+{}
+],
+"brent-rathgeber": [
+"59203",
+"Independent",
+{
+"/politicians/memberships/1170/": "Conservative",
+"/politicians/memberships/4157/": "Independent"
+}
+],
+"brian-masse": [
+"9137",
+"NDP",
+{
+"/politicians/memberships/3653/": "NDP"
+}
+],
+"brian-storseth": [
+"35896",
+"Conservative",
+{
+"/politicians/memberships/583/": "Conservative"
+}
+],
+"brigitte-sansoucy": [
+"openparliament:brigitte-sansoucy",
+"NDP",
+{
+"/politicians/memberships/4451/": "NDP"
+}
+],
+"bruce-fanjoy": [
+"122850",
+"Liberal",
+{}
+],
+"bruce-hyer": [
+"31295",
+"Green Party",
+{
+"/politicians/memberships/1072/": "NDP",
+"/politicians/memberships/4151/": "Independent",
+"/politicians/memberships/4165/": "Green Party"
+}
+],
+"bruce-stanton": [
+"35724",
+"Conservative",
+{
+"/politicians/memberships/580/": "Conservative"
+}
+],
+"bryan-hayes": [
+"71772",
+"Conservative",
+{
+"/politicians/memberships/4087/": "Conservative"
+}
+],
+"bryan-may": [
+"71599",
+"Liberal",
+{
+"/politicians/memberships/4360/": "Liberal"
+}
+],
+"buckley-belanger": [
+"110791",
+"Liberal",
+{}
+],
+"burton-bailey": [
+"123500",
+"Conservative",
+{}
+],
+"candice-hoeppner": [
+"59110",
+"Conservative",
+{
+"/politicians/memberships/1068/": "Conservative"
+}
+],
+"carla-qualtrough": [
+"89272",
+"Liberal",
+{
+"/politicians/memberships/4195/": "Liberal"
+}
+],
+"carlos-leitao": [
+"122656",
+"Liberal",
+{}
+],
+"carol-anstey": [
+"109872",
+"Conservative",
+{}
+],
+"carol-hughes": [
+"31289",
+"NDP",
+{
+"/politicians/memberships/1071/": "NDP"
+}
+],
+"caroline-desbiens": [
+"104715",
+"Bloc Québécois",
+{
+"/politicians/memberships/4540/": "Bloc Québécois"
+}
+],
+"caroline-desrochers": [
+"110124",
+"Liberal",
+{}
+],
+"carolyn-bennett": [
+"992",
+"Liberal",
+{
+"/politicians/memberships/2631/": "Liberal",
+"/politicians/memberships/4324/": "Liberal"
+}
+],
+"cathay-wagantall": [
+"89098",
+"Conservative",
+{
+"/politicians/memberships/4403/": "Conservative"
+}
+],
+"catherine-mckenna": [
+"88892",
+"Liberal",
+{
+"/politicians/memberships/4386/": "Liberal"
+}
+],
+"cathy-mcleod": [
+"59265",
+"Conservative",
+{
+"/politicians/memberships/1124/": "Conservative"
+}
+],
+"celina-caesar-chavannes": [
+"86786",
+"Independent",
+{
+"/politicians/memberships/4405/": "Liberal",
+"/politicians/memberships/4490/": "Independent"
+}
+],
+"chad-collins": [
+"110438",
+"Liberal",
+{
+"/politicians/memberships/4601/": "Liberal"
+}
+],
+"chak-au": [
+"123608",
+"Conservative",
+{}
+],
+"chandra-arya": [
+"88860",
+"Liberal",
+{
+"/politicians/memberships/4210/": "Liberal"
+}
+],
+"charles-sousa": [
+"114349",
+"Liberal",
+{}
+],
+"charlie-angus": [
+"25470",
+"NDP",
+{
+"/politicians/memberships/1434/": "NDP"
+}
+],
+"charmaine-borg": [
+"71557",
+"NDP",
+{
+"/politicians/memberships/4098/": "NDP"
+}
+],
+"cheryl-gallant": [
+"1809",
+"Conservative",
+{}
+],
+"cheryl-hardcastle": [
+"openparliament:cheryl-hardcastle",
+"NDP",
+{
+"/politicians/memberships/4270/": "NDP"
+}
+],
+"chi-nguyen": [
+"123192",
+"Liberal",
+{}
+],
+"chris-alexander": [
+"71576",
+"Conservative",
+{
+"/politicians/memberships/4070/": "Conservative"
+}
+],
+"chris-bittle": [
+"88934",
+"Liberal",
+{}
+],
+"chris-charlton": [
+"683",
+"NDP",
+{
+"/politicians/memberships/372/": "NDP"
+}
+],
+"chris-dentremont": [
+"49344",
+"Liberal",
+{}
+],
+"chris-lewis": [
+"105120",
+"Conservative",
+{}
+],
+"chris-malette": [
+"122788",
+"Liberal",
+{}
+],
+"chris-warkentin": [
+"35886",
+"Conservative",
+{}
+],
+"christian-paradis": [
+"35422",
+"Conservative",
+{
+"/politicians/memberships/534/": "Conservative"
+}
+],
+"christine-moore": [
+"232",
+"NDP",
+{
+"/politicians/memberships/4045/": "NDP"
+}
+],
+"christine-normandin": [
+"104947",
+"Bloc Québécois",
+{}
+],
+"chrystia-freeland": [
+"84665",
+"Liberal",
+{
+"/politicians/memberships/4163/": "Liberal",
+"/politicians/memberships/4261/": "Liberal"
+}
+],
+"chungsen-leung": [
+"30503",
+"Conservative",
+{
+"/politicians/memberships/4088/": "Conservative"
+}
+],
+"churence-rogers": [
+"98744",
+"Liberal",
+{
+"/politicians/memberships/4464/": "Liberal"
+}
+],
+"claude-debellefeuille": [
+"35315",
+"Bloc Québécois",
+{}
+],
+"claude-gravelle": [
+"31234",
+"NDP",
+{
+"/politicians/memberships/1054/": "NDP"
+}
+],
+"claude-guay": [
+"122615",
+"Liberal",
+{}
+],
+"clifford-small": [
+"109867",
+"Conservative",
+{}
+],
+"colin-carrie": [
+"25486",
+"Conservative",
+{
+"/politicians/memberships/1403/": "Conservative"
+}
+],
+"colin-fraser": [
+"openparliament:colin-fraser",
+"Liberal",
+{
+"/politicians/memberships/4323/": "Liberal"
+}
+],
+"colin-mayes": [
+"35952",
+"Conservative",
+{
+"/politicians/memberships/500/": "Conservative"
+}
+],
+"colin-reynolds": [
+"119991",
+"Conservative",
+{}
+],
+"connie-cody": [
+"110365",
+"Conservative",
+{}
+],
+"corey-hogan": [
+"123382",
+"Liberal",
+{}
+],
+"corey-tochor": [
+"84882",
+"Conservative",
+{}
+],
+"corneliu-chisu": [
+"71755",
+"Conservative",
+{
+"/politicians/memberships/4113/": "Conservative"
+}
+],
+"costas-menegakis": [
+"71762",
+"Conservative",
+{}
+],
+"craig-scott": [
+"75006",
+"NDP",
+{
+"/politicians/memberships/4150/": "NDP"
+}
+],
+"dalwinder-gill": [
+"123401",
+"Conservative",
+{}
+],
+"damien-kurek": [
+"105614",
+"Conservative",
+{
+"/politicians/memberships/4527/": "Conservative"
+}
+],
+"dan-albas": [
+"72029",
+"Conservative",
+{}
+],
+"dan-harris": [
+"30428",
+"NDP",
+{
+"/politicians/memberships/4116/": "NDP"
+}
+],
+"dan-mazier": [
+"3306",
+"Conservative",
+{}
+],
+"dan-muys": [
+"110415",
+"Conservative",
+{}
+],
+"dan-ruimy": [
+"openparliament:dan-ruimy",
+"Liberal",
+{
+"/politicians/memberships/4246/": "Liberal"
+}
+],
+"dan-vandal": [
+"89045",
+"Liberal",
+{
+"/politicians/memberships/4268/": "Liberal"
+}
+],
+"dane-lloyd": [
+"98079",
+"Conservative",
+{}
+],
+"daniel-blaikie": [
+"89032",
+"NDP",
+{
+"/politicians/memberships/4407/": "NDP"
+}
+],
+"daniel-gobeil": [
+"107294",
+"Liberal",
+{}
+],
+"danielle-martin": [
+"90964",
+"Liberal",
+{}
+],
+"dany-morin": [
+"71380",
+"NDP",
+{
+"/politicians/memberships/4134/": "NDP"
+}
+],
+"darrell-samson": [
+"88333",
+"Liberal",
+{
+"/politicians/memberships/4242/": "Liberal"
+}
+],
+"darren-fisher": [
+"88323",
+"Liberal",
+{}
+],
+"darshan-singh-kang": [
+"openparliament:darshan-singh-kang",
+"Independent",
+{
+"/politicians/memberships/4240/": "Liberal",
+"/politicians/memberships/4459/": "Independent"
+}
+],
+"daryl-kramp": [
+"695",
+"Conservative",
+{
+"/politicians/memberships/1415/": "Conservative"
+}
+],
+"dave-epp": [
+"105082",
+"Conservative",
+{}
+],
+"dave-mackenzie": [
+"891",
+"Conservative",
+{
+"/politicians/memberships/1409/": "Conservative"
+}
+],
+"dave-van-kesteren": [
+"31765",
+"Conservative",
+{
+"/politicians/memberships/4351/": "Conservative",
+"/politicians/memberships/601/": "Conservative"
+}
+],
+"david-anderson": [
+"1795",
+"Conservative",
+{
+"/politicians/memberships/1531/": "Conservative",
+"/politicians/memberships/1833/": "Canadian Alliance"
+}
+],
+"david-bexte": [
+"123372",
+"Conservative",
+{}
+],
+"david-christopherson": [
+"25489",
+"NDP",
+{
+"/politicians/memberships/1373/": "NDP"
+}
+],
+"david-graham": [
+"openparliament:david-graham",
+"Liberal",
+{
+"/politicians/memberships/4336/": "Liberal"
+}
+],
+"david-lametti": [
+"88501",
+"Liberal",
+{
+"/politicians/memberships/4200/": "Liberal"
+}
+],
+"david-mcguinty": [
+"9486",
+"Liberal",
+{}
+],
+"david-mckenzie": [
+"123415",
+"Conservative",
+{}
+],
+"david-myles": [
+"122462",
+"Liberal",
+{}
+],
+"david-sweet": [
+"31715",
+"Conservative",
+{
+"/politicians/memberships/4255/": "Conservative",
+"/politicians/memberships/586/": "Conservative"
+}
+],
+"david-tilson": [
+"25461",
+"Conservative",
+{
+"/politicians/memberships/1360/": "Conservative"
+}
+],
+"david-wilks": [
+"72006",
+"Conservative",
+{
+"/politicians/memberships/4104/": "Conservative"
+}
+],
+"david-yurdiga": [
+"86260",
+"Conservative",
+{
+"/politicians/memberships/4172/": "Conservative",
+"/politicians/memberships/4274/": "Conservative"
+}
+],
+"dean-allison": [
+"25446",
+"Conservative",
+{}
+],
+"deb-schulte": [
+"openparliament:deb-schulte",
+"Liberal",
+{
+"/politicians/memberships/4222/": "Liberal"
+}
+],
+"denis-blanchette": [
+"35399",
+"NDP",
+{
+"/politicians/memberships/4057/": "NDP"
+}
+],
+"denis-lebel": [
+"38633",
+"Conservative",
+{
+"/politicians/memberships/4189/": "Conservative",
+"/politicians/memberships/780/": "Conservative"
+}
+],
+"denis-lemieux": [
+"openparliament:denis-lemieux",
+"Liberal",
+{
+"/politicians/memberships/4420/": "Liberal"
+}
+],
+"denis-paradis": [
+"openparliament:denis-paradis",
+"Liberal",
+{
+"/politicians/memberships/3688/": "Liberal",
+"/politicians/memberships/4416/": "Liberal"
+}
+],
+"denis-trudel": [
+"88530",
+"Bloc Québécois",
+{
+"/politicians/memberships/4558/": "Bloc Québécois"
+}
+],
+"dennis-bevington": [
+"30836",
+"NDP",
+{
+"/politicians/memberships/339/": "NDP",
+"/politicians/memberships/4173/": "NDP"
+}
+],
+"diane-ablonczy": [
+"1295",
+"Conservative",
+{
+"/politicians/memberships/1243/": "Conservative",
+"/politicians/memberships/1551/": "Canadian Alliance",
+"/politicians/memberships/2454/": "Reform",
+"/politicians/memberships/3052/": "Reform"
+}
+],
+"diane-finley": [
+"25501",
+"Conservative",
+{
+"/politicians/memberships/1370/": "Conservative"
+}
+],
+"diane-lebouthillier": [
+"88460",
+"Liberal",
+{
+"/politicians/memberships/4236/": "Liberal"
+}
+],
+"dianne-lynn-watts": [
+"openparliament:dianne-lynn-watts",
+"Conservative",
+{
+"/politicians/memberships/4313/": "Conservative"
+}
+],
+"dick-harris": [
+"1525",
+"Conservative",
+{
+"/politicians/memberships/1266/": "Conservative",
+"/politicians/memberships/1588/": "Canadian Alliance",
+"/politicians/memberships/3095/": "Reform"
+}
+],
+"djaouida-sellah": [
+"71530",
+"NDP",
+{
+"/politicians/memberships/4146/": "NDP"
+}
+],
+"doly-begum": [
+"141713",
+"Liberal",
+{}
+],
+"dominic-leblanc": [
+"1813",
+"Liberal",
+{}
+],
+"dominique-orourke": [
+"122933",
+"Liberal",
+{}
+],
+"dominique-vien": [
+"110009",
+"Conservative",
+{}
+],
+"don-davies": [
+"59325",
+"NDP",
+{}
+],
+"don-rusnak": [
+"88982",
+"Liberal",
+{
+"/politicians/memberships/4350/": "Liberal"
+}
+],
+"doug-eyolfson": [
+"89027",
+"Liberal",
+{}
+],
+"doug-shipley": [
+"105031",
+"Conservative",
+{}
+],
+"earl-dreeshen": [
+"59226",
+"Conservative",
+{
+"/politicians/memberships/1023/": "Conservative",
+"/politicians/memberships/4290/": "Conservative"
+}
+],
+"ed-fast": [
+"35904",
+"Conservative",
+{
+"/politicians/memberships/410/": "Conservative"
+}
+],
+"ed-holder": [
+"58939",
+"Conservative",
+{
+"/politicians/memberships/1069/": "Conservative"
+}
+],
+"ed-komarnicki": [
+"25513",
+"Conservative",
+{
+"/politicians/memberships/1539/": "Conservative"
+}
+],
+"elaine-michaud": [
+"71496",
+"NDP",
+{
+"/politicians/memberships/4067/": "NDP"
+}
+],
+"eleanor-olszewski": [
+"89171",
+"Liberal",
+{}
+],
+"elisabeth-briere": [
+"104977",
+"Liberal",
+{}
+],
+"elizabeth-may": [
+"2897",
+"Green Party",
+{}
+],
+"ellis-ross": [
+"123622",
+"Conservative",
+{}
+],
+"emma-harrison": [
+"123133",
+"Liberal",
+{}
+],
+"emmanuel-dubourg": [
+"84660",
+"Liberal",
+{
+"/politicians/memberships/4164/": "Liberal"
+}
+],
+"emmanuella-lambropoulos": [
+"96350",
+"Liberal",
+{}
+],
+"eric-duncan": [
+"105422",
+"Conservative",
+{}
+],
+"eric-lefebvre": [
+"58757",
+"Conservative",
+{}
+],
+"eric-melillo": [
+"105186",
+"Conservative",
+{}
+],
+"eric-st-pierre": [
+"122589",
+"Liberal",
+{}
+],
+"erin-otoole": [
+"72773",
+"Conservative",
+{
+"/politicians/memberships/4154/": "Conservative"
+}
+],
+"erin-weir": [
+"openparliament:erin-weir",
+"Independent",
+{
+"/politicians/memberships/4364/": "NDP",
+"/politicians/memberships/4473/": "Independent"
+}
+],
+"ernie-klassen": [
+"123625",
+"Liberal",
+{}
+],
+"eva-nassif": [
+"openparliament:eva-nassif",
+"Liberal",
+{
+"/politicians/memberships/4380/": "Liberal"
+}
+],
+"evan-solomon": [
+"123229",
+"Liberal",
+{}
+],
+"eve-adams": [
+"71688",
+"Liberal",
+{
+"/politicians/memberships/4081/": "Conservative",
+"/politicians/memberships/4181/": "Liberal"
+}
+],
+"eve-peclet": [
+"71420",
+"NDP",
+{
+"/politicians/memberships/4051/": "NDP"
+}
+],
+"fares-al-soud": [
+"123033",
+"Liberal",
+{}
+],
+"faycal-el-khoury": [
+"88515",
+"Liberal",
+{}
+],
+"filomena-tassi": [
+"88784",
+"Liberal",
+{
+"/politicians/memberships/4232/": "Liberal"
+}
+],
+"fin-donnelly": [
+"63592",
+"NDP",
+{
+"/politicians/memberships/3699/": "NDP",
+"/politicians/memberships/4450/": "NDP"
+}
+],
+"francesco-sorbara": [
+"88999",
+"Liberal",
+{
+"/politicians/memberships/4226/": "Liberal"
+}
+],
+"francine-raynault": [
+"58661",
+"NDP",
+{
+"/politicians/memberships/4049/": "NDP"
+}
+],
+"francis-drouin": [
+"88756",
+"Liberal",
+{
+"/politicians/memberships/4192/": "Liberal"
+}
+],
+"francis-scarpaleggia": [
+"25453",
+"Liberal",
+{}
+],
+"francois-choquette": [
+"35351",
+"NDP",
+{
+"/politicians/memberships/4136/": "NDP"
+}
+],
+"francois-lapointe": [
+"63589",
+"NDP",
+{
+"/politicians/memberships/4143/": "NDP"
+}
+],
+"francois-philippe-champagne": [
+"88633",
+"Liberal",
+{}
+],
+"francois-pilon": [
+"71439",
+"NDP",
+{
+"/politicians/memberships/4055/": "NDP"
+}
+],
+"francoise-boivin": [
+"25478",
+"NDP",
+{
+"/politicians/memberships/1472/": "Liberal",
+"/politicians/memberships/4138/": "NDP"
+}
+],
+"frank-baylis": [
+"openparliament:frank-baylis",
+"Liberal",
+{
+"/politicians/memberships/4440/": "Liberal"
+}
+],
+"frank-caputo": [
+"111007",
+"Conservative",
+{}
+],
+"frank-valeriote": [
+"58890",
+"Liberal",
+{
+"/politicians/memberships/1214/": "Liberal"
+}
+],
+"fraser-tolmie": [
+"110800",
+"Conservative",
+{}
+],
+"fred-davies": [
+"123073",
+"Conservative",
+{}
+],
+"gabriel-hardy": [
+"122678",
+"Conservative",
+{}
+],
+"gabriel-ste-marie": [
+"88485",
+"Bloc Québécois",
+{}
+],
+"gaetan-malette": [
+"122975",
+"Conservative",
+{}
+],
+"gagan-sikand": [
+"88858",
+"Liberal",
+{
+"/politicians/memberships/4374/": "Liberal"
+}
+],
+"gail-shea": [
+"58537",
+"Conservative",
+{
+"/politicians/memberships/1188/": "Conservative"
+}
+],
+"garnett-genuis": [
+"89226",
+"Conservative",
+{}
+],
+"garry-breitkreuz": [
+"1268",
+"Conservative",
+{
+"/politicians/memberships/1541/": "Conservative",
+"/politicians/memberships/1843/": "Canadian Alliance",
+"/politicians/memberships/3342/": "Reform"
+}
+],
+"gary-anandasangaree": [
+"89449",
+"Liberal",
+{}
+],
+"gary-goodyear": [
+"25504",
+"Conservative",
+{
+"/politicians/memberships/1353/": "Conservative"
+}
+],
+"gary-schellenberger": [
+"913",
+"Conservative",
+{
+"/politicians/memberships/1412/": "Conservative",
+"/politicians/memberships/3643/": "Progressive Conservative",
+"/politicians/memberships/564/": "Conservative"
+}
+],
+"gary-vidal": [
+"105562",
+"Conservative",
+{
+"/politicians/memberships/4573/": "Conservative"
+}
+],
+"geng-tan": [
+"openparliament:geng-tan",
+"Liberal",
+{
+"/politicians/memberships/4205/": "Liberal"
+}
+],
+"geoff-regan": [
+"1760",
+"Liberal",
+{
+"/politicians/memberships/1640/": "Liberal",
+"/politicians/memberships/3148/": "Liberal"
+}
+],
+"george-chahal": [
+"110882",
+"Liberal",
+{
+"/politicians/memberships/4610/": "Liberal"
+}
+],
+"georgina-jolibois": [
+"openparliament:georgina-jolibois",
+"NDP",
+{
+"/politicians/memberships/4401/": "NDP"
+}
+],
+"gerald-keddy": [
+"91",
+"Conservative",
+{
+"/politicians/memberships/1339/": "Conservative",
+"/politicians/memberships/2548/": "Progressive Conservative"
+}
+],
+"gerald-soroka": [
+"105751",
+"Conservative",
+{
+"/politicians/memberships/4575/": "Conservative"
+}
+],
+"gerard-deltell": [
+"88535",
+"Conservative",
+{}
+],
+"gerry-byrne": [
+"13",
+"Liberal",
+{
+"/politicians/memberships/3681/": "Liberal"
+}
+],
+"gerry-ritz": [
+"1209",
+"Conservative",
+{
+"/politicians/memberships/1528/": "Conservative",
+"/politicians/memberships/1830/": "Canadian Alliance",
+"/politicians/memberships/2733/": "Reform"
+}
+],
+"ginette-lavack": [
+"123305",
+"Liberal",
+{}
+],
+"ginette-petitpas-taylor": [
+"88364",
+"Liberal",
+{}
+],
+"giovanna-mingarelli": [
+"123144",
+"Liberal",
+{}
+],
+"glen-motz": [
+"94305",
+"Conservative",
+{}
+],
+"gord-brown": [
+"25483",
+"Conservative",
+{
+"/politicians/memberships/1383/": "Conservative",
+"/politicians/memberships/4259/": "Conservative"
+}
+],
+"gord-johns": [
+"89263",
+"NDP",
+{}
+],
+"gordie-hogg": [
+"openparliament:gordie-hogg",
+"Liberal",
+{
+"/politicians/memberships/4465/": "Liberal"
+}
+],
+"grant-jackson": [
+"123287",
+"Conservative",
+{}
+],
+"greg-fergus": [
+"88478",
+"Liberal",
+{}
+],
+"greg-kerr": [
+"35274",
+"Conservative",
+{
+"/politicians/memberships/1084/": "Conservative"
+}
+],
+"greg-mclean": [
+"105623",
+"Conservative",
+{}
+],
+"greg-rickford": [
+"58914",
+"Conservative",
+{
+"/politicians/memberships/1175/": "Conservative"
+}
+],
+"gregor-robertson": [
+"123644",
+"Liberal",
+{}
+],
+"gudie-hutchings": [
+"88292",
+"Liberal",
+{
+"/politicians/memberships/4394/": "Liberal"
+}
+],
+"guillaume-deschenes-theriault": [
+"122473",
+"Liberal",
+{}
+],
+"gurbux-saini": [
+"1422",
+"Liberal",
+{}
+],
+"guy-caron": [
+"23915",
+"NDP",
+{
+"/politicians/memberships/4141/": "NDP"
+}
+],
+"guy-lauzon": [
+"25516",
+"Conservative",
+{
+"/politicians/memberships/1429/": "Conservative"
+}
+],
+"han-dong": [
+"105091",
+"Independent",
+{
+"/politicians/memberships/4506/": "Liberal",
+"/politicians/memberships/4654/": "Independent"
+}
+],
+"harb-gill": [
+"123272",
+"Conservative",
+{}
+],
+"harjit-s-sajjan": [
+"89497",
+"Liberal",
+{
+"/politicians/memberships/4399/": "Liberal"
+}
+],
+"harold-albrecht": [
+"35607",
+"Conservative",
+{
+"/politicians/memberships/311/": "Conservative"
+}
+],
+"heath-macdonald": [
+"109891",
+"Liberal",
+{}
+],
+"heather-mcpherson": [
+"105689",
+"NDP",
+{}
+],
+"hedy-fry": [
+"1589",
+"Liberal",
+{}
+],
+"helena-jaczek": [
+"105229",
+"Liberal",
+{}
+],
+"helena-konanz": [
+"105863",
+"Conservative",
+{}
+],
+"helene-laverdiere": [
+"71434",
+"NDP",
+{
+"/politicians/memberships/4053/": "NDP"
+}
+],
+"helene-leblanc": [
+"71424",
+"NDP",
+{
+"/politicians/memberships/4140/": "NDP"
+}
+],
+"hoang-mai": [
+"58620",
+"NDP",
+{
+"/politicians/memberships/4129/": "NDP"
+}
+],
+"hunter-tootoo": [
+"openparliament:hunter-tootoo",
+"Independent",
+{
+"/politicians/memberships/4202/": "Liberal",
+"/politicians/memberships/4452/": "Independent"
+}
+],
+"iqra-khalid": [
+"88849",
+"Liberal",
+{}
+],
+"iqwinder-gaheer": [
+"110534",
+"Liberal",
+{}
+],
+"irek-kusmierczyk": [
+"71820",
+"Liberal",
+{
+"/politicians/memberships/4524/": "Liberal"
+}
+],
+"irene-mathyssen": [
+"764",
+"NDP",
+{
+"/politicians/memberships/498/": "NDP"
+}
+],
+"irwin-cotler": [
+"1785",
+"Liberal",
+{
+"/politicians/memberships/3673/": "Liberal"
+}
+],
+"isabelle-morin": [
+"71477",
+"NDP",
+{
+"/politicians/memberships/4063/": "NDP"
+}
+],
+"jack-harris": [
+"3633",
+"NDP",
+{
+"/politicians/memberships/1063/": "NDP",
+"/politicians/memberships/4553/": "NDP"
+}
+],
+"jacob-mantle": [
+"123282",
+"Conservative",
+{}
+],
+"jacques-gourde": [
+"35397",
+"Conservative",
+{}
+],
+"jacques-ramsay": [
+"122606",
+"Liberal",
+{}
+],
+"jagmeet-singh": [
+"71588",
+"NDP",
+{
+"/politicians/memberships/4489/": "NDP"
+}
+],
+"jagsharan-singh-mahal": [
+"123455",
+"Conservative",
+{}
+],
+"jaime-battiste": [
+"104571",
+"Liberal",
+{}
+],
+"jake-sawatzky": [
+"123583",
+"Liberal",
+{}
+],
+"jake-stewart": [
+"109951",
+"Conservative",
+{
+"/politicians/memberships/4625/": "Conservative"
+}
+],
+"james-bezan": [
+"25475",
+"Conservative",
+{}
+],
+"james-lunney": [
+"1814",
+"Independent",
+{
+"/politicians/memberships/1276/": "Conservative",
+"/politicians/memberships/1581/": "Canadian Alliance",
+"/politicians/memberships/4182/": "Independent"
+}
+],
+"james-maloney": [
+"88748",
+"Liberal",
+{}
+],
+"james-moore": [
+"1819",
+"Conservative",
+{
+"/politicians/memberships/1283/": "Conservative",
+"/politicians/memberships/1587/": "Canadian Alliance"
+}
+],
+"james-rajotte": [
+"1826",
+"Conservative",
+{
+"/politicians/memberships/1248/": "Conservative",
+"/politicians/memberships/1556/": "Canadian Alliance"
+}
+],
+"jamie-nicholls": [
+"71566",
+"NDP",
+{
+"/politicians/memberships/4035/": "NDP"
+}
+],
+"jamie-schmale": [
+"88770",
+"Conservative",
+{}
+],
+"jamil-jivani": [
+"118689",
+"Conservative",
+{}
+],
+"jane-philpott": [
+"88835",
+"Independent",
+{
+"/politicians/memberships/4234/": "Liberal",
+"/politicians/memberships/4492/": "Independent"
+}
+],
+"jasbir-sandhu": [
+"72052",
+"NDP",
+{
+"/politicians/memberships/4109/": "NDP"
+}
+],
+"jason-groleau": [
+"122507",
+"Conservative",
+{}
+],
+"jason-kenney": [
+"1302",
+"Conservative",
+{
+"/politicians/memberships/1240/": "Conservative",
+"/politicians/memberships/1548/": "Canadian Alliance",
+"/politicians/memberships/2451/": "Reform",
+"/politicians/memberships/4330/": "Conservative"
+}
+],
+"jasraj-singh-hallan": [
+"105630",
+"Conservative",
+{
+"/politicians/memberships/4563/": "Conservative",
+"/politicians/memberships/4809/": "Conservative"
+}
+],
+"jati-sidhu": [
+"openparliament:jati-sidhu",
+"Liberal",
+{
+"/politicians/memberships/4245/": "Liberal"
+}
+],
+"jay-aspin": [
+"71717",
+"Conservative",
+{
+"/politicians/memberships/4112/": "Conservative"
+}
+],
+"jean-claude-poissant": [
+"openparliament:jean-claude-poissant",
+"Liberal",
+{
+"/politicians/memberships/4207/": "Liberal"
+}
+],
+"jean-crowder": [
+"25492",
+"NDP",
+{
+"/politicians/memberships/1277/": "NDP"
+}
+],
+"jean-denis-garon": [
+"110189",
+"Bloc Québécois",
+{}
+],
+"jean-francois-fortin": [
+"71465",
+"Forces et Démocratie",
+{
+"/politicians/memberships/4061/": "Bloc Québécois",
+"/politicians/memberships/4168/": "Independent",
+"/politicians/memberships/4175/": "Forces et Démocratie"
+}
+],
+"jean-rioux": [
+"openparliament:jean-rioux",
+"Liberal",
+{
+"/politicians/memberships/4183/": "Liberal"
+}
+],
+"jean-rousseau": [
+"58637",
+"NDP",
+{
+"/politicians/memberships/4135/": "NDP"
+}
+],
+"jean-yip": [
+"98747",
+"Liberal",
+{}
+],
+"jean-yves-duclos": [
+"89408",
+"Liberal",
+{}
+],
+"jeff-kibble": [
+"123552",
+"Conservative",
+{}
+],
+"jeff-watson": [
+"1099",
+"Conservative",
+{
+"/politicians/memberships/1363/": "Conservative"
+}
+],
+"jenica-atwin": [
+"104586",
+"Liberal",
+{
+"/politicians/memberships/4530/": "Green Party",
+"/politicians/memberships/4599/": "Liberal"
+}
+],
+"jenna-sudds": [
+"110459",
+"Liberal",
+{}
+],
+"jennifer-mckelvie": [
+"122773",
+"Liberal",
+{}
+],
+"jennifer-oconnell": [
+"88925",
+"Liberal",
+{
+"/politicians/memberships/4356/": "Liberal"
+}
+],
+"jenny-kwan": [
+"89346",
+"NDP",
+{}
+],
+"jeremy-patzer": [
+"105559",
+"Conservative",
+{}
+],
+"jessica-fancy-landry": [
+"122443",
+"Liberal",
+{
+"/politicians/memberships/4679/": "Liberal"
+}
+],
+"jill-mcknight": [
+"123556",
+"Liberal",
+{}
+],
+"jim-belanger": [
+"123208",
+"Conservative",
+{}
+],
+"jim-carr": [
+"89059",
+"Liberal",
+{
+"/politicians/memberships/4412/": "Liberal"
+}
+],
+"jim-eglinski": [
+"48292",
+"Conservative",
+{
+"/politicians/memberships/4180/": "Conservative"
+}
+],
+"jim-hillyer": [
+"71945",
+"Conservative",
+{
+"/politicians/memberships/4122/": "Conservative",
+"/politicians/memberships/4279/": "Conservative"
+}
+],
+"jinny-sims": [
+"72018",
+"NDP",
+{
+"/politicians/memberships/4105/": "NDP"
+}
+],
+"joan-crockatt": [
+"77515",
+"Conservative",
+{
+"/politicians/memberships/4153/": "Conservative"
+}
+],
+"joanne-thompson": [
+"109877",
+"Liberal",
+{}
+],
+"jody-wilson-raybould": [
+"89494",
+"Independent",
+{
+"/politicians/memberships/4206/": "Liberal",
+"/politicians/memberships/4491/": "Independent"
+}
+],
+"joe-comartin": [
+"1803",
+"NDP",
+{
+"/politicians/memberships/1444/": "NDP",
+"/politicians/memberships/1746/": "NDP"
+}
+],
+"joe-daniel": [
+"71613",
+"Conservative",
+{
+"/politicians/memberships/4076/": "Conservative"
+}
+],
+"joe-oliver": [
+"58866",
+"Conservative",
+{
+"/politicians/memberships/4037/": "Conservative"
+}
+],
+"joe-peschisolido": [
+"1825",
+"Liberal",
+{
+"/politicians/memberships/1590/": "Canadian Alliance",
+"/politicians/memberships/4017/": "Liberal",
+"/politicians/memberships/4363/": "Liberal"
+}
+],
+"joe-preston": [
+"25448",
+"Conservative",
+{
+"/politicians/memberships/1362/": "Conservative"
+}
+],
+"joel-godin": [
+"89407",
+"Conservative",
+{}
+],
+"joel-lightbound": [
+"88532",
+"Liberal",
+{}
+],
+"john-aldag": [
+"89258",
+"Liberal",
+{
+"/politicians/memberships/4329/": "Liberal",
+"/politicians/memberships/4633/": "Liberal"
+}
+],
+"john-barlow": [
+"86261",
+"Conservative",
+{}
+],
+"john-brassard": [
+"88674",
+"Conservative",
+{}
+],
+"john-carmichael": [
+"35555",
+"Conservative",
+{
+"/politicians/memberships/4077/": "Conservative"
+}
+],
+"john-mccallum": [
+"1817",
+"Liberal",
+{
+"/politicians/memberships/1387/": "Liberal",
+"/politicians/memberships/1692/": "Liberal",
+"/politicians/memberships/4376/": "Liberal"
+}
+],
+"john-mckay": [
+"957",
+"Liberal",
+{
+"/politicians/memberships/1423/": "Liberal",
+"/politicians/memberships/2624/": "Liberal"
+}
+],
+"john-nater": [
+"88917",
+"Conservative",
+{}
+],
+"john-oliver": [
+"openparliament:john-oliver",
+"Liberal",
+{
+"/politicians/memberships/4332/": "Liberal"
+}
+],
+"john-paul-danko": [
+"122959",
+"Liberal",
+{}
+],
+"john-rafferty": [
+"30467",
+"NDP",
+{
+"/politicians/memberships/1166/": "NDP"
+}
+],
+"john-weston": [
+"35998",
+"Conservative",
+{
+"/politicians/memberships/1226/": "Conservative"
+}
+],
+"john-williamson": [
+"71323",
+"Conservative",
+{}
+],
+"john-zerucelli": [
+"122925",
+"Liberal",
+{}
+],
+"jonathan-genest-jourdain": [
+"71458",
+"NDP",
+{
+"/politicians/memberships/4059/": "NDP"
+}
+],
+"jonathan-rowe": [
+"122389",
+"Conservative",
+{}
+],
+"jonathan-tremblay": [
+"58628",
+"NDP",
+{
+"/politicians/memberships/4132/": "NDP"
+}
+],
+"jonathan-wilkinson": [
+"89300",
+"Liberal",
+{
+"/politicians/memberships/4239/": "Liberal",
+"/politicians/memberships/4840/": "Liberal"
+}
+],
+"jose-nunez-melo": [
+"71436",
+"NDP",
+{
+"/politicians/memberships/4054/": "NDP"
+}
+],
+"joy-smith": [
+"25533",
+"Conservative",
+{
+"/politicians/memberships/1304/": "Conservative"
+}
+],
+"joyce-bateman": [
+"71861",
+"Conservative",
+{
+"/politicians/memberships/4092/": "Conservative"
+}
+],
+"joyce-murray": [
+"35950",
+"Liberal",
+{
+"/politicians/memberships/829/": "Liberal"
+}
+],
+"juanita-nathan": [
+"123141",
+"Liberal",
+{}
+],
+"judy-foote": [
+"58519",
+"Liberal",
+{
+"/politicians/memberships/1040/": "Liberal",
+"/politicians/memberships/4362/": "Liberal"
+}
+],
+"judy-sgro": [
+"1787",
+"Liberal",
+{
+"/politicians/memberships/3671/": "Liberal",
+"/politicians/memberships/4375/": "Liberal"
+}
+],
+"julie-dabrusin": [
+"88994",
+"Liberal",
+{}
+],
+"julie-dzerowicz": [
+"88721",
+"Liberal",
+{}
+],
+"julie-vignola": [
+"104656",
+"Bloc Québécois",
+{
+"/politicians/memberships/4582/": "Bloc Québécois"
+}
+],
+"justin-trudeau": [
+"58733",
+"Liberal",
+{
+"/politicians/memberships/1211/": "Liberal"
+}
+],
+"kamal-khera": [
+"88705",
+"Liberal",
+{
+"/politicians/memberships/4194/": "Liberal"
+}
+],
+"karen-ludwig": [
+"openparliament:karen-ludwig",
+"Liberal",
+{
+"/politicians/memberships/4316/": "Liberal"
+}
+],
+"karen-mccrimmon": [
+"openparliament:karen-mccrimmon",
+"Liberal",
+{
+"/politicians/memberships/4370/": "Liberal"
+}
+],
+"karen-vecchio": [
+"88742",
+"Conservative",
+{
+"/politicians/memberships/4203/": "Conservative"
+}
+],
+"karim-bardeesy": [
+"123214",
+"Liberal",
+{}
+],
+"karina-gould": [
+"88715",
+"Liberal",
+{}
+],
+"karine-trudel": [
+"openparliament:karine-trudel",
+"NDP",
+{
+"/politicians/memberships/4389/": "NDP"
+}
+],
+"kate-young": [
+"openparliament:kate-young",
+"Liberal",
+{
+"/politicians/memberships/4318/": "Liberal"
+}
+],
+"kathy-borrelli": [
+"110706",
+"Conservative",
+{}
+],
+"kellie-leitch": [
+"71786",
+"Conservative",
+{
+"/politicians/memberships/4117/": "Conservative"
+}
+],
+"kelly-block": [
+"59156",
+"Conservative",
+{}
+],
+"kelly-deridder": [
+"122988",
+"Conservative",
+{}
+],
+"kelly-mccauley": [
+"89179",
+"Conservative",
+{}
+],
+"ken-hardie": [
+"89274",
+"Liberal",
+{
+"/politicians/memberships/4212/": "Liberal"
+}
+],
+"ken-mcdonald": [
+"88283",
+"Liberal",
+{
+"/politicians/memberships/4366/": "Liberal",
+"/politicians/memberships/4510/": "Liberal"
+}
+],
+"kennedy-stewart": [
+"31701",
+"NDP",
+{
+"/politicians/memberships/4100/": "NDP",
+"/politicians/memberships/4188/": "NDP"
+}
+],
+"kent-hehr": [
+"openparliament:kent-hehr",
+"Liberal",
+{
+"/politicians/memberships/4391/": "Liberal"
+}
+],
+"kent-macdonald": [
+"122394",
+"Liberal",
+{}
+],
+"kerry-diotte": [
+"89150",
+"Conservative",
+{}
+],
+"kerry-lynne-findlay": [
+"20878",
+"Conservative",
+{
+"/politicians/memberships/4102/": "Conservative",
+"/politicians/memberships/4535/": "Conservative"
+}
+],
+"kevin-lamoureux": [
+"30552",
+"Liberal",
+{}
+],
+"kevin-sorenson": [
+"1832",
+"Conservative",
+{
+"/politicians/memberships/1244/": "Conservative",
+"/politicians/memberships/1552/": "Canadian Alliance",
+"/politicians/memberships/4277/": "Conservative"
+}
+],
+"kevin-vuong": [
+"110654",
+"Independent",
+{
+"/politicians/memberships/4621/": "Independent"
+}
+],
+"kevin-waugh": [
+"89084",
+"Conservative",
+{}
+],
+"kim-rudd": [
+"openparliament:kim-rudd",
+"Liberal",
+{
+"/politicians/memberships/4201/": "Liberal"
+}
+],
+"kirsty-duncan": [
+"58877",
+"Liberal",
+{
+"/politicians/memberships/1028/": "Liberal"
+}
+],
+"kody-blois": [
+"104555",
+"Liberal",
+{}
+],
+"kristina-michaud": [
+"104648",
+"Bloc Québécois",
+{
+"/politicians/memberships/4546/": "Bloc Québécois"
+}
+],
+"kristina-tesser": [
+"123027",
+"Liberal",
+{}
+],
+"kurt-holman": [
+"123006",
+"Conservative",
+{}
+],
+"kyle-peterson": [
+"openparliament:kyle-peterson",
+"Liberal",
+{
+"/politicians/memberships/4191/": "Liberal"
+}
+],
+"kyle-seeback": [
+"58841",
+"Conservative",
+{}
+],
+"laila-goodridge": [
+"110918",
+"Conservative",
+{}
+],
+"larry-bagnell": [
+"1796",
+"Liberal",
+{
+"/politicians/memberships/1844/": "Liberal",
+"/politicians/memberships/4213/": "Liberal"
+}
+],
+"larry-brock": [
+"110354",
+"Conservative",
+{
+"/politicians/memberships/4615/": "Conservative",
+"/politicians/memberships/4733/": "Conservative"
+}
+],
+"larry-maguire": [
+"7251",
+"Conservative",
+{
+"/politicians/memberships/4161/": "Conservative"
+}
+],
+"larry-miller": [
+"25522",
+"Conservative",
+{
+"/politicians/memberships/1368/": "Conservative",
+"/politicians/memberships/512/": "Conservative"
+}
+],
+"laurel-collins": [
+"105908",
+"NDP",
+{
+"/politicians/memberships/4520/": "NDP"
+}
+],
+"laurie-hawn": [
+"31267",
+"Conservative",
+{
+"/politicians/memberships/441/": "Conservative"
+}
+],
+"laurin-liu": [
+"71517",
+"NDP",
+{
+"/politicians/memberships/4142/": "NDP"
+}
+],
+"lavar-payne": [
+"59217",
+"Conservative",
+{
+"/politicians/memberships/1156/": "Conservative"
+}
+],
+"lawrence-macaulay": [
+"33",
+"Liberal",
+{
+"/politicians/memberships/3250/": "Liberal"
+}
+],
+"lawrence-toet": [
+"71839",
+"Conservative",
+{
+"/politicians/memberships/4091/": "Conservative"
+}
+],
+"leah-gazan": [
+"87121",
+"NDP",
+{}
+],
+"leah-taylor-roy": [
+"105024",
+"Liberal",
+{
+"/politicians/memberships/4618/": "Liberal"
+}
+],
+"len-webber": [
+"89116",
+"Conservative",
+{
+"/politicians/memberships/4314/": "Conservative"
+}
+],
+"lena-metlege-diab": [
+"109915",
+"Liberal",
+{}
+],
+"leon-benoit": [
+"1365",
+"Conservative",
+{
+"/politicians/memberships/1258/": "Conservative",
+"/politicians/memberships/1560/": "Canadian Alliance",
+"/politicians/memberships/2463/": "Reform",
+"/politicians/memberships/3071/": "Reform"
+}
+],
+"leona-aglukkaq": [
+"46003",
+"Conservative",
+{
+"/politicians/memberships/929/": "Conservative"
+}
+],
+"leona-alleslev": [
+"88671",
+"Conservative",
+{
+"/politicians/memberships/4265/": "Liberal",
+"/politicians/memberships/4478/": "Conservative"
+}
+],
+"leslie-church": [
+"119705",
+"Liberal",
+{}
+],
+"leslyn-lewis": [
+"88958",
+"Conservative",
+{}
+],
+"lianne-rood": [
+"105210",
+"Conservative",
+{}
+],
+"libby-davies": [
+"1598",
+"NDP",
+{
+"/politicians/memberships/2499/": "NDP"
+}
+],
+"linda-duncan": [
+"35873",
+"NDP",
+{
+"/politicians/memberships/1029/": "NDP"
+}
+],
+"linda-lapointe": [
+"88601",
+"Liberal",
+{}
+],
+"lindsay-mathyssen": [
+"105221",
+"NDP",
+{
+"/politicians/memberships/4509/": "NDP"
+}
+],
+"lisa-hepfner": [
+"110446",
+"Liberal",
+{}
+],
+"lisa-marie-barron": [
+"111023",
+"NDP",
+{
+"/politicians/memberships/4613/": "NDP"
+}
+],
+"lisa-raitt": [
+"54325",
+"Conservative",
+{
+"/politicians/memberships/1167/": "Conservative",
+"/politicians/memberships/4273/": "Conservative"
+}
+],
+"lise-st-denis": [
+"58697",
+"Liberal",
+{
+"/politicians/memberships/4095/": "NDP",
+"/politicians/memberships/4148/": "Liberal"
+}
+],
+"lloyd-longfield": [
+"88761",
+"Liberal",
+{
+"/politicians/memberships/4342/": "Liberal"
+}
+],
+"lois-brown": [
+"35648",
+"Conservative",
+{
+"/politicians/memberships/973/": "Conservative"
+}
+],
+"lori-idlout": [
+"111116",
+"Liberal",
+{}
+],
+"louis-plamondon": [
+"413",
+"Bloc Québécois",
+{}
+],
+"louis-villeneuve": [
+"122539",
+"Liberal",
+{}
+],
+"louise-chabot": [
+"104678",
+"Bloc Québécois",
+{
+"/politicians/memberships/4519/": "Bloc Québécois"
+}
+],
+"luc-berthold": [
+"88541",
+"Conservative",
+{}
+],
+"luc-desilets": [
+"104922",
+"Bloc Québécois",
+{
+"/politicians/memberships/4591/": "Bloc Québécois"
+}
+],
+"luc-theriault": [
+"88552",
+"Bloc Québécois",
+{}
+],
+"lynne-yelich": [
+"1838",
+"Conservative",
+{
+"/politicians/memberships/1529/": "Conservative",
+"/politicians/memberships/1831/": "Canadian Alliance"
+}
+],
+"lysane-blanchette-lamothe": [
+"71490",
+"NDP",
+{
+"/politicians/memberships/4065/": "NDP"
+}
+],
+"madeleine-chenette": [
+"122756",
+"Liberal",
+{}
+],
+"maggie-chi": [
+"122899",
+"Liberal",
+{}
+],
+"majid-jowhari": [
+"88929",
+"Liberal",
+{
+"/politicians/memberships/4340/": "Liberal"
+}
+],
+"malcolm-allen": [
+"59068",
+"NDP",
+{
+"/politicians/memberships/931/": "NDP"
+}
+],
+"mandy-gull-masty": [
+"122492",
+"Liberal",
+{}
+],
+"maninder-sidhu": [
+"105045",
+"Liberal",
+{}
+],
+"manon-perreault": [
+"71471",
+"Independent",
+{
+"/politicians/memberships/4062/": "NDP",
+"/politicians/memberships/4167/": "Independent"
+}
+],
+"marc-andre-morin": [
+"71430",
+"NDP",
+{
+"/politicians/memberships/4052/": "NDP"
+}
+],
+"marc-dalton": [
+"35909",
+"Conservative",
+{}
+],
+"marc-garneau": [
+"10524",
+"Liberal",
+{
+"/politicians/memberships/1046/": "Liberal",
+"/politicians/memberships/4251/": "Liberal"
+}
+],
+"marc-miller": [
+"88660",
+"Liberal",
+{}
+],
+"marc-serre": [
+"88874",
+"Liberal",
+{
+"/politicians/memberships/4328/": "Liberal"
+}
+],
+"marci-ien": [
+"107097",
+"Liberal",
+{
+"/politicians/memberships/4596/": "Liberal"
+}
+],
+"marco-mendicino": [
+"88738",
+"Liberal",
+{
+"/politicians/memberships/4288/": "Liberal"
+}
+],
+"marcus-powlowski": [
+"105437",
+"Liberal",
+{}
+],
+"maria-mourani": [
+"31508",
+"Independent",
+{
+"/politicians/memberships/4159/": "Independent",
+"/politicians/memberships/518/": "Bloc Québécois"
+}
+],
+"marianne-dandurand": [
+"122559",
+"Liberal",
+{}
+],
+"marie-claude-bibeau": [
+"88449",
+"Liberal",
+{
+"/politicians/memberships/4421/": "Liberal"
+}
+],
+"marie-claude-morin": [
+"71533",
+"NDP",
+{
+"/politicians/memberships/4147/": "NDP"
+}
+],
+"marie-france-lalonde": [
+"92209",
+"Liberal",
+{}
+],
+"marie-gabrielle-menard": [
+"122587",
+"Liberal",
+{}
+],
+"marie-helene-gaudreau": [
+"104806",
+"Bloc Québécois",
+{}
+],
+"marilene-gill": [
+"88538",
+"Bloc Québécois",
+{}
+],
+"marilyn-gladu": [
+"88938",
+"Liberal",
+{}
+],
+"mario-beaulieu": [
+"376",
+"Bloc Québécois",
+{}
+],
+"mario-simard": [
+"104773",
+"Bloc Québécois",
+{}
+],
+"marjolaine-boutin-sweet": [
+"71395",
+"NDP",
+{
+"/politicians/memberships/4139/": "NDP"
+}
+],
+"marjorie-michel": [
+"122684",
+"Liberal",
+{}
+],
+"mark-adler": [
+"71824",
+"Conservative",
+{
+"/politicians/memberships/4089/": "Conservative"
+}
+],
+"mark-carney": [
+"28286",
+"Liberal",
+{}
+],
+"mark-eyking": [
+"1806",
+"Liberal",
+{
+"/politicians/memberships/1645/": "Liberal"
+}
+],
+"mark-gerretsen": [
+"88802",
+"Liberal",
+{}
+],
+"mark-holland": [
+"25508",
+"Liberal",
+{
+"/politicians/memberships/1343/": "Liberal",
+"/politicians/memberships/4263/": "Liberal"
+}
+],
+"mark-strahl": [
+"71986",
+"Conservative",
+{}
+],
+"mark-warawa": [
+"25467",
+"Conservative",
+{
+"/politicians/memberships/1275/": "Conservative",
+"/politicians/memberships/4331/": "Conservative"
+}
+],
+"marlene-jennings": [
+"289",
+"Liberal",
+{
+"/politicians/memberships/2702/": "Liberal"
+}
+],
+"martin-champoux": [
+"104741",
+"Bloc Québécois",
+{}
+],
+"martin-shields": [
+"89109",
+"Conservative",
+{
+"/politicians/memberships/4306/": "Conservative"
+}
+],
+"marty-morantz": [
+"105511",
+"Conservative",
+{
+"/politicians/memberships/4497/": "Conservative"
+}
+],
+"marwan-tabbara": [
+"openparliament:marwan-tabbara",
+"Liberal",
+{
+"/politicians/memberships/4264/": "Liberal"
+}
+],
+"mary-ng": [
+"96352",
+"Liberal",
+{
+"/politicians/memberships/4458/": "Liberal"
+}
+],
+"maryam-monsef": [
+"openparliament:maryam-monsef",
+"Liberal",
+{
+"/politicians/memberships/4284/": "Liberal"
+}
+],
+"maryann-mihychuk": [
+"openparliament:maryann-mihychuk",
+"Liberal",
+{
+"/politicians/memberships/4408/": "Liberal"
+}
+],
+"mathieu-ravignat": [
+"318",
+"NDP",
+{
+"/politicians/memberships/4066/": "NDP"
+}
+],
+"matt-decourcey": [
+"openparliament:matt-decourcey",
+"Liberal",
+{
+"/politicians/memberships/4295/": "Liberal"
+}
+],
+"matt-jeneroux": [
+"89167",
+"Liberal",
+{}
+],
+"matt-strauss": [
+"122994",
+"Conservative",
+{}
+],
+"matthew-dube": [
+"71368",
+"NDP",
+{
+"/politicians/memberships/4130/": "NDP",
+"/politicians/memberships/4378/": "NDP"
+}
+],
+"matthew-green": [
+"93023",
+"NDP",
+{
+"/politicians/memberships/4549/": "NDP"
+}
+],
+"matthew-kellway": [
+"71585",
+"NDP",
+{
+"/politicians/memberships/4071/": "NDP"
+}
+],
+"mauril-belanger": [
+"873",
+"Liberal",
+{
+"/politicians/memberships/3687/": "Liberal"
+}
+],
+"maxime-bernier": [
+"35309",
+"Independent",
+{
+"/politicians/memberships/337/": "Conservative",
+"/politicians/memberships/4477/": "Independent"
+}
+],
+"maxime-blanchette-joncas": [
+"104705",
+"Bloc Québécois",
+{}
+],
+"megan-leslie": [
+"58550",
+"NDP",
+{
+"/politicians/memberships/1099/": "NDP"
+}
+],
+"mel-arnold": [
+"89294",
+"Conservative",
+{}
+],
+"melanie-joly": [
+"88384",
+"Liberal",
+{}
+],
+"melissa-lantsman": [
+"110665",
+"Conservative",
+{}
+],
+"michael-barrett": [
+"102275",
+"Conservative",
+{}
+],
+"michael-chong": [
+"25488",
+"Conservative",
+{}
+],
+"michael-cooper": [
+"89219",
+"Conservative",
+{}
+],
+"michael-coteau": [
+"110373",
+"Liberal",
+{}
+],
+"michael-guglielmin": [
+"123248",
+"Conservative",
+{}
+],
+"michael-kram": [
+"89080",
+"Conservative",
+{}
+],
+"michael-levitt": [
+"89018",
+"Liberal",
+{
+"/politicians/memberships/4357/": "Liberal"
+}
+],
+"michael-ma": [
+"105088",
+"Liberal",
+{}
+],
+"michael-mcleod": [
+"89374",
+"Liberal",
+{
+"/politicians/memberships/4367/": "Liberal"
+}
+],
+"michel-boudrias": [
+"openparliament:michel-boudrias",
+"Bloc Québécois",
+{
+"/politicians/memberships/4217/": "Bloc Québécois",
+"/politicians/memberships/4466/": "Québec debout",
+"/politicians/memberships/4475/": "Bloc Québécois"
+}
+],
+"michel-picard": [
+"openparliament:michel-picard",
+"Liberal",
+{
+"/politicians/memberships/4326/": "Liberal"
+}
+],
+"michelle-ferreri": [
+"110604",
+"Conservative",
+{
+"/politicians/memberships/4623/": "Conservative"
+}
+],
+"michelle-rempel": [
+"71902",
+"Conservative",
+{
+"/politicians/memberships/4118/": "Conservative",
+"/politicians/memberships/4385/": "Conservative"
+}
+],
+"mike-allen": [
+"30892",
+"Conservative",
+{
+"/politicians/memberships/313/": "Conservative"
+}
+],
+"mike-bossio": [
+"openparliament:mike-bossio",
+"Liberal",
+{
+"/politicians/memberships/4258/": "Liberal"
+}
+],
+"mike-dawson": [
+"122476",
+"Conservative",
+{}
+],
+"mike-kelloway": [
+"104531",
+"Liberal",
+{}
+],
+"mike-lake": [
+"35857",
+"Conservative",
+{}
+],
+"mike-morrice": [
+"110476",
+"Green Party",
+{
+"/politicians/memberships/4629/": "Green Party"
+}
+],
+"mike-wallace": [
+"31791",
+"Conservative",
+{
+"/politicians/memberships/607/": "Conservative"
+}
+],
+"mona-fortier": [
+"96356",
+"Liberal",
+{}
+],
+"monique-pauze": [
+"88595",
+"Bloc Québécois",
+{
+"/politicians/memberships/4444/": "Bloc Québécois",
+"/politicians/memberships/4469/": "Québec debout",
+"/politicians/memberships/4480/": "Bloc Québécois"
+}
+],
+"murray-rankin": [
+"60078",
+"NDP",
+{
+"/politicians/memberships/4152/": "NDP"
+}
+],
+"mylene-freeman": [
+"71341",
+"NDP",
+{
+"/politicians/memberships/4124/": "NDP"
+}
+],
+"nathalie-provost": [
+"122552",
+"Liberal",
+{}
+],
+"nathalie-sinclair-desgagne": [
+"110300",
+"Bloc Québécois",
+{
+"/politicians/memberships/4606/": "Bloc Québécois"
+}
+],
+"nathan-cullen": [
+"25493",
+"NDP",
+{
+"/politicians/memberships/1287/": "NDP"
+}
+],
+"nathaniel-erskine-smith": [
+"88687",
+"Liberal",
+{
+"/politicians/memberships/4219/": "Liberal",
+"/politicians/memberships/4727/": "Liberal"
+}
+],
+"natilien-joseph": [
+"122646",
+"Liberal",
+{}
+],
+"navdeep-bains": [
+"25471",
+"Liberal",
+{
+"/politicians/memberships/1391/": "Liberal",
+"/politicians/memberships/4218/": "Liberal"
+}
+],
+"ned-kuruc": [
+"110441",
+"Conservative",
+{}
+],
+"neil-ellis": [
+"openparliament:neil-ellis",
+"Liberal",
+{
+"/politicians/memberships/4257/": "Liberal"
+}
+],
+"nick-whalen": [
+"openparliament:nick-whalen",
+"Liberal",
+{
+"/politicians/memberships/4353/": "Liberal"
+}
+],
+"nicola-di-iorio": [
+"openparliament:nicola-di-iorio",
+"Liberal",
+{
+"/politicians/memberships/4371/": "Liberal"
+}
+],
+"niki-ashton": [
+"36037",
+"NDP",
+{
+"/politicians/memberships/4267/": "NDP",
+"/politicians/memberships/942/": "NDP"
+}
+],
+"nina-grewal": [
+"25505",
+"Conservative",
+{
+"/politicians/memberships/1271/": "Conservative"
+}
+],
+"nycole-turmel": [
+"71401",
+"NDP",
+{
+"/politicians/memberships/4047/": "NDP"
+}
+],
+"omar-alghabra": [
+"89535",
+"Liberal",
+{
+"/politicians/memberships/312/": "Liberal",
+"/politicians/memberships/4415/": "Liberal"
+}
+],
+"pablo-rodriguez": [
+"25451",
+"Independent",
+{
+"/politicians/memberships/1474/": "Liberal",
+"/politicians/memberships/4423/": "Liberal",
+"/politicians/memberships/4664/": "Independent"
+}
+],
+"pam-damoff": [
+"88884",
+"Liberal",
+{
+"/politicians/memberships/4335/": "Liberal"
+}
+],
+"pam-goldsmith-jones": [
+"openparliament:pam-goldsmith-jones",
+"Liberal",
+{
+"/politicians/memberships/4252/": "Liberal"
+}
+],
+"parm-bains": [
+"111067",
+"Liberal",
+{}
+],
+"parm-gill": [
+"35767",
+"Conservative",
+{
+"/politicians/memberships/4073/": "Conservative"
+}
+],
+"pascale-st-onge": [
+"110044",
+"Liberal",
+{
+"/politicians/memberships/4648/": "Liberal"
+}
+],
+"pat-finnigan": [
+"openparliament:pat-finnigan",
+"Liberal",
+{
+"/politicians/memberships/4325/": "Liberal"
+}
+],
+"pat-kelly": [
+"89130",
+"Conservative",
+{}
+],
+"pat-martin": [
+"1174",
+"NDP",
+{
+"/politicians/memberships/2515/": "NDP"
+}
+],
+"pat-perkins": [
+"86788",
+"Conservative",
+{
+"/politicians/memberships/4179/": "Conservative"
+}
+],
+"patricia-davidson": [
+"35701",
+"Conservative",
+{
+"/politicians/memberships/388/": "Conservative",
+"/politicians/memberships/4086/": "Conservative"
+}
+],
+"patricia-lattanzio": [
+"104957",
+"Liberal",
+{}
+],
+"patrick-bonin": [
+"122709",
+"Bloc Québécois",
+{}
+],
+"patrick-weiler": [
+"105918",
+"Liberal",
+{}
+],
+"patty-hajdu": [
+"88984",
+"Liberal",
+{}
+],
+"paul-calandra": [
+"30418",
+"Conservative",
+{
+"/politicians/memberships/979/": "Conservative"
+}
+],
+"paul-chiang": [
+"110513",
+"Liberal",
+{
+"/politicians/memberships/4643/": "Liberal"
+}
+],
+"paul-connors": [
+"122369",
+"Liberal",
+{}
+],
+"paul-dewar": [
+"35665",
+"NDP",
+{
+"/politicians/memberships/396/": "NDP"
+}
+],
+"paul-lefebvre": [
+"openparliament:paul-lefebvre",
+"Liberal",
+{
+"/politicians/memberships/4348/": "Liberal"
+}
+],
+"paulina-ayala": [
+"71398",
+"NDP",
+{
+"/politicians/memberships/4046/": "NDP"
+}
+],
+"pauline-rochefort": [
+"123081",
+"Liberal",
+{}
+],
+"peter-braid": [
+"58922",
+"Conservative",
+{
+"/politicians/memberships/969/": "Conservative"
+}
+],
+"peter-fonseca": [
+"71692",
+"Liberal",
+{}
+],
+"peter-fragiskatos": [
+"88827",
+"Liberal",
+{}
+],
+"peter-goldring": [
+"1325",
+"Conservative",
+{
+"/politicians/memberships/1246/": "Conservative",
+"/politicians/memberships/1553/": "Canadian Alliance",
+"/politicians/memberships/2456/": "Reform",
+"/politicians/memberships/4149/": "Independent",
+"/politicians/memberships/4158/": "Conservative"
+}
+],
+"peter-julian": [
+"16399",
+"NDP",
+{
+"/politicians/memberships/1265/": "NDP",
+"/politicians/memberships/4198/": "NDP"
+}
+],
+"peter-kent": [
+"35699",
+"Conservative",
+{
+"/politicians/memberships/1083/": "Conservative"
+}
+],
+"peter-mackay": [
+"82",
+"Conservative",
+{
+"/politicians/memberships/1332/": "Conservative",
+"/politicians/memberships/2546/": "Progressive Conservative"
+}
+],
+"peter-schiefke": [
+"88649",
+"Liberal",
+{}
+],
+"peter-stoffer": [
+"88",
+"NDP",
+{
+"/politicians/memberships/1338/": "NDP",
+"/politicians/memberships/1643/": "NDP",
+"/politicians/memberships/2547/": "NDP"
+}
+],
+"peter-van-loan": [
+"25465",
+"Conservative",
+{
+"/politicians/memberships/1448/": "Conservative"
+}
+],
+"phil-mccoleman": [
+"35539",
+"Conservative",
+{
+"/politicians/memberships/1121/": "Conservative",
+"/politicians/memberships/4260/": "Conservative"
+}
+],
+"philip-earle": [
+"122380",
+"Liberal",
+{}
+],
+"philip-lawrence": [
+"105291",
+"Conservative",
+{}
+],
+"philip-toone": [
+"29881",
+"NDP",
+{
+"/politicians/memberships/4137/": "NDP"
+}
+],
+"pierre-breton": [
+"openparliament:pierre-breton",
+"Liberal",
+{
+"/politicians/memberships/4186/": "Liberal"
+}
+],
+"pierre-dionne-labelle": [
+"71522",
+"NDP",
+{
+"/politicians/memberships/4144/": "NDP"
+}
+],
+"pierre-lemieux": [
+"35580",
+"Conservative",
+{
+"/politicians/memberships/475/": "Conservative"
+}
+],
+"pierre-luc-dusseault": [
+"71553",
+"NDP",
+{
+"/politicians/memberships/4097/": "NDP"
+}
+],
+"pierre-nantel": [
+"71447",
+"Independent",
+{
+"/politicians/memberships/4056/": "NDP",
+"/politicians/memberships/4291/": "NDP",
+"/politicians/memberships/4494/": "Independent"
+}
+],
+"pierre-paul-hus": [
+"71454",
+"Conservative",
+{}
+],
+"pierre-poilievre": [
+"25524",
+"Conservative",
+{}
+],
+"rachael-harder": [
+"89200",
+"Conservative",
+{}
+],
+"rachel-bendayan": [
+"88567",
+"Liberal",
+{}
+],
+"rachel-blaney": [
+"89354",
+"NDP",
+{
+"/politicians/memberships/4199/": "NDP"
+}
+],
+"raj-grewal": [
+"88694",
+"Independent",
+{
+"/politicians/memberships/4271/": "Liberal",
+"/politicians/memberships/4485/": "Independent"
+}
+],
+"raj-saini": [
+"openparliament:raj-saini",
+"Liberal",
+{
+"/politicians/memberships/4312/": "Liberal"
+}
+],
+"ralph-goodale": [
+"1265",
+"Liberal",
+{
+"/politicians/memberships/2745/": "Liberal",
+"/politicians/memberships/3335/": "Liberal",
+"/politicians/memberships/4221/": "Liberal"
+}
+],
+"ramesh-sangha": [
+"openparliament:ramesh-sangha",
+"Independent",
+{
+"/politicians/memberships/4215/": "Liberal",
+"/politicians/memberships/4598/": "Independent"
+}
+],
+"ramez-ayoub": [
+"openparliament:ramez-ayoub",
+"Liberal",
+{
+"/politicians/memberships/4250/": "Liberal"
+}
+],
+"randall-garrison": [
+"71995",
+"NDP",
+{
+"/politicians/memberships/4103/": "NDP",
+"/politicians/memberships/4249/": "NDP"
+}
+],
+"randeep-sarai": [
+"89339",
+"Liberal",
+{}
+],
+"randy-boissonnault": [
+"89147",
+"Liberal",
+{
+"/politicians/memberships/4392/": "Liberal",
+"/politicians/memberships/4642/": "Liberal"
+}
+],
+"randy-hoback": [
+"59148",
+"Conservative",
+{}
+],
+"randy-kamp": [
+"25511",
+"Conservative",
+{
+"/politicians/memberships/1269/": "Conservative",
+"/politicians/memberships/454/": "Conservative"
+}
+],
+"raquel-dancho": [
+"105521",
+"Conservative",
+{}
+],
+"ray-boughen": [
+"59143",
+"Conservative",
+{
+"/politicians/memberships/967/": "Conservative"
+}
+],
+"raymond-cote": [
+"35396",
+"NDP",
+{
+"/politicians/memberships/4126/": "NDP"
+}
+],
+"rebecca-alty": [
+"123675",
+"Liberal",
+{}
+],
+"rebecca-chartrand": [
+"89464",
+"Liberal",
+{}
+],
+"rechie-valdez": [
+"110538",
+"Liberal",
+{}
+],
+"rejean-genest": [
+"71549",
+"NDP",
+{
+"/politicians/memberships/4096/": "NDP"
+}
+],
+"remi-masse": [
+"openparliament:remi-masse",
+"Liberal",
+{
+"/politicians/memberships/4334/": "Liberal"
+}
+],
+"rene-arseneault": [
+"89383",
+"Liberal",
+{
+"/politicians/memberships/4297/": "Liberal"
+}
+],
+"rene-villemure": [
+"110306",
+"Bloc Québécois",
+{
+"/politicians/memberships/4600/": "Bloc Québécois"
+}
+],
+"rheal-fortin": [
+"88605",
+"Bloc Québécois",
+{
+"/politicians/memberships/4449/": "Bloc Québécois",
+"/politicians/memberships/4467/": "Québec debout",
+"/politicians/memberships/4479/": "Bloc Québécois"
+}
+],
+"rhonda-kirkland": [
+"123104",
+"Conservative",
+{}
+],
+"richard-bragdon": [
+"88369",
+"Conservative",
+{}
+],
+"richard-cannings": [
+"89327",
+"NDP",
+{
+"/politicians/memberships/4216/": "NDP"
+}
+],
+"richard-hebert": [
+"openparliament:richard-hebert",
+"Liberal",
+{
+"/politicians/memberships/4460/": "Liberal"
+}
+],
+"richard-lehoux": [
+"104653",
+"Conservative",
+{
+"/politicians/memberships/4581/": "Conservative"
+}
+],
+"richard-martel": [
+"100521",
+"Conservative",
+{
+"/politicians/memberships/4476/": "Conservative"
+}
+],
+"rick-dykstra": [
+"35697",
+"Conservative",
+{
+"/politicians/memberships/404/": "Conservative"
+}
+],
+"rick-norlock": [
+"30338",
+"Conservative",
+{
+"/politicians/memberships/525/": "Conservative"
+}
+],
+"rick-perkins": [
+"109922",
+"Conservative",
+{
+"/politicians/memberships/4639/": "Conservative"
+}
+],
+"rob-anders": [
+"1313",
+"Conservative",
+{
+"/politicians/memberships/1242/": "Conservative",
+"/politicians/memberships/1550/": "Canadian Alliance",
+"/politicians/memberships/2453/": "Reform",
+"/politicians/memberships/4121/": "Conservative"
+}
+],
+"rob-clarke": [
+"55139",
+"Conservative",
+{
+"/politicians/memberships/686/": "Conservative"
+}
+],
+"rob-moore": [
+"17210",
+"Conservative",
+{}
+],
+"rob-morrison": [
+"105807",
+"Conservative",
+{}
+],
+"rob-nicholson": [
+"820",
+"Conservative",
+{
+"/politicians/memberships/1396/": "Conservative"
+}
+],
+"rob-oliphant": [
+"58858",
+"Liberal",
+{
+"/politicians/memberships/1149/": "Liberal",
+"/politicians/memberships/4278/": "Liberal"
+}
+],
+"robert-aubin": [
+"71560",
+"NDP",
+{
+"/politicians/memberships/4034/": "NDP"
+}
+],
+"robert-chisholm": [
+"71285",
+"NDP",
+{
+"/politicians/memberships/4041/": "NDP"
+}
+],
+"robert-falcon-ouellette": [
+"openparliament:robert-falcon-ouellette",
+"Liberal",
+{
+"/politicians/memberships/4410/": "Liberal"
+}
+],
+"robert-goguen": [
+"71319",
+"Conservative",
+{
+"/politicians/memberships/4043/": "Conservative"
+}
+],
+"robert-gordon-kitchen": [
+"89095",
+"Conservative",
+{
+"/politicians/memberships/4402/": "Conservative"
+}
+],
+"robert-sopuck": [
+"69488",
+"Conservative",
+{
+"/politicians/memberships/4033/": "Conservative",
+"/politicians/memberships/4280/": "Conservative"
+}
+],
+"rod-bruinooge": [
+"30982",
+"Conservative",
+{
+"/politicians/memberships/358/": "Conservative"
+}
+],
+"rodger-cuzner": [
+"1804",
+"Liberal",
+{
+"/politicians/memberships/1331/": "Liberal",
+"/politicians/memberships/1636/": "Liberal"
+}
+],
+"rodney-weston": [
+"4255",
+"Conservative",
+{
+"/politicians/memberships/1227/": "Conservative"
+}
+],
+"roman-baber": [
+"123276",
+"Conservative",
+{}
+],
+"romeo-saganash": [
+"71482",
+"NDP",
+{
+"/politicians/memberships/4064/": "NDP"
+}
+],
+"ron-cannan": [
+"35933",
+"Conservative",
+{
+"/politicians/memberships/362/": "Conservative"
+}
+],
+"ron-liepert": [
+"89139",
+"Conservative",
+{
+"/politicians/memberships/4368/": "Conservative"
+}
+],
+"ron-mckinnon": [
+"59293",
+"Liberal",
+{}
+],
+"rona-ambrose": [
+"25447",
+"Conservative",
+{
+"/politicians/memberships/1250/": "Conservative",
+"/politicians/memberships/4396/": "Conservative"
+}
+],
+"rosane-dore-lefebvre": [
+"71338",
+"NDP",
+{
+"/politicians/memberships/4123/": "NDP"
+}
+],
+"rosemarie-falk": [
+"98749",
+"Conservative",
+{}
+],
+"roxanne-james": [
+"35707",
+"Conservative",
+{
+"/politicians/memberships/4114/": "Conservative"
+}
+],
+"royal-galipeau": [
+"35668",
+"Conservative",
+{
+"/politicians/memberships/420/": "Conservative"
+}
+],
+"ruby-sahota": [
+"88698",
+"Liberal",
+{}
+],
+"russ-hiebert": [
+"23897",
+"Conservative",
+{
+"/politicians/memberships/1288/": "Conservative"
+}
+],
+"ruth-ellen-brosseau": [
+"71357",
+"NDP",
+{
+"/politicians/memberships/4127/": "NDP"
+}
+],
+"ryan-cleary": [
+"58528",
+"NDP",
+{
+"/politicians/memberships/4039/": "NDP"
+}
+],
+"ryan-leef": [
+"72079",
+"Conservative",
+{
+"/politicians/memberships/4099/": "Conservative"
+}
+],
+"ryan-turnbull": [
+"105480",
+"Liberal",
+{}
+],
+"ryan-williams": [
+"110330",
+"Conservative",
+{
+"/politicians/memberships/4614/": "Conservative"
+}
+],
+"sadia-groguhe": [
+"71538",
+"NDP",
+{
+"/politicians/memberships/4094/": "NDP"
+}
+],
+"salma-zahid": [
+"88950",
+"Liberal",
+{}
+],
+"sameer-zuberi": [
+"54157",
+"Liberal",
+{}
+],
+"sandra-cobena": [
+"123060",
+"Conservative",
+{}
+],
+"scot-davidson": [
+"102653",
+"Conservative",
+{}
+],
+"scott-aitchison": [
+"105340",
+"Conservative",
+{}
+],
+"scott-anderson": [
+"89259",
+"Conservative",
+{}
+],
+"scott-andrews": [
+"59346",
+"Independent",
+{
+"/politicians/memberships/4177/": "Independent",
+"/politicians/memberships/938/": "Liberal"
+}
+],
+"scott-brison": [
+"74",
+"Liberal",
+{
+"/politicians/memberships/1336/": "Liberal",
+"/politicians/memberships/2545/": "Progressive Conservative"
+}
+],
+"scott-duvall": [
+"88780",
+"NDP",
+{
+"/politicians/memberships/4308/": "NDP"
+}
+],
+"scott-reid": [
+"1827",
+"Conservative",
+{}
+],
+"scott-simms": [
+"25456",
+"Liberal",
+{
+"/politicians/memberships/1324/": "Liberal",
+"/politicians/memberships/4373/": "Liberal",
+"/politicians/memberships/571/": "Liberal"
+}
+],
+"seamus-oregan": [
+"88299",
+"Liberal",
+{
+"/politicians/memberships/4354/": "Liberal"
+}
+],
+"sean-casey": [
+"71270",
+"Liberal",
+{}
+],
+"sean-fraser": [
+"88316",
+"Liberal",
+{}
+],
+"sebastien-lemire": [
+"104630",
+"Bloc Québécois",
+{}
+],
+"serge-cormier": [
+"88350",
+"Liberal",
+{}
+],
+"shafqat-ali": [
+"110339",
+"Liberal",
+{}
+],
+"shannon-miedema": [
+"122428",
+"Liberal",
+{}
+],
+"shannon-stubbs": [
+"89198",
+"Conservative",
+{}
+],
+"shaun-chen": [
+"88953",
+"Liberal",
+{
+"/politicians/memberships/4327/": "Liberal"
+}
+],
+"sheila-malcolmson": [
+"openparliament:sheila-malcolmson",
+"NDP",
+{
+"/politicians/memberships/4256/": "NDP"
+}
+],
+"shelby-kramp-neuman": [
+"110454",
+"Conservative",
+{}
+],
+"shelly-glover": [
+"59115",
+"Conservative",
+{
+"/politicians/memberships/1048/": "Conservative"
+}
+],
+"sheri-benson": [
+"openparliament:sheri-benson",
+"NDP",
+{
+"/politicians/memberships/4247/": "NDP"
+}
+],
+"sherry-romanado": [
+"88521",
+"Liberal",
+{}
+],
+"shuv-majumdar": [
+"116022",
+"Conservative",
+{
+"/politicians/memberships/4659/": "Conservative"
+}
+],
+"sima-acan": [
+"123092",
+"Liberal",
+{}
+],
+"simon-marcil": [
+"openparliament:simon-marcil",
+"Bloc Québécois",
+{
+"/politicians/memberships/4266/": "Bloc Québécois",
+"/politicians/memberships/4468/": "Québec debout",
+"/politicians/memberships/4474/": "Bloc Québécois"
+}
+],
+"simon-pierre-savard-tremblay": [
+"104944",
+"Bloc Québécois",
+{
+"/politicians/memberships/4593/": "Bloc Québécois",
+"/politicians/memberships/4718/": "Bloc Québécois"
+}
+],
+"sonia-sidhu": [
+"88703",
+"Liberal",
+{}
+],
+"sophie-chatel": [
+"110225",
+"Liberal",
+{}
+],
+"soraya-martinez-ferrada": [
+"104756",
+"Liberal",
+{
+"/politicians/memberships/4586/": "Liberal"
+}
+],
+"steeve-lavoie": [
+"122518",
+"Liberal",
+{}
+],
+"stella-ambler": [
+"58833",
+"Conservative",
+{
+"/politicians/memberships/4119/": "Conservative"
+}
+],
+"stephane-bergeron": [
+"496",
+"Bloc Québécois",
+{
+"/politicians/memberships/1827/": "Bloc Québécois",
+"/politicians/memberships/3327/": "Bloc Québécois",
+"/politicians/memberships/4542/": "Bloc Québécois"
+}
+],
+"stephane-dion": [
+"460",
+"Liberal",
+{
+"/politicians/memberships/3686/": "Liberal",
+"/politicians/memberships/4289/": "Liberal"
+}
+],
+"stephane-lauzon": [
+"88394",
+"Liberal",
+{}
+],
+"stephanie-kusie": [
+"96367",
+"Conservative",
+{}
+],
+"stephanie-mclean": [
+"123563",
+"Liberal",
+{}
+],
+"stephen-ellis": [
+"109905",
+"Conservative",
+{
+"/politicians/memberships/4645/": "Conservative"
+}
+],
+"stephen-fuhr": [
+"89279",
+"Liberal",
+{}
+],
+"stephen-woodworth": [
+"58919",
+"Conservative",
+{
+"/politicians/memberships/1230/": "Conservative"
+}
+],
+"steven-blaney": [
+"35389",
+"Conservative",
+{
+"/politicians/memberships/346/": "Conservative",
+"/politicians/memberships/4244/": "Conservative"
+}
+],
+"steven-bonk": [
+"123361",
+"Conservative",
+{}
+],
+"steven-fletcher": [
+"25502",
+"Conservative",
+{
+"/politicians/memberships/1300/": "Conservative",
+"/politicians/memberships/414/": "Conservative"
+}
+],
+"steven-guilbeault": [
+"14171",
+"Liberal",
+{
+"/politicians/memberships/4587/": "Liberal"
+}
+],
+"steven-mackinnon": [
+"88468",
+"Liberal",
+{}
+],
+"sukh-dhaliwal": [
+"31098",
+"Liberal",
+{}
+],
+"sukhman-gill": [
+"123517",
+"Conservative",
+{}
+],
+"susan-truppe": [
+"71680",
+"Conservative",
+{
+"/politicians/memberships/4080/": "Conservative"
+}
+],
+"sven-spengemann": [
+"88852",
+"Liberal",
+{
+"/politicians/memberships/4281/": "Liberal"
+}
+],
+"sylvain-chicoine": [
+"71377",
+"NDP",
+{
+"/politicians/memberships/4133/": "NDP"
+}
+],
+"sylvie-berube": [
+"104622",
+"Bloc Québécois",
+{
+"/politicians/memberships/4588/": "Bloc Québécois"
+}
+],
+"sylvie-boucher": [
+"openparliament:sylvie-boucher",
+"Conservative",
+{
+"/politicians/memberships/351/": "Conservative",
+"/politicians/memberships/4322/": "Conservative"
+}
+],
+"tako-van-popta": [
+"105811",
+"Conservative",
+{}
+],
+"taleeb-noormohamed": [
+"72023",
+"Liberal",
+{}
+],
+"tamara-jansen": [
+"105774",
+"Conservative",
+{}
+],
+"tamara-kronis": [
+"111025",
+"Conservative",
+{}
+],
+"tanveer-shahnawaz": [
+"142763",
+"Liberal",
+{}
+],
+"tarik-brahmi": [
+"71537",
+"NDP",
+{
+"/politicians/memberships/4093/": "NDP"
+}
+],
+"tatiana-auguste": [
+"122753",
+"Liberal",
+{}
+],
+"taylor-bachrach": [
+"105854",
+"NDP",
+{
+"/politicians/memberships/4561/": "NDP"
+}
+],
+"ted-falk": [
+"84672",
+"Conservative",
+{}
+],
+"ted-hsu": [
+"71660",
+"Liberal",
+{
+"/politicians/memberships/4111/": "Liberal"
+}
+],
+"ted-opitz": [
+"71625",
+"Conservative",
+{
+"/politicians/memberships/4078/": "Conservative"
+}
+],
+"terence-young": [
+"35663",
+"Conservative",
+{
+"/politicians/memberships/1233/": "Conservative"
+}
+],
+"terry-beech": [
+"89236",
+"Liberal",
+{}
+],
+"terry-dowdall": [
+"105410",
+"Conservative",
+{}
+],
+"terry-duguid": [
+"31119",
+"Liberal",
+{}
+],
+"terry-sheehan": [
+"88944",
+"Liberal",
+{}
+],
+"thomas-mulcair": [
+"26684",
+"NDP",
+{
+"/politicians/memberships/826/": "NDP"
+}
+],
+"tilly-oneill-gordon": [
+"58581",
+"Conservative",
+{
+"/politicians/memberships/1146/": "Conservative"
+}
+],
+"tim-hodgson": [
+"123019",
+"Liberal",
+{}
+],
+"tim-louis": [
+"88810",
+"Liberal",
+{}
+],
+"tim-uppal": [
+"30645",
+"Conservative",
+{}
+],
+"tim-watchorn": [
+"122637",
+"Liberal",
+{}
+],
+"tj-harvey": [
+"openparliament:tj-harvey",
+"Liberal",
+{
+"/politicians/memberships/4301/": "Liberal"
+}
+],
+"todd-doherty": [
+"89249",
+"Conservative",
+{}
+],
+"tom-kmiec": [
+"89136",
+"Conservative",
+{}
+],
+"tom-lukiwski": [
+"25520",
+"Conservative",
+{
+"/politicians/memberships/1534/": "Conservative",
+"/politicians/memberships/4305/": "Conservative"
+}
+],
+"tom-osborne": [
+"122375",
+"Liberal",
+{}
+],
+"tony-baldinelli": [
+"30330",
+"Conservative",
+{}
+],
+"tony-clement": [
+"15975",
+"Independent",
+{
+"/politicians/memberships/376/": "Conservative",
+"/politicians/memberships/4484/": "Independent"
+}
+],
+"tony-van-bynen": [
+"105270",
+"Liberal",
+{
+"/politicians/memberships/4570/": "Liberal"
+}
+],
+"tracey-ramsey": [
+"openparliament:tracey-ramsey",
+"NDP",
+{
+"/politicians/memberships/4299/": "NDP"
+}
+],
+"tracy-gray": [
+"105802",
+"Conservative",
+{
+"/politicians/memberships/4552/": "Conservative"
+}
+],
+"tyrone-benskin": [
+"71407",
+"NDP",
+{
+"/politicians/memberships/4048/": "NDP"
+}
+],
+"valerie-bradford": [
+"110487",
+"Liberal",
+{
+"/politicians/memberships/4617/": "Liberal"
+}
+],
+"vance-badawey": [
+"88867",
+"Liberal",
+{
+"/politicians/memberships/4418/": "Liberal"
+}
+],
+"vince-gasparro": [
+"122911",
+"Liberal",
+{}
+],
+"vincent-ho": [
+"123153",
+"Conservative",
+{}
+],
+"viviane-lapointe": [
+"110663",
+"Liberal",
+{}
+],
+"wade-chang": [
+"123520",
+"Liberal",
+{}
+],
+"wade-grant": [
+"123653",
+"Liberal",
+{}
+],
+"wai-young": [
+"59331",
+"Conservative",
+{
+"/politicians/memberships/4110/": "Conservative"
+}
+],
+"warren-steinley": [
+"105581",
+"Conservative",
+{}
+],
+"wayne-easter": [
+"43",
+"Liberal",
+{
+"/politicians/memberships/3253/": "Liberal"
+}
+],
+"wayne-long": [
+"88368",
+"Liberal",
+{}
+],
+"wayne-stetski": [
+"openparliament:wayne-stetski",
+"NDP",
+{
+"/politicians/memberships/4355/": "NDP"
+}
+],
+"will-greaves": [
+"123665",
+"Liberal",
+{}
+],
+"william-amos": [
+"openparliament:william-amos",
+"Liberal",
+{
+"/politicians/memberships/4441/": "Liberal"
+}
+],
+"william-stevenson": [
+"123513",
+"Conservative",
+{}
+],
+"wilson-miao": [
+"111048",
+"Liberal",
+{
+"/politicians/memberships/4644/": "Liberal"
+}
+],
+"wladyslaw-lizon": [
+"71693",
+"Conservative",
+{
+"/politicians/memberships/4082/": "Conservative"
+}
+],
+"xavier-barsalou-duval": [
+"88422",
+"Bloc Québécois",
+{}
+],
+"yaara-saks": [
+"107099",
+"Liberal",
+{
+"/politicians/memberships/4595/": "Liberal"
+}
+],
+"yasir-naqvi": [
+"110572",
+"Liberal",
+{}
+],
+"yasmin-ratansi": [
+"25449",
+"Independent",
+{
+"/politicians/memberships/1358/": "Liberal",
+"/politicians/memberships/4293/": "Liberal",
+"/politicians/memberships/4594/": "Independent"
+}
+],
+"yvan-baker": [
+"105121",
+"Liberal",
+{}
+],
+"yves-francois-blanchet": [
+"104669",
+"Bloc Québécois",
+{}
+],
+"yves-perron": [
+"88418",
+"Bloc Québécois",
+{}
+],
+"yves-robillard": [
+"88617",
+"Liberal",
+{
+"/politicians/memberships/4434/": "Liberal"
+}
+],
+"yvon-godin": [
+"103",
+"NDP",
+{
+"/politicians/memberships/2521/": "NDP"
+}
+],
+"yvonne-jones": [
+"13218",
+"Liberal",
+{
+"/politicians/memberships/4156/": "Liberal"
+}
+],
+"ziad-aboultaif": [
+"89156",
+"Conservative",
+{}
+],
+"zoe-royer": [
+"59294",
+"Liberal",
+{}
+]
+}
+}

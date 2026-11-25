@@ -5,6 +5,7 @@ one read on 12 October 2026, trimmed, in tests/fixtures/at_landtage/."""
 import importlib.util
 import json
 import os
+import re
 import shutil
 import sqlite3
 import sys
@@ -145,6 +146,16 @@ class Parsers(unittest.TestCase):
         self.assertEqual(d["date"], "2026-10-05")
         self.assertEqual(d["status"], "Offen")
         self.assertEqual(d["latest"], "Einbringung on 2026-10-05")
+
+    def test_noe_result_without_a_type(self):
+        # 22 November 2026: from 31 October a result with no type span raised
+        # TypeError (None + str) and Lower Austria was not read at all.
+        page = re.sub(r'<span aria-hidden="true"> – </span><span>[^<]+</span>', "",
+                      fx("noe-list.html"))
+        rows = atl.parse_noe_list(page)
+        self.assertEqual(len(rows), 8)
+        self.assertIsNone(rows[0]["doc_type"])
+        self.assertEqual(rows[0]["item_key"], "noe/XX/1096")
 
     def test_stmk(self):
         rows = atl.parse_stmk_rows(fx("stmk-list.html"))

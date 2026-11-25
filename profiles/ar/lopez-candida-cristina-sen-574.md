@@ -14,12 +14,13 @@ Argentina, Senado. From the parliamentary monitor's store; positions are as the 
 
 ## 5CA placement
 
-- prostitution and trafficking (Senado): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/ar-5ca-*.csv).
+- free speech and civil liberties (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 11 months ago; neutral (spoke, no stance)).
+- prostitution and trafficking (Senado): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/ar-5ca-*.csv): 1 of these 2 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: SIN ESPECIFICAR (first 23 February 2024, last 2 October 2025); JUSTICIALISTA (first 26 December 2025, last 29 October 2026).
+- Recorded at votes in the store: SIN ESPECIFICAR (first 23 February 2024, last 2 October 2025); JUSTICIALISTA (first 26 December 2025, last 19 November 2026).
 
 ## Votes on our ground (6)
 
@@ -67,9 +68,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 178 of 183 recorded vote(s) (5 absent), 2025-12-26 to 2026-10-29.
+- **Plenary votes** (derived): cast a vote in 193 of 198 recorded vote(s) (5 absent), 2025-12-26 to 2026-11-19.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-10-29. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-11-19. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

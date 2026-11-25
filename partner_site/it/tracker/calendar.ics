@@ -4,43 +4,93 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:it-row-6f36356775-20261117@parl-monitor
-DTSTAMP:20261116T060000Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261118
+UID:it-row-13b503b885-20261124@parl-monitor
+DTSTAMP:20261123T060000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
 SUMMARY:Date: Modifiche alla legge 11 febbraio 1992\, n. 157\, recante norme per la protezione della fauna selvatica omeoterma e per il prelievo venatorio
 CATEGORIES:Freedom of religion
 DESCRIPTION:Xiii commissione (agricoltura)
-URL:https://www.camera.it/leg19/1099?submit1=invia&slAnnoMese=202611&slGiorno=17&shadow_organo_parlamentare=3513
+URL:https://www.camera.it/leg19/1099?submit1=invia&slAnnoMese=202611&slGiorno=24&shadow_organo_parlamentare=3513
 END:VEVENT
 BEGIN:VEVENT
-UID:it-row-31f6e21e3d-20261118@parl-monitor
-DTSTAMP:20261116T060000Z
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
-SUMMARY:Date: Modifiche al codice penale e altre disposizioni in materia di contrasto del fondamentalismo religioso (seguito esame C. 2562 Kelany\, C. 1385 Iezzi e C. 2702 Bordonali - Rel. Kelany) (Sono previste votazioni)
+UID:it-row-1e7827f97b-20261124@parl-monitor
+DTSTAMP:20261123T060000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Date: Proposta di Legge n.89/13^ di iniziativa del Consigliere R. MADEO recante: "Disposizioni per il coordinamento della rete regionale di contrasto alla tratta di esseri umani
+CATEGORIES:Prostitution\, trafficking and sexual exploitation
+DESCRIPTION:The regional council's Third Committee considers a bill by councillor R. Madeo to coordinate a regional network against human trafficking and support victims' social and work inclusion\, bearing on trafficking policy.
+URL:https://www.consiglioregionale.calabria.it/portale/Istituzione/Commissioni/VisualizzaOdG?Comm=Terza&IdPunti=4531&leg=13&NumSeduta=0&DataSeduta=24/11/2026&OraSeduta=11:00
+END:VEVENT
+BEGIN:VEVENT
+UID:it-row-86697fef57-20261125@parl-monitor
+DTSTAMP:20261123T060000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Big date: Modifiche al codice penale e altre disposizioni in materia di contrasto del fondamentalismo religioso (seguito esame C. 2562 Kelany\, C. 1385 Iezzi e C. 2702 Bordonali - Rel. Kelany) (Sono previste votazioni)
 CATEGORIES:Freedom of religion
-DESCRIPTION:I commissione (affari costituzionali\, della presidenza del consiglio e interni)
-URL:https://www.camera.it/leg19/1099?submit1=invia&slAnnoMese=202611&slGiorno=18&shadow_organo_parlamentare=3501
+DESCRIPTION:The Chamber of Deputies' Constitutional Affairs Committee resumes examining bills to amend the penal code to counter religious fundamentalism\, with votes scheduled\, bearing on religious freedom.
+URL:https://www.camera.it/leg19/1099?submit1=invia&slAnnoMese=202611&slGiorno=25&shadow_organo_parlamentare=3501
 END:VEVENT
 BEGIN:VEVENT
-UID:it-row-73664b5130-20261119@parl-monitor
-DTSTAMP:20261116T060000Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
-SUMMARY:Date: rappresentanti della Rete nazionale per il contrasto ai fenomeni e ai discorsi d'odio
-CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:Vii commissione (cultura\, scienza e istruzione)
-URL:https://www.camera.it/leg19/1099?submit1=invia&slAnnoMese=202611&slGiorno=19&shadow_organo_parlamentare=3507
+UID:it-row-8180b8217c-20261207@parl-monitor
+DTSTAMP:20261123T060000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Closes: Schema di decreto del Presidente del Consiglio dei ministri di ripartizione della quota dell'otto per mille dell'IRPEF devoluta alla diretta gestione statale per il 2025 concernente gli interventi relativi alla
+CATEGORIES:Freedom of religion
+DESCRIPTION:The opinion period on a draft decree allocating the state's share of the eight per thousand IRPEF tax for 2025 to world hunger interventions closes on 7 December\, affecting how that tax is distributed.
+URL:https://documenti.camera.it/apps/commonServices/getDocumento.ashx?idLegislatura=19&sezione=lavori&tipoDoc=attoGoverno&tipoAtto=atto&atto=457
 END:VEVENT
 BEGIN:VEVENT
 UID:it-row-0d48cfcb61-20261212@parl-monitor
-DTSTAMP:20261116T060000Z
+DTSTAMP:20261123T060000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Closes: Disposizioni per l’introduzione del congedo paritario obbligatorio tra madre e padre: Per il superamento delle disuguaglianze di genere\, la redistribuzione del lavoro di cura
 CATEGORIES:Marriage family
 DESCRIPTION:A signature drive for mandatory equal parental leave\, framed around birth rates and family. It touches family policy but not our core areas\, and is still collecting signatures.
 URL:https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/6900002
+END:VEVENT
+BEGIN:VEVENT
+UID:it-row-ddd8f20888-20270118@parl-monitor
+DTSTAMP:20261123T060000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Closes: Norme per la tutela universale delle vittime di violenza e per il riconoscimento degli uomini vittime di violenza
+CATEGORIES:Sex based rights
+DESCRIPTION:The signature collection for a popular initiative on universal protection for victims of violence\, including men\, closes on 18 January 2027\; it proposes extending protections to all victims regardless of sex.
+URL:https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/7300006
+END:VEVENT
+BEGIN:VEVENT
+UID:it-row-09f4339bdf-20270119@parl-monitor
+DTSTAMP:20261123T060000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Closes: ABROGAZIONE della LEGGE 2 dicembre 2025 \, n. 181 (Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto alla violenza nei confronti delle donne e per la tutela delle vittime. )
+CATEGORIES:Sex based rights
+DESCRIPTION:A popular initiative to repeal Law 181 of 2 December 2025\, which introduced the crime of femicide\, closes its signature collection on 19 January 2027\; it argues legal protection should not depend on sex.
+URL:https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/7300010
+END:VEVENT
+BEGIN:VEVENT
+UID:it-row-71e15e0ec4-20270119@parl-monitor
+DTSTAMP:20261123T060000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Closes: IL CONTANTE È LIBERTÀ. SUBITO IN COSTITUZIONE. Ogni limitazione di sovranità deve rispettare la Costituzione. L’euro digitale è innovazione ma dà potere di controllo. Il contante è libertà
+CATEGORIES:Free speech\, privacy and civil liberties
+DESCRIPTION:A popular initiative to enshrine a guarantee of cash in the Constitution closes its signature collection on 19 January 2027\; it argues the digital euro could become a tool of control.
+URL:https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/7300020
+END:VEVENT
+BEGIN:VEVENT
+UID:it-row-f768e15422-20270120@parl-monitor
+DTSTAMP:20261123T060000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Closes: Norme in materia di tutela della bigenitorialità e diritto di famiglia
+CATEGORIES:Marriage family
+DESCRIPTION:A popular initiative on shared parenthood and family law closes its signature collection on 20 January 2027\; it argues that shared custody and direct maintenance remain only on paper.
+URL:https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/7300027
 END:VEVENT
 END:VCALENDAR

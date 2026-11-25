@@ -28,7 +28,7 @@ class SnapshotTests(unittest.TestCase):
                                    [prediction(1, "Ally MP", "++"),
                                     prediction(2, "Opponent MP", "--")])
         self.assertEqual(n, 2)
-        rows = conn.execute("SELECT member_id, placement FROM ca_predictions "
+        rows = conn.execute("SELECT member_id, placement FROM cgo_predictions "
                             "ORDER BY member_id").fetchall()
         self.assertEqual([(r["member_id"], r["placement"]) for r in rows],
                          [(1, "++"), (2, "--")])
@@ -37,7 +37,7 @@ class SnapshotTests(unittest.TestCase):
         conn = fresh_conn()
         evaluate.open_campaign(conn, "c", 2, "L", "2026-09-01", [prediction(1, "A", "++")])
         evaluate.open_campaign(conn, "c", 2, "L", "2026-09-08", [prediction(1, "A", "-")])
-        row = conn.execute("SELECT placement FROM ca_predictions").fetchone()
+        row = conn.execute("SELECT placement FROM cgo_predictions").fetchone()
         self.assertEqual(row["placement"], "-")
 
     def test_our_side_must_be_stated(self):

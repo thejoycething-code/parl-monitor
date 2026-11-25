@@ -52,7 +52,7 @@ members:
       source: "Registraduría Nacional del Estado Civil, Observatorio, Históricos de resultados electorales (mesa-a-mesa escrutinio files)"
       url: https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php
       licence: "Public information under Colombia's transparency law; the Observatorio asks that the source be cited (Registraduría Nacional del Estado Civil, page, URL, date read)"
-      not_collected: "Congress 2026: the 521 MB file is cut off by the server after about 100 seconds, so it cannot be read whole"
+      not_collected: "the seats won in Congress 2026 (its votes by list are read from a Hugging Face copy of the escrutinio file, ahenaor/colombia-congreso-2026-escrutinio, CC BY 4.0, because the Registraduría's 521 MB zip is cut off by its server after about 100 seconds and it refused an exception, 19 November 2026)"
   cl:
     name: Chile
     body: Servicio Electoral de Chile (Servel)

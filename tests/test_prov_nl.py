@@ -928,3 +928,33 @@ class ReviewedFloorTests(unittest.TestCase):
         self.assertTrue(ok, note)
         nays = {v["member_key"] for v in votes if v["position"] == "Nay"}
         self.assertTrue({"eddie-joyce", "paul-lane", "perry-trimper"} <= nays)
+
+
+class MotionTextTests(unittest.TestCase):
+    """A private member's motion is classified on its resolution, not on the
+    end of the last speech (22 November 2026)."""
+
+    DAY = ("MR. SPEAKER: It being Private Members' Day, I call upon the Member for "
+           "Conception Bay East - Bell Island to present his private Members' motion. "
+           "MR. BRAZIL: I'll re-read it to the House: WHEREAS teachers face growing "
+           "challenges; BE IT RESOLVED that the House of Assembly urge the Department of "
+           "Education to convene a public summit on inclusive education. MR. SPEAKER: The "
+           "hon. the Minister. MR. KIRBY: The motion reads: “BE IT RESOLVED that the House "
+           "of Assembly urge the Department . . .” I will take my seat and ask that we vote. "
+           "MR. SPEAKER: All those in favour, 'aye.'")
+
+    def test_the_resolution_as_moved_with_its_preamble(self):
+        got = nl.motion_text(self.DAY, len(self.DAY))
+        self.assertTrue(got.startswith("WHEREAS teachers face growing challenges; BE IT RESOLVED"), got)
+        self.assertTrue(got.endswith("public summit on inclusive education."), got)
+
+    def test_no_resolution_read(self):
+        self.assertIsNone(nl.motion_text("MR. SPEAKER: All those in favour, 'aye.'", 40))
+
+    def test_a_motion_division_carries_and_is_classified_on_its_resolution(self):
+        text = ("MR. SPEAKER: It being Private Members' Day, I call upon the Member. MS. ROGERS: "
+                "BE IT RESOLVED that this House urge government to legislate safe access zones "
+                "around clinics providing abortion services. MR. SPEAKER: Thank you. ")
+        got = nl.motion_text(text, len(text))
+        res = pc.classify(pc.load_taxonomy(), pc.load_watchlist("nl"), "nl", texts=[got])
+        self.assertIn(1, res.areas)

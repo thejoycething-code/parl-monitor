@@ -182,6 +182,13 @@ touch "$RAW_MARK"
 t python3 tools/make_tracker.py --no-snapshot || exit 1      # the UK tracker and its Calendar, every deploy (25 Oct 2026; was Monday only)
 t python3 tools/pull_sittings.py || echo "sittings not refreshed; the last good calendar stands"   # devolved sitting days for the live Home (26 Oct 2026)
 t python3 tools/make_sittings_page.py partner_site || exit 1   # the sitting calendar, five legislatures side by side (26 Oct 2026)
+# The Today page (A1, 22 November 2026): the week's messages that were not
+# DMed, under a health card from a feed written now (not yesterday's 07:30).
+TODAY_STATUS="$(mktemp -t today-status.XXXXXX)"
+t python3 tools/status_feed.py --out "$TODAY_STATUS" || echo "  [gap] status feed for the Today page failed"
+t python3 tools/make_today.py partner_site --status "$TODAY_STATUS" || echo "  [gap] Today page not rebuilt"
+# The job grid and effort versus yield (H1, H5): the same fresh feed, plus the Mini's logs.
+t python3 tools/make_jobs_page.py partner_site --status "$TODAY_STATUS" || echo "  [gap] Jobs page not rebuilt"
 t python3 tools/make_home.py partner_site || echo "home page not rebuilt; Monday's stands"   # Home live every weekday (25 Oct 2026)
 t python3 -c "from src import site_search; site_search.write('partner_site', 'data/parl-monitor.db')" || exit 1   # search follows the rebuilt tracker
 # Canada's riding results (28 October 2026): the Canada weekly keeps them; until the
@@ -266,6 +273,10 @@ fi
   mkdir -p "$WORK/blobjs" && npm i --prefix "$WORK/blobjs" --no-save --silent @vercel/blob@2.8.0 >/dev/null 2>&1
   cp tools/pull_pack_inputs.mjs "$WORK/blobjs/" && node "$WORK/blobjs/pull_pack_inputs.mjs" "$PWD/data/packs" \
     || echo "pull failed: skipped"
+  # The marks made on the site (B3 thumbs, F1 "wrong", the F4 monthly check):
+  # data/marks/marks.json, read by the check page below and the Monday judge evaluation.
+  cp tools/pull_marks.mjs "$WORK/blobjs/" && node "$WORK/blobjs/pull_marks.mjs" "$PWD/data/marks" \
+    || echo "marks pull failed: skipped"
   exit 0
 )
 
@@ -273,6 +284,10 @@ fi
 # built by make_country_tracker), the member photos packed one file per
 # country (never fatal: without them the cards show initials), then every
 # page wrapped in the staff site's sidebar (idempotent).
+# The edition's "Why this item" lines and thumbs (B3, F1), and the monthly
+# five-minute check (F4), both from the store and the marks pulled above.
+t python3 tools/make_edition_marks.py partner_site || echo "[gap] edition marks not added; the edition reads as before"
+t python3 tools/make_judge_check.py partner_site || echo "[gap] the monthly check page not rebuilt"
 t python3 tools/pack_thumbs.py || echo "[gap] pack thumbnails not made; cards keep a plain tile"
 t python3 tools/make_debate_packs.py partner_site || exit 1
 t python3 tools/make_vote_briefs.py partner_site || exit 1
@@ -280,6 +295,8 @@ t python3 tools/make_campaign_briefs.py partner_site || exit 1   # the UK RF4 ca
 # Politician Profiles: every sitting MP, peer, MSP, MS and MLA (src/politicians.py,
 # 23 October 2026), from the vote pages' own data, the 5CA and the tracker built above.
 t python3 tools/make_politicians.py partner_site || exit 1
+t python3 tools/make_vote_day.py partner_site || echo "[gap] vote-day sheets not built"   # D2 (22 Nov 2026)
+t python3 -c "from src import db, meetings_page; print('meetings page:', meetings_page.build('partner_site', db.connect('data/parl-monitor.db'))[1])" || echo "[gap] ministers' meetings page not built"   # G2 (22 Nov 2026)
 t python3 tools/make_petitions_page.py partner_site || exit 1
 # Consultations and calls for evidence (26 October 2026): the Sunday pull keeps
 # the committees' calls; until the store first has them, fetch them here.
@@ -297,6 +314,10 @@ t python3 tools/make_ministers_page.py partner_site || exit 1
 uk_pull python3 tools/pull_bill_stages.py --if-empty || echo "bill stages not pulled; bill pages show the board's stage only"
 uk_pull python3 tools/pull_sis.py --if-empty || echo "SIs not pulled; Acts show no regulations yet"
 t python3 tools/make_bills_page.py partner_site || exit 1
+# The campaigns calendar (src/moments.py; 22 November 2026, Chris: "build 5"):
+# calendar.html behind the password, calendar.ics for Google Calendar with
+# ?key=CALENDAR_KEY. Never fatal: last week's stays up.
+t python3 tools/make_calendar.py partner_site || echo "[gap] calendar not built; last deploy's stands"
 # Statements and publications archive (26 October 2026): the Sunday pull keeps the
 # statements table; until the store first has it, fetch the history here (about 25 minutes).
 # Statements: the last 90 days here (a few minutes); the Sunday pull reads back to July 2024.
@@ -370,9 +391,13 @@ grep -E "Production" "$WORK/deploy.log" | tail -1 || echo "deployed (see log)"
 # 2026): what this job commits is each page whole, as built.
 t python3 tools/wrap_site.py --inline-data partner_site || exit 1
 
-# A division payload fetched for a newly configured id lands here.
-if [ -n "$(find data/raw -type f -newer "$RAW_MARK" -print -quit 2>/dev/null)" ]; then
-  t python3 tools/raw_state.py --push || exit 1
+# A division payload fetched for a newly configured id lands here. Only the
+# day folders the build wrote into go up (20 November 2026: one new file in
+# today's folder sent five day folders whole, about 1.3 GB, because the lane's
+# copies of the older days differ slightly from the published ones).
+RAW_NEW="$(find data/raw -type f -newer "$RAW_MARK" 2>/dev/null | cut -d/ -f3 | sort -u | paste -sd, -)"
+if [ -n "$RAW_NEW" ]; then
+  t python3 tools/raw_state.py --push --only "$RAW_NEW" || exit 1
 else
   echo "raw archive: the build added no raw files; nothing to publish"
 fi

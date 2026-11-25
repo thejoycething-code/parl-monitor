@@ -31,7 +31,7 @@ from __future__ import annotations
 import datetime
 import json
 
-NATION_LABEL = {"scotland": "Scotland", "wales": "Wales", "ni": "N. Ireland"}
+NATION_LABEL = {"scotland": "Scotland", "wales": "Wales", "ni": "N. Ireland", "nhse": "NHS England"}
 
 # Condition 3, textually: the scraped sources (consult.gov.scot, gov.wales,
 # the NI departments) publish PUBLIC consultations, so openness is the

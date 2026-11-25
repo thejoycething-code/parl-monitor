@@ -411,6 +411,49 @@ def ingest_samples(conn, reviews_dir, today=None):
     return explicit, implicit
 
 
+def ingest_site_marks(conn, marks_path, today=None):
+    """The marks made on the staff site (data/marks/marks.json, pulled by the
+    deploy from partner_site/api/marks.js): B3 thumbs and F1 "wrong" on the
+    edition, and F4's monthly right/wrong check.
+
+    Each mark labels the item's newest banked verdict. Down or wrong = 0 (not
+    ours); up or right = the judge's own score, at least 2. A filled sample
+    (human_source 'sample') is explicit truth and is never overwritten; a
+    mark withdrawn on the site is simply absent, so an earlier site label
+    stays until another mark replaces it. Returns how many rows it labelled."""
+    ensure_table(conn)
+    today = today or datetime.date.today().isoformat()
+    try:
+        with open(marks_path, encoding="utf-8") as handle:
+            marks = (json.load(handle) or {}).get("marks") or []
+    except (OSError, ValueError):
+        return 0
+    latest = {}
+    for m in marks:
+        if m.get("kind") not in ("edition", "check") or not m.get("key"):
+            continue
+        prev = latest.get(m["key"])
+        if prev is None or (m.get("at") or "") > (prev.get("at") or ""):
+            latest[m["key"]] = m
+    n = 0
+    for key, m in latest.items():
+        row = conn.execute("SELECT week, score FROM judge_verdicts WHERE item_id = ? ORDER BY week DESC LIMIT 1",
+                           (key,)).fetchone()
+        if not row:
+            continue
+        good = m.get("v") in ("up", "right")
+        human = max(row[1] or 0, 2) if good and m.get("kind") == "edition" else (
+            (row[1] if row[1] is not None else 2) if good else 0)
+        cur = conn.execute(
+            "UPDATE judge_verdicts SET human_score = ?, human_source = 'site', "
+            "human_note = COALESCE(NULLIF(human_note, ''), ?), labelled_at = COALESCE(labelled_at, ?) "
+            "WHERE item_id = ? AND week = ? AND (human_source IS NULL OR human_source != 'sample')",
+            (human, "site: {0} ({1} {2})".format(m.get("v"), m.get("kind"), m.get("period")), today, key, row[0]))
+        n += cur.rowcount
+    conn.commit()
+    return n
+
+
 # -- the report -------------------------------------------------------------------
 
 def stats(rows):

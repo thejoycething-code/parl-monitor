@@ -14,7 +14,11 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
+- abortion (Národná rada): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; thin (only 1 evidence item on record)).
+- marriage and family (Národná rada): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; thin (only 1 evidence item on record)).
+- religious freedom (Národná rada): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; thin (only 1 evidence item on record)).
+- sex-based rights (Národná rada): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; consistent (7 items)).
+- From the sheets (data/5ca/sk-5ca-*.csv): 4 of these 4 rest on speech readings.
 
 ## Party history
 
@@ -25,7 +29,7 @@ Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
 Recorded positions (330): “Z (za)” 188, “? (zdržal sa)” 61, “P (proti)” 41, “0 (neprítomný)” 36, “N (nehlasoval)” 4.
 By area (every vote): abortion: “Z (za)” 26, “0 (neprítomný)” 13, “? (zdržal sa)” 6, “P (proti)” 5, “N (nehlasoval)” 2; sex-based rights: “Z (za)” 10, “P (proti)” 8, “0 (neprítomný)” 2, “? (zdržal sa)” 1; parental rights and education: “Z (za)” 82, “? (zdržal sa)” 35, “P (proti)” 17, “0 (neprítomný)” 12; free speech and civil liberties: “Z (za)” 14, “0 (neprítomný)” 4, “P (proti)” 4, “? (zdržal sa)” 1; religious freedom: “? (zdržal sa)” 6, “P (proti)” 5, “N (nehlasoval)” 2, “Z (za)” 2; marriage and family: “Z (za)” 47, “? (zdržal sa)” 12, “0 (neprítomný)” 9, “P (proti)” 3; organ donation: “Z (za)” 8.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 233 vote(s): with their party's majority 231, against it 2.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 2, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

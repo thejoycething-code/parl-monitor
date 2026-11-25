@@ -99,9 +99,11 @@ that parses to no meeting is a gap ("agenda-unparsed") and the page stays in
 the raw archive for the parser to be fitted. Built blind (src/agendas/ar_hcdn.py);
 the first scheduled run is the first sample.
 
-MAC MINI ONLY. jobs/ar-weekly.sh runs this step only off GitHub
-(GITHUB_ACTIONS unset): AR4 is read as "the scheduled monitor script on the
-Mac Mini". The GitHub backup logs one line saying it skipped.
+MAC MINI, OR GITHUB'S HALF WHEN THE MINI CANNOT REACH THE HOST. AR4 was read
+as "the scheduled monitor script on the Mac Mini". Since 22 November 2026
+(Chris: "Yes, change AR4"; www.hcdn.gob.ar silent for the Mini from 14
+November) jobs/ar-weekly.sh asks GitHub's half to run it (AR_HCDN_HALF) while
+the host does not answer the Mini. Any other GitHub run logs one line and skips.
 
 Separation guarantee: writes ar_divisions and ar_votes rows with chamber
 'diputados' only, the shared gaps table, and its own probe file.
@@ -1243,7 +1245,10 @@ def main(argv=None):
     ap.add_argument("--agenda-cache", help="the parsed agenda's file (default "
                                            "data/ar-hcdn-agenda.json)")
     args = ap.parse_args(argv)
-    if os.environ.get("GITHUB_ACTIONS") == "true":
+    # AR4 as changed by Chris on 22 November 2026 ("Yes, change AR4"): on
+    # GitHub only as the weekly's half, when www.hcdn.gob.ar does not
+    # answer the Mini (jobs/ar-weekly.sh sets AR_HCDN_HALF).
+    if os.environ.get("GITHUB_ACTIONS") == "true" and os.environ.get("AR_HCDN_HALF") != "true":
         print("{0}: not run on GitHub (AR4: www.hcdn.gob.ar is read by the scheduled monitor on "
               "the Mac Mini only)".format(FEED))
         return 0

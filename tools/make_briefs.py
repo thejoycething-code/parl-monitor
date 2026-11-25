@@ -17,12 +17,11 @@ pointer at the full sheets. What the store knows is filled deterministically.
 Narrative fields (key injustice, arguments, outcomes) are drafted by the
 model in CitizenGO voice when an API key is present, and left as marked
 [CAMPAIGNER] placeholders otherwise -- the same stub-not-silence pattern as
-triage. RF4 scores are the campaigner's judgement, so each question gets
-an evidence hint and an empty score, with one exception since 12 October
-2026: Christopher scores every RF4 question at Plan, and RF#1's score is
-arithmetic (expected figures against the EN GB benchmark), so it is filled
-when the comparables give a clear median. The TOTAL rows stay the
-template's formulas.
+triage. Every RF4 question carries a SUGGESTED score, labelled
+"(unapproved)" (campaign-brief-filler 0.1.2, 19 October 2026): RF#1's is
+arithmetic (the topic cohort's medians against its own bands), the others
+come from the drafted comment's "Score:" line. A human decides the final
+scores. The TOTAL rows stay the template's formulas.
 
 Written to briefs/<slug>.md (readable) and briefs/<slug>.csv (paste-in,
 matching the Brief spreadsheet's row layout). Internal: since 18 November
@@ -45,6 +44,10 @@ sys.path.insert(0, ROOT)
 from src import actionable, db, fca_cells, intel, stance
 
 BRIEFS_DIR = os.path.join(ROOT, "briefs")
+# The brief rules this generator follows: the same version number as the
+# campaign-brief-filler skill (Christopher's Claude skill and Atlas), so a
+# brief says which rules made it. Bump all three together.
+RULES_VERSION = "campaign-brief-filler 0.1.2"
 EXCLUDED_AREAS = {11}  # migration: collated, never campaigned
 
 # CitizenGO Brief "Topic" per taxonomy area -- the template's own validation
@@ -70,14 +73,16 @@ RF4 = [
 # citizengo-brief-evaluation skill, never in this public repo. The scores
 # themselves stay blank (the campaigner's judgement).
 RF4_RULES = {
-    "RF#1": ("Scoring rule: whole number 0-10, never negative. Net audience "
-             "(new + reactivated - unsubscribes, email series) and EUR raised "
-             "(one-time + first monthly) each get a 0-10 band against the "
-             "rolling EN GB benchmark: audience 2 from the median, 3 from "
-             "p75, 4 from p90; money 2 from p25, 3 from the median, 4 from "
-             "p75, 5 from p90; doubling steps above. Weighted 85/15 for "
-             "acquisition (30/70 fundraising, 50/50 other) and rounded. Same "
-             "rule at Plan and Evaluate."),
+    "RF#1": ("Scoring rule: whole number 0-10, never negative. Audience "
+             "additions before unsubscribes (new + reactivated, all sources) "
+             "and EUR raised (one-time + first monthly, email attributed) "
+             "each get a 0-10 band against the list's own benchmark for the "
+             "same topic (the sub-topic when it has five or more campaigns): "
+             "audience and money alike 2 from p25, 3 from the median, 4 "
+             "from p75, 5 from p90; doubling steps above. Weighted 85/15 for acquisition (30/70 "
+             "fundraising, 50/50 other) and rounded. Plan and Evaluate use "
+             "matching definitions; source coverage still limits the "
+             "comparison."),
     "RF#2": ("Scoring rule: how widely the fight helps our cause and allies, "
              "not CitizenGO's own visibility. 1 minimal good; 2 the cause kept "
              "visible beyond our list; 3 one ally helped directly (joint "
@@ -112,6 +117,24 @@ RF4_GAIN_NEEDED = ("[CAMPAIGNER: the concrete gain if we win: the ask met, "
 RF4_COST_NEEDED = ("[CAMPAIGNER: the concrete cost if we lose: who is harmed "
                    "and what precedent is set. Then the backlash check: could "
                    "our campaign make things worse? Then the score line.]")
+
+
+def rf3_hint(subject, against_names):
+    """RF#3, who this campaign costs: the named public actors the store
+    knows (rulebook section 33 bans "not tracked" non-answers; Chris, 22
+    November 2026, "Build 1"). The sponsor of a bill, then the members
+    least aligned on the topic (a topic stance, so they are candidates to
+    check, not confirmed backers). How each pays stays the campaigner's:
+    the store cannot say what a campaign costs a person."""
+    names = []
+    if subject.get("sponsor"):
+        names.append("{0} (sponsor): their bill, their capital on the public record".format(subject["sponsor"]))
+    for who in against_names[:4]:
+        names.append("{0} (least aligned on this topic: check they back it)".format(who))
+    head = ("Named public actors from the monitor: " + "; ".join(names) + ". ") if names else ""
+    return head + ("[CAMPAIGNER: 3 to 5 items, `Who: how this campaign costs them`, sourced. "
+                   "Check the opponents register first; add the lobby groups and organisations "
+                   "giving evidence in favour. Public actors only, never personal.]")
 
 
 def with_rules(hints):
@@ -155,6 +178,11 @@ NARRATIVE_FIELDS = [
      "verbatim from the candidate list; if the list is empty or nothing "
      "fits, omit this field."),
     ("image", "What should the image for this campaign look like?"),
+    ("rf2", "RF#2 comment, in the RF4 COMMENTS format of the system "
+     "prompt: who outside CitizenGO the fight helps, then the score line."),
+    ("rf3", "RF#3 comment, in the RF4 COMMENTS format of the system "
+     "prompt: the named opponent and what the fight costs them, then the "
+     "score line."),
     ("rf4_gain", "RF#4/1 comment, in the RF4 COMMENTS format of the system "
      "prompt: the concrete gain if we win, then the score line."),
     ("rf4_cost", "RF#4/2 comment, in the RF4 COMMENTS format of the system "
@@ -294,8 +322,22 @@ on the hearing day and/or online delivery of the messages to the person
 through their legal supporters. Never card-signing, adverts, media
 statements or lobbying letters.
 
-RF4 COMMENTS (Christopher, 12 October 2026). rf4_gain and rf4_cost carry
-the substance, never a bare pointer like "See Good outcome.":
+RF4 COMMENTS (Christopher, 12 October 2026). rf2, rf3, rf4_gain and
+rf4_cost carry the substance, never a bare pointer like "See Good outcome.".
+Each ends with a SUGGESTED score line (a human decides the final score;
+campaign-brief-filler 0.1.2, 19 October 2026). Score only what the plan
+commits to: an action counts only with a named owner and a date or clear
+trigger; mention other ideas without scoring them.
+- rf2: who outside CitizenGO the fight helps. Staff, spokespeople and paid
+  creators are not allies, and delivering signatures never lifts it. 1 the
+  cause defended with little effect beyond our list; 2 the cause kept
+  visible beyond our list; 3 one ally helped directly; 4 several committed
+  allies; 5-6 the wider movement gains. Then "Score: N - <reason>".
+- rf3: name the opponent (an organisation, campaign group or office), not
+  just the target. 0 no real opponent; 1 opposition expressed, no cost; 2
+  they must take notice; 3 a committed action costs one opponent; 4 costs
+  across the opposing camp. Exposure alone is 2 at most; our own activity 1
+  at most. Then "Score: N - <reason>".
 - rf4_gain: the concrete gain if we win: the ask met, who benefits, and
   what it is worth beyond this campaign (durability, precedent, position).
   Then a last line "Score: N - <one-line reason against the scoring rule>".
@@ -472,22 +514,8 @@ def fca_tally(conn, area, cfg, house="Commons"):
     return tally, top_for, top_against, len(rows)
 
 
-# A row under this many signatures is not a campaign benchmark. Measured
-# 2026-08-20: campaign_performance holds 366 rows and 129 of them have FEWER
-# THAN TEN signatures -- one is literally named "Petition template EN-GB" --
-# so the population mixes templates and dormant petitions with promoted
-# campaigns. The all-rows median for area 1 is 3 signatures against a p75 of
-# 5,689, which is two populations rather than a skew, and quoting that median
-# into a Brief would be worse than quoting nothing. Excluding sub-100 rows is a
-# rule that can be stated in the cell; picking a percentile is not.
-#
-# The RIGHT discriminator is promotion (did this campaign get an email series),
-# which is not held locally -- aa_downstream_report.sent_emails has it. See
-# docs/campaign-benchmarks.md.
-MIN_BENCHMARK_SIGNATURES = 100
-
-# A HIGHER floor for the Looker source, because that export is now the whole
-# EN_GB population and the tail is measurably not campaigns. Of 104 rows, the
+# The benchmark floor, measured on the Looker export (the whole EN_GB
+# population), where the tail is measurably not campaigns. Of 104 rows, the
 # 7 below 3,000 signatures have response rates (signatures / sent_emails) of
 # 0.02%-0.78%; every row from 3,627 up runs 2.1%-8.4%. Two independent gaps --
 # 4x in signatures (876 -> 3,627) and 4x in response rate -- partition the
@@ -518,6 +546,35 @@ MIN_LOOKER_SIGNATURES = 3000
 # change in practice, in which case the cutoff should move, not be deleted.
 MONEY_COMPLETE_BEFORE = "2026-02-01"
 
+# Live figures (tools/looker_live.py, 19 October 2026): Bluebook 3.0 carries
+# complete money for campaigns launched from EN GB's 3.0 start, so with live
+# rows held the money window runs to today: the hand export before
+# MONEY_COMPLETE_BEFORE, live 3.0 from BLUEBOOK3_START.
+LIVE_SOURCE = "Looker live (petitions_signatures_3_0)"
+LIVE_MONEY_BOUND = "bluebook-3.0-live"
+BLUEBOOK3_START = "2026-02-17"
+# Set by main() when it tries the live pull: None (not tried), or
+# {"ok": bool, "why": str}. The brief says which figures it used.
+LIVE_STATUS = None
+
+
+def _live_money(conn):
+    try:
+        return bool(conn.execute(
+            "SELECT 1 FROM looker_campaigns WHERE bound = ? LIMIT 1",
+            (LIVE_MONEY_BOUND,)).fetchone())
+    except Exception:
+        return False
+
+
+def money_window(conn, today):
+    """(first, last) start dates of the money cohort."""
+    if _live_money(conn):
+        return _months_back(today, BENCHMARK_MONTHS), today.isoformat()
+    end = (datetime.date.fromisoformat(MONEY_COMPLETE_BEFORE)
+           - datetime.timedelta(days=1)).isoformat()
+    return _months_back(MONEY_COMPLETE_BEFORE, BENCHMARK_MONTHS), end
+
 
 def _quartile(values, pct):
     ordered = sorted(values)
@@ -526,171 +583,14 @@ def _quartile(values, pct):
     return ordered[min(int(len(ordered) * pct / 100), len(ordered) - 1)]
 
 
-def rf1_expectation(conn, areas):
-    """[(metric, basis)] for the RF#1 numerical expectation block.
-
-    Antonio, #campaigns 2026-08-19: RF#1 should record what the campaign is
-    EXPECTED to achieve numerically, so Evaluate compares a number with a
-    number rather than with narrative. The expected cell is left BLANK -- the
-    tool supplies the baseline to write it against, never the expectation
-    itself, for the same reason RF4 scores stay empty and an NI stance line
-    needs a human.
-
-    A baseline is offered as a DISTRIBUTION with its n, not a point forecast:
-    "median 15,652 (p25 6,745, p75 24,382, n=13)" is evidence a campaigner can
-    argue with. A single number reads as a prediction the tool has no standing
-    to make.
-    """
-    try:
-        rows = conn.execute("SELECT signatures, new_members, reactivated, "
-                            "raised_eur, areas FROM campaign_performance"
-                            ).fetchall()
-    except Exception:
-        rows = []
-    hits = [r for r in rows
-            if any(a in areas for a in json.loads(r["areas"] or "[]"))]
-    ranked = [r for r in hits
-              if (r["signatures"] or 0) >= MIN_BENCHMARK_SIGNATURES]
-    excluded = len(hits) - len(ranked)
-
-    def band(field, unit=""):
-        vals = [r[field] for r in ranked if r[field] is not None]
-        if not vals:
-            return ("no comparable campaign logged for this topic above {0} "
-                    "signatures - baseline unavailable, write your own "
-                    "expectation.".format(MIN_BENCHMARK_SIGNATURES))
-        note = ""
-        if len(vals) < 5:
-            note = (" THIN: {0} campaigns only, treat as indicative."
-                    .format(len(vals)))
-        if excluded:
-            note += (" {0} sub-{1}-signature row(s) excluded as templates or "
-                     "dormant petitions.".format(
-                         excluded, MIN_BENCHMARK_SIGNATURES))
-        return ("comparable campaigns: median {0}{1} (p25 {2}, p75 {3}, n={4})."
-                "{5}".format(unit, "{:,}".format(int(_quartile(vals, 50))),
-                             "{:,}".format(int(_quartile(vals, 25))),
-                             "{:,}".format(int(_quartile(vals, 75))),
-                             len(vals), note))
-
-    # THE LOOKER SOURCE. Loaded by tools/load_looker_campaigns.py from a
-    # hand-pulled export, and kept in its own table because it is NOT the same
-    # metric: campaign_performance holds lifetime PETITION totals, Looker holds
-    # signatures attributed to an email CAMPAIGN. The same campaign appears in
-    # both with different numbers (129,007 lifetime vs 100,521 attributed), so
-    # they are never pooled -- whichever has more comparables is used, and the
-    # cell says which.
-    try:
-        looker = conn.execute(
-            "SELECT signatures, new_members, otd_eur, md_eur, areas, "
-            "start_date FROM looker_campaigns WHERE list_name = 'EN_GB'").fetchall()
-    except Exception:
-        looker = []
-    lk_hits = [r for r in looker
-               if any(a in areas for a in json.loads(r["areas"] or "[]"))]
-    lk = [r for r in lk_hits
-          if (r["signatures"] or 0) >= MIN_LOOKER_SIGNATURES]
-    lk_excluded = len(lk_hits) - len(lk)
-
-    def lk_band(field, unit="", rows=None, dropped=0):
-        vals = [r[field] for r in (lk if rows is None else rows)
-                if r[field] is not None]
-        if not vals:
-            return None, 0
-        note = (" THIN: {0} campaign(s) only, treat as indicative.".format(
-            len(vals)) if len(vals) < 5 else "")
-        # Never suppress silently: say what was dropped and why.
-        if lk_excluded:
-            note += (" {0} sub-{1}-signature Looker row(s) excluded as test "
-                     "sends or list segments, not campaigns.".format(
-                         lk_excluded, MIN_LOOKER_SIGNATURES))
-        if dropped:
-            note += (" {0} campaign(s) started on or after {1} excluded: "
-                     "donation attribution is incomplete from that date "
-                     "(EUR 2.29 per 1,000 signatures against 53 before it), "
-                     "so their signatures count but their money cannot."
-                     .format(dropped, MONEY_COMPLETE_BEFORE))
-        return ("Looker (email-campaign attributed): median {0}{1} "
-                "(p25 {2}, p75 {3}, n={4}).{5}".format(
-                    unit, "{:,}".format(int(_quartile(vals, 50))),
-                    "{:,}".format(int(_quartile(vals, 25))),
-                    "{:,}".format(int(_quartile(vals, 75))),
-                    len(vals), note)), len(vals)
-
-    def better(field, lk_field, unit="", rows=None, dropped=0):
-        """Whichever source has more comparables, labelled."""
-        local_n = len([r for r in ranked if r[field] is not None])
-        lk_text, lk_n = lk_band(lk_field, unit=unit, rows=rows,
-                                dropped=dropped)
-        if lk_n > local_n and lk_text:
-            return lk_text
-        text = band(field, unit=unit)
-        if lk_n:
-            text += " (Looker holds {0} on a different basis.)".format(lk_n)
-        return text
-
-    # Money follows the SAME source rule as the other two rather than being
-    # pinned to Looker: raised_eur is unpopulated on all 366 local rows today,
-    # but the column exists and a later Max pull may fill it, and silently
-    # ignoring a populated column would be its own bug.
-    local_money = [r["raised_eur"] for r in ranked if r["raised_eur"] is not None]
-    money_rows = [r for r in lk
-                  if (r["start_date"] or "") < MONEY_COMPLETE_BEFORE]
-    money_dropped = len(lk) - len(money_rows)
-    looker_money = [r["otd_eur"] for r in money_rows
-                    if r["otd_eur"] is not None]
-    if local_money or looker_money:
-        money_basis = better("raised_eur", "otd_eur", unit="EUR ",
-                             rows=money_rows, dropped=money_dropped)
-        if looker_money and len(looker_money) >= len(local_money):
-            money_basis += (" One-time donations only; monthly is a separate "
-                            "column and much smaller.")
-    else:
-        money_basis = ("NOT HELD for this topic: raised_eur is unpopulated on "
-                       "every campaign_performance row, and the Looker export "
-                       "has no comparable EN_GB campaign in this area with "
-                       "complete donation attribution. Estimate it.")
-        if money_dropped:
-            money_basis += (" {0} Looker campaign(s) in this area were "
-                            "excluded for starting on or after {1}, when "
-                            "donation attribution stops.".format(
-                                money_dropped, MONEY_COMPLETE_BEFORE))
-
-    # RF#1 is scored on NET audience (new + reactivated - unsubscribes), so
-    # the block carries the two extra inputs and the net line (agreed with
-    # the UK team, October 2026). Reactivations have a lifetime baseline in
-    # campaign_performance; unsubscribes are not in the store at all, and
-    # saying so beats a blank that reads as though a baseline existed.
-    return [("Expected signatures", better("signatures", "signatures")),
-            ("Expected new members", better("new_members", "new_members")),
-            ("Expected reactivated members", band("reactivated")),
-            # Unsubscribes are not in the store. The live Bluebook figure
-            # (bluebook_emails_3_0's `unsubscribed` measure, email-series
-            # basis, EN_GB sends from February 2026 only) comes from the
-            # Looker connector on the Mac Mini: a one-off launchd job runs
-            # claude -p with --allowedTools "mcp__claude_ai_CitizenGO_Looker__*",
-            # since over plain SSH claude reports "Not logged in". That basis
-            # is not this block's lifetime basis; never mix the two.
-            ("Expected unsubscribes",
-             "NOT HELD: unsubscribes are not in the store. The live figure "
-             "is in Bluebook (email-series basis, via the Looker connector "
-             "on the Mac Mini); otherwise estimate them from the planned "
-             "email sends."),
-            ("Expected net audience",
-             "new + reactivated - unsubscribes, from the three rows above. "
-             "This is the audience figure RF#1 is scored on."),
-            ("Expected EUR raised", money_basis)]
 
 
-# RF#1's comment and Plan score (Christopher, 12 October 2026, the Anita
-# Meston brief). He scores every RF4 question at Plan (the TOTAL rows are the
-# template's formulas), so RF#1 is no longer left blank when the numbers
-# allow a score: the comment lays out, as labelled lines, what is expected,
-# why (the nearest comparables), the EN GB benchmark and the arithmetic.
-# The expected figures remain the campaigner's call unless the comparables
-# give a clear median (three or more).
+# RF#1's comment and suggested score (Christopher, 12 October 2026, the
+# Anita Meston brief; cohort rules from campaign-brief-filler 0.1.2). The
+# comment lays out, as labelled lines, what is expected, why (the newest
+# comparables), the EN GB benchmark and the arithmetic. The expected figures
+# are the campaigner's call when the topic cohort is thin (MIN_COHORT).
 BENCHMARK_MONTHS = 24
-MIN_COMPARABLES = 3
 MAX_COMPARABLES = 5
 # Audience and money weights per Main Purpose, as RF4_RULES states them.
 RF1_WEIGHTS = {"Acquisition": (85, 15), "Fundraising": (30, 70)}
@@ -703,64 +603,92 @@ def _months_back(iso_date, months):
     return datetime.date(y, m + 1, min(d.day, 28)).isoformat()
 
 
-def rf1_benchmark(conn, today=None):
+# The benchmark cohort is the subject's own topic (campaign-brief-filler
+# 0.1.2, agreed 19 October 2026): every eligible campaign on the sub-topic
+# (our taxonomy areas); with fewer than five usable values, the whole topic
+# (AREA_TOPIC), with both counts shown; with fewer than five there too, no
+# bands and no score. Audience and money are counted separately.
+MIN_COHORT = 5
+
+
+def _topics(areas):
+    return {AREA_TOPIC[a] for a in (areas or ()) if a in AREA_TOPIC}
+
+
+def _cohort(rows, areas, value):
+    """(values, scope, n_sub, n_topic) for one RF#1 input.
+
+    rows: (areas_json, row); value(row) -> number or None. areas None means
+    the whole list (no topic filter). scope is "sub-topic", "topic" or None
+    (thin: no bands)."""
+    def vals(keep):
+        return [v for a, r in rows if keep(json.loads(a or "[]"))
+                for v in [value(r)] if v is not None]
+    if areas is None:
+        every = vals(lambda _: True)
+        return every, "list", len(every), len(every)
+    sub = vals(lambda ra: any(a in areas for a in ra))
+    topics = _topics(areas)
+    top = vals(lambda ra: bool(topics & _topics(ra)))
+    if len(sub) >= MIN_COHORT:
+        return sub, "sub-topic", len(sub), len(top)
+    if len(top) >= MIN_COHORT:
+        return top, "topic", len(sub), len(top)
+    return [], None, len(sub), len(top)
+
+
+def rf1_benchmark(conn, today=None, areas=None):
     """The rolling EN GB benchmark RF#1 is scored against.
 
-    Net audience: campaign_performance, signatures >= 3,000, launched in
-    the last 24 months; new + reactivated (unsubscribes are not held).
-    Money: looker_campaigns EN_GB, signatures >= 3,000, one-time + first
-    monthly (otd_eur + md_eur), started in the 24 months BEFORE
+    Audience: campaign_performance (lifetime, all sources), signatures >=
+    3,000, launched in the last 24 months; new + reactivated, before
+    unsubscribes (no all-source unsubscribe figure exists). Money:
+    looker_campaigns EN_GB (email attributed), signatures >= 3,000, one-time
+    + first monthly (otd_eur + md_eur), started in the 24 months BEFORE
     MONEY_COMPLETE_BEFORE: donation attribution stops there, so the window
-    is anchored on the last complete month, not on today (n=89 on 12
-    October 2026, against 62 for a window ending today).
+    is anchored on the last complete month, not on today.
+
+    With `areas`, each input's cohort is the sub-topic, widened to the topic
+    when the sub-topic has fewer than MIN_COHORT values; out["cohort"] says
+    which, with both counts.
     """
     today = today or datetime.date.today()
-    out = {"net": {}, "money": {}}
+    out = {"net": {}, "money": {}, "cohort": {}}
     try:
-        net = [(r[0] or 0) + (r[1] or 0) for r in conn.execute(
-            "SELECT new_members, reactivated FROM campaign_performance "
+        audience = [(r[2], r) for r in conn.execute(
+            "SELECT new_members, reactivated, areas FROM campaign_performance "
             "WHERE signatures >= ? AND launch_date >= ?",
             (MIN_LOOKER_SIGNATURES, _months_back(today, BENCHMARK_MONTHS)))]
     except Exception:
-        net = []
+        audience = []
+    m0, m1 = money_window(conn, today)
     try:
-        money = [r[0] for r in conn.execute(
-            "SELECT otd_eur + md_eur FROM looker_campaigns "
+        money = [(r[1], r) for r in conn.execute(
+            "SELECT otd_eur + md_eur, areas FROM looker_campaigns "
             "WHERE list_name = 'EN_GB' AND signatures >= ? "
-            "AND start_date < ? AND start_date >= ?",
-            (MIN_LOOKER_SIGNATURES, MONEY_COMPLETE_BEFORE,
-             _months_back(MONEY_COMPLETE_BEFORE, BENCHMARK_MONTHS)))
-            if r[0] is not None]
+            "AND start_date >= ? AND start_date <= ? "
+            "AND (start_date < ? OR bound = ?)",
+            (MIN_LOOKER_SIGNATURES, m0, m1, MONEY_COMPLETE_BEFORE,
+             LIVE_MONEY_BOUND))]
     except Exception:
         money = []
-    if net:
-        out["net"] = {p: _quartile(net, p) for p in (50, 75, 90)}
-        out["net"]["n"] = len(net)
-    if money:
-        out["money"] = {p: _quartile(money, p) for p in (25, 50, 75, 90)}
-        out["money"]["n"] = len(money)
+    for key, rows, value, pcts in (
+            ("net", audience, lambda r: (r[0] or 0) + (r[1] or 0),
+             (25, 50, 75, 90)),
+            ("money", money, lambda r: r[0], (25, 50, 75, 90))):
+        vals, scope, n_sub, n_topic = _cohort(rows, areas, value)
+        out["cohort"][key] = {"scope": scope, "sub": n_sub, "topic": n_topic}
+        if vals:
+            out[key] = {p: _quartile(vals, p) for p in pcts}
+            out[key]["n"] = len(vals)
+            out[key]["median"] = _quartile(vals, 50)
     return out
 
 
-# THE EMAIL-SERIES BASIS (live Looker pull, 12 October 2026). RF4_RULES
-# scores net audience on the email series, and the Bluebook explore
-# (bluebook_emails_3_0) holds new, reactivated and unsubscribed on that
-# basis, but only for EN_GB sends from February 2026, and it is not in the
-# store. Benchmark from that pull: EN GB campaigns with 100+ new members,
-# February to October 2026. Far lower than the lifetime figures above (net
-# median 578 against 1,692) because it is a different basis: the two are
-# NEVER mixed, and the RF#1 cell names the basis it uses.
-#
-# The pull runs on the Mac Mini as a one-off launchd job with
-#   claude -p ... --allowedTools "mcp__claude_ai_CitizenGO_Looker__*"
-# because the Looker connector lives in the Mini's logged-in Claude session:
-# over plain SSH, claude reports "Not logged in". Refresh this block from
-# such a pull, never from the store.
-SERIES_BENCHMARK = {
-    "pulled": "2026-10-12", "window": "February to October 2026",
-    "net": {50: 578, 75: 1534, 90: 3304, "n": 36},
-    "money": {25: 522, 50: 948, 75: 1701, 90: 2319, "n": 36},
-}
+# The email-series benchmark (SERIES_BENCHMARK, a Bluebook pull of 12
+# October 2026) is gone with campaign-brief-filler 0.1.2: RF#1 is scored on
+# all-source audience additions and email-attributed EUR against the topic
+# cohort, and email-series figures are a note in the comment, never scored.
 
 PCT_NAME = {25: "p25", 50: "the median", 75: "p75", 90: "p90"}
 
@@ -796,13 +724,18 @@ def rf1_band(value, bench, steps):
     return score, "{0} is {1} = {2}".format(fmt(int(value)), where, score)
 
 
-AUDIENCE_STEPS = [(50, 2), (75, 3), (90, 4)]
+# Audience shares money's ladder (Christopher, 19 October 2026, "option
+# 1"): a median campaign scores 3, so 2,500 audience additions on EN GB
+# (about P65) is a band 3 campaign. Previously P50 to P75 was band 2.
+AUDIENCE_STEPS = [(25, 2), (50, 3), (75, 4), (90, 5)]
 MONEY_STEPS = [(25, 2), (50, 3), (75, 4), (90, 5)]
 
 
-def rf1_comparables(conn, areas, today=None):
-    """The nearest comparables: same area, >= 3,000 signatures, launched in
-    the last 24 months, newest first. Money is the Looker row joined on the
+def rf1_comparables(conn, areas, today=None, scope="sub-topic",
+                    limit=MAX_COMPARABLES):
+    """The nearest comparables: same area (same topic when scope is
+    "topic"), >= 3,000 signatures, launched in the last 24 months, newest
+    first. Money is the Looker row joined on the
     petition id (one-time + first monthly), and only where it started
     before MONEY_COMPLETE_BEFORE; otherwise None, never zero.
     """
@@ -819,18 +752,22 @@ def rf1_comparables(conn, areas, today=None):
     money = {}
     try:
         for r in conn.execute(
-                "SELECT area_source, otd_eur, md_eur, start_date FROM "
+                "SELECT area_source, otd_eur, md_eur, start_date, bound FROM "
                 "looker_campaigns WHERE list_name = 'EN_GB' AND signatures "
                 ">= ?", (MIN_LOOKER_SIGNATURES,)):
             m = re.search(r"petition-id join \((\d+)\)", r[0] or "")
-            if m and (r[3] or "") < MONEY_COMPLETE_BEFORE:
+            if m and ((r[3] or "") < MONEY_COMPLETE_BEFORE
+                      or r[4] == LIVE_MONEY_BOUND):
                 money[int(m.group(1))] = (money.get(int(m.group(1)), 0)
                                           + (r[1] or 0) + (r[2] or 0))
     except Exception:
         pass
     out = []
+    topics = _topics(areas)
     for r in rows:
-        if not any(a in areas for a in json.loads(r["areas"] or "[]")):
+        r_areas = json.loads(r["areas"] or "[]")
+        if not (any(a in areas for a in r_areas) if scope != "topic"
+                else topics & _topics(r_areas)):
             continue
         out.append({"id": r["petition_id"], "name": r["name"],
                     "launch": r["launch_date"],
@@ -838,112 +775,239 @@ def rf1_comparables(conn, areas, today=None):
                     "new": r["new_members"] or 0,
                     "reactivated": r["reactivated"] or 0,
                     "money": money.get(r["petition_id"])})
-        if len(out) == MAX_COMPARABLES:
+        if len(out) == limit:
             break
     return out
 
 
+THIN_BANDS = 10
+
+
+def _cohort_text(c, n):
+    """'5 on the sub-topic' / 'topic: 7 (sub-topic had 3)' / 'thin'.
+    Under THIN_BANDS values the bands are scored but called thin."""
+    thin = (", thin bands (under {0})".format(THIN_BANDS)
+            if n < THIN_BANDS else "")
+    if c.get("scope") == "sub-topic":
+        return "{0} campaigns on the sub-topic{1}".format(n, thin)
+    if c.get("scope") == "topic":
+        return ("{0} campaigns on the whole topic (sub-topic had {1}, under "
+                "{2}){3}".format(n, c["sub"], MIN_COHORT, thin))
+    if c.get("scope") == "list":
+        return "{0} campaigns{1}".format(n, thin)
+    return ("unavailable: thin cohort (sub-topic {0}, topic {1}, under "
+            "{2})".format(c.get("sub", 0), c.get("topic", 0), MIN_COHORT))
+
+
+# Data older than this is stale (the same 35 days as the monthly EOS check in
+# main()): campaigns launched since the last log are missing from the cohort.
+STALE_DAYS = 35
+
+
+def _freshness(conn, today):
+    """(last logged ISO date, days old, that row's source) for
+    campaign_performance, or (None, None, None) when nothing is logged."""
+    try:
+        row = conn.execute(
+            "SELECT logged_at, source FROM campaign_performance "
+            "ORDER BY logged_at DESC LIMIT 1").fetchone()
+    except Exception:
+        return None, None, None
+    if not row or not row[0]:
+        return None, None, None
+    logged = datetime.date.fromisoformat(row[0][:10])
+    return logged.isoformat(), (today - logged).days, row[1]
+
+
+def rf1_figures(conn, areas, today=None):
+    """Everything RF#1 states, computed ONCE so the RF#1 comment and the
+    numerical expectation table quote the same cohort and the same figures
+    (sample brief review, 19 October 2026: they had disagreed).
+
+    Expected figures are the cohort's medians. Audience and money have
+    different windows, and both are returned so neither is mislabelled:
+    audience is the BENCHMARK_MONTHS to today, money the BENCHMARK_MONTHS
+    to MONEY_COMPLETE_BEFORE, when donation attribution stops."""
+    today = today or datetime.date.today()
+    bench = rf1_benchmark(conn, today, areas)
+    nb, mb_ = bench["net"], bench["money"]
+    scope = bench["cohort"]["net"]["scope"]
+    cohort = rf1_comparables(conn, areas, today, scope or "sub-topic",
+                             limit=None) if nb else []
+
+    def dist(key):
+        vals = [c[key] for c in cohort]
+        if not vals:
+            return None
+        out = {p: _quartile(vals, p) for p in (25, 50, 75)}
+        out["n"] = len(vals)
+        return out
+
+    logged, age, source = _freshness(conn, today)
+    return {
+        "bench": bench, "scope": scope,
+        "comps": (cohort[:MAX_COMPARABLES] if cohort else
+                  rf1_comparables(conn, areas, today, scope or "sub-topic")),
+        "signatures": dist("signatures"), "new": dist("new"),
+        "reactivated": dist("reactivated"),
+        "audience": nb.get("median") if nb else None,
+        "eur": mb_.get("median") if mb_ else None,
+        "audience_window": (_months_back(today, BENCHMARK_MONTHS),
+                            today.isoformat()),
+        "money_window": money_window(conn, today),
+        "money_live": _live_money(conn),
+        "logged": logged, "age": age, "live": source == LIVE_SOURCE,
+    }
+
+
+def money_basis_text(fig):
+    """Where the € cohort's figures come from, and why its window is what
+    it is."""
+    if fig.get("money_live"):
+        return ("\u20ac comes from the hand export for campaigns started "
+                "before {0} and from live Bluebook 3.0 for campaigns launched "
+                "from {1}; campaigns started between the two have no "
+                "complete donation record.".format(MONEY_COMPLETE_BEFORE,
+                                                   BLUEBOOK3_START))
+    return ("The \u20ac window ends earlier because donation attribution "
+            "in the hand export is incomplete from {0}: later campaigns "
+            "count for audience but not for \u20ac.".format(
+                MONEY_COMPLETE_BEFORE))
+
+
+def windows_text(fig):
+    """The two cohort windows, each with its own dates."""
+    coh = fig["bench"]["cohort"]
+    nb, mb_ = fig["bench"]["net"], fig["bench"]["money"]
+    if fig.get("money_live"):
+        return ("Benchmark cohort (EN GB, signatures >= {0}): audience from "
+                "campaigns launched {1} to {2}, {3}; \u20ac from campaigns "
+                "started {4} to {5}, {6}. {7}".format(
+                    "{:,}".format(MIN_LOOKER_SIGNATURES),
+                    fig["audience_window"][0], fig["audience_window"][1],
+                    _cohort_text(coh["net"], nb.get("n", 0)),
+                    fig["money_window"][0], fig["money_window"][1],
+                    _cohort_text(coh["money"], mb_.get("n", 0)),
+                    money_basis_text(fig)))
+    return ("Benchmark cohort (EN GB, signatures >= {0}): audience from "
+            "campaigns launched {1} to {2}, {3}; € from campaigns "
+            "started {4} to {5}, {6}. The € window ends earlier because "
+            "donation attribution is incomplete from {7}: later campaigns "
+            "count for audience but not for €.".format(
+                "{:,}".format(MIN_LOOKER_SIGNATURES),
+                fig["audience_window"][0], fig["audience_window"][1],
+                _cohort_text(coh["net"], nb.get("n", 0)),
+                fig["money_window"][0], fig["money_window"][1],
+                _cohort_text(coh["money"], mb_.get("n", 0)),
+                MONEY_COMPLETE_BEFORE))
+
+
+def freshness_text(fig):
+    """Where the campaign results came from and when, and what staleness
+    does. Live figures (tools/looker_live.py) say so; a live pull that
+    failed in this run says why the stored figures were used."""
+    failed = ""
+    if LIVE_STATUS and not LIVE_STATUS.get("ok"):
+        failed = (" The live Looker pull failed in this run ({0}), so the "
+                  "stored figures are used.".format(LIVE_STATUS.get("why")))
+    if fig["logged"] and fig.get("live") and fig["age"] <= 1:
+        return ("Data freshness: live from Looker (Petitions Signatures "
+                "3.0, lifetime, all sources), pulled {0}.".format(
+                    fig["logged"]))
+    if not fig["logged"]:
+        return ("Data freshness: campaign results carry no logged date, so "
+                "the audience cohort cannot be dated. Treat it as "
+                "unverified.")
+    text = ("Data freshness: campaign results last logged {0} ({1} days "
+            "before this brief).{2}".format(fig["logged"], fig["age"],
+                                          failed))
+    if fig["age"] > STALE_DAYS:
+        text += (" STALE: campaigns launched since {0} are missing and "
+                 "campaigns still running then are understated, so the "
+                 "audience cohort and its bands lag the list. Refresh the "
+                 "results before relying on RF#1.".format(fig["logged"]))
+    return text
+
+
 def rf1_comment(conn, areas, purpose="Acquisition", today=None,
-                series=None):
-    """(comment, Plan score or None) for RF#1, as Christopher lays it out.
+                series=None, fig=None):
+    """(comment, suggested score or None) for RF#1.
 
-    Lines, in order: expected figures; definitions; why these numbers (the
-    comparables); the EN GB benchmark; the score arithmetic; channels; and
-    an asterisk note when the ask type is new to the list (fewer than three
-    comparables).
+    campaign-brief-filler 0.1.2 (19 October 2026). The scored audience is
+    additions BEFORE unsubscribes (new + reactivated, lifetime, all
+    sources): no all-source unsubscribe figure exists, so subtracting the
+    email series' unsubscribes would mix bases. Money is one-time + first
+    monthly, email attributed. Both are scored against the subject's own
+    topic cohort (rf1_benchmark), and the expected figures are that
+    cohort's medians, never a selection.
 
-    Two bases, never mixed. Without `series` the cell is on the LIFETIME
-    basis: the store's comparables (campaign_performance petition totals)
-    against the store's lifetime benchmark. With `series` -- expected
-    email-series figures {new, reactivated, unsubscribes, eur} from a
-    Bluebook pull on the Mini -- audience and money are scored against
-    SERIES_BENCHMARK, and signatures stay labelled as lifetime petition
-    totals.
+    Lines, in order: expected figures; definitions; basis and its limits;
+    the cohort and its two date windows; data freshness; why these numbers
+    (the newest comparables); the EN GB benchmark; the score arithmetic;
+    channels; an email-series note when `series` -- {new, reactivated,
+    unsubscribes, eur} from a Bluebook pull -- is given (reported, never
+    scored); and an asterisk note when the cohort is too thin to give
+    expected figures.
     """
     fmt = "{:,}".format
-    comps = rf1_comparables(conn, areas, today)
-    bench = rf1_benchmark(conn, today)
-    clear = len(comps) >= MIN_COMPARABLES
+    fig = fig or rf1_figures(conn, areas, today)
+    nb, mb_ = fig["bench"]["net"], fig["bench"]["money"]
+    comps = fig["comps"]
+    clear = bool(nb)
 
-    def med(key):
-        vals = [c[key] for c in comps if c[key] is not None]
-        return _quartile(vals, 50) if clear and len(vals) >= MIN_COMPARABLES \
-            else None
+    def median(key):
+        return fig[key][50] if fig[key] else None
 
-    sig, new, rea, eur = (med("signatures"), med("new"), med("reactivated"),
-                          med("money"))
-    unsub = None
-    if series:
-        new, rea = series.get("new"), series.get("reactivated")
-        unsub, eur = series.get("unsubscribes"), series.get("eur")
-    net = (new + rea - (unsub or 0)
-           if new is not None and rea is not None else None)
+    sig, new, rea = median("signatures"), median("new"), median("reactivated")
+    audience, eur = fig["audience"], fig["eur"]
     ask = "[CAMPAIGNER]"
     lines = [
         "Expected by the end of the classical series{0}: {1} signatures | "
-        "{2} new members | {3} reactivated | {4} | "
-        "{5} | {6} raised".format(
+        "{2} new members | {3} reactivated | {4} audience additions before "
+        "unsubscribes | {5} raised (email attributed). Suggested: the "
+        "cohort medians.".format(
             "" if clear else "*",
             fmt(sig) if sig is not None else ask,
             fmt(new) if new is not None else ask,
             fmt(rea) if rea is not None else ask,
-            "{0} unsubscribes".format(fmt(unsub)) if unsub is not None
-            else "unsubscribes NOT HELD",
-            fmt(net) + " net audience" + (
-                "" if unsub is not None else " (before unsubscribes)")
-            if net is not None else ask + " net audience",
-            "\u20ac" + fmt(int(eur)) if eur is not None else ask + " \u20ac"),
-        "Net audience = new members + reactivated - unsubscribes. \u20ac "
-        "raised = one-time + first monthly donations.",
-        ("Basis: email series (Bluebook, EN GB sends from February 2026) for "
-         "audience and \u20ac; signatures are lifetime petition totals."
-         if series else
-         "Basis: lifetime petition totals (the store), not the email-series "
-         "basis RF#1 is defined on; the two are never mixed. Unsubscribes "
-         "and series figures come from Bluebook via the Looker connector "
-         "on the Mac Mini."),
+            fmt(audience) if audience is not None else ask,
+            "€" + fmt(int(eur)) if eur is not None else ask + " €"),
+        EUR_AUDIENCE_DEFINITIONS,
+        "Basis: lifetime totals as a proxy for the classical series. Plan "
+        "and Evaluate use matching definitions and eligibility, but source "
+        "coverage still limits the comparison: audience is before "
+        "unsubscribes, € is email attributed, and older (Bluebook 2.0) "
+        "revenue is not verified as equivalent.",
+        windows_text(fig),
+        freshness_text(fig),
     ]
-    # Unsubscribes are NOT HELD in the store. The live Bluebook figure (the
-    # bluebook_emails_3_0 `unsubscribed` measure) comes from the Looker
-    # connector on the Mac Mini, which this public, keyless generator cannot
-    # call: the campaigner (or a Mini session) fills it in.
     if comps:
-        lines.append("Why these numbers (nearest comparables, same topic, "
-                     "last {0} months, median of {1}):".format(
-                         BENCHMARK_MONTHS, len(comps)))
+        lines.append("Why these numbers (cohort medians; newest {0} "
+                     "comparables named):".format(len(comps)))
         for c in comps:
             when = (datetime.date.fromisoformat(c["launch"][:10])
                     .strftime("%B %Y") if c["launch"] else "date unknown")
             lines.append("{0} ({1}, {2}): {3} signatures | {4} new | {5} "
-                         "reactivated | net {6} | {7}".format(
+                         "reactivated | audience {6} | {7}".format(
                              c["name"], c["id"], when, fmt(c["signatures"]),
                              fmt(c["new"]), fmt(c["reactivated"]),
                              fmt(c["new"] + c["reactivated"]),
-                             "\u20ac" + fmt(int(c["money"]))
-                             if c["money"] is not None else "\u20ac n/a"))
+                             "€" + fmt(int(c["money"]))
+                             if c["money"] is not None else "€ n/a"))
     else:
         lines.append("Why these numbers: no comparable EN GB campaign on this "
-                     "topic in the last {0} months.".format(BENCHMARK_MONTHS))
-    if series:
-        nb, mb_ = SERIES_BENCHMARK["net"], SERIES_BENCHMARK["money"]
-        label = ("EN GB benchmark (email series, 100+ new members, {0}, "
-                 "pulled {1})".format(SERIES_BENCHMARK["window"],
-                                      SERIES_BENCHMARK["pulled"]))
-    else:
-        nb, mb_ = bench["net"], bench["money"]
-        label = ("EN GB benchmark (lifetime, signatures >= {0}, last {1} "
-                 "months)".format(fmt(MIN_LOOKER_SIGNATURES),
-                                  BENCHMARK_MONTHS))
+                     "topic launched {0} to {1}.".format(
+                         *fig["audience_window"]))
     lines.append(
-        "{0}: net audience {1}; \u20ac raised {2}".format(
-            label,
-            "median {0} | p75 {1} | p90 {2} (n={3})".format(
-                fmt(nb[50]), fmt(nb[75]), fmt(nb[90]), nb["n"])
+        "EN GB benchmark (windows as above): audience {0}; € raised "
+        "{1}".format(
+            "p25 {0} | median {1} | p75 {2} | p90 {3} (n={4})".format(
+                fmt(nb[25]), fmt(nb[50]), fmt(nb[75]), fmt(nb[90]), nb["n"])
             if nb else "NOT HELD",
             "p25 {0} | median {1} | p75 {2} | p90 {3} (n={4})".format(
                 *[fmt(int(mb_[p])) for p in (25, 50, 75, 90)], mb_["n"])
             if mb_ else "NOT HELD"))
-    a, a_why = rf1_band(net, nb, AUDIENCE_STEPS)
+    a, a_why = rf1_band(audience, nb, AUDIENCE_STEPS)
     b, b_why = rf1_band(eur, mb_, MONEY_STEPS)
     wa, wb = RF1_WEIGHTS.get(purpose, RF1_WEIGHTS_OTHER)
     score = None
@@ -954,19 +1018,120 @@ def rf1_comment(conn, areas, purpose="Acquisition", today=None,
                      "{4}% x {5} = {6:g}, rounded to {7}".format(
                          a_why, b_why, wa, a, wb, b, raw, score))
     else:
-        lines.append("Score: audience {0} | money {1} | RF#1 = {2}% x "
-                     "audience + {3}% x money, rounded ({4})".format(
-                         a_why or "[CAMPAIGNER: expected net audience]",
-                         b_why or "[CAMPAIGNER: expected \u20ac]", wa, wb,
-                         purpose or "Main Purpose"))
+        missing = [name for name, band in (("audience", nb), ("€", mb_))
+                   if not band]
+        lines.append("Score: unavailable{0}. RF#1 = {1}% x audience + {2}% x "
+                     "money, rounded ({3})".format(
+                         ": thin cohort for " + " and ".join(missing)
+                         if missing else "",
+                         wa, wb, purpose or "Main Purpose"))
     lines.append("Channels: the EN GB classical email series; TIM sends to "
                  "the related petitions' inactive signers; organic social. "
                  "[CAMPAIGNER: add paid or partner channels]")
+    if series:
+        s_net = ((series.get("new") or 0) + (series.get("reactivated") or 0)
+                 - (series.get("unsubscribes") or 0))
+        lines.append("Email-series note (Bluebook, not scored): {0} new | {1} "
+                     "reactivated | {2} unsubscribes | net {3} | €{4}"
+                     .format(*[fmt(int(series.get(k) or 0)) for k in
+                               ("new", "reactivated", "unsubscribes")],
+                             fmt(s_net), fmt(int(series.get("eur") or 0))))
     if not clear:
-        lines.append("* New ask type for EN GB: fewer than {0} comparable "
-                     "campaigns, so the expected figures are the campaigner's "
-                     "call against the benchmark.".format(MIN_COMPARABLES))
+        lines.append("* Thin cohort for EN GB: fewer than {0} comparable "
+                     "campaigns on the sub-topic or the topic, so the "
+                     "expected figures are the campaigner's call."
+                     .format(MIN_COHORT))
     return "\n".join(lines), score
+
+
+EUR_AUDIENCE_DEFINITIONS = (
+    "Audience additions = new members + reactivated, all sources, lifetime, "
+    "before unsubscribes (no all-source unsubscribe figure exists; "
+    "email-series unsubscribes are reported, not scored). € raised = "
+    "one-time + first monthly donations, email attributed.")
+
+
+def rf1_expectation(conn, areas, today=None, fig=None):
+    """[(metric, expected, basis)] for the RF#1 numerical expectation table.
+
+    Antonio, #campaigns 2026-08-19: RF#1 records what the campaign is
+    EXPECTED to achieve numerically, so Evaluate compares a number with a
+    number. Since the sample brief review (19 October 2026) the table is
+    built from the SAME cohort as the RF#1 comment (rf1_figures): the
+    expected cell is the cohort median, labelled suggested, and the basis
+    is that cohort's distribution with its n and date window. One revenue
+    definition throughout: one-time + first monthly, email attributed.
+    A cohort too thin to give a figure leaves the cell to the campaigner.
+    """
+    fmt = "{:,}".format
+    fig = fig or rf1_figures(conn, areas, today)
+    nb, mb_ = fig["bench"]["net"], fig["bench"]["money"]
+    coh = fig["bench"]["cohort"]
+    ask = "[CAMPAIGNER]"
+    a0, a1 = fig["audience_window"]
+    m0, m1 = fig["money_window"]
+    where = ("RF#1 cohort: EN GB campaigns of {0}+ signatures launched {1} "
+             "to {2}, {3}.".format(fmt(MIN_LOOKER_SIGNATURES), a0, a1,
+                                   _cohort_text(coh["net"], nb.get("n", 0))))
+    thin = ("No usable RF#1 cohort (fewer than {0} campaigns on the "
+            "sub-topic or the topic launched {1} to {2}): write your own "
+            "expectation.".format(MIN_COHORT, a0, a1))
+
+    def row(metric, key, note=""):
+        d = fig[key]
+        if not d:
+            return (metric, ask, thin + note)
+        return (metric, fmt(int(d[50])),
+                "median {0} (p25 {1}, p75 {2}, n={3}). {4}{5}".format(
+                    fmt(int(d[50])), fmt(int(d[25])), fmt(int(d[75])),
+                    d["n"], where, note))
+
+    fresh = " " + freshness_text(fig)
+    if nb:
+        audience = ("Lifetime, all sources, before unsubscribes (never "
+                    "subtracted): p25 {0}, median {1}, p75 {2}, p90 {3} "
+                    "(n={4}). This is the figure RF#1 is scored on. {5}"
+                    .format(fmt(nb[25]), fmt(nb[50]), fmt(nb[75]),
+                            fmt(nb[90]), nb["n"], where))
+    else:
+        audience = thin
+    if mb_:
+        money = ("One-time + first monthly donations, email attributed "
+                 "(Looker): p25 {0}, median {1}, p75 {2}, p90 {3} "
+                 "(n={4}), campaigns started {5} to {6}, {7}. {8}".format(
+                     *[fmt(int(mb_[p])) for p in (25, 50, 75, 90)],
+                     mb_["n"], m0, m1,
+                     _cohort_text(coh["money"], mb_["n"]),
+                     money_basis_text(fig)))
+    else:
+        money = ("NOT HELD: no usable € cohort among EN GB campaigns "
+                 "started {0} to {1} (one-time + first monthly, email "
+                 "attributed). Donation attribution is incomplete from {2}, "
+                 "so later campaigns cannot supply €. Estimate it."
+                 .format(m0, m1, MONEY_COMPLETE_BEFORE))
+    return [
+        row("Expected signatures", "signatures", fresh),
+        row("Expected new members", "new"),
+        row("Expected reactivated members", "reactivated"),
+        # Unsubscribes are not in the store. The live Bluebook figure
+        # (bluebook_emails_3_0's `unsubscribed` measure, email-series
+        # basis, EN_GB sends from February 2026 only) comes from the
+        # Looker connector on the Mac Mini: a one-off launchd job runs
+        # claude -p with --allowedTools "mcp__claude_ai_CitizenGO_Looker__*",
+        # since over plain SSH claude reports "Not logged in". That basis
+        # is not this block's lifetime basis; never mix the two.
+        ("Expected unsubscribes", ask,
+         "NOT HELD: unsubscribes are not in the store. The live figure is in "
+         "Bluebook (email-series basis, via the Looker connector on the Mac "
+         "Mini); otherwise estimate them from the planned email sends. "
+         "Reported alongside the audience, never subtracted."),
+        ("Expected audience additions",
+         fmt(int(fig["audience"])) if fig["audience"] is not None else ask,
+         audience),
+        ("Expected EUR raised",
+         "€" + fmt(int(fig["eur"])) if fig["eur"] is not None else ask,
+         money),
+    ]
 
 
 NATION_TOKENS = {"European Union": (" eu ", "european union", "brussels",
@@ -976,7 +1141,13 @@ NATION_TOKENS = {"European Union": (" eu ", "european union", "brussels",
                  "Wales": ("wales", "welsh", "senedd")}
 
 
-def tim_candidates(conn, subject):
+# TIM petitions launched 9 to 24 months ago (campaign-brief-filler 0.1.2:
+# the official window is 12 to 24; 9 is the agreed setting). Newer signers
+# are not inactive yet; older ones have gone cold.
+TIM_MIN_MONTHS, TIM_MAX_MONTHS = 9, 24
+
+
+def tim_candidates(conn, subject, today=None):
     """Past petitions the TIM row may cite, from the logged campaign record.
 
     The model picks the most issue-relevant three; this is the WHITELIST it
@@ -987,11 +1158,14 @@ def tim_candidates(conn, subject):
     [6] - geography made it the exact match, and areas alone would have
     missed it.
     """
+    today = today or datetime.date.today()
     try:
         rows = conn.execute(
             "SELECT petition_id, name, signatures, new_members, areas "
             "FROM campaign_performance WHERE petition_id IS NOT NULL "
-            "AND name IS NOT NULL").fetchall()
+            "AND name IS NOT NULL AND launch_date >= ? AND launch_date < ?",
+            (_months_back(today, TIM_MAX_MONTHS),
+             _months_back(today, TIM_MIN_MONTHS))).fetchall()
     except Exception:
         return []
     tokens = NATION_TOKENS.get(subject.get("nation") or "", ())
@@ -1080,11 +1254,16 @@ def addressed_to(subject):
     return "[CAMPAIGNER: decision-maker]"
 
 
+URGENT_DAYS = 10
+
+
 def urgency_of(subject, today):
     d = subject.get("deadline")
     if d and d.count("-") == 2:
         days = (datetime.date.fromisoformat(d) - today).days
-        if days <= 30:
+        # Urgent only inside URGENT_DAYS (campaign-brief-filler 0.1.2); a
+        # later date can still need action now, which the urgency field says.
+        if 0 <= days <= URGENT_DAYS:
             return "Urgent Campaign ({0} days to {1})".format(days, d)
     return "Non-Urgent Campaign (by default)"
 
@@ -1261,11 +1440,13 @@ def render_markdown(subject, fields, rf4_hints, expectation, fca,
     if fields.get("campaign_name") and fields["campaign_name"] != subject["title"]:
         lines.append("Subject: {0}".format(subject["title"]))
         lines.append("")
-    lines.append("> Generated by parl-monitor on {0}. Facts come from the store; "
+    lines.append("> Generated by parl-monitor ({1} rules) on {0}. Facts come "
+                 "from the store; "
                  "narrative fields are drafts for the campaigner to own; RF4 "
-                 "scores are the campaigner's, except RF#1's Plan score where "
-                 "the numbers give one. This file is never regenerated "
-                 "once written (edit freely); `--force` rebuilds it.".format(today))
+                 "scores are suggestions (unapproved) and the campaigner "
+                 "decides the final ones. This file is never regenerated "
+                 "once written (edit freely); `--force` rebuilds it.".format(
+                     today, RULES_VERSION))
     lines.append("")
     if fields.get("narrative_pending"):
         lines.append("> **" + NARRATIVE_PENDING_NOTE + "**")
@@ -1322,13 +1503,10 @@ def render_markdown(subject, fields, rf4_hints, expectation, fca,
     # is its own block rather than a table row that would flatten them.
     lines.append("## Red Fox Four")
     lines.append("")
-    scores = rf4_scores or {}
     for (code, q), hint in zip(RF4, rf4_hints):
-        plan = scores.get(code)
+        # One label per row (sample brief review, 19 October 2026): the
+        # comment opens with suggested_label, which carries the row's range.
         lines.append("### {0} {1}".format(code, q))
-        lines.append("")
-        lines.append("Plan score (-10..+10): {0}".format(
-            plan if plan is not None else "[CAMPAIGNER]"))
         lines.append("")
         lines.append(str(hint).replace("\n", "  \n"))
         lines.append("")
@@ -1336,15 +1514,16 @@ def render_markdown(subject, fields, rf4_hints, expectation, fca,
     lines.append("")
     lines.append("## RF#1 numerical expectation")
     lines.append("")
-    lines.append("Expected is BLANK on purpose: the baseline is evidence, the")
-    lines.append("expectation is the campaigner's. Fill it at Planning so")
-    lines.append("Evaluate compares a number with a number.")
+    lines.append("Expected (Plan) is suggested: the RF#1 cohort's medians, the")
+    lines.append("same figures as the RF#1 comment. The campaigner confirms or")
+    lines.append("changes them at Planning so Evaluate compares a number with a")
+    lines.append("number.")
     lines.append("")
     lines.append("| Metric | Expected (Plan) | Actual (Evaluate) | Delta | "
                  "Baseline (evidence) |")
     lines.append("|---|---|---|---|---|")
-    for metric, basis in expectation:
-        lines.append("| {0} | | | | {1} |".format(metric, basis))
+    for metric, expected, basis in expectation:
+        lines.append("| {0} | {1} | | | {2} |".format(metric, expected, basis))
     lines.append("")
     lines.append("## Timeline of major actions")
     lines.append("")
@@ -1367,7 +1546,7 @@ def render_markdown(subject, fields, rf4_hints, expectation, fca,
     lines.append("Political impact; signatures and delivery; funds raised/spent; "
                  "was it a good decision; practices to repeat; improvement areas. "
                  "For tracked divisions the Evaluate 5CA can be generated with "
-                 "tools/ca_campaign.py.")
+                 "tools/cgo_campaign.py.")
     lines.append("")
     return "\n".join(lines)
 
@@ -1407,9 +1586,9 @@ def write_csv(path, subject, fields, rf4_hints, expectation, timeline,
         w.writerow(["PLAN STAGE", "", "", "", "EVALUATE STAGE", "", ""])
         w.writerow(["#", "Question", "Scoring \n(-10 to +10)", "Comments",
                     "Scoring\n(-10 to +10)", "Delta", "Comments"])
-        # Plan scores the tool can compute (RF#1, from the expected figures
-        # and the benchmark: Christopher scores every RF4 question at Plan,
-        # 12 October 2026). The rest stay the campaigner's.
+        # Suggested Plan scores (campaign-brief-filler 0.1.2): RF#1 from the
+        # arithmetic, the others from each drafted comment's Score: line.
+        # A row with none stays blank; a human decides every final score.
         scores = rf4_scores or {}
         for (code, q), hint in zip(RF4, rf4_hints):
             plan = scores.get(code)
@@ -1424,8 +1603,8 @@ def write_csv(path, subject, fields, rf4_hints, expectation, timeline,
         w.writerow(["RF#1 NUMERICAL EXPECTATION"])
         w.writerow(["Metric", "", "Expected (Plan)", "Baseline (evidence)",
                     "Actual (Evaluate)", "Delta", "Comments"])
-        for metric, basis in expectation:
-            w.writerow([metric, "", "", basis, "", "", ""])
+        for metric, expected, basis in expectation:
+            w.writerow([metric, "", expected, basis, "", "", ""])
         w.writerow(["TIMELINE OF MAJOR ACTIONS"])
         w.writerow(["Date", "Action", "Comment"])
         for row in timeline:
@@ -1541,7 +1720,7 @@ def write_5ca_csv(path, conn, subject, cfg):
     return True
 
 
-def uk_facts(conn, s, source_text=None):
+def uk_facts(conn, s, source_text=None, today=None):
     """The facts a Westminster brief's narrative is drafted FROM.
 
     One function for the paid draft and the session judge's queue
@@ -1551,7 +1730,7 @@ def uk_facts(conn, s, source_text=None):
     facts = {"background": bg, "url": s["url"], "deadline": s.get("deadline"),
              "stage": s.get("stage"), "house": s.get("house"),
              "activity_6mo": activity,
-             "tim_candidates": tim_candidates(conn, s)}
+             "tim_candidates": tim_candidates(conn, s, today)}
     if source_text:
         # The source's own Background section joins the deterministic
         # line VERBATIM: the standing facts live there -- prior petition
@@ -1582,6 +1761,144 @@ def narrative_payload(subject, facts):
     }
 
 
+SCORE_LINE = re.compile(r"^Score:\s*(-?\d+)\b", re.M)
+
+
+def suggested_scores(hints, rf1_score=None):
+    """{code: whole-number suggested score} for the RF4 rows.
+
+    RF#1's comes from the arithmetic; the others from the LAST "Score: N"
+    line of the drafted comment, clamped to the template's -10..+10 (RF#1
+    and RF#2/RF#3 are never negative). A row with no score line has none."""
+    out = {"RF#1": rf1_score} if rf1_score is not None else {}
+    for (code, _), hint in list(zip(RF4, hints))[1:]:
+        found = SCORE_LINE.findall(str(hint))
+        if found:
+            low = -10 if code == "RF#4/2" else 0
+            out[code] = max(low, min(10, int(found[-1])))
+    return out
+
+
+def score_range(code):
+    """RF#4/2 runs -10 to +10; every other row is never negative."""
+    return "-10 to +10" if code == "RF#4/2" else "0 to 10"
+
+
+def suggested_label(score, code=None):
+    """The comment's opening line (campaign-brief-filler 0.1.2): a human
+    decides the final score, so every computed one says it is unapproved,
+    and with `code` it states the row's range."""
+    span = "; range {0}".format(score_range(code)) if code else ""
+    if score is None:
+        return "Suggested score: unavailable{0}.\n".format(
+            " (range {0})".format(score_range(code)) if code else "")
+    return "Suggested score {0} (unapproved{1}).\n".format(score, span)
+
+
+def rule_scores(subject, allies=None, opponents=None):
+    """{code: (score, reason)} for RF#2 to RF#4/2 from the scoring ladders
+    and the evidence the monitor holds (sample brief review, 19 October
+    2026: with paid AI off, four of the five rows had no suggestion).
+
+    Used only where the drafted comment has no "Score:" line; a drafted
+    score always wins. allies / opponents: the 5CA topic tally (++/+ and
+    -/--), None where no 5CA exists (devolved items)."""
+    out = {}
+    if allies:
+        out["RF#2"] = (2, "assumes the fight gives wider allies public "
+                          "backing: {0} parliamentarians are with us on this "
+                          "topic (5CA). That is a topic tally, not a "
+                          "committed alliance. Confirm named allies; a "
+                          "committed joint action or partner raises it."
+                          .format(allies))
+    else:
+        out["RF#2"] = (1, "the cause is defended, but the monitor holds no "
+                          "ally evidence for this subject. Confirm any "
+                          "allies.")
+    if opponents:
+        out["RF#3"] = (1, "assumes opposition is on record: {0} "
+                          "parliamentarians are against on this topic (5CA), "
+                          "a topic tally, not this subject's opponents. No "
+                          "committed action yet forces a response or a cost. "
+                          "Name the opponent.".format(opponents))
+    else:
+        out["RF#3"] = (0, "the monitor holds no opponent evidence for this "
+                          "subject, so no expected effect on one.")
+    if subject.get("kind") == "bill":
+        out["RF#4/1"] = (4, "assumes a win on this bill (passing or "
+                            "stopping it) is a narrow change in law, about 4 "
+                            "on the ladder. Being a bill does not prove it: "
+                            "confirm what winning changes (a broad precedent "
+                            "scores more, a minor amendment less).")
+    else:
+        out["RF#4/1"] = (3, "assumes a win here is a single government or "
+                            "committee decision, about 3 on the ladder. "
+                            "Confirm what winning changes.")
+    out["RF#4/2"] = (0, "assumes a loss leaves the status quo; the monitor "
+                        "holds no backlash evidence. Confirm the backlash "
+                        "check: negative only if our campaign could make "
+                        "things worse.")
+    return out
+
+
+def add_rule_scores(hints, defaults):
+    """Append a rule-default "Score:" line to each RF#2 to RF#4/2 hint that
+    has none, so suggested_scores picks it up and the reason is shown."""
+    out = list(hints)
+    for i, (code, _) in enumerate(RF4):
+        if i == 0 or i >= len(out) or code not in defaults:
+            continue
+        if SCORE_LINE.search(str(out[i])):
+            continue
+        score, why = defaults[code]
+        out[i] = "{0}\nScore: {1} (provisional rule default, no drafted " \
+                 "narrative yet): {2}".format(out[i], score, why)
+    return out
+
+
+def tim_default(candidates, today):
+    """The TIM field when no narrative picked the petitions: the three
+    whitelisted candidates with the most new members, or a dated absence
+    note. Never an invented id."""
+    start = _months_back(today, TIM_MAX_MONTHS)
+    end = _months_back(today, TIM_MIN_MONTHS)
+    if not candidates:
+        return ("None found: no EN GB petition on this topic launched {0} to "
+                "{1} (9 to 24 months ago) is logged. [CAMPAIGNER: add any "
+                "you know]".format(start, end))
+    picks = "; ".join("{0} {1}{2}".format(
+        c["id"], c["title"],
+        " ({0:,} signatures)".format(c["signatures"])
+        if c.get("signatures") else "") for c in candidates[:3])
+    return ("Suggested (same topic, launched {0} to {1}, most new members "
+            "first): {2}. [CAMPAIGNER: confirm]".format(start, end, picks))
+
+
+def build_timeline(s):
+    """The timeline rows (campaign-brief-filler 0.1.2): the trigger, then the
+    actions that make the campaign measurable at Evaluate. Future actions
+    are PLANNED, never done; a date the store does not hold is TBA."""
+    rows = []
+    if s.get("next_key_date"):
+        rows.append((s["next_key_date"],
+                     "Key parliamentary date" if s["kind"] == "bill"
+                     else "Deadline", s.get("stage") or s["kind"]))
+    deliver = (delivery_date(s["deadline"]) if s.get("deadline")
+               else "TBA")
+    rows += [
+        ("[CAMPAIGNER]", "Launch (planned)",
+         "WhatsApp share ask with tailored share text from launch"),
+        ("TBA", "Paid boost (planned, if any)",
+         "Links tagged with their own tracked paid source (UTM)"),
+        (deliver, "Delivery (planned)",
+         "Before the decision, to a named recipient, planned as the media "
+         "moment [CAMPAIGNER: recipient]"),
+        ("TBA", "Report-back (planned)",
+         "When the decision lands, whichever way it goes"),
+    ]
+    return rows
+
+
 def write_one(conn, s, cfg, today, api_key, source_text=None, rerender=False):
     """Write one subject's brief files and its brief_log row.
 
@@ -1591,7 +1908,7 @@ def write_one(conn, s, cfg, today, api_key, source_text=None, rerender=False):
     Returns (slug, drafted)."""
     from src import brief_narratives
     ensure_log(conn)
-    facts = uk_facts(conn, s, source_text)
+    facts = uk_facts(conn, s, source_text, today)
     # PAID AI OFF (16 October 2026): the narrative the free session judge
     # drafted (tools/brief_narratives.py, jobs/brief-narratives.sh) is used
     # first, so a key never spends on a brief that already has one. A brief
@@ -1629,7 +1946,7 @@ def write_one(conn, s, cfg, today, api_key, source_text=None, rerender=False):
          (delivery_date(s["deadline"]) if s.get("deadline") else "[CAMPAIGNER]")),
         field("offline", "Ideas for eventual Offline Actions"),
         ("Petitions related TIM project (Targeting Inactive Members)",
-         drafted.get("tim") or "[CAMPAIGNER: related petitions for TIM]"),
+         drafted.get("tim") or tim_default(facts["tim_candidates"], today)),
     ]
     plan = [
         ("What is the language for this petition?", "English"),
@@ -1655,6 +1972,8 @@ def write_one(conn, s, cfg, today, api_key, source_text=None, rerender=False):
     fca_block = ""
     eu_rows = []
     rf4_ally_hint = "See the 5CA sheets for allies on this area."
+    allies = opponents = None
+    against_names = []
     if s.get("nation") == "European Union":
         # The EU 5CA exists since 2026-09-01 (make_eu_5ca: verdicts x
         # roll calls x groups over SIGNED divisions). An EU brief gets
@@ -1676,6 +1995,7 @@ def write_one(conn, s, cfg, today, api_key, source_text=None, rerender=False):
         area = s["areas"][0]
         house = "Lords" if (s.get("house") or "").lower() == "lords" else "Commons"
         tally, top_for, top_against, n = fca_tally(conn, area, cfg, house)
+        against_names = list(top_against or [])
         fca_block = (
             "Suggested gradient for **{0}** ({1}, {2} decision-makers): "
             "{3}\n\nMost aligned on this topic: {4}\n\nLeast aligned on "
@@ -1692,32 +2012,39 @@ def write_one(conn, s, cfg, today, api_key, source_text=None, rerender=False):
             "; ".join(top_for) or "none placed ++",
             "; ".join(top_against) or "none placed --",
             area, " --peers" if house == "Lords" else "")
+        allies = tally["++"] + tally["+"]
+        opponents = tally["-"] + tally["--"]
         rf4_ally_hint = ("5CA {0} topic stance: {1} with us (++/+), {2} "
                          "against (-/--). A topic gradient, not this "
                          "subject's backers: check who supports it."
                          .format(house, tally["++"] + tally["+"],
                                  tally["-"] + tally["--"]))
 
-    expectation = rf1_expectation(conn, s["areas"])
+    fig = rf1_figures(conn, s["areas"], today)
+    expectation = rf1_expectation(conn, s["areas"], today, fig)
     rf1_text, rf1_score = rf1_comment(conn, s["areas"], "Acquisition",
-                                      today)
+                                      today, fig=fig)
     # RF#4/1 and RF#4/2 carry the substance, never "See Good outcome."
     # (Christopher, 12 October 2026): drafted, or a marker saying what
-    # the cell needs.
+    # the cell needs. RF#2 and RF#3 are drafted too since 0.1.2, with the
+    # monitor's own evidence (the 5CA tally) kept beside the draft.
+    rf2_text = drafted.get("rf2")
     rf4_hints = [
         rf1_text,
-        rf4_ally_hint,
-        "Opponent organisations are not tracked by the monitor; campaigner's knowledge.",
+        rf4_ally_hint + ("\n" + rf2_text if rf2_text else ""),
+        # RF#3: the drafted comment when there is one; otherwise main's
+        # named public actors (rulebook section 33 bans "not tracked").
+        drafted.get("rf3") or rf3_hint(s, against_names),
         drafted.get("rf4_gain") or RF4_GAIN_NEEDED,
         drafted.get("rf4_cost") or RF4_COST_NEEDED,
     ]
+    rf4_hints = add_rule_scores(rf4_hints,
+                                rule_scores(s, allies, opponents))
+    rf4_scores = suggested_scores(rf4_hints, rf1_score)
+    rf4_hints = [suggested_label(rf4_scores.get(code), code) + hint
+                 for (code, _), hint in zip(RF4, rf4_hints)]
     rf4_hints = with_rules(rf4_hints)
-    timeline = []
-    if s.get("next_key_date"):
-        timeline.append((s["next_key_date"],
-                         "Key parliamentary date" if s["kind"] == "bill" else "Deadline",
-                         s.get("stage") or s["kind"]))
-    timeline.append(("[CAMPAIGNER]", "Launch", ""))
+    timeline = build_timeline(s)
 
     fields = {"general": general, "plan": plan, "prepare": prepare,
               "urgency": urgency_of(s, today),
@@ -1746,9 +2073,9 @@ def write_one(conn, s, cfg, today, api_key, source_text=None, rerender=False):
         handle.write(render_markdown(s, fields, rf4_hints, expectation,
                                      fca_block, timeline,
                                      today.isoformat(),
-                                     rf4_scores={"RF#1": rf1_score}))
+                                     rf4_scores=rf4_scores))
     write_csv(csv_path, s, fields, rf4_hints, expectation, timeline, today,
-              rf4_scores={"RF#1": rf1_score})
+              rf4_scores=rf4_scores)
     has_5ca = (write_eu_5ca_csv(fca_path, eu_rows)
                if s.get("nation") == "European Union"
                else False if s.get("nation")
@@ -1873,6 +2200,30 @@ def resolve_slug(wanted, subs, logged):
                   "so read one from brief_log or run --list.".format(wanted))
 
 
+def refresh_live(timeout=900):
+    """Run tools/looker_live.sh and record the outcome in LIVE_STATUS."""
+    global LIVE_STATUS
+    import subprocess
+    try:
+        done = subprocess.run(
+            [os.path.join(ROOT, "tools", "looker_live.sh")],
+            capture_output=True, text=True, timeout=timeout)
+        out = (done.stdout + done.stderr).strip()
+        rc = done.returncode
+    except (OSError, subprocess.TimeoutExpired) as exc:
+        out, rc = str(exc), -1
+    last = out.splitlines()[-1] if out else "no output"
+    for line in out.splitlines():
+        print("  " + line)
+    if rc == 0:
+        LIVE_STATUS = {"ok": True, "why": last}
+    else:
+        why = {3: "Looker unreachable: Claude Code is not available or not "
+                  "signed in here",
+               4: "the pull was refused: " + last}.get(rc, last)
+        LIVE_STATUS = {"ok": False, "why": why}
+
+
 def main():
     force = None
     if "--force" in sys.argv:
@@ -1944,6 +2295,11 @@ def main():
             print("briefs: nothing new")
         return 0
 
+    # Live figures first, whenever Looker is reachable (Christopher, 19
+    # October 2026). A failed pull stores nothing; the briefs then use the
+    # stored figures and say why. --no-live (or BRIEFS_LIVE=0) skips it.
+    if "--no-live" not in sys.argv and os.environ.get("BRIEFS_LIVE") != "0":
+        refresh_live()
     os.makedirs(BRIEFS_DIR, exist_ok=True)
     made = []
     for s in todo:

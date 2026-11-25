@@ -439,6 +439,7 @@ def gather(conn, markdown=None, area_labels=None, edition_date=None, site_dir=No
                 b["slug"] = "{0}-{1}".format(b["slug"], abs(b["id"] or 0))
     for b in out:
         attach(b, divisions, packs, briefs, preps, people)
+        b["changes"] = changes(b)
     return out, sis_rows
 
 
@@ -519,7 +520,8 @@ def attach(b, divisions, packs, briefs, preps, people):
                      "sp": ", ".join(member_link(s, people) for s in sponsors if s != lead),
                      "nsp": len([s for s in sponsors if s != lead]),
                      "sk": str(a.get("stage_id") or ""), "sg": "{0} {1}".format(a.get("house") or "", (a.get("stage") or "").lower()).strip(),
-                     "oc": label, "tl": a.get("tally") or "", "ok": cls, "nx": nxt, "nd": nd, "our": a.get("tier") is not None, "pos": pos})
+                     "oc": label, "tl": a.get("tally") or "", "ok": cls, "nx": nxt, "nd": nd, "our": a.get("tier") is not None, "pos": pos,
+                     "fs": (a.get("first_seen") or "")[:10], "ds": (a.get("decided_seen") or "")[:10]})
     b["arows"] = rows
 
 
@@ -543,6 +545,63 @@ def next_chance(b, pos, word, by_pos):
     p = later[0]
     s = by_pos.get(p)
     return pos_label(p, b["first"]), (s["sittings"] if s else [])
+
+
+SCORE = (("won", "Won", ("Agreed", "Agreed on division")),
+         ("lost", "Lost", ("Negatived", "Negatived on division")),
+         ("dropped", "Dropped", ("Withdrawn", "Not called", "Not moved", "Not selected")))
+
+
+def scoreboard(rows):
+    """C2: our amendments as won / lost / dropped / waiting, overall and per
+    stage. [(key, label, count)] plus {stage label: [(key, n)]}."""
+    ours = [r for r in rows if r["our"]]
+    kind = {oc: k for k, _l, ocs in SCORE for oc in ocs}
+    total = {"won": 0, "lost": 0, "dropped": 0, "waiting": 0}
+    for r in ours:
+        total[kind.get(r["oc"], "waiting")] += 1
+    labels = [(k, l) for k, l, _o in SCORE] + [("waiting", "Waiting")]
+    return [(k, l, total[k]) for k, l in labels]
+
+
+def changes(b, today=None):
+    """C7: what happened on the bill, newest first: [{d, k, t}] with d an ISO
+    day. Sittings, votes, debate packs, vote briefs, and our amendments as the
+    sweep first saw them tabled and decided (other amendments counted per day)."""
+    today = (today or datetime.date.today()).isoformat()
+    out = []
+    for s in b["stages"]:
+        desc = s["description"] or ""
+        if desc.lower() in PROCEDURAL:
+            continue
+        name = "{0} {1}".format(s["house"], desc.lower()) if s["house"] not in (None, "Unassigned") else desc
+        for d in s["sittings"]:
+            if str(d)[:10] <= today:
+                out.append({"d": str(d)[:10], "k": "Sitting", "t": name})
+    for v in b.get("votes") or []:
+        if v.get("date"):
+            out.append({"d": str(v["date"])[:10], "k": "Vote", "t": v["what"] + (
+                " · Ayes {0}, Noes {1}".format(v["ayes"], v["noes"]) if v.get("ayes") else ""), "u": v.get("url")})
+    for p in b.get("packs") or []:
+        out.append({"d": str(p["date"])[:10], "k": "Debate pack", "t": p["title"], "u": p["href"]})
+    for r in b.get("briefs") or []:
+        out.append({"d": str(r["date"])[:10], "k": "Vote brief", "t": r["title"], "u": r["href"]})
+    others = {}
+    for a in b.get("arows") or []:
+        if a.get("fs"):
+            if a["our"]:
+                out.append({"d": a["fs"], "k": "Tabled", "t": "{0} {1} ({2})".format(a["n"], a["h"], a["sg"]).strip()})
+            else:
+                others[a["fs"]] = others.get(a["fs"], 0) + 1
+        if a.get("ds") and a["our"]:
+            out.append({"d": a["ds"], "k": "Decided", "t": "{0} {1}: {2}{3}".format(
+                a["n"], a["h"], a["oc"].lower(), ", " + a["tl"] if a.get("tl") else "").strip()})
+    for d, n in others.items():
+        out.append({"d": d, "k": "Tabled", "t": "{0} other amendment{1} (not on our issues)".format(n, "" if n == 1 else "s")})
+    out = [c for c in out if c["d"] and c["d"] <= today]
+    order = {"Decided": 0, "Vote": 1, "Sitting": 2, "Tabled": 3, "Vote brief": 4, "Debate pack": 5}
+    out.sort(key=lambda c: (c["d"], -order.get(c["k"], 9)), reverse=True)
+    return out
 
 
 def amend_summary(rows):
@@ -632,6 +691,14 @@ CSS = """
 .bl-jr ul { margin:.35rem 0 0; padding-left:1rem; font-size:.84rem; display:grid; gap:.25rem; }
 .bl-jr a { color:#2F6FE0; text-decoration:none; }
 .bl-amt { margin-top:1.4rem; }
+.am-sc { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.5rem; margin:0 0 .7rem; max-width:34rem; }
+.am-sc div { background:#fff; border-radius:12px; box-shadow:0 1px 3px #2B2F3314; padding:.5rem .7rem; }
+.am-sc b { display:block; font:900 1.35rem/1.1 Roboto, sans-serif; }
+.am-sc span { font-size:.78rem; color:#5F6670; }
+.am-sc .won b { color:#1B7F3B; } .am-sc .lost b { color:#C5221F; } .am-sc .dropped b { color:#5F6670; } .am-sc .waiting b { color:#2F6FE0; }
+.bl-ch ul { list-style:none; margin:.4rem 0 0; padding:0; font-size:.88rem; }
+.bl-ch li { padding:.3rem 0; border-bottom:1px solid #E4E8EE; overflow-wrap:anywhere; }
+.bl-ch input[type=date] { font:inherit; padding:.3rem .5rem; border:1.5px solid #D6E4FD; border-radius:8px; }
 .bl-amt h2 { font:900 1.15rem Roboto, sans-serif; margin:0 0 .5rem; }
 .bl-amt tr.am { cursor:pointer; } .bl-amt tr.am:hover td { background:#F7F9FC; }
 .bl-amt tr.tx td { background:#F7F9FC; font-size:.82rem; white-space:pre-wrap; }
@@ -945,6 +1012,39 @@ def _regulations(b):
             'Parliament\'s procedure record gives it. An affirmative instrument has none: it needs approval instead.</p></div>')
 
 
+def _changed(b):
+    """C7: the What changed panel; the browser fills it from window.BC."""
+    if not b.get("changes"):
+        return ""
+    return ('<div class="bl-panel bl-ch" style="margin-bottom:1rem"><h2>What changed</h2><div class="bl-bar">'
+            '<div class="bl-seg" id="ch-seg"><button data-v="7" class="on">Past week</button><button data-v="31">Past month</button>'
+            '<button data-v="0">Since…</button></div><input type="date" id="ch-d" aria-label="Since" hidden>'
+            '<span class="bl-s" id="ch-n"></span></div><ul id="ch-l"></ul></div>')
+
+
+CHANGED_JS = r"""
+(function(){
+  var C = window.BC || [], l = document.getElementById('ch-l'); if (!l) return;
+  var inp = document.getElementById('ch-d'), seg = document.getElementById('ch-seg');
+  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function ago(n){ var d = new Date(); d.setDate(d.getDate() - n); return d.toISOString().slice(0, 10); }
+  function fmt(d){ var x = new Date(d + 'T12:00:00'); return x.toLocaleDateString('en-GB', {day: 'numeric', month: 'short', year: 'numeric'}); }
+  function draw(since){
+    var rows = C.filter(function(c){ return c.d >= since; });
+    l.innerHTML = rows.slice(0, 60).map(function(c){ var t = c.u ? '<a href="' + esc(c.u) + '">' + esc(c.t) + '</a>' : esc(c.t);
+      return '<li><span class="bl-s">' + esc(fmt(c.d)) + '</span> <b>' + esc(c.k) + '</b> · ' + t + '</li>'; }).join('') ||
+      '<li class="bl-empty">Nothing recorded since ' + esc(fmt(since)) + '. Last change: ' + (C.length ? esc(fmt(C[0].d)) + ', ' + esc(C[0].k.toLowerCase()) : 'none') + '.</li>';
+    document.getElementById('ch-n').textContent = rows.length + ' change' + (rows.length === 1 ? '' : 's') + ' since ' + fmt(since) + (rows.length > 60 ? ' (latest 60 shown)' : '');
+  }
+  seg.addEventListener('click', function(ev){ var b = ev.target.closest('button'); if (!b) return;
+    [].forEach.call(seg.querySelectorAll('button'), function(x){ x.classList.toggle('on', x === b); });
+    var n = +b.dataset.v; inp.hidden = n !== 0; if (n) draw(ago(n)); else { if (!inp.value) inp.value = ago(14); draw(inp.value); } });
+  inp.addEventListener('change', function(){ if (inp.value) draw(inp.value); });
+  draw(ago(7));
+})();
+"""
+
+
 def bill_html(b):
     from src import home_page
     n, ours_line = amend_summary(b["arows"])
@@ -965,7 +1065,10 @@ def bill_html(b):
     outcomes = sorted({a["oc"] for a in b["arows"]})
     amt = ""
     if b["leg"] == "westminster" and b["arows"]:
-        amt = ('<section class="bl-amt" id="amendments"><h2>Our amendments</h2><div class="bl-bar">'
+        sc = scoreboard(b["arows"])
+        board = ('<div class="am-sc">' + "".join('<div class="{0}"><b>{1}</b><span>{2}</span></div>'.format(k, n, e(l)) for k, l, n in sc) +
+                 '</div>') if sum(n for _k, _l, n in sc) else ""
+        amt = ('<section class="bl-amt" id="amendments"><h2>Our amendments</h2>' + board.replace("{", "{{").replace("}", "}}") + '<div class="bl-bar">'
                '<select id="am-stage" aria-label="Stage"><option value="">Every stage</option>' +
                "".join('<option value="{0}">{1}</option>'.format(e(k), e(v)) for k, v in stages) + '</select>'
                '<select id="am-oc" aria-label="Outcome"><option value="">Every outcome</option>' +
@@ -979,10 +1082,10 @@ def bill_html(b):
     eyebrow = "Bills · {0}{1}".format(e(leg), " · " + e(b["type"]) if b["type"] else "")
     body = (_header(eyebrow, b["title"]) + '<p class="bl-s" style="margin:-.4rem 0 .8rem"><a href="/bills.html">← All bills</a>' +
             (" · " + e(b["long_title"]) if b.get("long_title") else "") + "</p>" + hero +
-            '<div class="bl-grid"><div>' + _regulations(b) + '<h2 style="font:900 1.15rem Roboto,sans-serif;margin:.2rem 0 .7rem">Its journey</h2>' +
+            '<div class="bl-grid"><div>' + _changed(b) + _regulations(b) + '<h2 style="font:900 1.15rem Roboto,sans-serif;margin:.2rem 0 .7rem">Its journey</h2>' +
             _journey(b) + '</div><div class="bl-side">' + _glance(b, ours_line) + _briefing(b) + '</div></div>' + amt)
     rows = [{k: v for k, v in a.items() if k != "pos"} for a in b["arows"]]
-    return _page(b["title"], body, _data("BA", rows), BILL_JS)
+    return _page(b["title"], body, _data("BC", b.get("changes") or []) + _data("BA", rows), BILL_JS + CHANGED_JS)
 
 
 # ---------------------------------------------------------------- writing

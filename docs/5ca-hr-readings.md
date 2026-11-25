@@ -6,7 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc hr --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/hr_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 2 proposed, 0 procedural (evidence only), 0 need reading, 6 confirmed (0 automatically). 4 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+Counts: 2 proposed, 0 procedural (evidence only), 12 need reading, 6 confirmed (0 automatically). 15 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Proposed readings
 
@@ -27,6 +27,27 @@ Counts: 2 proposed, 0 procedural (evidence only), 0 need reading, 6 confirmed (0
 - **Proposed direction:** Za -2 (Voted Za on 11/53 (Implements the EU Digital Services Act in Croatia, naming the coordinator and powers over ): for passing it, against CitizenGO's position.); Protiv +2 (Voted Protiv on 11/53 (Implements the EU Digital Services Act in Croatia, naming the coordinator and powers over ): against passing it, with CitizenGO's position.)
 - **Reasoning:** Area 7 (free speech and civil liberties). Bill direction on file for 11/53 (CONFIRMED): passing it is AGAINST us -- Implements the EU Digital Services Act in Croatia, naming the coordinator and powers over illegal-content takedowns; consistent with Poland's DSA bills, it extends state-backed content moderation. This vote is a vote on the whole text or the motion itself, so Za is against us.
 - **Auto-check:** left for a person: not placeable (unanimous (Za 116, Protiv 0): it tells nobody apart)
+
+## Needs reading (no box: write the values first)
+
+- `hr-10-212316` 2023-12-15 KONAČNI PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA OBITELJSKOG ZAKONA, drugo čitanje, P.Z. br. 578 – predlagatelj [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 10/578, item:212316: CitizenGO's position on 'KONAČNI PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA OBITELJSKOG ZAKONA, drugo čitanje, P.Z. br
+  - Meaning: **Za** = to pass the text “KONAČNI PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA OBITELJSKOG ZAKONA, drugo čitanje, P.Z.…” at second (final) reading; **Protiv** = against passing it. _(by rule, from the vote's wording and the bill)_
+- `hr-10-212128` 2023-12-15 PRIJEDLOG ZAKLJUČAKA O POKRETANJU POSTUPKA PREGOVORA O IZMJENAMA UGOVORA IZMEĐU SVETE STOLICE I REPUBLIKE HRVA [other]: The kind of vote could not be read from its wording ('PRIJEDLOG ZAKLJUČAKA O POKRETANJU POSTUPKA PREGOVORA O IZMJENAMA UGOVORA IZMEĐU SVETE STOLICE I REPUBLIKE HRVATSKE - pre'): read the question put, then write yea/nay.
+- `hr-10-212263` 2023-11-16 PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA OBITELJSKOG ZAKONA, prvo čitanje, P.Z. br. 578 – predlagateljica: Vlad [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 10/578, item:212263: CitizenGO's position on 'PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA OBITELJSKOG ZAKONA, prvo čitanje, P.Z. br. 578 – p
+  - Meaning: **Za** = to accept the text “PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA OBITELJSKOG ZAKONA, prvo čitanje, P.Z. br. 578 -…” at first reading; **Protiv** = against accepting it at first reading. _(by rule, from the vote's wording and the bill)_
+- `hr-10-210467` 2022-07-15 PRIJEDLOG ZAKLJUČKA O OBAVEZI OSIGURAVANJA ZAKONSKOG PRAVA NA PREKID TRUDNOĆE NA ZAHTJEV U SVIM OVLAŠTENIM ZDR [other]: The kind of vote could not be read from its wording ('PRIJEDLOG ZAKLJUČKA O OBAVEZI OSIGURAVANJA ZAKONSKOG PRAVA NA PREKID TRUDNOĆE NA ZAHTJEV U SVIM OVLAŠTENIM ZDRAVSTVENIM '): read the question put, then write yea/nay.
+- `hr-10-210516` 2022-07-08 KONAČNI PRIJEDLOG ZAKONA O PROVEDBI UREDBE VIJEĆA (EU) 2019/1111 OD 25. LIPNJA 2019. O NADLEŽNOSTI, PRIZNAVANJ [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 10/278, item:210516: CitizenGO's position on 'KONAČNI PRIJEDLOG ZAKONA O PROVEDBI UREDBE VIJEĆA (EU) 2019/1111 OD 25. LIPNJA 2019. O NAD
+  - Meaning: **Za** = to pass the text “KONAČNI PRIJEDLOG ZAKONA O PROVEDBI UREDBE VIJEĆA (EU) 2019/1111 OD 25. LIPNJA 2019. O…” at second (final) reading; **Protiv** = against passing it. _(by rule, from the vote's wording and the bill)_
+- `hr-10-210459` 2022-05-27 PRIJEDLOG ZAKONA O PROVEDBI UREDBE VIJEĆA (EU) 2019/1111 OD 25. LIPNJA 2019. O NADLEŽNOSTI, PRIZNAVANJU I IZVR [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 10/278, item:210459: CitizenGO's position on 'PRIJEDLOG ZAKONA O PROVEDBI UREDBE VIJEĆA (EU) 2019/1111 OD 25. LIPNJA 2019. O NADLEŽNOSTI
+  - Meaning: **Za** = to accept the text “PRIJEDLOG ZAKONA O PROVEDBI UREDBE VIJEĆA (EU) 2019/1111 OD 25. LIPNJA 2019. O…” at first reading; **Protiv** = against accepting it at first reading. _(by rule, from the vote's wording and the bill)_
+- `hr-10-210323` 2022-05-13 KONAČNI PRIJEDLOG ZAKONA O MEDICINSKOM POSTUPKU PREKIDA TRUDNOĆE, hitni postupak, prvo i drugo čitanje, P.Z. b [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 10/35, item:210323: CitizenGO's position on 'KONAČNI PRIJEDLOG ZAKONA O MEDICINSKOM POSTUPKU PREKIDA TRUDNOĆE, hitni postupak, prvo i dr
+  - Meaning: **Za** = to pass the text “KONAČNI PRIJEDLOG ZAKONA O MEDICINSKOM POSTUPKU PREKIDA TRUDNOĆE, hitni postupak, prvo i…” at second (final) reading; **Protiv** = against passing it. _(by rule, from the vote's wording and the bill)_
+- `hr-9-208135` 2019-10-02 PRIJEDLOG ZAKONA O IZMJENAMA OBITELJSKOG ZAKONA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo č [other]: The kind of vote could not be read from its wording ('PRIJEDLOG ZAKONA O IZMJENAMA OBITELJSKOG ZAKONA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P.'): read the question put, then write yea/nay.
+- `hr-9-208118` 2019-10-02 PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O ŽIVOTNOM PARTNERSTVU OSOBA ISTOG SPOLA, S KONAČNIM PRIJEDLOGO [other]: The kind of vote could not be read from its wording ('PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O ŽIVOTNOM PARTNERSTVU OSOBA ISTOG SPOLA, S KONAČNIM PRIJEDLOGOM ZAKONA, '): read the question put, then write yea/nay.
+- `hr-9-207602` 2019-03-01 PRIJEDLOG ZAKONA O IZMJENAMA OBITELJSKOG ZAKONA, prvo čitanje, P.Z. br. 228 - predlagatelj: zastupnik Ivan Per [inverted]: A vote whose Yes rejects the text (the record says so), but no bill direction is on file for 9/228, item:207602: CitizenGO's position on 'PRIJEDLOG ZAKONA O IZMJENAMA OBITELJSKOG ZAKONA, prvo čitanje, P.Z. br. 228 - pred
+  - Meaning: **Za** = to reject the text “PRIJEDLOG ZAKONA O IZMJENAMA OBITELJSKOG ZAKONA, prvo čitanje, P.Z. br. 228 -…” (the record says a Yes here rejects it); **Protiv** = against rejecting it. _(by rule, from the vote's wording and the bill)_
+- `hr-9-207619` 2019-02-08 PRIJEDLOG ZAKLJUČAKA O POKRETANJU POSTUPKA PREGOVORA O IZMJENAMA UGOVORA IZMEĐU SVETE STOLICE I REPUBLIKE HRVA [other]: The kind of vote could not be read from its wording ('PRIJEDLOG ZAKLJUČAKA O POKRETANJU POSTUPKA PREGOVORA O IZMJENAMA UGOVORA IZMEĐU SVETE STOLICE I REPUBLIKE HRVATSKE - pre'): read the question put, then write yea/nay.
+- `hr-9-205582` 2018-04-13 PRIJEDLOG ZAKONA O POTVRĐIVANJU KONVENCIJE VIJEĆA EUROPE O SPREČAVANJU I BORBI PROTIV NASILJA NAD ŽENAMA I NAS [other]: The kind of vote could not be read from its wording ('PRIJEDLOG ZAKONA O POTVRĐIVANJU KONVENCIJE VIJEĆA EUROPE O SPREČAVANJU I BORBI PROTIV NASILJA NAD ŽENAMA I NASILJA U OBI'): read the question put, then write yea/nay.
 
 ## Confirmed
 
@@ -66,6 +87,17 @@ Counts: 2 proposed, 0 procedural (evidence only), 0 need reading, 6 confirmed (0
 - `hr-11-214280` 2026-02-20 PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O STRANCIMA, prvo čitanje, P.Z.E. br. 262 - predlagateljica: Vl
 - `hr-11-213382` 2025-02-21 KONAČNI PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O STRANCIMA, drugo čitanje, P.Z.E. br. 63 - predlagatel
 - `hr-11-213008` 2024-10-25 PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O STRANCIMA, prvo čitanje, P.Z.E. br. 63 - predlagateljica: Vla
+- `hr-10-212261` 2023-11-16 IZVJEŠĆE O STANJU ILEGALNIH MIGRACIJA NA PODRUČJU REPUBLIKE HRVATSKE ZA RAZDOBLJE OD ULASKA REPUBLIKE HRVATSKE
+- `hr-10-212077` 2023-11-16 PRIJEDLOG ZAKLJUČKA O OBVEZI VLADE REPUBLIKE HRVATSKE DA PODNESE HRVATSKOME SABORU IZVJEŠĆE O STANJU ILEGALNIH
+- `hr-10-210580` 2022-09-23 PRIJEDLOG ZAKONA O IZMJENAMA ZAKONA O STRANCIMA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo č
+- `hr-10-210252` 2022-04-08 PRIJEDLOG ZAKONA O IZMJENAMA ZAKONA O OBVEZNOM ZDRAVSTVENOM OSIGURANJU I ZDRAVSTVENOJ ZAŠTITI STRANACA U REPUB
+- `hr-9-208578` 2020-02-28 PRIJEDLOG ZAKONA O STRANCIMA, prvo čitanje, P.Z.E. br. 840 - predlagateljica: Vlada Republike Hrvatske
+- `hr-9-207857` 2019-06-28 PRIJEDLOG ZAKONA O IZMJENAMA ZAKONA O STRANCIMA, prvo čitanje, P.Z. 354 - predlagatelj: Klub zastupnika GLAS-a
+- `hr-9-205666` 2018-05-10 PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O STRANCIMA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prv
+- `hr-9-205400` 2018-02-02 KONAČNI PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O OBVEZNOM ZDRAVSTVENOM OSIGURANJU I ZDRAVSTVENOJ ZAŠTI
+- `hr-9-204941` 2017-07-07 PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O OBVEZNOM ZDRAVSTVENOM OSIGURANJU I ZDRAVSTVENOJ ZAŠTITI STRAN
+- `hr-9-204927` 2017-06-30 KONAČNI PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O STRANCIMA, drugo čitanje P. Z. E. br. 59
+- `hr-9-204718` 2017-01-20 KONAČNI PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O STRANCIMA, hitni postupak, prvo i drugo čitanje, P.Z.
 
 ## Bill directions on file (inputs to the drafts; they place nobody)
 

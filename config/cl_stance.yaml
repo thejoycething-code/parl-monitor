@@ -555,3 +555,514 @@ divisions:
     read_first: "The kind of vote could not be read from its wording ('Proyecto de Resolución N° 1571'): read the question put, then write yea/nay."
     reasoning: "Area 8 (religious freedom). Nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  # --- drafted 2026-11-22 by tools/country_5ca.py (rules, no AI) ---
+  - key: "camara-12769"
+    status: needs_reading
+    title: "Boletín N° 3536-18 Artículo 1°, número 1, con indicación de la Comisión de Constitución para sustituir el número 1 por el siguiente: “1.- Modifícase el artículo 20 en el siguiente sentido: a.- Sustitúyese el inciso primero por el siguiente:"
+    "on": "Modifica la ley de matrimonio civil, estableciendo que será el ministro de la Iglesia quien envíe al Servicio de Registro Civil el certificado de matrimonio religioso"
+    dated: "2010-09-29"
+    chamber: "camara"
+    areas: [8, 9]
+    tier: 1
+    result: "Aprobado; Afirmativo 66, En contra 29"
+    lobbies: "Afirmativo: ? 63, RN 2, UDI 1. En contra: ? 28, IND 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 3536-18 Artículo 1°, número 1, con indicación de la Comisión de Constitución para sustituir el número 1 por e'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 8 (religious freedom), 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "camara-11655"
+    status: needs_reading
+    title: "Boletín N° 6190-19 artículo segundo transitorio –que ha pasado a ser tercero transitorio-, cuya votación separada se ha solicitado, conjuntamente con la indicación N°28 de la Comisión de Cultura, que lo sustituye completamente, del siguient"
+    "on": "Permite la introducción de la televisión digital terrestre."
+    dated: "2011-04-06"
+    chamber: "camara"
+    areas: [6]
+    tier: 1
+    result: "Aprobado; Afirmativo 92, En contra 5, Abstain 1"
+    lobbies: "Afirmativo: ? 89, RN 2, UDI 1. En contra: ? 4, IND 1. Abstain: ? 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 6190-19 artículo segundo transitorio –que ha pasado a ser tercero transitorio-, cuya votación separada se ha '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "camara-10569"
+    status: needs_reading
+    title: "Boletín N° 7123-04 número 1 del artículo único, conjuntamente con la indicación de las diputadas María Antonieta Saa y Cristina Girardi, y de los diputados Juan Luis Castro, Carlos Montes, Pepe Auth, Cristián Campos, Jorge Burgos y Hugo Gut"
+    "on": "Sobre violencia escolar"
+    dated: "2011-05-11"
+    chamber: "camara"
+    areas: [6]
+    tier: 1
+    result: "Rechazado; Afirmativo 48, En contra 51, Abstain 2"
+    lobbies: "Afirmativo: ? 47, IND 1. En contra: ? 49, UDI 1, RN 1. Abstain: RN 1, ? 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 7123-04 número 1 del artículo único, conjuntamente con la indicación de las diputadas María Antonieta Saa y C'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "camara-37122"
+    status: needs_reading
+    title: "Boletín N° 9895-11 indicación renovada de la diputada señora Nogueira y de los diputados señores Coloma y Monckeberg, don Nicolás: para agregar al artículo 119 bis, contenido en el N°2 del artículo 1°, los siguientes incisos finales: “El mé"
+    "on": "Regula la despenalización de la interrupción voluntaria del embarazo en tres causales."
+    dated: "2016-03-17"
+    chamber: "camara"
+    areas: [1]
+    tier: 1
+    result: "Rechazado; Afirmativo 42, En contra 54, Abstain 10"
+    lobbies: "Afirmativo: ? 41, RN 1. En contra: ? 53, PR 1. Abstain: ? 10"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 9895-11 indicación renovada de la diputada señora Nogueira y de los diputados señores Coloma y Monckeberg, do'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "camara-37124"
+    status: needs_reading
+    title: "Boletín N° 9895-11 indicación renovada del diputado señor Monckeberg, don Nicolás: para agregar al artículo 1° el siguiente numeral 4) nuevo: “4) Agrégase el siguiente artículos 119 quater: “Artículo 119 quater.- Queda estrictamente prohibi"
+    "on": "Regula la despenalización de la interrupción voluntaria del embarazo en tres causales."
+    dated: "2016-03-17"
+    chamber: "camara"
+    areas: [1]
+    tier: 1
+    result: "Aprobado; Afirmativo 60, En contra 48, Abstain 1"
+    lobbies: "Afirmativo: ? 59, RN 1. En contra: ? 47, PR 1. Abstain: ? 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 9895-11 indicación renovada del diputado señor Monckeberg, don Nicolás: para agregar al artículo 1° el siguie'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "camara-39638"
+    status: needs_reading
+    title: "Boletín N° 8924-07 Indicación renovada del diputado señor Jaime Bellolio para intercalar el siguiente artículo 2°, pasando los demás a ordenarse correlativamente: “Artículo 2°.- Garantía derivada de la identidad de género. Toda persona tien"
+    "on": "Reconoce y da protección al derecho a la identidad de género."
+    dated: "2018-01-23"
+    chamber: "camara"
+    areas: [5]
+    tier: 1
+    result: "Aprobado; Afirmativo 86, En contra 3, Abstain 13"
+    lobbies: "Afirmativo: ? 84, RN 1, PR 1. En contra: ? 3. Abstain: ? 12, RN 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 8924-07 Indicación renovada del diputado señor Jaime Bellolio para intercalar el siguiente artículo 2°, pasan'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "camara-39640"
+    status: needs_reading
+    title: "Boletín N° 8924-07 Frase “Se entenderá por expresión de género la manifestación externa de los rasgos culturales que permiten identificar a una persona como masculina o femenina conforme a los patrones considerados propios de cada género po"
+    "on": "Reconoce y da protección al derecho a la identidad de género."
+    dated: "2018-01-23"
+    chamber: "camara"
+    areas: [5]
+    tier: 1
+    result: "Aprobado; Afirmativo 53, En contra 42, Abstain 8"
+    lobbies: "Afirmativo: ? 52, PR 1. En contra: ? 40, RN 2. Abstain: ? 8"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 8924-07 Frase “Se entenderá por expresión de género la manifestación externa de los rasgos culturales que per'): read the question put, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "camara-39647"
+    status: needs_reading
+    title: "Boletín N° 8924-07 Indicación renovada del diputado señor Jaime Bellolio para agregar en el inciso primero del artículo 2 que pasaría a ser 3, a continuación de la expresión “nacimiento” pasando la coma a ser punto seguido, la siguiente fra"
+    "on": "Reconoce y da protección al derecho a la identidad de género."
+    dated: "2018-01-23"
+    chamber: "camara"
+    areas: [5]
+    tier: 1
+    result: "Aprobado; Afirmativo 100, En contra 0, Abstain 3"
+    lobbies: "Afirmativo: ? 98, RN 1, PR 1. Abstain: ? 2, RN 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 8924-07 Indicación renovada del diputado señor Jaime Bellolio para agregar en el inciso primero del artículo '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "camara-39648"
+    status: needs_reading
+    title: "Boletín N° 8924-07 Indicación renovada del diputado señor Jaime Bellolio para suprimir en el inciso primero del artículo 2 que pasaría a ser 3, la frase “, en sus documentos de identificación y en cualquier otro instrumento público o privad"
+    "on": "Reconoce y da protección al derecho a la identidad de género."
+    dated: "2018-01-23"
+    chamber: "camara"
+    areas: [5]
+    tier: 1
+    result: "Aprobado; Afirmativo 96, En contra 0, Abstain 7"
+    lobbies: "Afirmativo: ? 94, RN 1, PR 1. Abstain: ? 6, RN 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 8924-07 Indicación renovada del diputado señor Jaime Bellolio para suprimir en el inciso primero del artículo'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "camara-24726"
+    status: needs_reading
+    title: "Boletín N° 15270-06 Las enmiendas del Senado al proyecto de ley, originado en moción, que “Modifica la ley N°20.931, para ampliar las facultades de control policial para efectos de aplicar las medidas establecidas en la ley N°21.325, de mig"
+    "on": "Modifica la ley N°20.931, para ampliar las facultades de control policial para efectos de aplicar las medidas establecidas en la ley N°21.325, de migración y extranjería"
+    dated: "2023-04-18"
+    chamber: "camara"
+    areas: [11]
+    tier: 1
+    result: "Aprobado; Afirmativo 86, En contra 44, Abstain 5"
+    lobbies: "Afirmativo: ? 45, IND 10, UDI 8, PREP 8, RN 6, LIBERAL 2, FRVS 2, PS 1, PPD 1, PDG 1, DC 1, EVOP 1. En contra: ? 23, PC 6, PCS 5, PS 4, RD 3, IND 2, PH 1. Abstain: ? 4, PS 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 15270-06 Las enmiendas del Senado al proyecto de ley, originado en moción, que “Modifica la ley N°20.931, par'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "camara-31397"
+    status: needs_reading
+    title: "Boletín N° 15409-06 Proposición de la Comisión Mixta recaída en el proyecto de ley, originado en mensaje, que “Modifica la ley N° 21.325, Ley de Migración y Extranjería, con el objeto de agregar formas alternativas de notificación del inici"
+    "on": "Modifica la ley N° 21.325, Ley de Migración y Extranjería, con el objeto de agregar formas alternativas de notificación del inicio de los procedimientos administrativos de expulsión."
+    dated: "2023-07-11"
+    chamber: "camara"
+    areas: [11]
+    tier: 1
+    result: "Aprobado; Afirmativo 140, En contra 0"
+    lobbies: "Afirmativo: ? 76, IND 14, UDI 8, RN 7, PREP 7, PC 6, PS 5, PCS 4, RD 3, LIBERAL 2, PSC 2, PH 1, PPD 1, PDG 1, PAH 1, EVOP 1, FRVS 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 15409-06 Proposición de la Comisión Mixta recaída en el proyecto de ley, originado en mensaje, que “Modifica '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "camara-24265"
+    status: needs_reading
+    title: "Boletín N° 15643-06 1.- En votación particular el texto sugerido por la Comisión de Gobierno Interior, Nacionalidad, Ciudadanía y Regionalización, en su segundo informe."
+    "on": "Modifica normas legales que indica para obligar a las organizaciones no gubernamentales a transparentar sus ingresos y mecanismos de financiamiento"
+    dated: "2023-10-02"
+    chamber: "camara"
+    areas: [11]
+    tier: 1
+    result: "Aprobado; Afirmativo 111, En contra 0, Abstain 11"
+    lobbies: "Afirmativo: ? 64, IND 11, UDI 7, PCS 6, RN 5, PC 4, PS 3, LIBERAL 2, RD 2, PH 1, DEM 1, PDG 1, DC 1, PSC 1, PAH 1, EVOP 1. Abstain: PREP 7, ? 3, IND 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 15643-06 1.- En votación particular el texto sugerido por la Comisión de Gobierno Interior, Nacionalidad, Ciu'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "camara-35443"
+    status: needs_reading
+    title: "Boletín N° 16330-05 Indicación N° 68 de la Partida 05 de la diputada Naveillan Gloria - Votación Separada Partida 05 MINISTERIO DEL INTERIOR Y SEGURIDAD PÚBLICA Capítulo 35 SERVICIO NACIONAL DE MIGRACIONES Programa 01 SERVICIO NACIONAL DE M"
+    "on": "Ley de Presupuestos del Sector Público correspondiente al año 2024"
+    dated: "2023-11-14"
+    chamber: "camara"
+    areas: [11]
+    tier: 1
+    result: "Aprobado; Afirmativo 80, En contra 54, Abstain 3"
+    lobbies: "Afirmativo: ? 45, PC 6, PCS 6, IND 5, PS 4, RD 3, PSC 3, RN 3, LIBERAL 2, PPD 1, DC 1, PAH 1. En contra: ? 29, PREP 8, UDI 7, IND 5, RN 3, PH 1, EVOP 1. Abstain: ? 1, DEM 1, IND 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 16330-05 Indicación N° 68 de la Partida 05 de la diputada Naveillan Gloria - Votación Separada Partida 05 MIN'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "camara-35446"
+    status: needs_reading
+    title: "Boletín N° 16330-05 Indicación N° 76 de la Partida 05 del diputado Longton Andrés y otros Part 05 - Cap 35 - Prog 01 - Sub 24 - Item 03 Con cargo a estos recursos en caso alguno el Servicio Nacional de Migraciones podrá regularizar a extran"
+    "on": "Ley de Presupuestos del Sector Público correspondiente al año 2024"
+    dated: "2023-11-14"
+    chamber: "camara"
+    areas: [11]
+    tier: 1
+    result: "Aprobado; Afirmativo 80, En contra 52, Abstain 2"
+    lobbies: "Afirmativo: ? 45, IND 9, UDI 7, RN 6, PREP 6, PSC 3, DEM 1, PPD 1, DC 1, EVOP 1. En contra: ? 27, PC 6, PCS 6, RD 3, PS 3, IND 3, LIBERAL 2, PH 1, PAH 1. Abstain: ? 1, PS 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 16330-05 Indicación N° 76 de la Partida 05 del diputado Longton Andrés y otros Part 05 - Cap 35 - Prog 01 - S'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "camara-38061"
+    status: needs_reading
+    title: "Boletín N° 16034-06 Indicación renovada de los diputados Becker, Berger y Longton, para incorporar el siguiente inciso final en el artículo 2 de la ley N°20.430, de cuyo tenor dará lectura el señor Secretario: “Solo tendrán derecho a que se"
+    "on": "Modifica la ley N° 20.430, para establecer una etapa inicial del procedimiento de determinación de la condición de refugiado, y la ley N° 21.325, en relación con la medida de reconducción o devolución"
+    dated: "2023-12-13"
+    chamber: "camara"
+    areas: [11]
+    tier: 1
+    result: "Aprobado; Afirmativo 72, En contra 54, Abstain 12"
+    lobbies: "Afirmativo: ? 38, UDI 8, IND 8, PREP 7, RN 6, PSC 3, PH 1, EVOP 1. En contra: ? 31, PC 5, PCS 5, PS 4, RD 3, IND 3, DEM 1, DC 1, PAH 1. Abstain: ? 7, LIBERAL 2, IND 2, PS 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 16034-06 Indicación renovada de los diputados Becker, Berger y Longton, para incorporar el siguiente inciso f'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "camara-40701"
+    status: needs_reading
+    title: "Boletín N° 16034-06 Indicación renovada de los diputados Becker, Berger y Longton, para agregar un nuevo numeral al artículo 1° del proyecto, de cuyo tenor dará lectura el señor Secretario: “Numeral X) Modifíquese el artículo 35 de la sigui"
+    "on": "Modifica la ley N° 20.430, para establecer una etapa inicial del procedimiento de determinación de la condición de refugiado, y la ley N° 21.325, en relación con la medida de reconducción o devolución"
+    dated: "2023-12-13"
+    chamber: "camara"
+    areas: [11]
+    tier: 1
+    result: "Aprobado; Afirmativo 79, En contra 50, Abstain 8"
+    lobbies: "Afirmativo: ? 39, IND 11, UDI 8, PREP 7, RN 6, PSC 3, LIBERAL 2, PH 1, PS 1, EVOP 1. En contra: ? 31, PC 5, PCS 5, RD 3, PS 2, DEM 1, DC 1, PAH 1, IND 1. Abstain: ? 5, PS 2, IND 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 16034-06 Indicación renovada de los diputados Becker, Berger y Longton, para agregar un nuevo numeral al artí'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "camara-24921"
+    status: needs_reading
+    title: "Boletín N° 16034-06 Proposición de la Comisión Mixta recaída en el proyecto de ley, originado en mensaje, que “Modifica la ley N° 20.430, para establecer una etapa inicial del procedimiento de determinación de la condición de refugiado, y l"
+    "on": "Modifica la ley N° 20.430, para establecer una etapa inicial del procedimiento de determinación de la condición de refugiado, y la ley N° 21.325, en relación con la medida de reconducción o devolución"
+    dated: "2024-01-17"
+    chamber: "camara"
+    areas: [11]
+    tier: 1
+    result: "Aprobado; Afirmativo 126, En contra 3, Abstain 9"
+    lobbies: "Afirmativo: ? 67, IND 14, UDI 7, PREP 7, PCS 6, PC 5, RN 5, RD 3, PSC 3, LIBERAL 2, PS 2, DEM 1, PPD 1, DC 1, PAH 1, EVOP 1. En contra: ? 2, PS 1. Abstain: ? 6, PS 2, RN 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 16034-06 Proposición de la Comisión Mixta recaída en el proyecto de ley, originado en mensaje, que “Modifica '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "camara-27242"
+    status: needs_reading
+    title: "Boletín N° 15661-07 El numeral 5) del artículo segundo del proyecto, en los términos propuestos por la Comisión de Constitución, con la indicación renovada para agregar una frase al inciso final del artículo 132 del Código Procesal Penal, d"
+    "on": "Modifica diversos cuerpos legales, con el objeto de mejorar la persecución penal, con énfasis en materia de reincidencia y en delitos de mayor connotación social"
+    dated: "2024-03-12"
+    chamber: "camara"
+    areas: [11]
+    tier: 1
+    result: "Rechazado; Afirmativo 85, En contra 50, Abstain 1"
+    lobbies: "Afirmativo: ? 48, IND 12, PREP 8, UDI 6, RN 4, LIBERAL 2, PSC 2, DEM 1, PPD 1, EVOP 1. En contra: ? 29, PC 5, PS 5, PCS 5, RD 2, IND 2, PAH 1, FRVS 1. Abstain: PS 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 15661-07 El numeral 5) del artículo segundo del proyecto, en los términos propuestos por la Comisión de Const'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "camara-33585"
+    status: needs_reading
+    title: "Boletín N° 13991-07 Artículo 17 del proyecto con indicación renovada de la diputada Flores, del siguiente tenor: “Con todo, tratándose de delitos en los que se afectaren bienes jurídicos de índole patrimonial, no será priorizada la atención"
+    "on": "Crea el Servicio Nacional de Acceso a la Justicia y la Defensoría de Víctimas de Delitos"
+    dated: "2024-03-20"
+    chamber: "camara"
+    areas: [11]
+    tier: 1
+    result: "Aprobado; Afirmativo 73, En contra 54, Abstain 11"
+    lobbies: "Afirmativo: ? 41, PREP 8, UDI 7, IND 7, RN 6, PSC 3, LIBERAL 1. En contra: ? 28, IND 6, PCS 5, PC 5, PS 4, RD 2, PH 1, DC 1, PAH 1, FRVS 1. Abstain: ? 5, IND 2, DEM 1, EVOP 1, LIBERAL 1, PS 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 13991-07 Artículo 17 del proyecto con indicación renovada de la diputada Flores, del siguiente tenor: “Con to'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "camara-91054"
+    status: needs_reading
+    title: "Boletín N° 18702-05 de la diputada Schneider Emilia Part 10 - Cap 06 - Prog 01 Semestralmente, dentro de los treinta días siguientes al término del período respectivo, la Subsecretaría de Derechos Humanos informará a la Comisión de Derechos"
+    "on": "Ley de Presupuestos para el Sector Público correspondiente al año 2027"
+    dated: "2026-11-11"
+    chamber: "camara"
+    areas: [11]
+    tier: 1
+    result: "Rechazado; Afirmativo 71, En contra 72"
+    lobbies: "Afirmativo: IND 15, FA 11, PDG 11, PS 9, DC 7, PC 7, PPD 4, PL 2, DEM 1, PAH 1, ? 1, FRVS 1, PR 1. En contra: PREP 27, UDI 12, IND 10, RN 9, PNL 8, PCCH 2, EVOP 2, PDG 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 18702-05 de la diputada Schneider Emilia Part 10 - Cap 06 - Prog 01 Semestralmente, dentro de los treinta día'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "camara-91055"
+    status: needs_reading
+    title: "Boletín N° 18702-05 de la diputada Schneider Emilia Part 10 - Cap 06 - Prog 01 \"Trimestralmente, dentro de los treinta días siguientes al término del período respectivo, la Subsecretaría de Derechos Humanos informará a la Comisión de Derech"
+    "on": "Ley de Presupuestos para el Sector Público correspondiente al año 2027"
+    dated: "2026-11-11"
+    chamber: "camara"
+    areas: [9, 11]
+    tier: 1
+    result: "Rechazado; Afirmativo 71, En contra 72"
+    lobbies: "Afirmativo: IND 15, FA 11, PDG 11, PS 9, DC 7, PC 7, PPD 4, PL 2, PAH 1, ? 1, PREP 1, FRVS 1, PR 1. En contra: PREP 26, UDI 12, IND 10, RN 9, PNL 8, PCCH 2, EVOP 2, PDG 2, DEM 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 18702-05 de la diputada Schneider Emilia Part 10 - Cap 06 - Prog 01 \"Trimestralmente, dentro de los treinta d'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family), 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "camara-91056"
+    status: needs_reading
+    title: "Boletín N° 18702-05 del diputado Olivares Javier Part 10 - Cap 06 - Prog 01 - Sub 24 - Item 02 Indicación Para agregar, en la Partida 10, Capítulo 06, Programa 01, Subtítulo 24, Ítem 02, Asignación 029, la siguiente glosa nueva: “La Subsecr"
+    "on": "Ley de Presupuestos para el Sector Público correspondiente al año 2027"
+    dated: "2026-11-11"
+    chamber: "camara"
+    areas: [11]
+    tier: 1
+    result: "Rechazado; Afirmativo 17, En contra 120, Abstain 4"
+    lobbies: "Afirmativo: PDG 9, IND 3, PL 2, DEM 1, RN 1, PR 1. En contra: PREP 27, IND 21, FA 11, UDI 11, PS 9, PNL 8, DC 7, PC 7, RN 6, PPD 4, PDG 3, PCCH 2, PAH 1, ? 1, EVOP 1, FRVS 1. Abstain: RN 1, EVOP 1, IND 1, UDI 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 18702-05 del diputado Olivares Javier Part 10 - Cap 06 - Prog 01 - Sub 24 - Item 02 Indicación Para agregar, '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "camara-91058"
+    status: needs_reading
+    title: "Boletín N° 18702-05 del diputado Barraza Marcos Part 10 - Cap 06 - Prog 02 “Agréguese a la Partida 10, Capítulo 06, Programa 02, una nueva glosa, del siguiente tenor: \"Al Ministerio de Justicia y Derechos Humanos: informar semestralmente, d"
+    "on": "Ley de Presupuestos para el Sector Público correspondiente al año 2027"
+    dated: "2026-11-11"
+    chamber: "camara"
+    areas: [11]
+    tier: 1
+    result: "Rechazado; Afirmativo 59, En contra 81, Abstain 3"
+    lobbies: "Afirmativo: IND 14, FA 11, PS 9, DC 7, PC 7, PPD 4, PL 2, PAH 1, ? 1, PDG 1, FRVS 1, PR 1. En contra: PREP 27, UDI 12, PDG 11, IND 10, RN 9, PNL 8, PCCH 2, EVOP 2. Abstain: DEM 1, PDG 1, IND 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 18702-05 del diputado Barraza Marcos Part 10 - Cap 06 - Prog 02 “Agréguese a la Partida 10, Capítulo 06, Prog'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "camara-91061"
+    status: needs_reading
+    title: "Boletín N° 18702-05 de la diputada Schneider Emilia Part 10 - Cap 06 - Prog 02 Trimestralmente, dentro de los treinta dias siguientes al término del período respectivo, la Subsecretaría de Derechos Humanos informará a la Comisión de Derecho"
+    "on": "Ley de Presupuestos para el Sector Público correspondiente al año 2027"
+    dated: "2026-11-11"
+    chamber: "camara"
+    areas: [11]
+    tier: 1
+    result: "Rechazado; Afirmativo 69, En contra 71, Abstain 1"
+    lobbies: "Afirmativo: IND 14, FA 11, PDG 11, PS 9, DC 7, PC 7, PPD 4, PL 2, PAH 1, ? 1, FRVS 1, PR 1. En contra: PREP 27, UDI 12, IND 10, RN 9, PNL 8, PCCH 2, EVOP 2, PDG 1. Abstain: PDG 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 18702-05 de la diputada Schneider Emilia Part 10 - Cap 06 - Prog 02 Trimestralmente, dentro de los treinta di'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "senado-13872-3dd2f242ce2e"
+    status: needs_reading
+    title: "En votación, en general y en particular, el proyecto de ley que rehabilita la nacionalidad chilena a doña Ana María Posada Montes."
+    "on": "Rehabilita la nacionalidad chilena a doña Ana María Posada Montes."
+    dated: "2026-11-11"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 28, En contra 1, Abstain 2"
+    lobbies: "Afirmativo: ? 41, Independiente 1. En contra: ? 1. Abstain: ? 2"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 13872-17: CitizenGO's position on 'Rehabilita la nacionalidad chilena a doña Ana María Posada Montes.' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "senado-17002-1ae3fcb6cb20"
+    status: needs_reading
+    title: "En votación, en general y en particular, el proyecto de ley que rehabilita la nacionalidad chilena a la señora María Inés Caorsi Saelzer"
+    "on": "Rehabilita la nacionalidad chilena a la señora María Inés Caorsi Saelzer"
+    dated: "2026-11-11"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 24, En contra 0, Abstain 4"
+    lobbies: "Afirmativo: ? 33, Independiente 1. Abstain: ? 7"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 17002-17: CitizenGO's position on 'Rehabilita la nacionalidad chilena a la señora María Inés Caorsi Saelzer' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "senado-17198-9aeb394b44f4"
+    status: needs_reading
+    title: "En votación, en general y en particular, el proyecto de ley que rehabilita la nacionalidad chilena al señor André Améstica Lopes"
+    "on": "Rehabilita la nacionalidad chilena al señor André Améstica Lopes"
+    dated: "2026-11-11"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 27, En contra 0, Abstain 2"
+    lobbies: "Afirmativo: ? 40, Independiente 1. Abstain: ? 2"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 17198-17: CitizenGO's position on 'Rehabilita la nacionalidad chilena al señor André Améstica Lopes' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "senado-17900-bf5335431760"
+    status: needs_reading
+    title: "En votación, en general y en particular, el proyecto de ley que rehabilita la nacionalidad chilena al señor Alex Cristián De Kartzow Montt"
+    "on": "Rehabilita la nacionalidad chilena al señor Alex Cristián De Kartzow Montt"
+    dated: "2026-11-11"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 24, En contra 1, Abstain 3"
+    lobbies: "Afirmativo: ? 36, Independiente 1. En contra: ? 1. Abstain: ? 3"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 17900-17: CitizenGO's position on 'Rehabilita la nacionalidad chilena al señor Alex Cristián De Kartzow Montt' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "senado-18081-70b24cac5397"
+    status: needs_reading
+    title: "En votación, en general y en particular, el proyecto de ley que rehabilita la nacionalidad chilena a la señora Cecilia del Carmen Salgado Alfaro"
+    "on": "Rehabilita la nacionalidad chilena a la señora Cecilia del Carmen Salgado Alfaro"
+    dated: "2026-11-11"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 27, En contra 0, Abstain 1"
+    lobbies: "Afirmativo: ? 40, Independiente 1. Abstain: ? 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 18081-17: CitizenGO's position on 'Rehabilita la nacionalidad chilena a la señora Cecilia del Carmen Salgado Alfaro' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "senado-18532-37de15a63be5"
+    status: needs_reading
+    title: "En votación, en general y en particular, el proyecto de ley que rehabilita la nacionalidad chilena a Adolfo José Ochagavía Hubner"
+    "on": "Rehabilita la nacionalidad chilena a Adolfo José Ochagavía Hubner"
+    dated: "2026-11-11"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 28, En contra 0, Abstain 1"
+    lobbies: "Afirmativo: ? 41, Independiente 1. Abstain: ? 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 18532-06: CitizenGO's position on 'Rehabilita la nacionalidad chilena a Adolfo José Ochagavía Hubner' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "camara-91191"
+    status: needs_reading
+    title: "Boletín N° 18702-05 del diputado Irarrázaval Juan Part 16 - Cap 00 En la Partida 16, Ministerio de Salud, para sustituir la glosa 33, por una del siguiente tenor: “ Los Servicios de Salud remitirán al Ministerio de Salud, a más tardar el 31"
+    "on": "Ley de Presupuestos para el Sector Público correspondiente al año 2027"
+    dated: "2026-11-12"
+    chamber: "camara"
+    areas: [3]
+    tier: 1
+    result: "Aprobado; Afirmativo 86, En contra 42, Abstain 3"
+    lobbies: "Afirmativo: PREP 26, PDG 12, UDI 11, IND 11, RN 9, DC 7, PNL 6, PCCH 2, FA 1, EVOP 1. En contra: IND 10, FA 9, PS 9, PC 7, PPD 3, PAH 1, PL 1, ? 1, PR 1. Abstain: DEM 1, EVOP 1, IND 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 18702-05 del diputado Irarrázaval Juan Part 16 - Cap 00 En la Partida 16, Ministerio de Salud, para sustituir'): read the question put, then write yea/nay."
+    reasoning: "Area 3 (gender medicine and children). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "camara-91201"
+    status: needs_reading
+    title: "Boletín N° 18702-05 del diputado Irarrázaval Juan Part 16 - Cap 02 - Prog 01 En la Partida 16, Capítulo 02, Programa 01, agrégase la siguiente glosa nueva, asociada al programa: Antes del 31 de enero de 2027, el Fondo Nacional de Salud info"
+    "on": "Ley de Presupuestos para el Sector Público correspondiente al año 2027"
+    dated: "2026-11-12"
+    chamber: "camara"
+    areas: [3]
+    tier: 1
+    result: "Aprobado; Afirmativo 79, En contra 51, Abstain 2"
+    lobbies: "Afirmativo: PREP 26, IND 12, PDG 11, UDI 10, RN 9, PNL 6, PCCH 2, DC 2, EVOP 1. En contra: IND 11, FA 10, PS 10, PC 7, DC 5, PPD 3, PAH 1, PL 1, ? 1, PDG 1, PR 1. Abstain: DEM 1, EVOP 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 18702-05 del diputado Irarrázaval Juan Part 16 - Cap 02 - Prog 01 En la Partida 16, Capítulo 02, Programa 01,'): read the question put, then write yea/nay."
+    reasoning: "Area 3 (gender medicine and children). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "camara-91203"
+    status: needs_reading
+    title: "Boletín N° 18702-05 del diputado Olivares Javier Part 16 - Cap 02 - Prog 01 “El Ministerio de Salud, por intermedio del Fondo Nacional de Salud, informará trimestralmente, dentro de los treinta días siguientes al término del respectivo trim"
+    "on": "Ley de Presupuestos para el Sector Público correspondiente al año 2027"
+    dated: "2026-11-12"
+    chamber: "camara"
+    areas: [5]
+    tier: 1
+    result: "Aprobado; Afirmativo 78, En contra 52, Abstain 1"
+    lobbies: "Afirmativo: PREP 26, IND 12, UDI 11, PDG 11, RN 9, PNL 6, DEM 1, PCCH 1, EVOP 1. En contra: IND 11, FA 10, PS 9, DC 7, PC 7, PPD 3, PAH 1, PL 1, ? 1, PDG 1, PR 1. Abstain: EVOP 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 18702-05 del diputado Olivares Javier Part 16 - Cap 02 - Prog 01 “El Ministerio de Salud, por intermedio del '): read the question put, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "camara-91229"
+    status: needs_reading
+    title: "Boletín N° 18702-05 del diputado Irarrázaval Juan Part 16 - Cap 10 - Prog 01 En la Partida 16, Capítulo 10 (Subsecretaría de Redes Asistenciales), Programa 01, para sustituir la glosa 20, que comienza con la expresión “Los Servicios de Salu"
+    "on": "Ley de Presupuestos para el Sector Público correspondiente al año 2027"
+    dated: "2026-11-12"
+    chamber: "camara"
+    areas: [3]
+    tier: 1
+    result: "Aprobado; Afirmativo 75, En contra 53, Abstain 3"
+    lobbies: "Afirmativo: PREP 26, PDG 12, UDI 10, RN 9, IND 9, PNL 6, PCCH 2, EVOP 1. En contra: IND 12, FA 10, PS 10, DC 7, PC 7, PPD 3, PAH 1, PL 1, ? 1, PR 1. Abstain: DEM 1, EVOP 1, IND 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 18702-05 del diputado Irarrázaval Juan Part 16 - Cap 10 - Prog 01 En la Partida 16, Capítulo 10 (Subsecretarí'): read the question put, then write yea/nay."
+    reasoning: "Area 3 (gender medicine and children). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"

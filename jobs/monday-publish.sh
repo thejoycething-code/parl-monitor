@@ -24,7 +24,7 @@
 #
 #     NO_PUBLISH=1   render without the Slack post and the Asana task
 #
-# mini_run: commit config/debate_watch.yaml editions reviews docs/judge-eval.md partner_site
+# mini_run: commit config/debate_watch.yaml editions reviews docs/judge-eval.md partner_site briefs
 set -o pipefail
 cd "$(dirname "$0")/.."
 # The heartbeat (source_runs, stamped when the store is published) is keyed on the

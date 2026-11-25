@@ -1,0 +1,6 @@
+{
+ "at": "2026-11-23T07:24:21+00:00",
+ "source": "run_alerts",
+ "text": "Same-day alerts, Monday 23 November (filter matches, not yet reviewed)\n\n*Stages in the next 7 days*\n- Health Bill: Committee stage (Lords) on Wednesday 25 November. https://bills.parliament.uk/bills/4124\n- Hospice Funding Bill: 2nd reading (Commons) on Friday 27 November. https://bills.parliament.uk/bills/4178\n\nCould not check: SIs 'Crime and Policing': HTTP Error 503: Service Unavailable; SIs \"Children's Wellbeing and Schools\": HTTP Error 503: Service Unavailable; SIs 'Border Security, Asylum and Immigration': HTTP Error 503: Service Unavailable",
+ "job": "alerts"
+}

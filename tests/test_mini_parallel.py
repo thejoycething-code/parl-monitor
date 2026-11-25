@@ -187,6 +187,30 @@ class PoolTests(unittest.TestCase):
         conn.close()
         self.assertFalse(os.path.exists(self.db + "-wal"))
 
+    def test_partial_failed_and_clean_are_told_apart(self):
+        # 22 November 2026: a partial night counts as ok; a failed plan does not.
+        def results(*rcs):
+            return {("p{0}".format(i), "votes"): (rc, "", 60) for i, rc in enumerate(rcs)}
+        keys = lambda r: sorted(r)                                  # noqa: E731
+        quiet = lambda *a: None                                     # noqa: E731
+        r = results(0, 0)
+        self.assertEqual(bp.summarise(keys(r), r, [], quiet), 0)
+        r = results(0, 3)
+        self.assertEqual(bp.summarise(keys(r), r, [], quiet), 3)
+        r = results(3, 1)
+        self.assertEqual(bp.summarise(keys(r), r, [], quiet), 2)
+        r = results(0, -15)                                        # stopped at the clock
+        self.assertEqual(bp.summarise(keys(r), r, [], quiet, stopped={("p1", "votes")}), 3)
+        self.assertEqual(bp.summarise(keys(r), r, [], quiet), 2)   # killed by anything else
+        r = results(1, 1)
+        self.assertEqual(bp.summarise(keys(r), r, [], quiet), 1)
+
+    def test_the_job_counts_a_partial_night_as_ok(self):
+        job = open(os.path.join(ROOT, "jobs", "history-backfill.sh"), encoding="utf-8").read()
+        mapping = job.index('if [ "$rc" = "3" ]; then')
+        self.assertIn("rc=0", job[mapping:mapping + 300])
+        self.assertLess(mapping, job.index("raw_state.py --push"))   # a failed publish still fails
+
     def test_the_clock_is_the_whole_jobs(self):
         self.envs, out = [], []
         rc = bp.run_pool([("a", "votes"), ("a", "bills")], self.plans, self.db, "2010-01-01",

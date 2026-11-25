@@ -277,6 +277,10 @@ def main():
         from src import evalbank
         ev_conn = db.connect(os.path.join(ROOT, "data", run_weekly._db_name(week)))
         explicit, implicit = evalbank.ingest_samples(ev_conn, os.path.join(ROOT, "reviews"))
+        # The marks made on the site (B3, F1, F4; 22 November 2026).
+        site_marks = evalbank.ingest_site_marks(ev_conn, os.path.join(ROOT, "data", "marks", "marks.json"))
+        if site_marks:
+            print("judge eval: {0} verdict(s) labelled from the site's marks".format(site_marks))
         sample_path, n_sample = evalbank.write_sample(
             ev_conn, week, os.path.join(ROOT, "reviews", "judge-sample-{0}.md".format(week)))
         evalbank.report(ev_conn, write_to=os.path.join(ROOT, "docs", "judge-eval.md"))
@@ -389,6 +393,22 @@ def main():
                         ("5ca sheets", ["tools/make_5ca_web.py"]),
                         ("5ca matrix", ["tools/make_5ca_matrix.py"]),
                         ("briefs", ["tools/make_briefs.py"]),
+                        # Read each brief's Asana approval verdict and act on it
+                        # (re-wired 22 November 2026, Chris: "Yes, re-wire it"; it
+                        # was left out when the approval tasks came back on 31
+                        # August). Before the stage updates, so a rejected brief's
+                        # task is not commented on.
+                        ("brief approvals", ["tools/check_brief_approvals.py"]),
+                        # Tell each bill brief's review task when its bill has moved
+                        # on or closed (22 November 2026, Chris: "Build 1").
+                        ("brief stage updates", ["tools/brief_stage_updates.py"]),
+                        # Pre-fill the Evaluate stage of every closed campaign's brief
+                        # that has its petition linked (rulebook section 35).
+                        ("brief evaluate", ["tools/brief_evaluate.py", "--due"]),
+                        # Keep this week's target list for every live bill, for
+                        # the next division to mark (22 November 2026, Chris:
+                        # "build 3"; src/target_outcomes.py).
+                        ("target snapshots", ["tools/target_outcomes.py", "--snapshot"]),
                         ("brief sheets", ["tools/publish_briefs_to_drive.py"]),
                         # Flag the week's debates for the evening pack task
                         # (17 Sept 2026): the week-ahead's debate-shaped items on

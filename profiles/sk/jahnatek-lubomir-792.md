@@ -13,7 +13,9 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
+- marriage and family (Národná rada): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 16 years ago; thin (only 1 evidence item on record)).
+- religious freedom (Národná rada): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-03-29; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/sk-5ca-*.csv): 1 of these 2 rest on speech readings.
 
 ## Party history
 
@@ -24,6 +26,7 @@ Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
 Recorded positions (83): “Z (za)” 30, “? (zdržal sa)” 25, “P (proti)” 25, “0 (neprítomný)” 3.
 By area (every vote): parental rights and education: “Z (za)” 14, “P (proti)” 12, “? (zdržal sa)” 7; free speech and civil liberties: “? (zdržal sa)” 1, “P (proti)” 1, “Z (za)” 1; religious freedom: “Z (za)” 4, “0 (neprítomný)” 2, “? (zdržal sa)” 1, “P (proti)” 1; marriage and family: “? (zdržal sa)” 16, “P (proti)” 11, “Z (za)” 7, “0 (neprítomný)” 1; organ donation: “Z (za)” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 55 vote(s): with their party's majority 55, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

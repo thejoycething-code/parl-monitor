@@ -215,6 +215,11 @@ TAS_HOUSES = (("HA", "House of Assembly"), ("LC", "Legislative Council"))
 # The ACT: the Assembly's Hansard site, each sitting day's PDF.
 ACT_HANSARD = "https://www.hansard.act.gov.au/hansard/{assembly}/{year}/debates(PDF).htm"
 ACT_ASSEMBLY = "11th-assembly"   # elected 19 October 2024; the next election is October 2028
+# The Assemblies by the years they sat in (elections in October), for the
+# history read (--since): a year that straddles an election is listed under both.
+ACT_ASSEMBLIES = (("11th-assembly", 2024, 2028), ("10th-assembly", 2020, 2024),
+                  ("9th-assembly", 2016, 2020), ("8th-assembly", 2012, 2016),
+                  ("7th-assembly", 2008, 2012))
 # Records read per run, newest first; the backlog drains over weekly runs.
 VIC_VOTES_PER_RUN = 30
 SA_VOTES_PER_RUN = 8             # per House
@@ -253,6 +258,30 @@ NT_TS_PAGES = (2, 60)          # a day's Minutes run 2 to 40 pages; photos have 
 NT_REREAD_BEFORE = None        # --nt-reread-before: read again Minutes read before this date
 NT_TS_RECORDS_PER_RUN = 400    # full_record calls, newest handles first
 NT_VOTES_PER_RUN = 12          # sitting days' Minutes read
+
+# The history read (--since, 23 November 2026; src/history_plans.py, the au
+# votes plan's <state>-since-2010 periods). The weekly reads the last
+# VOTES_WINDOW_DAYS (Queensland 120, Tasmania 180) a few records a run, so the
+# states other than NSW held nothing before mid-2025 and the landmark
+# conscience votes (assisted dying, abortion, conversion practices) of
+# sitting members were missing. --since moves the window's start back and
+# lifts the per-run caps: the time budget stops a run, the days already read
+# are skipped, and the next run resumes.
+HISTORY_SINCE = None
+HISTORY_CAP = 100000
+HISTORY_LIST_PAGES = 400
+
+
+def _since(today, days=None):
+    """The first date a votes source reads: --since, else its window."""
+    if HISTORY_SINCE:
+        return HISTORY_SINCE
+    return _window_start(today, VOTES_WINDOW_DAYS if days is None else days)
+
+
+def _cap(n):
+    """A per-run record cap, lifted in a history read."""
+    return HISTORY_CAP if HISTORY_SINCE else n
 
 # robots.txt Crawl-delays raise these where higher (src/robots_guard).
 HOST_THROTTLE = {"api.parliament.nsw.gov.au": 1.5, "www.legislation.act.gov.au": 10.0,
@@ -693,6 +722,32 @@ def _names_match(want, toks):
     return all(g.startswith(i) for i, g in zip(lead, given))
 
 
+# A member last or first seen within this many years of a vote is a nearer
+# fit than one seen only decades away ('Mr Smith' in 2010: Greg Smith, seen
+# from March 2010, not Nathaniel Smith, seen in 2022).
+NEAR_YEARS = 2
+
+
+def _years_apart(date, first, last):
+    """Years between a date and a member's first_seen..last_seen (0 inside)."""
+    y = int(date[:4])
+    lo, hi = int(first[:4]), int((last or "9999")[:4])
+    return 0 if lo <= y <= hi else min(abs(y - lo), abs(y - hi))
+
+
+def _given_name_sexes(conn):
+    """{'christine': 'f', 'john': 'm'}: a given name's sex, learned from the
+    members of every state whose name carries Mr or Ms/Mrs and who all agree,
+    so 'The Hon. Christine Robertson' is not offered for 'Mr Robertson'."""
+    seen = {}
+    for (name,) in conn.execute("SELECT name FROM aus_members").fetchall():
+        h, toks = _name_parts(name)
+        sx = _sex(h)
+        if sx and len(toks) > 1 and len(toks[0]) > 1:
+            seen.setdefault(toks[0], set()).add(sx)
+    return {g: next(iter(v)) for g, v in seen.items() if len(v) == 1}
+
+
 def nsw_name_resolver(conn, talkers, chamber, date):
     """member id for a voter the file names but does not number (before 2016:
     '<aye><id>0</id><name>Mr Anderson</name>'). Asked in order, the first that
@@ -704,6 +759,7 @@ def nsw_name_resolver(conn, talkers, chamber, date):
     names), and a woman's honorific never matches 'Mr' or the reverse. A name
     left unmatched or ambiguous stays 'name:<name>' (resolve_nsw_named_votes
     tries again once more days are read)."""
+    learned = _given_name_sexes(conn)
     pool = {}
     for mid, (name, _e) in talkers.items():
         pool[mid] = (name, None, None, True, True)
@@ -714,7 +770,9 @@ def nsw_name_resolver(conn, talkers, chamber, date):
         if mid not in pool and not mid.startswith("name:"):
             pool[mid] = (name, first, last, False, ch == chamber)
 
-    def resolve(voter):
+    def resolve(voter, taken=()):
+        """taken: members already voting in the same division, who cannot
+        also be this voter ('Mr Robertson' beside Christine Robertson)."""
         if not voter.startswith("name:"):
             return voter
         hons, want = _name_parts(voter[5:])
@@ -724,14 +782,16 @@ def nsw_name_resolver(conn, talkers, chamber, date):
         found = []
         for mid, (name, first, last, today_, same) in pool.items():
             h, toks = _name_parts(name)
-            if not _names_match(want, toks):
+            if mid in taken or not _names_match(want, toks):
                 continue
-            if sex and _sex(h) and _sex(h) != sex:
+            his = _sex(h) or (learned.get(toks[0]) if len(toks) > 1 else None)
+            if sex and his and his != sex:
                 continue
             sat = bool(first) and first <= date <= (last or "9999")
-            found.append((mid, today_, sat, same))
-        for pick in (lambda f: f[1], lambda f: f[3] and f[2], lambda f: f[3],
-                     lambda f: f[2], lambda f: True):
+            near = bool(first) and _years_apart(date, first, last) <= NEAR_YEARS
+            found.append((mid, today_, sat, same, near))
+        for pick in (lambda f: f[1], lambda f: f[3] and f[2], lambda f: f[3] and f[4],
+                     lambda f: f[3], lambda f: f[2], lambda f: True):
             hit = {f[0] for f in found if pick(f)}
             if len(hit) == 1:
                 return hit.pop()
@@ -742,6 +802,17 @@ def nsw_name_resolver(conn, talkers, chamber, date):
 
 
 def resolve_nsw_named_votes(conn):
+    """Passes until one names no one more: a vote named in one pass can
+    rule a member out for another voter in the same division."""
+    left = _resolve_nsw_named_pass(conn)
+    while True:
+        again = _resolve_nsw_named_pass(conn)
+        if again >= left:
+            return again
+        left = again
+
+
+def _resolve_nsw_named_pass(conn):
     """Give an id to votes stored under a name ('nsw:name:Mr Anderson') now
     that more sitting days, and so more members, have been read. Returns how
     many votes are still unnamed."""
@@ -755,7 +826,10 @@ def resolve_nsw_named_votes(conn):
         k = (chamber, date)
         if k not in cache:
             cache[k] = nsw_name_resolver(conn, {}, chamber, date)
-        got = cache[k](mkey[4:])
+        taken = {m.split(":", 1)[1] for (m,) in conn.execute(
+            "SELECT member_key FROM aus_votes WHERE division_key=? AND member_key NOT LIKE "
+            "'nsw:name:%'", (dkey,)).fetchall()}
+        got = cache[k](mkey[4:], taken)
         if got.startswith("name:"):
             left += 1
             continue
@@ -1555,9 +1629,9 @@ def parse_vic_papers(data, since):
 
 def pull_vic_votes(conn, client, today, tax, budget):
     """(records read, divisions, on our ground, gaps)."""
-    since, done = _window_start(today), _days_read(conn, "vic")
+    since, done = _since(today), _days_read(conn, "vic")
     todo, gaps = [], 0
-    for page in range(1, MAX_LIST_PAGES + 1):
+    for page in range(1, (HISTORY_LIST_PAGES if HISTORY_SINCE else MAX_LIST_PAGES) + 1):
         try:
             data = client.get_json(VIC_PAPERS.format(page=page), FEED, "vic-papers-{0}".format(page))
         except FetchError as e:
@@ -1569,7 +1643,7 @@ def pull_vic_votes(conn, client, today, tax, budget):
         if older or not got and not ((data or {}).get("result") or {}).get("hits"):
             break
     read = ndiv = ours = 0
-    for date, chamber, pid, url, title in sorted(todo, reverse=True)[:VIC_VOTES_PER_RUN]:
+    for date, chamber, pid, url, title in sorted(todo, reverse=True)[:_cap(VIC_VOTES_PER_RUN)]:
         if budget.exhausted():
             _gap(conn, today, "Victoria: time budget reached with {0} record(s) unread (read next "
                               "run)".format(len(todo) - read))
@@ -1577,9 +1651,13 @@ def pull_vic_votes(conn, client, today, tax, budget):
             break
         try:
             raw = client.get_bytes(url, FEED, "vic-" + pid, archive=False)
-            divs = votes.parse_vic(votes.docx_paragraphs(raw))
+            divs = votes.parse_vic(votes.vic_paragraphs(raw))
         except FetchError as e:
             _gap(conn, today, "Victoria {0} {1}: {2}".format(chamber, date, _cause(e)))
+            gaps += 1
+            continue
+        except votes.NoReader as e:  # read on the Mini, which has textutil
+            _gap(conn, today, "Victoria {0} {1}: {2}".format(chamber, date, e))
             gaps += 1
             continue
         except Exception as e:  # a damaged Word file
@@ -1589,7 +1667,7 @@ def pull_vic_votes(conn, client, today, tax, budget):
         ours += _store_record(conn, tax, "vic", date, chamber, divs, url, today, pid)
         read += 1
         ndiv += len(divs)
-    if len(todo) > VIC_VOTES_PER_RUN:
+    if len(todo) > _cap(VIC_VOTES_PER_RUN):
         print("  vic-votes: {0} record(s) wait for the next run".format(len(todo) - VIC_VOTES_PER_RUN))
     _votes_read(conn, "vic-votes", today, read, gaps)
     return read, ndiv, ours, gaps
@@ -1600,7 +1678,17 @@ def pull_vic_votes(conn, client, today, tax, budget):
 def _sa_library(client, ctrl, folder, slug_):
     body = json.dumps({"controlId": ctrl, "folderRelativeUrl": folder, "pageInfo": "",
                        "pageSize": "100", "sortFolders": "asc", "sortFiles": "desc"})
-    return client.post_json(SA_DOCLIB, body, FEED, slug_)
+    return _sa_post(client, body, slug_)
+
+
+def _sa_post(client, body, slug_):
+    """The library's POST; a reply that is not JSON (an empty body, seen 24
+    November 2026 after 73 requests in the history read) is a FetchError,
+    so the caller records a gap and the other states still run."""
+    try:
+        return client.post_json(SA_DOCLIB, body, FEED, slug_)
+    except ValueError as e:
+        raise FetchError(SA_DOCLIB, FEED, slug_, 1, e)
 
 
 def sa_latest_folder(listing, word):
@@ -1612,6 +1700,50 @@ def sa_latest_folder(listing, word):
         if m and (best is None or int(m.group(1)) > best[0]):
             best = (int(m.group(1)), f.get("serverRelativeUrl"))
     return best[1] if best else None
+
+
+def sa_folders(listing, word):
+    """Every (number, url) of the folders named `word` N, highest first."""
+    out = []
+    for f in (listing or {}).get("folders") or []:
+        m = re.search(word + r"\s*0*(\d+)", f.get("folderName") or "")
+        if m:
+            out.append((int(m.group(1)), f.get("serverRelativeUrl")))
+    return sorted(out, reverse=True)
+
+
+def sa_history_listings(client, ctrl, root, since):
+    """[listing] of every session of every Parliament that sat on or after
+    `since` (the history read). The library answers 100 files a page and no
+    page token was found, so each session is listed newest first and oldest
+    first: up to 200 sitting days, about a Parliament's session; more is a
+    gap the caller records (returned as the flag)."""
+    out, truncated = [], False
+    parls = sa_folders(root, "Parliament")
+    for n, (pnum, purl) in enumerate(parls):
+        plist = _sa_library(client, ctrl, purl, "sa-lib-{0}-p{1}".format(ctrl, pnum))
+        sessions = sa_folders(plist, "Session") or [(0, None)]
+        for snum, surl in sessions:
+            listing = plist
+            if surl:
+                listing = _sa_library(client, ctrl, surl, "sa-lib-{0}-p{1}-s{2}".format(ctrl, pnum, snum))
+            files = list((listing or {}).get("files") or [])
+            if len(files) >= 100 and surl:
+                body = json.dumps({"controlId": ctrl, "folderRelativeUrl": surl, "pageInfo": "",
+                                   "pageSize": "100", "sortFolders": "asc", "sortFiles": "asc"})
+                older = _sa_post(client, body, "sa-lib-{0}-p{1}-s{2}-asc".format(ctrl, pnum, snum))
+                seen = {f.get("id") for f in files}
+                extra = [f for f in (older or {}).get("files") or [] if f.get("id") not in seen]
+                truncated = truncated or len(extra) >= 100
+                files += extra
+            out.append({"files": files})
+        # A Parliament older than the window: its successor began before `since`.
+        dates = [votes.iso_dmy_words(f.get("fileName")) for x in out[-len(sessions):]
+                 for f in x["files"]]
+        dates = [d for d in dates if d]
+        if dates and min(dates) < since:
+            break
+    return out, truncated
 
 
 def sa_files(listing, since):
@@ -1626,23 +1758,32 @@ def sa_files(listing, since):
 
 def pull_sa_votes(conn, client, today, tax, budget):
     from src.prov_fetch import pdf_text
-    since, done = _window_start(today), _days_read(conn, "sa")
+    since, done = _since(today), _days_read(conn, "sa")
     read = ndiv = ours = gaps = 0
     for ctrl, chamber in SA_LIBRARIES:
         try:
             root = _sa_library(client, ctrl, "", "sa-lib-{0}".format(ctrl))
-            folder = sa_latest_folder(root, "Parliament")
-            listing = _sa_library(client, ctrl, folder, "sa-lib-{0}-p".format(ctrl)) if folder else None
-            session = sa_latest_folder(listing, "Session")
-            if session:
-                listing = _sa_library(client, ctrl, session, "sa-lib-{0}-s".format(ctrl))
+            if HISTORY_SINCE:
+                listings, truncated = sa_history_listings(client, ctrl, root, since)
+                if truncated:
+                    _gap(conn, today, "South Australia {0}: a session lists over 200 sitting days; "
+                                      "the middle ones were not listed".format(chamber))
+                    gaps += 1
+            else:
+                folder = sa_latest_folder(root, "Parliament")
+                listing = _sa_library(client, ctrl, folder, "sa-lib-{0}-p".format(ctrl)) if folder else None
+                session = sa_latest_folder(listing, "Session")
+                if session:
+                    listing = _sa_library(client, ctrl, session, "sa-lib-{0}-s".format(ctrl))
+                listings = [listing]
         except FetchError as e:
             _gap(conn, today, "South Australia {0} records (document library): {1}".format(
                 chamber, _cause(e)))
             gaps += 1
             continue
-        files = [f for f in sa_files(listing, since) if (f[0], chamber) not in done]
-        for date, fid, name in files[:SA_VOTES_PER_RUN]:
+        files = sorted({f for x in listings for f in sa_files(x, since) if (f[0], chamber) not in done},
+                       reverse=True)
+        for date, fid, name in files[:_cap(SA_VOTES_PER_RUN)]:
             if budget.exhausted():
                 _gap(conn, today, "South Australia {0}: time budget reached (read next run)".format(chamber))
                 gaps += 1
@@ -1703,10 +1844,10 @@ def parse_tas_results(text, phrase):
 
 
 def pull_tas_votes(conn, client, today, tax, budget):
-    since, done = _window_start(today, TAS_WINDOW_DAYS), _days_read(conn, "tas")
+    since, done = _since(today, TAS_WINDOW_DAYS), _days_read(conn, "tas")
     give_up = _window_start(today, TAS_GIVE_UP_DAYS)
     days, gaps = {}, 0
-    for year in sorted({int(since[:4]), int(today[:4])}):
+    for year in range(int(since[:4]), int(today[:4]) + 1):
         try:
             days.update(parse_tas_sittings(client.get_text(TAS_SITTINGS.format(year=year), FEED,
                                                            "tas-sittings-{0}".format(year))))
@@ -1718,7 +1859,10 @@ def pull_tas_votes(conn, client, today, tax, budget):
         want = [(code, ch) for code, ch in TAS_HOUSES if (date, ch) not in done]
         if not want:
             continue
-        if read >= TAS_VOTES_PER_RUN or budget.exhausted():
+        if read >= _cap(TAS_VOTES_PER_RUN) or budget.exhausted():
+            if budget.exhausted():
+                _gap(conn, today, "Tasmania: time budget reached (read next run)")
+                gaps += 1
             break
         phrase = days[date]
         try:
@@ -1770,19 +1914,25 @@ def parse_act_list(text):
 
 def pull_act_votes(conn, client, today, tax, budget):
     from src.prov_fetch import pdf_rows, pdf_text
-    since, done = _window_start(today), _days_read(conn, "act")
-    chamber, todo, gaps = "Legislative Assembly", [], 0
-    for year in sorted({int(since[:4]), int(today[:4])}, reverse=True):
-        try:
-            todo += [(d, u) for d, u in parse_act_list(client.get_text(
-                ACT_HANSARD.format(assembly=ACT_ASSEMBLY, year=year), FEED, "act-hansard-{0}".format(year)))
-                if since <= d <= today and (d, chamber) not in done]
-        except FetchError as e:
-            if "404" not in _cause(e):   # a year the Assembly has no page for yet
-                _gap(conn, today, "ACT Hansard list {0}: {1}".format(year, _cause(e)))
-                gaps += 1
+    since, done = _since(today), _days_read(conn, "act")
+    chamber, todo, gaps = "Legislative Assembly", {}, 0
+    for year in range(int(today[:4]), int(since[:4]) - 1, -1):
+        assemblies = [a for a, y0, y1 in ACT_ASSEMBLIES if y0 <= year <= y1] if HISTORY_SINCE \
+            else [ACT_ASSEMBLY]
+        for assembly in assemblies:
+            slug_ = "act-hansard-{0}".format(year) if assembly == ACT_ASSEMBLY \
+                else "act-hansard-{0}-{1}".format(assembly, year)
+            try:
+                for d, u in parse_act_list(client.get_text(
+                        ACT_HANSARD.format(assembly=assembly, year=year), FEED, slug_)):
+                    if since <= d <= today and (d, chamber) not in done:
+                        todo.setdefault(d, u)
+            except FetchError as e:
+                if "404" not in _cause(e):   # a year the Assembly has no page for (yet)
+                    _gap(conn, today, "ACT Hansard list {0}: {1}".format(year, _cause(e)))
+                    gaps += 1
     read = ndiv = ours = 0
-    for date, url in sorted(todo, reverse=True)[:ACT_VOTES_PER_RUN]:
+    for date, url in sorted(todo.items(), reverse=True)[:_cap(ACT_VOTES_PER_RUN)]:
         if budget.exhausted():
             _gap(conn, today, "ACT Hansard: time budget reached (read next run)")
             gaps += 1
@@ -1864,8 +2014,11 @@ def pull_qld_votes(conn, client, today, tax, budget):
         ndiv += len(divs)
         return True
 
-    for tue, days in qld_candidate_weeks(today):
-        if read >= QLD_VOTES_PER_RUN:
+    window = QLD_WINDOW_DAYS
+    if HISTORY_SINCE:
+        window = (datetime.date.fromisoformat(today) - datetime.date.fromisoformat(HISTORY_SINCE)).days
+    for tue, days in qld_candidate_weeks(today, window):
+        if read >= _cap(QLD_VOTES_PER_RUN):
             break
         if budget.exhausted():
             _gap(conn, today, "Queensland Record of Proceedings: time budget reached (read next run)")
@@ -2185,7 +2338,7 @@ def run(conn, client, today, tax, budget, wanted, nsw_years_=None):
 
 
 def main(argv=None):
-    global NT_TS_RECORDS_PER_RUN, NT_VOTES_PER_RUN, NT_REREAD_BEFORE
+    global NT_TS_RECORDS_PER_RUN, NT_VOTES_PER_RUN, NT_REREAD_BEFORE, HISTORY_SINCE
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"),
                     help="store path (default: the shared store)")
@@ -2201,9 +2354,15 @@ def main(argv=None):
     ap.add_argument("--nt-reread-before", help="read NT Minutes read before this ISO date again")
     ap.add_argument("--nt-days", type=int,
                     help="NT sitting days' Minutes to read this run (default {0})".format(NT_VOTES_PER_RUN))
+    ap.add_argument("--since", metavar="DATE",
+                    help="the history read: the votes sources read back to this ISO date, with "
+                         "no per-run caps (the budget stops the run; the next resumes)")
     ap.add_argument("--raw-dir", help="raw archive directory (default data/raw)")
     ap.add_argument("--date", help="ISO date to stamp the run with (tests)")
     args = ap.parse_args(argv)
+    if args.since:
+        datetime.date.fromisoformat(args.since)
+    HISTORY_SINCE = args.since
     tax = load_taxonomy(args.taxonomy)
     conn = db.init_db(db.connect(args.db))
     if args.reclassify:
@@ -2220,8 +2379,11 @@ def main(argv=None):
     NT_TS_RECORDS_PER_RUN = args.nt_records or NT_TS_RECORDS_PER_RUN
     NT_VOTES_PER_RUN = args.nt_days or NT_VOTES_PER_RUN
     NT_REREAD_BEFORE = args.nt_reread_before
-    gaps = run(conn, make_client(args.raw_dir), today, tax, drain.Budget(args.budget_seconds), wanted,
+    budget = drain.Budget(args.budget_seconds)
+    gaps = run(conn, make_client(args.raw_dir), today, tax, budget, wanted,
                args.nsw_years.split(",") if args.nsw_years else None)
+    if HISTORY_SINCE and budget.exhausted():
+        gaps += 1    # a history read the budget cut: exit 3 so the drain runs it again
     conn.commit()
     summary(conn)
     conn.close()

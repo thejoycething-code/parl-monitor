@@ -162,10 +162,14 @@ class BriefSubjectTests(unittest.TestCase):
         self.assertEqual(s["slug"], "consultation-consultation-on-the-re-core-syllabus")
         self.assertEqual(s["deadline"], "2026-09-30")
         self.assertEqual(s["nation"], "N. Ireland")
-        # and the Westminster urgency banding applies unchanged
+        # and the Westminster urgency banding applies unchanged: urgent
+        # only within 10 days (campaign-brief-filler 0.1.2)
         self.assertEqual(
             mb.urgency_of(s, datetime.date.fromisoformat(TODAY)),
-            "Urgent Campaign (30 days to 2026-09-30)")
+            "Non-Urgent Campaign (by default)")
+        self.assertEqual(
+            mb.urgency_of(s, datetime.date(2026, 9, 20)),
+            "Urgent Campaign (10 days to 2026-09-30)")
 
     def test_everything_failing_the_window_stays_a_watching_brief(self):
         import make_briefs as mb

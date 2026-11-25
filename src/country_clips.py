@@ -748,18 +748,12 @@ def debatdirect_moments(date, speaker, debate, client):
 # --- fetching, aligning, cutting, rendering ----------------------------------------
 
 def tools():
-    ff = shutil.which("ffmpeg")
-    if not ff:
-        try:
-            import imageio_ffmpeg
-            ff = imageio_ffmpeg.get_ffmpeg_exe()
-        except Exception:                                    # noqa: BLE001
-            ff = None
-    return ff
+    from src.ffmpegpick import find_ffmpeg
+    return find_ffmpeg()                                     # one with libass: subtitles are burned
 
 
 def _run(cmd):
-    subprocess.run(cmd, check=True, capture_output=True)
+    subprocess.run(cmd, check=True, capture_output=True, stdin=subprocess.DEVNULL)
 
 
 def fetch_window(ff, span, out_path):

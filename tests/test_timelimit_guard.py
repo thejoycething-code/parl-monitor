@@ -68,7 +68,8 @@ class PublisherTests(unittest.TestCase):
     def test_both_publishers_hold_the_guard(self):
         for tool in ("db_state.py", "raw_state.py"):
             src = open(os.path.join(ROOT, "tools", tool), encoding="utf-8").read()
-            self.assertIn("with publish_guard():\n            return push()", src, tool)
+            # push() may take arguments (raw_state's --only, PR 786).
+            self.assertRegex(src, r"with publish_guard\(\):\n {12}return push\(", tool)
         runner = open(os.path.join(ROOT, "tools", "mini_run.sh"), encoding="utf-8").read()
         self.assertLess(runner.index('export PUBLISH_GUARD='), runner.index("perl tools/timelimit.pl"))
 

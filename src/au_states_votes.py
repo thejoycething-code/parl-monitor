@@ -44,7 +44,11 @@ from __future__ import annotations
 
 import html
 import io
+import os
 import re
+import shutil
+import subprocess
+import tempfile
 import zipfile
 
 # --- shared helpers ---------------------------------------------------------
@@ -162,10 +166,46 @@ def docx_paragraphs(raw):
     return out
 
 
+OLE_MAGIC = b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1"
+
+
+class NoReader(Exception):
+    """The file's format needs a converter this machine lacks."""
+
+
+def doc_paragraphs(raw, textutil=None):
+    """An old binary Word .doc as paragraphs, through macOS textutil (the
+    Mini has it; Linux does not, which raises NoReader). Table cells come
+    out tab-separated, so each cell is its own paragraph, as in .docx."""
+    tool = textutil or shutil.which("textutil")
+    if not tool:
+        raise NoReader("an old Word .doc needs textutil (macOS)")
+    with tempfile.TemporaryDirectory() as d:
+        src = os.path.join(d, "in.doc")
+        with open(src, "wb") as f:
+            f.write(raw)
+        out = subprocess.run([tool, "-convert", "txt", "-stdout", src], capture_output=True,
+                             timeout=120, check=True).stdout.decode("utf-8", "replace")
+    # U+2028 joins two table cells on one line ('Mrs Peulich<LS>Ms Pulford');
+    # a tab only indents or follows an item number ('13<TAB>CASINO ... BILL').
+    lines = out.replace("\r", "\n").replace("\u2028", "\n").replace("\f", "\n").split("\n")
+    return [re.sub(r"[ \t]+", " ", x).strip() for x in lines if x.strip()]
+
+
+def vic_paragraphs(raw, textutil=None):
+    """Victoria's records: .docx since 2016, binary .doc before."""
+    if raw[:8] == OLE_MAGIC:
+        return doc_paragraphs(raw, textutil)
+    return docx_paragraphs(raw)
+
+
 # --- Victoria: Votes and Proceedings, Minutes of the Proceedings ------------
 
 VIC_DIVIDED = re.compile(r"^The (House|Council|Committee|Assembly) divided\b")
 VIC_TALLY = re.compile(r"^(AYES|Ayes|NOES|Noes|PAIRS|Pairs),?\s*(\d+)?\s*$")
+# The 2010-2014 Minutes print both counts on one line over a two-column table
+# that reads as one list: 'AYES, 36 NOES, 3', the ayes' names, then the noes'.
+VIC_BOTH = re.compile(r"^AYES,?\s*(\d+)\s+NOES,?\s*(\d+)\s*$", re.I)
 VIC_ITEM = re.compile(r"^(\d{1,3})\s*([A-Z0-9‘’'(][A-Z0-9 ,’'‘()\-–&:/.]{3,250}?)\s+[—–]\s")
 VIC_RESULT = re.compile(r"^(Question|Motion|Amendments?|Bill|Clause|Original question)\b[^.]{0,80}?"
                         r"\b(agreed to|defeated|negatived|resolved in the (?:affirmative|negative))", re.I)
@@ -182,7 +222,9 @@ def _vic_names(text):
     # Tellers: Bronwyn Halfpenny; Michaela Settle.'
     parts = re.split(r"\.?\s*Tellers?\s*:\s*", text, maxsplit=1)
     for k, chunk in enumerate(parts):
-        for part in re.split(r"[;,]", chunk):
+        # '(Tellers: Mr Ramsay and Ms Springle)' in the 2015 Minutes.
+        chunk = chunk.strip(" ()") if k == 1 else chunk.lstrip(" (")
+        for part in re.split(r"[;,]|\s+and\s+" if k == 1 else r"[;,]", chunk):
             got = clean_name(part)
             if got:
                 out.append((got[0], got[1] or k == 1))
@@ -199,11 +241,16 @@ def parse_vic(paragraphs):
             continue
         d = {"heading": None, "question": None, "result": None, "ayes": None, "noes": None,
              "pairs": 0, "votes": []}
-        side, j = None, i + 1
-        while j < len(paras) and j < i + 40:
+        side, j, both = None, i + 1, None
+        while j < len(paras) and j < i + 200:
             q = paras[j].strip()
             j += 1
             if not q or (q.startswith("(") and q.endswith(")") and "Teller" not in q):
+                continue
+            b = VIC_BOTH.match(q)
+            if b and not d["votes"]:
+                both, side = (int(b.group(1)), int(b.group(2))), "both"
+                d["ayes"], d["noes"] = both
                 continue
             t = VIC_TALLY.match(q)
             if t:
@@ -217,7 +264,17 @@ def parse_vic(paragraphs):
                 break
             if side:
                 for name, teller in _vic_names(q):
-                    d["votes"].append((name, side, teller))
+                    same = [k for k, v in enumerate(d["votes"]) if v[0] == name and v[1] == side]
+                    if teller and same:  # a teller also printed in the list
+                        d["votes"][same[0]] = (name, side, True)
+                    else:
+                        d["votes"].append((name, side, teller))
+        if both:
+            if len(d["votes"]) == sum(both):
+                d["votes"] = [(n, "aye" if k < both[0] else "no", t)
+                              for k, (n, _, t) in enumerate(d["votes"])]
+            else:  # the list does not split by the counts: keep the counts only
+                d["votes"] = []
         n_pair = sum(1 for v in d["votes"] if v[1] == "pair")
         d["pairs"] = n_pair // 2
         if d["ayes"] is None:

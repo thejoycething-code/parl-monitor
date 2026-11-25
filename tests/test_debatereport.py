@@ -392,3 +392,77 @@ class SelectionTests(unittest.TestCase):
 
     def test_a_small_debate_is_sent_whole(self):
         self.assertEqual(len(dr._select(SPEECHES, 16, provisional=False)), 2)
+
+
+class LordsSelectionTests(unittest.TestCase):
+    """A Lords pack: every peer's party sits in the name and the party field is blank,
+    so a blank party is not a sign of office. Every speaker was pinned, the first 16 in
+    speaking order went, and the confirmed-onside peer and the Minister were cut
+    (Health Bill, 2026-11-17)."""
+
+    HEADINGS = (["Baroness Cass (CB)", "Baroness Penn (Con)", "Baroness Barran (Con)",
+                 "The Lord Bishop of Leicester", "Baroness Tyler of Enfield (LD)",
+                 "Baroness Finlay of Llandaff (CB)", "Lord Russell of Liverpool (CB)",
+                 "Baroness Benjamin (LD)", "Lord Young of Cookham (Con)", "Baroness Kidron (CB)",
+                 "Baroness Morgan of Drefelin (Lab)", "Baroness Cash (Con)"]
+                + ["The Parliamentary Under-Secretary of State, Department of Health and Social Care (Lab, Baroness Merron)"]
+                + ["Baroness Barker (LD)", "Baroness Royall of Blaisdon (Lab)", "Baroness Coffey (Con)",
+                   "Baroness Bennett of Manor Castle (GP)", "Lord Evans of Rainow (Con)",
+                   "Baroness Davies of Devonport (Con)",
+                   "Baroness in Waiting/Government Whip (Lab, Baroness Hyde of Bemerton)"])
+
+    def speeches_md(self):
+        out = ["# Speeches in full: Health Bill (2026-11-17)", ""]
+        for i, head in enumerate(self.HEADINGS):
+            words = 43 if "Whip" in head else (1466 if "Under-Secretary" in head else 480 if "Davies" in head else 600 + 10 * i)
+            yes = "Davies" in head
+            out += ["## " + head, "",
+                    "**Pass read:** %s — reading  ·  **confirmed: %s**" % ("With us, strongly" if yes else "Neutral or unclear",
+                                                                           "yes" if yes else "no"),
+                    "", "*1%d:00:00, %d words · [Hansard](https://hansard.parliament.uk/Lords/x#c%d)*" % (i % 10, words, i),
+                    "", " ".join(["word"] * words), ""]
+        return "\n".join(out)
+
+    def picked(self):
+        from src import socialcut as sc
+        return dr._select(sc.parse_speeches(self.speeches_md()), 16, provisional=False)
+
+    def test_the_fixture_has_the_lords_shape(self):
+        from src import socialcut as sc
+        sp = sc.parse_speeches(self.speeches_md())
+        self.assertEqual(sp[0]["name"], "Baroness Cass (CB)")
+        self.assertEqual(sp[0]["party"], "")                     # the bug's precondition
+
+    def test_the_confirmed_onside_peer_is_in(self):
+        names = [s["name"] for s in self.picked()]
+        self.assertEqual(len(names), 16)
+        self.assertIn("Baroness Davies of Devonport (Con)", names)
+
+    def test_the_minister_is_in(self):
+        names = [s["name"] for s in self.picked()]
+        self.assertTrue(any(n.startswith("The Parliamentary Under-Secretary") for n in names))
+
+    def test_peers_and_bishops_are_not_office_holders(self):
+        self.assertFalse(dr.holds_office({"name": "Baroness Cass (CB)", "party": ""}))
+        self.assertFalse(dr.holds_office({"name": "The Lord Bishop of Leicester", "party": ""}))
+        self.assertEqual(dr.party_of({"name": "Lord Patel of Bradford (Non-Afl)", "party": ""}), "Non-Afl")
+
+    def test_office_holders_are(self):
+        self.assertTrue(dr.holds_office({"name": "The Parliamentary Under-Secretary of State, DHSC",
+                                         "party": "Lab", "seat": "Baroness Merron"}))
+        self.assertTrue(dr.holds_office({"name": "Alison McGovern", "party": ""}))   # Commons, named bare
+        self.assertTrue(dr.holds_office({"name": "Baroness in Waiting/Government Whip", "party": "Lab"}))
+        self.assertFalse(dr.holds_office({"name": "Jim Shannon", "party": "DUP", "seat": "Strangford"}))
+
+    def test_office_holders_never_crowd_out_the_confirmed(self):
+        def one(name, party, confirmed, w):
+            return {"name": name, "party": party, "seat": "", "confirmed": confirmed, "pass_read": "",
+                    "contributions": [{"words": w, "text": "word " * w, "url": "u"}]}
+        sp = [one("Opener (Con)", "", "no", 500)]
+        sp += [one("The Minister for Thing %d" % i, "Lab", "no", 100 + i) for i in range(12)]
+        sp += [one("Lord Onside %d (Con)" % i, "", "yes", 50) for i in range(6)]
+        sp += [one("Lord Other %d (LD)" % i, "", "no", 300) for i in range(6)]
+        picked = dr._select(sp, 16, provisional=False)
+        self.assertEqual(len(picked), 16)
+        self.assertEqual(sum(1 for s in picked if s["confirmed"] == "yes"), 6)
+        self.assertIn("The Minister for Thing 11", [s["name"] for s in picked])   # most words kept

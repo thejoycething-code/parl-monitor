@@ -171,6 +171,38 @@ class OldNswFormatTests(unittest.TestCase):
         self.assertEqual(lc("name:Ms Smith"), "6")            # other House, the only one
         self.assertEqual(la("name:Mr Smith"), "name:Mr Smith")   # Mr never matches Ms
 
+    def test_learned_sexes_nearness_and_the_division_settle_old_names(self):
+        # The store's last 216 unnamed NSW votes (24 November 2026): 'Mr Smith'
+        # in Feb 2010, before Greg Smith was first seen and with a 2022 Smith
+        # in the same House; and the Council's two Robertsons in 2010, both
+        # named only 'The Hon.'.
+        import sqlite3
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE aus_members (member_key TEXT, state TEXT, name TEXT, chamber TEXT, "
+                     "first_seen TEXT, last_seen TEXT)")
+        conn.execute("CREATE TABLE aus_divisions (division_key TEXT, chamber TEXT, date TEXT)")
+        conn.execute("CREATE TABLE aus_votes (division_key TEXT, member_key TEXT, vote TEXT, "
+                     "teller INTEGER, PRIMARY KEY (division_key, member_key))")
+        conn.executemany("INSERT INTO aus_members VALUES (?, 'nsw', ?, ?, ?, ?)", [
+            ("nsw:2191", "Mr Greg Smith", "Legislative Assembly", "2010-03-09", "2014-11-13"),
+            ("nsw:2241", "Mr NATHANIEL SMITH", "Legislative Assembly", "2022-11-17", "2022-11-17"),
+            ("nsw:49", "The Hon. John Robertson", "Legislative Council", "2010-02-23", "2017-08-02"),
+            ("nsw:2180", "The Hon. Christine Robertson", "Legislative Council", "2010-02-23", "2010-12-02"),
+            ("nsw:7", "Mr John Fraser", "Legislative Assembly", "2010-01-01", "2020-01-01"),
+        ])
+        la = au_states.nsw_name_resolver(conn, {}, "Legislative Assembly", "2010-02-23")
+        self.assertEqual(la("name:Mr Smith"), "2191")           # seen weeks later, not 2022
+        lc = au_states.nsw_name_resolver(conn, {}, "Legislative Council", "2010-02-25")
+        self.assertEqual(lc("name:Ms Robertson"), "2180")       # John is a man's name here
+        self.assertEqual(lc("name:Mr Robertson"), "name:Mr Robertson")   # Christine unknown
+        self.assertEqual(lc("name:Mr Robertson", {"2180"}), "49")        # she voted too
+        conn.execute("INSERT INTO aus_divisions VALUES ('d1', 'Legislative Council', '2010-02-25')")
+        conn.executemany("INSERT INTO aus_votes VALUES ('d1', ?, ?, 0)",
+                         [("nsw:name:Mr Robertson", "aye"), ("nsw:name:Ms Robertson", "no")])
+        self.assertEqual(au_states.resolve_nsw_named_votes(conn), 0)
+        self.assertEqual(sorted(conn.execute("SELECT member_key, vote FROM aus_votes").fetchall()),
+                         [("nsw:2180", "no"), ("nsw:49", "aye")])
+
     def test_the_archived_2015_and_2010_days_give_their_divisions(self):
         # Sitting days from the Mini's 13 November 2026 archive (the first pass
         # stored no division from either).

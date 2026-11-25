@@ -14,9 +14,9 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 ## 5CA placement
 
 - Abortion (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 3 years ago; neutral (spoke, no stance)).
-- Free speech, privacy and civil liberties (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, human-confirmed reading)).
-- Freedom of religion (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, human-confirmed reading)).
-- Sex based rights (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 6 months ago; neutral (spoke, no stance)).
+- Free speech, privacy and civil liberties (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
+- Freedom of religion (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
+- Sex based rights (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 7 months ago; neutral (spoke, no stance)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 2 of these 4 rest on speech readings.
 
 ## Party history
@@ -39,12 +39,13 @@ Every vote:
 | 4 Jun 2026 | Nay | Independent Senators Group (at the vote) | [Combatting Hate Act - C-9 - Third Reading - Amendment (Sen. Martin); on: An Act to amend the Criminal Code (hate propaganda, hate crime and…](https://sencanada.ca/en/in-the-chamber/votes/details/700344/45-1) · **watched** · **against us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
 | 3 Jun 2026 | Yea | Independent Senators Group (at the vote) | [Combatting Hate Act - C-9 - RIDR No. 3 - Report on bill with amendments and observations - Adoption of Committee Report; on: An Act to amen…](https://sencanada.ca/en/in-the-chamber/votes/details/699935/45-1) · **watched** · their vote meant: to adopt the Senate committee's report on Bill C-9 (Combatting Hate Act), with its amendments (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
 
-## Debates on our ground they spoke in (8)
+## Debates on our ground they spoke in (9)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 28 Oct 2026 | [Bill S-241, An Act to amend the Criminal Code and the Indian Act](https://sencanada.ca/en/content/sen/committee/451/lcjc/58ev-57917-e) | Senate committee LCJC | 2 | free speech and civil liberties |
 | 16 Jun 2026 | [Bill C-16, An Act to amend certain Acts in relation to criminal and correctional matters (child protection, gender-based violence, delays a…](https://sencanada.ca/en/content/sen/committee/451/lcjc/50ev-57800-e) | Senate committee LCJC | 1 | free speech and civil liberties |
 | 6 May 2026 | [Global Affairs - Combatting Violence Against Women](https://sencanada.ca/en/content/sen/chamber/451/debates/072db_2026-05-06-e) | Senate | 1 | sex-based rights |
 | 14 Apr 2026 | [Protecting Young Persons from Exposure to Pornography Bill - Bill to Amend - Third Reading - Debate Adjourned (Bill S-209)](https://sencanada.ca/en/content/sen/chamber/451/debates/062db_2026-04-14-e) | Senate | 1 | free speech and civil liberties |
@@ -80,7 +81,7 @@ The register's own words; nothing here is a judgment of the interest.
 ## Attendance
 
 - **Plenary**: present at 88 of 88 sitting(s), 2025-05-26 to 2026-09-29.
-- **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 51 of 58 sitting(s), 2025-09-24 to 2026-10-29.
+- **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 53 of 60 sitting(s), 2025-09-24 to 2026-11-05.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 

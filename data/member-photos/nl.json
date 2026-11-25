@@ -28,7 +28,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(0144c49c-859b-4a54-a109-e969c76e6a33)",
    "fetched": "2026-11-17",
    "bytes": 4217,
-   "sitting": true
+   "sitting": false
   },
   "02d6be0f-0377-4293-8835-17004dfce694": {
    "name": "Servaes, M.",
@@ -38,7 +38,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(02d6be0f-0377-4293-8835-17004dfce694)",
    "fetched": "2026-11-17",
    "bytes": 3960,
-   "sitting": true
+   "sitting": false
   },
   "02da66c7-029f-4207-a00d-21babf0d3cc6": {
    "name": "Doğukan Ergin",
@@ -78,7 +78,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(038cce0f-d321-4059-9e78-fb72de1a529e)",
    "fetched": "2026-11-17",
    "bytes": 8936,
-   "sitting": true
+   "sitting": false
   },
   "03a9cbc5-b47d-45b5-81a4-f926c6a326a8": {
    "name": "Monasch, J.S.",
@@ -88,7 +88,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(03a9cbc5-b47d-45b5-81a4-f926c6a326a8)",
    "fetched": "2026-11-17",
    "bytes": 7871,
-   "sitting": true
+   "sitting": false
   },
   "0544b8ed-a3d6-4f24-923d-b8b48b08de3d": {
    "name": "Beek van, W.I.I.",
@@ -98,7 +98,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(0544b8ed-a3d6-4f24-923d-b8b48b08de3d)",
    "fetched": "2026-11-17",
    "bytes": 7092,
-   "sitting": true
+   "sitting": false
   },
   "057fc6e9-356c-4b52-8a5c-b67ca2a9a00b": {
    "name": "Pieper H.T.M.",
@@ -108,7 +108,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(057fc6e9-356c-4b52-8a5c-b67ca2a9a00b)",
    "fetched": "2026-11-17",
    "bytes": 4313,
-   "sitting": true
+   "sitting": false
   },
   "059453a7-a169-477c-9f89-54dda55b6d40": {
    "name": "Claire Martens-America",
@@ -148,7 +148,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(06bae45b-cf45-43d1-b96f-0348406cacdc)",
    "fetched": "2026-11-17",
    "bytes": 7727,
-   "sitting": true
+   "sitting": false
   },
   "08ad50b1-831e-4f50-bed4-97d9d42b0752": {
    "name": "Ralf Dekker",
@@ -168,7 +168,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(0a77cc29-6953-4ca2-af45-37d4c83108a2)",
    "fetched": "2026-11-17",
    "bytes": 8892,
-   "sitting": true
+   "sitting": false
   },
   "0aabc3b1-ea43-46b5-82e8-6a4b26a553df": {
    "name": "Langkamp M.C.",
@@ -178,7 +178,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(0aabc3b1-ea43-46b5-82e8-6a4b26a553df)",
    "fetched": "2026-11-17",
    "bytes": 3969,
-   "sitting": true
+   "sitting": false
   },
   "0acc1501-5d05-4aa1-8683-a52a9d4e3acf": {
    "name": "Blom L.",
@@ -188,7 +188,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(0acc1501-5d05-4aa1-8683-a52a9d4e3acf)",
    "fetched": "2026-11-17",
    "bytes": 3864,
-   "sitting": true
+   "sitting": false
   },
   "0b4c65fd-3673-4ecd-8c26-182203dd0f35": {
    "name": "Lucassen, E.",
@@ -198,7 +198,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(0b4c65fd-3673-4ecd-8c26-182203dd0f35)",
    "fetched": "2026-11-17",
    "bytes": 7302,
-   "sitting": true
+   "sitting": false
   },
   "0b55495e-b33f-4707-96b7-d9c62bb68669": {
    "name": "Duisenberg, P.J.",
@@ -208,7 +208,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(0b55495e-b33f-4707-96b7-d9c62bb68669)",
    "fetched": "2026-11-17",
    "bytes": 4685,
-   "sitting": true
+   "sitting": false
   },
   "0c33030f-88e2-44c8-803d-6dd7c58c1378": {
    "name": "Laar van, R.P.",
@@ -218,7 +218,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(0c33030f-88e2-44c8-803d-6dd7c58c1378)",
    "fetched": "2026-11-17",
    "bytes": 11773,
-   "sitting": true
+   "sitting": false
   },
   "0c78eba7-66a3-4ec9-b084-ed30e0ec5d6f": {
    "name": "Miltenburg van, A.",
@@ -228,7 +228,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(0c78eba7-66a3-4ec9-b084-ed30e0ec5d6f)",
    "fetched": "2026-11-17",
    "bytes": 12020,
-   "sitting": true
+   "sitting": false
   },
   "0d036fcf-a456-4798-9b76-3f44eb74a451": {
    "name": "Jesse Klaver",
@@ -248,7 +248,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(0d09a569-a906-4f4f-a2fb-cb2fedbf1c8c)",
    "fetched": "2026-11-17",
    "bytes": 3723,
-   "sitting": true
+   "sitting": false
   },
   "0ea8e29d-3bfe-4982-8594-9350b527d553": {
    "name": "Sandra Beckerman",
@@ -278,7 +278,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(0feb84fd-bd50-4da4-aa46-1e22f3c6550b)",
    "fetched": "2026-11-17",
    "bytes": 7906,
-   "sitting": true
+   "sitting": false
   },
   "10c4f889-d7de-48bb-a0b7-9a7125f1fc98": {
    "name": "Annelotte Lammers",
@@ -298,7 +298,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(10eeecd7-86d3-462c-b305-b66c787d6c9b)",
    "fetched": "2026-11-17",
    "bytes": 3753,
-   "sitting": true
+   "sitting": false
   },
   "124aa6a9-2a05-4d4b-b931-1cf6aa4e1352": {
    "name": "Schreijer-Pierik J.M.G.",
@@ -308,7 +308,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(124aa6a9-2a05-4d4b-b931-1cf6aa4e1352)",
    "fetched": "2026-11-17",
    "bytes": 8246,
-   "sitting": true
+   "sitting": false
   },
   "12d92cdf-9eb4-4e5c-8d1b-b2fa2b00a8ab": {
    "name": "Ulaş Köse",
@@ -328,7 +328,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(13212269-878d-4abd-82b3-dcebd68073fd)",
    "fetched": "2026-11-17",
    "bytes": 4956,
-   "sitting": true
+   "sitting": false
   },
   "1343eaa0-a848-42c0-98d5-56b00a0817bd": {
    "name": "Peters, M.",
@@ -338,7 +338,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(1343eaa0-a848-42c0-98d5-56b00a0817bd)",
    "fetched": "2026-11-17",
    "bytes": 8887,
-   "sitting": true
+   "sitting": false
   },
   "13446ead-584b-4835-88bd-26550c4c2ef2": {
    "name": "Gerbrands, K.",
@@ -348,7 +348,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(13446ead-584b-4835-88bd-26550c4c2ef2)",
    "fetched": "2026-11-17",
    "bytes": 5712,
-   "sitting": true
+   "sitting": false
   },
   "1349943f-35c6-4cd0-8d13-9b9be8da761f": {
    "name": "Roos de T.",
@@ -358,7 +358,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(1349943f-35c6-4cd0-8d13-9b9be8da761f)",
    "fetched": "2026-11-17",
    "bytes": 8887,
-   "sitting": true
+   "sitting": false
   },
   "13d5095e-c5df-4cbb-a2f4-c0bb142e9397": {
    "name": "Ruud Verkuijlen",
@@ -378,7 +378,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(1456a009-770b-4820-8919-55287a5780a7)",
    "fetched": "2026-11-17",
    "bytes": 4691,
-   "sitting": true
+   "sitting": false
   },
   "14642402-bfc5-4471-9246-7fb6742a35e8": {
    "name": "Marijke Synhaeve",
@@ -398,7 +398,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(148dfb11-3f22-46f3-9c7d-62a0c3c98d7e)",
    "fetched": "2026-11-17",
    "bytes": 4661,
-   "sitting": true
+   "sitting": false
   },
   "14a5b9c6-b7e3-4a59-9083-ab81f1d50f7e": {
    "name": "Ypma, L.",
@@ -408,7 +408,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(14a5b9c6-b7e3-4a59-9083-ab81f1d50f7e)",
    "fetched": "2026-11-17",
    "bytes": 3964,
-   "sitting": true
+   "sitting": false
   },
   "14ae70bd-a8e6-4c99-af02-d5c285e9c49c": {
    "name": "Blanksma-van den Heuvel, P.J.M.G.",
@@ -418,7 +418,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(14ae70bd-a8e6-4c99-af02-d5c285e9c49c)",
    "fetched": "2026-11-17",
    "bytes": 8409,
-   "sitting": true
+   "sitting": false
   },
   "14d9be8b-5e75-401c-a1cc-7a8ab59b36e7": {
    "name": "Asante, A.A.",
@@ -428,7 +428,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(14d9be8b-5e75-401c-a1cc-7a8ab59b36e7)",
    "fetched": "2026-11-17",
    "bytes": 11334,
-   "sitting": true
+   "sitting": false
   },
   "14fbb153-c31c-4ffd-ac58-2e6314388a38": {
    "name": "Tamara ten Hove",
@@ -448,7 +448,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(17eaf1ba-10ea-42f2-8804-41aa0073bcd4)",
    "fetched": "2026-11-17",
    "bytes": 4214,
-   "sitting": true
+   "sitting": false
   },
   "1a02adff-bc47-4d06-bc1e-fec2d3ed193d": {
    "name": "Simon Ceulemans",
@@ -488,7 +488,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(1c7a04af-61df-4f66-901f-a101743ad1b0)",
    "fetched": "2026-11-17",
    "bytes": 8384,
-   "sitting": true
+   "sitting": false
   },
   "1c807638-b891-4d82-8c47-bb83c149411f": {
    "name": "Haverkamp, M.C.",
@@ -498,7 +498,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(1c807638-b891-4d82-8c47-bb83c149411f)",
    "fetched": "2026-11-17",
    "bytes": 4163,
-   "sitting": true
+   "sitting": false
   },
   "1d4b5617-98da-409c-afda-48bc097f51e4": {
    "name": "Smits, M.",
@@ -508,7 +508,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(1d4b5617-98da-409c-afda-48bc097f51e4)",
    "fetched": "2026-11-17",
    "bytes": 8397,
-   "sitting": true
+   "sitting": false
   },
   "1ee767b9-67f3-47e5-9e28-045da1c37b05": {
    "name": "Inge van Dijk",
@@ -528,7 +528,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(1fdf1475-c4bb-4175-835e-4e2785b6826b)",
    "fetched": "2026-11-17",
    "bytes": 7714,
-   "sitting": true
+   "sitting": false
   },
   "202e3325-7f81-4c5a-8aee-386a4bcd87e2": {
    "name": "Grashoff, H.J. (Rik)",
@@ -538,7 +538,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(202e3325-7f81-4c5a-8aee-386a4bcd87e2)",
    "fetched": "2026-11-17",
    "bytes": 4684,
-   "sitting": true
+   "sitting": false
   },
   "20427a83-6da2-4f6d-aee0-7516ba4feab1": {
    "name": "Tanamal, G.S.I.A.",
@@ -548,7 +548,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(20427a83-6da2-4f6d-aee0-7516ba4feab1)",
    "fetched": "2026-11-17",
    "bytes": 5474,
-   "sitting": true
+   "sitting": false
   },
   "209ce05e-66ee-4999-928c-00f152b40ead": {
    "name": "Ismail el Abassi",
@@ -588,7 +588,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(2211a588-7417-4e26-a386-801fe8798bd1)",
    "fetched": "2026-11-17",
    "bytes": 5785,
-   "sitting": true
+   "sitting": false
   },
   "23fcb971-c02b-4a00-aa1f-6feed871c5d4": {
    "name": "Engelshoven van, I.K.",
@@ -598,7 +598,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(23fcb971-c02b-4a00-aa1f-6feed871c5d4)",
    "fetched": "2026-11-17",
    "bytes": 5495,
-   "sitting": true
+   "sitting": false
   },
   "2690bccc-5463-459a-b1df-cb93e222b348": {
    "name": "Jan Paternotte",
@@ -618,7 +618,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(26fafe12-cb5a-4eee-bca0-dc78cb688be3)",
    "fetched": "2026-11-17",
    "bytes": 5890,
-   "sitting": true
+   "sitting": false
   },
   "28982db2-a196-4026-9cfb-43aace37f150": {
    "name": "Jurgen Nobel",
@@ -638,7 +638,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(2b2e9cc5-0ebf-42b5-a5ec-19a7a383fb2c)",
    "fetched": "2026-11-17",
    "bytes": 8048,
-   "sitting": true
+   "sitting": false
   },
   "2b537cd5-1203-4c08-8118-b295796deb07": {
    "name": "Hiddema, T.U.",
@@ -648,7 +648,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(2b537cd5-1203-4c08-8118-b295796deb07)",
    "fetched": "2026-11-17",
    "bytes": 4480,
-   "sitting": true
+   "sitting": false
   },
   "2b7cd8fb-28c1-4530-af89-6711c4878cfa": {
    "name": "Meeuwis C.L.M.",
@@ -658,7 +658,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(2b7cd8fb-28c1-4530-af89-6711c4878cfa)",
    "fetched": "2026-11-17",
    "bytes": 4277,
-   "sitting": true
+   "sitting": false
   },
   "2bea63db-715f-401f-b710-e91c7650df0c": {
    "name": "André Flach",
@@ -678,7 +678,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(2c1bbe45-f5e6-4896-b487-5d2864198a11)",
    "fetched": "2026-11-17",
    "bytes": 3896,
-   "sitting": true
+   "sitting": false
   },
   "2c8a7846-e95d-4e6b-888f-9260189bf83b": {
    "name": "Griffith L.J.",
@@ -688,7 +688,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(2c8a7846-e95d-4e6b-888f-9260189bf83b)",
    "fetched": "2026-11-17",
    "bytes": 4486,
-   "sitting": true
+   "sitting": false
   },
   "2d120900-fed8-43ae-a234-2bc4af510867": {
    "name": "Klever, R.J.",
@@ -698,7 +698,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(2d120900-fed8-43ae-a234-2bc4af510867)",
    "fetched": "2026-11-17",
    "bytes": 4018,
-   "sitting": true
+   "sitting": false
   },
   "2d1a4211-d500-4922-bbf5-0bd64353329c": {
    "name": "Liefde de, B.C.",
@@ -708,7 +708,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(2d1a4211-d500-4922-bbf5-0bd64353329c)",
    "fetched": "2026-11-17",
    "bytes": 4010,
-   "sitting": true
+   "sitting": false
   },
   "2d6d4590-453c-4970-9640-6a64c5d9645c": {
    "name": "Huizing, M.E.",
@@ -718,7 +718,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(2d6d4590-453c-4970-9640-6a64c5d9645c)",
    "fetched": "2026-11-17",
    "bytes": 4038,
-   "sitting": true
+   "sitting": false
   },
   "2e1211a4-9506-4dbe-ab15-1b881bb87074": {
    "name": "Tongeren van, L.",
@@ -728,7 +728,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(2e1211a4-9506-4dbe-ab15-1b881bb87074)",
    "fetched": "2026-11-17",
    "bytes": 4743,
-   "sitting": true
+   "sitting": false
   },
   "2e6e88f2-4746-4d22-9f12-b1b56310c3a5": {
    "name": "Timmer A.J.",
@@ -738,7 +738,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(2e6e88f2-4746-4d22-9f12-b1b56310c3a5)",
    "fetched": "2026-11-17",
    "bytes": 4574,
-   "sitting": true
+   "sitting": false
   },
   "3322191a-8ca5-4a69-bb2f-d516086c28ae": {
    "name": "Maarten Goudzwaard",
@@ -768,7 +768,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(33647c30-4edf-4fdf-93e5-5977180982a0)",
    "fetched": "2026-11-17",
    "bytes": 14751,
-   "sitting": true
+   "sitting": false
   },
   "34fc7be9-6938-4163-8c47-f95c5f87e6b5": {
    "name": "Tijs van den Brink",
@@ -788,7 +788,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(355d0879-92d5-483a-84b3-94eaeb340b2d)",
    "fetched": "2026-11-17",
    "bytes": 4588,
-   "sitting": true
+   "sitting": false
   },
   "35d9ddbe-1687-4f95-8821-d5b82c2cf205": {
    "name": "Samsom, D.M.",
@@ -798,7 +798,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(35d9ddbe-1687-4f95-8821-d5b82c2cf205)",
    "fetched": "2026-11-17",
    "bytes": 7833,
-   "sitting": true
+   "sitting": false
   },
   "36509264-72a2-439a-90fc-11e06b8389b9": {
    "name": "Leerdam J.A.W.J.",
@@ -808,7 +808,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(36509264-72a2-439a-90fc-11e06b8389b9)",
    "fetched": "2026-11-17",
    "bytes": 8546,
-   "sitting": true
+   "sitting": false
   },
   "368c2b6e-0c03-4497-8982-d2eebcd38bc1": {
    "name": "Dijken van M.J.",
@@ -818,7 +818,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(368c2b6e-0c03-4497-8982-d2eebcd38bc1)",
    "fetched": "2026-11-17",
    "bytes": 4352,
-   "sitting": true
+   "sitting": false
   },
   "36b52dc3-d754-477c-a01c-47dce35e9fdc": {
    "name": "Bochove van, B.J.",
@@ -828,7 +828,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(36b52dc3-d754-477c-a01c-47dce35e9fdc)",
    "fetched": "2026-11-17",
    "bytes": 3708,
-   "sitting": true
+   "sitting": false
   },
   "36ed934d-56c7-4903-a0a8-a9f186d5a96f": {
    "name": "Harmen Krul",
@@ -868,7 +868,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(39023322-8e6c-4cb4-b42d-c5bf80377dd6)",
    "fetched": "2026-11-17",
    "bytes": 5769,
-   "sitting": true
+   "sitting": false
   },
   "3b3c7923-b604-4902-97c1-210aa85182c1": {
    "name": "Alisha Müller",
@@ -908,7 +908,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(3dbbf804-bad5-44f2-b8c7-091baf63758d)",
    "fetched": "2026-11-17",
    "bytes": 4543,
-   "sitting": true
+   "sitting": false
   },
   "3dd43fe1-c99a-4826-b08f-4ed3fc0dd9ba": {
    "name": "Mariëtte Patijn",
@@ -928,7 +928,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(3dd45c3b-636a-4f17-b11c-72e3cfc56330)",
    "fetched": "2026-11-17",
    "bytes": 4689,
-   "sitting": true
+   "sitting": false
   },
   "3f57c8c6-117b-4ef4-a240-d621a8ae7dfb": {
    "name": "Cramer E.A.",
@@ -938,7 +938,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(3f57c8c6-117b-4ef4-a240-d621a8ae7dfb)",
    "fetched": "2026-11-17",
    "bytes": 4009,
-   "sitting": true
+   "sitting": false
   },
   "4017fb3f-a6d5-438f-80bb-487f1dd27629": {
    "name": "Vries J.M. de (Jan)",
@@ -948,7 +948,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(4017fb3f-a6d5-438f-80bb-487f1dd27629)",
    "fetched": "2026-11-17",
    "bytes": 8562,
-   "sitting": true
+   "sitting": false
   },
   "40a6732a-f900-4846-aa89-7de07ede54d4": {
    "name": "Sap, J.C.M.",
@@ -958,7 +958,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(40a6732a-f900-4846-aa89-7de07ede54d4)",
    "fetched": "2026-11-17",
    "bytes": 4286,
-   "sitting": true
+   "sitting": false
   },
   "412ecb41-f20c-477d-b8e7-d7b548a10a44": {
    "name": "Slob, A.",
@@ -968,7 +968,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(412ecb41-f20c-477d-b8e7-d7b548a10a44)",
    "fetched": "2026-11-17",
    "bytes": 4364,
-   "sitting": true
+   "sitting": false
   },
   "43fd0a28-6a9c-4427-a55c-211fbae70091": {
    "name": "Dijk van, O.E.T. (Otwin)",
@@ -978,7 +978,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(43fd0a28-6a9c-4427-a55c-211fbae70091)",
    "fetched": "2026-11-17",
    "bytes": 3855,
-   "sitting": true
+   "sitting": false
   },
   "44664c36-6527-4c66-9f8e-89a901bc7c3a": {
    "name": "El Fassed, A.",
@@ -988,7 +988,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(44664c36-6527-4c66-9f8e-89a901bc7c3a)",
    "fetched": "2026-11-17",
    "bytes": 8121,
-   "sitting": true
+   "sitting": false
   },
   "44d2b41e-0e28-46c4-972b-daf49b4d9824": {
    "name": "Smaling, E.M.A.",
@@ -998,7 +998,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(44d2b41e-0e28-46c4-972b-daf49b4d9824)",
    "fetched": "2026-11-17",
    "bytes": 11724,
-   "sitting": true
+   "sitting": false
   },
   "44d37034-16f3-4d8e-acc3-ac8e1e45bca2": {
    "name": "Kraneveldt-van der Veen M.",
@@ -1008,7 +1008,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(44d37034-16f3-4d8e-acc3-ac8e1e45bca2)",
    "fetched": "2026-11-17",
    "bytes": 4302,
-   "sitting": true
+   "sitting": false
   },
   "44f6140e-9776-4c08-bd68-5dde99f2ab62": {
    "name": "Schouw, A.G.",
@@ -1018,7 +1018,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(44f6140e-9776-4c08-bd68-5dde99f2ab62)",
    "fetched": "2026-11-17",
    "bytes": 7529,
-   "sitting": true
+   "sitting": false
   },
   "45e9917b-95cc-428c-b8a0-9d50cff58a59": {
    "name": "Shanna Schilder",
@@ -1038,7 +1038,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(460e8d0a-273b-406c-9b9e-2ec4a79e7e54)",
    "fetched": "2026-11-17",
    "bytes": 5180,
-   "sitting": true
+   "sitting": false
   },
   "48108814-4f16-4de8-85b2-e20e75294676": {
    "name": "Jan Arie Koorevaar",
@@ -1068,7 +1068,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(48dc35ff-c33d-47ee-9b8e-83fa3c0941e9)",
    "fetched": "2026-11-17",
    "bytes": 7974,
-   "sitting": true
+   "sitting": false
   },
   "48dc8814-e5ec-48a3-a427-e73cf873279f": {
    "name": "Ormel, H.J.",
@@ -1078,7 +1078,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(48dc8814-e5ec-48a3-a427-e73cf873279f)",
    "fetched": "2026-11-17",
    "bytes": 8130,
-   "sitting": true
+   "sitting": false
   },
   "49f5b5f1-da8f-40a0-b78e-0616e2f30f78": {
    "name": "Çegerek, Y.",
@@ -1088,7 +1088,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(49f5b5f1-da8f-40a0-b78e-0616e2f30f78)",
    "fetched": "2026-11-17",
    "bytes": 12762,
-   "sitting": true
+   "sitting": false
   },
   "4a92f48a-0387-47c7-800e-cf59692e6411": {
    "name": "Rog, M.R.J.",
@@ -1098,7 +1098,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(4a92f48a-0387-47c7-800e-cf59692e6411)",
    "fetched": "2026-11-17",
    "bytes": 4733,
-   "sitting": true
+   "sitting": false
   },
   "4a9d1641-505a-4e22-96d3-36be9d1e6322": {
    "name": "Groot, V.A.",
@@ -1108,7 +1108,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(4a9d1641-505a-4e22-96d3-36be9d1e6322)",
    "fetched": "2026-11-17",
    "bytes": 7395,
-   "sitting": true
+   "sitting": false
   },
   "4aa76e80-51db-4c6f-b97c-e7926b39a66c": {
    "name": "Thieme, M.L.",
@@ -1118,7 +1118,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(4aa76e80-51db-4c6f-b97c-e7926b39a66c)",
    "fetched": "2026-11-17",
    "bytes": 5293,
-   "sitting": true
+   "sitting": false
   },
   "4acb1921-a68d-40af-9f14-35112c020da5": {
    "name": "Hanneke Steen",
@@ -1158,7 +1158,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(4bfc5a46-654d-445f-9b71-fc3e06d40ae4)",
    "fetched": "2026-11-17",
    "bytes": 4139,
-   "sitting": true
+   "sitting": false
   },
   "4d13ea1d-c9b6-4313-8ba0-fd040d8a319e": {
    "name": "Rutte, A.C.L. (Arno)",
@@ -1168,7 +1168,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(4d13ea1d-c9b6-4313-8ba0-fd040d8a319e)",
    "fetched": "2026-11-17",
    "bytes": 4788,
-   "sitting": true
+   "sitting": false
   },
   "4d73ea92-7e5c-4964-bc40-d80f38860ae4": {
    "name": "Yücel, K.",
@@ -1178,7 +1178,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(4d73ea92-7e5c-4964-bc40-d80f38860ae4)",
    "fetched": "2026-11-17",
    "bytes": 14939,
-   "sitting": true
+   "sitting": false
   },
   "4e24b3c9-966c-48bf-947d-231d3feb649d": {
    "name": "Anouschka Biekman",
@@ -1198,7 +1198,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(4e8545ce-64b7-48bb-be83-c46c11009f55)",
    "fetched": "2026-11-17",
    "bytes": 4995,
-   "sitting": true
+   "sitting": false
   },
   "50b2f0b4-0fd9-473e-bcde-17bdff81fc73": {
    "name": "Annette Raijer",
@@ -1238,7 +1238,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(51e0ca40-eedf-4a02-bf00-a6ce42666aab)",
    "fetched": "2026-11-17",
    "bytes": 7528,
-   "sitting": true
+   "sitting": false
   },
   "5222c31a-b0b0-496b-8f74-55988b1b8dda": {
    "name": "Nicole Moinat",
@@ -1258,7 +1258,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(5262140f-31f6-4ae3-b4d7-8c9243c3df09)",
    "fetched": "2026-11-17",
    "bytes": 11270,
-   "sitting": true
+   "sitting": false
   },
   "5269f5ed-ae77-42d9-b163-a77bd3faf009": {
    "name": "Marijnissen J.G.C.A.",
@@ -1268,7 +1268,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(5269f5ed-ae77-42d9-b163-a77bd3faf009)",
    "fetched": "2026-11-17",
    "bytes": 8316,
-   "sitting": true
+   "sitting": false
   },
   "52e9efb7-5e3d-4773-b78e-d2735af90d7d": {
    "name": "Verdonk M.C.F.",
@@ -1278,7 +1278,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(52e9efb7-5e3d-4773-b78e-d2735af90d7d)",
    "fetched": "2026-11-17",
    "bytes": 4347,
-   "sitting": true
+   "sitting": false
   },
   "54cbf78c-ae5e-49b7-8fcc-41d0fb7b5855": {
    "name": "Merkies, A.Z.",
@@ -1288,7 +1288,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(54cbf78c-ae5e-49b7-8fcc-41d0fb7b5855)",
    "fetched": "2026-11-17",
    "bytes": 4119,
-   "sitting": true
+   "sitting": false
   },
   "557f8bd5-9f66-4bed-9b5f-86746bb0600a": {
    "name": "Gideon van Meijeren",
@@ -1308,7 +1308,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(55cf391b-8f76-42e6-96e8-52ef14c8822c)",
    "fetched": "2026-11-17",
    "bytes": 3799,
-   "sitting": true
+   "sitting": false
   },
   "58835430-f237-4251-badf-6149acafb64d": {
    "name": "Vietsch C.A.",
@@ -1318,7 +1318,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(58835430-f237-4251-badf-6149acafb64d)",
    "fetched": "2026-11-17",
    "bytes": 8542,
-   "sitting": true
+   "sitting": false
   },
   "58f69a1b-f42b-4c8f-b1e4-a56b8f412cc3": {
    "name": "Heijnen, P.M.M.",
@@ -1328,7 +1328,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(58f69a1b-f42b-4c8f-b1e4-a56b8f412cc3)",
    "fetched": "2026-11-17",
    "bytes": 7535,
-   "sitting": true
+   "sitting": false
   },
   "59f4fe08-4b7e-42a0-9551-082b07c5945a": {
    "name": "Fatimazhra Belhirch",
@@ -1348,7 +1348,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(5bc66be6-9793-4470-8d84-53894830043d)",
    "fetched": "2026-11-17",
    "bytes": 4024,
-   "sitting": true
+   "sitting": false
   },
   "5c9533b7-a733-480e-bb38-711e96129684": {
    "name": "Diederik Boomsma",
@@ -1368,7 +1368,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(5cb04ec8-d8e1-4ed5-a248-2b0dd57683e1)",
    "fetched": "2026-11-17",
    "bytes": 7883,
-   "sitting": true
+   "sitting": false
   },
   "5cddc51f-e65e-409d-8cd1-5580d8ad96d8": {
    "name": "Schinkelshoek J.",
@@ -1378,7 +1378,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(5cddc51f-e65e-409d-8cd1-5580d8ad96d8)",
    "fetched": "2026-11-17",
    "bytes": 4197,
-   "sitting": true
+   "sitting": false
   },
   "5d3c16f6-cad0-432f-b850-8a62cfb6526c": {
    "name": "Jadnanansing, T.M.",
@@ -1388,7 +1388,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(5d3c16f6-cad0-432f-b850-8a62cfb6526c)",
    "fetched": "2026-11-17",
    "bytes": 7750,
-   "sitting": true
+   "sitting": false
   },
   "5de363a4-4138-4471-86ae-c249efb5e42a": {
    "name": "Jager H.",
@@ -1398,7 +1398,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(5de363a4-4138-4471-86ae-c249efb5e42a)",
    "fetched": "2026-11-17",
    "bytes": 4088,
-   "sitting": true
+   "sitting": false
   },
   "5f70fd14-3d7a-4936-9667-d76b0d524a61": {
    "name": "Henk-Jan Oosterhuis",
@@ -1418,7 +1418,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(605b2a00-173b-4c0d-b030-d28938e19b17)",
    "fetched": "2026-11-17",
    "bytes": 8429,
-   "sitting": true
+   "sitting": false
   },
   "60a80b41-2618-47c0-8212-2feb0f67c221": {
    "name": "Elles van Ark",
@@ -1438,7 +1438,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(61301ff2-ae21-47e0-8172-fcd86e249062)",
    "fetched": "2026-11-17",
    "bytes": 4234,
-   "sitting": true
+   "sitting": false
   },
   "62f807a5-d94d-4114-9c8c-b3a792a517f8": {
    "name": "Krom de P.",
@@ -1448,7 +1448,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(62f807a5-d94d-4114-9c8c-b3a792a517f8)",
    "fetched": "2026-11-17",
    "bytes": 7962,
-   "sitting": true
+   "sitting": false
   },
   "63d47171-ac34-4938-94da-56fd7af2c50e": {
    "name": "Verburg, G.",
@@ -1458,7 +1458,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(63d47171-ac34-4938-94da-56fd7af2c50e)",
    "fetched": "2026-11-17",
    "bytes": 8160,
-   "sitting": true
+   "sitting": false
   },
   "6490a01c-b871-4639-8d60-820be9ac7834": {
    "name": "Bosma, R.P.G. (Remco)",
@@ -1468,7 +1468,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(6490a01c-b871-4639-8d60-820be9ac7834)",
    "fetched": "2026-11-17",
    "bytes": 8579,
-   "sitting": true
+   "sitting": false
   },
   "64f39510-b420-4b01-8b5e-2b2f2b0aad91": {
    "name": "Pepijn van Houwelingen",
@@ -1498,7 +1498,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(662efaf6-6aaf-40cd-b5c6-7e54a2cf444a)",
    "fetched": "2026-11-17",
    "bytes": 3770,
-   "sitting": true
+   "sitting": false
   },
   "67261924-770e-4746-88d3-22e85bf217ed": {
    "name": "Renilde Huizenga",
@@ -1518,7 +1518,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(679f692b-8dad-4e3d-92f7-0d0831695f7c)",
    "fetched": "2026-11-17",
    "bytes": 8111,
-   "sitting": true
+   "sitting": false
   },
   "680a360e-c51c-44da-b26d-9cd290a979b2": {
    "name": "Plasterk, R.H.A.",
@@ -1528,7 +1528,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(680a360e-c51c-44da-b26d-9cd290a979b2)",
    "fetched": "2026-11-17",
    "bytes": 7511,
-   "sitting": true
+   "sitting": false
   },
   "68a869d7-3216-4208-9b57-e87405a11abb": {
    "name": "Özdil, Z.",
@@ -1538,7 +1538,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(68a869d7-3216-4208-9b57-e87405a11abb)",
    "fetched": "2026-11-17",
    "bytes": 4963,
-   "sitting": true
+   "sitting": false
   },
   "68d64b36-9e16-4f0f-9a78-6f22b3aa093a": {
    "name": "Fatihya Abdi",
@@ -1568,7 +1568,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(69d38a18-60cf-4c25-b731-5c30654359ee)",
    "fetched": "2026-11-17",
    "bytes": 8168,
-   "sitting": true
+   "sitting": false
   },
   "6a54c095-9872-4322-81be-114b74233d40": {
    "name": "Hanneke van der Werf",
@@ -1588,7 +1588,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(6b31b20b-6fce-4949-8276-7f7315a6ecf8)",
    "fetched": "2026-11-17",
    "bytes": 3898,
-   "sitting": true
+   "sitting": false
   },
   "6c2ee55a-fa05-4a41-b522-c878c6a61ce8": {
    "name": "Vries de, A.A. (Albert)",
@@ -1598,7 +1598,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(6c2ee55a-fa05-4a41-b522-c878c6a61ce8)",
    "fetched": "2026-11-17",
    "bytes": 3912,
-   "sitting": true
+   "sitting": false
   },
   "6c3ba956-4422-460d-af24-2e25bc89df69": {
    "name": "Braakhuis, B.A.M.",
@@ -1608,7 +1608,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(6c3ba956-4422-460d-af24-2e25bc89df69)",
    "fetched": "2026-11-17",
    "bytes": 7672,
-   "sitting": true
+   "sitting": false
   },
   "6cf382f6-d1fb-4c91-8348-6ddd52d1e334": {
    "name": "Dekker, S. (Sander)",
@@ -1618,7 +1618,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(6cf382f6-d1fb-4c91-8348-6ddd52d1e334)",
    "fetched": "2026-11-17",
    "bytes": 5015,
-   "sitting": true
+   "sitting": false
   },
   "6d33b9bc-7d3a-4a60-b2d7-c2b70cd11ab1": {
    "name": "Geert Wilders",
@@ -1638,7 +1638,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(6e4027b2-cb08-44ca-b030-07d9074512d1)",
    "fetched": "2026-11-17",
    "bytes": 7825,
-   "sitting": true
+   "sitting": false
   },
   "6ed54983-88ec-44b4-ae9e-cbd7d6a5d523": {
    "name": "Bilder E.J.",
@@ -1648,7 +1648,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(6ed54983-88ec-44b4-ae9e-cbd7d6a5d523)",
    "fetched": "2026-11-17",
    "bytes": 9228,
-   "sitting": true
+   "sitting": false
   },
   "6edaeec8-fad8-4c2c-8103-7aae8594e772": {
    "name": "Martin de Beer",
@@ -1688,7 +1688,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(70af2625-600a-4ff6-bfe5-52b2ca26b437)",
    "fetched": "2026-11-17",
    "bytes": 4571,
-   "sitting": true
+   "sitting": false
   },
   "71653caa-dc3a-4441-80cb-34f6a737ee1e": {
    "name": "Elmar Vlottes",
@@ -1718,7 +1718,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(71df2edb-5973-46ec-82d7-c65ccd00abd4)",
    "fetched": "2026-11-17",
    "bytes": 4538,
-   "sitting": true
+   "sitting": false
   },
   "71e50c77-a08e-4a77-812b-6b2f89afe009": {
    "name": "Swinkels, H.A.J.M.",
@@ -1728,7 +1728,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(71e50c77-a08e-4a77-812b-6b2f89afe009)",
    "fetched": "2026-11-17",
    "bytes": 11433,
-   "sitting": true
+   "sitting": false
   },
   "71fb72e5-d46c-4cfc-843f-9ce4a7e2bd5f": {
    "name": "Hoopen ten J.",
@@ -1738,7 +1738,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(71fb72e5-d46c-4cfc-843f-9ce4a7e2bd5f)",
    "fetched": "2026-11-17",
    "bytes": 4255,
-   "sitting": true
+   "sitting": false
   },
   "7265b8e8-62d4-4ba2-8117-8f758fbf606e": {
    "name": "Bommel van, H.",
@@ -1748,7 +1748,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(7265b8e8-62d4-4ba2-8117-8f758fbf606e)",
    "fetched": "2026-11-17",
    "bytes": 8623,
-   "sitting": true
+   "sitting": false
   },
   "739de902-0206-4206-8f48-c8066489a527": {
    "name": "Bijleveld-Schouten, A.Th.B.",
@@ -1758,7 +1758,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(739de902-0206-4206-8f48-c8066489a527)",
    "fetched": "2026-11-17",
    "bytes": 8242,
-   "sitting": true
+   "sitting": false
   },
   "75459d70-d630-4aba-8db9-236c92d3a14a": {
    "name": "Tang P.J.G.",
@@ -1768,7 +1768,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(75459d70-d630-4aba-8db9-236c92d3a14a)",
    "fetched": "2026-11-17",
    "bytes": 8486,
-   "sitting": true
+   "sitting": false
   },
   "754f2d87-8990-4b77-8181-54d8df8fa63a": {
    "name": "Gidi Markuszower",
@@ -1808,7 +1808,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(75f4c1ff-5825-42d5-b45b-1fba913b43e6)",
    "fetched": "2026-11-17",
    "bytes": 7677,
-   "sitting": true
+   "sitting": false
   },
   "77c541d2-49e3-483f-869d-134df420c5ea": {
    "name": "Alexander Kops",
@@ -1828,7 +1828,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(77d2c6f1-3af4-4256-b52f-23fcb7bb8be2)",
    "fetched": "2026-11-17",
    "bytes": 8213,
-   "sitting": true
+   "sitting": false
   },
   "78464103-e740-4fff-b508-c5377a089cb7": {
    "name": "Litjens, P.J.M.",
@@ -1838,7 +1838,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(78464103-e740-4fff-b508-c5377a089cb7)",
    "fetched": "2026-11-17",
    "bytes": 4497,
-   "sitting": true
+   "sitting": false
   },
   "78d8748c-7690-4c87-b927-42311124607c": {
    "name": "Weekers F.H.H.",
@@ -1848,7 +1848,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(78d8748c-7690-4c87-b927-42311124607c)",
    "fetched": "2026-11-17",
    "bytes": 7905,
-   "sitting": true
+   "sitting": false
   },
   "7a727f46-0e36-493f-8779-736d3250fb27": {
    "name": "Luc Stultiens",
@@ -1878,7 +1878,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(7ab9c0fc-1503-4b03-a7f9-a872ac0bb85e)",
    "fetched": "2026-11-17",
    "bytes": 11188,
-   "sitting": true
+   "sitting": false
   },
   "7b99e5d7-a336-4ba6-a823-768ecbe6d857": {
    "name": "Algra R.H.",
@@ -1888,7 +1888,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(7b99e5d7-a336-4ba6-a823-768ecbe6d857)",
    "fetched": "2026-11-17",
    "bytes": 4101,
-   "sitting": true
+   "sitting": false
   },
   "7cbb2d95-46b2-4fcb-b129-9505f56e7f07": {
    "name": "Don Ceder",
@@ -1918,7 +1918,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(7dc8c80e-6b9a-47e5-b61f-d57bcb36158f)",
    "fetched": "2026-11-17",
    "bytes": 4224,
-   "sitting": true
+   "sitting": false
   },
   "7f11ad79-297b-4b42-9fe0-f3fd38a470a9": {
    "name": "Schut-Welkzijn, A.",
@@ -1928,7 +1928,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(7f11ad79-297b-4b42-9fe0-f3fd38a470a9)",
    "fetched": "2026-11-17",
    "bytes": 4291,
-   "sitting": true
+   "sitting": false
   },
   "808636f6-10d2-4ed6-a5fe-f98ab3fcbbee": {
    "name": "Boer den, M.G.W.",
@@ -1938,7 +1938,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(808636f6-10d2-4ed6-a5fe-f98ab3fcbbee)",
    "fetched": "2026-11-17",
    "bytes": 5510,
-   "sitting": true
+   "sitting": false
   },
   "80d02106-9cf3-473d-9b4f-3951f48f57ef": {
    "name": "Luciënne Boelsma-Hoekstra",
@@ -1958,7 +1958,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(80d891ee-7f80-4d4f-b486-3b0d1a9fd67a)",
    "fetched": "2026-11-17",
    "bytes": 3621,
-   "sitting": true
+   "sitting": false
   },
   "8116fdda-784d-4a46-8efe-141a8116ff80": {
    "name": "Roefs C.W.J.M.",
@@ -1968,7 +1968,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(8116fdda-784d-4a46-8efe-141a8116ff80)",
    "fetched": "2026-11-17",
    "bytes": 4003,
-   "sitting": true
+   "sitting": false
   },
   "8129f279-1ddd-45e3-8de4-e9ceb5a68d34": {
    "name": "Mulder, A. (Anne)",
@@ -1978,7 +1978,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(8129f279-1ddd-45e3-8de4-e9ceb5a68d34)",
    "fetched": "2026-11-17",
    "bytes": 4441,
-   "sitting": true
+   "sitting": false
   },
   "8133067c-1a90-482b-9ee4-e585a096ffb5": {
    "name": "Swinkels, J.C.M.",
@@ -1988,7 +1988,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(8133067c-1a90-482b-9ee4-e585a096ffb5)",
    "fetched": "2026-11-17",
    "bytes": 11387,
-   "sitting": true
+   "sitting": false
   },
   "8141d31f-aada-4f96-9363-8f8e6364dbf1": {
    "name": "Dijk J.J. van (Jan Jacob)",
@@ -1998,7 +1998,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(8141d31f-aada-4f96-9363-8f8e6364dbf1)",
    "fetched": "2026-11-17",
    "bytes": 3868,
-   "sitting": true
+   "sitting": false
   },
   "81552958-ef83-4fab-8a92-6e5b1975c9ef": {
    "name": "Emiel van Dijk",
@@ -2028,7 +2028,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(81d3a9a6-03c1-424b-873f-2df53af69e6c)",
    "fetched": "2026-11-17",
    "bytes": 4209,
-   "sitting": true
+   "sitting": false
   },
   "82b05cd3-ac8f-47f1-8fc0-bb52e3784be4": {
    "name": "Heerts A.J.M.",
@@ -2038,7 +2038,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(82b05cd3-ac8f-47f1-8fc0-bb52e3784be4)",
    "fetched": "2026-11-17",
    "bytes": 7844,
-   "sitting": true
+   "sitting": false
   },
   "835df114-8949-4926-946c-0e98a28f1f9d": {
    "name": "Besselaar van den, I.H.C.",
@@ -2048,7 +2048,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(835df114-8949-4926-946c-0e98a28f1f9d)",
    "fetched": "2026-11-17",
    "bytes": 3916,
-   "sitting": true
+   "sitting": false
   },
   "83886cc3-def7-45bb-bea6-e10200c1cd9e": {
    "name": "Björn Schutz",
@@ -2068,7 +2068,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(83a1ccbf-fe6a-4f7a-a0d0-4cf90337ab90)",
    "fetched": "2026-11-17",
    "bytes": 8423,
-   "sitting": true
+   "sitting": false
   },
   "846d70f1-4676-4cbf-a33a-8bed4b89066a": {
    "name": "Kortenoeven, W.R.F.",
@@ -2078,7 +2078,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(846d70f1-4676-4cbf-a33a-8bed4b89066a)",
    "fetched": "2026-11-17",
    "bytes": 8195,
-   "sitting": true
+   "sitting": false
   },
   "85357bf2-1404-4f97-8182-2a4c8fbc2a04": {
    "name": "Uitslag, A.S.",
@@ -2088,7 +2088,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(85357bf2-1404-4f97-8182-2a4c8fbc2a04)",
    "fetched": "2026-11-17",
    "bytes": 8005,
-   "sitting": true
+   "sitting": false
   },
   "859e1824-cc60-4304-9293-dca932ebbed2": {
    "name": "Stephan van Baarle",
@@ -2108,7 +2108,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(8626f5a6-b0d5-4d74-98b6-8ccd9baaf8c0)",
    "fetched": "2026-11-17",
    "bytes": 4488,
-   "sitting": true
+   "sitting": false
   },
   "872e3c31-98a5-40cb-b7dc-9c821f3b1bca": {
    "name": "Siderius, T.E.",
@@ -2118,7 +2118,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(872e3c31-98a5-40cb-b7dc-9c821f3b1bca)",
    "fetched": "2026-11-17",
    "bytes": 12709,
-   "sitting": true
+   "sitting": false
   },
   "8767e9de-869e-4e8a-940f-1a63d15eab3c": {
    "name": "Daan de Kort",
@@ -2138,7 +2138,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(879fdbfb-a2a2-4039-b8dc-99df7e396484)",
    "fetched": "2026-11-17",
    "bytes": 8077,
-   "sitting": true
+   "sitting": false
   },
   "89d70a20-bd10-46ed-866a-2c79362a0559": {
    "name": "Suzanne Kröger",
@@ -2178,7 +2178,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(8d823b39-6b87-4b18-bab8-eb0b2eff872d)",
    "fetched": "2026-11-17",
    "bytes": 7562,
-   "sitting": true
+   "sitting": false
   },
   "8dcd68d9-3f9b-4c92-b3e6-9f6c48a3bdfe": {
    "name": "Zijlstra, H.",
@@ -2188,7 +2188,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(8dcd68d9-3f9b-4c92-b3e6-9f6c48a3bdfe)",
    "fetched": "2026-11-17",
    "bytes": 4702,
-   "sitting": true
+   "sitting": false
   },
   "8f38a474-1b0a-4fcc-a727-28531df173a6": {
    "name": "Sjoukje van Oosterhout",
@@ -2218,7 +2218,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(909e3fd2-9883-448f-bb9f-33e57ad81f93)",
    "fetched": "2026-11-17",
    "bytes": 3847,
-   "sitting": true
+   "sitting": false
   },
   "9127fe40-4d0f-43e3-97e5-c714ada422e4": {
    "name": "Vlies van der B.J.",
@@ -2228,7 +2228,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(9127fe40-4d0f-43e3-97e5-c714ada422e4)",
    "fetched": "2026-11-17",
    "bytes": 8611,
-   "sitting": true
+   "sitting": false
   },
   "93ab40af-c3b7-4479-a8c5-63cf411c0e90": {
    "name": "Geselschap, J.H.",
@@ -2238,7 +2238,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(93ab40af-c3b7-4479-a8c5-63cf411c0e90)",
    "fetched": "2026-11-17",
    "bytes": 12116,
-   "sitting": true
+   "sitting": false
   },
   "942a29b8-057f-4dba-a8cd-3c35e5a81aaf": {
    "name": "Henri Bontenbal",
@@ -2258,7 +2258,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(9431dc1b-9891-4d15-aaf1-b98e347c3b46)",
    "fetched": "2026-11-17",
    "bytes": 4514,
-   "sitting": true
+   "sitting": false
   },
   "950c21d2-8a14-406d-b3af-877360bbd0ab": {
    "name": "Anne-Marijke Podt",
@@ -2278,7 +2278,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(9511d515-fb3d-41de-b146-a7a06401de94)",
    "fetched": "2026-11-17",
    "bytes": 8267,
-   "sitting": true
+   "sitting": false
   },
   "9522ae6b-a187-4f51-9df7-1b0feb767d6e": {
    "name": "Koolmees, W.",
@@ -2288,7 +2288,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(9522ae6b-a187-4f51-9df7-1b0feb767d6e)",
    "fetched": "2026-11-17",
    "bytes": 4732,
-   "sitting": true
+   "sitting": false
   },
   "95b979e4-888d-402d-8167-4f817cea413b": {
    "name": "Ulenbelt, P.",
@@ -2298,7 +2298,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(95b979e4-888d-402d-8167-4f817cea413b)",
    "fetched": "2026-11-17",
    "bytes": 3821,
-   "sitting": true
+   "sitting": false
   },
   "973da897-66c7-4010-a98d-505e0e97a60c": {
    "name": "Ingrid Michon-Derkzen",
@@ -2318,7 +2318,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(974099ff-20a6-4119-84be-96e244befc55)",
    "fetched": "2026-11-17",
    "bytes": 4645,
-   "sitting": true
+   "sitting": false
   },
   "98aa8bde-85b0-49ed-9795-e2eeb206e3b8": {
    "name": "Chris Stoffer",
@@ -2338,7 +2338,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(98cf30be-80d9-498a-966f-10f3ae8ffe22)",
    "fetched": "2026-11-17",
    "bytes": 7749,
-   "sitting": true
+   "sitting": false
   },
   "98f026ef-74d5-4b6e-80ae-4a76e9ec7e81": {
    "name": "Daniël van den Berg",
@@ -2368,7 +2368,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(990c794a-2170-435a-8c43-97d4fd0e621e)",
    "fetched": "2026-11-17",
    "bytes": 11147,
-   "sitting": true
+   "sitting": false
   },
   "9a979ceb-f6db-4780-a11c-6ceb1d3436e9": {
    "name": "Laaper S.",
@@ -2378,7 +2378,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(9a979ceb-f6db-4780-a11c-6ceb1d3436e9)",
    "fetched": "2026-11-17",
    "bytes": 4340,
-   "sitting": true
+   "sitting": false
   },
   "9c4710f5-fb0b-42cc-9d53-4cf5dfe6e27c": {
    "name": "Wolbert, A.G.",
@@ -2388,7 +2388,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(9c4710f5-fb0b-42cc-9d53-4cf5dfe6e27c)",
    "fetched": "2026-11-17",
    "bytes": 3914,
-   "sitting": true
+   "sitting": false
   },
   "9c4877f9-c69b-4005-ad47-45687282431a": {
    "name": "Smilde, M.C.A.",
@@ -2398,7 +2398,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(9c4877f9-c69b-4005-ad47-45687282431a)",
    "fetched": "2026-11-17",
    "bytes": 7741,
-   "sitting": true
+   "sitting": false
   },
   "9d2229a5-c46a-485a-9b82-315e270c3e9a": {
    "name": "Veldhoven van, S.",
@@ -2408,7 +2408,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(9d2229a5-c46a-485a-9b82-315e270c3e9a)",
    "fetched": "2026-11-17",
    "bytes": 5039,
-   "sitting": true
+   "sitting": false
   },
   "9d29cdee-6873-41d1-b4f5-61940ef11cb7": {
    "name": "Tom Russcher",
@@ -2428,7 +2428,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(9e009009-0ec2-4eea-9a2e-dfd82f88db87)",
    "fetched": "2026-11-17",
    "bytes": 8004,
-   "sitting": true
+   "sitting": false
   },
   "9e16daf1-18e6-4563-b371-aa50c31b79f6": {
    "name": "Ines Kostić",
@@ -2458,7 +2458,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(9ea41959-b952-4e42-92fb-bc616ac17241)",
    "fetched": "2026-11-17",
    "bytes": 4486,
-   "sitting": true
+   "sitting": false
   },
   "9f3aadb0-0f76-49b8-9e54-126c97fc0ae8": {
    "name": "Fokke, H. (Manon)",
@@ -2468,7 +2468,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(9f3aadb0-0f76-49b8-9e54-126c97fc0ae8)",
    "fetched": "2026-11-17",
    "bytes": 3752,
-   "sitting": true
+   "sitting": false
   },
   "9f855643-68a2-409e-b4fe-81b92547212a": {
    "name": "Songül Mutluer",
@@ -2488,7 +2488,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a03bbf8f-b6d8-4eda-bc16-bf53f78fd188)",
    "fetched": "2026-11-17",
    "bytes": 8254,
-   "sitting": true
+   "sitting": false
   },
   "a08790d3-915b-44d3-9556-6c53048917a0": {
    "name": "Ingrid Coenradie",
@@ -2518,7 +2518,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a13ac64e-5f5f-4fa3-9239-9387c089e607)",
    "fetched": "2026-11-17",
    "bytes": 8085,
-   "sitting": true
+   "sitting": false
   },
   "a1811d65-87c9-484a-ac37-d0ba90214f91": {
    "name": "Berckmoes-Duindam, Y.",
@@ -2528,7 +2528,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a1811d65-87c9-484a-ac37-d0ba90214f91)",
    "fetched": "2026-11-17",
    "bytes": 3704,
-   "sitting": true
+   "sitting": false
   },
   "a1bfba13-cc0b-4a86-93ff-ff8b8088da9d": {
    "name": "Bouchibti S.",
@@ -2538,7 +2538,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a1bfba13-cc0b-4a86-93ff-ff8b8088da9d)",
    "fetched": "2026-11-17",
    "bytes": 4305,
-   "sitting": true
+   "sitting": false
   },
   "a396ae20-6309-456b-a5ae-e4068dea8a67": {
    "name": "Tony van Dijck",
@@ -2558,7 +2558,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a3986ffd-c057-46cc-afd5-54846c9955ef)",
    "fetched": "2026-11-17",
    "bytes": 3784,
-   "sitting": true
+   "sitting": false
   },
   "a437e923-725f-415e-a01d-5588a7af933e": {
    "name": "Kati Piri",
@@ -2578,7 +2578,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a443d715-d176-482d-ba36-e0ab88833800)",
    "fetched": "2026-11-17",
    "bytes": 8251,
-   "sitting": true
+   "sitting": false
   },
   "a495a125-1b90-4961-bc36-7256acb5ce08": {
    "name": "Holtackers, M.P.M.",
@@ -2588,7 +2588,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a495a125-1b90-4961-bc36-7256acb5ce08)",
    "fetched": "2026-11-17",
    "bytes": 4042,
-   "sitting": true
+   "sitting": false
   },
   "a4a1f84a-e1ab-41d5-ad59-0eaf0d8269f9": {
    "name": "Polderman H.J.",
@@ -2598,7 +2598,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a4a1f84a-e1ab-41d5-ad59-0eaf0d8269f9)",
    "fetched": "2026-11-17",
    "bytes": 4148,
-   "sitting": true
+   "sitting": false
   },
   "a4e91a4e-3bc4-4dbc-af65-f5770d2eafcb": {
    "name": "Jeltje Straatman",
@@ -2628,7 +2628,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a5010e7a-9f44-45a6-af07-cacbd8e81c6e)",
    "fetched": "2026-11-17",
    "bytes": 8711,
-   "sitting": true
+   "sitting": false
   },
   "a68468b6-51ea-440c-9387-b44ba10ad8b6": {
    "name": "Laurens Dassen",
@@ -2668,7 +2668,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a89e9395-7f35-40ab-a7d0-cb57b880db9e)",
    "fetched": "2026-11-17",
    "bytes": 7699,
-   "sitting": true
+   "sitting": false
   },
   "a8ec9ff1-6a91-4063-9a8d-c3af07a11a0d": {
    "name": "Ouafa Oualhadj",
@@ -2688,7 +2688,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a900b4e7-92d9-4903-ab21-3189f17fe2e0)",
    "fetched": "2026-11-17",
    "bytes": 12605,
-   "sitting": true
+   "sitting": false
   },
   "a901d2d2-35f6-4341-bbfb-38e5d9b21d07": {
    "name": "Diks, L.I.",
@@ -2698,7 +2698,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a901d2d2-35f6-4341-bbfb-38e5d9b21d07)",
    "fetched": "2026-11-17",
    "bytes": 5148,
-   "sitting": true
+   "sitting": false
   },
   "a962ffcb-a300-45e1-8850-70c7173c233e": {
    "name": "Bente Becker",
@@ -2708,7 +2708,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a962ffcb-a300-45e1-8850-70c7173c233e)",
    "fetched": "2026-10-22",
    "bytes": 8334,
-   "sitting": true
+   "sitting": false
   },
   "a9b2e7ac-3f50-4f60-bea6-4d78d3d2aefa": {
    "name": "Judith Bühler",
@@ -2728,7 +2728,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(aa1e9a02-c901-49a3-8e76-2059d94aa37e)",
    "fetched": "2026-11-17",
    "bytes": 4263,
-   "sitting": true
+   "sitting": false
   },
   "aa316142-d6ee-4138-bf48-37cd7d11d058": {
    "name": "Vermeij, R.A.",
@@ -2738,7 +2738,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(aa316142-d6ee-4138-bf48-37cd7d11d058)",
    "fetched": "2026-11-17",
    "bytes": 7918,
-   "sitting": true
+   "sitting": false
   },
   "aa612b6e-b61d-43a8-8775-c83839a9f6ef": {
    "name": "Klaveren van, J.J.",
@@ -2748,7 +2748,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(aa612b6e-b61d-43a8-8775-c83839a9f6ef)",
    "fetched": "2026-11-17",
    "bytes": 6964,
-   "sitting": true
+   "sitting": false
   },
   "aad5c590-194e-4ead-be8c-3cbc8e0fa54f": {
    "name": "Schermers J.P.",
@@ -2758,7 +2758,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(aad5c590-194e-4ead-be8c-3cbc8e0fa54f)",
    "fetched": "2026-11-17",
    "bytes": 9154,
-   "sitting": true
+   "sitting": false
   },
   "ab97f146-7308-4a7e-9197-2ef5ee467a95": {
    "name": "Dijkgraaf, E.",
@@ -2768,7 +2768,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ab97f146-7308-4a7e-9197-2ef5ee467a95)",
    "fetched": "2026-11-17",
    "bytes": 4799,
-   "sitting": true
+   "sitting": false
   },
   "ac61813c-2d49-4318-b5d0-32e3559b8db4": {
    "name": "Gesthuizen, S.M.J.G.",
@@ -2778,7 +2778,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ac61813c-2d49-4318-b5d0-32e3559b8db4)",
    "fetched": "2026-11-17",
    "bytes": 7980,
-   "sitting": true
+   "sitting": false
   },
   "ac969248-8799-4f53-ad71-76815c79da35": {
    "name": "Jansen, P.F.C. (Paulus)",
@@ -2788,7 +2788,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ac969248-8799-4f53-ad71-76815c79da35)",
    "fetched": "2026-11-17",
    "bytes": 4127,
-   "sitting": true
+   "sitting": false
   },
   "ad69d8cc-17f6-4f3f-ba63-134a97a51bb2": {
    "name": "Gill'ard C.D.M.",
@@ -2798,7 +2798,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ad69d8cc-17f6-4f3f-ba63-134a97a51bb2)",
    "fetched": "2026-11-17",
    "bytes": 4107,
-   "sitting": true
+   "sitting": false
   },
   "af1f450a-1336-4d5c-910f-5c3726e720e0": {
    "name": "Ham van der, B.",
@@ -2808,7 +2808,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(af1f450a-1336-4d5c-910f-5c3726e720e0)",
    "fetched": "2026-11-17",
    "bytes": 8131,
-   "sitting": true
+   "sitting": false
   },
   "af31a147-9feb-4f6e-8e8a-aeced0fcc56f": {
    "name": "Vuijk, R.",
@@ -2818,7 +2818,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(af31a147-9feb-4f6e-8e8a-aeced0fcc56f)",
    "fetched": "2026-11-17",
    "bytes": 5206,
-   "sitting": true
+   "sitting": false
   },
   "af6d5f33-b2d2-4301-9133-9037caf666ed": {
    "name": "Albayrak, N.",
@@ -2828,6 +2828,16 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(af6d5f33-b2d2-4301-9133-9037caf666ed)",
    "fetched": "2026-11-17",
    "bytes": 9165,
+   "sitting": false
+  },
+  "afc7a846-0edb-4172-a6ac-f924caf1b69b": {
+   "name": "Dieke van Groningen",
+   "route": "tweede-kamer",
+   "file": "1e4b07042a7ebf63.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(afc7a846-0edb-4172-a6ac-f924caf1b69b)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(afc7a846-0edb-4172-a6ac-f924caf1b69b)",
+   "fetched": "2026-11-24",
+   "bytes": 3901,
    "sitting": true
   },
   "b1e4718d-bf16-4b46-91fd-946b42bed3af": {
@@ -2838,7 +2848,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(b1e4718d-bf16-4b46-91fd-946b42bed3af)",
    "fetched": "2026-11-17",
    "bytes": 7969,
-   "sitting": true
+   "sitting": false
   },
   "b23257b9-1d5e-4d4f-a2ee-cc4501ae5c6a": {
    "name": "Velde van der, R.",
@@ -2848,7 +2858,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(b23257b9-1d5e-4d4f-a2ee-cc4501ae5c6a)",
    "fetched": "2026-11-17",
    "bytes": 10925,
-   "sitting": true
+   "sitting": false
   },
   "b29c0e00-7ac2-4c28-ab4f-8fceb156337b": {
    "name": "Corrie van Brenk",
@@ -2898,7 +2908,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(b5e5a2b4-fdbe-4103-859e-65d0e8fdc7d8)",
    "fetched": "2026-11-17",
    "bytes": 8443,
-   "sitting": true
+   "sitting": false
   },
   "b6cc28af-27ba-4f88-a0bb-93cefc35f575": {
    "name": "Lange de, J.",
@@ -2908,7 +2918,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(b6cc28af-27ba-4f88-a0bb-93cefc35f575)",
    "fetched": "2026-11-17",
    "bytes": 8428,
-   "sitting": true
+   "sitting": false
   },
   "b7a52679-bac9-4e00-9dfd-06a22a7cf088": {
    "name": "Mohammed Mohandis",
@@ -2938,7 +2948,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ba8ff110-a29e-46bc-94c4-25df37854f82)",
    "fetched": "2026-11-17",
    "bytes": 4042,
-   "sitting": true
+   "sitting": false
   },
   "bdadad68-b920-4b3a-aba2-9a3141d26821": {
    "name": "Moors, P.J.M.J.",
@@ -2948,7 +2958,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(bdadad68-b920-4b3a-aba2-9a3141d26821)",
    "fetched": "2026-11-17",
    "bytes": 10735,
-   "sitting": true
+   "sitting": false
   },
   "befdbb37-57c2-4fe4-a2be-ba4eb0b0d1ab": {
    "name": "Poppe R.J.L.",
@@ -2958,7 +2968,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(befdbb37-57c2-4fe4-a2be-ba4eb0b0d1ab)",
    "fetched": "2026-11-17",
    "bytes": 3957,
-   "sitting": true
+   "sitting": false
   },
   "bf494e35-c009-4c74-a5c6-3cb2cd26bb51": {
    "name": "Thom van Campen",
@@ -2978,7 +2988,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(c01b88c4-5507-49c5-9ec3-f08af6e6eace)",
    "fetched": "2026-11-17",
    "bytes": 8017,
-   "sitting": true
+   "sitting": false
   },
   "c055003b-034e-4d30-ae78-dd271b00dcbf": {
    "name": "Ilana Rooderkerk",
@@ -2998,7 +3008,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(c128a46d-ebd9-4ee9-80cc-16bfe505e539)",
    "fetched": "2026-11-17",
    "bytes": 4808,
-   "sitting": true
+   "sitting": false
   },
   "c1c11045-81c6-43a3-96e4-4cc6d5f2fbb4": {
    "name": "Koşer Kaya, F.",
@@ -3008,7 +3018,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(c1c11045-81c6-43a3-96e4-4cc6d5f2fbb4)",
    "fetched": "2026-11-17",
    "bytes": 7722,
-   "sitting": true
+   "sitting": false
   },
   "c2f59c5f-84e3-42f2-bcca-932cd7a83b53": {
    "name": "Depla G.C.F.M.",
@@ -3018,7 +3028,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(c2f59c5f-84e3-42f2-bcca-932cd7a83b53)",
    "fetched": "2026-11-17",
    "bytes": 8897,
-   "sitting": true
+   "sitting": false
   },
   "c3adeaa2-c232-48f9-967d-caf4b0b51719": {
    "name": "Lucas, A.W.",
@@ -3028,7 +3038,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(c3adeaa2-c232-48f9-967d-caf4b0b51719)",
    "fetched": "2026-11-17",
    "bytes": 3815,
-   "sitting": true
+   "sitting": false
   },
   "c4082506-df19-49de-a2e2-ccee0c5c7a81": {
    "name": "Marieke Vellinga-Beemsterboer",
@@ -3048,7 +3058,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(c606904d-daef-44ff-bd30-cfdc1e6b5185)",
    "fetched": "2026-11-17",
    "bytes": 7873,
-   "sitting": true
+   "sitting": false
   },
   "c60c655f-40ba-47b0-8e93-a2c8d1ff4743": {
    "name": "Raymond de Roon",
@@ -3068,7 +3078,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(c6b2bdaf-8c1f-4b88-a8cb-167941b98bfb)",
    "fetched": "2026-11-17",
    "bytes": 7508,
-   "sitting": true
+   "sitting": false
   },
   "c6e26bd3-724f-45d3-93af-ef431e6fcd42": {
    "name": "Joost Eerdmans",
@@ -3088,7 +3098,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(c6f061f1-9cb7-4e0a-a281-4fc80527c5d7)",
    "fetched": "2026-11-17",
    "bytes": 5048,
-   "sitting": true
+   "sitting": false
   },
   "c7822b58-103f-4612-87ef-648be97192c6": {
    "name": "Lisa Westerveld",
@@ -3108,7 +3118,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(c9003aed-498b-4e28-bdfa-1c276fd5c28d)",
    "fetched": "2026-11-17",
    "bytes": 3731,
-   "sitting": true
+   "sitting": false
   },
   "c955972d-2702-4d28-8461-262072218f3f": {
    "name": "Visser, B.",
@@ -3118,7 +3128,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(c955972d-2702-4d28-8461-262072218f3f)",
    "fetched": "2026-11-17",
    "bytes": 5090,
-   "sitting": true
+   "sitting": false
   },
   "c9e1c52d-a742-46ac-93fd-b40da777b36a": {
    "name": "Remkes J.W.",
@@ -3128,7 +3138,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(c9e1c52d-a742-46ac-93fd-b40da777b36a)",
    "fetched": "2026-11-17",
    "bytes": 4710,
-   "sitting": true
+   "sitting": false
   },
   "c9f8c464-6703-49e3-96af-366d76b161f6": {
    "name": "Sarath Hamstra",
@@ -3148,7 +3158,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ca7fecb3-8206-455c-a20b-9e2148b94cb9)",
    "fetched": "2026-11-17",
    "bytes": 4854,
-   "sitting": true
+   "sitting": false
   },
   "caaae646-de85-453f-b6e0-9b9b4f710f03": {
    "name": "Vos, J.C. (Jan)",
@@ -3158,7 +3168,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(caaae646-de85-453f-b6e0-9b9b4f710f03)",
    "fetched": "2026-11-17",
    "bytes": 3728,
-   "sitting": true
+   "sitting": false
   },
   "cb943835-1985-4db3-a1fd-234215dfff91": {
    "name": "Eski N.",
@@ -3168,7 +3178,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(cb943835-1985-4db3-a1fd-234215dfff91)",
    "fetched": "2026-11-17",
    "bytes": 4778,
-   "sitting": true
+   "sitting": false
   },
   "ccea26dd-dcae-4174-8945-ec5cb568e951": {
    "name": "Laura Bromet",
@@ -3188,7 +3198,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(cd5a2cfd-7689-4a6e-aed1-df2a773bab9c)",
    "fetched": "2026-11-17",
    "bytes": 12204,
-   "sitting": true
+   "sitting": false
   },
   "ce747c36-3ef4-49e3-b55e-1bc99db62413": {
    "name": "Eijsink, A.M.C.",
@@ -3198,7 +3208,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ce747c36-3ef4-49e3-b55e-1bc99db62413)",
    "fetched": "2026-11-17",
    "bytes": 4487,
-   "sitting": true
+   "sitting": false
   },
   "ce9a807e-3618-4086-80ea-deb91fca6080": {
    "name": "Wiegman-van Meppelen Scheppink, E.E.",
@@ -3208,7 +3218,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ce9a807e-3618-4086-80ea-deb91fca6080)",
    "fetched": "2026-11-17",
    "bytes": 7928,
-   "sitting": true
+   "sitting": false
   },
   "ced8fb40-278b-4806-b351-1179ddf5da34": {
    "name": "Schaart, A.H.M.",
@@ -3218,7 +3228,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ced8fb40-278b-4806-b351-1179ddf5da34)",
    "fetched": "2026-11-17",
    "bytes": 7985,
-   "sitting": true
+   "sitting": false
   },
   "cf664cd1-e731-49cd-8bf1-60e5fdb1e6e0": {
    "name": "Hernandez, M.M.",
@@ -3228,7 +3238,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(cf664cd1-e731-49cd-8bf1-60e5fdb1e6e0)",
    "fetched": "2026-11-17",
    "bytes": 7724,
-   "sitting": true
+   "sitting": false
   },
   "cf6c0969-6741-4130-bd75-ee65ad71ad1d": {
    "name": "Ranjith Clemminck",
@@ -3248,7 +3258,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(cfb17042-9f10-4e44-99f4-358bad067455)",
    "fetched": "2026-11-17",
    "bytes": 4859,
-   "sitting": true
+   "sitting": false
   },
   "cfd07390-25a9-4fdb-bced-8a463530bf51": {
    "name": "Bouwmeester, L.T.",
@@ -3258,7 +3268,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(cfd07390-25a9-4fdb-bced-8a463530bf51)",
    "fetched": "2026-11-17",
    "bytes": 8299,
-   "sitting": true
+   "sitting": false
   },
   "d081e81a-72b1-4c57-9d25-2f34292da0cf": {
    "name": "Bart Bikkers",
@@ -3288,7 +3298,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(d3023879-e3c7-411b-bb8a-1a0be0ca6035)",
    "fetched": "2026-11-17",
    "bytes": 3871,
-   "sitting": true
+   "sitting": false
   },
   "d32c6620-c63d-41d7-8762-a1dc31ecb882": {
    "name": "Marjolein Moorman",
@@ -3328,7 +3338,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(d3eeba5c-e756-485b-978e-a91629c31e57)",
    "fetched": "2026-11-17",
    "bytes": 3874,
-   "sitting": true
+   "sitting": false
   },
   "d4b77771-411c-4d3d-a893-767f38e07c67": {
    "name": "Mpanzu Bamenga",
@@ -3358,7 +3368,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(d5f342fc-0db8-451b-9f16-96fb04027157)",
    "fetched": "2026-11-17",
    "bytes": 4228,
-   "sitting": true
+   "sitting": false
   },
   "d653bf17-e60f-4512-9258-a68ec026e381": {
    "name": "Hachchi, W.",
@@ -3368,7 +3378,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(d653bf17-e60f-4512-9258-a68ec026e381)",
    "fetched": "2026-11-17",
    "bytes": 4306,
-   "sitting": true
+   "sitting": false
   },
   "d669fcc9-9668-4720-a4fc-039b8c378e1b": {
    "name": "Çelik, M.",
@@ -3378,7 +3388,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(d669fcc9-9668-4720-a4fc-039b8c378e1b)",
    "fetched": "2026-11-17",
    "bytes": 8197,
-   "sitting": true
+   "sitting": false
   },
   "d6c2b5eb-b21a-440a-b628-75492d313ffa": {
    "name": "Houwers, J.",
@@ -3388,7 +3398,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(d6c2b5eb-b21a-440a-b628-75492d313ffa)",
    "fetched": "2026-11-17",
    "bytes": 3915,
-   "sitting": true
+   "sitting": false
   },
   "d89044ef-b7df-4a15-be10-d342fe381664": {
    "name": "Wieke Paulusma",
@@ -3418,7 +3428,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(dbc965f3-2e2f-4644-b716-370b5857966f)",
    "fetched": "2026-11-17",
    "bytes": 4214,
-   "sitting": true
+   "sitting": false
   },
   "dc160d87-fc55-486d-9b55-a307330e4da0": {
    "name": "Michelle Jagtenberg",
@@ -3458,7 +3468,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ddaff486-ef62-4200-aeb9-eeb4bedcc620)",
    "fetched": "2026-11-17",
    "bytes": 4413,
-   "sitting": true
+   "sitting": false
   },
   "de076177-b820-4aff-9629-6829277e1c16": {
    "name": "Verheijen, M.L.",
@@ -3468,7 +3478,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(de076177-b820-4aff-9629-6829277e1c16)",
    "fetched": "2026-11-17",
    "bytes": 4019,
-   "sitting": true
+   "sitting": false
   },
   "de1735dc-a542-4e58-8c06-9effd9005686": {
    "name": "Wim Meulenkamp",
@@ -3498,7 +3508,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(de674538-350f-4a5a-9f8e-fa8f7c4b93ca)",
    "fetched": "2026-11-17",
    "bytes": 7974,
-   "sitting": true
+   "sitting": false
   },
   "e0ccfbe3-9f51-4eaa-8ed6-c1ba3f6236b5": {
    "name": "Arend Kisteman",
@@ -3518,7 +3528,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(e15e49bd-4098-4ac0-9521-fef27afe0aca)",
    "fetched": "2026-11-17",
    "bytes": 5513,
-   "sitting": true
+   "sitting": false
   },
   "e20987d2-3f77-4737-bdd4-d8c566ff3e73": {
    "name": "Klijnsma, J.",
@@ -3528,7 +3538,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(e20987d2-3f77-4737-bdd4-d8c566ff3e73)",
    "fetched": "2026-11-17",
    "bytes": 4224,
-   "sitting": true
+   "sitting": false
   },
   "e349057c-4f1d-481f-8411-fcc0a29d672d": {
    "name": "Klink, A.",
@@ -3538,7 +3548,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(e349057c-4f1d-481f-8411-fcc0a29d672d)",
    "fetched": "2026-11-17",
    "bytes": 7385,
-   "sitting": true
+   "sitting": false
   },
   "e48a9b77-8c42-4369-a967-7262e8facb29": {
    "name": "Erwin Prickaertz",
@@ -3558,7 +3568,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(e4a25928-aee0-404b-9352-df96c8e4c9e1)",
    "fetched": "2026-11-17",
    "bytes": 7769,
-   "sitting": true
+   "sitting": false
   },
   "e55ca731-e1aa-44c0-a5f3-0008c23976f7": {
    "name": "Atsma J.J.",
@@ -3568,7 +3578,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(e55ca731-e1aa-44c0-a5f3-0008c23976f7)",
    "fetched": "2026-11-17",
    "bytes": 8633,
-   "sitting": true
+   "sitting": false
   },
   "e5a188f3-91be-440a-9af1-44fbf7e62807": {
    "name": "Hilkens, M.",
@@ -3578,7 +3588,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(e5a188f3-91be-440a-9af1-44fbf7e62807)",
    "fetched": "2026-11-17",
    "bytes": 4022,
-   "sitting": true
+   "sitting": false
   },
   "e5c4753f-d2d8-4a4a-ae9d-62118892a731": {
    "name": "Ruben Brekelmans",
@@ -3598,7 +3608,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(e5c9b4ba-9064-4858-a052-bb3bbecfac4b)",
    "fetched": "2026-11-17",
    "bytes": 11971,
-   "sitting": true
+   "sitting": false
   },
   "e5f316f0-e4e7-4cf0-a064-ed9321737487": {
    "name": "Vicky Maeijer",
@@ -3618,7 +3628,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(e6e673f5-f0a7-4d34-a6aa-d2f12fed24ed)",
    "fetched": "2026-11-17",
    "bytes": 3815,
-   "sitting": true
+   "sitting": false
   },
   "e70c3ee3-cca2-4521-abea-b124dcec0952": {
    "name": "Habtamu de Hoop",
@@ -3648,7 +3658,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(e7f46d21-700f-46a3-a47d-dd46e2d79300)",
    "fetched": "2026-11-17",
    "bytes": 4452,
-   "sitting": true
+   "sitting": false
   },
   "e814959e-9ca8-4dae-b9a2-481bb2c7bd67": {
    "name": "Geel van P.L.B.A.",
@@ -3658,7 +3668,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(e814959e-9ca8-4dae-b9a2-481bb2c7bd67)",
    "fetched": "2026-11-17",
    "bytes": 4785,
-   "sitting": true
+   "sitting": false
   },
   "e9b31790-fdc7-42d1-a417-0ed58a42d4fe": {
    "name": "Bijsterveldt-Vliegenthart van, J.M.",
@@ -3668,7 +3678,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(e9b31790-fdc7-42d1-a417-0ed58a42d4fe)",
    "fetched": "2026-11-17",
    "bytes": 8988,
-   "sitting": true
+   "sitting": false
   },
   "ea21d788-7cfe-41ff-b22f-0664397139af": {
    "name": "Ulysse Ellian",
@@ -3688,7 +3698,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(eb86605b-38f2-4793-bd59-212c4ebbf4d4)",
    "fetched": "2026-11-17",
    "bytes": 7767,
-   "sitting": true
+   "sitting": false
   },
   "ebb3123c-6520-45ad-9045-d78dd5313b30": {
    "name": "Nicole Maes",
@@ -3708,7 +3718,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ec273841-069f-408b-b434-8524904ae314)",
    "fetched": "2026-11-17",
    "bytes": 4818,
-   "sitting": true
+   "sitting": false
   },
   "ec58dfcb-0a86-4a8a-97da-96ae0ece6ba4": {
    "name": "Lempens P.P.E.",
@@ -3718,7 +3728,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ec58dfcb-0a86-4a8a-97da-96ae0ece6ba4)",
    "fetched": "2026-11-17",
    "bytes": 8313,
-   "sitting": true
+   "sitting": false
   },
   "ed5b0339-d627-4d4e-8d65-4a9eb88cb6b0": {
    "name": "Femke Wiersma",
@@ -3738,7 +3748,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(edb8800b-6f1b-4e13-be0a-5b88fbd13c82)",
    "fetched": "2026-11-17",
    "bytes": 4196,
-   "sitting": true
+   "sitting": false
   },
   "edefa48b-f14e-4ec3-ab3c-dfe2aa0126ec": {
    "name": "Vos, M.L. (Mei Li)",
@@ -3748,7 +3758,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(edefa48b-f14e-4ec3-ab3c-dfe2aa0126ec)",
    "fetched": "2026-11-17",
    "bytes": 3797,
-   "sitting": true
+   "sitting": false
   },
   "eef0e09f-c709-4de5-8b44-086876d5f631": {
    "name": "Recourt, J.",
@@ -3758,7 +3768,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(eef0e09f-c709-4de5-8b44-086876d5f631)",
    "fetched": "2026-11-17",
    "bytes": 7823,
-   "sitting": true
+   "sitting": false
   },
   "eef6a399-b56c-4efd-8a9f-fbf1effdf196": {
    "name": "Kant A.C.",
@@ -3768,7 +3778,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(eef6a399-b56c-4efd-8a9f-fbf1effdf196)",
    "fetched": "2026-11-17",
    "bytes": 8816,
-   "sitting": true
+   "sitting": false
   },
   "f0ff5ae5-e0e8-4a26-af3a-93c8b5947dc4": {
    "name": "Hoogland, D.",
@@ -3778,7 +3788,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(f0ff5ae5-e0e8-4a26-af3a-93c8b5947dc4)",
    "fetched": "2026-11-17",
    "bytes": 11803,
-   "sitting": true
+   "sitting": false
   },
   "f177383d-2044-4a7b-b6bb-2b45ff30e972": {
    "name": "Eveline Tijmstra",
@@ -3798,7 +3808,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(f18c15f6-5c28-46e8-aba3-259c27d9dc11)",
    "fetched": "2026-11-17",
    "bytes": 8382,
-   "sitting": true
+   "sitting": false
   },
   "f1d3519e-eca2-4635-8994-04a6c1a73f69": {
    "name": "Aptroot, Ch.B.",
@@ -3808,7 +3818,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(f1d3519e-eca2-4635-8994-04a6c1a73f69)",
    "fetched": "2026-11-17",
    "bytes": 7337,
-   "sitting": true
+   "sitting": false
   },
   "f3ebacbe-ae1d-4ee9-bf9f-cef7d9e0f489": {
    "name": "Marina Vondeling",
@@ -3828,7 +3838,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(f6e59e50-f22a-450c-8d4f-8a7072e50277)",
    "fetched": "2026-11-17",
    "bytes": 4700,
-   "sitting": true
+   "sitting": false
   },
   "f94a1293-6e79-40b5-b796-5ad73d1d6aff": {
    "name": "Wimar Bolhuis",
@@ -3848,7 +3858,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(fa167c8e-0097-4597-8873-190d8c8eee85)",
    "fetched": "2026-11-17",
    "bytes": 4749,
-   "sitting": true
+   "sitting": false
   },
   "fa2e1d7e-0ec4-4f8f-aaee-7eeb41540457": {
    "name": "Sterk, W.R.C.",
@@ -3858,7 +3868,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(fa2e1d7e-0ec4-4f8f-aaee-7eeb41540457)",
    "fetched": "2026-11-17",
    "bytes": 8525,
-   "sitting": true
+   "sitting": false
   },
   "fa81f20f-ea16-4c00-bfcb-49a08695dae0": {
    "name": "Dijsselbloem, J.R.V.A.",
@@ -3868,7 +3878,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(fa81f20f-ea16-4c00-bfcb-49a08695dae0)",
    "fetched": "2026-11-17",
    "bytes": 4722,
-   "sitting": true
+   "sitting": false
   },
   "fae5c0ff-a1bd-46a9-bd09-69528db0bfb9": {
    "name": "Verhagen, M.J.M.",
@@ -3878,7 +3888,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(fae5c0ff-a1bd-46a9-bd09-69528db0bfb9)",
    "fetched": "2026-11-17",
    "bytes": 7090,
-   "sitting": true
+   "sitting": false
   },
   "fb13ec29-eeae-42ed-9de6-1286cb43963d": {
    "name": "Gent van, W.",
@@ -3888,7 +3898,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(fb13ec29-eeae-42ed-9de6-1286cb43963d)",
    "fetched": "2026-11-17",
    "bytes": 8470,
-   "sitting": true
+   "sitting": false
   },
   "fb33a705-4b8e-4943-a57c-5403a2f4aed8": {
    "name": "Halsema F.",
@@ -3898,7 +3908,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(fb33a705-4b8e-4943-a57c-5403a2f4aed8)",
    "fetched": "2026-11-17",
    "bytes": 4312,
-   "sitting": true
+   "sitting": false
   },
   "fca3f8b1-2b2d-4621-b18b-c6864f76ae51": {
    "name": "Dezentjé Hamming-Bluemink I.",
@@ -3908,7 +3918,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(fca3f8b1-2b2d-4621-b18b-c6864f76ae51)",
    "fetched": "2026-11-17",
    "bytes": 7798,
-   "sitting": true
+   "sitting": false
   },
   "fcdd8eba-ce4c-40ad-b68e-4fe542abd6b3": {
    "name": "Hamer, M.I.",
@@ -3918,7 +3928,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(fcdd8eba-ce4c-40ad-b68e-4fe542abd6b3)",
    "fetched": "2026-11-17",
    "bytes": 8314,
-   "sitting": true
+   "sitting": false
   },
   "fcf2cfbc-c7d7-4d89-98fe-3c8104397980": {
    "name": "Waalkens H.E.",
@@ -3928,7 +3938,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(fcf2cfbc-c7d7-4d89-98fe-3c8104397980)",
    "fetched": "2026-11-17",
    "bytes": 8418,
-   "sitting": true
+   "sitting": false
   },
   "fdda013d-4d31-437b-a3d2-d388b3251915": {
    "name": "Brinkman, H.",
@@ -3938,7 +3948,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(fdda013d-4d31-437b-a3d2-d388b3251915)",
    "fetched": "2026-11-17",
    "bytes": 8069,
-   "sitting": true
+   "sitting": false
   },
   "fe1727e3-35bc-4b62-869b-be60b0c861f7": {
    "name": "Marjolein Faber",
@@ -3958,7 +3968,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(fee4b6df-a726-4753-84fd-eb5ee1fb2f23)",
    "fetched": "2026-11-17",
    "bytes": 8959,
-   "sitting": true
+   "sitting": false
   },
   "ffb9d98c-95af-42f8-974f-a0eb99c90837": {
    "name": "Nieuwenhuizen van-Wijbenga, C.",
@@ -3968,7 +3978,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ffb9d98c-95af-42f8-974f-a0eb99c90837)",
    "fetched": "2026-11-17",
    "bytes": 4056,
-   "sitting": true
+   "sitting": false
   },
   "ffcac8a5-952b-42e8-975a-09860c123d3f": {
    "name": "Sarah El Boujdaini",
@@ -3983,7 +3993,7 @@
  },
  "missing": {
   "01be9ad7-0444-483a-9983-5f66f1402f6a": {
-   "checked": "2026-10-22",
+   "checked": "2026-11-24",
    "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(01be9ad7-0444-483a-9983-5f66f1402f6a)/resource",
    "why": "fetch failed: smagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(01be9ad7-0444-483a-9983-5f66f1402f6a)/resource (HTTP Error 404: Not Found)"
   },

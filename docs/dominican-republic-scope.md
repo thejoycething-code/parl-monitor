@@ -545,3 +545,27 @@ the texts read touches our ground (they correct wording and data). Actas
 are published two to nine months after the sitting.
 
 **Speeches (13 November 2026).** `tools/do_chamber.py` (shared chamber layer, tables `do_speeches`, `do_record_reads`), a step of `jobs/do-weekly.sh` through `tools/chamber_step.sh`: for each sitting in `do_sessions`, the SIL's session documents; the "Debates de la sesión" transcript while it is listed, the Acta once it replaces it (every sitting from June 2026 back to July 2022 lists only the Acta). Debates open each contribution on a "Diputado/Diputada [office] Name:" heading; Actas introduce it in the third person ("el diputado X expresó: “...”"). The chair and Secretaría are never stored; speakers join `do_members` by name with spaces and accents removed. Six transcripts a weekly run, back to 1 January of last year; the history plan `do/speeches` reads the 2024-2028 sittings and then 2020-2024 (after the votes backfill stores those sittings). Samples: `tests/fixtures/do/debates/`.
+
+## Senate votes from the actas (19 November 2026)
+
+The Senate keeps per-senator electronic vote records (its "Sistema de
+Votación Automatizada", April 2022) but publishes only totals. After a Ley
+200-04 request stalled on the cédula requirement, Chris asked for every
+route (thread "Find another route to Dominican Senate votes"):
+
+- **Actas, built** (`tools/do_senate_actas.py`, `src/do_senate_actas.py`,
+  probe in `docs/do-senate-probe-2026-11-19.md`). Each acta names the
+  senators present at the opening roll, those who arrived late, and those
+  present at the final roll; each vote box gives "X votos a favor, Y
+  senadores presentes para esta votación". When Y equals everyone who was in
+  the chamber that day the voters are proven; when X equals Y they all voted
+  yes. Chris (19 November): **proven votes score, flagged** ("Sí (deducido
+  del acta)"); probable ones (Y equals the final roll only) keep their header
+  and are not scored. Not-yes voters are named only from
+  `config/do-senate-named-dissent.yaml` (source and Chris's sign-off per row).
+  On the five sample actas: 69 of 165 votes proven, 15 unanimous.
+- **Press sheet**: `/mnt/project-files/dominican/senado-key-votes-press-2026-11-19.md`.
+- **Ally request**: a Dominican with a cédula files the Ley 200-04 request
+  for the voting system's export (`/mnt/project-files/dominican/senado-saip-solicitud-aliado-2026-11.md`).
+- **Video**: the sittings stream on YouTube @SenadoRD, but YouTube's
+  robots.txt disallows every download path; not used.

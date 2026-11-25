@@ -425,8 +425,10 @@ class DeployRawPushTests(unittest.TestCase):
         import tempfile
         src = open(os.path.join(ROOT, "jobs", "deploy-tracker.sh"), encoding="utf-8").read()
         mark = src[src.index('RAW_MARK="$WORK/raw-pulled"'):src.index("\n", src.index('touch "$RAW_MARK"')) + 1]
-        push = src[src.index('if [ -n "$(find data/raw'):src.index("\nfi\n", src.index('if [ -n "$(find data/raw')) + 4]
-        push = push.replace("t python3 tools/raw_state.py --push || exit 1", "echo PUSHED")
+        start = src.index('RAW_NEW="$(find data/raw')
+        push = src[start:src.index("\nfi\n", start) + 4]
+        push = push.replace('t python3 tools/raw_state.py --push --only "$RAW_NEW" || exit 1',
+                            'echo PUSHED "$RAW_NEW"')
         with tempfile.TemporaryDirectory() as d:
             os.makedirs(os.path.join(d, "data", "raw", "2099-01-01"))
             old = os.path.join(d, "data", "raw", "2099-01-01", "old.json.gz")
@@ -446,3 +448,7 @@ class DeployRawPushTests(unittest.TestCase):
 
     def test_a_raw_file_written_is_pushed(self):
         self.assertIn("PUSHED", self._run(True))
+
+    def test_only_the_written_folder_is_named(self):
+        # 20 November 2026: one new file sent five day folders whole.
+        self.assertIn("PUSHED 2099-01-01\n", self._run(True))

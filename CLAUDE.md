@@ -25,6 +25,7 @@ A weekly parliamentary monitoring pipeline: ingest UK Parliament open data (plus
 - `ANTHROPIC_API_KEY` may be absent. Everything must run end to end with `TRIAGE=stub`.
 - **No paid AI** (16 October 2026): every model pass is scored by the free session judge on the Mac Mini (`tools/session_judge.sh`). A pass may call the paid API only when its own flag in `src/paid_ai.py` is `1`; a key is never consent, no workflow carries one, and no job sets a flag.
 - Rendered editions use British spelling and contain no em dashes.
+- After a PR merges, remove its worktree and delete its local branch, and delete any other local branch with no commits outside `main`; do it without asking and say so in one line. (Chris, 22 November 2026.)
 - Small single-purpose commits with plain descriptive messages. Write tests alongside each ingester using the fixtures. Run the full test suite before reporting any build step complete.
 
 ## Build order and checkpoints
@@ -69,6 +70,14 @@ what ran where, what failed, what is overdue, and GitHub's minutes.
   same way; `ops/launchd/*.plist` hold their times.
 - Local manual runs still work: run_weekly.py / run_monday.py with
   config/secrets.yaml (gitignored; template in secrets.yaml.example).
+  On Chris's laptop that file is generated from Proton Pass: the secrets sit
+  in the CitizenGO vault, config/secrets.yaml.tpl holds `{{ pass://... }}`
+  references, and `tools/secrets_from_pass.sh` writes the file (`--check`
+  reports drift). Rotate a key in Pass, then rerun it; never hand-edit the
+  generated file. The Mini works the same way (22 November 2026): tools/mini_secrets.sh
+  rebuilds its secrets.yaml, ~/runner/env and Google key from Pass before every job,
+  logging in with a read-only PAT from its Keychain; never edit ~/runner/env by hand
+  (plain settings go in ~/runner/settings). docs/mac-mini.md, "Secrets from Proton Pass".
 
 **Rules for working with the runner** (they keep the repo under 60 GitHub
 Actions minutes a day, the bar for making it private again):

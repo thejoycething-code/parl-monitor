@@ -532,6 +532,20 @@ class PackTests(Base):
 
 
 class ToolTests(Base):
+    def test_pack_reports_no_deploy_size(self):
+        """The pack runs before the wrap slims the site, so a size from it is
+        the unslimmed one (a false 2 GB [gap] on 23 November 2026)."""
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("mp_tool", os.path.join(ROOT, "tools", "member_photos.py"))
+        tool = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(tool)
+        lines = []
+        site = os.path.join(self.tmp, "site")
+        os.makedirs(site)
+        args = types.SimpleNamespace(site=site, manifests=self.manifests, photos=self.photos)
+        self.assertEqual(tool.cmd_pack(args, log=lines.append), 0)
+        self.assertFalse([l for l in lines if "deploy size" in str(l)])
+
     def test_fetch_exit_codes(self):
         import tools.member_photos as tool
         lines = []
@@ -607,7 +621,7 @@ class JobAndDeployTests(unittest.TestCase):
     def test_sidebar_foot_links_the_credits(self):
         from src import home_page
         side = home_page.sidebar("home")
-        self.assertIn('<div class="foot"><a href="/site-index.html">Index</a> · <a href="/coverage.html">Data health</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>', side)
+        self.assertIn('<div class="foot"><a href="/site-index.html">Index</a> · <a href="/coverage.html">Data health</a> · <a href="/jobs.html">Jobs</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>', side)
         # F5 with F7 (25 Oct 2026): no "Built" date, even when a page passes one
         page = "<html><body>" + home_page.sidebar("home", built="1 Jan") + "</body></html>"
         self.assertNotIn("Built 1 Jan", home_page._refresh(page, "issues.html"))

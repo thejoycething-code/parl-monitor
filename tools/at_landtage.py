@@ -271,8 +271,10 @@ def parse_noe_list(page):
         by = re.search(r"<span>Eingebracht von: </span><span>([^<]+)</span>", block)
         num = slug.split("-")[-1]
         out.append(row("noe", "noe/{0}/{1}".format(gp, num), title,
-                       doc_type=doc_type + (" ({0})".format(short.group(1)) if short and doc_type
-                                            else ""),
+                       # A result with no type span (seen from 31 October 2026)
+                       # crashed the whole Land on None + str; it keeps doc_type None.
+                       doc_type=(doc_type + " ({0})".format(short.group(1))
+                                 if short and doc_type else doc_type),
                        kind=kind_of(doc_type, title) if doc_type != "Anfrage und Anfragebeantwortung"
                        else "question",
                        number=number or None, period=gp, by_whom=by.group(1).strip() if by else None,

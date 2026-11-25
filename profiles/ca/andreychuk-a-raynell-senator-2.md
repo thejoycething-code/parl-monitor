@@ -14,21 +14,21 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 ## 5CA placement
 
 - Assisted dying (Senate): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
-- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
-- From the sheets (data/5ca/ca-5ca-*.csv).
+- Free speech, privacy and civil liberties (Senate): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 12 years ago; conflicting (3 items point the other way)).
+- From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 2 rest on speech readings.
 
 ## Party history
 
 - Recorded at votes in the store: Conservative Party of Canada (first 8 June 2016, last 15 June 2017).
 
-## Votes on our ground (18)
+## Votes on our ground (22)
 
-Recorded positions (18): “Yea” 8, “Did not vote” 6, “Abstention” 2, “Nay” 2.
-By area (every vote): assisted dying: “Did not vote” 5, “Yea” 5, “Abstention” 2, “Nay” 2; sex-based rights: “Yea” 3, “Did not vote” 1.
+Recorded positions (22): “Yea” 9, “Did not vote” 6, “Nay” 5, “Abstention” 2.
+By area (every vote): assisted dying: “Did not vote” 5, “Yea” 5, “Abstention” 2, “Nay” 2; sex-based rights: “Yea” 3, “Did not vote” 1; free speech and civil liberties: “Nay” 3, “Yea” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 10 vote(s): with their party's majority 9, against it 1.
-With us or against us, on the 8 recorded vote(s) with a verdict: with us 7, against us 1.
+With us or against us, on the 12 recorded vote(s) with a verdict: with us 8, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -50,6 +50,10 @@ Every vote:
 | 9 Jun 2016 | Yea | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/431787/42-1) · **with us** (confirmed reading) · their vote meant: to adopt Senator Eaton's amendment to Bill C-14 (medical assistance in dying) at third reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 9 Jun 2016 | Yea | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/431767/42-1) · **with us** (confirmed reading) · their vote meant: to adopt Senator Carignan's amendment to Bill C-14 (medical assistance in dying) at third reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 8 Jun 2016 | Nay | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading - Amend…](https://sencanada.ca/en/in-the-chamber/votes/details/431585/42-1) · **with us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 26 Jun 2013 | Yea | Conservative Party of Canada (as listed, not at the vote) | [Gerstein, Greene, Housakos, Lang, LeBreton, MacDonald, Maltais, Manning, Marshall, Martin, McInnis, McIntyre, Mockler, Neufeld, Ngo, Ogilvi…](https://sencanada.ca/en/content/sen/chamber/411/journals/181jr_2013-06-26-e) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) | free speech and civil liberties, tier 2 |
+| 17 Jun 2013 | Nay | Conservative Party of Canada (as listed, not at the vote) | [h (Saurel), Stewart Olsen, Tannas, Unger, Verner, Wallace, Wells, White - 50 ABSTENTIONS The Honourable Senators Nil The Senate resumed deb…](https://sencanada.ca/en/content/sen/chamber/411/journals/175jr_2013-06-17-e) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) | free speech and civil liberties, tier 2 |
+
+2 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (14)
 

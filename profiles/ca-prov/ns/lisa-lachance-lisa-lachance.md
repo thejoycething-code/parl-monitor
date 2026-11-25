@@ -1,0 +1,48 @@
+# Lisa Lachance
+
+Nova Scotia, Nova Scotia House of Assembly. From the parliamentary monitor's store; positions are as the record gives them. Index: [Nova Scotia members](index.md).
+
+- **Party:** New Democratic; latest seen in the member list
+- **Electoral district:** Halifax Citadel-Sable Island
+- **Status:** sitting, on the legislature's current list
+- **Role:** Member of the Legislative Assembly (MLA)
+- **Legislature's page:** [Lisa Lachance](https://nslegislature.ca/members/profiles/lisa-lachance)
+- **Source id:** `lisa-lachance`
+
+## Terms
+
+Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
+
+- Legislature not recorded: New Democratic, seat not recorded; 1 January 2021 to now (party-profile)
+- 64th Legislature: New Democratic, Halifax Citadel-Sable Island; 24 September 2021 to 27 October 2024 (roster-64-1)
+- 65th Legislature: New Democratic, Halifax Citadel-Sable Island; 10 December 2024 to now (roster-65-1)
+
+## Debates on our ground they spoke in (23)
+
+Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
+
+| Date | Debate | Their speeches | Areas | Excerpt |
+|---|---|---|---|---|
+| 26 February 2026 | [Bill No. 201 - Justice and Social Services Act.](https://nslegislature.ca/legislative-business/hansard-debates/assembly-65-session-1/house_26feb26) | 1 | marriage family | Like I said, we could do a whole lot. I don't know if anyone has - I won't inquire. I suspect that some people in this room have experience with family breakdow |
+| 24 September 2025 | [Bill No. 133 - Social Media Responsibility Act.](https://nslegislature.ca/legislative-business/hansard-debates/assembly-65-session-1/house_25sep24) | 1 | free speech, privacy and civil liberties | The Canadian Paediatric Society, in their call to action, also offered a number of recommendations for policy-makers: strengthen the standards for age verificat |
+| 26 March 2025 | [EECD: STUDENTS' NAMES & PRONOUNS - RESPECT](https://nslegislature.ca/legislative-business/hansard-debates/assembly-65-session-1/house_25mar26) | 2 | gender medicine children, parental rights education | When all the flags came down at South Shore schools, the response from the 2SLGBTQIA+ community was swift, because we know that inclusion can't be jeopardized. |
+| 26 March 2025 | [Bill No. 58 - 2SLGBTQIA+ Bill of Rights.](https://nslegislature.ca/legislative-business/hansard-debates/assembly-65-session-1/house_25mar26) | 1 | parental rights education | I also asked the minister this session to simply confirm that Nova Scotia students will be able to use their names and pronouns in schools. That's something the |
+| 20 March 2025 | [EECD: TRANS & NON-BINARY STUDENTS - SUPPORT](https://nslegislature.ca/legislative-business/hansard-debates/assembly-65-session-1/house_25mar20) | 1 | parental rights education | Will the minister stand today and reassure students in Nova Scotia that the code of conduct will reiterate those 2014 guidelines and guarantee that students in |
+| 4 March 2025 | [Government Motions](https://nslegislature.ca/legislative-business/hansard-debates/assembly-65-session-1/house_25mar04) | 1 | parental rights education | What that can look like for folks is it's really hard to go through the school system, and we know that the inclusive education system is not achieving what it |
+| 26 February 2025 | [EECD: END BULLYING - COMMIT](https://nslegislature.ca/legislative-business/hansard-debates/assembly-65-session-1/house_25feb26) | 1 | gender medicine children, parental rights education | It's a tough time for 2SLGBTQIA+ youth who report some of the worst experiences in the Student Success Survey. I'll table that. In 2014, the Department of Educa |
+| 24 February 2025 | [Government Motions](https://nslegislature.ca/legislative-business/hansard-debates/assembly-65-session-1/house_25feb24) | 1 | sex based rights | In Nova Scotia, of course, there was change being undertaken, and in 2013, the Nova Scotia Human Rights Act was further amended to include gender identity and g |
+| 19 February 2025 | [Res. No. 4, re Estimates - CW on Supply: Referred (Hon. John Lohr) - notice given February 14, 2025.](https://nslegislature.ca/legislative-business/hansard-debates/assembly-65-session-1/house_25feb19) | 1 | abortion | We're also very concerned about reproductive and sexual health care access in Cape Breton, abortion action being a primary one, but also pre- and post-natal car |
+| 20 March 2024 | [HFX. SEXUAL HEALTH CARE CLINIC: NEW MURAL - RECOG.](https://nslegislature.ca/legislative-business/hansard-debates/assembly-64-session-1/house_24mar20) | 1 | abortion | The clinic evolved into the Planned Parenthood Metro Clinic and that is where Pam spent her committed and passionate career. When she retired at 75, the clinic |
+| 20 March 2024 | [Government Motions](https://nslegislature.ca/legislative-business/hansard-debates/assembly-64-session-1/house_24mar20) | 1 | sex based rights, parental rights education, free speech, privacy and civil liberties | We are in a period of rising hate against our communities - hate and blatant misinformation that is getting infused into political rhetoric. We see it from fede |
+| 7 March 2024 | [EECD: 2SLGBTQIA+ SUPPORT GUIDELINES - DELIVER](https://nslegislature.ca/legislative-business/hansard-debates/assembly-64-session-1/house_24mar07) | 1 | gender medicine children, parental rights education | The Canadian Security Intelligence Service has warned that this increase in extremist rhetoric against the community is likely to inspire greater violence this |
+| 8 November 2023 | [EECD: VIOLENCE IN SCHOOLS - ADDRESS](https://nslegislature.ca/legislative-business/hansard-debates/assembly-64-session-1/house_23nov08) | 1 | gender medicine children, parental rights education | This year, the Department of Education and Early Childhood Development's Student Success Survey showed that 42 per cent of 2SLGBTQIA+ students had reported feel |
+| 12 April 2023 | [SAME-SEX MARRIAGE IN N.S.: 20TH ANNIV. - RECOG.](https://nslegislature.ca/legislative-business/hansard-debates/assembly-64-session-1/house_23apr12) | 1 | marriage family | Mr. Speaker, I rise today to recognize an important national and personal anniversary. Twenty years ago, Canada was embroiled in a national debate about whether |
+| 31 March 2023 | [Government Motions](https://nslegislature.ca/legislative-business/hansard-debates/assembly-64-session-1/house_23mar31) | 1 | sex based rights, free speech, privacy and civil liberties | The Center for Countering Digital Hate has identified over 1.7 million tweets and retweets since the start of 2022 that mention the LGBTQ+ community via key wor |
+| 30 March 2023 | [Government Motions](https://nslegislature.ca/legislative-business/hansard-debates/assembly-64-session-1/house_23mar30) | 1 | parental rights education | Due to ongoing system issues, some Canadians also voluntarily remove their autistic children from school, temporarily or permanently, to home-school them becaus |
+| 24 March 2023 | [ORGANIZERS: TWO-SPIRIT AND INDIG. LGBTQIA+ DAY - THANKS](https://nslegislature.ca/legislative-business/hansard-debates/assembly-64-session-1/house_23mar24) | 1 | sex based rights | Mr. Speaker, the queer community in Canada is unique and special in that we have Indigenous folks across Turtle Island reclaiming long-held traditions and belie |
+| 19 April 2022 | [debate not named](https://nslegislature.ca/legislative-business/hansard-debates/assembly-64-session-1/house_22apr19) | 1 | free speech, privacy and civil liberties | Mr. Speaker, I rise on a point of privilege. Earlier today, the Chair of the Law Amendments Committee violated my privilege as an MLA by not recognizing me to s |
+| 8 April 2022 | [HOSPICE HALIFAX: END-OF-LIFE CARE - RECOG.](https://nslegislature.ca/legislative-business/hansard-debates/assembly-64-session-1/house_22apr08) | 1 | assisted dying | End-of-life care remains a critical part of our health care system. Today I would like to recognize Hospice Halifax, located in my constituency, for their innov |
+| 7 April 2022 | [Bill No. 109 - Income Tax Act.](https://nslegislature.ca/legislative-business/hansard-debates/assembly-64-session-1/house_22apr07) | 1 | surrogacy embryology | It's also important to note that the vast majority of fertility services are currently accessed through a private clinic. We believe these important supports wi |
+| 5 April 2022 | [AGRIC.: CULTURAL SECTOR FUNDING - COMMIT](https://nslegislature.ca/legislative-business/hansard-debates/assembly-64-session-1/house_22apr05) | 1 | sex based rights, marriage family | Equality gains have been achieved across the globe with the right to equal marriage on six continents. At the same time, there is still a long way to go, as you |
+| 31 March 2022 | [Bill No. 109 - Income Tax Act.](https://nslegislature.ca/legislative-business/hansard-debates/assembly-64-session-1/house_22mar31) | 1 | surrogacy embryology | Being able to access fertility support in Nova Scotia - like other colleagues have mentioned, I have just a few concerns around the reliance on tax credits to e |
+| 15 October 2021 | [Government Motions](https://nslegislature.ca/legislative-business/hansard-debates/assembly-64-session-1/house_21oct15) | 1 | marriage family | We moved to Ottawa where our employer treated us like any other couple and where we are allowed to adopt. We also became one of the first legally married couple |

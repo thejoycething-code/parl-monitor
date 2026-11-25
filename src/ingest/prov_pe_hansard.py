@@ -201,7 +201,7 @@ def read_day(ctx, day):
             return None, ["the sitting's Hansard PDF was not fetched"]
         text, cover, leg, sess = got
         if cover["members"]:
-            base.store_cover(ctx, cover, leg, current=False)
+            base.store_cover(ctx, cover, leg, current=False, date=day["date"])
             ctx.conn.commit()
     day["legislature"], day["session"] = leg, sess
     turns = parse_day(text)

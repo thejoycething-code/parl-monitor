@@ -91,6 +91,13 @@ from urllib.parse import urlsplit
 # every request failed CERTIFICATE_VERIFY_FAILED. The Azores assembly's agenda.alra.pt does the
 # same with DigiCert's Global G2 TLS RSA SHA256 2020 CA1 (21 October 2026;
 # the file is DigiCert's own, cacerts.digicert.com, valid to 2031).
+# 22 November 2026, four more, each fetched from the URL in the site's own
+# certificate (Authority Information Access) and checked to chain to a root
+# Python already trusts: GlobalSign RSA OV SSL CA 2018 (Lazio's
+# www.consiglio.regione.lazio.it), Certum OV TLS G2 R39 CA (Warmia-Masuria's
+# bip.warmia.mazury.pl), home pl DV TLS G2 R35 CA (Lublin's dzienniki.luw.pl)
+# and Certum DV TLS G2 R39 CA (Lodz's dziennik.lodzkie.eu, Lesser Poland's
+# edziennik.malopolska.uw.gov.pl).
 TLS_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config", "tls")
 
 
@@ -814,8 +821,14 @@ def shared_gap(host, gap, sleep=time.sleep, wall=time.time, env=None):
                         last = float(last_fh.read().strip() or 0)
                 except (OSError, ValueError):
                     last = 0.0
-                wait = last + gap - wall()
-                if 0 < wait <= gap:
+                # Capped, not skipped, past the gap: the stamp is written to
+                # the millisecond, so read straight after a write the wait can
+                # be a hair over `gap`, and `0 < wait <= gap` then sent two
+                # requests back to back (tests/test_host_pace.py failed 2 in 15
+                # on the Mini, 22 November 2026). A stamp far in the future (a
+                # clock step) still costs at most one gap.
+                wait = min(last + gap - wall(), gap)
+                if wait > 0:
                     sleep(wait)
                     waited = True
                 with open(path, "w") as out:
@@ -1034,7 +1047,7 @@ class HttpClient:
                     extra_headers={"Range": spec})
         return self._fetch(url, feed, slug, timeout, archive=archive)
 
-    def post_json(self, url, body, feed, slug, headers=None, timeout=None):
+    def post_json(self, url, body, feed, slug, headers=None, timeout=None, archive=True):
         """POST a JSON body and parse the JSON response, archiving the reply.
 
         Added for the UN Journal's GlobalCalendar, which is POST-only. Kept
@@ -1070,7 +1083,10 @@ class HttpClient:
             self._breaker_check(url, feed, slug)
             self._throttle(state, urlsplit(url).netloc)
             raw = self._guarded(url, feed, slug, send)
-        self._archive(raw, feed, slug)
+        # archive=False (22 November 2026): a reply that holds personal data
+        # the caller must not keep (tools/pressure_map.py's postcode lookups).
+        if archive:
+            self._archive(raw, feed, slug)
         return json.loads(raw.decode("utf-8"))
 
     def post_form(self, url, fields, feed, slug, timeout=None, archive=False, encoding="utf-8"):

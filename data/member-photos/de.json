@@ -6224,6 +6224,22 @@
    "source_file": "Schubert Lizzy 2025.jpg",
    "wikidata": "Q135234022"
   },
+  "69047": {
+   "name": "Mayra Vriesema",
+   "route": "bundestag-wikimedia-commons",
+   "file": "c3d78f126606471f.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Portrait_Mayra_Vriesema.jpg/250px-Portrait_Mayra_Vriesema.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Portrait_Mayra_Vriesema.jpg",
+   "fetched": "2026-11-24",
+   "bytes": 5341,
+   "sitting": true,
+   "credit": "Yasmin Sander, CC BY-SA 4.0, via Wikimedia Commons",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Yasmin Sander",
+   "source_file": "Portrait Mayra Vriesema.jpg",
+   "wikidata": "Q135967735"
+  },
   "70129": {
    "name": "David Mandrella",
    "route": "bundestag",
@@ -6277,44 +6293,56 @@
  },
  "missing": {
   "68558": {
-   "checked": "2026-10-22",
+   "checked": "2026-11-24",
    "why": "no photo for this member",
    "page_url": null,
    "checked_by": {
-    "bundestag-wikimedia-commons": "2026-10-23"
+    "bundestag-wikimedia-commons": "2026-11-24"
    }
   },
+  "68559": {
+   "checked": "2026-11-24",
+   "why": "no photo for this member",
+   "page_url": null
+  },
   "68616": {
-   "checked": "2026-10-22",
+   "checked": "2026-11-24",
    "why": "no photo for this member",
    "page_url": null,
    "checked_by": {
-    "bundestag-wikimedia-commons": "2026-10-23"
+    "bundestag-wikimedia-commons": "2026-11-24"
    }
   },
   "68660": {
-   "checked": "2026-10-22",
+   "checked": "2026-11-24",
    "why": "no photo for this member",
    "page_url": null,
    "checked_by": {
-    "bundestag-wikimedia-commons": "2026-10-23"
+    "bundestag-wikimedia-commons": "2026-11-24"
    }
   },
   "68680": {
-   "checked": "2026-10-22",
+   "checked": "2026-11-24",
    "why": "no photo for this member",
    "page_url": null,
    "checked_by": {
-    "bundestag-wikimedia-commons": "2026-10-23"
+    "bundestag-wikimedia-commons": "2026-11-24"
    }
   },
-  "69047": {
-   "checked": "2026-10-22",
+  "68711": {
+   "checked": "2026-11-24",
    "why": "no photo for this member",
-   "page_url": null,
-   "checked_by": {
-    "bundestag-wikimedia-commons": "2026-10-23"
-   }
+   "page_url": null
+  },
+  "68736": {
+   "checked": "2026-11-24",
+   "why": "no photo for this member",
+   "page_url": null
+  },
+  "69045": {
+   "checked": "2026-11-24",
+   "why": "no photo for this member",
+   "page_url": null
   }
  },
  "country": "de",

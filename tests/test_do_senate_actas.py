@@ -1,0 +1,134 @@
+"""Dominican Senate votes worked out from the plenary actas
+(src/do_senate_actas.py, tools/do_senate_actas.py; 19 November 2026).
+Fixtures: five actas from memoriahistorica.senadord.gob.do, pdftotext
+-layout text (tests/fixtures/do/senate/, fetched on the Mini by the probe in
+docs/do-senate-probe-2026-11-19.md). No network."""
+import os
+import sqlite3
+import sys
+import unittest
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+
+from src import db, do_store  # noqa: E402
+from src import do_senate_actas as sa  # noqa: E402
+from tools import do_senate_actas as tool  # noqa: E402
+
+FIX = os.path.join(ROOT, "tests", "fixtures", "do", "senate")
+
+
+def acta(stem):
+    with open(os.path.join(FIX, stem + ".txt"), encoding="utf-8") as fh:
+        return sa.parse(fh.read())
+
+
+class ParseTest(unittest.TestCase):
+    def test_roll_calls_match_their_printed_counts(self):
+        for stem in ("2025-07-10-0059", "2025-07-21-0063", "2025-07-22-0064",
+                     "2026-07-22-0126", "2026-07-22-0127"):
+            a = acta(stem)
+            self.assertTrue(sa.complete(a), stem)
+        a = acta("2025-07-22-0064")
+        self.assertEqual((a["acta"], a["date"]), ("0064", "2025-07-22"))
+        self.assertEqual((len(a["opening"]), len(a["late"]), len(a["final"])), (23, 3, 26))
+        self.assertIn("Santiago José Zorrilla", a["late"])      # 'Senador ' prefix and time dropped
+        self.assertIn("Ricardo De Los Santos Polanco", a["opening"])   # ': presidente' dropped
+
+    def test_page_footer_mid_list_is_skipped(self):
+        a = acta("2025-07-21-0063")     # the opening list runs over a page break
+        self.assertEqual(len(a["opening"]), 24)
+        self.assertIn("Alexis Victoria Yeb", a["opening"])
+
+    def test_vote_boxes(self):
+        votes = {v["n"]: v for v in acta("2026-07-22-0127")["votes"]}
+        v = votes["002"]
+        self.assertEqual((v["iniciativa"], v["yes"], v["present"]), ("01717-2026", 25, 28))
+        self.assertTrue(v["result"].startswith("Aprobada en segunda discusión"))
+        v = {x["n"]: x for x in acta("2025-07-10-0059")["votes"]}["003"]
+        self.assertEqual((v["iniciativa"], v["yes"], v["present"]), ("00437-2025", 23, 23))
+
+    def test_spelling_variants_share_a_key(self):
+        self.assertEqual(sa.member_key("Secundino Velásquez Pimentel"), sa.member_key("Secundino Velázquez Pimentel"))
+        self.assertEqual(sa.member_key("Johnson Encarnación Díaz"), sa.member_key("Jonhson Encarnación Díaz"))
+
+
+class ResolveTest(unittest.TestCase):
+    def test_proven_when_present_is_everyone_in_the_chamber(self):
+        r = {v["n"]: v for v in sa.resolve(acta("2026-07-22-0127"))}
+        v = r["002"]
+        self.assertEqual(v["tier"], "proven")
+        self.assertEqual((len(v["voters"]), v["not_yes"]), (28, 3))
+        self.assertEqual(v["positions"], {})       # 3 not-yes, unnamed by the acta
+
+    def test_unanimous_proven_vote_names_everyone_yes(self):
+        r = [v for v in sa.resolve(acta("2025-07-22-0064")) if v["tier"] == "proven" and v["positions"]]
+        self.assertTrue(r)
+        self.assertEqual(len(r[0]["positions"]), 26)
+        self.assertEqual(set(r[0]["positions"].values()), {"SI"})
+
+    def test_someone_left_is_not_proven(self):
+        # 2025 Código Penal first discussion: 23 of 23, but 29 senators were in
+        # the chamber at some point; 23 is the final roll: probable only.
+        v = {x["n"]: x for x in sa.resolve(acta("2025-07-10-0059"))}["003"]
+        self.assertEqual(v["tier"], "probable")
+        # second discussion: 28 of 28 of 29: one unknown absentee, nothing named
+        v = {x["n"]: x for x in sa.resolve(acta("2025-07-21-0063"))}["117"]
+        self.assertIsNone(v["tier"])
+        self.assertEqual(v["voters"], [])
+
+    def test_named_dissent_fills_a_proven_vote(self):
+        v = {x["n"]: x for x in sa.resolve(acta("2026-07-22-0127"))}["002"]
+        fp = ["Omar Leonel Fernández Domínguez", "Félix Ramón Bautista Rosario", "Eduard Alexis Espiritusanto Castillo"]
+        pos = sa.apply_named_dissent(v, fp)
+        self.assertEqual(len(pos), 28)
+        self.assertEqual(sum(p == "SI" for p in pos.values()), 25)
+        self.assertEqual(sa.apply_named_dissent(v, fp[:2]), {})                     # count does not fit
+        self.assertEqual(sa.apply_named_dissent(v, fp[:2] + ["Nadie Presente"]), {})  # not present
+
+
+class StoreTest(unittest.TestCase):
+    def setUp(self):
+        self.conn = db.init_db(db.connect(":memory:"))
+        do_store.ensure_schema(self.conn)
+        self.today = "2026-11-19"
+
+    def store(self, stem, dissent=None):
+        return tool.store_acta(self.conn, acta(stem), {"uuid": stem, "name": stem}, self.today,
+                               dissent if dissent is not None else {})
+
+    def test_headers_for_every_vote_rows_only_for_proven_known(self):
+        votes, proven, rows = self.store("2025-07-22-0064")
+        self.assertEqual((votes, proven), (13, 11))
+        n = self.conn.execute("SELECT COUNT(*) FROM do_divisions WHERE division_key LIKE 'sen/64/%'").fetchone()[0]
+        self.assertEqual(n, 13)
+        labels = {r[0] for r in self.conn.execute("SELECT label FROM do_votes")}
+        self.assertEqual(labels, {tool.LABEL_YES})
+        self.assertEqual(rows, 26 * 4)          # four unanimous proven votes of 26
+        role = self.conn.execute("SELECT DISTINCT role FROM do_members").fetchall()
+        self.assertEqual([r[0] for r in role], ["Senador"])
+
+    def test_probable_votes_get_no_positions(self):
+        self.store("2025-07-10-0059")
+        self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM do_votes").fetchone()[0], 0)
+
+    def test_named_dissent_from_config(self):
+        dissent = tool.load_dissent()
+        self.assertIn(("127", "002"), dissent)
+        self.store("2026-07-22-0127", dissent)
+        rows = self.conn.execute("SELECT position, COUNT(*) FROM do_votes WHERE division_key='sen/127/002' "
+                                 "GROUP BY 1 ORDER BY 1").fetchall()
+        self.assertEqual([tuple(r) for r in rows], [("NO", 3), ("SI", 25)])
+        no = {r[0] for r in self.conn.execute(
+            "SELECT member_key FROM do_votes WHERE division_key='sen/127/002' AND position='NO'")}
+        self.assertIn("sen/omar-leonel-fernandes-domingues", no)
+
+    def test_reresolve_from_stored_parse_keeps_rows(self):
+        self.store("2025-07-22-0064")
+        before = self.conn.execute("SELECT COUNT(*) FROM do_votes").fetchone()[0]
+        tool.reresolve(self.conn, self.today, log=lambda *_: None)
+        self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM do_votes").fetchone()[0], before)
+
+
+if __name__ == "__main__":
+    unittest.main()

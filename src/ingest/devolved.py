@@ -24,6 +24,10 @@ from html import unescape
 SOURCES = {
     "scotland": "https://consult.gov.scot/consultation_finder/?st=open",
     "ni": "https://consultations.nidirect.gov.uk/consultation_finder/?st=open",
+    # G5 (Chris, 22 November 2026): NHS England's own consultation hub, where
+    # draft service specifications (gender services among them) open for
+    # comment. Citizen Space, as above; England-wide, labelled "NHS England".
+    "nhse": "https://www.engage.england.nhs.uk/consultation_finder/?st=open",
     # field_consultation_status=1 is the form's real 'Open' radio value; a
     # made-up ?status=open is SILENTLY IGNORED and serves the mixed listing.
     "wales": ("https://www.gov.wales/consultations"

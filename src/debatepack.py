@@ -48,6 +48,7 @@ _TAG = re.compile(r"<[^>]+>")
 CHAIR = re.compile(r"\bSpeaker\b|in the Chair|Chairman|Deputy Speaker|Madam Deputy", re.I)
 DIRECTION = {2: "With us, strongly", 1: "With us", 0: "Neutral or unclear", -1: "Against us", -2: "Against us, strongly"}
 WORDS_PER_SECOND = 2.5   # ~150 words a minute, the Commons' spoken pace
+CHAIR_MAX_S = 30.0       # the Chair rarely holds the floor longer; its printed lists are not spoken
 PAD_BEFORE = 5      # seconds of footage before the member rises
 PAD_AFTER = 4
 
@@ -188,7 +189,11 @@ def _interpolate_starts(rows):
     silent minutes. A contribution cannot have started later than either says, so
     the minimum is the safe estimate. After the last anchor only the run-on exists."""
     def weight(r):
-        return len(r["text"].split()) / WORDS_PER_SECOND + 6.0
+        # The Chair's text can carry a printed list it never reads out ("With this it
+        # will be convenient to discuss the following: ..." ran to 20,330 words on
+        # 17 November 2026), so the Chair is credited at most CHAIR_MAX_S of the gap.
+        w = len(r["text"].split()) / WORDS_PER_SECOND + 6.0
+        return min(w, CHAIR_MAX_S) if r.get("chair") else w
     i = 0
     while i < len(rows):
         if not rows[i].get("anchored") or rows[i]["start"] is None:
@@ -220,6 +225,94 @@ def _interpolate_starts(rows):
         i = j
 
 
+CLOCK_SLACK_S = 120     # Hansard's own timecodes run a few seconds out of order between members
+
+
+def _trusted_clocks(items, date):
+    """[(datetime, source) or None] per item: the clock each item may set, and
+    whether it came from the item's own Timecode ("timecode") or a printed
+    Timestamp ("printed"). The two disagree by tens of seconds in one sitting
+    (17 Nov 2026: timecodes 4-27s ahead of the footage, printed quarter-hours
+    35-42s behind), so the footage clock check pairs anchors of one source.
+
+    17 November 2026, Immigration and Asylum Bill (Report): the record's Timecodes
+    could not be taken at their word. The Deputy Speaker's selection list carried
+    "2026-11-17T00:00:00", a date-only placeholder, between the 15:03 "I beg to
+    move" and the Minister's opening speech, so the opener was placed hours from
+    where she spoke and the footage clock check never heard her. Later the same
+    timecode was copied onto several items ("15:28:15" on three speeches between
+    the 16:30 and 17:30 Timestamps; "18:58:33" on the Third Reading and on a
+    Timestamp printed "17:58:00"). The printed quarter-hour Timestamps stayed in
+    order. So a clock is trusted only if it is:
+      * not a midnight placeholder;
+      * a Timecode carried by this item alone (a copied one is nobody's);
+      * within the printed Timestamps around it (CLOCK_SLACK_S either side);
+      * not earlier than the last trusted clock (less CLOCK_SLACK_S).
+    A Timestamp item whose Timecode fails falls back on its printed Value, which
+    must pass the same order test."""
+    d = datetime.date.fromisoformat(date)
+    slack = datetime.timedelta(seconds=CLOCK_SLACK_S)
+
+    def timecode(it):
+        tc = it.get("Timecode")
+        if not tc or tc.endswith("T00:00:00"):
+            return None
+        try:
+            return datetime.datetime.fromisoformat(tc).replace(tzinfo=LONDON)
+        except ValueError:
+            return None
+
+    def printed(it):
+        if it.get("ItemType") != "Timestamp" or not it.get("Value"):
+            return None
+        m = re.match(r"(\d{1,2}):(\d{2})(?::(\d{2}))?", _clean(it["Value"]))
+        if not m:
+            return None
+        return datetime.datetime(d.year, d.month, d.day, int(m.group(1)), int(m.group(2)), int(m.group(3) or 0), tzinfo=LONDON)
+
+    counts = {}
+    for it in items:
+        if timecode(it):
+            counts[it["Timecode"]] = counts.get(it["Timecode"], 0) + 1
+    # the printed clocks that run in order (a sitting past midnight rolls the day)
+    marks = [None] * len(items)
+    last = None
+    for i, it in enumerate(items):
+        t = printed(it)
+        if t is None:
+            continue
+        if last is not None and t < last - datetime.timedelta(hours=12):
+            t += datetime.timedelta(days=1)
+        if last is None or t >= last:
+            marks[i] = last = t
+    prev_mark, next_mark = [None] * len(items), [None] * len(items)
+    m = None
+    for i in range(len(items)):
+        m = marks[i] if marks[i] is not None else m
+        prev_mark[i] = m
+    m = None
+    for i in range(len(items) - 1, -1, -1):
+        m = marks[i] if marks[i] is not None else m
+        next_mark[i] = m
+
+    out, last = [None] * len(items), None
+    for i, it in enumerate(items):
+        t = timecode(it)
+        if t is not None and (counts.get(it["Timecode"], 0) > 1
+                              or (prev_mark[i] is not None and t < prev_mark[i] - slack)
+                              or (next_mark[i] is not None and t > next_mark[i] + slack)):
+            t = None
+        source = "timecode"
+        if t is None:
+            t, source = marks[i], "printed"
+        if t is not None and last is not None and t < last - slack:
+            t = None
+        if t is not None:
+            out[i] = (t, source)
+            last = max(last, t) if last else t
+    return out
+
+
 def contributions(payload, date):
     """Every spoken contribution in order, each with a start clock.
 
@@ -227,22 +320,12 @@ def contributions(payload, date):
     a Timecode on some contributions -- so a contribution without one takes
     the last clock seen, and its end is the next contribution's start."""
     rows = []
-    clock = None
     pending = None
-    for it in payload.get("Items") or []:
-        if it.get("Timecode"):
-            try:
-                clock = datetime.datetime.fromisoformat(it["Timecode"]).replace(tzinfo=LONDON)
-            except ValueError:
-                pass
-        if it.get("ItemType") == "Timestamp" and it.get("Value") and not it.get("Timecode"):
-            m = re.match(r"(\d{1,2}):(\d{2})(?::(\d{2}))?", _clean(it["Value"]))
-            if m:
-                d = datetime.date.fromisoformat(date)
-                clock = datetime.datetime(d.year, d.month, d.day, int(m.group(1)), int(m.group(2)),
-                                          int(m.group(3) or 0), tzinfo=LONDON)
-        if it.get("ItemType") == "Timestamp" or it.get("Timecode"):
-            pending = clock                     # the next contribution starts here
+    items = payload.get("Items") or []
+    trusted = _trusted_clocks(items, date)
+    for idx, it in enumerate(items):
+        if trusted[idx] is not None:
+            pending = trusted[idx]              # (clock, source): the next contribution starts here
         if it.get("ItemType") != "Contribution" or not it.get("Value") or not it.get("AttributedTo"):
             continue
         name, seat, party = _parse_attributed(it["AttributedTo"])
@@ -257,11 +340,11 @@ def contributions(payload, date):
         # extrapolating by word rate ran ten minutes past the next timestamp and
         # fetched Ashley Dalton's footage for Zubir Ahmed's speech.
         anchored = pending is not None
-        start = pending if anchored else None
+        start, source = pending if anchored else (None, None)
         pending = None
         rows.append({"order": it.get("OrderInSection"), "attributed": it["AttributedTo"], "name": name,
                      "seat": seat, "party": party, "member_id": it.get("MemberId"),
-                     "ext_id": it.get("ExternalId"), "text": text, "anchored": anchored, "evidence": evidence,
+                     "ext_id": it.get("ExternalId"), "text": text, "anchored": anchored, "clock": source, "evidence": evidence,
                      "start": start, "chair": bool(CHAIR.search(it["AttributedTo"]))})
     _interpolate_starts(rows)
     # END of a contribution: Hansard's clocks are sparse (a Timestamp every
@@ -289,11 +372,12 @@ def speakers(rows):
             continue
         key = r["member_id"] or r["name"]
         s = out.setdefault(key, {"member_id": r["member_id"], "name": r["name"], "seat": r["seat"], "party": r["party"],
-                                 "attributed": r["attributed"], "texts": [], "spans": [], "ext_ids": [], "anchored": [],
+                                 "attributed": r["attributed"], "texts": [], "spans": [], "ext_ids": [], "anchored": [], "clocks": [],
                                  "first": None, "seconds": 0, "count": 0})
         s["texts"].append(r["text"])
         s["ext_ids"].append(r["ext_id"])
         s["anchored"].append(bool(r.get("anchored")))
+        s["clocks"].append(r.get("clock"))
         s["count"] += 1
         if r["start"]:
             s["first"] = s["first"] or r["start"]
@@ -617,7 +701,7 @@ def manifest_for(guid, yt_dlp="yt-dlp"):
     """The stream's master manifest URL (without its start parameter) and
     the event's start, via yt-dlp's parliamentlive.tv extractor."""
     out = subprocess.run([yt_dlp, "-J", "--no-warnings", "https://parliamentlive.tv/Event/Index/{0}".format(guid)],
-                         capture_output=True, text=True, timeout=120)
+                         capture_output=True, text=True, timeout=120, stdin=subprocess.DEVNULL)
     if out.returncode:
         raise RuntimeError("yt-dlp could not read the event: {0}".format(out.stderr.strip()[:200]))
     data = json.loads(out.stdout)
@@ -709,7 +793,7 @@ def download_clip(manifest_base, start, end, out_path, yt_dlp="yt-dlp", ffmpeg=N
         b = (end - event_start).total_seconds()
         cmd += ["--download-sections", "*{0}-{1}".format(_hms(a), _hms(b)), "--force-keyframes-at-cuts",
                 "https://parliamentlive.tv/Event/Index/{0}".format(guid)]
-    out = subprocess.run(cmd, capture_output=True, text=True, timeout=1800)
+    out = subprocess.run(cmd, capture_output=True, text=True, timeout=1800, stdin=subprocess.DEVNULL)
     if out.returncode:
         raise RuntimeError("download failed: {0}".format((out.stderr or out.stdout).strip()[-300:]))
     return out_path
@@ -847,7 +931,12 @@ def write_pack(folder, meta, speaks, directions, confirmed, mins, patterns, guid
             # Timecode) rather than one placed by interpolation: the footage
             # clock check anchors on these (17 Sept 2026: an interpolated closer
             # sat 90s+ from where it was heard and stopped the reel).
-            clocked = " · clock" if (i < len(s.get("anchored") or []) and s["anchored"][i]) else ""
+            # The source follows in brackets (17 Nov 2026): "printed" for a Timestamp,
+            # "timecode" for the contribution's own Timecode; the check pairs like with like.
+            clocked = ""
+            if i < len(s.get("anchored") or []) and s["anchored"][i]:
+                src = (s.get("clocks") or [None] * (i + 1))[i] if i < len(s.get("clocks") or []) else None
+                clocked = " · clock (%s)" % src if src else " · clock"
             sp += ["*{0}, {1} words{3} · [Hansard]({2})*".format(_clock(when), len(text.split()),
                                                                  hansard_url(house, date, ext_, ext), clocked), "", text, ""]
     open(os.path.join(folder, "speeches.md"), "w", encoding="utf-8").write("\n".join(sp))

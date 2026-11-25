@@ -2,7 +2,7 @@
 <html lang="en-GB"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Austria Monitor - 2026-11-14</title>
+<title>Austria Monitor - 2026-11-21</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
@@ -114,6 +114,11 @@ a.logo { color:inherit; text-decoration:none; } a.logo:hover { text-decoration:n
   .side { position:fixed; inset:0 auto 0 0; width:17rem; z-index:60; transform:translateX(-100%); transition:transform .2s; }
   .side.open { transform:none; box-shadow:0 0 0 100vmax #0006; }
   .cgo-burger { display:block !important; }
+  /* C1 phone pass (22 November 2026): the search bar (z-index 60) covered
+     the menu button and the open sidebar on every wrapped page. */
+  .side { z-index:80 !important; }
+  .cgo-burger { z-index:85 !important; box-shadow:none !important; }
+  .side.open ~ .cgo-burger { display:none !important; }
 }
 /* A page wrapped in the shell (tools/wrap_site.py): its own centred body
    becomes a centred column beside the sidebar. */
@@ -131,7 +136,26 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
     <a href="/at/" class=""><span class="nic">◉</span>Home</a><a href="/at/tracker/#calendar" class=""><span class="nic">▦</span>Calendar</a>
     <h6>Tools</h6><a href="/at-votes.html" class=""><span class="nic">✓</span>How did they vote?</a><a href="/at/politicians.html" class=""><span class="nic">☺</span>Politician Profiles</a><a href="/at/elections.html" class=""><span class="nic">☑</span>Elections</a><a href="/5ca-countries.html#cc-at" class=""><span class="nic">◐</span>5CA tracker</a><a href="/at/5ca-sheets-nr.html" class=""><span class="nic">◐</span>5CA sheets and matrix</a><a href="/at/petitions.html" class=""><span class="nic">✎</span>Petitions</a><a href="/at/questions.html" class=""><span class="nic">?</span>Questions and answers</a><a href="/at/debate-packs.html" class=""><span class="nic">✦</span>Debate packs</a><a href="/at/edition.html" class="on"><span class="nic">▤</span>This week&#x27;s edition</a><a href="/votes-countries.html" class=""><span class="nic">≣</span>Votes in every country</a><h6>Parliament &amp; Government</h6><a href="/at/bills.html" class=""><span class="nic">§</span>Bills</a><a href="/bill-timelines.html#at" class=""><span class="nic">⇢</span>Bill timelines</a><a href="/at/committees.html" class=""><span class="nic">▤</span>Committees</a><a href="/at/statements.html" class=""><span class="nic">❝</span>Statements &amp; publications</a><a href="/at/ministers.html" class=""><span class="nic">♔</span>Ministers &amp; departments</a><a href="/at/courts.html" class=""><span class="nic">⚖</span>Courts &amp; judgments</a><a href="/at/sittings.html" class=""><span class="nic">▥</span>Sitting calendar</a>
   </div>
-  <div class="foot"><a href="/site-index.html">Index</a> · <a href="/at/coverage.html">Data health</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>
+  <script>
+(function(){
+  if (window.cgoCopy) return;
+  window.cgoCopy = function(text, btn){
+    function done(){ if (btn) { var t = btn.textContent; btn.textContent = 'Copied'; setTimeout(function(){ btn.textContent = t; }, 1400); } }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback); else fallback();
+    function fallback(){ var a = document.createElement('textarea'); a.value = text; document.body.appendChild(a); a.select();
+      try { document.execCommand('copy'); done(); } catch (e) {} a.remove(); }
+  };
+  document.addEventListener('DOMContentLoaded', function(){
+    if (!/^\/(([a-z]{2})\/)?(bills|vote-briefs|campaign-briefs|debate-packs|politicians|constituencies|petitions)\/./.test(location.pathname)) return;
+    var h = document.querySelector('.cgo-main h1'); if (!h || h.querySelector('.cgo-copy')) return;
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'cgo-copy'; b.textContent = 'Copy as a message';
+    b.style.cssText = 'margin-left:.6rem;vertical-align:middle;font:700 .74rem Roboto,sans-serif;border:1.5px solid #D6E4FD;background:#fff;color:#2F6FE0;border-radius:999px;padding:.3rem .7rem;cursor:pointer';
+    b.onclick = function(){ var t = h.cloneNode(true); var c = t.querySelector('.cgo-copy'); if (c) c.remove();
+      window.cgoCopy('*' + t.textContent.replace(/\s+/g, ' ').trim() + '*\n' + location.origin + location.pathname, b); };
+    h.appendChild(b);
+  });
+})();
+</script><div class="foot"><a href="/site-index.html">Index</a> · <a href="/at/coverage.html">Data health</a> · <a href="/jobs.html">Jobs</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>
 </nav><button class="cgo-burger" aria-label="Menu" onclick="document.getElementById('side').classList.toggle('open')">&#9776;</button><div class="cgo-main"><!--gbar--><style>
 .gbar { position:relative; z-index:60; display:flex; align-items:center; gap:.8rem; padding:.55rem 2rem; background:#4285f4;
   font-family:Roboto,-apple-system,"Segoe UI",sans-serif; }
@@ -151,8 +175,12 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 .gres a b { font-weight:500; } .gres a mark { background:#FFE58F; color:inherit; border-radius:2px; }
 .gres a small { display:block; font-size:.74rem; color:#8A9097; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 .gres .none { padding:.7rem; font-size:.86rem; color:#8A9097; }
+.gres .chips { display:flex; flex-wrap:wrap; gap:.3rem; padding:.3rem .4rem .45rem; border-bottom:1px solid #EEF1F6; margin-bottom:.2rem; }
+.gres .chips button { font:600 .72rem Roboto, sans-serif; border:1px solid #D6E4FD; background:#fff; color:#52575C; border-radius:999px; padding:.22rem .6rem; cursor:pointer; }
+.gres .chips button.on { background:#4285f4; border-color:#4285f4; color:#fff; }
+.gres .chips i { width:1px; background:#E4E8EE; margin:0 .15rem; }
 .gres .all { display:block; text-align:center; font-size:.8rem; font-weight:700; color:#4285f4; border-top:1px solid #EEF1F6; margin-top:.3rem; }
-@media (max-width: 980px) { .gbar { padding:.5rem .8rem .5rem 3.6rem; } .gbar .home span { display:none; } }</style><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/at/search.json" placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script>(function () {
+@media (max-width: 980px) { .gbar { padding:.5rem .8rem .5rem 3.6rem; } .gbar .home span { display:none; } }</style><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/at/search.json" data-codes="eu ie us au ca de fr es it pl pt nl be at ch hr hu sk mx br ar latam un africa" placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script>(function () {
   const box = document.getElementById('gq'), res = document.getElementById('gres');
   if (!box) return;
   const INDEX = box.dataset.index;
@@ -198,18 +226,41 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
       pcGo = false;
     }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; pcGo = false; });
   }
+  // C3 (22 November 2026): chips for type, date and country over the grouped
+  // results. Type narrows to one group (and shows up to 30 of it); date reads
+  // a row's "d" (the item's own date, where the index has one); "All
+  // countries" adds every country edition's own index to this one.
+  let fType = '', fDate = '', fAll = false, others = null;
+  const CODES = (box.dataset.codes || '').split(' ').filter(Boolean);
+  const loadAll = () => others ? Promise.resolve(others) : Promise.all(CODES.map(c => fetch('/' + c + '/search.json').then(r => r.ok ? r.json() : []).then(d => d.map(x => Object.assign(x, {c: c, f: fold(x.t + " " + x.s + " " + x.k + " " + (x.x || "") + " " + c)}))).catch(() => []))).then(ls => (others = [].concat(...ls)));
+  const since = d => { const t = new Date(); t.setDate(t.getDate() - d); return t.toISOString().slice(0, 10); };
+  function chips(kinds) {
+    const b = (attr, v, label, on) => '<button type="button" data-' + attr + '="' + esc(v) + '" class="' + (on ? 'on' : '') + '">' + esc(label) + '</button>';
+    return '<div class="chips">' + b('type', '', 'All', !fType) + kinds.map(k => b('type', k, k + (k.endsWith('s') ? '' : 's'), fType === k)).join('') +
+      '<i></i>' + b('date', '', 'Any time', !fDate) + b('date', '31', 'Past month', fDate === '31') + b('date', '366', 'Past year', fDate === '366') +
+      (CODES.length ? '<i></i>' + b('all', '', 'This edition', !fAll) + b('all', '1', 'All countries', fAll) : '') + '</div>';
+  }
+  res.addEventListener('mousedown', e => { const c = e.target.closest('.chips button'); if (!c) return; e.preventDefault();
+    if ('type' in c.dataset) fType = c.dataset.type; else if ('date' in c.dataset) fDate = c.dataset.date; else fAll = !!c.dataset.all;
+    run(); box.focus(); });
   function run() {
     const q = box.value.trim(), ws = fold(q).split(/\s+/).filter(Boolean);
     if (!ws.length) { res.hidden = true; return; }
     if (PC.test(q)) { postcode(q); return; }
     if (OUT.test(q) && /\d/.test(q) && !/^\d/.test(q)) { district(q); return; }
-    load().then(all => {
-      const hits = all.filter(x => ws.every(w => x.f.includes(w))).sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(ws[0]) - fold(a.t).startsWith(ws[0])));
-      const g = {}; hits.slice(0, 40).forEach(x => (g[x.k] = g[x.k] || []).push(x));
+    Promise.all([load(), fAll ? loadAll() : Promise.resolve([])]).then(([own, more]) => {
+      const all = own.concat(more);
+      const matched = all.filter(x => ws.every(w => x.f.includes(w)));
+      const kinds = ORDER.filter(k => matched.some(x => x.k === k)).concat([...new Set(matched.map(x => x.k))].filter(k => ORDER.indexOf(k) < 0));
+      const cut = fDate ? since(+fDate) : '';
+      const hits = matched.filter(x => (!fType || x.k === fType) && (!cut || (x.d && x.d >= cut)))
+        .sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(ws[0]) - fold(a.t).startsWith(ws[0])) || ((b.d || '') > (a.d || '') ? 1 : -1));
+      const g = {}; hits.slice(0, fType ? 60 : 40).forEach(x => (g[x.k] = g[x.k] || []).push(x));
       let n = 0; sel = -1;
-      res.innerHTML = hits.length ? Object.entries(g).map(([k, xs]) => '<h6>' + esc(k) + (k.endsWith("s") ? "" : "s") + '</h6>' +
-          xs.slice(0, 6).map(x => '<a href="' + esc(x.u) + '" data-n="' + (n++) + '"><b>' + mark(x.t, ws) + '</b><small>' + mark(x.s, ws) + '</small></a>').join("")).join("")
-        : '<div class="none">Nothing matches “' + esc(q) + '”.</div>';
+      const tag = x => x.c ? '<small>' + esc(x.c.toUpperCase()) + ' edition</small>' : '';
+      res.innerHTML = (matched.length ? chips(kinds) : '') + (hits.length ? Object.entries(g).map(([k, xs]) => '<h6>' + esc(k) + (k.endsWith("s") ? "" : "s") + '</h6>' +
+          xs.slice(0, fType ? 30 : 6).map(x => '<a href="' + esc(x.u) + '" data-n="' + (n++) + '"><b>' + mark(x.t, ws) + '</b><small>' + mark(x.s, ws) + (x.d ? ' · ' + esc(x.d) : '') + '</small>' + tag(x) + '</a>').join("")).join("")
+        : '<div class="none">Nothing matches “' + esc(q) + '”' + (fType || fDate ? ' with these filters' : '') + '.</div>');
       res.hidden = false;
     }).catch(() => { res.innerHTML = '<div class="none">Search is unavailable right now.</div>'; res.hidden = false; });
   }
@@ -226,26 +277,29 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
   document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement !== box && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); box.focus(); } });
 })();</script><!--/gbar--><div class="cgo-page">
 <div class="masthead"><img class="logo" src="/brand/citizengo-logo.png" width="600" height="198" alt="CitizenGO"><span class="product">Parliamentary Monitor</span></div>
-<header class="b-head"><div class="b-ey">This week's edition · Austria</div><h1 class="b-h1">Austria Monitor - week to 14 November 2026</h1>
-<nav>Archive: <a href="/at/archive/">all editions</a> | <a href="/at/archive/2026-11-14.html">2026-11-14</a> | <a href="/at/archive/2026-11-07.html">2026-11-07</a> | <a href="/at/archive/2026-10-31.html">2026-10-31</a> | <a href="/at/archive/2026-10-24.html">2026-10-24</a> | <a href="/at/archive/2026-10-21.html">2026-10-21</a> | <a href="/at/archive/2026-10-17.html">2026-10-17</a> | <a href="/at/archive/2026-10-11.html">2026-10-11</a> | <a href="/at/archive/2026-10-10.html">2026-10-10</a></nav></header>
+<header class="b-head"><div class="b-ey">This week's edition · Austria</div><h1 class="b-h1">Austria Monitor - week to 21 November 2026</h1>
+<nav>Archive: <a href="/at/archive/">all editions</a> | <a href="/at/archive/2026-11-21.html">2026-11-21</a> | <a href="/at/archive/2026-11-14.html">2026-11-14</a> | <a href="/at/archive/2026-11-07.html">2026-11-07</a> | <a href="/at/archive/2026-10-31.html">2026-10-31</a> | <a href="/at/archive/2026-10-24.html">2026-10-24</a> | <a href="/at/archive/2026-10-21.html">2026-10-21</a> | <a href="/at/archive/2026-10-17.html">2026-10-17</a> | <a href="/at/archive/2026-10-11.html">2026-10-11</a> | <a href="/at/archive/2026-10-10.html">2026-10-10</a></nav></header>
 <blockquote class="banner"><p><strong>CitizenGO staff edition</strong>, prepared from Parliament's open data feeds. Priority tags reflect CitizenGO's own campaign assessment. Please do not circulate.</p></blockquote>
-<p>_Nationalrat and Bundesrat. Edition 8, covering 8 November 2026 to 14 November 2026. Weekly, to Chris by DM._</p>
-<p><em>Sitting this week:</em> Nationalrat sitting (plenary Wed 18 Nov) · Bundesrat: no plenary on the published agenda this week (published to Wed 18 Nov)</p>
-<h2>This week · Sat 14 to Sun 22 November</h2>
+<p>_Nationalrat and Bundesrat. Edition 9, covering 15 November 2026 to 21 November 2026. Weekly, to Chris by DM._</p>
+<p><em>Sitting this week:</em> Nationalrat: no plenary on the published agenda this week (committees meeting Tue 24 Nov) (published to Tue 24 Nov) · Bundesrat: no plenary on the published agenda this week (published to Tue 24 Nov) · Landtag Stmk: on its agenda Tue 24 Nov</p>
+<h2>This week · Sat 21 to Sun 29 November</h2>
 <div class="tablewrap"><table>
 <tr><th>When</th><th>Where</th><th>What</th><th>Issue</th></tr>
-<tr><td>Wed 18 Nov</td><td>NATIONALRAT</td><td><a href="https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/105/TO_16770204.html">Bericht des Rechnungshofausschusses über den Bericht des Rechnungshofes betreffend Leistungen nach dem Kinderbetreuungsgeldgesetz; Follow-up-Überprüfung - Reihe BUND 2024/31 (III-54 /673 d.B.)</a>, Nationalrat, plenary</td><td>marriage and family</td></tr>
+<tr><td>Tue 24 Nov</td><td>LANDTAG STMK</td><td><a href="https://pallast2.stmk.gv.at/pallast-p/pub/document?ref=ea36f0ee-d162-4e56-bf7a-f8af607daa52">Dringliche Anfrage: Bildungsschlusslicht und Budgetkürzung: Wie will die Landesregierung den Rückstand bei der Kinderbetreuung aufholen?</a>, questions, Landtag. <em>Urgent question in the Styrian Landtag asks the state government how it will close its childcare backlog, its title citing a last-place education ranking and a budget cut, which bears on family policy.</em></td><td>marriage and family</td></tr>
+<tr><td>Tue 24 Nov</td><td>LANDTAG STMK</td><td><a href="https://pallast2.stmk.gv.at/pallast-p/pub/document?ref=9c1630f5-d3f7-433b-9fc9-0bd0dc05ede2">Treffsichere Sozialpolitik statt sozialromantischem Gießkannenprinzip</a>, chamber business, Landtag</td><td>marriage and family</td></tr>
 </table></div>
-<h2>Further afield · Mon 23 November to 17 January</h2>
+<h2>Further afield · Mon 30 November to 24 January</h2>
 <p class="key">Nothing on our issues in the published agendas yet.</p>
 <h2>Key questions</h2>
 <p class="key">The most important questions on our issues from the last three weeks, several from one member on one day as one row. Titles are the source's own.</p>
 <div class="tablewrap"><table>
 <tr><th>Date</th><th>Where</th><th>Question</th><th>Asked / why it matters</th></tr>
-<tr><td>Fri 13 Nov</td><td>NATIONALRAT</td><td><a href="https://www.parlament.gv.at/gegenstand/XXVIII/J/7486">XXVIII/J/7486</a>: <em>Politische Agitation durch schulfremde Organisationen während des Unterrichts und Mobilisierung von Schülern für Demonstrationen gegen das Kopftuchverbot</em></td><td>no answer yet, due 13 Jan</td></tr>
-<tr><td>Mon 9 Nov</td><td>NATIONALRAT</td><td><a href="https://www.parlament.gv.at/gegenstand/XXVIII/J/7467">XXVIII/J/7467</a>: <em>Konsequenzen der OGH-Entscheidung zum Wochengeld nach Schwangerschaftsabbruch - Frist für die Beantwortung 09.01.2027 (FPÖ)</em></td><td>no answer yet, due 9 Jan</td></tr>
-<tr><td>Mon 9 Nov</td><td>NATIONALRAT</td><td><a href="https://www.parlament.gv.at/gegenstand/XXVIII/J/7468">XXVIII/J/7468</a>: <em>Konsequenzen der OGH-Entscheidung zum Wochengeld nach Schwangerschaftsabbruch - Frist für die Beantwortung 09.01.2027 (FPÖ)</em></td><td>no answer yet, due 9 Jan</td></tr>
-<tr><td>Mon 2 Nov</td><td>NATIONALRAT</td><td><a href="https://www.parlament.gv.at/gegenstand/XXVIII/J/7447">XXVIII/J/7447</a>: <em>Benachteiligung christlicher Schüler und organisatorische Missstände beim Religionsunterricht an Wiener Pflichtschulen - Frist für die Beantwortung 02.01.2027</em></td><td>no answer yet, due 2 Jan</td></tr>
+<tr><td>Thu 19 Nov</td><td>NATIONALRAT</td><td><a href="https://www.parlament.gv.at/gegenstand/XXVIII/J/7531">XXVIII/J/7531</a>: <em>Chatkontrolle, automatisierte Überwachung privater Kommunikation und Auswirkungen auf die Grundrechte in Österreich - Frist für die Beantwortung 19.01.2027</em></td><td>Written question 7531/J in the Austrian Nationalrat asks about 'chat control', the automated surveillance of private communication, and its effects on fundamental rights in Austria; the record does not name the minister addressed, and no answer is recorded yet. It matters for free speech and civil liberties, since automated monitoring of private messages bears directly on fundamental rights.</td></tr>
+<tr><td>Fri 13 Nov</td><td>NATIONALRAT</td><td><a href="https://www.parlament.gv.at/gegenstand/XXVIII/J/7486">XXVIII/J/7486</a>: <em>Politische Agitation durch schulfremde Organisationen während des Unterrichts und Mobilisierung von Schülern für Demonstrationen gegen das Kopftuchverbot</em></td><td>Written question 7486/J in the Austrian Nationalrat asks about political agitation by outside organisations during lessons and the mobilisation of pupils for demonstrations against the headscarf ban; the record does not name the minister addressed, and no answer is recorded yet. It concerns the political activity of outside groups in schools, which bears on religious freedom.</td></tr>
+<tr><td>Fri 13 Nov</td><td>NATIONALRAT</td><td><a href="https://www.parlament.gv.at/gegenstand/XXVIII/AB/6257">XXVIII/AB/6257</a>: <em>Folgeanfrage zu 2366/J "Rolle der 'Faktenchecker' als 'vertrauenswürdige Hinweisgeber' zur Überwachung von Hassrede und Desinformation auf Onlineplattformen"</em></td><td>A follow-up to 2366/J asks about the role of fact-checkers as 'trusted flaggers' in monitoring hate speech and disinformation on online platforms; the record marks answer 6257/AB as concluded but does not give its content. It bears on free speech and how online content is moderated.</td></tr>
+<tr><td>Mon 9 Nov</td><td>NATIONALRAT</td><td><a href="https://www.parlament.gv.at/gegenstand/XXVIII/J/7467">XXVIII/J/7467</a>: <em>Konsequenzen der OGH-Entscheidung zum Wochengeld nach Schwangerschaftsabbruch - Frist für die Beantwortung 09.01.2027 (FPÖ)</em></td><td>Written question 7467/J from the FPÖ asks about the consequences of a Supreme Court (OGH) ruling on maternity benefit (Wochengeld) after an abortion, and no answer is recorded yet. The question bears on the abortion issue because it concerns payments to women after a termination of pregnancy.</td></tr>
+<tr><td>Mon 9 Nov</td><td>NATIONALRAT</td><td><a href="https://www.parlament.gv.at/gegenstand/XXVIII/J/7468">XXVIII/J/7468</a>: <em>Konsequenzen der OGH-Entscheidung zum Wochengeld nach Schwangerschaftsabbruch - Frist für die Beantwortung 09.01.2027 (FPÖ)</em></td><td>Written question 7468/J from the FPÖ asks about the consequences of a Supreme Court (OGH) ruling on maternity benefit (Wochengeld) after an abortion, and no answer is recorded yet. The question bears on the abortion issue because it concerns payments to women after a termination of pregnancy.</td></tr>
+<tr><td>Mon 2 Nov</td><td>NATIONALRAT</td><td><a href="https://www.parlament.gv.at/gegenstand/XXVIII/J/7447">XXVIII/J/7447</a>: <em>Benachteiligung christlicher Schüler und organisatorische Missstände beim Religionsunterricht an Wiener Pflichtschulen - Frist für die Beantwortung 02.01.2027</em></td><td>A written question (7447/J) asks about the disadvantage of Christian pupils and organisational shortcomings in religious instruction at Vienna's compulsory schools. The record shows it in progress, with the answer due by 2 January 2027, and it is filed under religious freedom.</td></tr>
 </table></div>
 <h2>Petitions</h2>
 <p class="key">Open petitions, citizens' initiatives and referendum drives on our issues (src/petitions.py).</p>
@@ -254,11 +308,19 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <tr><td><a href="https://www.parlament.gv.at/gegenstand/XXVIII/BI/7">die Initiative "Mut zeigen!": Forderung von gesetzl. Änderungen für Personen, die einen Schwangerschaftsverlust unter 500 Gramm (sog. Fehlgeburten) erlitten haben</a></td><td>978</td><td>“Bürgerinitiative; 2 Stellungnahmen”</td><td>abortion</td></tr>
 <tr><td><a href="https://www.parlament.gv.at/gegenstand/XXVIII/BI/33">JA zum Schutz der Kinderrechte. JA zum 3. Fakultativprotokoll (individuelles Beschwerderecht für Kinder). NEIN zu den IGV der WHO, die Kinder- und Elternrechte nicht explizit schützen.</a></td><td>94</td><td>“Bürgerinitiative; 5 Stellungnahmen”</td><td>parental rights and education</td></tr>
 </table></div>
+<h2>Government publications</h2>
+<p class="key">Austria government and agency publications on our issues from this edition's window (titles verbatim).</p>
+<ul>
+<li>19 Nov · <a href="https://www.bundeskanzleramt.gv.at/bundeskanzleramt/nachrichten-der-bundesregierung/2026/11/ministerin-bauer-wettbewerbsfaehigkeit-europas-staerken.html">Ministerin Bauer: Wettbewerbsfähigkeit Europas stärken</a> (Bundeskanzleramt, press release) · free speech and civil liberties</li>
+<li>In the text: "Zum Jugendrat, der parallel zum Rat Allgemeine Angelegenheiten stattfindet, erklärte Claudia Bauer: "Nachdem ich heute mit 2 Hüten in Brüssel bin: Beim Jugendrat geht es unter anderem um das Thema der europäischen Jugendstrategie. Mir ist es sehr wichtig, dass junge Menschen selbst mitentscheiden..."</li>
+<li>18 Nov · <a href="https://www.bundeskanzleramt.gv.at/bundeskanzleramt/nachrichten-der-bundesregierung/2026/11/tiktok-europaeisch-denken-start-fuer-eine-europaeische-initiative-aus-deutschland-und-oesterreich.html">TikTok europäisch denken: Start für eine europäische Initiative aus Deutschland und Österreich</a> (Bundeskanzleramt, press release) · free speech and civil liberties</li>
+<li>In the text: "Bei TikTok bündeln sich Daten-, Plattform- und Drittstaatenrisiken in besonderem Maße. Gravierende Verstöße gegen europäisches Datenschutzrecht aufgrund der rechtswidrigen Datenübermittlungen an China, die von der EU-Kommission geführten Verfahren aufgrund des Verdachts mehrfachen Verstoßes gegen..."</li>
+</ul>
 <h2>Secondary legislation</h2>
 <p class="key">Regulations and decrees on our issues: none moved in this edition's window, then those still live (a comment or scrutiny period running, or a step in the last 92 days), each followed through its recorded stages (titles verbatim; deadlines are also rows of the tables above).</p>
 <div class="tablewrap"><table>
 <tr><th>Instrument</th><th>Procedure</th><th>Status</th><th>Issue</th></tr>
-<tr><td><a href="https://www.ris.bka.gv.at/eli/bgbl/II/2026/323/20261106">Änderung der Verordnung über die Lehrpläne der allgemeinbildenden höheren Schulen; Bekanntmachung der Lehrpläne für den Religionsunterricht</a> (Verordnung, BMB (Bundesministerium für Bildung))</td><td>none recorded</td><td>Registered 2026-11-06</td><td>religious freedom</td></tr>
+<tr><td><a href="https://www.ris.bka.gv.at/eli/bgbl/II/2026/323/20261106">Änderung der Verordnung über die Lehrpläne der allgemeinbildenden höheren Schulen; Bekanntmachung der Lehrpläne für den Religionsunterricht</a> (regulation, BMB (Bundesministerium für Bildung))</td><td>none recorded</td><td>Registered 2026-11-06</td><td>religious freedom</td></tr>
 <tr><td><a href="https://www.ris.bka.gv.at/eli/bgbl/II/2026/309/20261022">Änderung der GAP-Strategieplan-Anwendungsverordnung</a> (Verordnung, BMLUK (Bundesministerium für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft))</td><td>none recorded</td><td>In force 2026-10-23</td><td>abortion · assisted dying · religious freedom</td></tr>
 </table></div>
 <h2>Reference</h2>
@@ -291,56 +353,113 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <tr><td>wien/201628</td><td>-</td><td>none set</td><td>religious freedom</td><td>Wien: putting the school headscarf ban (Kopftuchverbot) into effect in Vienna's schools.</td><td>no change</td></tr>
 <tr><td>wien/201766</td><td>-</td><td>none set</td><td>religious freedom</td><td>Wien: the Kopftuchverbot for under-14s from school year 2026/27 and parents' duty to comply.</td><td>no change</td></tr>
 </table></div>
-<blockquote class="banner"><p><strong>How to read this edition.</strong> Items come from the Austria store, classified by taxonomy-atch v0.3 (approved without a native read, X4) and config/watchlist-at.yaml. The AI judge is off (X16): nothing has been read for relevance by a model, items are ordered by tier (watched and tier 1 first), and a tier-2 match can still be noise. Titles are the source's own German, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Votes are recorded by Klub only; member positions shown are DERIVED from the Klub vote (X5), with the Klub at the member's latest sighting. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-at.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.</p></blockquote>
+<blockquote class="banner"><p><strong>How to read this edition.</strong> Items come from the Austria store, classified by taxonomy-atch v0.3 (approved without a native read, X4) and config/watchlist-at.yaml. 6 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own German, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Votes are recorded by Klub only; member positions shown are DERIVED from the Klub vote (X5), with the Klub at the member's latest sighting. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-at.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.</p></blockquote>
 <h3>In brief</h3>
-<p><strong>3 item(s) on our ground</strong>: 2 questions, 1 answer; none watched.</p>
+<p><strong>8 item(s) on our ground</strong>: 1 new item, 2 questions, 1 answer, 4 debates; none watched.</p>
+<p>Plus <strong>2 item(s) in the Landtage</strong>: 2 answers; none watched (their own section below).</p>
 <p>Leading:</p>
 <ul>
-<li>Question: <em>Politische Agitation durch schulfremde Organisationen während des Unterrichts und Mobilisierung von Schülern für Demons…</em> (religious freedom)</li>
-<li>Question: <em>Konsequenzen der OGH-Entscheidung zum Wochengeld nach Schwangerschaftsabbruch - Frist für die Beantwortung 09.01.2027 (…</em> (abortion)</li>
+<li>Question: <em>Chatkontrolle, automatisierte Überwachung privater Kommunikation und Auswirkungen auf die Grundrechte in Österreich - F…</em> (free speech and civil liberties)</li>
+<li>Debate: <em>TOP 6-7 Gleichbehandlungsberichte für die Privatwirtschaft und den Bund</em> (sex-based rights, religious freedom, marriage and family)</li>
 </ul>
+<h3>New on our ground</h3>
+<ul>
+<li><strong>New item</strong> · XXVIII/A/1181 · 18 Nov · free speech and civil liberties · tier 1</li>
+</ul>
+<p class="key">Klares Nein Österreichs zu einer anlasslosen Vorratsdatenspeicherung auf EU-Ebene (GRÜNE)</p>
+<p>Motion for a resolution (Entschließungsantrag), 1181/A(E); in progress (stage 3 of 5).</p>
+<p>_Judge 1/3: A Green motion opposing indiscriminate EU-level data retention, now at stage three of five. A privacy-policy item with little bearing on our campaigns; file as background only._</p>
+<p><a href="https://www.parlament.gv.at/gegenstand/XXVIII/A/1181">Source</a></p>
 <h3>Questions</h3>
 <ul>
-<li><strong>Question</strong> · XXVIII/J/7486 · 13 Nov · religious freedom · tier 1</li>
+<li><strong>Question</strong> · XXVIII/J/7531 · 19 Nov · free speech and civil liberties · tier 1</li>
 </ul>
-<p class="key">Politische Agitation durch schulfremde Organisationen während des Unterrichts und Mobilisierung von Schülern für Demonstrationen gegen das Kopftuchverbot - Frist für die Beantwortung 13.01.2027 (FPÖ)</p>
-<p>Written question (schriftliche Anfrage), 7486/J; in progress (stage 3 of 5).</p>
-<p>No answer yet (due 13 Jan).</p>
-<p><a href="https://www.parlament.gv.at/gegenstand/XXVIII/J/7486">Source</a></p>
+<p class="key">Chatkontrolle, automatisierte Überwachung privater Kommunikation und Auswirkungen auf die Grundrechte in Österreich - Frist für die Beantwortung 19.01.2027 (FPÖ)</p>
+<p>Written question (schriftliche Anfrage), 7531/J; in progress (stage 3 of 5).</p>
+<p>_Judge 2/3: FPÖ's written question on Chat Control and surveillance of private communication. Answer due January 2027; the government's reply on fundamental rights will matter._</p>
+<p>No answer yet (due 19 Jan).</p>
+<p><a href="https://www.parlament.gv.at/gegenstand/XXVIII/J/7531">Source</a></p>
 <ul>
-<li><strong>Question</strong> · XXVIII/J/7467 · 9 Nov · abortion · tier 1</li>
+<li><strong>Question</strong> · XXVIII/J/7522 · 18 Nov · religious freedom · tier 2</li>
 </ul>
-<p class="key">Konsequenzen der OGH-Entscheidung zum Wochengeld nach Schwangerschaftsabbruch - Frist für die Beantwortung 09.01.2027 (FPÖ)</p>
-<p>Written question (schriftliche Anfrage), 7467/J; in progress (stage 3 of 5).</p>
-<p>No answer yet (due 9 Jan).</p>
-<p>1 more with the same title: XXVIII/J/7468.</p>
-<p><a href="https://www.parlament.gv.at/gegenstand/XXVIII/J/7467">Source</a></p>
+<p class="key">Terrorlistung des Grazer Moscheevereins "Liga Kultur" in Ägypten - Frist für die Beantwortung 18.01.2027 (FPÖ)</p>
+<p>Written question (schriftliche Anfrage), 7522/J; in progress (stage 3 of 5).</p>
+<p>No answer yet (due 18 Jan).</p>
+<p><a href="https://www.parlament.gv.at/gegenstand/XXVIII/J/7522">Source</a></p>
 <h3>Answers</h3>
 <ul>
-<li><strong>Answer</strong> · XXVIII/AB/6251 · 11 Nov · religious freedom · tier 2</li>
+<li><strong>Answer</strong> · XXVIII/AB/6288 · 18 Nov · marriage and family · tier 2</li>
 </ul>
-<p class="key">Förderungen, Kooperationen und Unterstützungsleistungen zugunsten der Dokumentations- und Beratungsstelle Islamfeindlichkeit und antimuslimischer Rassismus (Dokustelle)</p>
-<p>Answer to a written question (Anfragebeantwortung), 6251/AB; concluded (stage 5 of 5).</p>
-<p><a href="https://www.parlament.gv.at/gegenstand/XXVIII/AB/6251">Source</a></p>
+<p class="key">Prognostizierte Bezieherzahlen der Familienbeihilfe per 1. Jänner 2027 aufgeschlüsselt nach Staatsbürgerschaften</p>
+<p>Answer to a written question (Anfragebeantwortung), 6288/AB; concluded (stage 5 of 5).</p>
+<p><a href="https://www.parlament.gv.at/gegenstand/XXVIII/AB/6288">Source</a></p>
+<h3>Said in the chamber</h3>
+<ul>
+<li><strong>Debate</strong> · debate-4f539785d7d6 · 18 Nov · sex-based rights, religious freedom, marriage and family · tier 1</li>
+</ul>
+<p class="key">TOP 6-7 Gleichbehandlungsberichte für die Privatwirtschaft und den Bund</p>
+<p>2 speeches on our ground (Nationalrat), each matched in its own words: Rosa Ecker, Ricarda Berger.</p>
+<p>_Judge 2/3: FPÖ speeches on coerced headscarves and gender-star politics feed the religious-freedom and sex-based-rights debate; note the framing for the Austrian digest, no action yet._</p>
+<p>Rosa Ecker (FPÖ): Ecker argued that not every claim of discrimination is actual discrimination, and questioned whether state calls for quotas and withdrawal of funding remain equal-treatment policy (“...mich bleibt trotzdem die frauenpolitische Frage: Wer schützt jene Mädchen, die das Kopftuch nicht freiwillig tragen?…”)</p>
+<p>Ricarda Berger (FPÖ): Berger argued that the state Equal Treatment Ombud office campaigned against the school headscarf ban for girls under 14, showing double standards (“Ansonsten wird bei jedem Gendersternchen ein Kulturkampf geführt , aber wenn es um kleine Mädchen geht, die unterdrückt…”)</p>
+<p><a href="https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/105/A_-_14_26_31_01045677.html">Source</a></p>
+<ul>
+<li><strong>Debate</strong> · debate-01b58c3af479 · 18 Nov · assisted dying · tier 1</li>
+</ul>
+<p class="key">TOP 22-26 Versorgung von Personen mit postakuten Infektionssyndromen</p>
+<p>1 speech on our ground (Nationalrat), each matched in its own words: Irene Eisenhut.</p>
+<p>_Judge 1/3: Nationalrat debate on care for patients with post-acute infection syndromes, including ME/CFS. The assisted-suicide match sits outside the excerpt; check the full speech before dismissing it as background._</p>
+<p>Irene Eisenhut (FPÖ): Eisenhut argued that people with ME/CFS need mobile care at home, and that despite an all-party resolution and action plan, support has not reached those affected (“Und darüber hinaus brauchen die Betroffenen mobile Unterstützungsangebote, bis hin zu einer bedarfsgerechten Versorgung…”)</p>
+<p><a href="https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/105/A_-_19_54_43_01047290.html">Source</a></p>
+<ul>
+<li><strong>Debate</strong> · debate-9fe6692c92d1 · 18 Nov · free speech and civil liberties · tier 1</li>
+</ul>
+<p class="key">TOP 1-3 Medienpaket mit neuer Zustellförderung für Printmedien</p>
+<p>1 speech on our ground (Nationalrat), each matched in its own words: Sabine Schatz.</p>
+<p>_Judge 1/3: Austrian media package with anti-abuse rules for lawsuits over online hate; a limited free-speech point, mainly subsidy, so background only._</p>
+<p>Sabine Schatz (SPÖ): Schatz argued that the media package creates an independent contact point to protect journalists from threats and violence, with a particular focus on sexist violence against women journalists (“...zu verhindern, wir sind in Vorbereitung, um den Missbrauch von Klagen gegen Hass im Netz zu unterbinden. Was aber si…”)</p>
+<p><a href="https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/105/A_-_11_27_14_01045003.html">Source</a></p>
+<ul>
+<li><strong>Debate</strong> · debate-ab9bc9e22f98 · 18 Nov · free speech and civil liberties · tier 1</li>
+</ul>
+<p class="key">TOP 10 Hilfsmittel bei der Matura</p>
+<p>1 speech on our ground (Nationalrat), each matched in its own words: Heinrich Himmer.</p>
+<p>_Judge 1/3: A speech on a media package and freedom of expression, but the item concerns exam aids; background only unless the media package reaches a vote._</p>
+<p>Heinrich Himmer (SPÖ): Himmer argued that the FPÖ distances itself only partly from far-right ideas spread among pupils outside schools, and that it did not back a review of banning the Identitarian Movement (“...- herzustellen und zu sagen: So etwas wollen wir nicht! Ja, Herr Kollege Brückl, Meinungsfreiheit ist ein ganz entsc…”)</p>
+<p><a href="https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/105/A_-_16_40_09_01046292.html">Source</a></p>
 <h3>Watchlist</h3>
 <p>None of the 25 watched item(s) moved in this edition's period.</p>
+<h3>Landtage</h3>
+<p>The Land parliaments' own documents on our ground: seven of the nine Landtage, each from its own system, Vienna's Gemeinderat (the city council) and Tirol's draft laws in consultation (its Landtag is closed to robots); titles verbatim in German. Decisions are shown in the Landtag's words, with the Klubs where it names them (Oberösterreich, Steiermark).</p>
+<ul>
+<li><strong>Answer</strong> · wien-gr/202356 · 18 Nov · sex-based rights · tier 1</li>
+</ul>
+<p class="key">Transgenderpropaganda im Kindergarten</p>
+<p>Wien, Gemeinderat: answer (Antwort), Id(202356); dealt with at the sitting of 18 November 2026.</p>
+<p><a href="https://www.wien.gv.at/infodat/ergdt?detvid=202356">Source</a></p>
+<ul>
+<li><strong>Answer</strong> · wien/202357 · 16 Nov · religious freedom · tier 1</li>
+</ul>
+<p class="key">Umsetzung Kopftuchverbot an Wiens Schulen</p>
+<p>Wiener Landtag: answer (Antwort), Id(202357); dealt with at the sitting of 16 November 2026.</p>
+<p><a href="https://www.wien.gv.at/infodat/ergdt?detvid=202357">Source</a></p>
 <h3>Coverage</h3>
 <ul>
-<li>Countdown: the tables read the latest agenda run (country_agenda), 1 row(s) on our ground or watched to Sun 17 Jan; the collector reads 63 days ahead where the source publishes that far.</li>
-<li>Government publications (gov_docs): nothing on our ground in the window.</li>
-<li>Secondary legislation: Bundesgesetzblatt Teil II Verordnungen (RIS OGD, BgblAuth, with their texts): read 2026-11-14, 83 in the window, 1 on our ground; Verordnungen: drafts in Begutachtung and the BGBl (mirrored from gov docs): read 2026-11-14, 1 in the window, 1 on our ground.</li>
-<li>Big dates are rows the free session judge scored 3 (0 of 1 row(s) read so far); a row it has not read shows on its tier and is never a big date.</li>
-<li>Store last read 14 November 2026.</li>
+<li>Countdown: the tables read the latest agenda run (country_agenda), 2 row(s) on our ground or watched to Sun 24 Jan; the collector reads 63 days ahead where the source publishes that far.</li>
+<li>Secondary legislation: Bundesgesetzblatt Teil II Verordnungen (RIS OGD, BgblAuth, with their texts): read 2026-11-21, 2 in the window, 0 on our ground; Verordnungen: drafts in Begutachtung and the BGBl (mirrored from gov docs): read 2026-11-21, 1 in the window, 1 on our ground.</li>
+<li>Big dates are rows the free session judge scored 3 (0 of 2 row(s) read so far); a row it has not read shows on its tier and is never a big date.</li>
+<li>Store last read 21 November 2026.</li>
 <li>Votes are read from the history pages of items on our ground; a namentliche Abstimmung's member names (phase 1b) are not read yet.</li>
 <li>Classification is on titles only (taxonomy-atch); the Parliament's Schlagworte are stored, not matched.</li>
-<li>Petitions and consultations: Ministerialentwürfe in Begutachtung: read 14 November 2026, 30 listed, 0 on our ground (162 drafts in the period, 30 in or just past Begutachtung); Petitionen and Bürgerinitiativen: read 14 November 2026, 44 listed, 2 on our ground (open Petitionen and Bürgerinitiativen); registered Volksbegehren (BMI): read 14 November 2026, 41 listed, 3 on our ground (registered, collecting declarations; no counts published).</li>
-<li>Landtage read (last read): Wien 14 Nov, Wien Gemeinderat 14 Nov, Niederösterreich 14 Nov (with a gap), Oberösterreich 14 Nov, Steiermark 14 Nov, Tirol Begutachtung 14 Nov, Salzburg 14 Nov (with a gap), Vorarlberg 14 Nov, Burgenland 14 Nov.</li>
+<li>Said in the chamber: 3 report(s) read in the window, 181 speeches in them, 6 on our ground (each speech matched in its own words, never the whole sitting).</li>
+<li>Petitions and consultations: Ministerialentwürfe in Begutachtung: read 21 November 2026, 29 listed, 0 on our ground (164 drafts in the period, 29 in or just past Begutachtung); Petitionen and Bürgerinitiativen: read 21 November 2026, 44 listed, 2 on our ground (open Petitionen and Bürgerinitiativen); registered Volksbegehren (BMI): read 21 November 2026, 41 listed, 3 on our ground (registered, collecting declarations; no counts published).</li>
+<li>Landtage read (last read): Wien 21 Nov, Wien Gemeinderat 21 Nov, Niederösterreich 21 Nov (with a gap), Oberösterreich 21 Nov, Steiermark 21 Nov, Tirol Begutachtung 21 Nov (with a gap), Salzburg 21 Nov (with a gap), Vorarlberg 21 Nov, Burgenland 21 Nov.</li>
 <li>Kärnten not read: www.ktn.gv.at, the Kärntner Landtag's only site, disallows every robot but Google's and Bing's in robots.txt.</li>
 <li>Tirol not read: lte.tirol.gv.at, the Tiroler Landtag's materials system, disallows every robot in robots.txt.</li>
 <li>RIS Landesrecht (adopted Land laws): not in the weekly read; RIS-IT Support's permission of 23 October 2026 covers the API, but the read we confirmed to them is the Bundesgesetzblatt and the Begutachtungsentwürfe (tools/at_landtage.py --ris reads it on request, inside their hours).</li>
 <li>Landtag documents are classified on their titles only (taxonomy-atch); dates are each Landtag's own, or the day we first saw an undated document.</li>
 <li>Land votes (by Klub, every decision read): Steiermark 49. Klub-level only, never a member position.</li>
-<li>Week ahead (the Parliament's Termine and Tagesordnungen): read 14 November 2026, 47 point(s), 1 on our ground or watched; the agenda reaches 18 November 2026; next sitting 18 November 2026. 115 of 118 meeting(s) have no Tagesordnung published yet.</li>
+<li>Week ahead (the Parliament's Termine and Tagesordnungen): read 21 November 2026, 27 point(s), 0 on our ground or watched; the agenda reaches 24 November 2026; next sitting 26 November 2026. 113 of 118 meeting(s) have no Tagesordnung published yet.</li>
 <li><strong>Left out by the noise filters</strong> (config/edition-noise-at.yaml, config/edition-mute-at.yaml; never a watched item): nothing.</li>
 <li>Decisions: <a href="https://github.com/thejoycething-code/parl-monitor/blob/main/docs/country-decisions-2026-10-10.md">docs/country-decisions-2026-10-10.md</a>.</li>
 </ul>

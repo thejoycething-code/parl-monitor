@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
 UID:eu-row-f2d7baaa65-20261202@parl-monitor
-DTSTAMP:20261116T060000Z
+DTSTAMP:20261123T060000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Closes: Digital Services Act - Advertising Repository Guidelines
 CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:Feedback closes
+DESCRIPTION:Commission consultation on DSA advertising repository guidelines closes on 2 December. Submit on privacy and free speech limits before then\; the deadline is hard.
 URL:https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19419
 END:VEVENT
 END:VCALENDAR

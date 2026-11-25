@@ -972,7 +972,7 @@ same shape as the judges above:
 
 1. **Collect**, outside the writers' lock, in a lane of its own:
    `~/runner/lane-collect-N` (`MINI_COLLECT_LANES`, default 2) for scheduled
-   jobs, `~/runner/lane-backfill-N` (`MINI_BACKFILL_LANES`, default 2) for
+   jobs, `~/runner/lane-backfill-N` (`MINI_BACKFILL_LANES`, default 4) for
    `*-backfill` jobs, so a scheduled job never waits behind a four-hour
    backfill. Each lane is its own clone and lock; the least busy lane is
    taken. The published store is pulled there as a copy and
@@ -1079,8 +1079,29 @@ settings (job_key) while a copy is queued or running, in a lane or under the
 writers' lock, steps aside at once (`already queued or running with the same
 settings (pid N)`). A save never steps aside.
 
-**Two backfill lanes** by default (`MINI_BACKFILL_LANES`), so a hand-run
-backfill does not wait behind the nightly history drain.
+**Four backfill lanes** by default (`MINI_BACKFILL_LANES`), so a hand-run
+backfill does not wait behind the nightly history drain. Two until 22
+November 2026: on 19 November the nightly history drain (lane 1) and the
+Brazil speeches drain (lane 2) each held a lane for over three hours, and
+us-states-ar-backfill and gt-diario-backfill queued behind them and gave up
+at `LOCK_WAIT` (2 h) with nothing collected. A lane wait now names the lane
+and when its holder took it (`holder: history-backfill (lane backfill-1,
+since 19-20:58Z)`). An idle lane costs only its git clone.
+
+**Waiting for a backfill lane (22 November 2026).** The same night each
+failed job's save phase sent a second DM (`save: nothing staged`). Now also:
+
+- a backfill's collect phase waits up to `MINI_BACKFILL_LANE_WAIT` (default
+  21600 s, six hours) for a lane, since it holds up no one while it waits;
+- a collect waiter moves to another lane of its pool as soon as that lane
+  has no live holder and no live queue (`lane backfill-1 is busy and lane
+  backfill-2 is free: moving there`), instead of waiting out the lane it
+  picked on arrival;
+- a collect phase that failed (exit 1, its own DM already sent) with nothing
+  staged runs no save phase, so one failure is one DM;
+- every failure DM quotes the failure's reason, so a lock failure names the
+  holder and the queue (`waited 7204s; ahead of us when we gave up: none;
+  holder: history-backfill`).
 
 Tests: `tests/test_store_delta.py`, `tests/test_collect_stage.py`,
 `tests/test_host_pace.py`, `tests/test_collect_marks.py`,
@@ -1399,8 +1420,13 @@ clips, new countries"). It reads the store read-only and writes only into
 - **The footage bundle is not installed** (checked over SSH, 11 October 2026: neither
   `/usr/bin/python3` nor `~/runner/venv` imports `faster_whisper`, and there is no
   `ffmpeg`). Step 3 of `tools/macmini_setup.sh` installs it (`pip install --user
-  imageio-ffmpeg yt-dlp faster-whisper`); the UK's `social_cut.py` and `speech_cut.py`
-  need the same. Run it from a session on the Mini, not over SSH by an agent.
+  imageio-ffmpeg yt-dlp faster-whisper==1.2.1 av==18.1.0`); the UK's `social_cut.py` and
+  `speech_cut.py` need the same. Run it from a session on the Mini, not over SSH by an agent.
+- **av is pinned to 18.1.0.** av 19 removed `open(metadata_errors=...)`, which
+  faster-whisper 1.2.1's `decode_audio` still passes, so every `[align]` probe printed
+  "probe failed: open() got an unexpected keyword argument 'metadata_errors'" and nothing
+  was cut (17 November 2026, Immigration and Asylum Bill pack). Don't upgrade av until a
+  faster-whisper release drops that argument; step 3's import check fails on av 19+.
 - **The multilingual Whisper model** (`small`, about 480 MB) is fetched by faster-whisper
   the first time a cut runs (the UK uses the English-only `small.en`). Run the first cut by
   hand so the download is seen.
@@ -1726,3 +1752,145 @@ The move, in a quiet slot (nothing in a lane), after Full Disk Access:
 - Delete `~/runner.internal` only after a day of clean runs, with Chris's go.
 
 Tests: `tests/test_ssd_move.py`.
+
+## Secrets from Proton Pass (22 November 2026, branch `chore/mini-secrets-from-pass`)
+
+Chris: "Yes, as proposed". Proton Pass (the CitizenGO vault) is the source of truth for the
+Mini's secrets, as it already is on the laptop (`tools/secrets_from_pass.sh`). The jobs do not
+change: they still read `~/runner/parl-monitor/config/secrets.yaml`, `~/runner/env` and
+`config/google-service-account.json`. `tools/mini_secrets.sh` rebuilds all three from Pass at
+the start of every `tools/mini_run.sh` run, before `~/runner/env` is sourced. It runs only
+while the marker `~/runner/secrets-from-pass` exists.
+
+- **Templates (in the repo, no values):** `config/secrets.yaml.tpl` (shared with the laptop),
+  `config/runner-env.tpl` (the secret lines of `~/runner/env`, `NAME='{{ pass://... }}'`) and
+  `config/google-service-account.json.tpl`. The plain, non-secret lines of `~/runner/env`
+  (HC_* heartbeats, RUNNER_REF, IT_CAMERA_SOURCE, VERCEL_ORG_ID, PASS_PAT_EXPIRES, ...) live in
+  `~/runner/settings`, written in front of the secrets. **Never edit `~/runner/env` by hand
+  again**: change `~/runner/settings`, or the item in Pass, then
+  `tools/mini_secrets.sh --force`. A new secret is a Pass item plus a line in
+  `config/runner-env.tpl` (merged to main).
+- **Unattended login:** a read-only Proton Pass personal access token, scoped to the CitizenGO
+  vault, sits in the Mini's login Keychain (service `parl-monitor-pass-pat`). launchd jobs can
+  read it; SSH logins cannot, so a hand run over SSH says so. A PAT session lasts 2 hours and
+  cannot be locked, so the script logs in again whenever `pass-cli info` fails. The PAT goes
+  through `PROTON_PASS_PERSONAL_ACCESS_TOKEN`, never `--pat`, so `ps` cannot show it. The
+  runner's pass-cli session lives in `~/runner/pass-session` (700). A copy of the PAT is kept
+  in Pass as "Proton Pass PAT – Parl Monitor Mac Mini", and its expiry date is
+  `PASS_PAT_EXPIRES=YYYY-MM-DD` in `~/runner/settings`. The 07:30 health DM warns 14 days
+  ahead.
+- **Pass unreachable** (an outage, an expired or revoked PAT, a missing item): the live files
+  stay as they were (the last good copy), a DM goes out once a day ("Mini: secrets from Proton
+  Pass", with the reason, which never contains a value), and the job carries on. The health DM
+  also warns while the last rebuild has failed or is over a day old. State:
+  `~/runner/secrets-state/` (`last-good`, `last-error`, `alerted`).
+- **Rebuilt at most every 15 minutes** (`MINI_SECRETS_FRESH`), one rebuild at a time
+  (`~/runner/locks/pass`). Writes are atomic, mode 600, through any link to the SSD.
+- **The first rebuild** copies the hand-made files to `~/runner/pre-pass-backup/` (700).
+  Delete that folder after a clean week.
+- **Check without writing:** `tools/mini_secrets.sh --check` renders to a temp folder and
+  compares by meaning (YAML and JSON parsed, the env file as the variables it sets). It prints
+  key names only, and exits 2 when anything differs.
+- **Adding an item from a value already on the Mini**, never printed:
+  `python3 tools/pass_item_from_value.py --title "<What> – Parl Monitor" --env-file ~/runner/env --name NAME`
+  (or `--yaml-file ... --key ...`, or `--file ... --json`; `--dry-run` reports the length
+  only). It needs Chris's own interactive `pass-cli login`, not the read-only PAT.
+- **Rollback:** `rm ~/runner/secrets-from-pass`. The files stay as last rendered.
+
+Setup, once, at the Mini's own screen (the Keychain):
+
+    brew install protonpass/tap/pass-cli
+    pass-cli login                                   # Chris, interactive, to create items
+    read -rs PAT; security add-generic-password -a "$USER" -s parl-monitor-pass-pat -w "$PAT"; unset PAT
+    ~/runner/parl-monitor/tools/mini_secrets.sh --check    # must say "identical" three times
+    touch ~/runner/secrets-from-pass                 # the switch, between runs
+
+What the Mini held on 22 November 2026, mapped by key name only:
+
+- **Pass items to create** from the Mini's own values (`tools/pass_item_from_value.py`,
+  `--env-file ~/runner/env`): "Hungary W-API token – Parl Monitor" (`HU_WAPI_TOKEN`),
+  "Slovakia parlamentsr API key – Parl Monitor" (`SK_PARLAMENTSR_KEY`), "Sync database DSN –
+  Parl Monitor" (`PM_SYNC_DSN`, the live-sync database for `tools/mcp_sync.py`), and
+  "Google service account – Parl Monitor Drive" (`--file config/google-service-account.json --json`).
+- **`~/runner/settings`**, the plain lines: `CLAUDE_MODEL`, `DB_STATE_SHARDS`, `RAW_KEEP_DAYS`,
+  `VERCEL_API_DEPLOY`, plus `PASS_PAT_EXPIRES`.
+- **Not in `~/runner/env`:** `ANTHROPIC_API_KEY` and `SLACK_BOT_TOKEN`. The jobs read both
+  from `config/secrets.yaml` (`src/publish.py`), and an API key in the runner's environment
+  would bill any `claude` call that does not unset it to the API.
+- **`config/secrets.yaml`** gained `congress_api_key` and `openstates_api_key` (the same keys
+  as in `~/runner/env`) so that `--check` can say identical.
+
+## The weekly pressure map from Iterable (22 November 2026, branch `feat/iterable-weekly-export`)
+
+Supporters per Westminster seat (`data/seat-supporters.csv`, read by the target
+lists and member briefs) refresh every week from Iterable with no clicks from
+Chris. There is no Iterable API key, so the job drives Iterable's own CSV export
+in Chrome, with Chris's approval to automate the site.
+
+| Job | When | What | JOB_TIMEOUT | Heartbeat |
+|---|---|---|---|---|
+| `pressure-map` | Saturdays **07:40** | exports the saved UK dynamic list (email and geolocations only) and the UK marketable list (emails only), counts per seat, all and marketable, deletes the export, commits the seat file | 2400 | none (does not publish the store) |
+
+**Sign-in.** The job has its own Chrome profile, `~/runner/iterable-profile`,
+used for nothing else. Chris signs in there himself, at the Mini's screen or
+over Screen Sharing:
+
+    cd ~/runner/parl-monitor && python3 tools/iterable_export.py --sign-in
+
+He types his password or lets Proton Pass fill it, does any second factor, and
+when Iterable shows, presses Enter in Terminal (leaving the window open): the
+tool saves the session to `~/runner/iterable-profile/session.json` (mode 600)
+and closes the window. Iterable's app session is a browser-session cookie that
+Chrome drops on close, so every run loads that file and saves it again after
+opening the list. No code here reads, stores or types a password. When
+Iterable signs the profile out, the job changes nothing and DMs him to run the
+same command again. `python3 tools/iterable_export.py --check` says whether the
+sign-in still holds.
+
+**Setup, once.** `~/runner/venv/bin/pip install playwright==1.65.2` (it drives
+the installed Chrome; no browser download). It must go in the runner's venv:
+mini_run puts `~/runner/venv/bin` first on PATH, so a Playwright installed only
+for the system Python is not seen (the 23 November 2026 run failed "No module
+named 'playwright'"). Then `ITERABLE_LIST_ID=444090` in `~/runner/settings`
+(the dynamic list "[INTERNAL] UK supporters, pressure map": geolocations.country
+is GB or one of its spellings, or Is eligible to receive message types equals
+EN_GB), the plist in `~/Library/LaunchAgents`, then the sign-in.
+
+**Marketable (22 November 2026).** The UK list holds supporters whether or
+not we may still email them. A second export each week, emails only, of the
+dynamic list 444095 "[INTERNAL] UK marketable, pressure map"
+(`ITERABLE_MARKETABLE_LIST_ID=444095` in `~/runner/settings`) marks who is
+marketable: eligible for EN_GB, in "Master AA" (284047: Active Members less
+the welcome pack, the base of the Cluster 3 Master OT and AA send lists), and
+in neither "[ALWAYS SELECT - EXCLUSION] Master No Marketable General" (283985:
+invalid, Do Not Mail, blocklisted, suspended, bouncing) nor "[EXCLUSION]
+Cluster 3 Restrictions" (315687: negative brand affinity), the suppressions
+every UK send applies. That gave 93,537 on 22 November 2026, against EN_GB L1
+sends of about 60,000 to 70,000 that week. The EN_GB flag alone gave 377,000
+and without Master AA 244,605 (Chris: "the average UK audience L1 send is
+lower than 300,000", then "closer to 100k"). Emails from both files are compared only as keyed hashes in
+memory. `data/seat-supporters.csv` keeps both counts, `supporters` (all) and
+`marketable`; the tracker's constituencies map colours seats by either, or by
+the not marketable remainder, and each seat's panel shows the split. The
+member briefs still rank by all supporters. The first run on the UK list
+moves the total by more than the guard allows, so it was run once by hand
+with `--force`.
+
+**Projected (23 November 2026).** Supporters with no usable postcode are
+still supporters, and many are marketable; we just do not know their seat
+(Chris: "Those with no postcode are marketable we just don't know where they
+are"). Each run also counts everyone in the UK file, and everyone in it who
+is marketable, postcode or not, and writes `supporters_projected` and
+`marketable_projected`: the counted seat figures scaled up to those totals,
+in proportion, rounded by largest remainder so the seats add up exactly. The
+map and its panels show the projected columns, marked as such; the member
+briefs and the change guard keep to the counted `supporters`. The DM gives
+both totals.
+
+**Privacy.** The export lands in a temporary folder outside the repo and is
+deleted in a `finally` block whatever happens. It is never archived. Only the
+postcode is read, the email only as an in-memory keyed hash, postcodes go to
+postcodes.io bare, and only counts per seat are kept (seats under 5 written as 0).
+
+**Guard.** A total that moves more than 20% in a week, or falls under 100,000,
+keeps last week's map and DMs Chris. `--force` accepts a real move once.

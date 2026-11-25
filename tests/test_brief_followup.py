@@ -172,3 +172,24 @@ class ApprovalNotesTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class DeletedTaskTests(unittest.TestCase):
+    """A review task deleted in Asana is recorded once, not retried every
+    Monday (22 November 2026: re-wired into run_monday, 45 of 63 were gone)."""
+
+    def test_a_404_marks_the_brief_task_gone(self):
+        from unittest import mock
+        conn = log_conn([("bill-x", "X", "pending", "111", None, None)])
+
+        def gone(secrets, gid):
+            raise OSError("HTTP Error 404: Not Found")
+        with mock.patch.object(cba, "verdict", gone), mock.patch.object(cba.db, "connect", lambda p: conn), \
+                mock.patch.object(cba.publish, "load_secrets", lambda: SECRETS), \
+                mock.patch.object(cba, "followup_sweep", lambda *a: None):
+            cba.main()
+        self.assertEqual(conn.execute("SELECT status FROM brief_log").fetchone()[0], "task-gone")
+
+    def test_run_monday_reads_the_verdicts_before_the_stage_updates(self):
+        src = open(os.path.join(ROOT, "run_monday.py"), encoding="utf-8").read()
+        self.assertLess(src.index('"tools/check_brief_approvals.py"'), src.index('"tools/brief_stage_updates.py"'))

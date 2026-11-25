@@ -1,6 +1,6 @@
 {
  "cc": "nl",
- "read": "2026-11-19",
+ "read": "2026-11-24",
  "seeded": "2026-10-12",
  "sent": {
   "nl|agenda|advies zonmw over vervolgonderzoek naar de leeftijdsgrens in de wet donorgegeven|2026-11-18": "2026-11-05",
@@ -44,6 +44,7 @@
   "nl|agenda|stand van zaken uitvoering moties en toezegging naar aanleiding van de initiatie|2026-11-18": "2026-11-05",
   "nl|agenda|transgenderzorg|2026-11-05": "2026-10-23",
   "nl|agenda|verbetering van de voorlichting over het levenseinde en euthanasie|2026-11-18": "2026-11-05",
+  "nl|agenda|verlengen debatten: -dertigledendebat over sancties tegen israel-dertigledendeba|2026-11-24": "2026-11-24",
   "nl|agenda|verslag van een schriftelijk overleg over de jaarrapportage 2024 van de wet afbr|2026-11-18": "2026-11-05",
   "nl|agenda|verslag van een schriftelijk overleg over het jaarverslag 2024 van de beoordelin|2026-11-18": "2026-11-05",
   "nl|new|2026Z22148": "2026-10-14",
@@ -55,9 +56,11 @@
   "nl|new|2026Z22489": "2026-10-16",
   "nl|new|2026Z22495": "2026-10-16",
   "nl|new|2026Z24734": "2026-11-11",
+  "nl|new|2026Z25650": "2026-11-19",
   "nl|question|2026Z21935": "2026-10-12",
   "nl|question|2026Z22073": "2026-10-13",
   "nl|question|2026Z22797": "2026-10-22",
-  "nl|question|2026Z25452": "2026-11-18"
+  "nl|question|2026Z25452": "2026-11-18",
+  "nl|question|2026Z26041": "2026-11-24"
  }
 }

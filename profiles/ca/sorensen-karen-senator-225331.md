@@ -13,8 +13,8 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
-- Free speech, privacy and civil liberties (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, human-confirmed reading)).
-- Freedom of religion (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, human-confirmed reading)).
+- Free speech, privacy and civil liberties (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
+- Freedom of religion (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv).
 
 ## Party history
@@ -72,6 +72,12 @@ As the parliament records them; a group is flagged on our ground by its name onl
 From the public disclosure summary as of 29 July 2024 the Senate Ethics Officer made public (Ethics and Conflict of Interest Code for Senators); the family members' section and any item naming a relative never stored; [the source's page](https://seo-cse.sencanada.ca/reports/2024-2025/Sorensen%2C%20Karen_1_Public%20Disclosure%20Summary%20-%20R%C3%A9sum%C3%A9%20public.pdf).
 
 The register's own words; nothing here is a judgment of the interest.
+
+## Attendance
+
+- **Plenary**: present at 68 of 88 sitting(s) (15 excused or with a reason given), 2025-05-26 to 2026-09-29.
+
+Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 
 ## Notes
 

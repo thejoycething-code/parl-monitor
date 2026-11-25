@@ -1,12 +1,47 @@
 # Hungary 5CA: sign these first
 
-Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-11-08, by rules, no AI call. **This list confirms nothing.** It ranks the 16 readings waiting in `config/hu_stance.yaml` (0 proposed, 0 procedural, 16 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-hu-readings.md`), then run its command. The full rules are at the end.
+Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-11-22, by rules, no AI call. **This list confirms nothing.** It ranks the 414 readings waiting in `config/hu_stance.yaml` (0 proposed, 8 procedural, 406 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-hu-readings.md`), then run its command. The full rules are at the end.
 
 The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named in `config/stance_signers.yaml` (Chris signs for every country) and any reading that still needs reading.
 
-## Top 16
+## Top 20
 
-### 1. `2026.10.13.10:15:42` önálló indítvány elfogadva
+### 1. `2025.04.14.17:20:48` önálló indítvány minősített többséget igénylő része elfogadva
+
+- **Why first (70 points):** a vote on the whole text; the last such vote on its bill; watched bill HU4; meaning line ready.
+- **When / result:** 2025-04-14; Országgyűlés; Elfogadva; Igen 140, Nem 21
+- **On:** Magyarország Alaptörvényének tizenötödik módosítása
+- **Lobbies:** Igen: Fidesz 115, KDNP 19, Mi Hazánk 5, Nemzetiségi képviselő 1. Nem: MSZP 8, Párbeszéd 6, független 4, Momentum 3
+- Meaning: **Igen** = to pass HU4 (every amendment to the Fundamental Law is triaged and read in full, whatever its words (Chris, 10 October…) as a whole; **Nem** = against passing it. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for this item: CitizenGO's position on 'Magyarország Alaptörvényének tizenötödik módosítása' needs a human reading. Add a `bill_directions` line or write yea/nay here.
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for this item: CitizenGO's position on 'Magyarország Alaptör))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2025.04.14.17:20:48` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2025.04.14.17:20:48 --by 'Christopher Joyce'`
+
+### 2. `2022.05.24.13:14:41` önálló indítvány egyszerű többséget igénylő része elfogadva
+
+- **Why first (65 points):** a vote on the whole text; the last such vote on its bill; watched bill T/48; meaning line ready.
+- **When / result:** 2022-05-24; Országgyűlés; Elfogadva; Igen 135, Nem 45
+- **On:** A gyermekek digitális eszközök káros hatásai elleni további védelméről
+- **Area:** parental rights and education
+- **Lobbies:** Igen: Fidesz 116, KDNP 18, Nemzetiségi képviselő 1. Nem: DK 9, MSZP 9, Jobbik 8, Momentum 7, Mi Hazánk 6, LMP 3, Párbeszéd 3
+- Meaning: **Igen** = to pass T/48 (Protecting children from the harms of digital devices) as a whole; **Nem** = against passing it. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for T/48: CitizenGO's position on 'A gyermekek digitális eszközök káros hatásai elleni további védelméről' needs a human reading. Add a `bill_directions` line or write yea/nay here
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for T/48: CitizenGO's position on 'A gyermekek digitális esz))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2022.05.24.13:14:41` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2022.05.24.13:14:41 --by 'Christopher Joyce'`
+
+### 3. `2010.07.22.20:46:17` önálló indítvány elfogadva
+
+- **Why first (64 points):** a vote on the whole text; the last such vote on its bill; watched bill T/573; near-unanimous (317-2, lower); split MSZP (2 against their group); meaning line ready; feeds brief hu-a-pedofil-bunelkovetok-kemia-kasztraciojanak-kul-t-573 (NOT READY until signed).
+- **When / result:** 2010-07-22; Országgyűlés; Elfogadva; Igen 317, Nem 2, Abstain 28
+- **On:** A pedofil bűnelkövetők kémia kasztrációjának külföldi példákra történő bevezetése érdekében egyes büntetőjogi jogszabályok megalkotásáról és módosításáról
+- **Area:** parental rights and education, prostitution and trafficking
+- **Lobbies:** Igen: Fidesz 226, Jobbik 42, KDNP 35, LMP 11, MSZP 2, független 1. Nem: MSZP 2. Abstain: MSZP 27, LMP 1
+- Meaning: **Igen** = to pass T/573 (Chemical castration for paedophile offenders) as a whole; **Nem** = against passing it. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for T/573: CitizenGO's position on 'A pedofil bűnelkövetők kémia kasztrációjának külföldi példákra történő bevezetése érdekében egyes büntetőjogi jogszabályok megalkotásáról és' ne
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for T/573: CitizenGO's position on 'A pedofil bűnelkövetők k))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2010.07.22.20:46:17` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2010.07.22.20:46:17 --by 'Christopher Joyce'`
+
+### 4. `2026.10.13.10:15:42` önálló indítvány elfogadva
 
 - **Why first (63 points):** a vote on the whole text; the last such vote on its bill; tier 1; meaning line quotes the source; recent.
 - **When / result:** 2026-10-13; Országgyűlés; Elfogadva; Igen 139, Nem 44, Abstain 7
@@ -18,191 +53,201 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for H/638: CitizenGO's position on 'A Szuverenitásvédelmi Hi))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2026.10.13.10:15:42` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2026.10.13.10:15:42 --by 'Christopher Joyce'`
 
-### 2. `2026.06.23.10:41:26` módosító javaslat fenntartása elutasítva
+### 5. `2012.12.17.18:57:52` önálló indítvány elfogadva
 
-- **Why first (28 points):** amendment-level (lower); watched bill T/122; split TISZA (1 against their group); meaning line ready; this year.
-- **When / result:** 2026-06-23; Országgyűlés; Elutasítva; Igen 46, Nem 138
-- **On:** A gyűlöletkeltésre alkalmas politikai reklámok visszaszorításáról, a gazdasági reklámok településképi illeszkedésének biztosításáról, valamint egyes beruházási szabályok módosításáról
-- **Area:** free speech and civil liberties
-- **Lobbies:** Igen: Fidesz 35, Mi Hazánk 6, KDNP 4, TISZA 1. Nem: TISZA 138
-- Meaning: **Igen** = to adopt a minority amendment (rejected in committee, kept to a vote by its author) to T/122 (Hate-inciting political advertising; enacted as Act XX of 2026); **Nem** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (amendment read, side unclear: Official motion text on parlament.hu could not be read because the site showed a bot check, so the amendment content is unknown.)
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2026.06.23.10:41:26` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2026.06.23.10:41:26 --by 'Christopher Joyce'`
+- **Why first (62 points):** a vote on the whole text; watched bill HU4; split Fidesz, független (3 against their group); meaning line ready.
+- **When / result:** 2012-12-17; Országgyűlés; Elfogadva; Igen 263, Nem 87
+- **On:** Magyarország Alaptörvényének harmadik módosítása
+- **Lobbies:** Igen: Fidesz 224, KDNP 37, független 2. Nem: MSZP 40, Jobbik 34, LMP 8, független 4, Fidesz 1
+- Meaning: **Igen** = to pass HU4 (every amendment to the Fundamental Law is triaged and read in full, whatever its words (Chris, 10 October…) as a whole; **Nem** = against passing it. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for T/9400: CitizenGO's position on 'Magyarország Alaptörvényének harmadik módosítása' needs a human reading. Add a `bill_directions` line or write yea/nay here.
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for T/9400: CitizenGO's position on 'Magyarország Alaptörvén))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2012.12.17.18:57:52` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2012.12.17.18:57:52 --by 'Christopher Joyce'`
 
-### 3. `2026.06.30.10:43:59` összegző módosító javaslat elfogadva
+### 6. `2012.10.29.17:45:55` önálló indítvány elfogadva
 
-- **Why first (25 points):** amendment-level (lower); watched bill T/123; meaning line ready; this year.
-- **When / result:** 2026-06-30; Országgyűlés; Elfogadva; Igen 135, Nem 45, Abstain 6
-- **On:** A Szuverenitásvédelmi Hivatal megszüntetéséről
-- **Area:** free speech and civil liberties
-- **Lobbies:** Igen: TISZA 135. Nem: Fidesz 38, KDNP 7. Abstain: Mi Hazánk 6
-- Meaning: **Igen** = to adopt the Legislative Committee's consolidated amendments to T/123 (Abolishes the Sovereignty Protection Office; enacted as Act XXIV of 2026); **Nem** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (amendment read, side unclear: Official motion text on parlament.hu could not be read because the site showed a bot check, so the amendment content is unknown.)
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2026.06.30.10:43:59` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2026.06.30.10:43:59 --by 'Christopher Joyce'`
+- **Why first (62 points):** a vote on the whole text; watched bill HU4; split Fidesz, független (2 against their group); meaning line ready.
+- **When / result:** 2012-10-29; Országgyűlés; Elfogadva; Igen 262, Nem 84
+- **On:** Magyarország Alaptörvényének második módosítása
+- **Lobbies:** Igen: Fidesz 224, KDNP 37, független 1. Nem: MSZP 40, Jobbik 36, LMP 4, független 3, Fidesz 1
+- Meaning: **Igen** = to pass HU4 (every amendment to the Fundamental Law is triaged and read in full, whatever its words (Chris, 10 October…) as a whole; **Nem** = against passing it. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for T/8404: CitizenGO's position on 'Magyarország Alaptörvényének második módosítása' needs a human reading. Add a `bill_directions` line or write yea/nay here.
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for T/8404: CitizenGO's position on 'Magyarország Alaptörvén))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2012.10.29.17:45:55` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2012.10.29.17:45:55 --by 'Christopher Joyce'`
 
-### 4. `2026.06.23.10:39:06` túlterjeszkedő módosító javaslat szabályszerű
+### 7. `2025.03.18.14:11:07` önálló indítvány elfogadva
 
-- **Why first (25 points):** amendment-level (lower); watched bill T/122; meaning line ready; this year.
-- **When / result:** 2026-06-23; Országgyűlés; Elfogadva; Igen 139, Nem 45
-- **On:** A gyűlöletkeltésre alkalmas politikai reklámok visszaszorításáról, a gazdasági reklámok településképi illeszkedésének biztosításáról, valamint egyes beruházási szabályok módosításáról
-- **Area:** free speech and civil liberties
-- **Lobbies:** Igen: TISZA 139. Nem: Fidesz 35, Mi Hazánk 6, KDNP 4
-- Meaning: **Igen** = to rule that an amendment going beyond the scope of the bill on curbing hate-inciting political advertising was in order under parliamentary procedure; **Nem** = to rule that the amendment going beyond the scope of the political advertising bill was not in order under parliamentary procedure. _(read by the free session judge)_
-- **Proposed:** nothing: An amendment, an article or one point ('túlterjeszkedő módosító javaslat szabályszerű'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (amendment read, side unclear: Official motion text on parlament.hu could not be read because the site showed a bot check, so the amendment content is unknown.)
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2026.06.23.10:39:06` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2026.06.23.10:39:06 --by 'Christopher Joyce'`
+- **Why first (60 points):** a vote on the whole text; the last such vote on its bill; tier 1; split DK, független (2 against their group); meaning line quotes the source.
+- **When / result:** 2025-03-18; Országgyűlés; Elfogadva; Igen 136, Nem 27
+- **On:** A gyülekezési jogról szóló 2018. évi LV. törvénynek a gyermekek védelmével összefüggő, valamint az ehhez kapcsolódó törvények módosításáról
+- **Area:** parental rights and education, free speech and civil liberties
+- **Lobbies:** Igen: Fidesz 103, KDNP 17, Jobbik 7, Mi Hazánk 6, független 1, DK 1, Nemzetiségi képviselő 1. Nem: DK 11, független 6, MSZP 6, Párbeszéd 4
+- Meaning: **Igen** = to pass the text “A gyülekezési jogról szóló 2018. évi LV. törvénynek a gyermekek védelmével összefüggő…” as a whole; **Nem** = against passing it. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for T/11201: CitizenGO's position on 'A gyülekezési jogról szóló 2018. évi LV. törvénynek a gyermekek védelmével összefüggő, valamint az ehhez kapcsolódó törvények módosításáról' n
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for T/11201: CitizenGO's position on 'A gyülekezési jogról s))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2025.03.18.14:11:07` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2025.03.18.14:11:07 --by 'Christopher Joyce'`
 
-### 5. `2026.06.23.10:40:01` bizottsági javaslat túlterjeszkedő módosító javaslat tárgyalására elfogadva
+### 8. `2024.12.17.16:53:55` önálló indítvány minősített többséget igénylő része elfogadva
 
-- **Why first (25 points):** amendment-level (lower); watched bill T/122; meaning line ready; this year.
-- **When / result:** 2026-06-23; Országgyűlés; Elfogadva; Igen 139, Nem 45
-- **On:** A gyűlöletkeltésre alkalmas politikai reklámok visszaszorításáról, a gazdasági reklámok településképi illeszkedésének biztosításáról, valamint egyes beruházási szabályok módosításáról
-- **Area:** free speech and civil liberties
-- **Lobbies:** Igen: TISZA 139. Nem: Fidesz 35, Mi Hazánk 6, KDNP 4
-- Meaning: **Igen** = to accept the committee's proposal to debate an amendment that goes beyond the scope of the bill on curbing hate-inciting political advertising; **Nem** = to reject the committee's proposal to debate the amendment that goes beyond the scope of the political advertising bill. _(read by the free session judge)_
-- **Proposed:** nothing: An amendment, an article or one point ('bizottsági javaslat túlterjeszkedő módosító javaslat tárgyalására elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (amendment read, side unclear: Official motion text on parlament.hu could not be read because the site showed a bot check, so the amendment content is unknown.)
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2026.06.23.10:40:01` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2026.06.23.10:40:01 --by 'Christopher Joyce'`
+- **Why first (60 points):** a vote on the whole text; watched bill HU4; meaning line ready.
+- **When / result:** 2024-12-17; Országgyűlés; Elfogadva; Igen 135, Nem 53
+- **On:** Magyarország Alaptörvényének tizennegyedik módosítása
+- **Lobbies:** Igen: Fidesz 115, KDNP 19, Nemzetiségi képviselő 1. Nem: DK 13, Jobbik 8, MSZP 8, Momentum 6, Mi Hazánk 5, LMP 5, Párbeszéd 5, független 3
+- Meaning: **Igen** = to pass HU4 (every amendment to the Fundamental Law is triaged and read in full, whatever its words (Chris, 10 October…) as a whole; **Nem** = against passing it. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for this item: CitizenGO's position on 'Magyarország Alaptörvényének tizennegyedik módosítása' needs a human reading. Add a `bill_directions` line or write yea/nay here.
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for this item: CitizenGO's position on 'Magyarország Alaptör))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2024.12.17.16:53:55` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2024.12.17.16:53:55 --by 'Christopher Joyce'`
 
-### 6. `2026.06.23.10:40:39` túlterjeszkedő módosító javaslat elfogadva
+### 9. `2013.09.16.18:24:40` önálló indítvány elfogadva
 
-- **Why first (25 points):** amendment-level (lower); watched bill T/122; meaning line ready; this year.
-- **When / result:** 2026-06-23; Országgyűlés; Elfogadva; Igen 139, Nem 39, Abstain 6
-- **On:** A gyűlöletkeltésre alkalmas politikai reklámok visszaszorításáról, a gazdasági reklámok településképi illeszkedésének biztosításáról, valamint egyes beruházási szabályok módosításáról
-- **Area:** free speech and civil liberties
-- **Lobbies:** Igen: TISZA 139. Nem: Fidesz 35, KDNP 4. Abstain: Mi Hazánk 6
-- Meaning: **Igen** = to adopt the amendment, going beyond the scope of the bill, to the bill on curbing hate-inciting political advertising; **Nem** = to reject that amendment, leaving the bill on hate-inciting political advertising as it stood without it. _(read by the free session judge)_
-- **Proposed:** nothing: An amendment, an article or one point ('túlterjeszkedő módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (amendment read, side unclear: Official motion text on parlament.hu could not be read because the site showed a bot check, so the amendment content is unknown.)
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2026.06.23.10:40:39` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2026.06.23.10:40:39 --by 'Christopher Joyce'`
+- **Why first (59 points):** a vote on the whole text; watched bill HU4; split független (3 against their group); meaning line ready.
+- **When / result:** 2013-09-16; Országgyűlés; Elfogadva; Igen 260, Nem 41, Abstain 35
+- **On:** Magyarország Alaptörvényének ötödik módosítása
+- **Lobbies:** Igen: Fidesz 223, KDNP 34, független 3. Nem: MSZP 30, független 6, LMP 5. Abstain: Jobbik 34, független 1
+- Meaning: **Igen** = to pass HU4 (every amendment to the Fundamental Law is triaged and read in full, whatever its words (Chris, 10 October…) as a whole; **Nem** = against passing it. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for T/12015: CitizenGO's position on 'Magyarország Alaptörvényének ötödik módosítása' needs a human reading. Add a `bill_directions` line or write yea/nay here.
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for T/12015: CitizenGO's position on 'Magyarország Alaptörvé))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2013.09.16.18:24:40` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2013.09.16.18:24:40 --by 'Christopher Joyce'`
 
-### 7. `2026.06.23.10:42:16` összegző módosító javaslat minősített többséget igénylő része elfogadva
+### 10. `2020.12.15.11:44:03` önálló indítvány elfogadva
 
-- **Why first (25 points):** amendment-level (lower); watched bill T/122; meaning line ready; this year.
-- **When / result:** 2026-06-23; Országgyűlés; Elfogadva; Igen 139, Nem 39, Abstain 6
-- **On:** A gyűlöletkeltésre alkalmas politikai reklámok visszaszorításáról, a gazdasági reklámok településképi illeszkedésének biztosításáról, valamint egyes beruházási szabályok módosításáról
-- **Area:** free speech and civil liberties
-- **Lobbies:** Igen: TISZA 139. Nem: Fidesz 35, KDNP 4. Abstain: Mi Hazánk 6
-- Meaning: **Igen** = to adopt the Legislative Committee's consolidated amendments (the part needing a two-thirds majority) to T/122 (Hate-inciting political advertising; enacted as Act XX of 2026); **Nem** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: An amendment, an article or one point ('összegző módosító javaslat minősített többséget igénylő része elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (amendment read, side unclear: Official motion text on parlament.hu could not be read because the site showed a bot check, so the amendment content is unknown.)
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2026.06.23.10:42:16` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2026.06.23.10:42:16 --by 'Christopher Joyce'`
+- **Why first (58 points):** a vote on the whole text; watched bill HU4; split független (1 against their group); meaning line ready.
+- **When / result:** 2020-12-15; Országgyűlés; Elfogadva; Igen 134, Nem 45, Abstain 5
+- **On:** Magyarország Alaptörvényének kilencedik módosítása
+- **Lobbies:** Igen: Fidesz 116, KDNP 16, Nemzetiségi képviselő 1, független 1. Nem: Jobbik 16, MSZP 13, LMP 6, független 5, Párbeszéd 5. Abstain: független 5
+- Meaning: **Igen** = to pass HU4 (every amendment to the Fundamental Law is triaged and read in full, whatever its words (Chris, 10 October…) as a whole; **Nem** = against passing it. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for T/13647: CitizenGO's position on 'Magyarország Alaptörvényének kilencedik módosítása' needs a human reading. Add a `bill_directions` line or write yea/nay here.
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for T/13647: CitizenGO's position on 'Magyarország Alaptörvé))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2020.12.15.11:44:03` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2020.12.15.11:44:03 --by 'Christopher Joyce'`
 
-### 8. `2026.06.23.10:42:51` összegző módosító javaslat egyszerű többséget igénylő része elfogadva
+### 11. `2012.06.04.14:16:47` önálló indítvány elfogadva
 
-- **Why first (25 points):** amendment-level (lower); watched bill T/122; meaning line ready; this year.
-- **When / result:** 2026-06-23; Országgyűlés; Elfogadva; Igen 139, Nem 39, Abstain 6
-- **On:** A gyűlöletkeltésre alkalmas politikai reklámok visszaszorításáról, a gazdasági reklámok településképi illeszkedésének biztosításáról, valamint egyes beruházási szabályok módosításáról
-- **Area:** free speech and civil liberties
-- **Lobbies:** Igen: TISZA 139. Nem: Fidesz 35, KDNP 4. Abstain: Mi Hazánk 6
-- Meaning: **Igen** = to adopt the Legislative Committee's consolidated amendments to T/122 (Hate-inciting political advertising; enacted as Act XX of 2026); **Nem** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: An amendment, an article or one point ('összegző módosító javaslat egyszerű többséget igénylő része elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (amendment read, side unclear: Official motion text on parlament.hu could not be read because the site showed a bot check, so the amendment content is unknown.)
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2026.06.23.10:42:51` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2026.06.23.10:42:51 --by 'Christopher Joyce'`
+- **Why first (58 points):** a vote on the whole text; watched bill HU4; split független (1 against their group); meaning line ready.
+- **When / result:** 2012-06-04; Országgyűlés; Elfogadva; Igen 261, Nem 79
+- **On:** Magyarország Alaptörvényének első módosítása
+- **Lobbies:** Igen: Fidesz 224, KDNP 36, független 1. Nem: MSZP 39, Jobbik 24, LMP 14, független 2
+- Meaning: **Igen** = to pass HU4 (every amendment to the Fundamental Law is triaged and read in full, whatever its words (Chris, 10 October…) as a whole; **Nem** = against passing it. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for T/6817: CitizenGO's position on 'Magyarország Alaptörvényének első módosítása' needs a human reading. Add a `bill_directions` line or write yea/nay here.
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for T/6817: CitizenGO's position on 'Magyarország Alaptörvén))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2012.06.04.14:16:47` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2012.06.04.14:16:47 --by 'Christopher Joyce'`
 
-### 9. `2026.10.13.10:03:57` módosító javaslat fenntartása elutasítva
+### 12. `2023.12.12.18:15:24` önálló indítvány minősített többséget igénylő része elfogadva
 
-- **Why first (16 points):** amendment-level (lower); tier 1; split TISZA (1 against their group); meaning line quotes the source; recent.
-- **When / result:** 2026-10-13; Országgyűlés; Elutasítva; Igen 51, Nem 138
-- **On:** Egyes törvényeknek a gyermekek jogainak és biztonságának megerősítését célzó módosításáról
-- **Area:** prostitution and trafficking
-- **Lobbies:** Igen: Fidesz 37, KDNP 7, Mi Hazánk 6, TISZA 1. Nem: TISZA 138
-- Meaning: **Igen** = to adopt a minority amendment (rejected in committee, kept to a vote by its author) to the text “Egyes törvényeknek a gyermekek jogainak és biztonságának megerősítését célzó módosításáról”; **Nem** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store ))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2026.10.13.10:03:57` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2026.10.13.10:03:57 --by 'Christopher Joyce'`
+- **Why first (55 points):** a vote on the whole text; watched bill HU4; meaning line ready.
+- **When / result:** 2023-12-12; Országgyűlés; Elfogadva; Igen 135, Nem 34, Abstain 6
+- **On:** Magyarország Alaptörvényének tizenkettedik módosítása
+- **Lobbies:** Igen: Fidesz 115, KDNP 19, Nemzetiségi képviselő 1. Nem: MSZP 10, Momentum 9, Jobbik 6, Párbeszéd 5, LMP 3, független 1. Abstain: Mi Hazánk 6
+- Meaning: **Igen** = to pass HU4 (every amendment to the Fundamental Law is triaged and read in full, whatever its words (Chris, 10 October…) as a whole; **Nem** = against passing it. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for this item: CitizenGO's position on 'Magyarország Alaptörvényének tizenkettedik módosítása' needs a human reading. Add a `bill_directions` line or write yea/nay here.
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for this item: CitizenGO's position on 'Magyarország Alaptör))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2023.12.12.18:15:24` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2023.12.12.18:15:24 --by 'Christopher Joyce'`
 
-### 10. `2026.10.13.10:07:30` összegző módosító javaslat egyszerű többséget igénylő része elfogadva
+### 13. `2022.05.24.13:14:07` önálló indítvány minősített többséget igénylő része elfogadva
 
-- **Why first (16 points):** amendment-level (lower); tier 1; split Fidesz (1 against their group); meaning line quotes the source; recent.
-- **When / result:** 2026-10-13; Országgyűlés; Elfogadva; Igen 140, Nem 50
-- **On:** Egyes törvényeknek a gyermekek jogainak és biztonságának megerősítését célzó módosításáról
-- **Area:** prostitution and trafficking
-- **Lobbies:** Igen: TISZA 139, Fidesz 1. Nem: Fidesz 37, KDNP 7, Mi Hazánk 6
-- Meaning: **Igen** = to adopt the Legislative Committee's consolidated amendments to the text “Egyes törvényeknek a gyermekek jogainak és biztonságának megerősítését célzó módosításáról”; **Nem** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: An amendment, an article or one point ('összegző módosító javaslat egyszerű többséget igénylő része elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('összegző módosító javaslat egyszerű többséget igénylő része elfogadva'): which side is ours depends ))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2026.10.13.10:07:30` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2026.10.13.10:07:30 --by 'Christopher Joyce'`
+- **Why first (55 points):** a vote on the whole text; watched bill T/48; meaning line ready.
+- **When / result:** 2022-05-24; Országgyűlés; Elfogadva; Igen 136, Nem 45
+- **On:** A gyermekek digitális eszközök káros hatásai elleni további védelméről
+- **Area:** parental rights and education
+- **Lobbies:** Igen: Fidesz 117, KDNP 18, Nemzetiségi képviselő 1. Nem: DK 9, MSZP 9, Jobbik 8, Momentum 7, Mi Hazánk 6, LMP 3, Párbeszéd 3
+- Meaning: **Igen** = to pass T/48 (Protecting children from the harms of digital devices) as a whole; **Nem** = against passing it. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for T/48: CitizenGO's position on 'A gyermekek digitális eszközök káros hatásai elleni további védelméről' needs a human reading. Add a `bill_directions` line or write yea/nay here
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for T/48: CitizenGO's position on 'A gyermekek digitális esz))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2022.05.24.13:14:07` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2022.05.24.13:14:07 --by 'Christopher Joyce'`
 
-### 11. `2026.10.13.10:14:24` módosító javaslat fenntartása elutasítva
+### 14. `2020.05.05.10:28:06` önálló indítvány elfogadva
 
-- **Why first (16 points):** amendment-level (lower); tier 1; split TISZA (1 against their group); meaning line quotes the source; recent.
-- **When / result:** 2026-10-13; Országgyűlés; Elutasítva; Igen 46, Nem 138, Abstain 6
-- **On:** A Szuverenitásvédelmi Hivatal megszüntetéséhez kapcsolódó előirányzat-átcsoportosításról
-- **Area:** free speech and civil liberties
-- **Lobbies:** Igen: Fidesz 38, KDNP 7, TISZA 1. Nem: TISZA 138. Abstain: Mi Hazánk 6
-- Meaning: **Igen** = to adopt a minority amendment (rejected in committee, kept to a vote by its author) to the text “A Szuverenitásvédelmi Hivatal megszüntetéséhez kapcsolódó előirányzat-átcsoportosításról”; **Nem** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store ))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2026.10.13.10:14:24` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2026.10.13.10:14:24 --by 'Christopher Joyce'`
+- **Why first (55 points):** a vote on the whole text; the last such vote on its bill; tier 1; split Fidesz, független (2 against their group); meaning line quotes the source.
+- **When / result:** 2020-05-05; Országgyűlés; Elfogadva; Igen 115, Nem 35, Abstain 3
+- **On:** A gyermekek és nők védelmének fontosságáról, valamint az Isztambuli Egyezményhez való csatlakozás elutasításáról
+- **Area:** sex-based rights
+- **Lobbies:** Igen: Fidesz 98, KDNP 15, Nemzetiségi képviselő 1, független 1. Nem: MSZP 14, DK 8, LMP 5, Párbeszéd 4, független 3, Fidesz 1. Abstain: független 3
+- Meaning: **Igen** = to pass the text “A gyermekek és nők védelmének fontosságáról, valamint az Isztambuli Egyezményhez való…” as a whole; **Nem** = against passing it. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for P/10393: CitizenGO's position on 'A gyermekek és nők védelmének fontosságáról, valamint az Isztambuli Egyezményhez való csatlakozás elutasításáról' needs a human reading. Add a
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for P/10393: CitizenGO's position on 'A gyermekek és nők véd))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2020.05.05.10:28:06` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2020.05.05.10:28:06 --by 'Christopher Joyce'`
 
-### 12. `2026.10.13.10:05:21` módosító javaslat fenntartása elutasítva
+### 15. `2019.04.01.16:14:01` önálló indítvány elfogadva
 
-- **Why first (13 points):** amendment-level (lower); tier 1; meaning line quotes the source; recent.
-- **When / result:** 2026-10-13; Országgyűlés; Elutasítva; Igen 51, Nem 139
-- **On:** Egyes törvényeknek a gyermekek jogainak és biztonságának megerősítését célzó módosításáról
-- **Area:** prostitution and trafficking
-- **Lobbies:** Igen: Fidesz 38, KDNP 7, Mi Hazánk 6. Nem: TISZA 139
-- Meaning: **Igen** = to adopt a minority amendment (rejected in committee, kept to a vote by its author) to the text “Egyes törvényeknek a gyermekek jogainak és biztonságának megerősítését célzó módosításáról”; **Nem** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store ))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2026.10.13.10:05:21` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2026.10.13.10:05:21 --by 'Christopher Joyce'`
-
-### 13. `2026.10.13.10:06:52` összegző módosító javaslat minősített többséget igénylő része elfogadva
-
-- **Why first (13 points):** amendment-level (lower); tier 1; meaning line quotes the source; recent.
-- **When / result:** 2026-10-13; Országgyűlés; Elfogadva; Igen 139, Nem 51
-- **On:** Egyes törvényeknek a gyermekek jogainak és biztonságának megerősítését célzó módosításáról
-- **Area:** prostitution and trafficking
-- **Lobbies:** Igen: TISZA 139. Nem: Fidesz 38, KDNP 7, Mi Hazánk 6
-- Meaning: **Igen** = to adopt the Legislative Committee's consolidated amendments (the part needing a two-thirds majority) to the text “Egyes törvényeknek a gyermekek jogainak és biztonságának megerősítését célzó módosításáról”; **Nem** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: An amendment, an article or one point ('összegző módosító javaslat minősített többséget igénylő része elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('összegző módosító javaslat minősített többséget igénylő része elfogadva'): which side is ours depend))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2026.10.13.10:06:52` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2026.10.13.10:06:52 --by 'Christopher Joyce'`
-
-### 14. `2026.10.13.10:15:07` összegző módosító javaslat elfogadva
-
-- **Why first (13 points):** amendment-level (lower); tier 1; meaning line quotes the source; recent.
-- **When / result:** 2026-10-13; Országgyűlés; Elfogadva; Igen 138, Nem 45, Abstain 6
-- **On:** A Szuverenitásvédelmi Hivatal megszüntetéséhez kapcsolódó előirányzat-átcsoportosításról
-- **Area:** free speech and civil liberties
-- **Lobbies:** Igen: TISZA 138. Nem: Fidesz 38, KDNP 7. Abstain: Mi Hazánk 6
-- Meaning: **Igen** = to adopt the Legislative Committee's consolidated amendments to the text “A Szuverenitásvédelmi Hivatal megszüntetéséhez kapcsolódó előirányzat-átcsoportosításról”; **Nem** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2026.10.13.10:15:07` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2026.10.13.10:15:07 --by 'Christopher Joyce'`
-
-### 15. `2026.09.15.09:54:08` összegző módosító javaslat elfogadva
-
-- **Why first (1 points):** amendment-level (lower); tier 1; near-unanimous (139-1, lower); split TISZA (1 against their group); meaning line quotes the source; recent.
-- **When / result:** 2026-09-15; Országgyűlés; Elfogadva; Igen 139, Nem 1, Abstain 46
-- **On:** Az elmúlt rendszer titkosszolgálati tevékenységének teljes körű feltárásáról és az Állambiztonsági Szolgálatok Történeti Levéltáráról
+- **Why first (55 points):** a vote on the whole text; the last such vote on its bill; tier 1; split Fidesz, független (3 against their group); meaning line quotes the source.
+- **When / result:** 2019-04-01; Országgyűlés; Elfogadva; Igen 176, Nem 10, Abstain 6
+- **On:** A családvédelmi akcióterv bevezetéséhez szükséges törvénymódosításokról
 - **Area:** marriage and family
-- **Lobbies:** Igen: TISZA 136, KDNP 3. Nem: TISZA 1. Abstain: Fidesz 36, Mi Hazánk 6, KDNP 4
-- Meaning: **Igen** = to adopt the Legislative Committee's consolidated amendments to the text “Az elmúlt rendszer titkosszolgálati tevékenységének teljes körű feltárásáról és az…”; **Nem** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2026.09.15.09:54:08` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2026.09.15.09:54:08 --by 'Christopher Joyce'`
+- **Lobbies:** Igen: Fidesz 115, Jobbik 22, KDNP 17, MSZP 11, LMP 6, független 4, Nemzetiségi képviselő 1. Nem: DK 7, független 2, Fidesz 1. Abstain: Párbeszéd 5, független 1
+- Meaning: **Igen** = to pass the text “A családvédelmi akcióterv bevezetéséhez szükséges törvénymódosításokról” as a whole; **Nem** = against passing it. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for T/5132: CitizenGO's position on 'A családvédelmi akcióterv bevezetéséhez szükséges törvénymódosításokról' needs a human reading. Add a `bill_directions` line or write yea/nay h
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for T/5132: CitizenGO's position on 'A családvédelmi akcióte))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2019.04.01.16:14:01` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2019.04.01.16:14:01 --by 'Christopher Joyce'`
 
-### 16. `2026.08.11.09:42:02` összegző módosító javaslat elfogadva
+### 16. `2016.06.07.10:21:27` önálló indítvány elfogadva
 
-- **Why first (-2 points):** amendment-level (lower); tier 1; near-unanimous (181-0, lower); meaning line quotes the source; recent.
-- **When / result:** 2026-08-11; Országgyűlés; Elfogadva; Igen 181, Nem 0, Abstain 5
-- **On:** Egyes egészségügyi adatkezelést érintő törvények módosításáról
-- **Area:** marriage and family
-- **Lobbies:** Igen: TISZA 139, Fidesz 36, KDNP 6. Abstain: Mi Hazánk 5
-- Meaning: **Igen** = to adopt the Legislative Committee's consolidated amendments to the text “Egyes egészségügyi adatkezelést érintő törvények módosításáról”; **Nem** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2026.08.11.09:42:02` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2026.08.11.09:42:02 --by 'Christopher Joyce'`
+- **Why first (55 points):** a vote on the whole text; watched bill HU4; meaning line ready.
+- **When / result:** 2016-06-07; Országgyűlés; Elfogadva; Igen 153, Nem 13, Abstain 1
+- **On:** Magyarország Alaptörvényének hatodik módosítása
+- **Lobbies:** Igen: Fidesz 113, Jobbik 24, KDNP 16. Nem: független 8, LMP 5. Abstain: független 1
+- Meaning: **Igen** = to pass HU4 (every amendment to the Fundamental Law is triaged and read in full, whatever its words (Chris, 10 October…) as a whole; **Nem** = against passing it. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for T/10416: CitizenGO's position on 'Magyarország Alaptörvényének hatodik módosítása' needs a human reading. Add a `bill_directions` line or write yea/nay here.
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for T/10416: CitizenGO's position on 'Magyarország Alaptörvé))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2016.06.07.10:21:27` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2016.06.07.10:21:27 --by 'Christopher Joyce'`
+
+### 17. `2019.04.01.16:15:30` önálló indítvány elfogadva
+
+- **Why first (52 points):** a vote on the whole text; the last such vote on its bill; tier 1; split független (3 against their group); meaning line quotes the source.
+- **When / result:** 2019-04-01; Országgyűlés; Elfogadva; Igen 160, Nem 26, Abstain 6
+- **On:** Az egyes házszabályi rendelkezésekről szóló 10/2014. (II. 24.) OGY határozatnak a lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közösségek jogállásáról s
+- **Area:** religious freedom
+- **Lobbies:** Igen: Fidesz 116, Jobbik 22, KDNP 17, független 4, Nemzetiségi képviselő 1. Nem: MSZP 11, DK 7, Párbeszéd 5, független 3. Abstain: LMP 6
+- Meaning: **Igen** = to pass the text “Az egyes házszabályi rendelkezésekről szóló 10/2014. (II. 24.) OGY határozatnak a…” as a whole; **Nem** = against passing it. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for H/4819: CitizenGO's position on 'Az egyes házszabályi rendelkezésekről szóló 10/2014. (II. 24.) OGY határozatnak a lelkiismereti és vallásszabadság jogáról, valamint az egyh' n
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for H/4819: CitizenGO's position on 'Az egyes házszabályi re))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2019.04.01.16:15:30` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2019.04.01.16:15:30 --by 'Christopher Joyce'`
+
+### 18. `2013.07.05.10:17:38` önálló indítvány elfogadva
+
+- **Why first (52 points):** a vote on the whole text; the last such vote on its bill; tier 1; split független (3 against their group); meaning line quotes the source.
+- **When / result:** 2013-07-05; Országgyűlés; Elfogadva; Igen 255, Nem 57
+- **On:** A vallási közösségek jogállásával és működésével összefüggő törvényeknek az Alaptörvény negyedik módosításával összefüggő módosításáról
+- **Area:** religious freedom
+- **Lobbies:** Igen: Fidesz 218, KDNP 34, független 3. Nem: Jobbik 25, MSZP 19, független 13
+- Meaning: **Igen** = to pass the text “A vallási közösségek jogállásával és működésével összefüggő törvényeknek az Alaptörvény…” as a whole; **Nem** = against passing it. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for T/10750: CitizenGO's position on 'A vallási közösségek jogállásával és működésével összefüggő törvényeknek az Alaptörvény negyedik módosításával összefüggő módosításáról' needs
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for T/10750: CitizenGO's position on 'A vallási közösségek j))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2013.07.05.10:17:38` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2013.07.05.10:17:38 --by 'Christopher Joyce'`
+
+### 19. `2013.03.25.18:19:02` önálló indítvány elfogadva
+
+- **Why first (52 points):** a vote on the whole text; the last such vote on its bill; tier 1; split független (3 against their group); meaning line quotes the source.
+- **When / result:** 2013-03-25; Országgyűlés; Elfogadva; Igen 259, Nem 42, Abstain 50
+- **On:** A sajtószabadságról és a médiatartalmak alapvető szabályairól szóló 2010. évi CIV. törvény és a médiaszolgáltatásokról és a tömegkommunikációról szóló 2010. évi CLXXXV. törvény módosításáról
+- **Area:** free speech and civil liberties
+- **Lobbies:** Igen: Fidesz 220, KDNP 36, független 3. Nem: Jobbik 33, független 9. Abstain: MSZP 38, független 12
+- Meaning: **Igen** = to pass the text “A sajtószabadságról és a médiatartalmak alapvető szabályairól szóló 2010. évi CIV.…” as a whole; **Nem** = against passing it. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for T/10051: CitizenGO's position on 'A sajtószabadságról és a médiatartalmak alapvető szabályairól szóló 2010. évi CIV. törvény és a médiaszolgáltatásokról és a tömegkommunikáci' 
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for T/10051: CitizenGO's position on 'A sajtószabadságról és))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2013.03.25.18:19:02` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2013.03.25.18:19:02 --by 'Christopher Joyce'`
+
+### 20. `2010.12.23.12:28:08` önálló indítvány elfogadva
+
+- **Why first (51 points):** a vote on the whole text; the last such vote on its bill; tier 1; split független (1 against their group); meaning line quotes the source.
+- **When / result:** 2010-12-23; Országgyűlés; Elfogadva; Igen 254, Nem 69, Abstain 43
+- **On:** Egyes szociális, gyermekvédelmi, családtámogatási, fogyatékosságügyi és foglalkoztatási tárgyú törvények módosításáról
+- **Area:** parental rights and education, marriage and family
+- **Lobbies:** Igen: Fidesz 216, KDNP 36, független 2. Nem: MSZP 54, LMP 14, független 1. Abstain: Jobbik 43
+- Meaning: **Igen** = to pass the text “Egyes szociális, gyermekvédelmi, családtámogatási, fogyatékosságügyi és foglalkoztatási…” as a whole; **Nem** = against passing it. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for T/1813: CitizenGO's position on 'Egyes szociális, gyermekvédelmi, családtámogatási, fogyatékosságügyi és foglalkoztatási tárgyú törvények módosításáról' needs a human reading. 
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for T/1813: CitizenGO's position on 'Egyes szociális, gyerme))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2010.12.23.12:28:08` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2010.12.23.12:28:08 --by 'Christopher Joyce'`
 
 ## By area (rank in the whole list)
 
-- **free speech and civil liberties** (10 waiting): #1 `2026.10.13.10:15:42` 2026-10-13, 63 pts; #2 `2026.06.23.10:41:26` 2026-06-23, 28 pts; #3 `2026.06.30.10:43:59` 2026-06-30, 25 pts
-- **marriage and family** (2 waiting): #15 `2026.09.15.09:54:08` 2026-09-15, 1 pts; #16 `2026.08.11.09:42:02` 2026-08-11, -2 pts
-- **prostitution and trafficking** (4 waiting): #9 `2026.10.13.10:03:57` 2026-10-13, 16 pts; #10 `2026.10.13.10:07:30` 2026-10-13, 16 pts; #12 `2026.10.13.10:05:21` 2026-10-13, 13 pts
+- **abortion** (1 waiting): #183 `2014.02.13.15:12:38` 2014-02-13, 8 pts
+- **assisted dying** (1 waiting): #208 `2024.02.26.16:35:44` 2024-02-26, 5 pts
+- **sex-based rights** (15 waiting): #14 `2020.05.05.10:28:06` 2020-05-05, 55 pts; #63 `2006.07.10.19:14:25` 2006-07-10, 29 pts; #148 `2016.06.13.11:52:54` 2016-06-13, 11 pts
+- **parental rights and education** (63 waiting): #2 `2022.05.24.13:14:41` 2022-05-24, 65 pts; #3 `2010.07.22.20:46:17` 2010-07-22, 64 pts; #7 `2025.03.18.14:11:07` 2025-03-18, 60 pts
+- **free speech and civil liberties** (80 waiting): #4 `2026.10.13.10:15:42` 2026-10-13, 63 pts; #7 `2025.03.18.14:11:07` 2025-03-18, 60 pts; #19 `2013.03.25.18:19:02` 2013-03-25, 52 pts
+- **religious freedom** (112 waiting): #17 `2019.04.01.16:15:30` 2019-04-01, 52 pts; #18 `2013.07.05.10:17:38` 2013-07-05, 52 pts; #23 `2023.12.13.13:41:22` 2023-12-13, 48 pts
+- **marriage and family** (86 waiting): #15 `2019.04.01.16:14:01` 2019-04-01, 55 pts; #20 `2010.12.23.12:28:08` 2010-12-23, 51 pts; #24 `2022.06.14.10:51:18` 2022-06-14, 48 pts
+- **surrogacy and embryology** (1 waiting): #223 `2017.10.30.15:53:07` 2017-10-30, 5 pts
+- **prostitution and trafficking** (37 waiting): #3 `2010.07.22.20:46:17` 2010-07-22, 64 pts; #46 `2021.06.15.13:32:44` 2021-06-15, 36 pts; #51 `2020.03.10.14:08:12` 2020-03-10, 33 pts
 
 ## How the points work
 

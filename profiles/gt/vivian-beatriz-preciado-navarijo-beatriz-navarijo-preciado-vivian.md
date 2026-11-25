@@ -1,4 +1,4 @@
-# Vivian Beatriz Preciado Navarijo
+# Vivian Beatriz Preciado-Navarijo
 
 Guatemala, Congreso de la República. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Guatemala members](index.md).
 

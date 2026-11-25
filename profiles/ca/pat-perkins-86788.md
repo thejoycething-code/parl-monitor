@@ -14,7 +14,8 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ca-5ca-*.csv).
+- Assisted dying (House of Commons): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-02-24; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ca-5ca-*.csv).
 
 ## Party history
 
@@ -25,12 +26,13 @@ Not placed on any 5CA sheet (data/5ca/ca-5ca-*.csv).
 Recorded positions (1): “Nay” 1.
 By area (every vote): assisted dying: “Nay” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 1 vote(s): with their party's majority 1, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 24 Feb 2015 | Nay | Conservative (at the vote) | [Opposition Motion (Special committee on the Supreme Court of Canada decision in Carter v. Canada)](https://www.ourcommons.ca/Members/en/votes/41/2/340) · bill's areas · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 24 Feb 2015 | Nay | Conservative (at the vote) | [Opposition Motion (Special committee on the Supreme Court of Canada decision in Carter v. Canada)](https://www.ourcommons.ca/Members/en/votes/41/2/340) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
 ## Notes
 

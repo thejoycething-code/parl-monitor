@@ -165,6 +165,27 @@ class GapPersistenceTests(unittest.TestCase):
         self.assertEqual(
             conn.execute("SELECT COUNT(*) FROM gaps").fetchone()[0], 1)
 
+    def test_a_request_never_sent_is_not_a_gap(self):
+        """22 November 2026: a spent request cap or an already-closed host is
+        a deferral, not a gap (652 rows in one day from one backfill)."""
+        conn = self._conn()
+        for detail in (
+                "felicitas voters 2007.06.25 (58588) failed: www.parlament.hu not asked: "
+                "request cap 6000 reached for this run",
+                "x failed: www.example.org not asked: refused 3 request(s) in a row (HTTP 401)",
+                "W-API ulesnap failed: https://h/x.cgi: closed earlier in this job (refused 3 "
+                "request(s) in a row (HTTP 401))"):
+            db.record_gap(conn, "test-feed", detail)
+        self.assertEqual(db.record_gaps(conn, "test-feed", [
+            "y failed: h not asked: request cap 10 reached for this run", "a real failure"]), 1)
+        self.assertEqual([r[0] for r in conn.execute("SELECT detail FROM gaps")], ["a real failure"])
+
+    def test_the_refusals_that_close_a_host_are_still_gaps(self):
+        conn = self._conn()
+        db.record_gap(conn, "test-feed", "W-API kepviselok failed: HTTP Error 401: Unauthorized")
+        db.record_gap(conn, "test-feed", "robots.txt for h not asked: unreachable; host skipped")
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM gaps").fetchone()[0], 2)
+
     def test_the_same_gap_on_another_day_is_its_own_row(self):
         """Idempotency must not hide a failure that recurs next week."""
         conn = self._conn()

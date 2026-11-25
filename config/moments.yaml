@@ -1,0 +1,21 @@
+# Anniversaries on our issues for the campaigns calendar (src/moments.py;
+# Chris, 22 November 2026: "build 5"). date is MM-DD, repeated each year.
+# Edit freely: add a moment, a link (url) or a line for the team (note).
+anniversaries:
+  - date: "10-27"
+    title: "Abortion Act 1967 received Royal Assent (1967)"
+    url: https://www.legislation.gov.uk/ukpga/1967/87
+  - date: "04-27"
+    title: "Abortion Act 1967 came into force (1968)"
+  - date: "06-20"
+    title: "Terminally Ill Adults Bill passed Third Reading in the Commons (2025)"
+  - date: "11-29"
+    title: "Terminally Ill Adults Bill Second Reading in the Commons (2024)"
+  - date: "09-11"
+    title: "Assisted dying bill defeated at Second Reading (2026)"
+  - date: "07-17"
+    title: "Marriage (Same Sex Couples) Act 2013 received Royal Assent (2013)"
+  - date: "04-04"
+    title: "Puberty blockers: Cass Review final report published (2024)"
+  - date: "04-16"
+    title: "Supreme Court ruling in For Women Scotland v The Scottish Ministers (2025)"

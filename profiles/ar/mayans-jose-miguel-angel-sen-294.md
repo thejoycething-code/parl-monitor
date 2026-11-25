@@ -14,12 +14,17 @@ Argentina, Senado. From the parliamentary monitor's store; positions are as the 
 
 ## 5CA placement
 
-- prostitution and trafficking (Senado): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/ar-5ca-*.csv).
+- abortion (Senado): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; conflicting (3 items point the other way)).
+- assisted dying (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; neutral (spoke, no stance)).
+- free speech and civil liberties (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; conflicting (5 items point the other way)).
+- parental rights and education (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; neutral (spoke, no stance)).
+- prostitution and trafficking (Senado): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
+- religious freedom (Senado): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; conflicting (1 item point the other way)).
+- From the sheets (data/5ca/ar-5ca-*.csv): 5 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: FRENTE NACIONAL Y POPULAR (first 13 April 2023, last 28 September 2023); JUSTICIALISTA (first 23 February 2024, last 29 October 2026).
+- Recorded at votes in the store: FRENTE NACIONAL Y POPULAR (first 13 April 2023, last 28 September 2023); JUSTICIALISTA (first 23 February 2024, last 19 November 2026).
 
 ## Votes on our ground (8)
 
@@ -50,9 +55,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 182 of 183 recorded vote(s) (1 absent), 2025-12-26 to 2026-10-29.
+- **Plenary votes** (derived): cast a vote in 197 of 198 recorded vote(s) (1 absent), 2025-12-26 to 2026-11-19.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-10-29. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-11-19. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

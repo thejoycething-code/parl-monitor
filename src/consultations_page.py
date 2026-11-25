@@ -43,7 +43,8 @@ REGULATORS = ("Ofcom", "Ofsted", "Ofqual", "Equality and Human Rights Commission
               "Charity Commission", "Competition and Markets Authority", "Human Fertilisation and Embryology Authority",
               "Human Tissue Authority", "Care Quality Commission", "General Medical Council", "Gambling Commission",
               "Advertising Standards Authority", "Office for Students")
-NATION_GOVT = {"scotland": "Scottish Government", "wales": "Welsh Government", "ni": "Northern Ireland Executive"}
+NATION_GOVT = {"scotland": "Scottish Government", "wales": "Welsh Government", "ni": "Northern Ireland Executive",
+               "nhse": "NHS England"}
 # The NI departments' Citizen Space paths (consultations.nidirect.gov.uk/<slug>/)
 NI_DEPTS = {"daera": "Department of Agriculture, Environment and Rural Affairs", "de": "Department of Education",
             "dfc": "Department for Communities", "dfe": "Department for the Economy", "dfi": "Department for Infrastructure",
@@ -156,8 +157,10 @@ def devolved_rows(conn):
         if nation == "ni":
             m = re.search(r"consultations\.nidirect\.gov\.uk/([a-z]+)/", url or "")
             who = NI_DEPTS.get(m.group(1), who) if m else who
-        out.append(_entry(_key(url), title, url, who, "devolved", _kind(title), areas, opened, closes, _plain(summary), tier,
-                          {"scotland": "consult.gov.scot", "wales": "gov.wales", "ni": "NI Citizen Space"}.get(nation, nation),
+        out.append(_entry(_key(url), title, url, who, "government" if nation == "nhse" else "devolved", _kind(title), areas,
+                          opened, closes, _plain(summary), tier,
+                          {"scotland": "consult.gov.scot", "wales": "gov.wales", "ni": "NI Citizen Space",
+                           "nhse": "NHS England engagement hub"}.get(nation, nation),
                           seen=seen))
     return out
 
@@ -326,7 +329,14 @@ def build(site_dir, conn, area_labels=None, today=None):
     hidden = []
     rows = entries(conn, area_labels, hidden)
     asof = max([r["ls"] for r in rows if r["ls"]] or [today.isoformat()])
-    page = page_html(rows, asof, GROUPS, loose.hidden_html(hidden, "consultation or call", "consultations or calls"),
+    guides = ""
+    try:                                   # D4: the supporter guides, one page per drafted call
+        from src import supporter_guides
+        real = os.path.basename(os.path.abspath(site_dir)) == "partner_site"     # tests build elsewhere: no Today line
+        guides = supporter_guides.list_html(supporter_guides.build(site_dir, conn, today, announce=real))
+    except Exception as exc:               # noqa: BLE001
+        print("  [gap] supporter guides not built: {0}".format(exc))
+    page = page_html(rows, asof, GROUPS, guides + loose.hidden_html(hidden, "consultation or call", "consultations or calls"),
                      'Open consultations and calls for evidence on our issues from GOV.UK, Ofcom, the Scottish and Welsh '
                      'Governments, the Northern Ireland departments and Westminster select committees, closing soonest first. Countdowns are '
                      'worked out from today\'s date; under 7 days is red. Where a source gives no closing date the card says so. Closed recently '

@@ -2,7 +2,7 @@
 <html lang="en-GB"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Ireland Monitor - 2026-11-13</title>
+<title>Ireland Monitor - 2026-11-20</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
@@ -114,6 +114,11 @@ a.logo { color:inherit; text-decoration:none; } a.logo:hover { text-decoration:n
   .side { position:fixed; inset:0 auto 0 0; width:17rem; z-index:60; transform:translateX(-100%); transition:transform .2s; }
   .side.open { transform:none; box-shadow:0 0 0 100vmax #0006; }
   .cgo-burger { display:block !important; }
+  /* C1 phone pass (22 November 2026): the search bar (z-index 60) covered
+     the menu button and the open sidebar on every wrapped page. */
+  .side { z-index:80 !important; }
+  .cgo-burger { z-index:85 !important; box-shadow:none !important; }
+  .side.open ~ .cgo-burger { display:none !important; }
 }
 /* A page wrapped in the shell (tools/wrap_site.py): its own centred body
    becomes a centred column beside the sidebar. */
@@ -131,7 +136,26 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
     <a href="/ie/" class=""><span class="nic">◉</span>Home</a><a href="/ie/tracker/#calendar" class=""><span class="nic">▦</span>Calendar</a>
     <h6>Tools</h6><a href="/ie-votes.html" class=""><span class="nic">✓</span>How did they vote?</a><a href="/ie/politicians.html" class=""><span class="nic">☺</span>Politician Profiles</a><a href="/ie/constituencies.html" class=""><span class="nic">⌂</span>Constituencies</a><a href="/ie/elections.html" class=""><span class="nic">☑</span>Elections</a><a href="/ie/5ca-sheets-dail.html" class=""><span class="nic">◐</span>5CA sheets and matrix</a><a href="/ie/questions.html" class=""><span class="nic">?</span>Questions and answers</a><a href="/ie/vote-briefs.html" class=""><span class="nic">⚑</span>Vote briefs</a><a href="/ie/debate-packs.html" class=""><span class="nic">✦</span>Debate packs</a><a href="/ie/edition.html" class="on"><span class="nic">▤</span>This week&#x27;s edition</a><a href="/votes-countries.html" class=""><span class="nic">≣</span>Votes in every country</a><h6>Parliament &amp; Government</h6><a href="/ie/bills.html" class=""><span class="nic">§</span>Bills</a><a href="/bill-timelines.html#ie" class=""><span class="nic">⇢</span>Bill timelines</a><a href="/ie/consultations.html" class=""><span class="nic">✉</span>Consultations</a><a href="/ie/statements.html" class=""><span class="nic">❝</span>Statements &amp; publications</a><a href="/ie/ministers.html" class=""><span class="nic">♔</span>Ministers &amp; departments</a><a href="/ie/courts.html" class=""><span class="nic">⚖</span>Courts &amp; judgments</a><a href="/ie/sittings.html" class=""><span class="nic">▥</span>Sitting calendar</a>
   </div>
-  <div class="foot"><a href="/site-index.html">Index</a> · <a href="/ie/coverage.html">Data health</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div><script>window.PK_TODAY_CSS = "\n.pk-today { position:relative; z-index:21; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:1rem; align-items:center; background:#fff; border:2px solid #4285f4; border-radius:16px; padding:.9rem 1.1rem; margin:0 0 1rem; font-family:Roboto,-apple-system,sans-serif; box-shadow:0 1px 3px #2B2F3314; }\n.pk-today .k { display:flex; align-items:center; gap:.4rem; font:700 .7rem Roboto, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:#B80000; }\n.pk-today .k::before { content:\"\"; width:.5rem; height:.5rem; border-radius:50%; background:#B80000; }\n.pk-today b { display:block; font:900 1.15rem/1.25 Roboto, sans-serif; color:#20242a; margin:.2rem 0; }\n.pk-today small { color:#5F6670; font-size:.8rem; }\n.pk-today .pr { display:flex; flex-wrap:wrap; gap:.3rem; margin-top:.5rem; }\n.pk-today .pr span { font:700 .68rem/1 Roboto, sans-serif; padding:.32rem .5rem; border-radius:999px; background:#EEF1F6; color:#5F6670; }\n.pk-today .pr .ok { background:#DFF3E5; color:#1E6B34; } .pk-today .pr .to { background:#FFF3CD; color:#7A5B00; }\n.pk-today .bt { display:grid; gap:.4rem; }\n.pk-today .bt a { text-align:center; font:700 .82rem Roboto, sans-serif; border-radius:999px; padding:.6rem 1rem; text-decoration:none; white-space:nowrap; }\n.pk-today .b1 { background:#4285f4; color:#fff; } .pk-today .b2 { color:#4285f4; border:1.5px solid #4285f4; }\n@media (max-width: 640px) { .pk-today { grid-template-columns:1fr; } }\n";
+  <script>
+(function(){
+  if (window.cgoCopy) return;
+  window.cgoCopy = function(text, btn){
+    function done(){ if (btn) { var t = btn.textContent; btn.textContent = 'Copied'; setTimeout(function(){ btn.textContent = t; }, 1400); } }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback); else fallback();
+    function fallback(){ var a = document.createElement('textarea'); a.value = text; document.body.appendChild(a); a.select();
+      try { document.execCommand('copy'); done(); } catch (e) {} a.remove(); }
+  };
+  document.addEventListener('DOMContentLoaded', function(){
+    if (!/^\/(([a-z]{2})\/)?(bills|vote-briefs|campaign-briefs|debate-packs|politicians|constituencies|petitions)\/./.test(location.pathname)) return;
+    var h = document.querySelector('.cgo-main h1'); if (!h || h.querySelector('.cgo-copy')) return;
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'cgo-copy'; b.textContent = 'Copy as a message';
+    b.style.cssText = 'margin-left:.6rem;vertical-align:middle;font:700 .74rem Roboto,sans-serif;border:1.5px solid #D6E4FD;background:#fff;color:#2F6FE0;border-radius:999px;padding:.3rem .7rem;cursor:pointer';
+    b.onclick = function(){ var t = h.cloneNode(true); var c = t.querySelector('.cgo-copy'); if (c) c.remove();
+      window.cgoCopy('*' + t.textContent.replace(/\s+/g, ' ').trim() + '*\n' + location.origin + location.pathname, b); };
+    h.appendChild(b);
+  });
+})();
+</script><div class="foot"><a href="/site-index.html">Index</a> · <a href="/ie/coverage.html">Data health</a> · <a href="/jobs.html">Jobs</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div><script>window.PK_TODAY_CSS = "\n.pk-today { position:relative; z-index:21; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:1rem; align-items:center; background:#fff; border:2px solid #4285f4; border-radius:16px; padding:.9rem 1.1rem; margin:0 0 1rem; font-family:Roboto,-apple-system,sans-serif; box-shadow:0 1px 3px #2B2F3314; }\n.pk-today .k { display:flex; align-items:center; gap:.4rem; font:700 .7rem Roboto, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:#B80000; }\n.pk-today .k::before { content:\"\"; width:.5rem; height:.5rem; border-radius:50%; background:#B80000; }\n.pk-today b { display:block; font:900 1.15rem/1.25 Roboto, sans-serif; color:#20242a; margin:.2rem 0; }\n.pk-today small { color:#5F6670; font-size:.8rem; }\n.pk-today .pr { display:flex; flex-wrap:wrap; gap:.3rem; margin-top:.5rem; }\n.pk-today .pr span { font:700 .68rem/1 Roboto, sans-serif; padding:.32rem .5rem; border-radius:999px; background:#EEF1F6; color:#5F6670; }\n.pk-today .pr .ok { background:#DFF3E5; color:#1E6B34; } .pk-today .pr .to { background:#FFF3CD; color:#7A5B00; }\n.pk-today .bt { display:grid; gap:.4rem; }\n.pk-today .bt a { text-align:center; font:700 .82rem Roboto, sans-serif; border-radius:999px; padding:.6rem 1rem; text-decoration:none; white-space:nowrap; }\n.pk-today .b1 { background:#4285f4; color:#fff; } .pk-today .b2 { color:#4285f4; border:1.5px solid #4285f4; }\n@media (max-width: 640px) { .pk-today { grid-template-columns:1fr; } }\n";
 (function(){
   function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
   function today(){ try { return new Date().toLocaleDateString('en-CA', {timeZone: 'Europe/London'}); } catch (e) { return new Date().toISOString().slice(0, 10); } }
@@ -191,8 +215,12 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 .gres a b { font-weight:500; } .gres a mark { background:#FFE58F; color:inherit; border-radius:2px; }
 .gres a small { display:block; font-size:.74rem; color:#8A9097; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 .gres .none { padding:.7rem; font-size:.86rem; color:#8A9097; }
+.gres .chips { display:flex; flex-wrap:wrap; gap:.3rem; padding:.3rem .4rem .45rem; border-bottom:1px solid #EEF1F6; margin-bottom:.2rem; }
+.gres .chips button { font:600 .72rem Roboto, sans-serif; border:1px solid #D6E4FD; background:#fff; color:#52575C; border-radius:999px; padding:.22rem .6rem; cursor:pointer; }
+.gres .chips button.on { background:#4285f4; border-color:#4285f4; color:#fff; }
+.gres .chips i { width:1px; background:#E4E8EE; margin:0 .15rem; }
 .gres .all { display:block; text-align:center; font-size:.8rem; font-weight:700; color:#4285f4; border-top:1px solid #EEF1F6; margin-top:.3rem; }
-@media (max-width: 980px) { .gbar { padding:.5rem .8rem .5rem 3.6rem; } .gbar .home span { display:none; } }</style><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/ie/search.json" placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script>(function () {
+@media (max-width: 980px) { .gbar { padding:.5rem .8rem .5rem 3.6rem; } .gbar .home span { display:none; } }</style><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/ie/search.json" data-codes="eu ie us au ca de fr es it pl pt nl be at ch hr hu sk mx br ar latam un africa" placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script>(function () {
   const box = document.getElementById('gq'), res = document.getElementById('gres');
   if (!box) return;
   const INDEX = box.dataset.index;
@@ -238,18 +266,41 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
       pcGo = false;
     }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; pcGo = false; });
   }
+  // C3 (22 November 2026): chips for type, date and country over the grouped
+  // results. Type narrows to one group (and shows up to 30 of it); date reads
+  // a row's "d" (the item's own date, where the index has one); "All
+  // countries" adds every country edition's own index to this one.
+  let fType = '', fDate = '', fAll = false, others = null;
+  const CODES = (box.dataset.codes || '').split(' ').filter(Boolean);
+  const loadAll = () => others ? Promise.resolve(others) : Promise.all(CODES.map(c => fetch('/' + c + '/search.json').then(r => r.ok ? r.json() : []).then(d => d.map(x => Object.assign(x, {c: c, f: fold(x.t + " " + x.s + " " + x.k + " " + (x.x || "") + " " + c)}))).catch(() => []))).then(ls => (others = [].concat(...ls)));
+  const since = d => { const t = new Date(); t.setDate(t.getDate() - d); return t.toISOString().slice(0, 10); };
+  function chips(kinds) {
+    const b = (attr, v, label, on) => '<button type="button" data-' + attr + '="' + esc(v) + '" class="' + (on ? 'on' : '') + '">' + esc(label) + '</button>';
+    return '<div class="chips">' + b('type', '', 'All', !fType) + kinds.map(k => b('type', k, k + (k.endsWith('s') ? '' : 's'), fType === k)).join('') +
+      '<i></i>' + b('date', '', 'Any time', !fDate) + b('date', '31', 'Past month', fDate === '31') + b('date', '366', 'Past year', fDate === '366') +
+      (CODES.length ? '<i></i>' + b('all', '', 'This edition', !fAll) + b('all', '1', 'All countries', fAll) : '') + '</div>';
+  }
+  res.addEventListener('mousedown', e => { const c = e.target.closest('.chips button'); if (!c) return; e.preventDefault();
+    if ('type' in c.dataset) fType = c.dataset.type; else if ('date' in c.dataset) fDate = c.dataset.date; else fAll = !!c.dataset.all;
+    run(); box.focus(); });
   function run() {
     const q = box.value.trim(), ws = fold(q).split(/\s+/).filter(Boolean);
     if (!ws.length) { res.hidden = true; return; }
     if (PC.test(q)) { postcode(q); return; }
     if (OUT.test(q) && /\d/.test(q) && !/^\d/.test(q)) { district(q); return; }
-    load().then(all => {
-      const hits = all.filter(x => ws.every(w => x.f.includes(w))).sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(ws[0]) - fold(a.t).startsWith(ws[0])));
-      const g = {}; hits.slice(0, 40).forEach(x => (g[x.k] = g[x.k] || []).push(x));
+    Promise.all([load(), fAll ? loadAll() : Promise.resolve([])]).then(([own, more]) => {
+      const all = own.concat(more);
+      const matched = all.filter(x => ws.every(w => x.f.includes(w)));
+      const kinds = ORDER.filter(k => matched.some(x => x.k === k)).concat([...new Set(matched.map(x => x.k))].filter(k => ORDER.indexOf(k) < 0));
+      const cut = fDate ? since(+fDate) : '';
+      const hits = matched.filter(x => (!fType || x.k === fType) && (!cut || (x.d && x.d >= cut)))
+        .sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(ws[0]) - fold(a.t).startsWith(ws[0])) || ((b.d || '') > (a.d || '') ? 1 : -1));
+      const g = {}; hits.slice(0, fType ? 60 : 40).forEach(x => (g[x.k] = g[x.k] || []).push(x));
       let n = 0; sel = -1;
-      res.innerHTML = hits.length ? Object.entries(g).map(([k, xs]) => '<h6>' + esc(k) + (k.endsWith("s") ? "" : "s") + '</h6>' +
-          xs.slice(0, 6).map(x => '<a href="' + esc(x.u) + '" data-n="' + (n++) + '"><b>' + mark(x.t, ws) + '</b><small>' + mark(x.s, ws) + '</small></a>').join("")).join("")
-        : '<div class="none">Nothing matches “' + esc(q) + '”.</div>';
+      const tag = x => x.c ? '<small>' + esc(x.c.toUpperCase()) + ' edition</small>' : '';
+      res.innerHTML = (matched.length ? chips(kinds) : '') + (hits.length ? Object.entries(g).map(([k, xs]) => '<h6>' + esc(k) + (k.endsWith("s") ? "" : "s") + '</h6>' +
+          xs.slice(0, fType ? 30 : 6).map(x => '<a href="' + esc(x.u) + '" data-n="' + (n++) + '"><b>' + mark(x.t, ws) + '</b><small>' + mark(x.s, ws) + (x.d ? ' · ' + esc(x.d) : '') + '</small>' + tag(x) + '</a>').join("")).join("")
+        : '<div class="none">Nothing matches “' + esc(q) + '”' + (fType || fDate ? ' with these filters' : '') + '.</div>');
       res.hidden = false;
     }).catch(() => { res.innerHTML = '<div class="none">Search is unavailable right now.</div>'; res.hidden = false; });
   }
@@ -267,28 +318,23 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 })();</script><!--/gbar--><div class="cgo-page">
 <div class="masthead"><img class="logo" src="/brand/citizengo-logo.png" width="600" height="198" alt="CitizenGO"><span class="product">Parliamentary Monitor</span></div>
 <header class="b-head"><div class="b-ey">This week's edition · Ireland</div><h1 class="b-h1">Ireland Oireachtas Monitor</h1>
-<nav>Archive: <a href="/ie/archive/">all editions</a> | <a href="/ie/archive/2026-11-13.html">2026-11-13</a> | <a href="/ie/archive/2026-11-06.html">2026-11-06</a> | <a href="/ie/archive/2026-10-30.html">2026-10-30</a> | <a href="/ie/archive/2026-10-21.html">2026-10-21</a> | <a href="/ie/archive/2026-10-20.html">2026-10-20</a> | <a href="/ie/archive/2026-10-16.html">2026-10-16</a> | <a href="/ie/archive/2026-10-12.html">2026-10-12</a> | <a href="/ie/archive/2026-10-09.html">2026-10-09</a></nav></header>
-<h3>Week ending 2026-11-13 | Edition 8 | 34th Dáil, 27th Seanad</h3>
+<nav>Archive: <a href="/ie/archive/">all editions</a> | <a href="/ie/archive/2026-11-20.html">2026-11-20</a> | <a href="/ie/archive/2026-11-13.html">2026-11-13</a> | <a href="/ie/archive/2026-11-06.html">2026-11-06</a> | <a href="/ie/archive/2026-10-30.html">2026-10-30</a> | <a href="/ie/archive/2026-10-21.html">2026-10-21</a> | <a href="/ie/archive/2026-10-20.html">2026-10-20</a> | <a href="/ie/archive/2026-10-16.html">2026-10-16</a> | <a href="/ie/archive/2026-10-12.html">2026-10-12</a> | <a href="/ie/archive/2026-10-09.html">2026-10-09</a></nav></header>
+<h3>Week ending 2026-11-20 | Edition 9 | 34th Dáil, 27th Seanad</h3>
 <blockquote class="banner"><p><strong>CitizenGO staff edition</strong>, prepared from Parliament's open data feeds. Priority tags reflect CitizenGO's own campaign assessment. Please do not circulate.</p></blockquote>
 <blockquote class="banner"><p><strong>How to read this edition.</strong> Areas come from the shared taxonomy (v1.32), with Irish bills it cannot read by title added by key (config/watchlist-ie.yaml); its Irish vocabulary has not yet been reviewed by anyone who campaigns in Ireland. Bills are matched on their short and long titles. A division takes its bill's areas, so every division says whether its <strong>own</strong> text, the <strong>amendment</strong> moved, or only its <strong>bill</strong> matched. Outcomes, tallies and party splits are the record; whether a vote helped or hurt is a human call and is never made here. Scores [0-3] and why-lines come from the judge (src/triage.py, Irish frame): the session judge, Claude Code on the Mac Mini on the plan allowance, or the paid API judge (IE_JUDGE).</p></blockquote>
 <p><em>Sitting this week:</em> Dáil: no plenary on the published agenda this week · Seanad: no plenary on the published agenda this week</p>
-<h2>This week · Fri 13 to Sun 22 November</h2>
+<h2>This week · Fri 20 to Sun 29 November</h2>
 <p class="key">Nothing on our issues in the published agendas this week.</p>
-<h2>Further afield · Mon 23 November to 17 January</h2>
+<h2>Further afield · Mon 30 November to 24 January</h2>
 <p class="key">Nothing on our issues in the published agendas yet.</p>
-<h2>Key questions · Questions this week (2 on our ground, of 3,370 asked)</h2>
+<h2>Key questions · Questions this week (0 on our ground, of 1,848 asked)</h2>
 <p class="key">Parliamentary questions whose own words are on our ground (the Minister's office is struck before matching). One line of the answer and the link; never the answer.</p>
-<ul>
-<li><strong>[1]</strong> <strong>Colm Burke</strong> (FG), 2026-11-10 to the Minister for Enterprise, Tourism and Employment, <a href="https://www.oireachtas.ie/en/debates/question/2026-11-10/95/">Maternity Leave</a>: the Minister for Enterprise, Tourism and Employment the current status of the Pregnancy Loss (Miscellaneous Provisions) Bill 2025; and the changes that are envisaged. <em>Answer (Minister for Enterprise, Tourism and Employment (Deputy Peter Burke)): This is a Private Members' Bill that proposes introduction of paid leave following pregnancy loss.</em> <em>Areas: Abortion.</em></li>
-<li><em>Paid leave after pregnancy loss is an employment measure, not abortion law. Background only, though it shows how Parliament treats pregnancy loss and could be framed around the unborn.</em></li>
-<li><strong>[0]</strong> <strong>Johnny Mythen</strong> (SF), 2026-11-10 to the Minister for Enterprise, Tourism and Employment, <a href="https://www.oireachtas.ie/en/debates/question/2026-11-10/397/">Export Controls</a>: the Minister for Enterprise, Tourism and Employment if he will outline the specific risk-assessment criteria applied by his Department when evaluating dual-use export li… <em>Answer (Minister for Enterprise, Tourism and Employment): My Department’s responsibilities centre around the control of exports of dual-use and military items under EU and national legislation.</em> <em>Areas: Free speech, privacy and civil liberties.</em></li>
-<li><em>Dual-use export licensing for arms and encryption technology. It has no bearing on any CitizenGO campaign area, so there is no action and no reason to carry it.</em></li>
-</ul>
+<p class="key">None on our ground this week.</p>
 <h2>Government publications</h2>
 <p class="key">Ireland government and agency publications on our issues from this edition's window (titles verbatim).</p>
 <ul>
-<li>11 Nov · <a href="https://www.hiqa.ie/hiqa-news-updates/hiqa-undertake-overview-school-health-services-selected-countries">HIQA to undertake overview of school health services in selected countries</a> (Health Information and Quality Authority, press release) · parental rights and education</li>
-<li>In the text: "In Ireland, the Health Service Executive (HSE) school health programme operates in primary and post-primary settings. Children in public, private, and homeschool education are eligible to receive school health services delivered by public health nursing, dental, and vaccination services, aligned..."</li>
+<li>18 Nov · <a href="https://about.hse.ie/news/hse-advises-antibiotic-awareness-key-to-preventing-antimicrobial-resistance/">HSE advises Antibiotic Awareness Key to Preventing Antimicrobial Resistance</a> (Health Service Executive, press release) · organ donation</li>
+<li>In the text: "Professor Clare Rock, HSE Deputy National Clinical Lead for Antimicrobial Resistance and Infection Control (AMRIC) said: “Antibiotics are lifesaving drugs when used appropriately to treat bacterial infections, and are usually very safe for us. We have become reliant on antibiotics being effective..."</li>
 </ul>
 <h2>Reference</h2>
 <h3>Bills we track</h3>
@@ -305,59 +351,68 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 </table></div>
 <h3>Top lines</h3>
 <ul>
-<li><strong>The Oireachtas recorded no division on our ground this week.</strong> The Dáil last divided on 2026-11-11, the Seanad on 2026-11-03.</li>
-<li><strong>[3]</strong> <a href="https://www.oireachtas.ie/en/bills/bill/2026/108/">Criminal Justice (Unborn Victims of Crime) Bill 2026</a>: dáil second stage.</li>
-<li><strong>[2]</strong> <a href="https://www.oireachtas.ie/en/bills/bill/2026/54/">Broadcasting (Amendment) Bill 2026</a>: seanad committee stage.</li>
-<li><strong>Debate:</strong> 15 member(s) spoke on our ground in 6 debate(s); the most in Criminal Justice (Unborn Victims of Crime) Bill 2026 (Dáil, 2026-11-11).</li>
-<li><strong>Questions:</strong> 2 parliamentary question(s) on our ground of 3,370 asked.</li>
+<li><strong>The Oireachtas recorded no division on our ground this week.</strong> The Dáil last divided on 2026-11-18, the Seanad on 2026-11-12.</li>
+<li><strong>[2]</strong> <a href="https://www.oireachtas.ie/en/bills/bill/2026/19/">Media Regulation Bill 2026</a>: dáil cream list.</li>
+<li><strong>Debate:</strong> 13 member(s) spoke on our ground in 8 debate(s); the most in Strategic Lawsuits against Public Participation Bill 2026 (Seanad, 2026-11-17).</li>
 </ul>
 <h3>Dates that matter</h3>
 <ul>
-<li><strong>2029-12-17</strong> (1130 days): The latest the 34th Dáil can be dissolved (five years from its first sitting on 18 December 2024, by statute). Every bill lapses at the dissolution and can come back only by a restoration motion. <strong>22 live bill(s) on our ground today.</strong></li>
+<li><strong>2029-12-17</strong> (1123 days): The latest the 34th Dáil can be dissolved (five years from its first sitting on 18 December 2024, by statute). Every bill lapses at the dissolution and can come back only by a restoration motion. <strong>21 live bill(s) on our ground today.</strong></li>
 <li><em>Sittings:</em> The Dáil sits Tuesday to Thursday and takes most divisions in its Wednesday-evening division time (339 of 429 in this Dáil). Last winter it last divided on 17 December and returned on 13 January.</li>
 </ul>
-<h3>Divisions (none this week; last 30 days: 1)</h3>
+<h3>Divisions (none this week; last 30 days: 0)</h3>
+<p class="key">None in the last 30 days. The latest on our ground:</p>
 <ul>
 <li><strong>[2]</strong> <strong>Dáil</strong>, <a href="https://www.oireachtas.ie/en/debates/vote/dail/34/2026-10-21/232/">division</a> 2026-10-21: <a href="https://www.oireachtas.ie/en/bills/bill/2026/92/">Non-Binary and Intersex Recognition Bill 2026</a>, Question put. <strong>Lost</strong> 63-87 (Tá-Níl); FF 0-42, FG 0-31, SF 36-0, Lab 9-0, SD 11-0, II 0-3, PBP-S 3-0, Aontú 0-2, GP 1-0, RDR 1-0, Ind 2-9. <em>Areas: Sex based rights (matched on bill only).</em></li>
 <li><em>Non-binary legal recognition and civil registration changes would extend gender self-identification and affect sex-based legal categories.</em></li>
+<li><strong>[2]</strong> <strong>Dáil</strong>, <a href="https://www.oireachtas.ie/en/debates/vote/dail/34/2026-10-13/223/">division</a> 2026-10-13: <a href="https://www.oireachtas.ie/en/bills/bill/2026/54/">Broadcasting (Amendment) Bill 2026</a>, Question put: "That Fourth Stage is hereby completed; and t…. <strong>Carried</strong> 133-3 (Tá-Níl); FF 39-0, FG 32-0, SF 33-0, Lab 7-0, SD 10-0, II 3-0, PBP-S 0-1, Aontú 1-0, GP 1-0, Ind 7-2. <em>Areas: Free speech, privacy and civil liberties (matched on bill only).</em></li>
+<li><em>Expands Coimisiún na Meán powers over broadcasters and disclosure rules, relevant to CitizenGO's online safety and free speech watching brief.</em></li>
+<li><strong>[1]</strong> <strong>Dáil</strong>, <a href="https://www.oireachtas.ie/en/debates/vote/dail/34/2026-07-08/177/">division</a> 2026-07-08: <a href="https://www.oireachtas.ie/en/bills/bill/2025/79/">Civil Liability (Child Sexual Abuse Proceedings Against Unincorporate…</a>, Amendment put. <strong>Carried</strong> 80-65 (Tá-Níl); FF 42-0, FG 32-0, SF 0-37, Lab 0-9, SD 0-10, II 0-2, PBP-S 0-2, Aontú 0-2, Ind 6-3. <em>Areas: Parental rights education (matched on own text).</em></li>
+<li><em>The amendment moved was not found before this division in the transcript (often moved on an earlier day).</em></li>
+<li><em>Concerns liability of church and other unincorporated bodies for child sexual abuse, touching religious freedom and institutional accountability, though not a core campaign issue.</em></li>
+<li><strong>[3]</strong> <strong>Dáil</strong>, <a href="https://www.oireachtas.ie/en/debates/vote/dail/34/2026-06-17/149/">division</a> 2026-06-17: <a href="https://www.oireachtas.ie/en/bills/bill/2026/47/">Health (Abolition of Three Day Wait Rule) (Amendment) Bill 2026</a>, Question put. <strong>Carried</strong> 86-70 (Tá-Níl); FF 12-30, FG 11-23, SF 35-0, Lab 10-0, SD 12-0, II 0-3, PBP-S 3-0, Aontú 0-2, GP 1-0, Ind 2-12. <em>Areas: Abortion (matched on bill only).</em></li>
+<li><em>Seeks to scrap the mandatory three-day wait before abortion, directly removing a safeguard CitizenGO campaigns to preserve.</em></li>
+<li><strong>[0]</strong> <strong>Dáil</strong>, <a href="https://www.oireachtas.ie/en/debates/vote/dail/34/2026-06-17/140/">division</a> 2026-06-17: <a href="https://www.oireachtas.ie/en/bills/bill/2026/59/">Criminal Justice (International Cooperation on Electronic Evidence an…</a>, Amendment put. <strong>Lost</strong> 65-79 (Tá-Níl); FF 0-40, FG 0-32, SF 35-0, Lab 9-0, SD 12-0, II 1-0, PBP-S 1-0, Aontú 2-0, GP 1-0, Ind 4-7. <em>Areas: Free speech, privacy and civil liberties (matched on amendment).</em></li>
+<li>I move amendment No. 1: In page 10, between lines 33 and 34, to insert the following: "8. The Minister, having consulted with the Minister for Foreign Affairs and Trade, may by regulation direct that the Director suspen…</li>
+<li><em>Concerns EU rule-of-law cooperation on electronic evidence, no bearing on CitizenGO's campaign areas.</em></li>
+<li><strong>[2]</strong> <strong>Dáil</strong>, <a href="https://www.oireachtas.ie/en/debates/vote/dail/34/2026-06-10/132/">division</a> 2026-06-10: <a href="https://www.oireachtas.ie/en/bills/bill/2026/54/">Broadcasting (Amendment) Bill 2026</a>, Question put: "That the Bill be now read a Second Time.". <strong>Carried</strong> 102-44 (Tá-Níl); FF 42-0, FG 29-0, SF 0-34, Lab 11-0, SD 12-0, II 0-2, PBP-S 0-3, Aontú 0-1, RDR 0-1, Ind 8-3. <em>Areas: Free speech, privacy and civil liberties (matched on bill only).</em></li>
+<li><em>Expands Coimisiún na Meán powers over broadcasters and disclosure rules, relevant to CitizenGO's online safety and free speech watching brief.</em></li>
 </ul>
-<h3>Debate this week (15 member(s) in 6 debate(s))</h3>
+<h3>Debate this week (13 member(s) in 8 debate(s))</h3>
 <p class="key">Members whose own words in a debate matched our ground, or who spoke at length in a debate on a bill or motion whose own title is on our ground (docs/ireland-scope.md has the rule). An excerpt of what they said, never the speech; the debate is at the link.</p>
 <ul>
-<li><strong>[3]</strong> <strong>Dáil</strong>, 2026-11-11, <a href="https://www.oireachtas.ie/en/bills/bill/2026/108/">Criminal Justice (Unborn Victims of Crime) Bill 2026</a> (<a href="https://www.oireachtas.ie/en/debates/debate/dail/2026-11-11/14/">debate</a>): 1 member(s) on our ground: Carol Nolan (Ind). <em>Areas: Abortion (matched on own words).</em></li>
-<li>Carol Nolan (Ind): "The Road Traffic (Amendment) (Jax's Law) Bill 2026, introduced earlier this year excludes children before 23 weeks gestation and, unfortunately, dehumanises the unborn child by affirming that "the provisions of this Act shall not be construed to confer personhood on any unborn child". I do not beli…"</li>
-<li><em>Deputy Nolan introduces a bill to recognise unborn victims of crime and challenges the denial of personhood in Jax's Law. This is a direct pro-life opening and a clear lobbying trigger.</em></li>
-<li><strong>[2]</strong> <strong>Seanad</strong>, 2026-11-10, <a href="https://www.oireachtas.ie/en/bills/bill/2026/76/">Strategic Lawsuits against Public Participation Bill 2026</a> (<a href="https://www.oireachtas.ie/en/debates/debate/seanad/2026-11-10/12/">debate</a>): 8 member(s) on our ground: Catherine Ardagh, Conor Murphy (SF), Garret Kelleher (FG), Jim O'Callaghan, Michael McDowell (Ind), Patricia Stephenson (SD), Robbie Gallagher (FF), Sharon Keogan (Ind). <em>Areas: Free speech, privacy and civil liberties (matched on own words, watchlist bill).</em></li>
-<li>Jim O'Callaghan: "Those targeted by SLAPPs can include journalists, environmental rights defenders, media outlets, civil society organisations, human rights advocates or any person who contributes to public discourse. This can have a very negative effect on public interest reporting and debate, undermining freedom o…"</li>
-<li>Michael McDowell (Ind): "By making this into a domestic remedy as well as a cross-border remedy, we should be careful not to rob legitimate people of legitimate protections from the court simply because the defendants cast themselves as the victims of SLAPP litigation. The whole area of injunctions is something I would lik…"</li>
-<li><em>The Minister of State cites a court striking out a SLAPP case against a journalist. It shows how the Government frames the bill, which is useful background on free speech.</em></li>
-<li><strong>[2]</strong> <strong>Seanad</strong>, 2026-11-11, An tOrd Gnó - Order of Business (<a href="https://www.oireachtas.ie/en/debates/debate/seanad/2026-11-11/8/">debate</a>): 3 member(s) on our ground: Garret Ahearn (FG), Lorraine Clifford-Lee (FF), Sharon Keogan (Ind). <em>Areas: Abortion, Free speech, privacy and civil liberties, Prostitution, trafficking and sexual exploitation (matched on own words).</em></li>
-<li>Garret Ahearn (FG): "Regarding community policing, I will speak to the Minister on that. Whether you are from Dublin Central or Tipperary South, even though some Senators here say there are no constituencies, there are areas we prioritise. Community policing is very important. It does not matter what area you are from,…"</li>
-<li>Sharon Keogan (Ind): "... malicious lawsuits. Given that debate and the number of developments over the past week, I thought I would use my time this morning to speak on the issue of free speech. There was some welcome news from Europe..."</li>
-<li><em>A long Order of Business speech centred on community policing and garda numbers. Only background for us, with no clear link to free speech or any other campaign area.</em></li>
-<li><strong>[2]</strong> <strong>Dáil</strong>, 2026-11-11, Ceisteanna ó na Comhaltaí Eile - Other Members’ Questions (<a href="https://www.oireachtas.ie/en/debates/debate/dail/2026-11-11/12/">debate</a>): 1 member(s) on our ground: Naoise Ó Muirí (FG). <em>Areas: Free speech, privacy and civil liberties (matched on own words).</em></li>
-<li>Naoise Ó Muirí (FG): "In what world is it normal or acceptable for teenagers to think that strangling, degrading or physically harming a partner is a normal part of a relationship? It cannot be accepted that technology companies and pornography platforms are permitted to expose children and young people to increasingly…"</li>
-<li><em>A Government deputy presses for tougher regulation of pornography platforms to protect children. It signals online safety momentum we must track, and child protection from porn is common ground.</em></li>
-<li><strong>[1]</strong> <strong>Dáil</strong>, 2026-11-12, <a href="https://www.oireachtas.ie/en/bills/bill/2023/45/">Non-Fatal Offences against the Person (Amendment) (Spiking) Bill 2023</a> (<a href="https://www.oireachtas.ie/en/debates/debate/dail/2026-11-12/44/">debate</a>): 1 member(s) on our ground: Jim O'Callaghan (FF). <em>Areas: Sex based rights, Prostitution, trafficking and sexual exploitation (matched on own words).</em></li>
-<li>Jim O'Callaghan (FF): "We secured increased funding of €5.3 million in last month’s budget to support Cuan and services working to combat such violence, and we now have a total budget of €84 million to deal with the scourge of domestic, sexual and gender-based violence. Among other very good work, Cuan continues to lead…"</li>
-<li><em>A criminal justice bill on spiking, with only a passing nod to school consent education. Background on Government priorities, with no direct hit on our campaign areas.</em></li>
-<li><strong>[0]</strong> <strong>Dáil</strong>, 2026-11-11, <a href="https://www.oireachtas.ie/en/bills/bill/2026/101/">Short-Term Letting and Tourism Bill 2026</a> (<a href="https://www.oireachtas.ie/en/debates/debate/dail/2026-11-11/18/">debate</a>): 1 member(s) on our ground: Peter Burke (FG). <em>Areas: Free speech, privacy and civil liberties (matched on own words).</em></li>
-<li>Peter Burke (FG): "It will go into an enforcement regime in respect of people who have registered and are not planning-compliant. To address Deputy Michael Collins's point, if someone does not have planning and they are going on to register with Fáilte Ireland, there is a box they should tick saying they are in the p…"</li>
-<li><em>Planning and registration rules for short-term lets. Nothing here touches life, family, speech, education or migration, so it needs no place in our monitoring.</em></li>
+<li><strong>[1]</strong> <strong>Seanad</strong>, 2026-11-17, <a href="https://www.oireachtas.ie/en/bills/bill/2026/76/">Strategic Lawsuits against Public Participation Bill 2026</a> (<a href="https://www.oireachtas.ie/en/debates/debate/seanad/2026-11-17/11/">debate</a>): 3 member(s) on our ground: Catherine Ardagh, Lynn Ruane (Ind), Maria Byrne (FG). <em>Areas: Free speech, privacy and civil liberties (matched on watchlist bill).</em></li>
+<li>Lynn Ruane (Ind): "I move amendment No. 1: In page 5, line 26, to delete “have as their main purpose” and substitute “have the effect of”. There are very welcome aspects of and improvements to the Bill in terms of how strategic lawsuits against public participation, SLAPPs, were treated in the repeal sections of the…"</li>
+<li>Catherine Ardagh: "I thank the Senator and note her comments on the Minister, Deputy O'Callaghan, accepting certain points that she made previously. Amendments Nos. 1 and 6 put forward by the Senator seek to amend the definition of abuse of court proceedings against public participation contained in sections 2 and 15…"</li>
+<li>· <strong>Dáil</strong>, 2026-11-17, An tOrd Gnó - Order of Business (<a href="https://www.oireachtas.ie/en/debates/debate/dail/2026-11-17/10/">debate</a>): 2 member(s) on our ground: Micheál Martin (FF), Paul Murphy (PBP-S). <em>Areas: Free speech, privacy and civil liberties (matched on own words).</em></li>
+<li>Micheál Martin (FF): "In terms of all the people who were sanctioned yesterday, it does not happen easily and there can be very good reasons as to why the European Commission would put forward a list for sanctions, particularly in the context of a war involving Russia's invasion of Ukraine, the denial of all human right…"</li>
+<li>Paul Murphy (PBP-S): "I am for freedom of speech."</li>
+<li>· <strong>Seanad</strong>, 2026-11-18, <a href="https://www.oireachtas.ie/en/bills/bill/2026/101/">Short-Term Letting and Tourism Bill 2026</a> (<a href="https://www.oireachtas.ie/en/debates/debate/seanad/2026-11-18/11/">debate</a>): 2 member(s) on our ground: Frances Black (Ind), Peter Burke. <em>Areas: Free speech, privacy and civil liberties (matched on own words).</em></li>
+<li>Peter Burke: "I thank the Senator for her contribution. Critically, under the Digital Services Act, for a quasi-judicial process and an administrative process, we are line with 2% for global turnover of platforms. It is coming directly from the DSA, which has a category of fines and thresholds. For quasi-judicia…"</li>
+<li>Frances Black (Ind): "Section 34 is where the Bill deals with the online platforms and I have to speak a little about Airbnb. I do not want Airbnb to become a good news story. We can see how the legislation treats the small hosts and how it treats the platforms. A women letting a room in her home in Kerry who gets her p…"</li>
+<li>· <strong>Seanad</strong>, 2026-11-18, An tOrd Gnó - Order of Business (<a href="https://www.oireachtas.ie/en/debates/debate/seanad/2026-11-18/9/">debate</a>): 2 member(s) on our ground: Joe Flaherty (FF), Lorraine Clifford-Lee (FF). <em>Areas: Free speech, privacy and civil liberties (matched on own words).</em></li>
+<li>Lorraine Clifford-Lee (FF): "I fully recognise the right to freedom of expression, including the legitimate reasons that a prisoner may wish to communicate with the media. However, I question whether rules and safeguards developed around traditional forms of communication are sufficient for the realities of modern media. Today…"</li>
+<li>Joe Flaherty (FF): "A further disturbing point was that he won this car in a raffle, which was doubtlessly promoted on social media such as Facebook and TikTok. Surely there is a case for culpability and responsibility of social media companies. We will see these raffles again coming up to Christmas, for scooters and…"</li>
+<li>· <strong>Dáil</strong>, 2026-11-17, Defending Irish Neutrality: Motion [Private Members] (<a href="https://www.oireachtas.ie/en/debates/debate/dail/2026-11-17/24/">debate</a>): 1 member(s) on our ground: Neale Richmond (FG). <em>Areas: Abortion (matched on own words).</em></li>
+<li>Neale Richmond (FG): "There is war on the continent of Europe which, regardless of what state-sponsored propagandist people think they are, is devastating for every household in Ireland and not just the people of Ukraine. I stand in the Chamber as somebody who has been sanctioned by a military power that has a veto over…"</li>
+<li><strong>[2]</strong> <strong>Dáil</strong>, 2026-11-18, <a href="https://www.oireachtas.ie/en/bills/bill/2026/19/">Media Regulation Bill 2026</a> (<a href="https://www.oireachtas.ie/en/debates/debate/dail/2026-11-18/18/">debate</a>): 1 member(s) on our ground: Charlie McConalogue (FF). <em>Areas: Free speech, privacy and civil liberties (matched on watchlist bill).</em></li>
+<li>Charlie McConalogue (FF): "I thank the Dáil for making time today to discuss this important Bill and the amendments from the Seanad. The main purpose of the Media Regulation Bill is to implement the European Media Freedom Act, EMFA, in Irish law. This is a landmark piece of EU legislation and I am pleased we have been able t…"</li>
+<li>· <strong>Dáil</strong>, 2026-11-18, Horse and Greyhound Racing Fund Regulations 2026: Motion (<a href="https://www.oireachtas.ie/en/debates/debate/dail/2026-11-18/19/">debate</a>): 1 member(s) on our ground: Mattie McGrath (Ind). <em>Areas: Abortion (matched on own words).</em></li>
+<li>Mattie McGrath (Ind): "I too proudly support this great industry and I am delighted the coursing is on in Clonmel every year and that the funding goes towards that. It is well-regulated and proper order. I have no truck with anyone who wants to neglect dogs. We do not look at all where we should look and where people are…"</li>
+<li><strong>[2]</strong> <strong>Seanad</strong>, 2026-11-18, <a href="https://www.oireachtas.ie/en/bills/bill/2026/54/">Broadcasting (Amendment) Bill 2026</a> (<a href="https://www.oireachtas.ie/en/debates/debate/seanad/2026-11-18/10/">debate</a>): 1 member(s) on our ground: John Cummins. <em>Areas: Free speech, privacy and civil liberties (matched on own words).</em></li>
+<li>John Cummins: "Second, it requires Coimisiún na Meán, as part of its annual report, to publish a statement of the expenses incurred in performing functions relating to each of the categories of regulated entities. Third, it proposes to provide Coimisiún na Meán with the power to seek an order of the District Cour…"</li>
 </ul>
-<h3>Bills that moved this week (2)</h3>
+<h3>Bills that moved this week (1)</h3>
 <div class="tablewrap"><table>
 <tr><th>Bill</th><th>Areas</th><th>Stage</th><th>Sponsor</th><th>Why it matters, or the last stage</th></tr>
-<tr><td><strong>[3]</strong> <a href="https://www.oireachtas.ie/en/bills/bill/2026/108/">Bill 108 of 2026</a> Criminal Justice (Unborn Victims of Crime) Bill 2026</td><td>Abortion</td><td>Dáil Second Stage</td><td>Carol Nolan and 9 other(s) (Private Member)</td><td>A Private Members' bill to create offences for causing the death of an unborn child. Expect a Government timed amendment, so supporters should lobby TDs now.</td></tr>
-<tr><td><strong>[2]</strong> <a href="https://www.oireachtas.ie/en/bills/bill/2026/54/">Bill 54 of 2026</a> Broadcasting (Amendment) Bill 2026</td><td>Free speech, privacy and civil liberties</td><td>Seanad Committee Stage</td><td>Minister for Culture, Communications and Sport (Government)</td><td>Expands Coimisiún na Meán powers over broadcasters and disclosure rules, relevant to CitizenGO's online safety and free speech watching brief.</td></tr>
+<tr><td><strong>[2]</strong> <a href="https://www.oireachtas.ie/en/bills/bill/2026/19/">Bill 19 of 2026</a> Media Regulation Bill 2026</td><td>Free speech, privacy and civil liberties</td><td>Dáil Cream List</td><td>Minister for Culture, Communications and Sport (Government)</td><td>Expands Coimisiún na Meán's powers over media mergers and state advertising, extending the online safety and media regulator's reach into speech and press matt…</td></tr>
 </table></div>
 <h3>New bills this week (0)</h3>
 <p class="key">None introduced on our ground this week.</p>
-<h3>Live bills (22)</h3>
+<h3>Live bills (21)</h3>
 <p class="key">Before the 34th Dáil or the 27th Seanad now: 'Current' in the Oireachtas data and either taken there or restored to the order paper. Ordered by score, then how far through, then recency. The stage is the last one completed.</p>
 <div class="tablewrap"><table>
 <tr><th>Bill</th><th>Areas</th><th>Stage</th><th>Sponsor</th><th>Why it matters, or the last stage</th></tr>
-<tr><td><strong>[3]</strong> <a href="https://www.oireachtas.ie/en/bills/bill/2023/26/">Bill 26 of 2023</a> Health (Assisted Human Reproduction) Bill 2023</td><td>Surrogacy embryology</td><td>Seanad Committee Stage</td><td>Catherine Ardagh and 1 other(s) (Private Member)</td><td>Sets up a body to decide eligibility criteria for funding AHR treatment, shaping state involvement in IVF and assisted reproduction access.</td></tr>
 <tr><td><strong>[3]</strong> <a href="https://www.oireachtas.ie/en/bills/bill/2018/34/">Bill 34 of 2018</a> Provision of Objective Sex Education Bill 2018</td><td>Parental rights education</td><td>Dáil Committee Stage</td><td>Ruth Coppinger and 2 other(s) (Private Member)</td><td>Would strip school ethos exemptions from RSE, forcing faith schools to teach objective sex education regardless of character, directly hitting parental rights…</td></tr>
 <tr><td><strong>[3]</strong> <a href="https://www.oireachtas.ie/en/bills/bill/2025/77/">Bill 77 of 2025</a> Gender Recognition (Amendment) (Prisons) Bill 2025</td><td>Sex based rights</td><td>Dáil Second Stage</td><td>Peadar Tóibín and 1 other(s) (Private Member)</td><td>Would mandate single-sex prison accommodation by amending gender recognition law, directly engaging sex-based rights versus self-ID policy.</td></tr>
 <tr><td><strong>[3]</strong> <a href="https://www.oireachtas.ie/en/bills/bill/2026/10/">Bill 10 of 2026</a> Health (Regulation of Termination of Pregnancy) (Amendment) Bill 2026</td><td>Abortion</td><td>Dáil Second Stage</td><td>Ruth Coppinger and 2 other(s) (Private Member)</td><td>Private Member's bill would scrap the three-day wait, removing a key safeguard before abortion is performed under the 2018 Act.</td></tr>
@@ -365,12 +420,12 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <tr><td><strong>[3]</strong> <a href="https://www.oireachtas.ie/en/bills/bill/2026/108/">Bill 108 of 2026</a> Criminal Justice (Unborn Victims of Crime) Bill 2026</td><td>Abortion</td><td>Dáil Second Stage</td><td>Carol Nolan and 9 other(s) (Private Member)</td><td>A Private Members' bill to create offences for causing the death of an unborn child. Expect a Government timed amendment, so supporters should lobby TDs now.</td></tr>
 <tr><td><strong>[2]</strong> <a href="https://www.oireachtas.ie/en/bills/bill/2021/38/">Bill 38 of 2021</a> Organisation of Working Time (Reproductive Health Related Leave) Bill 2021</td><td>Abortion</td><td>Dáil Committee Stage</td><td>Ivana Bacik and 4 other(s) (Private Member)</td><td>Paid leave for miscarriage or reproductive healthcare touches family policy and could extend to abortion-related leave entitlements.</td></tr>
 <tr><td><strong>[2]</strong> <a href="https://www.oireachtas.ie/en/bills/bill/2026/54/">Bill 54 of 2026</a> Broadcasting (Amendment) Bill 2026</td><td>Free speech, privacy and civil liberties</td><td>Seanad Committee Stage</td><td>Minister for Culture, Communications and Sport (Government)</td><td>Expands Coimisiún na Meán powers over broadcasters and disclosure rules, relevant to CitizenGO's online safety and free speech watching brief.</td></tr>
-<tr><td><strong>[2]</strong> <a href="https://www.oireachtas.ie/en/bills/bill/2026/19/">Bill 19 of 2026</a> Media Regulation Bill 2026</td><td>Free speech, privacy and civil liberties</td><td>Seanad Second Stage</td><td>Minister for Culture, Communications and Sport (Government)</td><td>Expands Coimisiún na Meán's powers over media mergers and state advertising, extending the online safety and media regulator's reach into speech and press matt…</td></tr>
 <tr><td><strong>[2]</strong> <a href="https://www.oireachtas.ie/en/bills/bill/2025/23/">Bill 23 of 2025</a> Pregnancy Loss (Miscellaneous Provisions) Bill 2025</td><td>Abortion</td><td>Seanad Committee Stage</td><td>Nicole Ryan and 5 other(s) (Private Member)</td><td>Private Members' bill gives paid leave after pregnancy loss and an opt-in loss register; now delayed by a timed amendment, but it shapes how Ireland treats ear…</td></tr>
 <tr><td><strong>[2]</strong> <a href="https://www.oireachtas.ie/en/bills/bill/2026/77/">Bill 77 of 2026</a> Protection of Children (Online Age Verification) Bill 2026</td><td>Parental rights education, Free speech, privacy and civil liberties</td><td>Seanad Committee Stage</td><td>Rónán Mullen and 8 other(s) (Private Member)</td><td>Would mandate age verification for online pornography, a child protection and online safety measure Coimisiún na Meán could be tasked with enforcing.</td></tr>
 <tr><td><strong>[2]</strong> <a href="https://www.oireachtas.ie/en/bills/bill/2026/92/">Bill 92 of 2026</a> Non-Binary and Intersex Recognition Bill 2026</td><td>Sex based rights</td><td>Dáil Second Stage</td><td>Ruth Coppinger and 2 other(s) (Private Member)</td><td>Non-binary legal recognition and civil registration changes would extend gender self-identification and affect sex-based legal categories.</td></tr>
 <tr><td><strong>[2]</strong> <a href="https://www.oireachtas.ie/en/bills/bill/2026/93/">Bill 93 of 2026</a> Artificial Intelligence Companion Services (Protection of Children) Bill 2026</td><td>Parental rights education, Free speech, privacy and civil liberties</td><td>Dáil Second Stage</td><td>Malcolm Byrne (Private Member)</td><td>AI companion services for children and Coimisiún na Meán age-assurance powers directly affect online safety regulation scope CitizenGO tracks.</td></tr>
-<tr><td><strong>[1]</strong> <a href="https://www.oireachtas.ie/en/bills/bill/2026/76/">Bill 76 of 2026</a> Strategic Lawsuits against Public Participation Bill 2026</td><td>Free speech, privacy and civil liberties</td><td>Seanad Second Stage</td><td>Minister for Justice, Home Affairs and Migration (Government)</td><td>Anti-SLAPP reform to defamation law shapes how public participation and speech are protected from abusive litigation.</td></tr>
+<tr><td><strong>[2]</strong> <a href="https://www.oireachtas.ie/en/bills/bill/2026/19/">Bill 19 of 2026</a> Media Regulation Bill 2026</td><td>Free speech, privacy and civil liberties</td><td>Dáil Cream List</td><td>Minister for Culture, Communications and Sport (Government)</td><td>Expands Coimisiún na Meán's powers over media mergers and state advertising, extending the online safety and media regulator's reach into speech and press matt…</td></tr>
+<tr><td><strong>[1]</strong> <a href="https://www.oireachtas.ie/en/bills/bill/2026/76/">Bill 76 of 2026</a> Strategic Lawsuits against Public Participation Bill 2026</td><td>Free speech, privacy and civil liberties</td><td>Seanad Committee Stage</td><td>Minister for Justice, Home Affairs and Migration (Government)</td><td>Anti-SLAPP reform to defamation law shapes how public participation and speech are protected from abusive litigation.</td></tr>
 <tr><td><strong>[1]</strong> <a href="https://www.oireachtas.ie/en/bills/bill/2022/14/">Bill 14 of 2022</a> Child Trafficking and Child Sexual Exploitation Material (Amendment) Bill 2022</td><td>Parental rights education, Free speech, privacy and civil liberties</td><td>Seanad Report Stage</td><td>Eileen Flynn and 3 other(s) (Private Member)</td><td>Technical renaming of child exploitation statutes, not within CitizenGO's listed campaign areas.</td></tr>
 <tr><td><strong>[1]</strong> <a href="https://www.oireachtas.ie/en/bills/bill/2021/45/">Bill 45 of 2021</a> Labour Exploitation and Trafficking (Audit of Supply Chains) Bill 2021</td><td>Prostitution, trafficking and sexual exploitation</td><td>Dáil Committee Stage</td><td>Aodhán Ó Ríordáin and 2 other(s) (Private Member)</td><td>Supply chain transparency on labour exploitation and trafficking; peripheral to migration and trafficking concerns.</td></tr>
 <tr><td><strong>[1]</strong> <a href="https://www.oireachtas.ie/en/bills/bill/2026/8/">Bill 8 of 2026</a> Harassment, Harmful Communications and Related Offences (Amendment) Bill 2026</td><td>Free speech, privacy and civil liberties</td><td>Dáil Second Stage</td><td>Máire Devine and 1 other(s) (Private Member)</td><td>Expands harmful communications offences and extends prosecution timeframes, worth watching for scope creep affecting online expression.</td></tr>
@@ -380,45 +435,91 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <tr><td><strong>[0]</strong> <a href="https://www.oireachtas.ie/en/bills/bill/2025/37/">Bill 37 of 2025</a> Broadcasting (All Ireland Service) (Amendment) Bill 2025</td><td>Free speech, privacy and civil liberties</td><td>Dáil Second Stage</td><td>Aengus Ó Snodaigh and 1 other(s) (Private Member)</td><td>Broadcasting access bill concerns cross-border public service media, not within CitizenGO's campaign areas.</td></tr>
 <tr><td><strong>[0]</strong> <a href="https://www.oireachtas.ie/en/bills/bill/2025/79/">Bill 79 of 2025</a> Civil Liability (Child Sexual Abuse Proceedings Against Unincorporated Bodies of Persons)…</td><td>Parental rights education</td><td>Dáil Second Stage</td><td>Ivana Bacik (Private Member)</td><td>Civil liability reform for child sexual abuse proceedings; no bearing on CitizenGO's campaign areas.</td></tr>
 </table></div>
-<h3>Enacted since the Dáil first met (2)</h3>
+<h3>Enacted since the Dáil first met (28)</h3>
 <div class="tablewrap"><table>
 <tr><th>Bill</th><th>Areas</th><th>Stage</th><th>Sponsor</th><th>Why it matters, or the last stage</th></tr>
 <tr><td><strong>[1]</strong> <a href="https://www.oireachtas.ie/en/bills/bill/2026/74/">Bill 74 of 2026</a> Health (Provision of Contraception Prescribing Service in Retail Pharmacy Businesses) Bil…</td><td>Abortion</td><td>Enacted (Act 32 of 2026)</td><td>Minister for Health (Government)</td><td>Pharmacist prescribing of contraception expands access but is peripheral to core campaign priorities.</td></tr>
 <tr><td><strong>[0]</strong> <a href="https://www.oireachtas.ie/en/bills/bill/2024/66/">Bill 66 of 2024</a> Mental Health Bill 2024</td><td>Parental rights education</td><td>Enacted (Act 11 of 2026)</td><td>Minister for Health (Government)</td><td>General mental health admission and treatment law falls outside CitizenGO's campaign areas.</td></tr>
+<tr><td>· <a href="https://www.oireachtas.ie/en/bills/bill/2022/113/">Bill 113 of 2022</a> Family Courts Bill 2022</td><td>Sex based rights, Marriage family</td><td>Enacted (Act 48 of 2024)</td><td>Minister for Justice (Government)</td><td>Enacted (Act 48 of 2024), 2024-11-13</td></tr>
+<tr><td>· <a href="https://www.oireachtas.ie/en/bills/bill/2022/105/">Bill 105 of 2022</a> Criminal Justice (Hate Offences) Bill 2022</td><td>Free speech, privacy and civil liberties</td><td>Enacted (Act 41 of 2024)</td><td>Minister for Justice (Government)</td><td>Enacted (Act 41 of 2024), 2024-10-29</td></tr>
+<tr><td>· <a href="https://www.oireachtas.ie/en/bills/bill/2024/45/">Bill 45 of 2024</a> Digital Services (Levy) Bill 2024</td><td>Free speech, privacy and civil liberties</td><td>Enacted (Act 26 of 2024)</td><td>Minister for Enterprise, Trade and Employment (Government)</td><td>Enacted (Act 26 of 2024), 2024-07-17</td></tr>
+<tr><td>· <a href="https://www.oireachtas.ie/en/bills/bill/2024/26/">Bill 26 of 2024</a> Civil Registration (Electronic Registration) Bill 2024</td><td>Abortion</td><td>Enacted (Act 27 of 2024)</td><td>Minister for Social Protection (Government)</td><td>Enacted (Act 27 of 2024), 2024-07-17</td></tr>
+<tr><td>· <a href="https://www.oireachtas.ie/en/bills/bill/2023/62/">Bill 62 of 2023</a> Criminal Law (Sexual Offences and Human Trafficking) Bill 2023</td><td>Free speech, privacy and civil liberties, Prostitution, trafficking and sexual exploitation</td><td>Enacted (Act 28 of 2024)</td><td>Minister for Justice (Government)</td><td>Enacted (Act 28 of 2024), 2024-07-17</td></tr>
+<tr><td>· <a href="https://www.oireachtas.ie/en/bills/bill/2022/29/">Bill 29 of 2022</a> Health (Assisted Human Reproduction) Bill 2022</td><td>Surrogacy embryology</td><td>Enacted (Act 18 of 2024)</td><td>Minister for Health (Government)</td><td>Enacted (Act 18 of 2024), 2024-07-02</td></tr>
+<tr><td>· <a href="https://www.oireachtas.ie/en/bills/bill/2023/54/">Bill 54 of 2023</a> Health (Termination of Pregnancy Services) (Safe Access Zones) Bill 2023</td><td>Abortion</td><td>Enacted (Act 13 of 2024)</td><td>Minister for Health (Government)</td><td>Enacted (Act 13 of 2024), 2024-05-07</td></tr>
+<tr><td>· <a href="https://www.oireachtas.ie/en/bills/bill/2022/121/">Bill 121 of 2022</a> Human Tissue (Transplantation, Post-Mortem, Anatomical Examination and Public Display) Bi…</td><td>Organ donation and transplant ethics</td><td>Enacted (Act 5 of 2024)</td><td>Minister for Health (Government)</td><td>Enacted (Act 5 of 2024), 2024-02-28</td></tr>
+<tr><td>· <a href="https://www.oireachtas.ie/en/bills/bill/2023/89/">Bill 89 of 2023</a> Digital Services Bill 2023</td><td>Free speech, privacy and civil liberties</td><td>Enacted (Act 2 of 2024)</td><td>Minister for Enterprise, Trade and Employment (Government)</td><td>Enacted (Act 2 of 2024), 2024-02-11</td></tr>
+<tr><td>· <a href="https://www.oireachtas.ie/en/bills/bill/2023/67/">Bill 67 of 2023</a> Domestic, Sexual and Gender-Based Violence Agency Bill 2023</td><td>Sex based rights</td><td>Enacted (Act 31 of 2023)</td><td>Minister for Justice (Government)</td><td>Enacted (Act 31 of 2023), 2023-11-28</td></tr>
+<tr><td>· <a href="https://www.oireachtas.ie/en/bills/bill/2022/83/">Bill 83 of 2022</a> Criminal Justice (Miscellaneous Provisions) Bill 2022</td><td>Abortion</td><td>Enacted (Act 24 of 2023)</td><td>Minister for Justice (Government)</td><td>Enacted (Act 24 of 2023), 2023-07-19</td></tr>
+<tr><td>· <a href="https://www.oireachtas.ie/en/bills/bill/2022/6/">Bill 6 of 2022</a> Online Safety and Media Regulation Bill 2022</td><td>Free speech, privacy and civil liberties</td><td>Enacted (Act 41 of 2022)</td><td>Minister for Tourism, Culture, Arts, Gaeltacht, S… (Government)</td><td>Enacted (Act 41 of 2022), 2022-12-10</td></tr>
+<tr><td>· <a href="https://www.oireachtas.ie/en/bills/bill/2019/59/">Bill 59 of 2019</a> Blasphemy (Abolition of Offences and Related Matters) Bill 2019</td><td>Free speech, privacy and civil liberties, Freedom of religion</td><td>Enacted (Act 43 of 2019)</td><td>Minister for Justice and Equality (Government)</td><td>Enacted (Act 43 of 2019), 2019-12-21</td></tr>
+<tr><td>· <a href="https://www.oireachtas.ie/en/bills/bill/2019/78/">Bill 78 of 2019</a> Family Law Bill 2019</td><td>Marriage family</td><td>Enacted (Act 37 of 2019)</td><td>Minister for Justice and Equality (Government)</td><td>Enacted (Act 37 of 2019), 2019-10-25</td></tr>
+<tr><td>· <a href="https://www.oireachtas.ie/en/bills/bill/2018/105/">Bill 105 of 2018</a> Health (Regulation of Termination of Pregnancy) Bill 2018</td><td>Abortion</td><td>Enacted (Act 31 of 2018)</td><td>Minister for Health (Government)</td><td>Enacted (Act 31 of 2018), 2018-12-20</td></tr>
+<tr><td>· <a href="https://www.oireachtas.ie/en/bills/bill/2018/87/">Bill 87 of 2018</a> Thirty-seventh Amendment of the Constitution (Repeal of offence of publication or utteran…</td><td>Freedom of religion</td><td>Enacted (Act C37 of 2018)</td><td>Minister for Justice and Equality (Government)</td><td>Enacted (Act C37 of 2018), 2018-11-27</td></tr>
+<tr><td>· <a href="https://www.oireachtas.ie/en/bills/bill/2017/13/">Bill 13 of 2017</a> Domestic Violence Bill 2017</td><td>Marriage family</td><td>Enacted (Act 6 of 2018)</td><td>Minister for Justice and Equality (Government)</td><td>Enacted (Act 6 of 2018), 2018-05-08</td></tr>
+<tr><td>· <a href="https://www.oireachtas.ie/en/bills/bill/2015/79/">Bill 79 of 2015</a> Criminal Law (Sexual Offences) Bill 2015</td><td>Free speech, privacy and civil liberties</td><td>Enacted (Act 2 of 2017)</td><td>Minister for Justice and Equality (Government)</td><td>Enacted (Act 2 of 2017), 2017-02-22</td></tr>
+<tr><td>· <a href="https://www.oireachtas.ie/en/bills/bill/2015/78/">Bill 78 of 2015</a> Marriage Bill 2015</td><td>Sex based rights, Marriage family</td><td>Enacted (Act 35 of 2015)</td><td>Minister for Justice and Equality (Government)</td><td>Enacted (Act 35 of 2015), 2015-10-29</td></tr>
+<tr><td>· <a href="https://www.oireachtas.ie/en/bills/bill/2015/5/">Bill 5 of 2015</a> Thirty-fourth Amendment of the Constitution (Marriage Equality) Bill 2015</td><td>Marriage family</td><td>Enacted (Act C34 of 2015)</td><td>Minister for Justice and Equality (Government)</td><td>Enacted (Act C34 of 2015), 2015-08-29</td></tr>
+<tr><td>· <a href="https://www.oireachtas.ie/en/bills/bill/2014/116/">Bill 116 of 2014</a> Gender Recognition Bill 2014</td><td>Sex based rights</td><td>Enacted (Act 25 of 2015)</td><td>Minister for Social Protection (Government)</td><td>Enacted (Act 25 of 2015), 2015-07-22</td></tr>
+<tr><td>· <a href="https://www.oireachtas.ie/en/bills/bill/2015/14/">Bill 14 of 2015</a> Children and Family Relationships Bill 2015</td><td>Marriage family, Surrogacy embryology</td><td>Enacted (Act 9 of 2015)</td><td>Minister for Justice and Equality (Government)</td><td>Enacted (Act 9 of 2015), 2015-04-06</td></tr>
+<tr><td>· <a href="https://www.oireachtas.ie/en/bills/bill/2013/66/">Bill 66 of 2013</a> Protection of Life During Pregnancy Bill 2013</td><td>Abortion</td><td>Enacted (Act 35 of 2013)</td><td>Minister for Health (Government)</td><td>Enacted (Act 35 of 2013), 2013-07-30</td></tr>
+<tr><td>· <a href="https://www.oireachtas.ie/en/bills/bill/2013/39/">Bill 39 of 2013</a> Criminal Law (Human Trafficking) (Amendment) Bill 2013</td><td>Free speech, privacy and civil liberties, Prostitution, trafficking and sexual exploitation</td><td>Enacted (Act 24 of 2013)</td><td>Minister for Justice and Equality (Government)</td><td>Enacted (Act 24 of 2013), 2013-07-09</td></tr>
+<tr><td>· <a href="https://www.oireachtas.ie/en/bills/bill/2011/25/">Bill 25 of 2011</a> Finance (No. 3) Bill 2011</td><td>Marriage family</td><td>Enacted (Act 18 of 2011)</td><td>Minister for Finance (Government)</td><td>Enacted (Act 18 of 2011), 2011-07-27</td></tr>
+<tr><td>· <a href="https://www.oireachtas.ie/en/bills/bill/2009/44/">Bill 44 of 2009</a> Civil Partnership and Certain Rights and Obligations of Cohabitants Bill 2009</td><td>Marriage family</td><td>Enacted (Act 24 of 2010)</td><td>Minister for Justice, Equality and Law Reform (Government)</td><td>Enacted (Act 24 of 2010), 2010-07-19</td></tr>
 </table></div>
 <h3>Defeated or withdrawn in this Dáil and Seanad (2)</h3>
 <ul>
 <li><a href="https://www.oireachtas.ie/en/bills/bill/2026/40/">Reproductive Rights (Amendment) Bill 2026</a>: defeated after its First Stage (2026-04-28)</li>
 <li><a href="https://www.oireachtas.ie/en/bills/bill/2026/7/">Online Safety (Recommender Algorithms) Bill 2026</a>: defeated after its First Stage (2026-01-22)</li>
 </ul>
-<h3>Lapsed and not restored (11)</h3>
+<h3>Lapsed and not restored (34)</h3>
 <p class="key">On our ground, lapsed at the dissolution and never restored, though the Oireachtas data may still call them 'Current'. Only a restoration motion brings one back.</p>
 <ul>
+<li><a href="https://www.oireachtas.ie/en/bills/bill/2023/26/">Health (Assisted Human Reproduction) Bill 2023</a>, last stage Seanad Committee Stage (seanad 26)</li>
 <li><a href="https://www.oireachtas.ie/en/bills/bill/2024/50/">Voluntary Assisted Dying Bill 2024</a>, last stage Dáil Second Stage (dail 33)</li>
 <li><a href="https://www.oireachtas.ie/en/bills/bill/2017/43/">Gender Recognition (Amendment) Bill 2017</a>, last stage Seanad Second Stage (seanad 25)</li>
 <li><a href="https://www.oireachtas.ie/en/bills/bill/2018/39/">Prohibition of Conversion Therapies Bill 2018</a>, last stage Seanad Second Stage (seanad 25)</li>
 <li><a href="https://www.oireachtas.ie/en/bills/bill/2022/108/">Education (Relationships and Sexuality Education) (Amendment) Bill 2022</a>, last stage Seanad Second Stage (seanad 26)</li>
 <li><a href="https://www.oireachtas.ie/en/bills/bill/2024/57/">Protection of Children (Online Age Verification) Bill 2024</a>, last stage Seanad Second Stage (seanad 26)</li>
 <li><a href="https://www.oireachtas.ie/en/bills/bill/2020/52/">Criminal Justice (Hate Crime) Bill 2020</a>, last stage Seanad First Stage (seanad 26)</li>
+<li><a href="https://www.oireachtas.ie/en/bills/bill/2021/130/">Safe Access to Termination of Pregnancy Services Bill 2021</a>, last stage Seanad Fifth Stage (seanad 26)</li>
+<li><a href="https://www.oireachtas.ie/en/bills/bill/2010/38/">Immigration, Residence and Protection Bill 2010</a>, last stage Dáil Second Stage (dail 30)</li>
+<li><a href="https://www.oireachtas.ie/en/bills/bill/2011/39/">Industrial Relations (Amendment) Bill 2011</a>, last stage Dáil Second Stage (dail 31)</li>
+<li><a href="https://www.oireachtas.ie/en/bills/bill/2013/85/">Down's Syndrome (Equality of Access) Bill 2013</a>, last stage Dáil Second Stage (dail 31)</li>
+<li><a href="https://www.oireachtas.ie/en/bills/bill/2014/89/">Criminal Law (Child Grooming) Bill 2014</a>, last stage Dáil Second Stage (dail 31)</li>
+<li><a href="https://www.oireachtas.ie/en/bills/bill/2016/75/">Criminal Justice (Aggravation by Prejudice) Bill 2016</a>, last stage Dáil Second Stage (dail 32)</li>
+<li><a href="https://www.oireachtas.ie/en/bills/bill/2020/24/">Dying with Dignity Bill 2020</a>, last stage Dáil Second Stage (dail 33)</li>
+<li><a href="https://www.oireachtas.ie/en/bills/bill/2021/147/">Education (Health, Relationships and Sex Education) Bill 2021</a>, last stage Dáil Second Stage (dail 33)</li>
+<li><a href="https://www.oireachtas.ie/en/bills/bill/2023/10/">Health (Regulation of Termination of Pregnancy) (Amendment) Bill 2023</a>, last stage Dáil Second Stage (dail 33)</li>
+<li><a href="https://www.oireachtas.ie/en/bills/bill/2024/17/">Residential Tenancies (Amendment) (Sex for Rent) Bill 2024</a>, last stage Dáil Second Stage (dail 33)</li>
+<li><a href="https://www.oireachtas.ie/en/bills/bill/2008/13/">Mental Capacity and Guardianship Bill 2008</a>, last stage Seanad First Stage (seanad 23)</li>
+<li><a href="https://www.oireachtas.ie/en/bills/bill/2013/33/">Civil Registration (Marriage Equality) Bill 2013</a>, last stage Seanad First Stage (seanad 24)</li>
+<li><a href="https://www.oireachtas.ie/en/bills/bill/2013/56/">Gender Recognition Bill 2013</a>, last stage Dáil First Stage (dail 31)</li>
+<li><a href="https://www.oireachtas.ie/en/bills/bill/2013/75/">Legal Recognition of Gender Bill 2013</a>, last stage Seanad First Stage (seanad 24)</li>
+<li><a href="https://www.oireachtas.ie/en/bills/bill/2015/20/">Protection of Life During Pregnancy (Amendment) (Fatal Foetal Abnormalities) Bill 2015</a>, last stage Dáil First Stage (dail 31)</li>
+<li><a href="https://www.oireachtas.ie/en/bills/bill/2015/58/">Disability (Amendment) Bill 2015</a>, last stage Dáil First Stage (dail 31)</li>
+<li><a href="https://www.oireachtas.ie/en/bills/bill/2015/125/">Dying with Dignity Bill 2015</a>, last stage Dáil First Stage (dail 31)</li>
+<li><a href="https://www.oireachtas.ie/en/bills/bill/2017/103/">Thirty-fifth Amendment of the Constitution (Blasphemy) Bill 2017</a>, last stage Dáil First Stage (dail 32)</li>
+<li><a href="https://www.oireachtas.ie/en/bills/bill/2017/102/">Defamation (Amendment) Bill 2017</a>, last stage Dáil First Stage (dail 32)</li>
+<li><a href="https://www.oireachtas.ie/en/bills/bill/2018/79/">Child and Family Agency (Foster Care Oversight) Bill 2018</a>, last stage Dáil First Stage (dail 32)</li>
+<li><a href="https://www.oireachtas.ie/en/bills/bill/2019/53/">Health (Amendment) (No. 2) Bill 2019</a>, last stage Dáil First Stage (dail 32)</li>
+<li><a href="https://www.oireachtas.ie/en/bills/bill/2023/95/">Gender Recognition (Amendment) (Prisons) Bill 2023</a>, last stage Dáil First Stage (dail 33)</li>
 <li><a href="https://www.oireachtas.ie/en/bills/bill/2022/9/">Coercion of a Minor (Misuse of Drugs Amendment) Bill 2022</a>, last stage Dáil Committee Stage (dail 33)</li>
 <li><a href="https://www.oireachtas.ie/en/bills/bill/2022/96/">Civil Registration (Amendment) (Certificate of Life) Bill 2022</a>, last stage Seanad Second Stage (seanad 26)</li>
 <li><a href="https://www.oireachtas.ie/en/bills/bill/2022/11/">Criminal Law (Human Trafficking) (Amendment) Bill 2022</a>, last stage Dáil Second Stage (dail 33)</li>
 <li><a href="https://www.oireachtas.ie/en/bills/bill/2022/28/">Ban on Sex for Rent Bill 2022</a>, last stage Dáil Committee Stage (dail 33)</li>
 <li><a href="https://www.oireachtas.ie/en/bills/bill/2017/68/">Controlled Drugs and Harm Reduction Bill 2017</a>, last stage Seanad Second Stage (seanad 25)</li>
 </ul>
-<h3>Court rulings (1)</h3>
-<ul>
-<li>2026-11-09 · <a href="https://www.irishlegal.com/articles/supreme-court-accuseds-appeal-against-surrender-to-uk-dismissed">Accused’s appeal against surrender to UK dismissed</a></li>
-</ul>
-<p>Ruling of the Supreme Court and Court of Appeal of Ireland, case [2026] IESC 47, Supreme Court.</p>
+<h3>Court rulings (0)</h3>
+<p class="key">No ruling on our ground was published this week.</p>
 <h3>Coverage</h3>
 <ul>
-<li>Countdown: the tables read the shared agenda (country_agenda, src/agendas/ie.py: the Oireachtas's detailed schedule (Dáil, Seanad and committees), read by tools/ie_schedule.py), 0 row(s) on our ground or watched to Sun 17 Jan; agenda read Fri 13 Nov (agenda run 2026-11-13), 0 point(s), 0 on our ground or watched.</li>
-<li>The agenda's own state: Dáil Éireann: no business posted yet; it resumes on 2026-11-17; Seanad Éireann: no business posted yet; it resumes on 2026-11-17.</li>
+<li>Countdown: the tables read the shared agenda (country_agenda, src/agendas/ie.py: the Oireachtas's detailed schedule (Dáil, Seanad and committees), read by tools/ie_schedule.py), 0 row(s) on our ground or watched to Sun 24 Jan; agenda read Fri 20 Nov (agenda run 2026-11-20), 0 point(s), 0 on our ground or watched.</li>
+<li>The agenda's own state: Dáil Éireann: no business posted yet; it resumes on 2026-11-24; Seanad Éireann: no business posted yet; it resumes on 2026-11-24.</li>
 <li>Big dates are rows the free session judge scored 3 (0 of 0 row(s) read so far); a row it has not read shows on its tier and is never a big date.</li>
-<li><strong>Secondary legislation:</strong> Irish Statute Book SIs (mirrored from gov docs): read 2026-11-13, 0 in the window, 0 on our ground; Oireachtas divisions on motions about instruments (mirrored): read 2026-11-13, 4 in the window, 0 on our ground; Instrument motions scheduled on the Dáil order paper (mirrored): read 2026-11-13, 2 in the window, 0 on our ground.</li>
-<li><strong>Collected:</strong> 433 bills with any event since the Dáil first met (176 alive, 37 on our ground), 458 Dáil, 227 Seanad and 68 committee divisions with every member's vote and party at the vote, 389 amendment divisions read against the transcript. Last pull: 2026-11-13.</li>
-<li><strong>Questions and debate:</strong> 138,100 question(s) read in 103 week(s) back to 2024-11-25, 2,594 on our ground and 25,134 member speech(es) read in 103 week(s) back to 2024-11-25, 768 on our ground. Weeks are read newest first; the backfill to the Dáil's first sitting drains over runs.</li>
+<li><strong>Secondary legislation:</strong> Irish Statute Book SIs (mirrored from gov docs): read 2026-11-20, 0 in the window, 0 on our ground; Oireachtas divisions on motions about instruments (mirrored): read 2026-11-20, 5 in the window, 0 on our ground; Instrument motions scheduled on the Dáil order paper (mirrored): read 2026-11-20, 2 in the window, 0 on our ground.</li>
+<li><strong>Collected:</strong> 2017 bills with any event since the Dáil first met (167 alive, 95 on our ground), 3496 Dáil, 2935 Seanad and 1086 committee divisions with every member's vote and party at the vote, 3333 amendment divisions read against the transcript. Last pull: 2026-11-13.</li>
+<li><strong>Questions and debate:</strong> 139,454 question(s) read in 104 week(s) back to 2024-11-25, 2,613 on our ground and 25,734 member speech(es) read in 104 week(s) back to 2024-11-25, 785 on our ground. Weeks are read newest first; the backfill to the Dáil's first sitting drains over runs.</li>
 <li><strong>Committee witnesses</strong> are collected for internal use only and never shown in an edition; members' words in committee are read as debate above.</li>
 <li><strong>Not yet collected:</strong> bill text (PDF only), gov.ie consultations (refused from the laptop), Iris Oifigiúil (its robots.txt forbids collection); statutory instruments are in the secondary legislation line above, without their laying or annulment (the Oireachtas laid-documents list is refused by robots.txt).</li>
 <li><strong>Migration</strong> is matched and stored but not shown, as in every edition here.</li>

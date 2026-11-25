@@ -1,0 +1,37 @@
+<!-- PROVISIONAL: the onside list came from the stance pass, not the checklist. Confirm ONSIDE in checklist.md, run --apply, then regenerate without --provisional. -->
+
+# Peers challenge Government's repeal of the presumption of parental involvement in Lords Committee
+
+Conservative and non-affiliated peers challenged the Government's plan to remove the legal presumption that both parents should be involved in a child's life, as the House of Lords debated the Bill in Committee on 16 November 2026. [Lord Farmer](https://hansard.parliament.uk/Lords/2026-11-16/debates/69AC2387-476D-47A3-BED1-F0B987C1149D/#contribution-7CED83FA-FC52-4B71-950A-6FF713DCF94B) (Conservative), [Baroness Barran](https://hansard.parliament.uk/Lords/2026-11-16/debates/69AC2387-476D-47A3-BED1-F0B987C1149D/#contribution-328E4F26-FD55-4808-B82F-51D82EDAA942) (Conservative) and [Baroness Fox of Buckley](https://hansard.parliament.uk/Lords/2026-11-16/debates/69AC2387-476D-47A3-BED1-F0B987C1149D/#contribution-130BC9F8-44DD-42AC-8138-23106F9C68FB) (non-affiliated) argued that the Government has not shown the evidence for the change, and that children's relationships with both parents deserve protection in law.
+
+Clause 16 of the Bill repeals the presumption of parental involvement in the Children Act, which holds that the involvement of each parent in a child's life will further the child's welfare unless there is evidence to the contrary. Lord Farmer spoke to Amendment 53, which would add a parental relationship test to the welfare checklist and require judges to evidence their reasoning against every element of that checklist. Baroness Barran's Amendment 53A calls for a long-term evaluation of outcomes for children subject to child arrangement orders, with specific reference to Clause 16, and her Amendment 53B concerns specialist support for victims of domestic abuse. Lord Farmer also backed opposition to Clause 16 standing part of the Bill.
+
+Three peers spoke in defence of the presumption and three, including the Minister, argued for its repeal. For the Government, Lord Lemos urged peers to support Clause 16 and said the welfare checklist already allows courts to consider the matters Lord Farmer raised.
+
+Baroness Fox of Buckley said she supported the removal of Clause 16 from the Bill "because it is unnecessary and could have unintended consequences." She told the Committee:
+
+> "However, I stress that there is no empirical evidence that a statutory presumption of parental contact is connected in any way to the kind of tragedies that are at the forefront of our minds. Overturning the law could become a convenient scapegoat, but it would not help any child at all, and it might do some damage. The principle that both parents matter to a child’s welfare is an important principle to hold on to, and to suggest otherwise represents another type of threat to a child and their welfare."
+
+She added: "More often than not, children love both their parents, even if their parents do not love each other." Welcoming Lord Farmer's amendment and Baroness Barran's call for an evaluation, she said: "I do not want the Government to abolish it and I do not think they have the evidence to abolish it, but, at the very least, the Government should gather evidence on its outcome if they do abolish it."
+
+Lord Farmer, whose amendment was co-signed by Lord Blunkett, argued that the Ministry of Justice review behind the clause had not looked at long-term outcomes for children who lose contact with a parent. He said:
+
+> "However, as I said at Second Reading, evidence of poor practice around the operation of the presumption is not at all the same thing as evidence that the statutory presumption itself has caused or materially contributed to that poor practice."
+
+Citing Millennium Cohort Study research, he estimated that possibly around 1.6 million children in the UK have completely absent fathers, adding: "That is a very large number to pronounce upon without having relevant research." He set out the research on fathers' involvement:
+
+> "Much academic research shows the lifelong benefits to children of high father involvement, including better emotional well-being, future mental health, higher levels of cognitive and social competence, greater capacity for empathy and social responsibility, higher self-esteem, social maturity, self-control and life skills, and better school adjustment, academic progress and workplace success in adulthood. We are in real danger of ignoring this research if we send the signal that both parents and both extended families are not that important."
+
+He also pointed to separating families who never go to court, describing the presumption as follows: "It is a vital bulwark against vindictive parents with care emotionally and psychologically abusing non-resident parents and, more importantly, denying children contact with both parents and with safe parents."
+
+Baroness Barran said the Government's existing research programme would not answer the central question about the repeal:
+
+> "The work of phase 2 of the family court review and reporting mechanism does not answer the question asked at Second Reading: to what extent will the removal of the presumption of parental involvement impact on the ability of children to have the involvement of both parents in their lives, where it is safe and beneficial to do so?"
+
+Noting the more than 55,000 private law cases heard every year, she said: "I would argue, and I know others would agree, that a longitudinal analysis is really important."
+
+Speaking for the repeal, [Baroness Neate](https://hansard.parliament.uk/Lords/2026-11-16/debates/69AC2387-476D-47A3-BED1-F0B987C1149D/#contribution-92AC5D7E-BD7F-4808-BDE1-CD0498926C9D) (Crossbench) argued that the presumption can place the onus on a victim of abuse to prove that the other parent presents a risk, and that Australia had repealed its shared parenting legislation. She said: "There is not a lack of evidence here." [Baroness Kitching of Penistone](https://hansard.parliament.uk/Lords/2026-11-16/debates/69AC2387-476D-47A3-BED1-F0B987C1149D/#contribution-5BE6107B-D4DD-422F-9766-05C445D84CFA) (Liberal Democrat) spoke of Jack and Paul, the sons of Claire Throssell, killed by their father during court-ordered unsupervised contact in 2014, and cited the Domestic Abuse Commissioner's finding that domestic abuse was a factor in 87% of family court case files. She said: "Presumption has no place in keeping children safe."
+
+Replying for the Government, [Lord Lemos](https://hansard.parliament.uk/Lords/2026-11-16/debates/69AC2387-476D-47A3-BED1-F0B987C1149D/#contribution-BD09473B-3F5D-439F-B7EC-1CB8CD196073) said the Government's presumption review had identified a pro-contact culture in the family courts, to which the presumption was a factor though not the main driving force. He said: "Repealing the presumption means courts will adopt from the outset an open-minded inquiry into a child’s best interests, rather than starting from any presumption about parental involvement." He argued that Lord Farmer's amendment risked giving parental relationships undue weight, and that monitoring of child-focused courts and £500,000 over two years for the Domestic Abuse Commissioner's research made a statutory evaluation unnecessary.
+
+Source: [Hansard, House of Lords, 16 November 2026](https://hansard.parliament.uk/Lords/2026-11-16/debates/69AC2387-476D-47A3-BED1-F0B987C1149D/)

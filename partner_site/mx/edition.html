@@ -2,7 +2,7 @@
 <html lang="en-GB"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Mexico Monitor - 2026-11-07</title>
+<title>Mexico Monitor - 2026-11-21</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
@@ -114,6 +114,11 @@ a.logo { color:inherit; text-decoration:none; } a.logo:hover { text-decoration:n
   .side { position:fixed; inset:0 auto 0 0; width:17rem; z-index:60; transform:translateX(-100%); transition:transform .2s; }
   .side.open { transform:none; box-shadow:0 0 0 100vmax #0006; }
   .cgo-burger { display:block !important; }
+  /* C1 phone pass (22 November 2026): the search bar (z-index 60) covered
+     the menu button and the open sidebar on every wrapped page. */
+  .side { z-index:80 !important; }
+  .cgo-burger { z-index:85 !important; box-shadow:none !important; }
+  .side.open ~ .cgo-burger { display:none !important; }
 }
 /* A page wrapped in the shell (tools/wrap_site.py): its own centred body
    becomes a centred column beside the sidebar. */
@@ -131,7 +136,26 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
     <a href="/mx/" class=""><span class="nic">◉</span>Home</a><a href="/mx/tracker/#calendar" class=""><span class="nic">▦</span>Calendar</a>
     <h6>Tools</h6><a href="/mx-votes.html" class=""><span class="nic">✓</span>How did they vote?</a><a href="/mx/politicians.html" class=""><span class="nic">☺</span>Politician Profiles</a><a href="/5ca-countries.html" class=""><span class="nic">◐</span>5CA tracker</a><a href="/mx/questions.html" class=""><span class="nic">?</span>Questions and answers</a><a href="/mx/vote-briefs.html" class=""><span class="nic">⚑</span>Vote briefs</a><a href="/mx/debate-packs.html" class=""><span class="nic">✦</span>Debate packs</a><a href="/mx/edition.html" class="on"><span class="nic">▤</span>This week&#x27;s edition</a><a href="/votes-countries.html" class=""><span class="nic">≣</span>Votes in every country</a><h6>Parliament &amp; Government</h6><a href="/mx/bills.html" class=""><span class="nic">§</span>Bills</a><a href="/bill-timelines.html#mx" class=""><span class="nic">⇢</span>Bill timelines</a><a href="/mx/committees.html" class=""><span class="nic">▤</span>Committees</a><a href="/mx/statements.html" class=""><span class="nic">❝</span>Statements &amp; publications</a><a href="/mx/courts.html" class=""><span class="nic">⚖</span>Courts &amp; judgments</a><a href="/mx/sittings.html" class=""><span class="nic">▥</span>Sitting calendar</a>
   </div>
-  <div class="foot"><a href="/site-index.html">Index</a> · <a href="/mx/coverage.html">Data health</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>
+  <script>
+(function(){
+  if (window.cgoCopy) return;
+  window.cgoCopy = function(text, btn){
+    function done(){ if (btn) { var t = btn.textContent; btn.textContent = 'Copied'; setTimeout(function(){ btn.textContent = t; }, 1400); } }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback); else fallback();
+    function fallback(){ var a = document.createElement('textarea'); a.value = text; document.body.appendChild(a); a.select();
+      try { document.execCommand('copy'); done(); } catch (e) {} a.remove(); }
+  };
+  document.addEventListener('DOMContentLoaded', function(){
+    if (!/^\/(([a-z]{2})\/)?(bills|vote-briefs|campaign-briefs|debate-packs|politicians|constituencies|petitions)\/./.test(location.pathname)) return;
+    var h = document.querySelector('.cgo-main h1'); if (!h || h.querySelector('.cgo-copy')) return;
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'cgo-copy'; b.textContent = 'Copy as a message';
+    b.style.cssText = 'margin-left:.6rem;vertical-align:middle;font:700 .74rem Roboto,sans-serif;border:1.5px solid #D6E4FD;background:#fff;color:#2F6FE0;border-radius:999px;padding:.3rem .7rem;cursor:pointer';
+    b.onclick = function(){ var t = h.cloneNode(true); var c = t.querySelector('.cgo-copy'); if (c) c.remove();
+      window.cgoCopy('*' + t.textContent.replace(/\s+/g, ' ').trim() + '*\n' + location.origin + location.pathname, b); };
+    h.appendChild(b);
+  });
+})();
+</script><div class="foot"><a href="/site-index.html">Index</a> · <a href="/mx/coverage.html">Data health</a> · <a href="/jobs.html">Jobs</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>
 </nav><button class="cgo-burger" aria-label="Menu" onclick="document.getElementById('side').classList.toggle('open')">&#9776;</button><div class="cgo-main"><!--gbar--><style>
 .gbar { position:relative; z-index:60; display:flex; align-items:center; gap:.8rem; padding:.55rem 2rem; background:#4285f4;
   font-family:Roboto,-apple-system,"Segoe UI",sans-serif; }
@@ -151,8 +175,12 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 .gres a b { font-weight:500; } .gres a mark { background:#FFE58F; color:inherit; border-radius:2px; }
 .gres a small { display:block; font-size:.74rem; color:#8A9097; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 .gres .none { padding:.7rem; font-size:.86rem; color:#8A9097; }
+.gres .chips { display:flex; flex-wrap:wrap; gap:.3rem; padding:.3rem .4rem .45rem; border-bottom:1px solid #EEF1F6; margin-bottom:.2rem; }
+.gres .chips button { font:600 .72rem Roboto, sans-serif; border:1px solid #D6E4FD; background:#fff; color:#52575C; border-radius:999px; padding:.22rem .6rem; cursor:pointer; }
+.gres .chips button.on { background:#4285f4; border-color:#4285f4; color:#fff; }
+.gres .chips i { width:1px; background:#E4E8EE; margin:0 .15rem; }
 .gres .all { display:block; text-align:center; font-size:.8rem; font-weight:700; color:#4285f4; border-top:1px solid #EEF1F6; margin-top:.3rem; }
-@media (max-width: 980px) { .gbar { padding:.5rem .8rem .5rem 3.6rem; } .gbar .home span { display:none; } }</style><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/mx/search.json" placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script>(function () {
+@media (max-width: 980px) { .gbar { padding:.5rem .8rem .5rem 3.6rem; } .gbar .home span { display:none; } }</style><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/mx/search.json" data-codes="eu ie us au ca de fr es it pl pt nl be at ch hr hu sk mx br ar latam un africa" placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script>(function () {
   const box = document.getElementById('gq'), res = document.getElementById('gres');
   if (!box) return;
   const INDEX = box.dataset.index;
@@ -198,18 +226,41 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
       pcGo = false;
     }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; pcGo = false; });
   }
+  // C3 (22 November 2026): chips for type, date and country over the grouped
+  // results. Type narrows to one group (and shows up to 30 of it); date reads
+  // a row's "d" (the item's own date, where the index has one); "All
+  // countries" adds every country edition's own index to this one.
+  let fType = '', fDate = '', fAll = false, others = null;
+  const CODES = (box.dataset.codes || '').split(' ').filter(Boolean);
+  const loadAll = () => others ? Promise.resolve(others) : Promise.all(CODES.map(c => fetch('/' + c + '/search.json').then(r => r.ok ? r.json() : []).then(d => d.map(x => Object.assign(x, {c: c, f: fold(x.t + " " + x.s + " " + x.k + " " + (x.x || "") + " " + c)}))).catch(() => []))).then(ls => (others = [].concat(...ls)));
+  const since = d => { const t = new Date(); t.setDate(t.getDate() - d); return t.toISOString().slice(0, 10); };
+  function chips(kinds) {
+    const b = (attr, v, label, on) => '<button type="button" data-' + attr + '="' + esc(v) + '" class="' + (on ? 'on' : '') + '">' + esc(label) + '</button>';
+    return '<div class="chips">' + b('type', '', 'All', !fType) + kinds.map(k => b('type', k, k + (k.endsWith('s') ? '' : 's'), fType === k)).join('') +
+      '<i></i>' + b('date', '', 'Any time', !fDate) + b('date', '31', 'Past month', fDate === '31') + b('date', '366', 'Past year', fDate === '366') +
+      (CODES.length ? '<i></i>' + b('all', '', 'This edition', !fAll) + b('all', '1', 'All countries', fAll) : '') + '</div>';
+  }
+  res.addEventListener('mousedown', e => { const c = e.target.closest('.chips button'); if (!c) return; e.preventDefault();
+    if ('type' in c.dataset) fType = c.dataset.type; else if ('date' in c.dataset) fDate = c.dataset.date; else fAll = !!c.dataset.all;
+    run(); box.focus(); });
   function run() {
     const q = box.value.trim(), ws = fold(q).split(/\s+/).filter(Boolean);
     if (!ws.length) { res.hidden = true; return; }
     if (PC.test(q)) { postcode(q); return; }
     if (OUT.test(q) && /\d/.test(q) && !/^\d/.test(q)) { district(q); return; }
-    load().then(all => {
-      const hits = all.filter(x => ws.every(w => x.f.includes(w))).sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(ws[0]) - fold(a.t).startsWith(ws[0])));
-      const g = {}; hits.slice(0, 40).forEach(x => (g[x.k] = g[x.k] || []).push(x));
+    Promise.all([load(), fAll ? loadAll() : Promise.resolve([])]).then(([own, more]) => {
+      const all = own.concat(more);
+      const matched = all.filter(x => ws.every(w => x.f.includes(w)));
+      const kinds = ORDER.filter(k => matched.some(x => x.k === k)).concat([...new Set(matched.map(x => x.k))].filter(k => ORDER.indexOf(k) < 0));
+      const cut = fDate ? since(+fDate) : '';
+      const hits = matched.filter(x => (!fType || x.k === fType) && (!cut || (x.d && x.d >= cut)))
+        .sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(ws[0]) - fold(a.t).startsWith(ws[0])) || ((b.d || '') > (a.d || '') ? 1 : -1));
+      const g = {}; hits.slice(0, fType ? 60 : 40).forEach(x => (g[x.k] = g[x.k] || []).push(x));
       let n = 0; sel = -1;
-      res.innerHTML = hits.length ? Object.entries(g).map(([k, xs]) => '<h6>' + esc(k) + (k.endsWith("s") ? "" : "s") + '</h6>' +
-          xs.slice(0, 6).map(x => '<a href="' + esc(x.u) + '" data-n="' + (n++) + '"><b>' + mark(x.t, ws) + '</b><small>' + mark(x.s, ws) + '</small></a>').join("")).join("")
-        : '<div class="none">Nothing matches “' + esc(q) + '”.</div>';
+      const tag = x => x.c ? '<small>' + esc(x.c.toUpperCase()) + ' edition</small>' : '';
+      res.innerHTML = (matched.length ? chips(kinds) : '') + (hits.length ? Object.entries(g).map(([k, xs]) => '<h6>' + esc(k) + (k.endsWith("s") ? "" : "s") + '</h6>' +
+          xs.slice(0, fType ? 30 : 6).map(x => '<a href="' + esc(x.u) + '" data-n="' + (n++) + '"><b>' + mark(x.t, ws) + '</b><small>' + mark(x.s, ws) + (x.d ? ' · ' + esc(x.d) : '') + '</small>' + tag(x) + '</a>').join("")).join("")
+        : '<div class="none">Nothing matches “' + esc(q) + '”' + (fType || fDate ? ' with these filters' : '') + '.</div>');
       res.hidden = false;
     }).catch(() => { res.innerHTML = '<div class="none">Search is unavailable right now.</div>'; res.hidden = false; });
   }
@@ -226,190 +277,354 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
   document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement !== box && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); box.focus(); } });
 })();</script><!--/gbar--><div class="cgo-page">
 <div class="masthead"><img class="logo" src="/brand/citizengo-logo.png" width="600" height="198" alt="CitizenGO"><span class="product">Parliamentary Monitor</span></div>
-<header class="b-head"><div class="b-ey">This week's edition · Mexico</div><h1 class="b-h1">Mexico Monitor - 25 October 2026 to 7 November 2026</h1>
-<nav>Archive: <a href="/mx/archive/">all editions</a> | <a href="/mx/archive/2026-11-07.html">2026-11-07</a> | <a href="/mx/archive/2026-10-24.html">2026-10-24</a> | <a href="/mx/archive/2026-10-21.html">2026-10-21</a> | <a href="/mx/archive/2026-10-12.html">2026-10-12</a> | <a href="/mx/archive/2026-10-10.html">2026-10-10</a></nav></header>
+<header class="b-head"><div class="b-ey">This week's edition · Mexico</div><h1 class="b-h1">Mexico Monitor - 8 November 2026 to 21 November 2026</h1>
+<nav>Archive: <a href="/mx/archive/">all editions</a> | <a href="/mx/archive/2026-11-21.html">2026-11-21</a> | <a href="/mx/archive/2026-11-07.html">2026-11-07</a> | <a href="/mx/archive/2026-10-24.html">2026-10-24</a> | <a href="/mx/archive/2026-10-21.html">2026-10-21</a> | <a href="/mx/archive/2026-10-12.html">2026-10-12</a> | <a href="/mx/archive/2026-10-10.html">2026-10-10</a></nav></header>
 <blockquote class="banner"><p><strong>CitizenGO staff edition</strong>, prepared from Parliament's open data feeds. Priority tags reflect CitizenGO's own campaign assessment. Please do not circulate.</p></blockquote>
-<p>_Cámara de Diputados. Edition 5, covering 25 October 2026 to 7 November 2026. Fortnightly (X9), to Chris by DM._</p>
-<p><em>Sitting this week:</em> Diputados: no plenary on the published agenda this week (committees meeting Tue 10 Nov) (published to Tue 10 Nov) · Congreso Bcs: on its agenda Tue 10 Nov</p>
-<h2>This week · Sat 7 to Sun 15 November</h2>
+<p>_Cámara de Diputados. Edition 6, covering 8 November 2026 to 21 November 2026. Fortnightly (X9), to Chris by DM._</p>
+<p><em>Sitting this week:</em> Diputados: no plenary on the published agenda this week (committees meeting Tue 24 and Wed 25 Nov)</p>
+<h2>This week · Sat 21 to Sun 29 November</h2>
 <div class="tablewrap"><table>
 <tr><th>When</th><th>Where</th><th>What</th><th>Issue</th></tr>
-<tr><td>Tue 10 Nov</td><td>DIPUTADOS</td><td><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261106.html#Convocatoria3">De la Comisión de Derechos Humanos, a la tercera reunión de junta directiva, que se realizará el martes 10 de noviembre, a las 17:00 horas</a>, Comisión de Derechos Humanos; also on the agenda: De la Comisión de Derechos Humanos, a la tercera reunión ordinaria</td><td>surrogacy and embryology · prostitution and trafficking</td></tr>
-<tr><td>Tue 10 Nov</td><td>CONGRESO BCS</td><td><a href="https://www.cbcs.gob.mx/index.php/xvii-legislatura/xvii-leg-tercer-ano/xvii-leg-tercer-ano-primer-periodo/orden-del-dia/9475-sesion-publica-solemne-del-martes-10-de-noviembre-de-2026">INTERVENCIÓN DE LA DIPUTADA ARLENE MORENO MACIEL , PRESIDENTA DE LA COMISIÓN PERMANENTE DE IGUALDAD DE GÉNERO.</a>, chamber business, Pleno</td><td>sex-based rights</td></tr>
-<tr><td>Tue 10 Nov</td><td>CONGRESO BCS</td><td><a href="https://www.cbcs.gob.mx/index.php/xvii-legislatura/xvii-leg-tercer-ano/xvii-leg-tercer-ano-primer-periodo/orden-del-dia/9476-sesion-publica-ordinaria-del-martes-10-de-noviembre-de-2026">PRIMERA LECTURA DEL DICTAMEN CON PROYECTO DE DECRETO QUE PRESENTAN LAS COMISIONES UNIDAS DE IGUALDAD DE GÉNERO Y DE CULTURA Y ARTES</a>, bill stage, Pleno</td><td>sex-based rights</td></tr>
+<tr><td>Tue 24 Nov</td><td>DIPUTADOS</td><td><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261119.html#Convocatoria8">De la Comisión de Seguridad Ciudadana, a la decimoquinta reunión de junta directiva, que se verificara de manera presencial el martes 24 de noviembre, a las 10:00 horas</a>, Comisión de Seguridad Ciudadana</td><td>sex-based rights</td></tr>
+<tr><td>Tue 24 Nov</td><td>DIPUTADOS</td><td><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261120.html#Convocatoria5">De la Comisión de Seguridad Ciudadana, a la duodécima reunión ordinaria, que se llevará a cabo de manera presencial el martes 24 de noviembre, a las 10:30 horas</a>, Comisión de Seguridad Ciudadana</td><td>sex-based rights</td></tr>
 </table></div>
-<h2>Further afield · Mon 16 November to 10 January</h2>
+<h2>Further afield · Mon 30 November to 24 January</h2>
 <p class="key">Nothing on our issues in the published agendas yet.</p>
+<h2>Government publications</h2>
+<p class="key">Mexico government and agency publications on our issues from this edition's window (titles verbatim).</p>
+<ul>
+<li>18 Nov · <a href="https://sidof.segob.gob.mx/notas/5804217">Decreto por el que se reforman y adicionan diversas disposiciones del Decreto por el que se crea el organismo público descentralizado con personalidad jurídica y patrimonio propios Talleres Gráficos de México, con domicilio en la Ciudad de México, publicado el 08 de enero de 1999.</a> (Presidencia de la Republica, regulation) · religious freedom</li>
+</ul>
 <h2>Secondary legislation</h2>
-<p class="key">Regulations and decrees on our issues: none moved in this edition's window, then those still live (a comment or scrutiny period running, or a step in the last 92 days), each followed through its recorded stages (titles verbatim; deadlines are also rows of the tables above).</p>
+<p class="key">Regulations and decrees on our issues: 1 moved in this edition's window, then those still live (a comment or scrutiny period running, or a step in the last 92 days), each followed through its recorded stages (titles verbatim; deadlines are also rows of the tables above).</p>
 <div class="tablewrap"><table>
 <tr><th>Instrument</th><th>Procedure</th><th>Status</th><th>Issue</th></tr>
+<tr><td><a href="https://sidof.segob.gob.mx/notas/5804217">Decreto por el que se reforman y adicionan diversas disposiciones del Decreto por el que se crea el organismo público descentralizado con personalidad jurídica y patrimonio propios Talleres Gráficos de México, con domicilio en la Ciudad de México, publicado el 08 de enero de 1999.</a> (regulation, Presidencia de la Republica)</td><td>none recorded</td><td><strong>Moved since the last edition.</strong> Registered 2026-11-18</td><td>religious freedom</td></tr>
 <tr><td><a href="https://sidof.segob.gob.mx/notas/5801237">Decreto de entornos digitales seguros para niñas, niños y adolescentes.</a> (regulation, Presidencia de la Republica)</td><td>none recorded</td><td>Registered 2026-10-14</td><td>parental rights and education · free speech and civil liberties</td></tr>
 </table></div>
 <h2>Reference</h2>
 <h3>Bills we track</h3>
-<div class="tablewrap"><table>
-<tr><th>Bill or item</th><th>Where</th><th>Next</th><th>Issue</th><th>Why we track it</th><th>Movement</th></tr>
-<tr><td>66/1130</td><td>-</td><td>none set</td><td>abortion</td><td>Interrupción legal del embarazo: Código Penal Federal articles 329, 332 and a new 331 Bis (PT, Lilia Aguilar Gil).</td><td>no change</td></tr>
-<tr><td>66/1244</td><td>-</td><td>none set</td><td>abortion</td><td>Interrupción legal del embarazo: Código Penal Federal articles 329 and 330 (PT, Rojo Pimentel).</td><td>no change</td></tr>
-<tr><td>66/1955</td><td>-</td><td>none set</td><td>abortion</td><td>Constitutional 'right to decide' on reproduction, article 4 (Morena, Ealy Díaz); companion of 66/1956.</td><td>no change</td></tr>
-<tr><td>66/1956</td><td>-</td><td>none set</td><td>abortion</td><td>Decriminalisation of abortion in the Código Penal Federal and the Ley General de Salud (Morena, Ealy Díaz).</td><td>no change</td></tr>
-<tr><td>66/226</td><td>-</td><td>none set</td><td>abortion</td><td>'Salud reproductiva y aborto seguro': Ley General de Salud and Código Penal Federal (Movimiento Ciudadano group).</td><td>no change</td></tr>
-<tr><td>66/3273</td><td>-</td><td>none set</td><td>marriage and family</td><td>Constitutional ban on child marriage and forced cohabitation, article 4 (PAN, Zavala).</td><td>no change</td></tr>
-<tr><td>66/3543</td><td>-</td><td>none set</td><td>assisted dying</td><td>'Muerte asistida', Ley General de Salud and Código Penal Federal (Morena, Jiménez Vásquez).</td><td>no change</td></tr>
-<tr><td>66/62</td><td>-</td><td>none set</td><td>abortion</td><td>Código Penal Federal, the crime of abortion: reform and repeal (Morena, Benítez Tiburcio).</td><td>no change</td></tr>
-<tr><td>66/6709</td><td>-</td><td>none set</td><td>assisted dying</td><td>Decriminalisation and regulation of euthanasia, Ley General de Salud and Código Penal Federal (Morena, García Hernández).</td><td>no change</td></tr>
-<tr><td>66/7629</td><td>-</td><td>none set</td><td>surrogacy and embryology · prostitution and trafficking</td><td>Prohibition of gestación subrogada, framed through the trafficking law (PT, Merino Escamilla): the abolitionist side.</td><td>no change</td></tr>
-<tr><td>66/7722</td><td>-</td><td>none set</td><td>surrogacy and embryology</td><td>Maternidad subrogada: new article 67 Bis of the Ley General de Salud (PVEM, Carrillo Soberanis).</td><td>no change</td></tr>
-<tr><td>66/774</td><td>-</td><td>none set</td><td>abortion · religious freedom</td><td>Conscientious objection for health professionals, Ley General de Salud (PAN, Ramírez Barba): the positive flank.</td><td>no change</td></tr>
-</table></div>
-<blockquote class="banner"><p><strong>How to read this edition.</strong> Items come from the Mexico store, classified by taxonomy-es v0.6 (approved without a native read, X4) and config/watchlist-mx.yaml. The AI judge is off (X16): nothing has been read for relevance by a model, items are ordered by tier (watched and tier 1 first), and a tier-2 match can still be noise. Titles are the source's own Spanish, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every recorded vote carries each deputy's position and group at the vote. The Senate is not read (MX4, its robots.txt) and appears only where its minutas reach the Chamber. This edition is fortnightly (X9). Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-mx.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.</p></blockquote>
+<p class="key">12 more entries, no change: <a href="https://parliamentary-monitor.vercel.app/mx/bills.html">the full table on the site</a>.</p>
+<blockquote class="banner"><p><strong>How to read this edition.</strong> Items come from the Mexico store, classified by taxonomy-es v0.6 (approved without a native read, X4) and config/watchlist-mx.yaml. 6 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Spanish, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every recorded vote carries each deputy's position and group at the vote. The Senate is not read (MX4, its robots.txt) and appears only where its minutas reach the Chamber. This edition is fortnightly (X9). Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-mx.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.</p></blockquote>
 <h3>In brief</h3>
-<p><strong>11 item(s) on our ground</strong>: 10 new items, 1 question; none watched.</p>
+<p><strong>24 item(s) on our ground</strong>: 14 new items, 1 stage move, 3 questions, 6 debates; none watched.</p>
 <p>Leading:</p>
 <ul>
-<li>New item: <em>Que adiciona diversas disposiciones de la Ley General de Población y de la Ley General de Salud, en materia de registro…</em> (organ donation)</li>
-<li>New item: <em>Que reforma y adiciona diversas disposiciones de la Ley General para prevenir, sancionar y erradicar los Delitos en mat…</em> (prostitution and trafficking)</li>
-<li>New item: <em>Que adiciona diversas disposiciones de la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de pro…</em> (parental rights and education, free speech and civil liberties)</li>
-<li>New item: <em>Que expide la Ley Federal para la Protección Integral de Niñas, Niños y Adolescentes en Entornos Digitales.</em> (parental rights and education, free speech and civil liberties)</li>
-<li>New item: <em>Que reforma los artículos 85 y 89 de la Ley General para prevenir, sancionar y erradicar los Delitos en materia de Trat…</em> (prostitution and trafficking)</li>
+<li>New item: <em>Que reforma y adiciona diversas disposiciones de la Ley de Asistencia Social, en materia de reconocimiento, protección…</em> (marriage and family)</li>
+<li>Debate: <em>Protesta como diputado del ciudadano Raúl Eduardo Bonifaz Moedano</em> (abortion, assisted dying, sex-based rights, religious freedom)</li>
+<li>New item: <em>Que reforma y adiciona diversas disposiciones de la Ley General de los Derechos de Niñas, Niños y Adolescentes, en mate…</em> (parental rights and education)</li>
+<li>New item: <em>Que adiciona los artículos 101 Bis 5 y 101 Bis 6 a la Ley General de los Derechos de Niñas, Niños y Adolescentes, en ma…</em> (parental rights and education)</li>
+<li>Debate: <em>Del Grupo Parlamentario del PT</em> (sex-based rights, free speech and civil liberties)</li>
 </ul>
 <h3>New on our ground</h3>
 <ul>
-<li><strong>New item</strong> · 66/p/20261028-II-6.html#Iniciativa2 · 28 Oct · organ donation · tier 1</li>
+<li><strong>New item</strong> · 66/p/20261119-II-1.html#Iniciativa2 · 19 Nov · marriage and family · tier 1</li>
 </ul>
-<p class="key">Que adiciona diversas disposiciones de la Ley General de Población y de la Ley General de Salud, en materia de registro y consulta de la voluntad de donación de órganos, tejidos y células con fines de trasplante a través de la clave única de registro de población.</p>
-<p>Iniciativa from a deputy or group (Movimiento Ciudadano). Provisional Gaceta entry; it takes its real number within weeks.</p>
-<p><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/oct/20261028-II-6.html#Iniciativa2">Source</a></p>
-<ul>
-<li><strong>New item</strong> · 66/8142 · 27 Oct · prostitution and trafficking · tier 1</li>
-</ul>
-<p class="key">Que reforma y adiciona diversas disposiciones de la Ley General para prevenir, sancionar y erradicar los Delitos en materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, de la Ley Federal contra la Delincuencia Organizada, de la Ley General de los Derechos de Niñas, Niños y Adolescentes y del Código Penal Federal.</p>
-<p>Iniciativa from a deputy or group. Now: sent to committee. Status: “Turnada a las Comisiones Unidas de Justicia, y de Derechos de la Niñez y Adolescencia”.</p>
-<p><a href="https://gaceta.diputados.gob.mx/PDF/66/2026/oct/20261027-II-2-1.pdf#page=2">Source</a></p>
-<ul>
-<li><strong>New item</strong> · 66/8189 · 27 Oct · parental rights and education, free speech and civil liberties · tier 1</li>
-</ul>
-<p class="key">Que adiciona diversas disposiciones de la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de protección frente a la violencia y los contenidos perjudiciales en entornos digitales, así como de obligaciones de prevención, detección, retiro y no amplificación algorítmica por parte de las plataformas digitales.</p>
-<p>Iniciativa from a deputy or group (PVEM). Now: sent to committee. Status: “Turnada a la Comisión de Derechos de la Niñez y Adolescencia”.</p>
-<p><a href="https://gaceta.diputados.gob.mx/PDF/66/2026/oct/20261027-II-3-1.pdf#page=2">Source</a></p>
-<ul>
-<li><strong>New item</strong> · 66/p/20261027-II-1-2.pdf#page=2 · 27 Oct · parental rights and education, free speech and civil liberties · tier 1</li>
-</ul>
-<p class="key">Que expide la Ley Federal para la Protección Integral de Niñas, Niños y Adolescentes en Entornos Digitales.</p>
+<p class="key">Que reforma y adiciona diversas disposiciones de la Ley de Asistencia Social, en materia de reconocimiento, protección y atención integral de la diversidad familiar.</p>
 <p>Iniciativa from a deputy or group (Morena). Provisional Gaceta entry; it takes its real number within weeks.</p>
-<p><a href="https://gaceta.diputados.gob.mx/PDF/66/2026/oct/20261027-II-1-2.pdf#page=2">Source</a></p>
+<p>_Judge 3/3: Morena initiative recasts social assistance law around 'family diversity', challenging the natural family. Prepare a response before it takes its official number._</p>
+<p><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261119-II-1.html#Iniciativa2">Source</a></p>
 <ul>
-<li><strong>New item</strong> · 66/p/20261027-II-1.html#Iniciativa3 · 27 Oct · prostitution and trafficking · tier 1</li>
+<li><strong>New item</strong> · 66/p/20261118-II-1-1.html#Iniciativa19 · 18 Nov · parental rights and education · tier 1</li>
 </ul>
-<p class="key">Que reforma los artículos 85 y 89 de la Ley General para prevenir, sancionar y erradicar los Delitos en materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, en materia de actualización institucional, perspectiva de género y prevención de la revictimización.</p>
+<p class="key">Que reforma y adiciona diversas disposiciones de la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de protección integral y seguridad en el entorno digital.</p>
+<p>Iniciativa from a deputy or group (Morena). Now: sent to committee. Provisional Gaceta entry; it takes its real number within weeks. Status: “Turnada a la Comisión de Derechos de la Niñez y Adolescencia”.</p>
+<p>_Judge 2/3: A Morena initiative to reform children's rights law on protection and safety in digital environments, sent to committee. Online-safety rules can slide into overreach on parental and free-speech matters; track the text._</p>
+<p><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261118-II-1-1.html#Iniciativa19">Source</a></p>
+<ul>
+<li><strong>New item</strong> · 66/p/20261118-II-2.html#Iniciativa5 · 18 Nov · parental rights and education · tier 1</li>
+</ul>
+<p class="key">Que adiciona los artículos 101 Bis 5 y 101 Bis 6 a la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de protección integral de niñas, niños y adolescentes en el entorno digital, prevención de riesgos derivados del diseño de plataformas digitales y regulación de la publicidad basada en perfilado.</p>
+<p>Iniciativa from a deputy or group. Now: sent to committee. Provisional Gaceta entry; it takes its real number within weeks. Status: “Turnada a la Comisión de Derechos de la Niñez y Adolescencia”.</p>
+<p>_Judge 2/3: Initiative to protect children online by regulating platform design and profiling ads; check any age-verification or content-blocking clauses for online-safety overreach._</p>
+<p><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261118-II-2.html#Iniciativa5">Source</a></p>
+<ul>
+<li><strong>New item</strong> · 66/8284 · 9 Nov · sex-based rights · tier 1</li>
+</ul>
+<p class="key">Que reforma el artículo 9o. de la Ley General de Cultura y Derechos Culturales, en materia de orientación sexual, expresión de género e identidad de género.</p>
+<p>Iniciativa from a deputy or group (Movimiento Ciudadano). Now: sent to committee. Status: “Turnada a la Comisión de Cultura y Cinematografía”.</p>
+<p><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261109-II-6.html#Iniciativa2">Source</a></p>
+<ul>
+<li><strong>New item</strong> · 66/p/20261109-II-1.html#Iniciativa1 · 9 Nov · assisted dying · tier 1</li>
+</ul>
+<p class="key">Que adiciona tres párrafos al artículo 4o. y una fracción XXIX-AA al artículo 73, ambos de la Constitución Política de los Estados Unidos Mexicanos, con el objeto de reconocer el derecho a la muerte digna mediante la prestación de ayuda médica para morir.</p>
 <p>Iniciativa from a deputy or group (Morena). Provisional Gaceta entry; it takes its real number within weeks.</p>
-<p><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/oct/20261027-II-1.html#Iniciativa3">Source</a></p>
+<p><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261109-II-1.html#Iniciativa1">Source</a></p>
 <ul>
-<li><strong>New item</strong> · 66/8190 · 27 Oct · sex-based rights, free speech and civil liberties · tier 2</li>
+<li><strong>New item</strong> · 66/p/20261118-II-1-2.html#Iniciativa1 · 18 Nov · sex-based rights · tier 2</li>
 </ul>
-<p class="key">Que adiciona diversas disposiciones a la Ley General de Acceso de las Mujeres a una Vida Libre de Violencias, en materia de prevención de la incitación directa a la violencia contra las mujeres en entornos digitales y obligaciones de detección, retiro y no amplificación de contenidos por parte de las plataformas digitales.</p>
-<p>Iniciativa from a deputy or group (PVEM). Now: sent to committee. Status: “Turnada a la Comisión de Igualdad de Género”.</p>
-<p><a href="https://gaceta.diputados.gob.mx/PDF/66/2026/oct/20261027-II-3-1.pdf#page=43">Source</a></p>
+<p class="key">Que adiciona diversas disposiciones a la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de creación del padrón nacional de niñas, niños y adolescentes afectados por el homicidio, feminicidio o desaparición de personas responsables de su cuidado.</p>
+<p>Iniciativa from a deputy or group (Morena). Now: sent to committee. Provisional Gaceta entry; it takes its real number within weeks. Status: “Turnada a la Comisión de Derechos de la Niñez y Adolescencia”.</p>
+<p><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261118-II-1-2.html#Iniciativa1">Source</a></p>
 <ul>
-<li><strong>New item</strong> · 66/p/20261027-II-1.html#Iniciativa6 · 27 Oct · free speech and civil liberties · tier 2</li>
+<li><strong>New item</strong> · 66/p/20261118-II-1-2.html#Iniciativa13 · 18 Nov · sex-based rights · tier 2</li>
 </ul>
-<p class="key">Que reforma el primero y último párrafos y adiciona un segundo párrafo, recorriéndose los subsecuentes, al artículo 20 Quáter de Ley General de Acceso de las Mujeres a una Vida Libre de Violencias, para establecer como violencia digital toda manipulación o simulación por medio de inteligencia artificial de imágenes, audios o videos sexuales sin autorización, así como la divulgación o distribución…</p>
+<p class="key">Que reforma los artículos 15 y 17 de la Ley General para la Igualdad Sustantiva entre Mujeres y Hombres, en materia de movilidad segura y prevención de la violencia contra las mujeres en el transporte público.</p>
 <p>Iniciativa from a deputy or group (Morena). Provisional Gaceta entry; it takes its real number within weeks.</p>
-<p><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/oct/20261027-II-1.html#Iniciativa6">Source</a></p>
+<p><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261118-II-1-2.html#Iniciativa13">Source</a></p>
 <ul>
-<li><strong>New item</strong> · 66/p/20261027-II-1.html#Iniciativa7 · 27 Oct · prostitution and trafficking · tier 2</li>
+<li><strong>New item</strong> · 66/p/20261118-II-1-2.html#Iniciativa15 · 18 Nov · prostitution and trafficking · tier 2</li>
 </ul>
-<p class="key">Que adiciona un párrafo tercero, recorriendo los subsecuentes, y reforma el último párrafo del artículo 199 Octies del Código Penal Federal, para sancionar de cinco a diez años de prisión a quien por medio de inteligencia artificial elabore, manipule o simule imágenes o audios de contenido sexual sin autorización de quien aparezca en el contenido.</p>
+<p class="key">Que reforma diversas disposiciones de la Ley Federal del Trabajo, en materia de hostigamiento y acoso sexual.</p>
 <p>Iniciativa from a deputy or group (Morena). Provisional Gaceta entry; it takes its real number within weeks.</p>
-<p><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/oct/20261027-II-1.html#Iniciativa7">Source</a></p>
+<p><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261118-II-1-2.html#Iniciativa15">Source</a></p>
 <ul>
-<li><strong>New item</strong> · 66/p/20261027-II-1.html#Iniciativa8 · 27 Oct · sex-based rights, free speech and civil liberties · tier 2</li>
+<li><strong>New item</strong> · 66/p/20261118-II-5-1.pdf#page=2 · 18 Nov · sex-based rights · tier 2</li>
 </ul>
-<p class="key">Que reforma el párrafo primero y adiciona un párrafo segundo al artículo 46 de la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de derechos de niñas, niños y adolescentes a una vida libre de violencia digital.</p>
-<p>Iniciativa from a deputy or group (Morena). Provisional Gaceta entry; it takes its real number within weeks.</p>
-<p><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/oct/20261027-II-1.html#Iniciativa8">Source</a></p>
-<ul>
-<li><strong>New item</strong> · 66/p/20261027-II-5.html#Iniciativa5 · 27 Oct · parental rights and education · tier 2</li>
-</ul>
-<p class="key">Que reforma y adiciona diversas disposiciones de la Ley General de Educación, en materia de neutralidad político-partidista de los libros de texto gratuitos y materiales educativos oficiales.</p>
+<p class="key">Que reforma diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de paridad de género, igualdad sustantiva y lenguaje inclusivo.</p>
 <p>Iniciativa from a deputy or group (PRI). Provisional Gaceta entry; it takes its real number within weeks.</p>
-<p><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/oct/20261027-II-5.html#Iniciativa5">Source</a></p>
+<p><a href="https://gaceta.diputados.gob.mx/PDF/66/2026/nov/20261118-II-5-1.pdf#page=2">Source</a></p>
+<ul>
+<li><strong>New item</strong> · 66/p/20261118-II-6.html#Iniciativa7 · 18 Nov · sex-based rights · tier 2</li>
+</ul>
+<p class="key">Que reforma los artículos 4o. y 181 de la Ley General de Salud, en materia de lenguaje inclusivo.</p>
+<p>Iniciativa from a deputy or group (Movimiento Ciudadano). Now: sent to committee. Provisional Gaceta entry; it takes its real number within weeks. Status: “Turnada a la Comisión de Salud”.</p>
+<p><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261118-II-6.html#Iniciativa7">Source</a></p>
+<ul>
+<li><strong>New item</strong> · 66/8297 · 9 Nov · prostitution and trafficking · tier 2</li>
+</ul>
+<p class="key">Que reforma y adiciona diversas disposiciones de la Ley General de Turismo, en materia de prevención, atención y actuación frente al acoso sexual en los establecimientos y servicios turísticos.</p>
+<p>Iniciativa from a deputy or group (Morena). Now: sent to committee. Status: “Turnada a la Comisión de Turismo”.</p>
+<p><a href="https://gaceta.diputados.gob.mx/PDF/66/2026/nov/20261109-II-1-1.pdf#page=131">Source</a></p>
+<ul>
+<li><strong>New item</strong> · 66/8299 · 9 Nov · prostitution and trafficking · tier 2</li>
+</ul>
+<p class="key">Que reforma la fracción X del artículo 30 de la Ley General de Educación, en materia de abuso sexual infantil.</p>
+<p>Iniciativa from a deputy or group (Morena). Now: sent to committee. Status: “Turnada a la Comisión de Educación”.</p>
+<p><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261109-II-1.html#Iniciativa25">Source</a></p>
+<ul>
+<li><strong>New item</strong> · 66/8312 · 9 Nov · sex-based rights · tier 2</li>
+</ul>
+<p class="key">Que adiciona el artículo 6o. de la Ley General de Salud, en materia de prevención, atención integral y recuperación de la salud mental de las personas víctimas de violencia de género, mediante el fortalecimiento de los servicios de atención psicológica y la promoción del bienestar emocional.</p>
+<p>Iniciativa from a deputy or group (PRI). Now: sent to committee. Status: “Turnada a la Comisión de Salud”.</p>
+<p><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261109-II-5.html#Iniciativa2">Source</a></p>
+<ul>
+<li><strong>New item</strong> · 66/p/20261109-II-5-1.pdf#page=2 · 9 Nov · sex-based rights · tier 2</li>
+</ul>
+<p class="key">Que reforma y adiciona diversas disposiciones de la Ley Federal del Trabajo, en materia de prevención, sanción y erradicación del acoso, hostigamiento y violencia de género en el sector privado.</p>
+<p>Iniciativa from a deputy or group (PRI). Provisional Gaceta entry; it takes its real number within weeks.</p>
+<p><a href="https://gaceta.diputados.gob.mx/PDF/66/2026/nov/20261109-II-5-1.pdf#page=2">Source</a></p>
+<h3>Stage moves</h3>
+<ul>
+<li><strong>Stage move</strong> · 66/2444 · 13 Nov · marriage and family · tier 2</li>
+</ul>
+<p class="key">Que adiciona los artículos 2o.-A de la Ley del Impuesto al Valor Agregado y 151 de la Ley del Impuesto sobre la Renta, en materia de lactancia materna exclusiva.</p>
+<p>Iniciativa from a deputy or group. New stage: published in the Diario Oficial (law). Committee: Comisión de Hacienda y Crédito Público. Status: “Publicado en el Diario Oficial de la Federación el viernes 13 de noviembre de 2026”.</p>
+<p>1 more with the same title: 66/2658.</p>
+<p><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2025/sep/20250910-II-2.html#Iniciativa3">Source</a></p>
 <h3>Questions</h3>
 <ul>
-<li><strong>Question</strong> · 66/prop/20261103-III-3#4 · 3 Nov · sex-based rights · tier 2</li>
+<li><strong>Question</strong> · 66/prop/20261118-III-3#4 · 18 Nov · parental rights and education · tier 2</li>
 </ul>
-<p class="key">Con punto de acuerdo, por el que se exhorta a los Congresos y a las Fiscalías Generales de Justicia de las entidades federativas a fortalecer el marco jurídico y las acciones institucionales para sancionar el maltrato animal, así como a los tres órdenes de gobierno a implementar campañas permanentes de concientización ciudadana, a cargo de la diputada María Graciela Gaitán Díaz, del Grupo Parlame…</p>
+<p class="key">Con punto de acuerdo, para exhortar a diversas dependencias a fortalecer las políticas públicas de educación inclusiva, capacitación docente y atención integral para niñas, niños y adolescentes con discapacidad, a cargo de la diputada María Graciela Gaitán Díaz, del Grupo Parlamentario del PVEM</p>
 <p>Proposición con punto de acuerdo from María Graciela Gaitán Díaz (PVEM).</p>
-<p><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261103-III-3.html#Proposicion4">Source</a></p>
+<p><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261118-III-3.html#Proposicion4">Source</a></p>
+<ul>
+<li><strong>Question</strong> · 66/prop/20261118-III-6#1 · 18 Nov · sex-based rights · tier 2</li>
+</ul>
+<p class="key">Con punto de acuerdo, para exhortar a la FGE Morelos a mantener activa y dar continuidad a la investigación relacionada con la denuncia presentada por Nidia Fabiola Blanco en contra del diputado federal Cuauhtémoc Blanco Bravo, a garantizar las medidas de protección en favor de la denunciante y a fortalecer la investigación de los delitos de violencia contra las mujeres, así como a la persona tit…</p>
+<p>Proposición con punto de acuerdo from diversas diputadas del Grupo Parlamentario de Movimiento Ciudadano.</p>
+<p><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261118-III-6.html#Proposicion1">Source</a></p>
+<ul>
+<li><strong>Question</strong> · 66/prop/20261118-III-6#2 · 18 Nov · free speech and civil liberties · tier 2</li>
+</ul>
+<p class="key">Con punto de acuerdo, para exhortar a diversas autoridades a garantizar la protección de los derechos políticos de Grecia Quiroz García, presidenta municipal de Uruapan, Michoacán, frente a actos de violencia política contra las mujeres en razón de género, así como a fortalecer los mecanismos de prevención, atención y protección de las mujeres que ejercen cargos públicos, suscrita por diversas di…</p>
+<p>Proposición con punto de acuerdo from diversas diputadas del Grupo Parlamentario de Movimiento Ciudadano.</p>
+<p><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261118-III-6.html#Proposicion2">Source</a></p>
+<h3>Said in the chamber</h3>
+<ul>
+<li><strong>Debate</strong> · debate-829e13c97303 · 19 Nov · abortion, assisted dying, sex-based rights, religious freedom · tier 1</li>
+</ul>
+<p class="key">Protesta como diputado del ciudadano Raúl Eduardo Bonifaz Moedano</p>
+<p>4 speeches on our ground (Cámara de Diputados), each matched in its own words: Fernando Mendoza Arce, Laura Hernández García, Rocío Adriana Abreu Artiñano.</p>
+<p>_Judge 2/3: Chamber speeches argue advance-directive rules should advance without waiting for the unresolved euthanasia debate. Assisted dying is live in Mexico: track the bills and prepare a response to any push._</p>
+<p>Fernando Mendoza Arce (Morena): Mendoza Arce argued that dignified death should be regulated as its own issue, without waiting for the euthanasia debate to be resolved, with clear rules and safeguards against abandonment (“...regularla como un tema propio, sin esperar a que se resuelva el debate sobre la eutanasia. El punto de partida ya ex…”)</p>
+<p>Laura Hernández García (MC): Hernández García argued that rights are not guaranteed by being written down, and called for constitutional protection against discrimination on grounds of sexual orientation (“Con las poblaciones de la diversidad sexual permanece en la deuda de justicia para todos los asesinatos de violencia po…”)</p>
+<p>Rocío Adriana Abreu Artiñano (Morena): Abreu Artiñano argued that Mexico should revise its law on vicarious violence against women, citing a case in Seville, Spain, in which a convicted person changed legal gender (“...hubo un caso en Sevilla, España, donde una persona que había sido condenada a 15 meses de prisión por violencia cont…”)</p>
+<p>Rocío Adriana Abreu Artiñano (Morena): Abreu Artiñano argued that Mexico has complaints of people accused of vicarious violence changing their legal gender, and that Spanish law says this does not alter prior responsibility (“...disposición en su legislación que establece expresamente que el reconocimiento de identidad de género no modifica la…”)</p>
+<p><a href="https://cronica.diputados.gob.mx/Ve19nov2026.html">Source</a></p>
+<ul>
+<li><strong>Debate</strong> · debate-1fe22719119a · 10 Nov · sex-based rights, free speech and civil liberties · tier 1</li>
+</ul>
+<p class="key">Del Grupo Parlamentario del PT</p>
+<p>3 speeches on our ground (Cámara de Diputados), each matched in its own words: Nora Yessica Merino Escamilla, José Luis Sánchez González, Maribel Martínez Ruiz.</p>
+<p>_Judge 2/3: PT speeches defend a first federal budget annex on sexual and gender diversity; a new public funding line for sex-based rights policy, so Mexico's edition should track its contents._</p>
+<p>Nora Yessica Merino Escamilla (PT): “...de dos anexos importantísimos e históricos en este proyecto, el anexo 33, de la Diversidad sexual y de género, es la primera vez que el Presupuesto federal incorpora un anexo transversal dedicado específicamente a identificar las acciones y...”</p>
+<p>José Luis Sánchez González (PT): “...ahora despotricar con sus obscenas peroratas, retórica de odio, con su violencia, injurias e histeria del mal, yo les digo: mentirosos, hipócritas, farsantes. Eran ustedes los del avión presidencial de súper lujo propio de un sultán o jeque árabe....”</p>
+<p>Maribel Martínez Ruiz (PT): “Anoche, cuando injuriaban a nuestro líder y dirigente, no sé si pensaron que nos ofendían, la realidad es otra, nosotros tenemos al líder de izquierda vivo más importante de nuestro país, y es porque ha dedicado su vida a promover la educación.”</p>
+<p><a href="https://cronica.diputados.gob.mx/Ve10nov2026.html">Source</a></p>
+<ul>
+<li><strong>Debate</strong> · debate-5829d3c97a4f · 10 Nov · organ donation · tier 1</li>
+</ul>
+<p class="key">Del Grupo Parlamentario del PRI</p>
+<p>1 speech on our ground (Cámara de Diputados), each matched in its own words: Israel Betanzos Cortes.</p>
+<p>Israel Betanzos Cortes (PRI): “...tema de salud en el que proponemos crear un programa nacional para el fomento de donación y trasplante de órganos con 800 millones de pesos. Esta... señala en este 2026 al menos 19 mil personas estaban en la lista de espera para recibir el...”</p>
+<p><a href="https://cronica.diputados.gob.mx/Ve10nov2026.html">Source</a></p>
+<ul>
+<li><strong>Debate</strong> · debate-fcd24ffca348 · 10 Nov · sex-based rights · tier 1</li>
+</ul>
+<p class="key">Del Grupo Parlamentario del PMC</p>
+<p>1 speech on our ground (Cámara de Diputados), each matched in its own words: Laura Hernández García.</p>
+<p>Laura Hernández García (MC): “Si bien reconozco la incorporación por primera vez del Anexo 33 transversal de diversidad sexual y género, que identifica más de 43 mil millones de pesos en intervenciones vinculadas con los derechos de las personas LGBT y que estas intervenciones son...”</p>
+<p><a href="https://cronica.diputados.gob.mx/Ve10nov2026.html">Source</a></p>
+<ul>
+<li><strong>Debate</strong> · debate-8f3eb2706102 · 9 Nov · assisted dying, organ donation · tier 1</li>
+</ul>
+<p class="key">Tercera ronda de intervenciones</p>
+<p>1 speech on our ground (Cámara de Diputados), each matched in its own words: Verónica Martínez García.</p>
+<p>Verónica Martínez García (PRI): “...garantizados?, ¿qué les vamos a decir a los pacientes que están en espera de un trasplante? A las y los niños con autismo u otras condiciones de neurodivergencia, que no cuentan con atención especializada ni políticas públicas suficientes para su...”</p>
+<p><a href="https://cronica.diputados.gob.mx/Ve09nov2026.html">Source</a></p>
+<ul>
+<li><strong>Debate</strong> · debate-2a227dde9d36 · 10 Nov · organ donation · tier 1</li>
+</ul>
+<p class="key">Del Grupo Parlamentario del PAN</p>
+<p>1 speech on our ground (Cámara de Diputados), each matched in its own words: Verónica Pérez Herrera.</p>
+<p>_Judge 1/3: A PAN speech listing budget lines for the national transplant centre; funding detail only, so background for Mexico unless an opt-out or deemed consent proposal follows._</p>
+<p>Verónica Pérez Herrera (PAN): “...social y atención a la salud en el Seguro Social, para el Centro Nacional de Trasplantes, el Centro Nacional de Transfusión Sanguínea, el Instituto Nacional de Cancerología, los servicios estatales de salud y el Centro Nacional de Prevención y...”</p>
+<p><a href="https://cronica.diputados.gob.mx/Ve10nov2026.html">Source</a></p>
 <h3>State congresses</h3>
-<p><strong>8 item(s) on our ground</strong> in 5 state congress(es): 7 new items, 1 law.</p>
+<p><strong>22 item(s) on our ground</strong> in 10 state congress(es): 12 new items, 2 stage moves, 8 laws.</p>
 <ul>
-<li><strong>New item</strong> · cdmx/8424 · 4 Nov · parental rights and education, free speech and civil liberties · tier 1</li>
+<li><strong>Stage move</strong> · tamps/66/1862 · 21 Nov · abortion, parental rights and education, prostitution and trafficking · tier 1</li>
 </ul>
-<p class="key">INICIATIVA ANTE EL CONGRESO DE LA UNIÓN, CON PROYECTO DE DECRETO POR LA QUE SE REFORMA LA LEY GENERAL DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES, EN MATERIA DE PREVENCIÓN Y PROTECCIÓN INTEGRAL FRENTE A LOS RIESGOS DE LA PUBLICIDAD DE APUESTAS, LOS ENTORNOS DIGITALES Y LOS CONTENIDOS INAPROPIADOS PARA SU EDAD,</p>
-<p>Ciudad de México state congress (III Legislature). Iniciativa from DIANA SÁNCHEZ BARRIOS (ASOCIACIÓN PARLAMENTARIA MUJERES POR EL COMERCIO FEMINISTA E INCLUYENTE). Committee: ATENCIÓN AL DESARROLLO DE LA NIÑEZ.</p>
-<p><a href="https://ciudadana.congresocdmx.gob.mx/Iniciativa/iniciativa/8424">Source</a></p>
+<p class="key">De Punto de Acuerdo por el cual la Legislatura 66 Constitucional del Congreso del Estado Libre y Soberano de Tamaulipas solicita respetuosamente a las Secretarías de Salud, de Educación y SIPINNA estatal; al Sistema DIF Tamaulipas, por conducto de su Procuraduría de Protección de Niñas, Niños, Adolescentes y Familia; a la Fiscalía General de Justicia del Estado; al Instituto de las Mujeres en Tam…</p>
+<p>Tamaulipas state congress (66 Legislature). Punto de acuerdo from Diputada Eva Araceli Reyes González(MORENA) Adherentes a la Iniciativa. Committee: Niñez, Adolescencia y Juventud; Gobernación. Status: “Resuelto”.</p>
+<p><a href="https://congresotamaulipas.gob.mx/Parlamentario/Archivos/Iniciativas/LEG66_INICIATIVA_1862_20-10-2026.pdf">Source</a></p>
 <ul>
-<li><strong>New item</strong> · cdmx/8465 · 5 Nov · sex-based rights · tier 2</li>
+<li><strong>New item</strong> · cdmx/8516 · 19 Nov · assisted dying · tier 1</li>
 </ul>
-<p class="key">PROYECTO DE DECRETO POR EL QUE SE REFORMAN, DEROGAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES DE LA CIUDAD DE MÉXICO, EN MATERIA DE ARMONIZACIÓN CON LA LEY DEL SISTEMA DE CUIDADOS DE LA CIUDAD DE MÉXICO</p>
-<p>Ciudad de México state congress (III Legislature). Iniciativa from ROYFID TORRES GONZÁLEZ (MOVIMIENTO CIUDADANO) (MC). Committee: IGUALDAD DE GÉNERO.</p>
-<p><a href="https://ciudadana.congresocdmx.gob.mx/Iniciativa/iniciativa/8465">Source</a></p>
+<p class="key">PROYECTO DE DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE SALUD DE LA CIUDAD DE MÉXICO, LA LEY DEL SISTEMA DE CUIDADOS DE LA CIUDAD DE MÉXICO Y EL CÓDIGO PENAL PARA EL DISTRITO FEDERAL, EN MATERIA DE CUIDADOS AL FINAL DE LA VIDA Y MUERTE DIGNA</p>
+<p>Ciudad de México state congress (III Legislature). Iniciativa from NORA DEL CARMEN BARBARA ARIAS CONTRERAS (PARTIDO DE LA REVOLUCIÓN DEMOCRÁTICA). Committee: SALUD.</p>
+<p><a href="https://ciudadana.congresocdmx.gob.mx/Iniciativa/iniciativa/8516">Source</a></p>
 <ul>
-<li><strong>New item</strong> · cdmx/8451 · 4 Nov · free speech and civil liberties · tier 2</li>
+<li><strong>New item</strong> · qroo/XVIII/INI-XVIII-20261111-143115 · 18 Nov · parental rights and education, free speech and civil liberties · tier 1</li>
 </ul>
-<p class="key">PROYECTO DE DECRETO POR EL QUE SE REFORMA LA FRACCIÓN V DEL PÁRRAFO DECIMOCUARTO DEL ARTÍCULO 4 DE LA LEY PROCESAL ELECTORAL DE LA CIUDAD DE MÉXICO, EN MATERIA DE INVESTIGACIÓN Y SUSTANCIACIÓN DE OFICIO DE PROCEDIMIENTOS SANCIONADORES POR HECHOS RELACIONADOS CON VIOLENCIA POLÍTICA CONTRA LAS MUJERES EN RAZÓN DE GÉNERO</p>
-<p>Ciudad de México state congress (III Legislature). Iniciativa from MARTHA SOLEDAD ÁVILA VENTURA (MOVIMIENTO DE REGENERACIÓN NACIONAL) (MORENA). Committee: ASUNTOS POLÍTICO-ELECTORALES.</p>
-<p><a href="https://ciudadana.congresocdmx.gob.mx/Iniciativa/iniciativa/8451">Source</a></p>
+<p class="key">Iniciativa de Decreto por el que se reforman y adicionan diversas disposiciones a la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Quintana Roo, en materia de Protección Integral en los Entornos Digitales; presentada por la Diputada Paola Elizabeth Moreno Córdova, Presidenta de la Comisión de Justicia de la XVIII Legislatura.</p>
+<p>Quintana Roo state congress (XVIII Legislature). Iniciativa from Dip. Paola Elizabeth Moreno Córdova (XVIII). Committee: Comisión de Desarrollo Familiar y Grupos en Situación de Vulnerabilidad de la XVIII Legislatura. Status: “Turnada”.</p>
+<p><a href="https://documentos.congresoqroo.gob.mx/iniciativas/INI-XVIII-20261111-143115.pdf">Source</a></p>
 <ul>
-<li><strong>New item</strong> · mex/LXII/1533 · 4 Nov · sex-based rights · tier 2</li>
+<li><strong>Law</strong> · dgo/po/decreto/520 · 15 Nov · organ donation · tier 1</li>
 </ul>
-<p class="key">Iniciativa con Proyecto de Decreto por el que se reforman y adicionan diversas disposiciones a la Ley de Cultura Física y Deporte del Estado de México y a la Ley de Igualdad de Trato y Oportunidades entre Mujeres y Hombres del Estado de México.</p>
-<p>Estado de México state congress (LXII Legislature). Iniciativa from Grupo Parlamentario del PRD. Committee: La Juventud y el Deporte; Para la Igualdad de Género. Status: “En estudio”.</p>
-<p><a href="https://legislacion.congresoedomex.gob.mx/storage/documentos/asuntos/iniciativas/643-INIC-DEPORTE-PRD.pdf">Source</a></p>
+<p class="key">DECRETO 520 QUE CONTIENE REFORMAS Y ADICIONES A DIVERSAS DISPOSICIONES DE LA LEY DE SALUD DEL ESTADO DE DURANGO, EN MATERIA DE DONACIÓN DE ÓRGANOS, TEJIDOS Y CÉLULAS.</p>
+<p>Durango state congress (LXX Legislature) (from the official gazette). Adopted and published in the state's Periódico Oficial; the congress's own site is not read (docs/mexico-regions-scope.md). Status: “Publicado en el Periódico Oficial”.</p>
+<p><a href="https://periodicooficial.durango.gob.mx/periodicos/973a83d3-a8e6-4465-9d30-753967335b75">Source</a></p>
 <ul>
-<li><strong>New item</strong> · qroo/XVIII/1476 · 4 Nov · sex-based rights · tier 2</li>
+<li><strong>New item</strong> · cdmx/8492 · 10 Nov · assisted dying · tier 1</li>
 </ul>
-<p class="key">Iniciativa con Proyecto de Decreto, por el que se reforman y adicionan diversas disposiciones a la Ley de Acceso de las Mujeres a una Vida Libre de Violencia del Estado de Quintana Roo; presentada por la Diputada María Jimena Pamela Lasa Aguilar, Presidenta de la Comisión para la Igualdad Sustantiva de Género de la XVIII Legislatura del Estado.</p>
-<p>Quintana Roo state congress (XVIII Legislature). Iniciativa from Dip. María Jimena Pamela Lasa Aguilar (XVIII). Committee: Comisión para la Igualdad Sustantiva de Género de la XVIII Legislatura. Status: “Turnada”.</p>
-<p><a href="https://storage.googleapis.com/sigca/files/2026/3/1476_Iniciativa_484_Ley_de_Acceso_de_las_Mujeres_a_una_vida_libre_de_violencia-Dip._Pamela_Lasa_Aguilar_0001.pdf">Source</a></p>
+<p class="key">PROYECTO DE DECRETO POR EL QUE SE EXPIDE LA LEY DE MUERTE DIGNA DE LA CIUDAD DE MÉXICO</p>
+<p>Ciudad de México state congress (III Legislature). Iniciativa from JANNETE ELIZABETH GUERRERO MAYA (PARTIDO DEL TRABAJO) (PT). Committee: SALUD.</p>
+<p><a href="https://ciudadana.congresocdmx.gob.mx/Iniciativa/iniciativa/8492">Source</a></p>
 <ul>
-<li><strong>Law</strong> · gto/po/scjn/ca13d8970d6c · 3 Nov · sex-based rights · tier 2</li>
+<li><strong>New item</strong> · cdmx/8494 · 10 Nov · assisted dying · tier 1</li>
 </ul>
-<p class="key">DECRETO (LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA PARA EL ESTADO DE GUANAJUATO). ARTICULO SEGUNDO. SE REFORMAN LOS ARTICULOS 16, FRACCIONES XIV, XXIII Y XXIV; 18, PARRAFO PRIMERO, FRACCION II, Y SU EPIGRAFE; 23, PARRAFO PRIMERO Y FRACCIONES II, VI, IX Y X; 29, FRACCION III; 42, PARRAFO PRIMERO; 44, FRACCION I; 44 BIS, FRACCION III; 44 TER, PARRAFOS PRIMERO, SEGUNDO Y CUARTO; 50…</p>
-<p>Guanajuato state congress (from the official gazette). Adopted and published in the state's Periódico Oficial; the congress's own site is not read (docs/mexico-regions-scope.md). Status: “Publicado en el Periódico Oficial”.</p>
-<p><a href="https://legislacion.scjn.gob.mx/buscador/paginas/wfOrdenamientoDetalle.aspx?q=53E5PvVpljaUSQiybXXEcNPpR73elkKWZtoKmn/sO6cVgGwCjAOhXYdm0Iy5gdvumaUBXfQzw9FsWwaNUoo+2A==">Source</a></p>
+<p class="key">PROYECTO DE DECRETO ANTE EL SENADO DE LA REPÚBLICA DEL H. CONGRESO DE LA UNIÓN, POR EL QUE SE DEROGA EL ARTÍCULO 166 BIS 21 Y SE ADICIONA UN TÍTULO OCTAVO TER, DENOMINADO “DE LA ASISTENCIA MÉDICA PARA UNA MUERTE DIGNA”, INTEGRADO POR LOS ARTÍCULOS 166 TER, 166 TER 1, 166 TER 2, 166 TER 3 Y 166 TER 4 DE LA LEY GENERAL DE SALUD, EN MATERIA DE MUERTE DIGNA</p>
+<p>Ciudad de México state congress (III Legislature). Iniciativa from JANNETE ELIZABETH GUERRERO MAYA (PARTIDO DEL TRABAJO) (PT). Committee: SALUD.</p>
+<p><a href="https://ciudadana.congresocdmx.gob.mx/Iniciativa/iniciativa/8494">Source</a></p>
 <ul>
-<li><strong>New item</strong> · mex/LXII/1518 · 29 Oct · sex-based rights · tier 2</li>
+<li><strong>Stage move</strong> · tamps/66/1830 · 21 Nov · free speech and civil liberties · tier 2</li>
 </ul>
-<p class="key">Iniciativa con Proyecto de Decreto por el que se adiciona un párrafo a la fracción II y un párrafo a la fracción III del artículo 81 de la Ley Orgánica del Poder Legislativo y un párrafo a la fracción IV y a la fracción VIII del artículo 78 del Reglamento del Poder Legislativo, ambos del Estado Libre y Soberano de México.</p>
-<p>Estado de México state congress (LXII Legislature). Iniciativa from Dip. Ana Yurixi Leyva Piñón, integrante del Grupo Parlamentario del PT. Committee: Gobernación y Puntos Constitucionales; Para la Igualdad de Género. Status: “En estudio”.</p>
-<p><a href="https://legislacion.congresoedomex.gob.mx/storage/documentos/asuntos/iniciativas/632-INIC-LyRPLEG-YURIXI-PT.pdf">Source</a></p>
+<p class="key">De Punto de Acuerdo mediante el cual La Legislatura 66 Constitucional del Congreso del Estado Libre y Soberano de Tamaulipas, en ejercicio de la facultad prevista en los artículos 71, fracción III, de la Constitución Política de los Estados Unidos Mexicanos y 58, fracción XV, de la Constitución Política del Estado de Tamaulipas, acuerda presentar ante el Congreso de la Unión la Iniciativa con Pro…</p>
+<p>Tamaulipas state congress (66 Legislature). Punto de acuerdo from Diputado Francisco Adrián Cruz Martínez(MORENA). Committee: Estudios Legislativos Segunda; Niñez, Adolescencia y Juventud. Status: “Dictaminado”.</p>
+<p><a href="https://congresotamaulipas.gob.mx/Parlamentario/Archivos/Iniciativas/LEG66_INICIATIVA_1830_16-10-2026.pdf">Source</a></p>
 <ul>
-<li><strong>New item</strong> · tab/LXV/631 · 29 Oct · sex-based rights · tier 2</li>
+<li><strong>Law</strong> · slp/po/20263 · 20 Nov · sex-based rights · tier 2</li>
 </ul>
-<p class="key">Iniciativa con proyecto de Decreto por el que se propone reformar y adicionar diversas disposiciones de la Ley Estatal de Acceso de las Mujeres a una Vida Libre de Violencia, de la Ley para la Prevención y Tratamiento de la Violencia Intrafamiliar para el Estado de Tabasco y de la Ley para la Protección y Cuidados de los Animales en el Estado de Tabasco</p>
-<p>Tabasco state congress (LXV Legislature). Iniciativa from Alejandra Navez Plancarte. Committee: Derechos Humanos, Igualdad de Género y Asuntos de la Frontera Sur.</p>
-<p><a href="https://congresotabasco.gob.mx/wp-content/uploads/2026/11/631.-Iniciativa-reforma-Ley-de-Violenica-intra.pdf">Source</a></p>
-<p>_Read cleanly (29 of 32, last 7 November 2026): Aguascalientes, Baja California, Baja California Sur (from the official gazette), Ciudad de México, Chihuahua, Chiapas, Coahuila (from the official gazette), Colima (from the official gazette), Durango (from the official gazette), Guerrero (from the official gazette), Guanajuato (from the official gazette), Hidalgo (from the official gazette), Jalisco (from the official gazette), Estado de México, Michoacán (from the official gazette), Morelos (from the official gazette), Nayarit, Nuevo León (from the official gazette), Oaxaca, Puebla (from the official gazette), Quintana Roo, San Luis Potosí (from the official gazette), Sonora (from the official gazette), Tabasco, Tamaulipas, Tlaxcala (from the official gazette), Veracruz (from the official gazette), Yucatán, Zacatecas (from the official gazette). Not read (Campeche (from the official gazette), Querétaro (from the official gazette), Sinaloa): see docs/mexico-regions-scope.md._</p>
+<p class="key">DECRETO 0653.- Que reforma los artículos 7 y 33, y adiciona a los artículos 7 y 8 de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia del Estado de San Luis Potosí.</p>
+<p>San Luis Potosí state congress (LXIV Legislature) (from the official gazette). Adopted and published in the state's Periódico Oficial; the congress's own site is not read (docs/mexico-regions-scope.md). Status: “Publicado en el Periódico Oficial”.</p>
+<p><a href="https://periodicooficial.slp.gob.mx/menu/consulta/periodico">Source</a></p>
+<ul>
+<li><strong>New item</strong> · ags/IN_LXVI_1301 · 19 Nov · sex-based rights · tier 2</li>
+</ul>
+<p class="key">Iniciativa con Proyecto de Decreto por el que se reforman y adicionan diversas disposiciones de la Ley de Acceso de las Mujeres a una Vida Libre de Violencias para el Estado de Aguascalientes, presentada por la Diputada Miriam Yaszú Muñoz Márquez y el Diputade Rodrigo Iván González Mireles, integrantes del Grupo Parlamentario de MORENA.</p>
+<p>Aguascalientes state congress (LXVI Legislature). Iniciativa from Diputada Miriam Yaszú Muñoz Márquez y el Diputade Rodrigo Iván González Mireles, integrantes del Grupo Parlamentario de…. Committee: COMISIÓN DE IGUALDAD SUSTANTIVA Y EQUIDAD DE GÉNERO. Status: “PENDIENTE”.</p>
+<p><a href="https://congresoags.gob.mx/LegislativeAgenda/Download?id=16491">Source</a></p>
+<ul>
+<li><strong>New item</strong> · cdmx/8520 · 19 Nov · sex-based rights · tier 2</li>
+</ul>
+<p class="key">PROYECTO DE DECRETO POR EL QUE SE REFORMAN LAS FRACCIONES XI BIS Y XII Y SE ADICIONA UNA FRACCIÓN XIII AL ARTÍCULO 19 DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO</p>
+<p>Ciudad de México state congress (III Legislature). Iniciativa from ILIANA IVON SÁNCHEZ CHÁVEZ (MOVIMIENTO DE REGENERACIÓN NACIONAL) (MORENA). Committee: IGUALDAD DE GÉNERO.</p>
+<p><a href="https://ciudadana.congresocdmx.gob.mx/Iniciativa/iniciativa/8520">Source</a></p>
+<ul>
+<li><strong>New item</strong> · cdmx/8533 · 19 Nov · abortion · tier 2</li>
+</ul>
+<p class="key">PROYECTO DE DECRETO POR LA QUE SE ADICIONA UNA FRACCIÓN XII AL ARTÍCULO 64 DE LA LEY DE SALUD DE LA CIUDAD DE MÉXICO, EN MATERIA DE ATENCIÓN INTEGRAL, HUMANIZADA Y CON PERSPECTIVA DE GÉNERO ANTE LA PÉRDIDA GESTACIONAL, PERINATAL O NEONATAL</p>
+<p>Ciudad de México state congress (III Legislature). Iniciativa from CLAUDIA SUSANA PÉREZ ROMERO (PARTIDO ACCIÓN NACIONAL) (PAN). Committee: SALUD.</p>
+<p><a href="https://ciudadana.congresocdmx.gob.mx/Iniciativa/iniciativa/8533">Source</a></p>
+<ul>
+<li><strong>New item</strong> · chih/LXVIII/1900 · 19 Nov · sex-based rights · tier 2</li>
+</ul>
+<p class="key">Iniciativa con carácter de decreto, a efecto de reformar y adicionar diversas disposiciones de la Ley del Centro de Conciliación Laboral del Estado de Chihuahua, a fin de fortalecer la igualdad sustantiva y la paridad de género en el organismo, así como actualizar los requisitos para ocupar su Dirección General.</p>
+<p>Chihuahua state congress (LXVIII Legislature). Iniciativa from Dip. Arturo Zubía Fernández (PAN), Dip. Carla Yamileth Rivas Martínez (PAN), Dip. Carlos Alfredo Olson San Vicente (PAN… Status: “Pendiente”.</p>
+<p><a href="https://www.congresochihuahua2.gob.mx/biblioteca/iniciativas/archivosIniciativas/25936.pdf">Source</a></p>
+<ul>
+<li><strong>Law</strong> · dgo/po/decreto/486 · 19 Nov · free speech and civil liberties · tier 2</li>
+</ul>
+<p class="key">DECRETO 486 QUE CONTIENE LA CUENTA PÚBLICA DEL ÓRGANO CONSTITUCIONAL AUTÓNOMO DENOMINADO, INSTITUTO DE ACCESO A LA INFORMACIÓN PÚBLICA Y DE PROTECCIÓN DE DATOS PERSONALES, CORRESPONDIENTE AL EJERCICIO FISCAL 2025.</p>
+<p>Durango state congress (LXX Legislature) (from the official gazette). Adopted and published in the state's Periódico Oficial; the congress's own site is not read (docs/mexico-regions-scope.md). Status: “Publicado en el Periódico Oficial”.</p>
+<p><a href="https://periodicooficial.durango.gob.mx/periodicos/f11f8313-07e0-4e77-9a0f-568850e702ac">Source</a></p>
+<ul>
+<li><strong>Law</strong> · dgo/po/decreto/525 · 19 Nov · marriage and family · tier 2</li>
+</ul>
+<p class="key">DECRETO 525 QUE CONTIENE REFORMA A LA LEY DE ADOPCIONES DEL ESTADO DE DURANGO, EN MATERIA DE ACTUALIZACIÓN NORMATIVA.</p>
+<p>Durango state congress (LXX Legislature) (from the official gazette). Adopted and published in the state's Periódico Oficial; the congress's own site is not read (docs/mexico-regions-scope.md). Status: “Publicado en el Periódico Oficial”.</p>
+<p><a href="https://periodicooficial.durango.gob.mx/periodicos/aef990dc-8320-4d3a-8cd5-d6548fc97841">Source</a></p>
+<ul>
+<li><strong>Law</strong> · dgo/po/decreto/528 · 19 Nov · marriage and family · tier 2</li>
+</ul>
+<p class="key">DECRETO 528 QUE CONTIENE REFORMAS Y ADICIONES A LA LEY DE LAS MUJERES PARA UNA VIDA SIN VIOLENCIA, EN MATERIA DE VIOLENCIA VICARIA.</p>
+<p>Durango state congress (LXX Legislature) (from the official gazette). Adopted and published in the state's Periódico Oficial; the congress's own site is not read (docs/mexico-regions-scope.md). Status: “Publicado en el Periódico Oficial”.</p>
+<p><a href="https://periodicooficial.durango.gob.mx/periodicos/aef990dc-8320-4d3a-8cd5-d6548fc97841">Source</a></p>
+<ul>
+<li><strong>Law</strong> · slp/po/20257 · 19 Nov · sex-based rights · tier 2</li>
+</ul>
+<p class="key">DECRETO 0648.- Que reforma los artículos 1, 2 y 13; y realiza adiciones al artículo 2 de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia del Estado de San Luis Potosí.</p>
+<p>San Luis Potosí state congress (LXIV Legislature) (from the official gazette). Adopted and published in the state's Periódico Oficial; the congress's own site is not read (docs/mexico-regions-scope.md). Status: “Publicado en el Periódico Oficial”.</p>
+<p><a href="https://periodicooficial.slp.gob.mx/menu/consulta/periodico">Source</a></p>
+<ul>
+<li><strong>Law</strong> · sin/1209 · 16 Nov · sex-based rights · tier 2</li>
+</ul>
+<p class="key">Se expide la Ley Estatal para el Reconocimiento, Protección y Atención de las Personas Pertenecientes a la Comunidad LGBTTTI, de la Diversidad Sexual y de Género de Sinaloa.</p>
+<p>Sinaloa state congress (LXV Legislature). Decree (approved) from Diputadas Juana Minerva Vázquez González, Almendra Ernestina Negrete Sánchez diputada con licencia, y Karla Daniela Ull…. Committee: Comisión de Puntos Constitucionales y Gobernación, Comisión de Igualdad, Género, Diversidad Sexual e Inclusión. Status: “Publicado en el Periódico Oficial (Decreto 544)”.</p>
+<p><a href="https://gaceta.congresosinaloa.gob.mx:3001/pdfs/iniciativas/65/Iniciativa_1209.pdf">Source</a></p>
+<ul>
+<li><strong>Law</strong> · hgo/po/scjn/fc3d9248c00c · 12 Nov · sex-based rights · tier 2</li>
+</ul>
+<p class="key">DECRETO (LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA PARA EL ESTADO DE HIDALGO). ARTICULO UNICO. SE ADICIONA LA FRACCION IX TER AL ARTICULO 34 DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIAS PARA EL ESTADO DE HIDALGO.</p>
+<p>Hidalgo state congress (from the official gazette). Adopted and published in the state's Periódico Oficial; the congress's own site is not read (docs/mexico-regions-scope.md). Status: “Publicado en el Periódico Oficial”.</p>
+<p><a href="https://legislacion.scjn.gob.mx/buscador/paginas/wfOrdenamientoDetalle.aspx?q=cEqRnUYKt2z7m2+XOXLs+P9icDauIoEtmsLubmKCa4GhRGYAEFfGBZOj8kzVGSsU4XSEGzkXgMJItaeRzjfnOA==">Source</a></p>
+<ul>
+<li><strong>New item</strong> · cdmx/8486 · 10 Nov · sex-based rights · tier 2</li>
+</ul>
+<p class="key">PROYECTO DE DECRETO ANTE EL CONGRESO DE LA UNIÓN POR EL QUE SE REFORMA LA FRACCIÓN VI DEL ARTÍCULO 6 DE LA LEY GENERAL DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIAS</p>
+<p>Ciudad de México state congress (III Legislature). Iniciativa from LEONOR GÓMEZ OTEGUI (MOVIMIENTO DE REGENERACIÓN NACIONAL) (MORENA). Committee: IGUALDAD DE GÉNERO.</p>
+<p><a href="https://ciudadana.congresocdmx.gob.mx/Iniciativa/iniciativa/8486">Source</a></p>
+<ul>
+<li><strong>New item</strong> · cdmx/8493 · 10 Nov · free speech and civil liberties · tier 2</li>
+</ul>
+<p class="key">PROYECTO DE DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE EDUCACIÓN DE LA CIUDAD DE MÉXICO Y DE LA LEY PARA LA PROMOCIÓN DE LA CONVIVENCIA LIBRE DE VIOLENCIA EN EL ENTORNO ESCOLAR DE LA CIUDAD DE MÉXICO, EN MATERIA DE USO DE DISPOSITIVOS ELECTRÓNICOS PERSONALES DURANTE LA JORNADA ESCOLAR Y LA VIOLENCIA DIGITAL VINCULADA CON EL ENTORNO ESCOLAR</p>
+<p>Ciudad de México state congress (III Legislature). Iniciativa from VÍCTOR HUGO ROMO DE VIVAR GUERRA (MOVIMIENTO DE REGENERACIÓN NACIONAL) (MORENA). Committee: EDUCACIÓN, CIENCIA, TECNOLOGIA E INNOVACIÓN.</p>
+<p><a href="https://ciudadana.congresocdmx.gob.mx/Iniciativa/iniciativa/8493">Source</a></p>
+<ul>
+<li>_And 2 more, lower in the order; in the store._</li>
+</ul>
+<p>_Read cleanly (31 of 32, last 21 November 2026): Aguascalientes, Baja California, Baja California Sur (from the official gazette), Campeche (from the official gazette), Ciudad de México, Chihuahua, Chiapas, Coahuila (from the official gazette), Colima (from the official gazette), Durango (from the official gazette), Guerrero (from the official gazette), Guanajuato (from the official gazette), Hidalgo (from the official gazette), Jalisco (from the official gazette), Michoacán (from the official gazette), Morelos (from the official gazette), Nayarit, Nuevo León (from the official gazette), Oaxaca, Puebla (from the official gazette), Querétaro (from the official gazette), Quintana Roo, Sinaloa, San Luis Potosí (from the official gazette), Sonora (from the official gazette), Tabasco, Tamaulipas, Tlaxcala (from the official gazette), Veracruz (from the official gazette), Yucatán, Zacatecas (from the official gazette). Not read (Estado de México): see docs/mexico-regions-scope.md._</p>
 <h3>Watchlist</h3>
 <p>None of the 12 watched item(s) moved in this edition's period.</p>
 <h3>Coverage</h3>
 <ul>
-<li>Countdown: the tables read the latest agenda run (country_agenda), 3 row(s) on our ground or watched to Sun 10 Jan; the collector reads 63 days ahead where the source publishes that far.</li>
-<li>Government publications (gov_docs): nothing on our ground in the window.</li>
-<li>Secondary legislation: Diario Oficial de la Federación acuerdos, reglamentos and NOMs, and draft NOMs out for comment (mirrored from gov docs): read 2026-11-07, 1 in the window, 1 on our ground.</li>
-<li>Big dates are rows the free session judge scored 3 (0 of 3 row(s) read so far); a row it has not read shows on its tier and is never a big date.</li>
+<li>Countdown: the tables read the latest agenda run (country_agenda), 2 row(s) on our ground or watched to Sun 24 Jan; the collector reads 63 days ahead where the source publishes that far.</li>
+<li>Secondary legislation: Diario Oficial de la Federación acuerdos, reglamentos and NOMs, and draft NOMs out for comment (mirrored from gov docs): read 2026-11-21, 2 in the window, 2 on our ground.</li>
+<li>Big dates are rows the free session judge scored 3 (0 of 2 row(s) read so far); a row it has not read shows on its tier and is never a big date.</li>
 <li>Key questions: none on our ground scored 2 or 3 (or tier 1 while unread) in the last three weeks.</li>
-<li>Store last read 7 November 2026.</li>
+<li>Store last read 21 November 2026.</li>
 <li>Collected on a GitHub runner every second week (X9; the Chamber refuses UK addresses): every iniciativa of the LXVI from the Gaceta Parlamentaria with its progress lines, and every SITL recorded vote with each deputy's position.</li>
 <li>Committee deadline extensions ('Prórroga hasta ...') are stored but not shown as stage moves.</li>
 <li>Since 23 October 2026 also the plenary's orden del día and the committees' convocatorias (the week ahead), the proposiciones con punto de acuerdo on our ground, and the seat changes the Gaceta's actas narrate.</li>
 <li>Not collected: the Senate (MX4), the Diario de los Debates, committee dictámenes' texts and the Supreme Court. The state congresses have their own section above (src/mxs_edition.py; which states are read is said there). For San Luis Potosí, Campeche, Durango and Querétaro, whose congress sites are closed to us (a bot check, robots.txt, a geo block, plain HTTP), the section shows the decrees each congress adopted, read from the state's official gazette and marked so.</li>
-<li>Questions: 3 batch(es) read in the window, 46 questions in them, 6 on our ground.</li>
-<li>Week ahead (the Gaceta Parlamentaria's orden del día and committee convocatorias (Cámara de Diputados)): read 7 November 2026, 681 point(s), 57 on our ground or watched; the agenda reaches 10 November 2026. 7 Gaceta issue(s) read from 2026-11-08 back 10 days.</li>
-<li><strong>Left out by the noise filters</strong> (config/edition-noise-mx.yaml, config/edition-mute-mx.yaml; never a watched item): 3 excluded titles.</li>
+<li>Said in the chamber: 6 report(s) read in the window, 499 speeches in them, 12 on our ground (each speech matched in its own words, never the whole sitting).</li>
+<li>Questions: 3 batch(es) read in the window, 31 questions in them, 5 on our ground.</li>
+<li>Week ahead (the Gaceta Parlamentaria's orden del día and committee convocatorias (Cámara de Diputados)): read 21 November 2026, 860 point(s), 71 on our ground or watched; the agenda reaches 7 December 2026. 10 Gaceta issue(s) read from 2026-11-22 back 16 days.</li>
+<li><strong>Left out by the noise filters</strong> (config/edition-noise-mx.yaml, config/edition-mute-mx.yaml; never a watched item): 1 item the judge scored 0.</li>
 <li>Decisions: <a href="https://github.com/thejoycething-code/parl-monitor/blob/main/docs/country-decisions-2026-10-10.md">docs/country-decisions-2026-10-10.md</a>.</li>
 </ul>
 </div></div></div><script>

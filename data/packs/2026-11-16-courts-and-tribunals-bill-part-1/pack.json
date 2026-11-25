@@ -1,0 +1,699 @@
+{
+ "event_start": "2026-11-16T14:35:55+00:00",
+ "title": "Courts and Tribunals Bill",
+ "house": "Lords",
+ "date": "2026-11-16",
+ "ext_id": "3090B137-D8AC-44BD-B767-3DD9735C43FA",
+ "event": "c8deb0ac-e6c8-4105-bfbc-92c97d5705f7",
+ "divisions": [],
+ "location": "Lords Chamber",
+ "manifest": "https://2F0F8Fc-az-westeurope-fsly.cdn.redbee.live/ukparliament/parliamentlive/assets/c8deb0ac-e6c8-4105-bfbc-92c97d5705f7_0D62A9b/materials/8kmTIVrW51_0D62A9b/vod-idx-2.ism/.m3u8",
+ "directions": {
+  "5370": {
+   "stance": 0,
+   "why": "Minister defends appeal permission stage in magistrates' courts; court procedure, no bearing on CitizenGO areas.",
+   "words": 3732,
+   "by": "session"
+  },
+  "4206": {
+   "stance": 0,
+   "why": "Supports retaining appeal rights from magistrates' courts; criminal procedure, no bearing on CitizenGO areas.",
+   "words": 2797,
+   "by": "session"
+  },
+  "5381": {
+   "stance": 0,
+   "why": "Proposes automatic special measures for vulnerable witnesses; court procedure, outside the listed areas.",
+   "words": 2640,
+   "by": "session"
+  },
+  "4241": {
+   "stance": 0,
+   "why": "Argues expert witnesses should be professionally regulated; court procedure, outside the listed areas.",
+   "words": 2225,
+   "by": "session"
+  },
+  "4901": {
+   "stance": 0,
+   "why": "Discusses jury equity principles and advocates' role; legal procedure, no bearing on CitizenGO areas.",
+   "words": 1916,
+   "by": "session"
+  },
+  "349": {
+   "stance": 0,
+   "why": "Backs unrestricted right of appeal to the Crown Court; criminal procedure, outside the listed areas.",
+   "words": 1831,
+   "by": "session"
+  },
+  "4887": {
+   "stance": 0,
+   "why": "Supports removing Clause 6 to protect appeal rights; criminal justice, no bearing on CitizenGO areas.",
+   "words": 1797,
+   "by": "session"
+  },
+  "3870": {
+   "stance": 0,
+   "why": "Seeks safeguards for appeal sifting process; court procedure, no bearing on CitizenGO areas.",
+   "words": 1744,
+   "by": "session"
+  },
+  "5382": {
+   "stance": 0,
+   "why": "Minister responds on magistrates' training and capacity; procedural, outside the listed areas.",
+   "words": 1711,
+   "by": "session"
+  },
+  "2134": {
+   "stance": 0,
+   "why": "Supports victims' right to review amendments; criminal justice, no bearing on CitizenGO areas.",
+   "words": 1318,
+   "by": "session"
+  },
+  "4172": {
+   "stance": 0,
+   "why": "Backs presumption of special measures and opposes jury equity amendment; court procedure only.",
+   "words": 1297,
+   "by": "session"
+  },
+  "4950": {
+   "stance": 0,
+   "why": "Argues appeal changes would undermine faith in justice; criminal procedure, outside the listed areas.",
+   "words": 1164,
+   "by": "session"
+  },
+  "2652": {
+   "stance": 0,
+   "why": "Seeks magistrates' training before commencement; procedural, no bearing on CitizenGO areas.",
+   "words": 1073,
+   "by": "session"
+  },
+  "4705": {
+   "stance": 0,
+   "why": "Asks about Crown Court appeals offices and jury directions; court procedure, outside the listed areas.",
+   "words": 1043,
+   "by": "session"
+  },
+  "4183": {
+   "stance": 0,
+   "why": "Questions regulating expert witnesses; court procedure, no bearing on CitizenGO areas.",
+   "words": 977,
+   "by": "session"
+  },
+  "3804": {
+   "stance": 0,
+   "why": "Supports interests of justice test for appeal permission; criminal procedure, outside the listed areas.",
+   "words": 811,
+   "by": "session"
+  },
+  "4691": {
+   "stance": 0,
+   "why": "Introduces amendments on training before new appeal provisions; procedural, no bearing on CitizenGO areas.",
+   "words": 690,
+   "by": "session"
+  },
+  "4957": {
+   "stance": 0,
+   "why": "Questions restricting magistrates' appeals; criminal justice, no bearing on CitizenGO areas.",
+   "words": 680,
+   "by": "session"
+  },
+  "2490": {
+   "stance": 0,
+   "why": "Supports statutory jury directions on myths and stereotypes; court procedure, outside the listed areas.",
+   "words": 443,
+   "by": "session"
+  },
+  "5416": {
+   "stance": 0,
+   "why": "Seeks domestic abuse training for family court professionals; no direction on marriage or family policy.",
+   "words": 358,
+   "by": "session"
+  },
+  "1583": {
+   "stance": 0,
+   "why": "Supports jury directions to help rape complainants; criminal procedure, outside the listed areas.",
+   "words": 111,
+   "by": "session"
+  },
+  "3575": {
+   "stance": 0,
+   "why": "Defends advocates reminding juries of right to acquit; jury procedure, not free speech or religion.",
+   "words": 90,
+   "by": "session"
+  },
+  "1138": {
+   "stance": 0,
+   "why": "Asks why trauma-informed practice is not statutory here; procedural question, outside the listed areas.",
+   "words": 41,
+   "by": "session"
+  },
+  "337": {
+   "stance": 0,
+   "why": "Brief agreement with other peers; no substantive content on CitizenGO areas.",
+   "words": 25,
+   "by": "session"
+  }
+ },
+ "areas": [
+  6,
+  9
+ ],
+ "speakers": [
+  {
+   "key": "5370",
+   "name": "The Advocate-General for Scotland",
+   "party": "Lab",
+   "seat": "Baroness Smith of Cluny",
+   "spans": [
+    [
+     "2026-11-16T16:30:00+00:00",
+     "2026-11-16T16:31:46.230803+00:00"
+    ],
+    [
+     "2026-11-16T16:32:30.065818+00:00",
+     "2026-11-16T16:33:14.065818+00:00"
+    ],
+    [
+     "2026-11-16T16:33:43.519087+00:00",
+     "2026-11-16T16:41:29.907854+00:00"
+    ],
+    [
+     "2026-11-16T16:42:09.398859+00:00",
+     "2026-11-16T16:44:13.400614+00:00"
+    ],
+    [
+     "2026-11-16T17:35:38+00:00",
+     "2026-11-16T17:43:30+00:00"
+    ],
+    [
+     "2026-11-16T17:45:22+00:00",
+     "2026-11-16T17:47:36+00:00"
+    ],
+    [
+     "2026-11-16T18:30:51+00:00",
+     "2026-11-16T18:33:48+00:00"
+    ]
+   ],
+   "first": "2026-11-16T16:30:00+00:00"
+  },
+  {
+   "key": "4206",
+   "name": "Lord Marks of Henley-on-Thames",
+   "party": "LD",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-16T16:19:13+00:00",
+     "2026-11-16T16:25:31+00:00"
+    ],
+    [
+     "2026-11-16T18:09:06+00:00",
+     "2026-11-16T18:13:10+00:00"
+    ],
+    [
+     "2026-11-16T18:15:15+00:00",
+     "2026-11-16T18:16:25+00:00"
+    ],
+    [
+     "2026-11-16T18:16:33+00:00",
+     "2026-11-16T18:17:07+00:00"
+    ],
+    [
+     "2026-11-16T18:18:01+00:00",
+     "2026-11-16T18:19:13+00:00"
+    ],
+    [
+     "2026-11-16T18:19:44+00:00",
+     "2026-11-16T18:20:03+00:00"
+    ],
+    [
+     "2026-11-16T18:30:00+00:00",
+     "2026-11-16T18:30:26+00:00"
+    ],
+    [
+     "2026-11-16T19:46:37+00:00",
+     "2026-11-16T19:48:12+00:00"
+    ],
+    [
+     "2026-11-16T19:48:25+00:00",
+     "2026-11-16T19:52:16+00:00"
+    ]
+   ],
+   "first": "2026-11-16T16:19:13+00:00"
+  },
+  {
+   "key": "5381",
+   "name": "Baroness Levitt",
+   "party": "Lab",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-16T17:20:49+00:00",
+     "2026-11-16T17:27:17+00:00"
+    ],
+    [
+     "2026-11-16T18:35:10+00:00",
+     "2026-11-16T18:44:05+00:00"
+    ],
+    [
+     "2026-11-16T19:10:39+00:00",
+     "2026-11-16T19:10:48+00:00"
+    ],
+    [
+     "2026-11-16T20:07:26+00:00",
+     "2026-11-16T20:09:52+00:00"
+    ]
+   ],
+   "first": "2026-11-16T17:20:49+00:00"
+  },
+  {
+   "key": "4241",
+   "name": "Baroness Brinton",
+   "party": "LD",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-16T17:01:50+00:00",
+     "2026-11-16T17:07:22+00:00"
+    ],
+    [
+     "2026-11-16T17:47:36+00:00",
+     "2026-11-16T17:50:18+00:00"
+    ],
+    [
+     "2026-11-16T18:45:00+00:00",
+     "2026-11-16T18:51:33+00:00"
+    ],
+    [
+     "2026-11-16T19:10:14+00:00",
+     "2026-11-16T19:10:39+00:00"
+    ]
+   ],
+   "first": "2026-11-16T17:01:50+00:00"
+  },
+  {
+   "key": "4901",
+   "name": "Lord Wolfson of Tredegar",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-16T18:20:11+00:00",
+     "2026-11-16T18:27:43+00:00"
+    ],
+    [
+     "2026-11-16T19:52:16+00:00",
+     "2026-11-16T19:57:42+00:00"
+    ]
+   ],
+   "first": "2026-11-16T18:20:11+00:00"
+  },
+  {
+   "key": "349",
+   "name": "Viscount Hailsham",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-16T16:00:00+00:00",
+     "2026-11-16T16:04:39+00:00"
+    ],
+    [
+     "2026-11-16T17:50:18+00:00",
+     "2026-11-16T17:56:45+00:00"
+    ],
+    [
+     "2026-11-16T18:30:44+00:00",
+     "2026-11-16T18:30:51+00:00"
+    ],
+    [
+     "2026-11-16T18:33:48+00:00",
+     "2026-11-16T18:35:10+00:00"
+    ]
+   ],
+   "first": "2026-11-16T16:00:00+00:00"
+  },
+  {
+   "key": "4887",
+   "name": "Baroness Fox of Buckley",
+   "party": "Non-Afl",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-16T16:04:39+00:00",
+     "2026-11-16T16:09:30+00:00"
+    ],
+    [
+     "2026-11-16T16:33:14.295744+00:00",
+     "2026-11-16T16:33:43.295744+00:00"
+    ],
+    [
+     "2026-11-16T16:48:40+00:00",
+     "2026-11-16T16:50:39+00:00"
+    ],
+    [
+     "2026-11-16T19:06:29+00:00",
+     "2026-11-16T19:10:14+00:00"
+    ],
+    [
+     "2026-11-16T19:10:48+00:00",
+     "2026-11-16T19:11:07+00:00"
+    ],
+    [
+     "2026-11-16T19:45:27+00:00",
+     "2026-11-16T19:46:37+00:00"
+    ]
+   ],
+   "first": "2026-11-16T16:04:39+00:00"
+  },
+  {
+   "key": "3870",
+   "name": "Lord Pannick",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-16T16:17:40+00:00",
+     "2026-11-16T16:19:13+00:00"
+    ],
+    [
+     "2026-11-16T18:03:52+00:00",
+     "2026-11-16T18:07:48+00:00"
+    ],
+    [
+     "2026-11-16T19:30:00+00:00",
+     "2026-11-16T19:36:04+00:00"
+    ],
+    [
+     "2026-11-16T19:45:00+00:00",
+     "2026-11-16T19:45:27+00:00"
+    ]
+   ],
+   "first": "2026-11-16T16:17:40+00:00"
+  },
+  {
+   "key": "5382",
+   "name": "The Parliamentary Under-Secretary of State, Ministry of Justice",
+   "party": "Lab",
+   "seat": "Lord Lemos",
+   "spans": [
+    [
+     "2026-11-16T16:51:27+00:00",
+     "2026-11-16T16:55:37+00:00"
+    ],
+    [
+     "2026-11-16T20:00:00+00:00",
+     "2026-11-16T20:07:26+00:00"
+    ]
+   ],
+   "first": "2026-11-16T16:51:27+00:00"
+  },
+  {
+   "key": "2134",
+   "name": "Lord Russell of Liverpool",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-16T17:15:00+00:00",
+     "2026-11-16T17:20:49+00:00"
+    ],
+    [
+     "2026-11-16T19:11:07+00:00",
+     "2026-11-16T19:13:25+00:00"
+    ],
+    [
+     "2026-11-16T19:41:27+00:00",
+     "2026-11-16T19:42:24+00:00"
+    ]
+   ],
+   "first": "2026-11-16T17:15:00+00:00"
+  },
+  {
+   "key": "4172",
+   "name": "Lord Macdonald of River Glaven",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-16T17:32:27+00:00",
+     "2026-11-16T17:33:12+00:00"
+    ],
+    [
+     "2026-11-16T18:00:00+00:00",
+     "2026-11-16T18:03:52+00:00"
+    ],
+    [
+     "2026-11-16T18:17:07+00:00",
+     "2026-11-16T18:18:01+00:00"
+    ],
+    [
+     "2026-11-16T18:19:13+00:00",
+     "2026-11-16T18:19:44+00:00"
+    ],
+    [
+     "2026-11-16T18:20:03+00:00",
+     "2026-11-16T18:20:11+00:00"
+    ],
+    [
+     "2026-11-16T18:30:26+00:00",
+     "2026-11-16T18:30:36+00:00"
+    ],
+    [
+     "2026-11-16T19:38:29+00:00",
+     "2026-11-16T19:41:27+00:00"
+    ]
+   ],
+   "first": "2026-11-16T17:32:27+00:00"
+  },
+  {
+   "key": "4950",
+   "name": "Lord Murray of Blidworth",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-16T15:38:00+00:00",
+     "2026-11-16T15:44:32+00:00"
+    ],
+    [
+     "2026-11-16T16:31:46.230803+00:00",
+     "2026-11-16T16:32:30.065818+00:00"
+    ],
+    [
+     "2026-11-16T16:44:13.400614+00:00",
+     "2026-11-16T16:45:00+00:00"
+    ]
+   ],
+   "first": "2026-11-16T15:38:00+00:00"
+  },
+  {
+   "key": "2652",
+   "name": "Baroness Hamwee",
+   "party": "LD",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-16T16:45:00+00:00",
+     "2026-11-16T16:48:40+00:00"
+    ],
+    [
+     "2026-11-16T17:00:00+00:00",
+     "2026-11-16T17:01:50+00:00"
+    ],
+    [
+     "2026-11-16T17:30:00+00:00",
+     "2026-11-16T17:30:26+00:00"
+    ],
+    [
+     "2026-11-16T19:36:04+00:00",
+     "2026-11-16T19:37:39+00:00"
+    ]
+   ],
+   "first": "2026-11-16T16:45:00+00:00"
+  },
+  {
+   "key": "4705",
+   "name": "Lord Anderson of Ipswich",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-16T16:41:29.907854+00:00",
+     "2026-11-16T16:42:09.398859+00:00"
+    ],
+    [
+     "2026-11-16T19:00:00+00:00",
+     "2026-11-16T19:06:29+00:00"
+    ]
+   ],
+   "first": "2026-11-16T16:41:29.907854+00:00"
+  },
+  {
+   "key": "4183",
+   "name": "Lord Faulks",
+   "party": "Non-Afl",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-16T17:30:26+00:00",
+     "2026-11-16T17:32:27+00:00"
+    ],
+    [
+     "2026-11-16T18:15:00+00:00",
+     "2026-11-16T18:15:15+00:00"
+    ],
+    [
+     "2026-11-16T19:15:00+00:00",
+     "2026-11-16T19:19:24+00:00"
+    ],
+    [
+     "2026-11-16T19:48:12+00:00",
+     "2026-11-16T19:48:25+00:00"
+    ]
+   ],
+   "first": "2026-11-16T17:30:26+00:00"
+  },
+  {
+   "key": "3804",
+   "name": "Baroness Butler-Sloss",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-16T16:15:00+00:00",
+     "2026-11-16T16:17:40+00:00"
+    ],
+    [
+     "2026-11-16T18:08:30+00:00",
+     "2026-11-16T18:08:53+00:00"
+    ],
+    [
+     "2026-11-16T18:16:25+00:00",
+     "2026-11-16T18:16:33+00:00"
+    ],
+    [
+     "2026-11-16T19:19:24+00:00",
+     "2026-11-16T19:22:00+00:00"
+    ]
+   ],
+   "first": "2026-11-16T16:15:00+00:00"
+  },
+  {
+   "key": "4691",
+   "name": "Lord Burnett of Maldon",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-16T15:45:00+00:00",
+     "2026-11-16T15:49:42+00:00"
+    ]
+   ],
+   "first": "2026-11-16T15:45:00+00:00"
+  },
+  {
+   "key": "4957",
+   "name": "Lord Ashcombe",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-16T16:25:31+00:00",
+     "2026-11-16T16:27:06+00:00"
+    ],
+    [
+     "2026-11-16T16:50:39+00:00",
+     "2026-11-16T16:51:27+00:00"
+    ],
+    [
+     "2026-11-16T17:33:12+00:00",
+     "2026-11-16T17:35:38+00:00"
+    ]
+   ],
+   "first": "2026-11-16T16:25:31+00:00"
+  },
+  {
+   "key": "2490",
+   "name": "Lord Goldsmith",
+   "party": "Lab",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-16T19:22:00+00:00",
+     "2026-11-16T19:25:03+00:00"
+    ]
+   ],
+   "first": "2026-11-16T19:22:00+00:00"
+  },
+  {
+   "key": "5416",
+   "name": "Baroness Neate",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-16T18:51:33+00:00",
+     "2026-11-16T18:54:02+00:00"
+    ]
+   ],
+   "first": "2026-11-16T18:51:33+00:00"
+  },
+  {
+   "key": "1583",
+   "name": "Baroness Brown of Silvertown",
+   "party": "Lab",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-16T19:37:39+00:00",
+     "2026-11-16T19:38:29+00:00"
+    ]
+   ],
+   "first": "2026-11-16T19:37:39+00:00"
+  },
+  {
+   "key": "3575",
+   "name": "Baroness Goudie",
+   "party": "Lab",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-16T18:07:48+00:00",
+     "2026-11-16T18:08:30+00:00"
+    ]
+   ],
+   "first": "2026-11-16T18:07:48+00:00"
+  },
+  {
+   "key": "1138",
+   "name": "Lord Carlile of Berriew",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-16T17:45:00+00:00",
+     "2026-11-16T17:45:22+00:00"
+    ]
+   ],
+   "first": "2026-11-16T17:45:00+00:00"
+  },
+  {
+   "key": "337",
+   "name": "Lord Garnier",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-16T18:08:53+00:00",
+     "2026-11-16T18:09:06+00:00"
+    ],
+    [
+     "2026-11-16T18:30:36+00:00",
+     "2026-11-16T18:30:44+00:00"
+    ]
+   ],
+   "first": "2026-11-16T18:08:53+00:00"
+  }
+ ]
+}

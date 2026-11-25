@@ -285,8 +285,61 @@ def slack_upload_file(secrets, path, title, channel=None, thread_ts=None, commen
     return {"file_id": ticket["file_id"], "bytes": size}
 
 
-def slack_dm(secrets, text, transport=None):
+CHRIS_SLACK_ID = "U05LJP0BT61"
+
+
+def _to_chris(secrets):
+    """The Today page is Chris's: a DM addressed to someone else (a country
+    lead) is always sent."""
+    user = (secrets or {}).get("slack_dm_user_id")
+    return not user or user == CHRIS_SLACK_ID
+
+
+# ONE PLACE FOR ALERTS (Chris, 24 November 2026: "Create just one place for alerts").
+# On his Mac, a DM to Chris goes through his own assistant's Slack app, "Bot, James Bot",
+# so every alert lands in the one DM where his briefs and the CoS's alerts already are,
+# instead of a separate DM with this app. slack_bot.py reads its token from the macOS
+# Keychain; nothing here holds it. Off his Mac (GitHub's runs, tests) the sender is not
+# there and the message goes through this app as before; a failed send falls back too.
+JAMES_BOT_SENDER = os.environ.get(
+    "COS_ALERT_SENDER",
+    os.path.expanduser("~/Claude/os/automation/cos-agent/slack-app/slack_bot.py"))
+
+
+def _via_james_bot(text, source=None):
+    """Send an alert to Chris as James Bot. Returns the delivery dict, or None to fall back."""
+    import json as _json
+    import subprocess
+    import sys as _sys
+    # Never from a test run unless the test points COS_ALERT_SENDER at a fake sender.
+    if ("pytest" in _sys.modules or "unittest" in _sys.modules) and "COS_ALERT_SENDER" not in os.environ:
+        return None
+    sender = os.environ.get("COS_ALERT_SENDER", JAMES_BOT_SENDER)
+    if not sender or not os.path.isfile(sender):
+        return None
+    src = source or os.path.splitext(os.path.basename(_sys.argv[0] or "monitor"))[0]
+    body = "\U0001F3DB\ufe0f *Parliamentary Monitor* \u00b7 {0}\n{1}".format(src, text)
+    try:
+        r = subprocess.run([_sys.executable, sender, "alert", "monitor:" + src],
+                           input=body, capture_output=True, text=True, timeout=30)
+        got = _json.loads((r.stdout or "").strip().splitlines()[-1]) if r.stdout.strip() else {}
+    except Exception:  # noqa: BLE001  any failure falls back to this app's own DM
+        return None
+    if r.returncode == 0 and got.get("ok"):
+        return {"channel": "james-bot", "message_ts": got.get("ts")}
+    return None
+
+
+def slack_dm(secrets, text, transport=None, urgent=None, source=None):
     """Direct message the configured recipient.
+
+    THE TODAY PAGE (A1, Chris, 22 November 2026): on the Mac Mini
+    (TODAY_PAGE=1, set by tools/mini_run.sh) a DM that is not urgent is
+    written to data/today/ for the staff site's Today page instead of being
+    sent (src/today_feed.py). `urgent=True` sends it anyway; `source` names
+    the sender (default: the running script's name). Off the Mini nothing
+    changes. A routed message returns {"channel": "today-page", "today": path},
+    so callers that check for "error" or "skipped" treat it as delivered.
 
     Posts straight to the user id. chat.postMessage accepts one as `channel`
     where a DM conversation already exists, and ours does. The tidier
@@ -299,6 +352,13 @@ def slack_dm(secrets, text, transport=None):
     itself skipped rather than raising, as everything else here does: a
     scheduled job must still do its work and disclose what it could not send.
     """
+    from src import today_feed
+    if today_feed.routed(source, urgent) and _to_chris(secrets):
+        return {"channel": "today-page", "today": today_feed.add(text, source=source)}
+    if transport is None and _to_chris(secrets):
+        sent = _via_james_bot(text, source)
+        if sent:
+            return sent
     token = secrets.get("slack_bot_token")
     user = secrets.get("slack_dm_user_id")
     if not token or not user:
@@ -357,6 +417,22 @@ def asana_create_brief_approval(secrets, subject, slug, deadline=None,
         return {"error": "task create failed: {0}".format(reply.get("errors"))}
     return {"task_gid": data["gid"],
             "permalink": data.get("permalink_url", "")}
+
+
+def asana_comment(secrets, task_gid, text, transport=None):
+    """Add a comment (a story) to an Asana task: how a brief's review task
+    hears that its subject moved on (tools/brief_stage_updates.py)."""
+    if not secrets.get("asana_pat"):
+        return {"skipped": "asana_pat missing from config/secrets.yaml"}
+    transport = transport or _post_json
+    reply = transport("https://app.asana.com/api/1.0/tasks/{0}/stories".format(task_gid),
+                      {"data": {"text": text}},
+                      {"Authorization": "Bearer " + secrets["asana_pat"],
+                       "Content-Type": "application/json"})
+    data = reply.get("data") or {}
+    if not data.get("gid"):
+        return {"error": "comment failed: {0}".format(reply.get("errors"))}
+    return {"story_gid": data["gid"]}
 
 
 def asana_create_ppae_followup(secrets, subject, slug, deadline=None,

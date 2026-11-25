@@ -215,3 +215,116 @@ class BrandCaptionTests(unittest.TestCase):
             self.assertLessEqual(len(card), 2)
             for line in card:
                 self.assertLessEqual(len(line.split()), 10, line)
+
+
+class SpokenTextTests(unittest.TestCase):
+    """17 Nov 2026: Turley's wind-up carried the Deputy Speaker's narrative and four
+    new clauses under her name; the tail was never heard and the clip ran 29 minutes."""
+
+    def test_the_text_stops_where_hansards_narrative_starts(self):
+        t = ("We are introducing a financial penalty— Debate interrupted (Programme Order, 13 July). "
+             "The Deputy Speaker put forthwith the Question already proposed from the Chair. New Clause 10 ...—(Anna Turley.) "
+             "Brought up, and added to the Bill.")
+        self.assertEqual(spc.spoken_text(t), "We are introducing a financial penalty—")
+        self.assertEqual(spc.spoken_text("Brought up, and read the First time."), "Brought up, and read the First time.")  # nothing before it: kept
+        self.assertEqual(spc.spoken_text("An ordinary speech."), "An ordinary speech.")
+        self.assertEqual(spc.spoken_text(None), "")
+
+
+class HeadLeadTests(unittest.TestCase):
+    """17 Nov 2026: Turley's reply carried Timecode 15:09:50 but was spoken at 15:06:18;
+    the head was never in the window and the clip began 3.5 minutes late."""
+
+    def test_an_unheard_head_widens_the_fetch_backward_and_the_clip_starts_on_it(self):
+        import json
+        import tempfile
+        from unittest import mock
+        from src import alignment, alignclip, hlsfetch
+        tmp = tempfile.mkdtemp()
+        head = " ".join("w%d" % i for i in range(130))   # longer than late_head reaches
+        body = " ".join("b%d" % i for i in range(200))
+        text = head + " " + body
+        state = {"event_start": "2026-11-17T11:34:12+00:00", "manifest": "m",
+                 "speakers": [{"name": "Anna Turley", "spans": [["2026-11-17T15:09:50+00:00", "2026-11-17T15:22:00+00:00"]]}]}
+        json.dump(state, open(os.path.join(tmp, "pack.json"), "w"))
+        open(os.path.join(tmp, "speeches.md"), "w").write(
+            "# S\n\n## Anna Turley\n\n**Pass read:** With us — x  ·  **confirmed: yes**\n\n"
+            "*15:09:50, 330 words · clock (timecode) · [Hansard](https://e/1)*\n\n" + text + "\n")
+        span0 = spc.sitting_seconds(state, "2026-11-17T15:09:50+00:00")
+        spoken_at = span0 - 212.0                            # 15:06:18
+        fetched = []
+
+        def fetch(manifest, a, b, out, ff, height=None, margin=0, log=None):
+            fetched.append((a, b))
+            open(out, "w").close()
+            return a - margin, 1e6
+
+        def transcribe(media, wav, ff, model_size=None, words_json=None, log=None):
+            if media.endswith("-window.mp4"):
+                fs = json.load(open(media + ".json"))["file_start"]
+                if fs > spoken_at:                             # the head is before this window
+                    words = [(w, 30 + i * 0.4, 30.3 + i * 0.4) for i, w in enumerate(body.split())]
+                else:
+                    words = [(w, spoken_at - fs + i * 0.4, spoken_at - fs + i * 0.4 + 0.3) for i, w in enumerate(text.split())]
+            else:
+                words = [(w, i * 0.4, i * 0.4 + 0.3) for i, w in enumerate(text.split())]
+            if words_json:
+                json.dump(words, open(words_json, "w"))
+            return words
+        with mock.patch.object(alignment, "check", lambda *a, **k: None), \
+                mock.patch.object(hlsfetch, "fetch_window", fetch), mock.patch.object(alignclip, "transcribe", transcribe), \
+                mock.patch.object(sc, "_run", lambda cmd: None), mock.patch.object(sc, "_dur", lambda ff, p: 100.0), \
+                mock.patch.object(spc.shutil, "copy", lambda a, b: None), mock.patch.object(sc, "copy_fonts", lambda d: None):
+            rows = spc.build(tmp, "ff", log=lambda *_a: None)
+        start, end, dur, r1, r2 = rows[0][2]
+        self.assertGreater(len(fetched), 1)                  # widened
+        self.assertLess(fetched[-1][0], spoken_at)           # the last fetch reaches back past the spoken head
+        self.assertIsNotNone(r1)                             # the head was heard, not Hansard time
+        file_start = fetched[-1][0] - spc.MARGIN_S
+        self.assertAlmostEqual(file_start + start, spoken_at, delta=1.0)
+
+
+class EdgeStartTests(unittest.TestCase):
+    """22 Nov 2026: Turley's reply was spoken 9 s before the widened window began;
+    the late-opening fallback matched her second sentence at the window's front."""
+
+    def test_a_start_at_the_windows_front_widens_back_again(self):
+        import json
+        import tempfile
+        from unittest import mock
+        from src import alignment, alignclip, hlsfetch
+        tmp = tempfile.mkdtemp()
+        text = " ".join("w%d" % i for i in range(1000))   # ends well inside the span: only the head is under test
+        state = {"event_start": "2026-11-17T11:34:12+00:00", "manifest": "m",
+                 "speakers": [{"name": "Anna Turley", "spans": [["2026-11-17T15:09:50+00:00", "2026-11-17T15:22:00+00:00"]]}]}
+        json.dump(state, open(os.path.join(tmp, "pack.json"), "w"))
+        open(os.path.join(tmp, "speeches.md"), "w").write(
+            "# S\n\n## Anna Turley\n\n**Pass read:** With us — x  ·  **confirmed: yes**\n\n"
+            "*15:09:50, 1000 words · clock (timecode) · [Hansard](https://e/1)*\n\n" + text + "\n")
+        span0 = spc.sitting_seconds(state, "2026-11-17T15:09:50+00:00")
+        spoken_at = span0 - 150.0 - spc.MARGIN_S - 9.0        # 9 s before the 150 s lead's window
+        fetched = []
+
+        def fetch(manifest, a, b, out, ff, height=None, margin=0, log=None):
+            fetched.append(a)
+            open(out, "w").close()
+            return a - margin, 1e6
+
+        def transcribe(media, wav, ff, model_size=None, words_json=None, log=None):
+            all_words = [(w, spoken_at + i * 0.4, spoken_at + i * 0.4 + 0.3) for i, w in enumerate(text.split())]
+            if media.endswith("-window.mp4"):
+                fs = json.load(open(media + ".json"))["file_start"]
+                words = [(w, a - fs, b - fs) for w, a, b in all_words if a >= fs]
+            else:
+                words = [(w, a - spoken_at, b - spoken_at) for w, a, b in all_words]
+            if words_json:
+                json.dump(words, open(words_json, "w"))
+            return words
+        with mock.patch.object(alignment, "check", lambda *a, **k: None), \
+                mock.patch.object(hlsfetch, "fetch_window", fetch), mock.patch.object(alignclip, "transcribe", transcribe), \
+                mock.patch.object(sc, "_run", lambda cmd: None), mock.patch.object(sc, "_dur", lambda ff, p: 100.0), \
+                mock.patch.object(spc.shutil, "copy", lambda a, b: None), mock.patch.object(sc, "copy_fonts", lambda d: None):
+            rows = spc.build(tmp, "ff", log=lambda *_a: None)
+        start = rows[0][2][0]
+        self.assertEqual(len(fetched), 3)                     # lead 0, 150, then 420
+        self.assertAlmostEqual(fetched[-1] - spc.MARGIN_S + start, spoken_at, delta=1.0)

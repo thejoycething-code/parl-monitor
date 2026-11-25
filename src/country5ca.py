@@ -580,13 +580,18 @@ SPECS = {
         refs=lambda r: [r["key"]], labels=("Sí", "No"), watchlist=_latam_watchlist("ec")),
     "do": Spec(
         "do", "Dominican Republic",
-        "SELECT division_key AS key, 'cd' AS chamber, date, COALESCE(motion, title) AS question, "
+        # 'sen/...' rows (19 November 2026): Senate votes whose voters are
+        # proven from the acta (tools/do_senate_actas.py); 'NOT_YES' (no or
+        # abstention, the acta cannot say which) is neither side.
+        "SELECT division_key AS key, CASE WHEN division_key LIKE 'sen/%' THEN 'sen' ELSE 'cd' END AS chamber, "
+        "date, COALESCE(motion, title) AS question, "
         "title AS subject, areas, tier, bill_refs, NULL AS result, yes, no, abstain FROM do_divisions",
         "SELECT v.member_key AS member_id, COALESCE(m.name, v.name) AS name, v.party, v.position "
         "FROM do_votes v LEFT JOIN do_members m USING (member_key) WHERE v.division_key=?",
-        "SELECT member_key AS member_id, name, party, 'cd' AS chamber, 1 AS sitting FROM do_members",
+        "SELECT member_key AS member_id, name, party, "
+        "CASE WHEN member_key LIKE 'sen/%' THEN 'sen' ELSE 'cd' END AS chamber, 1 AS sitting FROM do_members",
         ("SI",), ("NO",), (), refs=lambda r: _json_list(r["bill_refs"]), labels=("Sí", "No"),
-        watchlist=_latam_watchlist("do"), chambers={"cd": "Cámara de Diputados"}),
+        watchlist=_latam_watchlist("do"), chambers={"cd": "Cámara de Diputados", "sen": "Senado"}),
     "sv": Spec(
         "sv", "El Salvador",
         "SELECT v.division_key AS key, 'al' AS chamber, v.date, "

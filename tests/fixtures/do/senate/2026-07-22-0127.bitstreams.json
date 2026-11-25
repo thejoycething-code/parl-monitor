@@ -1,0 +1,53 @@
+[
+ {
+  "id": "164d6117-e8be-4f81-abca-d7b2cb765507",
+  "uuid": "164d6117-e8be-4f81-abca-d7b2cb765507",
+  "name": "acta_0127_22jul2026.pdf",
+  "handle": null,
+  "metadata": {
+   "dc.source": [
+    {
+     "value": "acta_0127_22jul2026.pdf",
+     "language": null,
+     "authority": null,
+     "confidence": -1,
+     "place": 0
+    }
+   ],
+   "dc.title": [
+    {
+     "value": "acta_0127_22jul2026.pdf",
+     "language": null,
+     "authority": null,
+     "confidence": -1,
+     "place": 0
+    }
+   ]
+  },
+  "bundleName": "ORIGINAL",
+  "sizeBytes": 414117,
+  "checkSum": {
+   "checkSumAlgorithm": "MD5",
+   "value": "fc6d5eeea6397fade10e668a7dec1029"
+  },
+  "sequenceId": 1,
+  "type": "bitstream",
+  "_links": {
+   "content": {
+    "href": "https://memoriahistorica.senadord.gob.do/server/api/core/bitstreams/164d6117-e8be-4f81-abca-d7b2cb765507/content"
+   },
+   "bundle": {
+    "href": "https://memoriahistorica.senadord.gob.do/server/api/core/bitstreams/164d6117-e8be-4f81-abca-d7b2cb765507/bundle"
+   },
+   "format": {
+    "href": "https://memoriahistorica.senadord.gob.do/server/api/core/bitstreams/164d6117-e8be-4f81-abca-d7b2cb765507/format"
+   },
+   "thumbnail": {
+    "href": "https://memoriahistorica.senadord.gob.do/server/api/core/bitstreams/164d6117-e8be-4f81-abca-d7b2cb765507/thumbnail"
+   },
+   "self": {
+    "href": "https://memoriahistorica.senadord.gob.do/server/api/core/bitstreams/164d6117-e8be-4f81-abca-d7b2cb765507"
+   }
+  }
+ }
+]

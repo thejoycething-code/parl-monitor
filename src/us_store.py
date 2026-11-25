@@ -201,6 +201,22 @@ SCHEMA = (
         first_seen   TEXT,
         last_seen    TEXT
     )""",
+    # The witnesses a House committee meeting's page lists (24 November 2026,
+    # Chris: "committee hearings and witnesses"): one row per witness, as the
+    # page prints them, with their documents (statement, truth in testimony,
+    # biography). From the same ByEvent page tools/us_schedule.py already
+    # reads for each meeting; nothing more is fetched.
+    """CREATE TABLE IF NOT EXISTS us_witnesses (
+        meeting_key  TEXT NOT NULL,      -- us_meetings: 'house-119549'
+        name         TEXT NOT NULL,      -- 'Greg Garcia'
+        seq          INTEGER,            -- the order on the page (the panel order)
+        role         TEXT,               -- 'Executive Director for Cybersecurity, ... (HSCC)'
+        docs         TEXT,               -- JSON [[label, url]]: 'Witness Statement', ...
+        orgs         TEXT,               -- JSON [[name, side]]: groups on our issues named (src/issue_orgs)
+        first_seen   TEXT,
+        last_seen    TEXT,
+        PRIMARY KEY (meeting_key, name)
+    )""",
     # One row per (chamber, source, week) ASKED, whatever came back: a list,
     # nothing posted (the House answers 404 for a week it is out), or a
     # refusal. It is how the edition can say "the House is out" rather than

@@ -42,7 +42,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import filter as filt, publish
+from src import filter as filt, publish, vote_kits
 from src.http import FetchError, HttpClient
 from src.ingest import divisions as div_ingest
 
@@ -247,6 +247,35 @@ def dm_text(division, voters, brief_url, previous=None):
     return "\n".join(lines)
 
 
+def write_json(path, division, voters, conn=None):
+    """E2 (Chris, 22 November 2026): the facts of the division for the desk's
+    "How your MPs voted" drafts (citizengo-meta-reports scripts/parl-vote-drafts.js,
+    which reads this folder on the same Mini). The board bill it is on, when
+    the store knows, and whether that bill reaches Scotland."""
+    bill, scotland = None, False
+    own = conn is None
+    conn = conn or vote_kits.open_store()
+    if conn is not None:
+        try:
+            b = vote_kits.board_bill_for(conn, division.title)
+            if b:
+                bill = b["title"]
+                ext = b.get("extent") or ""
+                scotland = ext in ("United Kingdom", "Great Britain") or "Scotland" in ext
+        except Exception:                                   # noqa: BLE001 - the JSON never fails the brief
+            pass
+        finally:
+            if own:
+                conn.close()
+    payload = {"id": division.id, "house": division.house, "title": " ".join((division.title or "").split()),
+               "date": str(division.date)[:10] if division.date else None, "ayes": division.aye_count,
+               "noes": division.no_count, "url": division.url, "bill": bill, "scotland": scotland,
+               "parties": [list(p) for p in party_splits(voters)[:6]]}
+    with open(path, "w", encoding="utf-8") as handle:
+        json.dump(payload, handle, ensure_ascii=False)
+    return payload
+
+
 def on_our_ground(title, tax, wl):
     entities = [e[0] for e in (wl.bill_titles or [])] + [e[0] for e in (wl.act_shorts or [])]
     if div_ingest.matches_watchlist(title, entities):
@@ -254,7 +283,7 @@ def on_our_ground(title, tax, wl):
     return filt.filter_item(tax, wl, title or "").matched()
 
 
-def run(date, out_dir=BRIEFS, force=False, dm=True, client=None, secrets=None, log=print):
+def run(date, out_dir=BRIEFS, force=False, dm=True, client=None, secrets=None, log=print, kit_dir=None):
     client = client or HttpClient(raw_dir=os.path.join(ROOT, "data", "raw"))
     tax = filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml"))
     wl = filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
@@ -275,7 +304,9 @@ def run(date, out_dir=BRIEFS, force=False, dm=True, client=None, secrets=None, l
     ours = [(p, b, d) for p, b, d in found if on_our_ground(d.title, tax, wl)]
     log("{0} division(s) on {1}, {2} on our ground.".format(len(found), date, len(ours)))
     os.makedirs(out_dir, exist_ok=True)
-    written, messages = 0, []
+    written, messages, kits = 0, [], 0
+    # Kits sit beside the real briefs only: a run into another folder (tests, --out) makes none unless asked.
+    kdir = kit_dir or (vote_kits.KITS_DIR if os.path.abspath(out_dir) == os.path.abspath(BRIEFS) else None)
     for prefix, breakdown, d in ours:
         path = os.path.join(out_dir, "division-{0}{1}.md".format(prefix, d.id))
         if os.path.exists(path) and not force:
@@ -299,14 +330,26 @@ def run(date, out_dir=BRIEFS, force=False, dm=True, client=None, secrets=None, l
         written += 1
         url = "https://github.com/{0}/blob/main/{1}".format(REPO, os.path.relpath(path, ROOT))
         log("  {0}{1} {2}: brief written -> {3}".format(prefix, d.id, d.title, os.path.relpath(path, ROOT)))
-        messages.append(dm_text(division, voters, url, previous))
+        write_json(path[:-3] + ".json", division, voters)
+        text = dm_text(division, voters, url, previous)
+        # D3 (Chris, 22 November 2026): on a board bill with a target list, the
+        # after-the-vote kit beside the brief, and the DM goes straight away.
+        kit = vote_kits.write_kit(division, voters, prefix, brief_url=url, out_dir=kdir, force=force, log=log) if kdir else None
+        if kit:
+            kits += 1
+            text += "\n*After-the-vote kit* (targets against the forecast, lines for supporters): {0}".format(
+                "https://github.com/{0}/blob/main/{1}".format(REPO, os.path.relpath(kit, ROOT)))
+            log("  {0}{1}: after-the-vote kit -> {2}".format(prefix, d.id, os.path.relpath(kit, ROOT)))
+        messages.append(text)
     # ONE message per run, however many divisions: the 20 June 2025
     # rehearsal (six divisions) sent six DMs in a row (2026-09-07).
     if dm and messages:
         text = "\n\n".join(messages)
         if len(messages) > 1:
             text = "*{0} divisions on our ground today.*\n\n".format(len(messages)) + text
-        result = publish.slack_dm(secrets if secrets is not None else publish.load_secrets(), text)
+        # A kit is due within the hour, so that message is urgent (A1 sends it, not the Today page).
+        extra = {"urgent": True} if kits else {}
+        result = publish.slack_dm(secrets if secrets is not None else publish.load_secrets(), text, **extra)
         log("  DM: {0} ({1} division(s) in one message)".format(
             "sent" if result.get("message_ts") or result.get("ok") else
             result.get("skipped") or result.get("error") or "sent", len(messages)))

@@ -15,7 +15,7 @@
     python3 tools/country_campaign.py performance --cc pl [pl-abortion-2026]
     python3 tools/country_campaign.py list [--cc pl]
 
-The country version of tools/ca_campaign.py (UK). `open` snapshots the 5CA
+The country version of tools/cgo_campaign.py (UK). `open` snapshots the 5CA
 placements on an area from CONFIRMED stance readings only
 (config/<cc>_stance.yaml); before sign-off every member sits at 0 and the
 campaign is marked "awaiting sign-off". `targets` suggests targets from

@@ -98,14 +98,58 @@ def speaker_brief(speeches, max_words_each=900, max_speakers=16, provisional=Fal
     return _brief(_select(speeches, max_speakers, provisional), max_words_each, provisional)
 
 
+# A Lords heading carries the party inside the name ("Baroness Cass (CB)"): speeches.md's
+# heading regex wants "(party, seat)", so a peer's party field comes back blank. Read it
+# back out of the name before treating a blank party as a sign of office.
+_NAME_PARTY = re.compile(r"\(([^(),]{1,20})\)\s*$")
+_CLERGY = re.compile(r"^The\s+(?:Lord\s+|Right\s+Reverend\s+)?(?:Arch)?bishop\b", re.I)
+_OFFICE = re.compile(
+    r"\b(?:Minister|Secretary of State|Under-Secretary|Parliamentary Secretary|Chief Secretary|"
+    r"Financial Secretary|Economic Secretary|Exchequer Secretary|Whip|in Waiting|"
+    r"Leader of the House|Lord Privy Seal|Lord President|Lord Chancellor|Chancellor of|Paymaster|"
+    r"Attorney General|Solicitor General|Advocate General)\b", re.I)
+
+
+def party_of(speaker):
+    """The speaker's party: the party field, else the "(CB)" a Lords heading leaves in the name."""
+    party = (speaker.get("party") or "").strip()
+    if party:
+        return party
+    m = _NAME_PARTY.search(speaker.get("name") or "")
+    return m.group(1).strip() if m else ""
+
+
+def holds_office(speaker):
+    """Attributed by office: a minister, whip or other office holder, who must be in the
+    brief so the report never says the Government did not reply.
+
+    Three shapes: a heading naming the office ("The Parliamentary Under-Secretary of
+    State ... (Lab, Baroness Merron)", or anything else beginning "The "), a ministerial
+    title anywhere in the name or seat, or a Commons minister whom Hansard names bare with
+    no party at all ("Alison McGovern"). A peer whose party sits in the name is a member,
+    not an office holder, and so is a bishop: until 2026-11-17 every Lords speaker was
+    pinned as a "minister" and a confirmed-onside peer who rose at 13:23 was cut."""
+    name = (speaker.get("name") or "").strip()
+    if _CLERGY.match(name):
+        return False
+    if name.startswith("The ") or _OFFICE.search(name) or _OFFICE.search(speaker.get("seat") or ""):
+        return True
+    return not party_of(speaker)
+
+
 def _select(speeches, max_speakers, provisional):
     """The speakers worth the writer's attention when the debate is bigger than the
-    brief. The opener and anyone attributed by office (a minister carries no party)
-    are always in; then every onside speaker by the words they spoke in all, then the
-    longest of the rest. A 75-speaker Second Reading was once cut off at the
-    sixteenth intervention in speaking order, and a later brief ranked by longest
-    single contribution left out a sponsor interrupted 37 times and a Minister,
-    so the report said no Minister had replied (2026-09-11)."""
+    brief. The opener and anyone attributed by office are always in; then every onside
+    speaker by the words they spoke in all, then the longest of the rest. A 75-speaker
+    Second Reading was once cut off at the sixteenth intervention in speaking order, and
+    a later brief ranked by longest single contribution left out a sponsor interrupted
+    37 times and a Minister, so the report said no Minister had replied (2026-09-11).
+
+    Office holders never crowd out a confirmed-onside speaker: if the opener, office
+    holders and confirmed onside together overflow the slots left after the others'
+    share, the office holders with the fewest words give way (a whip adjourning the
+    House goes before a Minister's reply), down to the one with the most words: the
+    Minister's reply stays even when the confirmed onside alone would fill the brief."""
     if len(speeches) <= max_speakers:
         return list(speeches)
 
@@ -114,13 +158,22 @@ def _select(speeches, max_speakers, provisional):
 
     def onside(s):
         return s.get("confirmed") == "yes" or (provisional and stands_in_for_onside(s))
-    pinned = [speeches[0]] + [s for s in speeches[1:] if not (s.get("party") or "").strip()]
-    pinned = pinned[:max_speakers]
+    opener = speeches[0]
+    office = [s for s in speeches[1:] if holds_office(s)]
+    confirmed = [s for s in speeches[1:] if s.get("confirmed") == "yes" and not holds_office(s)]
+    reserve = max(4, max_speakers // 3)                     # the others' share, as below
+    office_room = max(1, max_speakers - 1 - reserve - len(confirmed))
+    if len(office) > office_room:
+        keep = {id(s) for s in sorted(office, key=words, reverse=True)[:office_room]}
+        office = [s for s in office if id(s) in keep]
+    pinned = ([opener] + office)[:max_speakers]
     pin_ids = {id(s) for s in pinned}
     ours = sorted((s for s in speeches if onside(s) and id(s) not in pin_ids), key=words, reverse=True)
+    # A checklist "yes" outranks a provisional stand-in for the onside slots.
+    ours.sort(key=lambda s: s.get("confirmed") != "yes")
     rest = sorted((s for s in speeches if not onside(s) and id(s) not in pin_ids), key=words, reverse=True)
     room = max_speakers - len(pinned)
-    n_rest = min(room, max(4, max_speakers // 3))
+    n_rest = min(room, reserve)
     picked = pinned + ours[:room - n_rest] + rest[:n_rest]
     if len(picked) < max_speakers:
         picked += [s for s in ours[room - n_rest:] + rest[n_rest:] if id(s) not in {id(x) for x in picked}][:max_speakers - len(picked)]

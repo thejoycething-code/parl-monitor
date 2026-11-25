@@ -127,6 +127,22 @@ DOCUMENTED_APIS = (
     # programs (version header, contact in the User-Agent, a rate limit),
     # and Chris chose this listing over asking for written permission.
     "https://api.openparliament.ca/",
+    # Members' posts on X and Facebook, one post at a time by its link
+    # (tools/social_posts.py; Chris, 22 November 2026: "Approve both
+    # oEmbeds"). Both are the platforms' official, documented embedding
+    # APIs; their hosts' robots.txt refuse every other path. X's undocumented
+    # syndication feed (cdn.syndication.twimg.com) is NOT listed.
+    "https://publish.twitter.com/oembed?",
+    "https://publish.x.com/oembed?",              # where it redirects
+    "https://graph.facebook.com/v22.0/oembed_post?",
+    # Meta's Ad Library API (tools/mp_ads.py; Chris, 22 November 2026: "Add
+    # in 5"): official and documented, read with his own token.
+    "https://graph.facebook.com/v22.0/ads_archive?",
+    # postcodes.io's bulk lookup (tools/pressure_map.py; Chris, 22 November
+    # 2026: "build 1"): an open, documented, keyless API over ONS open data.
+    # Only bare postcodes are sent, each once; nothing in the reply is kept
+    # but the count per constituency.
+    "https://api.postcodes.io/postcodes",
     # United States
     "https://api.congress.gov/",
     "https://api.govinfo.gov/",
@@ -135,6 +151,15 @@ DOCUMENTED_APIS = (
     "https://v3.openstates.org/",
     "https://data.openstates.org/",
     "https://unitedstates.github.io/congress-legislators/",
+    # Members' election ad spend (src/ad_spend.py, 24 November 2026): Google's
+    # political ads transparency report, published as open data (the bundle's
+    # own README), and the FEC's bulk candidate-committee linkage files.
+    "https://storage.googleapis.com/political-csv/",
+    "https://api.open.fec.gov/v1/",
+    # Ireland's Register of Lobbying (src/lobbying.py, 24 November 2026): the
+    # public API behind lobbying.ie's own search page; no robots.txt (404).
+    "https://api.lobbying.ie/api/",
+    "https://www.fec.gov/files/bulk-downloads/",
     # US states, alternative sources (13 October 2026): LegiScan's documented
     # Pull API (keyed; legiscan.com itself sits behind a Cloudflare challenge
     # we never bypass). Kansas KLISS and California's leginfo downloads are

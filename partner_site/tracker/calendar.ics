@@ -4,38 +4,28 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:bill-4083-20261116@parl-monitor
-DTSTAMP:20261116T060000Z
-DTSTART;VALUE=DATE:20261116
-DTEND;VALUE=DATE:20261117
+UID:bill-4083-20261201@parl-monitor
+DTSTAMP:20261123T060000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
 SUMMARY:Next stage: Courts and Tribunals Bill
 CATEGORIES:Parental rights education\,Marriage family
-DESCRIPTION:Committee stage
+DESCRIPTION:Report stage
 URL:https://bills.parliament.uk/bills/4083
 END:VEVENT
 BEGIN:VEVENT
-UID:bill-4124-20261117@parl-monitor
-DTSTAMP:20261116T060000Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261118
+UID:bill-4124-20261123@parl-monitor
+DTSTAMP:20261123T060000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
 SUMMARY:Next stage: Health Bill
 CATEGORIES:Gender medicine children\,Sex based rights
 DESCRIPTION:Committee stage
 URL:https://bills.parliament.uk/bills/4124
 END:VEVENT
 BEGIN:VEVENT
-UID:bill-4144-20261120@parl-monitor
-DTSTAMP:20261116T060000Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:Next stage: Complications from Abortions (Annual Report) Bill [HL]
-CATEGORIES:Abortion
-DESCRIPTION:2nd reading
-URL:https://bills.parliament.uk/bills/4144
-END:VEVENT
-BEGIN:VEVENT
 UID:bill-4171-20261204@parl-monitor
-DTSTAMP:20261116T060000Z
+DTSTAMP:20261123T060000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Next stage: Relationships and Sex Education (Further Education Sector) Bill
@@ -45,7 +35,7 @@ URL:https://bills.parliament.uk/bills/4171
 END:VEVENT
 BEGIN:VEVENT
 UID:bill-4176-20270205@parl-monitor
-DTSTAMP:20261116T060000Z
+DTSTAMP:20261123T060000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Next stage: Child-like Sexual Abuse Dolls (Offences) Bill
@@ -55,7 +45,7 @@ URL:https://bills.parliament.uk/bills/4176
 END:VEVENT
 BEGIN:VEVENT
 UID:bill-4178-20261127@parl-monitor
-DTSTAMP:20261116T060000Z
+DTSTAMP:20261123T060000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Next stage: Hospice Funding Bill
@@ -64,18 +54,8 @@ DESCRIPTION:2nd reading
 URL:https://bills.parliament.uk/bills/4178
 END:VEVENT
 BEGIN:VEVENT
-UID:bill-4254-20261117@parl-monitor
-DTSTAMP:20261116T060000Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261118
-SUMMARY:Next stage: Immigration and Asylum Bill
-CATEGORIES:Migration
-DESCRIPTION:Report stage
-URL:https://bills.parliament.uk/bills/4254
-END:VEVENT
-BEGIN:VEVENT
 UID:whatson-2026-11-27-55903-20261127@parl-monitor
-DTSTAMP:20261116T060000Z
+DTSTAMP:20261123T060000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Date: Hospice Funding Bill: Second Reading
@@ -85,7 +65,7 @@ URL:https://whatson.parliament.uk/event/cal55903
 END:VEVENT
 BEGIN:VEVENT
 UID:whatson-2026-12-04-55905-20261204@parl-monitor
-DTSTAMP:20261116T060000Z
+DTSTAMP:20261123T060000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Date: Relationships and Sex Education (Further Education Sector) Bill: Second Reading
@@ -94,18 +74,8 @@ DESCRIPTION:Extending RSE regulation into further education could shape how sexu
 URL:https://whatson.parliament.uk/event/cal55905
 END:VEVENT
 BEGIN:VEVENT
-UID:whatson-2026-11-17-56810-20261117@parl-monitor
-DTSTAMP:20261116T060000Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261118
-SUMMARY:Date: Health Bill - committee stage (day 5) - part two
-CATEGORIES:Gender medicine children\,Sex based rights
-DESCRIPTION:Day 5 of Lords committee on the Health Bill. Puberty blocker and single-sex clauses remain open to amendment\, so this sitting belongs in the weekly edition.
-URL:https://whatson.parliament.uk/event/cal56810
-END:VEVENT
-BEGIN:VEVENT
 UID:whatson-2026-11-25-56812-20261125@parl-monitor
-DTSTAMP:20261116T060000Z
+DTSTAMP:20261123T060000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Date: Health Bill - committee stage (day 7) - part two
@@ -115,7 +85,7 @@ URL:https://whatson.parliament.uk/event/cal56812
 END:VEVENT
 BEGIN:VEVENT
 UID:whatson-2026-11-23-56811-20261123@parl-monitor
-DTSTAMP:20261116T060000Z
+DTSTAMP:20261123T060000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Date: Health Bill - committee stage (day 6) - part one
@@ -124,38 +94,8 @@ DESCRIPTION:Day 6 of Lords committee on the Health Bill. Youth gender medicine a
 URL:https://whatson.parliament.uk/event/cal56811
 END:VEVENT
 BEGIN:VEVENT
-UID:whatson-2026-11-18-56911-20261118@parl-monitor
-DTSTAMP:20261116T060000Z
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
-SUMMARY:Date: The deportation of Shabir Ahmed and the use of visa penalties and withdrawal of foreign aid
-CATEGORIES:Migration
-DESCRIPTION:A Lords oral question on deportation and leverage over countries that refuse returns. Ministers must answer on record about enforcement\, which makes it worth a place in the edition.
-URL:https://whatson.parliament.uk/event/cal56911
-END:VEVENT
-BEGIN:VEVENT
-UID:whatson-2026-11-20-57001-20261120@parl-monitor
-DTSTAMP:20261116T060000Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:Date: Complications from Abortions (Annual Report) Bill - second reading
-CATEGORIES:Abortion
-DESCRIPTION:A Lords private member's bill on abortion complication reporting gets its second reading\, an unlikely law but a platform for transparency arguments that belongs in the weekly edition.
-URL:https://whatson.parliament.uk/event/cal57001
-END:VEVENT
-BEGIN:VEVENT
-UID:whatson-2026-11-16-56993-20261116@parl-monitor
-DTSTAMP:20261116T060000Z
-DTSTART;VALUE=DATE:20261116
-DTEND;VALUE=DATE:20261117
-SUMMARY:Date: Courts and Tribunals Bill - committee stage (day 2)
-CATEGORIES:Parental rights education\,Marriage family
-DESCRIPTION:Lords committee stage can amend Clause 17\, which repeals the presumption that both parents' involvement serves the child\, so peers need lobbying on parental rights now.
-URL:https://whatson.parliament.uk/event/cal56993
-END:VEVENT
-BEGIN:VEVENT
 UID:whatson-2026-11-23-57123-20261123@parl-monitor
-DTSTAMP:20261116T060000Z
+DTSTAMP:20261123T060000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Date: Health Bill - committee stage (day 6) - part two
@@ -165,7 +105,7 @@ URL:https://whatson.parliament.uk/event/cal57123
 END:VEVENT
 BEGIN:VEVENT
 UID:consultation-government-consultations-children-not-in-school-statutory-guidance-20270203@parl-monitor
-DTSTAMP:20261116T060000Z
+DTSTAMP:20261123T060000Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Closes: Children not in school statutory guidance
@@ -174,28 +114,8 @@ DESCRIPTION:Consultation on statutory guidance for children not in school touche
 URL:https://www.gov.uk/government/consultations/children-not-in-school-statutory-guidance
 END:VEVENT
 BEGIN:VEVENT
-UID:whatson-2026-11-19-28739-20261119@parl-monitor
-DTSTAMP:20261116T060000Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
-SUMMARY:Date: 11.00am\, Joint Oral evidence. Draft Conversion Practices Bill (Joint Committee)
-CATEGORIES:Conversion practices
-DESCRIPTION:Joint Committee takes oral evidence on the draft Conversion Practices Bill. Check the witness list for therapy\, parental and religious freedom concerns\, and prepare briefing for MPs.
-URL:https://whatson.parliament.uk/event/cal28739
-END:VEVENT
-BEGIN:VEVENT
-UID:whatson-2026-11-16-28738-20261116@parl-monitor
-DTSTAMP:20261116T060000Z
-DTSTART;VALUE=DATE:20261116
-DTEND;VALUE=DATE:20261117
-SUMMARY:Date: 4.00pm\, Joint Oral evidence. Draft Conversion Practices Bill (Joint Committee)
-CATEGORIES:Conversion practices
-DESCRIPTION:Joint Committee takes oral evidence tomorrow on the draft Conversion Practices Bill. Watch the session for therapy\, parental and religious freedom points\, and be ready to brief supporters.
-URL:https://whatson.parliament.uk/event/cal28738
-END:VEVENT
-BEGIN:VEVENT
 UID:whatson-2026-12-01-57190-20261201@parl-monitor
-DTSTAMP:20261116T060000Z
+DTSTAMP:20261123T060000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Date: Courts and Tribunals Bill – report stage
@@ -205,7 +125,7 @@ URL:https://whatson.parliament.uk/event/cal57190
 END:VEVENT
 BEGIN:VEVENT
 UID:whatson-2026-11-26-57226-20261126@parl-monitor
-DTSTAMP:20261116T060000Z
+DTSTAMP:20261123T060000Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:Date: General debate on lifelong sex education
@@ -215,7 +135,7 @@ URL:https://whatson.parliament.uk/event/cal57226
 END:VEVENT
 BEGIN:VEVENT
 UID:whatson-2026-11-25-57185-20261125@parl-monitor
-DTSTAMP:20261116T060000Z
+DTSTAMP:20261123T060000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Date: Health Bill - committee stage (day 7) - part one
@@ -224,38 +144,8 @@ DESCRIPTION:Lords committee is where the puberty blocker and single-sex faciliti
 URL:https://whatson.parliament.uk/event/cal57185
 END:VEVENT
 BEGIN:VEVENT
-UID:whatson-2026-11-17-57182-20261117@parl-monitor
-DTSTAMP:20261116T060000Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261118
-SUMMARY:Date: Health Bill - committee stage (day 5) - part one
-CATEGORIES:Gender medicine children\,Sex based rights
-DESCRIPTION:Lords committee continues on the Health Bill\, where puberty blocker and single-sex facilities amendments defeated in the Commons can be re-tabled. Brief peers and mobilise supporters to back them.
-URL:https://whatson.parliament.uk/event/cal57182
-END:VEVENT
-BEGIN:VEVENT
-UID:whatson-2026-11-17-57217-20261117@parl-monitor
-DTSTAMP:20261116T060000Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261118
-SUMMARY:Date: Immigration and Asylum Bill: Remaining stages
-CATEGORIES:Migration
-DESCRIPTION:Commons remaining stages of the Immigration and Asylum Bill will decide amendments on family life\, religious conversion claims and free speech. Brief MPs and mobilise supporters now.
-URL:https://whatson.parliament.uk/event/cal57217
-END:VEVENT
-BEGIN:VEVENT
-UID:committee-10049-20261116@parl-monitor
-DTSTAMP:20261116T060000Z
-DTSTART;VALUE=DATE:20261116
-DTEND;VALUE=DATE:20261117
-SUMMARY:Closes: Draft Conversion Practices Bill (Joint Committee): Draft Conversion Practices Bill (Inquiry)\, evidence closes 2026-11-16
-CATEGORIES:Conversion practices
-DESCRIPTION:Written evidence to the Joint Committee on the draft Conversion Practices Bill closes on 16 November. Submit on therapy\, parental and religious freedom concerns before the deadline.
-URL:https://committees.parliament.uk/work/10049/
-END:VEVENT
-BEGIN:VEVENT
 UID:whatson-2026-11-26-57244-20261126@parl-monitor
-DTSTAMP:20261116T060000Z
+DTSTAMP:20261123T060000Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:Date: Islamophobia Awareness Month
@@ -264,8 +154,58 @@ DESCRIPTION:Westminster Hall debate on Islamophobia Awareness Month is a platfor
 URL:https://whatson.parliament.uk/event/cal57244
 END:VEVENT
 BEGIN:VEVENT
+UID:whatson-2026-11-26-28816-20261126@parl-monitor
+DTSTAMP:20261123T060000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:Date: 11.00am\, Joint Oral evidence. Draft Conversion Practices Bill (Joint Committee)
+CATEGORIES:Conversion practices
+DESCRIPTION:Joint Committee hears oral evidence on the draft Conversion Practices Bill\; brief supporters on which witnesses address religious and parental freedom.
+URL:https://whatson.parliament.uk/event/cal28816
+END:VEVENT
+BEGIN:VEVENT
+UID:whatson-2026-11-23-28815-20261123@parl-monitor
+DTSTAMP:20261123T060000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Date: 4.00pm\, Joint Oral evidence. Draft Conversion Practices Bill (Joint Committee)
+CATEGORIES:Conversion practices
+DESCRIPTION:Second evidence session on the draft Conversion Practices Bill\; check the witnesses for concerns about religious and parental freedom.
+URL:https://whatson.parliament.uk/event/cal28815
+END:VEVENT
+BEGIN:VEVENT
+UID:whatson-2026-12-11-57328-20261211@parl-monitor
+DTSTAMP:20261123T060000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Date: Regulated Professions (Freedom of Speech) Bill - second reading
+CATEGORIES:Free speech\, privacy and civil liberties
+DESCRIPTION:Second reading of this free speech bill is a debate trigger\; brief peers on whether it protects counsellors and clinicians holding conviction views.
+URL:https://whatson.parliament.uk/event/cal57328
+END:VEVENT
+BEGIN:VEVENT
+UID:whatson-2026-12-08-57322-20261208@parl-monitor
+DTSTAMP:20261123T060000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Date: Health Bill - report day (final day)
+CATEGORIES:Gender medicine children\,Sex based rights
+DESCRIPTION:Final Lords report day: any reinstated puberty blocker or single-sex facilities amendment needs an immediate response to peers.
+URL:https://whatson.parliament.uk/event/cal57322
+END:VEVENT
+BEGIN:VEVENT
+UID:whatson-2026-12-07-57313-20261207@parl-monitor
+DTSTAMP:20261123T060000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Date: Courts and Tribunals Bill - third reading
+CATEGORIES:Parental rights education\,Marriage family
+DESCRIPTION:Clause 17 removes the presumption that both parents' involvement benefits children\; third reading is the last stage to challenge it.
+URL:https://whatson.parliament.uk/event/cal57313
+END:VEVENT
+BEGIN:VEVENT
 UID:pet-764268-20261130@parl-monitor
-DTSTAMP:20261116T060000Z
+DTSTAMP:20261123T060000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Debate: Protect legal right to support for children with SEND

@@ -1,0 +1,42 @@
+# Reyes Miranda, Ofelia
+
+Spain. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Spain members](index.md).
+
+- **Party:** not given by the source
+- **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
+
+## Length of service
+
+- Not in the service source read (es-diputados, 21 November 2026: every seat in the Congreso since the Constituent legislature (1977)): nothing is said about this member's service.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/es-5ca-*.csv).
+
+## Votes on our ground (12)
+
+Recorded positions (12): “No” 9, “Sí” 3.
+By area (every vote): abortion: “No” 9, “Sí” 2; prostitution and trafficking: “Sí” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 12 vote(s): with their party's majority 12, against it 0.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 1 Oct 2015 | Sí | GP (at the vote) | [Acuerdo de la Comisión de Igualdad, en relación con el Informe de la Subcomisión para el análisis y estudio de la trata de seres humanos co…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=10&targetDate=01/10/2015) · their vote meant: to agree the procedural motion (“Acuerdo de la Comisión de Igualdad, en relación con el…”) on the text “Acuerdo de la Comisión de Igualdad, en relación con el Informe de la Subcomisión para el…”: the handling, not the substance (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 16 Jul 2015 | No | GP (at the vote) | [Enmiendas del Grupo Parlamentario Mixto (Sra. Fernández Davila) Enmienda 9. Proposición de Ley Orgánica para reforzar la protección de las…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=10&targetDate=16/07/2015) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 16 Jul 2015 | No | GP (at the vote) | [Enmiendas del Grupo Parlamentario Mixto (Sr. Tardà) Enmienda 59. Proposición de Ley Orgánica para reforzar la protección de las menores y m…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=10&targetDate=16/07/2015) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 16 Jul 2015 | No | GP (at the vote) | [Enmiendas del Grupo Parlamentario Mixto (Sr. Tardà) Resto de enmiendas. Proposición de Ley Orgánica para reforzar la protección de las meno…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=10&targetDate=16/07/2015) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 16 Jul 2015 | No | GP (at the vote) | [Enmiendas del Grupo Parlamentario Vasco (EAJ-PNV) Votación en bloque. Proposición de Ley Orgánica para reforzar la protección de las menore…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=10&targetDate=16/07/2015) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 16 Jul 2015 | No | GP (at the vote) | [Enmiendas del Grupo Parlamentario de Unión Progreso y Democracia Votación en bloque. Proposición de Ley Orgánica para reforzar la protecció…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=10&targetDate=16/07/2015) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 16 Jul 2015 | No | GP (at the vote) | [Enmiendas del Grupo Parlamentario de IU, ICV-EUiA, CHA: La Izquierda Plural Enmiendas 5 y 6. Proposición de Ley Orgánica para reforzar la p…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=10&targetDate=16/07/2015) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 16 Jul 2015 | No | GP (at the vote) | [Enmiendas del Grupo Parlamentario de IU, ICV-EUiA, CHA: La Izquierda Plural Enmiendas 7 y 8. Proposición de Ley Orgánica para reforzar la p…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=10&targetDate=16/07/2015) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 16 Jul 2015 | No | GP (at the vote) | [Enmiendas del Grupo Parlamentario Catalán de Convergència i d'Unió Votación en bloque. Proposición de Ley Orgánica para reforzar la protecc…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=10&targetDate=16/07/2015) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 16 Jul 2015 | No | GP (at the vote) | [Grupo Parlamentario Socialista Votación en bloque. Proposición de Ley Orgánica para reforzar la protección de las menores y mujeres con cap…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=10&targetDate=16/07/2015) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 16 Jul 2015 | Sí | GP (at the vote) | [Votación del dictamen de la Comisión Votación del dictamen. Proposición de Ley Orgánica para reforzar la protección de las menores y mujere…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=10&targetDate=16/07/2015) · their vote meant: to pass the text “Proposición de Ley Orgánica para reforzar la protección de las menores y mujeres con…” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 16 Jul 2015 | Sí | GP (at the vote) | [Votación de conjunto Votación de conjunto de la Proposición de Ley Orgánica para reforzar la protección de las menores y mujeres con capaci…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=10&targetDate=16/07/2015) · their vote meant: to pass the text “Proposición de Ley Orgánica para reforzar la protección de las menores y mujeres con…” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+
+## Notes
+
+- Party: The parliamentary group the vote file names at each vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

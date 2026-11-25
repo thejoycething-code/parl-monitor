@@ -14,7 +14,11 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
+- abortion (Národná rada): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 11 years ago; consistent (4 items)).
+- marriage and family (Národná rada): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 11 years ago; consistent (7 items)).
+- parental rights and education (Národná rada): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-09-29; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Národná rada): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-09-29; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/sk-5ca-*.csv): 2 of these 4 rest on speech readings.
 
 ## Party history
 
@@ -25,6 +29,7 @@ Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
 Recorded positions (122): “Z (za)” 61, “0 (neprítomný)” 26, “? (zdržal sa)” 20, “P (proti)” 10, “N (nehlasoval)” 5.
 By area (every vote): abortion: “0 (neprítomný)” 1, “Z (za)” 1; sex-based rights: “? (zdržal sa)” 5, “Z (za)” 4, “0 (neprítomný)” 2; parental rights and education: “Z (za)” 28, “0 (neprítomný)” 11, “? (zdržal sa)” 10, “P (proti)” 8, “N (nehlasoval)” 5; marriage and family: “Z (za)” 28, “0 (neprítomný)” 12, “? (zdržal sa)” 4, “P (proti)” 2; prostitution and trafficking: “Z (za)” 1; organ donation: “? (zdržal sa)” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 9 vote(s): with their party's majority 9, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -45,7 +50,7 @@ The latest 20:
 | 6 Oct 2015 | Z (za) | - (as listed, not at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslanca Národnej rady Slovenskej republiky Martina POLlAČIKA na…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=36507) | parental rights and education, tier 2 |
 | 2 Oct 2015 | Z (za) | - (as listed, not at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslanca Národnej rady Slovenskej republiky Daniela LIPŠICA na vy…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=36494) | parental rights and education, tier 2 |
 | 2 Oct 2015 | Z (za) | - (as listed, not at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Daniela LIPŠICA a Ev…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=36492) | parental rights and education, tier 2 |
-| 29 Sep 2015 | Z (za) | - (as listed, not at the vote) | [Hlasovanie o návrhu uznesenia. Návrh na vyslovenie súhlasu Národnej rady Slovenskej republiky s Dohovorom Rady Európy o ochrane detí pred s…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=36390) · their vote meant: to adopt the motion “Návrh na vyslovenie súhlasu Národnej rady Slovenskej republiky s Dohovorom Rady Európy o…” (by rule, from the vote's wording and the bill) | parental rights and education, prostitution and trafficking, tier 1 |
+| 29 Sep 2015 | Z (za) | - (as listed, not at the vote) | [Hlasovanie o návrhu uznesenia. Návrh na vyslovenie súhlasu Národnej rady Slovenskej republiky s Dohovorom Rady Európy o ochrane detí pred s…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=36390) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the motion “Návrh na vyslovenie súhlasu Národnej rady Slovenskej republiky s Dohovorom Rady Európy o…” (by rule, from the vote's wording and the bill) | parental rights and education, prostitution and trafficking, tier 1 |
 | 30 Jun 2015 | Z (za) | - (as listed, not at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Petra OSUSKÉHO a Luc…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=36058) | marriage and family, tier 2 |
 | 30 Jun 2015 | Z (za) | - (as listed, not at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslanca Národnej rady Slovenskej republiky Ľudovíta KANÍKA na vy…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=36056) | marriage and family, tier 2 |
 | 30 Jun 2015 | ? (zdržal sa) | - (as listed, not at the vote) | [Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - body: 1 až 4, 6 až 15 a 17 až 21. Vládny návrh zákona, ktorým sa mení a d…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=36035) | parental rights and education, tier 2 |

@@ -2702,3 +2702,994 @@ divisions:
     read_first: "The kind of vote could not be read from its wording ('Point 6'): read the question put, then write yea/nay."
     reasoning: "Area 11 (migration). Nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  # --- drafted 2026-11-22 by tools/country_5ca.py (rules, no AI) ---
+  - key: "nr-4216"
+    status: needs_reading
+    title: "(no wording stored)"
+    "on": "Übereinkommen über Menschenrechte und Biomedizin"
+    dated: "2008-03-20"
+    chamber: "NR"
+    areas: [10]
+    tier: 1
+    result: "Ja 189, Nein 0, Abstain 4"
+    lobbies: "Ja: V 57, S 43, RL 32, CEg 32, G 22, M-E 2, - 1. Abstain: V 2, RL 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording (''): read the question put, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-5468"
+    status: needs_reading
+    title: "Vote sur l'ensemble"
+    "on": "Übereinkommen über Menschenrechte und Biomedizin. Zusatzprotokoll"
+    dated: "2009-03-03"
+    chamber: "NR"
+    areas: [13]
+    tier: 1
+    result: "Ja 156, Nein 7, Abstain 2"
+    lobbies: "Ja: V 42, S 32, RL 29, CEg 27, G 22, BD 2, M-E 2. Nein: V 7. Abstain: V 2"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 08.064: CitizenGO's position on 'Übereinkommen über Menschenrechte und Biomedizin. Zusatzprotokoll' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 13 (organ donation). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-6340"
+    status: needs_reading
+    title: "Vote final"
+    "on": "Übereinkommen über Menschenrechte und Biomedizin. Zusatzprotokoll"
+    dated: "2009-06-12"
+    chamber: "NR"
+    areas: [13]
+    tier: 1
+    result: "Ja 190, Nein 0, Abstain 3"
+    lobbies: "Ja: V 55, S 40, RL 33, CEg 32, G 22, BD 5, M-E 2, - 1. Abstain: V 3"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 08.064: CitizenGO's position on 'Übereinkommen über Menschenrechte und Biomedizin. Zusatzprotokoll' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 13 (organ donation). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-8611"
+    status: needs_reading
+    title: "Vote sur l'ensemble"
+    "on": "Zuteilung von Organen zur Transplantation. Vereinbarung mit Liechtenstein"
+    dated: "2010-12-14"
+    chamber: "NR"
+    areas: [13]
+    tier: 1
+    result: "Ja 159, Nein 0, Abstain 1"
+    lobbies: "Ja: V 43, S 33, RL 28, CEg 26, G 20, BD 5, M-E 3, - 1. Abstain: V 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 10.065: CitizenGO's position on 'Zuteilung von Organen zur Transplantation. Vereinbarung mit Liechtenstein' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 13 (organ donation). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-9052"
+    status: needs_reading
+    title: "Vote final"
+    "on": "Zuteilung von Organen zur Transplantation. Vereinbarung mit Liechtenstein"
+    dated: "2011-03-18"
+    chamber: "NR"
+    areas: [13]
+    tier: 1
+    result: "Ja 191, Nein 0"
+    lobbies: "Ja: V 59, S 40, CEg 31, RL 30, G 22, BD 5, M-E 3, - 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 10.065: CitizenGO's position on 'Zuteilung von Organen zur Transplantation. Vereinbarung mit Liechtenstein' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 13 (organ donation). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-10412"
+    status: needs_reading
+    title: "Gesamtabstimmung"
+    "on": "Übereinkommen über die Bekämpfung des Menschenhandels und Bundesgesetz über den ausserprozessualen Zeugenschutz"
+    dated: "2011-12-15"
+    chamber: "NR"
+    areas: [12]
+    tier: 1
+    result: "Ja 160, Nein 5, Abstain 1"
+    lobbies: "Ja: S 39, V 38, RL 25, CE 20, G 15, GL 10, BD 6, M-E 6, - 1. Nein: V 5. Abstain: V 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 10.097: CitizenGO's position on 'Übereinkommen über die Bekämpfung des Menschenhandels und Bundesgesetz über den ausserprozessualen Zeugenschutz' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 12 (prostitution and trafficking). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-10413"
+    status: needs_reading
+    title: "Eintreten"
+    "on": "Übereinkommen über die Bekämpfung des Menschenhandels und Bundesgesetz über den ausserprozessualen Zeugenschutz"
+    dated: "2011-12-15"
+    chamber: "NR"
+    areas: [12]
+    tier: 1
+    result: "Ja 126, Nein 33, Abstain 5"
+    lobbies: "Ja: S 38, RL 23, CE 19, G 15, GL 10, V 7, BD 7, M-E 6, - 1. Nein: V 33. Abstain: V 5"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 10.097: CitizenGO's position on 'Übereinkommen über die Bekämpfung des Menschenhandels und Bundesgesetz über den ausserprozessualen Zeugenschutz' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 12 (prostitution and trafficking). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-10551"
+    status: needs_reading
+    title: "Schlussabstimmung"
+    "on": "Übereinkommen über die Bekämpfung des Menschenhandels und Bundesgesetz über den ausserprozessualen Zeugenschutz"
+    dated: "2011-12-23"
+    chamber: "NR"
+    areas: [12]
+    tier: 1
+    result: "Ja 156, Nein 32, Abstain 7"
+    lobbies: "Ja: S 44, RL 30, CE 23, V 15, G 15, GL 12, BD 8, M-E 8, - 1. Nein: V 32. Abstain: V 7"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 10.097: CitizenGO's position on 'Übereinkommen über die Bekämpfung des Menschenhandels und Bundesgesetz über den ausserprozessualen Zeugenschutz' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 12 (prostitution and trafficking). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-10617"
+    status: needs_reading
+    title: "Ausländergesetz Art. 45"
+    "on": "Massnahmen gegen Zwangsheiraten. Bundesgesetz"
+    dated: "2012-02-28"
+    chamber: "NR"
+    areas: [9, 12]
+    tier: 1
+    result: "Ja 108, Nein 57"
+    lobbies: "Ja: S 42, RL 20, CE 16, G 9, GL 9, M-E 8, BD 3, - 1. Nein: V 52, BD 4, CE 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ausländergesetz Art. 45'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family), 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-10618"
+    status: needs_reading
+    title: "Ausländergesetz Art. 45a (gilt auch für Art. 50 abs. 2 und 85 abs. 8 Ausländergesetz, sowie Art. 51 Abs. 1bis und Art. 71 Abs. 1bis Asylgesetz sowie Art. 43a Abs. 3bis und Art. 106 Abs. 1 Zivilgesetzbuch)"
+    "on": "Massnahmen gegen Zwangsheiraten. Bundesgesetz"
+    dated: "2012-02-28"
+    chamber: "NR"
+    areas: [9, 12]
+    tier: 1
+    result: "Ja 94, Nein 82"
+    lobbies: "Ja: V 50, RL 26, GL 11, CE 3, BD 2, M-E 1, - 1. Nein: S 42, CE 15, G 12, M-E 7, BD 6"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ausländergesetz Art. 45a (gilt auch für Art. 50 abs. 2 und 85 abs. 8 Ausländergesetz, sowie Art. 51 Abs. 1bis und Art. 7'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family), 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-10619"
+    status: needs_reading
+    title: "Ausländergesetz Art. 61 Abs. 3"
+    "on": "Massnahmen gegen Zwangsheiraten. Bundesgesetz"
+    dated: "2012-02-28"
+    chamber: "NR"
+    areas: [9, 12]
+    tier: 1
+    result: "Ja 119, Nein 58"
+    lobbies: "Ja: V 50, RL 26, CE 18, GL 9, M-E 8, BD 7, - 1. Nein: S 44, G 12, BD 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ausländergesetz Art. 61 Abs. 3'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family), 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-10622"
+    status: needs_reading
+    title: "Bundesgesetz über das internationale Privatrecht Art. 45a Abs. 5"
+    "on": "Massnahmen gegen Zwangsheiraten. Bundesgesetz"
+    dated: "2012-02-28"
+    chamber: "NR"
+    areas: [9, 12]
+    tier: 1
+    result: "Ja 87, Nein 84, Abstain 7"
+    lobbies: "Ja: S 41, RL 13, G 11, GL 10, CE 9, M-E 2, - 1. Nein: V 48, RL 13, BD 9, CE 8, M-E 6. Abstain: CE 3, G 2, RL 1, S 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Bundesgesetz über das internationale Privatrecht Art. 45a Abs. 5'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family), 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-10623"
+    status: needs_reading
+    title: "Strafgesetzbuch Art. 181a"
+    "on": "Massnahmen gegen Zwangsheiraten. Bundesgesetz"
+    dated: "2012-02-28"
+    chamber: "NR"
+    areas: [9, 12]
+    tier: 1
+    result: "Ja 95, Nein 86"
+    lobbies: "Ja: S 43, RL 20, G 12, GL 11, CE 7, BD 1, M-E 1. Nein: V 49, CE 14, BD 8, M-E 7, RL 7, - 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Strafgesetzbuch Art. 181a'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family), 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-10624"
+    status: needs_reading
+    title: "Gesamtabstimmung"
+    "on": "Massnahmen gegen Zwangsheiraten. Bundesgesetz"
+    dated: "2012-02-28"
+    chamber: "NR"
+    areas: [9, 12]
+    tier: 1
+    result: "Ja 128, Nein 51, Abstain 3"
+    lobbies: "Ja: S 43, RL 27, CE 21, GL 10, G 9, BD 9, M-E 8, - 1. Nein: V 51. Abstain: G 3"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 11.018: CitizenGO's position on 'Massnahmen gegen Zwangsheiraten. Bundesgesetz' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 9 (marriage and family), 12 (prostitution and trafficking). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-10632"
+    status: needs_reading
+    title: "Zivilgesetzbuch Art. 105"
+    "on": "Massnahmen gegen Zwangsheiraten. Bundesgesetz"
+    dated: "2012-02-28"
+    chamber: "NR"
+    areas: [9, 12]
+    tier: 1
+    result: "Ja 97, Nein 80, Abstain 4"
+    lobbies: "Ja: S 43, RL 17, G 11, CE 10, GL 10, M-E 6. Nein: V 51, RL 10, BD 9, CE 8, M-E 1, - 1. Abstain: G 2, M-E 1, CE 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Zivilgesetzbuch Art. 105'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family), 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-10775"
+    status: needs_reading
+    title: "Eintreten"
+    "on": "Verfassungsbasis für eine umfassende Familienpolitik"
+    dated: "2012-03-07"
+    chamber: "NR"
+    areas: [9]
+    tier: 1
+    result: "Ja 112, Nein 64, Abstain 1"
+    lobbies: "Ja: S 43, CE 22, G 12, RL 10, GL 10, BD 7, M-E 7, - 1. Nein: V 51, RL 13. Abstain: RL 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 07.419: CitizenGO's position on 'Verfassungsbasis für eine umfassende Familienpolitik' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 9 (marriage and family). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-10776"
+    status: needs_reading
+    title: "Art. 115a Abs. 2bis"
+    "on": "Verfassungsbasis für eine umfassende Familienpolitik"
+    dated: "2012-03-07"
+    chamber: "NR"
+    areas: [9]
+    tier: 1
+    result: "Ja 55, Nein 112, Abstain 10"
+    lobbies: "Ja: V 51, RL 2, CE 1, M-E 1. Nein: S 43, RL 20, G 13, CE 13, GL 10, BD 7, M-E 5, - 1. Abstain: CE 7, M-E 2, RL 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Art. 115a Abs. 2bis'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-10777"
+    status: needs_reading
+    title: "Art. 115a Abs. 4"
+    "on": "Verfassungsbasis für eine umfassende Familienpolitik"
+    dated: "2012-03-07"
+    chamber: "NR"
+    areas: [9]
+    tier: 1
+    result: "Ja 96, Nein 80, Abstain 4"
+    lobbies: "Ja: V 52, RL 24, GL 8, BD 6, CE 4, M-E 1, - 1. Nein: S 44, CE 16, G 13, M-E 6, RL 1. Abstain: CE 3, M-E 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Art. 115a Abs. 4'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-10778"
+    status: needs_reading
+    title: "Gesamtabstimmung"
+    "on": "Verfassungsbasis für eine umfassende Familienpolitik"
+    dated: "2012-03-07"
+    chamber: "NR"
+    areas: [9]
+    tier: 1
+    result: "Ja 111, Nein 68, Abstain 1"
+    lobbies: "Ja: S 44, CE 22, G 13, RL 9, M-E 8, GL 8, BD 6, - 1. Nein: V 52, RL 16. Abstain: CE 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 07.419: CitizenGO's position on 'Verfassungsbasis für eine umfassende Familienpolitik' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 9 (marriage and family). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-11418"
+    status: needs_reading
+    title: "Schlussabstimmung"
+    "on": "Verfassungsbasis für eine umfassende Familienpolitik"
+    dated: "2012-06-15"
+    chamber: "NR"
+    areas: [9]
+    tier: 1
+    result: "Ja 129, Nein 57, Abstain 2"
+    lobbies: "Ja: S 43, CE 23, RL 18, G 15, GL 12, BD 9, M-E 8, - 1. Nein: V 52, RL 5. Abstain: RL 2"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 07.419: CitizenGO's position on 'Verfassungsbasis für eine umfassende Familienpolitik' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 9 (marriage and family). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-11425"
+    status: needs_reading
+    title: "Schlussabstimmung"
+    "on": "Massnahmen gegen Zwangsheiraten. Bundesgesetz"
+    dated: "2012-06-15"
+    chamber: "NR"
+    areas: [9, 12]
+    tier: 1
+    result: "Ja 188, Nein 0, Abstain 7"
+    lobbies: "Ja: V 55, S 45, RL 27, CE 23, GL 12, BD 9, G 8, M-E 8, - 1. Abstain: G 7"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 11.018: CitizenGO's position on 'Massnahmen gegen Zwangsheiraten. Bundesgesetz' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 9 (marriage and family), 12 (prostitution and trafficking). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-12594"
+    status: needs_reading
+    title: "Art. 2"
+    "on": "Abtreibungsfinanzierung ist Privatsache - Entlastung der Krankenversicherung durch Streichung der Kosten des Schwangerschaftsabbruchs aus der obligatorischen Grundversicherung. Volksinitiative"
+    dated: "2013-04-17"
+    chamber: "NR"
+    areas: [1]
+    tier: 1
+    result: "Ja 130, Nein 29, Abstain 19"
+    lobbies: "Ja: S 42, RL 26, CE 14, G 13, V 11, GL 11, BD 8, M-E 4, - 1. Nein: V 24, CE 3, M-E 2. Abstain: V 15, CE 4"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Art. 2'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-13322"
+    status: needs_reading
+    title: "Schlussabstimmung"
+    "on": "Abtreibungsfinanzierung ist Privatsache - Entlastung der Krankenversicherung durch Streichung der Kosten des Schwangerschaftsabbruchs aus der obligatorischen Grundversicherung. Volksinitiative"
+    dated: "2013-09-27"
+    chamber: "NR"
+    areas: [1]
+    tier: 1
+    result: "Ja 155, Nein 33, Abstain 7"
+    lobbies: "Ja: S 46, RL 30, V 23, CE 16, G 12, GL 12, BD 9, M-E 6, - 1. Nein: V 29, M-E 2, CE 2. Abstain: CE 5, V 2"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 12.052: CitizenGO's position on 'Abtreibungsfinanzierung ist Privatsache - Entlastung der Krankenversicherung durch Streichung der Kosten des Schwangerschaftsabbruchs aus de' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 1 (abortion). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sr-70"
+    status: needs_reading
+    title: "Gesamtabstimmung"
+    "on": "Präimplantationsdiagnostik. Änderung der Bundesverfassung und des Fortpflanzungsmedizingesetzes"
+    dated: "2014-03-11"
+    chamber: "SR"
+    areas: [10]
+    tier: 1
+    result: "Ja 39, Nein 3"
+    lobbies: "Ja: M-E 11, RL 11, S 10, GL 2, G 2, V 2, BD 1. Nein: M-E 2, V 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 13.051: CitizenGO's position on 'Präimplantationsdiagnostik. Änderung der Bundesverfassung und des Fortpflanzungsmedizingesetzes' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 10 (surrogacy and embryology). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sr-75"
+    status: needs_reading
+    title: "Gesamtabstimmung"
+    "on": "Präimplantationsdiagnostik. Änderung der Bundesverfassung und des Fortpflanzungsmedizingesetzes"
+    dated: "2014-03-11"
+    chamber: "SR"
+    areas: [10]
+    tier: 1
+    result: "Ja 30, Nein 3, Abstain 8"
+    lobbies: "Ja: M-E 10, S 8, RL 5, GL 2, G 2, V 2, BD 1. Nein: M-E 2, V 1. Abstain: RL 6, S 2"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 13.051: CitizenGO's position on 'Präimplantationsdiagnostik. Änderung der Bundesverfassung und des Fortpflanzungsmedizingesetzes' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 10 (surrogacy and embryology). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-14049"
+    status: needs_reading
+    title: "Art. 119 Abs. 2 Bst. c (gilt auch für Art. 5 Bst. c, Art. 5a bis, Art. 14a Abs. 2 Bst. a und Art. 33 des Fortpflanzungsmedizingesetzes)"
+    "on": "Präimplantationsdiagnostik. Änderung der Bundesverfassung und des Fortpflanzungsmedizingesetzes"
+    dated: "2014-06-03"
+    chamber: "NR"
+    areas: [10]
+    tier: 1
+    result: "Ja 79, Nein 108, Abstain 4"
+    lobbies: "Ja: RL 25, S 14, V 13, GL 11, BD 7, G 5, CE 3, M-E 1. Nein: V 39, S 30, CE 19, G 8, M-E 7, RL 4, BD 1. Abstain: BD 1, G 1, S 1, RL 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Art. 119 Abs. 2 Bst. c (gilt auch für Art. 5 Bst. c, Art. 5a bis, Art. 14a Abs. 2 Bst. a und Art. 33 des Fortpflanzungsm'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-14050"
+    status: needs_reading
+    title: "Gesamtabstimmung"
+    "on": "Präimplantationsdiagnostik. Änderung der Bundesverfassung und des Fortpflanzungsmedizingesetzes"
+    dated: "2014-06-03"
+    chamber: "NR"
+    areas: [10]
+    tier: 1
+    result: "Ja 170, Nein 16, Abstain 5"
+    lobbies: "Ja: V 47, S 42, RL 30, G 14, CE 13, GL 11, BD 9, M-E 4. Nein: CE 7, V 5, M-E 4. Abstain: S 3, CE 2"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 13.051: CitizenGO's position on 'Präimplantationsdiagnostik. Änderung der Bundesverfassung und des Fortpflanzungsmedizingesetzes' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 10 (surrogacy and embryology). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-14051"
+    status: needs_reading
+    title: "Art. 3 Abs. 4 und Art. 37 Bst. b"
+    "on": "Präimplantationsdiagnostik. Änderung der Bundesverfassung und des Fortpflanzungsmedizingesetzes"
+    dated: "2014-06-03"
+    chamber: "NR"
+    areas: [10]
+    tier: 1
+    result: "Ja 86, Nein 91, Abstain 9"
+    lobbies: "Ja: RL 29, V 25, CE 11, GL 10, BD 5, M-E 4, S 2. Nein: S 42, V 22, G 13, CE 7, BD 4, M-E 3. Abstain: CE 4, V 3, M-E 1, G 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Art. 3 Abs. 4 und Art. 37 Bst. b'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-14052"
+    status: needs_reading
+    title: "Art. 5a Abs. 3 (sowie für die in Klammern aufgeführten Bestimmungen)"
+    "on": "Präimplantationsdiagnostik. Änderung der Bundesverfassung und des Fortpflanzungsmedizingesetzes"
+    dated: "2014-06-03"
+    chamber: "NR"
+    areas: [10]
+    tier: 1
+    result: "Ja 141, Nein 35, Abstain 13"
+    lobbies: "Ja: V 52, RL 29, S 17, CE 12, GL 12, BD 9, M-E 6, G 4. Nein: S 16, G 10, CE 4, V 3, M-E 2. Abstain: S 7, CE 5, V 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Art. 5a Abs. 3 (sowie für die in Klammern aufgeführten Bestimmungen)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-14053"
+    status: needs_reading
+    title: "Art. 5a Abs. 1 und 3 (sowie für die in Klammern aufgeführten Bestimmungen)"
+    "on": "Präimplantationsdiagnostik. Änderung der Bundesverfassung und des Fortpflanzungsmedizingesetzes"
+    dated: "2014-06-03"
+    chamber: "NR"
+    areas: [10]
+    tier: 1
+    result: "Ja 119, Nein 65, Abstain 6"
+    lobbies: "Ja: V 46, RL 30, GL 12, S 11, BD 8, CE 7, G 4, M-E 1. Nein: S 26, CE 12, G 10, V 10, M-E 7. Abstain: S 3, CE 2, BD 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Art. 5a Abs. 1 und 3 (sowie für die in Klammern aufgeführten Bestimmungen)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-14054"
+    status: needs_reading
+    title: "Art. 17 Abs. 1 Bst. b"
+    "on": "Präimplantationsdiagnostik. Änderung der Bundesverfassung und des Fortpflanzungsmedizingesetzes"
+    dated: "2014-06-03"
+    chamber: "NR"
+    areas: [10]
+    tier: 1
+    result: "Ja 50, Nein 126, Abstain 14"
+    lobbies: "Ja: S 16, V 15, CE 12, M-E 5, BD 2. Nein: V 33, S 27, RL 25, G 14, GL 11, CE 8, BD 7, M-E 1. Abstain: V 7, RL 4, CE 2, M-E 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Art. 17 Abs. 1 Bst. b'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-14055"
+    status: needs_reading
+    title: "Art. 17 Abs. 1"
+    "on": "Präimplantationsdiagnostik. Änderung der Bundesverfassung und des Fortpflanzungsmedizingesetzes"
+    dated: "2014-06-03"
+    chamber: "NR"
+    areas: [10]
+    tier: 1
+    result: "Ja 117, Nein 70, Abstain 3"
+    lobbies: "Ja: V 49, RL 28, S 13, GL 9, BD 7, CE 7, M-E 2, G 2. Nein: S 28, CE 15, G 12, V 5, M-E 5, BD 2, GL 2, RL 1. Abstain: S 2, V 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Art. 17 Abs. 1'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-14056"
+    status: needs_reading
+    title: "Gesamtabstimmung"
+    "on": "Präimplantationsdiagnostik. Änderung der Bundesverfassung und des Fortpflanzungsmedizingesetzes"
+    dated: "2014-06-03"
+    chamber: "NR"
+    areas: [10]
+    tier: 1
+    result: "Ja 138, Nein 38, Abstain 13"
+    lobbies: "Ja: V 43, S 30, RL 30, GL 11, CE 10, BD 7, G 5, M-E 2. Nein: CE 10, V 8, G 8, S 6, M-E 6. Abstain: S 7, V 2, BD 2, CE 1, G 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 13.051: CitizenGO's position on 'Präimplantationsdiagnostik. Änderung der Bundesverfassung und des Fortpflanzungsmedizingesetzes' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 10 (surrogacy and embryology). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-15050"
+    status: needs_reading
+    title: "Vote final"
+    "on": "Präimplantationsdiagnostik. Änderung der Bundesverfassung und des Fortpflanzungsmedizingesetzes"
+    dated: "2014-12-12"
+    chamber: "NR"
+    areas: [10]
+    tier: 1
+    result: "Ja 160, Nein 31, Abstain 4"
+    lobbies: "Ja: V 43, S 42, RL 29, G 14, CE 11, GL 11, BD 8, M-E 2. Nein: V 13, CE 10, M-E 6, BD 1, S 1. Abstain: RL 1, V 1, GL 1, CE 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 13.051: CitizenGO's position on 'Präimplantationsdiagnostik. Änderung der Bundesverfassung und des Fortpflanzungsmedizingesetzes' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 10 (surrogacy and embryology). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-15051"
+    status: needs_reading
+    title: "Vote final"
+    "on": "Präimplantationsdiagnostik. Änderung der Bundesverfassung und des Fortpflanzungsmedizingesetzes"
+    dated: "2014-12-12"
+    chamber: "NR"
+    areas: [10]
+    tier: 1
+    result: "Ja 123, Nein 66, Abstain 5"
+    lobbies: "Ja: V 40, RL 29, S 17, GL 11, CE 10, BD 8, G 6, M-E 2. Nein: S 23, V 17, CE 12, G 7, M-E 6, BD 1. Abstain: S 2, G 1, RL 1, GL 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 13.051: CitizenGO's position on 'Präimplantationsdiagnostik. Änderung der Bundesverfassung und des Fortpflanzungsmedizingesetzes' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 10 (surrogacy and embryology). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sr-617"
+    status: needs_reading
+    title: "Vote final"
+    "on": "Präimplantationsdiagnostik. Änderung der Bundesverfassung und des Fortpflanzungsmedizingesetzes"
+    dated: "2014-12-12"
+    chamber: "SR"
+    areas: [10]
+    tier: 1
+    result: "Ja 34, Nein 8, Abstain 3"
+    lobbies: "Ja: RL 11, S 10, M-E 7, V 4, G 2. Nein: M-E 6, V 1, BD 1. Abstain: GL 2, V 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 13.051: CitizenGO's position on 'Präimplantationsdiagnostik. Änderung der Bundesverfassung und des Fortpflanzungsmedizingesetzes' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 10 (surrogacy and embryology). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sr-618"
+    status: needs_reading
+    title: "Vote final"
+    "on": "Präimplantationsdiagnostik. Änderung der Bundesverfassung und des Fortpflanzungsmedizingesetzes"
+    dated: "2014-12-12"
+    chamber: "SR"
+    areas: [10]
+    tier: 1
+    result: "Ja 26, Nein 10, Abstain 9"
+    lobbies: "Ja: RL 10, S 8, V 4, G 2, M-E 2. Nein: M-E 7, V 1, RL 1, BD 1. Abstain: M-E 4, GL 2, S 2, V 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 13.051: CitizenGO's position on 'Präimplantationsdiagnostik. Änderung der Bundesverfassung und des Fortpflanzungsmedizingesetzes' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 10 (surrogacy and embryology). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sr-645"
+    status: needs_reading
+    title: "Vote sur l'ensemble"
+    "on": "Für Ehe und Familie - gegen die Heiratsstrafe. Volksinitiative"
+    dated: "2015-03-04"
+    chamber: "SR"
+    areas: [9]
+    tier: 1
+    result: "Ja 24, Nein 19, Abstain 1"
+    lobbies: "Ja: S 10, RL 9, GL 2, G 2, V 1. Nein: M-E 13, V 5, BD 1. Abstain: RL 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 13.085: CitizenGO's position on 'Für Ehe und Familie - gegen die Heiratsstrafe. Volksinitiative' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 9 (marriage and family). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-15161"
+    status: needs_reading
+    title: "Art. 8 (vaut également pour 'art. 5, al. 1, l'art. 8a, l'art. 61, al. 2. let. a deuxième partie et l'art. 69, l. 1, let. c)"
+    "on": "Transplantationsgesetz. Teilrevision"
+    dated: "2015-03-05"
+    chamber: "NR"
+    areas: [13]
+    tier: 1
+    result: "Ja 108, Nein 67, Abstain 4"
+    lobbies: "Ja: V 37, S 19, CE 13, G 12, GL 12, RL 6, M-E 6, BD 3. Nein: RL 22, S 17, V 12, CE 8, BD 4, G 3, M-E 1. Abstain: S 2, CE 1, V 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Art. 8 (vaut également pour 'art. 5, al. 1, l'art. 8a, l'art. 61, al. 2. let. a deuxième partie et l'art. 69, l. 1, let.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 13 (organ donation)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-15162"
+    status: needs_reading
+    title: "Art. 10, al. 1bis et 6"
+    "on": "Transplantationsgesetz. Teilrevision"
+    dated: "2015-03-05"
+    chamber: "NR"
+    areas: [13]
+    tier: 1
+    result: "Ja 135, Nein 43"
+    lobbies: "Ja: S 37, RL 28, V 25, CE 22, G 9, BD 8, M-E 6. Nein: V 25, GL 12, G 6"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Art. 10, al. 1bis et 6'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 13 (organ donation)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-15163"
+    status: needs_reading
+    title: "Art. 56, al. 4"
+    "on": "Transplantationsgesetz. Teilrevision"
+    dated: "2015-03-05"
+    chamber: "NR"
+    areas: [13]
+    tier: 1
+    result: "Ja 107, Nein 59, Abstain 1"
+    lobbies: "Ja: V 48, RL 25, CE 20, BD 7, M-E 6, G 1. Nein: S 36, GL 12, G 11. Abstain: V 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Art. 56, al. 4'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 13 (organ donation)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-15164"
+    status: needs_reading
+    title: "Art. 69, al. 3"
+    "on": "Transplantationsgesetz. Teilrevision"
+    dated: "2015-03-05"
+    chamber: "NR"
+    areas: [13]
+    tier: 1
+    result: "Ja 112, Nein 52, Abstain 8"
+    lobbies: "Ja: V 51, S 23, CE 17, GL 12, M-E 6, G 2, BD 1. Nein: RL 27, G 9, BD 8, S 7, CE 1. Abstain: S 4, CE 2, V 1, G 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Art. 69, al. 3'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 13 (organ donation)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-15165"
+    status: needs_reading
+    title: "Vote sur l'ensemble"
+    "on": "Transplantationsgesetz. Teilrevision"
+    dated: "2015-03-05"
+    chamber: "NR"
+    areas: [13]
+    tier: 1
+    result: "Ja 164, Nein 0, Abstain 13"
+    lobbies: "Ja: V 48, S 34, RL 28, CE 20, GL 12, BD 9, G 7, M-E 6. Abstain: G 7, V 5, S 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 13.029: CitizenGO's position on 'Transplantationsgesetz. Teilrevision' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 13 (organ donation). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-15383"
+    status: needs_reading
+    title: "Vote final"
+    "on": "Für Ehe und Familie - gegen die Heiratsstrafe. Volksinitiative"
+    dated: "2015-03-18"
+    chamber: "NR"
+    areas: [9]
+    tier: 1
+    result: "Ja 100, Nein 81, Abstain 4"
+    lobbies: "Ja: S 41, RL 27, G 15, GL 11, V 4, BD 2. Nein: V 49, CE 19, M-E 7, BD 6. Abstain: CE 3, BD 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 13.085: CitizenGO's position on 'Für Ehe und Familie - gegen die Heiratsstrafe. Volksinitiative' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 9 (marriage and family). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sr-721"
+    status: needs_reading
+    title: "Vote final"
+    "on": "Für Ehe und Familie - gegen die Heiratsstrafe. Volksinitiative"
+    dated: "2015-03-18"
+    chamber: "SR"
+    areas: [9]
+    tier: 1
+    result: "Ja 20, Nein 19, Abstain 1"
+    lobbies: "Ja: S 10, RL 7, GL 2, G 1. Nein: M-E 11, V 6, RL 2. Abstain: RL 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 13.085: CitizenGO's position on 'Für Ehe und Familie - gegen die Heiratsstrafe. Volksinitiative' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 9 (marriage and family). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sr-723"
+    status: needs_reading
+    title: "Vote final"
+    "on": "Für Ehe und Familie - gegen die Heiratsstrafe. Volksinitiative"
+    dated: "2015-03-18"
+    chamber: "SR"
+    areas: [9]
+    tier: 1
+    result: "Ja 20, Nein 22, Abstain 1"
+    lobbies: "Ja: S 10, RL 6, GL 2, G 2. Nein: M-E 11, V 6, RL 4, BD 1. Abstain: RL 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 13.085: CitizenGO's position on 'Für Ehe und Familie - gegen die Heiratsstrafe. Volksinitiative' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 9 (marriage and family). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-15791"
+    status: needs_reading
+    title: "Proposition de la Conférence de conciliation"
+    "on": "Für Ehe und Familie - gegen die Heiratsstrafe. Volksinitiative"
+    dated: "2015-06-11"
+    chamber: "NR"
+    areas: [9]
+    tier: 1
+    result: "Ja 97, Nein 72, Abstain 7"
+    lobbies: "Ja: S 41, RL 25, G 14, GL 12, BD 4, V 1. Nein: V 42, CE 18, M-E 8, BD 4. Abstain: V 6, RL 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proposition de la Conférence de conciliation'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-15939"
+    status: needs_reading
+    title: "Vote final"
+    "on": "Transplantationsgesetz. Teilrevision"
+    dated: "2015-06-19"
+    chamber: "NR"
+    areas: [13]
+    tier: 1
+    result: "Ja 184, Nein 4, Abstain 7"
+    lobbies: "Ja: V 49, S 45, RL 29, CE 22, GL 12, G 11, BD 8, M-E 8. Nein: V 4. Abstain: G 4, V 2, RL 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 13.029: CitizenGO's position on 'Transplantationsgesetz. Teilrevision' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 13 (organ donation). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-15942"
+    status: needs_reading
+    title: "Vote final"
+    "on": "Für Ehe und Familie - gegen die Heiratsstrafe. Volksinitiative"
+    dated: "2015-06-19"
+    chamber: "NR"
+    areas: [9]
+    tier: 1
+    result: "Ja 107, Nein 85, Abstain 1"
+    lobbies: "Ja: S 45, RL 30, G 15, GL 12, BD 4, V 1. Nein: V 52, CE 21, M-E 8, BD 4. Abstain: V 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 13.085: CitizenGO's position on 'Für Ehe und Familie - gegen die Heiratsstrafe. Volksinitiative' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 9 (marriage and family). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sr-913"
+    status: needs_reading
+    title: "Vote final"
+    "on": "Transplantationsgesetz. Teilrevision"
+    dated: "2015-06-19"
+    chamber: "SR"
+    areas: [13]
+    tier: 1
+    result: "Ja 45, Nein 0"
+    lobbies: "Ja: M-E 13, RL 11, S 10, V 6, GL 2, G 2, BD 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 13.029: CitizenGO's position on 'Transplantationsgesetz. Teilrevision' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 13 (organ donation). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sr-916"
+    status: needs_reading
+    title: "Vote final"
+    "on": "Für Ehe und Familie - gegen die Heiratsstrafe. Volksinitiative"
+    dated: "2015-06-19"
+    chamber: "SR"
+    areas: [9]
+    tier: 1
+    result: "Ja 25, Nein 20"
+    lobbies: "Ja: RL 11, S 10, GL 2, G 2. Nein: M-E 13, V 6, BD 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 13.085: CitizenGO's position on 'Für Ehe und Familie - gegen die Heiratsstrafe. Volksinitiative' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 9 (marriage and family). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-21367"
+    status: needs_reading
+    title: "Art. 261bis (le vote vaut également pour l'art. 171c Code pénal militaire)"
+    "on": "Kampf gegen die Diskriminierung aufgrund der sexuellen Orientierung"
+    dated: "2018-09-25"
+    chamber: "NR"
+    areas: [5, 7]
+    tier: 1
+    result: "Ja 98, Nein 83, Abstain 2"
+    lobbies: "Ja: S 41, C 13, G 12, RL 11, M-E 8, BD 7, GL 6. Nein: V 61, RL 19, C 2, M-E 1. Abstain: RL 1, C 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Art. 261bis (le vote vaut également pour l'art. 171c Code pénal militaire)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights), 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sr-3173"
+    status: needs_reading
+    title: "Vote sur l'ensemble"
+    "on": "Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag"
+    dated: "2019-09-26"
+    chamber: "SR"
+    areas: [8]
+    tier: 1
+    result: "Ja 35, Nein 8, Abstain 2"
+    lobbies: "Ja: S 12, M-E 12, RL 9, G 1, BD 1. Nein: V 6, RL 2. Abstain: M-E 1, RL 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 19.023: CitizenGO's position on 'Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 8 (religious freedom). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sr-3634"
+    status: needs_reading
+    title: "Schlussabstimmung"
+    "on": "Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag"
+    dated: "2020-06-19"
+    chamber: "SR"
+    areas: [8]
+    tier: 1
+    result: "Ja 36, Nein 7, Abstain 2"
+    lobbies: "Ja: M-E 12, RL 10, S 8, G 5, V 1. Nein: V 6, M-E 1. Abstain: RL 2"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 19.023: CitizenGO's position on 'Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 8 (religious freedom). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sr-3635"
+    status: needs_reading
+    title: "Schlussabstimmung"
+    "on": "Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag"
+    dated: "2020-06-19"
+    chamber: "SR"
+    areas: [8]
+    tier: 1
+    result: "Ja 35, Nein 8, Abstain 2"
+    lobbies: "Ja: M-E 11, RL 10, S 8, G 5, V 1. Nein: V 6, M-E 2. Abstain: RL 2"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 19.023: CitizenGO's position on 'Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 8 (religious freedom). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sr-3992"
+    status: needs_reading
+    title: "Gesamtabstimmung"
+    "on": "Ehe für alle"
+    dated: "2020-12-01"
+    chamber: "SR"
+    areas: [4, 5, 9, 11]
+    tier: 1
+    result: "Ja 22, Nein 15, Abstain 7"
+    lobbies: "Ja: S 8, RL 8, G 5, M-E 1. Nein: M-E 9, V 6. Abstain: RL 4, M-E 3"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 13.468: CitizenGO's position on 'Ehe für alle' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 4 (conversion practices), 5 (sex-based rights), 9 (marriage and family), 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sr-4146"
+    status: needs_reading
+    title: "Schlussabstimmung"
+    "on": "Ehe für alle"
+    dated: "2020-12-18"
+    chamber: "SR"
+    areas: [4, 5, 9, 11]
+    tier: 1
+    result: "Ja 24, Nein 11, Abstain 7"
+    lobbies: "Ja: S 9, RL 7, G 4, M-E 4. Nein: V 6, M-E 5. Abstain: RL 4, M-E 3"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 13.468: CitizenGO's position on 'Ehe für alle' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 4 (conversion practices), 5 (sex-based rights), 9 (marriage and family), 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sr-4615"
+    status: needs_reading
+    title: "Gesamtabstimmung"
+    "on": "Organspende fördern – Leben retten. Volksinitiative. Transplantationsgesetz. Änderung"
+    dated: "2021-09-20"
+    chamber: "SR"
+    areas: [13]
+    tier: 1
+    result: "Ja 31, Nein 12, Abstain 1"
+    lobbies: "Ja: RL 10, S 9, M-E 8, G 4. Nein: V 6, M-E 5, RL 1. Abstain: RL 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 20.090: CitizenGO's position on 'Organspende fördern – Leben retten. Volksinitiative. Transplantationsgesetz. Änderung' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 13 (organ donation). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sr-4716"
+    status: needs_reading
+    title: "Schlussabstimmung"
+    "on": "Organspende fördern – Leben retten. Volksinitiative. Transplantationsgesetz. Änderung"
+    dated: "2021-10-01"
+    chamber: "SR"
+    areas: [13]
+    tier: 1
+    result: "Ja 31, Nein 12, Abstain 1"
+    lobbies: "Ja: S 9, RL 9, M-E 7, G 5, V 1. Nein: M-E 6, V 5, RL 1. Abstain: RL 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 20.090: CitizenGO's position on 'Organspende fördern – Leben retten. Volksinitiative. Transplantationsgesetz. Änderung' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 13 (organ donation). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sr-4717"
+    status: needs_reading
+    title: "Schlussabstimmung"
+    "on": "Organspende fördern – Leben retten. Volksinitiative. Transplantationsgesetz. Änderung"
+    dated: "2021-10-01"
+    chamber: "SR"
+    areas: [13]
+    tier: 1
+    result: "Ja 35, Nein 0, Abstain 9"
+    lobbies: "Ja: M-E 10, RL 10, V 6, G 5, S 4. Abstain: S 5, M-E 3, RL 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 20.090: CitizenGO's position on 'Organspende fördern – Leben retten. Volksinitiative. Transplantationsgesetz. Änderung' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 13 (organ donation). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sr-5862"
+    status: needs_reading
+    title: "Gesamtabstimmung"
+    "on": "Transplantationsgesetz. Änderung"
+    dated: "2023-06-08"
+    chamber: "SR"
+    areas: [13]
+    tier: 1
+    result: "Ja; Ja 34, Nein 0"
+    lobbies: "Ja: RL 11, M-E 9, S 5, G 5, V 4"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 23.023: CitizenGO's position on 'Transplantationsgesetz. Änderung' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 13 (organ donation). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-31027"
+    status: needs_reading
+    title: "Art. 9 Abs. 1"
+    "on": "Transplantationsgesetz. Änderung"
+    dated: "2023-09-13"
+    chamber: "NR"
+    areas: [13]
+    tier: 1
+    result: "Ja 140, Nein 33, Abstain 3"
+    lobbies: "Ja: S 37, RL 29, G 25, M-E 24, V 13, GL 12. Nein: V 33. Abstain: V 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Art. 9 Abs. 1'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 13 (organ donation)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-31028"
+    status: needs_reading
+    title: "Gesamtabstimmung"
+    "on": "Transplantationsgesetz. Änderung"
+    dated: "2023-09-13"
+    chamber: "NR"
+    areas: [13]
+    tier: 1
+    result: "Ja 167, Nein 6, Abstain 10"
+    lobbies: "Ja: S 39, V 33, RL 29, M-E 26, G 26, GL 14. Nein: V 6. Abstain: V 10"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 23.023: CitizenGO's position on 'Transplantationsgesetz. Änderung' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 13 (organ donation). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sr-6075"
+    status: needs_reading
+    title: "Abstimmung über die Motion"
+    "on": "Paradigmenwechsel in der Asylpolitik. Unterbinden von Migrationsrouten, Bekämpfung von Schlepperwesen und Kriminalität"
+    dated: "2023-09-27"
+    chamber: "SR"
+    areas: [11, 12]
+    tier: 1
+    result: "Nein; Ja 8, Nein 30, Abstain 1"
+    lobbies: "Ja: V 8. Nein: RL 11, M-E 10, G 5, S 4. Abstain: RL 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 23.3950: CitizenGO's position on 'Paradigmenwechsel in der Asylpolitik. Unterbinden von Migrationsrouten, Bekämpfung von Schlepperwesen und Kriminalität' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration), 12 (prostitution and trafficking). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "nr-31413"
+    status: needs_reading
+    title: "Schlussabstimmung"
+    "on": "Transplantationsgesetz. Änderung"
+    dated: "2023-09-29"
+    chamber: "NR"
+    areas: [13]
+    tier: 1
+    result: "Ja 183, Nein 1, Abstain 12"
+    lobbies: "Ja: V 41, S 39, G 30, M-E 29, RL 28, GL 16. Nein: V 1. Abstain: V 12"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 23.023: CitizenGO's position on 'Transplantationsgesetz. Änderung' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 13 (organ donation). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sr-6131"
+    status: needs_reading
+    title: "Schlussabstimmung"
+    "on": "Transplantationsgesetz. Änderung"
+    dated: "2023-09-29"
+    chamber: "SR"
+    areas: [13]
+    tier: 1
+    result: "Ja; Ja 44, Nein 0"
+    lobbies: "Ja: M-E 13, RL 12, V 8, S 6, G 5"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 23.023: CitizenGO's position on 'Transplantationsgesetz. Änderung' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 13 (organ donation). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"

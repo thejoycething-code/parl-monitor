@@ -79,8 +79,16 @@ bill's areas and score by join. The line's own text is classified too
 (own_areas), so a bill the BILLSTATUS pull has not reached yet still shows
 when its floor line names our ground.
 
-Separation guarantee: writes us_schedule, us_meetings, us_schedule_weeks and
-the shared gaps table only. ONE WRITER AT A TIME on the store.
+WITNESSES (24 November 2026, Chris: "committee hearings and witnesses"). A
+House meeting's page lists its witnesses, each with their role and documents
+(statement, truth in testimony, biography): parse_witnesses -> us_witnesses,
+from the page already read, nothing more fetched. Witnesses are posted in the
+days before a hearing, so every run also reads the PAST_DAYS just gone again.
+The Senate's hearings.xml names no witnesses; each Senate committee posts
+them on its own site, not read yet.
+
+Separation guarantee: writes us_schedule, us_meetings, us_witnesses,
+us_schedule_weeks and the shared gaps table only. ONE WRITER AT A TIME on the store.
 """
 
 from __future__ import annotations
@@ -312,7 +320,31 @@ def parse_house_event(page, congress=CURRENT_CONGRESS):
             lines.setdefault(key, line)
     return {"kind": meeting_kind(kind_text or head), "title": oneline(title.strip('"“” '))
             or None, "committee": strip_tags(cm.group(1)) if cm else None, "date": date,
-            "status": status, "legislation": legislation, "bills": bills, "lines": lines}
+            "status": status, "legislation": legislation, "bills": bills, "lines": lines,
+            "witnesses": parse_witnesses(panel)}
+
+
+PAST_DAYS = 7                # the week just gone is read again for its late-posted witnesses
+
+
+def parse_witnesses(page):
+    """[{name, role, docs: [[label, url]]}] from a House meeting page's Witnesses section, in panel order."""
+    out = []
+    for panel in re.split(r'<div class="witnessPanel">', _section(page, "Witnesses"))[1:]:
+        who = re.search(r"<p>\s*<strong>(.*?)</strong>(.*?)</p>", panel, re.S)
+        if not who:
+            continue
+        name = strip_tags(who.group(1)).strip(" ,")
+        if not name:
+            continue
+        docs = []
+        for li in re.findall(r"<li>(.*?)</li>", panel, re.S):
+            link = re.search(r'href="([^"]+)"', li)
+            label = strip_tags(re.sub(r"\[.*", "", li, flags=re.S))
+            if link and label:
+                docs.append([label, link.group(1).replace("http://", "https://", 1)])
+        out.append({"name": name, "role": strip_tags(who.group(2)) or None, "docs": docs})
+    return out
 
 
 # --- Senate ------------------------------------------------------------------
@@ -432,6 +464,7 @@ def store_meeting(conn, m, tax, wl, today):
          m.get("title"), m.get("date"), m.get("time"), m.get("location"), m.get("status"),
          m.get("url"), us_store.dumps(m.get("bills")), us_store.dumps(res.issue_areas),
          us_store.dumps(res.matched_terms), res.tier, today, today))
+    store_witnesses(conn, m["meeting_key"], m.get("witnesses"), today)
     # A meeting with no date cannot be placed in a week; it stays in
     # us_meetings, and its bills wait for a page that dates it.
     for key in (m.get("bills") or []) if m.get("date") else []:
@@ -445,6 +478,31 @@ def store_meeting(conn, m, tax, wl, today):
             "status": m.get("status")},
             tax, wl, today)
     return res.issue_areas
+
+
+_ORGS = None
+
+
+def store_witnesses(conn, meeting_key, witnesses, today):
+    """Upsert the meeting's witnesses. A page that lists none yet (they are
+    posted in the days before) changes nothing; a witness the page drops
+    stays, as every record here does."""
+    global _ORGS
+    if not witnesses:
+        return 0
+    if _ORGS is None:
+        from src import issue_orgs
+        _ORGS = issue_orgs.load()
+    from src import issue_orgs
+    for i, w in enumerate(witnesses, 1):
+        orgs = issue_orgs.match(" ".join(x for x in (w.get("name"), w.get("role")) if x), _ORGS)
+        conn.execute(
+            "INSERT INTO us_witnesses (meeting_key, name, seq, role, docs, orgs, first_seen, last_seen) "
+            "VALUES (?,?,?,?,?,?,?,?) ON CONFLICT(meeting_key, name) DO UPDATE SET seq=excluded.seq, "
+            "role=excluded.role, docs=excluded.docs, orgs=excluded.orgs, last_seen=excluded.last_seen",
+            (meeting_key, w["name"], i, w.get("role"), us_store.dumps(w.get("docs") or []),
+             us_store.dumps([list(o) for o in orgs]), today, today))
+    return len(witnesses)
 
 
 def on_our_ground(areas):
@@ -742,8 +800,10 @@ def _bill_areas(conn, key):
 
 
 def pull_house_committees(conn, client, days, today, tax, wl, log=print, dry=False, t=None,
-                          budget=None):
-    """Every committee meeting on each day, and each meeting's own page."""
+                          budget=None, weeks_too=True):
+    """Every committee meeting on each day, and each meeting's own page.
+    `weeks_too`: record each week asked (us_schedule_weeks); off for the
+    history read, which reads a week's days over several runs."""
     t = t or Tally()
     weeks = {}
     for day in days:
@@ -788,7 +848,8 @@ def pull_house_committees(conn, client, days, today, tax, wl, log=print, dry=Fal
                  "date": detail["date"] or day.isoformat(), "time": ev["time"],
                  "location": ev["location"], "status": detail["status"],
                  "url": HOUSE_EVENT.format(ev["event_id"]), "bills": detail["bills"],
-                 "lines": detail["lines"], "legislation": detail["legislation"]}
+                 "lines": detail["lines"], "legislation": detail["legislation"],
+                 "witnesses": detail.get("witnesses") or []}
             t.meetings += 1
             if weeks[week] is not None:
                 weeks[week] += 1
@@ -801,7 +862,7 @@ def pull_house_committees(conn, client, days, today, tax, wl, log=print, dry=Fal
             t.ours += ground
         if not dry:
             conn.commit()
-    if not dry:
+    if not dry and weeks_too:
         for week, n in weeks.items():
             if n is not None:
                 store_week(conn, "house", "committees", week, "listed" if n else "none", n,
@@ -878,6 +939,28 @@ def pull_senate(conn, client, first, last, today, tax, wl, log=print, dry=False,
     return t
 
 
+# The day this module began storing witnesses: a House meeting last read
+# before it has none stored, so the history read reads its day again.
+WITNESSES_FROM = "2026-11-24"
+
+
+def history_days(conn, since, today):
+    """The House committee days from yesterday back to `since`, newest first, without
+    the days whose meetings were all read since WITNESSES_FROM (a day with no
+    meeting is asked again: one small page)."""
+    done = {r[0] for r in conn.execute(
+        "SELECT date FROM us_meetings WHERE chamber = 'house' AND date IS NOT NULL GROUP BY date "
+        "HAVING MIN(last_seen) >= ?", (WITNESSES_FROM,))}
+    first = datetime.date.fromisoformat(since)
+    day = (today if hasattr(today, "isoformat") else datetime.date.fromisoformat(str(today))) - datetime.timedelta(days=1)
+    out = []
+    while day >= first:
+        if day.weekday() < 5 and day.isoformat() not in done:
+            out.append(day)
+        day -= datetime.timedelta(days=1)
+    return out
+
+
 def stamp_heartbeat(conn, today):
     db.step_heartbeat(conn, HEARTBEAT, today,
                       "step heartbeat: tools/us_schedule.py")
@@ -905,6 +988,9 @@ def main():
                                              "the coming Monday)")
     ap.add_argument("--no-senate", action="store_true")
     ap.add_argument("--senate-only", action="store_true")
+    ap.add_argument("--hearings-since", metavar="YYYY-MM-DD",
+                    help="the history read (Mac Mini, jobs/us-hearings-backfill.sh): House committee "
+                         "meetings and their witnesses back to this day, newest first, resuming; nothing else")
     ap.add_argument("--budget-seconds", type=float, default=drain.DEFAULT_S)
     ap.add_argument("--dry-run", action="store_true", help="fetch and parse, store nothing")
     args = ap.parse_args()
@@ -919,6 +1005,16 @@ def main():
     wl = filt.Watchlist(entities=[], bill_titles=[], act_shorts=[])
     budget = drain.Budget(args.budget_seconds)
     stamp = today.isoformat()
+    if args.hearings_since:
+        hist = history_days(conn, args.hearings_since, today)
+        print("us-schedule history: {0} House committee day(s) to read back to {1}".format(
+            len(hist), args.hearings_since))
+        got = pull_house_committees(conn, client, hist, stamp, tax, wl, dry=args.dry_run, budget=budget,
+                                    weeks_too=False)
+        if not args.dry_run:
+            n = conn.execute("SELECT COUNT(*) FROM us_witnesses").fetchone()[0]
+            print("us-schedule history: {0} meeting(s) read, {1} witness row(s) held".format(got.meetings, n))
+        return 1 if got.gaps else 0
     print("us-schedule: {0} to {1}{2}".format(first, last, " (dry run)" if args.dry_run else ""))
     gaps = 0
     if not args.senate_only:
@@ -926,6 +1022,14 @@ def main():
         gaps += floor.gaps
         gaps += pull_house_committees(conn, client, days, stamp, tax, wl, dry=args.dry_run,
                                       budget=budget).gaps
+        # The week just gone, again (24 November 2026): witnesses are posted
+        # in the days before a hearing, often after the run that first read
+        # the meeting, and the weekly runs once a week. Only when the run
+        # starts today (a --from run reads what it is asked).
+        past = [] if args.start else [first - datetime.timedelta(days=i) for i in range(PAST_DAYS, 0, -1)]
+        if past:
+            gaps += pull_house_committees(conn, client, past, stamp, tax, wl, dry=args.dry_run,
+                                          budget=budget).gaps
         seed = [] if args.dry_run else seed_days(conn, floor.latest)
         if seed:
             print("  no House meeting stored yet: reading the week of {0} once, the "

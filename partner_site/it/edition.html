@@ -2,7 +2,7 @@
 <html lang="en-GB"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Italy Monitor - 2026-11-14</title>
+<title>Italy Monitor - 2026-11-21</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
@@ -114,6 +114,11 @@ a.logo { color:inherit; text-decoration:none; } a.logo:hover { text-decoration:n
   .side { position:fixed; inset:0 auto 0 0; width:17rem; z-index:60; transform:translateX(-100%); transition:transform .2s; }
   .side.open { transform:none; box-shadow:0 0 0 100vmax #0006; }
   .cgo-burger { display:block !important; }
+  /* C1 phone pass (22 November 2026): the search bar (z-index 60) covered
+     the menu button and the open sidebar on every wrapped page. */
+  .side { z-index:80 !important; }
+  .cgo-burger { z-index:85 !important; box-shadow:none !important; }
+  .side.open ~ .cgo-burger { display:none !important; }
 }
 /* A page wrapped in the shell (tools/wrap_site.py): its own centred body
    becomes a centred column beside the sidebar. */
@@ -131,7 +136,26 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
     <a href="/it/" class=""><span class="nic">◉</span>Home</a><a href="/it/tracker/#calendar" class=""><span class="nic">▦</span>Calendar</a>
     <h6>Tools</h6><a href="/it-votes.html" class=""><span class="nic">✓</span>How did they vote?</a><a href="/it/politicians.html" class=""><span class="nic">☺</span>Politician Profiles</a><a href="/it/constituencies.html" class=""><span class="nic">⌂</span>Constituencies</a><a href="/it/elections.html" class=""><span class="nic">☑</span>Elections</a><a href="/5ca-countries.html#cc-it" class=""><span class="nic">◐</span>5CA tracker</a><a href="/it/5ca-sheets-camera.html" class=""><span class="nic">◐</span>5CA sheets and matrix</a><a href="/it/petitions.html" class=""><span class="nic">✎</span>Petitions</a><a href="/it/questions.html" class=""><span class="nic">?</span>Questions and answers</a><a href="/it/debate-packs.html" class=""><span class="nic">✦</span>Debate packs</a><a href="/it/edition.html" class="on"><span class="nic">▤</span>This week&#x27;s edition</a><a href="/votes-countries.html" class=""><span class="nic">≣</span>Votes in every country</a><h6>Parliament &amp; Government</h6><a href="/it/bills.html" class=""><span class="nic">§</span>Bills</a><a href="/bill-timelines.html#it" class=""><span class="nic">⇢</span>Bill timelines</a><a href="/it/committees.html" class=""><span class="nic">▤</span>Committees</a><a href="/it/statements.html" class=""><span class="nic">❝</span>Statements &amp; publications</a><a href="/it/ministers.html" class=""><span class="nic">♔</span>Ministers &amp; departments</a><a href="/it/courts.html" class=""><span class="nic">⚖</span>Courts &amp; judgments</a><a href="/it/sittings.html" class=""><span class="nic">▥</span>Sitting calendar</a>
   </div>
-  <div class="foot"><a href="/site-index.html">Index</a> · <a href="/it/coverage.html">Data health</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div><script>window.PK_TODAY_CSS = "\n.pk-today { position:relative; z-index:21; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:1rem; align-items:center; background:#fff; border:2px solid #4285f4; border-radius:16px; padding:.9rem 1.1rem; margin:0 0 1rem; font-family:Roboto,-apple-system,sans-serif; box-shadow:0 1px 3px #2B2F3314; }\n.pk-today .k { display:flex; align-items:center; gap:.4rem; font:700 .7rem Roboto, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:#B80000; }\n.pk-today .k::before { content:\"\"; width:.5rem; height:.5rem; border-radius:50%; background:#B80000; }\n.pk-today b { display:block; font:900 1.15rem/1.25 Roboto, sans-serif; color:#20242a; margin:.2rem 0; }\n.pk-today small { color:#5F6670; font-size:.8rem; }\n.pk-today .pr { display:flex; flex-wrap:wrap; gap:.3rem; margin-top:.5rem; }\n.pk-today .pr span { font:700 .68rem/1 Roboto, sans-serif; padding:.32rem .5rem; border-radius:999px; background:#EEF1F6; color:#5F6670; }\n.pk-today .pr .ok { background:#DFF3E5; color:#1E6B34; } .pk-today .pr .to { background:#FFF3CD; color:#7A5B00; }\n.pk-today .bt { display:grid; gap:.4rem; }\n.pk-today .bt a { text-align:center; font:700 .82rem Roboto, sans-serif; border-radius:999px; padding:.6rem 1rem; text-decoration:none; white-space:nowrap; }\n.pk-today .b1 { background:#4285f4; color:#fff; } .pk-today .b2 { color:#4285f4; border:1.5px solid #4285f4; }\n@media (max-width: 640px) { .pk-today { grid-template-columns:1fr; } }\n";
+  <script>
+(function(){
+  if (window.cgoCopy) return;
+  window.cgoCopy = function(text, btn){
+    function done(){ if (btn) { var t = btn.textContent; btn.textContent = 'Copied'; setTimeout(function(){ btn.textContent = t; }, 1400); } }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback); else fallback();
+    function fallback(){ var a = document.createElement('textarea'); a.value = text; document.body.appendChild(a); a.select();
+      try { document.execCommand('copy'); done(); } catch (e) {} a.remove(); }
+  };
+  document.addEventListener('DOMContentLoaded', function(){
+    if (!/^\/(([a-z]{2})\/)?(bills|vote-briefs|campaign-briefs|debate-packs|politicians|constituencies|petitions)\/./.test(location.pathname)) return;
+    var h = document.querySelector('.cgo-main h1'); if (!h || h.querySelector('.cgo-copy')) return;
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'cgo-copy'; b.textContent = 'Copy as a message';
+    b.style.cssText = 'margin-left:.6rem;vertical-align:middle;font:700 .74rem Roboto,sans-serif;border:1.5px solid #D6E4FD;background:#fff;color:#2F6FE0;border-radius:999px;padding:.3rem .7rem;cursor:pointer';
+    b.onclick = function(){ var t = h.cloneNode(true); var c = t.querySelector('.cgo-copy'); if (c) c.remove();
+      window.cgoCopy('*' + t.textContent.replace(/\s+/g, ' ').trim() + '*\n' + location.origin + location.pathname, b); };
+    h.appendChild(b);
+  });
+})();
+</script><div class="foot"><a href="/site-index.html">Index</a> · <a href="/it/coverage.html">Data health</a> · <a href="/jobs.html">Jobs</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div><script>window.PK_TODAY_CSS = "\n.pk-today { position:relative; z-index:21; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:1rem; align-items:center; background:#fff; border:2px solid #4285f4; border-radius:16px; padding:.9rem 1.1rem; margin:0 0 1rem; font-family:Roboto,-apple-system,sans-serif; box-shadow:0 1px 3px #2B2F3314; }\n.pk-today .k { display:flex; align-items:center; gap:.4rem; font:700 .7rem Roboto, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:#B80000; }\n.pk-today .k::before { content:\"\"; width:.5rem; height:.5rem; border-radius:50%; background:#B80000; }\n.pk-today b { display:block; font:900 1.15rem/1.25 Roboto, sans-serif; color:#20242a; margin:.2rem 0; }\n.pk-today small { color:#5F6670; font-size:.8rem; }\n.pk-today .pr { display:flex; flex-wrap:wrap; gap:.3rem; margin-top:.5rem; }\n.pk-today .pr span { font:700 .68rem/1 Roboto, sans-serif; padding:.32rem .5rem; border-radius:999px; background:#EEF1F6; color:#5F6670; }\n.pk-today .pr .ok { background:#DFF3E5; color:#1E6B34; } .pk-today .pr .to { background:#FFF3CD; color:#7A5B00; }\n.pk-today .bt { display:grid; gap:.4rem; }\n.pk-today .bt a { text-align:center; font:700 .82rem Roboto, sans-serif; border-radius:999px; padding:.6rem 1rem; text-decoration:none; white-space:nowrap; }\n.pk-today .b1 { background:#4285f4; color:#fff; } .pk-today .b2 { color:#4285f4; border:1.5px solid #4285f4; }\n@media (max-width: 640px) { .pk-today { grid-template-columns:1fr; } }\n";
 (function(){
   function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
   function today(){ try { return new Date().toLocaleDateString('en-CA', {timeZone: 'Europe/London'}); } catch (e) { return new Date().toISOString().slice(0, 10); } }
@@ -191,8 +215,12 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 .gres a b { font-weight:500; } .gres a mark { background:#FFE58F; color:inherit; border-radius:2px; }
 .gres a small { display:block; font-size:.74rem; color:#8A9097; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 .gres .none { padding:.7rem; font-size:.86rem; color:#8A9097; }
+.gres .chips { display:flex; flex-wrap:wrap; gap:.3rem; padding:.3rem .4rem .45rem; border-bottom:1px solid #EEF1F6; margin-bottom:.2rem; }
+.gres .chips button { font:600 .72rem Roboto, sans-serif; border:1px solid #D6E4FD; background:#fff; color:#52575C; border-radius:999px; padding:.22rem .6rem; cursor:pointer; }
+.gres .chips button.on { background:#4285f4; border-color:#4285f4; color:#fff; }
+.gres .chips i { width:1px; background:#E4E8EE; margin:0 .15rem; }
 .gres .all { display:block; text-align:center; font-size:.8rem; font-weight:700; color:#4285f4; border-top:1px solid #EEF1F6; margin-top:.3rem; }
-@media (max-width: 980px) { .gbar { padding:.5rem .8rem .5rem 3.6rem; } .gbar .home span { display:none; } }</style><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/it/search.json" placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script>(function () {
+@media (max-width: 980px) { .gbar { padding:.5rem .8rem .5rem 3.6rem; } .gbar .home span { display:none; } }</style><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/it/search.json" data-codes="eu ie us au ca de fr es it pl pt nl be at ch hr hu sk mx br ar latam un africa" placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script>(function () {
   const box = document.getElementById('gq'), res = document.getElementById('gres');
   if (!box) return;
   const INDEX = box.dataset.index;
@@ -238,18 +266,41 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
       pcGo = false;
     }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; pcGo = false; });
   }
+  // C3 (22 November 2026): chips for type, date and country over the grouped
+  // results. Type narrows to one group (and shows up to 30 of it); date reads
+  // a row's "d" (the item's own date, where the index has one); "All
+  // countries" adds every country edition's own index to this one.
+  let fType = '', fDate = '', fAll = false, others = null;
+  const CODES = (box.dataset.codes || '').split(' ').filter(Boolean);
+  const loadAll = () => others ? Promise.resolve(others) : Promise.all(CODES.map(c => fetch('/' + c + '/search.json').then(r => r.ok ? r.json() : []).then(d => d.map(x => Object.assign(x, {c: c, f: fold(x.t + " " + x.s + " " + x.k + " " + (x.x || "") + " " + c)}))).catch(() => []))).then(ls => (others = [].concat(...ls)));
+  const since = d => { const t = new Date(); t.setDate(t.getDate() - d); return t.toISOString().slice(0, 10); };
+  function chips(kinds) {
+    const b = (attr, v, label, on) => '<button type="button" data-' + attr + '="' + esc(v) + '" class="' + (on ? 'on' : '') + '">' + esc(label) + '</button>';
+    return '<div class="chips">' + b('type', '', 'All', !fType) + kinds.map(k => b('type', k, k + (k.endsWith('s') ? '' : 's'), fType === k)).join('') +
+      '<i></i>' + b('date', '', 'Any time', !fDate) + b('date', '31', 'Past month', fDate === '31') + b('date', '366', 'Past year', fDate === '366') +
+      (CODES.length ? '<i></i>' + b('all', '', 'This edition', !fAll) + b('all', '1', 'All countries', fAll) : '') + '</div>';
+  }
+  res.addEventListener('mousedown', e => { const c = e.target.closest('.chips button'); if (!c) return; e.preventDefault();
+    if ('type' in c.dataset) fType = c.dataset.type; else if ('date' in c.dataset) fDate = c.dataset.date; else fAll = !!c.dataset.all;
+    run(); box.focus(); });
   function run() {
     const q = box.value.trim(), ws = fold(q).split(/\s+/).filter(Boolean);
     if (!ws.length) { res.hidden = true; return; }
     if (PC.test(q)) { postcode(q); return; }
     if (OUT.test(q) && /\d/.test(q) && !/^\d/.test(q)) { district(q); return; }
-    load().then(all => {
-      const hits = all.filter(x => ws.every(w => x.f.includes(w))).sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(ws[0]) - fold(a.t).startsWith(ws[0])));
-      const g = {}; hits.slice(0, 40).forEach(x => (g[x.k] = g[x.k] || []).push(x));
+    Promise.all([load(), fAll ? loadAll() : Promise.resolve([])]).then(([own, more]) => {
+      const all = own.concat(more);
+      const matched = all.filter(x => ws.every(w => x.f.includes(w)));
+      const kinds = ORDER.filter(k => matched.some(x => x.k === k)).concat([...new Set(matched.map(x => x.k))].filter(k => ORDER.indexOf(k) < 0));
+      const cut = fDate ? since(+fDate) : '';
+      const hits = matched.filter(x => (!fType || x.k === fType) && (!cut || (x.d && x.d >= cut)))
+        .sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(ws[0]) - fold(a.t).startsWith(ws[0])) || ((b.d || '') > (a.d || '') ? 1 : -1));
+      const g = {}; hits.slice(0, fType ? 60 : 40).forEach(x => (g[x.k] = g[x.k] || []).push(x));
       let n = 0; sel = -1;
-      res.innerHTML = hits.length ? Object.entries(g).map(([k, xs]) => '<h6>' + esc(k) + (k.endsWith("s") ? "" : "s") + '</h6>' +
-          xs.slice(0, 6).map(x => '<a href="' + esc(x.u) + '" data-n="' + (n++) + '"><b>' + mark(x.t, ws) + '</b><small>' + mark(x.s, ws) + '</small></a>').join("")).join("")
-        : '<div class="none">Nothing matches “' + esc(q) + '”.</div>';
+      const tag = x => x.c ? '<small>' + esc(x.c.toUpperCase()) + ' edition</small>' : '';
+      res.innerHTML = (matched.length ? chips(kinds) : '') + (hits.length ? Object.entries(g).map(([k, xs]) => '<h6>' + esc(k) + (k.endsWith("s") ? "" : "s") + '</h6>' +
+          xs.slice(0, fType ? 30 : 6).map(x => '<a href="' + esc(x.u) + '" data-n="' + (n++) + '"><b>' + mark(x.t, ws) + '</b><small>' + mark(x.s, ws) + (x.d ? ' · ' + esc(x.d) : '') + '</small>' + tag(x) + '</a>').join("")).join("")
+        : '<div class="none">Nothing matches “' + esc(q) + '”' + (fType || fDate ? ' with these filters' : '') + '.</div>');
       res.hidden = false;
     }).catch(() => { res.innerHTML = '<div class="none">Search is unavailable right now.</div>'; res.hidden = false; });
   }
@@ -266,50 +317,59 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
   document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement !== box && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); box.focus(); } });
 })();</script><!--/gbar--><div class="cgo-page">
 <div class="masthead"><img class="logo" src="/brand/citizengo-logo.png" width="600" height="198" alt="CitizenGO"><span class="product">Parliamentary Monitor</span></div>
-<header class="b-head"><div class="b-ey">This week's edition · Italy</div><h1 class="b-h1">Italy Monitor - week to 14 November 2026</h1>
-<nav>Archive: <a href="/it/archive/">all editions</a> | <a href="/it/archive/2026-11-14.html">2026-11-14</a> | <a href="/it/archive/2026-11-07.html">2026-11-07</a> | <a href="/it/archive/2026-10-31.html">2026-10-31</a> | <a href="/it/archive/2026-10-24.html">2026-10-24</a> | <a href="/it/archive/2026-10-21.html">2026-10-21</a> | <a href="/it/archive/2026-10-19.html">2026-10-19</a> | <a href="/it/archive/2026-10-17.html">2026-10-17</a> | <a href="/it/archive/2026-10-12.html">2026-10-12</a> | <a href="/it/archive/2026-10-10.html">2026-10-10</a></nav></header>
+<header class="b-head"><div class="b-ey">This week's edition · Italy</div><h1 class="b-h1">Italy Monitor - week to 21 November 2026</h1>
+<nav>Archive: <a href="/it/archive/">all editions</a> | <a href="/it/archive/2026-11-21.html">2026-11-21</a> | <a href="/it/archive/2026-11-14.html">2026-11-14</a> | <a href="/it/archive/2026-11-07.html">2026-11-07</a> | <a href="/it/archive/2026-10-31.html">2026-10-31</a> | <a href="/it/archive/2026-10-24.html">2026-10-24</a> | <a href="/it/archive/2026-10-21.html">2026-10-21</a> | <a href="/it/archive/2026-10-19.html">2026-10-19</a> | <a href="/it/archive/2026-10-17.html">2026-10-17</a> | <a href="/it/archive/2026-10-12.html">2026-10-12</a> | <a href="/it/archive/2026-10-10.html">2026-10-10</a></nav></header>
 <blockquote class="banner"><p><strong>CitizenGO staff edition</strong>, prepared from Parliament's open data feeds. Priority tags reflect CitizenGO's own campaign assessment. Please do not circulate.</p></blockquote>
-<p>_Senato and Camera dei Deputati. Edition 9, covering 8 November 2026 to 14 November 2026. Weekly, to Chris by DM._</p>
-<p><em>Sitting this week:</em> Camera sitting (plenary Mon 16, Tue 17, Wed 18 and Fri 20 Nov)</p>
-<h2>This week · Sat 14 to Sun 22 November</h2>
+<p>_Senato and Camera dei Deputati. Edition 10, covering 15 November 2026 to 21 November 2026. Weekly, to Chris by DM._</p>
+<p><em>Sitting this week:</em> Camera sitting (plenary Mon 23, Tue 24, Wed 25 and Fri 27 Nov) · Consiglio Cal: on its agenda Tue 24 and Thu 26 Nov</p>
+<h2>Big dates</h2>
+<blockquote class="banner"><p><strong>BIG DATE</strong> · <strong>Wednesday 25 November</strong> · CAMERA · religious freedom</p><p><strong><a href="https://www.camera.it/leg19/1099?submit1=invia&amp;slAnnoMese=202611&amp;slGiorno=25&amp;shadow_organo_parlamentare=3501">Modifiche al codice penale e altre disposizioni in materia di contrasto del fondamentalismo religioso (seguito esame C. 2562 Kelany, C. 1385 Iezzi e C. 2702 Bordonali - Rel. Kelany) (Sono previste votazioni)</a></strong>, I Commissione (Affari Costituzionali, Della Presidenza Del Consiglio E Interni).</p><p><em>Why it matters:</em> The Chamber of Deputies' Constitutional Affairs Committee resumes examining bills to amend the penal code to counter religious fundamentalism, with votes scheduled, bearing on religious freedom.</p></blockquote>
+<h2>This week · Sat 21 to Sun 29 November</h2>
 <div class="tablewrap"><table>
 <tr><th>When</th><th>Where</th><th>What</th><th>Issue</th></tr>
-<tr><td>Tue 17 Nov</td><td>CAMERA</td><td><a href="https://www.camera.it/leg19/1099?submit1=invia&amp;slAnnoMese=202611&amp;slGiorno=17&amp;shadow_organo_parlamentare=3513">Modifiche alla legge 11 febbraio 1992, n. 157, recante norme per la protezione della fauna selvatica omeoterma e per il prelievo venatorio</a>, XIII Commissione (Agricoltura), then Wed 18 Nov</td><td>religious freedom</td></tr>
-<tr><td>Wed 18 Nov</td><td>CAMERA</td><td><a href="https://www.camera.it/leg19/1099?submit1=invia&amp;slAnnoMese=202611&amp;slGiorno=18&amp;shadow_organo_parlamentare=3501">Modifiche al codice penale e altre disposizioni in materia di contrasto del fondamentalismo religioso (seguito esame C. 2562 Kelany, C. 1385 Iezzi e C. 2702 Bordonali - Rel. Kelany) (Sono previste votazioni)</a>, I Commissione (Affari Costituzionali, Della Presidenza Del Consiglio E Interni)</td><td>religious freedom</td></tr>
-<tr><td>Thu 19 Nov</td><td>CAMERA</td><td><a href="https://www.camera.it/leg19/1099?submit1=invia&amp;slAnnoMese=202611&amp;slGiorno=19&amp;shadow_organo_parlamentare=3507">rappresentanti della Rete nazionale per il contrasto ai fenomeni e ai discorsi d'odio</a>, VII Commissione (Cultura, Scienza E Istruzione)</td><td>free speech and civil liberties</td></tr>
+<tr><td>Tue 24 Nov</td><td>CAMERA</td><td><a href="https://www.camera.it/leg19/1099?submit1=invia&amp;slAnnoMese=202611&amp;slGiorno=24&amp;shadow_organo_parlamentare=3513">Modifiche alla legge 11 febbraio 1992, n. 157, recante norme per la protezione della fauna selvatica omeoterma e per il prelievo venatorio</a>, XIII Commissione (Agricoltura), then Wed 25 Nov</td><td>religious freedom</td></tr>
+<tr><td>Tue 24 Nov</td><td>CONSIGLIO CAL</td><td><a href="https://www.consiglioregionale.calabria.it/portale/Istituzione/Commissioni/VisualizzaOdG?Comm=Terza&amp;IdPunti=4531&amp;leg=13&amp;NumSeduta=0&amp;DataSeduta=24/11/2026&amp;OraSeduta=11:00">Proposta di Legge n.89/13^ di iniziativa del Consigliere R. MADEO recante: "Disposizioni per il coordinamento della rete regionale di contrasto alla tratta di esseri umani</a>, bill stage, Terza Commissione - Sanità e attività sociali e formative. <em>The regional council's Third Committee considers a bill by councillor R. Madeo to coordinate a regional network against human trafficking and support victims' social and work inclusion, bearing on trafficking policy.</em></td><td>prostitution and trafficking</td></tr>
+<tr><td><strong>Wed 25 Nov · BIG DATE</strong></td><td>CAMERA</td><td><strong><a href="https://www.camera.it/leg19/1099?submit1=invia&amp;slAnnoMese=202611&amp;slGiorno=25&amp;shadow_organo_parlamentare=3501">Modifiche al codice penale e altre disposizioni in materia di contrasto del fondamentalismo religioso (seguito esame C. 2562 Kelany, C. 1385 Iezzi e C. 2702 Bordonali - Rel. Kelany) (Sono previste votazioni)</a></strong>, I Commissione (Affari Costituzionali, Della Presidenza Del Consiglio E Interni), then Thu 26 Nov. <em>The Chamber of Deputies' Constitutional Affairs Committee resumes examining bills to amend the penal code to counter religious fundamentalism, with votes scheduled, bearing on religious freedom.</em></td><td>religious freedom</td></tr>
 </table></div>
-<h2>Further afield · Mon 23 November to 17 January</h2>
+<h2>Further afield · Mon 30 November to 24 January</h2>
 <div class="tablewrap"><table>
 <tr><th>When</th><th>Where</th><th>What</th><th>Issue</th></tr>
+<tr><td>Mon 7 Dec</td><td>CAMERA</td><td>Governo, <a href="https://documenti.camera.it/apps/commonServices/getDocumento.ashx?idLegislatura=19&amp;sezione=lavori&amp;tipoDoc=attoGoverno&amp;tipoAtto=atto&amp;atto=457">Schema di decreto del Presidente del Consiglio dei ministri di ripartizione della quota dell'otto per mille dell'IRPEF devoluta alla diretta gestione statale per il 2025 concernente gli interventi relativi alla</a>, opinion period closes. <em>The opinion period on a draft decree allocating the state's share of the eight per thousand IRPEF tax for 2025 to world hunger interventions closes on 7 December, affecting how that tax is distributed.</em></td><td>religious freedom</td></tr>
 <tr><td>Sat 12 Dec</td><td>DEADLINE</td><td>Legge di iniziativa popolare (art. 71 Costituzione), <a href="https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/6900002">Disposizioni per l’introduzione del congedo paritario obbligatorio tra madre e padre: Per il superamento delle disuguaglianze di genere, la redistribuzione del lavoro di cura</a>, referendum or popular initiative closes</td><td>marriage and family</td></tr>
+<tr><td>Mon 18 Jan</td><td>DEADLINE</td><td>Legge di iniziativa popolare (art. 71 Costituzione), <a href="https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/7300006">Norme per la tutela universale delle vittime di violenza e per il riconoscimento degli uomini vittime di violenza</a>, referendum or popular initiative closes. <em>The signature collection for a popular initiative on universal protection for victims of violence, including men, closes on 18 January 2027; it proposes extending protections to all victims regardless of sex.</em></td><td>sex-based rights</td></tr>
+<tr><td>Tue 19 Jan</td><td>DEADLINE</td><td>Legge di iniziativa popolare (art. 71 Costituzione), <a href="https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/7300010">ABROGAZIONE della LEGGE 2 dicembre 2025 , n. 181 (Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto alla violenza nei confronti delle donne e per la tutela delle vittime. )</a>, referendum or popular initiative closes. <em>A popular initiative to repeal Law 181 of 2 December 2025, which introduced the crime of femicide, closes its signature collection on 19 January 2027; it argues legal protection should not depend on sex.</em></td><td>sex-based rights</td></tr>
+<tr><td>Tue 19 Jan</td><td>DEADLINE</td><td>Legge di iniziativa popolare (art. 71 Costituzione), <a href="https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/7300020">IL CONTANTE È LIBERTÀ. SUBITO IN COSTITUZIONE. Ogni limitazione di sovranità deve rispettare la Costituzione. L’euro digitale è innovazione ma dà potere di controllo. Il contante è libertà</a>, referendum or popular initiative closes. <em>A popular initiative to enshrine a guarantee of cash in the Constitution closes its signature collection on 19 January 2027; it argues the digital euro could become a tool of control.</em></td><td>free speech and civil liberties</td></tr>
+<tr><td>Wed 20 Jan</td><td>DEADLINE</td><td>Legge di iniziativa popolare (art. 71 Costituzione), <a href="https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/7300027">Norme in materia di tutela della bigenitorialità e diritto di famiglia</a>, referendum or popular initiative closes. <em>A popular initiative on shared parenthood and family law closes its signature collection on 20 January 2027; it argues that shared custody and direct maintenance remain only on paper.</em></td><td>marriage and family</td></tr>
 </table></div>
 <h2>Key questions</h2>
 <p class="key">The most important questions on our issues from the last three weeks, several from one member on one day as one row. Titles are the source's own.</p>
 <div class="tablewrap"><table>
 <tr><th>Date</th><th>Where</th><th>Question</th><th>Asked / why it matters</th></tr>
-<tr><td>Thu 5 Nov</td><td>CAMERA</td><td><a href="https://documenti.camera.it/apps/commonServices/getDocumento.ashx?sezione=lavori&amp;tipoDoc=sicross&amp;idlegislatura=19&amp;ramo=camera&amp;stile=6&amp;idDocumento=4/09542">19/4/09542</a>, BENZONI FABRIZIO (AZIONE-POPOLARI EUROPEISTI RIFORMATORI-RENEW EUROPE): <em>Interrogazione a risposta scritta 4-09542: recenti fonti di stampa hanno riportato l'attenzione sulla necessità di tradurre il riconoscimento del diritto</em></td><td>to Ministro della giustizia</td></tr>
-<tr><td>Wed 4 Nov</td><td>CAMERA</td><td><a href="https://documenti.camera.it/apps/commonServices/getDocumento.ashx?sezione=lavori&amp;tipoDoc=sicross&amp;idlegislatura=19&amp;ramo=camera&amp;stile=6&amp;idDocumento=2/00974">19/2/00974</a>, SPORTIELLO GILDA (MOVIMENTO 5 STELLE): <em>Interpellanza 2-00974: La sottoscritta chiede di interpellare il Ministro del lavoro e delle politiche sociali, il Ministro per la famiglia</em></td><td>-</td></tr>
-<tr><td>Fri 30 Oct</td><td>CAMERA</td><td><a href="https://documenti.camera.it/apps/commonServices/getDocumento.ashx?sezione=lavori&amp;tipoDoc=sicross&amp;idlegislatura=19&amp;ramo=camera&amp;stile=6&amp;idDocumento=2/00969">19/2/00969</a>, BARZOTTI VALENTINA (MOVIMENTO 5 STELLE): <em>Interpellanza 2-00969: Il sottoscritto chiede di interpellare il Ministro delle infrastrutture e dei trasporti, il Ministro per la famiglia</em></td><td>-</td></tr>
-<tr><td>Fri 30 Oct</td><td>CAMERA</td><td><a href="https://documenti.camera.it/apps/commonServices/getDocumento.ashx?sezione=lavori&amp;tipoDoc=sicross&amp;idlegislatura=19&amp;ramo=camera&amp;stile=6&amp;idDocumento=4/09490">19/4/09490</a>, ZARATTI FILIBERTO (ALLEANZA VERDI E SINISTRA): <em>Interrogazione a risposta scritta 4-09490: come riportano diverse agenzie di stampa a Viterbo il 28 ottobre 2026 si è svolta</em></td><td>to Ministro dell'interno</td></tr>
-<tr><td>Fri 30 Oct</td><td>CAMERA</td><td><a href="https://documenti.camera.it/apps/commonServices/getDocumento.ashx?sezione=lavori&amp;tipoDoc=sicross&amp;idlegislatura=19&amp;ramo=camera&amp;stile=6&amp;idDocumento=4/09496">19/4/09496</a>, FRATOIANNI NICOLA (ALLEANZA VERDI E SINISTRA): <em>Interrogazione a risposta scritta 4-09496: nel tardo pomeriggio di martedì 27 ottobre 2026</em></td><td>to Ministro dell'interno; answered 13 Oct by MINISTERO DELL'INTERNO: “Con l'atto di sindacato ispettivo gli interroganti sollevano precisi quesiti in ordine ai tempi di attuazione di quanto previsto dalla legge n.”</td></tr>
-<tr><td>Wed 28 Oct</td><td>CAMERA</td><td><a href="https://documenti.camera.it/apps/commonServices/getDocumento.ashx?sezione=lavori&amp;tipoDoc=sicross&amp;idlegislatura=19&amp;ramo=camera&amp;stile=6&amp;idDocumento=4/09466">19/4/09466</a>, BOLDRINI LAURA and 3 other(s) (PARTITO DEMOCRATICO - ITALIA DEMOCRATICA E PROGRESSISTA): <em>Interrogazione a risposta scritta 4-09466: Lina Attalah, la più importante giornalista araba</em></td><td>to Ministro degli affari esteri e della cooperazione internazionale</td></tr>
+<tr><td>Thu 5 Nov</td><td>CAMERA</td><td><a href="https://documenti.camera.it/apps/commonServices/getDocumento.ashx?sezione=lavori&amp;tipoDoc=sicross&amp;idlegislatura=19&amp;ramo=camera&amp;stile=6&amp;idDocumento=4/09542">19/4/09542</a>, BENZONI FABRIZIO (AZIONE-POPOLARI EUROPEISTI RIFORMATORI-RENEW EUROPE): <em>Interrogazione a risposta scritta 4-09542: recenti fonti di stampa hanno riportato l'attenzione sulla necessità di tradurre il riconoscimento del diritto</em></td><td>Fabrizio Benzoni of Azione-Popolari Europeisti Riformatori (Renew Europe) asked the Minister of Justice how the right of prisoners to intimate visits with spouses or partners would be put into practice through dedicated spaces, following a Constitutional Court ruling. No answer has been recorded, and the question matters for the issue because it concerns family life and the recognition of intimate ties within prisons.</td></tr>
+<tr><td>Wed 4 Nov</td><td>CAMERA</td><td><a href="https://documenti.camera.it/apps/commonServices/getDocumento.ashx?sezione=lavori&amp;tipoDoc=sicross&amp;idlegislatura=19&amp;ramo=camera&amp;stile=6&amp;idDocumento=2/00974">19/2/00974</a>, SPORTIELLO GILDA (MOVIMENTO 5 STELLE): <em>Interpellanza 2-00974: La sottoscritta chiede di interpellare il Ministro del lavoro e delle politiche sociali, il Ministro per la famiglia</em></td><td>Sportiello Gilda (M5S) asked for an interpellation of the ministers of labour, family and education on the 'Fondo nuovi nati' ('New Births Fund'), which the text argues would shift the cost of child-raising onto families as private savings and would not include adopted children or those in pre-adoptive foster care, citing a 2 November 2026 Repubblica article. No answer is recorded yet, and it is filed under marriage and family.</td></tr>
+<tr><td>Mon 28 Sep</td><td>CAMERA</td><td><a href="https://documenti.camera.it/apps/commonServices/getDocumento.ashx?sezione=lavori&amp;tipoDoc=sicross&amp;idlegislatura=19&amp;ramo=camera&amp;stile=6&amp;idDocumento=4/09020">19/4/09020</a>, DELLA VEDOVA BENEDETTO (MISTO-+EUROPA - STATI UNITI D'EUROPA): <em>Interrogazione a risposta scritta 4-09020: dal 12 settembre 2026, nell'ambito dell'operazione di polizia denominata « Ailem Güvende»</em></td><td>Della Vedova Benedetto asked the Ministry of Foreign Affairs and International Cooperation about Turkey's police operation 'Ailem Güvende' ('My family is safe'), which since 12 September 2026 has targeted LGBT associations and HIV prevention organisations, with at least 162 people under investigation as of 17 September 2026. No answer is recorded yet, and it is filed under sex-based rights.</td></tr>
 </table></div>
 <h2>Petitions</h2>
 <p class="key">Open petitions, citizens' initiatives and referendum drives on our issues (src/petitions.py).</p>
 <div class="tablewrap"><table>
 <tr><th>Petition</th><th>Signatures</th><th>Where it stands</th><th>Issue</th></tr>
-<tr><td><a href="https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/6900002">Disposizioni per l’introduzione del congedo paritario obbligatorio tra madre e padre: Per il superamento delle disuguaglianze di genere, la redistribuzione del lavoro di cura, il sostegno alla natalità e la tutela effettiva della famiglia e dell’infanzia.</a></td><td>58,452</td><td>“IN RACCOLTA FIRME”; closes Sat 12 Dec</td><td>marriage and family</td></tr>
-<tr><td><a href="https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/7700001">"io obietto la guerra" - proposta di legge di iniziativa popolare per il diritto alla obiezione di coscienza alla guerra</a></td><td>51,403</td><td>“IN RACCOLTA FIRME”; closes Tue 30 Mar</td><td>religious freedom</td></tr>
-<tr><td><a href="https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/7300020">IL CONTANTE È LIBERTÀ. SUBITO IN COSTITUZIONE. Ogni limitazione di sovranità deve rispettare la Costituzione. L’euro digitale è innovazione ma dà potere di controllo. Il contante è libertà, non si spegne con un clic. Servono limiti e garanzie. La sovranità monetaria deve restare agli Italiani. Obiettivo: una moneta al servizio dei cittadini e delle imprese italiane.</a></td><td>7,919</td><td>“IN RACCOLTA FIRME”; closes Tue 19 Jan; 50,000 needed: signatures to file the bill in Parliament (art. 71)</td><td>free speech and civil liberties</td></tr>
-<tr><td><a href="https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/2100000">Fondazione per la Famiglia</a></td><td>4,353</td><td>“IN RACCOLTA FIRME”; 50,000 needed: signatures to file the bill in Parliament (art. 71)</td><td>marriage and family</td></tr>
-<tr><td><a href="https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/7300006">Norme per la tutela universale delle vittime di violenza e per il riconoscimento degli uomini vittime di violenza</a></td><td>391</td><td>“IN RACCOLTA FIRME”; closes Mon 18 Jan; 50,000 needed: signatures to file the bill in Parliament (art. 71)</td><td>sex-based rights</td></tr>
-<tr><td><a href="https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/7300027">Norme in materia di tutela della bigenitorialità e diritto di famiglia</a></td><td>272</td><td>“IN RACCOLTA FIRME”; closes Wed 20 Jan; 50,000 needed: signatures to file the bill in Parliament (art. 71)</td><td>marriage and family</td></tr>
+<tr><td><a href="https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/6900002">Disposizioni per l’introduzione del congedo paritario obbligatorio tra madre e padre: Per il superamento delle disuguaglianze di genere, la redistribuzione del lavoro di cura, il sostegno alla natalità e la tutela effettiva della famiglia e dell’infanzia.</a></td><td>58,559</td><td>“IN RACCOLTA FIRME”; closes Sat 12 Dec</td><td>marriage and family</td></tr>
+<tr><td><a href="https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/7700001">"io obietto la guerra" - proposta di legge di iniziativa popolare per il diritto alla obiezione di coscienza alla guerra</a></td><td>52,875</td><td>“IN RACCOLTA FIRME”; closes Tue 30 Mar</td><td>religious freedom</td></tr>
+<tr><td><a href="https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/7300020">IL CONTANTE È LIBERTÀ. SUBITO IN COSTITUZIONE. Ogni limitazione di sovranità deve rispettare la Costituzione. L’euro digitale è innovazione ma dà potere di controllo. Il contante è libertà, non si spegne con un clic. Servono limiti e garanzie. La sovranità monetaria deve restare agli Italiani. Obiettivo: una moneta al servizio dei cittadini e delle imprese italiane.</a></td><td>8,001</td><td>“IN RACCOLTA FIRME”; closes Tue 19 Jan; 50,000 needed: signatures to file the bill in Parliament (art. 71)</td><td>free speech and civil liberties</td></tr>
+<tr><td><a href="https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/2100000">Fondazione per la Famiglia</a></td><td>4,358</td><td>“IN RACCOLTA FIRME”; 50,000 needed: signatures to file the bill in Parliament (art. 71)</td><td>marriage and family</td></tr>
+<tr><td><a href="https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/7300006">Norme per la tutela universale delle vittime di violenza e per il riconoscimento degli uomini vittime di violenza</a></td><td>412</td><td>“IN RACCOLTA FIRME”; closes Mon 18 Jan; 50,000 needed: signatures to file the bill in Parliament (art. 71)</td><td>sex-based rights</td></tr>
+<tr><td><a href="https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/7300027">Norme in materia di tutela della bigenitorialità e diritto di famiglia</a></td><td>280</td><td>“IN RACCOLTA FIRME”; closes Wed 20 Jan; 50,000 needed: signatures to file the bill in Parliament (art. 71)</td><td>marriage and family</td></tr>
 </table></div>
 <p class="key">1 more open, in the store.</p>
 <h2>Secondary legislation</h2>
 <p class="key">Regulations and decrees on our issues: none moved in this edition's window, then those still live (a comment or scrutiny period running, or a step in the last 92 days), each followed through its recorded stages (titles verbatim; deadlines are also rows of the tables above).</p>
 <div class="tablewrap"><table>
 <tr><th>Instrument</th><th>Procedure</th><th>Status</th><th>Issue</th></tr>
+<tr><td><a href="https://documenti.camera.it/apps/commonServices/getDocumento.ashx?idLegislatura=19&amp;sezione=lavori&amp;tipoDoc=attoGoverno&amp;tipoAtto=atto&amp;atto=457">Schema di decreto del Presidente del Consiglio dei ministri di ripartizione della quota dell'otto per mille dell'IRPEF devoluta alla diretta gestione statale per il 2025 concernente gli interventi relativi alla categoria «Fame nel mondo»</a> (Atto del Governo, in corso di esame, Governo)</td><td>Opinion of the competent committees of both Houses on draft decreti legislativi, regolamenti and ministerial decrees (atti del Governo), by a deadline set on assignment</td><td>Laid 2026-11-13; opinion period closes (Camera) 2026-12-07</td><td>religious freedom</td></tr>
+<tr><td><a href="https://documenti.camera.it/apps/commonServices/getDocumento.ashx?idLegislatura=19&amp;sezione=lavori&amp;tipoDoc=attoGoverno&amp;tipoAtto=atto&amp;atto=458">Schema di decreto del Presidente del Consiglio dei ministri di ripartizione della quota dell'otto per mille dell'IRPEF devoluta alla diretta gestione statale per il 2025 concernente gli interventi relativi alla categoria «Calamità naturali»</a> (Atto del Governo, in corso di esame, Governo)</td><td>Opinion of the competent committees of both Houses on draft decreti legislativi, regolamenti and ministerial decrees (atti del Governo), by a deadline set on assignment</td><td>Laid 2026-11-13; opinion period closes (Camera) 2026-12-07</td><td>religious freedom</td></tr>
+<tr><td><a href="https://documenti.camera.it/apps/commonServices/getDocumento.ashx?idLegislatura=19&amp;sezione=lavori&amp;tipoDoc=attoGoverno&amp;tipoAtto=atto&amp;atto=459">Schema di decreto del Presidente del Consiglio dei ministri di ripartizione della quota dell'otto per mille dell'IRPEF devoluta alla diretta gestione statale per il 2025 concernente gli interventi relativi alla categoria «Assistenza ai rifugiati e ai minori stranieri non accompagnati»</a> (Atto del Governo, in corso di esame, Governo)</td><td>Opinion of the competent committees of both Houses on draft decreti legislativi, regolamenti and ministerial decrees (atti del Governo), by a deadline set on assignment</td><td>Laid 2026-11-13; opinion period closes (Camera) 2026-12-07</td><td>religious freedom</td></tr>
+<tr><td><a href="https://documenti.camera.it/apps/commonServices/getDocumento.ashx?idLegislatura=19&amp;sezione=lavori&amp;tipoDoc=attoGoverno&amp;tipoAtto=atto&amp;atto=460">Schema di decreto del Presidente del Consiglio dei ministri di ripartizione della quota dell'otto per mille dell'IRPEF devoluta alla diretta gestione statale per il 2025 concernente gli interventi relativi alla categoria «Conservazione di beni culturali»</a> (Atto del Governo, in corso di esame, Governo)</td><td>Opinion of the competent committees of both Houses on draft decreti legislativi, regolamenti and ministerial decrees (atti del Governo), by a deadline set on assignment</td><td>Laid 2026-11-13; opinion period closes (Camera) 2026-12-07</td><td>religious freedom</td></tr>
+<tr><td><a href="https://documenti.camera.it/apps/commonServices/getDocumento.ashx?idLegislatura=19&amp;sezione=lavori&amp;tipoDoc=attoGoverno&amp;tipoAtto=atto&amp;atto=461">Schema di decreto del Presidente del Consiglio dei ministri di ripartizione della quota dell'otto per mille dell'IRPEF devoluta alla diretta gestione statale per il 2025 concernente gli interventi relativi alla categoria «Prevenzione e recupero dalle tossicodipendenze e dalle altre dipendenze patologiche»</a> (Atto del Governo, in corso di esame, Governo)</td><td>Opinion of the competent committees of both Houses on draft decreti legislativi, regolamenti and ministerial decrees (atti del Governo), by a deadline set on assignment</td><td>Laid 2026-11-13; opinion period closes (Camera) 2026-12-07</td><td>religious freedom</td></tr>
 <tr><td><a href="https://www.gazzettaufficiale.it/eli/id/2026/10/24/26A05580/sg">DELIBERA 4 agosto 2026: Parere sullo schema di decreto del Ministro delle infrastrutture e dei trasporti, di concerto con il Ministro dell'economia e delle finanze, di programmazione e ripartizione delle risorse del «Fondo per le infrastrutture portuali», di cui all'articolo 4, comma 6, del decreto-legge n. 40 del 2010. (Delibera n. 28/2026).</a> (regulation, Comitato Interministeriale per la Programmazione Economica e lo Sviluppo Sostenibile)</td><td>none recorded</td><td>Registered 2026-10-24</td><td>surrogacy and embryology</td></tr>
 </table></div>
 <h2>Reference</h2>
@@ -345,142 +405,151 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <tr><td>tn/XVII/at1818269</td><td>-</td><td>none set</td><td>abortion</td><td>Trento motion: one or more 'culle per la vita' (safe baby boxes) in the province; with us.</td><td>no change</td></tr>
 <tr><td>tn/XVII/at3007878</td><td>-</td><td>none set</td><td>assisted dying</td><td>Liberi Subito in Trento: provincial assisted-suicide procedures; before the competent committee.</td><td>no change</td></tr>
 </table></div>
-<blockquote class="banner"><p><strong>How to read this edition.</strong> Items come from the Italy store, classified by taxonomy-it v0.3 (approved without a native read, X4) and config/watchlist-it.yaml. 1 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Italian, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Both chambers record every member's position, with the group at the vote; nothing is derived. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-it.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.</p></blockquote>
+<blockquote class="banner"><p><strong>How to read this edition.</strong> Items come from the Italy store, classified by taxonomy-it v0.3 (approved without a native read, X4) and config/watchlist-it.yaml. 10 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Italian, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Both chambers record every member's position, with the group at the vote; nothing is derived. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-it.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.</p></blockquote>
 <h3>In brief</h3>
-<p><strong>12 item(s) on our ground</strong>: 1 recorded vote, 5 stage moves, 2 petitions and consultations, 1 question, 3 debates; none watched.</p>
+<p><strong>14 item(s) on our ground</strong>: 5 recorded votes, 3 stage moves, 2 court rulings, 4 debates; none watched.</p>
 <p>Leading:</p>
 <ul>
-<li>Petition or consultation: <em>PMA PER TUTTE PIÙ DIRITTI PIÙ MAMME</em> (marriage and family, surrogacy and embryology)</li>
-<li>Debate: <em>Svolgimento di interrogazioni a risposta immediata: Iniziative in sede di G7, Unione europea e Nato in materia di minac…</em> (free speech and civil liberties, surrogacy and embryology)</li>
-<li>Question: <em>Interrogazione a risposta scritta 4-09020: dal 12 settembre 2026, nell'ambito dell'operazione di polizia denominata « A…</em> (sex-based rights)</li>
+<li>Debate: <em>Si riprende la discussione</em> (assisted dying, sex-based rights, free speech and civil liberties, religious freedom, prostitution and trafficking)</li>
+<li>Debate: <em>Seguito della discussione della proposta di legge: S.1004 - D'iniziativa dei senatori: Romeo ed altri: “Disposizioni pe…</em> (free speech and civil liberties)</li>
+<li>Court ruling: <em>Sentenza n. 195/2026 (7 ottobre - 12 novembre 2026): Adozione e affidamento - Adozione di maggiorenni - Adozione da par…</em> (marriage and family)</li>
 </ul>
 <h3>Recorded votes</h3>
 <ul>
-<li><strong>Recorded vote</strong> · camera-vs19_743_064 · 11 Nov · parental rights and education · tier 1</li>
+<li><strong>5 recorded votes on one item</strong> · 17 Nov to 17 Nov · sex-based rights, free speech and civil liberties</li>
 </ul>
-<p class="key">ODG 9/3121-A/31 - Votazione Ordine del giorno 9/3121-A/31</p>
-<p>On: <em>Conversione in legge, con modificazioni, del decreto-legge 29 settembre 2026, n. 168, recante misure urgenti in materia di giustizia, di funzionalità del Ministero dell'interno e di impianti di interesse strategico nazionale</em></p>
-<p>Camera, sitting 743, vote 64, on 19/C.3121. Its areas come from the bill or dossier it belongs to, not its own words.</p>
-<p>Meaning: <strong>Favorevole</strong> = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 29 settembre 2026, n. 168…”; <strong>Contrario</strong> = against adopting it. _(by rule, from the vote's wording and the bill)_</p>
+<p class="key">Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione operativa di antisemitismo</p>
+<p>_Judge 2/3: A rejected amendment on the antisemitism bill, with no tally or wording shown; check whether it protected expression, which would make this a free speech trigger._</p>
+<ul>
+<li><strong>Latest vote</strong> (17 Nov): <em>ODG 9/2830 E ABB/10 - Votazione Ordine del giorno 9/2830 E ABB/10</em></li>
+</ul>
+<p>Camera, sitting 747, vote 51, on 19/C.2830</p>
+<p>Meaning: <strong>Favorevole</strong> = to adopt the order of the day 9 (a non-binding motion) on the text “Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione…”; <strong>Contrario</strong> = against adopting it. _(by rule, from the vote's wording and the bill)_</p>
 <p>Tally: ? for, ? against (electronic vote, Camera); result as recorded: “Respinta”</p>
-<p>By group (for-against, then abstaining where any): FDI 0-70, PD-IDP 45-0, M5S 38-0, LEGA 0-27, FI-PPE 0-23, APERRE 5-0, AVS 5-0, M-FNVF 0-5, IV-CR 3-0, M-ALT 2-1, M-MIN 1-0-2, M-SCN 0-2, M-+E-S 1-0</p>
+<p>By group (for-against, then abstaining where any): FDI 0-66, PD-IDP 49-0, M5S 36-0, FI-PPE 0-31, LEGA 0-30, M-FNVF 0-8, AVS 5-0, APERRE 4-0, IV-CR 4-0, M-ALT 3-1, M-MIN 0-0-3, M-SCN 0-3, NM-M-C 0-2, M-+E-S 0-0-1</p>
 <p>397 member positions stored. Against their group's majority: Fabrizio Sala (M-ALT). Groups as at the vote.</p>
-<p><a href="https://www.camera.it/leg19/126?leg=19&amp;idDocumento=3121">Source</a></p>
+<p><a href="https://www.camera.it/leg19/126?leg=19&amp;idDocumento=2830">Source</a></p>
+<ul>
+<li>17 Nov: <em>PDL 2830 E ABB - EM 1.1002 - Votazione</em>. ? for, ? against (electronic vote, Camera); result as recorded: “Respinta”</li>
+</ul>
+<p>Camera, sitting 747, vote 1, on 19/C.2830.</p>
+<p>Meaning: <strong>Favorevole</strong> = to adopt amendment 1 to the text “Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione…”; <strong>Contrario</strong> = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_</p>
+<ul>
+<li>17 Nov: <em>EM 1.2 - Votazione</em>. ? for, ? against (electronic vote, Camera); result as recorded: “Respinta”</li>
+</ul>
+<p>Camera, sitting 747, vote 3, on 19/C.2830.</p>
+<p>Meaning: <strong>Favorevole</strong> = to adopt amendment 1 to the text “Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione…”; <strong>Contrario</strong> = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_</p>
+<ul>
+<li>17 Nov: <em>EM 1.1001 - Votazione</em>. ? for, ? against (electronic vote, Camera); result as recorded: “Respinta”</li>
+</ul>
+<p>Camera, sitting 747, vote 19, on 19/C.2830.</p>
+<p>Meaning: <strong>Favorevole</strong> = to adopt amendment 1 to the text “Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione…”; <strong>Contrario</strong> = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_</p>
+<ul>
+<li>17 Nov: <em>ODG 9/2830 E ABB/5 - Votazione Ordine del giorno 9/2830 E ABB/5</em>. ? for, ? against (electronic vote, Camera); result as recorded: “Respinta”</li>
+</ul>
+<p>Camera, sitting 747, vote 46, on 19/C.2830.</p>
+<p>Meaning: <strong>Favorevole</strong> = to adopt the order of the day 9 (a non-binding motion) on the text “Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione…”; <strong>Contrario</strong> = against adopting it. _(by rule, from the vote's wording and the bill)_</p>
 <h3>Stage moves</h3>
 <ul>
-<li><strong>Stage move</strong> · 19/C.2562 · 12 Nov · religious freedom · tier 1</li>
+<li><strong>Stage move</strong> · 19/C.2562 · 18 Nov · religious freedom · tier 1</li>
 </ul>
 <p class="key">Modifiche al codice penale e altre disposizioni in materia di contrasto del fondamentalismo religioso</p>
-<p>Ordinary bill 19/C.2562 in the Camera; presented by Dep. Kelany Sara ed altri; status changed on 12 November 2026. Status: “esame in comm”.</p>
+<p>Ordinary bill 19/C.2562 in the Camera; presented by Dep. Kelany Sara ed altri; status changed on 18 November 2026. Status: “esame in comm”.</p>
+<p>_Judge 2/3: A bill amending the Penal Code to counter religious fundamentalism, now in committee at the Camera. Criminalising religious extremism can reach ordinary religious expression: monitor the text and the committee amendments._</p>
 <p><a href="https://www.camera.it/leg19/126?leg=19&amp;idDocumento=2562">Source</a></p>
 <ul>
-<li><strong>Stage move</strong> · 19/C.3084 · 12 Nov · surrogacy and embryology · tier 1</li>
-</ul>
-<p class="key">Disposizioni per la promozione dell'accesso alle tecniche di preservazione della fertilità per fini sociali</p>
-<p>Ordinary bill 19/C.3084 in the Camera; presented by Dep. Fossi Emiliano ed altri; status changed on 12 November 2026. Status: “assegnato (no esame)”.</p>
-<p><a href="https://www.camera.it/leg19/126?leg=19&amp;idDocumento=3084">Source</a></p>
-<ul>
-<li><strong>Stage move</strong> · 19/C.1385 · 12 Nov · religious freedom · tier 2</li>
+<li><strong>Stage move</strong> · 19/C.1385 · 18 Nov · religious freedom · tier 2</li>
 </ul>
 <p class="key">Disposizioni in materia di confessioni religiose che non hanno stipulato intese con lo Stato italiano ai sensi dell'articolo 8, terzo comma, della Costituzione e delega al Governo in materia di statuti</p>
-<p>Ordinary bill 19/C.1385 in the Camera; presented by Dep. Iezzi Igor Giancarlo ed altri; status changed on 12 November 2026. Status: “esame in comm”.</p>
+<p>Ordinary bill 19/C.1385 in the Camera; presented by Dep. Iezzi Igor Giancarlo ed altri; status changed on 18 November 2026. Status: “esame in comm”.</p>
 <p><a href="https://www.camera.it/leg19/126?leg=19&amp;idDocumento=1385">Source</a></p>
 <ul>
-<li><strong>Stage move</strong> · 19/S.1090 · 12 Nov · free speech and civil liberties · tier 2</li>
+<li><strong>Stage move</strong> · 19/S.1090 · 18 Nov · free speech and civil liberties · tier 2</li>
 </ul>
 <p class="key">Istituzione dell'Agenzia sulla disinformazione e la sicurezza cognitiva</p>
-<p>Ordinary bill 19/S.1090 in the Senato; presented by Sen. Borghi Enrico ed altri; status changed on 12 November 2026. Status: “assegnato (no esame)”.</p>
+<p>Ordinary bill 19/S.1090 in the Senato; presented by Sen. Borghi Enrico ed altri; status changed on 18 November 2026. Status: “esame in comm”.</p>
 <p><a href="https://www.senato.it/leg/19/BGT/Schede/Ddliter/53637.htm">Source</a></p>
+<h3>Court rulings</h3>
 <ul>
-<li><strong>Stage move</strong> · 19/S.88 · 10 Nov · sex-based rights · tier 2</li>
+<li><strong>Court ruling</strong> · it:195/2026 · 7 Oct · marriage and family · tier 1</li>
 </ul>
-<p class="key">Norme per la promozione dell'equilibrio tra i sessi nelle autorità indipendenti, negli organi delle società a controllo pubblico e delle società quotate e nei comitati di consulenza del Governo</p>
-<p>Ordinary bill 19/S.88 in the Senato; presented by Sen. Valente Valeria ed altri; status changed on 10 November 2026. Status: “esame in comm”.</p>
-<p><a href="https://www.senato.it/leg/19/BGT/Schede/Ddliter/50944.htm">Source</a></p>
-<h3>Petitions and consultations</h3>
+<p class="key">Sentenza n. 195/2026 (7 ottobre - 12 novembre 2026): Adozione e affidamento - Adozione di maggiorenni - Adozione da parte di piu' persone - Divieto, salvo che i due adottanti siano marito e moglie - Deroghe - Estensione alle parti dell'unione civile - ...</p>
+<p>Ruling of the Corte costituzionale, case Sentenza n. 195/2026.</p>
+<p><a href="https://www.gazzettaufficiale.it/atto/corte_costituzionale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-18&amp;atto.codiceRedazionale=T-260195">Source</a></p>
 <ul>
-<li><strong>Petition or consultation</strong> · firme:6800002 · 10 Nov · marriage and family, surrogacy and embryology · tier 1</li>
+<li><strong>Court ruling</strong> · it:194/2026 · 7 Oct · marriage and family · tier 2</li>
 </ul>
-<p class="key">PMA PER TUTTE PIÙ DIRITTI PIÙ MAMME</p>
-<p>Referendum or popular initiative (Legge di iniziativa popolare (art. 71 Costituzione)): closed 10 Nov. Status: “CHIUSA”.</p>
-<p>_Judge 3/3: A popular initiative to open assisted reproduction to single women and same-sex couples has passed 50,000 signatures and can be filed in Parliament. Opposition momentum on family law, so counter-mobilise now._</p>
-<p>Signatures: 50,804 (+62 since 7 Nov); every threshold passed (50,000: signatures to file the bill in Parliament (art. 71)).</p>
-<p>Dates: opened 8 June 2026, closed 10 November 2026.</p>
-<p>In its own words: “La proposta di legge “PMA per tutte” mira a riformare la legge 40/2004, oggi riservata alle coppie eterosessuali, per garantire un accesso più equo alla procreazione medicalmente assistita. La riforma estende la PMA a donne single, coppie di donne e a tutte l…”</p>
-<p><a href="https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/6800002">Source</a></p>
-<ul>
-<li><strong>Petition or consultation</strong> · firme:7700001 · 14 Nov · religious freedom · tier 2</li>
-</ul>
-<p class="key">"io obietto la guerra" - proposta di legge di iniziativa popolare per il diritto alla obiezione di coscienza alla guerra</p>
-<p>Referendum or popular initiative (Legge di iniziativa popolare (art. 71 Costituzione)): passed 50,000 signatures. Status: “IN RACCOLTA FIRME”.</p>
-<p>Signatures: 51,403 (+2,340 since 7 Nov); every threshold passed (50,000: signatures to file the bill in Parliament (art. 71)).</p>
-<p>Threshold passed: 50,000 (signatures to file the bill in Parliament (art. 71)).</p>
-<p>Dates: opened 30 September 2026, closes 30 March 2027.</p>
-<p>In its own words: ““Io obietto la guerra” è una proposta di legge di iniziativa popolare per istituire il diritto all'obiezione di coscienza alla guerra e il ripristino dell’obiezione di coscienza al servizio militare, affinché le cittadine e i cittadini possano legittimamente…”</p>
-<p><a href="https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/7700001">Source</a></p>
-<h3>Questions</h3>
-<ul>
-<li><strong>Question</strong> · 19/4/09020 · 28 Sep · sex-based rights · tier 1</li>
-</ul>
-<p class="key">Interrogazione a risposta scritta 4-09020: dal 12 settembre 2026, nell'ambito dell'operazione di polizia denominata « Ailem Güvende» («La mia famiglia è al sicuro»), le autorità turche hanno condotto interventi coordinati ad Ankara, Istanbul, Smirne, Aydin e...</p>
-<p>Written question from DELLA VEDOVA BENEDETTO (MISTO-+EUROPA - STATI UNITI D'EUROPA) to MINISTERO DEGLI AFFARI ESTERI E DELLA COOPERAZIONE INTERNAZIONALE.</p>
-<p>Answered on 11 Nov by MINISTERO DEGLI AFFARI ESTERI E DELLA COOPERAZIONE INTERNAZIONALE: “Il 13 settembre 2026, le Autorità di polizia turche hanno avviato, sotto il coordinamento dei procuratori delle principali città del Paese, un'operazione che il Ministro della giustizia Akin Gürlek ha denominato «Ailem Güvende» («La mia...”</p>
-<p><a href="https://documenti.camera.it/apps/commonServices/getDocumento.ashx?sezione=lavori&amp;tipoDoc=sicross&amp;idlegislatura=19&amp;ramo=camera&amp;stile=6&amp;idDocumento=4/09020">Source</a></p>
+<p class="key">Sentenza n. 194/2026 (7 ottobre - 12 novembre 2026): Adozione e affidamento - Adozione di minori residenti all'estero - Disponibilita' all'adozione e richiesta al tribunale per i minorenni del distretto di residenza di dichiarare la propria idoneita' ...</p>
+<p>Ruling of the Corte costituzionale, case Sentenza n. 194/2026.</p>
+<p><a href="https://www.gazzettaufficiale.it/atto/corte_costituzionale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-18&amp;atto.codiceRedazionale=T-260194">Source</a></p>
 <h3>Said in the chamber</h3>
 <ul>
-<li><strong>Debate</strong> · debate-234cd77b0170 · 11 Nov · prostitution and trafficking · tier 1</li>
+<li><strong>Debate</strong> · debate-6158459b476d · 17 Nov · assisted dying, sex-based rights, free speech and civil liberties, religious freedom, prostitution and trafficking · tier 1</li>
 </ul>
-<p class="key">Discussione del disegno di legge: Conversione in legge, con modificazioni, del decreto-legge 29 settembre 2026, n. 168, recante misure urgenti in materia di giustizia, di funzionalità del Ministero dell'Interno e di impianti di interesse strategico nazionale (A.C. 3121-A ​)</p>
-<p>1 speech on our ground, each matched in its own words: VALENTINA D'ORSO.</p>
-<p>VALENTINA D'ORSO (M5S): “...e abbiamo affrontato anche questo. Poi abbiamo un articolo 4 che parla di protezione internazionale e abbiamo un articolo 5 che parla di Ilva. Io sfido chiunque a illustrarmi quale sia il trait d'union tra tutte queste materie, perché io...”</p>
-<p><a href="https://www.camera.it/leg19/410?idSeduta=0743&amp;tipo=stenografico#sed0743.stenografico.tit00020.sub00010.int00040">Source</a></p>
+<p class="key">Si riprende la discussione</p>
+<p>30 speeches on our ground, each matched in its own words: DOMENICO FURGIUELE, ROSSANO SASSO, PAOLO EMILIO RUSSO, LUIGI MARATTIN, FEDERICO GIANASSI, EMANUELE POZZOLO, MATILDE SIRACUSANO, BENEDETTO DELLA VEDOVA and others.</p>
+<p>_Judge 3/3: Thirty speeches on free speech and opinion offences in a live Italian debate, with Mancino law arguments; expect amendment votes and lobbying this week._</p>
+<p>DOMENICO FURGIUELE (MISTO-FNV-F): Domenico Furgiuele argued that human dignity is universal, that freedom of expression is constitutional, and that legislative sovereignty must belong to the people (“…signor Presidente, concludo dicendo che la dignità umana è universale, che la libertà di espressione è costituzionale…”)</p>
+<p>ROSSANO SASSO (MISTO-FNV-F): Rossano Sasso argued that Pino Rauti, who opposed offences of opinion and the Mancino hate-crime law, would probably have backed Futuro Nazionale's position on the antisemitism bill (“… Pino Rauti non avrebbe condiviso, perché Pino Rauti era contro i reati di opinione, era contro gli strumenti repressi…”)</p>
+<p>PAOLO EMILIO RUSSO, Relatore: Paolo Emilio Russo, the rapporteur, argued that the bill's first article expressly preserves freedom of political criticism and expression, and that no one intended to limit them (“...e in Commissione poi, e che quindi mi hanno dato il mandato, come relatore, di riferire in Aula, ha mai inteso limit…”)</p>
+<p>LUIGI MARATTIN (MISTO): Luigi Marattin argued that the bill creates no new offence, including none of antisemitism, and leaves the Mancino law in force and unchanged (“Denuncia afferisce a un reato. Questa proposta di legge non introduce nessun nuovo reato, tanto meno il reato di antise…”)</p>
+<p>ROSSANO SASSO (MISTO-FNV-F): Rossano Sasso argued that the bill conflicts with Article 21 of the Constitution and, despite its anti-discrimination aims, opens the way to an offence of opinion (“...io avessi detto - e lo dicevamo, colleghi di centrodestra moderato, ai tempi del DDL Zan - che due uomini non posson…”)</p>
+<p>FEDERICO GIANASSI (PD-IDP): Federico Gianassi argued that the bill makes the IHRA antisemitism definition binding, creating a legal presumption that could indirectly link criticism of Israel to the Mancino law (“...feroce, ci mancherebbe altro - a Israele, indirettamente possono collegarsi alla legge Mancino, che stabilisce che,…”)</p>
+<p>And 24 more speech(es) on our ground in this debate, in the store.</p>
+<p>1 more with the same title: debate-cf864287c80a.</p>
+<p><a href="https://www.camera.it/leg19/410?idSeduta=0747&amp;tipo=stenografico#sed0747.stenografico.tit00070.sub00070.int00350">Source</a></p>
 <ul>
-<li><strong>Debate</strong> · debate-ac2b96565fb3 · 11 Nov · free speech and civil liberties, surrogacy and embryology · tier 1</li>
+<li><strong>Debate</strong> · debate-ab1177abf4eb · 17 Nov · free speech and civil liberties · tier 1</li>
 </ul>
-<p class="key">Svolgimento di interrogazioni a risposta immediata: Iniziative in sede di G7, Unione europea e Nato in materia di minacce ibride, anche alla luce della recente riunione dei Ministri degli esteri del G7 di Parigi - n. 3-03014</p>
+<p class="key">Seguito della discussione della proposta di legge: S.1004 - D'iniziativa dei senatori: Romeo ed altri: “Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione operativa di antisemitismo” (Approvata dal Senato) (A.C. 2830 ​) e delle abbinate proposte di legge: Malaguti ed altri; Molinari ed altri (A.C. 2376 ​- 2383 ​)</p>
+<p>2 speeches on our ground, each matched in its own words: FEDERICO FORNARO, FILIBERTO ZARATTI.</p>
+<p>_Judge 3/3: The Senate-approved antisemitism definition bill is back in the Camera, with speakers warning it would compress expression; a live free speech trigger for the coming votes._</p>
+<p>FEDERICO FORNARO (PD-IDP): Federico Fornaro argued that antisemitism is resurging, and that conflating Zionism with settler violence does not help to combat it (“...di Gerusalemme, per evitare il rischio, cito, “di una potenziale, significativa compressione della libertà di espres…”)</p>
+<p>FILIBERTO ZARATTI (AVS): Filiberto Zaratti argued that antisemitism, long rooted in European history, is rising again and that the Mancino hate-crime law should be applied more effectively (“Per questo penso che servirebbe anche un utilizzo più efficace della legge Mancino, vigente nel nostro Paese dal 25 giu…”)</p>
+<p><a href="https://www.camera.it/leg19/410?idSeduta=0747&amp;tipo=stenografico#sed0747.stenografico.tit00050.sub00010.int00040">Source</a></p>
+<ul>
+<li><strong>Debate</strong> · debate-f558dd73d6f3 · 19 Nov · free speech and civil liberties, surrogacy and embryology · tier 1</li>
+</ul>
+<p class="key">Informativa urgente del Governo in merito ai recenti episodi di allarmi bomba negli istituti scolastici e agli attacchi hacker nella grande distribuzione alimentare</p>
 <p>1 speech on our ground, each matched in its own words: ALESSANDRO COLUCCI.</p>
-<p>ALESSANDRO COLUCCI: “...e con l'intelligenza artificiale i rischi aumentano, perché rende più facili i phishing personalizzati, i deepfake video, la clonazione vocale, i chatbot fraudolenti e i siti web clone, ovviamente finalizzati a ingannare ignari cittadini e alle frodi.”</p>
-<p><a href="https://www.camera.it/leg19/410?idSeduta=0743&amp;tipo=stenografico#sed0743.stenografico.tit00030.sub00050.int00060">Source</a></p>
+<p>_Judge 1/3: Government briefing on school bomb threats and food-retail hacking, with deepfake and voice-cloning fraud. A security matter, not a campaign trigger; keep it on file for online safety background._</p>
+<p>ALESSANDRO COLUCCI: Colucci said the government's briefing was clear and that Italy can defend itself against thousands of weekly cyberattacks, which aim to create panic (“...incisivi gli interventi fraudolenti e di inganno, il phishing personalizzato, i deepfake video, la clonazione vocale…”)</p>
+<p><a href="https://www.camera.it/leg19/410?idSeduta=0749&amp;tipo=stenografico#sed0749.stenografico.tit00060.sub00020.int00220">Source</a></p>
 <ul>
-<li><strong>Debate</strong> · debate-4034ee700a89 · 10 Nov · free speech and civil liberties · tier 1</li>
+<li><strong>Debate</strong> · debate-54b09b898dc4 · 18 Nov · free speech and civil liberties, surrogacy and embryology · tier 1</li>
 </ul>
-<p class="key">Nell'anniversario della caduta del Muro di Berlino</p>
-<p>1 speech on our ground, each matched in its own words: BENEDETTO DELLA VEDOVA.</p>
-<p>BENEDETTO DELLA VEDOVA (MISTO-+EU-SUEU): “...giornalisti come Politkovskaja o i politici, giornalisti e politici come Navalny, come Nemtsov, o le associazioni semplicemente cercano di avere un minimo di libertà di pensiero, di parola e di azione, come Memorial, Premio Nobel per la pace nel 2022.”</p>
-<p><a href="https://www.camera.it/leg19/410?idSeduta=0742&amp;tipo=stenografico#sed0742.stenografico.tit00040.int00220">Source</a></p>
+<p class="key">Informativa urgente del Governo sulla guerra ibrida e cognitiva</p>
+<p>1 speech on our ground, each matched in its own words: ALESSANDRO COLUCCI.</p>
+<p>_Judge 1/3: Government briefing on hybrid and cognitive warfare citing deepfakes and voice cloning; background on online manipulation, with no bill or vote attached yet._</p>
+<p>ALESSANDRO COLUCCI: Alessandro Coluci argued that the government has long spoken of hybrid war, and that recent incidents, including supermarket fridges raised to 50 degrees remotely, show the threat is real (“...i rischi aumentano, perché rende più facili il phishing personalizzato, il deepfake video, la clonazione vocale, i c…”)</p>
+<p><a href="https://www.camera.it/leg19/410?idSeduta=0748&amp;tipo=stenografico#sed0748.stenografico.tit00020.sub00020.int00260">Source</a></p>
 <h3>Regional councils</h3>
-<p><strong>2 regional item(s) on our ground</strong>: 1 new item, 1 stage move; none watched. Read from Lombardia, Lazio, Campania, Toscana, Marche, Provincia autonoma di Trento; the other councils are not read yet (<a href="https://github.com/thejoycething-code/parl-monitor/blob/main/docs/italy-regions-scope.md">scope</a>).</p>
+<p><strong>1 regional item(s) on our ground</strong>: 1 new item; none watched. Read from Lombardia, Lazio, Campania, Toscana, Marche, Provincia autonoma di Trento; the other councils are not read yet (<a href="https://github.com/thejoycething-code/parl-monitor/blob/main/docs/italy-regions-scope.md">scope</a>).</p>
 <p>#### Toscana</p>
 <ul>
-<li><strong>New item</strong> · tos/XII/mozione-265 · 13 Nov · organ donation · tier 1</li>
+<li><strong>New item</strong> · tos/XII/odg-825 · 17 Nov · marriage and family · tier 2</li>
 </ul>
-<p class="key">In merito al sostegno e alla promozione della cultura della donazione di organi e tessuti</p>
-<p>Mozione n. 265/XII, Consiglio regionale, Toscana; presented by GALLETTI Irene (M5S) and 1 other(s). Status: “Presentato”.</p>
-<p><a href="https://iterlegis.consiglio.regione.toscana.it/#/atto/6af6f3cd089b3f33d4599945">Source</a></p>
-<ul>
-<li><strong>Stage move</strong> · tos/XII/mozione-251 · 13 Nov · marriage and family · tier 2</li>
-</ul>
-<p class="key">In merito all'introduzione di misure per la promozione del congedo parentale paritario</p>
-<p>Mozione n. 251/XII, Consiglio regionale, Toscana; presented by BARNINI Brenda (PD) and 12 other(s); status changed on 13 November 2026. Status: “Aula”.</p>
-<p><a href="https://iterlegis.consiglio.regione.toscana.it/#/atto/6ae99724089b3f33d458cba6">Source</a></p>
+<p class="key">Collegato alla Proposta di Deliberazione n. 126 - Progetto regionale 12 - In merito all'introduzione di agevolazioni per il trasporto scolastico degli studenti appartenenti a famiglie numerose</p>
+<p>Ordine del giorno n. 825/XII, Consiglio regionale, Toscana; presented by LA PORTA Chiara (FDI) and 12 other(s). Status: “Presentato”.</p>
+<p><a href="https://iterlegis.consiglio.regione.toscana.it/#/atto/6afca210089b3f33d459f301">Source</a></p>
 <h3>Watchlist</h3>
 <p>None of the 28 watched item(s) moved in this edition's period.</p>
 <h3>Coverage</h3>
 <ul>
-<li>Countdown: the tables read the latest agenda run (country_agenda), 4 row(s) on our ground or watched to Sun 17 Jan; the collector reads 63 days ahead where the source publishes that far.</li>
+<li>Countdown: the tables read the latest agenda run (country_agenda), 9 row(s) on our ground or watched to Sun 24 Jan; the collector reads 63 days ahead where the source publishes that far.</li>
 <li>Government publications (gov_docs): nothing on our ground in the window.</li>
-<li>Secondary legislation: Atti del Governo before the committees (Camera list and schede; Senato open data): read 2026-11-14, 151 in the window, 7 on our ground; The Gazzetta Ufficiale's decrees and ministerial acts (mirrored from gov docs): read 2026-11-14, 1 in the window, 1 on our ground.</li>
-<li>Big dates are rows the free session judge scored 3 (1 of 4 row(s) read so far); a row it has not read shows on its tier and is never a big date.</li>
-<li>Store last read 14 November 2026.</li>
+<li>Secondary legislation: Atti del Governo before the committees (Camera list and schede; Senato open data): read 2026-11-21, 142 in the window, 7 on our ground; The Gazzetta Ufficiale's decrees and ministerial acts (mirrored from gov docs): read 2026-11-21, 1 in the window, 1 on our ground.</li>
+<li>Big dates are rows the free session judge scored 3 (2 of 9 row(s) read so far); a row it has not read shows on its tier and is never a big date.</li>
+<li>Store last read 21 November 2026.</li>
 <li>Bills of both chambers and every recorded vote come from dati.senato.it; the Camera's votes from Openpolis (IT2: dati.camera.it as backup is a later phase).</li>
 <li>Bill statuses are the Senate's own terse words ('assegnato (no esame)', 'esame in comm.'). A bill lapses with the 19th legislature (by October 2027).</li>
 <li>Regional councils (IT3): bills and motions of Lombardia (dati.lombardia.it), Lazio and Toscana (their councils' JSON APIs), Campania, Marche and the Provincia autonoma di Trento (its open-data XML) are read; the other fourteen councils are not, each for a reason in docs/italy-regions-scope.md. No council publishes member positions in a form we read.</li>
 <li>The week ahead is the Camera's Assembly calendar only: the Senate's calendar is not read (senato.it refuses us), nor are committee convocations.</li>
-<li>Said in the chamber: 5 report(s) read in the window, 263 speeches in them, 21 on our ground (each speech matched in its own words, never the whole sitting).</li>
-<li>Questions: 1 batch(es) read in the window, 338 questions in them, 0 on our ground.</li>
-<li>Petitions and consultations: popular initiatives and referendums (firmereferendum): read 14 November 2026, 54 listed, 11 on our ground (88 initiatives on the platform, 54 collecting or just closed); government consultations (ParteciPa): read 14 November 2026, 1 listed, 0 on our ground (open consultations).</li>
-<li>Week ahead (the Camera's calendar of the Assembly's work): read 14 November 2026, 177 point(s), 4 on our ground or watched; the agenda reaches 27 November 2026; next sitting 16 November 2026. From Aggiornamento del Calendario n. 44 novembre (13 novembre 2026); 148 committee business item(s) convened.</li>
-<li><strong>Left out by the noise filters</strong> (config/edition-noise-it.yaml, config/edition-mute-it.yaml; never a watched item): 1 excluded title.</li>
+<li>Said in the chamber: 4 report(s) read in the window, 407 speeches in them, 38 on our ground (each speech matched in its own words, never the whole sitting).</li>
+<li>Questions: 1 batch(es) read in the window, 302 questions in them, 0 on our ground.</li>
+<li>Petitions and consultations: popular initiatives and referendums (firmereferendum): read 21 November 2026, 53 listed, 10 on our ground (90 initiatives on the platform, 53 collecting or just closed); government consultations (ParteciPa): read 21 November 2026, 1 listed, 0 on our ground (open consultations).</li>
+<li>Week ahead (the Camera's calendar of the Assembly's work): read 21 November 2026, 176 point(s), 4 on our ground or watched; the agenda reaches 27 November 2026; next sitting 23 November 2026. From Aggiornamento del Calendario n. 44 novembre (19 novembre 2026); 159 committee business item(s) convened.</li>
+<li><strong>Left out by the noise filters</strong> (config/edition-noise-it.yaml, config/edition-mute-it.yaml; never a watched item): 1 excluded title, 1 item the judge scored 0.</li>
 <li>Decisions: <a href="https://github.com/thejoycething-code/parl-monitor/blob/main/docs/country-decisions-2026-10-10.md">docs/country-decisions-2026-10-10.md</a>.</li>
 </ul>
 </div></div></div><script>

@@ -74,6 +74,8 @@ GACETA_ONLY = (61, 62, 63)
 # The Gaceta table's rows, by the last digit of its lola[<column><row>] buttons.
 GACETA_SENSES = {1: "A favor", 2: "En contra", 3: "Abstención", 4: "Solo asistencia",
                  5: "Ausente"}
+# Rows whose deputies did not vote: a list short here keeps the vote.
+ABSENCES = ("Ausente", "Solo asistencia")
 # The table's column heads as printed, where they differ from the later SITL's.
 GACETA_PARTIES = {"MRN": "MORENA"}
 TAXONOMY_ES = os.path.join(ROOT, "config", "taxonomy-es.yaml")
@@ -903,14 +905,21 @@ def pull_gaceta_history(conn, client, today, legislature, tax=None, log=print, b
                 raise FetchError(GACETA + tabla, FEED, "gaceta-{0}-{1}".format(legislature, slug),
                                  0, "no vote form or no counts on the table")
             action = urllib.parse.urljoin(GACETA + tabla, form["action"])
-            positions, short = [], []
+            positions, short, unlisted = [], [], 0
             for button, count, party, position in form["cells"]:
                 cell = re.sub(r"\D", "", button)
                 reply = client.post_form(action, gaceta_fields(form["hidden"], button, count),
                                          FEED, "gaceta-{0}-{1}-{2}".format(legislature, slug, cell),
                                          archive=True, encoding="latin-1")
                 printed, names = parse_gaceta_lista(reply)
-                if len(names) != count or (printed is not None and printed != count):
+                if (position in ABSENCES and len(names) < count
+                        and (printed is None or printed == count)):
+                    # An absence the Gaceta counts but does not name (the
+                    # LXI's "SP" absentee cell answers with no names, 20
+                    # November 2026). Absences are not scored, so the vote
+                    # is kept; the shortfall is recorded, never guessed.
+                    unlisted += count - len(names)
+                elif len(names) != count or (printed is not None and printed != count):
                     short.append("{0} {1}: {2} name(s) for {3}".format(party, position,
                                                                      len(names), count))
                 positions += [(name, position, party) for name in names]
@@ -924,6 +933,10 @@ def pull_gaceta_history(conn, client, today, legislature, tax=None, log=print, b
             log("  [gap] gaceta vote {0}: {1}".format(tabla, "; ".join(short)[:120]))
             gaps += 1
             continue
+        if unlisted:
+            _gap(conn, today, "gaceta vote {0}: stored; {1} absent deputy(ies) counted but not "
+                 "named by the Gaceta".format(tabla, unlisted))
+            log("  [note] gaceta vote {0}: {1} absent deputy(ies) not named".format(tabla, unlisted))
         for name, position, party in positions:
             mkey = name_key(legislature, name)
             conn.execute(

@@ -95,6 +95,55 @@ class ContributionTests(unittest.TestCase):
         # and no contribution overruns the next one's start
         self.assertLess(rows["c"]["end"], rows["d"]["start"] + __import__("datetime").timedelta(seconds=1))
 
+    def test_a_midnight_timecode_is_no_clock_and_the_chairs_printed_list_is_not_spoken(self):
+        """17 November 2026, Immigration and Asylum Bill (Report): the Deputy Speaker's
+        selection list carried Timecode 00:00:00 and 20,330 printed words between the
+        15:03 "I beg to move" and Anna Turley's opening speech, which was placed hours
+        away; the footage clock check never heard the opener."""
+        def c(ext, words, who="Anna Turley", tc=None):
+            d = {"ItemType": "Contribution", "AttributedTo": who, "MemberId": 1, "ExternalId": ext, "Value": " ".join(["word"] * words)}
+            if tc:
+                d["Timecode"] = tc
+            return d
+        payload = {"Items": [
+            {"ItemType": "Timestamp", "Value": "15:03:00"}, c("move", 12),
+            c("chair", 20330, who="Madam Deputy Speaker (Ms Nusrat Ghani)", tc="2026-11-17T00:00:00"),
+            c("open", 271), c("intervene", 81, who="Deirdre Costigan (Ealing Southall) (Lab)"),
+            c("reply", 732, tc="2026-11-17T15:09:50")]}
+        rows = {r["ext_id"]: r for r in dp.contributions(payload, "2026-11-17")}
+        self.assertFalse(rows["chair"]["anchored"])
+        self.assertTrue(all(r["start"].strftime("%H:%M") >= "15:03" for r in rows.values()))
+        # the opener follows the move and the Chair's call within a minute, not at the next clock
+        self.assertLess(rows["open"]["start"].strftime("%H:%M:%S"), "15:04:00")
+        self.assertEqual(rows["reply"]["start"].strftime("%H:%M:%S"), "15:09:50")
+        self.assertEqual((rows["move"]["clock"], rows["reply"]["clock"], rows["open"]["clock"]), ("printed", "timecode", None))
+
+    def test_a_copied_or_out_of_order_timecode_is_no_clock(self):
+        """17 November 2026: "15:28:15" sat on three speeches between the 16:30 and
+        17:30 Timestamps, and "18:58:33" on the Third Reading and on a Timestamp
+        misprinted "17:58:00". The printed quarter-hours were right."""
+        def c(ext, words=100, tc=None):
+            d = {"ItemType": "Contribution", "AttributedTo": "A Member (Seat) (Lab)", "MemberId": 1, "ExternalId": ext, "Value": " ".join(["word"] * words)}
+            if tc:
+                d["Timecode"] = tc
+            return d
+        payload = {"Items": [
+            {"ItemType": "Timestamp", "Value": "16:30:00"}, c("a"), c("b", tc="2026-11-17T15:28:15"),
+            c("c", tc="2026-11-17T15:28:15"), {"ItemType": "Timestamp", "Value": "16:45:00"}, c("d"),
+            {"ItemType": "Timestamp", "Value": "18:55:00"}, c("third", tc="2026-11-17T18:58:33"),
+            {"ItemType": "Timestamp", "Value": "17:58:00", "Timecode": "2026-11-17T18:58:33"}, c("reply", 50),
+            c("late", tc="2026-11-17T19:40:00"), {"ItemType": "Timestamp", "Value": "19:00:00"}, c("after")]}
+        rows = {r["ext_id"]: r for r in dp.contributions(payload, "2026-11-17")}
+        hms = {k: r["start"].strftime("%H:%M:%S") for k, r in rows.items()}
+        self.assertFalse(rows["b"]["anchored"] or rows["c"]["anchored"])
+        self.assertTrue("16:30:00" < hms["b"] < hms["c"] < "16:45:00")
+        self.assertEqual(hms["d"], "16:45:00")
+        self.assertEqual(hms["third"], "18:55:00")                 # the printed clock, not the copied timecode
+        self.assertEqual(rows["third"]["clock"], "printed")
+        self.assertGreater(hms["reply"], "18:55:00")                # not sent back an hour by the misprint
+        self.assertFalse(rows["late"]["anchored"])                  # past the next printed clock
+        self.assertEqual(hms["after"], "19:00:00")
+
     def test_a_second_contribution_without_a_clock_follows_the_first_not_overlaps_it(self):
         """Jonathan Hinder spoke twice from 17:22 with one clock; his second
         contribution began after his first ended, not at the same instant."""

@@ -8,6 +8,30 @@
    "sha256": "ccbaad1b7873ff5757d37667ef70302096ac72ce585d9f79a3bb003d5335e0b2",
    "bytes": 3477
   },
+  "1212": {
+   "file": "618dcdfb0cd9ae44.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=1212&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=1212",
+   "fetched": "2026-11-22",
+   "sha256": "1152ba52de089490741afc0d5b68b834255763b030e79441610fc62985b65d2e",
+   "bytes": 3737
+  },
+  "1262": {
+   "file": "6ef79c21dd35ea50.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=1262&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=1262",
+   "fetched": "2026-11-22",
+   "sha256": "303e1d8a4f8e29328bce54a8cb9b4481cdef2b288787fc01cfb74e9f3ce2cc8d",
+   "bytes": 3495
+  },
+  "1264": {
+   "file": "74bfac88ec6b72e7.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=1264&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=1264",
+   "fetched": "2026-11-22",
+   "sha256": "20a69c4e4205007754e5349be6103cf8a4cdb3314e8f43a5aca82839bf7b1984",
+   "bytes": 3326
+  },
   "1458": {
    "file": "06b43948ef431b5f.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=1458&type=deputado",
@@ -15,6 +39,14 @@
    "fetched": "2026-10-23",
    "sha256": "408f3a2623cf941e8aa610a5d644a6be82f02b98bf62e0e33329c5d2e6a5f807",
    "bytes": 3317
+  },
+  "1468": {
+   "file": "742f0a1ef06d6bdc.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=1468&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=1468",
+   "fetched": "2026-11-22",
+   "sha256": "a048506e9195ce030e8411de3486a8b6ce94f6073944bddbea525d803ca1c98d",
+   "bytes": 3449
   },
   "1478": {
    "file": "6bb0e3b82a69a2bd.jpg",
@@ -32,6 +64,14 @@
    "sha256": "7f90d2c9b7520120f500dcb49b24e9fd2cb2cb8d84f51b89322bddb0e128dbcb",
    "bytes": 3309
   },
+  "1533": {
+   "file": "59c1c577a1380a90.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=1533&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=1533",
+   "fetched": "2026-11-22",
+   "sha256": "5cce677b4311ab3417f3c0c6bca16681684edc0e9c3635982b81bf899e76dc5c",
+   "bytes": 3498
+  },
   "1554": {
    "file": "ba2e8aa59e4161ee.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=1554&type=deputado",
@@ -40,6 +80,38 @@
    "sha256": "fa732494039a44819d1bc95742b2cf5e2f7a766bae0cc97bb8cd49756b7db4f5",
    "bytes": 3375
   },
+  "1580": {
+   "file": "50058be44bcb8dba.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=1580&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=1580",
+   "fetched": "2026-11-22",
+   "sha256": "68addda8ef5e5e9864476cb9151410411267178741d72efa86d3f79a7713dde6",
+   "bytes": 3337
+  },
+  "1594": {
+   "file": "8b583aa0ac7f1550.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=1594&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=1594",
+   "fetched": "2026-11-22",
+   "sha256": "0d475ea7daf7f3fbd9503e5e62eee87396b4c053913b805228961ee8b94bd2df",
+   "bytes": 3923
+  },
+  "1597": {
+   "file": "3738f2650c3885be.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=1597&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=1597",
+   "fetched": "2026-11-22",
+   "sha256": "e8bcb0634159d05eece31a2748d787d253ef94802bf64c9ecda0eb694fa69566",
+   "bytes": 3864
+  },
+  "1600": {
+   "file": "0c774d8e1e30b273.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=1600&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=1600",
+   "fetched": "2026-11-22",
+   "sha256": "cb2d4208dd288a2d59557655ff087fc0e95207da17b37f88104c43e2e95654f7",
+   "bytes": 3567
+  },
   "162": {
    "file": "ae1e7198bc3074ff.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=162&type=deputado",
@@ -47,6 +119,22 @@
    "fetched": "2026-10-18",
    "sha256": "621025ce1eb4c8e06ca35005cc217cb516f2d2b968f9d34ebf1e4a53f0868460",
    "bytes": 3898
+  },
+  "1641": {
+   "file": "de35bd727bde53cf.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=1641&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=1641",
+   "fetched": "2026-11-22",
+   "sha256": "ccaf3a76e3dd04a9ad8268ff4f86e63e197ec1c1900637d9b9662cad358d9d9b",
+   "bytes": 3580
+  },
+  "1646": {
+   "file": "cc0152ff71fc8243.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=1646&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=1646",
+   "fetched": "2026-11-22",
+   "sha256": "4e6d8b0dc4a80ac9a394ce15cc7a538a5419645c1f0d4e2e33b6d72627ca1d57",
+   "bytes": 3459
   },
   "1657": {
    "file": "0cd6982f8295e3df.jpg",
@@ -64,6 +152,14 @@
    "sha256": "4760cb99140cc145fcac27586f98ffb657586108b20f596d991340ef46eb6808",
    "bytes": 3450
   },
+  "1735": {
+   "file": "49528c78ab65b909.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=1735&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=1735",
+   "fetched": "2026-11-22",
+   "sha256": "33830868593a01d17d6d952aa840a25d16234e1b1e3c3b71e96ae7470c86a9f8",
+   "bytes": 3694
+  },
   "1738": {
    "file": "75499e2e72acfa90.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=1738&type=deputado",
@@ -71,6 +167,22 @@
    "fetched": "2026-10-23",
    "sha256": "96347e941f6e617cb5569efe51e76e92cab4dd3bbaf913887b42d84a3407db7e",
    "bytes": 3588
+  },
+  "1741": {
+   "file": "4430b2e7813e1b55.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=1741&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=1741",
+   "fetched": "2026-11-22",
+   "sha256": "837cf7915e0b6429e29da801f001c2d0d7a4d48ac37fcf935e8d729b9698cd64",
+   "bytes": 3477
+  },
+  "1865": {
+   "file": "1db74d1e7956e5f8.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=1865&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=1865",
+   "fetched": "2026-11-22",
+   "sha256": "2de2dec8dcaa77810b04ad2d95e85bae9a7b1cdddabf88f0f656b28cdc18213f",
+   "bytes": 3574
   },
   "1893": {
    "file": "ad40574227a78e5f.jpg",
@@ -87,6 +199,30 @@
    "fetched": "2026-10-23",
    "sha256": "51ccb1a4341a5d86911571b85fd44994120cc1da90cfb8e54a3e9f65397effc6",
    "bytes": 3995
+  },
+  "1905": {
+   "file": "6d3211de24f545a8.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=1905&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=1905",
+   "fetched": "2026-11-22",
+   "sha256": "a267496ca6541bbb92c6965bc92247569580cba2bce028a62a20d37e2f54fc71",
+   "bytes": 3470
+  },
+  "1933": {
+   "file": "76635f43096f7761.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=1933&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=1933",
+   "fetched": "2026-11-22",
+   "sha256": "fe1d8fcce91f4a2c390ebf9481865bddffdfd12586c7096eb1d1724351daa4a7",
+   "bytes": 3399
+  },
+  "1944": {
+   "file": "18c85e8f2c6d6077.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=1944&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=1944",
+   "fetched": "2026-11-22",
+   "sha256": "7af5e186790c2ab488903c148b716b42f30780e63ad3abff085f36660d08e096",
+   "bytes": 3922
   },
   "1992": {
    "file": "e3d9d95962c452f3.jpg",
@@ -120,6 +256,22 @@
    "sha256": "f6c68e5268a0c2d1916e916904468c9927aca4e64fe6a15e2e39977464521382",
    "bytes": 3563
   },
+  "209": {
+   "file": "acfdd18ea7f4a2ba.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=209&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=209",
+   "fetched": "2026-11-22",
+   "sha256": "afb41e1a8473f3f143581be8560ab2feb44158a7ceb022464002bb3e8e503313",
+   "bytes": 3326
+  },
+  "2098": {
+   "file": "cb23026edba0278e.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=2098&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=2098",
+   "fetched": "2026-11-22",
+   "sha256": "1d43f705eb4eb04d3db4c9a6ecab884c746b280d44821f5c79225eac553fb64e",
+   "bytes": 3479
+  },
   "2105": {
    "file": "1e2b6f89ce172829.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=2105&type=deputado",
@@ -144,6 +296,14 @@
    "sha256": "136ade36621fc62011b42e88ab833399f50aab24354a66d352718185d6898480",
    "bytes": 3613
   },
+  "2129": {
+   "file": "a40eb3af3502a5be.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=2129&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=2129",
+   "fetched": "2026-11-22",
+   "sha256": "2739b3c999a741b00512147386ff2c6ba0084ed27f6d642c42c56510c4691e8c",
+   "bytes": 3575
+  },
   "2209": {
    "file": "6f5067fe0753b2f3.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=2209&type=deputado",
@@ -151,6 +311,22 @@
    "fetched": "2026-10-18",
    "sha256": "43d8405a1945a2fdbffdb7ed519769065e64ef6a080d634db5f1c425b09df1e0",
    "bytes": 3638
+  },
+  "2227": {
+   "file": "da45dba05679ecb3.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=2227&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=2227",
+   "fetched": "2026-11-22",
+   "sha256": "30ccaf9d7766277ef0fd64a66b7a534905f8a61bd3abaedd59a367e37a4dd19b",
+   "bytes": 3218
+  },
+  "2273": {
+   "file": "3034ec78f196f537.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=2273&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=2273",
+   "fetched": "2026-11-22",
+   "sha256": "2be19dc35cac892ad988daf8a331a8015add25c00b3d765570a501dfffbc1f72",
+   "bytes": 3383
   },
   "2297": {
    "file": "ef4a2c3c0b2f7871.jpg",
@@ -176,6 +352,14 @@
    "sha256": "d32b48204c1022d0d95cf52c4cb9a08d2c44750c3d7ba71d93b1f9f7bfebedfb",
    "bytes": 3493
   },
+  "2433": {
+   "file": "bfdf327b0181fe24.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=2433&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=2433",
+   "fetched": "2026-11-22",
+   "sha256": "f9a9248fe59d45e93b80b9dff87c0e1e11caf1ca1863900519eaabe8d8c9e0ba",
+   "bytes": 3384
+  },
   "2445": {
    "file": "21188f1974ee9a6a.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=2445&type=deputado",
@@ -200,6 +384,22 @@
    "sha256": "6fe24ee7ab0ee72244c5098705cf5e8ec070f281176c2d6a3008579059e69272",
    "bytes": 3624
   },
+  "2665": {
+   "file": "47077c7cdd6c7822.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=2665&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=2665",
+   "fetched": "2026-11-22",
+   "sha256": "523c9cf0683f25e547ac7b2b9c54aecd7eb148f274c7676116f1b8696599251a",
+   "bytes": 3456
+  },
+  "2753": {
+   "file": "266197450a0ab967.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=2753&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=2753",
+   "fetched": "2026-11-22",
+   "sha256": "f662de737bf04e26b346d1251ab8980524c17a9f67a59379353acb5bd604b163",
+   "bytes": 3320
+  },
   "2885": {
    "file": "827905cfdf507d19.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=2885&type=deputado",
@@ -207,6 +407,14 @@
    "fetched": "2026-10-18",
    "sha256": "7c1621b447dc16b057905681dc8e6b0f9bc5062c6ca7494a4992a5602bbd2b0f",
    "bytes": 3717
+  },
+  "3": {
+   "file": "77de68daecd823ba.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=3&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=3",
+   "fetched": "2026-11-22",
+   "sha256": "c4f4df98d4127e8a27bbebe75e576fc56e095741cc67819994c30f487d930028",
+   "bytes": 3370
   },
   "321": {
    "file": "5f6955d227a320c7.jpg",
@@ -223,6 +431,30 @@
    "fetched": "2026-10-23",
    "sha256": "754d4472de1b70e211983408d8634fcdd7a108885c4b90814ea4ab629af9eb25",
    "bytes": 4095
+  },
+  "3926": {
+   "file": "bdb0e626322c4c78.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=3926&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=3926",
+   "fetched": "2026-11-22",
+   "sha256": "a17abdb2f3d261f82067d714b417c29cb43dfd3bdc669576318771b74b17ac60",
+   "bytes": 3461
+  },
+  "3930": {
+   "file": "6c276b9c09e91736.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=3930&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=3930",
+   "fetched": "2026-11-22",
+   "sha256": "e1690c0ba4c5214346a9c4f302544aef25a43e484975ad85281c9a7135e58d42",
+   "bytes": 3522
+  },
+  "3936": {
+   "file": "ba1276a5b095d08a.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=3936&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=3936",
+   "fetched": "2026-11-22",
+   "sha256": "ef30e2cdff7644d3845668c2d81d0e53ac37b7b00d7d5f66bbb4df02dff2f133",
+   "bytes": 3442
   },
   "3939": {
    "file": "c0b7c69e9b0955b8.jpg",
@@ -248,6 +480,14 @@
    "sha256": "2893a33f3c4d252b6850873d79bdf274fc59c2b126a9703772888d59e7cd9cbb",
    "bytes": 3553
   },
+  "4133": {
+   "file": "86698c2e1965bc0c.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=4133&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=4133",
+   "fetched": "2026-11-22",
+   "sha256": "8b56d0206915ccafdeaabe85643e03e4bb608ad8fac0c879339dcf6108aed64a",
+   "bytes": 4092
+  },
   "4147": {
    "file": "96107a3967af3de5.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=4147&type=deputado",
@@ -264,6 +504,14 @@
    "sha256": "204f75b70ebea395d32f0098d4cd210e743a1816ec0871a197b6e6e5a5d711bd",
    "bytes": 3533
   },
+  "4166": {
+   "file": "e4ce5f091c3057a3.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=4166&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=4166",
+   "fetched": "2026-11-22",
+   "sha256": "f82ef2f28bd6f30c745141ae8a13f35159e8debe5c6b36c24724fdfd3c275bd6",
+   "bytes": 3384
+  },
   "4186": {
    "file": "89629a244d71371a.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=4186&type=deputado",
@@ -271,6 +519,14 @@
    "fetched": "2026-10-18",
    "sha256": "8bc5571e0f3b8399ea73c6197f3a8539e64164037a09c15c2d613409bccfa0fb",
    "bytes": 3290
+  },
+  "419": {
+   "file": "1f0037c5e92481b3.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=419&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=419",
+   "fetched": "2026-11-22",
+   "sha256": "ba7c573df29ccfc8dfdd6124399a90d27ff18353e0090f112e9411ca6e3f4427",
+   "bytes": 3275
   },
   "4197": {
    "file": "4431bf7894e5c68a.jpg",
@@ -280,6 +536,14 @@
    "sha256": "ae7fa7dbd9f9318fd8fa2717479465a10f988abe85b114077ae6db80a837fe36",
    "bytes": 3874
   },
+  "42": {
+   "file": "92cfceb39d57d914.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=42&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=42",
+   "fetched": "2026-11-22",
+   "sha256": "36c2b3e9deb6cc15f29feb22dcc7f0c54cb6ed466cb5af438c9f4332913afd64",
+   "bytes": 3627
+  },
   "4209": {
    "file": "bc9df7db16d7e5bd.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=4209&type=deputado",
@@ -287,6 +551,14 @@
    "fetched": "2026-10-18",
    "sha256": "676cf12eb91b423316362b710200afb8c479cb8bdd5dc6cd8c2b4445eda3c97c",
    "bytes": 3650
+  },
+  "4210": {
+   "file": "c0d2d0bf4576a29b.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=4210&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=4210",
+   "fetched": "2026-11-22",
+   "sha256": "0cea120ceec0369a5bfe58e98821b10314dab514a8da8213dfc7d9ebaf15d283",
+   "bytes": 3471
   },
   "4221": {
    "file": "e3be37d663e1af2d.jpg",
@@ -312,6 +584,22 @@
    "sha256": "9fa8e7b6a6306089be5a4e643a9c4d3fbf072de3beb82ed64bd299eb475fcf5f",
    "bytes": 3659
   },
+  "4304": {
+   "file": "bb5403eac4350886.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=4304&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=4304",
+   "fetched": "2026-11-22",
+   "sha256": "acaaadd242e7b39e67779c01e0ca10d5f4234236ca7de8d9df2c91334478e4d0",
+   "bytes": 3515
+  },
+  "4308": {
+   "file": "4d5171fcc48afca0.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=4308&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=4308",
+   "fetched": "2026-11-22",
+   "sha256": "8a02e5218c7b10f763b7d1137ad87d6c21071720235bb8a42953acd6c4f4045c",
+   "bytes": 3746
+  },
   "4328": {
    "file": "8178cbb5b5c66794.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=4328&type=deputado",
@@ -327,6 +615,14 @@
    "fetched": "2026-10-18",
    "sha256": "11b2bbc4d4882aadd606d4487eb65fb8c26d8c026eabfa5d8af617942eff4973",
    "bytes": 3404
+  },
+  "4347": {
+   "file": "9e71a48804dba9ba.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=4347&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=4347",
+   "fetched": "2026-11-22",
+   "sha256": "8710bb5e20cd0fb2d86b8b1871cac4fa3b5cc40796406b07d5fb5bb7c790a23e",
+   "bytes": 3462
   },
   "4365": {
    "file": "dad97feeb29459f4.jpg",
@@ -344,6 +640,14 @@
    "sha256": "cb6cf87d4ccfdd8eb6ee9cab2a3614d0877bf84af52912fe1ee6a016175afd33",
    "bytes": 3916
   },
+  "4397": {
+   "file": "fdcc166555de20b7.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=4397&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=4397",
+   "fetched": "2026-11-22",
+   "sha256": "72dc72a45a88229d7f55b759e1280218deea4dafffe1ca38f2a73ac0d36b4823",
+   "bytes": 3277
+  },
   "4405": {
    "file": "d000123f8b493a57.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=4405&type=deputado",
@@ -351,6 +655,14 @@
    "fetched": "2026-10-18",
    "sha256": "d50d28cbf1ec70275063769fe43fb8640394662f146d24f47589c66b655602f1",
    "bytes": 3608
+  },
+  "4439": {
+   "file": "8b2b8a6ccb9e126e.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=4439&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=4439",
+   "fetched": "2026-11-22",
+   "sha256": "26a5ac5172d91f8a1669f68d6a578bc8af089d5d11f59c24f28fb674a8a25c7a",
+   "bytes": 3416
   },
   "4452": {
    "file": "78c84e6895448e03.jpg",
@@ -416,6 +728,22 @@
    "sha256": "6d09b7456c9b0ead588bf7fd31f6f4d6b68f6dcc2aafb84680eaa807def73953",
    "bytes": 3508
   },
+  "5524": {
+   "file": "17675597da5a132e.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=5524&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=5524",
+   "fetched": "2026-11-22",
+   "sha256": "524464cab0f36aa0680513bda144254e9ac0190d01fe305966b1913d84e7ee3f",
+   "bytes": 3302
+  },
+  "5531": {
+   "file": "004f62ba53db9a46.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=5531&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=5531",
+   "fetched": "2026-11-22",
+   "sha256": "e05cf5b50e528f4a12bbadfef84946b46feed1f9aa0066417ec14c0f170afa45",
+   "bytes": 3385
+  },
   "5595": {
    "file": "21edfe05b1cadd49.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=5595&type=deputado",
@@ -440,6 +768,14 @@
    "sha256": "57887af0a952926d2f914120db2a4edf3c7408c992a4f6aef7455d7686dbd7c3",
    "bytes": 3794
   },
+  "5635": {
+   "file": "b361a327c5cadb71.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=5635&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=5635",
+   "fetched": "2026-11-22",
+   "sha256": "1509be6ff8d3ccbac708be5d3ed0bf6f49c707cc2ba8c2921f398dada372abf6",
+   "bytes": 3567
+  },
   "5677": {
    "file": "773561daa0a437f6.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=5677&type=deputado",
@@ -456,6 +792,14 @@
    "sha256": "b50b825625fae66a26ac5159c679ea51e7e112c5441c03bbcafe2c29c6dd9f8b",
    "bytes": 3601
   },
+  "5710": {
+   "file": "0984fb537cc0d367.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=5710&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=5710",
+   "fetched": "2026-11-22",
+   "sha256": "50ea1287b0ed65939f5ee10a1738a2d494209748d4716116222990a5e2f442a1",
+   "bytes": 3347
+  },
   "5749": {
    "file": "76a93eb97ffb6016.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=5749&type=deputado",
@@ -463,6 +807,14 @@
    "fetched": "2026-10-23",
    "sha256": "5d37e33231c3a9e19c855d6bf3cc947d7eb2437f17678af55556b24def18bb32",
    "bytes": 3782
+  },
+  "5832": {
+   "file": "1c4f6ade5d768907.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=5832&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=5832",
+   "fetched": "2026-11-22",
+   "sha256": "a1a95db60313e0a85d0f61a7fb7c768ec0049342af486dcb217d503912155fad",
+   "bytes": 3597
   },
   "5841": {
    "file": "0e245f41fffcb53a.jpg",
@@ -480,6 +832,38 @@
    "sha256": "1ee177a5f84a26abdad20e8081e36e7d28b8672cf3104933576d4129d6a6070a",
    "bytes": 3610
   },
+  "5854": {
+   "file": "034695bdec797bfd.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=5854&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=5854",
+   "fetched": "2026-11-22",
+   "sha256": "20c84772a98d9c7f757a5ddfce14c4736ab4bec5d0b6c9a0d7dcc8f34dc2d6d8",
+   "bytes": 3888
+  },
+  "5930": {
+   "file": "37d941fa83fdea1a.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=5930&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=5930",
+   "fetched": "2026-11-22",
+   "sha256": "591d24148bd96f8e2ef02868ecfac6cc225b7fde8dda58a2e28d2eabfe08b7f8",
+   "bytes": 3331
+  },
+  "5933": {
+   "file": "90ac611801bb4a36.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=5933&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=5933",
+   "fetched": "2026-11-22",
+   "sha256": "fbdfdba19e4e861dc30852d928e8b93d666862b6c0c6bcb68251bbe9ad7221b3",
+   "bytes": 3722
+  },
+  "5934": {
+   "file": "541f4ab93faf4431.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=5934&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=5934",
+   "fetched": "2026-11-22",
+   "sha256": "0105f97db56ac71590cdbec3fb53bfabb78418e101d59b2d9ebfa1718104b1e4",
+   "bytes": 3430
+  },
   "5984": {
    "file": "5d113d11e5023e69.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=5984&type=deputado",
@@ -487,6 +871,14 @@
    "fetched": "2026-10-23",
    "sha256": "448ddacdd8192b6bdf032c4fa436b298911891d448be32f3953689398eafbc9a",
    "bytes": 4205
+  },
+  "5985": {
+   "file": "80c006fbf79f13ac.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=5985&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=5985",
+   "fetched": "2026-11-22",
+   "sha256": "056f3666ba4339e21a2b2e5b939b514ce571a05d98a0dabe3a70693d02f786c3",
+   "bytes": 3333
   },
   "5993": {
    "file": "5406d2fadcaebb1d.jpg",
@@ -504,6 +896,14 @@
    "sha256": "b7b56bdc8710c63958d6eec3633023a81cfba3e2f4ecb7467f019c9766699229",
    "bytes": 3588
   },
+  "6048": {
+   "file": "97367d9904567632.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6048&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6048",
+   "fetched": "2026-11-22",
+   "sha256": "0fecb7f801ea72fab3c5613f92f09a90ca9e502a04ea9f361b5ff24d33fa6ebd",
+   "bytes": 3532
+  },
   "6050": {
    "file": "85f7fa7abb36ea78.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6050&type=deputado",
@@ -512,6 +912,14 @@
    "sha256": "83d9160a52001f52913f822339e952647cadcdbcf5dbb411ed8dfaa93b6a569b",
    "bytes": 3529
   },
+  "6063": {
+   "file": "d081666545eab9dc.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6063&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6063",
+   "fetched": "2026-11-22",
+   "sha256": "ffef455959b090c12576d6596aa9236d47ca3a07be98693aa8132b8700c9690c",
+   "bytes": 3241
+  },
   "6081": {
    "file": "ecfb2b4481dac8d9.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6081&type=deputado",
@@ -519,6 +927,30 @@
    "fetched": "2026-10-23",
    "sha256": "7bdcdc9deaa48f976d7b49db062aa619574d7bd6648fb9edb07027caa2b861b8",
    "bytes": 3966
+  },
+  "6119": {
+   "file": "3cd7a38a436f8c21.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6119&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6119",
+   "fetched": "2026-11-22",
+   "sha256": "b3b2f7689cd22bfc0d09bb8c31f7929bf98303edbd94cd5d2546137d44d58977",
+   "bytes": 3386
+  },
+  "6129": {
+   "file": "0c672cc1efc75bea.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6129&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6129",
+   "fetched": "2026-11-22",
+   "sha256": "e646363301c18cbf45895a0cfa28a6d8c60d23c6c1e8cf00d51edfb2795f8794",
+   "bytes": 3511
+  },
+  "6158": {
+   "file": "2aecb4bc6b2403c7.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6158&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6158",
+   "fetched": "2026-11-22",
+   "sha256": "6984f996547fb603836d9de1321e8155eb692d351379fd94473185d9b3103699",
+   "bytes": 3625
   },
   "6178": {
    "file": "92cd94ab44cc3be7.jpg",
@@ -536,6 +968,14 @@
    "sha256": "084e8fa1c64c55a1fadbc4fd237a8a0a8115cbde97ae5c11a909b007bfcac8f3",
    "bytes": 3483
   },
+  "6197": {
+   "file": "6e45c36b27587802.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6197&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6197",
+   "fetched": "2026-11-22",
+   "sha256": "88ac1af353f8fa3e42243099c4253daea32243751ce21f433e04008bd3feea89",
+   "bytes": 3289
+  },
   "6371": {
    "file": "0d681a01f9694210.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6371&type=deputado",
@@ -543,6 +983,30 @@
    "fetched": "2026-10-18",
    "sha256": "03c88cb2bd047e9509583a7a27455ee290512cb6d06c91f56a370e3604a3ad85",
    "bytes": 3932
+  },
+  "6529": {
+   "file": "b2c2000724f580c2.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6529&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6529",
+   "fetched": "2026-11-22",
+   "sha256": "920715c8e3a22a602ecb8875b896877037efb9c64156117a775d84241518e830",
+   "bytes": 3774
+  },
+  "6530": {
+   "file": "82777aa205b09aa2.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6530&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6530",
+   "fetched": "2026-11-22",
+   "sha256": "8b42f3e82140afdca65f1bb7521b41084344dbf6f2c0d80ba9a76f9a8ce1bbce",
+   "bytes": 3454
+  },
+  "6532": {
+   "file": "c1cc50dffac99234.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6532&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6532",
+   "fetched": "2026-11-22",
+   "sha256": "7f9370380f5169b25d4481fb7797ff72e2e02a1e4b7784bd258e84e852366548",
+   "bytes": 3899
   },
   "6535": {
    "file": "9531158d87c3f826.jpg",
@@ -560,6 +1024,22 @@
    "sha256": "4713f2758dafd68215b608c93b8c0f7bbd06e28e7dd9f91580e8656273123cc4",
    "bytes": 3280
   },
+  "6539": {
+   "file": "cae18cdd3aa7d05b.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6539&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6539",
+   "fetched": "2026-11-22",
+   "sha256": "d2bef20b7745fcab13226ce0c091b56499ead0e48f9ce69d02fe88ece8b73804",
+   "bytes": 3483
+  },
+  "6543": {
+   "file": "38d17c89bbb30dc9.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6543&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6543",
+   "fetched": "2026-11-22",
+   "sha256": "ae1e496efb91505ae044eedd326fa7509ed8f4d6922164a09243ead4d4f956b2",
+   "bytes": 3651
+  },
   "6544": {
    "file": "765d44a9ded6756f.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6544&type=deputado",
@@ -568,6 +1048,14 @@
    "sha256": "b3915f6b23147c8667df28d3b8bd9d26d897e6a2bc1fb7f64494287bad19fe19",
    "bytes": 3722
   },
+  "6546": {
+   "file": "cc4501ef05c0eb6a.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6546&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6546",
+   "fetched": "2026-11-22",
+   "sha256": "3cd5a6a7043b17592f1287d6cab72ac38328dd2a2eaa23eb14bb91415b70f878",
+   "bytes": 3318
+  },
   "6547": {
    "file": "5241af651564ecc6.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6547&type=deputado",
@@ -575,6 +1063,54 @@
    "fetched": "2026-10-18",
    "sha256": "99498137d459cf6df3d70be846082269fecb887856f339a2dad5f385641a9fc0",
    "bytes": 4145
+  },
+  "6550": {
+   "file": "498cb6142792f136.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6550&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6550",
+   "fetched": "2026-11-22",
+   "sha256": "a17928b1192994618175eabe03dda3fae2272e24c0c300dcedf34f759328cc9f",
+   "bytes": 3415
+  },
+  "6552": {
+   "file": "96cb2761e55d68f2.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6552&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6552",
+   "fetched": "2026-11-22",
+   "sha256": "ce943d2f76d89d212fabba7b12b341a5da7257c344f7fedc8d2cd57e731ed033",
+   "bytes": 3560
+  },
+  "6571": {
+   "file": "c2e97a2e92bc1155.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6571&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6571",
+   "fetched": "2026-11-22",
+   "sha256": "ad836c3eccf529ddbf4abf8d235c6a7299d237eeab1bcc3e3cebe018ce2473bd",
+   "bytes": 3593
+  },
+  "6637": {
+   "file": "50dc1f484d190bd1.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6637&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6637",
+   "fetched": "2026-11-22",
+   "sha256": "4ca09c6174e3ba6b6172b03fe9faae7ad15ccbe177dd8b4ab36619e0db544889",
+   "bytes": 3406
+  },
+  "6661": {
+   "file": "6c6a79802d687823.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6661&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6661",
+   "fetched": "2026-11-22",
+   "sha256": "319c78f31d54658b47822e30610a804c830ad6941b38dac2bf9aa941f2ac2484",
+   "bytes": 3471
+  },
+  "6682": {
+   "file": "431619f1126300a2.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6682&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6682",
+   "fetched": "2026-11-22",
+   "sha256": "09c3a973137491abfc72c63d14d8fe2f6747058717d43669203b7a3511538f8f",
+   "bytes": 3801
   },
   "6706": {
    "file": "0d5939f59b1618fb.jpg",
@@ -600,6 +1136,14 @@
    "sha256": "07e5e8f212a07c356f1a0e8996ed0e996997efa7a3f347c76c22bb4db5c4cb48",
    "bytes": 3405
   },
+  "6785": {
+   "file": "0b005251a895d7d7.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6785&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6785",
+   "fetched": "2026-11-22",
+   "sha256": "f685c8b9885fb9dea4cf8544a13861b25aaccd5824556fb3a79c678a1662c6c7",
+   "bytes": 3461
+  },
   "6857": {
    "file": "a05cb173c1ba1c6a.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6857&type=deputado",
@@ -616,6 +1160,14 @@
    "sha256": "4040892b8c17de307e3ee77ef3e890da3e7fce8a357063b7477ef88df9483f5d",
    "bytes": 3363
   },
+  "6859": {
+   "file": "70b8f10c7a966ab0.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6859&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6859",
+   "fetched": "2026-11-22",
+   "sha256": "06e22b9d367364fe1be227a56271a3f5a5f20aa961891c597c5a699e6b876137",
+   "bytes": 3629
+  },
   "6864": {
    "file": "9bb2b703661ba5c7.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6864&type=deputado",
@@ -624,6 +1176,14 @@
    "sha256": "efa0946c5e128498ea4f66c1a49cd26189bfe6a94f66630dc54af9b09395290e",
    "bytes": 3609
   },
+  "6867": {
+   "file": "d276fb0f9b8f309d.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6867&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6867",
+   "fetched": "2026-11-22",
+   "sha256": "e1e987f4dbdea06fcec3e2b33f7fde4ea9bb44d85292085c8898a778af077651",
+   "bytes": 3963
+  },
   "6870": {
    "file": "9668f62ee5e05aeb.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6870&type=deputado",
@@ -631,6 +1191,14 @@
    "fetched": "2026-10-18",
    "sha256": "9e2a2769bcca355e0f244128ec7051415da28f65ffa49f0ef18fdd5b48e8fb72",
    "bytes": 3725
+  },
+  "6871": {
+   "file": "ed490a7c04c51bf1.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6871&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6871",
+   "fetched": "2026-11-22",
+   "sha256": "07408f7894d037fd410b3705b3a4f43e4a583d85e109773cca03b3205702bee1",
+   "bytes": 3256
   },
   "6878": {
    "file": "877ccc2dbd2650e0.jpg",
@@ -648,6 +1216,22 @@
    "sha256": "e377ecc01ff56db207762c2030c74af24738e584dd96085241c08ca51975045f",
    "bytes": 3553
   },
+  "6885": {
+   "file": "752d7050b593de49.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6885&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6885",
+   "fetched": "2026-11-22",
+   "sha256": "6d72c07c7afc1ce26f3956ef1a4d511c064f0184fe9c0cc03e7717e57e53f2d6",
+   "bytes": 3456
+  },
+  "6886": {
+   "file": "2c53c377c20a3f2c.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6886&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6886",
+   "fetched": "2026-11-22",
+   "sha256": "62fe0914c03456bfae90ba76660121b4a8bd388fc348ea81eeed8e61cda69c7d",
+   "bytes": 3700
+  },
   "6893": {
    "file": "057cc0292630e399.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6893&type=deputado",
@@ -655,6 +1239,46 @@
    "fetched": "2026-10-23",
    "sha256": "f46ac83f57800c68f952ab7eb475cf7207f6cd6b999755db9ac9626eb9d24900",
    "bytes": 3485
+  },
+  "6899": {
+   "file": "f523926a7e995602.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6899&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6899",
+   "fetched": "2026-11-22",
+   "sha256": "49734a72095f7270e267fc0bc4e85ea1aa7497c76c731f6b283acf63df84c847",
+   "bytes": 3836
+  },
+  "6901": {
+   "file": "74e47cd1d6f905a2.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6901&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6901",
+   "fetched": "2026-11-22",
+   "sha256": "ae86ace4b7afbfb885b5e4b5e7cf300cdbb31dfbe7bcfae14ac91dfb2e63badc",
+   "bytes": 3573
+  },
+  "6905": {
+   "file": "3a12b5da81e52375.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6905&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6905",
+   "fetched": "2026-11-22",
+   "sha256": "497555bb8279da8e9f3b167d26a7b861b663a3231ab4e93e9d05c72f5f5e7389",
+   "bytes": 3385
+  },
+  "6909": {
+   "file": "e16de92d1ea06ff8.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6909&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6909",
+   "fetched": "2026-11-22",
+   "sha256": "4258fd35ee497cc7beeeca41d160efa5368f1a39c142d5263fed0ebc98c18275",
+   "bytes": 3181
+  },
+  "6930": {
+   "file": "2af6c88294c5e647.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6930&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6930",
+   "fetched": "2026-11-22",
+   "sha256": "617ce0ed3663cca9b8d7027dcd51198ff8ca6b755397dd1dc7384fdf17f8a9a3",
+   "bytes": 3461
   },
   "6932": {
    "file": "df0e4e6f5a238ec3.jpg",
@@ -688,6 +1312,30 @@
    "sha256": "fe6efe61d447b5976e996d4630fdbfbace004e03c988d4a3fec973d36559d87d",
    "bytes": 3437
   },
+  "6949": {
+   "file": "403f0fe6fbadbfff.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6949&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6949",
+   "fetched": "2026-11-22",
+   "sha256": "50d3704e023c3d8e2e13700af2c7ab6ae347d483b1be3af4778254ca0d457d43",
+   "bytes": 3290
+  },
+  "695": {
+   "file": "00a6915f2bd395a5.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=695&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=695",
+   "fetched": "2026-11-22",
+   "sha256": "3ca4dfe2e4a4f73cb83e1d150cd1b65e922132c8a2841437861d49f858b8d0f0",
+   "bytes": 3501
+  },
+  "6956": {
+   "file": "113212e51e8b2950.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6956&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6956",
+   "fetched": "2026-11-22",
+   "sha256": "c48a9412f972c2ca838e235e0252f9d9f93470460be71c123231f98f46d8abf7",
+   "bytes": 3676
+  },
   "6962": {
    "file": "0bf0d07aaae526be.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6962&type=deputado",
@@ -704,6 +1352,22 @@
    "sha256": "cdd6c64b5d847b95ee19dd89b89d9e7876c76e9780948121ae6fddb02f49404b",
    "bytes": 3720
   },
+  "6976": {
+   "file": "cf137fc3cf6c1867.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6976&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6976",
+   "fetched": "2026-11-22",
+   "sha256": "0524dbaeb006aaa4964737291cd4a2e21bdbda4d0a29b4a1f39b6216176a07b3",
+   "bytes": 3469
+  },
+  "7007": {
+   "file": "2a541889907d0cdc.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7007&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7007",
+   "fetched": "2026-11-22",
+   "sha256": "6d23ce9fe26ac0ccb2186eb6d837c0932c408c06f97adecd25076e023396d3e5",
+   "bytes": 4073
+  },
   "7012": {
    "file": "95155beceea84f4b.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7012&type=deputado",
@@ -711,6 +1375,46 @@
    "fetched": "2026-10-23",
    "sha256": "aec598587e90ba6f9138650958b58882b341475e9e0930ec1d120719a913fcbb",
    "bytes": 3539
+  },
+  "7015": {
+   "file": "da66b4c75553e62c.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7015&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7015",
+   "fetched": "2026-11-22",
+   "sha256": "387a76db37f5faed56f71776e2c1bf2e9bfe7b88bf40b44203e8f34a35f1d69c",
+   "bytes": 3488
+  },
+  "7018": {
+   "file": "6dcf63d1093c8370.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7018&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7018",
+   "fetched": "2026-11-22",
+   "sha256": "d1a14e1d75bb59ac0606574322fdf4cd64d2d577767bd4701677562d8771d6b0",
+   "bytes": 3864
+  },
+  "7020": {
+   "file": "839914b75e6f05e1.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7020&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7020",
+   "fetched": "2026-11-22",
+   "sha256": "ea320bb625a73047874fd3042d1b31274bf5d52bd80773bbb4427b496aaa876a",
+   "bytes": 3995
+  },
+  "7034": {
+   "file": "733977d96e436f61.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7034&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7034",
+   "fetched": "2026-11-22",
+   "sha256": "42bcd6f6ac7dddfa4229e91a616ef0bfef38dbfe7e2077a04e572e225020347c",
+   "bytes": 3914
+  },
+  "7036": {
+   "file": "fe9ffcd78c2ec433.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7036&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7036",
+   "fetched": "2026-11-22",
+   "sha256": "0f2203a0ca94233fd8a70c8cde22829931f1279a83d12f780ce686996acc4b26",
+   "bytes": 3491
   },
   "7039": {
    "file": "5d6f91e084932116.jpg",
@@ -728,6 +1432,22 @@
    "sha256": "62f89b3c40d701f479b82297a9e6fea9c539290562e31c769c9730b506afa164",
    "bytes": 3355
   },
+  "7046": {
+   "file": "6246bbd99f76a46c.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7046&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7046",
+   "fetched": "2026-11-22",
+   "sha256": "f5f1c4f269d2d09ac603f330dd68c187c28fee59ad696a2551bad4d8817e9358",
+   "bytes": 3318
+  },
+  "7083": {
+   "file": "4dea86950d0908f1.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7083&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7083",
+   "fetched": "2026-11-22",
+   "sha256": "2ab9e723783c14b3108b4e6211f4edeb5eb7eaeff5b7a7d4d568558ae4dc65cd",
+   "bytes": 3521
+  },
   "7205": {
    "file": "691bd1ac7f7f3042.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7205&type=deputado",
@@ -736,6 +1456,22 @@
    "sha256": "94fe84b2fdf9f092eb378aacc062a30f7819f8b5c2f9aea642a91c20e6046a10",
    "bytes": 3445
   },
+  "7212": {
+   "file": "27dbab127f38994e.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7212&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7212",
+   "fetched": "2026-11-22",
+   "sha256": "38fb3242fadc1a5f624b61917949e087a48ed27cf4f1d7213fa65cf31a681d72",
+   "bytes": 3369
+  },
+  "7235": {
+   "file": "1a2ad2eec673b0e5.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7235&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7235",
+   "fetched": "2026-11-22",
+   "sha256": "004a4acf0d4558d434fbd1c264edc4d0abb782f6c61c7f84300f2aca17470f60",
+   "bytes": 3563
+  },
   "7240": {
    "file": "4d13de24e1d3d51a.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7240&type=deputado",
@@ -743,6 +1479,14 @@
    "fetched": "2026-10-18",
    "sha256": "fb736f27792755f2b5e164402acdac6d7f042819ff99b6455d48eeb8d115b3dd",
    "bytes": 3448
+  },
+  "7250": {
+   "file": "df458b17a0f84098.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7250&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7250",
+   "fetched": "2026-11-22",
+   "sha256": "d18d52b1608204d70f88118b4ebe7a32894928e0ddeb27bd9e553465e5f9e005",
+   "bytes": 3971
   },
   "7257": {
    "file": "b086869004e36a69.jpg",
@@ -760,6 +1504,14 @@
    "sha256": "8ffa45e8f34cf2fd342f20b48a8958bebaa45b154bc5c0d7a1d8525ceac85e75",
    "bytes": 3532
   },
+  "7297": {
+   "file": "bfb44936174c0e83.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7297&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7297",
+   "fetched": "2026-11-22",
+   "sha256": "f4057eff8526797cf48fdfaf178ac313eb586fa8b4328bc6675ee44a5a7be3ef",
+   "bytes": 3411
+  },
   "7317": {
    "file": "d5a9084dca035e48.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7317&type=deputado",
@@ -768,6 +1520,14 @@
    "sha256": "434fb4c1c8c3a3f7c0d5069e968fc419d125ecdf3972fda164d2fbc4e4616684",
    "bytes": 3600
   },
+  "7324": {
+   "file": "adaf2b3b808203a1.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7324&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7324",
+   "fetched": "2026-11-22",
+   "sha256": "405b391ac8be5176aac025f072e991ebe7ef8e85be13f8f64ba6e9d40f3f38e6",
+   "bytes": 3289
+  },
   "7325": {
    "file": "a3435c37dd23c9c3.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7325&type=deputado",
@@ -775,6 +1535,14 @@
    "fetched": "2026-10-23",
    "sha256": "bd557909e5046847d9958a45e33ebf6e78dd803b2f54500fac9e3d7c4b6dd0ef",
    "bytes": 3583
+  },
+  "7329": {
+   "file": "1fdc243715845a5c.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7329&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7329",
+   "fetched": "2026-11-22",
+   "sha256": "f301c39c551151645948a67b3eaeb3b00a01e7205157da07346d2aadf710c548",
+   "bytes": 3517
   },
   "7330": {
    "file": "a0b232a827b8cadb.jpg",
@@ -799,6 +1567,30 @@
    "fetched": "2026-10-18",
    "sha256": "bea06ff748dbc520cb2184a6d69503d9e8131da2010bab55a35330ce63e79fe0",
    "bytes": 3606
+  },
+  "7333": {
+   "file": "c4f5680df00a2aa6.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7333&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7333",
+   "fetched": "2026-11-22",
+   "sha256": "7abd667b2e1f8eec41200dcf0293a4438f2162c8992674270b52bb71b29266b4",
+   "bytes": 3689
+  },
+  "7334": {
+   "file": "c34a889fa517c289.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7334&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7334",
+   "fetched": "2026-11-22",
+   "sha256": "a074173e09143eaed3c25f4eda0ab8d266dd2257eb8237f8dad9b0889442f787",
+   "bytes": 3817
+  },
+  "7335": {
+   "file": "76cfe50104ceb374.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7335&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7335",
+   "fetched": "2026-11-22",
+   "sha256": "79896d7338e7041229200968c8f1b2b7f2ee12bd8244a1fb3aae51a2765437ee",
+   "bytes": 3786
   },
   "7336": {
    "file": "2d6ce2d1fe796480.jpg",
@@ -896,6 +1688,30 @@
    "sha256": "0f3770e4662a08889bbbe174a251e181e4d98598430457534cbb4bc6476fce08",
    "bytes": 3534
   },
+  "7348": {
+   "file": "60e0f471d4c2fdde.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7348&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7348",
+   "fetched": "2026-11-22",
+   "sha256": "049b61180593ba710654d20b96966b600421da25b60f9de3ed590cfe4f4eaaec",
+   "bytes": 3401
+  },
+  "7349": {
+   "file": "846ab265e98dec40.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7349&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7349",
+   "fetched": "2026-11-22",
+   "sha256": "d95331be8274843354e08718767f48960f74263bc8a8daf0d9234cd905feb51a",
+   "bytes": 3677
+  },
+  "7350": {
+   "file": "41bb276b76b93f9c.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7350&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7350",
+   "fetched": "2026-11-22",
+   "sha256": "565a91e0d5d811b125eae0385682515536ea8ba6025436dfad895c6ffebbb16f",
+   "bytes": 3591
+  },
   "7351": {
    "file": "a83480cb768e1250.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7351&type=deputado",
@@ -903,6 +1719,14 @@
    "fetched": "2026-10-23",
    "sha256": "9d3d4d88641f653e746b321f2b8eb193140f10a8f8dd0930e2ae8ee8792ff26d",
    "bytes": 3407
+  },
+  "7352": {
+   "file": "c6ca522279d04832.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7352&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7352",
+   "fetched": "2026-11-22",
+   "sha256": "df2e9ad8fec04666a3be47160dd2d7325494fe85e2ec315bd1c2f1a1ab603f7b",
+   "bytes": 3454
   },
   "7353": {
    "file": "47fd0ffdb1b4d95d.jpg",
@@ -927,6 +1751,14 @@
    "fetched": "2026-10-18",
    "sha256": "2afff5160f7e606aa4cb047f85420728d445f715974d0988c27b53ef2d56d8d5",
    "bytes": 3662
+  },
+  "7357": {
+   "file": "c8d47035e6c25104.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7357&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7357",
+   "fetched": "2026-11-22",
+   "sha256": "7a8c9f98d83948a7a64229ce9a172de432b94681b1bffd6b3cbd505b8b71086f",
+   "bytes": 3513
   },
   "7358": {
    "file": "89fce43a14f49f50.jpg",
@@ -968,6 +1800,30 @@
    "sha256": "20b0caf211b7706b1223e108db4f62d009d9dd83c34924e921e6ef7ba36e6b3a",
    "bytes": 3900
   },
+  "7379": {
+   "file": "319f173850f12609.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7379&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7379",
+   "fetched": "2026-11-22",
+   "sha256": "2dc23fdf0350a89610acdcc294bde1efeff05f7f934f6c9116ad14bfea913d8b",
+   "bytes": 3512
+  },
+  "7380": {
+   "file": "e100cf06312f2022.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7380&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7380",
+   "fetched": "2026-11-22",
+   "sha256": "44a2d308f5241ab5c88729c4c0269768aef59e1b6896bce82eb450860b357482",
+   "bytes": 3638
+  },
+  "7381": {
+   "file": "7ee761a76a2425d5.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7381&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7381",
+   "fetched": "2026-11-22",
+   "sha256": "f4928d83fb2eb5040673619a93e9d10de012058a73ce34707e930ecd964b6124",
+   "bytes": 3898
+  },
   "7385": {
    "file": "b691e55dddf717c3.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7385&type=deputado",
@@ -1008,6 +1864,14 @@
    "sha256": "2306ab37c6cc6a910dd2f6e75b3278937d3e2e1795152a69df4563ef7da5c1be",
    "bytes": 3319
   },
+  "7393": {
+   "file": "4d76de4874276434.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7393&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7393",
+   "fetched": "2026-11-22",
+   "sha256": "02b720deac2b86a5cb5442c46a315f2a940ae0557eb77c01fe0d69684a36af6d",
+   "bytes": 3534
+  },
   "7396": {
    "file": "053adbc286576aac.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7396&type=deputado",
@@ -1023,6 +1887,14 @@
    "fetched": "2026-10-23",
    "sha256": "2bc20823eb42fc8296b6befb62be580f470670ae42281c8ad6457855a36ee6e4",
    "bytes": 3349
+  },
+  "7402": {
+   "file": "5c367ee786728bdb.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7402&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7402",
+   "fetched": "2026-11-22",
+   "sha256": "ad5c029833d10415453a9ab3ed21e09986c90077cf5358e8301be84618a3992e",
+   "bytes": 3340
   },
   "7406": {
    "file": "fd73504127f6746d.jpg",
@@ -1040,6 +1912,22 @@
    "sha256": "ea9e82ce00d705ed52749dae5760b74599589727016864deb48c02c88e41d5f5",
    "bytes": 3458
   },
+  "7414": {
+   "file": "8c3196843cd79207.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7414&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7414",
+   "fetched": "2026-11-22",
+   "sha256": "42d04ff2be93503c66d36d54a18727b5b0e59efc6a00dc5e2ef9e7ff39953eae",
+   "bytes": 3729
+  },
+  "7416": {
+   "file": "b1235760cc9bf5c9.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7416&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7416",
+   "fetched": "2026-11-22",
+   "sha256": "f093205a2b84eb1955f5089fd200bf8f10df9a33a09c2d5f89a145c75fa3192d",
+   "bytes": 3322
+  },
   "7425": {
    "file": "9260e944fa2aaadf.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7425&type=deputado",
@@ -1055,6 +1943,14 @@
    "fetched": "2026-10-18",
    "sha256": "22c6d14b6c3a16cdf51bf31a4153fbba6454e4ccccfec671a27ee9775a3e24ac",
    "bytes": 3528
+  },
+  "7483": {
+   "file": "4c40e7e12f3d3761.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7483&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7483",
+   "fetched": "2026-11-22",
+   "sha256": "574d13ae6942f5f5ffe0ecf31f79b487a1de5e4a1a1afeb90bec38c1477f1b01",
+   "bytes": 3403
   },
   "7489": {
    "file": "6fdc89116d160794.jpg",
@@ -1072,6 +1968,14 @@
    "sha256": "4bc0b3ae1be03e99f4c0dcf63d12f13140a29366b1e814e5735d66ad0b94f30a",
    "bytes": 3639
   },
+  "7502": {
+   "file": "dfb38daa2d4e3b1f.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7502&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7502",
+   "fetched": "2026-11-22",
+   "sha256": "1d258ffe7b1fc5683adb93c7d63b8a89304add4c374dae7e8eabc771d28caa09",
+   "bytes": 3484
+  },
   "7504": {
    "file": "3c3d8c51a3443faf.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7504&type=deputado",
@@ -1079,6 +1983,30 @@
    "fetched": "2026-10-23",
    "sha256": "cca6d418e397c36634a6b612f0e4bcd9259060a072c41e58077d0d290420fe24",
    "bytes": 3390
+  },
+  "7537": {
+   "file": "394635b6d014a6fb.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7537&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7537",
+   "fetched": "2026-11-22",
+   "sha256": "5b61990699371dd759c3e3c99e32e844197df7b51e68cfaf8a09ada2369be9a4",
+   "bytes": 3416
+  },
+  "7547": {
+   "file": "380275781083b566.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7547&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7547",
+   "fetched": "2026-11-22",
+   "sha256": "1c1bf8c0a32ba8d92a9c68d11a29937683269a4c65cac1b192702b8a0190deb8",
+   "bytes": 3257
+  },
+  "7573": {
+   "file": "b026a591b7cab6d7.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7573&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7573",
+   "fetched": "2026-11-22",
+   "sha256": "f9512e6761cdf7dfc0bc2c22ddb12fc5dc65c837344991c53531ea8e84781aa3",
+   "bytes": 3561
   },
   "7586": {
    "file": "cced655922256eff.jpg",
@@ -1112,6 +2040,14 @@
    "sha256": "7ee3967598b3ca5d5895a0afbcd5962dbfb8f8257cbdff19764e7dec9ea52220",
    "bytes": 3529
   },
+  "7719": {
+   "file": "797c8c58ce06de5f.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7719&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7719",
+   "fetched": "2026-11-22",
+   "sha256": "5ad5b9e74d4676d60c8d55b1dac3c18c9e5d08363d1caae2827d456a73636e3c",
+   "bytes": 3444
+  },
   "7723": {
    "file": "d9fedc14fdda53c2.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7723&type=deputado",
@@ -1136,6 +2072,14 @@
    "sha256": "e5b797f0b07a87875f984d65fb7df96301638f2d310f716c5985fd2cb3bf8db3",
    "bytes": 3758
   },
+  "7757": {
+   "file": "05ec21640c2a0481.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7757&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7757",
+   "fetched": "2026-11-22",
+   "sha256": "c56159274f2d01fdc7d8b443e8a57a9dac182e118e32adbea16eafbe793c399a",
+   "bytes": 3386
+  },
   "7796": {
    "file": "e94819cf31550233.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7796&type=deputado",
@@ -1143,6 +2087,30 @@
    "fetched": "2026-10-23",
    "sha256": "bddd63b5592a7583a0631497ebc57b8d357d27da2143de8d06455bb7bef459da",
    "bytes": 3468
+  },
+  "7804": {
+   "file": "b5e4585506cb2504.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7804&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7804",
+   "fetched": "2026-11-22",
+   "sha256": "51db1da59f0f2cda1ff15cd5d2a4704597dde1eb5e3d9fc94819f7970f02bc9c",
+   "bytes": 2922
+  },
+  "7866": {
+   "file": "04b43b61546117a8.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7866&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7866",
+   "fetched": "2026-11-22",
+   "sha256": "d118c620ef5b1ea6711f53468aa5122409254b8021eee7f29f09dcc0f7592258",
+   "bytes": 3542
+  },
+  "7880": {
+   "file": "76f228f0a9dae870.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7880&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7880",
+   "fetched": "2026-11-22",
+   "sha256": "a7511c7de86277f166dcc3b1731126bbf306616eb5ba8cb8f35b98c99379e5bc",
+   "bytes": 3377
   },
   "7883": {
    "file": "5e443c003151351b.jpg",
@@ -1192,6 +2160,14 @@
    "sha256": "ba9be40e5aac33f0b635de76def143a1179099e58e1747093072233a6bd55971",
    "bytes": 3652
   },
+  "7935": {
+   "file": "77c8b5a736ecc4ca.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7935&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7935",
+   "fetched": "2026-11-22",
+   "sha256": "d810d9b7b5c96b16a3cc9fa4086b323db1992a5c118f22ddeaf51b166892d959",
+   "bytes": 3461
+  },
   "7948": {
    "file": "0e02b6187fe637d1.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7948&type=deputado",
@@ -1200,6 +2176,14 @@
    "sha256": "71115258fe4b4b5190ec7c2ccedcdbf73525556cf86bde6e0d4b172e96221065",
    "bytes": 3581
   },
+  "7949": {
+   "file": "7c7aa174b39f1326.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7949&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7949",
+   "fetched": "2026-11-22",
+   "sha256": "512948feffcc78d086dd0bc06180a5442b3c37df7f05a425a79f7d927d6a1290",
+   "bytes": 3474
+  },
   "7965": {
    "file": "f52ef325f89a9149.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7965&type=deputado",
@@ -1207,6 +2191,14 @@
    "fetched": "2026-10-18",
    "sha256": "001214ba764544fbfad35058e32679139086badedb74bb1533a013a4e3097bf8",
    "bytes": 3649
+  },
+  "7970": {
+   "file": "54a553a4a9e25f06.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7970&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7970",
+   "fetched": "2026-11-22",
+   "sha256": "d8e7f6427d5113aa8c678ba8fdbc178da7cc774eb596ebdf0e0b6605abd49f0e",
+   "bytes": 3495
   },
   "7971": {
    "file": "0ad108a09202855f.jpg",
@@ -1224,6 +2216,14 @@
    "sha256": "2e6b51abc71ce29ccb6cbf7c70cccf32f1c22dea4b88eb0f878f77d514bc2512",
    "bytes": 3969
   },
+  "8004": {
+   "file": "f34304f9eaf4cada.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8004&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8004",
+   "fetched": "2026-11-22",
+   "sha256": "0ca3d8628ae7f0252e42929f049b3f98cdb9bafc46625b535532a9f80307b289",
+   "bytes": 3667
+  },
   "8017": {
    "file": "d5ac50815d4487c4.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8017&type=deputado",
@@ -1231,6 +2231,22 @@
    "fetched": "2026-10-18",
    "sha256": "6562505ff592a34309201a45f3da8e65f911e50b27ffe7e9c039013ed7c722c3",
    "bytes": 3950
+  },
+  "8020": {
+   "file": "487d85b912867858.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8020&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8020",
+   "fetched": "2026-11-22",
+   "sha256": "bc656d76d95814da2a6204f97a184a7ff6287fe779a6cc59afdeb7f540d79784",
+   "bytes": 3984
+  },
+  "8041": {
+   "file": "d899d3c4fb98adf6.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8041&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8041",
+   "fetched": "2026-11-22",
+   "sha256": "b5271662b08e94bcc2a3154a6819b70a560f5a88311d502bb1dd452a8a08f702",
+   "bytes": 2799
   },
   "8091": {
    "file": "a8497fc96f7282b2.jpg",
@@ -1272,6 +2288,14 @@
    "sha256": "b9a0862474138c0a6f74018c1cc62a0452007dff2e548c25e5617ae587dfd734",
    "bytes": 3390
   },
+  "8175": {
+   "file": "5f1d03f289e9d4c5.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8175&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8175",
+   "fetched": "2026-11-22",
+   "sha256": "d783ccde98e978166cbad81e9f2f95842d15a53c4ec438cb5da5547951a8098f",
+   "bytes": 3858
+  },
   "8179": {
    "file": "0b6bd4ed3320cc3f.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8179&type=deputado",
@@ -1296,6 +2320,14 @@
    "sha256": "a029854ea706f7cbaddeae619f514dfe9caf4a8920508f50bdf5106b6c8100ec",
    "bytes": 3616
   },
+  "8244": {
+   "file": "87be7815d5618817.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8244&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8244",
+   "fetched": "2026-11-22",
+   "sha256": "5df61facf0e1e5cb089a0abd3e4bc3772916a1a5e2351dde7f0c62f708e67afe",
+   "bytes": 3830
+  },
   "8246": {
    "file": "36851e2dcb8e367c.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8246&type=deputado",
@@ -1303,6 +2335,14 @@
    "fetched": "2026-10-18",
    "sha256": "357e7fa9be099d36fbefae1732193f1dc49af5e2040fcfa1ebbf17173b2caa4c",
    "bytes": 3682
+  },
+  "8248": {
+   "file": "62b467a3ec1920c7.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8248&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8248",
+   "fetched": "2026-11-22",
+   "sha256": "a725fc4389f7c774c918c1a2ead624a6ec03e5be1a59d83788ab97a71aef4756",
+   "bytes": 3335
   },
   "8255": {
    "file": "9b1fafd14b164333.jpg",
@@ -1312,6 +2352,14 @@
    "sha256": "69dedb95e1f74e5109729a24c6bbf563601f63ecccaf19c40baed79aca27e86b",
    "bytes": 3446
   },
+  "8256": {
+   "file": "cb0a72bbffcd78aa.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8256&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8256",
+   "fetched": "2026-11-22",
+   "sha256": "ffe052e86f502a68b38538710a51cb2b274b36cfcabbd26b602569286222aeda",
+   "bytes": 3413
+  },
   "8269": {
    "file": "ea4730ea72c5cd33.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8269&type=deputado",
@@ -1319,6 +2367,14 @@
    "fetched": "2026-10-18",
    "sha256": "617832fccea6280991283ed8356b9de2ffe8f96816ffe35ae3c5a2c446fd23af",
    "bytes": 3533
+  },
+  "8320": {
+   "file": "0c8aadd014a8e599.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8320&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8320",
+   "fetched": "2026-11-22",
+   "sha256": "e5c3c061f28a620f309004f453111289d254b7971a3e2af480dcaef1fb142759",
+   "bytes": 3597
   },
   "8343": {
    "file": "9737d0928462141d.jpg",
@@ -1360,6 +2416,14 @@
    "sha256": "c73cc2e84e689fc696ff9e6ec2537c168d4a60908cc1d5700ca880e998370b31",
    "bytes": 3801
   },
+  "8391": {
+   "file": "929c010c8a4ba30e.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8391&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8391",
+   "fetched": "2026-11-22",
+   "sha256": "d9bd61d5d10726a586983a171c931f082194ff36efab24a59c26afb1985a522e",
+   "bytes": 3453
+  },
   "8396": {
    "file": "392fd5fd82db88ff.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8396&type=deputado",
@@ -1367,6 +2431,22 @@
    "fetched": "2026-10-18",
    "sha256": "11b8f895cb8a45d1facbc810e6f1db35cdc5e0541d4d51a61173490c382f194d",
    "bytes": 3587
+  },
+  "8411": {
+   "file": "275add43bf97bace.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8411&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8411",
+   "fetched": "2026-11-22",
+   "sha256": "279f5b9259253183a029d3c8dd6fc678e2a8c4d05833f72c0b685c6e84fe1063",
+   "bytes": 3831
+  },
+  "8414": {
+   "file": "97b7ac9e4ad441e1.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8414&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8414",
+   "fetched": "2026-11-22",
+   "sha256": "c3868610f748a67068712be3128f96ea2c259777e53ac07330d26affdb4c8821",
+   "bytes": 3781
   },
   "8418": {
    "file": "884dff183ff86384.jpg",
@@ -1383,6 +2463,14 @@
    "fetched": "2026-10-23",
    "sha256": "231d339c19d5bd8f5ab02658dc260e55ab4e345f97e3115b05b7765f443d828a",
    "bytes": 3506
+  },
+  "8439": {
+   "file": "a01ede10c5f690d1.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8439&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8439",
+   "fetched": "2026-11-22",
+   "sha256": "cc7b40ec1c5b09e49ca553be8c10aadb09b70754e2343df0ae96a6a4aa32acbc",
+   "bytes": 3565
   },
   "8465": {
    "file": "e38bd7b6f654a3b7.jpg",
@@ -1407,6 +2495,14 @@
    "fetched": "2026-10-18",
    "sha256": "fc3d0f463a546391f24173b720f98d361f23803db21997d7cf3a26a2411b9a0f",
    "bytes": 3721
+  },
+  "8499": {
+   "file": "34591d47512017c6.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8499&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8499",
+   "fetched": "2026-11-22",
+   "sha256": "a2e138c5ee2618f5c4d87b13a086fde8808fa3a40082bac636899b9a3515aa4b",
+   "bytes": 3466
   },
   "8525": {
    "file": "9a98af001a57b6a9.jpg",
@@ -1448,6 +2544,14 @@
    "sha256": "7b95df87c12baa83c78535caee4ec2b65fff96692fdaf6ffc22c16adbeb43e48",
    "bytes": 3924
   },
+  "8559": {
+   "file": "b390e960d257506a.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8559&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8559",
+   "fetched": "2026-11-22",
+   "sha256": "a5d706fd3f9cfb0e866cc1561e5bbcaa41d8095e2bea0a3710c6125b92fa5d51",
+   "bytes": 3356
+  },
   "8591": {
    "file": "c62acf5b77a6d617.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8591&type=deputado",
@@ -1480,6 +2584,14 @@
    "sha256": "101cae25d1b0e9646a2768742470f06a9e6b4657fd355aa071de03be187fd6a7",
    "bytes": 3496
   },
+  "8642": {
+   "file": "66718ee827f435c0.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8642&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8642",
+   "fetched": "2026-11-22",
+   "sha256": "14f2044327400808cec5f1ca7a8e8c241763aca449d12e5a5d163753d44e476d",
+   "bytes": 3711
+  },
   "8650": {
    "file": "6060e82b8171c0f7.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8650&type=deputado",
@@ -1487,6 +2599,14 @@
    "fetched": "2026-10-23",
    "sha256": "9a5c145f5ebdea0abb39f9e8332c4a2921db9c5f354f810d4b1664dc008729f1",
    "bytes": 3488
+  },
+  "8660": {
+   "file": "085d2336856370ba.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8660&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8660",
+   "fetched": "2026-11-22",
+   "sha256": "7e43b6a930df7fbaba8c613ea1bbe5f8ae04cfc431eeee19d88283742f24b72e",
+   "bytes": 3601
   },
   "8689": {
    "file": "4c85058028bc1df6.jpg",
@@ -1511,6 +2631,22 @@
    "fetched": "2026-10-23",
    "sha256": "272ca3e5eee3000b8865dca782b015a0953f5d265bf6f30c5d0a45d53fe256f1",
    "bytes": 3286
+  },
+  "8710": {
+   "file": "24565be6f1d6ba13.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8710&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8710",
+   "fetched": "2026-11-22",
+   "sha256": "4816af220e370bb4f300dda416ef0f0e4532cfa190ab670a6d73761c8740fff0",
+   "bytes": 3767
+  },
+  "8718": {
+   "file": "3e3bbc10b65502a3.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8718&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8718",
+   "fetched": "2026-11-22",
+   "sha256": "dbd64f42f42e5ef73e00710ed42d99a0ca174a39670759aeb11c42563b7e1d9a",
+   "bytes": 3354
   },
   "8719": {
    "file": "8e7c40fdd7caa233.jpg",
@@ -1544,6 +2680,14 @@
    "sha256": "c39d1390cae5e72a1e75dfd0b64ab12b688705c9bbcb8992c5d557aa4fad0e16",
    "bytes": 3468
   },
+  "8774": {
+   "file": "ab9d29eb79dc7846.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8774&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8774",
+   "fetched": "2026-11-22",
+   "sha256": "440db1b4b60ae5a28278caccdfe01c2a5ff3801d59fd4f8fcd520129c9b5f9d3",
+   "bytes": 3676
+  },
   "8778": {
    "file": "b15a45cbc56a544e.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8778&type=deputado",
@@ -1568,6 +2712,14 @@
    "sha256": "bf0cd6255512659b5464c057a187709602896ae69de380a022c327c0b40b1fd8",
    "bytes": 3639
   },
+  "8808": {
+   "file": "63d0e5111cab6ee1.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8808&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8808",
+   "fetched": "2026-11-22",
+   "sha256": "ed5eff49fe541f07b086eaf1832cd57297bd0c9016fc16382108bea217bc3f4f",
+   "bytes": 3503
+  },
   "8812": {
    "file": "7cfbcc3419b25120.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8812&type=deputado",
@@ -1583,6 +2735,14 @@
    "fetched": "2026-10-18",
    "sha256": "87397efec876293dd694af220703586323f6e065e02b329f5a85740cd2e309a9",
    "bytes": 3555
+  },
+  "8856": {
+   "file": "744c62e5fe14ad0d.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8856&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8856",
+   "fetched": "2026-11-22",
+   "sha256": "dfd32e9eabd8476b24f92e8ecabc6045a26c6e10e1e6ecc1a8b4f4d19dcec6c2",
+   "bytes": 3667
   },
   "8863": {
    "file": "15ac12b459204c70.jpg",
@@ -1600,6 +2760,14 @@
    "sha256": "d8cbdf3dcd83f9385b2c1dc368aa58c92f594c862137ed9c4bab170225dd4238",
    "bytes": 3431
   },
+  "8871": {
+   "file": "a2849f39304963f4.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8871&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8871",
+   "fetched": "2026-11-22",
+   "sha256": "4e27435866da1810167e39358c8057eeeb56149a24e1fbf775f49427f0043717",
+   "bytes": 3378
+  },
   "8879": {
    "file": "7e5064b114a86236.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8879&type=deputado",
@@ -1615,6 +2783,14 @@
    "fetched": "2026-10-18",
    "sha256": "37d5b3fb29db5c2589edc78517438eb874101506d7c7bacda689c1bd0ffce451",
    "bytes": 3412
+  },
+  "8895": {
+   "file": "fdd3e2e44b98c0f6.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8895&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8895",
+   "fetched": "2026-11-22",
+   "sha256": "f7c0f75d6e2ef045d75a3861342a6a606372d1a9add895a50201564fdd62a3fc",
+   "bytes": 3336
   },
   "8898": {
    "file": "2734410677a5bab3.jpg",
@@ -1639,6 +2815,14 @@
    "fetched": "2026-10-18",
    "sha256": "8738f7d8171f02a768273c10fb87a9ecc3625de70c03e5df1cc96b462cffd9aa",
    "bytes": 3389
+  },
+  "8920": {
+   "file": "bc24949e0c959e5c.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8920&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8920",
+   "fetched": "2026-11-22",
+   "sha256": "3e280fa6110ea5b6f884f6f61c9e3844bad1ef65514696f75ccb149d42cb48df",
+   "bytes": 3240
   },
   "8921": {
    "file": "7369d56c74d70a42.jpg",
@@ -1680,6 +2864,14 @@
    "sha256": "8ddab8ffaecdb81aca8b8b91e545301d87ed0fe0cb3b8e9ebd7ef4027d30c7e5",
    "bytes": 4036
   },
+  "8978": {
+   "file": "5794f91dc6072e4b.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8978&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8978",
+   "fetched": "2026-11-22",
+   "sha256": "94960894e5be51288ff8760f31042dcda601593997ccae0fd082fe7852d642ed",
+   "bytes": 3715
+  },
   "8982": {
    "file": "0e5aab3e825d4b30.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8982&type=deputado",
@@ -1695,6 +2887,14 @@
    "fetched": "2026-10-23",
    "sha256": "aa4f4ad216b535e6c1e188d6e8d42ec5d2536bf379f9d435b63cb132f1ff7f7a",
    "bytes": 3922
+  },
+  "9001": {
+   "file": "5d4ba44e778561a4.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=9001&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=9001",
+   "fetched": "2026-11-22",
+   "sha256": "f83339e3734ccdd45c2c6cd77108b6f145bbd0ee2b242bc6a5cc4b9f74644835",
+   "bytes": 3696
   },
   "9006": {
    "file": "9131555c6f4b6715.jpg",

@@ -14,7 +14,10 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
+- marriage and family (Národná rada): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; consistent (3 items)).
+- religious freedom (Národná rada): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; conflicting (1 item point the other way)).
+- sex-based rights (Národná rada): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; consistent (3 items)).
+- From the sheets (data/5ca/sk-5ca-*.csv): 3 of these 3 rest on speech readings.
 
 ## Party history
 
@@ -25,6 +28,7 @@ Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
 Recorded positions (199): “Z (za)” 128, “? (zdržal sa)” 29, “0 (neprítomný)” 22, “P (proti)” 14, “N (nehlasoval)” 6.
 By area (every vote): abortion: “0 (neprítomný)” 3, “N (nehlasoval)” 2, “Z (za)” 2, “P (proti)” 1; sex-based rights: “Z (za)” 6, “0 (neprítomný)” 3, “P (proti)” 3; parental rights and education: “Z (za)” 54, “? (zdržal sa)” 23, “0 (neprítomný)” 9, “P (proti)” 4; free speech and civil liberties: “Z (za)” 17, “0 (neprítomný)” 2, “P (proti)” 2, “? (zdržal sa)” 1; religious freedom: “P (proti)” 4, “Z (za)” 4, “0 (neprítomný)” 2, “? (zdržal sa)” 1, “N (nehlasoval)” 1; marriage and family: “Z (za)” 43, “0 (neprítomný)” 3, “N (nehlasoval)” 3, “? (zdržal sa)” 2; organ donation: “? (zdržal sa)” 2, “Z (za)” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 132 vote(s): with their party's majority 126, against it 6.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

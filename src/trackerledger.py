@@ -74,17 +74,81 @@ def issue_areas(cfg):
             for i in (cfg.get("issues") or []) if i.get("id")}
 
 
+def division_ref(d):
+    """The ledger ref base of a tracker entry: div:c2338, div:l981, div:h1144."""
+    return "div:%s%s" % (prefix_for(division_key(d)), d["id"])
+
+
+def not_areas(cfg):
+    """{ref base: {area, ...}} for tracker divisions taken OFF an area.
+
+    `not_areas: [N]` on a division entry: the vote stays on every member's record,
+    with its sign-off, but is no evidence on area N -- no 5CA placement, party line
+    or issue record there. The title sweep stamps areas by the bill's name (the
+    Children's Wellbeing and Schools Bill is area 6 whatever the clause), so the
+    entry's issue area alone cannot say this. First use: Chris, 22 November 2026,
+    on the children's social media votes: "an online safety vote, not parental
+    rights", and CitizenGO UK has no agreed online safety position yet, so they sit
+    on no topic rather than being moved to another.
+    """
+    out = {}
+    for d in cfg.get("divisions") or []:
+        drop = {int(a) for a in (d.get("not_areas") or [])}
+        if d.get("id") and drop:
+            out.setdefault(division_ref(d), set()).update(drop)
+    return out
+
+
 def missing_divisions(conn, cfg):
-    """[(division_id, house, areas, issue)] on the tracker with no voters in the ledger."""
+    """[(division_id, house, areas, issue)] on the tracker with no voters in the ledger.
+    A division's `not_areas` are left out of the areas it is ledgered under."""
     areas = issue_areas(cfg)
+    off = not_areas(cfg)
     out = []
     for d in cfg.get("divisions") or []:
         if not d.get("id"):
             continue
         house = division_key(d)
         if ledger_count(conn, d["id"], house) == 0:
-            out.append((int(d["id"]), house, areas.get(d.get("issue"), []), d.get("issue")))
+            drop = off.get(division_ref(d), set())
+            got = [a for a in areas.get(d.get("issue"), []) if a not in drop]
+            out.append((int(d["id"]), house, got, d.get("issue")))
     return out
+
+
+def apply_not_areas(conn, cfg, log=print):
+    """Take each division's `not_areas` off its ledger rows (both lobbies, a
+    recorded abstention and the absences). Returns the number of rows changed.
+
+    Runs every Monday before the 5CA sheets build (tools/ledger_tracker_divisions.py),
+    because any re-capture of the division (a sweep or backfill upserts the row's
+    areas from the bill's title) would put the area back. Idempotent; it only ever
+    removes the named areas, and a row left on no area gets NULL, as record_event
+    writes it.
+    """
+    import json
+    n = 0
+    for base, drop in sorted(not_areas(cfg).items()):
+        rows = conn.execute("SELECT rowid, areas FROM mp_events WHERE ref LIKE ?",
+                            (base + ":%",)).fetchall()
+        changed = 0
+        for rowid, areas in rows:
+            try:
+                have = [int(a) for a in json.loads(areas or "[]")]
+            except (TypeError, ValueError):
+                continue
+            keep = sorted(a for a in have if a not in drop)
+            if keep == sorted(have):
+                continue
+            conn.execute("UPDATE mp_events SET areas = ? WHERE rowid = ?",
+                         (json.dumps(keep) if keep else None, rowid))
+            changed += 1
+        if changed:
+            log("  %s: area(s) %s taken off %d ledger row(s) (not_areas)"
+                % (base, ", ".join(str(a) for a in sorted(drop)), changed))
+        n += changed
+    conn.commit()
+    return n
 
 
 def ensure(conn, client, cfg, log=print, dry_run=False):

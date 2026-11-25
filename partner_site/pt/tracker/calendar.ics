@@ -3,4 +3,14 @@ VERSION:2.0
 PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
+BEGIN:VEVENT
+UID:pt-row-bc20e67852-20261203@parl-monitor
+DTSTAMP:20261123T060000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Date: Projeto de Lei n.º 804/XVII/2.ª (PSD): Reforça a proteção dos advogados em matéria de parentalidade\, doença grave e gravidez de risco
+CATEGORIES:Marriage family
+DESCRIPTION:On 3 December the plenary debates Bill 804/XVII/2.ª from the PSD\, which strengthens protection for lawyers in matters of parenthood\, serious illness and high-risk pregnancy\, a matter bearing on family life.
+URL:https://agenda.parlamento.pt/
+END:VEVENT
 END:VCALENDAR

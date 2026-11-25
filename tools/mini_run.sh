@@ -30,6 +30,13 @@ LOCK="$RUNNER/locks/state"
 JOB_TIMEOUT="${JOB_TIMEOUT:-3600}"   # seconds
 # Exported: a job sizes its collectors' budgets from it (tools/collector_budget.sh).
 export JOB_TIMEOUT
+# THE TODAY PAGE (A1, 22 November 2026; Chris's pick from the monitor ideas
+# board): a DM that is not urgent goes to data/today/ for the staff site's
+# Today page instead of Slack (src/today_feed.py, src/publish.py slack_dm).
+# Failures, disk warnings, live debates and alerts due within a day still DM.
+# TODAY_PAGE=0 in ~/runner/settings sends every DM as before.
+export TODAY_PAGE="${TODAY_PAGE:-1}"
+export MINI_JOB="$JOB"
 # Seconds to queue behind another job. TWO HOURS (9 Oct 2026, 44 jobs on the
 # Mini): Day sweep and Division watch both start at 22:00 Mon-Thu, and four
 # country weeklies fall within an hour on Saturday afternoons. A Mini run that
@@ -37,7 +44,36 @@ export JOB_TIMEOUT
 # at once, and every holder is bounded by its own JOB_TIMEOUT.
 LOCK_WAIT="${LOCK_WAIT:-7200}"
 export PATH="$RUNNER/venv/bin:$HOME/.local/bin:/Library/Frameworks/Python.framework/Versions/3.14/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin"
-[ -f "$RUNNER/env" ] && . "$RUNNER/env"
+# THE SECRETS FROM PROTON PASS (22 November 2026; Chris: "Yes, as proposed").
+# With the marker ~/runner/secrets-from-pass, tools/mini_secrets.sh (the
+# writers' clone's copy) rebuilds config/secrets.yaml, ~/runner/env and the
+# Google key from Pass before anything reads them. A failure keeps the last
+# good files, DMs once a day, and the job carries on: a Proton outage or an
+# expired PAT never stops the Monday publish. No marker: nothing changes.
+if [ -e "$RUNNER/secrets-from-pass" ] && [ -f "$RUNNER/parl-monitor/tools/mini_secrets.sh" ]; then
+  secrets_rc=0
+  bash "$RUNNER/parl-monitor/tools/mini_secrets.sh" || secrets_rc=$?
+  # 3: started over SSH, where the Keychain is locked, with a good copy under
+  # a week old: logged by mini_secrets.sh, no DM (22 November 2026).
+  if [ "$secrets_rc" -ne 0 ] && [ "$secrets_rc" -ne 3 ]; then
+    day=$(date -u +%Y-%m-%d)
+    if [ "$(cat "$RUNNER/secrets-state/alerted" 2>/dev/null)" != "$day" ]; then
+      echo "$day" > "$RUNNER/secrets-state/alerted"
+      ( cd "$RUNNER/parl-monitor" &&
+        FAILED_WORKFLOW="Mini: secrets from Proton Pass" \
+        FAILED_STEP="refresh before $JOB (running on the last good copy from $(cat "$RUNNER/secrets-state/last-good" 2>/dev/null || echo never))" \
+        FAILED_DETAIL="$(cat "$RUNNER/secrets-state/last-error" 2>/dev/null)" \
+        FAILED_RUN_URL="Mac Mini log: $RUNNER/logs/$JOB.log" \
+        python3 tools/alert_failure.py ) || true
+    fi
+  fi
+fi
+# Export everything ~/runner/env sets (24 November 2026). Since the secrets
+# came from Proton Pass (22 November), tools/mini_secrets.sh writes plain
+# NAME='value' lines with no "export", so Python jobs could not see them:
+# mcp-sync stopped with "PM_SYNC_DSN is not set" on 23 and 24 November.
+# set -a exports whatever the file sets, in either format.
+if [ -f "$RUNNER/env" ]; then set -a; . "$RUNNER/env"; set +a; fi
 REF="${RUNNER_REF:-main}"
 UPPER=$(echo "$JOB" | tr 'a-z-' 'A-Z_')
 STARTED=$(date -u +%Y-%m-%dT%H:%M:%SZ)
@@ -64,7 +100,7 @@ fail() {
   { [ -f "$alert_dir/tools/alert_failure.py" ] && [ -e "$alert_dir/config/secrets.yaml" ]; } \
     || alert_dir="$RUNNER/parl-monitor"
   ( cd "$alert_dir" 2>/dev/null &&
-    FAILED_DETAIL="$(tail -n 15 "${JOBLOG:-/dev/null}" 2>/dev/null)" \
+    FAILED_DETAIL="$([ -n "$*" ] && echo "$*"; tail -n 15 "${JOBLOG:-/dev/null}" 2>/dev/null)" \
     FAILED_WORKFLOW="Mini: $JOB${JUDGE_PHASE:+ ($JUDGE_PHASE phase)}${COLLECT_PHASE:+ ($COLLECT_PHASE phase)}" FAILED_STEP="$STAGE" \
     FAILED_RUN_URL="Mac Mini log: $RUNNER/logs/$JOB.log" \
     python3 tools/alert_failure.py )
@@ -176,7 +212,7 @@ fi
 #   COLLECT: this wrapper again with COLLECT_PHASE=collect, in one of
 #     MINI_COLLECT_LANES (default 2) collect lanes (~/runner/lane-collect-N,
 #     each its own clone and lock; the least busy is taken), or for a
-#     *-backfill one of MINI_BACKFILL_LANES (default 2) of its own
+#     *-backfill one of MINI_BACKFILL_LANES (default 4) of its own
 #     (~/runner/lane-backfill-N), so collectors run side by side, never wait
 #     for writers, and never wait behind a backfill. A backfill in its lane
 #     does not yield (step 2b): it holds no lock anyone else needs. The
@@ -205,7 +241,7 @@ if [ "${DISK_CHECK:-1}" != 0 ] && [ -z "${COLLECT_PHASE:-}${JUDGE_PHASE:-}" ] &&
     >> "$RUNNER/logs/disk-check.log" 2>&1 < /dev/null &
 fi
 
-COLLECT_LANE=
+COLLECT_LANE=; COLLECT_POOL=; COLLECT_LANES=
 if [ -z "${LOCK_SUFFIX:-}" ] && [ "${MINI_COLLECT:-1}" != 0 ] && [ -z "${JUDGE_PHASE:-}" ] &&
    [ "$(cat "$LOCK/pid" 2>/dev/null)" != "$$" ] &&
    grep -qs '^# mini_run: collect-outside-lock' "$CLONE/jobs/$JOB.sh" \
@@ -223,10 +259,14 @@ if [ -z "${LOCK_SUFFIX:-}" ] && [ "${MINI_COLLECT:-1}" != 0 ] && [ -z "${JUDGE_P
     case "${COLLECT_PHASE:-}" in
       collect)
         # The least busy collect lane: free first, then the shortest queue.
-        # Backfills have lanes of their own (MINI_BACKFILL_LANES, default 2),
-        # so a scheduled job never waits behind a four-hour backfill.
+        # Backfills have lanes of their own (MINI_BACKFILL_LANES, default 4),
+        # so a scheduled job never waits behind a four-hour backfill. Four,
+        # not two (22 November 2026): on 19 November the nightly history
+        # drain held lane 1 and the Brazil speeches drain lane 2, both for
+        # over three hours, so us-states-ar-backfill and gt-diario-backfill
+        # each queued behind one and gave up at LOCK_WAIT with nothing done.
         case "$JOB" in
-          *-backfill) pool=backfill; lanes="${MINI_BACKFILL_LANES:-2}" ;;
+          *-backfill) pool=backfill; lanes="${MINI_BACKFILL_LANES:-4}" ;;
           *) pool=collect; lanes="${MINI_COLLECT_LANES:-2}" ;;
         esac
         # A re-exec (step 2) already holds its lane: the same PID, the same lane.
@@ -239,6 +279,13 @@ if [ -z "${LOCK_SUFFIX:-}" ] && [ "${MINI_COLLECT:-1}" != 0 ] && [ -z "${JUDGE_P
           if [ -z "$best_load" ] || [ "$load" -lt "$best_load" ]; then best=$i; best_load=$load; fi
         done
         COLLECT_LANE="$pool-$best"
+        COLLECT_POOL="$pool"; COLLECT_LANES="$lanes"
+        # A backfill's collect waits for a lane, not for the writers: it
+        # holds up no one while it waits, and nobody waits on it. Two hours
+        # was the writers' rule; on 19 November 2026 us-states-ar-backfill
+        # and gt-diario-backfill each gave up after two hours behind
+        # four-hour backfills in both lanes (Asana: "lock failures").
+        [ "$pool" = backfill ] && LOCK_WAIT="${MINI_BACKFILL_LANE_WAIT:-21600}"
         WRITERS_CLONE="$CLONE"
         CLONE="$RUNNER/lane-$COLLECT_LANE"
         LOCK_SUFFIX="-$COLLECT_LANE"
@@ -253,6 +300,15 @@ if [ -z "${LOCK_SUFFIX:-}" ] && [ "${MINI_COLLECT:-1}" != 0 ] && [ -z "${JUDGE_P
         # The same backfill already queued or running elsewhere (step 1):
         # nothing collected here, so nothing to save either.
         [ "$COLLECT_RC" -eq 7 ] && exit 0
+        # The collect phase failed (its own DM went out: fail() exits 1) and
+        # nothing is staged, this run's or an earlier one's: a save would only
+        # say "nothing staged" and send a second DM for the same failure
+        # (19-20 November 2026, both backfills' lock failures).
+        if [ "$COLLECT_RC" -eq 1 ] &&
+           ! python3 "$(dirname "$0")/collect_stage.py" count >/dev/null 2>&1; then
+          echo "  the collect phase failed and nothing is staged: no save phase"
+          exit 1
+        fi
         [ "$COLLECT_RC" -eq 0 ] || echo "  the collect phase ended with exit $COLLECT_RC; saving whatever it staged"
         export COLLECT_RC
         export COLLECT_PHASE=save
@@ -383,8 +439,48 @@ while :; do
       rm -rf "$LOCK"; continue
     fi
   fi
+  # A COLLECT WAITER TAKES WHICHEVER LANE FREES FIRST (22 November 2026).
+  # Its lane is picked once, at arrival (step 0c); when that lane's holder
+  # is a four-hour backfill and the other lane comes free first, the waiter
+  # moves there instead of waiting out the long one.
+  if [ -n "${COLLECT_LANE:-}" ] && [ -n "${COLLECT_POOL:-}" ]; then
+    moved=
+    for i in $(seq 1 "${COLLECT_LANES:-2}"); do
+      cand="$COLLECT_POOL-$i"
+      [ "$cand" = "$COLLECT_LANE" ] && continue
+      cpid=$(cat "$RUNNER/locks/state-$cand/pid" 2>/dev/null)
+      [ -n "$cpid" ] && kill -0 "$cpid" 2>/dev/null && continue
+      [ -d "$RUNNER/locks/state-$cand" ] && [ -z "$cpid" ] && continue   # being taken right now
+      cq="$RUNNER/locks/queue-$cand"; busy=
+      for qt in $(LC_ALL=C ls -1 "$cq" 2>/dev/null); do
+        qpid=${qt##*-}
+        if kill -0 "$qpid" 2>/dev/null; then
+          case "$(ps -p "$qpid" -o command= 2>/dev/null)" in *mini_run*) busy=1; break ;; esac
+        fi
+      done
+      [ -n "$busy" ] && continue
+      echo "  lane $COLLECT_LANE is busy and lane $cand is free: moving there"
+      rm -f "$TICKET" "$KEYS/${TICKET##*/}"; TICKET=
+      COLLECT_LANE="$cand"
+      CLONE="$RUNNER/lane-$COLLECT_LANE"
+      LOCK_SUFFIX="-$COLLECT_LANE"
+      LOCK="$RUNNER/locks/state$LOCK_SUFFIX"
+      QUEUE="$RUNNER/locks/queue$LOCK_SUFFIX"
+      KEYS="$RUNNER/locks/queue-keys$LOCK_SUFFIX"
+      mkdir -p "$QUEUE"
+      said=; moved=1; break
+    done
+    [ -n "$moved" ] && continue
+  fi
   ahead=$(echo "$live" | sed "/^${TICKET##*/}\$/,\$d" | queue_jobs)
   holder=$(cat "$LOCK/job" 2>/dev/null); holder=${holder:-none}
+  # In a lane, say which lane and since when (22 November 2026): "holder:
+  # history-backfill" read as the writers' lock, and no one could tell which
+  # of two history runs it was.
+  if [ -n "${COLLECT_LANE:-}" ] && [ "$holder" != none ]; then
+    since=$(date -u -r "$LOCK" +%d-%H:%MZ 2>/dev/null)
+    holder="$holder (lane $COLLECT_LANE${since:+, since $since})"
+  fi
   # Say we queued BEFORE deciding to give up: the clock is whole seconds,
   # so a first look that crosses a second boundary could reach LOCK_WAIT
   # and fail with the log never showing the job had queued at all.
@@ -817,7 +913,9 @@ elif [ -n "$store_unpublished" ]; then
   # sent nine briefs, lost the store race and left them uncommitted; the next
   # job's reset dropped data/vote-briefs/nl.json, its `git add -A data` swept
   # the untracked briefs in, and the rerun briefed the same nine bills again.
-  for d in data/briefs data/vote-briefs; do
+  # The Today page's messages (data/today/) record DMs too: each stood in
+  # for a DM that was not sent, so it must not be lost with the store.
+  for d in data/briefs data/vote-briefs data/today data/vote-kits; do
     [ -e "$d" ] && git add -A -- "$d"
   done
 else

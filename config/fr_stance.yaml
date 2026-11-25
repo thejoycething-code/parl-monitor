@@ -28846,3 +28846,2685 @@ divisions:
     read_first: "An amendment, an article or one point ('l'amendement n° 69 de Mme Dombre Coste à l'article 16 de la proposition de loi relative à l'accompagnement et aux soins '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
     reasoning: "Area 2 (assisted dying)."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-11-01"
+
+  # --- drafted 2026-11-22 by tools/country_5ca.py (rules, no AI) ---
+  - key: "an-14-120"
+    status: needs_reading
+    title: "l'amendement n° 1545 et les amendements identiques avant l'article 1er bis du projet de loi portant ouverture du mariage aux couples de même sexe (nullité des conventions portant sur la procréation médicalement assistée ou la gestion pour a"
+    dated: "2013-02-02"
+    chamber: "an"
+    areas: [9, 10]
+    tier: 1
+    result: "rejeté; Pour 73, Contre 172"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 1545 et les amendements identiques avant l'article 1er bis du projet de loi portant ouverture du mariage'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family), 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-14-121"
+    status: needs_reading
+    title: "le sous-amendement n° 5369 rectifié de Mme Schmid à l'amendement n° 5039 de Mme Narassiguin après l'article 1er du projet de loi portant ouverture du mariage aux couples de personnes de même sexe (conditions de compétence de l'officier d'ét"
+    dated: "2013-02-03"
+    chamber: "an"
+    areas: [9]
+    tier: 1
+    result: "adopté; Pour 184, Contre 6, Abstain 18"
+    lobbies: "Abstain: UMP 16"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('le sous-amendement n° 5369 rectifié de Mme Schmid à l'amendement n° 5039 de Mme Narassiguin après l'article 1er du proje'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-14-122"
+    status: needs_reading
+    title: "l'amendement n° 2714 de M. Philippe Gosselin avant l'article 1er bis du projet de loi portant ouverture du mariage aux couples de personnes de même sexe (conditions d'accès à l'assistance médicale à la procréation)."
+    dated: "2013-02-03"
+    chamber: "an"
+    areas: [9, 10]
+    tier: 1
+    result: "rejeté; Pour 99, Contre 197"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 2714 de M. Philippe Gosselin avant l'article 1er bis du projet de loi portant ouverture du mariage aux c'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family), 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-14-123"
+    status: needs_reading
+    title: "l'amendement n° 2090 de Mme Dalloz avant l'article 1er bis du projet de loi portant ouverture du mariage aux couples de personnes de même sexe (restriction de l'accès à l'assistance médicale à la procréation aux femmes hétérosexuelles)."
+    dated: "2013-02-03"
+    chamber: "an"
+    areas: [9, 10]
+    tier: 1
+    result: "rejeté; Pour 95, Contre 203"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 2090 de Mme Dalloz avant l'article 1er bis du projet de loi portant ouverture du mariage aux couples de '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family), 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-14-124"
+    status: needs_reading
+    title: "l'amendement n° 882 de M. Martin-Lalande et les amendements identiques avant l'article 1er bis du projet de loi portant ouverture du mariage aux couples de personnes de même sexe (réservation de l'assistance médicale à la procréation aux co"
+    dated: "2013-02-03"
+    chamber: "an"
+    areas: [9, 10]
+    tier: 1
+    result: "rejeté; Pour 111, Contre 220, Abstain 2"
+    lobbies: "Abstain: SRC 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 882 de M. Martin-Lalande et les amendements identiques avant l'article 1er bis du projet de loi portant '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family), 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-14-125"
+    status: needs_reading
+    title: "l'amendement n° 2157 de M.Sergio Coronado avant l'article 1er bis du projet de loi portant ouverture du mariage aux couples de personnes de même sexe (PMA et filiation de la conjointe)."
+    dated: "2013-02-03"
+    chamber: "an"
+    areas: [9, 10]
+    tier: 1
+    result: "rejeté; Pour 18, Contre 279, Abstain 12"
+    lobbies: "Abstain: SRC 10, UMP 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 2157 de M.Sergio Coronado avant l'article 1er bis du projet de loi portant ouverture du mariage aux coup'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family), 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-14-126"
+    status: needs_reading
+    title: "les amendements n° 1613 de Mme Buffet et n° 2705 de M. Coronado avant l'article 1er bis du projet de loi portant ouverture du mariage aux couples de personnes de même sexe (ouverture de l'assistance médicale à la procréation aux couples de"
+    dated: "2013-02-03"
+    chamber: "an"
+    areas: [9, 10]
+    tier: 1
+    result: "rejeté; Pour 20, Contre 217, Abstain 5"
+    lobbies: "Abstain: SRC 5"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('les amendements n° 1613 de Mme Buffet et n° 2705 de M. Coronado avant l'article 1er bis du projet de loi portant ouvertu'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family), 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-14-149"
+    status: needs_reading
+    title: "l'amendement n°1908 de M. Mariton et les amendements identiques à l'article additionnel après l'article 1er quater du projet de loi portant ouverture du mariage aux couples de personnes de même sexe (obligation d'un débat national pour tout"
+    dated: "2013-02-03"
+    chamber: "an"
+    areas: [9]
+    tier: 1
+    result: "rejeté; Pour 35, Contre 131"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n°1908 de M. Mariton et les amendements identiques à l'article additionnel après l'article 1er quater du pr'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-14-562"
+    status: needs_reading
+    title: "la motion de rejet préalable opposée par M. Christian Jacob sur la proposition de loi tendant à modifier la loi n° 2011-814 du 7 juillet 2011 relative à la bioéthique en autorisant sous certaines conditions la recherche sur l'embryon et les"
+    dated: "2013-07-10"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 31, Contre 110"
+    vote_kind: "reject"
+    read_first: "A motion to reject the text (the sides are swapped), but no bill direction is on file for this item: CitizenGO's position on 'la motion de rejet préalable opposée par M. Christian Jacob sur la proposition de loi tendant à modifier la loi n° 2011-814 du 7 juillet 201' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 10 (surrogacy and embryology). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-14-563"
+    status: needs_reading
+    title: "le sous amendement n° 306 de M. Le Fur à l'amendement n° 282 de M. Fromantin à l'article unique de la proposition de loi tendant à modifier la loi n° 2011-814 du 7 juillet 2011 relative à la bioéthique en autorisant sous certaines condition"
+    "on": "Modifier la loi n° 2011-814 du 7 juillet 2011 relative à la bioéthique en autorisant sous certaines conditions la recherche sur l'embryon et les cellules souches embryonnaires"
+    dated: "2013-07-11"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 24, Contre 43"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('le sous amendement n° 306 de M. Le Fur à l'amendement n° 282 de M. Fromantin à l'article unique de la proposition de loi'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-14-564"
+    status: needs_reading
+    title: "l'amendement n° 54 de M. Gosselin et les amendements identiques à l'article unique de la proposition de loi tendant à modifier la loi n° 2011-814 du 7 juillet 2011 relative à la bioéthique en autorisant sous certaines conditions la recherch"
+    "on": "Modifier la loi n° 2011-814 du 7 juillet 2011 relative à la bioéthique en autorisant sous certaines conditions la recherche sur l'embryon et les cellules souches embryonnaires"
+    dated: "2013-07-11"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 24, Contre 39"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 54 de M. Gosselin et les amendements identiques à l'article unique de la proposition de loi tendant à mo'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-14-565"
+    status: needs_reading
+    title: "l'amendement n° 44 de M. Le Fur et les amendements identiques à l'article unique de la proposition de loi tendant à modifier la loi n° 2011-814 du 7 juillet 2011 relative à la bioéthique en autorisant sous certaines conditions la recherche"
+    "on": "Modifier la loi n° 2011-814 du 7 juillet 2011 relative à la bioéthique en autorisant sous certaines conditions la recherche sur l'embryon et les cellules souches embryonnaires"
+    dated: "2013-07-11"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 20, Contre 37"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 44 de M. Le Fur et les amendements identiques à l'article unique de la proposition de loi tendant à modi'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-14-566"
+    status: needs_reading
+    title: "l'amendement n° 288 de M. Breton à l'article unique de la proposition de loi tendant à modifier la loi n° 2011-814 du 7 juillet 2011 relative à la bioéthique en autorisant sous certaines conditions la recherche sur l'embryon et les cellules"
+    "on": "Modifier la loi n° 2011-814 du 7 juillet 2011 relative à la bioéthique en autorisant sous certaines conditions la recherche sur l'embryon et les cellules souches embryonnaires"
+    dated: "2013-07-11"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 21, Contre 37"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 288 de M. Breton à l'article unique de la proposition de loi tendant à modifier la loi n° 2011-814 du 7 '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-14-567"
+    status: needs_reading
+    title: "l'amendement n° 283 de M. Breton à l'article unique de la proposition de loi tendant à modifier la loi n° 2011-814 du 7 juillet 2011 relative à la bioéthique en autorisant sous certaines conditions la recherche sur l'embryon et les cellules"
+    "on": "Modifier la loi n° 2011-814 du 7 juillet 2011 relative à la bioéthique en autorisant sous certaines conditions la recherche sur l'embryon et les cellules souches embryonnaires"
+    dated: "2013-07-11"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 19, Contre 34"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 283 de M. Breton à l'article unique de la proposition de loi tendant à modifier la loi n° 2011-814 du 7 '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-14-568"
+    status: needs_reading
+    title: "l'amendement n° 297 de M. Breton à l'article unique de la proposition de loi tendant à modifier la loi n° 2011-814 du 7 juillet 2011 relative à la bioéthique en autorisant sous certaines conditions la recherche sur l'embryon et les cellules"
+    "on": "Modifier la loi n° 2011-814 du 7 juillet 2011 relative à la bioéthique en autorisant sous certaines conditions la recherche sur l'embryon et les cellules souches embryonnaires"
+    dated: "2013-07-11"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 23, Contre 33"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 297 de M. Breton à l'article unique de la proposition de loi tendant à modifier la loi n° 2011-814 du 7 '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-14-569"
+    status: needs_reading
+    title: "l'ensemble de la proposition de loi tendant à modifier la loi n° 2011-814 du 7 juillet 2011 relative à la bioéthique en autorisant sous certaines conditions la recherche sur l'embryon et les cellules souches embryonnaires."
+    "on": "Modifier la loi n° 2011-814 du 7 juillet 2011 relative à la bioéthique en autorisant sous certaines conditions la recherche sur l'embryon et les cellules souches embryonnaires"
+    dated: "2013-07-16"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "adopté; Pour 314, Contre 223, Abstain 3"
+    lobbies: "Abstain: SRC 3"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for DLR5L14N29621: CitizenGO's position on 'Modifier la loi n° 2011-814 du 7 juillet 2011 relative à la bioéthique en autorisant sous certaines conditions la recherche sur l'embryon et' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 10 (surrogacy and embryology). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-14-735"
+    status: needs_reading
+    title: "la motion de renvoi en commission de de la proposition de loi renforçant la lutte contre le système prostitutionnel."
+    dated: "2013-11-29"
+    chamber: "an"
+    areas: [12]
+    tier: 1
+    result: "rejeté; Pour 10, Contre 55"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('la motion de renvoi en commission de de la proposition de loi renforçant la lutte contre le système prostitutionnel.'): read the question put, then write yea/nay."
+    reasoning: "Area 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-14-738"
+    status: needs_reading
+    title: "l'ensemble de la proposition de loi renforçant la lutte contre le système prostitutionnel (première lecture)."
+    dated: "2013-12-04"
+    chamber: "an"
+    areas: [12]
+    tier: 1
+    result: "adopté; Pour 268, Contre 138, Abstain 79"
+    lobbies: "Abstain: UMP 42, SRC 18, UDI 13, RRDP 3, GDR 2, ECOLO 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for this item: CitizenGO's position on 'l'ensemble de la proposition de loi renforçant la lutte contre le système prostitutionnel (première lecture).' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 12 (prostitution and trafficking). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-14-975"
+    status: needs_reading
+    title: "la proposition de résolution visant à réaffirmer le droit fondamental à l'Interruption Volontaire de Grossesse en France et en Europe."
+    "on": "Questions sociales et santé : droit fondamental à l'IVG en France et en Europe"
+    dated: "2014-11-26"
+    chamber: "an"
+    areas: [1]
+    tier: 1
+    result: "adopté; Pour 143, Contre 7, Abstain 1"
+    lobbies: "Abstain: NI 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('la proposition de résolution visant à réaffirmer le droit fondamental à l'Interruption Volontaire de Grossesse en France'): read the question put, then write yea/nay."
+    reasoning: "Area 1 (abortion). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-14-983"
+    status: needs_reading
+    title: "la motion de rejet préalable de M. Bruno Le Roux de la proposition de loi visant à lutter contre les démarches engagées par les Français pour obtenir une gestation pour autrui."
+    dated: "2014-12-04"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "adopté; Pour 22, Contre 16, Abstain 1"
+    lobbies: "Abstain: SRC 1"
+    vote_kind: "reject"
+    read_first: "A motion to reject the text (the sides are swapped), but no bill direction is on file for this item: CitizenGO's position on 'la motion de rejet préalable de M. Bruno Le Roux de la proposition de loi visant à lutter contre les démarches engagées par les Français pou' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 10 (surrogacy and embryology). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-14-1112"
+    status: needs_reading
+    title: "l'amendement n° 19 de M. Ciotti à l'article 1er bis de la proposition de loi, adoptée par le Sénat, visant à étendre l'obligation de neutralité à certaines personnes ou structures privées accueillant des mineurs et à assurer le respect du p"
+    dated: "2015-05-13"
+    chamber: "an"
+    areas: [8]
+    tier: 1
+    result: "rejeté; Pour 4, Contre 14, Abstain 1"
+    lobbies: "Abstain: SRC 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 19 de M. Ciotti à l'article 1er bis de la proposition de loi, adoptée par le Sénat, visant à étendre l'o'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 8 (religious freedom)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-14-1113"
+    status: needs_reading
+    title: "l'amendement n° 17 de M. Ciotti à l'article 1er bis de la proposition de loi, adoptée par le Sénat, visant à étendre l'obligation de neutralité à certaines personnes ou structures privées accueillant des mineurs et à assurer le respect du p"
+    dated: "2015-05-13"
+    chamber: "an"
+    areas: [8]
+    tier: 1
+    result: "rejeté; Pour 3, Contre 15, Abstain 2"
+    lobbies: "Abstain: SRC 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 17 de M. Ciotti à l'article 1er bis de la proposition de loi, adoptée par le Sénat, visant à étendre l'o'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 8 (religious freedom)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-14-1114"
+    status: needs_reading
+    title: "l'amendement n° 18 de M. Ciotti à l'article 1er bis de la proposition de loi, adoptée par le Sénat, visant à étendre l'obligation de neutralité à certaines personnes ou structures privées accueillant des mineurs et à assurer le respect du p"
+    dated: "2015-05-13"
+    chamber: "an"
+    areas: [8]
+    tier: 1
+    result: "rejeté; Pour 3, Contre 16, Abstain 1"
+    lobbies: "Abstain: SRC 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 18 de M. Ciotti à l'article 1er bis de la proposition de loi, adoptée par le Sénat, visant à étendre l'o'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 8 (religious freedom)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-14-1265"
+    status: needs_reading
+    title: "l'ensemble de la proposition de loi visant à renforcer la lutte contre le système prostitutionnel et à accompagner les personnes prostituées (lecture définitive)."
+    "on": "Société : lutte contre le système prostitutionnel"
+    dated: "2016-04-06"
+    chamber: "an"
+    areas: [12]
+    tier: 1
+    result: "adopté; Pour 64, Contre 12, Abstain 11"
+    lobbies: "Abstain: LES-REP 8, SRC 2, RRDP 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for DLR5L14N31477: CitizenGO's position on 'Société : lutte contre le système prostitutionnel' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 12 (prostitution and trafficking). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-14-1289"
+    status: needs_reading
+    title: "la motion de rejet préalable, déposée par M. Bruno Le Roux, de la proposition de loi visant à lutter contre le recours à une mère porteuse (première lecture)."
+    "on": "Société : lutte contre le recours à une mère porteuse"
+    dated: "2016-06-16"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 36, Contre 45"
+    vote_kind: "reject"
+    read_first: "A motion to reject the text (the sides are swapped), but no bill direction is on file for DLR5L14N33834: CitizenGO's position on 'Société : lutte contre le recours à une mère porteuse' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 10 (surrogacy and embryology). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-14-1291"
+    status: needs_reading
+    title: "l'ensemble de la proposition de loi visant à lutter contre le recours à une mère porteuse (première lecture)."
+    "on": "Société : lutte contre le recours à une mère porteuse"
+    dated: "2016-06-21"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 241, Contre 262, Abstain 29"
+    lobbies: "Abstain: SER 24, GDR 4, NI 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for DLR5L14N33834: CitizenGO's position on 'Société : lutte contre le recours à une mère porteuse' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 10 (surrogacy and embryology). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-384"
+    status: needs_reading
+    title: "la motion de rejet préalable, déposée par M. Sébastien Chenu, de la proposition de loi relative à l'euthanasie et au suicide assisté, pour une fin de vie digne (première lecture)."
+    "on": "Euthanasie et suicide assisté, pour une fin de vie digne"
+    dated: "2018-02-01"
+    chamber: "an"
+    areas: [2]
+    tier: 1
+    result: "rejeté; Pour 5, Contre 52"
+    lobbies: "Pour: LAREM 3, NI 2. Contre: LAREM 33, FI 12, GDR 3, MODEM 2, UDI-AGIR 1, NG 1"
+    vote_kind: "reject"
+    read_first: "A motion to reject the text (the sides are swapped), but no bill direction is on file for DLR5L15N36228: CitizenGO's position on 'Euthanasie et suicide assisté, pour une fin de vie digne' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 2 (assisted dying). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-1516"
+    status: needs_reading
+    title: "l'ensemble de la proposition de loi relative à l'interdiction des violences éducatives ordinaires (première lecture)."
+    dated: "2018-11-29"
+    chamber: "an"
+    areas: [6]
+    tier: 1
+    result: "adopté; Pour 51, Contre 1, Abstain 2"
+    lobbies: "Pour: LAREM 26, MODEM 16, FI 3, LT 3, UDI-AGIR 1, GDR 1, SOC 1. Contre: NI 1. Abstain: LT 1, LR 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for this item: CitizenGO's position on 'l'ensemble de la proposition de loi relative à l'interdiction des violences éducatives ordinaires (première lecture).' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 6 (parental rights and education). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2080"
+    status: needs_reading
+    title: "la motion de rejet préalable, déposée par Mme Emmanuelle Ménard, du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-09-24"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 11, Contre 130, Abstain 11"
+    lobbies: "Pour: LR 7, NI 3, UDI-I 1. Contre: LAREM 97, MODEM 8, LR 5, UDI-I 5, SOC 4, GDR 4, FI 3, LT 3, NI 1. Abstain: LR 9, LAREM 1, NI 1"
+    vote_kind: "reject"
+    read_first: "A motion to reject the text (the sides are swapped), but no bill direction is on file for DLR5L15N37672: CitizenGO's position on 'Bioéthique' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 10 (surrogacy and embryology). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2081"
+    status: needs_reading
+    title: "l'amendement n° 15 de M. Breton et les amendements identiques suivants à l'article premier du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-09-25"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 39, Contre 81, Abstain 12"
+    lobbies: "Pour: LAREM 16, LR 14, UDI-I 4, NI 2, SOC 1, MODEM 1, LT 1. Contre: LAREM 58, MODEM 8, SOC 4, FI 3, GDR 3, LT 2, LR 2, UDI-I 1. Abstain: LAREM 8, MODEM 4"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 15 de M. Breton et les amendements identiques suivants à l'article premier du projet de loi relatif à la'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2082"
+    status: needs_reading
+    title: "l'amendement n° 1153 de M. Favennec-Becot et les amendements identiques suivants à l'article premier du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-09-26"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 27, Contre 44, Abstain 4"
+    lobbies: "Pour: LAREM 15, FI 5, LT 2, SOC 2, GDR 1, MODEM 1, NI 1. Contre: LAREM 23, LR 13, MODEM 3, NI 3, UDI-I 2. Abstain: MODEM 2, LAREM 1, LR 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 1153 de M. Favennec-Becot et les amendements identiques suivants à l'article premier du projet de loi re'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2083"
+    status: needs_reading
+    title: "l'amendement n° 2277 de M. Coquerel à l'article premier du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-09-26"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 28, Contre 70, Abstain 9"
+    lobbies: "Pour: LAREM 11, SOC 5, FI 4, LT 2, MODEM 2, LR 2, NI 2. Contre: LAREM 46, LR 12, MODEM 7, GDR 2, UDI-I 1, SOC 1, NI 1. Abstain: LAREM 7, UDI-I 1, NI 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 2277 de M. Coquerel à l'article premier du projet de loi relatif à la bioéthique (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2084"
+    status: needs_reading
+    title: "l'amendement n° 2186 de M. Gérard et l'amendement identique suivant à l'article premier du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-09-26"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 47, Contre 64"
+    lobbies: "Pour: LAREM 29, SOC 5, FI 4, MODEM 3, LT 2, LR 2, UDI-I 1, NI 1. Contre: LAREM 39, LR 12, MODEM 6, NI 3, GDR 2, UDI-I 1, SOC 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 2186 de M. Gérard et l'amendement identique suivant à l'article premier du projet de loi relatif à la bi'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2085"
+    status: needs_reading
+    title: "l'amendement n° 1725 de M. Saulignac à l'article premier du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-09-26"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 38, Contre 65, Abstain 2"
+    lobbies: "Pour: LAREM 20, SOC 5, FI 4, MODEM 3, LT 2, LR 2, UDI-I 1, NI 1. Contre: LAREM 41, LR 12, MODEM 6, NI 3, GDR 2, UDI-I 1. Abstain: LAREM 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 1725 de M. Saulignac à l'article premier du projet de loi relatif à la bioéthique (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2086"
+    status: needs_reading
+    title: "l'amendement n° 1724 de M. Saulignac à l'article premier du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-09-26"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 37, Contre 64, Abstain 3"
+    lobbies: "Pour: LAREM 20, SOC 5, FI 4, MODEM 3, LT 2, LR 1, UDI-I 1, NI 1. Contre: LAREM 39, LR 12, MODEM 6, NI 3, GDR 2, UDI-I 1, SOC 1. Abstain: LAREM 2, LR 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 1724 de M. Saulignac à l'article premier du projet de loi relatif à la bioéthique (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2087"
+    status: needs_reading
+    title: "l'amendement n° 1711 (rect.) de M. Naegelen à l'article premier du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-09-26"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 27, Contre 66, Abstain 9"
+    lobbies: "Pour: LAREM 13, FI 4, SOC 3, MODEM 3, LR 2, UDI-I 1, LT 1. Contre: LAREM 39, LR 12, MODEM 6, SOC 3, NI 3, GDR 2, UDI-I 1. Abstain: LAREM 8, LT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 1711 (rect.) de M. Naegelen à l'article premier du projet de loi relatif à la bioéthique (première lectu'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2088"
+    status: needs_reading
+    title: "l'amendement n° 2218 de M. Touraine à l'article premier du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-09-26"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 51, Contre 60"
+    lobbies: "Pour: LAREM 34, SOC 4, FI 4, MODEM 3, LT 2, LR 2, UDI-I 1, NI 1. Contre: LAREM 34, LR 12, MODEM 6, NI 3, SOC 2, GDR 2, UDI-I 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 2218 de M. Touraine à l'article premier du projet de loi relatif à la bioéthique (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2089"
+    status: needs_reading
+    title: "l'amendement n° 1460 de Mme Trastour-Isnart à l'article premier du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-09-26"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 12, Contre 32, Abstain 2"
+    lobbies: "Pour: LR 9, LAREM 1, NI 1, UDI-I 1. Contre: LAREM 28, SOC 3, MODEM 1. Abstain: LAREM 1, NI 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 1460 de Mme Trastour-Isnart à l'article premier du projet de loi relatif à la bioéthique (première lectu'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2090"
+    status: needs_reading
+    title: "l'amendement n° 2088 de Mme Vanceunebrock-Mialon à l'article premier du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-09-26"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 18, Contre 54, Abstain 4"
+    lobbies: "Pour: LAREM 13, FI 2, LR 2, MODEM 1. Contre: LAREM 35, LR 9, MODEM 4, UDI-I 2, NI 2, SOC 1, GDR 1. Abstain: LAREM 2, LT 1, SOC 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 2088 de Mme Vanceunebrock-Mialon à l'article premier du projet de loi relatif à la bioéthique (première '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2091"
+    status: needs_reading
+    title: "l'amendement n° 2129 de M. Gérard à l'article premier du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-09-26"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 20, Contre 52, Abstain 4"
+    lobbies: "Pour: LAREM 14, FI 2, LR 2, SOC 1, MODEM 1. Contre: LAREM 34, LR 9, MODEM 4, UDI-I 2, NI 2, GDR 1. Abstain: LAREM 2, LT 1, SOC 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 2129 de M. Gérard à l'article premier du projet de loi relatif à la bioéthique (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2092"
+    status: needs_reading
+    title: "l'amendement n° 2220 (rect.) de M. Touraine à l'article premier du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-09-26"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 22, Contre 51, Abstain 3"
+    lobbies: "Pour: LAREM 15, FI 3, LR 2, SOC 1, MODEM 1. Contre: LAREM 33, LR 9, MODEM 4, UDI-I 2, NI 2, GDR 1. Abstain: LAREM 1, LT 1, SOC 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 2220 (rect.) de M. Touraine à l'article premier du projet de loi relatif à la bioéthique (première lectu'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2093"
+    status: needs_reading
+    title: "l'amendement n° 2146 de M. Gérard à l'article premier du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-09-26"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 19, Contre 50, Abstain 2"
+    lobbies: "Pour: LAREM 13, FI 3, LR 2, SOC 1. Contre: LAREM 33, LR 8, MODEM 4, UDI-I 2, NI 2, GDR 1. Abstain: LT 1, SOC 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 2146 de M. Gérard à l'article premier du projet de loi relatif à la bioéthique (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2094"
+    status: needs_reading
+    title: "l'amendement n° 2143 de M. Gérard et l'amendement identique suivant à l'article premier du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-09-26"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 26, Contre 47, Abstain 2"
+    lobbies: "Pour: LAREM 17, FI 3, LR 2, MODEM 2, SOC 1, LT 1. Contre: LAREM 30, LR 9, MODEM 3, UDI-I 2, NI 2, GDR 1. Abstain: LAREM 1, SOC 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 2143 de M. Gérard et l'amendement identique suivant à l'article premier du projet de loi relatif à la bi'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2095"
+    status: needs_reading
+    title: "l'amendement n° 2087 de Mme Vanceunebrock-Mialon à l'article premier du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-09-26"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 22, Contre 51, Abstain 2"
+    lobbies: "Pour: LAREM 15, FI 3, LR 2, SOC 1, MODEM 1. Contre: LAREM 33, LR 9, MODEM 4, UDI-I 2, NI 2, GDR 1. Abstain: LT 1, SOC 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 2087 de Mme Vanceunebrock-Mialon à l'article premier du projet de loi relatif à la bioéthique (première '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2096"
+    status: needs_reading
+    title: "l'amendement n° 1048 de Mme Brunet et l'amendement identique suivant à l'article premier du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-09-26"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 7, Contre 47"
+    lobbies: "Pour: LAREM 3, MODEM 2, LT 1, NI 1. Contre: LAREM 24, LR 9, SOC 4, MODEM 3, UDI-I 2, FI 2, GDR 2, NI 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 1048 de Mme Brunet et l'amendement identique suivant à l'article premier du projet de loi relatif à la b'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2097"
+    status: needs_reading
+    title: "l'amendement n° 76 de Mme Bonnivard et les amendements identiques suivants à l'article premier du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-09-27"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 11, Contre 43, Abstain 2"
+    lobbies: "Pour: LR 7, LAREM 2, NI 1, UDI-I 1. Contre: LAREM 33, MODEM 3, SOC 2, LT 1, UDI-I 1, FI 1, GDR 1, LR 1. Abstain: LAREM 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 76 de Mme Bonnivard et les amendements identiques suivants à l'article premier du projet de loi relatif '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2098"
+    status: needs_reading
+    title: "l'article premier du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-09-27"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "adopté; Pour 55, Contre 17, Abstain 3"
+    lobbies: "Pour: LAREM 44, MODEM 4, FI 2, GDR 2, LT 1, UDI-I 1, LR 1. Contre: LR 11, LAREM 3, NI 1, MODEM 1, UDI-I 1. Abstain: LAREM 2, LR 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'article premier du projet de loi relatif à la bioéthique (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2099"
+    status: needs_reading
+    title: "l'amendement n° 2472 de Mme Autain et l'amendement identique suivant à l'article 2 du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-09-27"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 16, Contre 28, Abstain 1"
+    lobbies: "Pour: LAREM 10, FI 3, MODEM 1, GDR 1, LR 1. Contre: LAREM 18, LR 5, UDI-I 2, MODEM 2, NI 1. Abstain: MODEM 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 2472 de Mme Autain et l'amendement identique suivant à l'article 2 du projet de loi relatif à la bioéthi'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2100"
+    status: needs_reading
+    title: "l'amendement n° 779 de Mme Lorho et les amendements identiques suivants à l'article 2 du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-09-27"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "adopté; Pour 33, Contre 5, Abstain 5"
+    lobbies: "Pour: LAREM 19, LR 6, UDI-I 2, MODEM 2, GDR 2, FI 1, NI 1. Contre: LAREM 4, MODEM 1. Abstain: LAREM 2, LT 1, MODEM 1, SOC 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 779 de Mme Lorho et les amendements identiques suivants à l'article 2 du projet de loi relatif à la bioé'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2101"
+    status: needs_reading
+    title: "l'article 2 du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-09-27"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "adopté; Pour 39, Contre 5, Abstain 1"
+    lobbies: "Pour: LAREM 27, MODEM 4, LR 2, GDR 2, LT 1, UDI-I 1, FI 1, SOC 1. Contre: LR 4, NI 1. Abstain: UDI-I 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'article 2 du projet de loi relatif à la bioéthique (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2102"
+    status: needs_reading
+    title: "l'amendement n° 2231 de M. Touraine après l'article 2 du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-09-27"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 10, Contre 24, Abstain 3"
+    lobbies: "Pour: LAREM 7, LR 2, SOC 1. Contre: LAREM 14, LR 5, MODEM 3, UDI-I 1, NI 1. Abstain: LAREM 2, MODEM 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 2231 de M. Touraine après l'article 2 du projet de loi relatif à la bioéthique (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2103"
+    status: needs_reading
+    title: "l'amendement n° 2559 (rect.) de Mme Firmin Le Bodo après l'article 2 du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-09-27"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "adopté; Pour 35, Contre 1"
+    lobbies: "Pour: LAREM 19, LR 8, MODEM 4, UDI-I 1, SOC 1, NI 1, LT 1. Contre: LAREM 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 2559 (rect.) de Mme Firmin Le Bodo après l'article 2 du projet de loi relatif à la bioéthique (première '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2104"
+    status: needs_reading
+    title: "l'amendement n° 2580 de M. Brindeau à l'article 3 du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-10-01"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 19, Contre 82, Abstain 2"
+    lobbies: "Pour: LR 13, NI 3, UDI-A-I 2, SOC 1. Contre: LAREM 54, MODEM 11, SOC 7, LR 4, LT 3, GDR 2, UDI-A-I 1. Abstain: LAREM 1, LR 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 2580 de M. Brindeau à l'article 3 du projet de loi relatif à la bioéthique (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2105"
+    status: needs_reading
+    title: "l'amendement n° 80 de M. Breton et les amendements identiques suivants à l'article 3 du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-10-01"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 28, Contre 81, Abstain 5"
+    lobbies: "Pour: LR 17, LAREM 3, NI 3, MODEM 2, UDI-A-I 2, LT 1. Contre: LAREM 62, SOC 7, MODEM 4, GDR 3, FI 3, UDI-A-I 1, LT 1. Abstain: LR 2, SOC 1, MODEM 1, LAREM 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 80 de M. Breton et les amendements identiques suivants à l'article 3 du projet de loi relatif à la bioét'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2106"
+    status: needs_reading
+    title: "l'amendement n° 2322 de M. Lachaud à l'article 3 du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-10-02"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 38, Contre 49"
+    lobbies: "Pour: LR 13, SOC 5, MODEM 5, LAREM 5, FI 3, LT 2, GDR 2, NI 2, UDI-A-I 1. Contre: LAREM 46, MODEM 2, UDI-A-I 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 2322 de M. Lachaud à l'article 3 du projet de loi relatif à la bioéthique (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2107"
+    status: needs_reading
+    title: "l'amendement n° 2449 de Mme Dubost à l'article 3 du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-10-02"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 17, Contre 58, Abstain 4"
+    lobbies: "Pour: LAREM 13, MODEM 3, SOC 1. Contre: LAREM 34, LR 9, UDI-A-I 5, NI 3, MODEM 3, FI 2, GDR 1, LT 1. Abstain: LAREM 2, LR 1, SOC 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 2449 de Mme Dubost à l'article 3 du projet de loi relatif à la bioéthique (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2108"
+    status: needs_reading
+    title: "l'article 3 du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-10-02"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "adopté; Pour 57, Contre 16, Abstain 10"
+    lobbies: "Pour: LAREM 41, MODEM 6, SOC 4, LT 2, LR 2, UDI-A-I 1, FI 1. Contre: LR 11, GDR 2, UDI-A-I 2, LAREM 1. Abstain: LR 5, NI 2, GDR 1, LAREM 1, UDI-A-I 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'article 3 du projet de loi relatif à la bioéthique (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2109"
+    status: needs_reading
+    title: "l'amendement n° 2026 de M. Saulignac à l'article 4 du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-10-03"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 17, Contre 42, Abstain 2"
+    lobbies: "Pour: LAREM 6, SOC 4, MODEM 2, FI 2, LT 2, LR 1. Contre: LAREM 29, LR 7, UDI-A-I 3, MODEM 2, NI 1. Abstain: LAREM 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 2026 de M. Saulignac à l'article 4 du projet de loi relatif à la bioéthique (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2110"
+    status: needs_reading
+    title: "l'amendement n° 2457 de Mme Dubost à l'article 4 du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-10-03"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 20, Contre 31, Abstain 1"
+    lobbies: "Pour: LAREM 15, SOC 2, FI 1, LR 1, LT 1. Contre: LAREM 18, LR 6, UDI-A-I 3, MODEM 3, NI 1. Abstain: LAREM 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 2457 de Mme Dubost à l'article 4 du projet de loi relatif à la bioéthique (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2111"
+    status: needs_reading
+    title: "l'amendement n° 1810 de M. Saulignac à l'article 4 du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-10-03"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 9, Contre 26, Abstain 1"
+    lobbies: "Pour: LAREM 5, SOC 2, LR 1, LT 1. Contre: LAREM 17, LR 5, MODEM 2, UDI-A-I 1, NI 1. Abstain: MODEM 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 1810 de M. Saulignac à l'article 4 du projet de loi relatif à la bioéthique (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2112"
+    status: needs_reading
+    title: "l'amendement n° 2345 de Mme Obono à l'article 4 du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-10-03"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 9, Contre 37, Abstain 2"
+    lobbies: "Pour: LAREM 5, SOC 1, FI 1, MODEM 1, LR 1. Contre: LAREM 23, LR 7, MODEM 4, UDI-A-I 2, NI 1. Abstain: GDR 1, LT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 2345 de Mme Obono à l'article 4 du projet de loi relatif à la bioéthique (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2113"
+    status: needs_reading
+    title: "l'article 4 du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-10-03"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "adopté; Pour 25, Contre 7"
+    lobbies: "Pour: LAREM 19, MODEM 2, UDI-A-I 1, SOC 1, GDR 1, LT 1. Contre: LR 5, UDI-A-I 1, NI 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'article 4 du projet de loi relatif à la bioéthique (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2114"
+    status: needs_reading
+    title: "l'amendement n° 1826 de Mme Battistel après l'article 6 du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-10-04"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 7, Contre 25"
+    lobbies: "Pour: SOC 2, LAREM 2, MODEM 1, LR 1, LT 1. Contre: LAREM 14, LR 5, UDI-A-I 3, MODEM 2, NI 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 1826 de Mme Battistel après l'article 6 du projet de loi relatif à la bioéthique (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2115"
+    status: needs_reading
+    title: "l'article 8 du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-10-04"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "adopté; Pour 26, Contre 0, Abstain 2"
+    lobbies: "Pour: LAREM 16, MODEM 3, UDI-A-I 2, LR 2, SOC 1, GDR 1, NI 1. Abstain: LR 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'article 8 du projet de loi relatif à la bioéthique (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2116"
+    status: needs_reading
+    title: "l'amendement n° 1653 de M. Berta après l'article 9 du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-10-04"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 10, Contre 23, Abstain 4"
+    lobbies: "Pour: LAREM 4, MODEM 3, SOC 2, LT 1. Contre: LAREM 15, LR 4, UDI-A-I 3, NI 1. Abstain: LAREM 2, FI 1, GDR 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 1653 de M. Berta après l'article 9 du projet de loi relatif à la bioéthique (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2117"
+    status: needs_reading
+    title: "l'amendement n° 2583 de M. Brindeau à l'article 10 du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-10-04"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "adopté; Pour 13, Contre 11, Abstain 3"
+    lobbies: "Pour: LAREM 4, LR 3, SOC 1, FI 1, GDR 1, MODEM 1, UDI-A-I 1, LT 1. Contre: LAREM 10, MODEM 1. Abstain: MODEM 1, LAREM 1, NI 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 2583 de M. Brindeau à l'article 10 du projet de loi relatif à la bioéthique (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2118"
+    status: needs_reading
+    title: "l'amendement n° 2537 de Mme de Vaucouleurs après l'article 10 du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-10-04"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 4, Contre 18"
+    lobbies: "Pour: SOC 2, MODEM 1, LAREM 1. Contre: LAREM 12, LR 4, MODEM 1, UDI-A-I 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 2537 de Mme de Vaucouleurs après l'article 10 du projet de loi relatif à la bioéthique (première lecture'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2119"
+    status: needs_reading
+    title: "l'amendement n° 1844 de M. Bazin après l'article 10 du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-10-04"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 8, Contre 23"
+    lobbies: "Pour: LR 4, SOC 1, UDI-A-I 1, NI 1, LT 1. Contre: LAREM 20, UDI-A-I 1, MODEM 1, SOC 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 1844 de M. Bazin après l'article 10 du projet de loi relatif à la bioéthique (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2120"
+    status: needs_reading
+    title: "l'article 11 du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-10-04"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "adopté; Pour 29, Contre 0, Abstain 4"
+    lobbies: "Pour: LAREM 18, LR 5, SOC 2, MODEM 2, UDI-A-I 1, LT 1. Abstain: LAREM 2, UDI-A-I 1, NI 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'article 11 du projet de loi relatif à la bioéthique (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2121"
+    status: needs_reading
+    title: "l'amendement n° 2332 de M. Chiche à l'article 14 du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-10-04"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "adopté; Pour 31, Contre 0"
+    lobbies: "Pour: LAREM 17, LR 6, MODEM 4, UDI-A-I 1, NI 1, LT 1, SOC 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 2332 de M. Chiche à l'article 14 du projet de loi relatif à la bioéthique (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2122"
+    status: needs_reading
+    title: "l'amendement n° 257 de M. Breton et les amendements identiques suivants à l'article 14 du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-10-04"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 6, Contre 27"
+    lobbies: "Pour: LR 5, NI 1. Contre: LAREM 21, SOC 2, MODEM 2, LR 1, LT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 257 de M. Breton et les amendements identiques suivants à l'article 14 du projet de loi relatif à la bio'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2123"
+    status: needs_reading
+    title: "l'amendement n° 2347 de M. Bazin à l'article 14 du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-10-04"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 7, Contre 25"
+    lobbies: "Pour: LR 5, NI 1, LT 1. Contre: LAREM 20, SOC 2, MODEM 2, LR 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 2347 de M. Bazin à l'article 14 du projet de loi relatif à la bioéthique (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2124"
+    status: needs_reading
+    title: "l'amendement n° 256 de M. Breton et les amendements identiques suivants à l'article 14 du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-10-04"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 6, Contre 27"
+    lobbies: "Pour: LR 5, NI 1. Contre: LAREM 21, SOC 2, MODEM 2, LR 1, LT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 256 de M. Breton et les amendements identiques suivants à l'article 14 du projet de loi relatif à la bio'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2125"
+    status: needs_reading
+    title: "l'article 14 du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-10-04"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "adopté; Pour 26, Contre 5, Abstain 1"
+    lobbies: "Pour: LAREM 20, SOC 2, MODEM 2, LR 1, LT 1. Contre: LR 5. Abstain: NI 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'article 14 du projet de loi relatif à la bioéthique (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2126"
+    status: needs_reading
+    title: "l'article 16 du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-10-04"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "adopté; Pour 28, Contre 3, Abstain 2"
+    lobbies: "Pour: LAREM 23, MODEM 2, GDR 1, LR 1, SOC 1. Contre: LR 3. Abstain: LT 1, NI 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'article 16 du projet de loi relatif à la bioéthique (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2127"
+    status: needs_reading
+    title: "l'amendement n° 1080 de Mme Brunet après l'article 19 du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-10-04"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 7, Contre 25, Abstain 4"
+    lobbies: "Pour: LAREM 5, MODEM 2. Contre: LAREM 18, LR 5, LT 1, NI 1. Abstain: LAREM 2, GDR 1, SOC 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 1080 de Mme Brunet après l'article 19 du projet de loi relatif à la bioéthique (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2128"
+    status: needs_reading
+    title: "l'amendement n° 781 de M. Berta et les amendements identiques suivants après l'article 19 du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-10-07"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 32, Contre 52, Abstain 5"
+    lobbies: "Pour: LAREM 17, MODEM 12, SOC 2, LR 1. Contre: LAREM 27, LR 13, UDI-A-I 3, MODEM 3, NI 3, SOC 1, GDR 1, LT 1. Abstain: LAREM 3, MODEM 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 781 de M. Berta et les amendements identiques suivants après l'article 19 du projet de loi relatif à la '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2129"
+    status: needs_reading
+    title: "l'amendement n° 1812 de M. Saulignac après l'article 19 du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-10-07"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 29, Contre 53, Abstain 6"
+    lobbies: "Pour: LAREM 14, MODEM 12, SOC 2, LR 1. Contre: LAREM 28, LR 14, UDI-A-I 3, NI 3, MODEM 2, SOC 1, GDR 1, LT 1. Abstain: LAREM 3, MODEM 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 1812 de M. Saulignac après l'article 19 du projet de loi relatif à la bioéthique (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2132"
+    status: needs_reading
+    title: "l'article 20 du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-10-08"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "adopté; Pour 53, Contre 6, Abstain 3"
+    lobbies: "Pour: LAREM 36, MODEM 4, LR 3, FI 3, UDI-A-I 2, SOC 2, LT 2, NI 1. Contre: LR 5, NI 1. Abstain: LR 2, LAREM 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'article 20 du projet de loi relatif à la bioéthique (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2133"
+    status: needs_reading
+    title: "l'amendement n° 1827 de Mme Battistel à l'article 21 du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-10-08"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 8, Contre 46, Abstain 4"
+    lobbies: "Pour: SOC 4, LAREM 3, LT 1. Contre: LAREM 28, LR 6, FI 4, MODEM 4, NI 3, UDI-A-I 1. Abstain: LAREM 3, LT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 1827 de Mme Battistel à l'article 21 du projet de loi relatif à la bioéthique (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2134"
+    status: needs_reading
+    title: "l'amendement n° 2423 de M. Lachaud après l'article 21 du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-10-08"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 11, Contre 49, Abstain 8"
+    lobbies: "Pour: FI 5, LT 2, SOC 1, LR 1, MODEM 1, LAREM 1. Contre: LAREM 36, LR 5, MODEM 4, NI 3, UDI-A-I 1. Abstain: LR 3, SOC 2, LAREM 2, MODEM 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 2423 de M. Lachaud après l'article 21 du projet de loi relatif à la bioéthique (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2135"
+    status: needs_reading
+    title: "l'amendement n° 2427 de Mme Obono et l'amendement identique suivant après l'article 21 du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-10-08"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 19, Contre 89, Abstain 3"
+    lobbies: "Pour: FI 5, LT 4, SOC 3, MODEM 3, LAREM 3, LR 1. Contre: LAREM 58, LR 17, MODEM 5, UDI-A-I 4, NI 3, LT 1, SOC 1. Abstain: LAREM 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 2427 de Mme Obono et l'amendement identique suivant après l'article 21 du projet de loi relatif à la bio'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2136"
+    status: needs_reading
+    title: "l'amendement n° 2334 de M. Gérard après l'article 21 du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-10-08"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "adopté; Pour 91, Contre 3, Abstain 18"
+    lobbies: "Pour: LAREM 68, MODEM 5, LR 5, UDI-A-I 4, LT 4, SOC 3, GDR 2. Contre: NI 2, LR 1. Abstain: LR 10, FI 5, NI 2, LAREM 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 2334 de M. Gérard après l'article 21 du projet de loi relatif à la bioéthique (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2137"
+    status: needs_reading
+    title: "l'amendement n° 1355 de M. Philippe Vigier à l'article 29 A du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-10-09"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 40, Contre 54"
+    lobbies: "Pour: LR 22, LT 5, SOC 3, NI 3, MODEM 2, LAREM 2, GDR 1, FI 1, UDI-A-I 1. Contre: LAREM 51, MODEM 2, UDI-A-I 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 1355 de M. Philippe Vigier à l'article 29 A du projet de loi relatif à la bioéthique (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2138"
+    status: needs_reading
+    title: "l'article 29 A du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-10-09"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "adopté; Pour 83, Contre 2, Abstain 4"
+    lobbies: "Pour: LAREM 50, LR 22, SOC 3, MODEM 3, NI 2, UDI-A-I 1, GDR 1, FI 1. Contre: LAREM 1, NI 1. Abstain: LT 2, LAREM 1, UDI-A-I 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'article 29 A du projet de loi relatif à la bioéthique (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2139"
+    status: needs_reading
+    title: "l'amendement de suppression n° 1 du Gouvernement à l'article 4 bis du projet de loi relatif à la bioéthique (seconde délibération) (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-10-09"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "adopté; Pour 139, Contre 23, Abstain 7"
+    lobbies: "Pour: LAREM 78, LR 37, MODEM 11, GDR 6, UDI-A-I 4, NI 2, SOC 1. Contre: LAREM 15, SOC 4, LT 2, LR 1, FI 1. Abstain: LAREM 5, FI 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement de suppression n° 1 du Gouvernement à l'article 4 bis du projet de loi relatif à la bioéthique (seconde dél'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2146"
+    status: needs_reading
+    title: "l'ensemble du projet de loi relatif à la bioéthique (première lecture)."
+    "on": "Bioéthique"
+    dated: "2019-10-15"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "adopté; Pour 359, Contre 114, Abstain 72"
+    lobbies: "Pour: LAREM 250, MODEM 28, SOC 24, FI 15, GDR 12, LR 12, LT 9, UDI-A-I 7, NI 2. Contre: LR 75, UDI-A-I 13, NI 9, LAREM 8, LT 3, MODEM 3, SOC 2, GDR 1. Abstain: LAREM 25, LR 15, MODEM 12, UDI-A-I 7, LT 5, SOC 3, NI 2, GDR 2, FI 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for DLR5L15N37672: CitizenGO's position on 'Bioéthique' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 10 (surrogacy and embryology). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2421"
+    status: needs_reading
+    title: "l'amendement n° 38 de M. Le Fur à l'article premier de la proposition de loi visant à lutter contre les contenus haineux sur internet (nouvelle lecture)."
+    "on": "Lutte contre la haine sur internet"
+    dated: "2020-01-21"
+    chamber: "an"
+    areas: [7]
+    tier: 1
+    result: "rejeté; Pour 14, Contre 51, Abstain 3"
+    lobbies: "Pour: LR 8, LAREM 4, UDI-A-I 1, NI 1. Contre: LAREM 40, MODEM 3, FI 2, GDR 2, SOC 2, UDI-A-I 1, LR 1. Abstain: MODEM 1, NI 1, LT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 38 de M. Le Fur à l'article premier de la proposition de loi visant à lutter contre les contenus haineux'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2742"
+    status: needs_reading
+    title: "l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive)."
+    "on": "Lutte contre la haine sur internet"
+    dated: "2020-05-13"
+    chamber: "an"
+    areas: [7]
+    tier: 1
+    result: "adopté; Pour 355, Contre 150, Abstain 47"
+    lobbies: "Pour: LAREM 286, MODEM 43, UDI-A-I 23, LT 1, NI 1, SOC 1. Contre: LR 98, LT 18, FI 17, NI 13, SOC 1, UDI-A-I 1, MODEM 1, LAREM 1. Abstain: SOC 27, LAREM 7, NI 6, LR 4, UDI-A-I 3"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for DLR5L15N37327: CitizenGO's position on 'Lutte contre la haine sur internet' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 7 (free speech and civil liberties). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2818"
+    status: needs_reading
+    title: "l'amendement n° 1398 de M. Le Fur à l'article premier A du projet de loi relatif à la bioéthique (deuxième lecture)."
+    "on": "Bioéthique"
+    dated: "2020-07-28"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 39, Contre 60, Abstain 4"
+    lobbies: "Pour: LR 23, LAREM 7, NI 3, AGIR-E 3, UDI_I 3. Contre: LAREM 46, SOC 3, MODEM 3, EDS 3, AGIR-E 1, GDR 1, LR 1, FI 1, LT 1. Abstain: LAREM 3, SOC 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 1398 de M. Le Fur à l'article premier A du projet de loi relatif à la bioéthique (deuxième lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2819"
+    status: needs_reading
+    title: "l'amendement n° 339 de Mme Genevard et les amendements identiques suivants à l'article premier A du projet de loi relatif à la bioéthique (deuxième lecture)."
+    "on": "Bioéthique"
+    dated: "2020-07-28"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 37, Contre 61, Abstain 5"
+    lobbies: "Pour: LR 22, LAREM 6, NI 3, AGIR-E 3, UDI_I 3. Contre: LAREM 47, SOC 3, MODEM 3, EDS 3, AGIR-E 1, GDR 1, LR 1, FI 1, LT 1. Abstain: LAREM 3, LR 1, SOC 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 339 de Mme Genevard et les amendements identiques suivants à l'article premier A du projet de loi relati'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2820"
+    status: needs_reading
+    title: "l'amendement de suppression n° 27 de M. Breton et les amendements identiques suivants à l'article premier du projet de loi relatif à la bioéthique (deuxième lecture)."
+    "on": "Bioéthique"
+    dated: "2020-07-28"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 36, Contre 100, Abstain 6"
+    lobbies: "Pour: LR 21, LAREM 5, NI 4, UDI_I 3, MODEM 1, AGIR-E 1, LT 1. Contre: LAREM 70, MODEM 10, EDS 6, SOC 5, AGIR-E 3, GDR 2, LR 2, FI 1, LT 1. Abstain: LAREM 4, AGIR-E 1, UDI_I 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement de suppression n° 27 de M. Breton et les amendements identiques suivants à l'article premier du projet de l'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2821"
+    status: needs_reading
+    title: "l'amendement n° 172 de Mme Ménard et les amendements identiques suivants à l'article premier du projet de loi relatif à la bioéthique (deuxième lecture)."
+    "on": "Bioéthique"
+    dated: "2020-07-28"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 22, Contre 91, Abstain 7"
+    lobbies: "Pour: LR 13, LAREM 4, NI 3, UDI_I 2. Contre: LAREM 64, SOC 6, MODEM 6, AGIR-E 5, EDS 4, GDR 2, LR 2, FI 1, LT 1. Abstain: LAREM 5, MODEM 1, UDI_I 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 172 de Mme Ménard et les amendements identiques suivants à l'article premier du projet de loi relatif à '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2822"
+    status: needs_reading
+    title: "l'amendement n° 492 de M. Saulignac à l'article premier du projet de loi relatif à la bioéthique (deuxième lecture)."
+    "on": "Bioéthique"
+    dated: "2020-07-29"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 31, Contre 78, Abstain 14"
+    lobbies: "Pour: LAREM 14, SOC 7, EDS 3, FI 2, MODEM 2, LR 2, AGIR-E 1. Contre: LAREM 39, LR 16, MODEM 8, AGIR-E 6, UDI_I 4, NI 3, LT 1, GDR 1. Abstain: LAREM 11, LR 1, GDR 1, AGIR-E 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 492 de M. Saulignac à l'article premier du projet de loi relatif à la bioéthique (deuxième lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2823"
+    status: needs_reading
+    title: "l'amendement n° 488 de Mme Battistel à l'article premier du projet de loi relatif à la bioéthique (deuxième lecture)."
+    "on": "Bioéthique"
+    dated: "2020-07-29"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 37, Contre 95, Abstain 3"
+    lobbies: "Pour: LAREM 19, SOC 6, MODEM 4, FI 3, AGIR-E 2, EDS 2, LR 1. Contre: LAREM 53, LR 18, MODEM 9, AGIR-E 5, UDI_I 4, LT 2, NI 2, GDR 2. Abstain: LAREM 1, LR 1, AGIR-E 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 488 de Mme Battistel à l'article premier du projet de loi relatif à la bioéthique (deuxième lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2824"
+    status: needs_reading
+    title: "l'amendement n° 2176 de M. Touraine à l'article premier du projet de loi relatif à la bioéthique (deuxième lecture)."
+    "on": "Bioéthique"
+    dated: "2020-07-29"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 41, Contre 88, Abstain 2"
+    lobbies: "Pour: LAREM 25, SOC 5, MODEM 4, FI 2, AGIR-E 2, EDS 2, LR 1. Contre: LAREM 46, LR 18, MODEM 9, AGIR-E 5, UDI_I 4, LT 2, NI 2, GDR 2. Abstain: LR 1, AGIR-E 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 2176 de M. Touraine à l'article premier du projet de loi relatif à la bioéthique (deuxième lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2825"
+    status: needs_reading
+    title: "l'amendement n° 489 de Mme Battistel à l'article premier du projet de loi relatif à la bioéthique (deuxième lecture)."
+    "on": "Bioéthique"
+    dated: "2020-07-29"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 37, Contre 92, Abstain 3"
+    lobbies: "Pour: LAREM 20, SOC 6, MODEM 4, FI 2, AGIR-E 2, EDS 2, LR 1. Contre: LAREM 50, LR 18, MODEM 9, AGIR-E 5, UDI_I 4, LT 2, NI 2, GDR 2. Abstain: LR 1, AGIR-E 1, LAREM 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 489 de Mme Battistel à l'article premier du projet de loi relatif à la bioéthique (deuxième lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2826"
+    status: needs_reading
+    title: "l'amendement n° 2177 de M. Touraine à l'article premier du projet de loi relatif à la bioéthique (deuxième lecture)."
+    "on": "Bioéthique"
+    dated: "2020-07-29"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 43, Contre 89, Abstain 2"
+    lobbies: "Pour: LAREM 26, SOC 6, MODEM 4, FI 2, AGIR-E 2, EDS 2, LR 1. Contre: LAREM 48, LR 18, MODEM 8, AGIR-E 5, UDI_I 4, LT 2, NI 2, GDR 2. Abstain: LR 1, AGIR-E 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 2177 de M. Touraine à l'article premier du projet de loi relatif à la bioéthique (deuxième lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2827"
+    status: needs_reading
+    title: "l'amendement n° 2166 rectifié du Gouvernement et les amendements identiques suivants à l'article premier du projet de loi relatif à la bioéthique (deuxième lecture)."
+    "on": "Bioéthique"
+    dated: "2020-07-29"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "adopté; Pour 74, Contre 21, Abstain 3"
+    lobbies: "Pour: LAREM 42, LR 15, MODEM 6, UDI_I 4, LT 2, NI 2, GDR 2, AGIR-E 1. Contre: LAREM 12, SOC 2, MODEM 2, FI 2, LR 2, EDS 1. Abstain: LAREM 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 2166 rectifié du Gouvernement et les amendements identiques suivants à l'article premier du projet de lo'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2828"
+    status: needs_reading
+    title: "l'amendement n° 493 de Mme Battistel et l'amendement identique suivant à l'article premier du projet de loi relatif à la bioéthique (deuxième lecture)."
+    "on": "Bioéthique"
+    dated: "2020-07-29"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 11, Contre 57, Abstain 2"
+    lobbies: "Pour: SOC 2, LAREM 2, FI 2, LR 2, MODEM 1, GDR 1, EDS 1. Contre: LAREM 35, LR 13, MODEM 5, NI 2, UDI_I 2. Abstain: LAREM 1, MODEM 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 493 de Mme Battistel et l'amendement identique suivant à l'article premier du projet de loi relatif à la'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2829"
+    status: needs_reading
+    title: "l'amendement n° 846 de M. Bazin et l'amendement identique suivant à l'article premier du projet de loi relatif à la bioéthique (deuxième lecture)."
+    "on": "Bioéthique"
+    dated: "2020-07-29"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 21, Contre 68, Abstain 4"
+    lobbies: "Pour: LR 15, UDI_I 3, LAREM 1, NI 1, LT 1. Contre: LAREM 52, MODEM 6, SOC 3, GDR 2, LR 2, FI 1, AGIR-E 1, EDS 1. Abstain: LAREM 4"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 846 de M. Bazin et l'amendement identique suivant à l'article premier du projet de loi relatif à la bioé'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2830"
+    status: needs_reading
+    title: "l'article premier du projet de loi relatif à la bioéthique (deuxième lecture)."
+    "on": "Bioéthique"
+    dated: "2020-07-29"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "adopté; Pour 66, Contre 27, Abstain 3"
+    lobbies: "Pour: LAREM 52, MODEM 5, SOC 2, GDR 2, LR 2, FI 1, AGIR-E 1, EDS 1. Contre: LR 17, LAREM 4, UDI_I 3, MODEM 1, NI 1, LT 1. Abstain: LAREM 2, AGIR-E 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'article premier du projet de loi relatif à la bioéthique (deuxième lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2831"
+    status: needs_reading
+    title: "l'amendement n° 405 de M. Chiche à l'article 2 bis du projet de loi relatif à la bioéthique (deuxième lecture)."
+    "on": "Bioéthique"
+    dated: "2020-07-30"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 12, Contre 56, Abstain 5"
+    lobbies: "Pour: EDS 4, SOC 3, LAREM 3, FI 1, LR 1. Contre: LAREM 36, LR 10, MODEM 7, UDI_I 2, NI 1. Abstain: LAREM 4, GDR 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 405 de M. Chiche à l'article 2 bis du projet de loi relatif à la bioéthique (deuxième lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2832"
+    status: needs_reading
+    title: "l'amendement de suppression n° 553 de M. Pauget et les amendements identiques suivants à l'article 4 du projet de loi relatif à la bioéthique (deuxième lecture)."
+    "on": "Bioéthique"
+    dated: "2020-07-30"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 15, Contre 73, Abstain 3"
+    lobbies: "Pour: LR 12, UDI_I 2, NI 1. Contre: LAREM 53, MODEM 9, EDS 3, AGIR-E 2, SOC 2, FI 2, GDR 1, LR 1. Abstain: LAREM 2, LR 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement de suppression n° 553 de M. Pauget et les amendements identiques suivants à l'article 4 du projet de loi re'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2833"
+    status: needs_reading
+    title: "l'amendement n° 359 de Mme Genevard et les amendements identiques suivants à l'article 4 du projet de loi relatif à la bioéthique (deuxième lecture)."
+    "on": "Bioéthique"
+    dated: "2020-07-30"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 18, Contre 75, Abstain 4"
+    lobbies: "Pour: LR 14, UDI_I 2, NI 1, LAREM 1. Contre: LAREM 56, MODEM 7, AGIR-E 3, EDS 3, SOC 2, FI 2, GDR 1, LR 1. Abstain: LAREM 3, LR 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 359 de Mme Genevard et les amendements identiques suivants à l'article 4 du projet de loi relatif à la b'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2834"
+    status: needs_reading
+    title: "l'amendement n° 2156 de Mme Battistel à l'article 4 du projet de loi relatif à la bioéthique (deuxième lecture)."
+    "on": "Bioéthique"
+    dated: "2020-07-30"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 10, Contre 69, Abstain 3"
+    lobbies: "Pour: GDR 2, FI 2, LAREM 2, EDS 2, SOC 1, LR 1. Contre: LAREM 48, LR 11, MODEM 6, UDI_I 2, AGIR-E 1, NI 1. Abstain: LAREM 1, LR 1, AGIR-E 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 2156 de Mme Battistel à l'article 4 du projet de loi relatif à la bioéthique (deuxième lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2835"
+    status: needs_reading
+    title: "l'amendement n° 930 de Mme Obono à l'article 4 du projet de loi relatif à la bioéthique (deuxième lecture)."
+    "on": "Bioéthique"
+    dated: "2020-07-30"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 8, Contre 75, Abstain 2"
+    lobbies: "Pour: FI 2, EDS 2, SOC 1, GDR 1, LR 1, LAREM 1. Contre: LAREM 52, LR 13, MODEM 6, UDI_I 2, AGIR-E 1, NI 1. Abstain: LAREM 1, AGIR-E 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 930 de Mme Obono à l'article 4 du projet de loi relatif à la bioéthique (deuxième lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2836"
+    status: needs_reading
+    title: "l'amendement n° 408 de M. Chiche à l'article 4 du projet de loi relatif à la bioéthique (deuxième lecture)."
+    "on": "Bioéthique"
+    dated: "2020-07-30"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 7, Contre 63"
+    lobbies: "Pour: FI 2, EDS 2, SOC 1, GDR 1, LR 1. Contre: LAREM 42, LR 13, MODEM 5, AGIR-E 1, NI 1, UDI_I 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 408 de M. Chiche à l'article 4 du projet de loi relatif à la bioéthique (deuxième lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2837"
+    status: needs_reading
+    title: "l'amendement n° 508 de M. Saulignac à l'article 4 du projet de loi relatif à la bioéthique (deuxième lecture)."
+    "on": "Bioéthique"
+    dated: "2020-07-30"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 9, Contre 46, Abstain 3"
+    lobbies: "Pour: LAREM 3, SOC 1, GDR 1, MODEM 1, LR 1, FI 1, EDS 1. Contre: LAREM 28, LR 11, MODEM 4, AGIR-E 1, NI 1, UDI_I 1. Abstain: LAREM 2, AGIR-E 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 508 de M. Saulignac à l'article 4 du projet de loi relatif à la bioéthique (deuxième lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2838"
+    status: needs_reading
+    title: "l'amendement n° 411 de M. Chiche à l'article 4 du projet de loi relatif à la bioéthique (deuxième lecture)."
+    "on": "Bioéthique"
+    dated: "2020-07-30"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 13, Contre 76, Abstain 3"
+    lobbies: "Pour: LAREM 5, EDS 3, LR 2, SOC 1, GDR 1, FI 1. Contre: LAREM 54, LR 10, MODEM 8, UDI_I 2, AGIR-E 1, NI 1. Abstain: GDR 1, LAREM 1, AGIR-E 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 411 de M. Chiche à l'article 4 du projet de loi relatif à la bioéthique (deuxième lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2839"
+    status: needs_reading
+    title: "l'article 4 du projet de loi relatif à la bioéthique (deuxième lecture)."
+    "on": "Bioéthique"
+    dated: "2020-07-30"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "adopté; Pour 62, Contre 15, Abstain 3"
+    lobbies: "Pour: LAREM 47, MODEM 5, AGIR-E 2, GDR 2, LR 2, EDS 2, SOC 1, FI 1. Contre: LR 12, UDI_I 2, NI 1. Abstain: LAREM 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'article 4 du projet de loi relatif à la bioéthique (deuxième lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2840"
+    status: needs_reading
+    title: "l'amendement n° 888 de M. Bazin à l'article 4 bis du projet de loi relatif à la bioéthique (deuxième lecture)."
+    "on": "Bioéthique"
+    dated: "2020-07-31"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 12, Contre 37, Abstain 1"
+    lobbies: "Pour: LR 8, LAREM 2, NI 1, UDI_I 1. Contre: LAREM 29, MODEM 4, AGIR-E 1, SOC 1, LR 1, EDS 1. Abstain: FI 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 888 de M. Bazin à l'article 4 bis du projet de loi relatif à la bioéthique (deuxième lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2841"
+    status: needs_reading
+    title: "l'amendement n° 363 de Mme Genevard et les amendements identiques suivants à l'article 4 bis du projet de loi relatif à la bioéthique (deuxième lecture)."
+    "on": "Bioéthique"
+    dated: "2020-07-31"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 12, Contre 35, Abstain 1"
+    lobbies: "Pour: LR 8, LAREM 2, NI 1, UDI_I 1. Contre: LAREM 27, MODEM 4, AGIR-E 1, SOC 1, LR 1, EDS 1. Abstain: FI 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 363 de Mme Genevard et les amendements identiques suivants à l'article 4 bis du projet de loi relatif à '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2842"
+    status: needs_reading
+    title: "l'amendement n° 80 de M. Breton et les amendements identiques suivants à l'article 14 du projet de loi relatif à la bioéthique (deuxième lecture)."
+    "on": "Bioéthique"
+    dated: "2020-07-31"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 15, Contre 50"
+    lobbies: "Pour: LR 11, UDI_I 2, LAREM 1, NI 1. Contre: LAREM 38, MODEM 7, AGIR-E 2, SOC 1, LR 1, FI 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 80 de M. Breton et les amendements identiques suivants à l'article 14 du projet de loi relatif à la bioé'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2843"
+    status: needs_reading
+    title: "l'amendement n° 541 de Mme Genevard et les amendements identiques suivants à l'article 14 du projet de loi relatif à la bioéthique (deuxième lecture)."
+    "on": "Bioéthique"
+    dated: "2020-07-31"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 22, Contre 57, Abstain 1"
+    lobbies: "Pour: LR 14, LAREM 6, NI 1, UDI_I 1. Contre: LAREM 42, MODEM 8, AGIR-E 2, FI 2, SOC 1, LR 1, GDR 1. Abstain: LAREM 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 541 de Mme Genevard et les amendements identiques suivants à l'article 14 du projet de loi relatif à la '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2844"
+    status: needs_reading
+    title: "l'amendement n° 1002 de M. Bazin et les amendements identiques suivants à l'article 14 du projet de loi relatif à la bioéthique (deuxième lecture)."
+    "on": "Bioéthique"
+    dated: "2020-07-31"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 20, Contre 53"
+    lobbies: "Pour: LR 14, LAREM 4, NI 1, UDI_I 1. Contre: LAREM 39, MODEM 8, AGIR-E 2, FI 2, SOC 1, LR 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 1002 de M. Bazin et les amendements identiques suivants à l'article 14 du projet de loi relatif à la bio'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2845"
+    status: needs_reading
+    title: "l'amendement n° 1003 de M. Bazin et les amendements identiques suivants à l'article 14 du projet de loi relatif à la bioéthique (deuxième lecture)."
+    "on": "Bioéthique"
+    dated: "2020-07-31"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 18, Contre 54, Abstain 4"
+    lobbies: "Pour: LR 14, LAREM 2, NI 1, UDI_I 1. Contre: LAREM 39, MODEM 8, AGIR-E 2, FI 2, SOC 1, LR 1, GDR 1. Abstain: LAREM 4"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 1003 de M. Bazin et les amendements identiques suivants à l'article 14 du projet de loi relatif à la bio'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2846"
+    status: needs_reading
+    title: "l'amendement n° 1074 de M. Bazin et les amendements identiques suivants à l'article 15 du projet de loi relatif à la bioéthique (deuxième lecture)."
+    "on": "Bioéthique"
+    dated: "2020-07-31"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 17, Contre 55, Abstain 2"
+    lobbies: "Pour: LR 13, LAREM 2, NI 1, UDI_I 1. Contre: LAREM 43, MODEM 8, AGIR-E 2, FI 1, LR 1. Abstain: LAREM 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 1074 de M. Bazin et les amendements identiques suivants à l'article 15 du projet de loi relatif à la bio'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2847"
+    status: needs_reading
+    title: "l'amendement n° 733 de Mme Thill et les amendements identiques suivants à l'article 15 du projet de loi relatif à la bioéthique (deuxième lecture)."
+    "on": "Bioéthique"
+    dated: "2020-07-31"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 19, Contre 46"
+    lobbies: "Pour: LR 14, LAREM 3, NI 1, UDI_I 1. Contre: LAREM 37, MODEM 5, AGIR-E 1, SOC 1, FI 1, LR 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 733 de Mme Thill et les amendements identiques suivants à l'article 15 du projet de loi relatif à la bio'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2848"
+    status: needs_reading
+    title: "l'amendement n° 390 de M. Breton et les amendements identiques suivants à l'article 17 du projet de loi relatif à la bioéthique (deuxième lecture)."
+    "on": "Bioéthique"
+    dated: "2020-07-31"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 21, Contre 50, Abstain 4"
+    lobbies: "Pour: LR 15, LAREM 2, UDI_I 2, GDR 1, NI 1. Contre: LAREM 39, MODEM 5, AGIR-E 2, FI 2, SOC 1, LR 1. Abstain: LAREM 4"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 390 de M. Breton et les amendements identiques suivants à l'article 17 du projet de loi relatif à la bio'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2849"
+    status: needs_reading
+    title: "l'article 17 du projet de loi relatif à la bioéthique (deuxième lecture)."
+    "on": "Bioéthique"
+    dated: "2020-07-31"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "adopté; Pour 56, Contre 22, Abstain 6"
+    lobbies: "Pour: LAREM 42, MODEM 9, AGIR-E 2, SOC 1, FI 1, LR 1. Contre: LR 16, LAREM 2, UDI_I 2, GDR 1, NI 1. Abstain: LAREM 5, FI 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'article 17 du projet de loi relatif à la bioéthique (deuxième lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2850"
+    status: needs_reading
+    title: "l'amendement n° 110 de M. Breton et les amendements identiques suivants à l'article 19 bis A du projet de loi relatif à la bioéthique (deuxième lecture)."
+    "on": "Bioéthique"
+    dated: "2020-07-31"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 31, Contre 49, Abstain 3"
+    lobbies: "Pour: LR 18, LAREM 10, NI 2, UDI_I 1. Contre: LAREM 32, MODEM 8, AGIR-E 2, SOC 2, FI 2, LR 1, UDI_I 1, EDS 1. Abstain: LAREM 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 110 de M. Breton et les amendements identiques suivants à l'article 19 bis A du projet de loi relatif à '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2851"
+    status: needs_reading
+    title: "l'article 19 bis A du projet de loi relatif à la bioéthique (deuxième lecture)."
+    "on": "Bioéthique"
+    dated: "2020-07-31"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "adopté; Pour 48, Contre 30, Abstain 2"
+    lobbies: "Pour: LAREM 33, MODEM 8, AGIR-E 2, FI 2, SOC 1, LR 1, EDS 1. Contre: LR 18, LAREM 7, NI 2, UDI_I 2, SOC 1. Abstain: LAREM 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'article 19 bis A du projet de loi relatif à la bioéthique (deuxième lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2852"
+    status: needs_reading
+    title: "l'amendement de suppression n° 2169 du Gouvernement et les amendements identiques suivants à l'article 19 bis du projet de loi relatif à la bioéthique (deuxième lecture)."
+    "on": "Bioéthique"
+    dated: "2020-07-31"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "adopté; Pour 78, Contre 24, Abstain 6"
+    lobbies: "Pour: LAREM 38, LR 22, MODEM 8, UDI_I 3, LT 2, NI 2, AGIR-E 1, SOC 1, GDR 1. Contre: LAREM 15, SOC 2, FI 2, MODEM 2, LR 1, AGIR-E 1, EDS 1. Abstain: LAREM 4, MODEM 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement de suppression n° 2169 du Gouvernement et les amendements identiques suivants à l'article 19 bis du projet '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2853"
+    status: needs_reading
+    title: "l'amendement n° 944 de Mme Obono à l'article 21 bis du projet de loi relatif à la bioéthique (deuxième lecture)."
+    "on": "Bioéthique"
+    dated: "2020-07-31"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 9, Contre 72, Abstain 5"
+    lobbies: "Pour: LAREM 5, FI 2, SOC 1, EDS 1. Contre: LAREM 39, LR 18, MODEM 9, UDI_I 3, AGIR-E 1, LT 1, NI 1. Abstain: LAREM 4, LR 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 944 de Mme Obono à l'article 21 bis du projet de loi relatif à la bioéthique (deuxième lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2854"
+    status: needs_reading
+    title: "l'amendement n° 946 de M. Lachaud à l'article 21 bis du projet de loi relatif à la bioéthique (deuxième lecture)."
+    "on": "Bioéthique"
+    dated: "2020-07-31"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 7, Contre 71, Abstain 1"
+    lobbies: "Pour: FI 2, LAREM 2, SOC 1, LR 1, GDR 1. Contre: LAREM 41, LR 15, MODEM 9, UDI_I 3, AGIR-E 1, LT 1, NI 1. Abstain: LAREM 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 946 de M. Lachaud à l'article 21 bis du projet de loi relatif à la bioéthique (deuxième lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2855"
+    status: needs_reading
+    title: "l'amendement n° 942 de M. Lachaud à l'article 21 bis du projet de loi relatif à la bioéthique (deuxième lecture)."
+    "on": "Bioéthique"
+    dated: "2020-07-31"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 4, Contre 65, Abstain 1"
+    lobbies: "Pour: FI 2, SOC 1, GDR 1. Contre: LAREM 37, LR 16, MODEM 9, AGIR-E 1, LT 1, NI 1. Abstain: LR 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 942 de M. Lachaud à l'article 21 bis du projet de loi relatif à la bioéthique (deuxième lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2856"
+    status: needs_reading
+    title: "l'ensemble du projet de loi relatif à la bioéthique (deuxième lecture)."
+    "on": "Bioéthique"
+    dated: "2020-07-31"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "adopté; Pour 60, Contre 37, Abstain 4"
+    lobbies: "Pour: LAREM 45, MODEM 7, AGIR-E 2, FI 2, SOC 1, LR 1, GDR 1, EDS 1. Contre: LR 20, LAREM 7, UDI_I 4, LT 2, MODEM 2, SOC 1, NI 1. Abstain: LAREM 3, MODEM 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for DLR5L15N37672: CitizenGO's position on 'Bioéthique' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 10 (surrogacy and embryology). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2947"
+    status: needs_reading
+    title: "l'amendement de suppression n° 1 de Mme Ménard et les amendements identiques suivants à l'article 1er de la proposition de loi visant à renforcer le droit à l'avortement (première lecture)."
+    "on": "Renforcement du droit à l'avortement"
+    dated: "2020-10-08"
+    chamber: "an"
+    areas: [1]
+    tier: 1
+    result: "rejeté; Pour 70, Contre 99, Abstain 14"
+    lobbies: "Pour: LR 37, LAREM 13, DEM 8, NI 6, UDI_I 4, AGIR-E 2. Contre: LAREM 56, EDS 13, SOC 9, FI 5, LR 5, DEM 5, GDR 3, AGIR-E 2, LT 1. Abstain: LAREM 9, DEM 3, UDI_I 1, LR 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement de suppression n° 1 de Mme Ménard et les amendements identiques suivants à l'article 1er de la proposition '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2948"
+    status: needs_reading
+    title: "l'article 1er de la proposition de loi visant à renforcer le droit à l'avortement (première lecture)."
+    "on": "Renforcement du droit à l'avortement"
+    dated: "2020-10-08"
+    chamber: "an"
+    areas: [1]
+    tier: 1
+    result: "adopté; Pour 102, Contre 65, Abstain 11"
+    lobbies: "Pour: LAREM 56, EDS 15, SOC 7, FI 7, DEM 6, GDR 4, LR 3, AGIR-E 2, LT 1, UDI_I 1. Contre: LR 34, LAREM 12, NI 6, DEM 6, UDI_I 4, AGIR-E 3. Abstain: LAREM 6, DEM 4, NI 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'article 1er de la proposition de loi visant à renforcer le droit à l'avortement (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2949"
+    status: needs_reading
+    title: "l'article 1er ter de la proposition de loi visant à renforcer le droit à l'avortement (première lecture)."
+    "on": "Renforcement du droit à l'avortement"
+    dated: "2020-10-08"
+    chamber: "an"
+    areas: [1]
+    tier: 1
+    result: "adopté; Pour 77, Contre 53, Abstain 2"
+    lobbies: "Pour: LAREM 43, EDS 14, SOC 6, FI 5, GDR 4, LR 2, AGIR-E 2, LT 1. Contre: LR 27, LAREM 9, DEM 6, NI 5, UDI_I 4, AGIR-E 2. Abstain: LR 1, LAREM 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'article 1er ter de la proposition de loi visant à renforcer le droit à l'avortement (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2950"
+    status: needs_reading
+    title: "l'article 2 de la proposition de loi visant à renforcer le droit à l'avortement (première lecture)."
+    "on": "Renforcement du droit à l'avortement"
+    dated: "2020-10-08"
+    chamber: "an"
+    areas: [1]
+    tier: 1
+    result: "adopté; Pour 80, Contre 59, Abstain 3"
+    lobbies: "Pour: LAREM 45, EDS 14, SOC 7, FI 4, GDR 3, LR 2, DEM 2, AGIR-E 2, LT 1. Contre: LR 29, LAREM 10, DEM 9, NI 5, UDI_I 4, AGIR-E 2. Abstain: LAREM 2, LR 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'article 2 de la proposition de loi visant à renforcer le droit à l'avortement (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2951"
+    status: needs_reading
+    title: "l'amendement n° 98 de Mme Firmin Le Bodo après l'article 2 bis de la proposition de loi visant à renforcer le droit à l'avortement (première lecture)."
+    "on": "Renforcement du droit à l'avortement"
+    dated: "2020-10-08"
+    chamber: "an"
+    areas: [1]
+    tier: 1
+    result: "adopté; Pour 73, Contre 44, Abstain 11"
+    lobbies: "Pour: LR 28, LAREM 18, DEM 6, UDI_I 6, FI 5, NI 5, AGIR-E 3, EDS 2. Contre: LAREM 33, EDS 9, DEM 1, LT 1. Abstain: SOC 6, GDR 3, LAREM 1, EDS 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 98 de Mme Firmin Le Bodo après l'article 2 bis de la proposition de loi visant à renforcer le droit à l''): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-2952"
+    status: needs_reading
+    title: "l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (première lecture)."
+    "on": "Renforcement du droit à l'avortement"
+    dated: "2020-10-08"
+    chamber: "an"
+    areas: [1]
+    tier: 1
+    result: "adopté; Pour 86, Contre 59, Abstain 7"
+    lobbies: "Pour: LAREM 48, EDS 14, SOC 7, FI 6, DEM 3, GDR 3, LR 2, AGIR-E 2, LT 1. Contre: LR 31, LAREM 10, DEM 6, UDI_I 6, NI 5, AGIR-E 1. Abstain: LAREM 4, LR 2, DEM 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for DLR5L15N40346: CitizenGO's position on 'Renforcement du droit à l'avortement' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 1 (abortion). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-3799"
+    status: needs_reading
+    title: "l'amendement n° 324 de Mme Pinel à l'article premier du projet de loi relatif à la bioéthique (nouvelle lecture)."
+    "on": "Bioéthique"
+    dated: "2021-06-07"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 23, Contre 47, Abstain 2"
+    lobbies: "Pour: LAREM 14, FI 2, NI 2, SOC 1, LR 1, DEM 1, LT 1, AGIR-E 1. Contre: LAREM 23, LR 12, GDR 4, NI 3, DEM 2, UDI_I 2, AGIR-E 1. Abstain: LAREM 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 324 de Mme Pinel à l'article premier du projet de loi relatif à la bioéthique (nouvelle lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-3800"
+    status: needs_reading
+    title: "l'article premier du projet de loi relatif à la bioéthique (nouvelle lecture)."
+    "on": "Bioéthique"
+    dated: "2021-06-08"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "adopté; Pour 81, Contre 39, Abstain 5"
+    lobbies: "Pour: LAREM 55, SOC 6, AGIR-E 5, DEM 5, LR 3, FI 2, UDI_I 2, NI 2, LT 1. Contre: LR 26, UDI_I 5, LAREM 3, NI 3, DEM 1, LT 1. Abstain: LAREM 2, LR 1, DEM 1, UDI_I 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'article premier du projet de loi relatif à la bioéthique (nouvelle lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-3801"
+    status: needs_reading
+    title: "l'article 2 du projet de loi relatif à la bioéthique (nouvelle lecture)."
+    "on": "Bioéthique"
+    dated: "2021-06-08"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "adopté; Pour 83, Contre 35, Abstain 8"
+    lobbies: "Pour: LAREM 60, DEM 9, SOC 8, AGIR-E 3, FI 2, LT 1. Contre: LR 23, UDI_I 6, NI 3, DEM 2, LAREM 1. Abstain: LAREM 4, GDR 3, LR 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'article 2 du projet de loi relatif à la bioéthique (nouvelle lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-3802"
+    status: needs_reading
+    title: "l'article 3 du projet de loi relatif à la bioéthique (nouvelle lecture)."
+    "on": "Bioéthique"
+    dated: "2021-06-08"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "adopté; Pour 70, Contre 17, Abstain 9"
+    lobbies: "Pour: LAREM 54, SOC 6, DEM 6, AGIR-E 3, LT 1. Contre: LR 12, UDI_I 4, NI 1. Abstain: LAREM 2, FI 2, GDR 2, NI 2, DEM 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'article 3 du projet de loi relatif à la bioéthique (nouvelle lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-3803"
+    status: needs_reading
+    title: "l'article 4 du projet de loi relatif à la bioéthique (nouvelle lecture)."
+    "on": "Bioéthique"
+    dated: "2021-06-09"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "adopté; Pour 68, Contre 24"
+    lobbies: "Pour: LAREM 54, FI 4, NI 3, AGIR-E 2, SOC 2, DEM 2, LT 1. Contre: LR 13, UDI_I 6, NI 2, LAREM 2, DEM 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'article 4 du projet de loi relatif à la bioéthique (nouvelle lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-3804"
+    status: needs_reading
+    title: "l'article 14 du projet de loi relatif à la bioéthique (nouvelle lecture)."
+    "on": "Bioéthique"
+    dated: "2021-06-09"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "adopté; Pour 56, Contre 25"
+    lobbies: "Pour: LAREM 31, DEM 8, SOC 6, AGIR-E 4, GDR 2, FI 2, LT 2, NI 1. Contre: LR 20, DEM 2, NI 2, UDI_I 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'article 14 du projet de loi relatif à la bioéthique (nouvelle lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-3805"
+    status: needs_reading
+    title: "l'article 17 du projet de loi relatif à la bioéthique (nouvelle lecture)."
+    "on": "Bioéthique"
+    dated: "2021-06-09"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "adopté; Pour 87, Contre 39, Abstain 1"
+    lobbies: "Pour: LAREM 55, SOC 10, DEM 8, AGIR-E 4, LT 3, GDR 2, LR 2, FI 2, NI 1. Contre: LR 29, UDI_I 5, DEM 3, NI 2. Abstain: LR 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'article 17 du projet de loi relatif à la bioéthique (nouvelle lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-3806"
+    status: needs_reading
+    title: "l'amendement n° 602 de M. Lachaud et les amendements identiques suivants à l'article 20 du projet de loi relatif à la bioéthique (nouvelle lecture)."
+    "on": "Bioéthique"
+    dated: "2021-06-09"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 40, Contre 74, Abstain 5"
+    lobbies: "Pour: LAREM 18, SOC 12, FI 4, GDR 2, LT 2, NI 1, AGIR-E 1. Contre: LR 30, LAREM 28, DEM 7, UDI_I 4, AGIR-E 3, NI 2. Abstain: LAREM 2, DEM 2, UDI_I 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 602 de M. Lachaud et les amendements identiques suivants à l'article 20 du projet de loi relatif à la bi'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-3807"
+    status: needs_reading
+    title: "l'amendement n° 1 de Mme Fiat à l'article 7 ter du projet de loi relatif à la bioéthique (seconde délibération) (nouvelle lecture)."
+    "on": "Bioéthique"
+    dated: "2021-06-09"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "adopté; Pour 87, Contre 14, Abstain 10"
+    lobbies: "Pour: LAREM 36, LR 18, SOC 11, UDI_I 5, AGIR-E 5, FI 4, LT 3, NI 3, GDR 2. Contre: LAREM 6, DEM 6, AGIR-E 2. Abstain: LAREM 4, SOC 2, LR 2, DEM 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 1 de Mme Fiat à l'article 7 ter du projet de loi relatif à la bioéthique (seconde délibération) (nouvell'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-3808"
+    status: needs_reading
+    title: "l'ensemble du projet de loi relatif à la bioéthique (nouvelle lecture)."
+    "on": "Bioéthique"
+    dated: "2021-06-09"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "adopté; Pour 84, Contre 43, Abstain 3"
+    lobbies: "Pour: LAREM 46, SOC 12, AGIR-E 7, DEM 7, FI 4, LR 3, GDR 2, LT 2, NI 1. Contre: LR 32, UDI_I 5, DEM 2, NI 2, SOC 1, LAREM 1. Abstain: LAREM 2, LT 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for DLR5L15N37672: CitizenGO's position on 'Bioéthique' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 10 (surrogacy and embryology). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-3855"
+    status: needs_reading
+    title: "l'ensemble du projet de loi relatif à la bioéthique (lecture définitive)."
+    "on": "Bioéthique"
+    dated: "2021-06-29"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "adopté; Pour 326, Contre 115, Abstain 42"
+    lobbies: "Pour: LAREM 209, DEM 32, SOC 24, FI 16, AGIR-E 12, GDR 10, NI 8, LT 7, LR 5, UDI_I 3. Contre: LR 77, UDI_I 10, NI 9, DEM 8, LAREM 6, SOC 2, AGIR-E 2, LT 1. Abstain: LAREM 19, LR 7, GDR 4, DEM 4, LT 3, AGIR-E 2, UDI_I 2, NI 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for DLR5L15N37672: CitizenGO's position on 'Bioéthique' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 10 (surrogacy and embryology). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-4198"
+    status: needs_reading
+    title: "la motion de rejet préalable, déposée par M. Son-Forget, de la proposition de loi visant à renforcer le droit à l'avortement (deuxième lecture)."
+    "on": "Renforcement du droit à l'avortement"
+    dated: "2021-11-29"
+    chamber: "an"
+    areas: [1]
+    tier: 1
+    result: "rejeté; Pour 10, Contre 82, Abstain 1"
+    lobbies: "Pour: LR 6, NI 4. Contre: LAREM 54, DEM 13, SOC 4, NI 4, AGIR-E 2, GDR 2, FI 1, UDI_I 1, LT 1. Abstain: UDI_I 1"
+    vote_kind: "reject"
+    read_first: "A motion to reject the text (the sides are swapped), but no bill direction is on file for DLR5L15N40346: CitizenGO's position on 'Renforcement du droit à l'avortement' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 1 (abortion). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-4199"
+    status: needs_reading
+    title: "l'article premier de la proposition de loi visant à renforcer le droit à l'avortement (deuxième lecture)."
+    "on": "Renforcement du droit à l'avortement"
+    dated: "2021-11-30"
+    chamber: "an"
+    areas: [1]
+    tier: 1
+    result: "adopté; Pour 63, Contre 30, Abstain 6"
+    lobbies: "Pour: LAREM 43, FI 6, NI 5, DEM 4, SOC 2, AGIR-E 2, GDR 1. Contre: LR 16, LAREM 7, NI 4, UDI_I 3. Abstain: DEM 3, LAREM 2, LR 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'article premier de la proposition de loi visant à renforcer le droit à l'avortement (deuxième lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-4200"
+    status: needs_reading
+    title: "l'amendement n° 438 de Mme Battistel à l'article 1er bis de la proposition de loi visant à renforcer le droit à l'avortement (deuxième lecture)."
+    "on": "Renforcement du droit à l'avortement"
+    dated: "2021-11-30"
+    chamber: "an"
+    areas: [1]
+    tier: 1
+    result: "adopté; Pour 41, Contre 13, Abstain 2"
+    lobbies: "Pour: LAREM 25, NI 4, SOC 3, FI 3, DEM 3, AGIR-E 2, GDR 1. Contre: LR 9, NI 4. Abstain: UDI_I 1, LR 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 438 de Mme Battistel à l'article 1er bis de la proposition de loi visant à renforcer le droit à l'avorte'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-4201"
+    status: needs_reading
+    title: "l'article 1er bis de la proposition de loi visant à renforcer le droit à l'avortement (deuxième lecture)."
+    "on": "Renforcement du droit à l'avortement"
+    dated: "2021-11-30"
+    chamber: "an"
+    areas: [1]
+    tier: 1
+    result: "adopté; Pour 42, Contre 14"
+    lobbies: "Pour: LAREM 26, SOC 4, NI 4, DEM 3, FI 2, AGIR-E 2, GDR 1. Contre: LR 10, NI 3, UDI_I 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'article 1er bis de la proposition de loi visant à renforcer le droit à l'avortement (deuxième lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-4202"
+    status: needs_reading
+    title: "l'amendement de suppression n° 4 de M. Bazin et les amendements identiques suivants à l'article 2 de la proposition de loi visant à renforcer le droit à l'avortement (deuxième lecture)."
+    "on": "Renforcement du droit à l'avortement"
+    dated: "2021-11-30"
+    chamber: "an"
+    areas: [1]
+    tier: 1
+    result: "rejeté; Pour 28, Contre 61, Abstain 3"
+    lobbies: "Pour: LR 15, NI 4, LAREM 4, AGIR-E 2, UDI_I 2, SOC 1. Contre: LAREM 38, SOC 7, NI 6, DEM 5, GDR 2, FI 1, LT 1, AGIR-E 1. Abstain: LAREM 2, DEM 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement de suppression n° 4 de M. Bazin et les amendements identiques suivants à l'article 2 de la proposition de l'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-4203"
+    status: needs_reading
+    title: "l'article 2 de la proposition de loi visant à renforcer le droit à l'avortement (deuxième lecture)."
+    "on": "Renforcement du droit à l'avortement"
+    dated: "2021-11-30"
+    chamber: "an"
+    areas: [1]
+    tier: 1
+    result: "adopté; Pour 63, Contre 6, Abstain 20"
+    lobbies: "Pour: LAREM 44, SOC 6, NI 6, DEM 5, FI 1, AGIR-E 1. Contre: LAREM 3, SOC 2, DEM 1. Abstain: LR 8, NI 4, LAREM 3, UDI_I 2, AGIR-E 1, GDR 1, LT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'article 2 de la proposition de loi visant à renforcer le droit à l'avortement (deuxième lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-4204"
+    status: needs_reading
+    title: "l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (deuxième lecture)."
+    "on": "Renforcement du droit à l'avortement"
+    dated: "2021-11-30"
+    chamber: "an"
+    areas: [1]
+    tier: 1
+    result: "adopté; Pour 79, Contre 36, Abstain 8"
+    lobbies: "Pour: LAREM 46, NI 7, SOC 7, FI 7, DEM 7, GDR 2, LT 2, AGIR-E 1. Contre: LR 17, LAREM 8, NI 4, AGIR-E 3, UDI_I 3, SOC 1. Abstain: LAREM 4, SOC 2, DEM 1, AGIR-E 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for DLR5L15N40346: CitizenGO's position on 'Renforcement du droit à l'avortement' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 1 (abortion). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-4223"
+    status: needs_reading
+    title: "la proposition de résolution visant à lutter contre la banalisation des discours de haine dans le débat public (article 34-1 de la Constitution)."
+    dated: "2021-12-02"
+    chamber: "an"
+    areas: [7]
+    tier: 1
+    result: "rejeté; Pour 22, Contre 32, Abstain 1"
+    lobbies: "Pour: GDR 12, FI 5, SOC 2, UDI_I 1, LT 1, LAREM 1. Contre: LAREM 22, DEM 7, NI 2, AGIR-E 1. Abstain: LT 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('la proposition de résolution visant à lutter contre la banalisation des discours de haine dans le débat public (article '): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-4353"
+    status: needs_reading
+    title: "l'ensemble du projet de loi autorisant la ratification de la convention du Conseil de l'Europe contre le trafic d'organes humains (première lecture)."
+    "on": "Ratification de la convention du Conseil de l'Europe contre le trafic d'organes humains"
+    dated: "2022-01-27"
+    chamber: "an"
+    areas: [13]
+    tier: 1
+    result: "adopté; Pour 38, Contre 0"
+    lobbies: "Pour: LAREM 20, DEM 6, LR 4, SOC 2, AGIR-E 2, NI 1, LT 1, GDR 1, UDI_I 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for DLR5L15N42927: CitizenGO's position on 'Ratification de la convention du Conseil de l'Europe contre le trafic d'organes humains' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 13 (organ donation). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-4363"
+    status: needs_reading
+    title: "l'amendement de suppression n° 1 de M. Mbaye à l'article premier de la proposition de loi visant à garantir le respect éthique du don d'organes par nos partenaires non européens (première lecture)."
+    "on": "Respect éthique du don d'organes par partenaires non européens"
+    dated: "2022-02-04"
+    chamber: "an"
+    areas: [13]
+    tier: 1
+    result: "adopté; Pour 36, Contre 28"
+    lobbies: "Pour: LAREM 31, DEM 5. Contre: LT 14, LAREM 3, LR 2, FI 2, AGIR-E 2, SOC 1, NI 1, DEM 1, GDR 1, UDI_I 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement de suppression n° 1 de M. Mbaye à l'article premier de la proposition de loi visant à garantir le respect é'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 13 (organ donation)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-4364"
+    status: needs_reading
+    title: "l'amendement de suppression n° 2 de M. Mbaye à l'article 2 de la proposition de loi visant à garantir le respect éthique du don d'organes par nos partenaires non européens (première lecture)."
+    "on": "Respect éthique du don d'organes par partenaires non européens"
+    dated: "2022-02-04"
+    chamber: "an"
+    areas: [13]
+    tier: 1
+    result: "adopté; Pour 38, Contre 25"
+    lobbies: "Pour: LAREM 32, DEM 6. Contre: LT 12, LR 2, NI 2, FI 2, GDR 2, AGIR-E 2, SOC 1, DEM 1, UDI_I 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement de suppression n° 2 de M. Mbaye à l'article 2 de la proposition de loi visant à garantir le respect éthique'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 13 (organ donation)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-4365"
+    status: needs_reading
+    title: "l'amendement de suppression n° 3 de M. Mbaye à l'article 3 de la proposition de loi visant à garantir le respect éthique du don d'organes par nos partenaires non européens (première lecture)."
+    "on": "Respect éthique du don d'organes par partenaires non européens"
+    dated: "2022-02-04"
+    chamber: "an"
+    areas: [13]
+    tier: 1
+    result: "adopté; Pour 38, Contre 23"
+    lobbies: "Pour: LAREM 32, DEM 6. Contre: LT 11, LR 2, FI 2, GDR 2, AGIR-E 2, SOC 1, NI 1, DEM 1, UDI_I 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement de suppression n° 3 de M. Mbaye à l'article 3 de la proposition de loi visant à garantir le respect éthique'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 13 (organ donation)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-4366"
+    status: needs_reading
+    title: "l'amendement de suppression n° 4 de M. Mbaye à l'article 4 de la proposition de loi visant à garantir le respect éthique du don d'organes par nos partenaires non européens (première lecture)."
+    "on": "Respect éthique du don d'organes par partenaires non européens"
+    dated: "2022-02-04"
+    chamber: "an"
+    areas: [13]
+    tier: 1
+    result: "adopté; Pour 35, Contre 25"
+    lobbies: "Pour: LAREM 29, DEM 6. Contre: LT 11, LR 2, LAREM 2, FI 2, GDR 2, AGIR-E 2, SOC 1, NI 1, DEM 1, UDI_I 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement de suppression n° 4 de M. Mbaye à l'article 4 de la proposition de loi visant à garantir le respect éthique'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 13 (organ donation)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-4367"
+    status: needs_reading
+    title: "l'amendement de suppression n° 5 de M. Mbaye à l'article 5 de la proposition de loi visant à garantir le respect éthique du don d'organes par nos partenaires non européens (première lecture)."
+    "on": "Respect éthique du don d'organes par partenaires non européens"
+    dated: "2022-02-04"
+    chamber: "an"
+    areas: [13]
+    tier: 1
+    result: "adopté; Pour 37, Contre 22"
+    lobbies: "Pour: LAREM 32, DEM 5. Contre: LT 12, LR 2, GDR 2, SOC 1, NI 1, FI 1, DEM 1, UDI_I 1, AGIR-E 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement de suppression n° 5 de M. Mbaye à l'article 5 de la proposition de loi visant à garantir le respect éthique'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 13 (organ donation)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-4368"
+    status: needs_reading
+    title: "l'amendement de suppression n° 6 de M. Mbaye à l'article 6 de la proposition de loi visant à garantir le respect éthique du don d'organes par nos partenaires non européens (première lecture)."
+    "on": "Respect éthique du don d'organes par partenaires non européens"
+    dated: "2022-02-04"
+    chamber: "an"
+    areas: [13]
+    tier: 1
+    result: "adopté; Pour 37, Contre 23"
+    lobbies: "Pour: LAREM 32, DEM 5. Contre: LT 12, LR 2, FI 2, GDR 2, SOC 1, NI 1, DEM 1, UDI_I 1, AGIR-E 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement de suppression n° 6 de M. Mbaye à l'article 6 de la proposition de loi visant à garantir le respect éthique'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 13 (organ donation)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-4402"
+    status: needs_reading
+    title: "l'article premier de la proposition de loi visant à renforcer le droit à l'avortement (nouvelle lecture)."
+    "on": "Renforcement du droit à l'avortement"
+    dated: "2022-02-10"
+    chamber: "an"
+    areas: [1]
+    tier: 1
+    result: "adopté; Pour 41, Contre 16, Abstain 2"
+    lobbies: "Pour: LAREM 26, NI 5, SOC 3, DEM 3, FI 1, GDR 1, UDI_I 1, AGIR-E 1. Contre: LAREM 6, LR 5, NI 4, UDI_I 1. Abstain: LAREM 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'article premier de la proposition de loi visant à renforcer le droit à l'avortement (nouvelle lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-4403"
+    status: needs_reading
+    title: "l'article 1er bis de la proposition de loi visant à renforcer le droit à l'avortement (nouvelle lecture)."
+    "on": "Renforcement du droit à l'avortement"
+    dated: "2022-02-10"
+    chamber: "an"
+    areas: [1]
+    tier: 1
+    result: "adopté; Pour 33, Contre 8"
+    lobbies: "Pour: LAREM 21, DEM 3, NI 3, SOC 2, FI 1, GDR 1, UDI_I 1, AGIR-E 1. Contre: LR 4, NI 4"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'article 1er bis de la proposition de loi visant à renforcer le droit à l'avortement (nouvelle lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-4404"
+    status: needs_reading
+    title: "l'amendement n° 5 de Mme Faucillon et les amendements identiques suivants à l'article 2 de la proposition de loi visant à renforcer le droit à l'avortement (nouvelle lecture)."
+    "on": "Renforcement du droit à l'avortement"
+    dated: "2022-02-10"
+    chamber: "an"
+    areas: [1]
+    tier: 1
+    result: "rejeté; Pour 15, Contre 39, Abstain 1"
+    lobbies: "Pour: NI 6, SOC 4, LAREM 3, FI 1, GDR 1. Contre: LAREM 29, NI 5, LR 4, UDI_I 1. Abstain: AGIR-E 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 5 de Mme Faucillon et les amendements identiques suivants à l'article 2 de la proposition de loi visant '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-4405"
+    status: needs_reading
+    title: "l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (nouvelle lecture)."
+    "on": "Renforcement du droit à l'avortement"
+    dated: "2022-02-10"
+    chamber: "an"
+    areas: [1]
+    tier: 1
+    result: "adopté; Pour 46, Contre 13, Abstain 2"
+    lobbies: "Pour: LAREM 30, NI 6, SOC 4, FI 2, DEM 2, GDR 1, AGIR-E 1. Contre: LR 5, NI 5, LAREM 2, UDI_I 1. Abstain: LAREM 2"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for DLR5L15N40346: CitizenGO's position on 'Renforcement du droit à l'avortement' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 1 (abortion). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-4410"
+    status: needs_reading
+    title: "l'ensemble de la proposition de loi relative au choix du nom issu de la filiation (nouvelle lecture)."
+    "on": "Garantir l’égalité et la liberté dans l’attribution et le choix du nom"
+    dated: "2022-02-21"
+    chamber: "an"
+    areas: [9]
+    tier: 1
+    result: "adopté; Pour 34, Contre 2, Abstain 2"
+    lobbies: "Pour: LAREM 25, LR 2, AGIR-E 2, SOC 1, GDR 1, DEM 1, NI 1, LT 1. Contre: LR 2. Abstain: NI 1, LR 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for DLR5L15N44585: CitizenGO's position on 'Garantir l’égalité et la liberté dans l’attribution et le choix du nom' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 9 (marriage and family). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-4413"
+    status: needs_reading
+    title: "la motion de rejet préalable, déposée par Mme Emmanuelle Ménard, de la proposition de loi visant à renforcer le droit à l'avortement (lecture définitive)."
+    "on": "Renforcement du droit à l'avortement"
+    dated: "2022-02-23"
+    chamber: "an"
+    areas: [1]
+    tier: 1
+    result: "rejeté; Pour 20, Contre 120, Abstain 1"
+    lobbies: "Pour: LR 12, NI 4, LAREM 3, UDI_I 1. Contre: LAREM 81, SOC 9, NI 9, DEM 7, LR 4, FI 4, AGIR-E 3, GDR 2, LT 1. Abstain: LAREM 1"
+    vote_kind: "reject"
+    read_first: "A motion to reject the text (the sides are swapped), but no bill direction is on file for DLR5L15N40346: CitizenGO's position on 'Renforcement du droit à l'avortement' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 1 (abortion). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-4414"
+    status: needs_reading
+    title: "l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (lecture définitive)."
+    "on": "Renforcement du droit à l'avortement"
+    dated: "2022-02-23"
+    chamber: "an"
+    areas: [1]
+    tier: 1
+    result: "adopté; Pour 135, Contre 47, Abstain 9"
+    lobbies: "Pour: LAREM 86, SOC 15, DEM 13, NI 8, FI 5, LT 3, AGIR-E 2, GDR 2, LR 1. Contre: LR 19, LAREM 11, NI 6, DEM 5, UDI_I 3, SOC 1, AGIR-E 1, LT 1. Abstain: LAREM 4, DEM 2, UDI_I 2, LR 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for DLR5L15N40346: CitizenGO's position on 'Renforcement du droit à l'avortement' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 1 (abortion). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-15-4419"
+    status: needs_reading
+    title: "l'ensemble de la proposition de loi relative au choix du nom issu de la filiation (lecture définitive)."
+    "on": "Garantir l’égalité et la liberté dans l’attribution et le choix du nom"
+    dated: "2022-02-24"
+    chamber: "an"
+    areas: [9]
+    tier: 1
+    result: "adopté; Pour 69, Contre 1, Abstain 2"
+    lobbies: "Pour: LAREM 55, DEM 4, LR 3, SOC 2, LT 1, GDR 1, UDI_I 1, NI 1, AGIR-E 1. Contre: LR 1. Abstain: NI 2"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for DLR5L15N44585: CitizenGO's position on 'Garantir l’égalité et la liberté dans l’attribution et le choix du nom' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 9 (marriage and family). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-16-625"
+    status: needs_reading
+    title: "l'amendement n° 48 de M. Marleix avant l'article unique de la proposition de loi constitutionnelle visant à protéger et à garantir le droit fondamental à l'interruption volontaire de grossesse et à la contraception (première lecture)."
+    dated: "2022-11-24"
+    chamber: "an"
+    areas: [1]
+    tier: 1
+    result: "rejeté; Pour 35, Contre 196, Abstain 41"
+    lobbies: "Pour: LR 24, RN 10, NI 1. Contre: RE 63, LFI-NUPES 56, DEM 24, ECOLO 11, SOC 10, GDR-NUPES 10, HOR 9, RN 7, LIOT 5, NI 1. Abstain: RN 40, RE 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 48 de M. Marleix avant l'article unique de la proposition de loi constitutionnelle visant à protéger et '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-16-626"
+    status: needs_reading
+    title: "l'amendement de suppression n° 1 de Mme Ménard et les amendements identiques suivants à l'article unique de la proposition de loi constitutionnelle visant à protéger et à garantir le droit fondamental à l'interruption volontaire de grossess"
+    dated: "2022-11-24"
+    chamber: "an"
+    areas: [1]
+    tier: 1
+    result: "rejeté; Pour 46, Contre 240, Abstain 19"
+    lobbies: "Pour: RN 39, LR 6, NI 1. Contre: RE 65, LFI-NUPES 63, DEM 35, SOC 15, GDR-NUPES 14, ECOLO 14, HOR 12, RN 11, LR 5, LIOT 5, NI 1. Abstain: RN 17, LR 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement de suppression n° 1 de Mme Ménard et les amendements identiques suivants à l'article unique de la propositi'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-16-627"
+    status: needs_reading
+    title: "le sous-amendement n° 588 de Mme Battistel à l'amendement n° 231 de rédaction globale de M. Balanant et à l'amendement identique suivant à l'article unique de la proposition de loi constitutionnelle visant à protéger et à garantir le droit"
+    dated: "2022-11-24"
+    chamber: "an"
+    areas: [1]
+    tier: 1
+    result: "adopté; Pour 188, Contre 52, Abstain 15"
+    lobbies: "Pour: LFI-NUPES 68, DEM 30, RE 23, ECOLO 18, HOR 15, SOC 12, GDR-NUPES 10, RN 6, LIOT 4, NI 1, LR 1. Contre: RN 39, LR 11, LIOT 1, NI 1. Abstain: RN 9, LR 4, DEM 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('le sous-amendement n° 588 de Mme Battistel à l'amendement n° 231 de rédaction globale de M. Balanant et à l'amendement i'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-16-628"
+    status: needs_reading
+    title: "l'amendement n° 231 de rédaction globale de M. Balanant et l'amendement identique suivant à l'article unique de la proposition de loi constitutionnelle visant à protéger et à garantir le droit fondamental à l'interruption volontaire de gros"
+    dated: "2022-11-24"
+    chamber: "an"
+    areas: [1]
+    tier: 1
+    result: "adopté; Pour 226, Contre 12, Abstain 15"
+    lobbies: "Pour: LFI-NUPES 68, RN 40, DEM 28, RE 22, ECOLO 18, HOR 15, SOC 12, GDR-NUPES 12, LR 6, LIOT 4, NI 1. Contre: LR 7, RN 3, LIOT 1, NI 1. Abstain: RN 12, LR 2, DEM 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 231 de rédaction globale de M. Balanant et l'amendement identique suivant à l'article unique de la propo'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-16-629"
+    status: needs_reading
+    title: "l'ensemble de la proposition de loi constitutionnelle visant à protéger et à garantir le droit fondamental à l'interruption volontaire de grossesse (première lecture)."
+    "on": "Protéger et garantir le droit fondamental à l’interruption volontaire de grossesse et à la contraception"
+    dated: "2022-11-24"
+    chamber: "an"
+    areas: [1]
+    tier: 1
+    result: "adopté; Pour 337, Contre 32, Abstain 18"
+    lobbies: "Pour: RE 98, LFI-NUPES 71, RN 38, DEM 31, HOR 20, ECOLO 20, SOC 19, GDR-NUPES 16, LR 13, LIOT 10, NI 1. Contre: RN 23, LR 7, LIOT 1, NI 1. Abstain: RN 13, LR 2, SOC 1, DEM 1, RE 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for DLR5L16N46412: CitizenGO's position on 'Protéger et garantir le droit fondamental à l’interruption volontaire de grossesse et à la contraception' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 1 (abortion). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-16-1106"
+    status: needs_reading
+    title: "l'amendement n° 51 de Mme Amiot à l'article 2 de la proposition de loi visant à instaurer une majorité numérique et à lutter contre la haine en ligne (première lecture)."
+    "on": "Instaurer une majorité numérique et à lutter contre la haine en ligne"
+    dated: "2023-03-02"
+    chamber: "an"
+    areas: [7]
+    tier: 1
+    result: "rejeté; Pour 29, Contre 47, Abstain 3"
+    lobbies: "Pour: RN 14, LFI-NUPES 7, SOC 2, LR 2, GDR-NUPES 1, DEM 1, RE 1, ECOLO 1. Contre: HOR 24, RE 20, DEM 3. Abstain: LIOT 2, NI 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 51 de Mme Amiot à l'article 2 de la proposition de loi visant à instaurer une majorité numérique et à lu'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-16-1107"
+    status: needs_reading
+    title: "l'amendement n° 62 de M. Arenas à l'article 4 de la proposition de loi visant à instaurer une majorité numérique et à lutter contre la haine en ligne (première lecture)."
+    "on": "Instaurer une majorité numérique et à lutter contre la haine en ligne"
+    dated: "2023-03-02"
+    chamber: "an"
+    areas: [7]
+    tier: 1
+    result: "rejeté; Pour 13, Contre 47, Abstain 15"
+    lobbies: "Pour: LFI-NUPES 6, LR 2, ECOLO 2, GDR-NUPES 1, SOC 1, LIOT 1. Contre: HOR 24, RE 18, DEM 4, LIOT 1. Abstain: RN 14, NI 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 62 de M. Arenas à l'article 4 de la proposition de loi visant à instaurer une majorité numérique et à lu'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-16-1108"
+    status: needs_reading
+    title: "l'ensemble de la proposition de loi visant à instaurer une majorité numérique et à lutter contre la haine en ligne (première lecture)."
+    "on": "Instaurer une majorité numérique et à lutter contre la haine en ligne"
+    dated: "2023-03-02"
+    chamber: "an"
+    areas: [7]
+    tier: 1
+    result: "adopté; Pour 82, Contre 2"
+    lobbies: "Pour: HOR 25, RE 18, RN 15, DEM 7, LFI-NUPES 6, LIOT 3, GDR-NUPES 2, ECOLO 2, LR 2, SOC 1, NI 1. Contre: LR 1, DEM 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for DLR5L16N47035: CitizenGO's position on 'Instaurer une majorité numérique et à lutter contre la haine en ligne' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 7 (free speech and civil liberties). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-16-2075"
+    status: needs_reading
+    title: "l’ensemble de la proposition de loi visant à instaurer une majorité numérique et à lutter contre la haine en ligne (texte de la commission mixte paritaire)."
+    "on": "Instaurer une majorité numérique et à lutter contre la haine en ligne"
+    dated: "2023-06-28"
+    chamber: "an"
+    areas: [7]
+    tier: 1
+    result: "adopté; Pour 191, Contre 0"
+    lobbies: "Pour: RE 61, RN 36, LFI-NUPES 21, DEM 20, LR 18, HOR 16, LIOT 5, ECOLO 5, GDR-NUPES 4, SOC 4, NI 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for DLR5L16N47035: CitizenGO's position on 'Instaurer une majorité numérique et à lutter contre la haine en ligne' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 7 (free speech and civil liberties). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-16-3248"
+    status: needs_reading
+    title: "l'amendement de suppression n° 1 de M. Breton et les amendements identiques suivants à l'article unique du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture)."
+    "on": "Liberté de recourir à l’interruption volontaire de grossesse"
+    dated: "2024-01-24"
+    chamber: "an"
+    areas: [1]
+    tier: 1
+    result: "rejeté; Pour 27, Contre 198, Abstain 5"
+    lobbies: "Pour: RN 19, LR 7, NI 1. Contre: RE 75, LFI-NUPES 52, DEM 17, ECOLO 15, SOC 10, HOR 10, LR 7, GDR-NUPES 5, RN 4, LIOT 3. Abstain: RN 5"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement de suppression n° 1 de M. Breton et les amendements identiques suivants à l'article unique du projet de loi'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-16-3249"
+    status: needs_reading
+    title: "l'article unique du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture)."
+    "on": "Liberté de recourir à l’interruption volontaire de grossesse"
+    dated: "2024-01-24"
+    chamber: "an"
+    areas: [1]
+    tier: 1
+    result: "adopté; Pour 99, Contre 13, Abstain 2"
+    lobbies: "Pour: RE 46, LFI-NUPES 26, HOR 7, DEM 6, ECOLO 6, SOC 2, LR 2, RN 2, GDR-NUPES 1, LIOT 1. Contre: RN 8, LR 4, NI 1. Abstain: RN 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'article unique du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de gros'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-16-3289"
+    status: needs_reading
+    title: "l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture)."
+    "on": "Liberté de recourir à l’interruption volontaire de grossesse"
+    dated: "2024-01-30"
+    chamber: "an"
+    areas: [1]
+    tier: 1
+    result: "adopté; Pour 493, Contre 30, Abstain 23"
+    lobbies: "Pour: RE 164, LFI-NUPES 75, DEM 47, RN 46, LR 40, SOC 31, HOR 26, ECOLO 23, GDR-NUPES 20, LIOT 19, NI 2. Contre: LR 15, RN 12, NI 2, LIOT 1. Abstain: RN 14, LR 4, LIOT 2, DEM 2, NI 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for DLR5L16N49095: CitizenGO's position on 'Liberté de recourir à l’interruption volontaire de grossesse' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 1 (abortion). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "an-17-9525"
+    status: needs_reading
+    title: "l'amendement n° 2106 de M. Lucas-Lundy après l'article 23 du projet de loi de finances pour 2027 (première lecture)."
+    "on": "Projet de loi de finances pour 2027"
+    dated: "2026-11-02"
+    chamber: "an"
+    areas: [7]
+    tier: 1
+    result: "rejeté; Pour 28, Contre 61, Abstain 2"
+    lobbies: "Pour: LFI-NFP 16, ECOS 8, SOC 2, GDR 1, DEM 1. Contre: RN 34, EPR 12, DR 5, DEM 4, UDR 2, LIOT 2, NI 1, HOR 1. Abstain: DEM 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 2106 de M. Lucas-Lundy après l'article 23 du projet de loi de finances pour 2027 (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"

@@ -14,7 +14,9 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
+- marriage and family (Národná rada): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-03-23; weak (automatic verdict, not signed off)).
+- religious freedom (Národná rada): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-10-16; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/sk-5ca-*.csv).
 
 ## Party history
 
@@ -25,6 +27,7 @@ Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
 Recorded positions (355): “Z (za)” 122, “? (zdržal sa)” 97, “0 (neprítomný)” 77, “P (proti)” 57, “N (nehlasoval)” 2.
 By area (every vote): abortion: “0 (neprítomný)” 39, “? (zdržal sa)” 8, “Z (za)” 3, “N (nehlasoval)” 1, “P (proti)” 1; sex-based rights: “0 (neprítomný)” 6, “Z (za)” 6, “? (zdržal sa)” 4, “P (proti)” 4, “N (nehlasoval)” 1; parental rights and education: “Z (za)” 67, “? (zdržal sa)” 45, “0 (neprítomný)” 20, “P (proti)” 14; free speech and civil liberties: “Z (za)” 11, “P (proti)” 7, “? (zdržal sa)” 5; religious freedom: “P (proti)” 15, “Z (za)” 12, “? (zdržal sa)” 4, “0 (neprítomný)” 3; marriage and family: “? (zdržal sa)” 31, “Z (za)” 21, “P (proti)” 16, “0 (neprítomný)” 9; organ donation: “0 (neprítomný)” 4, “Z (za)” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 181 vote(s): with their party's majority 179, against it 2.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

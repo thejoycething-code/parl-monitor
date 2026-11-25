@@ -114,6 +114,11 @@ a.logo { color:inherit; text-decoration:none; } a.logo:hover { text-decoration:n
   .side { position:fixed; inset:0 auto 0 0; width:17rem; z-index:60; transform:translateX(-100%); transition:transform .2s; }
   .side.open { transform:none; box-shadow:0 0 0 100vmax #0006; }
   .cgo-burger { display:block !important; }
+  /* C1 phone pass (22 November 2026): the search bar (z-index 60) covered
+     the menu button and the open sidebar on every wrapped page. */
+  .side { z-index:80 !important; }
+  .cgo-burger { z-index:85 !important; box-shadow:none !important; }
+  .side.open ~ .cgo-burger { display:none !important; }
 }
 /* A page wrapped in the shell (tools/wrap_site.py): its own centred body
    becomes a centred column beside the sidebar. */
@@ -131,7 +136,26 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
     <a href="/eu/" class=""><span class="nic">◉</span>Home</a><a href="/eu/tracker/#calendar" class=""><span class="nic">▦</span>Calendar</a>
     <h6>Tools</h6><a href="/eu-votes.html" class=""><span class="nic">✓</span>How did they vote?</a><a href="/eu/politicians.html" class=""><span class="nic">☺</span>Politician Profiles</a><a href="/eu/elections.html" class="on"><span class="nic">☑</span>Elections</a><a href="/eu/5ca-sheets-ep.html" class=""><span class="nic">◐</span>5CA sheets and matrix</a><a href="/eu/petitions.html" class=""><span class="nic">✎</span>Petitions</a><a href="/eu/questions.html" class=""><span class="nic">?</span>Questions and answers</a><a href="/eu/vote-briefs.html" class=""><span class="nic">⚑</span>Vote briefs</a><a href="/eu/debate-packs.html" class=""><span class="nic">✦</span>Debate packs</a><a href="/eu/edition.html" class=""><span class="nic">▤</span>This week&#x27;s edition</a><a href="/votes-countries.html" class=""><span class="nic">≣</span>Votes in every country</a><h6>Parliament &amp; Government</h6><a href="/eu/bills.html" class=""><span class="nic">§</span>Bills</a><a href="/bill-timelines.html#eu" class=""><span class="nic">⇢</span>Bill timelines</a><a href="/eu/committees.html" class=""><span class="nic">▤</span>Committees</a><a href="/eu/consultations.html" class=""><span class="nic">✉</span>Consultations</a><a href="/eu/ministers.html" class=""><span class="nic">♔</span>Ministers &amp; departments</a><a href="/eu/courts.html" class=""><span class="nic">⚖</span>Courts &amp; judgments</a><a href="/eu/sittings.html" class=""><span class="nic">▥</span>Sitting calendar</a>
   </div>
-  <div class="foot"><a href="/site-index.html">Index</a> · <a href="/eu/coverage.html">Data health</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>
+  <script>
+(function(){
+  if (window.cgoCopy) return;
+  window.cgoCopy = function(text, btn){
+    function done(){ if (btn) { var t = btn.textContent; btn.textContent = 'Copied'; setTimeout(function(){ btn.textContent = t; }, 1400); } }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback); else fallback();
+    function fallback(){ var a = document.createElement('textarea'); a.value = text; document.body.appendChild(a); a.select();
+      try { document.execCommand('copy'); done(); } catch (e) {} a.remove(); }
+  };
+  document.addEventListener('DOMContentLoaded', function(){
+    if (!/^\/(([a-z]{2})\/)?(bills|vote-briefs|campaign-briefs|debate-packs|politicians|constituencies|petitions)\/./.test(location.pathname)) return;
+    var h = document.querySelector('.cgo-main h1'); if (!h || h.querySelector('.cgo-copy')) return;
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'cgo-copy'; b.textContent = 'Copy as a message';
+    b.style.cssText = 'margin-left:.6rem;vertical-align:middle;font:700 .74rem Roboto,sans-serif;border:1.5px solid #D6E4FD;background:#fff;color:#2F6FE0;border-radius:999px;padding:.3rem .7rem;cursor:pointer';
+    b.onclick = function(){ var t = h.cloneNode(true); var c = t.querySelector('.cgo-copy'); if (c) c.remove();
+      window.cgoCopy('*' + t.textContent.replace(/\s+/g, ' ').trim() + '*\n' + location.origin + location.pathname, b); };
+    h.appendChild(b);
+  });
+})();
+</script><div class="foot"><a href="/site-index.html">Index</a> · <a href="/eu/coverage.html">Data health</a> · <a href="/jobs.html">Jobs</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>
 </nav><button class="cgo-burger" aria-label="Menu" onclick="document.getElementById('side').classList.toggle('open')">&#9776;</button><div class="cgo-main"><!--gbar--><style>
 .gbar { position:relative; z-index:60; display:flex; align-items:center; gap:.8rem; padding:.55rem 2rem; background:#4285f4;
   font-family:Roboto,-apple-system,"Segoe UI",sans-serif; }
@@ -151,8 +175,12 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 .gres a b { font-weight:500; } .gres a mark { background:#FFE58F; color:inherit; border-radius:2px; }
 .gres a small { display:block; font-size:.74rem; color:#8A9097; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 .gres .none { padding:.7rem; font-size:.86rem; color:#8A9097; }
+.gres .chips { display:flex; flex-wrap:wrap; gap:.3rem; padding:.3rem .4rem .45rem; border-bottom:1px solid #EEF1F6; margin-bottom:.2rem; }
+.gres .chips button { font:600 .72rem Roboto, sans-serif; border:1px solid #D6E4FD; background:#fff; color:#52575C; border-radius:999px; padding:.22rem .6rem; cursor:pointer; }
+.gres .chips button.on { background:#4285f4; border-color:#4285f4; color:#fff; }
+.gres .chips i { width:1px; background:#E4E8EE; margin:0 .15rem; }
 .gres .all { display:block; text-align:center; font-size:.8rem; font-weight:700; color:#4285f4; border-top:1px solid #EEF1F6; margin-top:.3rem; }
-@media (max-width: 980px) { .gbar { padding:.5rem .8rem .5rem 3.6rem; } .gbar .home span { display:none; } }</style><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/eu/search.json" placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script>(function () {
+@media (max-width: 980px) { .gbar { padding:.5rem .8rem .5rem 3.6rem; } .gbar .home span { display:none; } }</style><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/eu/search.json" data-codes="eu ie us au ca de fr es it pl pt nl be at ch hr hu sk mx br ar latam un africa" placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script>(function () {
   const box = document.getElementById('gq'), res = document.getElementById('gres');
   if (!box) return;
   const INDEX = box.dataset.index;
@@ -198,18 +226,41 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
       pcGo = false;
     }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; pcGo = false; });
   }
+  // C3 (22 November 2026): chips for type, date and country over the grouped
+  // results. Type narrows to one group (and shows up to 30 of it); date reads
+  // a row's "d" (the item's own date, where the index has one); "All
+  // countries" adds every country edition's own index to this one.
+  let fType = '', fDate = '', fAll = false, others = null;
+  const CODES = (box.dataset.codes || '').split(' ').filter(Boolean);
+  const loadAll = () => others ? Promise.resolve(others) : Promise.all(CODES.map(c => fetch('/' + c + '/search.json').then(r => r.ok ? r.json() : []).then(d => d.map(x => Object.assign(x, {c: c, f: fold(x.t + " " + x.s + " " + x.k + " " + (x.x || "") + " " + c)}))).catch(() => []))).then(ls => (others = [].concat(...ls)));
+  const since = d => { const t = new Date(); t.setDate(t.getDate() - d); return t.toISOString().slice(0, 10); };
+  function chips(kinds) {
+    const b = (attr, v, label, on) => '<button type="button" data-' + attr + '="' + esc(v) + '" class="' + (on ? 'on' : '') + '">' + esc(label) + '</button>';
+    return '<div class="chips">' + b('type', '', 'All', !fType) + kinds.map(k => b('type', k, k + (k.endsWith('s') ? '' : 's'), fType === k)).join('') +
+      '<i></i>' + b('date', '', 'Any time', !fDate) + b('date', '31', 'Past month', fDate === '31') + b('date', '366', 'Past year', fDate === '366') +
+      (CODES.length ? '<i></i>' + b('all', '', 'This edition', !fAll) + b('all', '1', 'All countries', fAll) : '') + '</div>';
+  }
+  res.addEventListener('mousedown', e => { const c = e.target.closest('.chips button'); if (!c) return; e.preventDefault();
+    if ('type' in c.dataset) fType = c.dataset.type; else if ('date' in c.dataset) fDate = c.dataset.date; else fAll = !!c.dataset.all;
+    run(); box.focus(); });
   function run() {
     const q = box.value.trim(), ws = fold(q).split(/\s+/).filter(Boolean);
     if (!ws.length) { res.hidden = true; return; }
     if (PC.test(q)) { postcode(q); return; }
     if (OUT.test(q) && /\d/.test(q) && !/^\d/.test(q)) { district(q); return; }
-    load().then(all => {
-      const hits = all.filter(x => ws.every(w => x.f.includes(w))).sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(ws[0]) - fold(a.t).startsWith(ws[0])));
-      const g = {}; hits.slice(0, 40).forEach(x => (g[x.k] = g[x.k] || []).push(x));
+    Promise.all([load(), fAll ? loadAll() : Promise.resolve([])]).then(([own, more]) => {
+      const all = own.concat(more);
+      const matched = all.filter(x => ws.every(w => x.f.includes(w)));
+      const kinds = ORDER.filter(k => matched.some(x => x.k === k)).concat([...new Set(matched.map(x => x.k))].filter(k => ORDER.indexOf(k) < 0));
+      const cut = fDate ? since(+fDate) : '';
+      const hits = matched.filter(x => (!fType || x.k === fType) && (!cut || (x.d && x.d >= cut)))
+        .sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(ws[0]) - fold(a.t).startsWith(ws[0])) || ((b.d || '') > (a.d || '') ? 1 : -1));
+      const g = {}; hits.slice(0, fType ? 60 : 40).forEach(x => (g[x.k] = g[x.k] || []).push(x));
       let n = 0; sel = -1;
-      res.innerHTML = hits.length ? Object.entries(g).map(([k, xs]) => '<h6>' + esc(k) + (k.endsWith("s") ? "" : "s") + '</h6>' +
-          xs.slice(0, 6).map(x => '<a href="' + esc(x.u) + '" data-n="' + (n++) + '"><b>' + mark(x.t, ws) + '</b><small>' + mark(x.s, ws) + '</small></a>').join("")).join("")
-        : '<div class="none">Nothing matches “' + esc(q) + '”.</div>';
+      const tag = x => x.c ? '<small>' + esc(x.c.toUpperCase()) + ' edition</small>' : '';
+      res.innerHTML = (matched.length ? chips(kinds) : '') + (hits.length ? Object.entries(g).map(([k, xs]) => '<h6>' + esc(k) + (k.endsWith("s") ? "" : "s") + '</h6>' +
+          xs.slice(0, fType ? 30 : 6).map(x => '<a href="' + esc(x.u) + '" data-n="' + (n++) + '"><b>' + mark(x.t, ws) + '</b><small>' + mark(x.s, ws) + (x.d ? ' · ' + esc(x.d) : '') + '</small>' + tag(x) + '</a>').join("")).join("")
+        : '<div class="none">Nothing matches “' + esc(q) + '”' + (fType || fDate ? ' with these filters' : '') + '.</div>');
       res.hidden = false;
     }).catch(() => { res.innerHTML = '<div class="none">Search is unavailable right now.</div>'; res.hidden = false; });
   }
@@ -224,7 +275,7 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
   });
   document.addEventListener('click', e => { if (!box.parentNode.contains(e.target)) res.hidden = true; });
   document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement !== box && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); box.focus(); } });
-})();</script><!--/gbar--><div class="cgo-page"><header class="b-head"><div class="b-ey">Elections · European Union · as of 16 Nov 2026</div><h1 class="b-h1">Elections</h1></header><div class="el-kpis"><div><b>May-June 2029</b><span>next election due by</span></div><div><b>6 Jun 2024 – 9 Jun 2024</b><span>last election: European Parliament elections</span></div><div><b>0</b><span>rules read in the official text</span></div><div><b>4</b><span>facts still to be confirmed</span></div></div><nav class="el-nav"><a href="#coming-up">Coming up</a><a href="#results">Last election</a><a href="#rules">The rules</a></nav><section class="el-sec" id="coming-up"><h2>Coming up</h2><p class="el-lede">The next election to the European Parliament. A polling day is shown only where a decree has set it or the law fixes it; a window only where the law fixes one from dates we have read; otherwise the latest the law allows. The countdown is worked out in your browser.</p><div class="el-list" id="el-up" style="grid-template-columns:1fr"><div class="el-c eu-next" data-k="due" style="border-left-color:#4285f4"><div class="el-d eu-win">due by<b>2029</b></div><div><div class="k">Due by law</div><div class="t">Next European Parliament elections</div><div class="w">A Thursday-to-Sunday period the Council fixes, normally the period corresponding to the 2024 one in the last year of the five-year term: May-June 2029.</div><div class="m"><span class="el-mu">due by</span> <b>May-June 2029</b></div><div class="m"><span class="eu-tbc" title="EUR-Lex refused our client (challenge), so the 1976 Electoral Act was not read">to be confirmed</span><span class="eu-why">EUR-Lex refused our client (challenge), so the 1976 Electoral Act was not read</span></div></div></div></div></section><section class="el-sec" id="results"><h2>Last election</h2><p class="el-lede">The last national election and the official results page. Results are linked, not collected here.</p><div class="el-wrap"><table class="el"><tr><th>Election</th><th>Polling day</th><th>Official results</th><th>Checked</th></tr><tr><td><b>European Parliament elections</b></td><td>6 Jun 2024 – 9 Jun 2024</td><td><a href="https://results.elections.europa.eu/en/" target="_blank" rel="noopener">European Parliament, official results ↗</a></td><td><span class="eu-ok">✓ European Parliament&#x27;s results site (event dates 6-9 June 2024), read 29 Oct 2026</span></td></tr></table></div></section><section class="el-sec" id="rules"><h2>The rules</h2><p class="el-lede">The term, how polling day is set, early elections and by-elections, each with its article and where we read it. "To be confirmed" marks a rule whose official text we could not read yet, and why.</p><div class="el-wrap"><table class="el"><tr><th>Topic</th><th>Rule</th><th>Basis</th><th>Checked</th></tr><tr><td><b>Term</b></td><td>Members are elected for five years.</td><td><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:01976X1008(01)-20020923" target="_blank" rel="noopener">Act concerning the election of the members of the European Parliament (1976), Art. 5 ↗</a></td><td><span class="eu-tbc" title="EUR-Lex refused our client (challenge)">to be confirmed</span><span class="eu-why">EUR-Lex refused our client (challenge)</span></td></tr><tr><td><b>Polling period</b></td><td>Each member state votes on a day of its own inside one common period, Thursday morning to the following Sunday; the Council fixes the period.</td><td><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:01976X1008(01)-20020923" target="_blank" rel="noopener">1976 Electoral Act, Arts. 10-11 ↗</a></td><td><span class="eu-tbc" title="EUR-Lex refused our client (challenge)">to be confirmed</span><span class="eu-why">EUR-Lex refused our client (challenge)</span></td></tr><tr><td><b>Vacancies</b></td><td>A seat that falls vacant is filled under each member state&#x27;s own rules; there are no EU-wide by-elections.</td><td><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:01976X1008(01)-20020923" target="_blank" rel="noopener">1976 Electoral Act, Art. 13 ↗</a></td><td><span class="eu-tbc" title="EUR-Lex refused our client (challenge)">to be confirmed</span><span class="eu-why">EUR-Lex refused our client (challenge)</span></td></tr></table></div></section><p class="el-foot">Kept by hand in config/europe_elections.yaml from the official legal texts and election authorities' pages named beside each fact, read on the dates shown. Nothing is guessed: a date or rule we could not read in an official source is marked "to be confirmed". An early election can change any "due by" date.</p><script>
+})();</script><!--/gbar--><div class="cgo-page"><header class="b-head"><div class="b-ey">Elections · European Union · as of 23 Nov 2026</div><h1 class="b-h1">Elections</h1></header><div class="el-kpis"><div><b>May-June 2029</b><span>next election due by</span></div><div><b>6 Jun 2024 – 9 Jun 2024</b><span>last election: European Parliament elections</span></div><div><b>0</b><span>rules read in the official text</span></div><div><b>4</b><span>facts still to be confirmed</span></div></div><nav class="el-nav"><a href="#coming-up">Coming up</a><a href="#results">Last election</a><a href="#rules">The rules</a></nav><section class="el-sec" id="coming-up"><h2>Coming up</h2><p class="el-lede">The next election to the European Parliament. A polling day is shown only where a decree has set it or the law fixes it; a window only where the law fixes one from dates we have read; otherwise the latest the law allows. The countdown is worked out in your browser.</p><div class="el-list" id="el-up" style="grid-template-columns:1fr"><div class="el-c eu-next" data-k="due" style="border-left-color:#4285f4"><div class="el-d eu-win">due by<b>2029</b></div><div><div class="k">Due by law</div><div class="t">Next European Parliament elections</div><div class="w">A Thursday-to-Sunday period the Council fixes, normally the period corresponding to the 2024 one in the last year of the five-year term: May-June 2029.</div><div class="m"><span class="el-mu">due by</span> <b>May-June 2029</b></div><div class="m"><span class="eu-tbc" title="EUR-Lex refused our client (challenge), so the 1976 Electoral Act was not read">to be confirmed</span><span class="eu-why">EUR-Lex refused our client (challenge), so the 1976 Electoral Act was not read</span></div></div></div></div></section><section class="el-sec" id="results"><h2>Last election</h2><p class="el-lede">The last national election and the official results page. Results are linked, not collected here.</p><div class="el-wrap"><table class="el"><tr><th>Election</th><th>Polling day</th><th>Official results</th><th>Checked</th></tr><tr><td><b>European Parliament elections</b></td><td>6 Jun 2024 – 9 Jun 2024</td><td><a href="https://results.elections.europa.eu/en/" target="_blank" rel="noopener">European Parliament, official results ↗</a></td><td><span class="eu-ok">✓ European Parliament&#x27;s results site (event dates 6-9 June 2024), read 29 Oct 2026</span></td></tr></table></div></section><section class="el-sec" id="rules"><h2>The rules</h2><p class="el-lede">The term, how polling day is set, early elections and by-elections, each with its article and where we read it. "To be confirmed" marks a rule whose official text we could not read yet, and why.</p><div class="el-wrap"><table class="el"><tr><th>Topic</th><th>Rule</th><th>Basis</th><th>Checked</th></tr><tr><td><b>Term</b></td><td>Members are elected for five years.</td><td><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:01976X1008(01)-20020923" target="_blank" rel="noopener">Act concerning the election of the members of the European Parliament (1976), Art. 5 ↗</a></td><td><span class="eu-tbc" title="EUR-Lex refused our client (challenge)">to be confirmed</span><span class="eu-why">EUR-Lex refused our client (challenge)</span></td></tr><tr><td><b>Polling period</b></td><td>Each member state votes on a day of its own inside one common period, Thursday morning to the following Sunday; the Council fixes the period.</td><td><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:01976X1008(01)-20020923" target="_blank" rel="noopener">1976 Electoral Act, Arts. 10-11 ↗</a></td><td><span class="eu-tbc" title="EUR-Lex refused our client (challenge)">to be confirmed</span><span class="eu-why">EUR-Lex refused our client (challenge)</span></td></tr><tr><td><b>Vacancies</b></td><td>A seat that falls vacant is filled under each member state&#x27;s own rules; there are no EU-wide by-elections.</td><td><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:01976X1008(01)-20020923" target="_blank" rel="noopener">1976 Electoral Act, Art. 13 ↗</a></td><td><span class="eu-tbc" title="EUR-Lex refused our client (challenge)">to be confirmed</span><span class="eu-why">EUR-Lex refused our client (challenge)</span></td></tr></table></div></section><p class="el-foot">Kept by hand in config/europe_elections.yaml from the official legal texts and election authorities' pages named beside each fact, read on the dates shown. Nothing is guessed: a date or rule we could not read in an official source is marked "to be confirmed". An early election can change any "due by" date.</p><script>
 (function(){
   var MS = 864e5, now = new Date(); now.setHours(0, 0, 0, 0);
   [].forEach.call(document.querySelectorAll('[data-cd]'), function(el){

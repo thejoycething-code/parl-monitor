@@ -59,13 +59,14 @@
    "2026-10-10 tools/country_briefs.py drafted every cell",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
    "2026-10-31 tools/country_briefs.py refreshed by the builder",
-   "2026-11-14 tools/country_briefs.py refreshed by the builder"
+   "2026-11-14 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "1c4f1c458b616d2a478db06f0fa67196cabf9bc035f271745b2407245f872a25",
+  "content": "75d93d59ba35f9145845a2e0fa3738f00496100eea7df9bf3321ebc5656ee592",
   "generated": "2026-10-10",
   "key": "56/1713",
   "ready": false,
-  "sha": "10552c0d11fc8b293c14e071cd9082ff5c3233f0654258547d36e513b619a08e",
+  "sha": "574831445db52178294635405afc5bd9f374292cb82f93b8bbf4470d18d05640",
   "title": "Voorstel van resolutie betreffende de bestrijding van de wereldwijde christenvervolging en christenhaat."
  },
  "be-vraag-van-aurore-tourneur-les-engages-over-seksu-112440084-40": {
@@ -100,6 +101,17 @@
   "ready": false,
   "sha": "2868be7fe9f7a9345b374c25a42be744a4dbaf2f050953c4b488b5551d1e8b6d",
   "title": "Vraag van Christophe Lacroix (PS) over \"De verdere achteruitgang van de persvrijheid in Turkije\" (56020006C)"
+ },
+ "be-vraag-van-dieter-keuten-vb-over-de-dsa-en-de-pri-164548429-2": {
+  "changelog": [
+   "2026-11-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "e2b5d78f1db723330463ab732a6f0f0b77aaaa49240a15fa91fe112297226d8d",
+  "generated": "2026-11-21",
+  "key": "164548429-2",
+  "ready": false,
+  "sha": "e88cbcc1bd769b5e7f1d88b96a1ddf70ed63e0ca6a45e0abc9d620bca369a180",
+  "title": "Vraag van Dieter Keuten (VB) over \"De DSA en de privacy\" (56013341C)"
  },
  "be-vraag-van-dieter-keuten-vb-over-de-dsa-en-de-pri-53410731-1": {
   "changelog": [
@@ -336,13 +348,14 @@
   "changelog": [
    "2026-10-10 tools/country_briefs.py drafted every cell",
    "2026-10-24 tools/country_briefs.py refreshed by the builder",
-   "2026-10-31 tools/country_briefs.py refreshed by the builder"
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "a5db5a78c0c03fbbfc3c17161a60725e3912e74aa6f60619afefaeba2464cca7",
+  "content": "16ab921eb974dbd309a72c48494b7aae30e9246e3dcd205fbdd631fb4ca6c4f4",
   "generated": "2026-10-10",
   "key": "56/1338",
   "ready": false,
-  "sha": "49ed82468b819ea49c36591db51f8181415b986da79a858ccf9b366a8b9bb3e3",
+  "sha": "1cc4903bc56df3d6352c182bf4488d80598182218a04834078c1c02e1b493b35",
   "title": "Wetsontwerp tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van palliatief verlof."
  }
 }

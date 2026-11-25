@@ -13,7 +13,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
-- Assisted dying (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
 - Sex based rights (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 9 months ago; neutral (spoke, no stance)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 3 rest on speech readings.
@@ -56,12 +56,13 @@ The latest 20:
 
 6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (11)
+## Debates on our ground they spoke in (12)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 29 Oct 2026 | [Bill S-211, An Act respecting a national framework on sports betting advertising](https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-50/evidence) | Senate committee CHPC | 1 | free speech and civil liberties |
 | 10 Feb 2026 | [Vital Role of Physical Activity and Sport - Inquiry - Debate Adjourned](https://sencanada.ca/en/content/sen/chamber/451/debates/049db_2026-02-10-e) | Senate | 1 | sex-based rights |
 | 2 Feb 2026 | [Examine and report on such issues as may arise from time to time relating to human rights in general](https://sencanada.ca/en/content/sen/committee/451/ridr/09ev-57451-e) | Senate committee RIDR | 1 | sex-based rights |
 | 3 Jun 2025 | [National Framework on Sports Betting Advertising Bill - Second Reading - Debate Adjourned (Bill S-211)](https://sencanada.ca/en/content/sen/chamber/451/debates/005db_2025-06-03-e) | Senate | 1 | free speech and civil liberties |
@@ -97,7 +98,7 @@ The register's own words; nothing here is a judgment of the interest.
 ## Attendance
 
 - **Plenary**: present at 70 of 88 sitting(s) (18 excused or with a reason given), 2025-05-26 to 2026-09-29.
-- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 22 of 25 sitting(s), 2025-10-20 to 2026-10-26.
+- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 23 of 26 sitting(s), 2025-10-20 to 2026-11-02.
 - **The Standing Senate Committee on Human Rights**: attended 1 sitting(s) as a member (absences not recorded), 2026-02-02 to 2026-02-02.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.

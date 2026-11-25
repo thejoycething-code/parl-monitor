@@ -407,6 +407,7 @@ CSS = """
 .cs-sug { position:absolute; top:calc(100% + 4px); left:0; right:0; background:#fff; border-radius:12px; box-shadow:0 8px 24px #0002; z-index:1000; overflow:hidden; }
 .cs-sug button { display:grid; width:100%; text-align:left; border:0; background:none; padding:.5rem .8rem; cursor:pointer; font:500 .86rem Roboto, sans-serif; color:#20242a; }
 .cs-sug button:hover, .cs-sug button:first-child { background:#F4F7FC; } .cs-sug small { color:#8A9097; font-size:.74rem; }
+.cs-seg[hidden] { display:none; }
 .cs-seg { display:inline-flex; background:#EEF1F6; border-radius:999px; padding:3px; gap:2px; }
 .cs-seg button { border:0; background:none; font:700 .8rem Roboto, sans-serif; color:#5F6670; padding:.42rem .75rem; border-radius:999px; cursor:pointer; }
 .cs-seg button.on { background:#fff; color:#4285f4; box-shadow:0 1px 2px #0002; }
@@ -473,6 +474,23 @@ INDEX_JS = r"""
   var TAB = {pcon:'westminster', hol:'holyrood', sen:'senedd', ni:'stormont', lad:'councils'};
   function norm(s){ return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
   function majCol(m){ return m == null ? '#ccc' : m < 1000 ? '#B80000' : m < 5000 ? '#F28B82' : m < 10000 ? '#FAD2CF' : '#E8F0FE'; }
+  // CitizenGO supporters per seat (22 November 2026): sup = [all, marketable, not marketable, projected], marketable unknown as null;
+  // coloured in fifths of the seats for the chosen measure, so marketable and not each use their own spread
+  var sub = 'all', SUPC = ['#E8F0FE', '#B8D0FB', '#7FA9F5', '#3F7AE0', '#1A4FA8'], SUPN = {all:'all supporters', mk:'marketable', nm:'not marketable'};
+  function supVal(s){ var x = s && s.sup; if (!x) return null; return sub === 'all' ? x[0] : sub === 'mk' ? x[1] : x[2]; }
+  function supBreaks(){ var v = Object.keys(SEATS).map(function(k){ return supVal(SEATS[k]); }).filter(function(x){ return x != null; }).sort(function(a, b){ return a - b; });
+    return v.length ? [.2, .4, .6, .8].map(function(q){ return v[Math.floor(q * (v.length - 1))]; }) : null; }
+  function supCol(s, br){ var v = supVal(s); if (v == null || !br) return '#ccc'; for (var i = 0; i < br.length; i++) if (v < br[i]) return SUPC[i]; return SUPC[4]; }
+  function fmtSup(n){ return n ? n.toLocaleString('en-GB') : 'fewer than 5'; }
+  function supPanel(x){
+    var h = '<div class="cs-lvl">CitizenGO supporters</div><span class="cs-mu"><b style="color:#20242a">' + (x[3] && x[0] ? 'about ' : '') + fmtSup(x[0]) + '</b> in this seat</span>';
+    if (x[3]) h += '<small class="cs-mu" style="display:block">Projected: those with no usable postcode shared out in proportion</small>';
+    if (x[1] == null || !x[0]) return h;
+    var w = Math.round(100 * x[1] / x[0]);
+    h += '<div class="cs-bar2"><i title="Marketable ' + w + '%" style="width:' + w + '%;background:#3F7AE0"></i><i title="Not marketable" style="flex:1;background:#C9D3E3"></i></div>';
+    return h + [['#3F7AE0', 'Marketable', 'a UK send reaches them', x[1]], ['#C9D3E3', 'Not marketable', 'unsubscribed, suppressed or bouncing', x[2]]].map(function(t){
+      return '<div class="cs-rp"><i style="background:' + t[0] + '"></i><span style="display:flex;justify-content:space-between;gap:.4rem"><span>' + t[1] + ' <small class="cs-mu">' + t[2] + '</small></span><b>' + fmtSup(t[3]) + '</b></span></div>'; }).join('');
+  }
   function ini(n){ return String(n || '').replace(/^(Mr|Mrs|Ms|Miss|Dr|Sir|Dame) /, '').split(' ').filter(Boolean).map(function(w){ return w[0]; }).slice(0, 2).join(''); }
   function short(p){ return String(p).replace('Scottish National Party','SNP').replace('Democratic Unionist Party','DUP').replace('Social Democratic & Labour Party','SDLP').replace('Social Democratic and Labour Party','SDLP').replace('Traditional Unionist Voice','TUV').replace('Ulster Unionist Party','UUP').replace('Scottish Conservative and Unionist Party','Scottish Conservative').replace('No Party Affiliation','No party'); }
   // faces (25 October 2026): MPs from Parliament's thumbnails, MSPs, MSs and MLAs from our photo packs; initials only without one
@@ -545,6 +563,7 @@ INDEX_JS = r"""
       h += top.slice(0, 3).map(function(t){ return '<div class="cs-rp"><i style="background:' + t[0] + '"></i><span style="display:flex;justify-content:space-between;gap:.4rem"><span>' + esc(t[1]) + ' <small class="cs-mu">' + esc(t[3]) + '</small></span><b>' + t[2] + '%</b></span></div>'; }).join('');
     }
     if (s.maj != null) h += '<span class="cs-mu">Majority <b style="color:#20242a">' + s.maj.toLocaleString('en-GB') + '</b>' + (lead ? ' (' + lead + ' points)' : '') + (s.to ? ' · turnout ' + s.to + '%' : '') + '</span>';
+    if (s.sup) h += supPanel(s.sup);
     if (s.strip.length > 1) h += '<div class="cs-lvl">Who won, last ' + s.strip.length + ' elections</div><div class="cs-hist">' + s.strip.map(function(x){ return '<i title="' + esc(x[0]) + '" style="background:' + x[1] + '"></i>'; }).join('') + '</div>' +
       '<span class="cs-mu" style="display:flex;justify-content:space-between;font-size:.7rem"><span>' + esc(s.strip[0][0]) + '</span><span>Results back to ' + esc(s.first) + '</span><span>' + esc(s.strip[s.strip.length - 1][0]) + '</span></span>';
     var also = '';
@@ -605,11 +624,16 @@ INDEX_JS = r"""
       map.fitBounds(lay.getBounds().pad(.05));
     } else {
       if (lyr === 'ni') add(others(function(cd){ return cd[0] !== 'N'; }));
+      var br = mode === 'sup' ? supBreaks() : null;
       var wl = add(L.geoJSON(G.westminster, {filter:function(f){ return lyr !== 'ni' || f.properties.cd[0] === 'N'; },
-        style:function(f){ var s = SEATS[f.properties.cd] || {}; return {color:'#fff', weight:.5, fillColor:mode === 'party' ? (s.c || '#ccc') : majCol(s.maj), fillOpacity:.88}; },
-        onEachFeature:function(f, l){ var s = SEATS[f.properties.cd]; if (!s) return; l.bindTooltip(esc(s.n) + ' · ' + esc(s.mp)); l.on('click', function(){ panelSeat(f.properties.cd); }); }}));
+        style:function(f){ var s = SEATS[f.properties.cd] || {}; return {color:'#fff', weight:.5, fillColor:mode === 'party' ? (s.c || '#ccc') : mode === 'sup' ? supCol(s, br) : majCol(s.maj), fillOpacity:.88}; },
+        onEachFeature:function(f, l){ var s = SEATS[f.properties.cd]; if (!s) return; l.bindTooltip(function(){ var v = mode === 'sup' ? supVal(s) : null; return esc(s.n) + ' · ' + (v != null ? fmtSup(v) + ' ' + SUPN[sub] : esc(s.mp)); }); l.on('click', function(){ panelSeat(f.properties.cd); }); }}));
       if (lyr === 'ni') map.fitBounds(wl.getBounds().pad(.6));
       Object.keys(SEATS).forEach(function(k){ var s = SEATS[k]; if (lyr !== 'ni') seen[s.pt] = s.c; else s.mla.forEach(function(m){ seen[m[1]] = m[3]; }); });
+      if (mode === 'sup' && br) { var lo = [0].concat(br), hi = br.concat([null]);
+        leg.innerHTML = '<span class="cs-mu">Supporters per seat, ' + SUPN[sub] + ':</span>' + SUPC.map(function(c, i){ return '<span><i style="background:' + c + (i ? '' : ';border:1px solid #ccd') + '"></i>' +
+          (hi[i] == null ? lo[i].toLocaleString('en-GB') + '+' : lo[i].toLocaleString('en-GB') + '–' + (hi[i] - 1).toLocaleString('en-GB')) + '</span>'; }).join('') +
+          (sub !== 'all' ? '<span class="cs-mu">Marketable: reached by a UK send</span>' : ''); return; }
       if (lyr === 'pcon' && mode === 'maj') { leg.innerHTML = '<span><i style="background:#B80000"></i>under 1,000</span><span><i style="background:#F28B82"></i>1,000–5,000</span><span><i style="background:#FAD2CF"></i>5,000–10,000</span><span><i style="background:#E8F0FE;border:1px solid #ccd"></i>10,000+</span>'; return; }
     }
     leg.innerHTML = Object.keys(seen).sort().map(function(p){ return '<span><i style="background:' + seen[p] + '"></i>' + esc(short(p)) + '</span>'; }).join('');
@@ -655,7 +679,11 @@ INDEX_JS = r"""
     [].forEach.call(this.querySelectorAll('button'), function(x){ x.classList.toggle('on', x === b); }); lyr = b.dataset.l; pcSeat = '';
     if (map && (lyr === 'pcon' || lyr === 'lad')) map.setView([54.6, -3.6], 5.5); draw(); });
   document.getElementById('cs-mode').addEventListener('click', function(ev){ var b = ev.target.closest('button'); if (!b) return;
-    [].forEach.call(this.querySelectorAll('button'), function(x){ x.classList.toggle('on', x === b); }); mode = b.dataset.c; draw(); });
+    [].forEach.call(this.querySelectorAll('button'), function(x){ x.classList.toggle('on', x === b); }); mode = b.dataset.c;
+    var sp = document.getElementById('cs-sup'); if (sp) sp.hidden = mode !== 'sup'; draw(); });
+  var supSeg = document.getElementById('cs-sup');
+  if (supSeg) supSeg.addEventListener('click', function(ev){ var b = ev.target.closest('button'); if (!b) return;
+    [].forEach.call(this.querySelectorAll('button'), function(x){ x.classList.toggle('on', x === b); }); sub = b.dataset.s; draw(); });
   // suggestions as you type: seats and members; a seat moves the map and panel to it
   var sug = document.getElementById('cs-sug'), picks = [];
   var OUT = /^([A-Z]{1,2}\d[A-Z\d]?)(\s+\d[A-Z]?)?$/i, seq = 0;
@@ -808,18 +836,26 @@ def index_page(rows, dv, ch, areas, seats, dev, councils=None):
     code = {s["s"]: cd for cd, s in seats.items()}
     for r in rows:
         r["cd"] = code.get(r["slug"])
-    data = {"westminster": rows, "devolved": dv, "seats": seats, "dev": dev, "councils": councils or {}}      # no issue column (25 Oct 2026): 5CA lines are on the profiles
+    data = {"westminster": rows, "devolved": dv, "seats": seats, "dev": dev, "councils": councils or {}}
+    sups = [s["sup"] for s in seats.values() if s.get("sup")]
+    sup_btn = '<button data-c="sup">Supporters</button>' if sups else ""
+    sup_seg = ('<div class="cs-seg" id="cs-sup" hidden><button data-s="all" class="on">All</button><button data-s="mk">Marketable</button>'
+               '<button data-s="nm">Not marketable</button></div>') if any(x[1] is not None for x in sups) else ""
+    sup_note = (" Supporters: CitizenGO's UK supporters by the seat of their postcode, counted from Iterable each Saturday; marketable "
+                "ones are those a UK send reaches (EN_GB, less Iterable's suppressions). A figure under 5 shows as fewer than 5." +
+                (" Figures are projected: supporters with no usable postcode are shared out across the seats in proportion to those we can place."
+                 if any(len(x) > 3 and x[3] for x in sups) else "")) if sups else ""      # no issue column (25 Oct 2026): 5CA lines are on the profiles
     return (_head("Constituencies & councils · CitizenGO staff") + brand.header("Constituencies &amp; councils", "Every seat and council, and who represents it") +
             '<div class="cs-bar"><div class="cs-seg" id="cs-tabs"><button data-l="pcon" class="on">Westminster</button><button data-l="hol">Holyrood</button>'
             '<button data-l="sen">Senedd</button><button data-l="ni">Stormont</button><button data-l="lad">Councils</button></div>'
-            '<div class="cs-seg" id="cs-mode"><button data-c="party" class="on">Party</button><button data-c="maj">Majority</button></div>'
+            '<div class="cs-seg" id="cs-mode"><button data-c="party" class="on">Party</button><button data-c="maj">Majority</button>' + sup_btn + '</div>' + sup_seg +
             '<span class="cs-qw"><input id="cs-q" type="search" placeholder="Seat, council, member or postcode" aria-label="Seat, council, member or postcode" autocomplete="off"><span class="cs-sug" id="cs-sug" hidden></span></span>'
             '<span class="cs-note" id="cs-n"></span></div>'
             '<div class="cs-tot" id="cs-tot"></div>'
             '<div class="cs-mapwrap"><div><div id="cs-map"></div><div class="cs-leg" id="cs-leg"></div></div><div class="cs-panel" id="cs-panel"><h3>Click a seat</h3><span class="cs-mu">Who represents it at every level.</span></div></div>'
             '<div class="cs-wrap" id="cs-body"></div>'
             '<p class="cs-foot">Westminster: the 2024 general election (and any by-election since), from the UK Parliament Members API; majorities under '
-            '1,000 in red. Holyrood and the Senedd on their May 2026 boundaries. A seat\'s council, Holyrood or Senedd constituency is the one holding its centre. Stormont is drawn on the 2024 Westminster lines; the Assembly still uses its 2008 constituencies, which differ slightly. '
+            '1,000 in red.' + sup_note + ' Holyrood and the Senedd on their May 2026 boundaries. A seat\'s council, Holyrood or Senedd constituency is the one holding its centre. Stormont is drawn on the 2024 Westminster lines; the Assembly still uses its 2008 constituencies, which differ slightly. '
             'A postcode is looked up with postcodes.io (ONS data). Boundaries: ONS Open Geography (Open Government Licence) and Natural Earth.</p>'
             "<script>" + COMMON_JS + "window.CS = " + _data(data) + ";" + INDEX_JS + "</script></body></html>")
 
@@ -1032,6 +1068,21 @@ def seat_page(r, seat, story, by, ch, dev, info=None, slugs=None, councils=None,
     return (_head(e(r["seat"]) + " · Constituencies") + body + "<script>" + COMMON_JS + "window.SP = " + _data(sp) + ";" + SEAT_JS + "</script></body></html>")
 
 
+def add_supporters(seats, path=None):
+    """Each seat's CitizenGO supporters, [all, marketable, not marketable, projected], from
+    data/seat-supporters.csv (tools/pressure_map.py), with whether they are projected; none without the file."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("pressure_map", os.path.join(ROOT, "tools", "pressure_map.py"))
+    pm = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(pm)
+    got = pm.split(path) if path else pm.split()
+    for s in seats.values():
+        x = got.get(pm.norm_seat(s["n"]))
+        if x:
+            s["sup"] = list(x)
+    return seats
+
+
 def write(site_dir, conn):
     from src import brand, home_page, intel
     rows, dv = westminster(conn), devolved(conn)
@@ -1039,6 +1090,7 @@ def write(site_dir, conn):
     hist = history(conn)
     ladder = ladder_of(hist)
     seats, dev, stories = map_data(rows, dv, hist, ladder)
+    add_supporters(seats)
     from src import councils as cn
     council_map = cn.map_data(conn)
     seat_cllrs = cn.seat_councillors(conn)

@@ -114,6 +114,11 @@ a.logo { color:inherit; text-decoration:none; } a.logo:hover { text-decoration:n
   .side { position:fixed; inset:0 auto 0 0; width:17rem; z-index:60; transform:translateX(-100%); transition:transform .2s; }
   .side.open { transform:none; box-shadow:0 0 0 100vmax #0006; }
   .cgo-burger { display:block !important; }
+  /* C1 phone pass (22 November 2026): the search bar (z-index 60) covered
+     the menu button and the open sidebar on every wrapped page. */
+  .side { z-index:80 !important; }
+  .cgo-burger { z-index:85 !important; box-shadow:none !important; }
+  .side.open ~ .cgo-burger { display:none !important; }
 }
 /* A page wrapped in the shell (tools/wrap_site.py): its own centred body
    becomes a centred column beside the sidebar. */
@@ -131,7 +136,26 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
     <a href="/au/" class=""><span class="nic">◉</span>Home</a><a href="/au/tracker/#calendar" class=""><span class="nic">▦</span>Calendar</a>
     <h6>Tools</h6><a href="/au-votes.html" class=""><span class="nic">✓</span>How did they vote?</a><a href="/au/politicians.html" class=""><span class="nic">☺</span>Politician Profiles</a><a href="/au/constituencies.html" class=""><span class="nic">⌂</span>Constituencies</a><a href="/au/elections.html" class=""><span class="nic">☑</span>Elections</a><a href="/au/5ca-sheets-house.html" class=""><span class="nic">◐</span>5CA sheets and matrix</a><a href="/au/petitions.html" class=""><span class="nic">✎</span>Petitions</a><a href="/au/vote-briefs.html" class=""><span class="nic">⚑</span>Vote briefs</a><a href="/au/debate-packs.html" class=""><span class="nic">✦</span>Debate packs</a><a href="/au/edition.html" class="on"><span class="nic">▤</span>This week&#x27;s edition</a><a href="/votes-countries.html" class=""><span class="nic">≣</span>Votes in every country</a><h6>Parliament &amp; Government</h6><a href="/au/bills.html" class=""><span class="nic">§</span>Bills</a><a href="/bill-timelines.html#au" class=""><span class="nic">⇢</span>Bill timelines</a><a href="/au/committees.html" class=""><span class="nic">▤</span>Committees</a><a href="/au/statements.html" class=""><span class="nic">❝</span>Statements &amp; publications</a><a href="/au/ministers.html" class=""><span class="nic">♔</span>Ministers &amp; departments</a><a href="/au/sittings.html" class=""><span class="nic">▥</span>Sitting calendar</a>
   </div>
-  <div class="foot"><a href="/site-index.html">Index</a> · <a href="/au/coverage.html">Data health</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div><script>window.PK_TODAY_CSS = "\n.pk-today { position:relative; z-index:21; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:1rem; align-items:center; background:#fff; border:2px solid #4285f4; border-radius:16px; padding:.9rem 1.1rem; margin:0 0 1rem; font-family:Roboto,-apple-system,sans-serif; box-shadow:0 1px 3px #2B2F3314; }\n.pk-today .k { display:flex; align-items:center; gap:.4rem; font:700 .7rem Roboto, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:#B80000; }\n.pk-today .k::before { content:\"\"; width:.5rem; height:.5rem; border-radius:50%; background:#B80000; }\n.pk-today b { display:block; font:900 1.15rem/1.25 Roboto, sans-serif; color:#20242a; margin:.2rem 0; }\n.pk-today small { color:#5F6670; font-size:.8rem; }\n.pk-today .pr { display:flex; flex-wrap:wrap; gap:.3rem; margin-top:.5rem; }\n.pk-today .pr span { font:700 .68rem/1 Roboto, sans-serif; padding:.32rem .5rem; border-radius:999px; background:#EEF1F6; color:#5F6670; }\n.pk-today .pr .ok { background:#DFF3E5; color:#1E6B34; } .pk-today .pr .to { background:#FFF3CD; color:#7A5B00; }\n.pk-today .bt { display:grid; gap:.4rem; }\n.pk-today .bt a { text-align:center; font:700 .82rem Roboto, sans-serif; border-radius:999px; padding:.6rem 1rem; text-decoration:none; white-space:nowrap; }\n.pk-today .b1 { background:#4285f4; color:#fff; } .pk-today .b2 { color:#4285f4; border:1.5px solid #4285f4; }\n@media (max-width: 640px) { .pk-today { grid-template-columns:1fr; } }\n";
+  <script>
+(function(){
+  if (window.cgoCopy) return;
+  window.cgoCopy = function(text, btn){
+    function done(){ if (btn) { var t = btn.textContent; btn.textContent = 'Copied'; setTimeout(function(){ btn.textContent = t; }, 1400); } }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback); else fallback();
+    function fallback(){ var a = document.createElement('textarea'); a.value = text; document.body.appendChild(a); a.select();
+      try { document.execCommand('copy'); done(); } catch (e) {} a.remove(); }
+  };
+  document.addEventListener('DOMContentLoaded', function(){
+    if (!/^\/(([a-z]{2})\/)?(bills|vote-briefs|campaign-briefs|debate-packs|politicians|constituencies|petitions)\/./.test(location.pathname)) return;
+    var h = document.querySelector('.cgo-main h1'); if (!h || h.querySelector('.cgo-copy')) return;
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'cgo-copy'; b.textContent = 'Copy as a message';
+    b.style.cssText = 'margin-left:.6rem;vertical-align:middle;font:700 .74rem Roboto,sans-serif;border:1.5px solid #D6E4FD;background:#fff;color:#2F6FE0;border-radius:999px;padding:.3rem .7rem;cursor:pointer';
+    b.onclick = function(){ var t = h.cloneNode(true); var c = t.querySelector('.cgo-copy'); if (c) c.remove();
+      window.cgoCopy('*' + t.textContent.replace(/\s+/g, ' ').trim() + '*\n' + location.origin + location.pathname, b); };
+    h.appendChild(b);
+  });
+})();
+</script><div class="foot"><a href="/site-index.html">Index</a> · <a href="/au/coverage.html">Data health</a> · <a href="/jobs.html">Jobs</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div><script>window.PK_TODAY_CSS = "\n.pk-today { position:relative; z-index:21; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:1rem; align-items:center; background:#fff; border:2px solid #4285f4; border-radius:16px; padding:.9rem 1.1rem; margin:0 0 1rem; font-family:Roboto,-apple-system,sans-serif; box-shadow:0 1px 3px #2B2F3314; }\n.pk-today .k { display:flex; align-items:center; gap:.4rem; font:700 .7rem Roboto, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:#B80000; }\n.pk-today .k::before { content:\"\"; width:.5rem; height:.5rem; border-radius:50%; background:#B80000; }\n.pk-today b { display:block; font:900 1.15rem/1.25 Roboto, sans-serif; color:#20242a; margin:.2rem 0; }\n.pk-today small { color:#5F6670; font-size:.8rem; }\n.pk-today .pr { display:flex; flex-wrap:wrap; gap:.3rem; margin-top:.5rem; }\n.pk-today .pr span { font:700 .68rem/1 Roboto, sans-serif; padding:.32rem .5rem; border-radius:999px; background:#EEF1F6; color:#5F6670; }\n.pk-today .pr .ok { background:#DFF3E5; color:#1E6B34; } .pk-today .pr .to { background:#FFF3CD; color:#7A5B00; }\n.pk-today .bt { display:grid; gap:.4rem; }\n.pk-today .bt a { text-align:center; font:700 .82rem Roboto, sans-serif; border-radius:999px; padding:.6rem 1rem; text-decoration:none; white-space:nowrap; }\n.pk-today .b1 { background:#4285f4; color:#fff; } .pk-today .b2 { color:#4285f4; border:1.5px solid #4285f4; }\n@media (max-width: 640px) { .pk-today { grid-template-columns:1fr; } }\n";
 (function(){
   function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
   function today(){ try { return new Date().toLocaleDateString('en-CA', {timeZone: 'Europe/London'}); } catch (e) { return new Date().toISOString().slice(0, 10); } }
@@ -191,8 +215,12 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 .gres a b { font-weight:500; } .gres a mark { background:#FFE58F; color:inherit; border-radius:2px; }
 .gres a small { display:block; font-size:.74rem; color:#8A9097; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 .gres .none { padding:.7rem; font-size:.86rem; color:#8A9097; }
+.gres .chips { display:flex; flex-wrap:wrap; gap:.3rem; padding:.3rem .4rem .45rem; border-bottom:1px solid #EEF1F6; margin-bottom:.2rem; }
+.gres .chips button { font:600 .72rem Roboto, sans-serif; border:1px solid #D6E4FD; background:#fff; color:#52575C; border-radius:999px; padding:.22rem .6rem; cursor:pointer; }
+.gres .chips button.on { background:#4285f4; border-color:#4285f4; color:#fff; }
+.gres .chips i { width:1px; background:#E4E8EE; margin:0 .15rem; }
 .gres .all { display:block; text-align:center; font-size:.8rem; font-weight:700; color:#4285f4; border-top:1px solid #EEF1F6; margin-top:.3rem; }
-@media (max-width: 980px) { .gbar { padding:.5rem .8rem .5rem 3.6rem; } .gbar .home span { display:none; } }</style><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/au/search.json" placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script>(function () {
+@media (max-width: 980px) { .gbar { padding:.5rem .8rem .5rem 3.6rem; } .gbar .home span { display:none; } }</style><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/au/search.json" data-codes="eu ie us au ca de fr es it pl pt nl be at ch hr hu sk mx br ar latam un africa" placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script>(function () {
   const box = document.getElementById('gq'), res = document.getElementById('gres');
   if (!box) return;
   const INDEX = box.dataset.index;
@@ -238,18 +266,41 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
       pcGo = false;
     }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; pcGo = false; });
   }
+  // C3 (22 November 2026): chips for type, date and country over the grouped
+  // results. Type narrows to one group (and shows up to 30 of it); date reads
+  // a row's "d" (the item's own date, where the index has one); "All
+  // countries" adds every country edition's own index to this one.
+  let fType = '', fDate = '', fAll = false, others = null;
+  const CODES = (box.dataset.codes || '').split(' ').filter(Boolean);
+  const loadAll = () => others ? Promise.resolve(others) : Promise.all(CODES.map(c => fetch('/' + c + '/search.json').then(r => r.ok ? r.json() : []).then(d => d.map(x => Object.assign(x, {c: c, f: fold(x.t + " " + x.s + " " + x.k + " " + (x.x || "") + " " + c)}))).catch(() => []))).then(ls => (others = [].concat(...ls)));
+  const since = d => { const t = new Date(); t.setDate(t.getDate() - d); return t.toISOString().slice(0, 10); };
+  function chips(kinds) {
+    const b = (attr, v, label, on) => '<button type="button" data-' + attr + '="' + esc(v) + '" class="' + (on ? 'on' : '') + '">' + esc(label) + '</button>';
+    return '<div class="chips">' + b('type', '', 'All', !fType) + kinds.map(k => b('type', k, k + (k.endsWith('s') ? '' : 's'), fType === k)).join('') +
+      '<i></i>' + b('date', '', 'Any time', !fDate) + b('date', '31', 'Past month', fDate === '31') + b('date', '366', 'Past year', fDate === '366') +
+      (CODES.length ? '<i></i>' + b('all', '', 'This edition', !fAll) + b('all', '1', 'All countries', fAll) : '') + '</div>';
+  }
+  res.addEventListener('mousedown', e => { const c = e.target.closest('.chips button'); if (!c) return; e.preventDefault();
+    if ('type' in c.dataset) fType = c.dataset.type; else if ('date' in c.dataset) fDate = c.dataset.date; else fAll = !!c.dataset.all;
+    run(); box.focus(); });
   function run() {
     const q = box.value.trim(), ws = fold(q).split(/\s+/).filter(Boolean);
     if (!ws.length) { res.hidden = true; return; }
     if (PC.test(q)) { postcode(q); return; }
     if (OUT.test(q) && /\d/.test(q) && !/^\d/.test(q)) { district(q); return; }
-    load().then(all => {
-      const hits = all.filter(x => ws.every(w => x.f.includes(w))).sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(ws[0]) - fold(a.t).startsWith(ws[0])));
-      const g = {}; hits.slice(0, 40).forEach(x => (g[x.k] = g[x.k] || []).push(x));
+    Promise.all([load(), fAll ? loadAll() : Promise.resolve([])]).then(([own, more]) => {
+      const all = own.concat(more);
+      const matched = all.filter(x => ws.every(w => x.f.includes(w)));
+      const kinds = ORDER.filter(k => matched.some(x => x.k === k)).concat([...new Set(matched.map(x => x.k))].filter(k => ORDER.indexOf(k) < 0));
+      const cut = fDate ? since(+fDate) : '';
+      const hits = matched.filter(x => (!fType || x.k === fType) && (!cut || (x.d && x.d >= cut)))
+        .sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(ws[0]) - fold(a.t).startsWith(ws[0])) || ((b.d || '') > (a.d || '') ? 1 : -1));
+      const g = {}; hits.slice(0, fType ? 60 : 40).forEach(x => (g[x.k] = g[x.k] || []).push(x));
       let n = 0; sel = -1;
-      res.innerHTML = hits.length ? Object.entries(g).map(([k, xs]) => '<h6>' + esc(k) + (k.endsWith("s") ? "" : "s") + '</h6>' +
-          xs.slice(0, 6).map(x => '<a href="' + esc(x.u) + '" data-n="' + (n++) + '"><b>' + mark(x.t, ws) + '</b><small>' + mark(x.s, ws) + '</small></a>').join("")).join("")
-        : '<div class="none">Nothing matches “' + esc(q) + '”.</div>';
+      const tag = x => x.c ? '<small>' + esc(x.c.toUpperCase()) + ' edition</small>' : '';
+      res.innerHTML = (matched.length ? chips(kinds) : '') + (hits.length ? Object.entries(g).map(([k, xs]) => '<h6>' + esc(k) + (k.endsWith("s") ? "" : "s") + '</h6>' +
+          xs.slice(0, fType ? 30 : 6).map(x => '<a href="' + esc(x.u) + '" data-n="' + (n++) + '"><b>' + mark(x.t, ws) + '</b><small>' + mark(x.s, ws) + (x.d ? ' · ' + esc(x.d) : '') + '</small>' + tag(x) + '</a>').join("")).join("")
+        : '<div class="none">Nothing matches “' + esc(q) + '”' + (fType || fDate ? ' with these filters' : '') + '.</div>');
       res.hidden = false;
     }).catch(() => { res.innerHTML = '<div class="none">Search is unavailable right now.</div>'; res.hidden = false; });
   }
@@ -270,7 +321,7 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <h3>Week ending 2026-11-13 | Edition 8 | 48th Parliament</h3>
 <blockquote class="banner"><p><strong>CitizenGO staff edition</strong>, prepared from Parliament's open data feeds. Priority tags reflect CitizenGO's own campaign assessment. Please do not circulate.</p></blockquote>
 <blockquote class="banner"><p><strong>How to read this edition.</strong> Areas come from the shared taxonomy (v1.32) and config/watchlist-au.yaml, applied by bill ID. Bills are matched on their <strong>titles only</strong>: the explanatory memoranda and bills digests are on aph.gov.au, which refuses our collectors. A division takes its bills' areas, so every division line says whether its <strong>own</strong> words (the headings, the question and the motion) matched or only its <strong>bill</strong> did. Senate pairs are shown as pairs: the record does not say which side each paired senator was on. "Agreed to" and "negatived" are ayes against noes; whether a division helped or hurt is a human call and is never made here. Scores [0-3] and why-lines come from the judge (tools/au_triage.py, Australian frame): the session judge, Claude Code on the Mac Mini on the plan allowance, or the paid API judge (AU_JUDGE).</p></blockquote>
-<p><em>Sitting this week:</em> House: no plenary on the published agenda this week, next plenary Mon 23 Nov · Senate sitting (plenary Mon 16, Tue 17, Wed 18 and Thu 19 Nov)</p>
+<p><em>Sitting this week:</em> House: no plenary on the published agenda this week, next plenary Mon 23 Nov · Senate: no plenary on the published agenda this week (committees meeting Fri 20 Nov), next plenary Mon 23 Nov</p>
 <h2>This week · Fri 13 to Sun 22 November</h2>
 <div class="tablewrap"><table>
 <tr><th>When</th><th>Where</th><th>What</th><th>Issue</th></tr>
@@ -290,7 +341,7 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <p class="key">Regulations and decrees on our issues: 1 moved in this edition's window, then those still live (a comment or scrutiny period running, or a step in the last 92 days), each followed through its recorded stages (titles verbatim; deadlines are also rows of the tables above).</p>
 <div class="tablewrap"><table>
 <tr><th>Instrument</th><th>Procedure</th><th>Status</th><th>Issue</th></tr>
-<tr><td><a href="https://www.legislation.gov.au/F2026L01492/asmade">Digital ID (AGDIS) Data Standards Amendment (Technical Amendments) Instrument 2026</a> (Legislative instrument, Department of Finance)</td><td>Disallowance: tabled in each House within 6 sitting days; either House may disallow on notice given within 15 sitting days (Legislation Act 2003, ss 38-42)</td><td><strong>Moved since the last edition.</strong> Registered 2026-11-11</td><td>free speech and civil liberties</td></tr>
+<tr><td><a href="https://www.legislation.gov.au/F2026L01492/asmade">Digital ID (AGDIS) Data Standards Amendment (Technical Amendments) Instrument 2026</a> (Legislative instrument, Department of Finance)</td><td>Disallowance: tabled in each House within 6 sitting days; either House may disallow on notice given within 15 sitting days (Legislation Act 2003, ss 38-42)</td><td><strong>Moved since the last edition.</strong> Laid 2026-11-16</td><td>free speech and civil liberties</td></tr>
 </table></div>
 <h2>Reference</h2>
 <h3>Bills we track</h3>
@@ -318,22 +369,22 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 </table></div>
 <h3>Top lines</h3>
 <ul>
-<li><strong>Parliament recorded no division on our ground this week.</strong> The House last divided on 2026-10-29, the Senate on 2026-10-15; the last sitting day in the store is 2026-10-29.</li>
+<li><strong>Parliament recorded no division on our ground this week.</strong> The House last divided on 2026-10-29, the Senate on 2026-11-19; the last sitting day in the store is 2026-11-19.</li>
 </ul>
 <h3>Dates that matter</h3>
 <ul>
 <li><strong>2028-07-21 at the latest</strong> (616 days): The House of Representatives expires three years from its first meeting (22 July 2025), unless it is dissolved sooner; at the dissolution every bill not yet an Act lapses, and returns, if at all, under a new ID. <strong>17 bill(s) on our ground are before Parliament now.</strong></li>
-<li><strong>Monday 16 November</strong>: Parliament next sits (the House or the Senate; see the sitting-days line). The last sitting day in the store is 2026-10-29.</li>
-<li><strong>The Senate's calendar and Senate estimates</strong> are published on aph.gov.au, which refuses our collectors; the Senate's sitting days in this edition are read from the Federal Register of Legislation's disallowance clock (the House's from its own calendar on HouseLive). The last sitting day in the store is 2026-10-29.</li>
+<li><strong>Monday 16 November</strong>: Parliament next sits (the House or the Senate; see the sitting-days line). The last sitting day in the store is 2026-11-19.</li>
+<li><strong>The Senate's calendar and Senate estimates</strong> are published on aph.gov.au, which refuses our collectors; the Senate's sitting days in this edition are read from the Federal Register of Legislation's disallowance clock (the House's from its own calendar on HouseLive). The last sitting day in the store is 2026-11-19.</li>
 </ul>
 <h3>Instruments open for disallowance and the Parliament's state</h3>
-<p class="key">The House's days are its own calendar on HouseLive (live.reps.gov.au), and its Daily Program and Notice Paper items on our ground are in This week and Further afield once each is up (usually the afternoon before a sitting). The Senate's calendar, Notice Paper and Order of Business are only on aph.gov.au, which refuses our collectors: its days are the Federal Register of Legislation's disallowance clock. Read 2026-11-13:</p>
+<p class="key">The House's days are its own calendar on HouseLive (live.reps.gov.au), and its Daily Program and Notice Paper items on our ground are in This week and Further afield once each is up (usually the afternoon before a sitting). The Senate's calendar, Notice Paper and Order of Business are only on aph.gov.au, which refuses our collectors: its days are the Federal Register of Legislation's disallowance clock. Read 2026-11-20:</p>
 <ul>
 <li><strong>House</strong>: next sitting Monday 23 November; days due to sit in the next 60 days (the House's calendar): 23 to 26 November.</li>
 <li><strong>Senate</strong>: next sitting Monday 16 November; days due to sit in the next 60 days (disallowance clocks): 16 to 19 November, 23 to 26 November.</li>
 </ul>
 <p class="key">The Senate's days are those the Register counts disallowance to: every one is a sitting day, but a sitting day on which no instrument's clock ends is missing, and Senate estimates are not shown.</p>
-<p><strong>Instruments open for disallowance on our ground: 0 of 304.</strong></p>
+<p><strong>Instruments open for disallowance on our ground: 0 of 275.</strong></p>
 <p class="key">None of the instruments the Register lists as open for disallowance is on our ground (by name, by the Act it is made under, or by the bill that Act came from).</p>
 <h3>Divisions (none this week; last 30 days: 8)</h3>
 <ul>
@@ -415,7 +466,7 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <p class="key">Bills of the 48th Parliament on our ground that are not yet Acts. Ordered by score, then the latest stage the Hansard named.</p>
 <div class="tablewrap"><table>
 <tr><th>Bill</th><th>Areas</th><th>Stage</th><th>Why it matters, or where it stands</th></tr>
-<tr><td><strong>[3]</strong> <a href="https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7553">r7553</a> Online Safety Amendment (Digital Duty of Care) Bill 2026</td><td>Free speech, privacy and civil liberties</td><td>Third Reading (House, 2026-10-28)</td><td>A new Online Safety Act amendment is now before the House. Any duty placed on platforms and the eSafety Commissioner shapes online speech, so this is the live…</td></tr>
+<tr><td><strong>[3]</strong> <a href="https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7553">r7553</a> Online Safety Amendment (Digital Duty of Care) Bill 2026</td><td>Free speech, privacy and civil liberties</td><td>Second Reading (Senate, 2026-11-16)</td><td>A new Online Safety Act amendment is now before the House. Any duty placed on platforms and the eSafety Commissioner shapes online speech, so this is the live…</td></tr>
 <tr><td><strong>[3]</strong> <a href="https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=s1511">s1511</a> Migration Amendment (Overseas Organ Transplant Disclosure) Bill 2026</td><td>Organ donation and transplant ethics</td><td>Second Reading (Senate, 2026-08-20)</td><td>Targets overseas organ transplant disclosure, touching transplant tourism and forced organ harvesting concerns tied to migration law.</td></tr>
 <tr><td><strong>[3]</strong> <a href="https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7511">r7511</a> Human Rights (Children Born Alive Protection) Bill 2026</td><td>Abortion</td><td>Second Reading (House, 2026-08-17)</td><td>A born-alive infant protection bill directly engages abortion law, defining legal obligations toward infants surviving termination procedures.</td></tr>
 <tr><td><strong>[3]</strong> <a href="https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=s1505">s1505</a> Criminal Code Amendment (Equal Access to Voluntary Assisted Dying) Bill 2026</td><td>Assisted dying</td><td>Second Reading (Senate, 2026-08-13)</td><td>Seeks to expand voluntary assisted dying access via the Criminal Code, extending euthanasia provisions nationally including the Territories.</td></tr>
@@ -477,21 +528,21 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 </ul>
 <p>#### State coverage</p>
 <ul>
-<li><strong>Collected:</strong> 1597 bills and motions across the eight (44 on our ground), 314 Acts, 5109 divisions with every member's vote (NSW 4688, Vic 267, Qld 51, SA 60, Tas 37, ACT 6) from 1895 House sitting days' records. NSW read 2026-11-13; Vic read 2026-11-13; Qld read 2026-11-13; SA read 2026-11-13; WA read 2026-11-13; Tas read 2026-11-13 (empty); ACT read 2026-11-13; NT read 2026-11-13.</li>
+<li><strong>Collected:</strong> 1599 bills and motions across the eight (44 on our ground), 320 Acts, 5238 divisions with every member's vote (NSW 4688, Vic 267, Qld 51, SA 69, Tas 37, ACT 6, NT 120) from 1956 House sitting days' records. NSW read 2026-11-15; Vic read 2026-11-20; Qld read 2026-11-20; SA read 2026-11-20; WA read 2026-11-20; Tas read 2026-11-20 (empty); ACT read 2026-11-20; NT read 2026-11-20.</li>
 <li><strong>Blocked:</strong> every parliament's own website except Victoria's and South Australia's refuses our collectors with a bot challenge (Cloudflare: New South Wales, Tasmania, the ACT, the Northern Territory; Azure WAF: Queensland, Western Australia), from GitHub's runners as from the laptop, as do South Australia's Hansard search and the NSW and SA legislation registers. Divisions come from other official hosts: NSW's Hansard API, Victoria's and South Australia's Votes and Proceedings and Minutes, Tasmania's Hansard search engine, the ACT's Hansard site. None for Queensland, Western Australia or the Northern Territory, whose every record of a division is behind the challenges. Queensland bills read 'introduced' until passed or an Act of their name appears; Western Australia shows Acts only; Tasmania names its bills without a stage; the ACT shows only what its register listed in the last seven days.</li>
 </ul>
 <h3>Coverage</h3>
 <ul>
-<li>Countdown: the tables read the shared agenda (country_agenda, src/agendas/au.py: HouseLive (the House's calendar, Daily Program and Notice Paper) and the Federal Register of Legislation's disallowance clocks, read by tools/au_schedule.py; committees' reporting dates and the Senate's notices of motion given aloud, from the Hansard (tools/au_committees.py, tools/au_debates.py); the Senate's Notice Paper is on aph.gov.au, which is blocked), 4 row(s) on our ground or watched to Sun 17 Jan; agenda read Fri 13 Nov (agenda run 2026-11-13), 168 point(s), 1 on our ground or watched.</li>
+<li>Countdown: the tables read the shared agenda (country_agenda, src/agendas/au.py: HouseLive (the House's calendar, Daily Program and Notice Paper) and the Federal Register of Legislation's disallowance clocks, read by tools/au_schedule.py; committees' reporting dates and the Senate's notices of motion given aloud, from the Hansard (tools/au_committees.py, tools/au_debates.py); the Senate's Notice Paper is on aph.gov.au, which is blocked), 4 row(s) on our ground or watched to Sun 17 Jan; agenda read Fri 20 Nov (agenda run 2026-11-20), 74 point(s), 1 on our ground or watched.</li>
 <li>The agenda's own state: the House's days and business are HouseLive's (a Daily Program is up the afternoon before its sitting); the Senate's days are those on which a disallowance clock ends, and its Notice Paper is on aph.gov.au, which is blocked: of the Senate's business only the notices of motion given aloud in the Hansard (one sitting day ahead) and the committees' reporting dates the Hansard records are here.</li>
 <li>Sitting days: no published calendar read for the Senate's calendar and business (aph.gov.au refuses our collectors; the Senate's days shown are the Federal Register's disallowance clocks; the House's are its own, from HouseLive), so the line leaves it out.</li>
 <li>Big dates are rows the free session judge scored 3 (0 of 4 row(s) read so far); a row it has not read shows on its tier and is never a big date.</li>
-<li><strong>Secondary legislation:</strong> Federal Register of Legislation (disallowance list and scrutiny record): read 2026-11-13, 305 in the window, 1 on our ground.</li>
-<li><strong>Collected:</strong> 288 bills of the 48th Parliament (21 on our ground, 154 became Acts), 3452 House and 6875 Senate divisions with every member's vote and the Senate's pairs, from 2092 Hansard sitting-day files. Last pull: 2026-11-13.</li>
+<li><strong>Secondary legislation:</strong> Federal Register of Legislation (disallowance list and scrutiny record): read 2026-11-20, 359 in the window, 1 on our ground.</li>
+<li><strong>Collected:</strong> 292 bills of the 48th Parliament (21 on our ground, 154 became Acts), 3452 House and 6949 Senate divisions with every member's vote and the Senate's pairs, from 2096 Hansard sitting-day files. Last pull: 2026-11-20.</li>
 <li><strong>Blocked:</strong> aph.gov.au and ParlInfo refuse our collectors (an Azure WAF block page on every request). So this edition has no bill texts, explanatory memoranda, bills digests or sponsors, no amendment sheets (committee-stage amendments read "bill only"), no Votes and Proceedings or Journals of the Senate, no Senate sitting calendar (the Senate's days in this edition are the Federal Register of Legislation's disallowance clock), no Senate Notice Paper or Order of Business, no Senate estimates, no committee inquiries or submissions, and no open e-petitions (petitions are collected once presented, from the Hansard). Divisions and bill stages come from the OpenAustralia Foundation's parse of the official Hansard; Acts from the Federal Register of Legislation.</li>
-<li><strong>Debates:</strong> 6159 speech(es) and motion(s) on our ground from 2092 Hansard day file(s) read for debates (the speeches themselves are never stored).</li>
-<li><strong>Petitions:</strong> 616 petition(s) presented to the House or tabled in the Senate and 141 ministerial response(s), from 71 Hansard day(s) read (the official Hansard XML, tools/au_petitions.py).</li>
-<li><strong>States and territories:</strong> 1597 bills and motions and 314 Acts from the eight state and territory sources (tools/au_states.py); what each answered and what is blocked is under State coverage above.</li>
+<li><strong>Debates:</strong> 6174 speech(es) and motion(s) on our ground from 2096 Hansard day file(s) read for debates (the speeches themselves are never stored).</li>
+<li><strong>Petitions:</strong> 617 petition(s) presented to the House or tabled in the Senate and 141 ministerial response(s), from 75 Hansard day(s) read (the official Hansard XML, tools/au_petitions.py).</li>
+<li><strong>States and territories:</strong> 1599 bills and motions and 320 Acts from the eight state and territory sources (tools/au_states.py); what each answered and what is blocked is under State coverage above.</li>
 <li><strong>Not yet collected:</strong> the High Court.</li>
 <li><strong>Migration</strong> is matched and stored but not shown, as in every edition here.</li>
 <li>Specification and decisions: <a href="https://github.com/thejoycething-code/parl-monitor/blob/main/docs/australia-scope.md">docs/australia-scope.md</a>.</li>

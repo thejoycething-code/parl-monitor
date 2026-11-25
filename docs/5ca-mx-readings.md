@@ -6,7 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc mx --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/mx_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 1 proposed, 5 procedural (evidence only), 0 need reading, 0 confirmed (0 automatically). 3 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+Counts: 1 proposed, 5 procedural (evidence only), 14 need reading, 0 confirmed (0 automatically). 43 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Proposed readings
 
@@ -49,11 +49,78 @@ Counts: 1 proposed, 5 procedural (evidence only), 0 need reading, 0 confirmed (0
 - 2025-12-02; Unanimous: a vote everyone cast the same way tells no member apart.
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
+## Needs reading (no box: write the values first)
+
+- `dip-64-158` 2019-04-30 DECRETO POR EL QUE SE REFORMAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO CIVIL FEDERAL, EN MATERIA DE PROHIB [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 64/1090: CitizenGO's position on 'DECRETO POR EL QUE SE REFORMAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO CIVIL FEDERAL, EN MATERIA D
+  - Meaning: **A favor** = to approve the text “DECRETO POR EL QUE SE REFORMAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO CIVIL FEDERAL…” in general and in its articles, in one vote; **En contra** = against approving it. _(by rule, from the vote's wording and the bill)_
+- `dip-64-23` 2018-11-28 DECRETO, POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DEL SEGURO SOCIAL Y DE LA LEY DEL [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 64/373: CitizenGO's position on 'DECRETO, POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DEL SEGURO SOCIAL Y DE LA 
+  - Meaning: **A favor** = to approve the text “DECRETO, POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DEL SEGURO…” in general and in its articles, in one vote; **En contra** = against approving it. _(by rule, from the vote's wording and the bill)_
+- `dip-62-311078` 2014-12-03 De las Comisiones Unidas de Justicia, y de Derechos Humanos, con proyecto de decreto que reforma, adiciona y d [amendment]: An amendment, an article or one point ('De las Comisiones Unidas de Justicia, y de Derechos Humanos, con proyecto de decreto que reforma, adiciona y deroga dive'): which side is ours depends on its text, which the store 
+  - Meaning: **A favor** = to approve the text “De las Comisiones Unidas de Justicia, y de Derechos Humanos, con proyecto de decreto que…” in its articles (after its approval in general); **En contra** = against approving those articles. _(by rule, from the vote's wording and the bill)_
+- `dip-62-311077` 2014-12-03 De las Comisiones Unidas de Justicia, y de Derechos Humanos, con proyecto de decreto que reforma, adiciona y d [amendment]: An amendment, an article or one point ('De las Comisiones Unidas de Justicia, y de Derechos Humanos, con proyecto de decreto que reforma, adiciona y deroga dive'): which side is ours depends on its text, which the store 
+  - Meaning: **A favor** = to approve the text “De las Comisiones Unidas de Justicia, y de Derechos Humanos, con proyecto de decreto que…” in its articles (after its approval in general); **En contra** = against approving those articles. _(by rule, from the vote's wording and the bill)_
+- `dip-62-311076` 2014-12-03 De las Comisiones Unidas de Justicia, y de Derechos Humanos, con proyecto de decreto que reforma, adiciona y d [amendment]: An amendment, an article or one point ('De las Comisiones Unidas de Justicia, y de Derechos Humanos, con proyecto de decreto que reforma, adiciona y deroga dive'): which side is ours depends on its text, which the store 
+  - Meaning: **A favor** = to approve the text “De las Comisiones Unidas de Justicia, y de Derechos Humanos, con proyecto de decreto que…” in its articles (after its approval in general); **En contra** = against approving those articles. _(by rule, from the vote's wording and the bill)_
+- `dip-62-112064` 2013-03-20 De la Comisión de Derechos Humanos, con proyecto de decreto que adiciona un segundo párrafo a la fracción II d [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 62/327: CitizenGO's position on 'De la Comisión de Derechos Humanos, con proyecto de decreto que adiciona un segundo párrafo a la fracci
+  - Meaning: **A favor** = to approve the text “De la Comisión de Derechos Humanos, con proyecto de decreto que adiciona un segundo…” in general and in its articles, in one vote; **En contra** = against approving it. _(by rule, from the vote's wording and the bill)_
+- `dip-61-312100` 2012-04-27 De las Comisiones Unidas de Derechos Humanos y de Justicia, con proyecto de decreto que expide la Ley General  [other]: The kind of vote could not be read from its wording ('De las Comisiones Unidas de Derechos Humanos y de Justicia, con proyecto de decreto que expide la Ley General para preve'): read the question put, then write yea/nay.
+- `dip-61-312050` 2012-03-15 De las Comisiones Unidas de Derechos Humanos, y de Justicia, con proyecto de decreto que expide la Ley General [other]: The kind of vote could not be read from its wording ('De las Comisiones Unidas de Derechos Humanos, y de Justicia, con proyecto de decreto que expide la Ley General para prev'): read the question put, then write yea/nay.
+- `dip-61-312049` 2012-03-15 De las Comisiones Unidas de Derechos Humanos, y de Justicia, con proyecto de decreto que expide la Ley General [other]: The kind of vote could not be read from its wording ('De las Comisiones Unidas de Derechos Humanos, y de Justicia, con proyecto de decreto que expide la Ley General para prev'): read the question put, then write yea/nay.
+- `dip-61-311156` 2011-10-25 De la Comisión de Derechos Humanos, con proyecto de decreto que deroga el último párrafo del artículo 6 de la  [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 61/162: CitizenGO's position on 'De la Comisión de Derechos Humanos, con proyecto de decreto que deroga el último párrafo del artículo 6
+  - Meaning: **A favor** = to approve the text “De la Comisión de Derechos Humanos, con proyecto de decreto que deroga el último párrafo…” in general and in its articles, in one vote; **En contra** = against approving it. _(by rule, from the vote's wording and the bill)_
+- `dip-61-311124` 2011-10-25 De las Comisiones Unidas de Puntos Constitucionales, y de Justicia, con proyecto de decreto que adiciona el pá [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 61/1303: CitizenGO's position on 'De las Comisiones Unidas de Puntos Constitucionales, y de Justicia, con proyecto de decreto que adicio
+  - Meaning: **A favor** = to approve the text “De las Comisiones Unidas de Puntos Constitucionales, y de Justicia, con proyecto de…” in general and in its articles, in one vote; **En contra** = against approving it. _(by rule, from the vote's wording and the bill)_
+- `dip-61-311025` 2011-09-29 De la Comisión de Derechos Humanos, con proyecto de decreto que reforma y adiciona diversas disposiciones de l [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 61/1022: CitizenGO's position on 'De la Comisión de Derechos Humanos, con proyecto de decreto que reforma y adiciona diversas disposicio
+  - Meaning: **A favor** = to approve the text “De la Comisión de Derechos Humanos, con proyecto de decreto que reforma y adiciona…” in general and in its articles, in one vote; **En contra** = against approving it. _(by rule, from the vote's wording and the bill)_
+- `dip-61-212120` 2011-04-29 De las Comisiones Unidas de Población, Fronteras y Asuntos Migratorios y de Justicia, con proyecto de decreto  [other]: The kind of vote could not be read from its wording ('De las Comisiones Unidas de Población, Fronteras y Asuntos Migratorios y de Justicia, con proyecto de decreto que expide'): read the question put, then write yea/nay.
+- `dip-61-212044` 2011-03-15 De la Comisión de Derechos Humanos, con proyecto de decreto que adiciona diversas disposiciones de la Ley para [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 61/1426: CitizenGO's position on 'De la Comisión de Derechos Humanos, con proyecto de decreto que adiciona diversas disposiciones de la 
+  - Meaning: **A favor** = to approve the text “De la Comisión de Derechos Humanos, con proyecto de decreto que adiciona diversas…” in general and in its articles, in one vote; **En contra** = against approving it. _(by rule, from the vote's wording and the bill)_
+
 ## Collated only (an area excluded from the 5CA; places nobody, needs no one)
 
 - `dip-66-299` 2026-09-22 DECRETO POR EL QUE REFORMAN Y ADICIONAN LOS ARTÍCULOS 82, 116 Y 122 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS
 - `dip-66-298` 2026-09-22 DECRETO POR EL QUE REFORMAN Y ADICIONAN LOS ARTÍCULOS 82, 116 Y 122 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS
 - `dip-66-281` 2026-04-29 DECRETO POR EL QUE SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 18 Y 52 DE LA LEY DE MIGRACIÓN (EN LO GENERAL Y EN LO
+- `dip-64-734` 2021-04-13 DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE SALUD, EN MATERIA DE DO
+- `dip-64-733` 2021-04-13 DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE SALUD, EN MATERIA DE DO
+- `dip-64-709` 2021-03-25 DECRETO POR EL QUE SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 2 Y 28 DE LA LEY DE MIGRACIÓN (EN LO GENERAL Y EN LO 
+- `dip-64-613` 2021-02-03 DECRETO POR EL QUE SE REFORMA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 35 DE LA LEY DE MIGRACIÓN (EN LO GENERAL Y EN LO
+- `dip-64-600` 2020-12-14 DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 30 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, EN M
+- `dip-64-571` 2020-12-03 DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE MIGRACIÓN (EN LO GENERAL Y EN L
+- `dip-64-555` 2020-12-01 DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY SOBRE REFUGIADOS, PROTECCIÓN COMPL
+- `dip-64-554` 2020-12-01 DECRETO POR EL QUE SE ADICIONA UN PÁRRAFO SEGUNDO A LA FRACCIÓN VII DEL ARTÍCULO 3O. DE LA LEY DE NACIONALIDAD
+- `dip-64-538` 2020-11-26 DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 11 Y 20 DE LA LEY DE NACIONALIDAD (EN LO GENERAL Y EN LO PARTICUL
+- `dip-64-537` 2020-11-26 DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 43, 64 Y 144 DE LA LEY DE MIGRACIÓN (EN LO GENERAL Y EN LO PARTIC
+- `dip-64-443` 2020-09-29 DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE MIGRACIÓN Y DE LA LEY SOBRE REF
+- `dip-64-108` 2019-04-03 DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 93 DE LA LEY DE MIGRACIÓN (EN LO GENERAL Y EN LO PARTICULAR)
+- `dip-64-107` 2019-04-03 DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 109 Y 140 DE LA LEY DE MIGRACIÓN (EN LO GENERAL Y EN LO PARTICULA
+- `dip-64-106` 2019-04-03 DECRETO POR EL QUE SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 70 Y 70 BIS DE LA LEY DE MIGRACIÓN (EN LO GENERAL Y E
+- `dip-64-94` 2019-04-02 DECRETO POR EL QUE EL HONORABLE CONGRESO DE LA UNIÓN, DECLARA LA TERCERA SEMANA DE DICIEMBRE DE CADA AÑO, COMO
+- `dip-63-312050` 2018-04-18 De la Comisión de Asuntos Migratorios, con proyecto de decreto por el que se reforma el artículo 111 de la Ley
+- `dip-63-311072` 2017-12-05 De la Comisión de Asuntos Migratorios, con proyecto de decreto por el que se reforman y adicionan diversas dis
+- `dip-63-311027` 2017-10-24 De la Comisión de Asuntos Migratorios, con proyecto de decreto por el que se reforman diversas disposiciones d
+- `dip-63-311008` 2017-10-03 De la Comisión de Asuntos Migratorios, con proyecto de decreto por el que se reforman los artículos 109 y 140 
+- `dip-63-311006` 2017-09-28 De la Comisión de Asuntos Migratorios, con proyecto de decreto por el que se adiciona un tercer párrafo a la f
+- `dip-63-212130` 2017-04-28 De la Comisión de Puntos Constitucionales, con proyecto de decreto por el que se modifica el artículo 37 de la
+- `dip-63-212103` 2017-04-27 De la Comisión de Asuntos Migratorios, con proyecto de decreto por el que se reforma el primer párrafo del art
+- `dip-63-212091` 2017-04-27 De la Comisión de Asuntos Migratorios, con proyecto de decreto por el que se reforma el artículo 30 de la Ley 
+- `dip-63-211069` 2016-11-29 De la Comisión de Asuntos Migratorios, con proyecto de decreto por el que se reforman los artículos 29 y 112 d
+- `dip-63-112086` 2016-04-28 De la Comisión de Puntos Constitucionales, con proyecto de decreto que reforma el párrafo segundo del artículo
+- `dip-63-112018` 2016-03-01 De la Comisión de Asuntos Migratorios, con proyecto de decreto por el que se reforman y adicionan diversas dis
+- `dip-63-112017` 2016-03-01 De la Comisión de Asuntos Migratorios, con proyecto de decreto por el que se reforma la fracción III del artíc
+- `dip-62-312007` 2015-02-10 De la Comisión de Asuntos Migratorios, con proyecto de decreto que reforma el artículo 112 de la Ley de Migrac
+- `dip-62-311041` 2014-10-22 De la Comisión de Asuntos Migratorios, con proyecto de decreto que reforma el artículo 160 y adiciona el 159 B
+- `dip-62-311040` 2014-10-22 De la Comisión de Asuntos Migratorios, con proyecto de decreto que adiciona un segundo párrafo al artículo 8 d
+- `dip-62-311015` 2014-09-25 De las Comisiones Unidas de Relaciones Exteriores, y de Asuntos Migratorios, con proyecto de decreto que refor
+- `dip-62-212095` 2014-04-28 De la Comisión de Asuntos Migratorios, con proyecto de decreto que reforma y adiciona los artículos 2o. y 28 d
+- `dip-62-212086` 2014-04-22 De la Comisión de Asuntos Migratorios, con proyecto de decreto que reforma los artículos 3 y 111 de la Ley de 
+- `dip-62-211054` 2013-10-16 De la Comisión de Asuntos Migratorios, con proyecto de decreto que adiciona la fracción VI al artículo 48 de l
+- `dip-62-211003` 2013-09-03 De la Comisión de Asuntos Migratorios, con proyecto de decreto por el que se reforman los artículos 109 y 110 
+- `dip-62-112139` 2013-04-29 De la Comisión de Población, con proyecto de decreto que reforma los artículos 3 y 25 de la Ley de Migración (
+- `dip-62-112099` 2013-04-16 De la Comisión de Asuntos Migratorios, con proyecto de decreto que reforma los artículos 20, 25, 69 y 107 de l
+- `dip-62-112070` 2013-03-21 De la Comisión de Asuntos Migratorios, con proyecto de decreto que reforma y adiciona el artículo 112 de la Le
+- `dip-61-311116` 2011-10-25 De la Comisión de Población, Fronteras y Asuntos Migratorios, con proyecto de decreto que adiciona un segundo 
+- `dip-61-212106` 2011-04-28 De la Comisión de Salud, con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley Gener
 
 ## Bill directions on file (inputs to the drafts; they place nobody)
 

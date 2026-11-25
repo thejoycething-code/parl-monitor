@@ -140,6 +140,106 @@ class PullTests(unittest.TestCase):
         self.assertEqual(le.stored(conn, "pa", "pa-2024-president"), 8)
 
 
+def hf_rows():
+    """Rows shaped like the Hugging Face copy's Parquet (22 November 2026), as
+    tools/co_congress_hf.py hands them over: the special votes under the copy's
+    own (swapped) names; a candidate identity number the reader must ignore."""
+    out = []
+    for corp, circ in (("SENADO", "NACIONAL"), ("SENADO", "INDIGENAS"), ("CAMARA", "TERRITORIAL DEPARTAMENTAL"),
+                       ("CAMARA", "AFRO-DESCENDIENTES")):
+        for mesa in range(2):
+            out += [
+                {"corporacion": corp, "circunscripcion_nombre": circ, "cod_partido": "00026", "partido": "PACTO HISTÓRICO",
+                 "cod_candidato": "001", "tipo_registro": "CANDIDATO", "tipo_voto_especial": None, "votos": 40,
+                 "candidato_cedula": "12345678"},
+                {"corporacion": corp, "circunscripcion_nombre": circ, "cod_partido": "00026", "partido": "PACTO HISTÓRICO",
+                 "cod_candidato": "000", "tipo_registro": "SOLO_PARTIDO", "tipo_voto_especial": None, "votos": 10},
+                {"corporacion": corp, "circunscripcion_nombre": circ, "cod_partido": "00004", "partido": "PARTIDO CENTRO DEMOCRÁTICO",
+                 "cod_candidato": "003", "tipo_registro": "CANDIDATO", "tipo_voto_especial": None, "votos": 30},
+                {"corporacion": corp, "circunscripcion_nombre": circ, "cod_partido": "00000", "partido": None,
+                 "cod_candidato": "996", "tipo_registro": "ESPECIAL", "tipo_voto_especial": "TARJETAS_NO_MARCADAS", "votos": 20},
+                {"corporacion": corp, "circunscripcion_nombre": circ, "cod_partido": "00000", "partido": None,
+                 "cod_candidato": "997", "tipo_registro": "ESPECIAL", "tipo_voto_especial": "VOTOS_NULOS", "votos": 5},
+                {"corporacion": corp, "circunscripcion_nombre": circ, "cod_partido": "00000", "partido": None,
+                 "cod_candidato": "998", "tipo_registro": "ESPECIAL", "tipo_voto_especial": "VOTO_EN_BLANCO", "votos": 3},
+            ]
+    return out
+
+
+class ColombiaCongressTests(unittest.TestCase):
+    def events(self, rows=None):
+        return le.co_congress_events(le.co_congress_sum(hf_rows() if rows is None else rows))
+
+    def test_lists_summed_and_specials_named_as_the_registraduria_does(self):
+        ev = self.events()
+        self.assertEqual(sorted(ev), ["co-2026-house", "co-2026-house-afro-descendientes", "co-2026-senate",
+                                      "co-2026-senate-indigenas"])
+        title, rows = ev["co-2026-senate"]
+        self.assertEqual(title, "Congress election: Senate, national list")
+        by = {r["option_key"]: r for r in rows}
+        self.assertEqual(by["pacto historico"]["votes"], 100)    # the list's own votes and its candidates', two mesas
+        self.assertEqual(by["pacto historico"]["option"], "Pacto Histórico")
+        self.assertEqual(by["pacto historico"]["kind"], "party")
+        self.assertEqual(by["partido centro democratico"]["votes"], 60)
+        # The copy's TARJETAS_NO_MARCADAS are the blank votes (996), its VOTO_EN_BLANCO the unmarked (998).
+        self.assertEqual((by["996"]["kind"], by["996"]["votes"]), ("blank", 40))
+        self.assertEqual((by["997"]["kind"], by["997"]["votes"]), ("null", 10))
+        self.assertEqual((by["998"]["kind"], by["998"]["votes"]), ("unmarked", 6))
+        # Shares of the valid votes, blank included (200); null and unmarked have none.
+        self.assertEqual(by["pacto historico"]["share"], 50.0)
+        self.assertEqual(by["996"]["share"], 20.0)
+        self.assertIsNone(by["998"]["share"])
+
+    def test_one_party_s_department_lists_are_one_row(self):
+        rows = hf_rows() + [{"corporacion": "CAMARA", "circunscripcion_nombre": "TERRITORIAL DEPARTAMENTAL",
+                             "cod_partido": "00099", "partido": "PACTO HISTÓRICO", "cod_candidato": "000",
+                             "tipo_registro": "SOLO_PARTIDO", "tipo_voto_especial": None, "votos": 7}]
+        by = {r["option_key"]: r for r in self.events(rows)["co-2026-house"][1]}
+        self.assertEqual(by["pacto historico"]["votes"], 107)
+        self.assertEqual(sum(r["kind"] == "party" for r in by.values()), 2)
+
+    def test_identity_numbers_are_never_read(self):
+        self.assertNotIn("candidato_cedula", le.CO_HF_COLUMNS)
+        self.assertFalse(any("candidato_nombre" in c or "apellido" in c for c in le.CO_HF_COLUMNS))
+        for _t, rows in self.events().values():
+            for r in rows:
+                self.assertNotIn("12345678", repr(r))
+
+    def test_an_unknown_special_vote_or_a_missing_chamber_is_unreadable(self):
+        rows = hf_rows()
+        rows[3] = dict(rows[3], tipo_voto_especial="OTRO")
+        with self.assertRaises(le.Unreadable):
+            self.events(rows)
+        with self.assertRaises(le.Unreadable):
+            self.events([r for r in hf_rows() if r["corporacion"] == "SENADO"])
+
+    def test_the_tool_reads_the_partition_folder(self):
+        import co_congress_hf as tool
+        self.assertEqual(tool.partition("/c/data/cod_corporacion=002/cod_departamento=68/data_0.parquet",
+                                        "cod_corporacion"), "002")
+        d = tempfile.mkdtemp()
+        os.makedirs(os.path.join(d, "cod_corporacion=001", "cod_departamento=01"))
+        for name in ("cod_corporacion=001/cod_departamento=01/data_0.parquet", ".DS_Store"):
+            open(os.path.join(d, name), "w").close()
+        self.assertEqual([os.path.basename(p) for p in tool.parquet_files(d)], ["data_0.parquet"])
+
+    def test_the_page_draws_both_chambers_with_the_credit(self):
+        conn = store()
+        pull.run(conn, Client(), STAMP, log=quiet)
+        for event, (title, rows) in self.events().items():
+            le.store(conn, "co", event, le.CO_CONGRESS_DATE, title, rows, le.CO_HF_URL, STAMP)
+        site = tempfile.mkdtemp()
+        with open(cep.write(site, "latam", "Latin America (11)", conn, TODAY)[0], encoding="utf-8") as fh:
+            html = fh.read()
+        res = html.split('id="results"')[1].split('id="glance"')[0]
+        self.assertIn("Congress election: Senate, national list", res)
+        self.assertIn("Congress election: House of Representatives, territorial seats summed nationally", res)
+        self.assertNotIn("Afro-Colombian seats", res)                # stored, not drawn
+        self.assertIn(le.CO_HF_DATASET, res)
+        self.assertIn("CC BY 4.0", html)
+        self.assertIn("Iván Cepeda Castro", res)                      # the presidential tables stay
+
+
 class PageTests(unittest.TestCase):
     def setUp(self):
         self.conn = store()

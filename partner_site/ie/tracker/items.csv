@@ -1,9 +1,9 @@
 type,country,title,areas,where,stage,next_date,next,why,url
-bill,Ireland,Criminal Justice (Unborn Victims of Crime) Bill 2026,Abortion,Ireland,Second Stage (Dáil),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2026/108/
-bill,Ireland,Strategic Lawsuits against Public Participation Bill 2026,"Free speech, privacy and civil liberties",Ireland,Second Stage (Seanad),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2026/76/
 bill,Ireland,Broadcasting (Amendment) Bill 2026,"Free speech, privacy and civil liberties",Ireland,Committee Stage (Seanad),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2026/54/
+bill,Ireland,Media Regulation Bill 2026,"Free speech, privacy and civil liberties",Ireland,Cream List (Dáil),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2026/19/
+bill,Ireland,Strategic Lawsuits against Public Participation Bill 2026,"Free speech, privacy and civil liberties",Ireland,Committee Stage (Seanad),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2026/76/
+bill,Ireland,Criminal Justice (Unborn Victims of Crime) Bill 2026,Abortion,Ireland,Second Stage (Dáil),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2026/108/
 bill,Ireland,"Harassment, Harmful Communications and Related Offences (Amendment) (No. 2) Bill 2026","Free speech, privacy and civil liberties",Ireland,Second Stage (Dáil),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2026/13/
-bill,Ireland,Media Regulation Bill 2026,"Free speech, privacy and civil liberties",Ireland,Second Stage (Seanad),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2026/19/
 bill,Ireland,Non-Binary and Intersex Recognition Bill 2026,Sex based rights,Ireland,Second Stage (Dáil),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2026/92/
 bill,Ireland,Artificial Intelligence Companion Services (Protection of Children) Bill 2026,"Parental rights education; Free speech, privacy and civil liberties",Ireland,Second Stage (Dáil),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2026/93/
 bill,Ireland,"Criminal Law, Civil Law and Defence (Miscellaneous Provisions) Bill 2026",Parental rights education,Ireland,Enacted,,Last activity,,https://www.oireachtas.ie/en/bills/bill/2026/1/
@@ -32,6 +32,68 @@ bill,Ireland,Education (Relationships and Sexuality Education) (Amendment) Bill 
 bill,Ireland,Criminal Justice (Hate Crime) Bill 2020,"Sex based rights; Free speech, privacy and civil liberties",Ireland,First Stage (Seanad),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2020/52/
 bill,Ireland,Prohibition of Conversion Therapies Bill 2018,Conversion practices; Sex based rights,Ireland,Second Stage (Seanad),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2018/39/
 bill,Ireland,Gender Recognition (Amendment) Bill 2017,Sex based rights,Ireland,Second Stage (Seanad),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2017/43/
+bill,Ireland,Family Courts Bill 2022,Sex based rights; Marriage family,Ireland,Enacted,,Last activity,,https://www.oireachtas.ie/en/bills/bill/2022/113/
+bill,Ireland,Gender Recognition (Amendment) (Prisons) Bill 2023,Sex based rights,Ireland,First Stage (Dáil),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2023/95/
+bill,Ireland,Health (Regulation of Termination of Pregnancy) (Amendment) Bill 2023,Abortion,Ireland,Second Stage (Dáil),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2023/10/
+bill,Ireland,"Education (Health, Relationships and Sex Education) Bill 2021",Parental rights education,Ireland,Second Stage (Dáil),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2021/147/
+bill,Ireland,Safe Access to Termination of Pregnancy Services Bill 2021,Abortion,Ireland,Fifth Stage (Seanad),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2021/130/
+bill,Ireland,Dying with Dignity Bill 2020,Assisted dying,Ireland,Second Stage (Dáil),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2020/24/
+bill,Ireland,Child and Family Agency (Foster Care Oversight) Bill 2018,Parental rights education,Ireland,First Stage (Dáil),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2018/79/
+bill,Ireland,Criminal Justice (Hate Offences) Bill 2022,"Free speech, privacy and civil liberties",Ireland,Enacted,,Last activity,,https://www.oireachtas.ie/en/bills/bill/2022/105/
+bill,Ireland,Planning and Development Bill 2023,"Free speech, privacy and civil liberties",Ireland,Enacted,,Last activity,,https://www.oireachtas.ie/en/bills/bill/2023/81/
+bill,Ireland,Health (Assisted Human Reproduction) Bill 2022,Surrogacy embryology,Ireland,Enacted,,Last activity,,https://www.oireachtas.ie/en/bills/bill/2022/29/
+bill,Ireland,Health (Termination of Pregnancy Services) (Safe Access Zones) Bill 2023,Abortion,Ireland,Enacted,,Last activity,,https://www.oireachtas.ie/en/bills/bill/2023/54/
+bill,Ireland,"Human Tissue (Transplantation, Post-Mortem, Anatomical Examination and Public Display) Bill 2022",Organ donation and transplant ethics,Ireland,Enacted,,Last activity,,https://www.oireachtas.ie/en/bills/bill/2022/121/
+bill,Ireland,Protection of Children (Online Pornographic Material) Bill 2020,"Free speech, privacy and civil liberties",Ireland,Second Stage (Dáil),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2020/57/
+bill,Ireland,Criminal Justice (Miscellaneous Provisions) Bill 2022,Abortion,Ireland,Enacted,,Last activity,,https://www.oireachtas.ie/en/bills/bill/2022/83/
+bill,Ireland,Sex Offenders (Amendment) Bill 2021,Sex based rights,Ireland,Enacted,,Last activity,,https://www.oireachtas.ie/en/bills/bill/2021/144/
+bill,Ireland,Assisted Decision-Making (Capacity) (Amendment) Bill 2022,Abortion,Ireland,Enacted,,Last activity,,https://www.oireachtas.ie/en/bills/bill/2022/59/
+bill,Ireland,Online Safety and Media Regulation Bill 2022,"Free speech, privacy and civil liberties",Ireland,Enacted,,Last activity,,https://www.oireachtas.ie/en/bills/bill/2022/6/
+bill,Ireland,Higher Education Authority Bill 2022,"Free speech, privacy and civil liberties",Ireland,Enacted,,Last activity,,https://www.oireachtas.ie/en/bills/bill/2022/1/
+bill,Ireland,Electoral Reform Bill 2022,Sex based rights,Ireland,Enacted,,Last activity,,https://www.oireachtas.ie/en/bills/bill/2022/37/
+bill,Ireland,Remediation of Dwellings Damaged By the Use of Defective Concrete Blocks Bill 2022,"Free speech, privacy and civil liberties",Ireland,Enacted,,Last activity,,https://www.oireachtas.ie/en/bills/bill/2022/66/
+bill,Ireland,Health (Regulation of Termination of Pregnancy) (Foetal Pain Relief) Bill 2021,Abortion,Ireland,First Stage (Dáil),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2021/73/
+bill,Ireland,Planning and Development (Amendment) (Large-scale Residential Development) Bill 2021,"Free speech, privacy and civil liberties",Ireland,Enacted,,Last activity,,https://www.oireachtas.ie/en/bills/bill/2021/141/
+bill,Ireland,Health (Amendment) (No. 3) Bill 2021,Abortion,Ireland,Enacted,,Last activity,,https://www.oireachtas.ie/en/bills/bill/2021/155/
+bill,Ireland,Family Leave and Miscellaneous Provisions Bill 2021,Parental rights education,Ireland,Enacted,,Last activity,,https://www.oireachtas.ie/en/bills/bill/2021/33/
+bill,Ireland,Forestry (Miscellaneous Provisions) Bill 2020,"Free speech, privacy and civil liberties",Ireland,Enacted,,Last activity,,https://www.oireachtas.ie/en/bills/bill/2020/32/
+bill,Ireland,Thirty-fifth Amendment of the Constitution (Blasphemy) Bill 2017,"Free speech, privacy and civil liberties; Freedom of religion",Ireland,First Stage (Dáil),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2017/103/
+bill,Ireland,Defamation (Amendment) Bill 2017,"Free speech, privacy and civil liberties; Freedom of religion",Ireland,First Stage (Dáil),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2017/102/
+bill,Ireland,Criminal Justice (Aggravation by Prejudice) Bill 2016,Sex based rights,Ireland,Second Stage (Dáil),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2016/75/
+bill,Ireland,Disability (Amendment) Bill 2015,Abortion,Ireland,First Stage (Dáil),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2015/58/
+bill,Ireland,Blasphemy (Abolition of Offences and Related Matters) Bill 2019,"Free speech, privacy and civil liberties; Freedom of religion",Ireland,Enacted,,Last activity,,https://www.oireachtas.ie/en/bills/bill/2019/59/
+bill,Ireland,Health (Regulation of Termination of Pregnancy) Bill 2018,Abortion,Ireland,Enacted,,Last activity,,https://www.oireachtas.ie/en/bills/bill/2018/105/
+bill,Ireland,Thirty-seventh Amendment of the Constitution (Repeal of offence of publication or utterance of blasphemous matter) Bill 2018,Freedom of religion,Ireland,Enacted,,Last activity,,https://www.oireachtas.ie/en/bills/bill/2018/87/
+bill,Ireland,Data Protection Bill 2018,"Free speech, privacy and civil liberties",Ireland,Enacted,,Last activity,,https://www.oireachtas.ie/en/bills/bill/2018/10/
+bill,Ireland,Domestic Violence Bill 2017,Marriage family,Ireland,Enacted,,Last activity,,https://www.oireachtas.ie/en/bills/bill/2017/13/
+bill,Ireland,Criminal Law (Sexual Offences) Bill 2015,"Assisted dying; Free speech, privacy and civil liberties; Prostitution, trafficking and sexual exploitation",Ireland,Enacted,,Last activity,,https://www.oireachtas.ie/en/bills/bill/2015/79/
+bill,Ireland,Misuse of Drugs (Amendment) Bill 2016,Abortion,Ireland,Enacted,,Last activity,,https://www.oireachtas.ie/en/bills/bill/2016/44/
+bill,Ireland,Protection of Life in Pregnancy (Amendment) (Fatal Foetal Abnormalities)(No. 2) Bill 2013,Abortion,Ireland,Second Stage (Dáil),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2013/122/
+bill,Ireland,Legal Recognition of Gender Bill 2013,Sex based rights,Ireland,First Stage (Seanad),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2013/75/
+bill,Ireland,Civil Registration (Marriage Equality) Bill 2013,Marriage family,Ireland,First Stage (Seanad),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2013/33/
+bill,Ireland,Protection of Life During Pregnancy (Amendment) (Fatal Foetal Abnormalities) Bill 2015,Abortion,Ireland,First Stage (Dáil),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2015/20/
+bill,Ireland,Dying with Dignity Bill 2015,Assisted dying,Ireland,First Stage (Dáil),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2015/125/
+bill,Ireland,Criminal Law (Child Grooming) Bill 2014,"Free speech, privacy and civil liberties",Ireland,Second Stage (Dáil),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2014/89/
+bill,Ireland,Down's Syndrome (Equality of Access) Bill 2013,Abortion,Ireland,Second Stage (Dáil),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2013/85/
+bill,Ireland,Gender Recognition Bill 2013,Sex based rights,Ireland,First Stage (Dáil),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2013/56/
+bill,Ireland,Industrial Relations (Amendment) Bill 2011,Abortion,Ireland,Second Stage (Dáil),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2011/39/
+bill,Ireland,"Immigration, Residence and Protection Bill 2010","Prostitution, trafficking and sexual exploitation",Ireland,Second Stage (Dáil),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2010/38/
+bill,Ireland,Children First Bill 2014,Parental rights education,Ireland,Enacted,,Last activity,,https://www.oireachtas.ie/en/bills/bill/2014/30/
+bill,Ireland,Marriage Bill 2015,Sex based rights; Marriage family,Ireland,Enacted,,Last activity,,https://www.oireachtas.ie/en/bills/bill/2015/78/
+bill,Ireland,Thirty-fourth Amendment of the Constitution (Marriage Equality) Bill 2015,Marriage family,Ireland,Enacted,,Last activity,,https://www.oireachtas.ie/en/bills/bill/2015/5/
+bill,Ireland,Gender Recognition Bill 2014,Sex based rights,Ireland,Enacted,,Last activity,,https://www.oireachtas.ie/en/bills/bill/2014/116/
+bill,Ireland,Children and Family Relationships Bill 2015,Marriage family; Surrogacy embryology,Ireland,Enacted,,Last activity,,https://www.oireachtas.ie/en/bills/bill/2015/14/
+bill,Ireland,Protection of Life in Pregnancy (Amendment) (Fatal Foetal Abnormalities) Bill 2013,Abortion,Ireland,Second Stage (Dáil),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2013/115/
+bill,Ireland,Censorship of Publications Board Repeal Bill 2013,"Free speech, privacy and civil liberties",Ireland,Second Stage (Dáil),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2013/104/
+bill,Ireland,Protection of Life During Pregnancy Bill 2013,Abortion,Ireland,Enacted,,Last activity,,https://www.oireachtas.ie/en/bills/bill/2013/66/
+bill,Ireland,Criminal Law (Human Trafficking) (Amendment) Bill 2013,"Free speech, privacy and civil liberties; Prostitution, trafficking and sexual exploitation",Ireland,Enacted,,Last activity,,https://www.oireachtas.ie/en/bills/bill/2013/39/
+bill,Ireland,Criminal Law (Sexual Offences) (Amendment) Bill 2013,"Prostitution, trafficking and sexual exploitation",Ireland,Second Stage (Dáil),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2013/24/
+bill,Ireland,Medical Treatment (Termination of Pregnancy in Case of Risk to Life of Pregnant Woman) (No. 2) Bill 2012,Abortion,Ireland,Second Stage (Dáil),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2012/103/
+bill,Ireland,Medical Treatment (Termination of Pregnancy in Case of Risk to Life of Pregnant Woman) Bill 2012,Abortion,Ireland,Second Stage (Dáil),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2012/10/
+bill,Ireland,Finance (No. 3) Bill 2011,Marriage family,Ireland,Enacted,,Last activity,,https://www.oireachtas.ie/en/bills/bill/2011/25/
+bill,Ireland,Mental Capacity and Guardianship Bill 2008,Assisted dying,Ireland,First Stage (Seanad),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2008/13/
+bill,Ireland,Civil Partnership and Certain Rights and Obligations of Cohabitants Bill 2009,Marriage family,Ireland,Enacted,,Last activity,,https://www.oireachtas.ie/en/bills/bill/2009/44/
+bill,Ireland,"Immigration, Residence and Protection Bill 2008","Prostitution, trafficking and sexual exploitation",Ireland,Second Stage (Dáil),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2008/2/
 consult,Ireland,Consultation opens on draft Statement of Procedure and Methodology for appraisal of Public Service Media,"Free speech, privacy and civil liberties",Coimisiún na Meán,Consultation,,Closes,,https://www.cnam.ie/consultation-opens-on-draft-statement-of-procedure-and-methodology-for-appraisal-of-public-service-media/
 statement,Ireland,HSE publishes guide on Termination of Pregnancy for Fetal Anomaly,Abortion,Health Service Executive,Press release,,Published,,https://about.hse.ie/news/hse-publishes-guide-on-termination-of-pregnancy-for-fetal-anomaly/
 statement,Ireland,IHREC letter to Clerk of Health Committee on Three Day Wait Bill,Abortion,Irish Human Rights and Equality Commission,Publication,,Published,,https://www.ihrec.ie/publications/ihrec-letter-to-clerk-of-health-committee-on-three-day-wait-bill
@@ -42,10 +104,12 @@ statement,Ireland,Annual Report 2025 Appendices,Surrogacy embryology,Irish Human
 statement,Ireland,Annual Report 2025,Sex based rights; Marriage family,Irish Human Rights and Equality Commission,Publication,,Published,,https://www.ihrec.ie/publications/annual-report-2025
 statement,Ireland,Letter to Minister for Justice re Concerns of the Independent National Rapporteur on the State’s response to Trafficking in Human Beings,"Prostitution, trafficking and sexual exploitation",Irish Human Rights and Equality Commission,Publication,,Published,,https://www.ihrec.ie/publications/letter-to-minister-for-justice-re-concerns-of-the-independent-national-rapporteur-on-the-states-response-to-trafficking-in-human-beings
 statement,Ireland,HIQA to undertake overview of school health services in selected countries,Parental rights education,Health Information and Quality Authority,Press release,,Published,,https://www.hiqa.ie/hiqa-news-updates/hiqa-undertake-overview-school-health-services-selected-countries
+statement,Ireland,General Scheme of the Pregnancy Loss Leave Bill 2026,Abortion,"Joint Committee on Enterprise, Tourism and Employment",Bill draft,,Published,,https://www.oireachtas.ie/en/debates/debate/joint_committee_on_enterprise_tourism_and_employment/2026-11-11/4/
+statement,Ireland,HSE advises Antibiotic Awareness Key to Preventing Antimicrobial Resistance,Organ donation and transplant ethics,Health Service Executive,Press release,,Published,,https://about.hse.ie/news/hse-advises-antibiotic-awareness-key-to-preventing-antimicrobial-resistance/
 judgment,Ireland,Accused’s appeal against surrender to UK dismissed,"Free speech, privacy and civil liberties",Ireland,Court ruling,,Dated,"Ruling of the Supreme Court and Court of Appeal of Ireland, case [2026] IESC 47, Supreme Court.",https://www.irishlegal.com/articles/supreme-court-accuseds-appeal-against-surrender-to-uk-dismissed
 vote,Ireland,Dáil division: Question put:,Sex based rights,Ireland,"Tally: 63 Tá, 87 Níl, 0 Staon; lost",,Voted,,https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-21/debate/main
 vote,Ireland,"Dáil division: Question put: ""That Fourth Stage is hereby completed; and the Bill is hereby passed.""","Free speech, privacy and civil liberties",Ireland,4 vote(s) on our ground,,Voted,,https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-13/debate/main
 vote,Ireland,Dáil division: Amendment put:,Parental rights education,Ireland,"Tally: 80 Tá, 65 Níl, 0 Staon; carried",,Voted,,https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-07-08/debate/main
 vote,Ireland,Dáil division: Question put:,Abortion,Ireland,"Tally: 86 Tá, 70 Níl, 0 Staon; carried",,Voted,,https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-17/debate/main
 vote,Ireland,Dáil division: Amendment put:,"Free speech, privacy and civil liberties",Ireland,"Tally: 65 Tá, 79 Níl, 0 Staon; lost",,Voted,,https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-17/debate/main
-vote,Ireland,Dáil division: Amendment put:,Parental rights education,Ireland,2 vote(s) on our ground,,Voted,,https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-10/debate/main
+vote,Ireland,Dáil division: Amendment put:,Parental rights education,Ireland,"Tally: 68 Tá, 78 Níl, 0 Staon; lost",,Voted,,https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-10/debate/main

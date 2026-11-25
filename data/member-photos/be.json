@@ -1995,14 +1995,14 @@
  },
  "missing": {
   "06595": {
-   "checked": "2026-10-22",
+   "checked": "2026-11-24",
    "image_url": "https://www.lachambre.be/site/wwwroot/images/cv/PERSON_ID_56/06595.jpg",
-   "why": "fetch failed: otos/be-3cfd84d16a89: https://www.lachambre.be/site/wwwroot/images/cv/PERSON_ID_56/06595.jpg (HTTP Error 404: Not Found)"
+   "why": "not an image"
   },
   "07108": {
-   "checked": "2026-10-22",
+   "checked": "2026-11-24",
    "image_url": "https://www.lachambre.be/site/wwwroot/images/cv/PERSON_ID_56/07108.jpg",
-   "why": "fetch failed: otos/be-9746f5043687: https://www.lachambre.be/site/wwwroot/images/cv/PERSON_ID_56/07108.jpg (HTTP Error 404: Not Found)"
+   "why": "not an image"
   },
   "Q101056122": {
    "checked": "2026-11-03",

@@ -1,18 +1,52 @@
 {
+ "hr-prijedlog-zakona-o-biomedicinski-potpomognutoj-o-6-470": {
+  "changelog": [
+   "2026-11-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "f90b15c2558e415d2d0cfc536ed288ba1e34591fdb16ef024a063ddc02921f48",
+  "generated": "2026-11-21",
+  "key": "6/470",
+  "ready": false,
+  "sha": "52dd6b992d016544a9581f75e800a0242028968fe08a0bb450300669a04bdf00",
+  "title": "PRIJEDLOG ZAKONA O BIOMEDICINSKI POTPOMOGNUTOJ OPLODNJI - predlagatelj Klub zastupnika SDP-a, prvo čitanje, P.Z. br. 470;"
+ },
+ "hr-prijedlog-zakona-o-dopunama-obiteljskog-zakona-p-6-522": {
+  "changelog": [
+   "2026-11-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "8495b514acc5bf9c25059fa747a810db9f02c49f17b3bf28fe75b1b5f718a36c",
+  "generated": "2026-11-21",
+  "key": "6/522",
+  "ready": false,
+  "sha": "09925a85d1875b39a59f4067301ad70278445d0ed0ba888c51e98f7fb8bbcd65",
+  "title": "PRIJEDLOG ZAKONA O DOPUNAMA OBITELJSKOG ZAKONA - predlagatelj zastupnik Dragutin Lesar, prvo čitanje, P. Z. br. 522;"
+ },
  "hr-prijedlog-zakona-o-dopunama-zakona-o-provedbi-ur-11-273": {
   "changelog": [
    "2026-10-17 tools/country_briefs.py drafted every cell",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
    "2026-10-24 tools/country_briefs.py refreshed by the builder",
    "2026-10-31 tools/country_briefs.py refreshed by the builder",
-   "2026-11-14 tools/country_briefs.py refreshed by the builder"
+   "2026-11-14 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "21a77141a851347f65c13e82d539841fd26e16674b583859ad3a455f57aa177b",
+  "content": "7e2240ad24b8ff674205017260203acb4a520daabdf9ca4c9f83825212d70846",
   "generated": "2026-10-17",
   "key": "11/273",
   "ready": false,
-  "sha": "1f249ffe916820eae8b3e241661b9f711cebf98e945c513c4e5e69429140ce92",
+  "sha": "e49a4327efb32d30efea92520e3cc1b7d081af9d54bac8aec74d54b6a4612caf",
   "title": "PRIJEDLOG ZAKONA O DOPUNAMA ZAKONA O PROVEDBI UREDBE (EU) 2022/2065 EUROPSKOG PARLAMENTA I VIJEĆA OD 19. LISTOPADA 2022. O JEDINSTVENOM TRŽIŠTU DIGITALNIH USLUGA I IZMJENI DIREKTIVE 2000/31/EZ (AKT O DIGITALNIM USLUGAMA), prvo čitanje, P.Z. br. 273 - predlagateljica: zastupnica Marija Selak Raspudić"
+ },
+ "hr-prijedlog-zakona-o-izmjenama-i-dopunama-zakona-o-6-314": {
+  "changelog": [
+   "2026-11-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "6ec3d5eb4a12dbd6019a644c670eeab0ef04607f85d3ed65fbe6ae21433f11b5",
+  "generated": "2026-11-21",
+  "key": "6/314",
+  "ready": false,
+  "sha": "d7b8c4235c6166efb91fa4e783dd66ee1254ddd58fe1faef0cac4ef16e79c046",
+  "title": "PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O UZIMANJU I PRESAĐIVANJU DIJELOVA LJUDSKOG TIJELA U SVRHU LIJEČENJA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P.Z.E. br. 314;"
  },
  "hr-prijedlog-zakona-o-izmjenama-i-dopuni-zakona-o-m-11-214": {
   "changelog": [
@@ -21,14 +55,59 @@
    "2026-10-24 tools/country_briefs.py refreshed by the builder",
    "2026-10-31 tools/country_briefs.py refreshed by the builder",
    "2026-11-07 tools/country_briefs.py refreshed by the builder",
-   "2026-11-14 tools/country_briefs.py refreshed by the builder"
+   "2026-11-14 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "2c49e0aeb849ba3519f6d4b816a30a479e857a5ca270c15f819e630c5b09e40f",
+  "content": "a3a7869e3a57345442f71f1cda034dbea98e713c3cddf43d4eda5be9f99a4b89",
   "generated": "2026-10-17",
   "key": "11/214",
   "ready": false,
-  "sha": "a0ee8c8001755847f861e40b4353655a89c031a71309d2217794b663d814a2ea",
+  "sha": "322b4d7d9c14f3b3ce1a94a9f65ec25178352202cd81a35bdea1df5a86590cd6",
   "title": "PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNI ZAKONA O MEDICINSKI POMOGNUTOJ OPLODNJI, prvo čitanje, P.Z. br. 214 - predlagateljice: zastupnice Anka Mrak-Taritaš i Dalija Orešković"
+ },
+ "hr-prijedlog-zakona-o-izmjeni-obiteljskog-zakona-s-6-762": {
+  "changelog": [
+   "2026-11-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "24aa50e5fecbac22f1fa46a3684e324db3493df1d0c3c3864b3793dc1cc81c8d",
+  "generated": "2026-11-21",
+  "key": "6/762",
+  "ready": false,
+  "sha": "dceccf4cfd4db505893907dcdeae30e66ddd0f7a01f1b608ac2ca35fceabee20",
+  "title": "PRIJEDLOG ZAKONA O IZMJENI OBITELJSKOG ZAKONA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P.Z. br. 762;"
+ },
+ "hr-prijedlog-zakona-o-medicinski-pomognutoj-oplodnj-7-71": {
+  "changelog": [
+   "2026-11-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "01ddf49665a572cf627f4f92903e2dbed2d5ee2ba4bfa31933d98d23f1524812",
+  "generated": "2026-11-21",
+  "key": "7/71",
+  "ready": false,
+  "sha": "3ab1ddc435a645ac1cb1daf1afcc2f020c95827ff87e74a58f666dae9ae30698",
+  "title": "PRIJEDLOG ZAKONA O MEDICINSKI POMOGNUTOJ OPLODNJI, prvo čitanje, P.Z.E. br. 71;"
+ },
+ "hr-prijedlog-zakona-o-potvrdivanju-konvencije-vijec-6-853": {
+  "changelog": [
+   "2026-11-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "f9d0cbf6c93c8201facbcf386b1401a18474af5595345811d4bdacfbd12578cf",
+  "generated": "2026-11-21",
+  "key": "6/853",
+  "ready": false,
+  "sha": "86eddf547ec07caffcf5f4f6e5b70501a859a7a0cbb9e702e2e1fb6b0ffb919d",
+  "title": "PRIJEDLOG ZAKONA O POTVRĐIVANJU KONVENCIJE VIJEĆA EUROPE O ZAŠTITI DJECE OD SEKSUALNOG ISKORIŠTAVANJA I SEKSUALNOG ZLOSTAVLJANJA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P.Z. br. 853;"
+ },
+ "hr-prijedlog-zakona-o-presadivanju-ljudskih-organau-7-227": {
+  "changelog": [
+   "2026-11-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "e10702cebdfe0abd50ba4076830dcc7be959b30c724d8f27f6e8a722ceba955a",
+  "generated": "2026-11-21",
+  "key": "7/227",
+  "ready": false,
+  "sha": "f9918e5d8844fbcb8f158e1c90298fe4811693383bc0add214275e727b94e470",
+  "title": "PRIJEDLOG ZAKONA O PRESAĐIVANJU LJUDSKIH ORGANAU SVRHU LIJEČENJA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P.Z.E. br. 227"
  },
  "hr-prijedlog-zakona-o-prestanku-vazenja-zakona-o-po-11-41": {
   "changelog": [
@@ -36,13 +115,25 @@
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
    "2026-10-24 tools/country_briefs.py refreshed by the builder",
    "2026-10-31 tools/country_briefs.py refreshed by the builder",
-   "2026-11-14 tools/country_briefs.py refreshed by the builder"
+   "2026-11-14 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "f8f0bf1742559b192f5e9b830638b2b357e6cfe9c472abd52d40755104ca2ca9",
+  "content": "27f00ec041824af82de4208524fef358d725dd31c751ce603083b7a274a5d330",
   "generated": "2026-10-17",
   "key": "11/41",
   "ready": false,
-  "sha": "c2239f227af8259a64e1ba091ff15a25f55814415e9edf72e0ba15d8a30b461e",
+  "sha": "dea23a4c12d1add076dd3f9fb4ee4d280c05e53109d29682988316bbc5d6ac41",
   "title": "PRIJEDLOG ZAKONA O PRESTANKU VAŽENJA ZAKONA O POTVRĐIVANJU KONVENCIJE VIJEĆA EUROPE O SPREČAVANJU I BORBI PROTIV NASILJA NAD ŽENAMA I NASILJA U OBITELJI, prvo čitanje, P.Z. br. 41 - predlagatelj: zastupnik Marijan Pavliček"
+ },
+ "hr-prijedlog-zakona-o-provedbi-uredbe-vijeca-ez-br-7-453": {
+  "changelog": [
+   "2026-11-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "ef57641307cd3159d1e085c33ba145fe772ad45d30865d093aef32b46344640c",
+  "generated": "2026-11-21",
+  "key": "7/453",
+  "ready": false,
+  "sha": "65b4a13607fcc79dcf6b4fa3b39c10cca08ed8d52c30e51308fc54a04079c1a5",
+  "title": "PRIJEDLOG ZAKONA O PROVEDBI UREDBE VIJEĆA (EZ) BR. 2201/2003 OD 27. STUDENOGA 2003. O NADLEŽNOSTI, PRIZNANJU I IZVRŠENJU SUDSKIH ODLUKA U BRAČNIM SPOROVIMA I U STVARIMA POVEZANIM S RODITELJSKOM ODGOVORNOŠĆU, KOJOM SE STAVLJA IZVAN SNAGE UREDBA (EZ) BR. 1347/2000, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P. Z. E. br. 453;"
  }
 }

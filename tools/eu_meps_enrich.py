@@ -14,6 +14,15 @@ cost after the first run is new arrivals. The current group is the
 EU_POLITICAL_GROUP membership with no end date; an MEP between groups
 stores NULL and renders as unknown, never guessed.
 
+Checked, not chased (22 November 2026). On 14 November 533 MEPs of an
+earlier term joined eu_meps. A former MEP has no current group, so every
+weekly re-fetched all 559 group-less MEPs (~25 minutes at the host's 2 s
+crawl delay) and the EU weekly passed its 75-minute limit on 14 and 21
+November: no store published the first week, no edition the second.
+`enriched_on` now records each successful check; a group-less MEP is
+checked again only after RECHECK_DAYS, never-checked ones first, and one
+run fetches at most RUN_CAP.
+
 Separation guarantee: writes eu_meps only.
 ONE WRITER AT A TIME on data/parl-monitor.db.
 """
@@ -36,6 +45,8 @@ MEP = ("https://data.europarl.europa.eu/api/v2/meps/{0}"
 ORG = ("https://data.europarl.europa.eu/api/v2/corporate-bodies/{0}"
        "?format=application%2Fld%2Bjson")
 THROTTLE_S = 0.65   # 500 requests / 5 min = one per 0.6s; stay under
+RECHECK_DAYS = 90   # a group-less MEP is asked again after this long (former MEPs never gain one)
+RUN_CAP = 100       # MEPs fetched at most per run (~4.5 min at the crawl delay)
 
 # publications.europa.eu country-authority codes for the EU27. A code not
 # here renders as itself -- never guessed.
@@ -53,7 +64,7 @@ COUNTRY = {
 
 def ensure_columns(conn):
     cols = [c[1] for c in conn.execute("PRAGMA table_info(eu_meps)")]
-    for col in ("country", "group_label", "group_org", "email"):
+    for col in ("country", "group_label", "group_org", "email", "enriched_on"):
         if col not in cols:
             conn.execute("ALTER TABLE eu_meps ADD COLUMN {0} TEXT".format(col))
     conn.commit()
@@ -71,12 +82,17 @@ def current_group(memberships):
     return None
 
 
-def enrich(conn, client, throttle=THROTTLE_S, log=print, limit=None):
+def enrich(conn, client, throttle=THROTTLE_S, log=print, limit=RUN_CAP, today=None):
     ensure_columns(conn)
-    rows = conn.execute("SELECT person_id FROM eu_meps WHERE group_label "
-                        "IS NULL OR email IS NULL ORDER BY person_id"
-                        ).fetchall()
-    if limit:
+    today = today or datetime.date.today().isoformat()
+    due = (datetime.date.fromisoformat(today)
+           - datetime.timedelta(days=RECHECK_DAYS)).isoformat()
+    rows = conn.execute("SELECT person_id FROM eu_meps WHERE (group_label "
+                        "IS NULL OR email IS NULL) AND (enriched_on IS NULL "
+                        "OR enriched_on <= ?) ORDER BY enriched_on IS NOT NULL, "
+                        "enriched_on, person_id", (due,)).fetchall()
+    if limit and len(rows) > limit:
+        log("  {0} MEP(s) due; {1} this run, the rest on the next".format(len(rows), limit))
         rows = rows[:limit]
     groups = {}     # org id -> EN label, resolved once each
 
@@ -113,9 +129,9 @@ def enrich(conn, client, throttle=THROTTLE_S, log=print, limit=None):
                 gaps += 1
         email = str(m.get("hasEmail") or "").replace("mailto:", "") or None
         conn.execute("UPDATE eu_meps SET country = ?, group_label = ?, "
-                     "group_org = ?, email = ? WHERE person_id = ?",
+                     "group_org = ?, email = ?, enriched_on = ? WHERE person_id = ?",
                      (COUNTRY.get(code, code or None), label, org, email,
-                      pid))
+                      today, pid))
         done += 1
         if done % 50 == 0:
             conn.commit()

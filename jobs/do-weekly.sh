@@ -113,6 +113,22 @@ fi
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   bash tools/chamber_step.sh do "$SECONDS"
 fi
+# The Senate's votes worked out from its plenary actas (tools/do_senate_actas.py,
+# 19 November 2026): the DSpace archive memoriahistorica.senadord.gob.do,
+# actas from 2022 not read yet, oldest first, at most ten minutes of what is
+# left. Per-senator rows only where the voters are proven (Chris: "proven
+# ones score, flagged"). The first runs work through the 262-acta backlog;
+# later weeks read the few new ones (posted two to eight months late).
+# Never fatal; exit 3 is gaps recorded.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  sen_budget=$(bash tools/collector_budget.sh 600 "$SECONDS")
+  if [ "$sen_budget" -gt 60 ]; then
+    python3 tools/do_senate_actas.py --budget-seconds "$sen_budget" \
+      || [ $? -eq 3 ] || echo "  [gap] do-senate-actas failed; the next run retries"
+  else
+    echo "  [gap] do-senate-actas: no time left this run; the next run reads it"
+  fi
+fi
 # Member profiles (tools/member_profiles.py, src/member_profiles.py): profiles/do/
 # rewritten from the store just collected and committed with it; never posted
 # or DMed. A failure is a [gap] line and never costs the store.

@@ -6,7 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc it --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/it_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 2 proposed, 13 procedural (evidence only), 6 need reading, 547 confirmed (106 automatically). 1 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+Counts: 2 proposed, 13 procedural (evidence only), 39 need reading, 547 confirmed (106 automatically). 33 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Proposed readings
 
@@ -110,12 +110,28 @@ Counts: 2 proposed, 13 procedural (evidence only), 6 need reading, 547 confirmed
 
 ## Needs reading (no box: write the values first)
 
+- `camera-vs19_748_004` 2026-11-18 EM 1.10 - Votazione [amendment]: An amendment, an article or one point ('EM 1.10 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt amendment 1 to the text “Conversione in legge, con modificazioni, del decreto-legge 8 ottobre 2026, n. 177…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_747_051` 2026-11-17 ODG 9/2830 E ABB/10 - Votazione Ordine del giorno 9/2830 E ABB/10 [amendment]: An amendment, an article or one point ('ODG 9/2830 E ABB/10 - Votazione Ordine del giorno 9/2830 E ABB/10'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_747_046` 2026-11-17 ODG 9/2830 E ABB/5 - Votazione Ordine del giorno 9/2830 E ABB/5 [amendment]: An amendment, an article or one point ('ODG 9/2830 E ABB/5 - Votazione Ordine del giorno 9/2830 E ABB/5'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_747_019` 2026-11-17 EM 1.1001 - Votazione [amendment]: An amendment, an article or one point ('EM 1.1001 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt amendment 1 to the text “Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_747_003` 2026-11-17 EM 1.2 - Votazione [amendment]: An amendment, an article or one point ('EM 1.2 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt amendment 1 to the text “Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_747_001` 2026-11-17 PDL 2830 E ABB - EM 1.1002 - Votazione [amendment]: An amendment, an article or one point ('PDL 2830 E ABB - EM 1.1002 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt amendment 1 to the text “Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_743_064` 2026-11-11 ODG 9/3121-A/31 - Votazione Ordine del giorno 9/3121-A/31 [amendment]: An amendment, an article or one point ('ODG 9/3121-A/31 - Votazione Ordine del giorno 9/3121-A/31'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 29 settembre 2026, n. 168…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
 - `camera-vs19_735_007` 2026-10-28 ODG 9/2700-A/34 - Votazione Ordine del giorno 9/2700-A/34 [amendment]: An amendment, an article or one point ('ODG 9/2700-A/34 - Votazione Ordine del giorno 9/2700-A/34'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
   - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Delega al Governo in materia di professioni sanitarie e disposizioni relative alla…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
 - `camera-vs19_734_058` 2026-10-27 EM 3.52 - Votazione [amendment]: An amendment, an article or one point ('EM 3.52 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
   - Meaning: **Favorevole** = to adopt amendment 3 to the text “Delega al Governo in materia di professioni sanitarie e disposizioni relative alla…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `camera-vs19_734_029` 2026-10-27 EM 3.16 - Votazione [amendment]: An amendment, an article or one point ('EM 3.16 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
   - Meaning: **Favorevole** = to adopt amendment 3 to the text “Delega al Governo in materia di professioni sanitarie e disposizioni relative alla…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_726_173` 2026-10-13 Articolo aggiuntivo 12.01000 SPORTIELLO GILDA (M5S) - Votazione Emendamento 12.01000 DDL n. 2789 [amendment]: An amendment, an article or one point ('Articolo aggiuntivo 12.01000 SPORTIELLO GILDA (M5S) - Votazione Emendamento 12.01000 DDL n. 2789'): which side is ours depends on its text, which the store does not hold. Read it, 
+  - Meaning: **Favorevole** = to adopt amendment 12.01000 to the text “Riconoscimento e tutela delle persone che assistono e si prendono cura dei propri cari”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `camera-vs19_726_020` 2026-10-13 Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789 [amendment]: An amendment, an article or one point ('Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/n
   - Meaning: **Favorevole** = to adopt amendment 2.11 to the text “Riconoscimento e tutela delle persone che assistono e si prendono cura dei propri cari”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `senato-19-424-11` 2026-06-04 Em. 2.0.104, Maiorino e altri [amendment]: An amendment, an article or one point ('Em. 2.0.104, Maiorino e altri'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
@@ -124,6 +140,56 @@ Counts: 2 proposed, 13 procedural (evidence only), 6 need reading, 547 confirmed
 - `senato-19-424-10` 2026-06-04 Em. 2.0.2 (1a parte) , D'Elia e altri [amendment]: An amendment, an article or one point ('Em. 2.0.2 (1a parte) , D'Elia e altri'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
   - **Read, side unclear:** Split vote (1st part only). (text: https://github.com/SenatoDellaRepubblica/AkomaNtosoBulkData/blob/master/Leg19/Atto00059761/emend/01503336-em.akn.xml)
   - Meaning: **Favorevole** = adopted the first part of amendment 2.0.2 to the school informed-consent bill, an opposition amendment adding new text after article 2; **Contrario** = rejected that amendment, leaving the school informed-consent bill as drafted. _(read by the free session judge)_
+- `camera-vs19_571_024` 2025-11-25 ART AGG 8.03 - Votazione [amendment]: An amendment, an article or one point ('ART AGG 8.03 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the amendment or part put to the vote (“ART AGG 8.03 - Votazione”) on the text “Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_564_003` 2025-11-12 EM 1.60, 1.61, 1.62 - Votazione [amendment]: An amendment, an article or one point ('EM 1.60, 1.61, 1.62 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt amendment 1 to the text “EM 1.60, 1.61, 1.62 - Votazione”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_563_014` 2025-11-11 EM 1.33 - Votazione [amendment]: An amendment, an article or one point ('EM 1.33 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt amendment 1 to the text “EM 1.33 - Votazione”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_563_006` 2025-11-11 EM 1.10 - Votazione [amendment]: An amendment, an article or one point ('EM 1.10 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt amendment 1 to the text “EM 1.10 - Votazione”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_498_175` 2025-06-24 ART AGG 25.02 - Votazione [amendment]: An amendment, an article or one point ('ART AGG 25.02 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the amendment or part put to the vote (“ART AGG 25.02 - Votazione”) on the text “Disposizioni e deleghe al Governo in materia di intelligenza artificiale”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_413_026` 2025-01-21 Emendamento 7.1000 SOUMAHORO ABOUBAKAR (M-ALT) - Votazione Emendamento 7.1000 DDL n. 2196 [amendment]: An amendment, an article or one point ('Emendamento 7.1000 SOUMAHORO ABOUBAKAR (M-ALT) - Votazione Emendamento 7.1000 DDL n. 2196'): which side is ours depends on its text, which the store does not hold. Read it, then wr
+  - Meaning: **Favorevole** = to adopt amendment 7.1000 to the text “Conversione in legge, con modificazioni, del decreto-legge 29 novembre 2024, n. 178…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_413_025` 2025-01-21 Emendamento 7.3 DORI DEVIS (AVS) - Votazione Emendamento 7.3 DDL n. 2196 [amendment]: An amendment, an article or one point ('Emendamento 7.3 DORI DEVIS (AVS) - Votazione Emendamento 7.3 DDL n. 2196'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt amendment 7.3 to the text “Conversione in legge, con modificazioni, del decreto-legge 29 novembre 2024, n. 178…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_384_002` 2024-11-20 EM 2.1002 - Votazione [amendment]: An amendment, an article or one point ('EM 2.1002 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt amendment 2 to the text “Modifiche al codice penale, al codice di procedura penale e altre disposizioni per…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_353_039` 2024-09-24 Articolo aggiuntivo 1.01 AMATO GAETANO (M5S) [amendment]: An amendment, an article or one point ('Articolo aggiuntivo 1.01 AMATO GAETANO (M5S)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the amendment or part put to the vote (“Articolo aggiuntivo 1.01 AMATO GAETANO (M5S)”) on the text “Revisione della disciplina in materia di valutazione delle studentesse e degli studenti…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_353_037` 2024-09-24 Emendamento 1.59 CASO ANTONIO (M5S) [amendment]: An amendment, an article or one point ('Emendamento 1.59 CASO ANTONIO (M5S)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt amendment 1.59 to the text “Revisione della disciplina in materia di valutazione delle studentesse e degli studenti…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_353_015` 2024-09-24 Emendamento 1.29 PICCOLOTTI ELISABETTA (AVS) [amendment]: An amendment, an article or one point ('Emendamento 1.29 PICCOLOTTI ELISABETTA (AVS)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt amendment 1.29 to the text “Revisione della disciplina in materia di valutazione delle studentesse e degli studenti…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_344_031` 2024-09-11 Emendamento 9.1003 MAGI RICCARDO (M-+EUR) - Votazione Emendamento 9.1003 DDL n. 1660 [amendment]: An amendment, an article or one point ('Emendamento 9.1003 MAGI RICCARDO (M-+EUR) - Votazione Emendamento 9.1003 DDL n. 1660'): which side is ours depends on its text, which the store does not hold. Read it, then write y
+  - Meaning: **Favorevole** = to adopt amendment 9.1003 to the text “Disposizioni in materia di sicurezza pubblica, di tutela del personale in servizio…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_336_097` 2024-07-30 Articolo aggiuntivo 13.03, inammissibile limitatamente alla lettera a), PAVANELLI EMMA (M5S) - Votazione Emend [amendment]: An amendment, an article or one point ('Articolo aggiuntivo 13.03, inammissibile limitatamente alla lettera a), PAVANELLI EMMA (M5S) - Votazione Emendamento 13.'): which side is ours depends on its text, which the store 
+  - Meaning: **Favorevole** = to adopt amendment 13.03 to the text “Conversione in legge, con modificazioni, del decreto-legge 25 giugno 2024, n. 84, recante…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_336_083` 2024-07-30 Articolo aggiuntivo 9.01001 DONDI DANIELA (FDI) - Votazione Emendamento 9.01001 DDL n. 1930 [amendment]: An amendment, an article or one point ('Articolo aggiuntivo 9.01001 DONDI DANIELA (FDI) - Votazione Emendamento 9.01001 DDL n. 1930'): which side is ours depends on its text, which the store does not hold. Read it, then 
+  - Meaning: **Favorevole** = to adopt amendment 9.01001 to the text “Conversione in legge, con modificazioni, del decreto-legge 25 giugno 2024, n. 84, recante…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_336_081` 2024-07-30 Articolo aggiuntivo 9.04 PAVANELLI EMMA (M5S) - Votazione Emendamento 9.04 DDL n. 1930 [amendment]: An amendment, an article or one point ('Articolo aggiuntivo 9.04 PAVANELLI EMMA (M5S) - Votazione Emendamento 9.04 DDL n. 1930'): which side is ours depends on its text, which the store does not hold. Read it, then write
+  - Meaning: **Favorevole** = to adopt amendment 9.04 to the text “Conversione in legge, con modificazioni, del decreto-legge 25 giugno 2024, n. 84, recante…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_336_048` 2024-07-30 Emendamento 6.1001 DEL BARBA MAURO (IVICRE) [amendment]: An amendment, an article or one point ('Emendamento 6.1001 DEL BARBA MAURO (IVICRE)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt amendment 6.1001 to the text “Conversione in legge, con modificazioni, del decreto-legge 25 giugno 2024, n. 84, recante…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_336_047` 2024-07-30 Emendamento 6.16 PELUFFO VINICIO GIUSEPPE GUIDO (PD-IDP) [amendment]: An amendment, an article or one point ('Emendamento 6.16 PELUFFO VINICIO GIUSEPPE GUIDO (PD-IDP)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt amendment 6.16 to the text “Conversione in legge, con modificazioni, del decreto-legge 25 giugno 2024, n. 84, recante…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_336_045` 2024-07-30 Emendamento 6.14 GHIRRA FRANCESCA (AVS) [amendment]: An amendment, an article or one point ('Emendamento 6.14 GHIRRA FRANCESCA (AVS)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt amendment 6.14 to the text “Conversione in legge, con modificazioni, del decreto-legge 25 giugno 2024, n. 84, recante…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_216_045` 2023-12-19 Articolo aggiuntivo 6.01 COSTA SERGIO (M5S) - Votazione Emendamento 6.01 DDL n. 1555 [amendment]: An amendment, an article or one point ('Articolo aggiuntivo 6.01 COSTA SERGIO (M5S) - Votazione Emendamento 6.01 DDL n. 1555'): which side is ours depends on its text, which the store does not hold. Read it, then write y
+  - Meaning: **Favorevole** = to adopt amendment 6.01 to the text “Legge annuale per il mercato e la concorrenza 2022”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_185_043` 2023-10-26 Articolo aggiuntivo 16.02 ASCARI STEFANIA (M5S) - Votazione Emendamento 16.02 DDL n. 1294 [amendment]: An amendment, an article or one point ('Articolo aggiuntivo 16.02 ASCARI STEFANIA (M5S) - Votazione Emendamento 16.02 DDL n. 1294'): which side is ours depends on its text, which the store does not hold. Read it, then wr
+  - Meaning: **Favorevole** = to adopt amendment 16.02 to the text “Disposizioni per il contrasto della violenza sulle donne e della violenza domestica”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_185_039` 2023-10-26 Articolo aggiuntivo 16.013 GHIRRA FRANCESCA (AVS) - Votazione Emendamento 16.013 DDL n. 1294 [amendment]: An amendment, an article or one point ('Articolo aggiuntivo 16.013 GHIRRA FRANCESCA (AVS) - Votazione Emendamento 16.013 DDL n. 1294'): which side is ours depends on its text, which the store does not hold. Read it, then
+  - Meaning: **Favorevole** = to adopt amendment 16.013 to the text “Disposizioni per il contrasto della violenza sulle donne e della violenza domestica”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_185_038` 2023-10-26 Articolo aggiuntivo 16.012 ASCARI STEFANIA (M5S) - Votazione Emendamento 16.012 DDL n. 1294 [amendment]: An amendment, an article or one point ('Articolo aggiuntivo 16.012 ASCARI STEFANIA (M5S) - Votazione Emendamento 16.012 DDL n. 1294'): which side is ours depends on its text, which the store does not hold. Read it, then 
+  - Meaning: **Favorevole** = to adopt amendment 16.012 to the text “Disposizioni per il contrasto della violenza sulle donne e della violenza domestica”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_185_037` 2023-10-26 Articolo aggiuntivo 16.0101 DORI DEVIS (AVS) - Votazione Emendamento 16.0101 DDL n. 1294 [amendment]: An amendment, an article or one point ('Articolo aggiuntivo 16.0101 DORI DEVIS (AVS) - Votazione Emendamento 16.0101 DDL n. 1294'): which side is ours depends on its text, which the store does not hold. Read it, then wri
+  - Meaning: **Favorevole** = to adopt amendment 16.0101 to the text “Disposizioni per il contrasto della violenza sulle donne e della violenza domestica”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_185_036` 2023-10-26 Articolo aggiuntivo 16.0105 ASCARI STEFANIA (M5S) - Votazione Emendamento 16.0105 DDL n. 1294 [amendment]: An amendment, an article or one point ('Articolo aggiuntivo 16.0105 ASCARI STEFANIA (M5S) - Votazione Emendamento 16.0105 DDL n. 1294'): which side is ours depends on its text, which the store does not hold. Read it, the
+  - Meaning: **Favorevole** = to adopt amendment 16.0105 to the text “Disposizioni per il contrasto della violenza sulle donne e della violenza domestica”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_009_046` 2022-11-10 Articolo aggiuntivo 21.05 BONETTI ELENA (AIV-RE) - Votazione Emendamento 21.05 DDL n. 0005 [amendment]: An amendment, an article or one point ('Articolo aggiuntivo 21.05 BONETTI ELENA (AIV-RE) - Votazione Emendamento 21.05 DDL n. 0005'): which side is ours depends on its text, which the store does not hold. Read it, then w
+  - Meaning: **Favorevole** = to adopt amendment 21.05 to the text “Conversione in legge, con modificazioni, del decreto-legge 23 settembre 2022, n. 144…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ## Confirmed
 
@@ -2727,7 +2793,39 @@ Counts: 2 proposed, 13 procedural (evidence only), 6 need reading, 547 confirmed
 
 ## Collated only (an area excluded from the 5CA; places nobody, needs no one)
 
+- `camera-vs19_743_062` 2026-11-11 ODG 9/3121-A/29 - Votazione Ordine del giorno 9/3121-A/29
+- `camera-vs19_743_057` 2026-11-11 ODG 9/3121-A/23 - Votazione Ordine del giorno 9/3121-A/23
+- `camera-vs19_743_053` 2026-11-11 ODG 9/3121-A/17 - Votazione Ordine del giorno 9/3121-A/17
+- `camera-vs19_743_025` 2026-11-11 EM 4.3 - Votazione
+- `camera-vs19_743_024` 2026-11-11 EM 4.2 - Votazione
+- `camera-vs19_676_001` 2026-06-16 DDL 2947 - EM 1.2 - Votazione
+- `camera-vs19_581_063` 2025-12-10 ART AGG 5.021 - Votazione
+- `camera-vs19_568_056` 2025-11-18 ART AGG 7.01000 - Votazione
+- `camera-vs19_568_050` 2025-11-18 EM 7.4, 7.5 - Votazione
+- `camera-vs19_568_048` 2025-11-18 ART AGG 6.01 - Votazione
+- `camera-vs19_568_047` 2025-11-18 ART AGG 5.07 - Votazione
+- `camera-vs19_568_045` 2025-11-18 ART AGG 5.05 - Votazione
+- `camera-vs19_568_044` 2025-11-18 ART AGG 5.02 - Votazione
+- `camera-vs19_568_036` 2025-11-18 EM 5.1, 5.2 - Votazione
+- `camera-vs19_568_035` 2025-11-18 ART AGG 4.01, 4.02, 4.03 - Votazione
+- `camera-vs19_568_026` 2025-11-18 EM 3.1 - Votazione
+- `camera-vs19_568_025` 2025-11-18 ART AGG 2.02 - Votazione
+- `camera-vs19_568_024` 2025-11-18 ART AGG 2.01 - Votazione
+- `camera-vs19_568_013` 2025-11-18 EM 2.2 - Votazione
+- `camera-vs19_568_003` 2025-11-18 EM 1.5 - Votazione
+- `camera-vs19_515_032` 2025-07-22 ART AGG 8.03, 8.04 - Votazione
+- `camera-vs19_482_067` 2025-05-20 ART AGG 1-TER.01002 - Votazione
+- `camera-vs19_482_058` 2025-05-20 ART AGG 1.065 - Votazione
+- `camera-vs19_482_004` 2025-05-20 EM 1.2 - Votazione
+- `camera-vs19_482_003` 2025-05-20 EM 1.1016 - Votazione
+- `camera-vs19_481_001` 2025-05-15 DDL 2329-A - ODG N 1 - Votazione Ordine del giorno
+- `camera-vs19_387_070` 2024-11-26 ODG 9/2088-A/R/73 DONNO LEONARDO (M5S) - Votazione Ordine del giorno 9/2088-A-R/73 DDL n. 2088
 - `camera-vs19_345_082` 2024-09-12 Dichiarazione di urgenza della proposta di legge n. 617: Modifiche alla legge 5 febbraio 1992, n. 91, recante 
+- `camera-vs19_344_045` 2024-09-11 Articolo aggiuntivo 9.01000 ZANELLA LUANA (AVS) - Votazione Emendamento 9.01000 DDL n. 1660
+- `camera-vs19_344_033` 2024-09-11 Emendamento 9.1002 MAGI RICCARDO (M-+EUR) - Votazione Emendamento 9.1002 DDL n. 1660
+- `camera-vs19_344_032` 2024-09-11 Emendamento 9.1011 BOSCHI MARIA ELENA (IVICRE) - Votazione Emendamento 9.1011 DDL n. 1660
+- `camera-vs19_232_041` 2024-01-24 Articolo aggiuntivo 5.02 ROSATO ETTORE (APERRE) - Votazione Emendamento 5.02 DDL n. 1620
+- `senato-18-315-2` 2021-04-14 Mozioni su concessione cittadinanza italiana a Patrick Zaki e iniziative per la sua liberazione.ODG G1, Verduc
 
 ## Bill directions on file (inputs to the drafts; they place nobody)
 

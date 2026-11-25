@@ -8,24 +8,25 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## Length of service
 
-- **In our records since:** 18 June 2013 (Senate; DERIVED: the first division or speech the store records for this member, last 14 December 2022. Not the parliament's record of their service, and not when they were first elected or appointed)
+- **In our records since:** 17 June 2013 (Senate; DERIVED: the first division or speech the store records for this member, last 14 December 2022. Not the parliament's record of their service, and not when they were first elected or appointed)
 - **What the source covers:** DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
 
-- Assisted dying (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
+- Free speech, privacy and civil liberties (Senate): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-06-17; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/ca-5ca-*.csv).
 
 ## Party history
 
 - Recorded at votes in the store: Senate Liberal Caucus (first 8 June 2016, last 15 June 2017); Progressive Senate Group (first 9 February 2021, last 14 December 2022).
 
-## Votes on our ground (30)
+## Votes on our ground (34)
 
-Recorded positions (30): “Did not vote” 10, “Nay” 10, “Yea” 10.
-By area (every vote): assisted dying: “Nay” 10, “Yea” 8, “Did not vote” 5; sex-based rights: “Did not vote” 3, “Yea” 1; free speech and civil liberties: “Did not vote” 2, “Yea” 1.
+Recorded positions (34): “Yea” 13, “Nay” 11, “Did not vote” 10.
+By area (every vote): assisted dying: “Nay” 10, “Yea” 8, “Did not vote” 5; sex-based rights: “Did not vote” 3, “Yea” 1; free speech and civil liberties: “Yea” 4, “Did not vote” 2, “Nay” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 20 vote(s): with their party's majority 19, against it 1.
-With us or against us, on the 15 recorded vote(s) with a verdict: with us 3, against us 12.
+With us or against us, on the 19 recorded vote(s) with a verdict: with us 6, against us 13 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -52,7 +53,7 @@ The latest 20:
 | 15 Jun 2016 | Yea | Senate Liberal Caucus (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/432564/42-1) · **against us** (confirmed reading) · their vote meant: to pass Bill C-14 (medical assistance in dying) at third reading in the Senate, as amended (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 14 Jun 2016 | Yea | Senate Liberal Caucus (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/432315/42-1) · **against us** (confirmed reading) · their vote meant: to adopt Senator Lankin's amendment to Bill C-14 (medical assistance in dying) at third reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-10 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+14 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (2)
 

@@ -6,12 +6,115 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc pt --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/pt_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 0 proposed, 0 procedural (evidence only), 1 need reading, 21 confirmed (13 automatically). 19 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+Counts: 2 proposed, 8 procedural (evidence only), 22 need reading, 52 confirmed (44 automatically). 64 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+
+## Proposed readings
+
+### [ ] `XV/114774` Votação na generalidade:
+
+- **When / result:** 2023-04-21; Assembleia da República; Aprovado
+- **On:** Proíbe práticas atentatórias contra pessoas LGBT+ através das denominadas «terapias de conversão sexual»
+- **Lobbies:** A favor: PS 114, PSD 77, IL 8, BE 5, L 1, PAN 1. Abstain: CH 12, PS 6, PCP 6 (counts include members DERIVED from their group's vote, X5)
+- Meaning: **A favor** = to approve XV/J/707 (PS bill banning 'conversion therapies'; merged into the law published 29 January 2024) on the general principle (first stage); **Contra** = against approving it in principle. _(by rule, from the vote's wording and the bill)_
+- **Proposed direction:** A favor -2 (Voted A favor on XV/J/707 (PS bill banning 'conversion therapies'; merged into the law published 29 January 2024): for passing it, against CitizenGO's position.); Contra +2 (Voted Contra on XV/J/707 (PS bill banning 'conversion therapies'; merged into the law published 29 January 2024): against passing it, with CitizenGO's position.)
+- **Reasoning:** Area 4 (conversion practices), 5 (sex-based rights). Bill direction on file for XV/J/707 (a draft): passing it is AGAINST us -- PS bill banning 'conversion therapies'; merged into the law published 29 January 2024. This vote is a vote on the whole text or the motion itself, so A favor is against us.
+- **Auto-check:** left for a person: not placeable (unanimous (A favor 206, Contra 0): it tells nobody apart)
+
+### [ ] `XV/114770` Votação na generalidade:
+
+- **When / result:** 2023-04-21; Assembleia da República; Aprovado
+- **On:** Proibição e criminalização das “práticas de conversão”, que visam a repressão da orientação sexual, da identidade de género ou da expressão de género
+- **Lobbies:** A favor: PS 114, PSD 77, IL 8, BE 5, L 1, PAN 1. Abstain: CH 12, PS 6, PCP 6 (counts include members DERIVED from their group's vote, X5)
+- Meaning: **A favor** = to approve XV/J/209 (Livre bill banning conversion practices; merged into the law published 29 January 2024) on the general principle (first stage); **Contra** = against approving it in principle. _(by rule, from the vote's wording and the bill)_
+- **Proposed direction:** A favor -2 (Voted A favor on XV/J/209 (Livre bill banning conversion practices): for passing it, against CitizenGO's position.); Contra +2 (Voted Contra on XV/J/209 (Livre bill banning conversion practices): against passing it, with CitizenGO's position.)
+- **Reasoning:** Area 4 (conversion practices), 5 (sex-based rights). Bill direction on file for XV/J/209 (a draft): passing it is AGAINST us -- Livre bill banning conversion practices; merged into the law published 29 January 2024. This vote is a vote on the whole text or the motion itself, so A favor is against us.
+- **Auto-check:** left for a person: not placeable (unanimous (A favor 206, Contra 0): it tells nobody apart)
+
+## Procedural (evidence only once confirmed)
+
+### [ ] `XV/103860` Votação do recurso da decisão do PAR: Recurso apresentado pelo CH contra a decisão do Presidente da Assembleia da República sobre a “Reclamação contra inexatidõ
+
+- 2023-01-04; Procedural (Votação do recurso da decisão do PAR: Recurso apresentado pelo CH contra a decisão do Presidente da Assembleia da Repúbl): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
+- Meaning: **A favor** = to agree the procedural motion (“Votação do recurso da decisão do PAR: Recurso apresentado…”) on XV/J/111 (IL euthanasia bill merged into Lei 22/2023): the handling, not the substance; **Contra** = against that procedural motion. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `XV/103859` Votação do recurso da decisão do PAR: Recurso apresentado pelo CH contra a decisão do Presidente da Assembleia da República sobre a “Reclamação contra inexatidõ
+
+- 2023-01-04; Procedural (Votação do recurso da decisão do PAR: Recurso apresentado pelo CH contra a decisão do Presidente da Assembleia da Repúbl): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
+- Meaning: **A favor** = to agree the procedural motion (“Votação do recurso da decisão do PAR: Recurso apresentado…”) on XV/J/83 (PAN euthanasia bill merged into Lei 22/2023): the handling, not the substance; **Contra** = against that procedural motion. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `XV/103854` Votação do recurso da decisão do PAR: Recurso apresentado pelo CH contra a decisão do Presidente da Assembleia da República sobre a “Reclamação contra inexatidõ
+
+- 2023-01-04; Procedural (Votação do recurso da decisão do PAR: Recurso apresentado pelo CH contra a decisão do Presidente da Assembleia da Repúbl): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
+- Meaning: **A favor** = to agree the procedural motion (“Votação do recurso da decisão do PAR: Recurso apresentado…”) on XV/J/74 (PS euthanasia bill merged into Lei 22/2023): the handling, not the substance; **Contra** = against that procedural motion. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `XV/103853` Votação do recurso da decisão do PAR: Recurso apresentado pelo CH contra a decisão do Presidente da Assembleia da República sobre a “Reclamação contra inexatidõ
+
+- 2023-01-04; Procedural (Votação do recurso da decisão do PAR: Recurso apresentado pelo CH contra a decisão do Presidente da Assembleia da Repúbl): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
+- Meaning: **A favor** = to agree the procedural motion (“Votação do recurso da decisão do PAR: Recurso apresentado…”) on XV/J/5 (BE euthanasia bill; one of four merged into Lei 22/2023 (morte medicamente assistida), published 25 May 2023…): the handling, not the…; **Contra** = against that procedural motion. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `XV/103719` Votação do recurso da decisão do PAR: Recurso apresentado pelo CH contra a decisão do Presidente da Assembleia da República em manter no guião de votações o Tex
+
+- 2022-12-09; Procedural (Votação do recurso da decisão do PAR: Recurso apresentado pelo CH contra a decisão do Presidente da Assembleia da Repúbl): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
+- Meaning: **A favor** = to agree the procedural motion (“Votação do recurso da decisão do PAR: Recurso apresentado…”) on XV/J/111 (IL euthanasia bill merged into Lei 22/2023): the handling, not the substance; **Contra** = against that procedural motion. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `XV/103716` Votação do recurso da decisão do PAR: Recurso apresentado pelo CH contra a decisão do Presidente da Assembleia da República em manter no guião de votações o Tex
+
+- 2022-12-09; Procedural (Votação do recurso da decisão do PAR: Recurso apresentado pelo CH contra a decisão do Presidente da Assembleia da Repúbl): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
+- Meaning: **A favor** = to agree the procedural motion (“Votação do recurso da decisão do PAR: Recurso apresentado…”) on XV/J/83 (PAN euthanasia bill merged into Lei 22/2023): the handling, not the substance; **Contra** = against that procedural motion. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `XV/103713` Votação do recurso da decisão do PAR:
+
+- 2022-12-09; Procedural (Votação do recurso da decisão do PAR:): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
+- Meaning: **A favor** = to agree the procedural motion (“Votação do recurso da decisão do PAR:”) on XV/J/74 (PS euthanasia bill merged into Lei 22/2023): the handling, not the substance; **Contra** = against that procedural motion. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `XV/103711` Votação do recurso da decisão do PAR:
+
+- 2022-12-09; Procedural (Votação do recurso da decisão do PAR:): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
+- Meaning: **A favor** = to agree the procedural motion (“Votação do recurso da decisão do PAR:”) on XV/J/5 (BE euthanasia bill; one of four merged into Lei 22/2023 (morte medicamente assistida), published 25 May 2023…): the handling, not the substance; **Contra** = against that procedural motion. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ## Needs reading (no box: write the values first)
 
 - `XVII/193131` 2026-10-16 Votação na generalidade: [final]: A vote on the whole text or the motion itself, but no bill direction is on file for XVII/J/623: CitizenGO's position on 'Aprova o estatuto do Conselho Nacional de Procriação Medicamente Assistida e procede à nona alteraç
   - Meaning: **A favor** = to approve XVII/J/623 (Statute of the national council for medically assisted procreation (CNPMA); amends Lei 32/2006) on the general principle (first stage); **Contra** = against approving it in principle. _(by rule, from the vote's wording and the bill)_
+- `XVI/128404` 2025-02-14 Votação na generalidade: [final]: A vote on the whole text or the motion itself, but no bill direction is on file for XVI/J/345: CitizenGO's position on 'Novo regime jurídico da lecionação e da organização da disciplina e área curricular de Cidadania e D
+  - Meaning: **A favor** = to approve XVI/J/345 (New legal regime for the Cidadania e Desenvolvimento subject; rejected 14 February 2025) on the general principle (first stage); **Contra** = against approving it in principle. _(by rule, from the vote's wording and the bill)_
+- `XV/115440` 2023-05-12 Confirmação do decreto: [other]: The kind of vote could not be read from its wording ('Confirmação do decreto:'): read the question put, then write yea/nay.
+- `XV/115439` 2023-05-12 Confirmação do decreto: [other]: The kind of vote could not be read from its wording ('Confirmação do decreto:'): read the question put, then write yea/nay.
+- `XV/115438` 2023-05-12 Confirmação do decreto: [other]: The kind of vote could not be read from its wording ('Confirmação do decreto:'): read the question put, then write yea/nay.
+- `XV/114933` 2023-05-12 Confirmação do decreto: [other]: The kind of vote could not be read from its wording ('Confirmação do decreto:'): read the question put, then write yea/nay.
+- `XV/114984` 2023-03-31 Votação novo decreto: Votação do novo Decreto com as alterações introduzidas [other]: The kind of vote could not be read from its wording ('Votação novo decreto: Votação do novo Decreto com as alterações introduzidas'): read the question put, then write yea/nay.
+- `XV/114983` 2023-03-31 Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – aditamento de um novo n.º 5 ao artigo 3. [amendment]: An amendment, an article or one point ('Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – aditamento de um novo n.º 5 ao artigo 3.º ; Propos'): which side is ours depends on its text, which the store 
+  - Meaning: **A favor** = to adopt the amendment or part put to the vote (“Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN -…”) on XV/J/111 (IL euthanasia bill merged into Lei 22/2023); **Contra** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `XV/114982` 2023-03-31 Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – emenda da alínea f) do artigo 2.º [amendment]: An amendment, an article or one point ('Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – emenda da alínea f) do artigo 2.º'): which side is ours depends on its text, which the store does not hold. Re
+  - Meaning: **A favor** = to adopt the amendment or part put to the vote (“Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN -…”) on XV/J/111 (IL euthanasia bill merged into Lei 22/2023); **Contra** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `XV/114981` 2023-03-31 Votação novo decreto: Votação do novo Decreto com as alterações introduzidas [other]: The kind of vote could not be read from its wording ('Votação novo decreto: Votação do novo Decreto com as alterações introduzidas'): read the question put, then write yea/nay.
+- `XV/114980` 2023-03-31 Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – aditamento de um novo n.º 5 ao artigo 3. [amendment]: An amendment, an article or one point ('Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – aditamento de um novo n.º 5 ao artigo 3.º ; Propos'): which side is ours depends on its text, which the store 
+  - Meaning: **A favor** = to adopt the amendment or part put to the vote (“Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN -…”) on XV/J/83 (PAN euthanasia bill merged into Lei 22/2023); **Contra** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `XV/114979` 2023-03-31 Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – emenda da alínea f) do artigo 2.º [amendment]: An amendment, an article or one point ('Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – emenda da alínea f) do artigo 2.º'): which side is ours depends on its text, which the store does not hold. Re
+  - Meaning: **A favor** = to adopt the amendment or part put to the vote (“Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN -…”) on XV/J/83 (PAN euthanasia bill merged into Lei 22/2023); **Contra** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `XV/114978` 2023-03-31 Votação novo decreto: Votação do novo Decreto com as alterações introduzidas [other]: The kind of vote could not be read from its wording ('Votação novo decreto: Votação do novo Decreto com as alterações introduzidas'): read the question put, then write yea/nay.
+- `XV/114977` 2023-03-31 Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – aditamento de um novo n.º 5 ao artigo 3. [amendment]: An amendment, an article or one point ('Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – aditamento de um novo n.º 5 ao artigo 3.º ; Propos'): which side is ours depends on its text, which the store 
+  - Meaning: **A favor** = to adopt the amendment or part put to the vote (“Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN -…”) on XV/J/74 (PS euthanasia bill merged into Lei 22/2023); **Contra** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `XV/114976` 2023-03-31 Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – emenda da alínea f) do artigo 2.º [amendment]: An amendment, an article or one point ('Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – emenda da alínea f) do artigo 2.º'): which side is ours depends on its text, which the store does not hold. Re
+  - Meaning: **A favor** = to adopt the amendment or part put to the vote (“Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN -…”) on XV/J/74 (PS euthanasia bill merged into Lei 22/2023); **Contra** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `XV/104635` 2023-03-31 Votação novo decreto: Votação do novo Decreto com as alterações introduzidas [other]: The kind of vote could not be read from its wording ('Votação novo decreto: Votação do novo Decreto com as alterações introduzidas'): read the question put, then write yea/nay.
+- `XV/104633` 2023-03-31 Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – aditamento de um novo n.º 5 ao artigo 3. [amendment]: An amendment, an article or one point ('Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – aditamento de um novo n.º 5 ao artigo 3.º ; Propos'): which side is ours depends on its text, which the store 
+  - Meaning: **A favor** = to adopt the amendment or part put to the vote (“Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN -…”) on XV/J/5 (BE euthanasia bill; one of four merged into Lei 22/2023 (morte medicamente assistida), published 25 May…; **Contra** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `XV/104630` 2023-03-31 Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – emenda da alínea f) do artigo 2.º [amendment]: An amendment, an article or one point ('Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – emenda da alínea f) do artigo 2.º'): which side is ours depends on its text, which the store does not hold. Re
+  - Meaning: **A favor** = to adopt the amendment or part put to the vote (“Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN -…”) on XV/J/5 (BE euthanasia bill; one of four merged into Lei 22/2023 (morte medicamente assistida), published 25 May…; **Contra** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `XV/92993` 2022-06-09 Votação Deliberação: [other]: The kind of vote could not be read from its wording ('Votação Deliberação:'): read the question put, then write yea/nay.
+- `XIV/92010` 2021-10-22 Votação na especialidade: Votação da proposta de alteração do PS, BE, PCP, PEV e PAN: Emenda ao n.º 5 do artig [amendment]: An amendment, an article or one point ('Votação na especialidade: Votação da proposta de alteração do PS, BE, PCP, PEV e PAN: Emenda ao n.º 5 do artigo 23.º da '): which side is ours depends on its text, which the store 
+  - Meaning: **A favor** = to adopt the amendment or part put to the vote (“Votação na especialidade: Votação da proposta de alteração do PS, BE…”) on the text “Determina as circunstâncias em que é permitida a inseminação post mortem e altera a Lei…”; **Contra** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `XIII/84765` 2019-07-19 Votação na especialidade: Votação da proposta apresentada pelo BE de alteração do artigo 14.º da Lei n.º 32/20 [other]: The kind of vote could not be read from its wording ('Votação na especialidade: Votação da proposta apresentada pelo BE de alteração do artigo 14.º da Lei n.º 32/2006, de 26 '): read the question put, then write yea/nay.
+- `XII/61683` 2012-09-21 Votação na especialidade: Votação da proposta do PCP de aditamento de um artigo 36.º-B (Divórcio, separação de [other]: The kind of vote could not be read from its wording ('Votação na especialidade: Votação da proposta do PCP de aditamento de um artigo 36.º-B (Divórcio, separação de facto e v'): read the question put, then write yea/nay.
 
 ## Confirmed
 
@@ -120,6 +223,161 @@ Counts: 0 proposed, 0 procedural (evidence only), 1 need reading, 21 confirmed (
 - A favor +2 / Contra -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **A favor** = to approve XVII/J/88 (Chega bill protecting the pregnant woman and the unborn child (nascituro); rejected on generality 11 July 2025) on the general principle (first stage); **Contra** = against approving it in principle. _(by rule, from the vote's wording and the bill)_
 
+### [x] `XVI/128406` Votação na generalidade:
+
+- A favor +2 / Contra -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-11-22 (auto-checks v1 (2026-10-11))
+- Meaning: **A favor** = to approve XVI/R/611 (Remove ideological content from Cidadania e Desenvolvimento; approved on generality 14 February 2025) on the general principle (first stage); **Contra** = against approving it in principle. _(by rule, from the vote's wording and the bill)_
+
+### [x] `XVI/127838` Votação na generalidade:
+
+- A favor -2 / Contra +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-11-22 (auto-checks v1 (2026-10-11))
+- Meaning: **A favor** = to approve XVI/R/514 (Hiring non-objecting doctors to guarantee abortion access; rejected 10 January 2025) on the general principle (first stage); **Contra** = against approving it in principle. _(by rule, from the vote's wording and the bill)_
+
+### [x] `XVI/127837` Votação na generalidade:
+
+- A favor -2 / Contra +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-11-22 (auto-checks v1 (2026-10-11))
+- Meaning: **A favor** = to approve XVI/R/513 (Access to abortion (IVG); rejected 10 January 2025) on the general principle (first stage); **Contra** = against approving it in principle. _(by rule, from the vote's wording and the bill)_
+
+### [x] `XVI/127836` Votação na generalidade:
+
+- A favor +2 / Contra -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-11-22 (auto-checks v1 (2026-10-11))
+- Meaning: **A favor** = to approve XVI/J/412 (Protection of the pregnant woman and the unborn child; rejected 10 January 2025) on the general principle (first stage); **Contra** = against approving it in principle. _(by rule, from the vote's wording and the bill)_
+
+### [x] `XVI/127835` Votação na generalidade:
+
+- A favor -2 / Contra +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-11-22 (auto-checks v1 (2026-10-11))
+- Meaning: **A favor** = to approve XVI/J/410 (Extends the abortion time limit; rejected 10 January 2025) on the general principle (first stage); **Contra** = against approving it in principle. _(by rule, from the vote's wording and the bill)_
+
+### [x] `XVI/127833` Votação na generalidade:
+
+- A favor +2 / Contra -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-11-22 (auto-checks v1 (2026-10-11))
+- Meaning: **A favor** = to approve XVI/J/408 (Information for pregnant women before abortion (Lei 16/2007); rejected 10 January 2025) on the general principle (first stage); **Contra** = against approving it in principle. _(by rule, from the vote's wording and the bill)_
+
+### [x] `XVI/127832` Votação na generalidade:
+
+- A favor -2 / Contra +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-11-22 (auto-checks v1 (2026-10-11))
+- Meaning: **A favor** = to approve XVI/J/405 (Abortion consultation and conscientious objection; rejected 10 January 2025) on the general principle (first stage); **Contra** = against approving it in principle. _(by rule, from the vote's wording and the bill)_
+
+### [x] `XVI/127831` Votação na generalidade:
+
+- A favor -2 / Contra +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-11-22 (auto-checks v1 (2026-10-11))
+- Meaning: **A favor** = to approve XVI/J/403 (Widens access to abortion; rejected 10 January 2025) on the general principle (first stage); **Contra** = against approving it in principle. _(by rule, from the vote's wording and the bill)_
+
+### [x] `XVI/127830` Votação na generalidade:
+
+- A favor -2 / Contra +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-11-22 (auto-checks v1 (2026-10-11))
+- Meaning: **A favor** = to approve XVI/J/324 (Amends Lei 16/2007 on abortion; rejected 10 January 2025) on the general principle (first stage); **Contra** = against approving it in principle. _(by rule, from the vote's wording and the bill)_
+
+### [x] `XVI/127829` Votação na generalidade:
+
+- A favor -2 / Contra +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-11-22 (auto-checks v1 (2026-10-11))
+- Meaning: **A favor** = to approve XVI/J/264 (Third amendment to Lei 16/2007 (abortion law); rejected 10 January 2025 in the abortion package) on the general principle (first stage); **Contra** = against approving it in principle. _(by rule, from the vote's wording and the bill)_
+
+### [x] `XVI/127058` Votação na generalidade:
+
+- A favor -2 / Contra +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-11-22 (auto-checks v1 (2026-10-11))
+- Meaning: **A favor** = to approve XVI/R/290 (Calls for the regulations that would make the euthanasia law (Lei 22/2023) operative; rejected 27 September…) on the general principle (first stage); **Contra** = against approving it in principle. _(by rule, from the vote's wording and the bill)_
+
+### [x] `XV/126116` Votação final global: Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias relativo aos Projetos de Lei n.ºs 72/X
+
+- A favor -2 / Contra +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-11-22 (auto-checks v1 (2026-10-11))
+- Meaning: **A favor** = to pass XV/J/707 (PS bill banning 'conversion therapies'; merged into the law published 29 January 2024) as a whole; **Contra** = against passing it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `XV/126114` Votação final global: Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias relativo aos Projetos de Lei n.ºs 72/X
+
+- A favor -2 / Contra +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-11-22 (auto-checks v1 (2026-10-11))
+- Meaning: **A favor** = to pass XV/J/209 (Livre bill banning conversion practices; merged into the law published 29 January 2024) as a whole; **Contra** = against passing it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `XV/126070` Votação final global: Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias relativo aos Projetos de Lei n.º 332/X
+
+- A favor -2 / Contra +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-11-22 (auto-checks v1 (2026-10-11))
+- Meaning: **A favor** = to pass XV/J/359 (Strengthens the right to self-determination of gender identity; passed 15 December 2023, then vetoed) as a whole; **Contra** = against passing it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `XV/126069` Votação final global: Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias relativo aos Projetos de Lei n.º 332/X
+
+- A favor -2 / Contra +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-11-22 (auto-checks v1 (2026-10-11))
+- Meaning: **A favor** = to pass XV/J/21 (First amendment to Lei 38/2018; passed 15 December 2023, then vetoed) as a whole; **Contra** = against passing it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `XV/126068` Votação final global: Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias relativo aos Projetos de Lei n.º 332/X
+
+- A favor -2 / Contra +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-11-22 (auto-checks v1 (2026-10-11))
+- Meaning: **A favor** = to pass XV/J/332 (Measures schools must adopt to implement Lei 38/2018 (gender self-identification in schools); passed 15…) as a whole; **Contra** = against passing it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `XV/114771` Votação na generalidade:
+
+- A favor -2 / Contra +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-11-22 (auto-checks v1 (2026-10-11))
+- Meaning: **A favor** = to approve XV/J/332 (Measures schools must adopt to implement Lei 38/2018 (gender self-identification in schools); passed 15…) on the general principle (first stage); **Contra** = against approving it in principle. _(by rule, from the vote's wording and the bill)_
+
+### [x] `XV/114769` Votação na generalidade:
+
+- A favor -2 / Contra +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-11-22 (auto-checks v1 (2026-10-11))
+- Meaning: **A favor** = to approve XV/J/21 (First amendment to Lei 38/2018; passed 15 December 2023, then vetoed) on the general principle (first stage); **Contra** = against approving it in principle. _(by rule, from the vote's wording and the bill)_
+
+### [x] `XV/114757` Votação na generalidade:
+
+- A favor -2 / Contra +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-11-22 (auto-checks v1 (2026-10-11))
+- Meaning: **A favor** = to approve XV/J/359 (Strengthens the right to self-determination of gender identity; passed 15 December 2023, then vetoed) on the general principle (first stage); **Contra** = against approving it in principle. _(by rule, from the vote's wording and the bill)_
+
+### [x] `XV/103721` Votação final global: Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias relativo aos Projetos de Lei n.ºs 5/XV
+
+- A favor -2 / Contra +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-11-22 (auto-checks v1 (2026-10-11))
+- Meaning: **A favor** = to pass XV/J/111 (IL euthanasia bill merged into Lei 22/2023) as a whole; **Contra** = against passing it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `XV/103720` Requerimento de adiamento de Votação: Requerimento, apresentado pelo PSD, solicitando o adiamento por uma semana da votação final global do Texto Final apresent
+
+- A favor -2 / Contra +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-11-22 (auto-checks v1 (2026-10-11))
+- Meaning: **A favor** = to pass XV/J/111 (IL euthanasia bill merged into Lei 22/2023) as a whole; **Contra** = against passing it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `XV/103718` Votação final global: Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias relativo aos Projetos de Lei n.ºs 5/XV
+
+- A favor -2 / Contra +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-11-22 (auto-checks v1 (2026-10-11))
+- Meaning: **A favor** = to pass XV/J/83 (PAN euthanasia bill merged into Lei 22/2023) as a whole; **Contra** = against passing it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `XV/103717` Requerimento de adiamento de Votação: Requerimento, apresentado pelo PSD, solicitando o adiamento por uma semana da votação final global do Texto Final apresent
+
+- A favor -2 / Contra +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-11-22 (auto-checks v1 (2026-10-11))
+- Meaning: **A favor** = to pass XV/J/83 (PAN euthanasia bill merged into Lei 22/2023) as a whole; **Contra** = against passing it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `XV/103715` Votação final global: Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias relativo aos Projetos de Lei n.ºs 5/XV
+
+- A favor -2 / Contra +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-11-22 (auto-checks v1 (2026-10-11))
+- Meaning: **A favor** = to pass XV/J/74 (PS euthanasia bill merged into Lei 22/2023) as a whole; **Contra** = against passing it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `XV/103714` Requerimento de adiamento de Votação: Requerimento, apresentado pelo PSD, solicitando o adiamento por uma semana da votação final global do Texto Final apresent
+
+- A favor -2 / Contra +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-11-22 (auto-checks v1 (2026-10-11))
+- Meaning: **A favor** = to pass XV/J/74 (PS euthanasia bill merged into Lei 22/2023) as a whole; **Contra** = against passing it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `XV/103712` Votação final global: Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias relativo aos Projetos de Lei n.ºs 5/XV
+
+- A favor -2 / Contra +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-11-22 (auto-checks v1 (2026-10-11))
+- Meaning: **A favor** = to pass XV/J/5 (BE euthanasia bill; one of four merged into Lei 22/2023 (morte medicamente assistida), published 25 May 2023…) as a whole; **Contra** = against passing it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `XV/103710` Requerimento de adiamento de Votação: Requerimento, apresentado pelo PSD, solicitando o adiamento por uma semana da votação final global do Texto Final apresent
+
+- A favor -2 / Contra +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-11-22 (auto-checks v1 (2026-10-11))
+- Meaning: **A favor** = to pass XV/J/5 (BE euthanasia bill; one of four merged into Lei 22/2023 (morte medicamente assistida), published 25 May 2023…) as a whole; **Contra** = against passing it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `XV/92992` Votação na generalidade:
+
+- A favor -2 / Contra +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-11-22 (auto-checks v1 (2026-10-11))
+- Meaning: **A favor** = to approve XV/J/111 (IL euthanasia bill merged into Lei 22/2023) on the general principle (first stage); **Contra** = against approving it in principle. _(by rule, from the vote's wording and the bill)_
+
+### [x] `XV/92991` Votação na generalidade:
+
+- A favor -2 / Contra +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-11-22 (auto-checks v1 (2026-10-11))
+- Meaning: **A favor** = to approve XV/J/83 (PAN euthanasia bill merged into Lei 22/2023) on the general principle (first stage); **Contra** = against approving it in principle. _(by rule, from the vote's wording and the bill)_
+
+### [x] `XV/92990` Votação na generalidade:
+
+- A favor -2 / Contra +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-11-22 (auto-checks v1 (2026-10-11))
+- Meaning: **A favor** = to approve XV/J/5 (BE euthanasia bill; one of four merged into Lei 22/2023 (morte medicamente assistida), published 25 May 2023…) on the general principle (first stage); **Contra** = against approving it in principle. _(by rule, from the vote's wording and the bill)_
+
+### [x] `XV/92989` Votação na generalidade:
+
+- A favor -2 / Contra +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-11-22 (auto-checks v1 (2026-10-11))
+- Meaning: **A favor** = to approve XV/J/74 (PS euthanasia bill merged into Lei 22/2023) on the general principle (first stage); **Contra** = against approving it in principle. _(by rule, from the vote's wording and the bill)_
+
 ## Collated only (an area excluded from the 5CA; places nobody, needs no one)
 
 - `XVII/172161` 2026-06-12 Votação final global: Texto final, apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesa
@@ -141,6 +399,51 @@ Counts: 0 proposed, 0 procedural (evidence only), 1 need reading, 21 confirmed (
 - `XVII/139246` 2025-07-16 Requerimento: Requerimento oral, apresentado pelo PSD, solicitando a dispensa de redação final e do prazo para
 - `XVII/139245` 2025-07-16 Votação final global: Texto de substituição, apresentado pela Comissão de Assuntos Constitucionais, Direitos, 
 - `XVII/139244` 2025-07-16 Votação na generalidade: Texto de substituição, apresentado pela Comissão de Assuntos Constitucionais, Direito
+- `XVI/138798` 2025-03-14 Votação final global: Texto Final relativo ao Projeto de Lei n.º 533/XVI/1.ª (PS), apresentado pela Comissão d
+- `XVI/138792` 2025-03-14 Votação final global: Texto Final relativo ao Projeto de Lei n.º 521/XVI/1.ª (PAN), apresentado pela Comissão 
+- `XVI/128661` 2025-03-06 Votação final global: Texto Final relativo ao Projeto de Resolução n.º 675/XVI/1.ª (PAN) apresentado pela Comi
+- `XVI/128660` 2025-03-06 Votação final global: Texto Final relativo ao Projeto de Resolução n.º 675/XVI/1.ª (PAN) apresentado pela Comi
+- `XVI/128659` 2025-03-06 Votação final global: Texto Final relativo ao Projeto de Resolução n.º 678/XVI/1.ª (L) apresentado pela Comiss
+- `XVI/128658` 2025-03-06 Votação final global: Texto Final relativo ao Projeto de Resolução n.º 675/XVI/1.ª (PAN) apresentado pela Comi
+- `XVI/127431` 2024-10-31 Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas
+- `XVI/127430` 2024-10-31 Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas
+- `XVI/127429` 2024-10-31 Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas
+- `XVI/127428` 2024-10-31 Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas
+- `XVI/127426` 2024-10-31 Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas
+- `XVI/127425` 2024-10-31 Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas
+- `XVI/127424` 2024-10-31 Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas
+- `XVI/127423` 2024-10-31 Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas
+- `XVI/127422` 2024-10-31 Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas
+- `XVI/127421` 2024-10-31 Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas
+- `XVI/127420` 2024-10-31 Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas
+- `XV/126265` 2024-01-11 Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas
+- `XV/126264` 2024-01-11 Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas
+- `XV/126263` 2024-01-11 Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas
+- `XV/126262` 2024-01-11 Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas
+- `XV/126199` 2024-01-05 Votação final global: Texto de Substituição apresentado pela Comissão de Negócios Estrangeiros e Comunidades P
+- `XV/126198` 2024-01-05 Votação na especialidade: Texto de Substituição apresentado pela Comissão de Negócios Estrangeiros e Comunidad
+- `XV/126197` 2024-01-05 Votação na generalidade: Texto de Substituição apresentado pela Comissão de Negócios Estrangeiros e Comunidade
+- `XV/126159` 2024-01-05 Votação final global: Texto de Substituição apresentado pela Comissão de Negócios Estrangeiros e Comunidades P
+- `XV/126158` 2024-01-05 Votação na especialidade: Texto de Substituição apresentado pela Comissão de Negócios Estrangeiros e Comunidad
+- `XV/126157` 2024-01-05 Votação na generalidade: Texto de Substituição apresentado pela Comissão de Negócios Estrangeiros e Comunidade
+- `XV/115475` 2023-07-19 Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas
+- `XV/115410` 2023-07-07 Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas
+- `XV/115409` 2023-07-07 Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas
+- `XV/115408` 2023-07-07 Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas
+- `XV/115334` 2023-06-30 Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas
+- `XV/114950` 2023-05-12 Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas
+- `XV/114949` 2023-05-12 Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas
+- `XV/114948` 2023-05-12 Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas
+- `XV/103936` 2023-01-13 Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas
+- `XV/103935` 2023-01-13 Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas
+- `XIV/92358` 2021-11-19 Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas
+- `XIV/92356` 2021-11-19 Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas
+- `XIV/89764` 2021-01-20 Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas
+- `XIV/89763` 2021-01-20 Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas
+- `XIII/84860` 2019-05-10 Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas
+- `XII/68465` 2015-02-06 Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas
+- `XII/64784` 2013-07-29 Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas
+- `XII/64783` 2013-07-29 Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas
 
 ## Bill directions on file (inputs to the drafts; they place nobody)
 

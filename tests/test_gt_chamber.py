@@ -319,6 +319,26 @@ class RunTests(unittest.TestCase):
         self.assertEqual(rows, [(1, 104, 0, 56, "queda aprobado el artículo 1", "gt-1",
                                  "order+tallies")])
 
+    def test_a_sitting_past_midnight_links_its_last_votes_and_old_rows_relink(self):
+        # Session 41245 of 26 November 2024 voted until 05:41 on the 27th; the
+        # vote pages date those votes the 27th (24 November 2026: 41 of 44
+        # unlinked Diario votes). A sitting of the 27th keeps only its own.
+        self.conn.executemany(
+            "INSERT INTO gt_divisions (division_key, session_id, question_id, number, date, yes, no) "
+            "VALUES (?,?,?,?,?,?,?)",
+            [("gt-1", "900", "1", 1, "2024-11-26", 50, 1), ("gt-2", "900", "2", 2, "2024-11-27", 104, 0),
+             ("gt-3", "901", "1", 1, "2024-11-27", 104, 0)])
+        self.assertEqual([d[0] for d in gc.divisions_on(self.conn, "2024-11-26")], ["gt-1", "gt-2"])
+        self.assertEqual([d[0] for d in gc.divisions_on(self.conn, "2024-11-27")], ["gt-3"])
+        self.conn.execute(gc.VOTE_SCHEMA)
+        self.conn.executemany(
+            "INSERT INTO gt_diario_votes (doc_id, seq, date, yes, no, division_key) VALUES (?,?,?,?,?,?)",
+            [("d", 1, "2024-11-26", 50, 1, "gt-1"), ("d", 2, "2024-11-26", 104, 0, None)])
+        self.assertEqual(gc.relink(self.conn), 1)
+        self.assertEqual(self.conn.execute("SELECT seq, division_key FROM gt_diario_votes "
+                                           "ORDER BY seq").fetchall(), [(1, "gt-1"), (2, "gt-2")])
+        self.assertEqual(gc.relink(self.conn), 0)
+
     def test_a_speech_off_our_ground_is_kept_not_deleted(self):
         self.run_once()
         self.conn.execute("UPDATE gt_record_reads SET version='diario-gt-0'")

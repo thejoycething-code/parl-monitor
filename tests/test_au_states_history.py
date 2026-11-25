@@ -1,0 +1,210 @@
+"""The states' history read (tools/au_states.py --since, 23 November 2026):
+the window's start moves back, the per-run caps lift, the ACT asks each
+Assembly's year pages, Tasmania every year's sitting days, South Australia
+every Parliament's sessions, and the history plan carries a period per state."""
+
+import io
+import os
+import sys
+import unittest
+import urllib.error
+from contextlib import redirect_stdout
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+
+import au_states as S  # noqa: E402
+from src import db, drain  # noqa: E402
+from src.http import FetchError  # noqa: E402
+
+TODAY = "2026-11-23"
+
+
+def store():
+    return db.init_db(db.connect(":memory:"))
+
+
+class Client:
+    """Answers 404 for anything not given; records every request."""
+
+    def __init__(self, get=None, post=None):
+        self.get, self.post, self.asked = dict(get or {}), dict(post or {}), []
+
+    def get_text(self, url, feed, slug, *a, **kw):
+        self.asked.append(url)
+        if url not in self.get:
+            raise FetchError(url, S.FEED, slug, 1, urllib.error.HTTPError(url, 404, "Not Found", {}, None))
+        return self.get[url]
+
+    def get_bytes(self, url, feed, slug, *a, **kw):
+        return self.get_text(url, feed, slug).encode("utf-8")
+
+    def post_json(self, url, body, feed, slug, *a, **kw):
+        import json
+        b = json.loads(body)
+        key = (b["folderRelativeUrl"], b["sortFiles"])
+        self.asked.append(key)
+        return self.post.get(key, {"folders": [], "files": []})
+
+
+class History(unittest.TestCase):
+    def setUp(self):
+        self._was = S.HISTORY_SINCE
+
+    def tearDown(self):
+        S.HISTORY_SINCE = self._was
+
+    def test_since_and_caps_are_the_windows_outside_a_history_read(self):
+        S.HISTORY_SINCE = None
+        self.assertEqual(S._since(TODAY), S._window_start(TODAY))
+        self.assertEqual(S._since(TODAY, S.TAS_WINDOW_DAYS), S._window_start(TODAY, S.TAS_WINDOW_DAYS))
+        self.assertEqual(S._cap(4), 4)
+        S.HISTORY_SINCE = "2010-01-01"
+        self.assertEqual(S._since(TODAY), "2010-01-01")
+        self.assertEqual(S._since(TODAY, S.TAS_WINDOW_DAYS), "2010-01-01")
+        self.assertGreater(S._cap(4), 1000)
+
+    def test_the_act_asks_every_assembly_of_each_year(self):
+        S.HISTORY_SINCE = "2019-01-01"
+        client = Client()
+        with redirect_stdout(io.StringIO()):
+            S.pull_act_votes(store(), client, TODAY, S.load_taxonomy(None), drain.Budget(60))
+        want = {S.ACT_HANSARD.format(assembly=a, year=y) for a, y in (
+            ("11th-assembly", 2026), ("11th-assembly", 2024), ("10th-assembly", 2024),
+            ("10th-assembly", 2020), ("9th-assembly", 2020), ("9th-assembly", 2019))}
+        self.assertTrue(want <= set(client.asked), want - set(client.asked))
+        self.assertNotIn(S.ACT_HANSARD.format(assembly="8th-assembly", year=2016), client.asked)
+
+    def test_the_weekly_act_read_asks_only_the_current_assembly(self):
+        S.HISTORY_SINCE = None
+        client = Client()
+        with redirect_stdout(io.StringIO()):
+            S.pull_act_votes(store(), client, TODAY, S.load_taxonomy(None), drain.Budget(60))
+        self.assertTrue(client.asked)
+        self.assertTrue(all("/11th-assembly/" in u for u in client.asked), client.asked)
+
+    def test_tasmania_asks_every_years_sitting_days(self):
+        S.HISTORY_SINCE = "2021-01-01"
+        client = Client()
+        with redirect_stdout(io.StringIO()):
+            S.pull_tas_votes(store(), client, TODAY, S.load_taxonomy(None), drain.Budget(60))
+        self.assertEqual([u for u in client.asked if "sittingdays" in u],
+                         [S.TAS_SITTINGS.format(year=y) for y in range(2021, 2027)])
+
+    def test_south_australia_lists_every_parliament_back_to_the_start(self):
+        S.HISTORY_SINCE = "2019-01-01"
+        f = lambda name: {"folderName": name, "serverRelativeUrl": "/" + name.replace(" ", "")}  # noqa: E731
+        day = lambda d, i: {"fileName": "Votes and Proceedings {0}.pdf".format(d), "id": i,  # noqa: E731
+                            "fileExtension": ".pdf"}
+        post = {("", "desc"): {"folders": [f("Parliament 54 (2018-2022)"), f("Parliament 55 (2022-2026)"),
+                                           f("Parliament 53 (2014-2018)")], "files": []},
+                ("/Parliament55(2022-2026)", "desc"): {"folders": [f("Session 1 (2022-)")], "files": []},
+                ("/Session1(2022-)", "desc"): {"folders": [], "files": [day("3 May 2022", "a")]},
+                ("/Parliament54(2018-2022)", "desc"): {"folders": [f("Session 1 (2018-)")], "files": []},
+                ("/Session1(2018-)", "desc"): {"folders": [], "files": [day("1 May 2018", "b")]}}
+        client = Client(post=post)
+        root = S._sa_library(client, "7", "", "x")
+        listings, truncated = S.sa_history_listings(client, "7", root, S.HISTORY_SINCE)
+        self.assertFalse(truncated)
+        self.assertEqual([x["files"][0]["id"] for x in listings], ["a", "b"])
+        # Parliament 54 reaches back past 2019, so 53 is never asked.
+        self.assertNotIn(("/Parliament53(2014-2018)", "desc"), client.asked)
+
+    def test_a_library_reply_that_is_not_json_is_a_fetch_error(self):
+        class Empty(Client):
+            def post_json(self, *a, **kw):
+                import json
+                return json.loads("")
+        with self.assertRaises(FetchError):
+            S._sa_library(Empty(), "7", "", "x")
+
+    def test_sa_folders_are_highest_first(self):
+        listing = {"folders": [{"folderName": "Parliament 54", "serverRelativeUrl": "/54"},
+                               {"folderName": "Parliament 56 (2026-)", "serverRelativeUrl": "/56"},
+                               {"folderName": "Other", "serverRelativeUrl": "/x"}]}
+        self.assertEqual(S.sa_folders(listing, "Parliament"), [(56, "/56"), (54, "/54")])
+        self.assertEqual(S.sa_latest_folder(listing, "Parliament"), "/56")
+
+    def test_the_history_plan_has_a_period_per_state(self):
+        from src import history_plans as hp
+        plan = next(p for p in hp.VOTES if p.cc == "au" and p.kind == "votes")
+        names = {p.label: p for p in plan.periods}
+        for st in ("vic", "sa", "tas", "act", "qld"):
+            per = names["{0}-since-2010".format(st)]
+            self.assertIn("{0}-votes".format(st), per.argv)
+            self.assertIn("--since", per.argv)
+            self.assertEqual(per.argv[per.argv.index("--since") + 1], "2010-01-01")
+
+
+class OldWord(unittest.TestCase):
+    """Victoria's 2010-2015 records are binary Word .doc (OLE), read with
+    macOS textutil on the Mini; elsewhere they are a gap, not a crash. The
+    text below is textutil's output for two real Minutes (Council, 14 October
+    2014 and 18 August 2015), cut to fewer names."""
+
+    MINUTES_2014 = ("13\tCASINO AND GAMBLING LEGISLATION AMENDMENT BILL 2014 \u2014 Debate resumed on the "
+                    "question, That the Bill be now read a second time.\n"
+                    "\tQuestion \u2014 put.\n"
+                    "\tThe Council divided \u2014 The President in the Chair.\n"
+                    "AYES, 5\tNOES, 2\n"
+                    "Mr Atkinson\nMr\u00a0 Drum\nMs Lewis (Teller)\nMrs Peulich\u2028Ms Pulford\n"
+                    "Mr Barber (Teller)\nMs Pennicuik\n\n"
+                    "\tQuestion agreed to.\n\tBill read a second time.\n")
+    MINUTES_2015 = ("\tQuestion \u2014 That the amendments moved by Mr\u00a0Ondarchie be agreed to \u2014 put.\n"
+                    "\tThe Council divided \u2014 The President in the Chair.\n"
+                    "AYES, 3\n"
+                    "Mr Atkinson; Mr Ramsay; Ms Springle.\n"
+                    "(Tellers: Mr Ramsay and Ms Springle)\n"
+                    "\fNOES, 2\n"
+                    "Mr\u00a0Mulino; Ms\u00a0Shing.\n"
+                    "(Tellers: Mr Mulino and Ms Shing)\n"
+                    "\tQuestion agreed to.\n")
+
+    def textutil(self, text):
+        import stat
+        import tempfile
+        d = tempfile.mkdtemp()
+        with open(os.path.join(d, "out.txt"), "w", encoding="utf-8") as f:
+            f.write(text)
+        tool = os.path.join(d, "textutil")
+        with open(tool, "w") as f:
+            f.write("#!/bin/sh\ncat '{0}'\n".format(os.path.join(d, "out.txt")))
+        os.chmod(tool, os.stat(tool).st_mode | stat.S_IEXEC)
+        return tool
+
+    def read(self, text):
+        from src import au_states_votes as V
+        return V.parse_vic(V.vic_paragraphs(V.OLE_MAGIC + b"rest", textutil=self.textutil(text)))
+
+    def test_2014_two_column_table_splits_by_the_counts(self):
+        d = self.read(self.MINUTES_2014)[0]
+        self.assertEqual((d["ayes"], d["noes"]), (5, 2))
+        self.assertEqual(d["votes"], [("Mr Atkinson", "aye", False), ("Mr Drum", "aye", False),
+                                      ("Ms Lewis", "aye", True), ("Mrs Peulich", "aye", False),
+                                      ("Ms Pulford", "aye", False), ("Mr Barber", "no", True),
+                                      ("Ms Pennicuik", "no", False)])
+        self.assertEqual(d["heading"], "Casino and Gambling Legislation Amendment Bill 2014")
+        self.assertEqual(d["question"], "That the Bill be now read a second time.")
+        self.assertEqual(d["result"], "Question agreed to.")
+
+    def test_2015_lists_mark_their_tellers_once(self):
+        d = self.read(self.MINUTES_2015)[0]
+        self.assertEqual(d["votes"], [("Mr Atkinson", "aye", False), ("Mr Ramsay", "aye", True),
+                                      ("Ms Springle", "aye", True), ("Mr Mulino", "no", True),
+                                      ("Ms Shing", "no", True)])
+        self.assertEqual((d["ayes"], d["noes"]), (3, 2))
+
+    def test_a_table_that_does_not_add_up_keeps_counts_only(self):
+        d = self.read(self.MINUTES_2014.replace("AYES, 5\tNOES, 2", "AYES, 6\tNOES, 2"))[0]
+        self.assertEqual((d["ayes"], d["noes"], d["votes"]), (6, 2, []))
+
+    def test_without_textutil_an_ole_doc_is_no_reader(self):
+        from unittest import mock
+        from src import au_states_votes as V
+        with mock.patch.object(V.shutil, "which", return_value=None):
+            with self.assertRaises(V.NoReader):
+                V.vic_paragraphs(V.OLE_MAGIC + b"rest")
+
+if __name__ == "__main__":
+    unittest.main()

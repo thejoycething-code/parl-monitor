@@ -69,6 +69,17 @@
   "sha": "e2e6b099ea2a7f676042b9abb153c8c090a158e0348fa23d4eb13fc2a312f4f9",
   "title": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE MEDIDAS DE PROTECCIÓN Y UNA EDAD MÍNIMA PARA EL USO DE CUENTAS EN REDES SOCIALES POR NIÑAS, NIÑOS Y ADOLESCENTES."
  },
+ "pe-proposicion-legislativa-que-incorpora-el-inciso-00850-2026-2031-cd": {
+  "changelog": [
+   "2026-11-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "36e6de802a1f7868c5bfe4396c47dbe40ea09ea75fb37bbcc41085973be717c9",
+  "generated": "2026-11-21",
+  "key": "00850-2026-2031-CD",
+  "ready": false,
+  "sha": "7fbab670b87f2684aafd336f378fa7a0fd6d5b23ad79712c87cd01f5e3bddcb1",
+  "title": "PROPOSICIÓN LEGISLATIVA QUE INCORPORA EL INCISO “C” AL ARTÍCULO 183 DEL CÓDIGO PENAL QUE SANCIONA A LOS MEDIOS DE COMUNICACIÓN SOCIAL LAS EXHIBICIONES OBSCENAS Y PORNOGRÁFICAS."
+ },
  "pe-proposicion-legislativa-que-modifica-el-articulo-00733-2026-2031-cd": {
   "changelog": [
    "2026-11-07 tools/country_briefs.py drafted every cell"

@@ -1725,3 +1725,627 @@ divisions:
     vote_kind: "final"
     reasoning: "Area 1 (abortion), 9 (marriage and family). Direction unclear from the store: nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
+
+  # --- drafted 2026-11-22 by tools/country_5ca.py (rules, no AI) ---
+  - key: "cd/14825"
+    status: needs_reading
+    title: "Sometida a votación la propuesta de modificación al proyecto presentada por el diputado Eugenio Cedeño Areche, que dice: ‘En el considerando cuarto sustituir: ‘matrimonio infantil’ por ‘uniones de menores de 18 años’."
+    "on": "Sesión 028, Votación 022"
+    dated: "2020-11-18"
+    chamber: "cd"
+    areas: [9]
+    tier: 1
+    result: "Sí 0, No 0"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Sometida a votación la propuesta de modificación al proyecto presentada por el diputado Eugenio Cedeño Areche, que dice:'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "cd/14826"
+    status: needs_reading
+    title: "Sometida a votación la propuesta de modificación al proyecto presentada por el diputado Eugenio Cedeño Areche, que dice: ‘En el considerando quinto eliminar la frase: ‘matrimonio infantil’."
+    "on": "Sesión 028, Votación 023"
+    dated: "2020-11-18"
+    chamber: "cd"
+    areas: [9]
+    tier: 1
+    result: "Sí 0, No 0"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Sometida a votación la propuesta de modificación al proyecto presentada por el diputado Eugenio Cedeño Areche, que dice:'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "cd/14829"
+    status: needs_reading
+    title: "Sometida a votación la propuesta de modificación al informe presentada por el diputado Eugenio Cedeño Areche, que dice: ‘En el considerando noveno, eliminar ‘matrimonio o unión infantil’ y sustituir por ‘uniones tempranas’."
+    "on": "Sesión 028, Votación 026"
+    dated: "2020-11-18"
+    chamber: "cd"
+    areas: [9]
+    tier: 1
+    result: "Sí 0, No 0"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Sometida a votación la propuesta de modificación al informe presentada por el diputado Eugenio Cedeño Areche, que dice: '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "cd/14831"
+    status: needs_reading
+    title: "Sometida a votación la propuesta de modificación al informe presentada por el diputado Eugenio Cedeño Areche, que dice: ‘En la última línea eliminar ‘Si se eliminara el matrimonio infantil’."
+    "on": "Sesión 028, Votación 028"
+    dated: "2020-11-18"
+    chamber: "cd"
+    areas: [9]
+    tier: 1
+    result: "Sí 0, No 0"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Sometida a votación la propuesta de modificación al informe presentada por el diputado Eugenio Cedeño Areche, que dice: '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "cd/16478"
+    status: needs_reading
+    title: "Sometida a votación la modificación propuesta por la diputada Ivannia Rivera Núñez, que dice: ‘Modificar el artículo 112, para que diga: ‘Artículo 112. Eximente. El aborto practicado por personal médico especializado en un centro de salud,"
+    "on": "Sesión 035, Votación 011"
+    dated: "2021-06-30"
+    chamber: "cd"
+    areas: [1, 10]
+    tier: 1
+    result: "Sí 38, No 99"
+    lobbies: "Sí: PLD 18, PRM 16, ALPAÍS 2, PRD 1, PLR 1. No: PRM 52, PLD 24, FP 12, PRSC 4, PQDC-PCR-BIS 3, DXC-FA 2, PRD 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Sometida a votación la modificación propuesta por la diputada Ivannia Rivera Núñez, que dice: ‘Modificar el artículo 112'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion), 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "cd/16481"
+    status: needs_reading
+    title: "Sometidas a votación las modificaciones propuestas por la diputada Ysabel de la Cruz Javier, que dicen: ‘Se modifica el artículo 109 del informe depositado en la Secretaría General Legislativa en fecha 23 de junio de 2021, para que diga de"
+    "on": "Sesión 035, Votación 014"
+    dated: "2021-06-30"
+    chamber: "cd"
+    areas: [1, 5, 8, 11]
+    tier: 1
+    result: "Sí 92, No 35"
+    lobbies: "Sí: PRM 49, PLD 24, FP 9, PRSC 4, PQDC-PCR-BIS 3, DXC-FA 2, PRD 1. No: PRM 16, PLD 14, PRD 2, ALPAÍS 2, PLR 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Sometidas a votación las modificaciones propuestas por la diputada Ysabel de la Cruz Javier, que dicen: ‘Se modifica el '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion), 5 (sex-based rights), 8 (religious freedom), 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "cd/17206"
+    status: needs_reading
+    title: "Sometida a votación la propuesta de modificación al informe presentada por la diputada Nelsa Shoraya Suárez Ariza, que dice: ‘Del artículo 136, eliminar el acápite 8, que reza: Si es motivada sobre la base de corrección por orientación sexu"
+    "on": "Sesión 038, Votación 010"
+    dated: "2021-12-16"
+    chamber: "cd"
+    areas: [1, 5]
+    tier: 1
+    result: "Sí 52, No 70"
+    lobbies: "Sí: PRM 19, PLD 17, FP 8, PQDC-PCR-BIS 3, PRSC 2, PRD 2, DXC-FA 1. No: PRM 46, PLD 16, ALPAÍS 2, DXC-FA 2, FP 2, PRSC 1, PLR 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Sometida a votación la propuesta de modificación al informe presentada por la diputada Nelsa Shoraya Suárez Ariza, que d'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion), 5 (sex-based rights)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "cd/17210"
+    status: needs_reading
+    title: "Sometida a votación la propuesta de modificación presentada por el diputado Moisés Ayala que dice: ‘Modificar el artículo 112. Eximente, para que diga: ‘La interrupción del embarazo practicada por personal especializado en establecimientos"
+    "on": "Sesión 038, Votación 014"
+    dated: "2021-12-16"
+    chamber: "cd"
+    areas: [1]
+    tier: 1
+    result: "Sí 38, No 80"
+    lobbies: "Sí: PRM 20, PLD 14, FP 2, PRD 1, DXC-FA 1. No: PRM 46, PLD 21, PRSC 3, FP 3, PQDC-PCR-BIS 3, PRD 2, DXC-FA 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Sometida a votación la propuesta de modificación presentada por el diputado Moisés Ayala que dice: ‘Modificar el artícul'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "cd/17211"
+    status: needs_reading
+    title: "Sometida a votación la propuesta de modificación presentada por la diputada Aida Nilsa López Reyna de Ceballos, que dice: ‘Modificación al artículo 112, para que en lo adelante diga así: La interrupción del embarazo practicado por personal"
+    "on": "Sesión 038, Votación 015"
+    dated: "2021-12-16"
+    chamber: "cd"
+    areas: [1]
+    tier: 1
+    result: "Sí 25, No 104"
+    lobbies: "Sí: PRM 13, PLD 7, ALPAÍS 2, FP 1, PLR 1, DXC-FA 1. No: PRM 56, PLD 29, FP 9, PRSC 3, PQDC-PCR-BIS 3, PRD 2, DXC-FA 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Sometida a votación la propuesta de modificación presentada por la diputada Aida Nilsa López Reyna de Ceballos, que dice'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "cd/17215"
+    status: needs_reading
+    title: "Sometida a votación la propuesta de modificación presentada por el diputado Eugenio Cedeño Areche, que dice: ‘Modificar el artículo 109 para que diga: Artículo 109.- Aborto. Quien de manera dolosa o inconsulta y por cualquier medio provoque"
+    "on": "Sesión 038, Votación 019"
+    dated: "2021-12-16"
+    chamber: "cd"
+    areas: [1]
+    tier: 1
+    result: "Sí 36, No 81"
+    lobbies: "Sí: PRM 11, PLD 10, FP 8, PQDC-PCR-BIS 3, PRD 2, PRSC 1, DXC-FA 1. No: PRM 45, PLD 28, ALPAÍS 2, DXC-FA 2, PRD 1, PRSC 1, PLR 1, FP 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Sometida a votación la propuesta de modificación presentada por el diputado Eugenio Cedeño Areche, que dice: ‘Modificar '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "cd/17219"
+    status: needs_reading
+    title: "Sometida a votación la propuesta de modificación presentada por el diputado Juan Dionicio Rodríguez Restituyo, que dice: ‘Modificar el artículo 86 para que diga: ‘… sobre personas que ingresen o permanezcan de manera irregular o indocumenta"
+    "on": "Sesión 038, Votación 023"
+    dated: "2021-12-16"
+    chamber: "cd"
+    areas: [1, 11]
+    tier: 1
+    result: "Sí 17, No 88"
+    lobbies: "Sí: PLD 5, PRM 5, DXC-FA 2, ALPAÍS 2, PRSC 1, FP 1, PLR 1. No: PRM 55, PLD 26, PQDC-PCR-BIS 3, FP 2, PRD 1, PRSC 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Sometida a votación la propuesta de modificación presentada por el diputado Juan Dionicio Rodríguez Restituyo, que dice:'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion), 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sen/117/037"
+    status: needs_reading
+    title: "Sometida a votación la propuesta del senador presidente en funciones, Santiago José Zorrilla, para liberar de lectura la Iniciativa núm. 01442-2021, Resolución que reconoce a José Luis Corripio Estrada (don Pepín) por sus aportes en favor d"
+    "on": "Senado, acta 0117, votación 037"
+    dated: "2022-06-22"
+    chamber: "sen"
+    areas: [7]
+    tier: 1
+    result: "Sí 22"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Sometida a votación la propuesta del senador presidente en funciones, Santiago José Zorrilla, para liberar de lectura la'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sen/117/038"
+    status: needs_reading
+    title: "Sometida a votación la Iniciativa núm. 01442-2021, Resolución que reconoce a José Luis Corripio Estrada (Don Pepín) por sus aportes en favor del desarrollo económico, la cultura y la libertad de expresión en la República Dominicana. Título"
+    "on": "Senado, acta 0117, votación 038"
+    dated: "2022-06-22"
+    chamber: "sen"
+    areas: [7]
+    tier: 1
+    result: "Sí 23"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Sometida a votación la Iniciativa núm. 01442-2021, Resolución que reconoce a José Luis Corripio Estrada (Don Pepín) por '): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sen/120/008"
+    status: needs_reading
+    title: "Sometida a votación la Iniciativa núm. 01509-2022, Proyecto de ley que suprime la Corporación Dominicana de Empresas Eléctricas Estatales (CDEEE) y la Unidad de Electrificación Rural y Sub-Urbana (UERS). Título modificado: “Ley que dispone"
+    "on": "Senado, acta 0120, votación 008"
+    dated: "2022-07-12"
+    chamber: "sen"
+    areas: [1, 7, 9, 11, 12]
+    tier: 1
+    result: "Sí 22"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Sometida a votación la Iniciativa núm. 01509-2022, Proyecto de ley que suprime la Corporación Dominicana de Empresas Elé'): read the question put, then write yea/nay."
+    reasoning: "Area 1 (abortion), 7 (free speech and civil liberties), 9 (marriage and family), 11 (migration), 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sen/135/006"
+    status: draft
+    title: "Sometida a votación la propuesta del senador Bautista Antonio Rojas Gómez, para desapoderar de la Comisión Permanente de Justicia y Derechos Humanos e incluir en el Orden del Día la Iniciativa núm. 01744-2022, Proyecto de ley que designa co"
+    "on": "Senado, acta 0135, votación 006"
+    dated: "2022-10-05"
+    chamber: "sen"
+    areas: [11]
+    tier: 1
+    result: "Sí 25"
+    vote_kind: "procedural"
+    placeable: false
+    reason: "Procedural (Sometida a votación la propuesta del senador Bautista Antonio Rojas Gómez, para desapoderar de la Comisión Permanente de): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground."
+    reasoning: "Area 11 (migration). The wording reads as procedure (the timetable or the handling)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sen/141/016"
+    status: needs_reading
+    title: "Sometida a votación la propuesta de procedimiento del senador presidente, Rafael Eduardo Estrella Virella, para liberar de lectura las siguientes iniciativas: 01230-2021, Resolución por medio de la cual se solicita apoyo social, político y"
+    "on": "Senado, acta 0141, votación 016"
+    dated: "2022-11-15"
+    chamber: "sen"
+    areas: [11]
+    tier: 1
+    result: "Sí 19"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Sometida a votación la propuesta de procedimiento del senador presidente, Rafael Eduardo Estrella Virella, para liberar '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sen/141/021"
+    status: needs_reading
+    title: "Sometida a votación la Iniciativa núm. 01799-2022, Resolución mediante la cual se solicita al presidente de la República, Luis Rodolfo Abinader Corona, instruir al director general de Migración, Venancio Alcántara Valdez, para la instalació"
+    "on": "Senado, acta 0141, votación 021"
+    dated: "2022-11-15"
+    chamber: "sen"
+    areas: [11]
+    tier: 1
+    result: "Sí 18"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 01799-2022-SEN: CitizenGO's position on 'Senado, acta 0141, votación 021' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "cd/18354"
+    status: needs_reading
+    title: "(Se continúa la numeración del archivo de votación iniciado en la sesión ordinaria No. 35 de este día.) Sometida a votación la propuesta de modificación presenta por el diputado Juan Dionicio Rodríguez Restituyo, que dice: ‘Artículo 141. Re"
+    "on": "Sesión 035, Votación 016"
+    dated: "2023-01-11"
+    chamber: "cd"
+    areas: [11]
+    tier: 1
+    result: "Sí 104, No 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('(Se continúa la numeración del archivo de votación iniciado en la sesión ordinaria No. 35 de este día.) Sometida a votac'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sen/156/004"
+    status: needs_reading
+    title: "Sometida a votación la propuesta del senador Félix Ramón Bautista Rosario, para desapoderar a la Comisión Permanente de Justicia y Derechos Humanos de la Iniciativa núm. 1650-2022, Proyecto de Ley Orgánica que regula los procedimientos de c"
+    "on": "Senado, acta 0156, votación 004"
+    dated: "2023-02-08"
+    chamber: "sen"
+    areas: [1, 6, 8, 11, 12]
+    tier: 1
+    result: "Sí 27"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Sometida a votación la propuesta del senador Félix Ramón Bautista Rosario, para desapoderar a la Comisión Permanente de '): read the question put, then write yea/nay."
+    reasoning: "Area 1 (abortion), 6 (parental rights and education), 8 (religious freedom), 11 (migration), 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sen/157/002"
+    status: needs_reading
+    title: "Sometida a votación la propuesta del senador presidente Rafael Eduardo Estrella Virella, el retiro de la Iniciativa núm. 01907- 2022, Proyecto de ley integral sobre trata de personas, explotación y tráfico ilícito de migrantes. Y desapodera"
+    "on": "Senado, acta 0157, votación 002"
+    dated: "2023-02-14"
+    chamber: "sen"
+    areas: [11, 12]
+    tier: 1
+    result: "Sí 25"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Sometida a votación la propuesta del senador presidente Rafael Eduardo Estrella Virella, el retiro de la Iniciativa núm.'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration), 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sen/157/019"
+    status: needs_reading
+    title: "Sometida a votación la propuesta del senador Antonio Manuel Taveras Guzmán, referente a la Iniciativa núm. 01676-2022, Proyecto de Ley del Código Penal de la República Dominicana, para modificar el numeral 5), artículo 96, relativo al homic"
+    "on": "Senado, acta 0157, votación 019"
+    dated: "2023-02-14"
+    chamber: "sen"
+    areas: [1, 5]
+    tier: 1
+    result: "Sí 6"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Sometida a votación la propuesta del senador Antonio Manuel Taveras Guzmán, referente a la Iniciativa núm. 01676-2022, P'): read the question put, then write yea/nay."
+    reasoning: "Area 1 (abortion), 5 (sex-based rights). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sen/157/020"
+    status: needs_reading
+    title: "Sometida a votación la propuesta del senador Antonio Manuel Taveras Guzmán, referente a la Iniciativa núm. 01676-2022, Proyecto de Ley de Código Penal de la República Dominicana, para modificar el artículo 112 relativo a la eximente en caso"
+    "on": "Senado, acta 0157, votación 020"
+    dated: "2023-02-14"
+    chamber: "sen"
+    areas: [1]
+    tier: 1
+    result: "Sí 7"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Sometida a votación la propuesta del senador Antonio Manuel Taveras Guzmán, referente a la Iniciativa núm. 01676-2022, P'): read the question put, then write yea/nay."
+    reasoning: "Area 1 (abortion). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sen/157/021"
+    status: needs_reading
+    title: "Sometida a votación la propuesta del senador Antonio Manuel Taveras Guzmán, referente a la Iniciativa núm. 01676-2022, Proyecto de Ley del Código Penal de la República Dominicana, para modificar la parte capital del artículo 185, para que r"
+    "on": "Senado, acta 0157, votación 021"
+    dated: "2023-02-14"
+    chamber: "sen"
+    areas: [1, 5, 11]
+    tier: 1
+    result: "Sí 8"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Sometida a votación la propuesta del senador Antonio Manuel Taveras Guzmán, referente a la Iniciativa núm. 01676-2022, P'): read the question put, then write yea/nay."
+    reasoning: "Area 1 (abortion), 5 (sex-based rights), 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "cd/19195"
+    status: needs_reading
+    title: "(Se continúa la numeración del archivo de votación iniciado en la sesión ordinaria No. 06 de este día.) Sometida a votación la modificación presentada por los diputados Elías Wessin Chávez, Plutarco Pérez, Félix Antonio Castillo Rodríguez,"
+    "on": "Sesión 006, Votación 030"
+    dated: "2023-09-13"
+    chamber: "cd"
+    areas: [11]
+    tier: 1
+    result: "Sí 99, No 0"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('(Se continúa la numeración del archivo de votación iniciado en la sesión ordinaria No. 06 de este día.) Sometida a votac'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sen/222/006"
+    status: needs_reading
+    title: "Sometida a votación la propuesta del senador Dionis Alfonso Sánchez Carrasco, para desapoderar de comisión bicameral la Iniciativa núm. 02851-2024, Proyecto de ley que modifica el artículo 6 de la Ley núm. 2569, del 4 de diciembre de 1950,"
+    "on": "Senado, acta 0222, votación 006"
+    dated: "2024-07-03"
+    chamber: "sen"
+    areas: [7]
+    tier: 1
+    result: "Sí 20"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Sometida a votación la propuesta del senador Dionis Alfonso Sánchez Carrasco, para desapoderar de comisión bicameral la '): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "cd/19857"
+    status: draft
+    title: "El diputado presidente propuso y sometió a votación que el proyecto de ley fuese liberado de los trámites de lectura y de estudio en comisión."
+    "on": "Sesión 024, Votación 005"
+    dated: "2024-07-09"
+    chamber: "cd"
+    areas: [1]
+    watched: "11466-2020-2024-CD"
+    result: "Sí 96, No 13"
+    lobbies: "Sí: PRM 65, PLD 18, IND 4, PRSC 3, PRD 3, PQDC-MODA 2, DXC-FA 1. No: PLD 10, ALPAÍS-OD-PLR 2, DXC-FA 1"
+    vote_kind: "procedural"
+    placeable: false
+    reason: "Procedural (El diputado presidente propuso y sometió a votación que el proyecto de ley fuese liberado de los trámites de lectura y d): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground."
+    reasoning: "Area 1 (abortion). The wording reads as procedure (the timetable or the handling)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "cd/19858"
+    status: needs_reading
+    title: "Sometido a votación el proyecto de ley, en primera discusión."
+    "on": "Sesión 024, Votación 006"
+    dated: "2024-07-09"
+    chamber: "cd"
+    areas: [1]
+    watched: "11466-2020-2024-CD"
+    result: "Sí 100, No 9"
+    lobbies: "Sí: PRM 64, PLD 17, FP 6, IND 4, PRSC 3, PRD 3, PQDC-MODA 2, DXC-FA 1. No: PLD 5, ALPAÍS-OD-PLR 2, JS 1, DXC-FA 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 11466-2020-2024-CD: CitizenGO's position on 'Sesión 024, Votación 006' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 1 (abortion). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sen/223/003"
+    status: needs_reading
+    title: "Sometida a votación la propuesta del senador Bautista Antonio Rojas Gómez, para desapoderar a la Comisión Permanente de Cultura y sea enviada a la Comisión Permanente de Justicia y Derechos Humanos la Iniciativa núm. 02576-2023, a plazo fij"
+    "on": "Senado, acta 0223, votación 003"
+    dated: "2024-07-09"
+    chamber: "sen"
+    areas: [8, 11]
+    tier: 1
+    result: "Sí 19"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Sometida a votación la propuesta del senador Bautista Antonio Rojas Gómez, para desapoderar a la Comisión Permanente de '): read the question put, then write yea/nay."
+    reasoning: "Area 8 (religious freedom), 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "cd/19892"
+    status: needs_reading
+    title: "El diputado presidente propuso y sometió a votación que el proyecto de ley fuese enviado a estudio de una Comisión Especial, a plazo fijo hasta el miércoles 17 de julio. Nota de la Relatora-Taquígrafa Parlamentaria: En la curul del diputado"
+    "on": "Sesión 026, Votación 016"
+    dated: "2024-07-11"
+    chamber: "cd"
+    areas: [1]
+    watched: "11466-2020-2024-CD"
+    result: "Sí 115, No 0"
+    lobbies: "Sí: PRM 72, PLD 25, FP 6, PRSC 3, IND 3, DXC-FA 3, PQDC-MODA 2, PRD 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('El diputado presidente propuso y sometió a votación que el proyecto de ley fuese enviado a estudio de una Comisión Espec'): read the question put, then write yea/nay."
+    reasoning: "Area 1 (abortion). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "cd/19893"
+    status: needs_reading
+    title: "El diputado presidente propuso y sometió a votación que el proyecto de ley fuese enviado a estudio de la Comisión Especial que estudiará la iniciativa número: 11466-2020-2024-CD, a plazo fijo hasta el miércoles 17 de julio. Nota de la Relat"
+    "on": "Sesión 026, Votación 017"
+    dated: "2024-07-11"
+    chamber: "cd"
+    areas: [1]
+    watched: "11466-2020-2024-CD"
+    result: "Sí 114, No 0"
+    lobbies: "Sí: PRM 74, PLD 24, FP 7, DXC-FA 3, PRSC 2, PQDC-MODA 2, PRD 1, IND 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('El diputado presidente propuso y sometió a votación que el proyecto de ley fuese enviado a estudio de la Comisión Especi'): read the question put, then write yea/nay."
+    reasoning: "Area 1 (abortion). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "cd/19894"
+    status: needs_reading
+    title: "El diputado presidente propuso y sometió a votación que el proyecto de ley fuese enviado a estudio de la Comisión Especial que estudiará las iniciativas números: 11466-2020-2024-CD y 11159-2020-2024-CD, a plazo fijo hasta el miércoles 17 de"
+    "on": "Sesión 026, Votación 018"
+    dated: "2024-07-11"
+    chamber: "cd"
+    areas: [1]
+    watched: "11466-2020-2024-CD"
+    result: "Sí 118, No 0"
+    lobbies: "Sí: PRM 78, PLD 22, FP 6, PRSC 3, DXC-FA 3, IND 2, PQDC-MODA 2, PRD 1, ALPAÍS-OD-PLR 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('El diputado presidente propuso y sometió a votación que el proyecto de ley fuese enviado a estudio de la Comisión Especi'): read the question put, then write yea/nay."
+    reasoning: "Area 1 (abortion). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "cd/19944"
+    status: draft
+    title: "El diputado presidente propuso y sometió a votación que el proyecto de ley fuese dejado sobre la mesa hasta mañana, conjuntamente con las iniciativas números: 11159-2020-2024-CD y 11451-2020-2024-CD, correspondientes a los puntos 14.3 y 14."
+    "on": "Sesión 028, Votación 025"
+    dated: "2024-07-17"
+    chamber: "cd"
+    areas: [1]
+    watched: "11466-2020-2024-CD"
+    result: "Sí 98, No 0"
+    lobbies: "Sí: PRM 56, PLD 21, FP 7, IND 4, DXC-FA 3, PRSC 2, PRD 2, PQDC-MODA 2, ALPAÍS-OD-PLR 1"
+    vote_kind: "procedural"
+    placeable: false
+    reason: "Procedural (El diputado presidente propuso y sometió a votación que el proyecto de ley fuese dejado sobre la mesa hasta mañana, conj): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground."
+    reasoning: "Area 1 (abortion). The wording reads as procedure (the timetable or the handling)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sen/9/008"
+    status: needs_reading
+    title: "Sometida a votación la propuesta del senador presidente, Ricardo De Los Santos Polanco, para liberar de lectura las siguientes iniciativas: 00127-2024, Acuerdo marco de cooperación entre el Gobierno de República Dominicana y el Gobierno de"
+    "on": "Senado, acta 0009, votación 008"
+    dated: "2024-09-27"
+    chamber: "sen"
+    areas: [11]
+    tier: 1
+    result: "Sí 27"
+    lobbies: "Sí: ? 27"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Sometida a votación la propuesta del senador presidente, Ricardo De Los Santos Polanco, para liberar de lectura las sigu'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sen/9/010"
+    status: needs_reading
+    title: "Sometida a votación la Iniciativa núm. 02906-2024, Título modificado: Resolución que solicita al director general de Migración, Venancio Alcántara Valdez, la instalación de una oficina provincial de dicha institución en la provincia Duarte."
+    "on": "Senado, acta 0009, votación 010"
+    dated: "2024-09-27"
+    chamber: "sen"
+    areas: [11]
+    tier: 1
+    result: "Sí 27"
+    lobbies: "Sí: ? 27"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Sometida a votación la Iniciativa núm. 02906-2024, Título modificado: Resolución que solicita al director general de Mig'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sen/14/002"
+    status: draft
+    title: "Sometida a votación la propuesta del senador Antonio Manuel Taveras Guzmán, para incluir en el Orden del Día y declarar de urgencia la Iniciativa núm. 00216-2024, Proyecto de ley que modifica el artículo 3 y agrega el artículo 3.1, a la Ley"
+    "on": "Senado, acta 0014, votación 002"
+    dated: "2024-10-22"
+    chamber: "sen"
+    areas: [11, 12]
+    tier: 1
+    result: "Sí 22"
+    vote_kind: "procedural"
+    placeable: false
+    reason: "Procedural (Sometida a votación la propuesta del senador Antonio Manuel Taveras Guzmán, para incluir en el Orden del Día y declarar ): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground."
+    reasoning: "Area 11 (migration), 12 (prostitution and trafficking). The wording reads as procedure (the timetable or the handling)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sen/14/005"
+    status: needs_reading
+    title: "Sometida a votación la propuesta del senador presidente, Ricardo De Los Santos Polanco, para liberar de lectura las siguientes iniciativas: 00216-2024, Proyecto de ley que modifica el artículo 3 y agrega el artículo 3.1, a la Ley núm. 137-0"
+    "on": "Senado, acta 0014, votación 005"
+    dated: "2024-10-22"
+    chamber: "sen"
+    areas: [11, 12]
+    tier: 1
+    result: "Sí 22"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Sometida a votación la propuesta del senador presidente, Ricardo De Los Santos Polanco, para liberar de lectura las sigu'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration), 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sen/14/006"
+    status: needs_reading
+    title: "Sometida a votación la Iniciativa núm. 00216-2024, Proyecto de ley que modifica el artículo 3 y agrega el artículo 3.1, a la Ley núm. 137-03, del 7 de agosto de 2003, sobre Tráfico Ilícito de Migrantes y Trata de Personas. Aprobado a unanim"
+    "on": "Senado, acta 0014, votación 006"
+    dated: "2024-10-22"
+    chamber: "sen"
+    areas: [11, 12]
+    tier: 1
+    result: "Sí 23"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Sometida a votación la Iniciativa núm. 00216-2024, Proyecto de ley que modifica el artículo 3 y agrega el artículo 3.1, '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration), 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sen/15/001"
+    status: needs_reading
+    title: "Sometida a votación la Iniciativa núm. 00216-2024, Proyecto de ley que modifica el artículo 3 y agrega el artículo 3.1, a la Ley núm. 137-03, del 7 de agosto de 2003, sobre Tráfico Ilícito de Migrantes y Trata de Personas. Aprobado a unanim"
+    "on": "Senado, acta 0015, votación 001"
+    dated: "2024-10-22"
+    chamber: "sen"
+    areas: [11, 12]
+    tier: 1
+    result: "Sí 23"
+    lobbies: "Sí: ? 23"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Sometida a votación la Iniciativa núm. 00216-2024, Proyecto de ley que modifica el artículo 3 y agrega el artículo 3.1, '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration), 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sen/23/004"
+    status: draft
+    title: "Sometida a votación la propuesta de la senadora María Mercedes Ortiz Diloné, para incluir en el Orden del Día las siguientes iniciativas: 00324-2024, Ratificación del nombramiento de la señora Larissa Caridad Veloz Santana, como embajadora,"
+    "on": "Senado, acta 0023, votación 004"
+    dated: "2024-12-03"
+    chamber: "sen"
+    areas: [11]
+    tier: 1
+    result: "Sí 25"
+    vote_kind: "procedural"
+    placeable: false
+    reason: "Procedural (Sometida a votación la propuesta de la senadora María Mercedes Ortiz Diloné, para incluir en el Orden del Día las siguie): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground."
+    reasoning: "Area 11 (migration). The wording reads as procedure (the timetable or the handling)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sen/23/021"
+    status: needs_reading
+    title: "Sometida a votación la propuesta del senador presidente, Ricardo De Los Santos Polanco, para liberar de lectura las siguientes iniciativas: 00279-2024, Resolución que reconoce al doctor José Juan Castillos por su destacada trayectoria profe"
+    "on": "Senado, acta 0023, votación 021"
+    dated: "2024-12-03"
+    chamber: "sen"
+    areas: [11]
+    tier: 1
+    result: "Sí 26"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Sometida a votación la propuesta del senador presidente, Ricardo De Los Santos Polanco, para liberar de lectura las sigu'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sen/23/026"
+    status: needs_reading
+    title: "Sometida a votación la Iniciativa núm. 00322-2024, Ratificación del nombramiento del señor Iván Emilio de Jesús Ogando Lora, como embajador, representante permanente de la República Dominicana ante los siguientes Organismos de la Organizaci"
+    "on": "Senado, acta 0023, votación 026"
+    dated: "2024-12-03"
+    chamber: "sen"
+    areas: [11]
+    tier: 1
+    result: "Sí 21"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Sometida a votación la Iniciativa núm. 00322-2024, Ratificación del nombramiento del señor Iván Emilio de Jesús Ogando L'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sen/31/017"
+    status: needs_reading
+    title: "Sometida a votación la propuesta del senador presidente, Ricardo De Los Santos Polanco, para liberar de lectura las Iniciativas: 00196-2024, Título modificado: Resolución que solicita al presidente de la República, Luis Rodolfo Abinader Cor"
+    "on": "Senado, acta 0031, votación 017"
+    dated: "2025-01-10"
+    chamber: "sen"
+    areas: [11]
+    tier: 1
+    result: "Sí 24"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Sometida a votación la propuesta del senador presidente, Ricardo De Los Santos Polanco, para liberar de lectura las Inic'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sen/31/018"
+    status: needs_reading
+    title: "Sometida a votación la Iniciativa núm. 00196-2024, Título modificado: Resolución que solicita al presidente de la República, Luis Rodolfo Abinader Corona, instruir al director general de Migración, Luis Rafael Lee Ballester, la instalación"
+    "on": "Senado, acta 0031, votación 018"
+    dated: "2025-01-10"
+    chamber: "sen"
+    areas: [11]
+    tier: 1
+    result: "Sí 24"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Sometida a votación la Iniciativa núm. 00196-2024, Título modificado: Resolución que solicita al presidente de la Repúbl'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"

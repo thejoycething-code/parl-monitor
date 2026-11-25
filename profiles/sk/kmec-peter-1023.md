@@ -14,7 +14,8 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-- marriage and family (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Národná rada): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-04; weak (automatic verdict, not signed off)).
+- marriage and family (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/sk-5ca-*.csv).
 
 ## Party history
@@ -26,7 +27,7 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 Recorded positions (218): “Z (za)” 100, “? (zdržal sa)” 60, “0 (neprítomný)” 33, “P (proti)” 25.
 By area (every vote): abortion: “Z (za)” 31, “? (zdržal sa)” 19, “P (proti)” 11, “0 (neprítomný)” 3; sex-based rights: “Z (za)” 10, “? (zdržal sa)” 7, “P (proti)” 4, “0 (neprítomný)” 1; parental rights and education: “Z (za)” 38, “? (zdržal sa)” 25, “0 (neprítomný)” 21, “P (proti)” 7; free speech and civil liberties: “Z (za)” 11, “P (proti)” 6, “0 (neprítomný)” 1, “? (zdržal sa)” 1; religious freedom: “0 (neprítomný)” 2, “Z (za)” 2, “? (zdržal sa)” 1; marriage and family: “Z (za)” 37, “P (proti)” 15, “? (zdržal sa)” 11, “0 (neprítomný)” 9; prostitution and trafficking: “Z (za)” 3, “? (zdržal sa)” 1; organ donation: “Z (za)” 8, “? (zdržal sa)” 1, “P (proti)” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 63 vote(s): with their party's majority 63, against it 0.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -43,7 +44,7 @@ The latest 20:
 | 9 Jun 2026 | Z (za) | HLAS - SD (at the vote) | [Hlasovanie o návrhu zákona ako o celku. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 355/2007 Z. z. o ochrane, podpore a rozvoji v…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58148) · bill's areas | marriage and family |
 | 4 Jun 2026 | Z (za) | HLAS - SD (at the vote) | [Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - body 1 až 10. Vládny návrh zákona, ktorým sa menia a dopĺňajú niektoré zá…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58109) · bill's areas | free speech and civil liberties, prostitution and trafficking |
 | 4 Jun 2026 | Z (za) | HLAS - SD (at the vote) | [Hlasovanie o návrhu zákona ako o celku. Vládny návrh zákona, ktorým sa menia a dopĺňajú niektoré zákony v súvislosti s prijatím zákona o me…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58111) · bill's areas | free speech and civil liberties, prostitution and trafficking |
-| 4 Jun 2026 | Z (za) | HLAS - SD (at the vote) | [Hlasovanie o návrhu zákona ako o celku. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 160/2015 Z. z. Civilný sporový poriadok v zne…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58102) · bill's areas | free speech and civil liberties, marriage and family |
+| 4 Jun 2026 | Z (za) | HLAS - SD (at the vote) | [Hlasovanie o návrhu zákona ako o celku. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 160/2015 Z. z. Civilný sporový poriadok v zne…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58102) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, marriage and family |
 | 3 Jun 2026 | Z (za) | HLAS - SD (at the vote) | [Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - body 1 - 8. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 160/201…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58092) · bill's areas | free speech and civil liberties, marriage and family |
 | 3 Jun 2026 | P (proti) | HLAS - SD (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Števulová, 1. návrh. Vládny návrh zákona, ktorým sa mení a dopĺňa zák…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58093) · bill's areas | free speech and civil liberties, marriage and family |
 | 3 Jun 2026 | P (proti) | HLAS - SD (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Števulová, 2. návrh. Vládny návrh zákona, ktorým sa mení a dopĺňa zák…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58094) · bill's areas | free speech and civil liberties, marriage and family |

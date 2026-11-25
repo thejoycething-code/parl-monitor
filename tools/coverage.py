@@ -105,6 +105,9 @@ PIPELINES = {
     "Spain weekly": (7, 4, "Spain's Congreso de los Diputados: initiatives, plenary votes, deputies, and the Spanish edition; campaign brief drafts"),
     # Scheduled 9 October 2026, Saturdays (br-weekly.yml; the Mac Mini first).
     "Brazil weekly": (7, 4, "Brazil's National Congress: Câmara and Senado nominal votes, and the Brazilian edition; campaign brief drafts"),
+    # 22 November 2026, Saturdays 08:30 (jobs/br-agenda-weekly.sh, Mac Mini only):
+    # the state assemblies' forward agendas, out of the Brazil weekly's hour.
+    "Brazil state agendas": (7, 4, "Brazil's state assemblies: upcoming plenary and committee agendas for the countdown"),
     # Scheduled 9 October 2026, Thursdays (cl-weekly.yml; the Mac Mini first).
     "Chile weekly": (7, 4, "Chile's National Congress: bills, Cámara and Senate votes; campaign brief drafts"),
     # Scheduled 9 October 2026, Sundays (do-weekly.yml; the Mac Mini first).
@@ -348,6 +351,16 @@ FEEDS = [
     ("us_elections", "last_seen", 7, 4, "Elections: House vacancies, Senate seats up, the general election (US weekly)"),
     ("us_schedule", "last_seen", 7, 7, "bills scheduled for the floor or a committee (US weekly)"),
     ("us_meetings", "last_seen", 31, 31, "House and Senate committee meetings (US weekly)"),
+    # House hearing witnesses (tools/us_schedule.py, 24 November 2026): the
+    # week just gone is re-read each run, so they move while the House sits;
+    # a month plus a month's grace for recess, as for the meetings.
+    ("us_witnesses", "last_seen", 31, 31, "House committee hearing witnesses (US weekly)"),
+    # Members' election ad spend (tools/pull_ad_spend.py, 24 November 2026):
+    # every matched advertiser is re-stamped each run from Google's weekly report.
+    # Members lobbied (tools/pull_ie_lobbying.py, 24 November 2026): the open
+    # period and the one before are re-read whole and every match re-stamped.
+    ("lobbying", "last_seen", 7, 7, "members named in lobbying returns, Ireland's register (Ireland weekly)"),
+    ("ad_spend", "last_seen", 7, 7, "members' election ad spend on Google, by FEC-linked committee (US weekly)"),
     # The executive and the Court (9 October 2026). Each Federal Register run
     # re-reads the last fourteen days of publication and re-stamps what it
     # sees, and the Register publishes every working day, so this moves every
@@ -829,6 +842,7 @@ FEEDS = [
     ("ar_members", "last_seen", 7, 4, "Congress members, both chambers (Argentina weekly)"),
     ("ar_bills", "last_seen", 7, 4, "Diputados register and Senate expedientes (Argentina weekly)"),
     ("ar_divisions", "last_seen", 31, 31, "Senate roll calls (Argentina weekly)"),
+    ("ar_news", "last_seen", 7, 4, "Congress headlines from Parlamentario.com (Argentina weekly)"),
     # Argentina's provincial layer (tools/ar_regions.py, 13 October 2026), a
     # step of the Argentina weekly. MEASURED which re-stamp: arp_reads is
     # stamped for every source on every run (failures included, with their
@@ -1457,6 +1471,15 @@ EXEMPT = {
 # get no heartbeat expectation. They still stamp one when they run, which
 # is what makes the clobber check work for them too.
 ON_DEMAND = {
+    "Social posts backfill": "Mac Mini only, by hand (jobs/social-backfill.sh through "
+                             "tools/social_backfill_loop.sh, 22 November 2026): the X and Facebook backlog in "
+                             "batches that each save",
+    "Social posts": "Mac Mini only (jobs/social-posts.sh, Tuesdays 15:20, 22 November 2026): members' X and "
+                    "Facebook posts, found and read one at a time",
+    "Bluesky posts": "Mac Mini only (jobs/bluesky-posts.sh, Wednesdays 10:40, 22 "
+                     "November 2026): members' own Bluesky posts on our ground for the "
+                     "said-versus-voted record; a 30-day look back, so a missed week "
+                     "loses nothing and no cadence is enforced.",
     "Colombia Gaceta backfill": "Mac Mini only (jobs/co-gaceta-backfill.sh, nightly "
                                 "20:45, 13 November 2026): reads the Senate plenary "
                                 "actas in the Gaceta del Congreso that the Colombia "
@@ -1621,6 +1644,11 @@ ON_DEMAND = {
                                "the stored backlog of country votes whose "
                                "amendment or motion text is unread; rerun until "
                                "nothing is left, so no cadence is expected.",
+    "Colombia Congress results": "run by hand on the Mac Mini "
+                                 "(jobs/co-congress-hf.sh, 22 November 2026): "
+                                 "the March 2026 Senate and House results from "
+                                 "the Hugging Face copy of the Registraduria's "
+                                 "escrutinio file; a one-off.",
     "Slovakia steno backfill": "run by hand on the Mac Mini "
                                "(jobs/sk-steno-backfill.sh, 16 November 2026): "
                                "the 9th term's speeches December 2024 to January "
@@ -1707,6 +1735,9 @@ ON_DEMAND = {
     "US Arkansas votes backfill": "Mac Mini only, by hand (jobs/us-states-ar-backfill.sh, "
                                   "19 November 2026): every roll call of the Arkansas bills "
                                   "on our ground stored for 2025-2026; no cadence is expected.",
+    "US hearings backfill": "Mac Mini only, by hand (jobs/us-hearings-backfill.sh, 24 November "
+                            "2026): House committee meetings and their witnesses back to the "
+                            "118th Congress, resuming; no cadence is expected.",
     "US Senate repair": "Mac Mini only, by hand (jobs/us-senate-repair.sh, 19 November "
                         "2026): adds the positions the Record copies of 2021-2022 left "
                         "out when GPO cut a list's last name short; no cadence is expected.",
@@ -1906,6 +1937,13 @@ def table_exists(conn, table):
 # first heartbeat can excuse it: excused while empty until a date, then
 # OVERDUE like any other. table -> (until, why). Additive, 10 October 2026.
 AWAITING_STEP_UNTIL = {
+    # 24 November 2026: both join the US weekly (Mondays) on merge.
+    "us_witnesses": ("2026-12-08", "the witnesses read (tools/us_schedule.py) joins the US weekly "
+                     "on merge; it fills on its next run while the House sits"),
+    "lobbying": ("2026-12-08", "the lobbying step (tools/pull_ie_lobbying.py) joins the Ireland weekly "
+                 "on merge; it fills on its next run"),
+    "ad_spend": ("2026-12-08", "the ad spend step (tools/pull_ad_spend.py) joins the US weekly "
+                 "on merge; it fills on its next run"),
     # Irish committee witnesses join the debates step on merge, 28 October
     # 2026; "IE debates" stamped long ago, so only a date can excuse them.
     "ie_testimony": ("2026-11-15", "committee witnesses (tools/ie_debates.py) join the "

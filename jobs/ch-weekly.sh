@@ -44,6 +44,39 @@ cd "$(dirname "$0")/.."
 # workflow's name; on the Mini there is no GITHUB_WORKFLOW, so name it here or
 # the coverage watch would never see the Mini's runs.
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Switzerland weekly}"
+# TICINO FROM GITHUB (22 November 2026, Chris: "Yes, all three"). www4.ti.ch
+# has not answered the Mini since at least 31 October (robots.txt times out)
+# while GitHub's runners read it (probe run 45042699593: robots.txt 200, the
+# calendar 200). While it does not answer here, GitHub's half reads Ticino's
+# Gran Consiglio acts (ch_cantons) and its forward agenda (regional_agenda),
+# and the Mini leaves Ticino out of both. Any HTTP answer at all keeps it on
+# the Mini. The pattern of jobs/br-weekly.sh (Santa Catarina) and
+# tools/github_half.sh.
+if [ "${CH_TI_GITHUB:-}" = "true" ]; then
+  echo "ch-weekly: the GitHub half: Ticino (www4.ti.ch does not answer the Mini)"
+  python3 tools/ch_cantons.py --canton ti --budget-seconds 420 \
+    || echo "  [gap] ch-cantons ti (GitHub half) recorded gaps or failed"
+  python3 tools/regional_agenda.py ch --regions ti --budget-seconds 300 \
+    || echo "  [gap] ch-regional-agenda ti (GitHub half) recorded gaps or failed"
+  # The workflow publishes or stages (CH_PUBLISH=false there).
+  exit 0
+fi
+CH_CANTONS_ARGS=()
+if [ -z "${GITHUB_ACTIONS:-}" ]; then
+  ti_code=$(curl -sS -o /dev/null -m 30 -A "CitizenGO-ParlMonitor/1.0" -w '%{http_code}' \
+    "https://www4.ti.ch/robots.txt" 2>/dev/null || true)
+  if [ -z "$ti_code" ] || [ "$ti_code" = "000" ]; then
+    echo "ch-weekly: www4.ti.ch does not answer this machine; asking GitHub for the Ticino half"
+    source tools/github_half.sh
+    if github_half ch-weekly.yml -f ti_github=true; then
+      echo "GitHub read Ticino (acts and forward agenda)"
+      CH_CANTONS_ARGS=(--exclude ti)
+      export REGIONAL_AGENDA_EXCLUDE=ti
+    else
+      echo "  [gap] ch-weekly: GitHub's Ticino half failed, never started or could not be asked for; Ticino is tried from here"
+    fi
+  fi
+fi
 if [ "${CH_RECLASSIFY:-}" = "true" ]; then
   python3 tools/country_petitions.py ch --reclassify
   python3 tools/country_gov_docs.py ch --reclassify
@@ -65,7 +98,7 @@ python3 tools/ch_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh
 # other than 0 or 3) is a [gap] line, never the run's.
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   r=0
-  python3 tools/ch_cantons.py --budget-seconds "$(bash tools/collector_budget.sh 420 "$SECONDS")" || r=$?
+  python3 tools/ch_cantons.py "${CH_CANTONS_ARGS[@]}" --budget-seconds "$(bash tools/collector_budget.sh 420 "$SECONDS")" || r=$?
   if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
     echo "  [gap] the cantonal parliaments step failed (exit $r); last week's acts stand"
   fi

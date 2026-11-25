@@ -2395,7 +2395,7 @@
  },
  "missing": {
   "01be9ad7-0444-483a-9983-5f66f1402f6a": {
-   "checked": "2026-10-18",
+   "checked": "2026-11-22",
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/nl-234e8225a16e6070: https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/",
    "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(01be9ad7-0444-483a-9983-5f66f1402f6a)/resource"
   },
@@ -2405,17 +2405,17 @@
    "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(306ecdd8-bc7c-4311-aaf0-ccc29222313f)/resource"
   },
   "5c210796-8517-4874-97c8-f9e15af72695": {
-   "checked": "2026-10-23",
+   "checked": "2026-11-22",
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/nl-50aeac499d30be24: https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/",
    "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(5c210796-8517-4874-97c8-f9e15af72695)/resource"
   },
   "61721e3f-a394-42ff-9885-8a58aa1d1612": {
-   "checked": "2026-10-23",
+   "checked": "2026-11-22",
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/nl-ac5561a5e245b6ea: https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/",
    "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(61721e3f-a394-42ff-9885-8a58aa1d1612)/resource"
   },
   "75775cb1-c9a7-484d-aaa1-cd7acf3e41d9": {
-   "checked": "2026-10-23",
+   "checked": "2026-11-22",
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/nl-cc13529cac3c9bc1: https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/",
    "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(75775cb1-c9a7-484d-aaa1-cd7acf3e41d9)/resource"
   },
@@ -2425,29 +2425,34 @@
    "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(76ce88e8-72b1-4be9-b229-29bd9f0f0069)/resource"
   },
   "8d0916f8-4811-44df-946f-f42f55b7cb56": {
-   "checked": "2026-10-23",
+   "checked": "2026-11-22",
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/nl-60e457c7f2912771: https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/",
    "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(8d0916f8-4811-44df-946f-f42f55b7cb56)/resource"
   },
   "a38d6fa7-431c-40de-b897-85734ef47675": {
-   "checked": "2026-10-23",
+   "checked": "2026-11-22",
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/nl-6a61646baf6677f1: https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/",
    "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a38d6fa7-431c-40de-b897-85734ef47675)/resource"
   },
   "afca0bba-6d7a-4eb2-ac29-a6dcbc746d0f": {
-   "checked": "2026-10-23",
+   "checked": "2026-11-22",
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/nl-4717e8662fd39a1c: https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/",
    "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(afca0bba-6d7a-4eb2-ac29-a6dcbc746d0f)/resource"
   },
   "d99bc4ea-1eac-4bdd-b73c-ec1c5ae4ccfb": {
-   "checked": "2026-10-23",
+   "checked": "2026-11-22",
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/nl-3ab221178a71230f: https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/",
    "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(d99bc4ea-1eac-4bdd-b73c-ec1c5ae4ccfb)/resource"
   },
   "da756f9c-3f10-4ab8-9fa8-75812e248959": {
-   "checked": "2026-10-18",
+   "checked": "2026-11-22",
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/nl-33032202ee3109bd: https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/",
    "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(da756f9c-3f10-4ab8-9fa8-75812e248959)/resource"
+  },
+  "f1eff7d1-9fc0-41ea-bd5f-0f2fa0773b8b": {
+   "checked": "2026-11-22",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/nl-22ab22875abf810d: https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(f1eff7d1-9fc0-41ea-bd5f-0f2fa0773b8b)/resource"
   }
  },
  "country": "nl",

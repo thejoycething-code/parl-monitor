@@ -1228,6 +1228,46 @@ _CARRIED_READ = re.compile(r"\bcarried\.\s+CLERK(?:\s*\([^)]*\))?\s*:\s*(?:A\s+b
 _JUST_READ = re.compile(r"(?:\(Bill\s+(\d+)\)\.?|reading\s+of\s+Bill\s+(\d+)\.)\s*$", re.I)
 
 
+# A private member's resolution, as moved (22 November 2026). A motion with
+# no bill was classified on the 600 characters before the division: the end
+# of the last speech ("so on that note, I'll sit so we can have a vote"), so
+# none of the 138 recorded motions since 2010 was tagged to an area and the
+# Newfoundland and Labrador 5CA sheets placed no one. The resolution is read
+# into the record when it is moved ("I'll re-read it to the House: BE IT
+# RESOLVED that ...", 29 March 2017) and again in debate; the motion's text
+# is the LAST "BE IT RESOLVED" passage before the day's Private Members' Day
+# call that precedes the division, else the last one before the division,
+# with its WHEREAS preamble when one is printed just before it.
+_PMD = re.compile(r"Private\s+Members['’]?\s+Day", re.I)
+_RESOLVED = re.compile(r"(?:THEREFORE\s+)?BE\s+IT\s+RESOLVED\b", re.I)
+_RESOLVED_END = re.compile(r"[.;]\s*[”\"]?(?=\s+(?:(?:MR|MS|MRS)\.|MADAM|AN\s+HON|SOME\s+HON|[A-Z]{2,}\s*:|I\s|It\s|The\s|So\s|Thank))")
+
+
+def motion_text(text, upto, reach=150000):
+    """The resolution a motion division put, or None."""
+    lo = max(0, upto - reach)
+    window = text[lo:upto]
+    days = list(_PMD.finditer(window))
+    hits = list(_RESOLVED.finditer(window))
+    if not hits:
+        return None
+    if days:
+        after_call = [h for h in hits if h.start() > days[-1].end()]
+        hit = after_call[0] if after_call else hits[-1]
+    else:
+        hit = hits[-1]
+    start = hit.start()
+    pre = window.rfind("WHEREAS", max(0, start - 2500), start)
+    if pre >= 0:
+        start = pre
+    body = window[start:hit.end() + 1200]
+    end = _RESOLVED_END.search(body, hit.end() - start + 40)
+    if end:
+        body = body[:end.end()]
+    body = re.sub(r"\s+", " ", body).strip().strip("“”\"")
+    return body[:1150] or None
+
+
 def hansard_text(html):
     body = re.sub(r"(?is)<(script|style|head)\b.*?</\1>", " ", html or "")
     return html_text(body)
@@ -1501,6 +1541,10 @@ def parse_hansard(text):
                 stage = "Motion"
         q = list(_QUESTION.finditer(before[-5000:]))
         question = re.sub(r"\s+", " ", q[-1].group(1)) if q else re.sub(r"\s+", " ", before[-600:]).strip()
+        if stage == "Motion":
+            moved = motion_text(text, call0.start())
+            if moved:
+                question = moved + " [" + vote_on + " put] " + question[-300:]
         dec = _DECLARE.search(after)
         divisions.append({
             "seq": len(divisions) + 1, "yeas": n_y, "nays": n_n,

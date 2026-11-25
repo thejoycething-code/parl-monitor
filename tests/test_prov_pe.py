@@ -91,14 +91,30 @@ class OlderLayouts(unittest.TestCase):
         self.assertEqual(pe.parse_cover(H2024)["members"], [])
 
     def test_the_stored_members_of_the_assembly_stand_in(self):
-        conn = sqlite3.connect(":memory:")
-        conn.execute("CREATE TABLE prov_members (prov, member_key, name, given, surname)")
-        conn.execute("CREATE TABLE prov_member_terms (prov, member_key, legislature, party, riding)")
-        conn.execute("INSERT INTO prov_members VALUES ('pe', 'zack-bell', 'Zack Bell', 'Zack', 'Bell')")
-        conn.execute("INSERT INTO prov_member_terms VALUES ('pe', 'zack-bell', 67, 'PC', 'Charlottetown-Winsloe')")
-        cover = pe.stored_cover(conn, 67)
+        from src import db
+        conn = db.init_db(db.connect(":memory:"))
+        ps.upsert_member(conn, "pe", "zack-bell", name="Zack Bell", given="Zack", surname="Bell")
+        ps.see_on_cover(conn, "pe", "zack-bell", 67, "PC", "Charlottetown-Winsloe", "2025-11-18")
+        cover = pe.stored_cover(conn, 67, "2025-11-20")
         self.assertEqual([m["key"] for m in cover["members"]], ["zack-bell"])
-        self.assertEqual(pe.stored_cover(conn, 66)["members"], [])
+        self.assertEqual(pe.stored_cover(conn, 66, "2025-11-20")["members"], [])
+
+    def test_a_member_who_left_does_not_stand_in_after_the_last_cover_he_was_on(self):
+        """Steven Myers left Georgetown-Pownal; Brendan Curran won the seat.
+        Undated, both stood in for every day of the 67th."""
+        from src import db
+        conn = db.init_db(db.connect(":memory:"))
+        for key, name in (("steven-myers", "Steven Myers"), ("brendan-curran", "Brendan Curran")):
+            given, surname = name.split()
+            ps.upsert_member(conn, "pe", key, name=name, given=given, surname=surname)
+        for d in ("2024-04-10", "2024-11-20"):
+            ps.see_on_cover(conn, "pe", "steven-myers", 67, "PC", "Georgetown-Pownal", d)
+        for d in ("2025-11-18", "2026-04-08"):
+            ps.see_on_cover(conn, "pe", "brendan-curran", 67, "PC", "Georgetown-Pownal", d)
+        keys = lambda d: [m["key"] for m in pe.stored_cover(conn, 67, d)["members"]]  # noqa: E731
+        self.assertEqual(keys("2024-05-01"), ["steven-myers"])
+        self.assertEqual(keys("2026-04-09"), ["brendan-curran"])
+        self.assertEqual(keys("2023-01-01"), ["steven-myers"])     # before any cover: the earliest
 
     def test_a_defeated_motion_nays_first(self):
         votes = pe.parse_votes(H2024)

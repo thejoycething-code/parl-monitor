@@ -16,7 +16,7 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 - Abortion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - Assisted dying (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
-- Free speech, privacy and civil liberties (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 14 years ago; strong (recorded vote, human-confirmed reading)).
+- Free speech, privacy and civil liberties (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - Prostitution, trafficking and sexual exploitation (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 12 years ago; strong (recorded vote, human-confirmed reading)).
 - Sex based rights (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
@@ -31,7 +31,7 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 Recorded positions (48): “Nay” 24, “Yea” 24.
 By area (every vote): abortion: “Nay” 2; assisted dying: “Nay” 13, “Yea” 9; sex-based rights: “Yea” 6; free speech and civil liberties: “Nay” 4, “Yea” 3; religious freedom: “Yea” 3, “Nay” 2; prostitution and trafficking: “Nay” 4, “Yea” 3; organ donation: “Yea” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 48 vote(s): with their party's majority 48, against it 0.
-With us or against us, on the 24 recorded vote(s) with a verdict: with us 2, against us 22 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 25 recorded vote(s) with a verdict: with us 2, against us 23 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

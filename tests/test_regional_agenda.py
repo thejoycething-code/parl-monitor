@@ -267,6 +267,25 @@ class RotationTest(unittest.TestCase):
                    regions=["BB", "AA"], log=lambda *a: None)
         self.assertEqual(asked, ["BB", "AA"])
 
+    def test_an_excluded_region_is_left_alone(self):
+        # 22 November 2026: Ticino read by the Switzerland weekly's GitHub
+        # half; the Mini leaves it out, untouched, with no gap.
+        conn = store()
+        asked = []
+
+        def r(code):
+            def f(client, ctx):
+                asked.append(code)
+                return ra.RegionRead([], [], source="t")
+            return f
+        s = ra.collect(conn, "xx", FakeClient({}), "2026-11-14",
+                       mod=fake_module({c: ra.region(c, r(c)) for c in ("AA", "TI", "CC")}),
+                       exclude=["TI"], log=lambda *a: None)
+        self.assertEqual(sorted(asked), ["AA", "CC"])
+        self.assertNotIn("TI", s["gap"])
+        self.assertIsNone(conn.execute(
+            "SELECT 1 FROM regional_agenda_runs WHERE region = 'TI'").fetchone())
+
 
 class ModulesTest(unittest.TestCase):
     """Every country module that exists declares its regions properly."""

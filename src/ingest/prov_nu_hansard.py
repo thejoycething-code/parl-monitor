@@ -134,7 +134,7 @@ def read_day(ctx, day):
     text, cover, leg, sess = got
     # The key stays 'nu-<date>': the listing gives no session.
     day["legislature"], day["session"] = leg, sess
-    base.store_cover(ctx, cover, leg, current=False)
+    base.store_cover(ctx, cover, leg, current=False, date=day["date"])
     ctx.conn.commit()
     turns = parse_day(text)
     if not turns:

@@ -14,8 +14,8 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-- Abortion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
-- Assisted dying (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, human-confirmed reading)).
+- Abortion (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, human-confirmed reading)).
 - Conversion practices (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 5 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 14 years ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
@@ -33,7 +33,7 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 Recorded positions (74): “Yea” 44, “Nay” 30.
 By area (every vote): abortion: “Nay” 3, “Yea” 2; assisted dying: “Yea” 19, “Nay” 9; conversion practices: “Yea” 2; sex-based rights: “Yea” 4; parental rights and education: “Yea” 3, “Nay” 1; free speech and civil liberties: “Nay” 11, “Yea” 8; religious freedom: “Nay” 4, “Yea” 4; prostitution and trafficking: “Nay” 5, “Yea” 4; organ donation: “Nay” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 74 vote(s): with their party's majority 72, against it 2.
-With us or against us, on the 32 recorded vote(s) with a verdict: with us 3, against us 29.
+With us or against us, on the 33 recorded vote(s) with a verdict: with us 3, against us 30 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

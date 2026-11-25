@@ -491,6 +491,77 @@ def extend_term(conn, prov, member_key, legislature, party, riding, date, source
                  (min(start or date, date), max(end or date, date), rowid))
 
 
+def see_on_cover(conn, prov, member_key, legislature, party, riding, date):
+    """A Hansard-cover term widened to the cover of `date` (extend_term,
+    source 'hansard-cover', party not dated). A term stored before covers
+    were dated (22 November 2026: start and end both NULL, "the whole
+    legislature") keeps its NULL start, meaning "since before terms were
+    dated", and takes `date` as its end, so a member no longer printed is
+    left with the day last seen instead of an open term."""
+    row = conn.execute(
+        "SELECT rowid, start, end FROM prov_member_terms WHERE prov=? AND member_key=? "
+        "AND legislature IS ? AND party IS ? AND riding IS ? AND source='hansard-cover'",
+        (prov, member_key, legislature, party, riding)).fetchone()
+    if row is None:
+        extend_term(conn, prov, member_key, legislature, party, riding, date, "hansard-cover",
+                    party_dated=False)
+        return
+    rowid, start, end = row
+    conn.execute("UPDATE prov_member_terms SET start=?, end=? WHERE rowid=?",
+                 (min(start, date) if start else None, max(end or date, date), rowid))
+
+
+def store_cover_members(conn, prov, people, legislature, date, current, party=False):
+    """One day's Hansard-cover members (Northwest Territories, Nunavut,
+    Prince Edward Island; 22 November 2026, after Ontario's pattern).
+
+    Each is stored under the key already holding the same seat
+    (canonical_key: same legislature, riding and surname, given names that
+    agree), so "RJ. Simpson" is "R.J. Simpson" and "Janet Pitsiulaaq
+    Brewster" is "Janet Brewster", not a second member. The parsed dicts
+    are rewritten to that key, so the day's votes name it too. Terms are
+    the dated span of covers each member was seen on (see_on_cover); with
+    `current` (the newest day of the current legislature) the day's
+    members are the sitting ones and nobody else is. `party` stores the
+    cover's party (Prince Edward Island prints one)."""
+    if current:
+        conn.execute("UPDATE prov_members SET sitting=0 WHERE prov=?", (prov,))
+    seats = seat_holders(conn, prov, legislature)
+    for m in people:
+        key = canonical_key(conn, prov, m, seats, legislature)
+        own = key == m["key"]
+        m["key"] = key
+        upsert_member(conn, prov, key, name=m["name"] if own else None,
+                      surname=m["surname"] if own else None, given=m["given"] if own else None,
+                      riding=m["riding"], party=m.get("party") if party else None,
+                      sitting=1 if current else None)
+        see_on_cover(conn, prov, key, legislature, m.get("party") if party else None, m["riding"], date)
+    return len(people)
+
+
+def cover_members_on(conn, prov, legislature, date):
+    """[(member_key, name, given, surname, riding, party)] of the stored
+    Hansard-cover terms in force at the cover nearest `date`: the latest
+    cover date stored on or before it, else the earliest stored. Every
+    stored start and end is a cover date, and membership changes only at
+    them, so the latest endpoint on or before `date` stands for the latest
+    cover. An undated start is "since before terms were dated"."""
+    ends = [r[0] for r in conn.execute(
+        "SELECT start FROM prov_member_terms WHERE prov=? AND legislature=? AND source='hansard-cover' "
+        "AND start IS NOT NULL UNION SELECT end FROM prov_member_terms WHERE prov=? AND legislature=? "
+        "AND source='hansard-cover' AND end IS NOT NULL", (prov, legislature, prov, legislature))]
+    before = [d for d in ends if d <= date]
+    ref = max(before) if before else (min(ends) if ends else None)
+    sql = ("SELECT DISTINCT m.member_key, m.name, m.given, m.surname, t.riding, t.party FROM prov_members m "
+           "JOIN prov_member_terms t ON t.prov=m.prov AND t.member_key=m.member_key "
+           "WHERE m.prov=? AND t.legislature=? AND t.source='hansard-cover'")
+    args = [prov, legislature]
+    if ref:
+        sql += " AND (t.start IS NULL OR t.start<=?) AND (t.end IS NULL OR t.end>=?)"
+        args += [ref, ref]
+    return conn.execute(sql + " ORDER BY m.member_key", args).fetchall()
+
+
 def division_bill_keys(d):
     """The bills of one division dict, primary first: d['bill_key'] and then
     d['also_bill_keys'] (other bills decided by the same question)."""

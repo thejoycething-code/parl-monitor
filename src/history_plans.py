@@ -48,14 +48,16 @@ def terms(tool, flag, rows, extra=(), budget=True, per=0):
     return tuple(out)
 
 
-def years(tool, argv_for, first=2010, last=None, per=0, prefix=""):
-    """One period a calendar year, newest first; argv_for(year, start, end)."""
+def years(tool, argv_for, first=2010, last=None, per=0, prefix="", hosts=()):
+    """One period a calendar year, newest first; argv_for(year, start, end).
+    hosts: the host each year reads (history_backfill.Period.hosts)."""
     last = last or int(TODAY[:4])
     out = []
     for y in range(last, first - 1, -1):
         start, end = "{0}-01-01".format(y), "{0}-12-31".format(y)
         out.append(Period(prefix + str(y), start, "" if y == int(TODAY[:4]) else end,
-                          tuple(["tools/" + tool] + list(argv_for(y, start, end))), per))
+                          tuple(["tools/" + tool] + list(argv_for(y, start, end))), per,
+                          hosts=tuple(hosts)))
     return tuple(out)
 
 
@@ -264,7 +266,7 @@ VOTES = [
                        extra=("--no-senate",))
          + years("us_senate_record.py", lambda y, s0, e0: ["--history", "--since", s0,
                                                            "--until", e0, "--budget-seconds", B],
-                 first=2009, last=2024, per=900, prefix="senate-"),
+                 first=2009, last=2024, per=900, prefix="senate-", hosts=("www.govinfo.gov",)),
          hosts=("clerk.house.gov", "www.govinfo.gov", "unitedstates.github.io")),
     Plan("ca", "votes", "ready",
          "openparliament.ca API (documented; the House's own hosts refuse us): divisions by session",
@@ -391,9 +393,28 @@ VOTES = [
              Period("nt-15th-assembly-r2", "2024-08-27", "",
                     ("tools/au_states.py", "--sources", "nt-votes", "--nt-records", "4000",
                      "--nt-days", "150", "--nt-reread-before", "2026-11-17", "--budget-seconds", B),
-                    4000),),
+                    4000),) + tuple(
+             # 23 November 2026 (gap audit): the other states' weekly reads a
+             # 400-day window (Queensland 120, Tasmania 180), so before mid-2025
+             # they held nothing, and the assisted dying, abortion and
+             # conversion practices votes of sitting members were missing. Each
+             # period is the weekly's own reader with --since: back to 2010, no
+             # per-run caps, the budget stopping it (exit 3) and the next run
+             # skipping the days already read. Whether each source's older
+             # records keep today's format is untested: an unreadable one is a
+             # gap, and the first run says.
+             Period("{0}-since-2010".format(st), "2010-01-01", "",
+                    ("tools/au_states.py", "--sources", "{0}-votes".format(st), "--since", "2010-01-01",
+                     "--budget-seconds", B), est, hosts=(host,))
+             for st, host, est in (("vic", "www.parliament.vic.gov.au", 1300),
+                                   ("sa", "dynamic-content-api.parliament.sa.gov.au", 2600),
+                                   ("tas", "search.parliament.tas.gov.au", 2400),
+                                   ("act", "www.hansard.act.gov.au", 900),
+                                   ("qld", "documents.parliament.qld.gov.au", 2500))),
          hosts=("data.openaustralia.org.au", "api.parliament.nsw.gov.au", "territorystories.nt.gov.au",
-                "ntdl-territorystories.s3.amazonaws.com")),
+                "ntdl-territorystories.s3.amazonaws.com", "www.parliament.vic.gov.au",
+                "dynamic-content-api.parliament.sa.gov.au", "search.parliament.tas.gov.au",
+                "www.hansard.act.gov.au", "documents.parliament.qld.gov.au")),
     Plan("eu", "votes", "ready", "EP open data API (documented): a year's sittings and their roll calls",
          "2019",
          "eu_rollcalls --year: every sitting of the year, the roll calls of the votes on our "
@@ -873,8 +894,8 @@ SPEECHES = [
          "1994", "On our ground, as the weekly; GovInfo's documented API.",
          periods=years("us_record.py", lambda y, s0, e0: ["--since", s0, "--until", e0,
                                                           "--budget-seconds", B],
-                       last=int(TODAY[:4]) - 1, per=1500),
-         hosts=("api.govinfo.gov",)),
+                       last=int(TODAY[:4]) - 1, per=1500, hosts=("www.govinfo.gov",)),
+         hosts=("api.govinfo.gov", "www.govinfo.gov")),
     Plan("ie", "speeches", "ready", "Oireachtas API debates by week (plenary and committee)",
          "1919", "Resumes by the weeks read (ie_windows).",
          periods=once("since-2010", "2010-01-01", ["tools/ie_debates.py", "--since", "2010-01-01",

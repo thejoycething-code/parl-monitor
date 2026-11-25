@@ -2,7 +2,7 @@
 <html lang="en-GB"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Netherlands Monitor - 2026-11-12</title>
+<title>Netherlands Monitor - 2026-11-19</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
@@ -114,6 +114,11 @@ a.logo { color:inherit; text-decoration:none; } a.logo:hover { text-decoration:n
   .side { position:fixed; inset:0 auto 0 0; width:17rem; z-index:60; transform:translateX(-100%); transition:transform .2s; }
   .side.open { transform:none; box-shadow:0 0 0 100vmax #0006; }
   .cgo-burger { display:block !important; }
+  /* C1 phone pass (22 November 2026): the search bar (z-index 60) covered
+     the menu button and the open sidebar on every wrapped page. */
+  .side { z-index:80 !important; }
+  .cgo-burger { z-index:85 !important; box-shadow:none !important; }
+  .side.open ~ .cgo-burger { display:none !important; }
 }
 /* A page wrapped in the shell (tools/wrap_site.py): its own centred body
    becomes a centred column beside the sidebar. */
@@ -131,7 +136,26 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
     <a href="/nl/" class=""><span class="nic">◉</span>Home</a><a href="/nl/tracker/#calendar" class=""><span class="nic">▦</span>Calendar</a>
     <h6>Tools</h6><a href="/nl-votes.html" class=""><span class="nic">✓</span>How did they vote?</a><a href="/nl/politicians.html" class=""><span class="nic">☺</span>Politician Profiles</a><a href="/nl/elections.html" class=""><span class="nic">☑</span>Elections</a><a href="/5ca-countries.html#cc-nl" class=""><span class="nic">◐</span>5CA tracker</a><a href="/nl/5ca-sheets-tk.html" class=""><span class="nic">◐</span>5CA sheets and matrix</a><a href="/nl/petitions.html" class=""><span class="nic">✎</span>Petitions</a><a href="/nl/questions.html" class=""><span class="nic">?</span>Questions and answers</a><a href="/nl/vote-briefs.html" class=""><span class="nic">⚑</span>Vote briefs</a><a href="/nl/debate-packs.html" class=""><span class="nic">✦</span>Debate packs</a><a href="/nl/edition.html" class="on"><span class="nic">▤</span>This week&#x27;s edition</a><a href="/votes-countries.html" class=""><span class="nic">≣</span>Votes in every country</a><h6>Parliament &amp; Government</h6><a href="/nl/bills.html" class=""><span class="nic">§</span>Bills</a><a href="/bill-timelines.html#nl" class=""><span class="nic">⇢</span>Bill timelines</a><a href="/nl/committees.html" class=""><span class="nic">▤</span>Committees</a><a href="/nl/consultations.html" class=""><span class="nic">✉</span>Consultations</a><a href="/nl/statements.html" class=""><span class="nic">❝</span>Statements &amp; publications</a><a href="/nl/ministers.html" class=""><span class="nic">♔</span>Ministers &amp; departments</a><a href="/nl/courts.html" class=""><span class="nic">⚖</span>Courts &amp; judgments</a><a href="/nl/sittings.html" class=""><span class="nic">▥</span>Sitting calendar</a>
   </div>
-  <div class="foot"><a href="/site-index.html">Index</a> · <a href="/nl/coverage.html">Data health</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div><script>window.PK_TODAY_CSS = "\n.pk-today { position:relative; z-index:21; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:1rem; align-items:center; background:#fff; border:2px solid #4285f4; border-radius:16px; padding:.9rem 1.1rem; margin:0 0 1rem; font-family:Roboto,-apple-system,sans-serif; box-shadow:0 1px 3px #2B2F3314; }\n.pk-today .k { display:flex; align-items:center; gap:.4rem; font:700 .7rem Roboto, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:#B80000; }\n.pk-today .k::before { content:\"\"; width:.5rem; height:.5rem; border-radius:50%; background:#B80000; }\n.pk-today b { display:block; font:900 1.15rem/1.25 Roboto, sans-serif; color:#20242a; margin:.2rem 0; }\n.pk-today small { color:#5F6670; font-size:.8rem; }\n.pk-today .pr { display:flex; flex-wrap:wrap; gap:.3rem; margin-top:.5rem; }\n.pk-today .pr span { font:700 .68rem/1 Roboto, sans-serif; padding:.32rem .5rem; border-radius:999px; background:#EEF1F6; color:#5F6670; }\n.pk-today .pr .ok { background:#DFF3E5; color:#1E6B34; } .pk-today .pr .to { background:#FFF3CD; color:#7A5B00; }\n.pk-today .bt { display:grid; gap:.4rem; }\n.pk-today .bt a { text-align:center; font:700 .82rem Roboto, sans-serif; border-radius:999px; padding:.6rem 1rem; text-decoration:none; white-space:nowrap; }\n.pk-today .b1 { background:#4285f4; color:#fff; } .pk-today .b2 { color:#4285f4; border:1.5px solid #4285f4; }\n@media (max-width: 640px) { .pk-today { grid-template-columns:1fr; } }\n";
+  <script>
+(function(){
+  if (window.cgoCopy) return;
+  window.cgoCopy = function(text, btn){
+    function done(){ if (btn) { var t = btn.textContent; btn.textContent = 'Copied'; setTimeout(function(){ btn.textContent = t; }, 1400); } }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback); else fallback();
+    function fallback(){ var a = document.createElement('textarea'); a.value = text; document.body.appendChild(a); a.select();
+      try { document.execCommand('copy'); done(); } catch (e) {} a.remove(); }
+  };
+  document.addEventListener('DOMContentLoaded', function(){
+    if (!/^\/(([a-z]{2})\/)?(bills|vote-briefs|campaign-briefs|debate-packs|politicians|constituencies|petitions)\/./.test(location.pathname)) return;
+    var h = document.querySelector('.cgo-main h1'); if (!h || h.querySelector('.cgo-copy')) return;
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'cgo-copy'; b.textContent = 'Copy as a message';
+    b.style.cssText = 'margin-left:.6rem;vertical-align:middle;font:700 .74rem Roboto,sans-serif;border:1.5px solid #D6E4FD;background:#fff;color:#2F6FE0;border-radius:999px;padding:.3rem .7rem;cursor:pointer';
+    b.onclick = function(){ var t = h.cloneNode(true); var c = t.querySelector('.cgo-copy'); if (c) c.remove();
+      window.cgoCopy('*' + t.textContent.replace(/\s+/g, ' ').trim() + '*\n' + location.origin + location.pathname, b); };
+    h.appendChild(b);
+  });
+})();
+</script><div class="foot"><a href="/site-index.html">Index</a> · <a href="/nl/coverage.html">Data health</a> · <a href="/jobs.html">Jobs</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div><script>window.PK_TODAY_CSS = "\n.pk-today { position:relative; z-index:21; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:1rem; align-items:center; background:#fff; border:2px solid #4285f4; border-radius:16px; padding:.9rem 1.1rem; margin:0 0 1rem; font-family:Roboto,-apple-system,sans-serif; box-shadow:0 1px 3px #2B2F3314; }\n.pk-today .k { display:flex; align-items:center; gap:.4rem; font:700 .7rem Roboto, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:#B80000; }\n.pk-today .k::before { content:\"\"; width:.5rem; height:.5rem; border-radius:50%; background:#B80000; }\n.pk-today b { display:block; font:900 1.15rem/1.25 Roboto, sans-serif; color:#20242a; margin:.2rem 0; }\n.pk-today small { color:#5F6670; font-size:.8rem; }\n.pk-today .pr { display:flex; flex-wrap:wrap; gap:.3rem; margin-top:.5rem; }\n.pk-today .pr span { font:700 .68rem/1 Roboto, sans-serif; padding:.32rem .5rem; border-radius:999px; background:#EEF1F6; color:#5F6670; }\n.pk-today .pr .ok { background:#DFF3E5; color:#1E6B34; } .pk-today .pr .to { background:#FFF3CD; color:#7A5B00; }\n.pk-today .bt { display:grid; gap:.4rem; }\n.pk-today .bt a { text-align:center; font:700 .82rem Roboto, sans-serif; border-radius:999px; padding:.6rem 1rem; text-decoration:none; white-space:nowrap; }\n.pk-today .b1 { background:#4285f4; color:#fff; } .pk-today .b2 { color:#4285f4; border:1.5px solid #4285f4; }\n@media (max-width: 640px) { .pk-today { grid-template-columns:1fr; } }\n";
 (function(){
   function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
   function today(){ try { return new Date().toLocaleDateString('en-CA', {timeZone: 'Europe/London'}); } catch (e) { return new Date().toISOString().slice(0, 10); } }
@@ -191,8 +215,12 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 .gres a b { font-weight:500; } .gres a mark { background:#FFE58F; color:inherit; border-radius:2px; }
 .gres a small { display:block; font-size:.74rem; color:#8A9097; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 .gres .none { padding:.7rem; font-size:.86rem; color:#8A9097; }
+.gres .chips { display:flex; flex-wrap:wrap; gap:.3rem; padding:.3rem .4rem .45rem; border-bottom:1px solid #EEF1F6; margin-bottom:.2rem; }
+.gres .chips button { font:600 .72rem Roboto, sans-serif; border:1px solid #D6E4FD; background:#fff; color:#52575C; border-radius:999px; padding:.22rem .6rem; cursor:pointer; }
+.gres .chips button.on { background:#4285f4; border-color:#4285f4; color:#fff; }
+.gres .chips i { width:1px; background:#E4E8EE; margin:0 .15rem; }
 .gres .all { display:block; text-align:center; font-size:.8rem; font-weight:700; color:#4285f4; border-top:1px solid #EEF1F6; margin-top:.3rem; }
-@media (max-width: 980px) { .gbar { padding:.5rem .8rem .5rem 3.6rem; } .gbar .home span { display:none; } }</style><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/nl/search.json" placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script>(function () {
+@media (max-width: 980px) { .gbar { padding:.5rem .8rem .5rem 3.6rem; } .gbar .home span { display:none; } }</style><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/nl/search.json" data-codes="eu ie us au ca de fr es it pl pt nl be at ch hr hu sk mx br ar latam un africa" placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script>(function () {
   const box = document.getElementById('gq'), res = document.getElementById('gres');
   if (!box) return;
   const INDEX = box.dataset.index;
@@ -238,18 +266,41 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
       pcGo = false;
     }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; pcGo = false; });
   }
+  // C3 (22 November 2026): chips for type, date and country over the grouped
+  // results. Type narrows to one group (and shows up to 30 of it); date reads
+  // a row's "d" (the item's own date, where the index has one); "All
+  // countries" adds every country edition's own index to this one.
+  let fType = '', fDate = '', fAll = false, others = null;
+  const CODES = (box.dataset.codes || '').split(' ').filter(Boolean);
+  const loadAll = () => others ? Promise.resolve(others) : Promise.all(CODES.map(c => fetch('/' + c + '/search.json').then(r => r.ok ? r.json() : []).then(d => d.map(x => Object.assign(x, {c: c, f: fold(x.t + " " + x.s + " " + x.k + " " + (x.x || "") + " " + c)}))).catch(() => []))).then(ls => (others = [].concat(...ls)));
+  const since = d => { const t = new Date(); t.setDate(t.getDate() - d); return t.toISOString().slice(0, 10); };
+  function chips(kinds) {
+    const b = (attr, v, label, on) => '<button type="button" data-' + attr + '="' + esc(v) + '" class="' + (on ? 'on' : '') + '">' + esc(label) + '</button>';
+    return '<div class="chips">' + b('type', '', 'All', !fType) + kinds.map(k => b('type', k, k + (k.endsWith('s') ? '' : 's'), fType === k)).join('') +
+      '<i></i>' + b('date', '', 'Any time', !fDate) + b('date', '31', 'Past month', fDate === '31') + b('date', '366', 'Past year', fDate === '366') +
+      (CODES.length ? '<i></i>' + b('all', '', 'This edition', !fAll) + b('all', '1', 'All countries', fAll) : '') + '</div>';
+  }
+  res.addEventListener('mousedown', e => { const c = e.target.closest('.chips button'); if (!c) return; e.preventDefault();
+    if ('type' in c.dataset) fType = c.dataset.type; else if ('date' in c.dataset) fDate = c.dataset.date; else fAll = !!c.dataset.all;
+    run(); box.focus(); });
   function run() {
     const q = box.value.trim(), ws = fold(q).split(/\s+/).filter(Boolean);
     if (!ws.length) { res.hidden = true; return; }
     if (PC.test(q)) { postcode(q); return; }
     if (OUT.test(q) && /\d/.test(q) && !/^\d/.test(q)) { district(q); return; }
-    load().then(all => {
-      const hits = all.filter(x => ws.every(w => x.f.includes(w))).sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(ws[0]) - fold(a.t).startsWith(ws[0])));
-      const g = {}; hits.slice(0, 40).forEach(x => (g[x.k] = g[x.k] || []).push(x));
+    Promise.all([load(), fAll ? loadAll() : Promise.resolve([])]).then(([own, more]) => {
+      const all = own.concat(more);
+      const matched = all.filter(x => ws.every(w => x.f.includes(w)));
+      const kinds = ORDER.filter(k => matched.some(x => x.k === k)).concat([...new Set(matched.map(x => x.k))].filter(k => ORDER.indexOf(k) < 0));
+      const cut = fDate ? since(+fDate) : '';
+      const hits = matched.filter(x => (!fType || x.k === fType) && (!cut || (x.d && x.d >= cut)))
+        .sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(ws[0]) - fold(a.t).startsWith(ws[0])) || ((b.d || '') > (a.d || '') ? 1 : -1));
+      const g = {}; hits.slice(0, fType ? 60 : 40).forEach(x => (g[x.k] = g[x.k] || []).push(x));
       let n = 0; sel = -1;
-      res.innerHTML = hits.length ? Object.entries(g).map(([k, xs]) => '<h6>' + esc(k) + (k.endsWith("s") ? "" : "s") + '</h6>' +
-          xs.slice(0, 6).map(x => '<a href="' + esc(x.u) + '" data-n="' + (n++) + '"><b>' + mark(x.t, ws) + '</b><small>' + mark(x.s, ws) + '</small></a>').join("")).join("")
-        : '<div class="none">Nothing matches “' + esc(q) + '”.</div>';
+      const tag = x => x.c ? '<small>' + esc(x.c.toUpperCase()) + ' edition</small>' : '';
+      res.innerHTML = (matched.length ? chips(kinds) : '') + (hits.length ? Object.entries(g).map(([k, xs]) => '<h6>' + esc(k) + (k.endsWith("s") ? "" : "s") + '</h6>' +
+          xs.slice(0, fType ? 30 : 6).map(x => '<a href="' + esc(x.u) + '" data-n="' + (n++) + '"><b>' + mark(x.t, ws) + '</b><small>' + mark(x.s, ws) + (x.d ? ' · ' + esc(x.d) : '') + '</small>' + tag(x) + '</a>').join("")).join("")
+        : '<div class="none">Nothing matches “' + esc(q) + '”' + (fType || fDate ? ' with these filters' : '') + '.</div>');
       res.hidden = false;
     }).catch(() => { res.innerHTML = '<div class="none">Search is unavailable right now.</div>'; res.hidden = false; });
   }
@@ -266,51 +317,54 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
   document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement !== box && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); box.focus(); } });
 })();</script><!--/gbar--><div class="cgo-page">
 <div class="masthead"><img class="logo" src="/brand/citizengo-logo.png" width="600" height="198" alt="CitizenGO"><span class="product">Parliamentary Monitor</span></div>
-<header class="b-head"><div class="b-ey">This week's edition · Netherlands</div><h1 class="b-h1">Netherlands Monitor - week to 12 November 2026</h1>
-<nav>Archive: <a href="/nl/archive/">all editions</a> | <a href="/nl/archive/2026-11-12.html">2026-11-12</a> | <a href="/nl/archive/2026-11-05.html">2026-11-05</a> | <a href="/nl/archive/2026-10-29.html">2026-10-29</a> | <a href="/nl/archive/2026-10-22.html">2026-10-22</a> | <a href="/nl/archive/2026-10-21.html">2026-10-21</a> | <a href="/nl/archive/2026-10-19.html">2026-10-19</a> | <a href="/nl/archive/2026-10-15.html">2026-10-15</a> | <a href="/nl/archive/2026-10-11.html">2026-10-11</a></nav></header>
+<header class="b-head"><div class="b-ey">This week's edition · Netherlands</div><h1 class="b-h1">Netherlands Monitor - week to 19 November 2026</h1>
+<nav>Archive: <a href="/nl/archive/">all editions</a> | <a href="/nl/archive/2026-11-19.html">2026-11-19</a> | <a href="/nl/archive/2026-11-12.html">2026-11-12</a> | <a href="/nl/archive/2026-11-05.html">2026-11-05</a> | <a href="/nl/archive/2026-10-29.html">2026-10-29</a> | <a href="/nl/archive/2026-10-22.html">2026-10-22</a> | <a href="/nl/archive/2026-10-21.html">2026-10-21</a> | <a href="/nl/archive/2026-10-19.html">2026-10-19</a> | <a href="/nl/archive/2026-10-15.html">2026-10-15</a> | <a href="/nl/archive/2026-10-11.html">2026-10-11</a></nav></header>
 <blockquote class="banner"><p><strong>CitizenGO staff edition</strong>, prepared from Parliament's open data feeds. Priority tags reflect CitizenGO's own campaign assessment. Please do not circulate.</p></blockquote>
-<p>_Tweede Kamer and Eerste Kamer. Edition 8, covering 6 November 2026 to 12 November 2026. Weekly, to Chris by DM._</p>
-<p><em>Sitting this week:</em> Tweede Kamer sitting (plenary Thu 12 and Mon 16 Nov)</p>
+<p>_Tweede Kamer and Eerste Kamer. Edition 9, covering 13 November 2026 to 19 November 2026. Weekly, to Chris by DM._</p>
+<p><em>Sitting this week:</em> Tweede Kamer sitting (plenary Thu 19 and Mon 23 Nov)</p>
 <h2>Big dates</h2>
-<blockquote class="banner"><p><strong>BIG DATE</strong> · <strong>Wednesday 18 November</strong> · TWEEDE KAMER · abortion · assisted dying · gender medicine and children · sex-based rights · surrogacy and embryology · organ donation</p><p><strong><a href="https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=d8bdb873-99ff-431f-b066-92246066b02d">Antwoorden op vragen commissie over de Kabinetsreactie op mededeling Europese Commissie inzake abortuszorg (Kamerstuk 32 279-292)</a></strong>, vaste commissie voor Volksgezondheid, Welzijn en Sport; also on the agenda: Beleidsreactie op de evaluatie van de Subsidieregeling abortusklinieken en de; Evaluatie Nederlandse Transplantatie Stichting (NTS) 2020-2024; Gezondheidsraad advies transgenderzorg voor kinderen en jongeren in Nederland and 35 more on our issues.</p><p><em>Why it matters:</em> A health committee debate on medical ethics and organ donation includes the government's answers to committee questions on its response to a European Commission communication on abortion care.</p></blockquote>
-<blockquote class="banner"><p><strong>BIG DATE</strong> · <strong>Monday 11 January</strong> · TWEEDE KAMER · marriage and family · surrogacy and embryology</p><p><strong><a href="https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=614ef65e-7b65-4dc5-aeee-4ad0089c3d3a">Wijziging van Boek 1 en Boek 10 van het Burgerlijk Wetboek en enige andere wetten in verband met de introductie van onder meer een regeling voor draagmoederschap en de versterking van het recht van het kind op</a></strong>, plenary.</p><p><em>Why it matters:</em> The Tweede Kamer holds a plenary debate on bill 36390, which would amend the Civil Code to introduce rules on surrogacy and strengthen a child's right to information about their parentage.</p></blockquote>
-<h2>This week · Thu 12 to Sun 22 November</h2>
+<blockquote class="banner"><p><strong>BIG DATE</strong> · <strong>Wednesday 2 December</strong> · TWEEDE KAMER · gender medicine and children · sex-based rights</p><p><strong><a href="https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=fe5b3cf9-8e2b-4ddf-8775-2c5f32692891">Kabinetsreactie advies Gezondheidsraad Transgenderzorg voor Jongeren</a></strong>, vaste commissie voor Volksgezondheid, Welzijn en Sport.</p><p><em>Why it matters:</em> The Health, Welfare and Sport committee takes written input on the cabinet's response to the Health Council's advice on transgender care for young people, which concerns gender medicine for children.</p></blockquote>
+<blockquote class="banner"><p><strong>BIG DATE</strong> · <strong>Monday 11 January</strong> · TWEEDE KAMER · marriage and family · surrogacy and embryology</p><p><strong><a href="https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=614ef65e-7b65-4dc5-aeee-4ad0089c3d3a">Wijziging van Boek 1 en Boek 10 van het Burgerlijk Wetboek en enige andere wetten in verband met de introductie van onder meer een regeling voor draagmoederschap en de versterking van het recht van het kind op</a></strong>, plenary.</p><p><em>Why it matters:</em> Plenary debate on the Child, Surrogacy and Parentage Act, which would amend the Civil Code to introduce a surrogacy arrangement and strengthen a child's right to know its origins.</p></blockquote>
+<h2>This week · Thu 19 to Sun 29 November</h2>
 <div class="tablewrap"><table>
 <tr><th>When</th><th>Where</th><th>What</th><th>Issue</th></tr>
-<tr><td><strong>Wed 18 Nov · BIG DATE</strong></td><td>TWEEDE KAMER</td><td><strong><a href="https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=d8bdb873-99ff-431f-b066-92246066b02d">Antwoorden op vragen commissie over de Kabinetsreactie op mededeling Europese Commissie inzake abortuszorg (Kamerstuk 32 279-292)</a></strong>, vaste commissie voor Volksgezondheid, Welzijn en Sport; also on the agenda: Beleidsreactie op de evaluatie van de Subsidieregeling abortusklinieken en de; Evaluatie Nederlandse Transplantatie Stichting (NTS) 2020-2024; Gezondheidsraad advies transgenderzorg voor kinderen en jongeren in Nederland and 35 more on our issues. <em>A health committee debate on medical ethics and organ donation includes the government's answers to committee questions on its response to a European Commission communication on abortion care.</em></td><td>abortion · assisted dying · gender medicine and children · sex-based rights · surrogacy and embryology · organ donation</td></tr>
+<tr><td>Thu 19 Nov</td><td>TWEEDE KAMER</td><td><a href="https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=e8e02bf1-69c5-47f3-bfcf-edd3664ec7b0">Voorstel van wet van de leden Flach en Eerdmans tot wijziging van de Wet openbare manifestaties in verband met het beperken van versterkte gebedsoproepen (36728)</a>, tijdelijke commissie Grondrechten en constitutionele toetsing</td><td>free speech and civil liberties</td></tr>
 <tr><td>Thu 19 Nov</td><td>TWEEDE KAMER</td><td><a href="https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=19f60de0-4cb3-4f0b-9d79-145eaafe6ad0">Wijziging van de Wet educatie en beroepsonderwijs in verband met de uitwerking van de burgerschapsopdracht voor instellingen die beroepsonderwijs of een opleiding voortgezet algemeen volwassenenonderwijs verzorgen</a>, vaste commissie voor Onderwijs, Cultuur en Wetenschap</td><td>parental rights and education</td></tr>
 <tr><td>Thu 19 Nov</td><td>TWEEDE KAMER</td><td><a href="https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=753c4342-6eb3-4be4-9a79-4319011eb5c7">Inzet voor internationale aandacht voor een internationale dag met betrekking tot huwelijkse gevangenschap</a>, vaste commissie voor Onderwijs, Cultuur en Wetenschap</td><td>marriage and family</td></tr>
+<tr><td>Mon 23 Nov</td><td>TWEEDE KAMER</td><td><a href="https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=4c478d33-d7e9-4cb0-ab9f-49d6a68c434f">Onderzoeksrapport “Een Onmenselijke Wet: Getuigenissen van schade en leed veroorzaakt door de voorwaarden in de wet op de wijziging van geslachtsregistratie in Nederland 1985-2014”</a>, vaste commissie voor Onderwijs, Cultuur en Wetenschap; also on the agenda: Rectificatie Lhbtiqa+-monitor 2024; Impuls en voortgang Versterkte aanpak lhbtiq+- veiligheid 2026 - 2029; Inzet voor internationale aandacht voor een internationale dag met betrekking tot and 1 more on our issues. <em>Legislative consultation on the education, culture and science budget's emancipation section, alongside a report of testimonies of harm caused by the 1985 to 2014 Dutch gender registration law, bearing on sex-based rights.</em></td><td>sex-based rights · marriage and family</td></tr>
+<tr><td>Thu 26 Nov</td><td>TWEEDE KAMER</td><td><a href="https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=e1ec3ad7-8dd2-4247-8069-ae519e0cf6f2">Intrekking van de Rijkswet van 10 februari 2017, houdende wijziging van de Rijkswet op het Nederlanderschap in verband met het intrekken van het Nederlanderschap</a>, vaste commissie voor Justitie en Veiligheid. <em>The Tweede Kamer's Justice and Security committee holds a legislative consultation on repealing a 2017 Kingdom Act that let Dutch nationality be withdrawn in the interest of national security, a power bearing on civil liberties.</em></td><td>free speech and civil liberties</td></tr>
 </table></div>
-<h2>Further afield · Mon 23 November to 17 January</h2>
+<h2>Further afield · Mon 30 November to 24 January</h2>
 <div class="tablewrap"><table>
 <tr><th>When</th><th>Where</th><th>What</th><th>Issue</th></tr>
-<tr><td>Mon 23 Nov</td><td>TWEEDE KAMER</td><td><a href="https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=4c478d33-d7e9-4cb0-ab9f-49d6a68c434f">Rectificatie Lhbtiqa+-monitor 2024</a>, vaste commissie voor Onderwijs, Cultuur en Wetenschap; also on the agenda: Onderzoeksrapport “Een Onmenselijke Wet: Getuigenissen van schade en leed veroorzaakt; Lhbtiqa+-monitor 2026</td><td>sex-based rights</td></tr>
-<tr><td>Thu 26 Nov</td><td>TWEEDE KAMER</td><td><a href="https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=e1ec3ad7-8dd2-4247-8069-ae519e0cf6f2">Intrekking van de Rijkswet van 10 februari 2017, houdende wijziging van de Rijkswet op het Nederlanderschap in verband met het intrekken van het Nederlanderschap</a>, vaste commissie voor Justitie en Veiligheid</td><td>free speech and civil liberties</td></tr>
 <tr><td>Wed 2 Dec</td><td>TWEEDE KAMER</td><td><a href="https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=ed850fd8-dac1-4438-afad-e76fd6c3c678">Rapport wetsevaluatie verduidelijking wettelijke burgerschapsopdracht</a>, vaste commissie voor Onderwijs, Cultuur en Wetenschap; also on the agenda: Samen bouwen aan het beste burgerschapsonderwijs. <em>The Dutch education committee debates school quality, curriculum and basic skills on 2 December, with the evaluation report on the law clarifying schools' legal citizenship education duty on the agenda.</em></td><td>parental rights and education</td></tr>
-<tr><td>Wed 2 Dec</td><td>TWEEDE KAMER</td><td><a href="https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=fe5b3cf9-8e2b-4ddf-8775-2c5f32692891">Kabinetsreactie advies Gezondheidsraad Transgenderzorg voor Jongeren</a>, vaste commissie voor Volksgezondheid, Welzijn en Sport. <em>The Health, Welfare and Sport committee takes written input on the cabinet's response to the Health Council's advice on transgender care for young people, which concerns gender medicine for children.</em></td><td>gender medicine and children · sex-based rights</td></tr>
-<tr><td>Thu 3 Dec</td><td>TWEEDE KAMER</td><td><a href="https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=e17bde31-6cc8-4029-8279-023ed7b7f1b6">Technische briefing over de Strategiebrief Online kinderrechten</a>, vaste commissie voor Digitale Zaken</td><td>parental rights and education</td></tr>
+<tr><td><strong>Wed 2 Dec · BIG DATE</strong></td><td>TWEEDE KAMER</td><td><strong><a href="https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=fe5b3cf9-8e2b-4ddf-8775-2c5f32692891">Kabinetsreactie advies Gezondheidsraad Transgenderzorg voor Jongeren</a></strong>, vaste commissie voor Volksgezondheid, Welzijn en Sport. <em>The Health, Welfare and Sport committee takes written input on the cabinet's response to the Health Council's advice on transgender care for young people, which concerns gender medicine for children.</em></td><td>gender medicine and children · sex-based rights</td></tr>
+<tr><td>Thu 3 Dec</td><td>TWEEDE KAMER</td><td><a href="https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=dd834495-58f0-46c3-92ad-ca8d90135768">Impuls en voortgang Versterkte aanpak lhbtiq+- veiligheid 2026 - 2029</a>, vaste commissie voor Onderwijs, Cultuur en Wetenschap. <em>On 3 December the Education, Culture and Science committee holds a procedural meeting on progress under the strengthened approach to LGBTIQ+ safety, a matter bearing on sex-based rights.</em></td><td>sex-based rights</td></tr>
+<tr><td>Thu 3 Dec</td><td>TWEEDE KAMER</td><td><a href="https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=e17bde31-6cc8-4029-8279-023ed7b7f1b6">Technische briefing over de Strategiebrief Online kinderrechten</a>, vaste commissie voor Digitale Zaken. <em>On 3 December the Digital Affairs committee receives a technical briefing on the strategy letter on online children's rights, a matter bearing on parental rights.</em></td><td>parental rights and education</td></tr>
 <tr><td>Mon 7 Dec</td><td>TWEEDE KAMER</td><td><a href="https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=191480ec-f235-4721-94a2-724374fc5d32">Wijziging van de Wet gelijke behandeling van mannen en vrouwen en enige andere wetten in verband met de implementatie van Richtlijn 2023/970 ter versterking van de toepassing van het beginsel van gelijke beloning van</a>, plenary</td><td>sex-based rights</td></tr>
 <tr><td>Tue 8 Dec</td><td>TWEEDE KAMER</td><td><a href="https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=c112058f-31cd-4c95-b157-11d87d7625d6">Reactie op verzoek commissie over de brand brief van Privacy First over verplichtstelling Europese digitale identiteit bij banken</a>, vaste commissie voor Financiën</td><td>free speech and civil liberties</td></tr>
 <tr><td>Wed 9 Dec</td><td>TWEEDE KAMER</td><td><a href="https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=fc5a080e-d10b-4e1d-876b-dfc8839315c9">Beleidsreactie op de bevindingen uit het onderzoeksrapport: 'Femicide in de Nederlandse rechtspraktijk: juridische erkenning en straftoemeting'</a>, vaste commissie voor Justitie en Veiligheid; also on the agenda: Beleidsreactie op het onderzoeksrapport ‘Risicotaxatie bij plegers van transnationaal; Onderzoeksrapport 'Wet seksuele misdrijven: voorbereiding evaluatie en nulmeting'; Onderzoeksrapport ‘Evaluatie Handhaving Strafbaarstelling seksuele intimidatie and 3 more on our issues</td><td>sex-based rights · free speech and civil liberties · prostitution and trafficking</td></tr>
-<tr><td>Wed 9 Dec</td><td>TWEEDE KAMER</td><td><a href="https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2db8d358-4a57-42a4-9c32-77a5cca79876">Rondetafelgesprek Sociale media en kinderrechten</a>, vaste commissie voor Digitale Zaken</td><td>parental rights and education</td></tr>
+<tr><td>Wed 9 Dec</td><td>TWEEDE KAMER</td><td><a href="https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2db8d358-4a57-42a4-9c32-77a5cca79876">Rondetafelgesprek Sociale media en kinderrechten</a>, vaste commissie voor Digitale Zaken. <em>On 9 December the Digital Affairs committee holds a round-table discussion on social media and children's rights, a matter bearing on parental rights and education.</em></td><td>parental rights and education</td></tr>
 <tr><td>Thu 10 Dec</td><td>TWEEDE KAMER</td><td><a href="https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=94dfe3dc-57fd-4800-927b-d87ebcd624a8">RSJ-advies Strafrechtelijke aanpak van schoolverzuim</a>, vaste commissie voor Onderwijs, Cultuur en Wetenschap</td><td>-</td></tr>
-<tr><td>Wed 16 Dec</td><td>TWEEDE KAMER</td><td><a href="https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=912b437f-423f-477a-b45a-23cea56e7f5a">Fiche: Aanbeveling gemeenschappelijk kader leeftijdsverificatie</a>, vaste commissie voor Digitale Zaken; also on the agenda: BNC-fiche EU Kids Act (nog te ontvangen); Non-paper Europese minimumleeftijd sociale media; Strategie online kinderrechten and 1 more on our issues. <em>The Dutch digital affairs committee debates social media and children's rights on 16 December, with an EU recommendation on a common framework for age verification among the papers listed.</em></td><td>parental rights and education · free speech and civil liberties</td></tr>
+<tr><td>Wed 16 Dec</td><td>TWEEDE KAMER</td><td><a href="https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=912b437f-423f-477a-b45a-23cea56e7f5a">Fiche: Aanbeveling gemeenschappelijk kader leeftijdsverificatie</a>, vaste commissie voor Digitale Zaken; also on the agenda: Non-paper Europese minimumleeftijd sociale media; Strategie online kinderrechten; Fiche: mededeling actieplan tegen cyberpesten and 1 more on our issues. <em>The Dutch digital affairs committee debates social media and children's rights on 16 December, with an EU recommendation on a common framework for age verification among the papers listed.</em></td><td>parental rights and education · free speech and civil liberties</td></tr>
 <tr><td>Thu 17 Dec</td><td>TWEEDE KAMER</td><td><a href="https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=f1132a7a-9555-4002-a50c-02419b2c6a87">Plan tegen huwelijkse gevangenschap van Nederlanders in het buitenland</a>, vaste commissie voor Buitenlandse Zaken</td><td>marriage and family</td></tr>
-<tr><td><strong>Mon 11 Jan · BIG DATE</strong></td><td>TWEEDE KAMER</td><td><strong><a href="https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=614ef65e-7b65-4dc5-aeee-4ad0089c3d3a">Wijziging van Boek 1 en Boek 10 van het Burgerlijk Wetboek en enige andere wetten in verband met de introductie van onder meer een regeling voor draagmoederschap en de versterking van het recht van het kind op</a></strong>, plenary. <em>The Tweede Kamer holds a plenary debate on bill 36390, which would amend the Civil Code to introduce rules on surrogacy and strengthen a child's right to information about their parentage.</em></td><td>marriage and family · surrogacy and embryology</td></tr>
+<tr><td><strong>Mon 11 Jan · BIG DATE</strong></td><td>TWEEDE KAMER</td><td><strong><a href="https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=614ef65e-7b65-4dc5-aeee-4ad0089c3d3a">Wijziging van Boek 1 en Boek 10 van het Burgerlijk Wetboek en enige andere wetten in verband met de introductie van onder meer een regeling voor draagmoederschap en de versterking van het recht van het kind op</a></strong>, plenary. <em>Plenary debate on the Child, Surrogacy and Parentage Act, which would amend the Civil Code to introduce a surrogacy arrangement and strengthen a child's right to know its origins.</em></td><td>marriage and family · surrogacy and embryology</td></tr>
+<tr><td>Thu 14 Jan</td><td>TWEEDE KAMER</td><td><a href="https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2f9c78f1-6de7-447f-b4c5-34a29d6763eb">Voorstel van wet van de leden Flach en Eerdmans tot wijziging van de Wet openbare manifestaties in verband met het beperken van versterkte gebedsoproepen</a>, vaste commissie voor Binnenlandse Zaken. <em>On 14 January the Home Affairs committee takes up members' input to a report on a bill by Flach and Eerdmans limiting amplified calls to prayer, a matter bearing on free speech and civil liberties.</em></td><td>free speech and civil liberties</td></tr>
 </table></div>
 <h2>Key questions</h2>
 <p class="key">The most important questions on our issues from the last three weeks, several from one member on one day as one row. Titles are the source's own.</p>
 <div class="tablewrap"><table>
 <tr><th>Date</th><th>Where</th><th>Question</th><th>Asked / why it matters</th></tr>
+<tr><td>Wed 18 Nov</td><td>TWEEDE KAMER</td><td><a href="https://www.tweedekamer.nl/kamerstukken/kamervragen/detail?id=2026Z25452">2026Z25452</a>, P. van Duijvenvoorde (FVD): <em>Het strafrechtelijke onderzoek naar Michel Houellebecq en de vrijheid van meningsuiting van schrijvers</em></td><td>P. van Duijvenvoorde (FVD) asked the ministers of Foreign Affairs, of Justice and Security, and of Education, Culture and Science about the criminal investigation into the writer Michel Houellebecq; no answer is recorded yet. It bears on the freedom of expression of writers.</td></tr>
+<tr><td>Thu 22 Oct</td><td>TWEEDE KAMER</td><td><a href="https://www.tweedekamer.nl/kamerstukken/kamervragen/detail?id=2026Z22797">2026Z22797</a>, D.G.M. Ceder (ChristenUnie): <em>Het bericht ‘Hooggerechtshof Pakistan bevestigt doodstraf Pakistaanse christen wegens godslastering’</em></td><td>D.G.M. Ceder (ChristenUnie) asked the Minister of Foreign Affairs about a report headlined 'Pakistan Supreme Court confirms death sentence for Pakistani Christian over blasphemy', and no answer is recorded yet. It is filed under free speech and civil liberties, and religious freedom.</td></tr>
 <tr><td>Wed 23 Sep</td><td>TWEEDE KAMER</td><td><a href="https://www.tweedekamer.nl/kamerstukken/kamervragen/detail?id=2026Z19694">2026Z19694</a>, M.C.G. Keijzer (Keijzer): <em>De leeftijdsverificatie</em></td><td>to staatssecretaris van Economische Zaken en Klimaat; answered 2 Nov by staatssecretaris van Economische Zaken en Klimaat: “Wanneer sociale media of andere digitale diensten veilig genoeg zijn voor kinderen zal nader uitgewerkt moeten worden.”</td></tr>
-<tr><td>Thu 17 Sep</td><td>TWEEDE KAMER</td><td><a href="https://www.tweedekamer.nl/kamerstukken/kamervragen/detail?id=2026Z19027">2026Z19027</a>, L. Vliegenthart and 2 other(s) (PRO): <em>De wachttijden in de genderzorg</em></td><td>to staatssecretaris van Onderwijs, Cultuur en Wetenschap and 1 more; answered 6 Nov by minister van Volksgezondheid, Welzijn en Sport: “Er is geen landelijk systeem om wachttijden specifiek voor de genderzorg te registreren.”</td></tr>
-<tr><td>Thu 17 Sep</td><td>TWEEDE KAMER</td><td><a href="https://www.tweedekamer.nl/kamerstukken/kamervragen/detail?id=2026Z19030">2026Z19030</a>, I. Al Biyati (FVD): <em>Steun van het kabinet aan de Europese leeftijdsgrens voor sociale media.</em></td><td>to staatssecretaris van Economische Zaken en Klimaat; answered 2 Nov by staatssecretaris van Economische Zaken en Klimaat: “Daarom is het uitgangspunt in het non-paper van Nederland en Spanje dat sociale media veiliger moet worden voor kinderen.”</td></tr>
+<tr><td>Thu 17 Sep</td><td>TWEEDE KAMER</td><td><a href="https://www.tweedekamer.nl/kamerstukken/kamervragen/detail?id=2026Z19027">2026Z19027</a>, L. Vliegenthart and 2 other(s) (PRO): <em>De wachttijden in de genderzorg</em></td><td>Written question from L. Vliegenthart and two other members of PRO asks the State Secretary for Education, Culture and Science and the Minister of Health, Welfare and Sport about waiting times in gender care. No answer is recorded yet, and the question bears on gender medicine and children because waiting times govern access to gender care.</td></tr>
+<tr><td>Thu 17 Sep</td><td>TWEEDE KAMER</td><td><a href="https://www.tweedekamer.nl/kamerstukken/kamervragen/detail?id=2026Z19030">2026Z19030</a>, I. Al Biyati (FVD): <em>Steun van het kabinet aan de Europese leeftijdsgrens voor sociale media.</em></td><td>Written question from I. Al Biyati (FVD) to the State Secretary for Economic Affairs and Climate asks about the cabinet's support for a European age limit for social media. No answer is recorded yet, and the question bears on parental rights, education and free speech because it concerns age limits on access to social media.</td></tr>
 </table></div>
 <h2>Government publications</h2>
 <p class="key">Netherlands government and agency publications on our issues from this edition's window (titles verbatim).</p>
 <ul>
-<li>6 Nov · <a href="https://zoek.officielebekendmakingen.nl/kst-1278743.html">Voorstel van wet van de leden Paternotte en Wendel tot wijziging van de Embryowet in verband met de afschaffing van het tijdelijk verbod op het doen ontstaan van embryo’s voor wetenschappelijk onderzoek; Brief van de Tweede Kamerleden Paternotte en Wendel inzake schriftelijke beantwoording van vragen uit de tweede termijn bij het initiatiefwetsvoorstel afschaffing verbod op het doen ontstaan van embryo's</a> (Eerste Kamer der Staten-Generaal, publication) · surrogacy and embryology</li>
-<li>10 Nov · <a href="https://zoek.officielebekendmakingen.nl/kst-1279298.html">Vaststelling van de begrotingsstaten van het Ministerie van Justitie en Veiligheid (VI) voor het jaar 2027; Motie; Motie van het lid Lammers over inzicht in hoeveel politiecapaciteit er wordt besteed aan de beoordeling en behandeling van aangiften wegens eenvoudige belediging en groepsbelediging</a> (Tweede Kamer der Staten-Generaal, publication) · free speech and civil liberties</li>
+<li>17 Nov · <a href="https://zoek.officielebekendmakingen.nl/kst-1280642.html">Implementatie van Richtlijn (EU) 2024/1712 van het Europees Parlement en de Raad van 13 juni 2024 tot wijziging van Richtlijn 2011/36/EU inzake de voorkoming enbestrijding van mensenhandel en de bescherming van slachtoffers daarvan (Implementatiewet herziene Europese richtlijn mensenhandel); Brief van de Voorzitter van de Eerste Kamer over adviesaanvraag aan de Autoriteit Persoonsgegevens inzake de Implementatiewet herziene Europese richtlijn mensenhandel</a> (Eerste Kamer der Staten-Generaal, publication) · prostitution and trafficking</li>
 </ul>
 <h2>Secondary legislation</h2>
 <p class="key">Regulations and decrees on our issues: none moved in this edition's window, then those still live (a comment or scrutiny period running, or a step in the last 92 days), each followed through its recorded stages (titles verbatim; deadlines are also rows of the tables above).</p>
@@ -323,110 +377,106 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <h3>Bills we track</h3>
 <div class="tablewrap"><table>
 <tr><th>Bill or item</th><th>Where</th><th>Next</th><th>Issue</th><th>Why we track it</th><th>Movement</th></tr>
-<tr><td>36663</td><td>TWEEDE KAMER</td><td>Thu 10 Dec, vaste commissie voor Onderwijs, Cultuur en Wetenschap</td><td>parental rights and education</td><td>Wet terugdringen schoolverzuim: enforcement of compulsory schooling, watched for its reach into exemptions and home education.</td><td>1 item(s) this edition</td></tr>
 <tr><td>36390</td><td>TWEEDE KAMER</td><td>Mon 11 Jan, plenary</td><td>marriage and family · surrogacy and embryology</td><td>Wet kind, draagmoederschap en afstamming: a legal regime for surrogacy and the child's right to know its origins.</td><td>no change</td></tr>
-<tr><td>36416</td><td>-</td><td>none set</td><td>surrogacy and embryology</td><td>Initiative bill (Paternotte, Bevers) lifting the temporary ban on creating embryos for research.</td><td>1 item(s) this edition</td></tr>
+<tr><td>36663</td><td>TWEEDE KAMER</td><td>Thu 10 Dec, vaste commissie voor Onderwijs, Cultuur en Wetenschap</td><td>parental rights and education</td><td>Wet terugdringen schoolverzuim: enforcement of compulsory schooling, watched for its reach into exemptions and home education.</td><td>no change</td></tr>
 <tr><td>2026Z21728</td><td>-</td><td>none set</td><td>sex-based rights</td><td>Motion (Piri c.s.) to fly the rainbow flag over the Kamer building; roll-call vote of 8 October 2026, adopted 90-36.</td><td>no change</td></tr>
 <tr><td>35534</td><td>-</td><td>none set</td><td>assisted dying</td><td>Wet toetsing levenseindebegeleiding van ouderen op verzoek: the 'voltooid leven' initiative bill (Podt).</td><td>no change</td></tr>
 <tr><td>35715</td><td>-</td><td>none set</td><td>prostitution and trafficking</td><td>Wet regulering sekswerk: licensing of sex work.</td><td>no change</td></tr>
 <tr><td>35737</td><td>-</td><td>none set</td><td>abortion</td><td>Initiative bill abolishing the compulsory minimum reflection period (beraadtermijn) for abortion.</td><td>no change</td></tr>
 <tr><td>35825</td><td>-</td><td>none set</td><td>sex-based rights</td><td>Change of the conditions for changing the registered sex on a birth certificate (the 'Transgenderwet', self-ID without expert statement).</td><td>no change</td></tr>
 <tr><td>36178</td><td>-</td><td>none set</td><td>conversion practices · sex-based rights</td><td>Wet strafbaarstelling conversiehandelingen: criminalises conversion practices, explicitly including gender identity and expression.</td><td>no change</td></tr>
+<tr><td>36416</td><td>-</td><td>none set</td><td>surrogacy and embryology</td><td>Initiative bill (Paternotte, Bevers) lifting the temporary ban on creating embryos for research.</td><td>no change</td></tr>
 <tr><td>36417</td><td>-</td><td>none set</td><td>surrogacy and embryology</td><td>Initiative bill (Paternotte, Bevers) allowing pre-implantation genetic testing for carrier status.</td><td>no change</td></tr>
 <tr><td>36677</td><td>-</td><td>none set</td><td>surrogacy and embryology</td><td>Embryowet amendment after the third evaluation: the vehicle for amendments on creating embryos and on IVG gametes (17 matched items this Kamer).</td><td>no change</td></tr>
 <tr><td>37027</td><td>-</td><td>none set</td><td>abortion</td><td>Wet Abortus is zorg (Vliegenthart, initiative bill, 28 September 2026): removes abortion from the Criminal Code, amending the Wet afbreking zwangerschap.</td><td>no change</td></tr>
 </table></div>
-<blockquote class="banner"><p><strong>How to read this edition.</strong> Items come from the Netherlands store, classified by taxonomy-nl v0.3 (approved without a native read, X4) and config/watchlist-nl.yaml. The AI judge is off (X16): nothing has been read for relevance by a model, items are ordered by tier (watched and tier 1 first), and a tier-2 match can still be noise. Titles are the source's own Dutch, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Most votes are by show of hands, one position per fractie; member positions shown for them are DERIVED from the fractie vote (X5), given to every member the store lists under that fractie by their latest fractie. Roll calls record every member. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-nl.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.</p></blockquote>
+<blockquote class="banner"><p><strong>How to read this edition.</strong> Items come from the Netherlands store, classified by taxonomy-nl v0.3 (approved without a native read, X4) and config/watchlist-nl.yaml. 5 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Dutch, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Most votes are by show of hands, one position per fractie; member positions shown for them are DERIVED from the fractie vote (X5), given to every member the store lists under that fractie by their latest fractie. Roll calls record every member. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-nl.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.</p></blockquote>
 <h3>In brief</h3>
-<p><strong>8 item(s) on our ground</strong>: 2 recorded votes, 3 questions, 3 debates; 2 watched.</p>
+<p><strong>6 item(s) on our ground</strong>: 2 recorded votes, 2 questions, 2 debates; none watched.</p>
 <p>Leading:</p>
 <ul>
-<li>Recorded vote: <em>Initiatiefwetsvoorstel-Paternotte en Wendel Afschaffing verbod op het doen ontstaan van embryo's</em> (surrogacy and embryology, watched)</li>
-<li>Recorded vote: <em>Wet terugdringen schoolverzuim</em> (parental rights and education, watched)</li>
-<li>Question: <em>De wachttijden in de genderzorg</em> (gender medicine and children)</li>
+<li>Question: <em>Het strafrechtelijke onderzoek naar Michel Houellebecq en de vrijheid van meningsuiting van schrijvers</em> (free speech and civil liberties)</li>
+<li>Question: <em>Het bericht ‘Hooggerechtshof Pakistan bevestigt doodstraf Pakistaanse christen wegens godslastering’</em> (free speech and civil liberties, religious freedom)</li>
 </ul>
 <h3>Recorded votes</h3>
 <ul>
-<li><strong>Recorded vote</strong> · ek-20261110-36416 · 10 Nov · surrogacy and embryology · tier 2 · <strong>watched</strong></li>
+<li><strong>Recorded vote</strong> · 2026Z24734 · 17 Nov · free speech and civil liberties · tier 1</li>
 </ul>
-<p class="key">Initiatiefwetsvoorstel-Paternotte en Wendel Afschaffing verbod op het doen ontstaan van embryo's</p>
-<p>Eerste Kamer: Bill 36416. Watched: Initiative bill (Paternotte, Bevers) lifting the temporary ban on creating embryos for research.</p>
-<p>Tally: 38 for, 35 against (Eerste Kamer, roll call, senators); result as recorded: “aangenomen”</p>
-<p>By fractie (for-against, then abstaining where any): PRO 11-3, BBB 0-10, VVD 9-0, D66 7-0, CDA 1-5, PVV 0-4, ChristenUnie 0-3, SP 3-0, FVD 0-2, JA21 0-2, PvdD 1-1, SGP 0-2, Volt 2-0, 50PLUS 0-1, Beukering 0-1, OPNL 1-0, Van Gasteren 1-0, Van de Sanden 1-0, Visseren-Hamakers 1-0, Walenkamp 0-1</p>
-<p>73 member positions stored. Against their group's majority: Artie Ramsodit (PRO), Joris Steenkamp (CDA), Mei Li Vos (PRO), Randy Martens (PRO). Fracties as printed at the vote.</p>
-<p><a href="https://www.eerstekamer.nl/wetsvoorstel/36416_initiatiefwetsvoorstel">Source</a></p>
+<p class="key">Motie van het lid Lammers over inzicht in hoeveel politiecapaciteit er wordt besteed aan de beoordeling en behandeling van aangiften wegens eenvoudige belediging en groepsbelediging</p>
+<p>Motion 2026Z24734, in dossier 37020-VI: Vaststelling van de begrotingsstaten van het Ministerie van Justitie en Veiligheid (VI) voor het jaar 2027.</p>
+<p>_Judge 1/3: A rejected budget motion asking how much police time goes on insult complaints; it signals little, so background only, though it touches speech-offence enforcement._</p>
+<p>Meaning: <strong>Voor</strong> = to adopt the motion “Motie: Motie van het lid Lammers over inzicht in hoeveel politiecapaciteit er wordt…”; <strong>Tegen</strong> = against adopting the motion. _(by rule, from the vote's wording and the bill)_</p>
+<p>Tally: 29 for, 121 against (show of hands, seats); result as recorded: “Verworpen”</p>
+<p>By fractie (seats): for JA21 (9), FVD (7), Groep Markuszower (7), BBB (3), 50PLUS (2), Keijzer (1); against D66 (26), VVD (22), PRO (20), PVV (19), CDA (18), ChristenUnie (3), DENK (3), PvdD (3), SGP (3), SP (3), Volt (1).</p>
+<p>Member positions: 507 DERIVED from the group vote (fractie vote; every member the store lists under that fractie, former members included; X5), not recorded per member.</p>
+<p><a href="https://www.tweedekamer.nl/zoeken?qry=2026Z24734">Source</a></p>
 <ul>
-<li><strong>Recorded vote</strong> · ek-20261110-36663 · 10 Nov · parental rights and education · tier 2 · <strong>watched</strong></li>
+<li><strong>Recorded vote</strong> · ek-20261117-36835-B · 17 Nov · prostitution and trafficking · tier 1</li>
 </ul>
-<p class="key">Wet terugdringen schoolverzuim</p>
-<p>Eerste Kamer: Bill 36663. Watched: Wet terugdringen schoolverzuim: enforcement of compulsory schooling, watched for its reach into exemptions and home education.</p>
-<p>Eerste Kamer, stemming bij zitten en opstaan; result as recorded: “aangenomen”.</p>
-<p>By fractie: for 50PLUS, BBB, CDA, ChristenUnie, D66, Fractie-Beukering, Fractie-Van Gasteren, Fractie-Van de Sanden, Fractie-Visseren-Hamakers, Fractie-Walenkamp, JA21, OPNL, PRO, PVV, PvdD, VVD, Volt; against FVD, SGP, SP.</p>
-<p>No member positions: a show of hands records fracties only, and none are derived for the Eerste Kamer.</p>
-<p><a href="https://www.eerstekamer.nl/wetsvoorstel/36663_wet_terugdringen">Source</a></p>
+<p class="key">Brief aan de Voorzitter van de Eerste Kamer met een concept-adviesaanvraag aan de Autoriteit Persoonsgegevens over wetsvoorstel Implementatiewet herziene Europese richtlijn mensenhandel</p>
+<p>On: <em>Eerste Kamer: 36835-B</em></p>
+<p>Eerste Kamer: Amendment 36835-B, in dossier 36835-B.</p>
+<p>_Judge 1/3: A letter on the trafficking directive implementation's advice request, adopted without debate; procedural, so background only._</p>
+<p>Passed as a hamerstuk, without a vote; result as recorded: “aangenomen”.</p>
+<p><a href="https://www.eerstekamer.nl/behandeling/20261112/brief_aan_de_voorzitter_van_de_2">Source</a></p>
 <h3>Questions</h3>
 <ul>
-<li><strong>Question</strong> · 2026Z19027 · 17 Sep · gender medicine and children · tier 1</li>
+<li><strong>Question</strong> · 2026Z25452 · 18 Nov · free speech and civil liberties · tier 1</li>
 </ul>
-<p class="key">De wachttijden in de genderzorg</p>
-<p>Written question from L. Vliegenthart and 2 other(s) (PRO) to staatssecretaris van Onderwijs, Cultuur en Wetenschap; minister van Volksgezondheid, Welzijn en Sport.</p>
-<p>Answered on 6 Nov by minister van Volksgezondheid, Welzijn en Sport: “Er is geen landelijk systeem om wachttijden specifiek voor de genderzorg te registreren.”</p>
-<p><a href="https://www.tweedekamer.nl/kamerstukken/kamervragen/detail?id=2026Z19027">Source</a></p>
+<p class="key">Het strafrechtelijke onderzoek naar Michel Houellebecq en de vrijheid van meningsuiting van schrijvers</p>
+<p>Written question from P. van Duijvenvoorde (FVD) to minister van Buitenlandse Zaken; minister van Justitie en Veiligheid and 1 more; no answer recorded yet.</p>
+<p>_Judge 2/3: A Forum voor Democratie question on the criminal probe into Michel Houellebecq and writers' free speech, unanswered so far. A criminal probe into an author's work is a free-speech signal; watch for the reply._</p>
+<p>No answer yet.</p>
+<p><a href="https://www.tweedekamer.nl/kamerstukken/kamervragen/detail?id=2026Z25452">Source</a></p>
 <ul>
-<li><strong>Question</strong> · 2026Z22629 · 19 Oct · prostitution and trafficking · tier 2</li>
+<li><strong>Question</strong> · 2026Z22797 · 22 Oct · free speech and civil liberties, religious freedom · tier 1</li>
 </ul>
-<p class="key">Kosteloze rechtsbijstand voor slachtoffers van ernstig online seksueel misbruik</p>
-<p>Written question from J.C. Sneller and 1 other(s) (D66) to staatssecretaris van Justitie en Veiligheid.</p>
-<p>Answered on 11 Nov by staatssecretaris van Justitie en Veiligheid: “Nee, slachtoffers van online seksueel misbruik kunnen een beroep doen op juridische bijstand.”</p>
-<p><a href="https://www.tweedekamer.nl/kamerstukken/kamervragen/detail?id=2026Z22629">Source</a></p>
-<ul>
-<li><strong>Question</strong> · 2026Z20025 · 25 Sep · parental rights and education · tier 2</li>
-</ul>
-<p class="key">De continuïteit van de jeugdbescherming in Brabant</p>
-<p>Written question from N. Moinat (Groep Markuszower) to minister van Langdurige Zorg, Jeugd en Sport.</p>
-<p>Answered on 9 Nov by Justitie en Veiligheid: “Op 1 april 2026 ontvingen 2.699 jeugdigen jeugdbescherming of jeugdreclassering vanuit Jeugdbescherming Brabant (JBB).”</p>
-<p><a href="https://www.tweedekamer.nl/kamerstukken/kamervragen/detail?id=2026Z20025">Source</a></p>
+<p class="key">Het bericht ‘Hooggerechtshof Pakistan bevestigt doodstraf Pakistaanse christen wegens godslastering’</p>
+<p>Written question from D.G.M. Ceder (ChristenUnie) to minister van Buitenlandse Zaken.</p>
+<p>Answered on 16 Nov by minister van Buitenlandse Zaken: “Het kabinet heeft met zorg kennisgenomen van het bericht dat het Hooggerechtshof van Pakistan de doodstraf heeft bevestigd voor een Pakistaanse christen wegens vermeende godslastering.”</p>
+<p><a href="https://www.tweedekamer.nl/kamerstukken/kamervragen/detail?id=2026Z22797">Source</a></p>
 <h3>Said in the chamber</h3>
 <ul>
-<li><strong>Debate</strong> · debate-5c5c88e90402 · 11 Nov · free speech and civil liberties · tier 1</li>
+<li><strong>Debate</strong> · debate-2840057139f3 · 17 Nov · abortion, prostitution and trafficking · tier 1</li>
 </ul>
-<p class="key">Begroting Buitenlandse Zaken (37020-V)</p>
-<p>1 speech on our ground, each matched in its own words: Hoogeveen.</p>
-<p>Hoogeveen (JA21): “...Russische media in ballingschap: journalisten zetten hun werk voort ondanks de censuur van het Kremlin en voorzien Russen van onafhankelijke informatie. Dat is waardevol en het geld is daaraan goed besteed. Het Mensenrechtenfonds financiert...”</p>
-<p><a href="https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Verslag(03bc3bab-ac36-4ed9-a9eb-bc19f1551b97">Source</a>/resource)</p>
+<p class="key">de ontstane politieke situatie</p>
+<p>5 speeches on our ground, each matched in its own words: Teunissen, Paternotte, Vermeer, Bikker, Struijs.</p>
+<p>_Judge 2/3: Coalition-crisis debate ties a Scandinavian-model prostitution law and abortion legislation to a fragile majority; watch for dated votes on either item in the Tweede Kamer._</p>
+<p>Teunissen (PvdD): Teunissen (PvdD) argued that structural agreements on a Scandinavian model need a bloc with a majority in both chambers, which the cabinet has previously failed to secure (“Maar voor die structurele afspraken naar Scandinavisch model heb je een blok nodig waarbij je ziet dat er sowieso een m…”)</p>
+<p>Paternotte (D66): Paternotte (D66) argued that abortion legislation has nothing to do with a tax plan, and that mixing the nitrogen issue into health budget choices is unnecessary (“...Een grote meerderheid van Nederland vindt bijvoorbeeld dat het vraagstuk over abortuswetgeving echt niks te maken he…”)</p>
+<p>Vermeer (BBB): Vermeer (BBB) argued that the cabinet's admission that it handled talks with opposition parties poorly shows a lack of political reliability (“...goed bestuur inmiddels worden overschreden. Vervolgens komt dit kabinet met een Scandinavisch model en met de heer S…”)</p>
+<p>Bikker (ChristenUnie): Bikker (ChristenUnie) argued that when coalition agreements lack a majority, each party turns to a friendly opposition party, leaving funding gaps and postponed decisions (“...Maar langdurige afspraken die sociaal-economisch van belang zijn? Adviezen over hoe je wel of niet met een Scandinav…”)</p>
+<p>Struijs (50PLUS): Struijs (50PLUS) asked for plain communication on what the new tax plans mean for small entrepreneurs, pensioners and large firms, and for clarity on Buma's concrete task (“Dank, voorzitter. Bij 50PLUS heerste wat verwarring. Toen we hoorden van "een Scandinavisch model", waren we aanvankeli…”)</p>
+<p><a href="https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Verslag(47de8615-d4c7-495c-853c-5a8e42307f6a">Source</a>/resource)</p>
 <ul>
-<li><strong>Debate</strong> · debate-8f7e79afcc78 · 11 Nov · free speech and civil liberties, religious freedom, marriage and family · tier 1</li>
+<li><strong>Debate</strong> · debate-c219ab8bd0a4 · 18 Nov · religious freedom, surrogacy and embryology, prostitution and trafficking · tier 1</li>
 </ul>
-<p class="key">Begroting Buitenlandse Zaken (37020-V) 1e TK</p>
-<p>4 speeches on our ground, each matched in its own words: Stoffer, Piri, Berendsen, Ceder.</p>
-<p>Stoffer (SGP): “...In het gezamenlijk communiqué lees ik over economische samenwerking, energie en migratie, maar niet over godsdienstvrijheid. Voorzitter, mijn laatste vraag. Ik hoor graag of de minister deze kwestie ter tafel heeft gebracht en, zo ja, wat zijn...”</p>
-<p>Piri (PRO): “...De repressie tegenover dappere mensen die opstaan voor de vrijheid van meningsuiting en de vrije pers neemt in veel landen toe. Zie bijvoorbeeld de gedwongen sluiting van Novaja Gazeta in Rusland of de arrestatie van de...”</p>
-<p>Berendsen, minister van Buitenlandse Zaken: “Ik kom op het plan tegen huwelijkse gevangenschap en vluchten voor uithuwelijking. Op 19 augustus is het plan tegen huwelijkse gevangenschap van Nederlanders in het buitenland met de Kamer gedeeld. Hierin wordt beschreven hoe het kabinet de...”</p>
-<p>Ceder (ChristenUnie): “...zijn de woorden van Al-Jolani, twee weken na de val van Assad, over de plicht om religieuze minderheden te beschermen waard als Syrië op de laatste ranglijst van Open Doors is gestegen van plaats 18 naar plaats 6? Nu de val van Assad bijna twee...”</p>
-<p><a href="https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Verslag(03bc3bab-ac36-4ed9-a9eb-bc19f1551b97">Source</a>/resource)</p>
-<ul>
-<li><strong>Debate</strong> · debate-bfc1e499a156 · 10 Nov · prostitution and trafficking · tier 1</li>
-</ul>
-<p class="key">Pakket Belastingplan 2027</p>
-<p>1 speech on our ground, each matched in its own words: Keijzer.</p>
-<p>Keijzer (Lid Keijzer): “...we straks nog een paar boeren hebben en een platteland dat functioneert. En u houdt nog steeds vast aan de Spreidingswet, die gewoon het sluitstuk is van mensenhandel, waardoor mensen verdrinken op de Middellandse Zee. Dat bondje staat nog steeds?”</p>
-<p><a href="https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Verslag(ba3937c7-6b37-4cb4-8ce2-63922caf619b">Source</a>/resource)</p>
+<p class="key">Begroting Asiel en Migratie (37020-XX) 1e TK</p>
+<p>6 speeches on our ground, each matched in its own words: Ceder, Vondeling, Russcher, Westerveld, Diederik van Dijk, Keijzer.</p>
+<p>_Judge 1/3: Asylum budget debate; migration is outside edition scope, and the religious-tolerance remarks are background only, so log without an edition slot._</p>
+<p>Ceder (ChristenUnie): Ceder argued that victims of religiously motivated violence in reception centres feel too unsafe to report it, proposing an independent reporting point and religious tolerance teaching for all asylum seekers (“...Is het een idee om een generiek onafhankelijk meldpunt op te zetten met betrokken organisaties? Daarnaast vind ik he…”)</p>
+<p>Vondeling (PVV): Vondeling argued that migration drives housing demand, that status holders who refuse a home should lose reception and housing eligibility, and that more than a third remain on benefits (“...genoeg is, levert het Nederland ook nog eens niets op. Meer dan een derde van de statushouders zit na jaren nog stee…”)</p>
+<p>Russcher (FVD): Russcher argued that migration has changed the Netherlands, with Dutch people now a minority in the big cities, and that asylum seekers arriving weekly pass through several safe countries (“...nu, in 2026? Hoe staan we ervoor? Iedere week komen er in Nederland 800 tot 1.000 asielzoekers uit Afrika en het Mid…”)</p>
+<p>Westerveld (PRO): Westerveld asked about safeguards for asylum seekers sent to Rwanda, including NGO access, the cost per person and whether parliament will see the memorandum before signing (“...noem de kerken die de pastorieën openzetten voor de opvang, alle vrijwilligers van Kerkasiel Kampen, Takecarebnb, me…”)</p>
+<p>Diederik van Dijk (SGP): Van Dijk argued that asylum reception should take place in the region of origin rather than in the Netherlands and Europe, and asked whether a pilot for this is possible (“...en waardering. Het is indrukwekkend om te zien hoe gastgezinnen de overbelaste asielopvang ontlasten en letterlijk h…”)</p>
+<p>Keijzer (Lid Keijzer): Keijzer argued that the asylum system is unsustainable, with housing and care under pressure, and asked for the minister's view of reports of status holders behaving violently (“Voorzitter. De Spreidingswet. Het falen van het Migratiepact en het vertikken om nationale maatregelen te nemen, hoewel…”)</p>
+<p><a href="https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Verslag(ffe9c712-7ab1-4a44-90c5-c874f124de3c">Source</a>/resource)</p>
 <h3>Watchlist</h3>
-<p>2 watched item(s) with activity in this edition: 36416, 36663. 10 other watched item(s) had none.</p>
+<p>None of the 12 watched item(s) moved in this edition's period.</p>
 <h3>Coverage</h3>
 <ul>
-<li>Countdown: the tables read the latest agenda run (country_agenda), 16 row(s) on our ground or watched to Sun 17 Jan; the collector reads 63 days ahead where the source publishes that far.</li>
-<li>Secondary legislation: Staatsblad orders in council (AMvB) and royal decrees; draft orders in the Wetgevingskalender (mirrored from gov docs): read 2026-11-12, 1 in the window, 1 on our ground; Draft orders laid for voorhang with the Kamer's printed term (from gov docs): read 2026-11-12, 1 in the window, 1 on our ground; Draft orders in council laid before the Tweede Kamer (from gov docs letters): read 2026-11-12, 0 in the window, 0 on our ground.</li>
+<li>Countdown: the tables read the latest agenda run (country_agenda), 18 row(s) on our ground or watched to Sun 24 Jan; the collector reads 63 days ahead where the source publishes that far.</li>
+<li>Secondary legislation: Staatsblad orders in council (AMvB) and royal decrees; draft orders in the Wetgevingskalender (mirrored from gov docs): read 2026-11-19, 1 in the window, 1 on our ground; Draft orders laid for voorhang with the Kamer's printed term (from gov docs): read 2026-11-19, 1 in the window, 1 on our ground; Draft orders in council laid before the Tweede Kamer (from gov docs letters): read 2026-11-19, 0 in the window, 0 on our ground.</li>
 <li>Left out of the tables: 1 item the judge scored 0.</li>
-<li>Big dates are rows the free session judge scored 3 (10 of 16 row(s) read so far); a row it has not read shows on its tier and is never a big date.</li>
-<li>Store last read 12 November 2026.</li>
+<li>Big dates are rows the free session judge scored 3 (10 of 18 row(s) read so far); a row it has not read shows on its tier and is never a big date.</li>
+<li>Store last read 22 November 2026.</li>
 <li>Votes, plenary speeches and Kamervragen; the DM carries votes only (NL3) and the week ahead. New bills and stage moves are not collected; committee debates are not read.</li>
 <li>The Eerste Kamer (NL4) is read from eerstekamer.nl's vote pages, the only source of its votes: fracties for and against on a show of hands, every senator on a roll call.</li>
 <li>Positions can arrive days after the vote; the collector re-reads six weeks.</li>
-<li>Said in the chamber: 2 report(s) read in the window, 1278 speeches in them, 12 on our ground (each speech matched in its own words, never the whole sitting).</li>
-<li>Questions: 1 batch(es) read in the window, 128 questions in them, 8 on our ground.</li>
-<li>Petitions and consultations: petitions handed to the Tweede Kamer: read 12 November 2026, 63 listed, 3 on our ground (petition hand-overs, last 60 days and scheduled).</li>
-<li>Week ahead (the Tweede Kamer's open data, Activiteit and Agendapunt): read 12 November 2026, 1291 point(s), 68 on our ground or watched; the agenda reaches 13 January 2027; next sitting 12 November 2026.</li>
+<li>Said in the chamber: 2 report(s) read in the window, 1583 speeches in them, 98 on our ground (each speech matched in its own words, never the whole sitting).</li>
+<li>Questions: 1 batch(es) read in the window, 120 questions in them, 8 on our ground.</li>
+<li>Petitions and consultations: petitions handed to the Tweede Kamer: read 19 November 2026, 69 listed, 3 on our ground (petition hand-overs, last 60 days and scheduled).</li>
+<li>Week ahead (the Tweede Kamer's open data, Activiteit and Agendapunt): read 19 November 2026, 1286 point(s), 34 on our ground or watched; the agenda reaches 20 January 2027; next sitting 19 November 2026.</li>
 <li><strong>Left out by the noise filters</strong> (config/edition-noise-nl.yaml, config/edition-mute-nl.yaml; never a watched item): nothing.</li>
 <li>Decisions: <a href="https://github.com/thejoycething-code/parl-monitor/blob/main/docs/country-decisions-2026-10-10.md">docs/country-decisions-2026-10-10.md</a>.</li>
 </ul>

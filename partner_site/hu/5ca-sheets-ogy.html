@@ -186,6 +186,11 @@ a.logo { color:inherit; text-decoration:none; } a.logo:hover { text-decoration:n
   .side { position:fixed; inset:0 auto 0 0; width:17rem; z-index:60; transform:translateX(-100%); transition:transform .2s; }
   .side.open { transform:none; box-shadow:0 0 0 100vmax #0006; }
   .cgo-burger { display:block !important; }
+  /* C1 phone pass (22 November 2026): the search bar (z-index 60) covered
+     the menu button and the open sidebar on every wrapped page. */
+  .side { z-index:80 !important; }
+  .cgo-burger { z-index:85 !important; box-shadow:none !important; }
+  .side.open ~ .cgo-burger { display:none !important; }
 }
 /* A page wrapped in the shell (tools/wrap_site.py): its own centred body
    becomes a centred column beside the sidebar. */
@@ -201,9 +206,28 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
   </details>
   <div class="nav">
     <a href="/hu/" class=""><span class="nic">◉</span>Home</a><a href="/hu/tracker/#calendar" class=""><span class="nic">▦</span>Calendar</a>
-    <h6>Tools</h6><a href="/hu-votes.html" class=""><span class="nic">✓</span>How did they vote?</a><a href="/hu/politicians.html" class=""><span class="nic">☺</span>Politician Profiles</a><a href="/hu/elections.html" class=""><span class="nic">☑</span>Elections</a><a href="/5ca-countries.html#cc-hu" class=""><span class="nic">◐</span>5CA tracker</a><a href="/hu/5ca-sheets-ogy.html" class="on"><span class="nic">◐</span>5CA sheets and matrix</a><a href="/hu/questions.html" class=""><span class="nic">?</span>Questions and answers</a><a href="/hu/debate-packs.html" class=""><span class="nic">✦</span>Debate packs</a><a href="/hu/edition.html" class=""><span class="nic">▤</span>This week&#x27;s edition</a><a href="/votes-countries.html" class=""><span class="nic">≣</span>Votes in every country</a><h6>Parliament &amp; Government</h6><a href="/hu/bills.html" class=""><span class="nic">§</span>Bills</a><a href="/bill-timelines.html#hu" class=""><span class="nic">⇢</span>Bill timelines</a><a href="/hu/consultations.html" class=""><span class="nic">✉</span>Consultations</a><a href="/hu/statements.html" class=""><span class="nic">❝</span>Statements &amp; publications</a><a href="/hu/ministers.html" class=""><span class="nic">♔</span>Ministers &amp; departments</a><a href="/hu/courts.html" class=""><span class="nic">⚖</span>Courts &amp; judgments</a>
+    <h6>Tools</h6><a href="/hu-votes.html" class=""><span class="nic">✓</span>How did they vote?</a><a href="/hu/politicians.html" class=""><span class="nic">☺</span>Politician Profiles</a><a href="/hu/elections.html" class=""><span class="nic">☑</span>Elections</a><a href="/5ca-countries.html#cc-hu" class=""><span class="nic">◐</span>5CA tracker</a><a href="/hu/5ca-sheets-ogy.html" class="on"><span class="nic">◐</span>5CA sheets and matrix</a><a href="/hu/questions.html" class=""><span class="nic">?</span>Questions and answers</a><a href="/hu/debate-packs.html" class=""><span class="nic">✦</span>Debate packs</a><a href="/hu/edition.html" class=""><span class="nic">▤</span>This week&#x27;s edition</a><a href="/votes-countries.html" class=""><span class="nic">≣</span>Votes in every country</a><h6>Parliament &amp; Government</h6><a href="/hu/bills.html" class=""><span class="nic">§</span>Bills</a><a href="/bill-timelines.html#hu" class=""><span class="nic">⇢</span>Bill timelines</a><a href="/hu/consultations.html" class=""><span class="nic">✉</span>Consultations</a><a href="/hu/statements.html" class=""><span class="nic">❝</span>Statements &amp; publications</a><a href="/hu/ministers.html" class=""><span class="nic">♔</span>Ministers &amp; departments</a><a href="/hu/courts.html" class=""><span class="nic">⚖</span>Courts &amp; judgments</a><a href="/hu/sittings.html" class=""><span class="nic">▥</span>Sitting calendar</a>
   </div>
-  <div class="foot"><a href="/site-index.html">Index</a> · <a href="/hu/coverage.html">Data health</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>
+  <script>
+(function(){
+  if (window.cgoCopy) return;
+  window.cgoCopy = function(text, btn){
+    function done(){ if (btn) { var t = btn.textContent; btn.textContent = 'Copied'; setTimeout(function(){ btn.textContent = t; }, 1400); } }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback); else fallback();
+    function fallback(){ var a = document.createElement('textarea'); a.value = text; document.body.appendChild(a); a.select();
+      try { document.execCommand('copy'); done(); } catch (e) {} a.remove(); }
+  };
+  document.addEventListener('DOMContentLoaded', function(){
+    if (!/^\/(([a-z]{2})\/)?(bills|vote-briefs|campaign-briefs|debate-packs|politicians|constituencies|petitions)\/./.test(location.pathname)) return;
+    var h = document.querySelector('.cgo-main h1'); if (!h || h.querySelector('.cgo-copy')) return;
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'cgo-copy'; b.textContent = 'Copy as a message';
+    b.style.cssText = 'margin-left:.6rem;vertical-align:middle;font:700 .74rem Roboto,sans-serif;border:1.5px solid #D6E4FD;background:#fff;color:#2F6FE0;border-radius:999px;padding:.3rem .7rem;cursor:pointer';
+    b.onclick = function(){ var t = h.cloneNode(true); var c = t.querySelector('.cgo-copy'); if (c) c.remove();
+      window.cgoCopy('*' + t.textContent.replace(/\s+/g, ' ').trim() + '*\n' + location.origin + location.pathname, b); };
+    h.appendChild(b);
+  });
+})();
+</script><div class="foot"><a href="/site-index.html">Index</a> · <a href="/hu/coverage.html">Data health</a> · <a href="/jobs.html">Jobs</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>
 </nav><button class="cgo-burger" aria-label="Menu" onclick="document.getElementById('side').classList.toggle('open')">&#9776;</button><div class="cgo-main"><!--gbar--><style>
 .gbar { position:relative; z-index:60; display:flex; align-items:center; gap:.8rem; padding:.55rem 2rem; background:#4285f4;
   font-family:Roboto,-apple-system,"Segoe UI",sans-serif; }
@@ -223,8 +247,12 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 .gres a b { font-weight:500; } .gres a mark { background:#FFE58F; color:inherit; border-radius:2px; }
 .gres a small { display:block; font-size:.74rem; color:#8A9097; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 .gres .none { padding:.7rem; font-size:.86rem; color:#8A9097; }
+.gres .chips { display:flex; flex-wrap:wrap; gap:.3rem; padding:.3rem .4rem .45rem; border-bottom:1px solid #EEF1F6; margin-bottom:.2rem; }
+.gres .chips button { font:600 .72rem Roboto, sans-serif; border:1px solid #D6E4FD; background:#fff; color:#52575C; border-radius:999px; padding:.22rem .6rem; cursor:pointer; }
+.gres .chips button.on { background:#4285f4; border-color:#4285f4; color:#fff; }
+.gres .chips i { width:1px; background:#E4E8EE; margin:0 .15rem; }
 .gres .all { display:block; text-align:center; font-size:.8rem; font-weight:700; color:#4285f4; border-top:1px solid #EEF1F6; margin-top:.3rem; }
-@media (max-width: 980px) { .gbar { padding:.5rem .8rem .5rem 3.6rem; } .gbar .home span { display:none; } }</style><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/hu/search.json" placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script>(function () {
+@media (max-width: 980px) { .gbar { padding:.5rem .8rem .5rem 3.6rem; } .gbar .home span { display:none; } }</style><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/hu/search.json" data-codes="eu ie us au ca de fr es it pl pt nl be at ch hr hu sk mx br ar latam un africa" placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script>(function () {
   const box = document.getElementById('gq'), res = document.getElementById('gres');
   if (!box) return;
   const INDEX = box.dataset.index;
@@ -270,18 +298,41 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
       pcGo = false;
     }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; pcGo = false; });
   }
+  // C3 (22 November 2026): chips for type, date and country over the grouped
+  // results. Type narrows to one group (and shows up to 30 of it); date reads
+  // a row's "d" (the item's own date, where the index has one); "All
+  // countries" adds every country edition's own index to this one.
+  let fType = '', fDate = '', fAll = false, others = null;
+  const CODES = (box.dataset.codes || '').split(' ').filter(Boolean);
+  const loadAll = () => others ? Promise.resolve(others) : Promise.all(CODES.map(c => fetch('/' + c + '/search.json').then(r => r.ok ? r.json() : []).then(d => d.map(x => Object.assign(x, {c: c, f: fold(x.t + " " + x.s + " " + x.k + " " + (x.x || "") + " " + c)}))).catch(() => []))).then(ls => (others = [].concat(...ls)));
+  const since = d => { const t = new Date(); t.setDate(t.getDate() - d); return t.toISOString().slice(0, 10); };
+  function chips(kinds) {
+    const b = (attr, v, label, on) => '<button type="button" data-' + attr + '="' + esc(v) + '" class="' + (on ? 'on' : '') + '">' + esc(label) + '</button>';
+    return '<div class="chips">' + b('type', '', 'All', !fType) + kinds.map(k => b('type', k, k + (k.endsWith('s') ? '' : 's'), fType === k)).join('') +
+      '<i></i>' + b('date', '', 'Any time', !fDate) + b('date', '31', 'Past month', fDate === '31') + b('date', '366', 'Past year', fDate === '366') +
+      (CODES.length ? '<i></i>' + b('all', '', 'This edition', !fAll) + b('all', '1', 'All countries', fAll) : '') + '</div>';
+  }
+  res.addEventListener('mousedown', e => { const c = e.target.closest('.chips button'); if (!c) return; e.preventDefault();
+    if ('type' in c.dataset) fType = c.dataset.type; else if ('date' in c.dataset) fDate = c.dataset.date; else fAll = !!c.dataset.all;
+    run(); box.focus(); });
   function run() {
     const q = box.value.trim(), ws = fold(q).split(/\s+/).filter(Boolean);
     if (!ws.length) { res.hidden = true; return; }
     if (PC.test(q)) { postcode(q); return; }
     if (OUT.test(q) && /\d/.test(q) && !/^\d/.test(q)) { district(q); return; }
-    load().then(all => {
-      const hits = all.filter(x => ws.every(w => x.f.includes(w))).sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(ws[0]) - fold(a.t).startsWith(ws[0])));
-      const g = {}; hits.slice(0, 40).forEach(x => (g[x.k] = g[x.k] || []).push(x));
+    Promise.all([load(), fAll ? loadAll() : Promise.resolve([])]).then(([own, more]) => {
+      const all = own.concat(more);
+      const matched = all.filter(x => ws.every(w => x.f.includes(w)));
+      const kinds = ORDER.filter(k => matched.some(x => x.k === k)).concat([...new Set(matched.map(x => x.k))].filter(k => ORDER.indexOf(k) < 0));
+      const cut = fDate ? since(+fDate) : '';
+      const hits = matched.filter(x => (!fType || x.k === fType) && (!cut || (x.d && x.d >= cut)))
+        .sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(ws[0]) - fold(a.t).startsWith(ws[0])) || ((b.d || '') > (a.d || '') ? 1 : -1));
+      const g = {}; hits.slice(0, fType ? 60 : 40).forEach(x => (g[x.k] = g[x.k] || []).push(x));
       let n = 0; sel = -1;
-      res.innerHTML = hits.length ? Object.entries(g).map(([k, xs]) => '<h6>' + esc(k) + (k.endsWith("s") ? "" : "s") + '</h6>' +
-          xs.slice(0, 6).map(x => '<a href="' + esc(x.u) + '" data-n="' + (n++) + '"><b>' + mark(x.t, ws) + '</b><small>' + mark(x.s, ws) + '</small></a>').join("")).join("")
-        : '<div class="none">Nothing matches “' + esc(q) + '”.</div>';
+      const tag = x => x.c ? '<small>' + esc(x.c.toUpperCase()) + ' edition</small>' : '';
+      res.innerHTML = (matched.length ? chips(kinds) : '') + (hits.length ? Object.entries(g).map(([k, xs]) => '<h6>' + esc(k) + (k.endsWith("s") ? "" : "s") + '</h6>' +
+          xs.slice(0, fType ? 30 : 6).map(x => '<a href="' + esc(x.u) + '" data-n="' + (n++) + '"><b>' + mark(x.t, ws) + '</b><small>' + mark(x.s, ws) + (x.d ? ' · ' + esc(x.d) : '') + '</small>' + tag(x) + '</a>').join("")).join("")
+        : '<div class="none">Nothing matches “' + esc(q) + '”' + (fType || fDate ? ' with these filters' : '') + '.</div>');
       res.hidden = false;
     }).catch(() => { res.innerHTML = '<div class="none">Search is unavailable right now.</div>'; res.hidden = false; });
   }
@@ -314,13 +365,13 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <h1 class="b-h1">Where members stand, issue by issue</h1></header>
 
 <div class="top">
-  <select id="area"><option value="1">Abortion</option><option value="7">Free speech, privacy and civil liberties</option><option value="8">Freedom of religion</option><option value="3">Gender medicine children</option><option value="9">Marriage family</option><option value="6">Parental rights education</option><option value="12">Prostitution, trafficking and sexual exploitation</option><option value="5">Sex based rights</option></select>
+  <select id="area"><option value="1">Abortion</option><option value="2">Assisted dying</option><option value="7">Free speech, privacy and civil liberties</option><option value="8">Freedom of religion</option><option value="3">Gender medicine children</option><option value="9">Marriage family</option><option value="6">Parental rights education</option><option value="12">Prostitution, trafficking and sexual exploitation</option><option value="5">Sex based rights</option></select>
   <div class="tabs"><button class="on" data-tab="results">Results</button><button data-tab="sheets">Sheets</button></div>
 </div>
 
 <div class="pane on" id="pane-results">
   <div class="board">
-    <div class="kicker">Országgyűlés &middot; <span id="rName"></span> &middot; sheet of 2026-11-16</div>
+    <div class="kicker">Országgyűlés &middot; <span id="rName"></span> &middot; sheet of 2026-11-23</div>
     <div class="heads" id="heads"></div>
     <div class="seatbar" id="seatbarwrap"><div class="majlab" id="majlab"></div><div class="bar2" id="seatbar"></div><div class="maj" id="maj"></div></div>
     <div class="axis"><span>0</span><span id="axisR"></span></div>
@@ -359,326 +410,11 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <p class="note">Click a gradient column heading to filter to it. Placements come from Hungary's 5CA sheets: a member is placed
 only by readings a named person has signed off, and DERIVED marks a party group's vote. Target is left
 blank deliberately, because that call belongs to the campaigner. The dated evidence behind
-each placement is in the CSV sheets in <code>data/5ca/</code>. Generated 2026-11-16.</p>
+each placement is in the CSV sheets in <code>data/5ca/</code>. Generated 2026-11-23.</p>
 </div>
 <div class="tip" id="tip"></div>
 
-<script>
-const DATA = {"members":[{"i":1,"n":"Dr. Juhász Hajnalka","p":"KDNP","s":"-"},{"i":2,"n":"Dr. Máthé Zsuzsa","p":"KDNP","s":"-"},{"i":3,"n":"Dúró Dóra","p":"Mi Hazánk","s":"-"},{"i":4,"n":"Rétvári Bence","p":"KDNP","s":"-"},{"i":5,"n":"Balla György","p":"Fidesz","s":"-"},{"i":6,"n":"Bencsik János","p":"Fidesz","s":"-"},{"i":7,"n":"Czirbus Gábor","p":"Fidesz","s":"-"},{"i":8,"n":"Dr. Apáti István","p":"Mi Hazánk","s":"-"},{"i":9,"n":"Dr. Bóka János","p":"Fidesz","s":"-"},{"i":10,"n":"Dr. Csuzda Gábor","p":"Fidesz","s":"-"},{"i":11,"n":"Dr. Hankó Balázs","p":"Fidesz","s":"-"},{"i":12,"n":"Dr. Hargitai János","p":"KDNP","s":"-"},{"i":13,"n":"Dr. Koncz Zsófia","p":"Fidesz","s":"-"},{"i":14,"n":"Dr. Latorcai Csaba","p":"KDNP","s":"-"},{"i":15,"n":"Dr. Seszták Miklós","p":"KDNP","s":"-"},{"i":16,"n":"Dr. Simicskó István","p":"KDNP","s":"-"},{"i":17,"n":"Dr. Tilki Attila","p":"Fidesz","s":"-"},{"i":18,"n":"Dr. Vitányi István József","p":"Fidesz","s":"-"},{"i":19,"n":"Dócs Dávid","p":"Mi Hazánk","s":"-"},{"i":20,"n":"F. Kovács Sándor","p":"Fidesz","s":"-"},{"i":21,"n":"Gulyás Gergely","p":"Fidesz","s":"-"},{"i":22,"n":"Gyopáros Alpár","p":"Fidesz","s":"-"},{"i":23,"n":"Horváth László","p":"Fidesz","s":"-"},{"i":24,"n":"Héjj Dávid","p":"Fidesz","s":"-"},{"i":25,"n":"Kocsis Máté","p":"Fidesz","s":"-"},{"i":26,"n":"Kovács Sándor","p":"Fidesz","s":"-"},{"i":27,"n":"Molnárné Dr. Lezsák Anna","p":"Fidesz","s":"-"},{"i":28,"n":"Nagy Bálint","p":"Fidesz","s":"-"},{"i":29,"n":"Novák Előd","p":"Mi Hazánk","s":"-"},{"i":30,"n":"Németh Balázs Lajos","p":"Fidesz","s":"-"},{"i":31,"n":"Papp Zsolt","p":"Fidesz","s":"-"},{"i":32,"n":"Szabadi István","p":"Mi Hazánk","s":"-"},{"i":33,"n":"Szalai Piroska","p":"Fidesz","s":"-"},{"i":34,"n":"Szentkirályi Alexandra","p":"Fidesz","s":"-"},{"i":35,"n":"Szűcs Gábor","p":"Fidesz","s":"-"},{"i":36,"n":"Takács Péter","p":"Fidesz","s":"-"},{"i":37,"n":"Tuzson Bence","p":"Fidesz","s":"-"},{"i":38,"n":"V. Németh Zsolt","p":"Fidesz","s":"-"},{"i":39,"n":"Varga Gábor","p":"Fidesz","s":"-"},{"i":40,"n":"Vitályos Eszter","p":"Fidesz","s":"-"},{"i":41,"n":"Witzmann Mihály","p":"Fidesz","s":"-"},{"i":42,"n":"Zsigó Róbert","p":"Fidesz","s":"-"},{"i":43,"n":"Ágh Péter","p":"Fidesz","s":"-"},{"i":44,"n":"Balla Mihály","p":"Fidesz","s":"-"},{"i":45,"n":"Bicskei László","p":"TISZA","s":"-"},{"i":46,"n":"Csatári Ernő","p":"TISZA","s":"-"},{"i":47,"n":"Cseh Tamás","p":"TISZA","s":"-"},{"i":48,"n":"Dr. Barna-Szabó Tímea","p":"TISZA","s":"-"},{"i":49,"n":"Dr. Bóka Zsolt","p":"TISZA","s":"-"},{"i":50,"n":"Dr. Csibi Krisztina","p":"Fidesz","s":"-"},{"i":51,"n":"Dr. Czipa András","p":"TISZA","s":"-"},{"i":52,"n":"Dr. Hantosi István","p":"TISZA","s":"-"},{"i":53,"n":"Dr. Hegedűs Barbara","p":"Fidesz","s":"-"},{"i":54,"n":"Dr. Kátai-Németh Vilmos","p":"TISZA","s":"-"},{"i":55,"n":"Dr. Orbán Anita","p":"TISZA","s":"-"},{"i":56,"n":"Dr. Panyi Miklós","p":"Fidesz","s":"-"},{"i":57,"n":"Dr. Sopov Ildikó Éva","p":"TISZA","s":"-"},{"i":58,"n":"Dr. Takács Árpád","p":"Fidesz","s":"-"},{"i":59,"n":"Gombár Dávid","p":"TISZA","s":"-"},{"i":60,"n":"Hajdu Márton","p":"TISZA","s":"-"},{"i":61,"n":"Havasi Balázs","p":"TISZA","s":"-"},{"i":62,"n":"Hidvéghi Balázs","p":"Fidesz","s":"-"},{"i":63,"n":"Kapitány István","p":"TISZA","s":"-"},{"i":64,"n":"Kármán András","p":"TISZA","s":"-"},{"i":65,"n":"Lontay László","p":"TISZA","s":"-"},{"i":66,"n":"Magyar Péter","p":"TISZA","s":"-"},{"i":67,"n":"Melléthei-Barna Márton","p":"TISZA","s":"-"},{"i":68,"n":"Molnár Zoltán","p":"TISZA","s":"-"},{"i":69,"n":"Nacsa Lőrinc","p":"KDNP","s":"-"},{"i":70,"n":"Németh Zsolt","p":"Fidesz","s":"-"},{"i":71,"n":"Pócs János","p":"Fidesz","s":"-"},{"i":72,"n":"Radics Béla","p":"Fidesz","s":"-"},{"i":73,"n":"Radnai Márk","p":"TISZA","s":"-"},{"i":74,"n":"Tarr Zoltán","p":"TISZA","s":"-"},{"i":75,"n":"Toroczkai László","p":"Mi Hazánk","s":"-"},{"i":76,"n":"Trentin Balázs","p":"TISZA","s":"-"},{"i":77,"n":"Tárkányi Zsolt","p":"TISZA","s":"-"},{"i":78,"n":"Tóth Norbert","p":"TISZA","s":"-"},{"i":79,"n":"Tóth Tamás","p":"TISZA","s":"-"},{"i":80,"n":"Varga Balázs","p":"TISZA","s":"-"},{"i":81,"n":"Hortay Olivér","p":"Fidesz","s":"-"},{"i":82,"n":"Kardosné Gyurkó Kata","p":"Fidesz","s":"-"},{"i":83,"n":"Palóc André","p":"Fidesz","s":"-"},{"i":84,"n":"Szekeres Pál","p":"Fidesz","s":"-"},{"i":85,"n":"Bakos Csaba Attila","p":"TISZA","s":"-"},{"i":86,"n":"Balajti István","p":"TISZA","s":"-"},{"i":87,"n":"Balogh Mihály","p":"TISZA","s":"-"},{"i":88,"n":"Benke József","p":"TISZA","s":"-"},{"i":89,"n":"Berki Ákos","p":"TISZA","s":"-"},{"i":90,"n":"Boda Nikoletta","p":"TISZA","s":"-"},{"i":91,"n":"Bodóczi István","p":"TISZA","s":"-"},{"i":92,"n":"Borics Mihály","p":"TISZA","s":"-"},{"i":93,"n":"Borsós Gabriella","p":"TISZA","s":"-"},{"i":94,"n":"Bujdosó Andrea Anna","p":"TISZA","s":"-"},{"i":95,"n":"Bárkányi Bence","p":"TISZA","s":"-"},{"i":96,"n":"Bódis Kriszta","p":"TISZA","s":"-"},{"i":97,"n":"Csiszár Béla","p":"TISZA","s":"-"},{"i":98,"n":"Csontos Bence","p":"TISZA","s":"-"},{"i":99,"n":"Csák László","p":"TISZA","s":"-"},{"i":100,"n":"Császár Martin","p":"TISZA","s":"-"},{"i":101,"n":"Csézy Erzsébet","p":"TISZA","s":"-"},{"i":102,"n":"Csőszi Attila","p":"TISZA","s":"-"},{"i":103,"n":"Czakó Czirbus Pál","p":"TISZA","s":"-"},{"i":104,"n":"Diószegi Judit","p":"TISZA","s":"-"},{"i":105,"n":"Dr. Balatincz Péter","p":"TISZA","s":"-"},{"i":106,"n":"Dr. Bihari Zoltán","p":"TISZA","s":"-"},{"i":107,"n":"Dr. Bilisics Zita","p":"TISZA","s":"-"},{"i":108,"n":"Dr. Bugya László","p":"TISZA","s":"-"},{"i":109,"n":"Dr. Bódis Péter","p":"TISZA","s":"-"},{"i":110,"n":"Dr. Bögi Viktória","p":"TISZA","s":"-"},{"i":111,"n":"Dr. Dicső Viktória","p":"TISZA","s":"-"},{"i":112,"n":"Dr. Farkas Csongor","p":"TISZA","s":"-"},{"i":113,"n":"Dr. Gurzó Mária","p":"TISZA","s":"-"},{"i":114,"n":"Dr. Gáspár Levente","p":"TISZA","s":"-"},{"i":115,"n":"Dr. Hallerné Dr. Nagy Anikó","p":"TISZA","s":"-"},{"i":116,"n":"Dr. Hegedűs Zsolt Csaba","p":"TISZA","s":"-"},{"i":117,"n":"Dr. Jakab Zsuzsanna","p":"TISZA","s":"-"},{"i":118,"n":"Dr. Juhász Áron","p":"TISZA","s":"-"},{"i":119,"n":"Dr. Kincse Csongor","p":"TISZA","s":"-"},{"i":120,"n":"Dr. Kiss Máté Zsolt","p":"TISZA","s":"-"},{"i":121,"n":"Dr. Koncz Áron","p":"TISZA","s":"-"},{"i":122,"n":"Dr. Kovács Gyula","p":"TISZA","s":"-"},{"i":123,"n":"Dr. Kovács Áron","p":"TISZA","s":"-"},{"i":124,"n":"Dr. Lőrincz Viktória","p":"TISZA","s":"-"},{"i":125,"n":"Dr. Miskolczi Orsolya","p":"TISZA","s":"-"},{"i":126,"n":"Dr. Nagy Márta","p":"TISZA","s":"-"},{"i":127,"n":"Dr. Németh Csilla","p":"TISZA","s":"-"},{"i":128,"n":"Dr. Porpáczy Krisztina","p":"TISZA","s":"-"},{"i":129,"n":"Dr. Ruszin-Szendi Romulusz","p":"TISZA","s":"-"},{"i":130,"n":"Dr. Ruzsa Diána","p":"TISZA","s":"-"},{"i":131,"n":"Dr. Rák Richárd","p":"TISZA","s":"-"},{"i":132,"n":"Dr. Sasi-Nagy Edit","p":"TISZA","s":"-"},{"i":133,"n":"Dr. Simon Krisztián Márk","p":"TISZA","s":"-"},{"i":134,"n":"Dr. Simon Zsuzsánna","p":"TISZA","s":"-"},{"i":135,"n":"Dr. Stumpf Péter","p":"TISZA","s":"-"},{"i":136,"n":"Dr. Szabó Alexandra","p":"TISZA","s":"-"},{"i":137,"n":"Dr. Szijjártó Gábor","p":"TISZA","s":"-"},{"i":138,"n":"Dr. Sárosi József","p":"TISZA","s":"-"},{"i":139,"n":"Dr. Virágh Gabriella Mária","p":"TISZA","s":"-"},{"i":140,"n":"Dr. Árvay Nikolett","p":"TISZA","s":"-"},{"i":141,"n":"Ferenczi Gábor","p":"TISZA","s":"-"},{"i":142,"n":"Forsthoffer Ágnes","p":"TISZA","s":"-"},{"i":143,"n":"Gajda Attila","p":"TISZA","s":"-"},{"i":144,"n":"Gajdos László","p":"TISZA","s":"-"},{"i":145,"n":"Gyuk Zsolt","p":"TISZA","s":"-"},{"i":146,"n":"Gyömbér Dávid","p":"TISZA","s":"-"},{"i":147,"n":"Gyöngyösi István","p":"TISZA","s":"-"},{"i":148,"n":"Göröghné Bocskai Éva","p":"TISZA","s":"-"},{"i":149,"n":"Halmai Ferenc","p":"TISZA","s":"-"},{"i":150,"n":"Hatala-Orosz Csaba","p":"TISZA","s":"-"},{"i":151,"n":"Hende Máté","p":"TISZA","s":"-"},{"i":152,"n":"Horváth Nándor Zsolt","p":"TISZA","s":"-"},{"i":153,"n":"Jelencsik József","p":"TISZA","s":"-"},{"i":154,"n":"Judák Zsolt","p":"TISZA","s":"-"},{"i":155,"n":"Juhász Roland Csongor","p":"TISZA","s":"-"},{"i":156,"n":"Járosi Péter","p":"TISZA","s":"-"},{"i":157,"n":"Jójárt Erika","p":"TISZA","s":"-"},{"i":158,"n":"Kalázdi-Kerekes Kinga","p":"TISZA","s":"-"},{"i":159,"n":"Kaprinyák Tibor","p":"TISZA","s":"-"},{"i":160,"n":"Kapronczai Balázs","p":"TISZA","s":"-"},{"i":161,"n":"Karsai-Juhász Katalin","p":"TISZA","s":"-"},{"i":162,"n":"Kiss János","p":"TISZA","s":"-"},{"i":163,"n":"Kovács Petra Judit","p":"TISZA","s":"-"},{"i":164,"n":"Kulcsár Krisztián","p":"TISZA","s":"-"},{"i":165,"n":"Kőszegi Krisztián","p":"TISZA","s":"-"},{"i":166,"n":"Lovkó Csaba","p":"TISZA","s":"-"},{"i":167,"n":"Lukács Gábor","p":"TISZA","s":"-"},{"i":168,"n":"László Endre Márton","p":"TISZA","s":"-"},{"i":169,"n":"Molnár János","p":"TISZA","s":"-"},{"i":170,"n":"Muhari Gergely","p":"TISZA","s":"-"},{"i":171,"n":"Müller Anna","p":"TISZA","s":"-"},{"i":172,"n":"Nagy Ervin","p":"TISZA","s":"-"},{"i":173,"n":"Néher András","p":"TISZA","s":"-"},{"i":174,"n":"Perticsné Kácsor Andrea","p":"TISZA","s":"-"},{"i":175,"n":"Polgár György","p":"TISZA","s":"-"},{"i":176,"n":"Porcher Áron","p":"TISZA","s":"-"},{"i":177,"n":"Pásztor Anett","p":"TISZA","s":"-"},{"i":178,"n":"Pósfai Gábor","p":"TISZA","s":"-"},{"i":179,"n":"Rost Andrea","p":"TISZA","s":"-"},{"i":180,"n":"Ráki Zsolt","p":"TISZA","s":"-"},{"i":181,"n":"Rápli Róbert","p":"TISZA","s":"-"},{"i":182,"n":"Rózsahegyi Áron","p":"TISZA","s":"-"},{"i":183,"n":"Schummer Orsolya","p":"TISZA","s":"-"},{"i":184,"n":"Strompová Viktória","p":"TISZA","s":"-"},{"i":185,"n":"Szabó Tibor","p":"TISZA","s":"-"},{"i":186,"n":"Szafkó Zoltán Péter","p":"TISZA","s":"-"},{"i":187,"n":"Szakács Péter Lajos","p":"TISZA","s":"-"},{"i":188,"n":"Szimon Renáta","p":"TISZA","s":"-"},{"i":189,"n":"Szűcs Dóra","p":"TISZA","s":"-"},{"i":190,"n":"Sóti Anikó Zsuzsanna","p":"TISZA","s":"-"},{"i":191,"n":"Tanács Zoltán","p":"TISZA","s":"-"},{"i":192,"n":"Tompa Enikő","p":"TISZA","s":"-"},{"i":193,"n":"Trompler Ildikó","p":"TISZA","s":"-"},{"i":194,"n":"Tóthmajor Balázs","p":"TISZA","s":"-"},{"i":195,"n":"Ujvári Szilvia","p":"TISZA","s":"-"},{"i":196,"n":"Varga Lőrinc Mihály","p":"TISZA","s":"-"},{"i":197,"n":"Velkey György László","p":"TISZA","s":"-"},{"i":198,"n":"Veres Ádám","p":"TISZA","s":"-"},{"i":199,"n":"Weigand István","p":"TISZA","s":"-"},{"i":200,"n":"Hajdu Márton","p":"TISZA","s":"-"},{"i":201,"n":"Dr. Simicskó István","p":"KDNP","s":"-"},{"i":202,"n":"Németh Zsolt","p":"Fidesz","s":"-"},{"i":203,"n":"Pócs János","p":"Fidesz","s":"-"},{"i":204,"n":"Hortay Olivér","p":"Fidesz","s":"-"},{"i":205,"n":"Palóc André","p":"Fidesz","s":"-"},{"i":206,"n":"Szekeres Pál","p":"Fidesz","s":"-"},{"i":207,"n":"Dúró Dóra","p":"Mi Hazánk","s":"-"},{"i":208,"n":"Dr. Hantosi István","p":"TISZA","s":"-"},{"i":209,"n":"Dr. Máthé Zsuzsa","p":"KDNP","s":"-"},{"i":210,"n":"Dr. Hegedűs Barbara","p":"Fidesz","s":"-"},{"i":211,"n":"Zsigó Róbert","p":"Fidesz","s":"-"},{"i":212,"n":"Dr. Juhász Hajnalka","p":"KDNP","s":"-"},{"i":213,"n":"Toroczkai László","p":"Mi Hazánk","s":"-"},{"i":214,"n":"Szűcs Gábor","p":"Fidesz","s":"-"},{"i":215,"n":"Dr. Panyi Miklós","p":"Fidesz","s":"-"},{"i":216,"n":"Dr. Takács Árpád","p":"Fidesz","s":"-"},{"i":217,"n":"Hidvéghi Balázs","p":"Fidesz","s":"-"},{"i":218,"n":"Radics Béla","p":"Fidesz","s":"-"},{"i":219,"n":"Dr. Latorcai Csaba","p":"KDNP","s":"-"},{"i":220,"n":"Németh Balázs Lajos","p":"Fidesz","s":"-"}],"placements":{"1":{"1":[1,2,-1,-1],"2":[1,2,-1,-1],"3":[1,2,-1,-1],"4":[1,2,-1,-1],"5":[1,1,-1,-1],"6":[1,1,-1,-1],"7":[1,1,-1,-1],"8":[1,1,-1,-1],"9":[1,1,-1,-1],"10":[1,1,-1,-1],"11":[1,1,-1,-1],"12":[1,1,-1,-1],"13":[1,1,-1,-1],"14":[1,1,-1,-1],"15":[1,1,-1,-1],"16":[1,1,-1,-1],"17":[1,1,-1,-1],"18":[1,1,-1,-1],"19":[1,1,-1,-1],"20":[1,1,-1,-1],"21":[1,1,-1,-1],"22":[1,1,-1,-1],"23":[1,1,-1,-1],"24":[1,1,-1,-1],"25":[1,1,-1,-1],"26":[1,1,-1,-1],"27":[1,1,-1,-1],"28":[1,1,-1,-1],"29":[1,1,-1,-1],"30":[1,1,-1,-1],"31":[1,1,-1,-1],"32":[1,1,-1,-1],"33":[1,1,-1,-1],"34":[1,1,-1,-1],"35":[1,1,-1,-1],"36":[1,1,-1,-1],"37":[1,1,-1,-1],"38":[1,1,-1,-1],"39":[1,1,-1,-1],"40":[1,1,-1,-1],"41":[1,1,-1,-1],"42":[1,1,-1,-1],"43":[1,1,-1,-1],"44":[2,1,-1,-1],"45":[2,1,-1,-1],"46":[2,1,-1,-1],"47":[2,1,-1,-1],"48":[2,1,-1,-1],"49":[2,1,-1,-1],"50":[2,1,-1,-1],"51":[2,1,-1,-1],"52":[2,1,-1,-1],"53":[2,1,-1,-1],"54":[2,1,-1,-1],"55":[2,1,-1,-1],"56":[2,1,-1,-1],"57":[2,1,-1,-1],"58":[2,1,-1,-1],"59":[2,1,-1,-1],"60":[2,1,-1,-1],"61":[2,1,-1,-1],"62":[2,1,-1,-1],"63":[2,1,-1,-1],"64":[2,1,-1,-1],"65":[2,1,-1,-1],"66":[2,1,-1,-1],"67":[2,1,-1,-1],"68":[2,1,-1,-1],"69":[2,1,-1,-1],"70":[2,1,-1,-1],"71":[2,1,-1,-1],"72":[2,1,-1,-1],"73":[2,1,-1,-1],"74":[2,1,-1,-1],"75":[2,1,-1,-1],"76":[2,1,-1,-1],"77":[2,1,-1,-1],"78":[2,1,-1,-1],"79":[2,1,-1,-1],"80":[2,1,-1,-1],"81":[2,0,-1,-1],"82":[2,0,-1,-1],"83":[2,0,-1,-1],"84":[2,0,-1,-1],"85":[3,1,-1,-1],"86":[3,1,-1,-1],"87":[3,1,-1,-1],"88":[3,1,-1,-1],"89":[3,1,-1,-1],"90":[3,1,-1,-1],"91":[3,1,-1,-1],"92":[3,1,-1,-1],"93":[3,1,-1,-1],"94":[3,1,-1,-1],"95":[3,1,-1,-1],"96":[3,1,-1,-1],"97":[3,1,-1,-1],"98":[3,1,-1,-1],"99":[3,1,-1,-1],"100":[3,1,-1,-1],"101":[3,1,-1,-1],"102":[3,1,-1,-1],"103":[3,1,-1,-1],"104":[3,1,-1,-1],"105":[3,1,-1,-1],"106":[3,1,-1,-1],"107":[3,1,-1,-1],"108":[3,1,-1,-1],"109":[3,1,-1,-1],"110":[3,1,-1,-1],"111":[3,1,-1,-1],"112":[3,1,-1,-1],"113":[3,1,-1,-1],"114":[3,1,-1,-1],"115":[3,1,-1,-1],"116":[3,1,-1,-1],"117":[3,1,-1,-1],"118":[3,1,-1,-1],"119":[3,1,-1,-1],"120":[3,1,-1,-1],"121":[3,1,-1,-1],"122":[3,1,-1,-1],"123":[3,1,-1,-1],"124":[3,1,-1,-1],"125":[3,1,-1,-1],"126":[3,1,-1,-1],"127":[3,1,-1,-1],"128":[3,1,-1,-1],"129":[3,1,-1,-1],"130":[3,1,-1,-1],"131":[3,1,-1,-1],"132":[3,1,-1,-1],"133":[3,1,-1,-1],"134":[3,1,-1,-1],"135":[3,1,-1,-1],"136":[3,1,-1,-1],"137":[3,1,-1,-1],"138":[3,1,-1,-1],"139":[3,1,-1,-1],"140":[3,1,-1,-1],"141":[3,1,-1,-1],"142":[3,1,-1,-1],"143":[3,1,-1,-1],"144":[3,1,-1,-1],"145":[3,1,-1,-1],"146":[3,1,-1,-1],"147":[3,1,-1,-1],"148":[3,1,-1,-1],"149":[3,1,-1,-1],"150":[3,1,-1,-1],"151":[3,1,-1,-1],"152":[3,1,-1,-1],"153":[3,1,-1,-1],"154":[3,1,-1,-1],"155":[3,1,-1,-1],"156":[3,1,-1,-1],"157":[3,1,-1,-1],"158":[3,1,-1,-1],"159":[3,1,-1,-1],"160":[3,1,-1,-1],"161":[3,1,-1,-1],"162":[3,1,-1,-1],"163":[3,1,-1,-1],"164":[3,1,-1,-1],"165":[3,1,-1,-1],"166":[3,1,-1,-1],"167":[3,1,-1,-1],"168":[3,1,-1,-1],"169":[3,1,-1,-1],"170":[3,1,-1,-1],"171":[3,1,-1,-1],"172":[3,1,-1,-1],"173":[3,1,-1,-1],"174":[3,1,-1,-1],"175":[3,1,-1,-1],"176":[3,1,-1,-1],"177":[3,1,-1,-1],"178":[3,1,-1,-1],"179":[3,1,-1,-1],"180":[3,1,-1,-1],"181":[3,1,-1,-1],"182":[3,1,-1,-1],"183":[3,1,-1,-1],"184":[3,1,-1,-1],"185":[3,1,-1,-1],"186":[3,1,-1,-1],"187":[3,1,-1,-1],"188":[3,1,-1,-1],"189":[3,1,-1,-1],"190":[3,1,-1,-1],"191":[3,1,-1,-1],"192":[3,1,-1,-1],"193":[3,1,-1,-1],"194":[3,1,-1,-1],"195":[3,1,-1,-1],"196":[3,1,-1,-1],"197":[3,1,-1,-1],"198":[3,1,-1,-1],"199":[3,1,-1,-1]},"7":{"89":[0,15,-1,-1],"52":[0,15,-1,-1],"165":[0,15,-1,-1],"167":[0,15,-1,-1],"184":[0,15,-1,-1],"195":[0,15,-1,-1],"85":[0,14,-1,-1],"86":[0,14,-1,-1],"87":[0,14,-1,-1],"88":[0,14,-1,-1],"45":[0,14,-1,-1],"90":[0,14,-1,-1],"91":[0,14,-1,-1],"92":[0,14,-1,-1],"93":[0,14,-1,-1],"94":[0,14,-1,-1],"95":[0,14,-1,-1],"96":[0,14,-1,-1],"46":[0,14,-1,-1],"47":[0,14,-1,-1],"97":[0,14,-1,-1],"98":[0,14,-1,-1],"99":[0,14,-1,-1],"100":[0,14,-1,-1],"101":[0,14,-1,-1],"102":[0,14,-1,-1],"103":[0,14,-1,-1],"104":[0,14,-1,-1],"48":[0,14,-1,-1],"106":[0,14,-1,-1],"107":[0,14,-1,-1],"108":[0,14,-1,-1],"109":[0,14,-1,-1],"49":[0,14,-1,-1],"110":[0,14,-1,-1],"51":[0,14,-1,-1],"111":[0,14,-1,-1],"112":[0,14,-1,-1],"113":[0,14,-1,-1],"114":[0,14,-1,-1],"115":[0,14,-1,-1],"117":[0,14,-1,-1],"118":[0,14,-1,-1],"119":[0,14,-1,-1],"120":[0,14,-1,-1],"121":[0,14,-1,-1],"122":[0,14,-1,-1],"123":[0,14,-1,-1],"54":[0,14,-1,-1],"124":[0,14,-1,-1],"125":[0,14,-1,-1],"126":[0,14,-1,-1],"127":[0,14,-1,-1],"55":[0,14,-1,-1],"128":[0,14,-1,-1],"129":[0,14,-1,-1],"130":[0,14,-1,-1],"131":[0,14,-1,-1],"132":[0,14,-1,-1],"133":[0,14,-1,-1],"134":[0,14,-1,-1],"135":[0,14,-1,-1],"136":[0,14,-1,-1],"137":[0,14,-1,-1],"138":[0,14,-1,-1],"139":[0,14,-1,-1],"141":[0,14,-1,-1],"142":[0,14,-1,-1],"143":[0,14,-1,-1],"144":[0,14,-1,-1],"59":[0,14,-1,-1],"145":[0,14,-1,-1],"146":[0,14,-1,-1],"147":[0,14,-1,-1],"148":[0,14,-1,-1],"150":[0,14,-1,-1],"61":[0,14,-1,-1],"151":[0,14,-1,-1],"152":[0,14,-1,-1],"153":[0,14,-1,-1],"154":[0,14,-1,-1],"155":[0,14,-1,-1],"156":[0,14,-1,-1],"157":[0,14,-1,-1],"158":[0,14,-1,-1],"63":[0,14,-1,-1],"159":[0,14,-1,-1],"160":[0,14,-1,-1],"161":[0,14,-1,-1],"162":[0,14,-1,-1],"163":[0,14,-1,-1],"164":[0,14,-1,-1],"64":[0,14,-1,-1],"65":[0,14,-1,-1],"166":[0,14,-1,-1],"168":[0,14,-1,-1],"66":[0,14,-1,-1],"67":[0,14,-1,-1],"169":[0,14,-1,-1],"68":[0,14,-1,-1],"170":[0,14,-1,-1],"171":[0,14,-1,-1],"172":[0,14,-1,-1],"173":[0,14,-1,-1],"174":[0,14,-1,-1],"175":[0,14,-1,-1],"176":[0,14,-1,-1],"177":[0,14,-1,-1],"178":[0,14,-1,-1],"73":[0,14,-1,-1],"179":[0,14,-1,-1],"180":[0,14,-1,-1],"181":[0,14,-1,-1],"182":[0,14,-1,-1],"183":[0,14,-1,-1],"185":[0,14,-1,-1],"186":[0,14,-1,-1],"187":[0,14,-1,-1],"188":[0,14,-1,-1],"189":[0,14,-1,-1],"190":[0,14,-1,-1],"191":[0,14,-1,-1],"74":[0,14,-1,-1],"192":[0,14,-1,-1],"76":[0,14,-1,-1],"193":[0,14,-1,-1],"77":[0,14,-1,-1],"78":[0,14,-1,-1],"79":[0,14,-1,-1],"194":[0,14,-1,-1],"80":[0,14,-1,-1],"196":[0,14,-1,-1],"197":[0,14,-1,-1],"198":[0,14,-1,-1],"199":[0,14,-1,-1],"18":[1,14,-1,-1],"21":[1,14,-1,-1],"200":[1,14,-1,-1],"31":[1,14,-1,-1],"11":[2,14,-1,-1],"82":[2,0,-1,-1],"201":[3,14,-1,-1],"202":[3,14,-1,-1],"203":[3,14,-1,-1],"204":[3,3,-1,-1],"205":[3,3,-1,-1],"206":[3,3,-1,-1],"53":[4,16,-1,-1],"2":[4,16,-1,-1],"56":[4,16,-1,-1],"3":[4,16,-1,-1],"75":[4,16,-1,-1],"1":[4,15,-1,-1],"14":[4,15,-1,-1],"29":[4,15,-1,-1],"30":[4,15,-1,-1],"35":[4,15,-1,-1],"5":[4,14,-1,-1],"44":[4,14,-1,-1],"6":[4,14,-1,-1],"7":[4,14,-1,-1],"8":[4,14,-1,-1],"105":[4,14,-1,-1],"9":[4,14,-1,-1],"50":[4,14,-1,-1],"10":[4,14,-1,-1],"12":[4,14,-1,-1],"116":[4,14,-1,-1],"13":[4,14,-1,-1],"15":[4,14,-1,-1],"57":[4,14,-1,-1],"58":[4,14,-1,-1],"17":[4,14,-1,-1],"140":[4,14,-1,-1],"19":[4,14,-1,-1],"20":[4,14,-1,-1],"22":[4,14,-1,-1],"149":[4,14,-1,-1],"62":[4,14,-1,-1],"23":[4,14,-1,-1],"24":[4,14,-1,-1],"25":[4,14,-1,-1],"26":[4,14,-1,-1],"27":[4,14,-1,-1],"69":[4,14,-1,-1],"28":[4,14,-1,-1],"72":[4,14,-1,-1],"4":[4,14,-1,-1],"32":[4,14,-1,-1],"33":[4,14,-1,-1],"34":[4,14,-1,-1],"36":[4,14,-1,-1],"37":[4,14,-1,-1],"38":[4,14,-1,-1],"39":[4,14,-1,-1],"40":[4,14,-1,-1],"41":[4,14,-1,-1],"42":[4,14,-1,-1],"43":[4,14,-1,-1]},"8":{"207":[0,1,-1,-1],"208":[1,1,-1,-1],"85":[2,0,-1,-1],"86":[2,0,-1,-1],"5":[2,0,-1,-1],"44":[2,0,-1,-1],"87":[2,0,-1,-1],"6":[2,0,-1,-1],"88":[2,0,-1,-1],"89":[2,0,-1,-1],"45":[2,0,-1,-1],"90":[2,0,-1,-1],"91":[2,0,-1,-1],"92":[2,0,-1,-1],"93":[2,0,-1,-1],"94":[2,0,-1,-1],"95":[2,0,-1,-1],"96":[2,0,-1,-1],"46":[2,0,-1,-1],"47":[2,0,-1,-1],"97":[2,0,-1,-1],"98":[2,0,-1,-1],"99":[2,0,-1,-1],"100":[2,0,-1,-1],"101":[2,0,-1,-1],"102":[2,0,-1,-1],"103":[2,0,-1,-1],"7":[2,0,-1,-1],"104":[2,0,-1,-1],"8":[2,0,-1,-1],"105":[2,0,-1,-1],"48":[2,0,-1,-1],"106":[2,0,-1,-1],"107":[2,0,-1,-1],"108":[2,0,-1,-1],"109":[2,0,-1,-1],"9":[2,0,-1,-1],"49":[2,0,-1,-1],"110":[2,0,-1,-1],"50":[2,0,-1,-1],"10":[2,0,-1,-1],"51":[2,0,-1,-1],"111":[2,0,-1,-1],"112":[2,0,-1,-1],"113":[2,0,-1,-1],"114":[2,0,-1,-1],"115":[2,0,-1,-1],"11":[2,0,-1,-1],"12":[2,0,-1,-1],"53":[2,0,-1,-1],"116":[2,0,-1,-1],"117":[2,0,-1,-1],"1":[2,0,-1,-1],"118":[2,0,-1,-1],"119":[2,0,-1,-1],"120":[2,0,-1,-1],"13":[2,0,-1,-1],"121":[2,0,-1,-1],"122":[2,0,-1,-1],"123":[2,0,-1,-1],"54":[2,0,-1,-1],"14":[2,0,-1,-1],"124":[2,0,-1,-1],"125":[2,0,-1,-1],"2":[2,0,-1,-1],"126":[2,0,-1,-1],"127":[2,0,-1,-1],"55":[2,0,-1,-1],"56":[2,0,-1,-1],"128":[2,0,-1,-1],"129":[2,0,-1,-1],"130":[2,0,-1,-1],"131":[2,0,-1,-1],"132":[2,0,-1,-1],"15":[2,0,-1,-1],"16":[2,0,-1,-1],"133":[2,0,-1,-1],"134":[2,0,-1,-1],"57":[2,0,-1,-1],"135":[2,0,-1,-1],"136":[2,0,-1,-1],"137":[2,0,-1,-1],"138":[2,0,-1,-1],"58":[2,0,-1,-1],"17":[2,0,-1,-1],"139":[2,0,-1,-1],"18":[2,0,-1,-1],"140":[2,0,-1,-1],"19":[2,0,-1,-1],"20":[2,0,-1,-1],"141":[2,0,-1,-1],"142":[2,0,-1,-1],"143":[2,0,-1,-1],"144":[2,0,-1,-1],"59":[2,0,-1,-1],"21":[2,0,-1,-1],"22":[2,0,-1,-1],"145":[2,0,-1,-1],"146":[2,0,-1,-1],"147":[2,0,-1,-1],"148":[2,0,-1,-1],"60":[2,0,-1,-1],"149":[2,0,-1,-1],"150":[2,0,-1,-1],"61":[2,0,-1,-1],"151":[2,0,-1,-1],"62":[2,0,-1,-1],"81":[2,0,-1,-1],"23":[2,0,-1,-1],"152":[2,0,-1,-1],"24":[2,0,-1,-1],"153":[2,0,-1,-1],"154":[2,0,-1,-1],"155":[2,0,-1,-1],"156":[2,0,-1,-1],"157":[2,0,-1,-1],"158":[2,0,-1,-1],"63":[2,0,-1,-1],"159":[2,0,-1,-1],"160":[2,0,-1,-1],"82":[2,0,-1,-1],"161":[2,0,-1,-1],"162":[2,0,-1,-1],"25":[2,0,-1,-1],"163":[2,0,-1,-1],"26":[2,0,-1,-1],"164":[2,0,-1,-1],"64":[2,0,-1,-1],"165":[2,0,-1,-1],"65":[2,0,-1,-1],"166":[2,0,-1,-1],"167":[2,0,-1,-1],"168":[2,0,-1,-1],"66":[2,0,-1,-1],"67":[2,0,-1,-1],"169":[2,0,-1,-1],"68":[2,0,-1,-1],"27":[2,0,-1,-1],"170":[2,0,-1,-1],"171":[2,0,-1,-1],"69":[2,0,-1,-1],"28":[2,0,-1,-1],"172":[2,0,-1,-1],"29":[2,0,-1,-1],"173":[2,0,-1,-1],"30":[2,0,-1,-1],"70":[2,0,-1,-1],"83":[2,0,-1,-1],"31":[2,0,-1,-1],"174":[2,0,-1,-1],"175":[2,0,-1,-1],"176":[2,0,-1,-1],"177":[2,0,-1,-1],"71":[2,0,-1,-1],"178":[2,0,-1,-1],"72":[2,0,-1,-1],"73":[2,0,-1,-1],"179":[2,0,-1,-1],"180":[2,0,-1,-1],"181":[2,0,-1,-1],"4":[2,0,-1,-1],"182":[2,0,-1,-1],"183":[2,0,-1,-1],"184":[2,0,-1,-1],"32":[2,0,-1,-1],"185":[2,0,-1,-1],"186":[2,0,-1,-1],"187":[2,0,-1,-1],"33":[2,0,-1,-1],"84":[2,0,-1,-1],"34":[2,0,-1,-1],"188":[2,0,-1,-1],"189":[2,0,-1,-1],"35":[2,0,-1,-1],"190":[2,0,-1,-1],"36":[2,0,-1,-1],"191":[2,0,-1,-1],"74":[2,0,-1,-1],"192":[2,0,-1,-1],"75":[2,0,-1,-1],"76":[2,0,-1,-1],"193":[2,0,-1,-1],"37":[2,0,-1,-1],"77":[2,0,-1,-1],"78":[2,0,-1,-1],"79":[2,0,-1,-1],"194":[2,0,-1,-1],"195":[2,0,-1,-1],"38":[2,0,-1,-1],"80":[2,0,-1,-1],"39":[2,0,-1,-1],"196":[2,0,-1,-1],"197":[2,0,-1,-1],"198":[2,0,-1,-1],"40":[2,0,-1,-1],"199":[2,0,-1,-1],"41":[2,0,-1,-1],"42":[2,0,-1,-1],"43":[2,0,-1,-1]},"3":{"209":[0,1,-1,-1],"207":[0,1,-1,-1],"210":[1,1,-1,-1],"85":[2,0,-1,-1],"86":[2,0,-1,-1],"5":[2,0,-1,-1],"44":[2,0,-1,-1],"87":[2,0,-1,-1],"6":[2,0,-1,-1],"88":[2,0,-1,-1],"89":[2,0,-1,-1],"45":[2,0,-1,-1],"90":[2,0,-1,-1],"91":[2,0,-1,-1],"92":[2,0,-1,-1],"93":[2,0,-1,-1],"94":[2,0,-1,-1],"95":[2,0,-1,-1],"96":[2,0,-1,-1],"46":[2,0,-1,-1],"47":[2,0,-1,-1],"97":[2,0,-1,-1],"98":[2,0,-1,-1],"99":[2,0,-1,-1],"100":[2,0,-1,-1],"101":[2,0,-1,-1],"102":[2,0,-1,-1],"103":[2,0,-1,-1],"7":[2,0,-1,-1],"104":[2,0,-1,-1],"8":[2,0,-1,-1],"105":[2,0,-1,-1],"48":[2,0,-1,-1],"106":[2,0,-1,-1],"107":[2,0,-1,-1],"108":[2,0,-1,-1],"109":[2,0,-1,-1],"9":[2,0,-1,-1],"49":[2,0,-1,-1],"110":[2,0,-1,-1],"50":[2,0,-1,-1],"10":[2,0,-1,-1],"51":[2,0,-1,-1],"111":[2,0,-1,-1],"112":[2,0,-1,-1],"113":[2,0,-1,-1],"114":[2,0,-1,-1],"115":[2,0,-1,-1],"11":[2,0,-1,-1],"52":[2,0,-1,-1],"12":[2,0,-1,-1],"116":[2,0,-1,-1],"117":[2,0,-1,-1],"1":[2,0,-1,-1],"118":[2,0,-1,-1],"119":[2,0,-1,-1],"120":[2,0,-1,-1],"13":[2,0,-1,-1],"121":[2,0,-1,-1],"122":[2,0,-1,-1],"123":[2,0,-1,-1],"54":[2,0,-1,-1],"14":[2,0,-1,-1],"124":[2,0,-1,-1],"125":[2,0,-1,-1],"126":[2,0,-1,-1],"127":[2,0,-1,-1],"55":[2,0,-1,-1],"56":[2,0,-1,-1],"128":[2,0,-1,-1],"129":[2,0,-1,-1],"130":[2,0,-1,-1],"131":[2,0,-1,-1],"132":[2,0,-1,-1],"15":[2,0,-1,-1],"16":[2,0,-1,-1],"133":[2,0,-1,-1],"134":[2,0,-1,-1],"57":[2,0,-1,-1],"135":[2,0,-1,-1],"136":[2,0,-1,-1],"137":[2,0,-1,-1],"138":[2,0,-1,-1],"58":[2,0,-1,-1],"17":[2,0,-1,-1],"139":[2,0,-1,-1],"18":[2,0,-1,-1],"140":[2,0,-1,-1],"19":[2,0,-1,-1],"20":[2,0,-1,-1],"141":[2,0,-1,-1],"142":[2,0,-1,-1],"143":[2,0,-1,-1],"144":[2,0,-1,-1],"59":[2,0,-1,-1],"21":[2,0,-1,-1],"22":[2,0,-1,-1],"145":[2,0,-1,-1],"146":[2,0,-1,-1],"147":[2,0,-1,-1],"148":[2,0,-1,-1],"60":[2,0,-1,-1],"149":[2,0,-1,-1],"150":[2,0,-1,-1],"61":[2,0,-1,-1],"151":[2,0,-1,-1],"62":[2,0,-1,-1],"81":[2,0,-1,-1],"23":[2,0,-1,-1],"152":[2,0,-1,-1],"24":[2,0,-1,-1],"153":[2,0,-1,-1],"154":[2,0,-1,-1],"155":[2,0,-1,-1],"156":[2,0,-1,-1],"157":[2,0,-1,-1],"158":[2,0,-1,-1],"63":[2,0,-1,-1],"159":[2,0,-1,-1],"160":[2,0,-1,-1],"82":[2,0,-1,-1],"161":[2,0,-1,-1],"162":[2,0,-1,-1],"25":[2,0,-1,-1],"163":[2,0,-1,-1],"26":[2,0,-1,-1],"164":[2,0,-1,-1],"64":[2,0,-1,-1],"165":[2,0,-1,-1],"65":[2,0,-1,-1],"166":[2,0,-1,-1],"167":[2,0,-1,-1],"168":[2,0,-1,-1],"66":[2,0,-1,-1],"67":[2,0,-1,-1],"169":[2,0,-1,-1],"68":[2,0,-1,-1],"27":[2,0,-1,-1],"170":[2,0,-1,-1],"171":[2,0,-1,-1],"69":[2,0,-1,-1],"28":[2,0,-1,-1],"172":[2,0,-1,-1],"29":[2,0,-1,-1],"173":[2,0,-1,-1],"30":[2,0,-1,-1],"70":[2,0,-1,-1],"83":[2,0,-1,-1],"31":[2,0,-1,-1],"174":[2,0,-1,-1],"175":[2,0,-1,-1],"176":[2,0,-1,-1],"177":[2,0,-1,-1],"71":[2,0,-1,-1],"178":[2,0,-1,-1],"72":[2,0,-1,-1],"73":[2,0,-1,-1],"179":[2,0,-1,-1],"180":[2,0,-1,-1],"181":[2,0,-1,-1],"4":[2,0,-1,-1],"182":[2,0,-1,-1],"183":[2,0,-1,-1],"184":[2,0,-1,-1],"32":[2,0,-1,-1],"185":[2,0,-1,-1],"186":[2,0,-1,-1],"187":[2,0,-1,-1],"33":[2,0,-1,-1],"84":[2,0,-1,-1],"34":[2,0,-1,-1],"188":[2,0,-1,-1],"189":[2,0,-1,-1],"35":[2,0,-1,-1],"190":[2,0,-1,-1],"36":[2,0,-1,-1],"191":[2,0,-1,-1],"74":[2,0,-1,-1],"192":[2,0,-1,-1],"75":[2,0,-1,-1],"76":[2,0,-1,-1],"193":[2,0,-1,-1],"37":[2,0,-1,-1],"77":[2,0,-1,-1],"78":[2,0,-1,-1],"79":[2,0,-1,-1],"194":[2,0,-1,-1],"195":[2,0,-1,-1],"38":[2,0,-1,-1],"80":[2,0,-1,-1],"39":[2,0,-1,-1],"196":[2,0,-1,-1],"197":[2,0,-1,-1],"198":[2,0,-1,-1],"40":[2,0,-1,-1],"199":[2,0,-1,-1],"41":[2,0,-1,-1],"42":[2,0,-1,-1],"43":[2,0,-1,-1]},"9":{"207":[0,5,-1,-1],"1":[1,8,-1,-1],"4":[1,7,-1,-1],"35":[1,6,-1,-1],"6":[1,5,-1,-1],"8":[1,5,-1,-1],"13":[1,5,-1,-1],"14":[1,5,-1,-1],"16":[1,5,-1,-1],"69":[1,5,-1,-1],"30":[1,5,-1,-1],"71":[1,5,-1,-1],"32":[1,5,-1,-1],"5":[1,4,-1,-1],"44":[1,4,-1,-1],"9":[1,4,-1,-1],"50":[1,4,-1,-1],"10":[1,4,-1,-1],"12":[1,4,-1,-1],"53":[1,4,-1,-1],"2":[1,4,-1,-1],"56":[1,4,-1,-1],"15":[1,4,-1,-1],"58":[1,4,-1,-1],"17":[1,4,-1,-1],"18":[1,4,-1,-1],"19":[1,4,-1,-1],"20":[1,4,-1,-1],"21":[1,4,-1,-1],"22":[1,4,-1,-1],"62":[1,4,-1,-1],"23":[1,4,-1,-1],"24":[1,4,-1,-1],"26":[1,4,-1,-1],"27":[1,4,-1,-1],"28":[1,4,-1,-1],"29":[1,4,-1,-1],"33":[1,4,-1,-1],"34":[1,4,-1,-1],"36":[1,4,-1,-1],"75":[1,4,-1,-1],"37":[1,4,-1,-1],"38":[1,4,-1,-1],"39":[1,4,-1,-1],"40":[1,4,-1,-1],"41":[1,4,-1,-1],"43":[1,4,-1,-1],"208":[2,5,-1,-1],"211":[2,5,-1,-1],"7":[2,4,-1,-1],"51":[2,4,-1,-1],"11":[2,4,-1,-1],"127":[2,4,-1,-1],"129":[2,4,-1,-1],"131":[2,4,-1,-1],"25":[2,4,-1,-1],"67":[2,4,-1,-1],"70":[2,4,-1,-1],"31":[2,4,-1,-1],"72":[2,4,-1,-1],"77":[2,4,-1,-1],"198":[2,4,-1,-1],"199":[2,4,-1,-1],"81":[2,3,-1,-1],"83":[2,3,-1,-1],"82":[2,0,-1,-1],"84":[2,0,-1,-1],"100":[3,5,-1,-1],"134":[3,5,-1,-1],"195":[3,5,-1,-1],"85":[3,4,-1,-1],"86":[3,4,-1,-1],"87":[3,4,-1,-1],"88":[3,4,-1,-1],"89":[3,4,-1,-1],"45":[3,4,-1,-1],"90":[3,4,-1,-1],"91":[3,4,-1,-1],"92":[3,4,-1,-1],"93":[3,4,-1,-1],"94":[3,4,-1,-1],"95":[3,4,-1,-1],"96":[3,4,-1,-1],"46":[3,4,-1,-1],"47":[3,4,-1,-1],"97":[3,4,-1,-1],"98":[3,4,-1,-1],"99":[3,4,-1,-1],"101":[3,4,-1,-1],"102":[3,4,-1,-1],"103":[3,4,-1,-1],"104":[3,4,-1,-1],"105":[3,4,-1,-1],"48":[3,4,-1,-1],"106":[3,4,-1,-1],"107":[3,4,-1,-1],"108":[3,4,-1,-1],"109":[3,4,-1,-1],"49":[3,4,-1,-1],"110":[3,4,-1,-1],"111":[3,4,-1,-1],"112":[3,4,-1,-1],"113":[3,4,-1,-1],"114":[3,4,-1,-1],"115":[3,4,-1,-1],"116":[3,4,-1,-1],"117":[3,4,-1,-1],"118":[3,4,-1,-1],"119":[3,4,-1,-1],"120":[3,4,-1,-1],"121":[3,4,-1,-1],"122":[3,4,-1,-1],"123":[3,4,-1,-1],"54":[3,4,-1,-1],"124":[3,4,-1,-1],"125":[3,4,-1,-1],"126":[3,4,-1,-1],"55":[3,4,-1,-1],"128":[3,4,-1,-1],"130":[3,4,-1,-1],"132":[3,4,-1,-1],"133":[3,4,-1,-1],"57":[3,4,-1,-1],"135":[3,4,-1,-1],"136":[3,4,-1,-1],"137":[3,4,-1,-1],"138":[3,4,-1,-1],"139":[3,4,-1,-1],"140":[3,4,-1,-1],"141":[3,4,-1,-1],"142":[3,4,-1,-1],"143":[3,4,-1,-1],"144":[3,4,-1,-1],"59":[3,4,-1,-1],"145":[3,4,-1,-1],"146":[3,4,-1,-1],"147":[3,4,-1,-1],"148":[3,4,-1,-1],"60":[3,4,-1,-1],"149":[3,4,-1,-1],"150":[3,4,-1,-1],"61":[3,4,-1,-1],"151":[3,4,-1,-1],"152":[3,4,-1,-1],"153":[3,4,-1,-1],"154":[3,4,-1,-1],"155":[3,4,-1,-1],"156":[3,4,-1,-1],"157":[3,4,-1,-1],"158":[3,4,-1,-1],"63":[3,4,-1,-1],"159":[3,4,-1,-1],"160":[3,4,-1,-1],"161":[3,4,-1,-1],"162":[3,4,-1,-1],"163":[3,4,-1,-1],"164":[3,4,-1,-1],"64":[3,4,-1,-1],"165":[3,4,-1,-1],"65":[3,4,-1,-1],"166":[3,4,-1,-1],"167":[3,4,-1,-1],"168":[3,4,-1,-1],"66":[3,4,-1,-1],"169":[3,4,-1,-1],"68":[3,4,-1,-1],"170":[3,4,-1,-1],"171":[3,4,-1,-1],"172":[3,4,-1,-1],"173":[3,4,-1,-1],"174":[3,4,-1,-1],"175":[3,4,-1,-1],"176":[3,4,-1,-1],"177":[3,4,-1,-1],"178":[3,4,-1,-1],"73":[3,4,-1,-1],"179":[3,4,-1,-1],"180":[3,4,-1,-1],"181":[3,4,-1,-1],"182":[3,4,-1,-1],"183":[3,4,-1,-1],"184":[3,4,-1,-1],"185":[3,4,-1,-1],"186":[3,4,-1,-1],"187":[3,4,-1,-1],"188":[3,4,-1,-1],"189":[3,4,-1,-1],"190":[3,4,-1,-1],"191":[3,4,-1,-1],"74":[3,4,-1,-1],"192":[3,4,-1,-1],"76":[3,4,-1,-1],"193":[3,4,-1,-1],"78":[3,4,-1,-1],"79":[3,4,-1,-1],"194":[3,4,-1,-1],"80":[3,4,-1,-1],"196":[3,4,-1,-1],"197":[3,4,-1,-1]},"6":{"212":[0,5,-1,-1],"211":[0,4,-1,-1],"53":[1,4,-1,-1],"3":[1,4,-1,-1],"2":[1,3,-1,-1],"56":[1,3,-1,-1],"35":[1,3,-1,-1],"213":[1,3,-1,-1],"6":[1,2,-1,-1],"9":[1,2,-1,-1],"14":[1,2,-1,-1],"19":[1,2,-1,-1],"30":[1,2,-1,-1],"5":[1,1,-1,-1],"44":[1,1,-1,-1],"7":[1,1,-1,-1],"8":[1,1,-1,-1],"10":[1,1,-1,-1],"11":[1,1,-1,-1],"12":[1,1,-1,-1],"13":[1,1,-1,-1],"16":[1,1,-1,-1],"58":[1,1,-1,-1],"17":[1,1,-1,-1],"20":[1,1,-1,-1],"23":[1,1,-1,-1],"24":[1,1,-1,-1],"26":[1,1,-1,-1],"27":[1,1,-1,-1],"69":[1,1,-1,-1],"28":[1,1,-1,-1],"29":[1,1,-1,-1],"70":[1,1,-1,-1],"31":[1,1,-1,-1],"71":[1,1,-1,-1],"72":[1,1,-1,-1],"4":[1,1,-1,-1],"32":[1,1,-1,-1],"33":[1,1,-1,-1],"34":[1,1,-1,-1],"36":[1,1,-1,-1],"37":[1,1,-1,-1],"38":[1,1,-1,-1],"39":[1,1,-1,-1],"40":[1,1,-1,-1],"43":[1,1,-1,-1],"86":[2,1,-1,-1],"87":[2,1,-1,-1],"46":[2,1,-1,-1],"100":[2,1,-1,-1],"105":[2,1,-1,-1],"50":[2,1,-1,-1],"51":[2,1,-1,-1],"111":[2,1,-1,-1],"118":[2,1,-1,-1],"55":[2,1,-1,-1],"15":[2,1,-1,-1],"18":[2,1,-1,-1],"142":[2,1,-1,-1],"144":[2,1,-1,-1],"21":[2,1,-1,-1],"22":[2,1,-1,-1],"147":[2,1,-1,-1],"62":[2,1,-1,-1],"63":[2,1,-1,-1],"161":[2,1,-1,-1],"25":[2,1,-1,-1],"163":[2,1,-1,-1],"64":[2,1,-1,-1],"65":[2,1,-1,-1],"66":[2,1,-1,-1],"169":[2,1,-1,-1],"172":[2,1,-1,-1],"179":[2,1,-1,-1],"182":[2,1,-1,-1],"186":[2,1,-1,-1],"192":[2,1,-1,-1],"77":[2,1,-1,-1],"41":[2,1,-1,-1],"81":[2,0,-1,-1],"82":[2,0,-1,-1],"83":[2,0,-1,-1],"84":[2,0,-1,-1],"134":[3,2,-1,-1],"170":[3,2,-1,-1],"85":[3,1,-1,-1],"88":[3,1,-1,-1],"89":[3,1,-1,-1],"45":[3,1,-1,-1],"90":[3,1,-1,-1],"91":[3,1,-1,-1],"92":[3,1,-1,-1],"93":[3,1,-1,-1],"94":[3,1,-1,-1],"95":[3,1,-1,-1],"96":[3,1,-1,-1],"47":[3,1,-1,-1],"97":[3,1,-1,-1],"98":[3,1,-1,-1],"99":[3,1,-1,-1],"101":[3,1,-1,-1],"102":[3,1,-1,-1],"103":[3,1,-1,-1],"104":[3,1,-1,-1],"48":[3,1,-1,-1],"106":[3,1,-1,-1],"107":[3,1,-1,-1],"108":[3,1,-1,-1],"109":[3,1,-1,-1],"49":[3,1,-1,-1],"110":[3,1,-1,-1],"112":[3,1,-1,-1],"113":[3,1,-1,-1],"114":[3,1,-1,-1],"115":[3,1,-1,-1],"52":[3,1,-1,-1],"116":[3,1,-1,-1],"117":[3,1,-1,-1],"119":[3,1,-1,-1],"120":[3,1,-1,-1],"121":[3,1,-1,-1],"122":[3,1,-1,-1],"123":[3,1,-1,-1],"54":[3,1,-1,-1],"124":[3,1,-1,-1],"125":[3,1,-1,-1],"126":[3,1,-1,-1],"127":[3,1,-1,-1],"128":[3,1,-1,-1],"129":[3,1,-1,-1],"130":[3,1,-1,-1],"131":[3,1,-1,-1],"132":[3,1,-1,-1],"133":[3,1,-1,-1],"57":[3,1,-1,-1],"135":[3,1,-1,-1],"136":[3,1,-1,-1],"137":[3,1,-1,-1],"138":[3,1,-1,-1],"139":[3,1,-1,-1],"140":[3,1,-1,-1],"141":[3,1,-1,-1],"143":[3,1,-1,-1],"59":[3,1,-1,-1],"145":[3,1,-1,-1],"146":[3,1,-1,-1],"148":[3,1,-1,-1],"60":[3,1,-1,-1],"149":[3,1,-1,-1],"150":[3,1,-1,-1],"61":[3,1,-1,-1],"151":[3,1,-1,-1],"152":[3,1,-1,-1],"153":[3,1,-1,-1],"154":[3,1,-1,-1],"155":[3,1,-1,-1],"156":[3,1,-1,-1],"157":[3,1,-1,-1],"158":[3,1,-1,-1],"159":[3,1,-1,-1],"160":[3,1,-1,-1],"162":[3,1,-1,-1],"164":[3,1,-1,-1],"165":[3,1,-1,-1],"166":[3,1,-1,-1],"167":[3,1,-1,-1],"168":[3,1,-1,-1],"67":[3,1,-1,-1],"68":[3,1,-1,-1],"171":[3,1,-1,-1],"173":[3,1,-1,-1],"174":[3,1,-1,-1],"175":[3,1,-1,-1],"176":[3,1,-1,-1],"177":[3,1,-1,-1],"178":[3,1,-1,-1],"73":[3,1,-1,-1],"180":[3,1,-1,-1],"181":[3,1,-1,-1],"183":[3,1,-1,-1],"184":[3,1,-1,-1],"185":[3,1,-1,-1],"187":[3,1,-1,-1],"188":[3,1,-1,-1],"189":[3,1,-1,-1],"190":[3,1,-1,-1],"191":[3,1,-1,-1],"74":[3,1,-1,-1],"76":[3,1,-1,-1],"193":[3,1,-1,-1],"78":[3,1,-1,-1],"79":[3,1,-1,-1],"194":[3,1,-1,-1],"195":[3,1,-1,-1],"80":[3,1,-1,-1],"196":[3,1,-1,-1],"197":[3,1,-1,-1],"198":[3,1,-1,-1],"199":[3,1,-1,-1]},"12":{"53":[1,9,-1,-1],"3":[1,7,-1,-1],"9":[1,6,-1,-1],"212":[1,6,-1,-1],"56":[1,6,-1,-1],"35":[1,6,-1,-1],"5":[1,5,-1,-1],"44":[1,5,-1,-1],"6":[1,5,-1,-1],"7":[1,5,-1,-1],"8":[1,5,-1,-1],"10":[1,5,-1,-1],"11":[1,5,-1,-1],"12":[1,5,-1,-1],"13":[1,5,-1,-1],"14":[1,5,-1,-1],"2":[1,5,-1,-1],"16":[1,5,-1,-1],"58":[1,5,-1,-1],"17":[1,5,-1,-1],"19":[1,5,-1,-1],"20":[1,5,-1,-1],"23":[1,5,-1,-1],"24":[1,5,-1,-1],"26":[1,5,-1,-1],"27":[1,5,-1,-1],"69":[1,5,-1,-1],"28":[1,5,-1,-1],"29":[1,5,-1,-1],"30":[1,5,-1,-1],"70":[1,5,-1,-1],"31":[1,5,-1,-1],"71":[1,5,-1,-1],"72":[1,5,-1,-1],"4":[1,5,-1,-1],"32":[1,5,-1,-1],"33":[1,5,-1,-1],"34":[1,5,-1,-1],"36":[1,5,-1,-1],"37":[1,5,-1,-1],"38":[1,5,-1,-1],"39":[1,5,-1,-1],"40":[1,5,-1,-1],"43":[1,5,-1,-1],"211":[2,6,-1,-1],"86":[2,5,-1,-1],"87":[2,5,-1,-1],"46":[2,5,-1,-1],"100":[2,5,-1,-1],"105":[2,5,-1,-1],"50":[2,5,-1,-1],"51":[2,5,-1,-1],"111":[2,5,-1,-1],"118":[2,5,-1,-1],"55":[2,5,-1,-1],"15":[2,5,-1,-1],"18":[2,5,-1,-1],"142":[2,5,-1,-1],"144":[2,5,-1,-1],"21":[2,5,-1,-1],"22":[2,5,-1,-1],"147":[2,5,-1,-1],"62":[2,5,-1,-1],"63":[2,5,-1,-1],"161":[2,5,-1,-1],"25":[2,5,-1,-1],"163":[2,5,-1,-1],"64":[2,5,-1,-1],"65":[2,5,-1,-1],"66":[2,5,-1,-1],"169":[2,5,-1,-1],"172":[2,5,-1,-1],"179":[2,5,-1,-1],"182":[2,5,-1,-1],"186":[2,5,-1,-1],"192":[2,5,-1,-1],"75":[2,5,-1,-1],"77":[2,5,-1,-1],"41":[2,5,-1,-1],"81":[2,4,-1,-1],"83":[2,4,-1,-1],"84":[2,4,-1,-1],"82":[2,0,-1,-1],"117":[3,6,-1,-1],"127":[3,6,-1,-1],"85":[3,5,-1,-1],"88":[3,5,-1,-1],"89":[3,5,-1,-1],"45":[3,5,-1,-1],"90":[3,5,-1,-1],"91":[3,5,-1,-1],"92":[3,5,-1,-1],"93":[3,5,-1,-1],"94":[3,5,-1,-1],"95":[3,5,-1,-1],"96":[3,5,-1,-1],"47":[3,5,-1,-1],"97":[3,5,-1,-1],"98":[3,5,-1,-1],"99":[3,5,-1,-1],"101":[3,5,-1,-1],"102":[3,5,-1,-1],"103":[3,5,-1,-1],"104":[3,5,-1,-1],"48":[3,5,-1,-1],"106":[3,5,-1,-1],"107":[3,5,-1,-1],"108":[3,5,-1,-1],"109":[3,5,-1,-1],"49":[3,5,-1,-1],"110":[3,5,-1,-1],"112":[3,5,-1,-1],"113":[3,5,-1,-1],"114":[3,5,-1,-1],"115":[3,5,-1,-1],"52":[3,5,-1,-1],"116":[3,5,-1,-1],"119":[3,5,-1,-1],"120":[3,5,-1,-1],"121":[3,5,-1,-1],"122":[3,5,-1,-1],"123":[3,5,-1,-1],"54":[3,5,-1,-1],"124":[3,5,-1,-1],"125":[3,5,-1,-1],"126":[3,5,-1,-1],"128":[3,5,-1,-1],"129":[3,5,-1,-1],"130":[3,5,-1,-1],"131":[3,5,-1,-1],"132":[3,5,-1,-1],"133":[3,5,-1,-1],"134":[3,5,-1,-1],"57":[3,5,-1,-1],"135":[3,5,-1,-1],"136":[3,5,-1,-1],"137":[3,5,-1,-1],"138":[3,5,-1,-1],"139":[3,5,-1,-1],"140":[3,5,-1,-1],"141":[3,5,-1,-1],"143":[3,5,-1,-1],"59":[3,5,-1,-1],"145":[3,5,-1,-1],"146":[3,5,-1,-1],"148":[3,5,-1,-1],"60":[3,5,-1,-1],"149":[3,5,-1,-1],"150":[3,5,-1,-1],"61":[3,5,-1,-1],"151":[3,5,-1,-1],"152":[3,5,-1,-1],"153":[3,5,-1,-1],"154":[3,5,-1,-1],"155":[3,5,-1,-1],"156":[3,5,-1,-1],"157":[3,5,-1,-1],"158":[3,5,-1,-1],"159":[3,5,-1,-1],"160":[3,5,-1,-1],"162":[3,5,-1,-1],"164":[3,5,-1,-1],"165":[3,5,-1,-1],"166":[3,5,-1,-1],"167":[3,5,-1,-1],"168":[3,5,-1,-1],"67":[3,5,-1,-1],"68":[3,5,-1,-1],"170":[3,5,-1,-1],"171":[3,5,-1,-1],"173":[3,5,-1,-1],"174":[3,5,-1,-1],"175":[3,5,-1,-1],"176":[3,5,-1,-1],"177":[3,5,-1,-1],"178":[3,5,-1,-1],"73":[3,5,-1,-1],"180":[3,5,-1,-1],"181":[3,5,-1,-1],"183":[3,5,-1,-1],"184":[3,5,-1,-1],"185":[3,5,-1,-1],"187":[3,5,-1,-1],"188":[3,5,-1,-1],"189":[3,5,-1,-1],"190":[3,5,-1,-1],"191":[3,5,-1,-1],"74":[3,5,-1,-1],"76":[3,5,-1,-1],"193":[3,5,-1,-1],"78":[3,5,-1,-1],"79":[3,5,-1,-1],"194":[3,5,-1,-1],"195":[3,5,-1,-1],"80":[3,5,-1,-1],"196":[3,5,-1,-1],"197":[3,5,-1,-1],"198":[3,5,-1,-1],"199":[3,5,-1,-1]},"5":{"210":[0,4,-1,-1],"212":[0,4,-1,-1],"207":[0,4,-1,-1],"209":[0,2,-1,-1],"211":[0,2,-1,-1],"214":[0,1,-1,-1],"215":[1,2,-1,-1],"216":[1,1,-1,-1],"217":[1,1,-1,-1],"218":[1,1,-1,-1],"213":[1,1,-1,-1],"219":[2,1,-1,-1],"220":[2,1,-1,-1],"85":[2,0,-1,-1],"86":[2,0,-1,-1],"5":[2,0,-1,-1],"44":[2,0,-1,-1],"87":[2,0,-1,-1],"6":[2,0,-1,-1],"88":[2,0,-1,-1],"89":[2,0,-1,-1],"45":[2,0,-1,-1],"90":[2,0,-1,-1],"91":[2,0,-1,-1],"92":[2,0,-1,-1],"93":[2,0,-1,-1],"94":[2,0,-1,-1],"95":[2,0,-1,-1],"96":[2,0,-1,-1],"46":[2,0,-1,-1],"47":[2,0,-1,-1],"97":[2,0,-1,-1],"98":[2,0,-1,-1],"99":[2,0,-1,-1],"100":[2,0,-1,-1],"101":[2,0,-1,-1],"102":[2,0,-1,-1],"103":[2,0,-1,-1],"7":[2,0,-1,-1],"104":[2,0,-1,-1],"8":[2,0,-1,-1],"105":[2,0,-1,-1],"48":[2,0,-1,-1],"106":[2,0,-1,-1],"107":[2,0,-1,-1],"108":[2,0,-1,-1],"109":[2,0,-1,-1],"9":[2,0,-1,-1],"49":[2,0,-1,-1],"110":[2,0,-1,-1],"50":[2,0,-1,-1],"10":[2,0,-1,-1],"51":[2,0,-1,-1],"111":[2,0,-1,-1],"112":[2,0,-1,-1],"113":[2,0,-1,-1],"114":[2,0,-1,-1],"115":[2,0,-1,-1],"11":[2,0,-1,-1],"52":[2,0,-1,-1],"12":[2,0,-1,-1],"116":[2,0,-1,-1],"117":[2,0,-1,-1],"118":[2,0,-1,-1],"119":[2,0,-1,-1],"120":[2,0,-1,-1],"13":[2,0,-1,-1],"121":[2,0,-1,-1],"122":[2,0,-1,-1],"123":[2,0,-1,-1],"54":[2,0,-1,-1],"124":[2,0,-1,-1],"125":[2,0,-1,-1],"126":[2,0,-1,-1],"127":[2,0,-1,-1],"55":[2,0,-1,-1],"128":[2,0,-1,-1],"129":[2,0,-1,-1],"130":[2,0,-1,-1],"131":[2,0,-1,-1],"132":[2,0,-1,-1],"15":[2,0,-1,-1],"16":[2,0,-1,-1],"133":[2,0,-1,-1],"134":[2,0,-1,-1],"57":[2,0,-1,-1],"135":[2,0,-1,-1],"136":[2,0,-1,-1],"137":[2,0,-1,-1],"138":[2,0,-1,-1],"17":[2,0,-1,-1],"139":[2,0,-1,-1],"18":[2,0,-1,-1],"140":[2,0,-1,-1],"19":[2,0,-1,-1],"20":[2,0,-1,-1],"141":[2,0,-1,-1],"142":[2,0,-1,-1],"143":[2,0,-1,-1],"144":[2,0,-1,-1],"59":[2,0,-1,-1],"21":[2,0,-1,-1],"22":[2,0,-1,-1],"145":[2,0,-1,-1],"146":[2,0,-1,-1],"147":[2,0,-1,-1],"148":[2,0,-1,-1],"60":[2,0,-1,-1],"149":[2,0,-1,-1],"150":[2,0,-1,-1],"61":[2,0,-1,-1],"151":[2,0,-1,-1],"81":[2,0,-1,-1],"23":[2,0,-1,-1],"152":[2,0,-1,-1],"24":[2,0,-1,-1],"153":[2,0,-1,-1],"154":[2,0,-1,-1],"155":[2,0,-1,-1],"156":[2,0,-1,-1],"157":[2,0,-1,-1],"158":[2,0,-1,-1],"63":[2,0,-1,-1],"159":[2,0,-1,-1],"160":[2,0,-1,-1],"82":[2,0,-1,-1],"161":[2,0,-1,-1],"162":[2,0,-1,-1],"25":[2,0,-1,-1],"163":[2,0,-1,-1],"26":[2,0,-1,-1],"164":[2,0,-1,-1],"64":[2,0,-1,-1],"165":[2,0,-1,-1],"65":[2,0,-1,-1],"166":[2,0,-1,-1],"167":[2,0,-1,-1],"168":[2,0,-1,-1],"66":[2,0,-1,-1],"67":[2,0,-1,-1],"169":[2,0,-1,-1],"68":[2,0,-1,-1],"27":[2,0,-1,-1],"170":[2,0,-1,-1],"171":[2,0,-1,-1],"69":[2,0,-1,-1],"28":[2,0,-1,-1],"172":[2,0,-1,-1],"29":[2,0,-1,-1],"173":[2,0,-1,-1],"70":[2,0,-1,-1],"83":[2,0,-1,-1],"31":[2,0,-1,-1],"174":[2,0,-1,-1],"175":[2,0,-1,-1],"176":[2,0,-1,-1],"177":[2,0,-1,-1],"71":[2,0,-1,-1],"178":[2,0,-1,-1],"73":[2,0,-1,-1],"179":[2,0,-1,-1],"180":[2,0,-1,-1],"181":[2,0,-1,-1],"4":[2,0,-1,-1],"182":[2,0,-1,-1],"183":[2,0,-1,-1],"184":[2,0,-1,-1],"32":[2,0,-1,-1],"185":[2,0,-1,-1],"186":[2,0,-1,-1],"187":[2,0,-1,-1],"33":[2,0,-1,-1],"84":[2,0,-1,-1],"34":[2,0,-1,-1],"188":[2,0,-1,-1],"189":[2,0,-1,-1],"190":[2,0,-1,-1],"36":[2,0,-1,-1],"191":[2,0,-1,-1],"74":[2,0,-1,-1],"192":[2,0,-1,-1],"76":[2,0,-1,-1],"193":[2,0,-1,-1],"37":[2,0,-1,-1],"77":[2,0,-1,-1],"78":[2,0,-1,-1],"79":[2,0,-1,-1],"194":[2,0,-1,-1],"195":[2,0,-1,-1],"38":[2,0,-1,-1],"80":[2,0,-1,-1],"39":[2,0,-1,-1],"196":[2,0,-1,-1],"197":[2,0,-1,-1],"198":[2,0,-1,-1],"40":[2,0,-1,-1],"199":[2,0,-1,-1],"41":[2,0,-1,-1],"43":[2,0,-1,-1]}},"reasons":[],"moves":{},"since":null};
-const HOUSE = "Commons";
-const COLS = ["++","+","0","-","--"];
-const CLS = {"++":"pp","+":"p","0":"z","-":"m","--":"mm"};
-const CK = ["pp","p","z","m","mm"];
-const CCOL = {pp:"#1B7F3B", p:"#7BC47F", z:"#C3C8CF", m:"#E58A86", mm:"#B80000"};
-const PARTY = {"Labour":["#E41C3E","Lab","L","#FFFFFF"],"Labour (Co-op)":["#E41C3E","Lab","L","#FFFFFF"],"Conservative":["#0087DC","Con","C","#FFFFFF"],"Liberal Democrat":["#FAA61A","LD","LD","#2B2F33"],"Scottish National Party":["#FDF38E","SNP","SNP","#2B2F33"],"Green Party":["#02A95B","Green","G","#FFFFFF"],"Reform UK":["#1EB8D0","Reform","R","#2B2F33"],"Plaid Cymru":["#008672","PC","PC","#FFFFFF"],"Democratic Unionist Party":["#D46A4C","DUP","DUP","#FFFFFF"],"Sinn Féin":["#326760","SF","SF","#FFFFFF"],"Social Democratic & Labour Party":["#2AA82C","SDLP","SDLP","#FFFFFF"],"Alliance":["#F6CB2F","Alliance","APNI","#2B2F33"],"Ulster Unionist Party":["#48A5EE","UUP","UUP","#2B2F33"],"Traditional Unionist Voice":["#201863","TUV","TUV","#FFFFFF"],"Your Party":["#FF3131","Your Party","YP","#FFFFFF"],"Restore Britain":["#051D3F","Restore","RB","#FFFFFF"],"Alba Party":["#005EB8","Alba","A","#FFFFFF"],"Workers Party of Britain":["#B90000","Workers","WP","#FFFFFF"],"Independent":["#DCDCDC","Ind","I","#2B2F33"],"Speaker":["#B9BEC4","Speaker","Spk","#2B2F33"],"Crossbench":["#8B8B8B","XB","XB","#FFFFFF"],"Non-affiliated":["#B9BEC4","Non-aff","NA","#2B2F33"],"Bishops":["#8B008B","Bishop","B","#FFFFFF"],"Lord Speaker":["#B9BEC4","Speaker","Spk","#2B2F33"],"Independent Ulster Unionist":["#7BA7C7","Ind UU","IUU","#2B2F33"]};
-const pinfo = p => PARTY[p] || ["#5B6770", p || "?", (p || "?").slice(0, 2), "#FFFFFF"];
-const pcol = p => pinfo(p)[0];
-const pshort = p => pinfo(p)[1];
-const ptag = p => { const x = pinfo(p), e = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-  return '<span class="ptag" style="background:' + x[0] + ';color:' + x[3] + '" title="' + e(p || "") + '">' + e(x[1]) + '</span>'; };
-
-const PORDER = ["Labour","Labour (Co-op)","Conservative","Liberal Democrat","Reform UK","Scottish National Party",
-  "Crossbench","Independent","Non-affiliated","Green Party","Democratic Unionist Party","Sinn Féin","Plaid Cymru","Bishops"];
-const areaSel = document.getElementById("area"), q = document.getElementById("q"),
-      out = document.getElementById("out"), pcnote = document.getElementById("pcnote"),
-      partyBtn = document.getElementById("partybtn"), panel = document.getElementById("partypanel");
-const byId = {}; DATA.members.forEach(m => byId[m.i] = m);
-let party = new Set(), placement = new Set(), pcConstituency = null, waverOnly = false;
-function norm(s){ return (s||"").toLowerCase().replace(/[^a-z0-9 ]/g," ").replace(/\s+/g," ").trim(); }
-function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;"); }
-function allRows(){
-  const p = DATA.placements[areaSel.value] || {};
-  return Object.keys(p).map(id => ({m: byId[id], c: COLS[p[id][0]], ci: p[id][0], n: p[id][1],
-                                    f: p[id][2], fr: p[id][3], fl: p[id][4] || 0}))
-                       .filter(r => r.m);
-}
-/* ---------- tabs ---------- */
-document.querySelectorAll(".tabs button").forEach(b => b.onclick = () => {
-  document.querySelectorAll(".tabs button").forEach(x => x.classList.toggle("on", x === b));
-  document.querySelectorAll(".pane").forEach(p => p.classList.toggle("on", p.id === "pane-" + b.dataset.tab));
-});
-
-/* ---------- results: the declaration board ---------- */
-const MOVES = DATA.moves || {}, SINCE = DATA.since || null;
-function movesFor(){ return (MOVES[areaSel.value] || []).filter(x => byId[x[0]]); }
-function movedSet(){ return new Set(movesFor().filter(x => x[2] === "M").map(x => String(x[0]))); }
-function tally(rows){ const t = [0,0,0,0,0]; rows.forEach(r => t[r.ci]++); return t; }
-/* Previous tally counts REAL moves only (kind M): a re-assessment is us, not the member. */
-function prevTally(t, rows){
-  const p = t.slice(), cur = {}; rows.forEach(r => cur[r.m.i] = r.ci);
-  movesFor().forEach(([id, from, kind]) => { if (kind !== "M" || from < 0 || cur[id] == null) return; p[cur[id]]--; p[from]++; });
-  return p;
-}
-/* good = +1 when a rise helps us, -1 when a rise hurts us, 0 neutral */
-function chg(d, good){
-  if (!SINCE) return "";
-  if (!d) return '<span class="chg">no change</span>';
-  const cls = good ? ((d * good > 0) ? "up" : "dn") : "";
-  return '<span class="chg ' + cls + '">' + (d > 0 ? "&#9650; +" : "&#9660; ") + d + '</span>';
-}
-function areaName(){ return areaSel.options[areaSel.selectedIndex].text; }
-function renderBoard(){
-  const rows = allRows(), t = tally(rows), pt = prevTally(t, rows), N = rows.length;
-  document.getElementById("rName").textContent = areaName();
-  document.getElementById("axisR").textContent = N + " members";
-  const us = t[0] + t[1], them = t[3] + t[4], und = t[2];
-  const pus = pt[0] + pt[1], pthem = pt[3] + pt[4], pund = pt[2];
-  const pc = n => N ? Math.round(n / N * 100) : 0;
-  document.getElementById("heads").innerHTML =
-    '<div class="head us"><div class="lab">With us (++ and +)</div><div class="num">' + us + '<small>' + pc(us) + '%</small></div>' + chg(us - pus, 1) + '</div>' +
-    '<div class="head them"><div class="lab">Against (- and --)</div><div class="num">' + them + '<small>' + pc(them) + '%</small></div>' + chg(them - pthem, -1) + '</div>' +
-    '<div class="head und"><div class="lab">No placement</div><div class="num">' + und + '<small>' + pc(und) + '%</small></div>' + chg(und - pund, 0) + '</div>';
-  document.getElementById("seatbar").innerHTML = t.map((n, i) => n ?
-    '<div class="seg ' + CK[i] + '" style="flex:' + n + ';background:' + CCOL[CK[i]] + '" title="' + COLS[i] + ': ' + n + '">' +
-    (n / N > 0.04 ? '<span>' + n + '</span>' : '') + '</div>' : '').join("");
-  // The majority line means something in the Commons; the Lords has no fixed
-  // quorum of members, so the peers page shows the bar without it.
-  const commons = HOUSE === "Commons", maj = Math.floor(N / 2) + 1;
-  document.getElementById("maj").style.display = commons ? "" : "none";
-  document.getElementById("majlab").style.display = commons ? "" : "none";
-  document.getElementById("majlab").textContent = maj + " for a majority";
-  const LBL = ["Firmly with us","Leaning our way","No placement","Leaning against","Firmly against"], GOOD = [1,1,0,-1,-1];
-  document.getElementById("cards").innerHTML = t.map((n, i) =>
-    '<div class="card" style="--c:' + CCOL[CK[i]] + '"><div class="g">' + COLS[i] + '</div><div class="n">' + n + '</div>' +
-    '<div class="s">' + (N ? (n / N * 100).toFixed(1) : 0) + '% of members</div><div class="lbl">' + LBL[i] + '</div>' +
-    (SINCE ? '<div style="margin-top:.35rem">' + chg(n - pt[i], GOOD[i]) + '</div>' : '') + '</div>').join("");
-  const mv = movesFor(), moved = mv.filter(x => x[2] === "M").length, re = mv.filter(x => x[2] === "R").length, nw = mv.filter(x => x[2] === "N").length;
-  document.getElementById("chgnote").innerHTML = SINCE ?
-    'Change since ' + SINCE + ': <b>' + moved + '</b> member' + (moved === 1 ? "" : "s") + ' moved on new evidence (counted above)' +
-    (re ? '; <b>' + re + '</b> re-assessed by us on the same evidence (not counted)' : '') +
-    (nw ? '; <b>' + nw + '</b> new to the sheet' : '') + '.' : '';
-  const byP = {}; rows.forEach(r => { (byP[r.m.p] = byP[r.m.p] || [0,0,0,0,0])[r.ci]++; });
-  const sum = a => a.reduce((x, y) => x + y, 0);
-  const names = Object.keys(byP).sort((a, b) => (sum(byP[b]) - sum(byP[a])) || a.localeCompare(b));
-  document.getElementById("parties").innerHTML = names.map(p => {
-    const tp = byP[p];
-    return '<div class="prow"><div class="pn">' + ptag(p) + esc(p) + '</div><div class="pb">' +
-      tp.map((n, i) => n ? '<i style="flex:' + n + ';background:' + CCOL[CK[i]] + '" title="' + COLS[i] + ' ' + n + '"></i>' : '').join("") +
-      '</div><div class="tot">' + sum(tp) + '</div></div>'; }).join("");
-}
-
-/* ---------- results: the chamber ---------- */
-let arrange = "stance", hl = new Set(), pinned = null, seatCache = {};
-function seats(total){
-  if (seatCache[total]) return seatCache[total];
-  const R = Math.max(6, Math.ceil(total / 59)), r0 = 150, r1 = 470, cx = 500, cy = 520, pts = [];
-  const radii = []; for (let i = 0; i < R; i++) radii.push(r0 + (r1 - r0) * i / (R - 1));
-  const sum = radii.reduce((a, b) => a + b, 0);
-  const alloc = radii.map(r => Math.floor(total * r / sum));
-  let rem = total - alloc.reduce((a, b) => a + b, 0);
-  for (let i = R - 1; rem > 0; i = (i - 1 + R) % R) { alloc[i]++; rem--; }
-  radii.forEach((r, i) => { const n = alloc[i]; for (let k = 0; k < n; k++) {
-    const a = Math.PI - (n === 1 ? Math.PI / 2 : Math.PI * k / (n - 1));
-    pts.push({x: cx + r * Math.cos(a), y: cy - r * Math.sin(a), a: a, row: i}); } });
-  pts.sort((p, q) => q.a - p.a || p.row - q.row);
-  pts.r = Math.min(11, ((r1 - r0) / (R - 1)) * 0.42);
-  seatCache[total] = pts; return pts;
-}
-function ordered(rows){
-  const po = p => { const i = PORDER.indexOf(p); return i < 0 ? 99 : i; };
-  if (arrange === "party") return rows.slice().sort((a, b) => po(a.m.p) - po(b.m.p) || a.m.p.localeCompare(b.m.p) || a.ci - b.ci || a.m.n.localeCompare(b.m.n));
-  return rows.slice().sort((a, b) => a.ci - b.ci || po(a.m.p) - po(b.m.p) || a.m.n.localeCompare(b.m.n));
-}
-function renderChamber(){
-  const rows = ordered(allRows()), mv = movedSet(), S = seats(rows.length);
-  document.getElementById("cName").textContent = areaName();
-  const active = hl.size > 0;
-  document.getElementById("hemi").innerHTML = rows.map((r, i) => { const s = S[i]; if (!s) return "";
-    const on = !active || [...hl].some(h => h === "mv" ? mv.has(String(r.m.i)) : (r.fl & h));
-    return '<circle class="seat' + (on ? '' : ' dim') + (pinned === r.m.i ? ' hl' : '') + '" data-id="' + r.m.i + '" cx="' + s.x.toFixed(1) + '" cy="' + s.y.toFixed(1) + '" r="' + S.r.toFixed(1) + '" fill="' + (arrange === "party" ? pcol(r.m.p) : CCOL[CK[r.ci]]) + '"' +
-      (arrange === "party" ? ' style="stroke:' + CCOL[CK[r.ci]] + ';stroke-width:4.5"' : '') + '></circle>'; }).join("") +
-    '<text x="500" y="535" text-anchor="middle" font-family="Roboto Condensed, Roboto, sans-serif" font-weight="900" font-size="30" fill="#141414">' + rows.length + " members" + '</text>';
-  if (pinned) showSeat(byId[pinned]);
-}
-const TIER = ["strong","moderate","thin"];
-function flagHtml(fl, moved){
-  return ((fl & 1) ? '<span class="flag w" title="Wavering: backed our side in votes, or thin majority with recent words not hostile">W</span>' : '') +
-         ((fl & 2) ? '<span class="flag t" title="Targeted by one of our campaigns">T</span>' : '') +
-         ((fl & 4) ? '<span class="flag x" title="Conflicting signals: evidence both ways">&plusmn;</span>' : '') +
-         (moved ? '<span class="flag mv" title="Placement changed on new evidence since ' + SINCE + '">Moved</span>' : '');
-}
-function loyaltyLine(m){
-  return m.al == null ? "" : m.al + '% with party' + (m.df ? ', defied whip &times;' + m.df : '') + (m.tu != null ? ', voted in ' + m.tu + '%' : '');
-}
-function showSeat(m){
-  const p = DATA.placements[areaSel.value][m.i]; if (!p) return;
-  const c = p[0], moved = movedSet().has(String(m.i)), loy = loyaltyLine(m);
-  document.getElementById("seatcard").innerHTML = '<b class="k">Seat</b><div class="nm">' + esc(m.n) + '</div>' +
-    '<div class="mt">' + ptag(m.p) + esc(m.s) + (loy ? '<br>' + loy : '') + '</div>' +
-    '<div style="margin-top:.4rem"><span class="pl ' + CK[c] + '" style="background:' + CCOL[CK[c]] + '">' + COLS[c] + '</span> ' +
-    '<span class="conf">' + (p[2] >= 0 ? TIER[p[2]] + ' &middot; ' + p[1] + ' evidence items' : p[1] + ' evidence items') + '</span></div>' +
-    '<div style="margin-top:.35rem">' + flagHtml(p[4] || 0, moved) + '</div>';
-}
-const tip = document.getElementById("tip"), hemi = document.getElementById("hemi");
-hemi.addEventListener("mousemove", e => {
-  const c = e.target.closest("circle"); if (!c) { tip.style.display = "none"; return; }
-  const m = byId[c.dataset.id], p = DATA.placements[areaSel.value][m.i], col = p[0];
-  tip.innerHTML = '<b>' + esc(m.n) + '</b>' + esc(m.p) + ' &middot; ' + esc(m.s) + '<br><span class="pl ' + CK[col] + '" style="background:' + CCOL[CK[col]] + ';margin-top:.3rem">' + COLS[col] + '</span> <span style="opacity:.8">' + (p[2] >= 0 ? TIER[p[2]] : '') + '</span>';
-  tip.style.display = "block"; tip.style.left = (e.clientX + 14) + "px"; tip.style.top = (e.clientY + 14) + "px";
-  if (!pinned) showSeat(m);
-});
-hemi.addEventListener("mouseleave", () => tip.style.display = "none");
-hemi.addEventListener("click", e => { const c = e.target.closest("circle"); if (!c) return;
-  pinned = (pinned === +c.dataset.id) ? null : +c.dataset.id; renderChamber(); });
-document.querySelectorAll("[data-arr]").forEach(ch => ch.onclick = () => { arrange = ch.dataset.arr;
-  document.querySelectorAll("[data-arr]").forEach(x => x.classList.toggle("on", x === ch)); renderChamber(); });
-document.querySelectorAll("#hlchips .chip").forEach(ch => ch.onclick = () => {
-  const v = ch.dataset.hl === "mv" ? "mv" : +ch.dataset.hl;
-  hl.has(v) ? hl.delete(v) : hl.add(v); ch.classList.toggle("on", hl.has(v)); renderChamber(); });
-// The partner dataset carries no flags and no moves: hide the chips that would select nothing.
-(function(){
-  const anyFlag = Object.values(DATA.placements).some(p => Object.values(p).some(v => v[4]));
-  document.querySelectorAll("#hlchips .chip").forEach(ch => {
-    const isMv = ch.dataset.hl === "mv";
-    ch.style.display = (isMv ? !!SINCE : anyFlag) ? "" : "none"; });
-  document.getElementById("hlbox").style.display = (anyFlag || SINCE) ? "" : "none";
-  document.getElementById("hlSince").textContent = SINCE || "";
-})();
-function renderResults(){ renderBoard(); pinned = null; renderChamber(); }
-
-/* ---------- sheets ---------- */
-/* Every party listed, alphabetical, with its count in this issue. */
-function buildPartyPanel(){
-  const counts = {};
-  allRows().forEach(r => counts[r.m.p] = (counts[r.m.p]||0)+1);
-  const names = Object.keys(counts).sort((a,b) => a.localeCompare(b));
-  panel.innerHTML = names.map(p =>
-    '<label><input type="checkbox" data-p="' + p.replace(/"/g,"&quot;") + '"' +
-    (party.has(p) ? " checked" : "") + '> ' + p +
-    ' <span class="count">(' + counts[p] + ')</span></label>').join("") +
-    '<div class="acts"><button class="btn" id="pall">Select all</button> ' +
-    '<button class="btn" id="pnone">Clear</button></div>';
-  panel.querySelectorAll("[data-p]").forEach(el => el.onchange = e => {
-    e.target.checked ? party.add(e.target.dataset.p) : party.delete(e.target.dataset.p);
-    syncPartyBtn(); render();
-  });
-  document.getElementById("pall").onclick = () => { names.forEach(n => party.add(n));
-    buildPartyPanel(); panel.classList.add("open"); syncPartyBtn(); render(); };
-  document.getElementById("pnone").onclick = () => { party.clear();
-    buildPartyPanel(); panel.classList.add("open"); syncPartyBtn(); render(); };
-}
-function syncPartyBtn(){
-  const n = party.size;
-  partyBtn.textContent = n === 0 ? "All parties"
-    : (n === 1 ? [...party][0] : n + " parties");
-  partyBtn.classList.toggle("on", n > 0);
-}
-function filtered(){
-  const term = norm(q.value);
-  return allRows().filter(r => {
-    if (party.size && !party.has(r.m.p)) return false;
-    if (placement.size && !placement.has(r.c)) return false;
-    if (waverOnly && !(r.fl & 1)) return false;
-    if (pcConstituency) return norm(r.m.s) === pcConstituency;
-    if (term) return norm(r.m.n).includes(term) || norm(r.m.s).includes(term)
-                  || norm(r.m.p).includes(term);
-    return true;
-  }).sort((a,b) => COLS.indexOf(a.c) - COLS.indexOf(b.c) || b.n - a.n
-                   || a.m.n.localeCompare(b.m.n));
-}
-function tallyCols(rows){
-  const t = {}; COLS.forEach(c => t[c] = 0);
-  rows.forEach(r => t[r.c]++);
-  return t;
-}
-function render(){
-  const every = allRows(), rows = filtered();
-  const isFiltered = rows.length !== every.length;
-  const tSel = tallyCols(rows), tAll = tallyCols(every);
-  const head = '<thead><tr><th>Decision-Maker</th>' + COLS.map(c =>
-      '<th class="c' + (placement.has(c) ? " on" : "") + '" data-col="' + c +
-      '" title="Click to filter to this column">' + c + '</th>').join("") +
-    '<th class="c">Target</th></tr></thead>';
-  const DOT = ["\u25CF","\u25D0","\u25CB"];
-  const conf = r => r.f < 0 ? "" :
-      '<span class="cf cf' + r.f + '" title="' +
-      (TIER[r.f] + ": " + (DATA.reasons[r.fr] || "")).replace(/"/g, "&quot;") +
-      '">' + DOT[r.f] + '</span>';
-  const PP = "";  // the member's Politician Profile, by id (23 October 2026)
-  const nameCell = r => (PP
-      ? '<a href="' + PP + encodeURIComponent(r.m.i) + '.html">' + r.m.n + '</a>'
-      : r.m.n) +
-      ((r.fl & 1) ? ' <span class="flag w" title="Wavering: backed our side in votes, or thin majority with recent words not hostile">W</span>' : '') +
-      ((r.fl & 2) ? ' <span class="flag t" title="Targeted by one of our campaigns">T</span>' : '') +
-      ((r.fl & 4) ? ' <span class="flag x" title="Conflicting signals: evidence both ways">±</span>' : '');
-  const loyalty = m => m.al == null ? "" :
-      ' \u00b7 ' + m.al + '% with party' +
-      (m.df ? ', defied whip \u00d7' + m.df : '') +
-      (m.tu != null ? ', voted in ' + m.tu + '%' : '');
-  const body = rows.length ? '<tbody>' + rows.map(r =>
-      '<tr class="' + CLS[r.c] + '"><td class="dm">' + nameCell(r) +
-      conf(r) + '<span class="meta">' + ptag(r.m.p) + esc(r.m.s) + loyalty(r.m) + '</span></td>' +
-      COLS.map(c => '<td class="c' + (c === r.c ? " on" : "") + '">' +
-                    (c === r.c ? "1" : "") + '</td>').join("") +
-      '<td class="c"></td></tr>').join("") + '</tbody>' : "";
-  // Two totals rows when filtered; one when everything is shown.
-  let foot = '<tfoot>';
-  if (isFiltered) {
-    foot += '<tr class="sel"><td class="lab">Selected &mdash; ' + rows.length +
-      ' decision-maker' + (rows.length === 1 ? "" : "s") + '</td>' +
-      COLS.map(c => '<td class="c">' + tSel[c] + '</td>').join("") +
-      '<td class="c">0</td></tr>';
-  }
-  foot += '<tr class="all' + (isFiltered ? "" : " sel") + '"><td class="lab">All decision-makers &mdash; ' +
-    every.length + '</td>' + COLS.map(c => '<td class="c">' + tAll[c] + '</td>').join("") +
-    '<td class="c">0</td></tr></tfoot>';
-  out.innerHTML = '<table>' + head + body + foot + '</table>' +
-    (rows.length ? "" : '<p class="empty">No decision-makers match.</p>');
-  out.querySelectorAll("th[data-col]").forEach(th => th.onclick = () => {
-    const c = th.dataset.col;
-    placement.has(c) ? placement.delete(c) : placement.add(c);
-    render();
-  });
-}
-async function postcode(v){
-  const pc = v.replace(/\s+/g,"").toUpperCase();
-  if (!/^[A-Z]{1,2}\d[A-Z\d]?\d[A-Z]{2}$/.test(pc)) { pcConstituency = null; pcnote.textContent = ""; return; }
-  try {
-    const r = await fetch("https://api.postcodes.io/postcodes/" + encodeURIComponent(pc));
-    const j = await r.json();
-    const c = j && j.result && j.result.parliamentary_constituency;
-    if (!c) throw 0;
-    pcConstituency = norm(c); pcnote.textContent = c;
-  } catch (e) { pcConstituency = null; pcnote.textContent = "Postcode not found"; }
-}
-document.getElementById("waverbtn").onclick = e => {
-  waverOnly = !waverOnly; e.target.classList.toggle("on", waverOnly); render();
-};
-q.addEventListener("input", async () => {
-  pcConstituency = null; pcnote.textContent = "";
-  
-  render();
-});
-areaSel.addEventListener("change", () => { buildPartyPanel(); syncPartyBtn(); render(); renderResults(); });
-partyBtn.addEventListener("click", e => {
-  e.stopPropagation();
-  const open = panel.classList.toggle("open");
-  partyBtn.setAttribute("aria-expanded", open ? "true" : "false");
-});
-document.addEventListener("click", e => {
-  if (!panel.contains(e.target) && e.target !== partyBtn) panel.classList.remove("open");
-});
-document.getElementById("clear").addEventListener("click", () => {
-  party.clear(); placement.clear(); q.value = ""; pcConstituency = null; pcnote.textContent = "";
-  buildPartyPanel(); syncPartyBtn(); render();
-});
-document.getElementById("export").addEventListener("click", () => {
-  const rows = filtered(), t = tallyCols(rows);
-  const head = ["Decision-Maker"].concat(COLS).concat(["Target (Y/N)","Confidence","Evidence items"]);
-  const body = rows.map(r => ['"' + r.m.n + " (" + r.m.p + ", " + r.m.s + ')"']
-    .concat(COLS.map(c => c === r.c ? "1" : ""))
-    .concat(["", '"' + (r.f >= 0 ? TIER[r.f] + " (" + (DATA.reasons[r.fr] || "") + ")" : "") + '"',
-             r.n]).join(","));
-  const totals = ['"Totals - ' + rows.length + ' decision-makers"']
-    .concat(COLS.map(c => t[c])).concat(["","",""]).join(",");
-  const csv = [head.join(",")].concat(body).concat([totals]).join("\n");
-  const a = document.createElement("a");
-  a.href = URL.createObjectURL(new Blob([csv], {type:"text/csv"}));
-  a.download = "5ca-" + areaSel.value + "-filtered.csv";
-  a.click();
-});
-buildPartyPanel(); syncPartyBtn(); render(); renderResults();
-</script>
+<script src="/assets/d6abe06a98d1.js" data-cgo-data></script>
 </div></div></div><script>
 document.addEventListener('click', e => { const d = document.querySelector('.edition'); if (d && d.open && !d.contains(e.target)) d.open = false; });
 </script></body></html>

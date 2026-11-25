@@ -74,6 +74,30 @@ def refusal(code, body):
     return FetchError("https://v3.openstates.org/bills", ust.FEED, "s", 1, err)
 
 
+class BulkLoginTests(unittest.TestCase):
+    """22 November 2026: Open States (now Plural) puts its bulk downloads page
+    behind a login. A bulk file answering with a web page is a clear gap."""
+
+    def test_a_login_page_is_not_a_zip(self):
+        self.assertTrue(ust.bulk_login_page(b"<!DOCTYPE html><html><form action='/accounts/login/'>"))
+        self.assertTrue(ust.bulk_login_page(b"\n\n<html><title>Log in | Plural</title>"))
+        self.assertFalse(ust.bulk_login_page(b"PK\x03\x04 a zip"))
+        self.assertFalse(ust.bulk_login_page(b""))
+
+    def test_the_gap_says_so_and_nothing_is_read(self):
+        conn = sqlite3.connect(":memory:")
+        client = mock.Mock()
+        client.get_bytes.return_value = b"<html><a href='/accounts/login/?next=/data/'>Log in</a></html>"
+        gaps, logged = [], []
+        with mock.patch.object(ust, "_gap", lambda c, t, m: gaps.append(m)):
+            ok = ust.bulk_read(conn, client, None, None,
+                               {"state": "ak", "session": "34", "zip_url": "https://x/a.zip"},
+                               "2026-11-27", ust.Tally(), log=logged.append)
+        self.assertFalse(ok)
+        self.assertEqual(gaps, ["AK 34: Open States bulk files now need a login"])
+        self.assertIn("[gap] Open States bulk files now need a login", logged[0])
+
+
 class BulkUrlTests(unittest.TestCase):
     """13 November 2026: a space in California's special-session bulk file
     name raised http.client.InvalidURL and ended the fifty-state loop."""
@@ -757,6 +781,37 @@ class JudgeTests(unittest.TestCase):
         ids = [i.id for i in us_triage.pending(conn) if i.id.startswith("uss_bills:")]
         self.assertEqual(ids, ["uss_bills:ocd-bill/1"])
         self.assertEqual(us_triage.rescore(conn, "uss_bills:ocd-bill/0"), 1)
+
+
+class NameLinkTests(unittest.TestCase):
+    """Chris, 24 November 2026: positions Open States left unlinked take the
+    one legislator with the same first and last name."""
+
+    def test_exact_unique_first_and_last_names_link(self):
+        conn = store()
+        conn.executemany("INSERT INTO uss_people (person_id, state, name, given_name, family_name, "
+                         "chamber) VALUES (?,?,?,?,?,?)", [
+                             ("p1", "nh", "Wendy Thomas", "Wendy", "Thomas", "lower"),
+                             ("p2", "nj", "Wayne DeAngelo", "Wayne", "DeAngelo", "lower"),
+                             ("p3", "tx", "Juan Martinez", "Juan", "Martinez", "lower"),
+                             ("p4", "tx", "Juan Martinez", "Juan", "Martinez", "upper"),
+                             ("p5", "ca", "Ann Lee", "Ann", "Lee", "lower"),
+                             ("p6", "ca", "Ann Lee", "Ann", "Lee", "lower")])
+        conn.executemany("INSERT INTO uss_votes (vote_id, bill_id, state, chamber) VALUES (?, 'b', ?, ?)",
+                         [("v1", "nh", "lower"), ("v2", "nj", "lower"), ("v3", "tx", "upper"),
+                          ("v4", "ca", "lower")])
+        conn.executemany("INSERT INTO uss_vote_people (vote_id, seq, voter_name, person_id, option) "
+                         "VALUES (?,?,?,?,'yes')", [
+                             ("v1", 1, "Wendy Ellen N Thomas", None), ("v1", 2, "Thomas", None),
+                             ("v1", 3, "W. Thomas", None), ("v2", 1, "DeAngelo, Wayne P.", None),
+                             ("v3", 1, "Juan Martinez Jr", None), ("v4", 1, "Ann Lee", None),
+                             ("v1", 4, "Wendy Thomas", "p9")])
+        self.assertEqual(ust.link_named_voters(conn), 3)
+        got = dict(((v, s), p) for v, s, p in conn.execute(
+            "SELECT vote_id, seq, person_id FROM uss_vote_people"))
+        self.assertEqual(got, {("v1", 1): "p1", ("v1", 2): None, ("v1", 3): None, ("v2", 1): "p2",
+                               ("v3", 1): "p4", ("v4", 1): None, ("v1", 4): "p9"})
+        self.assertEqual(ust.link_named_voters(conn), 0)
 
 
 if __name__ == "__main__":

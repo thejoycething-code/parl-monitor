@@ -15,23 +15,26 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 ## 5CA placement
 
 - abortion (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 19 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Národná rada): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; thin (only 1 evidence item on record)).
+- free speech and civil liberties (Národná rada): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; thin (only 1 evidence item on record)).
+- gender medicine and children (Národná rada): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
 - marriage and family (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 17 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 17 months ago; strong (recorded vote, signed reading)).
-- religious freedom (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 23 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 24 months ago; strong (recorded vote, signed reading)).
 - sex-based rights (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 17 months ago; strong (recorded vote, signed reading)).
-- surrogacy and embryology (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 17 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/sk-5ca-*.csv).
+- surrogacy and embryology (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 17 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/sk-5ca-*.csv): 3 of these 9 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: OĽANO (first 24 March 2020, last 5 July 2023); SLOVENSKO (first 14 November 2023, last 17 June 2025).
+- Recorded at votes in the store: OĽANO (first 24 March 2020, last 5 July 2023); SLOVENSKO (first 14 November 2023, last 14 August 2025).
 
 ## Votes on our ground (812)
 
 Recorded positions (812): “0 (neprítomný)” 360, “Z (za)” 258, “P (proti)” 103, “? (zdržal sa)” 86, “N (nehlasoval)” 5.
 By area (every vote): abortion: “P (proti)” 30, “Z (za)” 25, “? (zdržal sa)” 9, “0 (neprítomný)” 6; sex-based rights: “? (zdržal sa)” 13, “Z (za)” 12, “P (proti)” 5, “0 (neprítomný)” 4; parental rights and education: “Z (za)” 90, “? (zdržal sa)” 48, “0 (neprítomný)” 23, “P (proti)” 18, “N (nehlasoval)” 1; free speech and civil liberties: “P (proti)” 48, “Z (za)” 8, “0 (neprítomný)” 4, “? (zdržal sa)” 4; religious freedom: “0 (neprítomný)” 23, “Z (za)” 18, “? (zdržal sa)” 14; marriage and family: “0 (neprítomný)” 314, “Z (za)” 161, “? (zdržal sa)” 35, “P (proti)” 14, “N (nehlasoval)” 1; surrogacy and embryology: “Z (za)” 10, “? (zdržal sa)” 4, “P (proti)” 4; organ donation: “? (zdržal sa)” 9, “Z (za)” 9, “N (nehlasoval)” 3, “0 (neprítomný)” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 363 vote(s): with their party's majority 356, against it 7.
-With us or against us, on the 8 recorded vote(s) with a verdict: with us 8, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 11, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -50,7 +53,7 @@ The latest 20:
 | 17 Jun 2025 | Z (za) | SLOVENSKO (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - M. Čaučík. Vládny návrh ústavného zákona, ktorým sa mení a dopĺňa Ústava Sl…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=56690) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: adopted the amendment tabled by M. Čaučík to the government's constitutional amendment at second reading; the record does not give its text (read by the free session judge) | sex-based rights, parental rights and education, marriage and family, surrogacy and embryology |
 | 17 Jun 2025 | P (proti) | SLOVENSKO (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - M. Čellár. Vládny návrh ústavného zákona, ktorým sa mení a dopĺňa Ústava Sl…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=56691) · **watched** · bill's areas · their vote meant: rejected that amendment, leaving the constitutional amendment as drafted (read by the free session judge) | sex-based rights, parental rights and education, marriage and family, surrogacy and embryology |
 | 17 Jun 2025 | Z (za) | SLOVENSKO (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - Z. Plevíková. Vládny návrh ústavného zákona, ktorým sa mení a dopĺňa Ústava…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=56692) · **watched** · bill's areas · **against their party's majority** (derived from the roll call) · their vote meant: adopted the amendment tabled by Z. Plevíková to the government's constitutional amendment at second reading; the record does not give its text (read by the free session judge) | sex-based rights, parental rights and education, marriage and family, surrogacy and embryology |
-| 10 Jun 2025 | Z (za) | SLOVENSKO (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Ondreja DOSTÁLA a Ma…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=56604) · bill's areas | free speech and civil liberties |
+| 10 Jun 2025 | Z (za) | SLOVENSKO (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Ondreja DOSTÁLA a Ma…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=56604) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties |
 | 5 Jun 2025 | ? (zdržal sa) | SLOVENSKO (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Zuzany ŠTEVULOVEJ, L…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=56593) · bill's areas | marriage and family |
 | 5 Jun 2025 | ? (zdržal sa) | SLOVENSKO (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245/2008 Z. z. o…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=56554) | parental rights and education, tier 2 |
 | 5 Jun 2025 | ? (zdržal sa) | SLOVENSKO (at the vote) | [Hlasovanie o pozmeňujúcom návrhu zo spoločnej správy výborov - bod 1. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245/2008 Z. z.…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=56581) | parental rights and education, tier 2 |
