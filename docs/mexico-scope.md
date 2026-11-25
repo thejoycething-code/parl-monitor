@@ -526,7 +526,7 @@ reservas (30 desechadas, 12 retiradas, 3 aceptadas), tied to dip-66-119
 **Not built: no reachable official listing.** Checked through the guarded client from the UK laptop:
 
 - **Consulta popular and iniciativa ciudadana at the INE** (www.ine.mx; robots.txt allows the site): the page `/consulta-popular/` answers with an empty body and `x-amzn-waf-action: challenge` (AWS WAF bot check), so nothing there was read; a challenge is recorded, never solved. `centralelectoral.ine.mx` is the INE's newsroom (WordPress), not a list of initiatives.
-- **The Senate** (www.senado.gob.mx) stays out: Imperva challenge and the `Disallow: /#test` question still Waiting on Chris (above).
+- **The Senate** (www.senado.gob.mx): Chris chose "treat it as a typo" for `Disallow: /#test` (config/decisions-mx.yaml senate-robots, 28 October 2026). tools/probe_hosts.py reads it so only while the file reads exactly so (ROBOTS_RULINGS). The Imperva challenge question is open until a runner probe (25 November 2026).
 - **The Chamber's Gaceta** lists the rare iniciativas ciudadanas among its iniciativas, which the GitHub-run collector already stores as bills; its hosts refuse UK connections, so no petitions reader could be verified from here.
 - Government consultations (CONAMER, DOF draft NOMs) are consultations, already in `src/gov_doc_sources/mx.py`.
 
