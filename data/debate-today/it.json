@@ -1,7 +1,28 @@
 {
- "agenda": null,
+ "agenda": [
+  {
+   "areas": [
+    8
+   ],
+   "body": "Camera, I Commissione (Affari Costituzionali, Della Presidenza Del Consiglio E Interni)",
+   "time": "13:30",
+   "title": "Modifiche al codice penale e altre disposizioni in materia di contrasto del fondamentalismo religioso (seguito esame C. 2562 Kelany, C. 1385 Iezzi e C. 2702 Bordonali – Rel. Kelany) (Sono previste votazioni)",
+   "url": "https://www.camera.it/leg19/1099?submit1=invia&slAnnoMese=202611&slGiorno=25&shadow_organo_parlamentare=3501",
+   "watched": false
+  },
+  {
+   "areas": [
+    8
+   ],
+   "body": "Camera, XIII Commissione (Agricoltura)",
+   "time": "13:30",
+   "title": "Modifiche alla legge 11 febbraio 1992, n. 157, recante norme per la protezione della fauna selvatica omeoterma e per il prelievo venatorio (seguito esame C. 2984 , approvata dal Senato, C. 27 Brambilla, C. 54 Brambilla, C. 136 Bruzzone, C. 1002 Consiglio regionale del Friuli Venezia Giulia, C. 1081 Bof, C. 1541 Brambilla, C. 1652 Sergio Costa, C. 1670 Brambilla, C. 1673 Zanella, C. 2047 Caramiello, C. 2162 Bruzzone, C. 2413 Caramiello, C. 2422 Zanella e C. 2799 Zanella – Rell. Cavandoli e Ciaburro)",
+   "url": "https://www.camera.it/leg19/1099?submit1=invia&slAnnoMese=202611&slGiorno=25&shadow_organo_parlamentare=3513",
+   "watched": false
+  }
+ ],
  "cc": "it",
- "date": "2026-11-13",
+ "date": "2026-11-25",
  "debates": [],
  "documents": 1,
  "gaps": [],
@@ -9,6 +30,6 @@
  "key_speakers": 5,
  "live": false,
  "published": true,
- "read_at": "2026-11-13T08:32",
+ "read_at": "2026-11-25T00:43",
  "source": "resoconto stenografico (Camera dei deputati)"
 }

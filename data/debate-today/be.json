@@ -2,17 +2,27 @@
  "agenda": [
   {
    "areas": [
+    7
+   ],
+   "body": "Commissie voor Justitie (wijziging 1, 2026-11-20)",
+   "time": "10:15",
+   "title": "Vraag van Dieter Keuten (VB) over \"De DSA en de privacy\" (56013341C)",
+   "url": "https://www.lachambre.be/emeeting/?organ=comm_K009&status=final&number=1&date=2026-11-25",
+   "watched": false
+  },
+  {
+   "areas": [
     6
    ],
-   "body": "Plenary",
-   "time": "14:15",
-   "title": "Voorstel van resolutie (Sandro Di Nunzio, Steven Coenegrachts, Kjell Vander Elst, Arthur Orlians) betreffende de bescherming van jongeren online zonder socialemediaverbod, nr. 1871/1.",
-   "url": "https://www.lachambre.be/emeeting/?organ=plen&status=final&number=1&date=2026-11-12",
+   "body": "Commissie voor Binnenlandse Zaken, Veiligheid, Migratie en Bestuurszaken (wijziging 1, 2026-11-20)",
+   "time": "15:15",
+   "title": "Vraag van Claire Hugon Lecharlier (Ecolo-Groen) over \"De UPR van België en de rechten van het kind op het vlak van migratie\" (56021151C)",
+   "url": "https://www.lachambre.be/emeeting/?organ=comm_K221&status=final&number=3&date=2026-11-25",
    "watched": false
   }
  ],
  "cc": "be",
- "date": "2026-11-12",
+ "date": "2026-11-25",
  "debates": [],
  "documents": 0,
  "gaps": [],
@@ -20,6 +30,6 @@
  "key_speakers": 5,
  "live": false,
  "published": false,
- "read_at": "2026-11-12T03:02",
+ "read_at": "2026-11-25T00:43",
  "source": "Integraal Verslag / Compte rendu intégral (lachambre.be)"
 }
