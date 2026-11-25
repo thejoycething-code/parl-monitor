@@ -14,24 +14,22 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 ## 5CA placement
 
 - Abortion (Senate): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 10 years ago; thin (only 1 evidence item on record)).
-- Assisted dying (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
-- Free speech, privacy and civil liberties (Senate): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, human-confirmed reading)).
-- Freedom of religion (Senate): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, human-confirmed reading)).
+- Free speech, privacy and civil liberties (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
+- Freedom of religion (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
 - Marriage family (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 13 years ago; neutral (spoke, no stance)).
 - Prostitution, trafficking and sexual exploitation (Senate): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 12 years ago; thin (only 1 evidence item on record)).
-- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
-- From the sheets (data/5ca/ca-5ca-*.csv): 3 of these 7 rest on speech readings.
+- From the sheets (data/5ca/ca-5ca-*.csv): 3 of these 5 rest on speech readings.
 
 ## Party history
 
 - Recorded at votes in the store: Conservative Party of Canada (first 8 June 2016, last 18 June 2026).
 
-## Votes on our ground (44)
+## Votes on our ground (48)
 
-Recorded positions (44): “Yea” 22, “Nay” 20, “Abstention” 1, “Did not vote” 1.
-By area (every vote): assisted dying: “Nay” 11, “Yea” 11, “Did not vote” 1; sex-based rights: “Yea” 3, “Abstention” 1, “Nay” 1; parental rights and education: “Nay” 1; free speech and civil liberties: “Nay” 8, “Yea” 8; religious freedom: “Nay” 2, “Yea” 1.
+Recorded positions (48): “Nay” 23, “Yea” 23, “Abstention” 1, “Did not vote” 1.
+By area (every vote): assisted dying: “Nay” 11, “Yea” 11, “Did not vote” 1; sex-based rights: “Yea” 3, “Abstention” 1, “Nay” 1; parental rights and education: “Nay” 1; free speech and civil liberties: “Nay” 11, “Yea” 9; religious freedom: “Nay” 2, “Yea” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 42 vote(s): with their party's majority 33, against it 9.
-With us or against us, on the 26 recorded vote(s) with a verdict: with us 18, against us 8.
+With us or against us, on the 30 recorded vote(s) with a verdict: with us 19, against us 11 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -58,7 +56,7 @@ The latest 20:
 | 17 Feb 2021 | Nay | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended; on: An Act to amend the Criminal Code (m…](https://sencanada.ca/en/in-the-chamber/votes/details/554941/43-2) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 11 Feb 2021 | Did not vote | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Plett); on: An Act to a…](https://sencanada.ca/en/in-the-chamber/votes/details/554678/43-2) · **watched** | assisted dying, tier 1 |
 
-24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+28 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (55)
 
@@ -122,7 +120,7 @@ The register's own words; nothing here is a judgment of the interest.
 ## Attendance
 
 - **Plenary**: present at 75 of 78 sitting(s), 2025-05-26 to 2026-09-29.
-- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 21 of 25 sitting(s), 2025-10-20 to 2026-10-26.
+- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 21 of 26 sitting(s), 2025-10-20 to 2026-11-02.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 

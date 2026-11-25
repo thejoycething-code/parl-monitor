@@ -13,19 +13,21 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
-- Assisted dying (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
-- From the sheets (data/5ca/ca-5ca-*.csv).
+- Assisted dying (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
+- Free speech, privacy and civil liberties (Senate): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 7 years ago; conflicting (3 items point the other way)).
+- Sex based rights (Senate): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 9 years ago; consistent (3 items)).
+- From the sheets (data/5ca/ca-5ca-*.csv): 2 of these 3 rest on speech readings.
 
 ## Party history
 
 - Recorded at votes in the store: Senate Liberal Caucus (first 8 June 2016, last 15 June 2017); Progressive Senate Group (first 9 February 2021, last 17 March 2021).
 
-## Votes on our ground (27)
+## Votes on our ground (31)
 
-Recorded positions (27): “Yea” 12, “Nay” 10, “Did not vote” 3, “Abstention” 2.
-By area (every vote): assisted dying: “Yea” 11, “Nay” 10, “Abstention” 2; sex-based rights: “Did not vote” 3, “Yea” 1.
+Recorded positions (31): “Yea” 15, “Nay” 11, “Did not vote” 3, “Abstention” 2.
+By area (every vote): assisted dying: “Yea” 11, “Nay” 10, “Abstention” 2; sex-based rights: “Did not vote” 3, “Yea” 1; free speech and civil liberties: “Yea” 3, “Nay” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 22 vote(s): with their party's majority 20, against it 2.
-With us or against us, on the 18 recorded vote(s) with a verdict: with us 1, against us 17.
+With us or against us, on the 22 recorded vote(s) with a verdict: with us 4, against us 18 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -52,7 +54,7 @@ The latest 20:
 | 13 Jun 2016 | Yea | Senate Liberal Caucus (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/432095/42-1) · their vote meant: to adopt Senator Jaffer's subamendment to Senator Cowan's amendment to Bill C-14 (medical assistance in dying) at third reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 13 Jun 2016 | Nay | Senate Liberal Caucus (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/432056/42-1) · **against us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-7 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+11 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (53)
 

@@ -15,20 +15,19 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 - Abortion (Senate): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 12 years ago; thin (only 1 evidence item on record)).
 - Assisted dying (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
-- Free speech, privacy and civil liberties (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
 - Sex based rights (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
-- From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 4 rest on speech readings.
+- From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 3 rest on speech readings.
 
 ## Party history
 
 - Recorded at votes in the store: Conservative Party of Canada (first 8 June 2016, last 17 June 2016); Non-affiliated (first 8 June 2017, last 15 June 2017); Canadian Senators Group (first 9 February 2021, last 18 June 2026).
 
-## Votes on our ground (44)
+## Votes on our ground (48)
 
-Recorded positions (44): “Did not vote” 26, “Yea” 9, “Nay” 8, “Abstention” 1.
-By area (every vote): assisted dying: “Did not vote” 16, “Yea” 4, “Nay” 2, “Abstention” 1; sex-based rights: “Did not vote” 2, “Yea” 2, “Nay” 1; parental rights and education: “Yea” 1; free speech and civil liberties: “Did not vote” 8, “Nay” 5, “Yea” 3; religious freedom: “Did not vote” 2, “Nay” 1.
+Recorded positions (48): “Did not vote” 26, “Nay” 11, “Yea” 10, “Abstention” 1.
+By area (every vote): assisted dying: “Did not vote” 16, “Yea” 4, “Nay” 2, “Abstention” 1; sex-based rights: “Did not vote” 2, “Yea” 2, “Nay” 1; parental rights and education: “Yea” 1; free speech and civil liberties: “Did not vote” 8, “Nay” 8, “Yea” 4; religious freedom: “Did not vote” 2, “Nay” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 15 vote(s): with their party's majority 14, against it 1.
-With us or against us, on the 8 recorded vote(s) with a verdict: with us 2, against us 6.
+With us or against us, on the 12 recorded vote(s) with a verdict: with us 3, against us 9 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,7 +54,7 @@ The latest 20:
 | 17 Feb 2021 | Yea | Canadian Senators Group (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended; on: An Act to amend the Criminal Code (m…](https://sencanada.ca/en/in-the-chamber/votes/details/554941/43-2) · **watched** · **against us** (confirmed reading) · their vote meant: to pass Bill C-7 (medical assistance in dying) at third reading in the Senate, as amended (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 11 Feb 2021 | Nay | Canadian Senators Group (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Plett); on: An Act to a…](https://sencanada.ca/en/in-the-chamber/votes/details/554678/43-2) · **watched** · **against us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+28 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (3)
 
@@ -83,6 +82,12 @@ As the parliament records them; a group is flagged on our ground by its name onl
 From the public disclosure summary as of a date not given the Senate Ethics Officer made public (Ethics and Conflict of Interest Code for Senators); the family members' section and any item naming a relative never stored; [the source's page](https://seo-cse.sencanada.ca/reports/2024-2025/Verner%2C%20Jos%C3%A9e_1_Public%20Disclosure%20Summary%20-%20R%C3%A9sum%C3%A9%20public.pdf).
 
 The register's own words; nothing here is a judgment of the interest.
+
+## Attendance
+
+- **Plenary**: present at 74 of 88 sitting(s) (8 excused or with a reason given), 2025-05-26 to 2026-09-29.
+
+Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 
 ## Notes
 

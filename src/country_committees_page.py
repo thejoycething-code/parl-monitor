@@ -184,6 +184,58 @@ def ca_inquiries(conn, labels, today):
     return out
 
 
+def us_hearings(conn, labels, today):
+    """The US's hearing cards {'House' / 'Senate': [cards]} (24 November 2026, Chris: "committee hearings
+    and witnesses"): a card per committee meeting on our issues (its own title, or a bill it takes up on our
+    ground) from us_meetings, opening to the meeting with its witnesses as the House's page lists them
+    (us_witnesses, tools/us_schedule.py), each linked to their statement."""
+    import json
+    areas_of = {k: cp._areas(a) for k, a in _rows(conn, "SELECT bill_key, areas FROM us_bills WHERE bill_key IN "
+                                                       "(SELECT bill_key FROM us_schedule)")}
+    wit = {}
+    for key, name, role, docs in _rows(conn, "SELECT meeting_key, name, role, docs FROM us_witnesses ORDER BY meeting_key, seq"):
+        try:
+            d = json.loads(docs or "[]")
+        except ValueError:
+            d = []
+        statement = next((u for label, u in d if "statement" in label.lower() or "testimony" in label.lower()),
+                         d[0][1] if d else "")
+        wit.setdefault(key, []).append({"n": name, "o": [[role, statement]] if role else [], "m": ""})
+    out, carded = {}, set()
+    for key, chamber, committee, kind, title, day, status, url, bills, own in _rows(
+            conn, "SELECT meeting_key, chamber, committee, kind, title, date, status, url, bills, own_areas "
+                  "FROM us_meetings WHERE date IS NOT NULL ORDER BY date, meeting_key"):
+        try:
+            keys = json.loads(bills or "[]")
+        except ValueError:
+            keys = []
+        shown = set(cp._shown(cp._areas(own)))
+        for b in keys:
+            shown.update(cp._shown(areas_of.get(b) or []))
+        if not shown:
+            continue
+        carded.add(key)
+        house = "House" if chamber == "house" else "Senate"
+        w = wit.get(key, [])
+        out.setdefault(house, []).append({
+            "i": "", "t": title or "Committee meeting", "ty": (kind or "meeting").title(), "c": committee or house,
+            "h": "", "st": "open" if day >= today.isoformat() and status != "cancelled" else "closed",
+            "od": day, "cd": day if day < today.isoformat() else "", "sc": "", "more": False, "u": url or "",
+            "ar": [labels.get(a, str(a)) for a in sorted(shown)], "ev": [],
+            "s": [{"d": day, "e": "", "ty": (kind or "meeting").title() + (" ({0})".format(status) if status in
+                                                                          ("cancelled", "postponed") else ""),
+                   "loc": "", "tr": url or "", "w": w,
+                   "b": "" if w or chamber == "house" else "Witnesses: not yet published. The Senate's come from "
+                                                            "its printed hearing record on GovInfo, weeks or months "
+                                                            "after the hearing.", "u": url or ""}],
+            "p": []})
+    for label, cards in out.items():
+        cards.sort(key=lambda c: c["od"], reverse=True)
+        for n, c in enumerate(cards):
+            c["i"] = "us{0}{1}".format(_slug(label)[:2], n)
+    return out, carded
+
+
 CH_TABS = {"N": "Nationalrat", "S": "Ständerat", "NS": "Both councils"}
 CH_CURIA = "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId={0}"
 CH_EXCERPT = 700
@@ -284,9 +336,12 @@ def legs(conn, code, labels, today):
                            "NULL, url, areas FROM country_agenda WHERE cc = ? AND kind != 'plenary' AND date IS NOT NULL "
                            "AND item_id NOT LIKE 'cmte-%' ORDER BY date, time", (cc,))
         if cc == "us":
-            rows += _rows(conn, "SELECT date, CASE chamber WHEN 'house' THEN 'House committee' ELSE 'Senate committee' END, "
-                                "text, kind, NULL, doc_url, own_areas FROM us_schedule WHERE kind IN ('hearing','markup','meeting') "
-                                "AND date IS NOT NULL ORDER BY date")
+            # A meeting with a hearing card (us_hearings) is not an agenda line as well.
+            us_cards, us_carded = us_hearings(conn, labels, today)
+            rows += [r[:-1] for r in _rows(
+                conn, "SELECT date, CASE chamber WHEN 'house' THEN 'House committee' ELSE 'Senate committee' END, "
+                      "text, kind, NULL, doc_url, own_areas, meeting_key FROM us_schedule WHERE kind IN "
+                      "('hearing','markup','meeting') AND date IS NOT NULL ORDER BY date") if r[-1] not in us_carded]
         for r in rows:
             if many:
                 label = country_site._cc_name(cc)
@@ -296,6 +351,8 @@ def legs(conn, code, labels, today):
             names[slug] = label
             by_leg.setdefault(slug, []).append(tuple(r))
     inquiries = ca_inquiries(conn, labels, today) if code == "ca" else {}
+    if code == "us":
+        inquiries = us_cards
     panels = {}
     if code == "au":
         # Australia (29 October 2026): inquiry cards from the Hansard's
@@ -329,6 +386,11 @@ def legs(conn, code, labels, today):
                      "government responses; click a card for each item. The panel lists the committees with their seats, "
                      "from the Parliamentary Handbook (a membership the Handbook still shows open after its Parliament "
                      "ended is left out). {1} ").format(len(studied), au_committees.NOT_COLLECTED)
+        elif studied and code == "us":
+            about = ("{0} committee meetings on our issues (their own title, or a bill on our ground they take up): "
+                     "click a card for the witnesses the House's meeting page lists, each linked to their statement. "
+                     "The Senate's witnesses come from its printed hearing records on GovInfo, published weeks or "
+                     "months after each hearing. ").format(len(studied))
         elif studied and code == "ch":
             about = CH_ABOUT.format(len(studied), released)
         elif studied:
@@ -382,6 +444,10 @@ def write(site_dir, code, name, conn, labels, today):
                 "hearings are not published. Each line here is a committee's own published decision, quoted in German "
                 "from its press release on parlament.ch and linked to it; committee seats from the Federal Assembly's "
                 "open data (ws.parlament.ch).")
+    elif code == "us":
+        foot = ("Every date, meeting and witness is the committee's own, as the monitor last collected it: the House's "
+                "from its committee repository (docs.house.gov), the Senate's from senate.gov's hearing schedule, and its "
+                "witnesses from the printed hearing records on GovInfo (govinfo.gov).")
     else:
         foot = ("Every date and agenda item is the legislature's own, in its own language, as the monitor last collected it. "
                 "The editions hold committee agendas only: no inquiry, witness list, report or government response is collected.")

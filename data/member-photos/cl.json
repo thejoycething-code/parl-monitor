@@ -408,6 +408,24 @@
     "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-17"
    }
   },
+  "D-1091": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-24"
+   }
+  },
+  "D-1092": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-24"
+   }
+  },
+  "D-1093": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-24"
+   }
+  },
   "D-1099": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
@@ -1156,6 +1174,12 @@
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
     "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-17"
+   }
+  },
+  "D-660": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-24"
    }
   },
   "D-800": {
@@ -2103,163 +2127,277 @@
   "S-1110": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senado-wikimedia-commons": "2026-10-23"
+    "senado-wikimedia-commons": "2026-11-24"
    }
   },
   "S-1115": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senado-wikimedia-commons": "2026-10-23"
+    "senado-wikimedia-commons": "2026-11-24"
    }
   },
   "S-1117": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senado-wikimedia-commons": "2026-10-23"
+    "senado-wikimedia-commons": "2026-11-24"
    }
   },
   "S-1120": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senado-wikimedia-commons": "2026-10-23"
+    "senado-wikimedia-commons": "2026-11-24"
+   }
+  },
+  "S-1144": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-11-24"
    }
   },
   "S-1215": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senado-wikimedia-commons": "2026-10-23"
+    "senado-wikimedia-commons": "2026-11-24"
    }
   },
   "S-1222": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senado-wikimedia-commons": "2026-10-23"
+    "senado-wikimedia-commons": "2026-11-24"
    }
   },
   "S-1224": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senado-wikimedia-commons": "2026-10-23"
+    "senado-wikimedia-commons": "2026-11-24"
+   }
+  },
+  "S-1264": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-11-24"
    }
   },
   "S-1320": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senado-wikimedia-commons": "2026-10-23"
+    "senado-wikimedia-commons": "2026-11-24"
    }
   },
   "S-1324": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senado-wikimedia-commons": "2026-10-23"
+    "senado-wikimedia-commons": "2026-11-24"
    }
   },
   "S-1325": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senado-wikimedia-commons": "2026-10-23"
+    "senado-wikimedia-commons": "2026-11-24"
    }
   },
   "S-1326": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senado-wikimedia-commons": "2026-10-23"
+    "senado-wikimedia-commons": "2026-11-24"
    }
   },
   "S-1327": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senado-wikimedia-commons": "2026-10-23"
+    "senado-wikimedia-commons": "2026-11-24"
    }
   },
   "S-1328": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senado-wikimedia-commons": "2026-10-23"
+    "senado-wikimedia-commons": "2026-11-24"
    }
   },
   "S-1329": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senado-wikimedia-commons": "2026-10-23"
+    "senado-wikimedia-commons": "2026-11-24"
    }
   },
   "S-1330": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senado-wikimedia-commons": "2026-10-23"
+    "senado-wikimedia-commons": "2026-11-24"
    }
   },
   "S-1331": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senado-wikimedia-commons": "2026-10-23"
+    "senado-wikimedia-commons": "2026-11-24"
    }
   },
   "S-1332": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senado-wikimedia-commons": "2026-10-23"
+    "senado-wikimedia-commons": "2026-11-24"
    }
   },
   "S-1333": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senado-wikimedia-commons": "2026-10-23"
+    "senado-wikimedia-commons": "2026-11-24"
    }
   },
   "S-1335": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senado-wikimedia-commons": "2026-10-23"
+    "senado-wikimedia-commons": "2026-11-24"
    }
   },
   "S-1336": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senado-wikimedia-commons": "2026-10-23"
+    "senado-wikimedia-commons": "2026-11-24"
    }
   },
   "S-1339": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senado-wikimedia-commons": "2026-10-23"
+    "senado-wikimedia-commons": "2026-11-24"
    }
   },
   "S-1340": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senado-wikimedia-commons": "2026-10-23"
+    "senado-wikimedia-commons": "2026-11-24"
    }
   },
   "S-1341": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senado-wikimedia-commons": "2026-10-23"
+    "senado-wikimedia-commons": "2026-11-24"
    }
   },
   "S-1342": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senado-wikimedia-commons": "2026-10-23"
+    "senado-wikimedia-commons": "2026-11-24"
    }
   },
   "S-1343": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senado-wikimedia-commons": "2026-10-23"
+    "senado-wikimedia-commons": "2026-11-24"
    }
   },
   "S-1344": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senado-wikimedia-commons": "2026-10-23"
+    "senado-wikimedia-commons": "2026-11-24"
+   }
+  },
+  "S-1500": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-11-24"
+   }
+  },
+  "S-1501": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-11-24"
+   }
+  },
+  "S-1502": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-11-24"
+   }
+  },
+  "S-1503": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-11-24"
+   }
+  },
+  "S-1504": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-11-24"
+   }
+  },
+  "S-1505": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-11-24"
+   }
+  },
+  "S-1506": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-11-24"
+   }
+  },
+  "S-1507": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-11-24"
+   }
+  },
+  "S-1508": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-11-24"
+   }
+  },
+  "S-1509": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-11-24"
+   }
+  },
+  "S-1510": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-11-24"
+   }
+  },
+  "S-1511": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-11-24"
+   }
+  },
+  "S-1514": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-11-24"
+   }
+  },
+  "S-1515": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-11-24"
+   }
+  },
+  "S-1516": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-11-24"
+   }
+  },
+  "S-1517": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-11-24"
+   }
+  },
+  "S-1518": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-11-24"
    }
   },
   "S-911": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senado-wikimedia-commons": "2026-10-23"
+    "senado-wikimedia-commons": "2026-11-24"
    }
   },
   "S-?astudillo p., danisa": {
@@ -2298,6 +2436,12 @@
     "senado-wikimedia-commons": "2026-10-23"
    }
   },
+  "S-?carvajal a., loreto": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-11-24"
+   }
+  },
   "S-?celis a., ricardo": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
@@ -2308,6 +2452,12 @@
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
     "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-?edwards ., rojo": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-11-24"
    }
   },
   "S-?flores o., camila": {

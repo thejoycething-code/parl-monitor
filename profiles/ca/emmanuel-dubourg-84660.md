@@ -33,7 +33,7 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 Recorded positions (73): “Yea” 37, “Nay” 36.
 By area (every vote): abortion: “Nay” 3; assisted dying: “Yea” 19, “Nay” 18; conversion practices: “Yea” 2; sex-based rights: “Yea” 1; parental rights and education: “Yea” 3, “Nay” 1; free speech and civil liberties: “Yea” 9, “Nay” 8; religious freedom: “Nay” 4, “Yea” 3; prostitution and trafficking: “Nay” 5, “Yea” 1; organ donation: “Nay” 1, “Yea” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 73 vote(s): with their party's majority 73, against it 0.
-With us or against us, on the 28 recorded vote(s) with a verdict: with us 1, against us 27 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 29 recorded vote(s) with a verdict: with us 1, against us 28 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

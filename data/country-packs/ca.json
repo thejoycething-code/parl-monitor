@@ -1,9 +1,16 @@
 {
+ "45-1/C-255": {
+  "built": "2026-11-24",
+  "date": "2026-11-24",
+  "first_built": "2026-11-24",
+  "folder": "ca-2026-11-24-c-255-an-act-to-amend-the-criminal-code-misc",
+  "reason": "watched_unread"
+ },
  "45-1/C-34": {
-  "built": "2026-11-17",
-  "date": "2026-11-17",
-  "first_built": "2026-11-17",
-  "folder": "ca-2026-11-17-safe-social-media-act",
+  "built": "2026-11-24",
+  "date": "2026-11-24",
+  "first_built": "2026-11-24",
+  "folder": "ca-2026-11-24-safe-social-media-act",
   "reason": "watched_unread"
  },
  "45-1/C-41": {
@@ -14,10 +21,10 @@
   "reason": "plenary_unread"
  },
  "45-1/S-231": {
-  "built": "2026-11-17",
-  "date": "2026-11-17",
-  "first_built": "2026-11-10",
-  "folder": "ca-2026-11-17-resuming-debate-on-the-motion-of-the-honoura",
+  "built": "2026-11-24",
+  "date": "2026-11-24",
+  "first_built": "2026-11-24",
+  "folder": "ca-2026-11-24-resuming-debate-on-the-motion-of-the-honoura",
   "reason": "watched_unread"
  }
 }

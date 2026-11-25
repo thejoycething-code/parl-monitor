@@ -2423,9 +2423,14 @@
  },
  "missing": {
   "30969": {
-   "checked": "2026-10-22",
+   "checked": "2026-11-24",
    "why": "robots.txt disallows",
    "page_url": "https://www.parlament.gv.at/person/30969"
+  },
+  "41617": {
+   "checked": "2026-11-24",
+   "why": "no photo for this member",
+   "page_url": "https://www.parlament.gv.at/person/41617"
   }
  },
  "country": "at",

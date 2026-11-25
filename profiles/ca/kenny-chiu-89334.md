@@ -14,9 +14,9 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-- Abortion (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 years ago; strong (recorded vote, human-confirmed reading)).
+- Abortion (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 5 years ago; strong (recorded vote, human-confirmed reading)).
 - Assisted dying (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
-- Conversion practices (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 years ago; strong (recorded vote, human-confirmed reading)).
+- Conversion practices (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 5 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv).
 
 ## Party history

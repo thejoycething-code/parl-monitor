@@ -87,7 +87,19 @@ SCHEMA = "pm"
 LOAD_SUFFIX = "__load"
 # Bookkeeping tables live in pm beside the copies; a store table can never be
 # named like them (SQLite names starting with an underscore are not used).
-OWN = ("_tables", "_sync_runs", "_fiveca", "_profiles", "_editions", "_moments")
+OWN = ("_tables", "_sync_runs", "_fiveca", "_profiles", "_editions", "_moments",
+       "_ally_tables", "_ally_profiles", "_ally_editions", "_ally_fiveca")
+# CitizenGO's UK campaign tables, ca_* until 24 November 2026 (they read as
+# Canada). The store renames them (src/db.py _migrate_campaign_names); until a
+# job has run that, the copy is published under the new names anyway, so
+# neither connector ever shows the old ones.
+LEGACY_NAMES = {
+    "ca_campaigns": "cgo_campaigns", "ca_predictions": "cgo_predictions",
+    "ca_outcomes": "cgo_outcomes", "ca_snapshots": "cgo_snapshots",
+    "ca_member_state": "cgo_member_state",
+}
+# The allies' connector reads through this role (mcp_server/sql/allies.sql).
+ALLY_ROLE = "pm_ally_reader"
 # Store tables the MCP never sees (Chris, 10 November 2026). They stay in the
 # store for the jobs that use them; a table added here is dropped from pm at
 # the next sync, like one the store no longer has.
@@ -408,10 +420,10 @@ def pk_of(cols):
 
 # --- the Postgres side -------------------------------------------------------------
 
-def copy_table(pg, store, table, cols, big=False):
-    """Load a store table into pm.<table>__load (a big one in key order).
-    Returns the row count."""
-    load = table + LOAD_SUFFIX
+def copy_table(pg, store, table, cols, big=False, dest=None):
+    """Load a store table into pm.<dest>__load (a big one in key order);
+    dest defaults to the table's own name. Returns the row count."""
+    load = (dest or table) + LOAD_SUFFIX
     select = key_order_select(store, table, cols, pk_of(cols)) if big else \
         "SELECT {0} FROM {1}".format(", ".join(q(c) for c, _, _ in cols), q(table))
     with pg.cursor() as cur:
@@ -506,7 +518,7 @@ def known_columns(pg):
         return out
 
 
-def append_rows(pg, store, table, cols, old_fp):
+def append_rows(pg, store, table, cols, old_fp, dest=None):
     """Add only the new rows when a table has only grown (13 November 2026).
 
     A changed table used to be copied whole: it_votes, 3.9 million rows, 92 s
@@ -536,7 +548,7 @@ def append_rows(pg, store, table, cols, old_fp):
     added = 0
     with pg.cursor() as cur:
         with cur.copy("COPY {0}.{1} ({2}) FROM STDIN".format(
-                SCHEMA, q(table), ", ".join(q(c) for c, _, _ in cols))) as cp:
+                SCHEMA, q(dest or table), ", ".join(q(c) for c, _, _ in cols))) as cp:
             for row in rows:
                 h.update(repr(row).encode("utf-8", "surrogatepass"))
                 n += 1
@@ -602,6 +614,109 @@ def sidecar():
         return None, None
 
 
+# --- the allies' copy (24 November 2026) -------------------------------------------
+
+ALLY_SQL = (
+    "CREATE TABLE IF NOT EXISTS pm._ally_tables (name text primary key, rows bigint, "
+    "columns jsonb, create_sql text, synced_at timestamptz)",
+    "CREATE TABLE IF NOT EXISTS pm._ally_profiles (country text not null, file text primary key, "
+    "name text not null, body text not null)",
+    "CREATE TABLE IF NOT EXISTS pm._ally_editions (file text primary key, country text, "
+    "published date, body text not null)",
+)
+
+
+def ally_profile_rows():
+    from src import ally_policy
+    for cc, file, name, body in profile_rows():
+        if ally_policy.profile_allowed(cc, file):
+            yield (cc, file, name, ally_policy.clean_text(body))
+
+
+def ally_edition_rows():
+    from src import ally_policy
+    for file, country, published, body in edition_rows():
+        yield (file, country, published, ally_policy.clean_text(body))
+
+
+def ally_refresh(pg, reloaded=()):
+    """The allies' view of this copy (src/ally_policy.py), in one transaction.
+
+    Writes _ally_tables (the allowed tables only) every run, _ally_profiles and
+    _ally_editions (cleaned) when their sources changed or they are empty, then
+    grants SELECT to pm_ally_reader on exactly the allowed tables and revokes it
+    everywhere else. Does nothing until mcp_server/sql/allies.sql has made the
+    role, so the staff sync never depends on the allies' setup."""
+    from src import ally_policy
+    with pg.cursor() as cur:
+        cur.execute("SELECT 1 FROM pg_roles WHERE rolname = %s", (ALLY_ROLE,))
+        if not cur.fetchone():
+            print("  allies: no {0} role yet (mcp_server/sql/allies.sql); skipped".format(ALLY_ROLE))
+            return
+        for sql in ALLY_SQL:
+            cur.execute(sql)
+        cur.execute("SELECT name, rows, columns, create_sql, synced_at FROM pm._tables")
+        allowed = set()
+        partial = {}     # allowed table -> the columns allies may read, when some are hidden
+        rows = []
+        for name, n, cols, sql, at in cur.fetchall():
+            if name.startswith("_"):
+                continue
+            col_names = [c.get("name") for c in (cols or []) if isinstance(c, dict)]
+            if ally_policy.allowed(name, col_names):
+                allowed.add(name)
+                hidden = set(ally_policy.hidden_columns(col_names))
+                if hidden:
+                    partial[name] = [c for c in col_names if c not in hidden]
+                    cols = [c for c in cols if c.get("name") not in hidden]
+                rows.append((name, n, json.dumps(cols), sql, at))
+        cur.execute("DELETE FROM pm._ally_tables")
+        with cur.copy("COPY pm._ally_tables (name, rows, columns, create_sql, synced_at) FROM STDIN") as cp:
+            for r in rows:
+                cp.write_row(r)
+        for table, cols, gen, source in (
+                ("_ally_profiles", ("country", "file", "name", "body"), ally_profile_rows, "_profiles"),
+                ("_ally_editions", ("file", "country", "published", "body"), ally_edition_rows, "_editions")):
+            cur.execute("SELECT count(*) FROM pm.{0}".format(table))
+            if source in reloaded or not cur.fetchone()[0]:
+                n = reload_set(pg, table, cols, gen())
+                print("  {0}: {1:,} rows (cleaned)".format(table, n))
+        # The 5CA sheets without CitizenGO's campaign evaluation columns,
+        # rebuilt server-side from _fiveca whenever it was reloaded.
+        cur.execute("SELECT to_regclass('pm._ally_fiveca') IS NOT NULL")
+        if "_fiveca" in reloaded or not cur.fetchone()[0]:
+            cur.execute("DROP TABLE IF EXISTS pm._ally_fiveca")
+            cur.execute("CREATE TABLE pm._ally_fiveca AS SELECT sheet, country, chamber, issue, sheet_date, "
+                        "row_no, decision_maker, placement, target, based_on, confidence, evidence_items, "
+                        "data - {0} AS data FROM pm._fiveca".format(
+                            " - ".join("'{0}'".format(k) for k in ally_policy.DENY_FIVECA_KEYS)))
+            cur.execute("ALTER TABLE pm._ally_fiveca ADD PRIMARY KEY (sheet, row_no)")
+            print("  _ally_fiveca: rebuilt")
+        want = allowed | set(ally_policy.ALLY_OWN)
+        cur.execute("SELECT tablename, has_table_privilege(%s, 'pm.' || quote_ident(tablename), 'SELECT') "
+                    "FROM pg_tables WHERE schemaname = 'pm'", (ALLY_ROLE,))
+        granted = revoked = 0
+        for name, has in cur.fetchall():
+            if name.endswith(LOAD_SUFFIX):
+                continue
+            if name in partial:
+                # Column by column, every run: a swapped-in copy starts with no
+                # grants, and has_table_privilege is false for column grants.
+                cur.execute("REVOKE ALL ON pm.{0} FROM {1}".format(q(name), ALLY_ROLE))
+                cur.execute("GRANT SELECT ({0}) ON pm.{1} TO {2}".format(
+                    ", ".join(q(c) for c in partial[name]), q(name), ALLY_ROLE))
+                granted += 1
+            elif name in want and not has:
+                cur.execute("GRANT SELECT ON pm.{0} TO {1}".format(q(name), ALLY_ROLE))
+                granted += 1
+            elif name not in want and has:
+                cur.execute("REVOKE ALL ON pm.{0} FROM {1}".format(q(name), ALLY_ROLE))
+                revoked += 1
+    pg.commit()
+    print("  allies: {0} table(s) allowed, {1} granted, {2} revoked this run".format(
+        len(allowed), granted, revoked))
+
+
 def sync(dsn, store_path=STORE, only=None):
     import psycopg   # the Mini's venv only (docs/mcp-server.md); nothing else needs it
 
@@ -620,13 +735,16 @@ def sync(dsn, store_path=STORE, only=None):
         for table in tables:
             if only and table not in only:
                 continue
+            dst = LEGACY_NAMES.get(table, table)
+            if dst != table and dst in tables:
+                continue        # the store has both: the renamed one is the live one
             t0 = time.time()
             rows, fp = fingerprint(store, table)
             big = rows >= BIG_ROWS
             # A big copy not yet in the new form (no BRIN index) is copied
             # again in it, a few a night (MIGRATE_PER_RUN).
-            migrate = big and table not in in_new_form and migrations < MIGRATE_PER_RUN
-            if known.get(table) == fp and not migrate:
+            migrate = big and dst not in in_new_form and migrations < MIGRATE_PER_RUN
+            if known.get(dst) == fp and not migrate:
                 kept += 1
                 continue
             cols = columns(store, table)
@@ -634,10 +752,10 @@ def sync(dsn, store_path=STORE, only=None):
                 continue
             if migrate:
                 migrations += 1
-            elif rows > int(str(known.get(table) or "0:").split(":", 1)[0] or 0) and \
-                    known_cols.get(table) == [(c, t) for c, t, _ in cols]:
+            elif rows > int(str(known.get(dst) or "0:").split(":", 1)[0] or 0) and \
+                    known_cols.get(dst) == [(c, t) for c, t, _ in cols]:
                 try:
-                    got = append_rows(pg, store, table, cols, known.get(table))
+                    got = append_rows(pg, store, table, cols, known.get(dst), dest=dst)
                 except Exception as exc:   # noqa: BLE001 - a refused row (a key clash): copy it whole
                     pg.rollback()
                     print("  {0}: could not add rows ({1}); copying whole".format(
@@ -645,30 +763,32 @@ def sync(dsn, store_path=STORE, only=None):
                     got = None
                 if got is not None:
                     n, fp = got
-                    record_table(pg, table, n, fp, cols, create_sql(store, table))
+                    record_table(pg, dst, n, fp, cols, create_sql(store, table))
                     pg.commit()
                     loaded += 1
                     print("  {0}: {1:,} new row(s) added, {2:,} in all, in {3:.0f}s".format(
-                        table, rows - int(str(known.get(table)).split(":", 1)[0]), n, time.time() - t0))
+                        dst, rows - int(str(known.get(dst)).split(":", 1)[0]), n, time.time() - t0))
                     continue
                 pg.rollback()
-            n = copy_table(pg, store, table, cols, big)
-            finish_table(pg, table, cols, indexes(store, table), run_tag, big)
-            record_table(pg, table, n, fp, cols, create_sql(store, table))
+            n = copy_table(pg, store, table, cols, big, dest=dst)
+            finish_table(pg, dst, cols, indexes(store, table), run_tag, big)
+            record_table(pg, dst, n, fp, cols, create_sql(store, table))
             pg.commit()
             loaded += 1
-            print("  {0}: {1:,} rows in {2:.0f}s".format(table, n, time.time() - t0))
+            print("  {0}: {1:,} rows in {2:.0f}s".format(dst, n, time.time() - t0))
         if not only:
-            gone = sorted(set(known) - set(tables) - set(OWN))
+            gone = sorted(set(known) - {LEGACY_NAMES.get(t, t) for t in tables} - set(OWN))
             for table in gone:
                 pg.execute("DROP TABLE IF EXISTS {0}.{1}".format(SCHEMA, q(table)))
                 pg.execute("DELETE FROM pm._tables WHERE name = %s", (table,))
                 print("  {0}: gone from the store, dropped".format(table))
             pg.commit()
+            reloaded = set()
             for name, paths, cols, rows in FILE_SETS:
                 fp = file_set_fingerprint(paths())
                 if known.get(name) == fp:
                     continue
+                reloaded.add(name)
                 n = reload_set(pg, name, cols, rows())
                 record_table(pg, name, n, fp, [(c, "", 0) for c in cols], None)
                 pg.commit()
@@ -685,6 +805,11 @@ def sync(dsn, store_path=STORE, only=None):
             except Exception as exc:   # noqa: BLE001 - the calendar copy never fails the sync
                 pg.rollback()
                 print("  [gap] _moments not copied: {0}".format(exc))
+            try:
+                ally_refresh(pg, reloaded)
+            except Exception as exc:   # noqa: BLE001 - never fails the staff sync; allies just see yesterday's
+                pg.rollback()
+                print("  [gap] allies' copy not refreshed: {0}".format(exc))
             # The MCP's brute-force log keeps 30 days (mcp_server/sql/setup.sql).
             pg.execute("DELETE FROM public.pm_auth_failures WHERE at < now() - interval '30 days'")
             pg.commit()

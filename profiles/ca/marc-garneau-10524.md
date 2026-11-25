@@ -17,11 +17,12 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 - Abortion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 years ago; strong (recorded vote, human-confirmed reading)).
 - Assisted dying (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
 - Conversion practices (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 5 years ago; strong (recorded vote, human-confirmed reading)).
-- Free speech, privacy and civil liberties (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 14 years ago; strong (recorded vote, human-confirmed reading)).
+- Free speech, privacy and civil liberties (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
+- Parental rights education (House of Commons): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 8 years ago; neutral (spoke, no stance)).
 - Prostitution, trafficking and sexual exploitation (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 12 years ago; strong (recorded vote, human-confirmed reading)).
 - Sex based rights (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
-- From the sheets (data/5ca/ca-5ca-*.csv).
+- From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 8 rest on speech readings.
 
 ## Party history
 
@@ -32,7 +33,7 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 Recorded positions (72): “Yea” 38, “Nay” 34.
 By area (every vote): abortion: “Nay” 4; assisted dying: “Yea” 15, “Nay” 14; conversion practices: “Yea” 2; sex-based rights: “Yea” 8; parental rights and education: “Yea” 2; free speech and civil liberties: “Nay” 10, “Yea” 6; religious freedom: “Nay” 3, “Yea” 3; prostitution and trafficking: “Nay” 4, “Yea” 2; organ donation: “Nay” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 72 vote(s): with their party's majority 72, against it 0.
-With us or against us, on the 32 recorded vote(s) with a verdict: with us 1, against us 31 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 33 recorded vote(s) with a verdict: with us 1, against us 32 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

@@ -2503,6 +2503,12 @@
    "checked_by": {
     "camara-de-diputados-wikimedia-commons": "2026-10-27"
    }
+  },
+  "dip/wp-benegas-lynch-alberto": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-11-24"
+   }
   }
  },
  "country": "ar",

@@ -351,6 +351,16 @@ FEEDS = [
     ("us_elections", "last_seen", 7, 4, "Elections: House vacancies, Senate seats up, the general election (US weekly)"),
     ("us_schedule", "last_seen", 7, 7, "bills scheduled for the floor or a committee (US weekly)"),
     ("us_meetings", "last_seen", 31, 31, "House and Senate committee meetings (US weekly)"),
+    # House hearing witnesses (tools/us_schedule.py, 24 November 2026): the
+    # week just gone is re-read each run, so they move while the House sits;
+    # a month plus a month's grace for recess, as for the meetings.
+    ("us_witnesses", "last_seen", 31, 31, "House committee hearing witnesses (US weekly)"),
+    # Members' election ad spend (tools/pull_ad_spend.py, 24 November 2026):
+    # every matched advertiser is re-stamped each run from Google's weekly report.
+    # Members lobbied (tools/pull_ie_lobbying.py, 24 November 2026): the open
+    # period and the one before are re-read whole and every match re-stamped.
+    ("lobbying", "last_seen", 7, 7, "members named in lobbying returns, Ireland's register (Ireland weekly)"),
+    ("ad_spend", "last_seen", 7, 7, "members' election ad spend on Google, by FEC-linked committee (US weekly)"),
     # The executive and the Court (9 October 2026). Each Federal Register run
     # re-reads the last fourteen days of publication and re-stamps what it
     # sees, and the Register publishes every working day, so this moves every
@@ -1725,6 +1735,9 @@ ON_DEMAND = {
     "US Arkansas votes backfill": "Mac Mini only, by hand (jobs/us-states-ar-backfill.sh, "
                                   "19 November 2026): every roll call of the Arkansas bills "
                                   "on our ground stored for 2025-2026; no cadence is expected.",
+    "US hearings backfill": "Mac Mini only, by hand (jobs/us-hearings-backfill.sh, 24 November "
+                            "2026): House committee meetings and their witnesses back to the "
+                            "118th Congress, resuming; no cadence is expected.",
     "US Senate repair": "Mac Mini only, by hand (jobs/us-senate-repair.sh, 19 November "
                         "2026): adds the positions the Record copies of 2021-2022 left "
                         "out when GPO cut a list's last name short; no cadence is expected.",
@@ -1924,6 +1937,13 @@ def table_exists(conn, table):
 # first heartbeat can excuse it: excused while empty until a date, then
 # OVERDUE like any other. table -> (until, why). Additive, 10 October 2026.
 AWAITING_STEP_UNTIL = {
+    # 24 November 2026: both join the US weekly (Mondays) on merge.
+    "us_witnesses": ("2026-12-08", "the witnesses read (tools/us_schedule.py) joins the US weekly "
+                     "on merge; it fills on its next run while the House sits"),
+    "lobbying": ("2026-12-08", "the lobbying step (tools/pull_ie_lobbying.py) joins the Ireland weekly "
+                 "on merge; it fills on its next run"),
+    "ad_spend": ("2026-12-08", "the ad spend step (tools/pull_ad_spend.py) joins the US weekly "
+                 "on merge; it fills on its next run"),
     # Irish committee witnesses join the debates step on merge, 28 October
     # 2026; "IE debates" stamped long ago, so only a date can excuse them.
     "ie_testimony": ("2026-11-15", "committee witnesses (tools/ie_debates.py) join the "

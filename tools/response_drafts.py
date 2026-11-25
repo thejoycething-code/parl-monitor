@@ -44,14 +44,14 @@ RESPONSE_PROMPT = (
 HEADER = """# Response queue, {today}
 {marker}
 
-Each item is an open UK Government consultation or a select committee's call
-for written evidence on CitizenGO's issues. Draft CitizenGO UK's response, for
-a campaigner to check, edit and submit.
+Each item is an open UK Government consultation, a UK select committee's call
+for written evidence, or a US federal rule or notice open for public comment,
+on CitizenGO's issues. Draft CitizenGO's response, for a campaigner to check,
+edit and submit.
 
 RULES
 - 400 to {words} words. Start with a title line, then a short paragraph on
-  who is responding: "CitizenGO UK, part of CitizenGO, a citizen-participation
-  platform that campaigns for life, family and freedom." Then the response.
+  who is responding, in the item's "respond as" words. Then the response.
 - Take CitizenGO's position on this item's issues as given in the item. Argue
   it with reasons a policy reader can weigh: the law, the evidence the item
   itself cites, safeguarding, rights and practical consequences.
@@ -62,7 +62,7 @@ RULES
 - If the item lists questions, answer them in order under short headings.
   If not, use headings for the two or three points that matter most.
 - Courteous and measured, never sarcastic, no claims about anyone's motives.
-- British spelling. No em dashes.
+- The item's spelling (British or American). No em dashes.
 - Write it between the "RESPONSE:" and "END RESPONSE" lines, in place of the
   placeholder line. If the item is not really on CitizenGO's issues, write
   only: SKIP
@@ -96,7 +96,7 @@ def read_queue(path):
     got, skipped, refused, blank = {}, [], [], []
     for block in text.split("### item: ")[1:]:
         key = block.splitlines()[0].strip()
-        if not re.match(r"^(govuk|committee):\S+$", key):
+        if not re.match(r"^(govuk|committee|fr):\S+$", key):
             refused.append((key, "not a call key"))
             continue
         body = re.search(r"^RESPONSE:[ \t]*\n(.*?)\n^END RESPONSE", block, re.M | re.S)
@@ -176,7 +176,7 @@ def notify(conn, today, send=None, log=print):
              "`tools/response_drafts.py --show KEY` on the Mini."]
     for key, kind, title, url, closes in rows:
         lines.append("• <{0}|{1}> ({2}, closes {3}): `{4}`".format(
-            url, title.replace("|", "/").replace(">", ""), "consultation" if kind == "consultation" else "call for evidence",
+            url, title.replace("|", "/").replace(">", ""), rd.LABELS.get(kind, kind),
             closes or "no deadline given", key))
     text = "\n".join(lines)
     if send is None:

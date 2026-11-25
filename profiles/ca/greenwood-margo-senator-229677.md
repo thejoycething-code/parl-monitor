@@ -65,7 +65,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 ## Attendance
 
 - **Plenary**: present at 56 of 78 sitting(s) (16 excused or with a reason given), 2025-05-26 to 2026-09-29.
-- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 29 sitting(s) as a member (absences not recorded), 2025-10-01 to 2026-10-29.
+- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 30 sitting(s) as a member (absences not recorded), 2025-10-01 to 2026-11-18.
 - **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 1 sitting(s) (not a member), 2025-12-11 to 2025-12-11.
 - **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 1 sitting(s) as a member (absences not recorded), 2026-10-05 to 2026-10-05.
 

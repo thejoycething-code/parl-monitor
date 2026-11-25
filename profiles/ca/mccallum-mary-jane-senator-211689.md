@@ -13,11 +13,14 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
+- Abortion (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 5 years ago; neutral (spoke, no stance)).
 - Assisted dying (Senate): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
-- Free speech, privacy and civil liberties (Senate): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, human-confirmed reading)).
-- Freedom of religion (Senate): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, human-confirmed reading)).
+- Free speech, privacy and civil liberties (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
+- Freedom of religion (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
+- Parental rights education (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 5 years ago; neutral (spoke, no stance)).
+- Sex based rights (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 4 years ago; neutral (spoke, no stance)).
 - Surrogacy embryology (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 3 years ago; neutral (spoke, no stance)).
-- From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 4 rest on speech readings.
+- From the sheets (data/5ca/ca-5ca-*.csv): 4 of these 7 rest on speech readings.
 
 ## Party history
 
@@ -108,10 +111,10 @@ The register's own words; nothing here is a judgment of the interest.
 ## Attendance
 
 - **Plenary**: present at 70 of 88 sitting(s) (8 excused or with a reason given), 2025-05-26 to 2026-09-29.
-- **The Standing Senate Committee on Human Rights**: attended 10 of 25 sitting(s), 2025-10-20 to 2026-11-02.
+- **The Standing Senate Committee on Human Rights**: attended 11 of 26 sitting(s), 2025-10-20 to 2026-11-16.
 - **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 3 sitting(s) as a member (absences not recorded), 2026-04-16 to 2026-10-22.
+- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 2 sitting(s) (not a member), 2026-10-05 to 2026-11-02.
 - **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 1 sitting(s) (not a member), 2025-12-11 to 2025-12-11.
-- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 1 sitting(s) (not a member), 2026-10-05 to 2026-10-05.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 

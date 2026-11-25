@@ -13,7 +13,6 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
-- Assisted dying (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
 - Sex based rights (Senate): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv).
@@ -22,12 +21,12 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 - Recorded at votes in the store: Conservative Party of Canada (first 8 June 2016, last 27 April 2023).
 
-## Votes on our ground (40)
+## Votes on our ground (44)
 
-Recorded positions (40): “Yea” 23, “Nay” 17.
-By area (every vote): assisted dying: “Yea” 13, “Nay” 10; sex-based rights: “Yea” 3, “Nay” 1; free speech and civil liberties: “Yea” 7, “Nay” 6.
+Recorded positions (44): “Yea” 24, “Nay” 20.
+By area (every vote): assisted dying: “Yea” 13, “Nay” 10; sex-based rights: “Yea” 3, “Nay” 1; free speech and civil liberties: “Nay” 9, “Yea” 8.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 40 vote(s): with their party's majority 37, against it 3.
-With us or against us, on the 25 recorded vote(s) with a verdict: with us 25, against us 0.
+With us or against us, on the 29 recorded vote(s) with a verdict: with us 26, against us 3 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,7 +53,7 @@ The latest 20:
 | 10 Feb 2021 | Nay | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Wallin); on: An Act to…](https://sencanada.ca/en/in-the-chamber/votes/details/554432/43-2) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 10 Feb 2021 | Yea | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Plett); on: An Act to a…](https://sencanada.ca/en/in-the-chamber/votes/details/554408/43-2) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt Senator Plett's amendment to Bill C-7 (medical assistance in dying) at third reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (90)
 

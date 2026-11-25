@@ -1,0 +1,33 @@
+# senator-j-hervieux-payette
+
+Canada. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Canada members](index.md).
+
+- **Party:** not given by the source
+- **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
+
+## Length of service
+
+- Not in the service source read (ca-commons-roles, 29 October 2026: every House of Commons seat the House's own member profiles list for each sitting MP (roles), with the caucus; the Senate and Parlinfo are not read; ca-senate-list, 24 November 2026: the Senate of Canada's list of sitting senators (sencanada.ca): each senator's date of nomination; a senator sits from then until retirement; ca-store-records, 24 November 2026: DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us): nothing is said about this member's service.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/ca-5ca-*.csv).
+
+## Votes on our ground (3)
+
+Recorded positions (3): “Yea” 2, “Nay” 1.
+By area (every vote): free speech and civil liberties: “Yea” 2, “Nay” 1.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 2, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 26 Jun 2013 | Nay | not known (as listed, not at the vote) | [Gerstein, Greene, Housakos, Lang, LeBreton, MacDonald, Maltais, Manning, Marshall, Martin, McInnis, McIntyre, Mockler, Neufeld, Ngo, Ogilvi…](https://sencanada.ca/en/content/sen/chamber/411/journals/181jr_2013-06-26-e) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) | free speech and civil liberties, tier 2 |
+| 17 Jun 2013 | Yea | not known (as listed, not at the vote) | [rd, Runciman, Segal, Seidman, Seth, Smith (Saurel), Stewart Olsen, Tannas, Unger, Verner, Wallace, Wells, White - 52 ABSTENTIONS The Honour…](https://sencanada.ca/en/content/sen/chamber/411/journals/175jr_2013-06-17-e) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) | free speech and civil liberties, tier 2 |
+| 17 Jun 2013 | Yea | not known (as listed, not at the vote) | [postponed until the next sitting. Commons Public Bills - Second Reading Orders No. 1 and 2 were called and postponed until the next sitting…](https://sencanada.ca/en/content/sen/chamber/411/journals/175jr_2013-06-17-e) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) | free speech and civil liberties, tier 2 |
+
+## Notes
+
+- Party: The caucus the House of Commons prints for each member on the recorded division itself, and for senators the affiliation the Senate's vote page names (its recognized group by its full name): party at the vote. Paired members place nobody.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

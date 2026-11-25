@@ -3,8 +3,9 @@
 A read-only connector that lets CitizenGO staff ask Claude about the monitor's
 data: members' records and stance scores, the 5CA sheets, profiles, editions,
 and any table in the store. Internal use first (Chris, 22 October 2026: "for
-internal use first so it should get everything readable"); sharing with allies
-comes later and will need its own review of what is exposed.
+internal use first so it should get everything readable"). Sharing with allies
+is a second deployment of the same code, without CitizenGO's financial and
+campaign data: see docs/allies-connector.md (24 November 2026).
 
 Approved by Carlo and Ignacio through the AI Support form (Asana task
 1219781545320144), at about $10 a month for a Micro Supabase project.
@@ -44,7 +45,7 @@ prefixed `pmon_`. Its tests came with it (`npm test` in `mcp_server/`).
 | `find_members` | UK members and every profiled member elsewhere, by name |
 | `get_member` | One member's record on our issues, with stance and 5CA placements |
 | `get_member_brief` | A one-page briefing on a UK MP or peer, for a meeting or a call (src/mp_brief.py) |
-| `get_bill_targets` | A live UK board bill's target list: the persuadable, ranked with reasons, and the allies |
+| `get_bill_targets` | A live bill's target list: the persuadable, ranked with reasons, and the allies. UK board bills by default; `country: "us"` for US Congress bills (src/bill_targets.py, built daily by tools/mcp_profiles.py) |
 | `get_response_draft` | CitizenGO UK's drafted responses to open consultations and calls for evidence on our issues; no key lists what is open |
 | `get_5ca_sheet` | A country's sheets, or one sheet's rows by placement |
 | `list_editions`, `get_edition` | The published editions |

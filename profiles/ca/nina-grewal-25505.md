@@ -14,12 +14,13 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-- Abortion (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 14 years ago; strong (recorded vote, human-confirmed reading)).
-- Assisted dying (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 17 years ago; strong (recorded vote, human-confirmed reading)).
-- Free speech, privacy and civil liberties (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 14 years ago; strong (recorded vote, human-confirmed reading)).
-- Prostitution, trafficking and sexual exploitation (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 12 years ago; strong (recorded vote, human-confirmed reading)).
-- Sex based rights (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 14 years ago; strong (recorded vote, human-confirmed reading)).
-- From the sheets (data/5ca/ca-5ca-*.csv).
+- Abortion (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 14 years ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 17 years ago; strong (recorded vote, human-confirmed reading)).
+- Free speech, privacy and civil liberties (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 14 years ago; strong (recorded vote, human-confirmed reading)).
+- Freedom of religion (House of Commons): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 12 years ago; consistent (5 items)).
+- Prostitution, trafficking and sexual exploitation (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 12 years ago; strong (recorded vote, human-confirmed reading)).
+- Sex based rights (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 14 years ago; strong (recorded vote, human-confirmed reading)).
+- From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 6 rest on speech readings.
 
 ## Party history
 
@@ -30,13 +31,13 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 Recorded positions (23): “Yea” 14, “Nay” 9.
 By area (every vote): abortion: “Yea” 2; assisted dying: “Nay” 2, “Yea” 2; sex-based rights: “Nay” 7; free speech and civil liberties: “Yea” 4; religious freedom: “Yea” 1; prostitution and trafficking: “Yea” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 23 vote(s): with their party's majority 23, against it 0.
-With us or against us, on the 14 recorded vote(s) with a verdict: with us 14, against us 0.
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 15, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 24 Feb 2015 | Nay | Conservative (at the vote) | [Opposition Motion (Special committee on the Supreme Court of Canada decision in Carter v. Canada)](https://www.ourcommons.ca/Members/en/votes/41/2/340) · bill's areas · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 24 Feb 2015 | Nay | Conservative (at the vote) | [Opposition Motion (Special committee on the Supreme Court of Canada decision in Carter v. Canada)](https://www.ourcommons.ca/Members/en/votes/41/2/340) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 6 Oct 2014 | Yea | Conservative (at the vote) | [3rd reading and adoption of Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney Ge…](https://www.ourcommons.ca/Members/en/votes/41/2/249) · **watched** · **with us** (confirmed reading) · their vote meant: to pass Bill C-36 (Protection of Communities and Exploited Persons Act) at third reading in the House of Commons (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 16 Jun 2014 | Yea | Conservative (at the vote) | [2nd reading of Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney General of Cana…](https://www.ourcommons.ca/Members/en/votes/41/2/209) · **watched** · **with us** (confirmed reading) · their vote meant: to give Bill C-36 (Protection of Communities and Exploited Persons Act) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 12 Jun 2014 | Yea | Conservative (at the vote) | [Time allocation for Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney General of…](https://www.ourcommons.ca/Members/en/votes/41/2/205) · **watched** · their vote meant: to limit, by time allocation, the time left for debate on Bill C-36 (Protection of Communities and Exploited Persons Act) (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |

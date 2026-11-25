@@ -1,10 +1,10 @@
 """Open, resolve and score a 5CA campaign.
 
-    python3 tools/ca_campaign.py open <area> <slug> [--label "..."]
-    python3 tools/ca_campaign.py find <search term> [--house commons|lords]
-    python3 tools/ca_campaign.py outcome <slug> <division-id> --our-side aye|no
-    python3 tools/ca_campaign.py score <slug> [--csv]
-    python3 tools/ca_campaign.py list
+    python3 tools/cgo_campaign.py open <area> <slug> [--label "..."]
+    python3 tools/cgo_campaign.py find <search term> [--house commons|lords]
+    python3 tools/cgo_campaign.py outcome <slug> <division-id> --our-side aye|no
+    python3 tools/cgo_campaign.py score <slug> [--csv]
+    python3 tools/cgo_campaign.py list
 
 `open` snapshots today's placements as the campaign's prediction, because a
 forecast you did not keep cannot be scored. `find` searches the ledger for the
@@ -54,8 +54,8 @@ def cmd_open(args):
         slug, names.get(area, area), n))
     print("  " + "  ".join("{0} x{1}".format(c, counts[c])
                            for c in stance.COLUMNS if c in counts))
-    print("\nWhen the vote happens: tools/ca_campaign.py find <term>, then\n"
-          "  tools/ca_campaign.py outcome {0} <division-id> --our-side aye|no".format(slug))
+    print("\nWhen the vote happens: tools/cgo_campaign.py find <term>, then\n"
+          "  tools/cgo_campaign.py outcome {0} <division-id> --our-side aye|no".format(slug))
     conn.close()
     return 0
 
@@ -165,9 +165,9 @@ def cmd_list(args):
     evaluate.ensure_tables(conn)
     rows = conn.execute(
         "SELECT c.slug, c.label, c.opened, "
-        "(SELECT COUNT(*) FROM ca_predictions p WHERE p.slug = c.slug) preds, "
-        "(SELECT COUNT(*) FROM ca_outcomes o WHERE o.slug = c.slug) outs "
-        "FROM ca_campaigns c ORDER BY c.opened DESC").fetchall()
+        "(SELECT COUNT(*) FROM cgo_predictions p WHERE p.slug = c.slug) preds, "
+        "(SELECT COUNT(*) FROM cgo_outcomes o WHERE o.slug = c.slug) outs "
+        "FROM cgo_campaigns c ORDER BY c.opened DESC").fetchall()
     if not rows:
         print("no campaigns opened yet")
     for r in rows:

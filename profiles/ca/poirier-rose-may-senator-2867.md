@@ -13,20 +13,20 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
-- Assisted dying (Senate): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
-- Free speech, privacy and civil liberties (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
+- Free speech, privacy and civil liberties (Senate): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-06-17; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/ca-5ca-*.csv).
 
 ## Party history
 
 - Recorded at votes in the store: Conservative Party of Canada (first 8 June 2016, last 18 June 2026).
 
-## Votes on our ground (44)
+## Votes on our ground (48)
 
-Recorded positions (44): “Did not vote” 17, “Nay” 17, “Yea” 10.
-By area (every vote): assisted dying: “Nay” 15, “Yea” 7, “Did not vote” 1; sex-based rights: “Did not vote” 3, “Nay” 1, “Yea” 1; parental rights and education: “Nay” 1; free speech and civil liberties: “Did not vote” 13, “Yea” 2, “Nay” 1; religious freedom: “Did not vote” 3.
+Recorded positions (48): “Nay” 20, “Did not vote” 17, “Yea” 11.
+By area (every vote): assisted dying: “Nay” 15, “Yea” 7, “Did not vote” 1; sex-based rights: “Did not vote” 3, “Nay” 1, “Yea” 1; parental rights and education: “Nay” 1; free speech and civil liberties: “Did not vote” 13, “Nay” 4, “Yea” 3; religious freedom: “Did not vote” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 27 vote(s): with their party's majority 20, against it 7.
-With us or against us, on the 19 recorded vote(s) with a verdict: with us 15, against us 4.
+With us or against us, on the 23 recorded vote(s) with a verdict: with us 16, against us 7 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -53,7 +53,7 @@ The latest 20:
 | 17 Feb 2021 | Nay | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended; on: An Act to amend the Criminal Code (m…](https://sencanada.ca/en/in-the-chamber/votes/details/554941/43-2) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 11 Feb 2021 | Yea | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Plett); on: An Act to a…](https://sencanada.ca/en/in-the-chamber/votes/details/554678/43-2) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt Senator Plett's amendment to Bill C-7 (medical assistance in dying) at third reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+28 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (1)
 
@@ -72,7 +72,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 ## Attendance
 
 - **Plenary**: present at 43 of 88 sitting(s) (44 excused or with a reason given), 2025-05-26 to 2026-09-29.
-- **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 2 of 58 sitting(s), 2025-09-24 to 2026-10-29.
+- **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 2 of 60 sitting(s), 2025-09-24 to 2026-11-05.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 

@@ -72,6 +72,36 @@ class ResponseDraftTests(unittest.TestCase):
         self.assertIn("[CHECK] add a figure", pages["govuk-c-school.md"])
         self.assertNotIn("committee-1.md", pages)
 
+    def test_us_comment_periods_on_our_issues(self):
+        from src import us_store
+        conn = store()
+        us_store.ensure_schema(conn)
+        rows = [("2026-1", "Federal Scholarship Tax Credit", '["Treasury Department", "Internal Revenue Service"]',
+                 "2026-12-01", "https://www.regulations.gov/commenton/IRS-1", "[6]", None, "Proposed rule."),
+                ("2026-2", "Explosives", '["ATF"]', "2026-12-01", None, "[]", None, ""),
+                ("2026-3", "Triaged off", '["HHS"]', "2026-12-01", None, "[1]", 0, ""),
+                ("2026-4", "Closes too soon", '["HHS"]', "2026-11-23", None, "[1]", None, "")]
+        for num, title, ag, close, url, areas, score, abstract in rows:
+            conn.execute("INSERT INTO us_fr_documents (document_number, doc_type, publication_date, title, agencies, comments_close_on, comment_url, "
+                         "html_url, areas, triage_score, abstract, action, first_seen, last_seen) VALUES "
+                         "(?,'Proposed Rule','2026-10-01',?,?,?,?,'https://fr/x',?,?,?,'Notice of proposed rulemaking.','x','x')",
+                         (num, title, ag, close, url, areas, score, abstract))
+        got = [c for c in rd.open_calls(conn, TODAY) if c["kind"] == "comment"]
+        self.assertEqual([c["key"] for c in got], ["fr:2026-1"])
+        self.assertEqual(got[0]["body"], "Treasury Department; Internal Revenue Service")
+        self.assertEqual(got[0]["text"], "Notice of proposed rulemaking. Proposed rule.")
+        ctx = "\n".join(rd.context(got[0]))
+        self.assertIn("- spelling: American", ctx)
+        self.assertIn("commenting for its supporters in the United States", ctx)
+        path = os.path.join(tempfile.mkdtemp(), "q.md")
+        tool.queue_out(conn, path, "2026-11-22", 5, log=lambda *_: None)
+        text = open(path).read().replace(tool.PLACEHOLDER, "SKIP")
+        with open(path, "w") as fh:
+            fh.write(text)
+        _g, skipped, refused, _b = tool.read_queue(path)
+        self.assertIn("fr:2026-1", skipped)
+        self.assertEqual(refused, [])
+
     def test_em_dashes_and_overlong_drafts_are_refused(self):
         path = os.path.join(tempfile.mkdtemp(), "q.md")
         with open(path, "w") as fh:

@@ -13,7 +13,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
-- Assisted dying (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
 - Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv).
@@ -22,12 +22,12 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 - Recorded at votes in the store: Non-affiliated (first 8 June 2016, last 2 February 2023); Independent Senators Group (first 8 June 2017, last 15 June 2017); Canadian Senators Group (first 9 February 2021, last 31 May 2022).
 
-## Votes on our ground (35)
+## Votes on our ground (38)
 
-Recorded positions (35): “Nay” 15, “Did not vote” 10, “Yea” 10.
-By area (every vote): assisted dying: “Nay” 9, “Did not vote” 8, “Yea” 6; sex-based rights: “Nay” 2, “Yea” 2; free speech and civil liberties: “Nay” 4, “Did not vote” 2, “Yea” 2.
+Recorded positions (38): “Nay” 16, “Yea” 12, “Did not vote” 10.
+By area (every vote): assisted dying: “Nay” 9, “Did not vote” 8, “Yea” 6; sex-based rights: “Nay” 2, “Yea” 2; free speech and civil liberties: “Nay” 5, “Yea” 4, “Did not vote” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 25 vote(s): with their party's majority 23, against it 2.
-With us or against us, on the 16 recorded vote(s) with a verdict: with us 1, against us 15.
+With us or against us, on the 19 recorded vote(s) with a verdict: with us 3, against us 16 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,7 +54,7 @@ The latest 20:
 | 13 Jun 2017 | Nay | Independent Senators Group (at the vote) | [An Act to amend the Canadian Human Rights Act and the Criminal Code - C-16 - Third Reading - Adjournment of Debate; on: An Act to amend the…](https://sencanada.ca/en/in-the-chamber/votes/details/457917/42-1) · **watched** · **against their party's majority** (derived from the roll call) · their vote meant: against adjourning; the debate goes on (by rule, from the vote's wording and the bill) | sex-based rights, tier 2 |
 | 13 Jun 2017 | Nay | Independent Senators Group (at the vote) | [An Act to amend the Canadian Human Rights Act and the Criminal Code - C-16 - Third Reading - Amendment (Sen. Plett) - Adjournment of Debate…](https://sencanada.ca/en/in-the-chamber/votes/details/457865/42-1) · **watched** · **against us** (confirmed reading) · their vote meant: against adjourning; the debate goes on (by rule, from the vote's wording and the bill) | sex-based rights, tier 2 |
 
-15 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+18 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (4)
 

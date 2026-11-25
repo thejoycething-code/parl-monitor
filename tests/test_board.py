@@ -228,3 +228,50 @@ class DiscoveryClosureTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SplitBoardRowsTests(unittest.TestCase):
+    """24 November 2026: a live board bill that lost a reading (4157) was never
+    recorded as closed, so bills_board kept saying "live"."""
+
+    @staticmethod
+    def _row(bill_id, status):
+        return board.BoardRow(bill_id=bill_id, title="B%d" % bill_id, sponsor="", house="Commons",
+                              stage="2nd reading", next_key_date="TBA", status=status,
+                              transition="DEFEATED" if status == "closed" else "UNCHANGED")
+
+    def test_a_closed_live_bill_is_recorded_as_a_closure(self):
+        rows, closures = board.split_board_rows([self._row(4157, "closed"), self._row(1, "live")], [])
+        self.assertEqual([r.bill_id for r in closures], [4157])
+        self.assertEqual(sorted(r.bill_id for r in rows), [1, 4157])
+
+    def test_discovered_closures_still_render_and_record(self):
+        rows, closures = board.split_board_rows([self._row(1, "live")], [self._row(3774, "closed")])
+        self.assertEqual([r.bill_id for r in closures], [3774])
+        self.assertEqual([r.bill_id for r in rows], [1, 3774])
+
+    def test_a_bill_closed_in_an_earlier_edition_is_left_out(self):
+        rows, closures = board.split_board_rows([self._row(4157, "closed"), self._row(1, "live")], [], {4157})
+        self.assertEqual([r.bill_id for r in rows], [1])
+        self.assertEqual(closures, [])
+
+    def test_a_live_bill_is_never_dropped_by_the_closed_set(self):
+        rows, _ = board.split_board_rows([self._row(5, "live")], [], {5})
+        self.assertEqual([r.bill_id for r in rows], [5])
+
+    def test_closed_live_rows_reach_the_store_as_closed(self):
+        import sqlite3
+        from src import db as _db
+        conn = sqlite3.connect(":memory:")
+        conn.row_factory = sqlite3.Row
+        conn.execute("CREATE TABLE bills_board (bill_id INTEGER PRIMARY KEY, title TEXT, sponsor TEXT, house TEXT, "
+                     "stage TEXT, next_key_date TEXT, areas TEXT, status TEXT, board_snapshot TEXT, "
+                     "closed_note TEXT, closed_edition TEXT)")
+        conn.execute("INSERT INTO bills_board (bill_id, title, status, stage) VALUES (4157, 'TIA', 'live', '2nd reading')")
+        row = self._row(4157, "closed")
+        row.closed_note = "Lost second reading 270-286"
+        _, closures = board.split_board_rows([row], [])
+        for r in closures:
+            board.record_closure(conn, r, "2026-11-30")
+        got = conn.execute("SELECT status, closed_edition FROM bills_board WHERE bill_id = 4157").fetchone()
+        self.assertEqual((got["status"], got["closed_edition"]), ("closed", "2026-11-30"))

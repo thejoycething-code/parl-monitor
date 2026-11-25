@@ -59,10 +59,13 @@ GROUPS = {
     "uk": ("uk", "sp", "sd", "ni", "cv", "dv"),   # the devolved legislatures ride with the UK
     "un": ("un", "upr"),
 }
-# Prefixes that look like a country but are not (11 November 2026):
-# ca_campaigns, ca_member_state, ca_outcomes, ca_predictions and
-# ca_snapshots are the UK campaign-alignment tables.
-CORE_TABLES = frozenset(("ca_campaigns", "ca_member_state", "ca_outcomes",
+# CitizenGO's UK campaign-alignment tables ride in core. Until 24 November
+# 2026 they were named ca_* and looked like Canada (11 November 2026); now
+# cgo_*, which no country uses. The old names stay listed so a store that has
+# not run the rename (src/db.py _migrate_campaign_names) still shards right.
+CORE_TABLES = frozenset(("cgo_campaigns", "cgo_member_state", "cgo_outcomes",
+                         "cgo_predictions", "cgo_snapshots",
+                         "ca_campaigns", "ca_member_state", "ca_outcomes",
                          "ca_predictions", "ca_snapshots"))
 CORE = "core"
 # Tables with a shard of their own whatever their name. source_runs is the

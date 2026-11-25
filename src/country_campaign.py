@@ -2,7 +2,7 @@
 
 Item 7 of docs/country-parity-handover.md ("campaign targets"), for every new
 country whose store holds member votes (src/country5ca.COUNTRIES). It
-generalises the UK's tools/ca_campaign.py (src/evaluate.py) and
+generalises the UK's tools/cgo_campaign.py (src/evaluate.py) and
 tools/campaign_targets.py to any country, on top of the 5CA layer
 (src/country5ca.py), and keeps its rule: **only a CONFIRMED stance reading
 places a member, and so only a confirmed reading may suggest a target.**

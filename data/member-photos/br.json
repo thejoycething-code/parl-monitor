@@ -2488,7 +2488,7 @@
    "page_url": "https://www.camara.leg.br/deputados/204558",
    "fetched": "2026-10-22",
    "bytes": 4395,
-   "sitting": true
+   "sitting": false
   },
   "camara-204559": {
    "name": "Zé Neto",
@@ -2548,6 +2548,16 @@
    "page_url": "https://www.camara.leg.br/deputados/204570",
    "fetched": "2026-10-22",
    "bytes": 4654,
+   "sitting": true
+  },
+  "camara-204571": {
+   "name": "Alex Santana",
+   "route": "camara-dos-deputados-and-senado-federal",
+   "file": "b0629a6c2177ba49.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/204571.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/204571",
+   "fetched": "2026-11-24",
+   "bytes": 4258,
    "sitting": true
   },
   "camara-204572": {
@@ -4368,7 +4378,7 @@
    "page_url": "https://www.camara.leg.br/deputados/225846",
    "fetched": "2026-10-22",
    "bytes": 4623,
-   "sitting": true
+   "sitting": false
   },
   "camara-226075": {
    "name": "Priscila Costa",
@@ -4880,6 +4890,16 @@
    "bytes": 4374,
    "sitting": true
   },
+  "camara-74383": {
+   "name": "Giacobo",
+   "route": "camara-dos-deputados-and-senado-federal",
+   "file": "f01a3be2c373dcdb.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74383.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74383",
+   "fetched": "2026-11-24",
+   "bytes": 4591,
+   "sitting": true
+  },
   "camara-74398": {
    "name": "Maria do Rosário",
    "route": "camara-dos-deputados-and-senado-federal",
@@ -5358,6 +5378,16 @@
    "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5012",
    "fetched": "2026-10-22",
    "bytes": 5888,
+   "sitting": true
+  },
+  "senado-5016": {
+   "name": "Wellington Dias",
+   "route": "camara-dos-deputados-and-senado-federal",
+   "file": "1f133372d63e587d.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5016.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5016",
+   "fetched": "2026-11-24",
+   "bytes": 6160,
    "sitting": true
   },
   "senado-5070": {
@@ -5918,7 +5948,7 @@
    "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/6369",
    "fetched": "2026-10-22",
    "bytes": 6006,
-   "sitting": true
+   "sitting": false
   },
   "senado-70": {
    "name": "Renan Calheiros",

@@ -64,6 +64,53 @@ ON_RECORD_CHECKS_SQL = """CREATE TABLE IF NOT EXISTS on_record_checks (
   PRIMARY KEY (word_ref, vote_ref)
 )"""
 
+# Members' election ad spend (src/ad_spend.py, tools/pull_ad_spend.py; 24
+# November 2026, Chris: "members' political ad spend"): Google's political
+# ads report, an advertiser linked to a member by the FEC's committees.
+AD_SPEND_SQL = """CREATE TABLE IF NOT EXISTS ad_spend (
+    cc           TEXT NOT NULL,          -- 'us'
+    member_key   TEXT NOT NULL,          -- the member's key in that country (bioguide)
+    source       TEXT NOT NULL,          -- 'google'
+    advertiser_id TEXT NOT NULL,         -- 'AR17536331266041839617'
+    advertiser   TEXT,                   -- the advertiser's name as Google prints it
+    how          TEXT,                   -- 'fec-committee C00694323': why it is the member's
+    regions      TEXT,
+    creatives    INTEGER,
+    spend        TEXT,                   -- JSON {"USD": 4100}: total since Google began (2018)
+    recent       TEXT,                   -- JSON {"USD": 300}: the last RECENT_DAYS of weeks
+    last_week    TEXT,                   -- the latest week with spend
+    url          TEXT,
+    first_seen   TEXT,
+    last_seen    TEXT,
+    PRIMARY KEY (cc, member_key, source, advertiser_id)
+)"""
+
+
+# Members lobbied (src/lobbying.py, 24 November 2026, Chris: "financial
+# disclosures and lobbying meetings"): one row per member and lobbying return
+# that names them as lobbied. Ireland first (the Register of Lobbying).
+LOBBYING_SQL = """CREATE TABLE IF NOT EXISTS lobbying (
+    cc           TEXT NOT NULL,          -- 'ie'
+    member_key   TEXT NOT NULL,          -- the member's key in that country (Oireachtas member code)
+    source       TEXT NOT NULL,          -- 'lobbying.ie'
+    return_id    TEXT NOT NULL,          -- the register's own id for the return
+    lobbyist     TEXT,
+    client       TEXT,                   -- on whose behalf, when a client is named
+    period       TEXT,                   -- the return period as the register prints it
+    published    TEXT,                   -- ISO date the return was published
+    matter       TEXT,                   -- relevant matter
+    area         TEXT,                   -- public policy area
+    details      TEXT,                   -- specific details
+    intended     TEXT,                   -- intended results
+    activities   TEXT,                   -- JSON [[description, kind, count]]
+    lobbied_as   TEXT,                   -- the title the return gives the member ('TD', 'Minister')
+    url          TEXT,
+    first_seen   TEXT,
+    last_seen    TEXT,
+    PRIMARY KEY (cc, member_key, source, return_id)
+)"""
+
+
 MP_ADS_SQL = """CREATE TABLE IF NOT EXISTS mp_ads (
   -- A member's own paid political or issue ad on Facebook or Instagram, from
   -- Meta's Ad Library API (tools/mp_ads.py; 22 November 2026, Chris: "Add in
@@ -2404,7 +2451,7 @@ CREATE TABLE IF NOT EXISTS sec_leg_runs (
   PRIMARY KEY (cc, source, run_date)
 );
 """
-SCHEMA = SCHEMA + ";\n".join((BRIEF_STAGE_WATCH_SQL, BRIEF_EVALUATE_SQL, MEMBER_POSTS_SQL, SOCIAL_SEEN_SQL, SOCIAL_SCAN_SQL, ON_RECORD_CHECKS_SQL, MP_ADS_SQL, MP_AD_PAGES_SQL, TARGET_ASKS_SQL, TARGET_SNAPSHOTS_SQL, OPPOSITION_ITEMS_SQL, OPPOSITION_ECHOES_SQL, PETITION_ALERTS_SQL, RESPONSE_DRAFTS_SQL, RESPONSE_GUIDES_SQL)) + ";\n"
+SCHEMA = SCHEMA + ";\n".join((BRIEF_STAGE_WATCH_SQL, BRIEF_EVALUATE_SQL, MEMBER_POSTS_SQL, SOCIAL_SEEN_SQL, SOCIAL_SCAN_SQL, ON_RECORD_CHECKS_SQL, MP_ADS_SQL, MP_AD_PAGES_SQL, AD_SPEND_SQL, LOBBYING_SQL, TARGET_ASKS_SQL, TARGET_SNAPSHOTS_SQL, OPPOSITION_ITEMS_SQL, OPPOSITION_ECHOES_SQL, PETITION_ALERTS_SQL, RESPONSE_DRAFTS_SQL, RESPONSE_GUIDES_SQL)) + ";\n"
 
 
 # NOT SENT IS NOT A GAP (22 November 2026, Chris: "Yes, quiet them"). A
@@ -2630,6 +2677,7 @@ TABLES = (
     # The week ahead (tools/us_schedule.py, 9 October 2026).
     "us_schedule",
     "us_meetings",
+    "us_witnesses",           # each House meeting's witnesses (24 November 2026)
     "us_schedule_weeks",
     "us_elections",           # the Elections page (29 October 2026, tools/us_elections.py)
     # The US executive and the Supreme Court (9 October 2026):
@@ -3179,6 +3227,8 @@ TABLES = (
     "social_scan",
     "on_record_checks",
     "mp_ads",
+    "ad_spend",               # members' election ad spend, Google's report (src/ad_spend.py, 24 November 2026)
+    "lobbying",               # members named in lobbying returns, Ireland first (src/lobbying.py, 24 November 2026)
     "mp_ad_pages",
     "target_asks",
     "target_snapshots",
@@ -3445,12 +3495,45 @@ def step_heartbeat(conn, source, last_run, note):
     return True
 
 
+# CitizenGO's UK campaign tables were named ca_* until 24 November 2026, which
+# read as Canada (every Canadian table is ca_*): a trap for staff and, once the
+# allies' connector existed, for allies too (Chris: "Fix the naming trap for
+# allies and CitizenGO"). cgo_ is used by no country.
+CAMPAIGN_RENAMES = (
+    ("ca_campaigns", "cgo_campaigns"), ("ca_predictions", "cgo_predictions"),
+    ("ca_outcomes", "cgo_outcomes"), ("ca_snapshots", "cgo_snapshots"),
+    ("ca_member_state", "cgo_member_state"),
+)
+
+
+def _migrate_campaign_names(conn):
+    """Rename the five ca_* campaign tables to cgo_*. Idempotent.
+
+    Where both names exist (a writer made the new table before this ran, or a
+    job's copy merged the old one back), the old rows are carried over without
+    overwriting newer ones and the old table is dropped."""
+    have = {r[0] for r in conn.execute("SELECT name FROM sqlite_master WHERE type = 'table'")}
+    for old, new in CAMPAIGN_RENAMES:
+        if old not in have:
+            continue
+        if new not in have:
+            conn.execute('ALTER TABLE "{0}" RENAME TO "{1}"'.format(old, new))
+            continue
+        cols = [r[1] for r in conn.execute('PRAGMA table_info("{0}")'.format(new))]
+        old_cols = {r[1] for r in conn.execute('PRAGMA table_info("{0}")'.format(old))}
+        shared = ", ".join('"{0}"'.format(c) for c in cols if c in old_cols)
+        if shared:
+            conn.execute('INSERT OR IGNORE INTO "{0}" ({1}) SELECT {1} FROM "{2}"'.format(new, shared, old))
+        conn.execute('DROP TABLE "{0}"'.format(old))
+
+
 def init_db(conn):
     """Create all tables if absent, and apply column migrations. Idempotent."""
     from src import vote_intern   # eu_votes and sp_votes are stored as numbers
     vote_intern.ensure_for(conn, SCHEMA)
     conn.executescript(SCHEMA)
     _migrate_gaps(conn)
+    _migrate_campaign_names(conn)
     # amendment_text gained reader_version on 16 October 2026, the day it was made.
     at_cols = {r[1] for r in conn.execute("PRAGMA table_info(amendment_text)")}
     if at_cols and "reader_version" not in at_cols:

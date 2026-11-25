@@ -1,0 +1,773 @@
+{
+ "event_start": "2026-11-23T14:34:45+00:00",
+ "title": "Health Bill",
+ "house": "Lords",
+ "date": "2026-11-23",
+ "ext_id": "78FC9121-51E2-4807-B4F4-42BF1B8E994F",
+ "event": "ef909c3e-ce5d-45c7-b96c-3baf7dbea068",
+ "divisions": [],
+ "location": "Lords Chamber",
+ "manifest": "https://2F0F8Fc-az-westeurope-fsly.cdn.redbee.live/ukparliament/parliamentlive/assets/ef909c3e-ce5d-45c7-b96c-3baf7dbea068_0D62A9b/materials/mpDcPnQh0R_0D62A9b/vod-idx.ism/.m3u8",
+ "directions": {
+  "5425": {
+   "stance": 0,
+   "why": "Minister on NICE timelines and injectable medicines; no assisted dying or conversion practices content.",
+   "words": 2242,
+   "by": "session"
+  },
+  "3396": {
+   "stance": 0,
+   "why": "Supports AI medical device regulation amendment; no assisted dying or conversion practices content.",
+   "words": 2151,
+   "by": "session"
+  },
+  "347": {
+   "stance": 0,
+   "why": "Minister resists Secretary of State decision-making amendment; procedural, no relevant area touched.",
+   "words": 1881,
+   "by": "session"
+  },
+  "3609": {
+   "stance": 0,
+   "why": "Hospice medication costs and reuse; supports palliative funding but says nothing on assisted dying.",
+   "words": 1813,
+   "by": "session"
+  },
+  "5366": {
+   "stance": 0,
+   "why": "Moves NICE implementation amendments; no assisted dying or conversion practices content.",
+   "words": 1292,
+   "by": "session"
+  },
+  "4231": {
+   "stance": 0,
+   "why": "Backs AI chatbot and mental health spending amendments; no assisted dying or conversion practices content.",
+   "words": 1230,
+   "by": "session"
+  },
+  "4258": {
+   "stance": 0,
+   "why": "Probing amendment on AI mental health treatment standards; does not touch conversion practices or assisted dying.",
+   "words": 1068,
+   "by": "session"
+  },
+  "4909": {
+   "stance": 0,
+   "why": "Questions on single patient record governance; no assisted dying or conversion practices content.",
+   "words": 961,
+   "by": "session"
+  },
+  "4333": {
+   "stance": 0,
+   "why": "Supports evidence-based NHS regulation amendment; no assisted dying or conversion practices content.",
+   "words": 922,
+   "by": "session"
+  },
+  "5026": {
+   "stance": 0,
+   "why": "Patient data opt-out from single patient record; unrelated to assisted dying or conversion practices.",
+   "words": 916,
+   "by": "session"
+  },
+  "5415": {
+   "stance": 0,
+   "why": "Supports reclassifying self-injectable medicines; no assisted dying or conversion practices content.",
+   "words": 883,
+   "by": "session"
+  },
+  "2000": {
+   "stance": 0,
+   "why": "Amendment on NHS regulatory conflict of interest; no assisted dying or conversion practices content.",
+   "words": 811,
+   "by": "session"
+  },
+  "123": {
+   "stance": 0,
+   "why": "Discusses NICE implementation guardrails; no assisted dying or conversion practices content.",
+   "words": 719,
+   "by": "session"
+  },
+  "4324": {
+   "stance": 0,
+   "why": "Supports MHRA AI regulation amendments; no assisted dying or conversion practices content.",
+   "words": 700,
+   "by": "session"
+  },
+  "5027": {
+   "stance": 0,
+   "why": "AI regulation and record interoperability; no assisted dying or conversion practices content.",
+   "words": 682,
+   "by": "session"
+  },
+  "3798": {
+   "stance": 0,
+   "why": "Supports statutory mental health investment standard; no assisted dying or conversion practices content.",
+   "words": 636,
+   "by": "session"
+  },
+  "4948": {
+   "stance": 0,
+   "why": "Cyber security of patient data; no assisted dying or conversion practices content.",
+   "words": 495,
+   "by": "session"
+  },
+  "5433": {
+   "stance": 0,
+   "why": "Prevention spending transparency amendment; no assisted dying or conversion practices content.",
+   "words": 478,
+   "by": "session"
+  },
+  "4289": {
+   "stance": 0,
+   "why": "Supports prevention spending amendments; no assisted dying or conversion practices content.",
+   "words": 447,
+   "by": "session"
+  },
+  "4566": {
+   "stance": 0,
+   "why": "Domestic medicine production and antidepressant prescribing; no assisted dying or conversion practices content.",
+   "words": 412,
+   "by": "session"
+  },
+  "5406": {
+   "stance": 0,
+   "why": "Supports self-injectable medicine reclassification; no assisted dying or conversion practices content.",
+   "words": 402,
+   "by": "session"
+  },
+  "1892": {
+   "stance": 0,
+   "why": "Digital providers in single patient record; no assisted dying or conversion practices content.",
+   "words": 358,
+   "by": "session"
+  },
+  "4970": {
+   "stance": 0,
+   "why": "Explicit consent for sensitive data in patient record; no assisted dying or conversion practices content.",
+   "words": 343,
+   "by": "session"
+  },
+  "4130": {
+   "stance": 0,
+   "why": "Moves injectable medicine reclassification amendment; no assisted dying or conversion practices content.",
+   "words": 283,
+   "by": "session"
+  },
+  "4081": {
+   "stance": 0,
+   "why": "Cautions against statutory spending standards; no assisted dying or conversion practices content.",
+   "words": 271,
+   "by": "session"
+  },
+  "452": {
+   "stance": 0,
+   "why": "Asks about criminal justice access to patient records; no assisted dying or conversion practices content.",
+   "words": 263,
+   "by": "session"
+  },
+  "4893": {
+   "stance": 0,
+   "why": "Supports mental health investment standard and research goals; no assisted dying or conversion practices content.",
+   "words": 254,
+   "by": "session"
+  },
+  "3862": {
+   "stance": 0,
+   "why": "Consent-based referral to specialist charities; no assisted dying or conversion practices content.",
+   "words": 238,
+   "by": "session"
+  },
+  "4719": {
+   "stance": 0,
+   "why": "US pharmaceutical pricing arrangement scrutiny; no assisted dying or conversion practices content.",
+   "words": 177,
+   "by": "session"
+  },
+  "3783": {
+   "stance": 0,
+   "why": "Antidepressant risk discussion before prescribing; no assisted dying or conversion practices content.",
+   "words": 142,
+   "by": "session"
+  },
+  "2443": {
+   "stance": 0,
+   "why": "Supports interoperability and patient record amendments; no assisted dying or conversion practices content.",
+   "words": 134,
+   "by": "session"
+  },
+  "4190": {
+   "stance": 0,
+   "why": "Supports statutory mental health investment standard; no assisted dying or conversion practices content.",
+   "words": 115,
+   "by": "session"
+  },
+  "1782": {
+   "stance": 0,
+   "why": "Social care in single patient record; no assisted dying or conversion practices content.",
+   "words": 86,
+   "by": "session"
+  },
+  "5022": {
+   "stance": 0,
+   "why": "Procedural intervention asking a speaker to wind up; no relevant content.",
+   "words": 15,
+   "by": "session"
+  }
+ },
+ "areas": [
+  2,
+  4
+ ],
+ "speakers": [
+  {
+   "key": "5425",
+   "name": "Baroness in Waiting/Government Whip",
+   "party": "Lab",
+   "seat": "Baroness Hyde of Bemerton",
+   "spans": [
+    [
+     "2026-11-23T21:18:00+00:00",
+     "2026-11-23T21:27:48+00:00"
+    ],
+    [
+     "2026-11-23T22:05:40+00:00",
+     "2026-11-23T22:10:52+00:00"
+    ],
+    [
+     "2026-11-23T23:48:48+00:00",
+     "2026-11-23T23:49:02+00:00"
+    ]
+   ],
+   "first": "2026-11-23T21:18:00+00:00"
+  },
+  {
+   "key": "3396",
+   "name": "Lord Clement-Jones",
+   "party": "LD",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T21:00:00+00:00",
+     "2026-11-23T21:04:31+00:00"
+    ],
+    [
+     "2026-11-23T21:04:43+00:00",
+     "2026-11-23T21:04:59+00:00"
+    ],
+    [
+     "2026-11-23T22:32:29+00:00",
+     "2026-11-23T22:36:52+00:00"
+    ],
+    [
+     "2026-11-23T23:33:16+00:00",
+     "2026-11-23T23:35:06+00:00"
+    ],
+    [
+     "2026-11-23T23:45:00+00:00",
+     "2026-11-23T23:48:48+00:00"
+    ]
+   ],
+   "first": "2026-11-23T21:00:00+00:00"
+  },
+  {
+   "key": "347",
+   "name": "The Parliamentary Under-Secretary of State, Department of Health and Social Care",
+   "party": "Lab",
+   "seat": "Baroness Merron",
+   "spans": [
+    [
+     "2026-11-23T22:24:33+00:00",
+     "2026-11-23T22:26:54+00:00"
+    ],
+    [
+     "2026-11-23T22:30:35+00:00",
+     "2026-11-23T22:31:07+00:00"
+    ],
+    [
+     "2026-11-23T23:15:50+00:00",
+     "2026-11-23T23:19:28+00:00"
+    ],
+    [
+     "2026-11-23T23:19:41+00:00",
+     "2026-11-23T23:24:51+00:00"
+    ],
+    [
+     "2026-11-23T23:30:43+00:00",
+     "2026-11-23T23:31:35+00:00"
+    ],
+    [
+     "2026-11-23T23:32:05+00:00",
+     "2026-11-23T23:32:39+00:00"
+    ],
+    [
+     "2026-11-23T23:33:10+00:00",
+     "2026-11-23T23:33:16+00:00"
+    ]
+   ],
+   "first": "2026-11-23T22:24:33+00:00"
+  },
+  {
+   "key": "3609",
+   "name": "Baroness Finlay of Llandaff",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T20:04:00+00:00",
+     "2026-11-23T20:10:15+00:00"
+    ],
+    [
+     "2026-11-23T21:27:48+00:00",
+     "2026-11-23T21:29:08+00:00"
+    ],
+    [
+     "2026-11-23T22:51:23+00:00",
+     "2026-11-23T22:55:32+00:00"
+    ],
+    [
+     "2026-11-23T23:30:00+00:00",
+     "2026-11-23T23:30:43+00:00"
+    ]
+   ],
+   "first": "2026-11-23T20:04:00+00:00"
+  },
+  {
+   "key": "5366",
+   "name": "Baroness Pidgeon",
+   "party": "LD",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T21:15:00+00:00",
+     "2026-11-23T21:18:00+00:00"
+    ],
+    [
+     "2026-11-23T22:00:00+00:00",
+     "2026-11-23T22:03:46+00:00"
+    ],
+    [
+     "2026-11-23T23:04:05+00:00",
+     "2026-11-23T23:06:13+00:00"
+    ]
+   ],
+   "first": "2026-11-23T21:15:00+00:00"
+  },
+  {
+   "key": "4231",
+   "name": "Baroness Tyler of Enfield",
+   "party": "LD",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T20:45:00+00:00",
+     "2026-11-23T20:45:55+00:00"
+    ],
+    [
+     "2026-11-23T21:30:00+00:00",
+     "2026-11-23T21:36:11+00:00"
+    ],
+    [
+     "2026-11-23T22:10:52+00:00",
+     "2026-11-23T22:12:15+00:00"
+    ]
+   ],
+   "first": "2026-11-23T20:45:00+00:00"
+  },
+  {
+   "key": "4258",
+   "name": "Baroness Kidron",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T20:30:00+00:00",
+     "2026-11-23T20:37:13+00:00"
+    ]
+   ],
+   "first": "2026-11-23T20:30:00+00:00"
+  },
+  {
+   "key": "4909",
+   "name": "Lord Kamall",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T23:06:13+00:00",
+     "2026-11-23T23:12:43+00:00"
+    ]
+   ],
+   "first": "2026-11-23T23:06:13+00:00"
+  },
+  {
+   "key": "4333",
+   "name": "Lord Scriven",
+   "party": "LD",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T22:19:13+00:00",
+     "2026-11-23T22:24:33+00:00"
+    ],
+    [
+     "2026-11-23T22:30:00+00:00",
+     "2026-11-23T22:30:35+00:00"
+    ],
+    [
+     "2026-11-23T23:31:35+00:00",
+     "2026-11-23T23:32:05+00:00"
+    ]
+   ],
+   "first": "2026-11-23T22:19:13+00:00"
+  },
+  {
+   "key": "5026",
+   "name": "Baroness Freeman of Steventon",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T23:35:06+00:00",
+     "2026-11-23T23:41:18+00:00"
+    ]
+   ],
+   "first": "2026-11-23T23:35:06+00:00"
+  },
+  {
+   "key": "5415",
+   "name": "Baroness Gerada",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T20:16:59+00:00",
+     "2026-11-23T20:21:03+00:00"
+    ],
+    [
+     "2026-11-23T21:41:23+00:00",
+     "2026-11-23T21:43:23+00:00"
+    ]
+   ],
+   "first": "2026-11-23T20:16:59+00:00"
+  },
+  {
+   "key": "2000",
+   "name": "Earl Howe",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T22:15:00+00:00",
+     "2026-11-23T22:19:13+00:00"
+    ],
+    [
+     "2026-11-23T22:31:07+00:00",
+     "2026-11-23T22:32:29+00:00"
+    ]
+   ],
+   "first": "2026-11-23T22:15:00+00:00"
+  },
+  {
+   "key": "123",
+   "name": "Lord Lansley",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T21:07:45+00:00",
+     "2026-11-23T21:12:38+00:00"
+    ]
+   ],
+   "first": "2026-11-23T21:07:45+00:00"
+  },
+  {
+   "key": "4324",
+   "name": "Baroness Harding of Winscombe",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T20:48:45+00:00",
+     "2026-11-23T20:53:31+00:00"
+    ]
+   ],
+   "first": "2026-11-23T20:48:45+00:00"
+  },
+  {
+   "key": "5027",
+   "name": "Lord Tarassenko",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T20:21:03+00:00",
+     "2026-11-23T20:21:57+00:00"
+    ],
+    [
+     "2026-11-23T23:00:00+00:00",
+     "2026-11-23T23:03:50+00:00"
+    ]
+   ],
+   "first": "2026-11-23T20:21:03+00:00"
+  },
+  {
+   "key": "3798",
+   "name": "Lord Patel of Bradford",
+   "party": "Non-Afl",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T21:37:03+00:00",
+     "2026-11-23T21:41:23+00:00"
+    ]
+   ],
+   "first": "2026-11-23T21:37:03+00:00"
+  },
+  {
+   "key": "4948",
+   "name": "Lord Markham",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T22:48:25+00:00",
+     "2026-11-23T22:51:23+00:00"
+    ],
+    [
+     "2026-11-23T23:32:39+00:00",
+     "2026-11-23T23:33:10+00:00"
+    ]
+   ],
+   "first": "2026-11-23T22:48:25+00:00"
+  },
+  {
+   "key": "5433",
+   "name": "Lord Babudu",
+   "party": "Lab",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T21:45:00+00:00",
+     "2026-11-23T21:48:17+00:00"
+    ]
+   ],
+   "first": "2026-11-23T21:45:00+00:00"
+  },
+  {
+   "key": "4289",
+   "name": "Baroness Manzoor",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T21:48:17+00:00",
+     "2026-11-23T21:51:21+00:00"
+    ]
+   ],
+   "first": "2026-11-23T21:48:17+00:00"
+  },
+  {
+   "key": "4566",
+   "name": "Baroness Watkins of Tavistock",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T20:45:55+00:00",
+     "2026-11-23T20:48:45+00:00"
+    ]
+   ],
+   "first": "2026-11-23T20:45:55+00:00"
+  },
+  {
+   "key": "5406",
+   "name": "Baroness Shawcross-Wolfson",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T21:04:59+00:00",
+     "2026-11-23T21:07:45+00:00"
+    ]
+   ],
+   "first": "2026-11-23T21:04:59+00:00"
+  },
+  {
+   "key": "1892",
+   "name": "Lord McColl of Dulwich",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T22:36:52+00:00",
+     "2026-11-23T22:39:21+00:00"
+    ]
+   ],
+   "first": "2026-11-23T22:36:52+00:00"
+  },
+  {
+   "key": "4970",
+   "name": "Lord Weir of Ballyholme",
+   "party": "DUP",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T23:41:18+00:00",
+     "2026-11-23T23:43:41+00:00"
+    ]
+   ],
+   "first": "2026-11-23T23:41:18+00:00"
+  },
+  {
+   "key": "4130",
+   "name": "Baroness Ritchie of Downpatrick",
+   "party": "Lab",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T20:15:00+00:00",
+     "2026-11-23T20:16:59+00:00"
+    ]
+   ],
+   "first": "2026-11-23T20:15:00+00:00"
+  },
+  {
+   "key": "4081",
+   "name": "Lord Evans of Rainow",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T22:03:46+00:00",
+     "2026-11-23T22:05:40+00:00"
+    ]
+   ],
+   "first": "2026-11-23T22:03:46+00:00"
+  },
+  {
+   "key": "452",
+   "name": "Lord Bradley",
+   "party": "Lab",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T22:45:00+00:00",
+     "2026-11-23T22:46:44+00:00"
+    ],
+    [
+     "2026-11-23T23:19:28+00:00",
+     "2026-11-23T23:19:41+00:00"
+    ]
+   ],
+   "first": "2026-11-23T22:45:00+00:00"
+  },
+  {
+   "key": "4893",
+   "name": "Lord Davies of Brixton",
+   "party": "Lab",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T21:51:21+00:00",
+     "2026-11-23T21:53:08+00:00"
+    ]
+   ],
+   "first": "2026-11-23T21:51:21+00:00"
+  },
+  {
+   "key": "3862",
+   "name": "Baroness Grey-Thompson",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T22:46:44+00:00",
+     "2026-11-23T22:48:25+00:00"
+    ]
+   ],
+   "first": "2026-11-23T22:46:44+00:00"
+  },
+  {
+   "key": "4719",
+   "name": "Baroness Bennett of Manor Castle",
+   "party": "GP",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T20:10:15+00:00",
+     "2026-11-23T20:11:31+00:00"
+    ]
+   ],
+   "first": "2026-11-23T20:10:15+00:00"
+  },
+  {
+   "key": "3783",
+   "name": "Lord Crisp",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T20:37:13+00:00",
+     "2026-11-23T20:38:15+00:00"
+    ]
+   ],
+   "first": "2026-11-23T20:37:13+00:00"
+  },
+  {
+   "key": "2443",
+   "name": "Lord Patel",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T23:03:50+00:00",
+     "2026-11-23T23:04:05+00:00"
+    ],
+    [
+     "2026-11-23T23:15:00+00:00",
+     "2026-11-23T23:15:50+00:00"
+    ]
+   ],
+   "first": "2026-11-23T23:03:50+00:00"
+  },
+  {
+   "key": "4190",
+   "name": "Baroness Hollins",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T21:36:11+00:00",
+     "2026-11-23T21:37:03+00:00"
+    ]
+   ],
+   "first": "2026-11-23T21:36:11+00:00"
+  },
+  {
+   "key": "1782",
+   "name": "Baroness Thornton",
+   "party": "Lab",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T22:39:21+00:00",
+     "2026-11-23T22:40:01+00:00"
+    ]
+   ],
+   "first": "2026-11-23T22:39:21+00:00"
+  },
+  {
+   "key": "5022",
+   "name": "Baroness in Waiting/Government Whip",
+   "party": "Lab",
+   "seat": "Baroness Ramsey of Wall Heath",
+   "spans": [
+    [
+     "2026-11-23T21:04:31+00:00",
+     "2026-11-23T21:04:43+00:00"
+    ]
+   ],
+   "first": "2026-11-23T21:04:31+00:00"
+  }
+ ]
+}

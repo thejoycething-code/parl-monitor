@@ -1,0 +1,30 @@
+# Complications from Abortions  (Annual Report) Bill [HL]
+
+*Lords, 2026-11-20. [Hansard](https://hansard.parliament.uk/Lords/2026-11-20/debates/531F6DC9-0328-4E06-83BE-56716D1F5C46/) · [Footage](https://parliamentlive.tv/Event/Index/8f581755-ed30-4aed-9f77-9fadd16fe0b3). Generated 2026-11-24 08:07.*
+
+**Who spoke:** 14 members, 32 contributions; opened by Lord Moylan.
+
+**The minister's line** (The Parliamentary Under-Secretary of State, Department of Health and Social Care (Baroness Merron) (Lab)): My Lords, I am grateful to the noble Lord, Lord Moylan, for his clear introduction of the points he seeks to pursue in this Bill. I am also grateful to noble Lords who have contributed to this debate, which follows on from one we had a few years ago, as noble Lords have referenced by way of Hansard . I will address the points that are for the Government. Parliament has determined the legal framework in respect of abortion, and the role of the Government is to ensure access to safe, legal abortion services within that framework. Of course, Parliament decides the circumstances in which abortion should be available. Any changes to the law—the noble Lord, Lord Weir of Ballyholme, spoke to this w...
+
+## Speakers
+
+*Direction is the stance pass's first reading of the member's own words; the checklist is where a person confirms it.*
+
+| Member | Rose at | On their feet | Direction | What the pass read |
+|---|---|---|---|---|
+| [Lord Moylan](https://hansard.parliament.uk/Lords/2026-11-20/debates/531F6DC9-0328-4E06-83BE-56716D1F5C46/#contribution-816F8941-B4AE-4FB5-891A-91AB30ED3C1F) | 13:11:00 | 20 min | With us ✔ onside | Introduces Bill requiring annual abortion complications reporting, though says it does not alter access. |
+| [Baroness Thornton (Lab)](https://hansard.parliament.uk/Lords/2026-11-20/debates/531F6DC9-0328-4E06-83BE-56716D1F5C46/#contribution-924B2916-6292-4C20-A145-EF9974CF341D) | 13:25:00 | 4 min | Against us, strongly ✘ not onside | Opposes the Bill, praises at-home pill abortion and suspects stigmatising motives among supporters. |
+| [Baroness Brinton (LD)](https://hansard.parliament.uk/Lords/2026-11-20/debates/531F6DC9-0328-4E06-83BE-56716D1F5C46/#contribution-21E0EDB6-8152-439C-8519-4013CEE2CD60) | 13:29:00 | 6 min | Against us ✘ not onside | Says she is not convinced by the Bill and defends existing abortion data arrangements. |
+| [Baroness Freeman of Steventon (CB)](https://hansard.parliament.uk/Lords/2026-11-20/debates/531F6DC9-0328-4E06-83BE-56716D1F5C46/#contribution-2FABBB65-354B-4D9B-B0B5-AA7251138AE7) | 13:34:00 | 6 min | Against us ✘ not onside | Argues abortion complications statistics are already comparatively good quality, undercutting the case for the Bill. |
+| [Baroness Sugg (Con)](https://hansard.parliament.uk/Lords/2026-11-20/debates/531F6DC9-0328-4E06-83BE-56716D1F5C46/#contribution-144A6CDB-89BD-4D40-9524-BEE9E352F96C) | 13:39:00 | 4 min | Against us ✘ not onside | Unconvinced by the Bill, calls abortion very safe and warns it risks stigmatising women. |
+| [Lord Weir of Ballyholme (DUP)](https://hansard.parliament.uk/Lords/2026-11-20/debates/531F6DC9-0328-4E06-83BE-56716D1F5C46/#contribution-8BFFE523-AE2D-43F0-9646-4A643D7D171D) | 13:43:00 | 6 min | With us, strongly ✔ onside | Supports the Bill, identifies as pro-life and says the current abortion law balance is not right. |
+| [Baroness Lawlor (Con)](https://hansard.parliament.uk/Lords/2026-11-20/debates/531F6DC9-0328-4E06-83BE-56716D1F5C46/#contribution-BDF27A7D-272B-43B3-A343-26D56DD938FC) | 13:49:00 | 4 min | With us ✔ onside | Backs the Bill's aim, noting current abortion complications forms miss later complications. |
+| [Baroness Maclean of Redditch (Con)](https://hansard.parliament.uk/Lords/2026-11-20/debates/531F6DC9-0328-4E06-83BE-56716D1F5C46/#contribution-0C83D2B0-8004-4B03-BAD3-81F3F2075039) | 13:53:00 | 5 min | With us ✔ onside | Supports the Bill, arguing complications reporting fails to capture at-home pill abortions. |
+| [Baroness Bennett of Manor Castle (GP)](https://hansard.parliament.uk/Lords/2026-11-20/debates/531F6DC9-0328-4E06-83BE-56716D1F5C46/#contribution-801BD7BC-F7A9-472F-8FC1-A9C42082B112) | 13:58:00 | 5 min | Against us, strongly ✘ not onside | Opposes the Bill, celebrates abortion decriminalisation and seeks full decriminalisation in Scotland. |
+| [Baroness Meyer (Con)](https://hansard.parliament.uk/Lords/2026-11-20/debates/531F6DC9-0328-4E06-83BE-56716D1F5C46/#contribution-C70EB532-D727-4ACC-8914-5E6DF66E15FF) | 14:03:00 | 4 min | With us ✔ onside | Supports the Bill, saying pills by post leave complications under-recorded and need accurate reporting. |
+| [Lord Jackson of Peterborough (Con)](https://hansard.parliament.uk/Lords/2026-11-20/debates/531F6DC9-0328-4E06-83BE-56716D1F5C46/#contribution-6736D18E-60A9-4726-9B9F-807DE953E03E) | 14:09:00 | 5 min | With us, strongly ✔ onside | Supports the Bill, moved a similar amendment and challenges opponents resisting abortion complications data. |
+| [Baroness Barker (LD)](https://hansard.parliament.uk/Lords/2026-11-20/debates/531F6DC9-0328-4E06-83BE-56716D1F5C46/#contribution-545D76F3-4424-43A0-BBE2-8F7E8104A0A4) | 14:13:00 | 5 min | Against us, strongly ✘ not onside | Attacks anti-abortion campaigns, defends telemedicine abortion and calls the complications narrative false. |
+| [Lord Kamall (Con)](https://hansard.parliament.uk/Lords/2026-11-20/debates/531F6DC9-0328-4E06-83BE-56716D1F5C46/#contribution-A979F09F-CC5E-401E-B20B-64976B6DA50B) | 14:18:00 | 6 min | With us ✔ onside | Front-bench speech backs reliable abortion complications data collection to improve patient safety. |
+| [The Parliamentary Under-Secretary of State, Department of Health and Social Care (Lab, Baroness Merron)](https://hansard.parliament.uk/Lords/2026-11-20/debates/531F6DC9-0328-4E06-83BE-56716D1F5C46/#contribution-563A360F-54EE-4AD7-91BB-C41EE1054489) | 14:25:00 | 10 min | Neutral or unclear ✘ not onside | Minister states Government neutrality on abortion and says legislation is unnecessary; procedural government position. |
+
+*Nothing here is a verdict on a member until confirmed in checklist.md.*

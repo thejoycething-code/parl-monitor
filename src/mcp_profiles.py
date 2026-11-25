@@ -150,6 +150,15 @@ def render(person, chamber, today):
     if p.get("ads"):
         from src import on_record
         out += ["## Paid political ads", ""] + on_record.ad_lines(p["ads"]) + [""]
+    if p.get("ad_spend"):
+        from src import ad_spend
+        out += ["## Election ad spend", ""] + ad_spend.lines(p["ad_spend"]) + [""]
+    if p.get("fec_media"):
+        from src import ad_spend
+        out += ["## Campaign advertising", ""] + ad_spend.fec_lines(p["fec_media"]) + [""]
+    if p.get("lobbying"):
+        from src import lobbying
+        out += ["## Lobbied", ""] + lobbying.lines(p["lobbying"]) + [""]
 
     com, grp = f.get("com") or [], f.get("grp") or []
     if com or grp:
@@ -224,6 +233,15 @@ def write_briefs(out_dir, conn, chambers, today, log=print):
     return len(briefs), len(lists)
 
 
+def write_us_targets(out_dir, conn, chambers, today, log=print):
+    """The US bills' target lists (us-targets/; src/bill_targets.py, 24 November 2026)."""
+    from src import bill_targets
+    lists = bill_targets.us_lists(conn, chambers, today)
+    _replace(os.path.join(out_dir, "us-targets"), lists)
+    log("mcp-profiles us: {0} target list(s)".format(len(lists) - 1))
+    return len(lists) - 1
+
+
 def write(out_dir, conn, today, site_dir, log=print):
     """Rewrite out_dir/<cc>/ for every MCP country; {cc: profiles written}."""
     done = {}
@@ -233,6 +251,11 @@ def write(out_dir, conn, today, site_dir, log=print):
             write_briefs(out_dir, conn, got["uk"], today, log)
         except Exception as exc:                            # noqa: BLE001
             log("  [gap] mcp-profiles uk: briefings not built ({0}); the MCP keeps the last".format(exc))
+    if got.get("us"):
+        try:
+            write_us_targets(out_dir, conn, [ch for ch, _people in got["us"]], today, log)
+        except Exception as exc:                            # noqa: BLE001
+            log("  [gap] mcp-profiles us: target lists not built ({0}); the MCP keeps the last".format(exc))
     for cc, chambers in got.items():
         folder = os.path.join(out_dir, cc)
         tmp = folder + ".tmp"

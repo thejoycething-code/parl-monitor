@@ -1,0 +1,781 @@
+{
+ "event_start": "2026-11-23T14:34:45+00:00",
+ "title": "Health Bill",
+ "house": "Lords",
+ "date": "2026-11-23",
+ "ext_id": "3A4BBA8B-4B72-4BDC-80A1-5A2DE6EF24BD",
+ "event": "ef909c3e-ce5d-45c7-b96c-3baf7dbea068",
+ "divisions": [],
+ "location": "Lords Chamber",
+ "manifest": "https://2F0F8Fc-az-westeurope-fsly.cdn.redbee.live/ukparliament/parliamentlive/assets/ef909c3e-ce5d-45c7-b96c-3baf7dbea068_0D62A9b/materials/mpDcPnQh0R_0D62A9b/vod-idx.ism/.m3u8",
+ "directions": {
+  "347": {
+   "stance": 0,
+   "why": "Defends removing foundation trust governors; NHS governance only, no religious freedom or surrogacy content.",
+   "words": 3765,
+   "by": "session"
+  },
+  "2024": {
+   "stance": 0,
+   "why": "Discusses foundation trust management and targets; unrelated to religious freedom or surrogacy.",
+   "words": 2576,
+   "by": "session"
+  },
+  "4098": {
+   "stance": 0,
+   "why": "Amendment on suspending trust directors; NHS governance, unrelated to the tagged areas.",
+   "words": 1707,
+   "by": "session"
+  },
+  "2000": {
+   "stance": 0,
+   "why": "Opposes abolishing councils of governors; NHS accountability, unrelated to the tagged areas.",
+   "words": 1552,
+   "by": "session"
+  },
+  "5366": {
+   "stance": 0,
+   "why": "Seeks impartial NHS appointments process; no religious freedom or surrogacy content.",
+   "words": 1457,
+   "by": "session"
+  },
+  "4333": {
+   "stance": 0,
+   "why": "Seeks safety rules for male circumcision while expressly not banning it; direction on religious freedom unclear.",
+   "words": 1341,
+   "by": "session"
+  },
+  "4284": {
+   "stance": 0,
+   "why": "Questions Healthwatch value for money; unrelated to religious freedom or surrogacy.",
+   "words": 1202,
+   "by": "session"
+  },
+  "4909": {
+   "stance": 0,
+   "why": "Ministerial reply on clinical negligence compensation; unrelated to the tagged areas.",
+   "words": 1180,
+   "by": "session"
+  },
+  "1770": {
+   "stance": 0,
+   "why": "Argues infertility is a symptom needing diagnosis; no surrogacy or religious freedom stance.",
+   "words": 1153,
+   "by": "session"
+  },
+  "5439": {
+   "stance": 0,
+   "why": "Backs a duty on clinics to protect women's safety in IVF; no surrogacy content.",
+   "words": 1058,
+   "by": "session"
+  },
+  "3609": {
+   "stance": 0,
+   "why": "Seeks allied health professional on trust boards; unrelated to the tagged areas.",
+   "words": 932,
+   "by": "session"
+  },
+  "4990": {
+   "stance": 0,
+   "why": "Brings online fertility services under HFEA regulation; no surrogacy stance expressed.",
+   "words": 864,
+   "by": "session"
+  },
+  "4258": {
+   "stance": 0,
+   "why": "Proposes national coronial database for public health; unrelated to the tagged areas.",
+   "words": 840,
+   "by": "session"
+  },
+  "3756": {
+   "stance": 0,
+   "why": "Supports modernising fertility law for patient safety; no surrogacy or religious freedom content.",
+   "words": 825,
+   "by": "session"
+  },
+  "3798": {
+   "stance": 0,
+   "why": "Opposes abolishing foundation trust governors; unrelated to the tagged areas.",
+   "words": 821,
+   "by": "session"
+  },
+  "3831": {
+   "stance": 0,
+   "why": "Supports integrated personal health budgets; unrelated to religious freedom or surrogacy.",
+   "words": 785,
+   "by": "session"
+  },
+  "123": {
+   "stance": 0,
+   "why": "Proposes statutory right to integrated personal health budgets; unrelated to the tagged areas.",
+   "words": 779,
+   "by": "session"
+  },
+  "2671": {
+   "stance": 0,
+   "why": "Reflects on patient representation history in the NHS; unrelated to the tagged areas.",
+   "words": 689,
+   "by": "session"
+  },
+  "395": {
+   "stance": 0,
+   "why": "Defends elected governors and citizen engagement; unrelated to the tagged areas.",
+   "words": 640,
+   "by": "session"
+  },
+  "5401": {
+   "stance": 0,
+   "why": "Seeks review of death certification capacity; unrelated to religious freedom or surrogacy.",
+   "words": 629,
+   "by": "session"
+  },
+  "5415": {
+   "stance": 0,
+   "why": "Supports fertility regulation reforms and evidence-based treatment; no surrogacy stance.",
+   "words": 588,
+   "by": "session"
+  },
+  "4301": {
+   "stance": 0,
+   "why": "Seeks reform of clinical negligence handling; unrelated to the tagged areas.",
+   "words": 469,
+   "by": "session"
+  },
+  "5406": {
+   "stance": 0,
+   "why": "Supports regulating online fertility providers; no surrogacy or religious freedom content.",
+   "words": 355,
+   "by": "session"
+  },
+  "5026": {
+   "stance": 0,
+   "why": "Supports review of private diagnostic test regulation; unrelated to the tagged areas.",
+   "words": 343,
+   "by": "session"
+  },
+  "4234": {
+   "stance": 0,
+   "why": "Supports patient engagement with excluded groups; unrelated to the tagged areas.",
+   "words": 276,
+   "by": "session"
+  },
+  "4276": {
+   "stance": -1,
+   "why": "Calls circumcision by the unqualified barbaric and urges stopping it completely, leaning against a religious practice.",
+   "words": 220,
+   "by": "session"
+  },
+  "4130": {
+   "stance": 0,
+   "why": "Probes fixed recoverable legal costs; unrelated to religious freedom or surrogacy.",
+   "words": 158,
+   "by": "session"
+  },
+  "1782": {
+   "stance": 0,
+   "why": "Supports updating HFEA legislation; no surrogacy or religious freedom stance.",
+   "words": 142,
+   "by": "session"
+  },
+  "5425": {
+   "stance": 0,
+   "why": "Procedural request to wrap up the speech; no substantive content.",
+   "words": 57,
+   "by": "session"
+  },
+  "Noble Lords": {
+   "stance": 0,
+   "why": "Collective interjection with no substantive content.",
+   "words": 3,
+   "by": "session"
+  }
+ },
+ "areas": [
+  8,
+  10
+ ],
+ "speakers": [
+  {
+   "key": "347",
+   "name": "The Parliamentary Under-Secretary of State, Department of Health and Social Care",
+   "party": "Lab",
+   "seat": "Baroness Merron",
+   "spans": [
+    [
+     "2026-11-23T16:00:00+00:00",
+     "2026-11-23T16:03:11+00:00"
+    ],
+    [
+     "2026-11-23T16:03:27+00:00",
+     "2026-11-23T16:03:49+00:00"
+    ],
+    [
+     "2026-11-23T16:05:40+00:00",
+     "2026-11-23T16:10:48+00:00"
+    ],
+    [
+     "2026-11-23T16:15:51+00:00",
+     "2026-11-23T16:16:23+00:00"
+    ],
+    [
+     "2026-11-23T17:45:00+00:00",
+     "2026-11-23T17:50:47+00:00"
+    ],
+    [
+     "2026-11-23T17:51:11+00:00",
+     "2026-11-23T17:53:07+00:00"
+    ],
+    [
+     "2026-11-23T17:53:18+00:00",
+     "2026-11-23T17:53:55+00:00"
+    ],
+    [
+     "2026-11-23T17:54:35+00:00",
+     "2026-11-23T17:56:59+00:00"
+    ],
+    [
+     "2026-11-23T18:00:59+00:00",
+     "2026-11-23T18:01:27+00:00"
+    ],
+    [
+     "2026-11-23T18:01:59+00:00",
+     "2026-11-23T18:02:24+00:00"
+    ],
+    [
+     "2026-11-23T18:02:58+00:00",
+     "2026-11-23T18:03:19+00:00"
+    ],
+    [
+     "2026-11-23T18:04:28+00:00",
+     "2026-11-23T18:07:22+00:00"
+    ],
+    [
+     "2026-11-23T19:07:10+00:00",
+     "2026-11-23T19:09:16+00:00"
+    ],
+    [
+     "2026-11-23T19:15:17+00:00",
+     "2026-11-23T19:15:31+00:00"
+    ]
+   ],
+   "first": "2026-11-23T16:00:00+00:00"
+  },
+  {
+   "key": "2024",
+   "name": "Lord Hunt of Kings Heath",
+   "party": "Lab",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T15:30:00+00:00",
+     "2026-11-23T15:37:06+00:00"
+    ],
+    [
+     "2026-11-23T16:03:49+00:00",
+     "2026-11-23T16:05:40+00:00"
+    ],
+    [
+     "2026-11-23T17:26:26+00:00",
+     "2026-11-23T17:29:48+00:00"
+    ],
+    [
+     "2026-11-23T18:19:26+00:00",
+     "2026-11-23T18:24:40+00:00"
+    ]
+   ],
+   "first": "2026-11-23T15:30:00+00:00"
+  },
+  {
+   "key": "4098",
+   "name": "Baroness Coffey",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T15:25:00+00:00",
+     "2026-11-23T15:29:54+00:00"
+    ],
+    [
+     "2026-11-23T16:17:22+00:00",
+     "2026-11-23T16:18:16+00:00"
+    ],
+    [
+     "2026-11-23T18:30:00+00:00",
+     "2026-11-23T18:35:52+00:00"
+    ]
+   ],
+   "first": "2026-11-23T15:25:00+00:00"
+  },
+  {
+   "key": "2000",
+   "name": "Earl Howe",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T15:55:18+00:00",
+     "2026-11-23T15:57:55+00:00"
+    ],
+    [
+     "2026-11-23T16:15:00+00:00",
+     "2026-11-23T16:15:51+00:00"
+    ],
+    [
+     "2026-11-23T19:00:00+00:00",
+     "2026-11-23T19:07:10+00:00"
+    ]
+   ],
+   "first": "2026-11-23T15:55:18+00:00"
+  },
+  {
+   "key": "5366",
+   "name": "Baroness Pidgeon",
+   "party": "LD",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T15:46:38+00:00",
+     "2026-11-23T15:50:45+00:00"
+    ],
+    [
+     "2026-11-23T16:18:16+00:00",
+     "2026-11-23T16:21:48+00:00"
+    ],
+    [
+     "2026-11-23T18:03:19+00:00",
+     "2026-11-23T18:03:58+00:00"
+    ],
+    [
+     "2026-11-23T18:55:52+00:00",
+     "2026-11-23T18:57:39+00:00"
+    ]
+   ],
+   "first": "2026-11-23T15:46:38+00:00"
+  },
+  {
+   "key": "4333",
+   "name": "Lord Scriven",
+   "party": "LD",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T16:03:11+00:00",
+     "2026-11-23T16:03:27+00:00"
+    ],
+    [
+     "2026-11-23T16:31:09+00:00",
+     "2026-11-23T16:37:03+00:00"
+    ],
+    [
+     "2026-11-23T18:01:27+00:00",
+     "2026-11-23T18:01:59+00:00"
+    ],
+    [
+     "2026-11-23T18:24:40+00:00",
+     "2026-11-23T18:27:17+00:00"
+    ]
+   ],
+   "first": "2026-11-23T16:03:11+00:00"
+  },
+  {
+   "key": "4284",
+   "name": "Baroness Neville-Rolfe",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T18:47:14+00:00",
+     "2026-11-23T18:54:28+00:00"
+    ],
+    [
+     "2026-11-23T18:54:54+00:00",
+     "2026-11-23T18:55:52+00:00"
+    ]
+   ],
+   "first": "2026-11-23T18:47:14+00:00"
+  },
+  {
+   "key": "4909",
+   "name": "Lord Kamall",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T17:36:20+00:00",
+     "2026-11-23T17:43:32+00:00"
+    ],
+    [
+     "2026-11-23T17:50:47+00:00",
+     "2026-11-23T17:51:11+00:00"
+    ],
+    [
+     "2026-11-23T18:02:24+00:00",
+     "2026-11-23T18:02:58+00:00"
+    ]
+   ],
+   "first": "2026-11-23T17:36:20+00:00"
+  },
+  {
+   "key": "1770",
+   "name": "Lord Winston",
+   "party": "Lab",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T17:00:06+00:00",
+     "2026-11-23T17:00:18+00:00"
+    ],
+    [
+     "2026-11-23T17:00:24+00:00",
+     "2026-11-23T17:02:10+00:00"
+    ],
+    [
+     "2026-11-23T17:02:24+00:00",
+     "2026-11-23T17:06:41+00:00"
+    ],
+    [
+     "2026-11-23T17:15:00+00:00",
+     "2026-11-23T17:16:26+00:00"
+    ],
+    [
+     "2026-11-23T17:16:42+00:00",
+     "2026-11-23T17:16:52+00:00"
+    ],
+    [
+     "2026-11-23T17:17:10+00:00",
+     "2026-11-23T17:17:34+00:00"
+    ]
+   ],
+   "first": "2026-11-23T17:00:06+00:00"
+  },
+  {
+   "key": "5439",
+   "name": "Baroness Nargund",
+   "party": "Lab",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T17:00:00+00:00",
+     "2026-11-23T17:00:06+00:00"
+    ],
+    [
+     "2026-11-23T17:06:41+00:00",
+     "2026-11-23T17:13:49+00:00"
+    ]
+   ],
+   "first": "2026-11-23T17:00:00+00:00"
+  },
+  {
+   "key": "3609",
+   "name": "Baroness Finlay of Llandaff",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T15:45:00+00:00",
+     "2026-11-23T15:46:38+00:00"
+    ],
+    [
+     "2026-11-23T17:30:00+00:00",
+     "2026-11-23T17:34:46+00:00"
+    ]
+   ],
+   "first": "2026-11-23T15:45:00+00:00"
+  },
+  {
+   "key": "4990",
+   "name": "Baroness Owen of Alderley Edge",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T16:45:00+00:00",
+     "2026-11-23T16:50:17+00:00"
+    ],
+    [
+     "2026-11-23T17:53:55+00:00",
+     "2026-11-23T17:54:35+00:00"
+    ]
+   ],
+   "first": "2026-11-23T16:45:00+00:00"
+  },
+  {
+   "key": "4258",
+   "name": "Baroness Kidron",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T16:21:48+00:00",
+     "2026-11-23T16:27:30+00:00"
+    ]
+   ],
+   "first": "2026-11-23T16:21:48+00:00"
+  },
+  {
+   "key": "3756",
+   "name": "Baroness Deech",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T16:50:17+00:00",
+     "2026-11-23T16:55:39+00:00"
+    ],
+    [
+     "2026-11-23T17:02:10+00:00",
+     "2026-11-23T17:02:24+00:00"
+    ],
+    [
+     "2026-11-23T17:53:07+00:00",
+     "2026-11-23T17:53:18+00:00"
+    ]
+   ],
+   "first": "2026-11-23T16:50:17+00:00"
+  },
+  {
+   "key": "3798",
+   "name": "Lord Patel of Bradford",
+   "party": "Non-Afl",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T15:37:06+00:00",
+     "2026-11-23T15:41:47+00:00"
+    ],
+    [
+     "2026-11-23T16:16:23+00:00",
+     "2026-11-23T16:17:22+00:00"
+    ]
+   ],
+   "first": "2026-11-23T15:37:06+00:00"
+  },
+  {
+   "key": "3831",
+   "name": "Baroness Campbell of Surbiton (CB) [R]",
+   "party": null,
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T18:07:37+00:00",
+     "2026-11-23T18:12:57+00:00"
+    ]
+   ],
+   "first": "2026-11-23T18:07:37+00:00"
+  },
+  {
+   "key": "123",
+   "name": "Lord Lansley",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T18:15:00+00:00",
+     "2026-11-23T18:19:26+00:00"
+    ],
+    [
+     "2026-11-23T18:45:00+00:00",
+     "2026-11-23T18:45:46+00:00"
+    ],
+    [
+     "2026-11-23T19:15:00+00:00",
+     "2026-11-23T19:15:17+00:00"
+    ]
+   ],
+   "first": "2026-11-23T18:15:00+00:00"
+  },
+  {
+   "key": "2671",
+   "name": "Lord Harris of Haringey",
+   "party": "Lab",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T18:37:48+00:00",
+     "2026-11-23T18:40:46+00:00"
+    ],
+    [
+     "2026-11-23T18:45:46+00:00",
+     "2026-11-23T18:47:14+00:00"
+    ],
+    [
+     "2026-11-23T18:54:28+00:00",
+     "2026-11-23T18:54:54+00:00"
+    ]
+   ],
+   "first": "2026-11-23T18:37:48+00:00"
+  },
+  {
+   "key": "395",
+   "name": "Lord Blunkett",
+   "party": "Lab",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T15:50:45+00:00",
+     "2026-11-23T15:51:54+00:00"
+    ],
+    [
+     "2026-11-23T15:52:00+00:00",
+     "2026-11-23T15:55:18+00:00"
+    ]
+   ],
+   "first": "2026-11-23T15:50:45+00:00"
+  },
+  {
+   "key": "5401",
+   "name": "Lord Mohammed of Tinsley",
+   "party": "LD",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T16:40:16+00:00",
+     "2026-11-23T16:43:40+00:00"
+    ],
+    [
+     "2026-11-23T18:00:00+00:00",
+     "2026-11-23T18:00:59+00:00"
+    ]
+   ],
+   "first": "2026-11-23T16:40:16+00:00"
+  },
+  {
+   "key": "5415",
+   "name": "Baroness Gerada",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T17:20:02+00:00",
+     "2026-11-23T17:24:03+00:00"
+    ]
+   ],
+   "first": "2026-11-23T17:20:02+00:00"
+  },
+  {
+   "key": "4301",
+   "name": "Baroness Hodgson of Abinger",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T16:37:03+00:00",
+     "2026-11-23T16:40:16+00:00"
+    ]
+   ],
+   "first": "2026-11-23T16:37:03+00:00"
+  },
+  {
+   "key": "5406",
+   "name": "Baroness Shawcross-Wolfson",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T17:17:34+00:00",
+     "2026-11-23T17:20:02+00:00"
+    ]
+   ],
+   "first": "2026-11-23T17:17:34+00:00"
+  },
+  {
+   "key": "5026",
+   "name": "Baroness Freeman of Steventon",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T17:24:03+00:00",
+     "2026-11-23T17:26:26+00:00"
+    ]
+   ],
+   "first": "2026-11-23T17:24:03+00:00"
+  },
+  {
+   "key": "4234",
+   "name": "Baroness Lister of Burtersett",
+   "party": "Lab",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T18:35:52+00:00",
+     "2026-11-23T18:37:48+00:00"
+    ]
+   ],
+   "first": "2026-11-23T18:35:52+00:00"
+  },
+  {
+   "key": "4276",
+   "name": "Lord Berkeley of Knighton",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T17:34:46+00:00",
+     "2026-11-23T17:36:20+00:00"
+    ]
+   ],
+   "first": "2026-11-23T17:34:46+00:00"
+  },
+  {
+   "key": "4130",
+   "name": "Baroness Ritchie of Downpatrick",
+   "party": "Lab",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T16:30:00+00:00",
+     "2026-11-23T16:31:09+00:00"
+    ]
+   ],
+   "first": "2026-11-23T16:30:00+00:00"
+  },
+  {
+   "key": "1782",
+   "name": "Baroness Thornton",
+   "party": "Lab",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T16:55:39+00:00",
+     "2026-11-23T16:56:41+00:00"
+    ]
+   ],
+   "first": "2026-11-23T16:55:39+00:00"
+  },
+  {
+   "key": "5425",
+   "name": "Baroness in Waiting/Government Whip",
+   "party": "Lab",
+   "seat": "Baroness Hyde of Bemerton",
+   "spans": [
+    [
+     "2026-11-23T17:16:26+00:00",
+     "2026-11-23T17:16:42+00:00"
+    ],
+    [
+     "2026-11-23T17:16:52+00:00",
+     "2026-11-23T17:17:10+00:00"
+    ]
+   ],
+   "first": "2026-11-23T17:16:26+00:00"
+  },
+  {
+   "key": "Noble Lords",
+   "name": "Noble Lords",
+   "party": null,
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-23T15:51:54+00:00",
+     "2026-11-23T15:52:00+00:00"
+    ],
+    [
+     "2026-11-23T17:00:18+00:00",
+     "2026-11-23T17:00:24+00:00"
+    ]
+   ],
+   "first": "2026-11-23T15:51:54+00:00"
+  }
+ ]
+}

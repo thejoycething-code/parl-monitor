@@ -1,0 +1,6 @@
+{
+ "at": "2026-11-24T08:07:10+00:00",
+ "source": "day_sweep",
+ "text": "*Debate radar — 2026-11-23, 2026-11-24*\n\n*UK-EU Summit* (Commons) — 8 members, 11 contributions, strong\nhttps://hansard.parliament.uk/Commons/2026-11-23/debates/3F3236A5-D1ED-4FD0-8678-B7950D74FD7B/\n*Health Bill* (Lords) — 6 members, 6 contributions, strong\nhttps://hansard.parliament.uk/Lords/2026-11-23/debates/3A4BBA8B-4B72-4BDC-80A1-5A2DE6EF24BD/\n\n19 ledger row(s) written.\n\nTo build a pack:\n```python3 tools/debate_pack.py --date 2026-11-24 --find \"<term>\"```",
+ "job": "day-sweep"
+}

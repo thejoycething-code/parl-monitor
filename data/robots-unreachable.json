@@ -1,7 +1,7 @@
 {
  "https://N": {
   "first": "2026-11-17",
-  "last": "2026-11-17",
+  "last": "2026-11-24",
   "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
  },
  "https://bip.sejmik.kielce.pl": {
@@ -54,6 +54,11 @@
   "last": "2026-11-21",
   "reason": "<urlopen error timed out>"
  },
+ "https://otc-cta.gc.ca": {
+  "first": "2026-11-24",
+  "last": "2026-11-24",
+  "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+ },
  "https://sapl.al.ma.leg.br": {
   "first": "2026-11-21",
   "last": "2026-11-21",
@@ -71,7 +76,7 @@
  },
  "https://sistemas.asamblea.gob.pa": {
   "first": "2026-10-12",
-  "last": "2026-11-23",
+  "last": "2026-11-24",
   "reason": "500"
  },
  "https://sjconsulta.csjn.gov.ar": {
@@ -86,12 +91,12 @@
  },
  "https://www.annaturley.org": {
   "first": "2026-11-22",
-  "last": "2026-11-22",
+  "last": "2026-11-24",
   "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
  },
  "https://www.chrisevansmp.com": {
   "first": "2026-11-22",
-  "last": "2026-11-22",
+  "last": "2026-11-24",
   "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
  },
  "https://www.consiglio.regione.lazio.it": {
@@ -106,17 +111,12 @@
  },
  "https://www.ianlavery.co.uk": {
   "first": "2026-11-22",
-  "last": "2026-11-22",
+  "last": "2026-11-24",
   "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1082)>"
  },
  "https://www.juventudeinfancia.gob.es": {
   "first": "2026-11-21",
   "last": "2026-11-21",
   "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate signature failure (_ssl.c:1082)>"
- },
- "https://www.sarahgreen.org.uk": {
-  "first": "2026-11-22",
-  "last": "2026-11-22",
-  "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
  }
 }

@@ -1,0 +1,465 @@
+{
+ "event_start": "2026-11-16T14:35:55+00:00",
+ "title": "Courts and Tribunals Bill",
+ "house": "Lords",
+ "date": "2026-11-16",
+ "ext_id": "69AC2387-476D-47A3-BED1-F0B987C1149D",
+ "event": "c8deb0ac-e6c8-4105-bfbc-92c97d5705f7",
+ "divisions": [],
+ "location": "Lords Chamber",
+ "manifest": "https://2F0F8Fc-az-westeurope-fsly.cdn.redbee.live/ukparliament/parliamentlive/assets/c8deb0ac-e6c8-4105-bfbc-92c97d5705f7_0D62A9b/materials/8kmTIVrW51_0D62A9b/vod-idx-2.ism/.m3u8",
+ "directions": {
+  "4901": {
+   "stance": 0,
+   "why": "Discusses safeguards on private prosecutions; does not touch family, parental rights or single-sex spaces.",
+   "words": 2351,
+   "by": "session"
+  },
+  "4241": {
+   "stance": 0,
+   "why": "Raises a private prosecution after a rape allegation; no bearing on CitizenGO's listed areas.",
+   "words": 2155,
+   "by": "session"
+  },
+  "5381": {
+   "stance": 0,
+   "why": "Proposes a High Court criminal division; court structure only, outside the listed areas.",
+   "words": 1837,
+   "by": "session"
+  },
+  "5382": {
+   "stance": -1,
+   "why": "Minister defends Clause 16 repealing the presumption of parental involvement, citing a pro-contact culture.",
+   "words": 1785,
+   "by": "session"
+  },
+  "4703": {
+   "stance": 1,
+   "why": "Backs Lord Farmer's amendment and seeks long-term evaluation of Clause 16's impact on children's outcomes.",
+   "words": 1130,
+   "by": "session"
+  },
+  "3804": {
+   "stance": 0,
+   "why": "Opposes a statutory criminal division of the High Court; procedural, outside the listed areas.",
+   "words": 1083,
+   "by": "session"
+  },
+  "4321": {
+   "stance": 2,
+   "why": "Proposes a parental relationship test, opposes Clause 16 and warns children will lose contact with fathers.",
+   "words": 843,
+   "by": "session"
+  },
+  "1138": {
+   "stance": 0,
+   "why": "Supports a criminal division and criminal Bar appointments; no family or parental content.",
+   "words": 795,
+   "by": "session"
+  },
+  "5480": {
+   "stance": -1,
+   "why": "Speaks in support of Clause 16 repealing the presumption of parental involvement.",
+   "words": 760,
+   "by": "session"
+  },
+  "4887": {
+   "stance": 2,
+   "why": "Supports removing Clause 16, defending the presumption that both parents' involvement benefits a child.",
+   "words": 759,
+   "by": "session"
+  },
+  "5458": {
+   "stance": 0,
+   "why": "Welcomes an independent review of criminal justice reforms on race and poverty; outside the listed areas.",
+   "words": 735,
+   "by": "session"
+  },
+  "5416": {
+   "stance": -1,
+   "why": "Strongly supports Clause 16 removing the presumption of contact with both parents.",
+   "words": 715,
+   "by": "session"
+  },
+  "5370": {
+   "stance": 0,
+   "why": "Minister on private prosecution safeguards; no bearing on family or parental rights.",
+   "words": 641,
+   "by": "session"
+  },
+  "2652": {
+   "stance": 0,
+   "why": "Comments on inspectorate and review amendments; procedural, outside the listed areas.",
+   "words": 631,
+   "by": "session"
+  },
+  "5386": {
+   "stance": 0,
+   "why": "Minister on court inspection and backlog sunset amendments; outside the listed areas.",
+   "words": 448,
+   "by": "session"
+  },
+  "4705": {
+   "stance": 0,
+   "why": "Broadens the Clause 20 review to vulnerable defendants; criminal procedure, outside the listed areas.",
+   "words": 340,
+   "by": "session"
+  },
+  "2134": {
+   "stance": -1,
+   "why": "Says she is entirely in favour of Clause 16 repealing the presumption of parental involvement.",
+   "words": 228,
+   "by": "session"
+  },
+  "349": {
+   "stance": 0,
+   "why": "Moves and withdraws a backlog sunset amendment; procedural, outside the listed areas.",
+   "words": 94,
+   "by": "session"
+  },
+  "3575": {
+   "stance": 0,
+   "why": "Raises remand prisoners not brought to court on time; outside the listed areas.",
+   "words": 88,
+   "by": "session"
+  }
+ },
+ "areas": [
+  5,
+  6,
+  9
+ ],
+ "speakers": [
+  {
+   "key": "4901",
+   "name": "Lord Wolfson of Tredegar",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-16T20:57:37+00:00",
+     "2026-11-16T20:59:52+00:00"
+    ],
+    [
+     "2026-11-16T21:18:31+00:00",
+     "2026-11-16T21:18:37+00:00"
+    ],
+    [
+     "2026-11-16T21:25:29+00:00",
+     "2026-11-16T21:28:12+00:00"
+    ],
+    [
+     "2026-11-16T21:33:15+00:00",
+     "2026-11-16T21:36:11+00:00"
+    ],
+    [
+     "2026-11-16T22:52:31+00:00",
+     "2026-11-16T22:52:41+00:00"
+    ],
+    [
+     "2026-11-16T23:05:00+00:00",
+     "2026-11-16T23:08:38+00:00"
+    ],
+    [
+     "2026-11-16T23:15:28+00:00",
+     "2026-11-16T23:19:30+00:00"
+    ],
+    [
+     "2026-11-16T23:33:04+00:00",
+     "2026-11-16T23:33:40+00:00"
+    ]
+   ],
+   "first": "2026-11-16T20:57:37+00:00"
+  },
+  {
+   "key": "4241",
+   "name": "Baroness Brinton",
+   "party": "LD",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-16T20:53:00+00:00",
+     "2026-11-16T20:57:37+00:00"
+    ],
+    [
+     "2026-11-16T21:02:43+00:00",
+     "2026-11-16T21:03:29+00:00"
+    ],
+    [
+     "2026-11-16T22:06:25+00:00",
+     "2026-11-16T22:10:15+00:00"
+    ],
+    [
+     "2026-11-16T22:45:00+00:00",
+     "2026-11-16T22:50:09+00:00"
+    ],
+    [
+     "2026-11-16T23:15:00+00:00",
+     "2026-11-16T23:15:28+00:00"
+    ]
+   ],
+   "first": "2026-11-16T20:53:00+00:00"
+  },
+  {
+   "key": "5381",
+   "name": "Baroness Levitt",
+   "party": "Lab",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-16T21:03:29+00:00",
+     "2026-11-16T21:14:25+00:00"
+    ],
+    [
+     "2026-11-16T21:31:45+00:00",
+     "2026-11-16T21:33:15+00:00"
+    ]
+   ],
+   "first": "2026-11-16T21:03:29+00:00"
+  },
+  {
+   "key": "5382",
+   "name": "Lord Lemos",
+   "party": "Lab",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-16T22:31:37+00:00",
+     "2026-11-16T22:40:39+00:00"
+    ],
+    [
+     "2026-11-16T23:30:00+00:00",
+     "2026-11-16T23:33:04+00:00"
+    ]
+   ],
+   "first": "2026-11-16T22:31:37+00:00"
+  },
+  {
+   "key": "4703",
+   "name": "Baroness Barran",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-16T21:45:00+00:00",
+     "2026-11-16T21:52:38+00:00"
+    ]
+   ],
+   "first": "2026-11-16T21:45:00+00:00"
+  },
+  {
+   "key": "3804",
+   "name": "Baroness Butler-Sloss",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-16T21:15:00+00:00",
+     "2026-11-16T21:18:31+00:00"
+    ],
+    [
+     "2026-11-16T21:18:37+00:00",
+     "2026-11-16T21:20:05+00:00"
+    ],
+    [
+     "2026-11-16T21:52:38+00:00",
+     "2026-11-16T21:54:30+00:00"
+    ],
+    [
+     "2026-11-16T22:00:49+00:00",
+     "2026-11-16T22:01:33+00:00"
+    ]
+   ],
+   "first": "2026-11-16T21:15:00+00:00"
+  },
+  {
+   "key": "4321",
+   "name": "Lord Farmer",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-16T21:36:11+00:00",
+     "2026-11-16T21:41:10+00:00"
+    ],
+    [
+     "2026-11-16T22:00:00+00:00",
+     "2026-11-16T22:00:49+00:00"
+    ]
+   ],
+   "first": "2026-11-16T21:36:11+00:00"
+  },
+  {
+   "key": "1138",
+   "name": "Lord Carlile of Berriew",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-16T21:20:05+00:00",
+     "2026-11-16T21:25:29+00:00"
+    ]
+   ],
+   "first": "2026-11-16T21:20:05+00:00"
+  },
+  {
+   "key": "5480",
+   "name": "Baroness Kitching of Penistone",
+   "party": "LD",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-16T22:20:09+00:00",
+     "2026-11-16T22:25:19+00:00"
+    ]
+   ],
+   "first": "2026-11-16T22:20:09+00:00"
+  },
+  {
+   "key": "4887",
+   "name": "Baroness Fox of Buckley",
+   "party": "Non-Afl",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-16T22:15:00+00:00",
+     "2026-11-16T22:20:09+00:00"
+    ]
+   ],
+   "first": "2026-11-16T22:15:00+00:00"
+  },
+  {
+   "key": "5458",
+   "name": "Lord Jabbar",
+   "party": "Lab",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-16T23:00:00+00:00",
+     "2026-11-16T23:05:00+00:00"
+    ]
+   ],
+   "first": "2026-11-16T23:00:00+00:00"
+  },
+  {
+   "key": "5416",
+   "name": "Baroness Neate",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-16T22:01:33+00:00",
+     "2026-11-16T22:06:25+00:00"
+    ]
+   ],
+   "first": "2026-11-16T22:01:33+00:00"
+  },
+  {
+   "key": "5370",
+   "name": "The Advocate-General for Scotland",
+   "party": "Lab",
+   "seat": "Baroness Smith of Cluny",
+   "spans": [
+    [
+     "2026-11-16T21:00:00+00:00",
+     "2026-11-16T21:02:43+00:00"
+    ],
+    [
+     "2026-11-16T21:30:00+00:00",
+     "2026-11-16T21:31:45+00:00"
+    ]
+   ],
+   "first": "2026-11-16T21:00:00+00:00"
+  },
+  {
+   "key": "2652",
+   "name": "Baroness Hamwee",
+   "party": "LD",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-16T22:52:41+00:00",
+     "2026-11-16T22:55:53+00:00"
+    ],
+    [
+     "2026-11-16T23:08:38+00:00",
+     "2026-11-16T23:09:49+00:00"
+    ]
+   ],
+   "first": "2026-11-16T22:52:41+00:00"
+  },
+  {
+   "key": "5386",
+   "name": "Lord in Waiting/Government Whip",
+   "party": "Lab",
+   "seat": "Lord Katz",
+   "spans": [
+    [
+     "2026-11-16T23:09:49+00:00",
+     "2026-11-16T23:10:53+00:00"
+    ],
+    [
+     "2026-11-16T23:34:13+00:00",
+     "2026-11-16T23:36:19+00:00"
+    ]
+   ],
+   "first": "2026-11-16T23:09:49+00:00"
+  },
+  {
+   "key": "4705",
+   "name": "Lord Anderson of Ipswich",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-16T22:50:09+00:00",
+     "2026-11-16T22:52:31+00:00"
+    ]
+   ],
+   "first": "2026-11-16T22:50:09+00:00"
+  },
+  {
+   "key": "2134",
+   "name": "Lord Russell of Liverpool",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-16T22:30:00+00:00",
+     "2026-11-16T22:31:37+00:00"
+    ]
+   ],
+   "first": "2026-11-16T22:30:00+00:00"
+  },
+  {
+   "key": "349",
+   "name": "Viscount Hailsham",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-16T23:33:40+00:00",
+     "2026-11-16T23:34:13+00:00"
+    ],
+    [
+     "2026-11-16T23:36:19+00:00",
+     "2026-11-16T23:36:35+00:00"
+    ]
+   ],
+   "first": "2026-11-16T23:33:40+00:00"
+  },
+  {
+   "key": "3575",
+   "name": "Baroness Goudie",
+   "party": "Lab",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-16T22:55:53+00:00",
+     "2026-11-16T22:56:34+00:00"
+    ]
+   ],
+   "first": "2026-11-16T22:55:53+00:00"
+  }
+ ]
+}
