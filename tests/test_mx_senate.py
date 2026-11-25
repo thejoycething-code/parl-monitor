@@ -81,6 +81,14 @@ class Parsers(unittest.TestCase):
         rows = s.parse_lista(page("legisladores-5146374-5147018.html"))[1:]
         self.assertIn("A favor 85 listed, 86 counted", s.check(d, rows))
 
+    def test_lxvi_session_and_a_vote_with_no_list(self):
+        items = s.parse_asuntos(page("sesion-senado-66-20261118.html"))
+        self.assertEqual(len(items), 292)
+        self.assertEqual(sorted(i["asunto"] for i in items if s.may_have_roll_call(i)),
+                         [5200531, 5200536, 5200540])
+        d = s.parse_detalle(page("detalle-no-roll-call-5138219.html"))
+        self.assertEqual((d["favor"], d["total"], d["tramites"]), (105, 105, []))
+
     def test_member_key(self):
         self.assertEqual(s.member_key(66, "José Antonio Cruz Álvarez Lima"),
                          "sen/66/jose-antonio-cruz-alvarez-lima")
@@ -133,6 +141,33 @@ class Walk(unittest.TestCase):
         conn, run = self.run_session(lista=body)
         self.assertEqual(run.gaps, 1)
         self.assertEqual(conn.execute("SELECT COUNT(*) FROM mx_sen_divisions").fetchone()[0], 0)
+
+
+class Refusal(unittest.TestCase):
+    """SIL's 'page can't be displayed' page (25 November 2026, after about 290
+    requests at one a second) stops the run with a gap; nothing is marked read."""
+
+    def test_refusal_page_stops_the_run(self):
+        self.assertTrue(s.refused(page("error-page-incident.html")))
+        self.assertFalse(s.refused(page("sesiones-senado-61.html")))
+        conn = sqlite3.connect(":memory:")
+        mx_store.ensure_schema(conn)
+
+        def get_bytes(url, feed, slug, **_):
+            if "CveSesion=" in url:
+                return raw("error-page-incident.html")
+            return raw("sesiones-senado-61.html")
+        client = mock.Mock(get_bytes=mock.Mock(side_effect=get_bytes))
+        with mock.patch.object(s, "make_client", return_value=client), \
+                mock.patch.object(s.db, "connect", return_value=conn), \
+                mock.patch.object(s.db, "init_db", side_effect=lambda c: c), \
+                mock.patch.object(s.db, "record_gap") as gap:
+            rc = s.main(["--legislatures", "61", "62", "--budget-seconds", "60"])
+        self.assertEqual(rc, 3)
+        self.assertIn("refused", gap.call_args[0][2])
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM mx_sen_reads").fetchone()[0], 0)
+        # one session list and one session page asked, then nothing more
+        self.assertEqual(client.get_bytes.call_count, 2)
 
 
 if __name__ == "__main__":

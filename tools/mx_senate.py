@@ -63,7 +63,13 @@ from src.robots_guard import guard  # noqa: E402
 
 FEED = "mx-senate"
 BASE = "http://sil.gobernacion.gob.mx"
-HOST_DELAY = 1.0
+# SIL REFUSES A FAST READER (25 November 2026, Air dry run): after about 290
+# requests at one a second it answered every page with a 730-byte "This page
+# can't be displayed ... The incident ID is" page (tests/fixtures/mx_sil/
+# error-page-incident.html), session lists included. That is a refusal: the
+# run stops at the first one (a gap; the session stays owed) and never retries
+# around it. Five seconds between requests is the pace the backfill keeps.
+HOST_DELAY = 5.0
 RECENT_DAYS = 21
 
 # Each legislature's span as SIL's own session search gives it (the 66th's
@@ -256,19 +262,31 @@ def check(detalle, rows):
 
 # --- the walk ------------------------------------------------------------------
 
+class Refused(Exception):
+    """SIL's refusal page: stop the run, never retry around it."""
+
+
+def refused(page):
+    head = (page or "")[:2000]
+    return "<title>Error</title>" in head and "incident ID" in head
+
+
 class Run:
     def __init__(self, conn, client, today, budget, dry_run=False, log=print):
         self.conn, self.client, self.today, self.budget = conn, client, today, budget
         self.dry_run, self.log = dry_run, log
         self.gaps = self.votes = self.sessions = self.asked = 0
-        self.stopped = False
+        self.stopped = self.refused = False
 
     def gap(self, detail):
         self.gaps += 1
         db.record_gap(self.conn, FEED, detail)
 
     def get(self, url, slug):
-        return decode(self.client.get_bytes(url, FEED, slug))
+        page = decode(self.client.get_bytes(url, FEED, slug))
+        if refused(page):
+            raise Refused(url)
+        return page
 
 
 def read_state(conn, key):
@@ -407,12 +425,17 @@ def main(argv=None):
     for leg in args.legislatures:
         if run.stopped:
             break
-        read_legislature(run, leg)
+        try:
+            read_legislature(run, leg)
+        except Refused as exc:
+            run.stopped = run.refused = True
+            run.gap("Senate: SIL refused the reader (its 'page can't be displayed' page) at {0}; "
+                    "stopped, the rest stays owed".format(str(exc)[-90:]))
     conn.commit()
     print("mx-senate: {0} session(s) read, {1} dictamen(es) asked, {2} roll call(s) stored, "
           "{3} gap(s){4}".format(run.sessions, run.asked, run.votes, run.gaps,
                                  "; " + run.budget.disclose("sessions", run.sessions)
-                                 if run.stopped else ""))
+                                 if run.stopped and not run.refused else ""))
     return 3 if run.gaps else 0
 
 
