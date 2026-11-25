@@ -1,0 +1,57 @@
+# Zagyva György Gyula
+
+Hungary, Országgyűlés. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Hungary members](index.md).
+
+- **Party:** Jobbik; latest seen in the member list
+- **Source id:** `z010`
+
+## Length of service
+
+- Not in the service source read (hu-wapi, 25 November 2026: every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py): nothing is said about this member's service.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/hu-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: Jobbik (first 14 May 2010, last 13 February 2014).
+
+## Votes on our ground (728)
+
+Recorded positions (728): “igen” 281, “nem” 160, “nem\_szavazott” 89, “jelen\_nem\_szavazott” 70, “tartozkodott” 69, “bejelentett\_hianyzo” 59.
+By area (every vote): abortion: “bejelentett\_hianyzo” 1, “igen” 1; sex-based rights: “igen” 4, “nem\_szavazott” 1; parental rights and education: “igen” 148, “nem” 75, “tartozkodott” 46, “bejelentett\_hianyzo” 26, “nem\_szavazott” 25, “jelen\_nem\_szavazott” 23; free speech and civil liberties: “igen” 63, “nem” 37, “bejelentett\_hianyzo” 19, “nem\_szavazott” 16, “jelen\_nem\_szavazott” 12, “tartozkodott” 10; religious freedom: “nem” 32, “igen” 23, “jelen\_nem\_szavazott” 12, “bejelentett\_hianyzo” 6, “tartozkodott” 4, “nem\_szavazott” 3; marriage and family: “igen” 39, “nem\_szavazott” 28, “jelen\_nem\_szavazott” 17, “nem” 15, “tartozkodott” 8, “bejelentett\_hianyzo” 6; prostitution and trafficking: “igen” 13, “nem\_szavazott” 3, “tartozkodott” 3, “nem” 1; watched only: “nem\_szavazott” 15, “igen” 13, “jelen\_nem\_szavazott” 7, “nem” 5, “tartozkodott” 3, “bejelentett\_hianyzo” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 440 vote(s): with their party's majority 437, against it 3.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 13 Feb 2014 | bejelentett\_hianyzo | Jobbik (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Ellentmondások az Alaptörvény és a Magzatvédelmi törvény között | abortion, tier 1 |
+| 13 Feb 2014 | bejelentett\_hianyzo | Jobbik (at the vote) | önálló indítvány elfogadva; on: Az Európa több országát érintő lehallgatási botrány magyarországi szálainak, valamint a külföldi befolyássz… | free speech and civil liberties, tier 2 |
+| 17 Dec 2013 | nem | Jobbik (at the vote) | önálló indítvány elfogadva; on: A nemzeti köznevelés tankönyvellátásáról | parental rights and education, tier 2 |
+| 17 Dec 2013 | nem | Jobbik (at the vote) | Határozathozatal módosítókról; on: A nemzeti köznevelés tankönyvellátásáról | parental rights and education, tier 2 |
+| 17 Dec 2013 | nem\_szavazott | Jobbik (at the vote) | önálló indítvány elfogadva; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
+| 17 Dec 2013 | nem\_szavazott | Jobbik (at the vote) | Határozathozatal módosítókról; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
+| 16 Dec 2013 | nem\_szavazott | Jobbik (at the vote) | Kivételes sürgős tárgyalás elfogadva; on: A nemzeti köznevelés tankönyvellátásáról | parental rights and education, tier 2 |
+| 16 Dec 2013 | igen | Jobbik (at the vote) | önálló indítvány elfogadva; on: Az Európa több országát érintő lehallgatási botrány magyarországi szálainak, valamint a külföldi befolyássz… | free speech and civil liberties, tier 2 |
+| 10 Dec 2013 | nem\_szavazott | Jobbik (at the vote) | önálló indítvány elfogadva; on: Az Európa több országát érintő lehallgatási botrány magyarországi szálainak, valamint a külföldi befolyássz… | free speech and civil liberties, tier 2 |
+| 10 Dec 2013 | nem\_szavazott | Jobbik (at the vote) | Határozathozatal módosítókról; on: Az Európa több országát érintő lehallgatási botrány magyarországi szálainak, valamint a külföldi befolyá… | free speech and civil liberties, tier 2 |
+| 9 Dec 2013 | igen | Jobbik (at the vote) | Határozathozatal módosítókról; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
+| 9 Dec 2013 | igen | Jobbik (at the vote) | Határozathozatal módosítókról; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
+| 9 Dec 2013 | tartozkodott | Jobbik (at the vote) | Határozathozatal módosítókról; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
+| 9 Dec 2013 | tartozkodott | Jobbik (at the vote) | Határozathozatal módosítókról; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
+| 9 Dec 2013 | tartozkodott | Jobbik (at the vote) | Határozathozatal módosítókról; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
+| 9 Dec 2013 | jelen\_nem\_szavazott | Jobbik (at the vote) | Határozathozatal módosítókról; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
+| 9 Dec 2013 | jelen\_nem\_szavazott | Jobbik (at the vote) | önálló indítvány elfogadva; on: Egyes törvényeknek a gyermekgondozási ellátások átalakításával, valamint a szociális hozzájárulási adó megf… | marriage and family, tier 2 |
+| 9 Dec 2013 | jelen\_nem\_szavazott | Jobbik (at the vote) | Határozathozatal módosítókról; on: Egyes törvényeknek a gyermekgondozási ellátások átalakításával, valamint a szociális hozzájárulási adó m… | marriage and family, tier 2 |
+| 9 Dec 2013 | nem\_szavazott | Jobbik (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikorra válik valóra a kis- és közepes családi birtokok túlsúlya a földterületek hasz… | marriage and family, tier 2 |
+| 2 Dec 2013 | nem\_szavazott | Jobbik (at the vote) | Részletes vitára bocsátás; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
+
+708 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Notes
+
+- Party: The faction the vote record names at each vote, from the Országgyűlés's own record (its W-API, since 20 October 2026; karzat's open data before it where the W-API has not replaced a row).
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).
+- Source attribution: Votes, papers and members before the parliament's own feed from karzat (github.com/abognar-git/karzat, open data under CC BY 4.0), derived from the Országgyűlés's record licence CC BY 4.0; From the Országgyűlés's own record, through its W-API (www.parlament.hu) licence Registered use of the Országgyűlés's W-API (access code issued by the Office of the National Assembly, 20 October 2026); the record is the House's own; From the Országgyűlés's own record, through its public votes pages (www.parlament.hu).

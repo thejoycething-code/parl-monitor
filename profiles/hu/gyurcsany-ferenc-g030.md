@@ -1,0 +1,68 @@
+# Gyurcsány Ferenc
+
+Hungary, Országgyűlés. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Hungary members](index.md).
+
+- **Party:** DK; latest seen in the member list
+- **Source id:** `g030`
+
+## Length of service
+
+- **Last period ended:** 9 May 2025
+- **First elected:** 2006 (the first mandate in the record, from 16 May 2006; term 38)
+- **Terms served:** 5 (term 38, 39, 40, 41, 42)
+- **Years of service:** 19 (the days of every mandate added up, to 25 November 2026)
+- **Periods:** 16 May 2006 to 9 May 2025 (Országgyűlés; term 38, 39, 40, 41, 42; MSZP / MSZP / független / független / DK)
+- **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
+
+Group spells, as the source dates them: MSZP (16 May 2006 to 23 October 2011); független (24 October 2011 to 7 May 2018); DK (8 May 2018 to 9 May 2025).
+
+## 5CA placement
+
+- marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-06-08; weak (automatic verdict, not signed off)).
+- parental rights and education (Országgyűlés): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-19; weak (automatic verdict, not signed off)).
+- religious freedom (Országgyűlés): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-19; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/hu-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: MSZP (first 16 May 2006, last 17 October 2011); független (first 24 October 2011, last 21 March 2018); DK (first 8 May 2018, last 29 April 2025).
+
+## Votes on our ground (1439)
+
+Recorded positions (1439): “nem\_szavazott” 698, “bejelentett\_hianyzo” 286, “nem” 247, “igen” 155, “jelen\_nem\_szavazott” 29, “tartozkodott” 24.
+By area (every vote): abortion: “nem\_szavazott” 2; assisted dying: “igen” 1, “nem” 1; sex-based rights: “nem\_szavazott” 10, “igen” 7, “nem” 7, “bejelentett\_hianyzo” 6, “tartozkodott” 3, “jelen\_nem\_szavazott” 1; parental rights and education: “nem\_szavazott” 274, “bejelentett\_hianyzo” 155, “nem” 66, “igen” 39, “jelen\_nem\_szavazott” 3, “tartozkodott” 3; free speech and civil liberties: “nem\_szavazott” 140, “nem” 110, “igen” 48, “bejelentett\_hianyzo” 26, “jelen\_nem\_szavazott” 14, “tartozkodott” 9; religious freedom: “nem\_szavazott” 82, “bejelentett\_hianyzo” 32, “nem” 22, “igen” 7, “jelen\_nem\_szavazott” 3, “tartozkodott” 1; marriage and family: “nem\_szavazott” 147, “igen” 60, “nem” 49, “bejelentett\_hianyzo” 46, “tartozkodott” 7, “jelen\_nem\_szavazott” 4; surrogacy and embryology: “nem\_szavazott” 2, “bejelentett\_hianyzo” 1, “nem” 1; prostitution and trafficking: “bejelentett\_hianyzo” 18, “nem” 11, “nem\_szavazott” 8, “igen” 7, “tartozkodott” 3, “jelen\_nem\_szavazott” 1; watched only: “nem\_szavazott” 48, “bejelentett\_hianyzo” 15, “nem” 5, “igen” 3, “jelen\_nem\_szavazott” 3, “tartozkodott” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 278 vote(s): with their party's majority 278, against it 0.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 29 Apr 2025 | bejelentett\_hianyzo | DK (at the vote) | önálló indítvány elfogadva; on: A két gyermeket nevelő anyák kedvezményéről | marriage and family, tier 2 |
+| 29 Apr 2025 | bejelentett\_hianyzo | DK (at the vote) | módosító javaslat fenntartása elutasítva; on: A két gyermeket nevelő anyák kedvezményéről | marriage and family, tier 2 |
+| 29 Apr 2025 | bejelentett\_hianyzo | DK (at the vote) | módosító javaslat fenntartása elutasítva; on: A két gyermeket nevelő anyák kedvezményéről | marriage and family, tier 2 |
+| 29 Apr 2025 | bejelentett\_hianyzo | DK (at the vote) | önálló indítvány elfogadva; on: A három gyermeket nevelő anyák kedvezményéről | marriage and family, tier 2 |
+| 29 Apr 2025 | bejelentett\_hianyzo | DK (at the vote) | módosító javaslat fenntartása elutasítva; on: A három gyermeket nevelő anyák kedvezményéről | marriage and family, tier 2 |
+| 29 Apr 2025 | bejelentett\_hianyzo | DK (at the vote) | önálló indítvány elfogadva; on: A csecsemőgondozási díj, a gyermekgondozási díj és az örökbefogadói díj kedvezményéről | marriage and family, tier 1 |
+| 29 Apr 2025 | bejelentett\_hianyzo | DK (at the vote) | önálló indítvány elfogadva; on: A 30 év alatti anyák kedvezményéről | marriage and family, tier 2 |
+| 29 Apr 2025 | bejelentett\_hianyzo | DK (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikor emelik végre a minden gyermeknek járó családi pótlék összegét? | marriage and family, tier 1 |
+| 14 Apr 2025 | bejelentett\_hianyzo | DK (at the vote) | önálló indítvány minősített többséget igénylő része elfogadva; on: Magyarország Alaptörvényének tizenötödik módosítása · **watched** | watched |
+| 14 Apr 2025 | bejelentett\_hianyzo | DK (at the vote) | összegző módosító javaslat minősített többséget igénylő része elfogadva; on: Magyarország Alaptörvényének tizenötödik módosítása · **watched** | watched |
+| 18 Mar 2025 | bejelentett\_hianyzo | DK (at the vote) | önálló indítvány elfogadva; on: A gyülekezési jogról szóló 2018. évi LV. törvénynek a gyermekek védelmével összefüggő, valamint az ehhez ka… | parental rights and education, free speech and civil liberties, tier 1 |
+| 18 Mar 2025 | bejelentett\_hianyzo | DK (at the vote) | összegző módosító javaslat elfogadva; on: A gyülekezési jogról szóló 2018. évi LV. törvénynek a gyermekek védelmével összefüggő, valamint a… | parental rights and education, free speech and civil liberties, tier 1 |
+| 18 Mar 2025 | bejelentett\_hianyzo | DK (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mit tesz a rendőrség a kapcsolati erőszakkal összefüggő ügyek felülvizsgálata érdekéb… | sex-based rights, tier 2 |
+| 18 Mar 2025 | bejelentett\_hianyzo | DK (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Közel 2000 gyermek "ragadt" a gyermekvédelmi rendszerben, miközben több, mint 2700 cs… | parental rights and education, tier 2 |
+| 17 Dec 2024 | nem | DK (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Egyházi személyeknek miért nincs feljelentési kötelezettségük pedofil bűncselekmények… | religious freedom, prostitution and trafficking, tier 2 |
+| 17 Dec 2024 | bejelentett\_hianyzo | DK (at the vote) | önálló indítvány minősített többséget igénylő része elfogadva; on: Magyarország Alaptörvényének tizennegyedik módosítása · **watched** | watched |
+| 17 Dec 2024 | bejelentett\_hianyzo | DK (at the vote) | összegző módosító javaslat minősített többséget igénylő része elfogadva; on: Magyarország Alaptörvényének tizennegyedik módosítása · **watched** | watched |
+| 17 Dec 2024 | nem | DK (at the vote) | túlterjeszkedő módosító javaslat elfogadva; on: Egyes felsőoktatási, családügyi és kulturális tárgyú törvények módosításáról | marriage and family, tier 2 |
+| 17 Dec 2024 | nem | DK (at the vote) | túlterjeszkedő módosító javaslat elfogadva; on: Egyes felsőoktatási, családügyi és kulturális tárgyú törvények módosításáról | marriage and family, tier 2 |
+| 17 Dec 2024 | bejelentett\_hianyzo | DK (at the vote) | összegző módosító javaslat egyszerű többséget igénylő része elfogadva; on: Egyes felsőoktatási, családügyi és kulturális tárgyú törvények m… | marriage and family, tier 2 |
+
+1419 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Notes
+
+- Party: The faction the vote record names at each vote, from the Országgyűlés's own record (its W-API, since 20 October 2026; karzat's open data before it where the W-API has not replaced a row).
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).
+- Source attribution: Votes, papers and members before the parliament's own feed from karzat (github.com/abognar-git/karzat, open data under CC BY 4.0), derived from the Országgyűlés's record licence CC BY 4.0; From the Országgyűlés's own record, through its W-API (www.parlament.hu) licence Registered use of the Országgyűlés's W-API (access code issued by the Office of the National Assembly, 20 October 2026); the record is the House's own; From the Országgyűlés's own record, through its public votes pages (www.parlament.hu).

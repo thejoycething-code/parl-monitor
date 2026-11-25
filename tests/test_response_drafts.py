@@ -102,6 +102,38 @@ class ResponseDraftTests(unittest.TestCase):
         self.assertIn("fr:2026-1", skipped)
         self.assertEqual(refused, [])
 
+    def test_country_consultations_are_drafted_in_their_language(self):
+        conn = store()
+        db.init_db(conn)                                    # gov_docs' later columns (excerpt)
+        rows = [("pl", "sejm:1", "Projekt ustawy o ochronie rodziny", "bill_draft", "Sejm", "2026-12-20",
+                 "https://sejm.example/1", "[8]", "Projekt."),
+                ("pl", "sejm:2", "Projekt bez naszych spraw", "bill_draft", "Sejm", "2026-12-20",
+                 "https://sejm.example/2", "[]", ""),
+                ("co", "sucop:3", "Proyecto de decreto", "regulation_draft", "Ministerio", "2026-11-23",
+                 "https://sucop.example/3", "[1]", ""),
+                ("de", "bmj:4", "Gesetzentwurf (publication)", "publication", "BMJ", "2026-12-20",
+                 "https://bmj.example/4", "[1]", "")]
+        for cc, doc_id, title, kind, body, closes, url, areas, excerpt in rows:
+            conn.execute("INSERT INTO gov_docs (cc, doc_id, title, doc_type, body, published, closing_date, url, areas, "
+                         "excerpt, first_seen, last_seen) VALUES (?,?,?,?,?,'2026-11-01',?,?,?,?,'x','2026-11-22')",
+                         (cc, doc_id, title, kind, body, closes, url, areas, excerpt))
+        got = [c for c in rd.open_calls(conn, TODAY) if c["kind"] == "country"]
+        self.assertEqual(len(got), 1)                       # off our issues, closing too soon, not out for comment: out
+        self.assertTrue(got[0]["key"].startswith("intl:pl:"))
+        self.assertEqual((got[0]["country"], got[0]["what"], got[0]["areas"]), ("Poland", "Draft bill", [8]))
+        ctx = "\n".join(rd.context(got[0]))
+        self.assertIn("commenting for its supporters in Poland", ctx)
+        self.assertIn("write the whole response in it", ctx)
+        path = os.path.join(tempfile.mkdtemp(), "q.md")
+        tool.queue_out(conn, path, "2026-11-22", 5, log=lambda *_: None)
+        text = open(path).read().replace(tool.PLACEHOLDER, "Odpowiedź CitizenGO.", 1)
+        with open(path, "w") as fh:
+            fh.write(text)
+        drafted, _s, refused, _b = tool.read_queue(path)
+        self.assertIn(got[0]["key"], drafted)
+        self.assertEqual(refused, [])
+        self.assertIn("consultation abroad", rd.pages(conn, TODAY)["index.md"])
+
     def test_em_dashes_and_overlong_drafts_are_refused(self):
         path = os.path.join(tempfile.mkdtemp(), "q.md")
         with open(path, "w") as fh:

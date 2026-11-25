@@ -1903,13 +1903,23 @@ def pull_tas_votes(conn, client, today, tax, budget):
 
 # The ACT
 
-def parse_act_list(text):
-    """[(iso date, pdf url)] from a year's Hansard (PDF) page."""
+def parse_act_list(text, base="https://www.hansard.act.gov.au/"):
+    """[(iso date, pdf url)] from a year's Hansard (PDF) page, newest first.
+
+    The pages name a day's PDF three ways (measured 25 November 2026, every
+    year 2010 to 2026): `YYYYMMDD.pdf` (2010 to 2025, relative `../YYYY/PDF/`
+    links before 2025), and in 2026 `PYYMMDD.pdf` for the final transcript
+    and `tPYYMMDD.pdf` for the proof. Links resolve against the list page;
+    a final transcript wins over the same day's proof."""
     out = {}
-    for href, ymd in re.findall(r'href="([^"]*/PDF/t[A-Za-z]?(\d{6})\.pdf)"', text or ""):
-        date = "20{0}-{1}-{2}".format(ymd[:2], ymd[2:4], ymd[4:6])
-        out[date] = urllib.parse.urljoin("https://www.hansard.act.gov.au/", html.unescape(href))
-    return sorted(out.items(), reverse=True)
+    for href, proof, ymd in re.findall(r'href="([^"]*/PDF/(t?)P?(\d{8}|\d{6})\.pdf)"', text or "", re.I):
+        if len(ymd) == 6:
+            ymd = "20" + ymd
+        date = "{0}-{1}-{2}".format(ymd[:4], ymd[4:6], ymd[6:8])
+        if date in out and proof and not out[date][1]:
+            continue
+        out[date] = (urllib.parse.urljoin(base, html.unescape(href)), bool(proof))
+    return sorted(((d, u) for d, (u, _) in out.items()), reverse=True)
 
 
 def pull_act_votes(conn, client, today, tax, budget):
@@ -1922,11 +1932,17 @@ def pull_act_votes(conn, client, today, tax, budget):
         for assembly in assemblies:
             slug_ = "act-hansard-{0}".format(year) if assembly == ACT_ASSEMBLY \
                 else "act-hansard-{0}-{1}".format(assembly, year)
+            page_url = ACT_HANSARD.format(assembly=assembly, year=year)
             try:
-                for d, u in parse_act_list(client.get_text(
-                        ACT_HANSARD.format(assembly=assembly, year=year), FEED, slug_)):
+                listed = parse_act_list(client.get_text(page_url, FEED, slug_), page_url)
+                for d, u in listed:
                     if since <= d <= today and (d, chamber) not in done:
                         todo.setdefault(d, u)
+                if not listed and year < int(today[:4]):
+                    # A past year's page that lists no PDF is a change in the
+                    # page, never "nothing to read" (25 November 2026).
+                    _gap(conn, today, "ACT Hansard list {0} ({1}): no PDF links found".format(year, assembly))
+                    gaps += 1
             except FetchError as e:
                 if "404" not in _cause(e):   # a year the Assembly has no page for (yet)
                     _gap(conn, today, "ACT Hansard list {0}: {1}".format(year, _cause(e)))

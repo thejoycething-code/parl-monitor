@@ -580,7 +580,7 @@ const TOOLS = [
   },
   {
     name: 'get_response_draft',
-    description: 'CitizenGO\'s drafted responses to open UK Government consultations, select committee calls for evidence and US federal comment periods (keys fr:<document number>) on our issues. With no key, lists what is open (soonest deadline first) and each draft\'s status; with a key, the draft itself. Drafts until Chris approves and submits them.',
+    description: 'CitizenGO\'s drafted responses to open UK Government consultations, select committee calls for evidence, US federal comment periods (keys fr:<document number>) and texts other governments, parliaments and the European Commission have put out for comment (keys intl:<country>:<id>, drafted in the call\'s own language) on our issues. With no key, lists what is open (soonest deadline first) and each draft\'s status; with a key, the draft itself. Drafts until Chris approves and submits them.',
     inputSchema: S({
       key: { type: 'string', description: 'The call\'s key from the list, e.g. "govuk:/government/consultations/..." or "committee:9370".' },
     }),

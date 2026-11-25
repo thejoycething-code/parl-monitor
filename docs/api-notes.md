@@ -1951,3 +1951,28 @@ DataTables POST) and the report pages were not yet seen when the reader was
 written; efd-probe.yml prints their shape (form options, listing rows, each
 Part's title and columns, never a report row) and is deleted once the
 weekly's Senate half has run the reader.
+
+## legis.senado.leg.br: no plenary speech list for 2015 and 2016 (2026-11-25)
+
+`/dadosabertos/plenario/lista/discursos/{ymd}/{ymd}.json` answers 200 with
+`Sessoes: null` for every 2015 and 2016 window, even a single day on which
+senators spoke (probed from the Mini, 10 March 2015); 2014 and 2017 answer.
+Each senator's own list, `/dadosabertos/senador/{codigo}/discursos.json?dataInicio=&dataFim=`
+(DiscursosParlamentar v5), has the speeches with TextoResumo and Indexacao but no
+session code, and `/discurso/texto-integral/{id}` gives the text with the usual
+label. tools/br_chamber.py reads those two years one senator at a time
+(senators from `/senador/lista/legislatura/{n}.json`; 250 in the 55th).
+## Mexico Gaceta: a PDF Anexo III is not the proposiciones (25 November 2026)
+
+On 21 days from 1 June to 23 October 2026 the day issue's Anexo III links a
+PDF (`/PDF/66/<yyyy>/<mon>/<yyyymmdd>-III.pdf`), not a page. The one-off
+mx-annex-probe read three of them on GitHub's runners (run 45541179995): a
+committee's acuerdo on the format of hearings (23 October, 10 pages), a
+committee's work programme (17 September, 26 pages) and the iniciativas
+received by the Comisión Permanente on 15 July (22 July, 216 pages; each is
+already in mx_iniciativas, gaceta_ref `...-III.pdf#page=N`). None holds a
+proposición con punto de acuerdo. tools/mx_gaceta.py now records such a day as
+read ("Anexo III is not proposiciones") when the anexo's title names neither
+proposiciones nor a punto de acuerdo, and keeps a gap only for a PDF whose
+title does. Recess proposiciones are presented to the Comisión Permanente
+and published in its own Gaceta, which this reader does not cover (unmeasured).

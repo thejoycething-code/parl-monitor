@@ -1,0 +1,57 @@
+# Schiffer András
+
+Hungary, Országgyűlés. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Hungary members](index.md).
+
+- **Party:** LMP; latest seen in the member list
+- **Source id:** `s100`
+
+## Length of service
+
+- Not in the service source read (hu-wapi, 25 November 2026: every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py): nothing is said about this member's service.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/hu-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: LMP (first 14 May 2010, last 22 August 2016); független (first 12 February 2013, last 27 August 2013).
+
+## Votes on our ground (866)
+
+Recorded positions (866): “igen” 373, “nem” 231, “jelen\_nem\_szavazott” 96, “tartozkodott” 76, “bejelentett\_hianyzo” 66, “nem\_szavazott” 24.
+By area (every vote): abortion: “igen” 1, “nem\_szavazott” 1; sex-based rights: “bejelentett\_hianyzo” 5, “igen” 5, “jelen\_nem\_szavazott” 1, “tartozkodott” 1; parental rights and education: “igen” 181, “nem” 102, “jelen\_nem\_szavazott” 60, “tartozkodott” 51, “nem\_szavazott” 8, “bejelentett\_hianyzo” 4; free speech and civil liberties: “igen” 75, “nem” 63, “bejelentett\_hianyzo” 23, “tartozkodott” 9, “jelen\_nem\_szavazott” 7, “nem\_szavazott” 4; religious freedom: “igen” 35, “nem” 23, “bejelentett\_hianyzo” 22, “jelen\_nem\_szavazott” 7, “nem\_szavazott” 5, “tartozkodott” 2; marriage and family: “igen” 72, “nem” 28, “jelen\_nem\_szavazott” 15, “tartozkodott” 13, “bejelentett\_hianyzo” 11, “nem\_szavazott” 3; prostitution and trafficking: “igen” 15, “nem” 5, “jelen\_nem\_szavazott” 1, “tartozkodott” 1; watched only: “nem” 22, “igen” 17, “jelen\_nem\_szavazott” 6, “nem\_szavazott” 3, “tartozkodott” 3, “bejelentett\_hianyzo” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 538 vote(s): with their party's majority 536, against it 2.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 13 Jun 2016 | igen | LMP (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: Az Isztambuli Egyezmény elfogadásáról | sex-based rights, tier 1 |
+| 7 Jun 2016 | nem | LMP (at the vote) | önálló indítvány elfogadva; on: Magyarország Alaptörvényének hatodik módosítása · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | watched |
+| 7 Jun 2016 | igen | LMP (at the vote) | módosító javaslat fenntartása elutasítva; on: Magyarország Alaptörvényének hatodik módosítása · **watched** · their vote meant: to adopt a minority amendment (rejected in committee, kept to a vote by its author) to HU4 (every amendment to the Fundamental Law is triaged and read in full, whatever its words (Chris, 10 October…) (by rule, from the vote's wording and the bill) | watched |
+| 7 Jun 2016 | igen | LMP (at the vote) | módosító javaslat fenntartása elutasítva; on: Magyarország Alaptörvényének hatodik módosítása · **watched** · their vote meant: to adopt a minority amendment (rejected in committee, kept to a vote by its author) to HU4 (every amendment to the Fundamental Law is triaged and read in full, whatever its words (Chris, 10 October…) (by rule, from the vote's wording and the bill) | watched |
+| 7 Jun 2016 | igen | LMP (at the vote) | módosító javaslat fenntartása elutasítva; on: Magyarország Alaptörvényének hatodik módosítása · **watched** · their vote meant: to adopt a minority amendment (rejected in committee, kept to a vote by its author) to HU4 (every amendment to the Fundamental Law is triaged and read in full, whatever its words (Chris, 10 October…) (by rule, from the vote's wording and the bill) | watched |
+| 6 Jun 2016 | jelen\_nem\_szavazott | LMP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikor kerül végre magyar zöldség és gyümölcs a magyar családok asztalára? | marriage and family, tier 2 |
+| 6 Jun 2016 | jelen\_nem\_szavazott | LMP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Tengerre magyar? Miért űzi el újabb és újabb sarcok bevezetésével a Kormány a Balaton… | marriage and family, tier 2 |
+| 6 Jun 2016 | nem | LMP (at the vote) | beszámolóról történő határozathozatalra felkérés elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsának 2015. évi tevékenysé… | free speech and civil liberties, tier 2 |
+| 24 May 2016 | igen | LMP (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: Magyarország Alaptörvényének hatodik módosításáról · **watched** | watched |
+| 24 May 2016 | nem | LMP (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: Magyarország Alaptörvényének hatodik módosításáról · **watched** | watched |
+| 23 May 2016 | nem\_szavazott | LMP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikor látja be a Kormány, hogy a demográfiai csökkenést meghaladó hallgatói létszámcs… | marriage and family, tier 2 |
+| 9 May 2016 | jelen\_nem\_szavazott | LMP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Energiavámpírok kormányon: ki fog jól járni a 100 milliárdból a magyar családok helye… | marriage and family, tier 2 |
+| 9 May 2016 | jelen\_nem\_szavazott | LMP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikor állítják vissza a szabad tankönyvválasztást? | parental rights and education, tier 2 |
+| 25 Apr 2016 | nem\_szavazott | LMP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Hányasra értékeli a kormány családpolitikáját? A társadalom 71%-a szerint megbukott! | marriage and family, tier 1 |
+| 25 Apr 2016 | nem\_szavazott | LMP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Hogyan épül tovább a narancssárga pártállam?! Avagy miért van szükség újabb központos… | marriage and family, tier 2 |
+| 12 Apr 2016 | igen | LMP (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: Egyes törvényeknek a véleménynyilvánítás szabadságának érvényesülése érdekében szüks… | free speech and civil liberties, tier 1 |
+| 12 Apr 2016 | igen | LMP (at the vote) | módosító javaslat fenntartása elutasítva; on: Az egyes szociális és gyermekvédelmi tárgyú, valamint a megváltozott munkaképességű személyek… | parental rights and education, tier 2 |
+| 12 Apr 2016 | igen | LMP (at the vote) | módosító javaslat fenntartása elutasítva; on: Az egyes szociális és gyermekvédelmi tárgyú, valamint a megváltozott munkaképességű személyek… | parental rights and education, tier 2 |
+| 12 Apr 2016 | igen | LMP (at the vote) | módosító javaslat fenntartása elutasítva; on: Az egyes szociális és gyermekvédelmi tárgyú, valamint a megváltozott munkaképességű személyek… | parental rights and education, tier 2 |
+| 12 Apr 2016 | igen | LMP (at the vote) | módosító javaslat fenntartása elutasítva; on: Az egyes szociális és gyermekvédelmi tárgyú, valamint a megváltozott munkaképességű személyek… | parental rights and education, tier 2 |
+
+846 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Notes
+
+- Party: The faction the vote record names at each vote, from the Országgyűlés's own record (its W-API, since 20 October 2026; karzat's open data before it where the W-API has not replaced a row).
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).
+- Source attribution: Votes, papers and members before the parliament's own feed from karzat (github.com/abognar-git/karzat, open data under CC BY 4.0), derived from the Országgyűlés's record licence CC BY 4.0; From the Országgyűlés's own record, through its W-API (www.parlament.hu) licence Registered use of the Országgyűlés's W-API (access code issued by the Office of the National Assembly, 20 October 2026); the record is the House's own; From the Országgyűlés's own record, through its public votes pages (www.parlament.hu).

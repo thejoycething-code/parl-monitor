@@ -1,0 +1,64 @@
+# Arnóth Sándor
+
+Hungary, Országgyűlés. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Hungary members](index.md).
+
+- **Party:** Fidesz; latest seen in the member list
+- **Source id:** `a005`
+
+## Length of service
+
+- **Last period ended:** 16 March 2011
+- **First elected:** 1998 (the first mandate in the record, from 18 June 1998; term 36)
+- **Terms served:** 4 (term 36, 37, 38, 39)
+- **Years of service:** 9.1 (the days of every mandate added up, to 25 November 2026)
+- **Periods:** 14 May 2010 to 16 March 2011 (Országgyűlés; term 39; Fidesz); 2 June 2008 to 29 September 2008 (Országgyűlés; term 38; Fidesz); 18 June 1998 to 15 May 2006 (Országgyűlés; term 36, 37; Fidesz)
+- **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
+
+Group spells, as the source dates them: Fidesz (18 June 1998 to 15 May 2006); Fidesz (2 June 2008 to 29 September 2008); Fidesz (14 May 2010 to 16 March 2011).
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/hu-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: Fidesz (first 2 June 2008, last 16 March 2011).
+
+## Votes on our ground (172)
+
+Recorded positions (172): “igen” 99, “nem” 70, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1, “tartozkodott” 1.
+By area (every vote): sex-based rights: “igen” 4; parental rights and education: “igen” 33, “nem” 30; free speech and civil liberties: “igen” 39, “nem” 31; marriage and family: “igen” 33, “nem” 13, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1, “tartozkodott” 1; prostitution and trafficking: “igen” 8, “nem” 8; watched only: “igen” 3, “nem” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 169 vote(s): with their party's majority 169, against it 0.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 7 Mar 2011 | igen | Fidesz (at the vote) | Országgyűlés időkeretben történő tárgyaláshoz hozzájárult; on: A magyar népességfogyás megállításának sürgető szükségessége | marriage and family, tier 2 |
+| 7 Mar 2011 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól szóló 2010. évi CIV. törvény és a médiaszolgá… · their vote meant: to pass the text “A sajtószabadságról és a médiatartalmak alapvető szabályairól szóló 2010. évi CIV.…” as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 7 Mar 2011 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól szóló 2010. évi CIV. törvény és a médiaszo… · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 7 Mar 2011 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól szóló 2010. évi CIV. törvény és a médiaszo… · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 7 Mar 2011 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól szóló 2010. évi CIV. törvény és a médiaszo… · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 7 Mar 2011 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól szóló 2010. évi CIV. törvény és a médiaszo… · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 7 Mar 2011 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól szóló 2010. évi CIV. törvény és a médiaszo… · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 7 Mar 2011 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól szóló 2010. évi CIV. törvény és a médiaszo… · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 7 Mar 2011 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól szóló 2010. évi CIV. törvény és a médiaszo… · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 7 Mar 2011 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól szóló 2010. évi CIV. törvény és a médiaszo… · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 7 Mar 2011 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól szóló 2010. évi CIV. törvény és a médiaszo… · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 7 Mar 2011 | igen | Fidesz (at the vote) | Sürgős kihirdetés kérése; on: A polgárok személyi adatainak és lakcímének nyilvántartásáról szóló 1992. évi LXVI. törvény, a magyar állampo… | marriage and family, tier 2 |
+| 7 Mar 2011 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: A polgárok személyi adatainak és lakcímének nyilvántartásáról szóló 1992. évi LXVI. törvény, a magyar állam… | marriage and family, tier 2 |
+| 7 Mar 2011 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: A polgárok személyi adatainak és lakcímének nyilvántartásáról szóló 1992. évi LXVI. törvény, a magyar állam… | marriage and family, tier 2 |
+| 7 Mar 2011 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A polgárok személyi adatainak és lakcímének nyilvántartásáról szóló 1992. évi LXVI. törvény, a magyar ál… | marriage and family, tier 2 |
+| 7 Mar 2011 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A polgárok személyi adatainak és lakcímének nyilvántartásáról szóló 1992. évi LXVI. törvény, a magyar ál… | marriage and family, tier 2 |
+| 1 Mar 2011 | igen | Fidesz (at the vote) | Részletes vitára bocsátás; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól szóló 2010. évi CIV. törvény és a médiaszolgál… | free speech and civil liberties, tier 1 |
+| 28 Feb 2011 | igen | Fidesz (at the vote) | Házszabálytól eltéréshez hozzájárulás; on: A magyar népességfogyás megállításának sürgető szükségessége | marriage and family, tier 2 |
+| 28 Feb 2011 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A polgárok személyi adatainak és lakcímének nyilvántartásáról szóló 1992. évi LXVI. törvény, a magyar ál… | marriage and family, tier 2 |
+| 28 Feb 2011 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A polgárok személyi adatainak és lakcímének nyilvántartásáról szóló 1992. évi LXVI. törvény, a magyar ál… | marriage and family, tier 2 |
+
+152 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Notes
+
+- Party: The faction the vote record names at each vote, from the Országgyűlés's own record (its W-API, since 20 October 2026; karzat's open data before it where the W-API has not replaced a row).
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).
+- Source attribution: Votes, papers and members before the parliament's own feed from karzat (github.com/abognar-git/karzat, open data under CC BY 4.0), derived from the Országgyűlés's record licence CC BY 4.0; From the Országgyűlés's own record, through its W-API (www.parlament.hu) licence Registered use of the Országgyűlés's W-API (access code issued by the Office of the National Assembly, 20 October 2026); the record is the House's own; From the Országgyűlés's own record, through its public votes pages (www.parlament.hu).

@@ -1,0 +1,57 @@
+# Orosz Anna
+
+Hungary, Országgyűlés. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Hungary members](index.md).
+
+- **Party:** Momentum; latest seen in the member list
+- **Source id:** `o017`
+
+## Length of service
+
+- Not in the service source read (hu-wapi, 25 November 2026: every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py): nothing is said about this member's service.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/hu-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: Momentum (first 2 May 2022, last 29 April 2025).
+
+## Votes on our ground (108)
+
+Recorded positions (108): “nem” 41, “nem\_szavazott” 30, “bejelentett\_hianyzo” 20, “igen” 9, “jelen\_nem\_szavazott” 4, “tartozkodott” 4.
+By area (every vote): assisted dying: “nem” 1; sex-based rights: “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1, “nem” 1; parental rights and education: “bejelentett\_hianyzo” 14, “nem\_szavazott” 9, “igen” 5, “nem” 4; free speech and civil liberties: “nem” 11, “bejelentett\_hianyzo” 2; religious freedom: “nem” 7, “nem\_szavazott” 1, “tartozkodott” 1; marriage and family: “nem\_szavazott” 16, “nem” 14, “igen” 4, “tartozkodott” 3, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1; prostitution and trafficking: “bejelentett\_hianyzo” 2, “igen” 2, “nem” 2, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; watched only: “nem\_szavazott” 4, “bejelentett\_hianyzo” 2, “nem” 2, “jelen\_nem\_szavazott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 50 vote(s): with their party's majority 50, against it 0.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 29 Apr 2025 | nem\_szavazott | Momentum (at the vote) | önálló indítvány elfogadva; on: A két gyermeket nevelő anyák kedvezményéről | marriage and family, tier 2 |
+| 29 Apr 2025 | nem\_szavazott | Momentum (at the vote) | módosító javaslat fenntartása elutasítva; on: A két gyermeket nevelő anyák kedvezményéről | marriage and family, tier 2 |
+| 29 Apr 2025 | nem\_szavazott | Momentum (at the vote) | módosító javaslat fenntartása elutasítva; on: A két gyermeket nevelő anyák kedvezményéről | marriage and family, tier 2 |
+| 29 Apr 2025 | nem\_szavazott | Momentum (at the vote) | önálló indítvány elfogadva; on: A három gyermeket nevelő anyák kedvezményéről | marriage and family, tier 2 |
+| 29 Apr 2025 | nem\_szavazott | Momentum (at the vote) | módosító javaslat fenntartása elutasítva; on: A három gyermeket nevelő anyák kedvezményéről | marriage and family, tier 2 |
+| 29 Apr 2025 | nem\_szavazott | Momentum (at the vote) | önálló indítvány elfogadva; on: A csecsemőgondozási díj, a gyermekgondozási díj és az örökbefogadói díj kedvezményéről | marriage and family, tier 1 |
+| 29 Apr 2025 | nem\_szavazott | Momentum (at the vote) | önálló indítvány elfogadva; on: A 30 év alatti anyák kedvezményéről | marriage and family, tier 2 |
+| 29 Apr 2025 | nem\_szavazott | Momentum (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikor emelik végre a minden gyermeknek járó családi pótlék összegét? | marriage and family, tier 1 |
+| 14 Apr 2025 | nem\_szavazott | Momentum (at the vote) | önálló indítvány minősített többséget igénylő része elfogadva; on: Magyarország Alaptörvényének tizenötödik módosítása · **watched** | watched |
+| 14 Apr 2025 | nem\_szavazott | Momentum (at the vote) | összegző módosító javaslat minősített többséget igénylő része elfogadva; on: Magyarország Alaptörvényének tizenötödik módosítása · **watched** | watched |
+| 18 Mar 2025 | bejelentett\_hianyzo | Momentum (at the vote) | önálló indítvány elfogadva; on: A gyülekezési jogról szóló 2018. évi LV. törvénynek a gyermekek védelmével összefüggő, valamint az ehhez ka… | parental rights and education, free speech and civil liberties, tier 1 |
+| 18 Mar 2025 | bejelentett\_hianyzo | Momentum (at the vote) | összegző módosító javaslat elfogadva; on: A gyülekezési jogról szóló 2018. évi LV. törvénynek a gyermekek védelmével összefüggő, valamint a… | parental rights and education, free speech and civil liberties, tier 1 |
+| 18 Mar 2025 | bejelentett\_hianyzo | Momentum (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mit tesz a rendőrség a kapcsolati erőszakkal összefüggő ügyek felülvizsgálata érdekéb… | sex-based rights, tier 2 |
+| 18 Mar 2025 | bejelentett\_hianyzo | Momentum (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Közel 2000 gyermek "ragadt" a gyermekvédelmi rendszerben, miközben több, mint 2700 cs… | parental rights and education, tier 2 |
+| 17 Dec 2024 | nem\_szavazott | Momentum (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Egyházi személyeknek miért nincs feljelentési kötelezettségük pedofil bűncselekmények… | religious freedom, prostitution and trafficking, tier 2 |
+| 17 Dec 2024 | nem\_szavazott | Momentum (at the vote) | önálló indítvány minősített többséget igénylő része elfogadva; on: Magyarország Alaptörvényének tizennegyedik módosítása · **watched** | watched |
+| 17 Dec 2024 | nem\_szavazott | Momentum (at the vote) | összegző módosító javaslat minősített többséget igénylő része elfogadva; on: Magyarország Alaptörvényének tizennegyedik módosítása · **watched** | watched |
+| 17 Dec 2024 | nem\_szavazott | Momentum (at the vote) | túlterjeszkedő módosító javaslat elfogadva; on: Egyes felsőoktatási, családügyi és kulturális tárgyú törvények módosításáról | marriage and family, tier 2 |
+| 17 Dec 2024 | nem\_szavazott | Momentum (at the vote) | túlterjeszkedő módosító javaslat elfogadva; on: Egyes felsőoktatási, családügyi és kulturális tárgyú törvények módosításáról | marriage and family, tier 2 |
+| 17 Dec 2024 | nem\_szavazott | Momentum (at the vote) | összegző módosító javaslat egyszerű többséget igénylő része elfogadva; on: Egyes felsőoktatási, családügyi és kulturális tárgyú törvények m… | marriage and family, tier 2 |
+
+88 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Notes
+
+- Party: The faction the vote record names at each vote, from the Országgyűlés's own record (its W-API, since 20 October 2026; karzat's open data before it where the W-API has not replaced a row).
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).
+- Source attribution: Votes, papers and members before the parliament's own feed from karzat (github.com/abognar-git/karzat, open data under CC BY 4.0), derived from the Országgyűlés's record licence CC BY 4.0; From the Országgyűlés's own record, through its W-API (www.parlament.hu) licence Registered use of the Országgyűlés's W-API (access code issued by the Office of the National Assembly, 20 October 2026); the record is the House's own; From the Országgyűlés's own record, through its public votes pages (www.parlament.hu).

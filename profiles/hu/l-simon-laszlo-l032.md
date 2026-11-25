@@ -1,0 +1,69 @@
+# L. Simon László
+
+Hungary, Országgyűlés. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Hungary members](index.md).
+
+- **Party:** Fidesz; latest seen in the member list
+- **Source id:** `l032`
+
+## Length of service
+
+- **Last period ended:** 29 August 2021
+- **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
+- **Terms served:** 3 (term 39, 40, 41)
+- **Years of service:** 11.3 (the days of every mandate added up, to 25 November 2026)
+- **Periods:** 14 May 2010 to 29 August 2021 (Országgyűlés; term 39, 40, 41; Fidesz)
+- **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
+
+Group spells, as the source dates them: Fidesz (14 May 2010 to 29 August 2021).
+
+## 5CA placement
+
+- free speech and civil liberties (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-04-01; weak (automatic verdict, not signed off)).
+- marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-06-08; weak (automatic verdict, not signed off)).
+- parental rights and education (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-19; weak (automatic verdict, not signed off)).
+- religious freedom (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-19; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/hu-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: Fidesz (first 14 May 2010, last 15 June 2021).
+
+## Votes on our ground (1130)
+
+Recorded positions (1130): “igen” 523, “nem” 449, “jelen\_nem\_szavazott” 86, “nem\_szavazott” 41, “tartozkodott” 17, “bejelentett\_hianyzo” 14.
+By area (every vote): abortion: “nem” 1, “nem\_szavazott” 1; sex-based rights: “igen” 13, “nem” 5, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 1; parental rights and education: “nem” 223, “igen” 154, “jelen\_nem\_szavazott” 56, “nem\_szavazott” 12, “bejelentett\_hianyzo” 10, “tartozkodott” 7; free speech and civil liberties: “igen” 148, “nem” 89, “jelen\_nem\_szavazott” 10, “nem\_szavazott” 6, “tartozkodott” 5, “bejelentett\_hianyzo” 1; religious freedom: “igen” 76, “nem” 41, “nem\_szavazott” 4, “tartozkodott” 4, “jelen\_nem\_szavazott” 3, “bejelentett\_hianyzo” 1; marriage and family: “igen” 116, “nem” 64, “nem\_szavazott” 13, “jelen\_nem\_szavazott” 12, “bejelentett\_hianyzo” 2, “tartozkodott” 1; surrogacy and embryology: “igen” 3; prostitution and trafficking: “igen” 20, “nem” 15, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 1; watched only: “nem” 37, “igen” 25, “jelen\_nem\_szavazott” 3, “nem\_szavazott” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 972 vote(s): with their party's majority 969, against it 3.
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 13, against us 2 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 15 Jun 2021 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Tehát akkor tényleg úgy fejezik be 2022-ben a kormányzásukat, hogy egyetlen évben sem… | marriage and family, tier 1 |
+| 15 Jun 2021 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | parental rights and education, prostitution and trafficking, tier 1 |
+| 15 Jun 2021 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | parental rights and education, prostitution and trafficking, tier 1 |
+| 15 Jun 2021 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | parental rights and education, prostitution and trafficking, tier 1 |
+| 15 Jun 2021 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | parental rights and education, prostitution and trafficking, tier 1 |
+| 15 Jun 2021 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | parental rights and education, prostitution and trafficking, tier 1 |
+| 15 Jun 2021 | igen | Fidesz (at the vote) | önálló indítvány egyszerű többséget igénylő része elfogadva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyerm… · their vote meant: to pass the text “A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme…” as a whole (by rule, from the vote's wording and the bill) | parental rights and education, prostitution and trafficking, tier 1 |
+| 15 Jun 2021 | igen | Fidesz (at the vote) | összegző módosító javaslat egyszerű többséget igénylő része elfogadva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valami… · their vote meant: to adopt the Legislative Committee's consolidated amendments to the text “A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme…” (by rule, from the vote's wording and the bill) | parental rights and education, prostitution and trafficking, tier 1 |
+| 15 Jun 2021 | igen | Fidesz (at the vote) | összegző módosító javaslat minősített többséget igénylő része elfogadva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, vala… · their vote meant: to adopt the Legislative Committee's consolidated amendments (the part needing a two-thirds majority) to the text “A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme…” (by rule, from the vote's wording and the bill) | parental rights and education, prostitution and trafficking, tier 1 |
+| 8 Jun 2021 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Milyen külföldi és hazai gazdasági körök akarják rátenni a kezüket a meddőségi közpon… | surrogacy and embryology, tier 2 |
+| 8 Jun 2021 | igen | Fidesz (at the vote) | beszámolóról történő határozathozatalra felkérés elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsának 2020. évi tevékenysé… | free speech and civil liberties, tier 2 |
+| 8 Jun 2021 | igen | Fidesz (at the vote) | összegző módosító javaslat elfogadva; on: Egyes törvényeknek az egyszülős családok életkörülményeinek javítása érdekében történő módosításá… | marriage and family, tier 2 |
+| 8 Jun 2021 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: Egyes törvényeknek az egyszülős családok életkörülményeinek javítása érdekében történő módosításáról · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
+| 18 May 2021 | igen | Fidesz (at the vote) | önálló indítvány egyszerű többséget igénylő része elfogadva; on: A közélet befolyásolására alkalmas tevékenységet végző civil szervezetek á… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
+| 18 May 2021 | igen | Fidesz (at the vote) | önálló indítvány minősített többséget igénylő része elfogadva; on: A közélet befolyásolására alkalmas tevékenységet végző civil szervezetek… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
+| 18 May 2021 | igen | Fidesz (at the vote) | összegző módosító javaslat egyszerű többséget igénylő része elfogadva; on: A közélet befolyásolására alkalmas tevékenységet végző civil sze… | free speech and civil liberties, tier 2 |
+| 18 May 2021 | igen | Fidesz (at the vote) | összegző módosító javaslat minősített többséget igénylő része elfogadva; on: A közélet befolyásolására alkalmas tevékenységet végző civil s… | free speech and civil liberties, tier 2 |
+| 18 May 2021 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: Egyes köznevelést érintő törvények módosításáról | parental rights and education, tier 2 |
+| 18 May 2021 | igen | Fidesz (at the vote) | összegző módosító javaslat elfogadva; on: Egyes köznevelést érintő törvények módosításáról | parental rights and education, tier 2 |
+| 27 Apr 2021 | igen | Fidesz (at the vote) | beszámolóról történő határozathozatalra felkérés elfogadva; on: A Nemzeti Adatvédelmi és Információszabadság Hatóság Beszámolója a 2020. év… | free speech and civil liberties, tier 2 |
+
+1110 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Notes
+
+- Party: The faction the vote record names at each vote, from the Országgyűlés's own record (its W-API, since 20 October 2026; karzat's open data before it where the W-API has not replaced a row).
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).
+- Source attribution: Votes, papers and members before the parliament's own feed from karzat (github.com/abognar-git/karzat, open data under CC BY 4.0), derived from the Országgyűlés's record licence CC BY 4.0; From the Országgyűlés's own record, through its W-API (www.parlament.hu) licence Registered use of the Országgyűlés's W-API (access code issued by the Office of the National Assembly, 20 October 2026); the record is the House's own; From the Országgyűlés's own record, through its public votes pages (www.parlament.hu).
