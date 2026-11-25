@@ -1,0 +1,6 @@
+{
+ "at": "2026-11-25T00:05:27+00:00",
+ "source": "eu_day_sweep",
+ "text": "*European Parliament sat 2026-11-23, 2026-11-24, 2026-11-25*: 0 division(s) on our ground and 0 adopted text(s), collected the same day. Verdicts are signed by hand in config/eu_divisions.yaml; unsigned divisions place nobody.",
+ "job": "eu-day-sweep"
+}
