@@ -1315,6 +1315,11 @@ AWAITING_FIRST_RUN.update({
 # is exactly how EU weekly stayed off the failure alert from the day it
 # was written, and how Member profiles was missing from this file.
 EXEMPT = {
+    # 25 November 2026: past state legislators, read by hand on the Mini
+    # (jobs/us-states-voter-link-backfill.sh, ON_DEMAND "US states voter links").
+    "uss_people_past": "past state legislators from Open States' people repository "
+                       "(tools/us_states_past_people.py), a by-hand link of older positions "
+                       "on the Mac Mini; no cadence, so no staleness to watch",
     # 25 November 2026: the Mexican Senate's roll calls from SIL, read by hand
     # on the Mini (jobs/mx-senate-backfill.sh, ON_DEMAND "Mexico Senate backfill").
     "mx_sen_members": "senators named in the Senate's roll calls on Gobernación's SIL "
@@ -1741,6 +1746,10 @@ ON_DEMAND = {
                                 "found missing (US 118th House, AU Senate 46th and "
                                 "47th, NL since 2021, FR Senat 2023-24, AT XXVII, "
                                 "CL Camara since July 2024); no cadence is expected.",
+    "US states voter links": "Mac Mini only, by hand (jobs/us-states-voter-link-backfill.sh, 25 "
+                             "November 2026): state positions named without an id linked to "
+                             "past legislators from Open States' people repository; no cadence "
+                             "is expected.",
     "US states history": "Mac Mini only, by hand (jobs/us-states-history-backfill.sh, 25 "
                          "November 2026): the state legislatures' past sessions from Open "
                          "States' bulk files, back to 2010; no cadence is expected.",
