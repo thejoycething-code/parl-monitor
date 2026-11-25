@@ -11,28 +11,32 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 15 July 2026
 - **First elected:** 2002 (the first mandate in the record, from 15 May 2002; term 37)
 - **Terms served:** 7 (term 37, 38, 39, 40, 41, 42, 43)
-- **Years of service:** 24.2 (the days of every mandate added up, to 14 November 2026)
+- **Years of service:** 24.2 (the days of every mandate added up, to 25 November 2026)
 - **Periods:** 15 May 2002 to 15 July 2026 (Országgyűlés; term 37, 38, 39, 40, 41, 42, 43; Fidesz)
-- **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 2 May 1990), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
+- **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
 Group spells, as the source dates them: Fidesz (15 May 2002 to 15 July 2026).
 
 ## 5CA placement
 
 - abortion (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Országgyűlés): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-20; weak (automatic verdict, not signed off)).
+- parental rights and education (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-19; weak (automatic verdict, not signed off)).
+- religious freedom (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-19; weak (automatic verdict, not signed off)).
+- sex-based rights (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 20 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Fidesz (first 9 May 2026, last 14 July 2026).
+- Recorded at votes in the store: Fidesz (first 16 May 2006, last 14 July 2026).
 
-## Votes on our ground (33)
+## Votes on our ground (1507)
 
-Recorded positions (33): “nem” 19, “nem\_szavazott” 6, “bejelentett\_hianyzo” 5, “tartozkodott” 2, “igen” 1.
-By area (every vote): abortion: “bejelentett\_hianyzo” 1, “nem” 1; parental rights and education: “bejelentett\_hianyzo” 2, “tartozkodott” 2, “nem” 1; free speech and civil liberties: “nem” 14, “igen” 1; marriage and family: “bejelentett\_hianyzo” 1, “nem” 1, “nem\_szavazott” 1; prostitution and trafficking: “bejelentett\_hianyzo” 1; watched only: “nem\_szavazott” 5, “nem” 2, “bejelentett\_hianyzo” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 20 vote(s): with their party's majority 20, against it 0.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 3, against us 4 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (1507): “igen” 497, “nem” 429, “bejelentett\_hianyzo” 355, “nem\_szavazott” 163, “jelen\_nem\_szavazott” 56, “tartozkodott” 7.
+By area (every vote): abortion: “bejelentett\_hianyzo” 3, “nem” 1; assisted dying: “igen” 1, “nem” 1; sex-based rights: “bejelentett\_hianyzo” 17, “igen” 16, “nem” 5; parental rights and education: “nem” 225, “igen” 152, “bejelentett\_hianyzo” 120, “jelen\_nem\_szavazott” 32, “nem\_szavazott” 26, “tartozkodott” 2; free speech and civil liberties: “igen” 126, “nem” 86, “bejelentett\_hianyzo” 83, “nem\_szavazott” 60, “jelen\_nem\_szavazott” 9; religious freedom: “igen” 70, “nem” 30, “nem\_szavazott” 26, “bejelentett\_hianyzo” 20, “tartozkodott” 4, “jelen\_nem\_szavazott” 2; marriage and family: “igen” 123, “bejelentett\_hianyzo” 84, “nem” 70, “nem\_szavazott” 40, “jelen\_nem\_szavazott” 9, “tartozkodott” 1; surrogacy and embryology: “bejelentett\_hianyzo” 4, “nem\_szavazott” 1; prostitution and trafficking: “igen” 17, “bejelentett\_hianyzo” 16, “nem” 13, “nem\_szavazott” 2, “jelen\_nem\_szavazott” 1; watched only: “igen” 31, “nem” 26, “bejelentett\_hianyzo” 15, “nem\_szavazott” 9, “jelen\_nem\_szavazott” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 926 vote(s): with their party's majority 918, against it 8.
+With us or against us, on the 26 recorded vote(s) with a verdict: with us 20, against us 6 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -59,16 +63,16 @@ The latest 20:
 | 23 Jun 2026 | igen | Fidesz (at the vote) | [módosító javaslat fenntartása elutasítva; on: A gyűlöletkeltésre alkalmas politikai reklámok visszaszorításáról, a gazdasági reklámok telep…](https://www.parlament.hu/irom43/00122/00122.pdf) · **watched** · their vote meant: to adopt a minority amendment (rejected in committee, kept to a vote by its author) to T/122 (Hate-inciting political advertising; enacted as Act XX of 2026) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 23 Jun 2026 | nem | Fidesz (at the vote) | [túlterjeszkedő módosító javaslat elfogadva; on: A gyűlöletkeltésre alkalmas politikai reklámok visszaszorításáról, a gazdasági reklámok tel…](https://www.parlament.hu/irom43/00122/00122.pdf) · **watched** · their vote meant: to reject that amendment, leaving the bill on hate-inciting political advertising as it stood without it (read by the free session judge) | free speech and civil liberties, tier 1 |
 
-13 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1487 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 76 of 186 recorded vote(s) (59 absent, 47 excused or on leave, 4 present, not voting), 2026-05-09 to 2026-07-14.
+- **Plenary votes** (derived): cast a vote in 76 of 420 recorded vote(s) (233 absent, 107 excused or on leave, 4 present, not voting), 2025-12-08 to 2026-07-14.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-11-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-11-24. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 
 - Party: The faction the vote record names at each vote, from the Országgyűlés's own record (its W-API, since 20 October 2026; karzat's open data before it where the W-API has not replaced a row).
 - How these profiles are built, and what they never say: [the index's notes](index.md#notes).
-- Source attribution: Votes, papers and members before the parliament's own feed from karzat (github.com/abognar-git/karzat, open data under CC BY 4.0), derived from the Országgyűlés's record licence CC BY 4.0; From the Országgyűlés's own record, through its W-API (www.parlament.hu) licence Registered use of the Országgyűlés's W-API (access code issued by the Office of the National Assembly, 20 October 2026); the record is the House's own.
+- Source attribution: Votes, papers and members before the parliament's own feed from karzat (github.com/abognar-git/karzat, open data under CC BY 4.0), derived from the Országgyűlés's record licence CC BY 4.0; From the Országgyűlés's own record, through its W-API (www.parlament.hu) licence Registered use of the Országgyűlés's W-API (access code issued by the Office of the National Assembly, 20 October 2026); the record is the House's own; From the Országgyűlés's own record, through its public votes pages (www.parlament.hu).

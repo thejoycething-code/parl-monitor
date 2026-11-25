@@ -1,0 +1,60 @@
+# Rubovszky György
+
+Hungary, Országgyűlés. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Hungary members](index.md).
+
+- **Party:** KDNP; latest seen in the member list
+- **Source id:** `r315`
+
+## Length of service
+
+- Not in the service source read (hu-wapi, 25 November 2026: every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py): nothing is said about this member's service.
+
+## 5CA placement
+
+- free speech and civil liberties (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 20 years ago; strong (recorded vote, signed reading)).
+- sex-based rights (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 20 years ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/hu-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: KDNP (first 16 May 2006, last 15 June 2017).
+
+## Votes on our ground (1123)
+
+Recorded positions (1123): “igen” 503, “nem” 374, “nem\_szavazott” 135, “bejelentett\_hianyzo” 69, “jelen\_nem\_szavazott” 38, “tartozkodott” 4.
+By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “igen” 11, “nem” 8, “bejelentett\_hianyzo” 3, “nem\_szavazott” 2, “jelen\_nem\_szavazott” 1; parental rights and education: “nem” 165, “igen” 151, “nem\_szavazott” 119, “jelen\_nem\_szavazott” 20, “bejelentett\_hianyzo” 18; free speech and civil liberties: “igen” 163, “nem” 90, “bejelentett\_hianyzo” 15, “nem\_szavazott” 7, “jelen\_nem\_szavazott” 3; religious freedom: “igen” 57, “nem” 28, “jelen\_nem\_szavazott” 9, “bejelentett\_hianyzo” 5, “tartozkodott” 3, “nem\_szavazott” 2; marriage and family: “igen” 110, “nem” 69, “bejelentett\_hianyzo” 21, “jelen\_nem\_szavazott” 8, “nem\_szavazott” 3, “tartozkodott” 1; prostitution and trafficking: “igen” 15, “nem” 8, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1; watched only: “nem” 26, “igen” 22, “bejelentett\_hianyzo” 6, “nem\_szavazott” 4, “jelen\_nem\_szavazott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 876 vote(s): with their party's majority 868, against it 8.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 15 Jun 2017 | nem\_szavazott | KDNP (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: Magyarország Alaptörvényének hetedik módosításáról · **watched** | watched |
+| 14 Jun 2017 | nem\_szavazott | KDNP (at the vote) | önálló indítvány elfogadva; on: Az anyakönyvi eljárásról szóló 2010. évi I. törvény és a konzuli védelemről szóló 2001. évi XLVI. törvény m… | marriage and family, tier 2 |
+| 13 Jun 2017 | igen | KDNP (at the vote) | önálló indítvány elfogadva; on: Egyes állami tulajdonú ingatlanok ingyenes egyházi tulajdonba adásáról | religious freedom, tier 2 |
+| 13 Jun 2017 | igen | KDNP (at the vote) | önálló indítvány elfogadva; on: Egyes állami tulajdonú ingatlanok ingyenes egyházi tulajdonba adásáról | religious freedom, tier 2 |
+| 13 Jun 2017 | igen | KDNP (at the vote) | önálló indítvány elfogadva; on: A külföldről támogatott szervezetek átláthatóságáról · their vote meant: to pass the text “A külföldről támogatott szervezetek átláthatóságáról” as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 13 Jun 2017 | igen | KDNP (at the vote) | összegző módosító javaslat elfogadva; on: A külföldről támogatott szervezetek átláthatóságáról · their vote meant: to adopt the Legislative Committee's consolidated amendments to the text “A külföldről támogatott szervezetek átláthatóságáról” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 13 Jun 2017 | igen | KDNP (at the vote) | összegző módosító javaslat külön szavazásra kért pontja elfogadva; on: A külföldről támogatott szervezetek átláthatóságáról · their vote meant: to adopt the Legislative Committee's consolidated amendments to the text “A külföldről támogatott szervezetek átláthatóságáról” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 13 Jun 2017 | nem | KDNP (at the vote) | módosító javaslat fenntartása elutasítva; on: A külföldről támogatott szervezetek átláthatóságáról · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 13 Jun 2017 | nem | KDNP (at the vote) | módosító javaslat fenntartása elutasítva; on: A külföldről támogatott szervezetek átláthatóságáról · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 13 Jun 2017 | nem | KDNP (at the vote) | módosító javaslat fenntartása elutasítva; on: A külföldről támogatott szervezetek átláthatóságáról · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 13 Jun 2017 | nem | KDNP (at the vote) | módosító javaslat fenntartása elutasítva; on: A külföldről támogatott szervezetek átláthatóságáról · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 13 Jun 2017 | igen | KDNP (at the vote) | önálló indítvány elfogadva; on: A Magyar Honvédségnek az Iszlám Állam elnevezésű terrorszervezet elleni nemzetközi fellépésben való további… | religious freedom, tier 2 |
+| 13 Jun 2017 | jelen\_nem\_szavazott | KDNP (at the vote) | módosító javaslat fenntartása elutasítva; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvénynek a gyermekv… | parental rights and education, tier 2 |
+| 13 Jun 2017 | jelen\_nem\_szavazott | KDNP (at the vote) | módosító javaslat fenntartása elutasítva; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvénynek a gyermekv… | parental rights and education, tier 2 |
+| 13 Jun 2017 | jelen\_nem\_szavazott | KDNP (at the vote) | módosító javaslat fenntartása elutasítva; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvénynek a gyermekv… | parental rights and education, tier 2 |
+| 13 Jun 2017 | jelen\_nem\_szavazott | KDNP (at the vote) | önálló indítvány elfogadva; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvénynek a gyermekvédelem rendsze… | parental rights and education, tier 2 |
+| 13 Jun 2017 | jelen\_nem\_szavazott | KDNP (at the vote) | összegző módosító javaslat elfogadva; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvénynek a gyermekvédel… | parental rights and education, tier 2 |
+| 13 Jun 2017 | igen | KDNP (at the vote) | önálló indítvány elfogadva; on: A titkos információgyűjtés szabályainak az új büntetőeljárási törvénnyel összefüggő, továbbá a bírósági vég… | free speech and civil liberties, tier 2 |
+| 13 Jun 2017 | igen | KDNP (at the vote) | önálló indítvány elfogadva; on: A titkos információgyűjtés szabályainak az új büntetőeljárási törvénnyel összefüggő, továbbá a bírósági vég… | free speech and civil liberties, tier 2 |
+| 13 Jun 2017 | igen | KDNP (at the vote) | összegző módosító javaslat elfogadva; on: A titkos információgyűjtés szabályainak az új büntetőeljárási törvénnyel összefüggő, továbbá a bí… | free speech and civil liberties, tier 2 |
+
+1103 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Notes
+
+- Party: The faction the vote record names at each vote, from the Országgyűlés's own record (its W-API, since 20 October 2026; karzat's open data before it where the W-API has not replaced a row).
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).
+- Source attribution: Votes, papers and members before the parliament's own feed from karzat (github.com/abognar-git/karzat, open data under CC BY 4.0), derived from the Országgyűlés's record licence CC BY 4.0; From the Országgyűlés's own record, through its W-API (www.parlament.hu) licence Registered use of the Országgyűlés's W-API (access code issued by the Office of the National Assembly, 20 October 2026); the record is the House's own; From the Országgyűlés's own record, through its public votes pages (www.parlament.hu).

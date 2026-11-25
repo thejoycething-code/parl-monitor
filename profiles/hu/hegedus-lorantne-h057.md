@@ -1,0 +1,66 @@
+# Hegedűs Lorántné
+
+Hungary, Országgyűlés. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Hungary members](index.md).
+
+- **Party:** Jobbik; latest seen in the member list
+- **Source id:** `h057`
+
+## Length of service
+
+- **Last period ended:** 21 March 2019
+- **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
+- **Terms served:** 3 (term 39, 40, 41)
+- **Years of service:** 8.9 (the days of every mandate added up, to 25 November 2026)
+- **Periods:** 14 May 2010 to 21 March 2019 (Országgyűlés; term 39, 40, 41; Jobbik / Jobbik / független)
+- **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
+
+Group spells, as the source dates them: Jobbik (14 May 2010 to 26 February 2019); független (26 February 2019 to 21 March 2019).
+
+## 5CA placement
+
+- free speech and civil liberties (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-07-17; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/hu-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: Jobbik (first 14 May 2010, last 18 February 2019); független (first 4 March 2019, last 19 March 2019).
+
+## Votes on our ground (1003)
+
+Recorded positions (1003): “igen” 471, “nem” 256, “tartozkodott” 132, “bejelentett\_hianyzo” 50, “nem\_szavazott” 49, “jelen\_nem\_szavazott” 45.
+By area (every vote): abortion: “igen” 1, “nem\_szavazott” 1; sex-based rights: “igen” 5, “nem” 5, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 2, “tartozkodott” 2, “bejelentett\_hianyzo” 1; parental rights and education: “igen” 217, “nem” 101, “tartozkodott” 69, “nem\_szavazott” 19, “bejelentett\_hianyzo” 17, “jelen\_nem\_szavazott” 11; free speech and civil liberties: “igen” 102, “nem” 68, “tartozkodott” 22, “bejelentett\_hianyzo” 20, “nem\_szavazott” 10, “jelen\_nem\_szavazott” 7; religious freedom: “igen” 42, “nem” 38, “tartozkodott” 18, “jelen\_nem\_szavazott” 8, “nem\_szavazott” 6, “bejelentett\_hianyzo” 3; marriage and family: “igen” 81, “nem” 38, “tartozkodott” 19, “jelen\_nem\_szavazott” 12, “nem\_szavazott” 10, “bejelentett\_hianyzo” 7; surrogacy and embryology: “nem” 1, “nem\_szavazott” 1; prostitution and trafficking: “igen” 19, “nem” 2, “tartozkodott” 2, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; watched only: “igen” 36, “nem” 10, “jelen\_nem\_szavazott” 5, “tartozkodott” 5, “bejelentett\_hianyzo” 3, “nem\_szavazott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 722 vote(s): with their party's majority 717, against it 5.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 18 Mar 2019 | bejelentett\_hianyzo | független (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Ami a családtámogatási rendszerből kimaradt... | marriage and family, tier 1 |
+| 12 Dec 2018 | nem\_szavazott | Jobbik (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: A gyermekvállalás fokozottabb elismerése érdekében szükséges egyes intézkedésekről | marriage and family, tier 2 |
+| 12 Dec 2018 | nem\_szavazott | Jobbik (at the vote) | önálló indítvány elfogadva; on: A Hungary Helps Programról | religious freedom, tier 1 |
+| 12 Dec 2018 | nem\_szavazott | Jobbik (at the vote) | összegző módosító javaslat elfogadva; on: A Hungary Helps Programról | religious freedom, tier 1 |
+| 12 Dec 2018 | nem\_szavazott | Jobbik (at the vote) | összegző módosító javaslat elfogadva; on: Egyes szociális, gyermekvédelmi tárgyú, valamint egyéb kapcsolódó törvények módosításáról | parental rights and education, tier 2 |
+| 12 Dec 2018 | nem\_szavazott | Jobbik (at the vote) | önálló indítvány elfogadva; on: Egyes szociális, gyermekvédelmi tárgyú, valamint egyéb kapcsolódó törvények módosításáról | parental rights and education, tier 2 |
+| 12 Dec 2018 | tartozkodott | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallás… | religious freedom, tier 1 |
+| 12 Dec 2018 | tartozkodott | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallás… | religious freedom, tier 1 |
+| 12 Dec 2018 | tartozkodott | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallás… | religious freedom, tier 1 |
+| 12 Dec 2018 | tartozkodott | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallás… | religious freedom, tier 1 |
+| 12 Dec 2018 | tartozkodott | Jobbik (at the vote) | önálló indítvány elfogadva; on: A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közösségek j… | religious freedom, tier 1 |
+| 12 Dec 2018 | tartozkodott | Jobbik (at the vote) | önálló indítvány elfogadva; on: A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közösségek j… | religious freedom, tier 1 |
+| 12 Dec 2018 | tartozkodott | Jobbik (at the vote) | összegző módosító javaslat elfogadva; on: A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási kö… | religious freedom, tier 1 |
+| 12 Dec 2018 | tartozkodott | Jobbik (at the vote) | összegző módosító javaslat elfogadva; on: A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási kö… | religious freedom, tier 1 |
+| 12 Dec 2018 | tartozkodott | Jobbik (at the vote) | összegző módosító javaslat elfogadva; on: A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási kö… | religious freedom, tier 1 |
+| 12 Dec 2018 | nem\_szavazott | Jobbik (at the vote) | önálló indítvány elfogadva; on: Egyes családtámogatási és nyugdíjbiztosítási tárgyú törvények módosításáról | marriage and family, tier 1 |
+| 12 Dec 2018 | nem\_szavazott | Jobbik (at the vote) | összegző módosító javaslat elfogadva; on: Egyes családtámogatási és nyugdíjbiztosítási tárgyú törvények módosításáról | marriage and family, tier 1 |
+| 27 Nov 2018 | bejelentett\_hianyzo | Jobbik (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: A demokrácia helyreállítása érdekében a családi pótlék emeléséről valamint az iskola… | marriage and family, tier 1 |
+| 27 Nov 2018 | bejelentett\_hianyzo | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: Az egyesülési jogról, a közhasznú jogállásról, valamint a civil szervezetek működéséről és tá… | free speech and civil liberties, tier 2 |
+| 27 Nov 2018 | bejelentett\_hianyzo | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: Az egyesülési jogról, a közhasznú jogállásról, valamint a civil szervezetek működéséről és tá… | free speech and civil liberties, tier 2 |
+
+983 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Notes
+
+- Party: The faction the vote record names at each vote, from the Országgyűlés's own record (its W-API, since 20 October 2026; karzat's open data before it where the W-API has not replaced a row).
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).
+- Source attribution: Votes, papers and members before the parliament's own feed from karzat (github.com/abognar-git/karzat, open data under CC BY 4.0), derived from the Országgyűlés's record licence CC BY 4.0; From the Országgyűlés's own record, through its W-API (www.parlament.hu) licence Registered use of the Országgyűlés's W-API (access code issued by the Office of the National Assembly, 20 October 2026); the record is the House's own; From the Országgyűlés's own record, through its public votes pages (www.parlament.hu).

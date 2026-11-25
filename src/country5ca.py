@@ -633,6 +633,40 @@ SPECS = {
         watchlist=_latam_watchlist("gt"), note="Party is the member's current bloc (GT4, X6)."),
 }
 
+# WORDS ONLY (25 November 2026: Chris, "do all three", the stance gap for the
+# countries with no sheet). Uruguay, Bolivia, Panama and Honduras publish no
+# member's vote: the store holds vote totals only (uy_diario_votes,
+# pa_tallies) or none. Their sheets place members from the stance pass's
+# AUTOMATIC readings of their own words alone (src/stance_pass.py: Uruguay's
+# and Bolivia's questions, Panama's bills by their proponent, Honduras's
+# agenda items by their author), never signed off, labelled [SPEECH
+# READING], so every row is a draft. No division ever drafts here.
+_NO_DIVISIONS = ("SELECT NULL AS key, NULL AS chamber, NULL AS date, NULL AS question, NULL AS subject, "
+                 "NULL AS areas, NULL AS tier, NULL AS result, NULL AS yes, NULL AS no, NULL AS abstain "
+                 "WHERE 0")
+_NO_POSITIONS = ("SELECT NULL AS member_id, NULL AS name, NULL AS party, NULL AS position "
+                 "WHERE 0 AND ? IS NULL")
+_WORDS_NOTE = "No member's vote is published: placed from the member's own words only (drafts)."
+SPECS.update({
+    "uy": Spec("uy", "Uruguay", _NO_DIVISIONS, _NO_POSITIONS,
+               "SELECT name AS member_id, name, party, chamber, 1 AS sitting FROM uy_members",
+               (), (), watchlist=_latam_watchlist("uy"), note=_WORDS_NOTE,
+               chambers={"representantes": "Cámara de Representantes", "senado": "Cámara de Senadores"}),
+    "bo": Spec("bo", "Bolivia", _NO_DIVISIONS, _NO_POSITIONS,
+               "SELECT member_key AS member_id, name, party, chamber, 1 AS sitting FROM bo_members",
+               (), (), watchlist=_latam_watchlist("bo"), note=_WORDS_NOTE,
+               chambers={"diputados": "Cámara de Diputados", "senado": "Cámara de Senadores"}),
+    "pa": Spec("pa", "Panama", _NO_DIVISIONS, _NO_POSITIONS,
+               "SELECT CAST(member_id AS TEXT) AS member_id, name, party, 'asamblea' AS chamber, "
+               "1 AS sitting FROM pa_members",
+               (), (), watchlist=_latam_watchlist("pa"), note=_WORDS_NOTE),
+    "hn": Spec("hn", "Honduras", _NO_DIVISIONS, _NO_POSITIONS,
+               "SELECT CAST(user_id AS TEXT) AS member_id, display_name AS name, party, "
+               "'congreso' AS chamber, is_active AS sitting FROM hn_members",
+               (), (), watchlist=_latam_watchlist("hn"), note=_WORDS_NOTE),
+})
+WORDS_ONLY = ("uy", "bo", "pa", "hn")
+
 COUNTRIES = tuple(SPECS)
 PARTY_GROUP = ("at", "pt", "nl")
 

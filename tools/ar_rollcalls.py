@@ -1473,6 +1473,28 @@ def pull_datos(conn, client, today, tax, wl, members=True, proyectos=True, since
     return "register", g
 
 
+def skip_hcdn(conn, client, today, members=True, log=print):
+    """The HCDN hold (src/hcdn_hold.py): no datos.hcdn.gob.ar turn and no
+    votaciones knock this run. The Diputados roster, when due, is read from
+    Spanish Wikipedia (the roster's second route), so a long hold does not
+    leave the sitting Cámara unknown. The register waits: that is the known
+    gap the access request is about, logged once, never counted. Returns gaps."""
+    log("ar-rollcalls: hcdn.gob.ar held (bot challenge; access requested 25 November 2026): "
+        "the Diputados register and roll calls are not asked this run")
+    due = roster_due(conn, today) if members else None
+    if not due:
+        return 0
+    log("ar-rollcalls: the Diputados roster is due ({0}); reading it from Wikipedia".format(due))
+    try:
+        pull_diputados_fallback(conn, client, today, log=log)
+    except (FetchError, ValueError, KeyError, TypeError, UnicodeDecodeError) as exc:
+        _gap(conn, today, "members diputados (Wikipedia, HCDN held): {0}".format(exc))
+        conn.commit()
+        log("  [gap] members diputados (Wikipedia, HCDN held): {0}".format(str(exc)[:300]))
+        return 1
+    return 0
+
+
 def knock_votaciones(client, log=print):
     """One short request to the Diputados roll-call site. Never a gap."""
     if hasattr(client, "allowed") and not client.allowed(VOTACIONES_HCDN):
@@ -1568,6 +1590,9 @@ def main():
     ap.add_argument("--no-members", action="store_true")
     ap.add_argument("--no-senate", action="store_true")
     ap.add_argument("--no-proyectos", action="store_true")
+    ap.add_argument("--no-hcdn", action="store_true",
+                    help="ask no hcdn.gob.ar host (src/hcdn_hold.py: the bot challenge); the "
+                         "Diputados roster comes from Wikipedia when due")
     ap.add_argument("--reclassify", action="store_true",
                     help="re-derive areas for stored expedientes and divisions, offline")
     ap.add_argument("--budget-seconds", type=float, default=BUDGET_S)
@@ -1612,10 +1637,13 @@ def main():
     # ONE datos.hcdn.gob.ar request a run, no retry: the roster when due,
     # else the watched expedientes while one is missing, else a month of the
     # register (the docstring, 21 October 2026).
-    _, g = pull_datos(conn, make_client(args.raw_dir, retries=0), today, tax, wl,
-                      members=not args.no_members, proyectos=not args.no_proyectos,
-                      since=args.since, budget=budget, fallback_client=client)
-    gaps += g
+    if args.no_hcdn:
+        gaps += skip_hcdn(conn, client, today, members=not args.no_members)
+    else:
+        _, g = pull_datos(conn, make_client(args.raw_dir, retries=0), today, tax, wl,
+                          members=not args.no_members, proyectos=not args.no_proyectos,
+                          since=args.since, budget=budget, fallback_client=client)
+        gaps += g
     if not args.no_senate:
         s = pull_senate(conn, client, today, args.years or senate_years(conn, today), tax, wl,
                         budget=budget, limit=args.limit)
@@ -1625,7 +1653,8 @@ def main():
               "read, {7} stored acta(s) linked to their bills; {8} gap(s)".format(
                   s["listed"], s["new"], s["ours"], s["votes"], s["dropped"], s["expedientes"],
                   s["ordenes"], s["relinked"], s["gaps"]))
-    knock_votaciones(client)
+    if not args.no_hcdn:
+        knock_votaciones(client)
     # Divisions inherit from expedientes, and an expediente can gain an area
     # after its division was stored (a watchlist entry): settle both.
     reclassify(conn, tax)

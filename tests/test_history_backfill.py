@@ -197,6 +197,21 @@ class RunTests(unittest.TestCase):
         self.assertEqual(sorted(k[2] for k in hb.progress(self.conn)), ["t6", "t8"])
         self.assertEqual(list(hb.only_periods(self.p.periods, env={})), list(self.p.periods))
 
+    def test_hb_redo_reads_named_done_periods_again(self):
+        # 25 November 2026: Brazil's Senate speeches of 2015 and 2016 needed a
+        # second reader after their periods were done.
+        from unittest import mock
+        r = Runner([(0, "ok\n")] * 4)
+        self.assertEqual(self.run_(r), hb.EXIT_OK)                  # all done
+        r2 = Runner([(0, "ok\n")] * 2)
+        with mock.patch.dict(os.environ, {hb.PERIODS_ENV: "t8"}):
+            self.assertEqual(self.run_(r2), hb.EXIT_OK)
+        self.assertEqual(r2.calls, [])                              # done stays done
+        with mock.patch.dict(os.environ, {hb.PERIODS_ENV: "t8", hb.REDO_ENV: "1"}):
+            self.assertEqual(self.run_(r2), hb.EXIT_OK)
+        self.assertEqual([c[0][2] for c in r2.calls], ["8"])
+        self.assertIsNone(hb.redo_periods(self.p, "2010-01-01", env={hb.REDO_ENV: "1"}))
+
     def test_a_period_whose_host_is_spent_is_not_started(self):
         # 20 November 2026: US speeches 2017 began after the Senate years had
         # sent the job's 6,000 requests to www.govinfo.gov and was marked failed.
@@ -413,6 +428,39 @@ class RunTests(unittest.TestCase):
         self.assertIn(hb.PERMANENT_MARK, rows[("pl", "votes", "t9")]["note"])
         self.assertEqual(rows[("pl", "votes", "t8")]["status"], "partial")
         self.assertNotIn("t9", [p.label for p in hb.due(self.p, "2010-01-01", rows)])
+
+    def test_a_rerun_that_adds_nothing_settles_the_period(self):
+        # 25 November 2026: US senate-2019 to 2023 reran ten times each, 0 new
+        # votes and the same gaps, while the older years never had a turn.
+        first = (3, "[gap] x\nus-senate-record: 12 new Senate vote(s), 0 on our ground, 5 gap(s)\n")
+        again = (3, "[gap] x\nus-senate-record: 0 new Senate vote(s), 0 on our ground, 5 gap(s)\n")
+        self.run_(Runner([first, (0, "ok\n"), (0, "ok\n"), (0, "ok\n")]), minutes=600)
+        rows = hb.progress(self.conn, "pl", "votes")
+        self.assertEqual(rows[("pl", "votes", "t9")]["status"], "partial")
+        self.run_(Runner([again]), minutes=600)
+        rows = hb.progress(self.conn, "pl", "votes")
+        self.assertEqual(rows[("pl", "votes", "t9")]["status"], "done")
+        self.assertTrue(rows[("pl", "votes", "t9")]["note"].startswith(hb.SETTLED_MARK))
+        self.assertIn("5 gap(s)", rows[("pl", "votes", "t9")]["note"])
+        self.assertNotIn("t9", [p.label for p in hb.due(self.p, "2010-01-01", rows)])
+
+    def test_settling_needs_nothing_new_no_more_gaps_and_no_cut_short_run(self):
+        prev = {"status": "partial", "exit_code": 3,
+                "note": "us-senate-record: 0 new Senate vote(s), 0 on our ground, 4 gap(s)"}
+        line = "us-senate-record: {0} new Senate vote(s), 0 on our ground, {1} gap(s)\n"
+        self.assertTrue(hb.settled(prev, "partial", 3, line.format(0, 4)))
+        self.assertTrue(hb.settled(prev, "partial", 3, line.format(0, 2)))
+        self.assertFalse(hb.settled(prev, "partial", 3, line.format(3, 4)))    # it found more
+        self.assertFalse(hb.settled(prev, "partial", 3, line.format(0, 6)))    # more gaps
+        self.assertFalse(hb.settled(None, "partial", 3, line.format(0, 4)))    # first run
+        self.assertFalse(hb.settled(prev, "partial", 0, line.format(0, 4)))
+        self.assertFalse(hb.settled(dict(prev, status="failed"), "partial", 3, line.format(0, 4)))
+        self.assertFalse(hb.settled(prev, "partial", 3, "request cap 6000 reached\n" + line.format(0, 4)))
+        self.assertFalse(hb.settled(prev, "partial", 3, line.format(0, 4) + "stopped by the time budget, the rest next run\n"))
+        # No counts in the line: only the very same line settles it.
+        same = {"status": "partial", "exit_code": 3, "note": "x: some gaps remain"}
+        self.assertTrue(hb.settled(same, "partial", 3, "x: some gaps remain\n"))
+        self.assertFalse(hb.settled(same, "partial", 3, "x: other\n"))
 
     def test_estimate(self):
         p = plan([(9, "2019-11-12", "2023-11-12")])

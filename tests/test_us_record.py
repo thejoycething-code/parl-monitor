@@ -314,6 +314,32 @@ class PullTests(unittest.TestCase):
         self.assertFalse(any("api.govinfo.gov" in u for u, _h in client.asked))
         self.assertTrue(all(h is None for u, h in client.asked))   # no key anywhere
 
+    def test_a_failed_api_listing_falls_back_to_the_sitemap(self):
+        # 22 November 2026: the 2018 history period failed nine runs on the
+        # API's year listing timing out; the sitemap lists the same days.
+        from src.http import FetchError
+        sitemap = ("<urlset><url>  <loc>https://www.govinfo.gov/app/details/CREC-2026-09-16</loc>"
+                   "  <lastmod>2026-09-17T09:26:00.013Z</lastmod></url></urlset>").encode()
+
+        class TimeoutClient(FakeClient):
+            def get_bytes(self, url, feed, slug, timeout=None, archive=True, headers=None, **kw):
+                if "api.govinfo.gov/published" in url:
+                    self.asked.append((url, headers))
+                    raise FetchError(url, "us-record", "listing", 4, TimeoutError("timed out"))
+                if "/sitemap/CREC_" in url:
+                    self.asked.append((url, headers))
+                    return sitemap
+                return super().get_bytes(url, feed, slug, timeout, archive, headers, **kw)
+
+        conn = store()
+        client, logs = TimeoutClient(), []
+        days, _ours, gaps = rec.pull(conn, client, "2026-10-09", "K", since="2026-09-16",
+                                     until="2026-09-17", tax=TAX, log=logs.append)
+        self.assertEqual((days, gaps), (1, 0))
+        self.assertTrue(any("sitemap lists the days instead" in line for line in logs))
+        self.assertFalse(conn.execute("SELECT COUNT(*) FROM gaps WHERE detail LIKE 'listing%'")
+                         .fetchone()[0])
+
     def test_key_cleaned(self):
         self.assertEqual(us_store.clean_key("`abc123`"), "abc123")
         self.assertIsNone(us_store.clean_key("  "))

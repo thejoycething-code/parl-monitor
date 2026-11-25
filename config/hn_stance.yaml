@@ -1,0 +1,10 @@
+# Honduras: words-only 5CA (25 November 2026).
+#
+# Honduras publishes no member's vote, so there is
+# no division to read here and none is ever drafted. The sheets place
+# members from the stance pass's AUTOMATIC readings of their own words
+# (src/stance_pass.py), drafts that nobody has signed off.
+
+bill_directions: []
+
+divisions:
