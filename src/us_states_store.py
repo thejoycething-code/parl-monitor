@@ -140,6 +140,21 @@ SCHEMA = (
         option       TEXT,               -- 'yes' / 'no' / 'other' / 'absent' / 'excused' ...
         PRIMARY KEY (vote_id, seq)
     )""",
+    # Past legislators, from Open States' people repository (data/<st>/retired,
+    # CC0; tools/us_states_past_people.py, 25 November 2026): their names and
+    # seats, so a position the older bulk files name without an id can be
+    # linked to whoever held the seat on the vote's date.
+    """CREATE TABLE IF NOT EXISTS uss_people_past (
+        person_id    TEXT PRIMARY KEY,
+        state        TEXT NOT NULL,
+        name         TEXT,
+        given_name   TEXT,
+        family_name  TEXT,
+        other_names  TEXT,               -- JSON list of names
+        roles        TEXT,               -- JSON: [{type, district, start_date, end_date}]
+        first_seen   TEXT,
+        last_seen    TEXT
+    )""",
     # Sitting legislators, from the open per-state CSV
     # (data.openstates.org/people/current/<st>.csv, no key).
     """CREATE TABLE IF NOT EXISTS uss_people (
@@ -208,7 +223,7 @@ SCHEMA = (
 )
 
 TABLES = ("uss_sessions", "uss_bills", "uss_actions", "uss_sponsors", "uss_votes",
-          "uss_vote_people", "uss_people", "uss_api_ledger", "uss_bill_sources",
+          "uss_vote_people", "uss_people", "uss_people_past", "uss_api_ledger", "uss_bill_sources",
           "uss_source_ledger")
 
 # Sources other than Open States (13 October 2026), as the edition names them.
