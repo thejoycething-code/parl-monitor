@@ -48,10 +48,34 @@ from src.prov_fetch import Robots, rule_allows, star_rules  # noqa: E402
 
 UA = USER_AGENT_TEMPLATE.format(contact=DEFAULT_CONTACT)
 CHALLENGE = re.compile(r"perfdrive|radware|cf-chl|challenge-platform|Attention Required|"
-                       r"Just a moment\.\.\.|bot manager|shieldsquare", re.I)
+                       r"Just a moment\.\.\.|bot manager|shieldsquare|Incapsula", re.I)
 # "captcha" alone appears in ordinary pages (a contact form's reCAPTCHA), so
 # it flags only in a title or in a short page that is nothing else.
 CAPTCHA = re.compile(r"captcha", re.I)
+
+
+# A robots.txt the owner of the monitor has ruled on, read with that ruling
+# ONLY while the file still reads exactly as ruled (any change: as written).
+# www.senado.gob.mx: "User-agent: *" / "Disallow: /#test", which RFC 9309
+# reads as Disallow: / ('#' starts a comment). Chris chose "treat it as a
+# typo" (config/decisions-mx.yaml senate-robots, 28 October 2026): the rule
+# is read as the literal path "/#test", which no page request carries.
+ROBOTS_RULINGS = {
+    "www.senado.gob.mx": ("User-agent: *\nDisallow: /#test",
+                          "decisions-mx senate-robots (Chris, 28 October 2026)"),
+}
+
+
+def ruled_text(host, text):
+    """The robots.txt to apply: an empty rule set when the host's file still
+    reads exactly as ruled on, else the file as written."""
+    ruling = ROBOTS_RULINGS.get(host)
+    if ruling and "\n".join(ln.strip() for ln in text.strip().splitlines()
+                             if ln.strip()) == ruling[0]:
+        print("robots {0}: read per {1}: 'Disallow: /#test' as the literal path".format(
+            host, ruling[1]))
+        return ""
+    return text
 
 
 class NoRedirect(urllib.request.HTTPRedirectHandler):
@@ -118,6 +142,7 @@ class Prober:
                     status if status is not None else body.decode("utf-8", "replace")[:80])
                 text = ""
             self.save(host, "robots.txt", body or b"")
+            text = ruled_text(host, text)
             rp = Robots(text)
             rp.star_rules = star_rules(text, UA)
             d = rp.crawl_delay(UA)
