@@ -51,7 +51,9 @@ import html
 import json
 import os
 import re
+import ssl
 import sys
+import urllib.request
 import unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -62,7 +64,11 @@ from src.http import FetchError, HttpClient  # noqa: E402
 from src.robots_guard import guard  # noqa: E402
 
 FEED = "mx-senate"
-BASE = "http://sil.gobernacion.gob.mx"
+# Over TLS (src/http.py plain-HTTP rule): SIL fails to send its intermediate
+# certificate, completed from config/mx-ca-intermediates.pem as for SITL
+# (verification stays on).
+BASE = "https://sil.gobernacion.gob.mx"
+EXTRA_CA = os.path.join(ROOT, "config", "mx-ca-intermediates.pem")
 # SIL REFUSES A FAST READER (25 November 2026, Air dry run): after about 290
 # requests at one a second it answered every page with a 730-byte "This page
 # can't be displayed ... The incident ID is" page (tests/fixtures/mx_sil/
@@ -87,7 +93,11 @@ POSITIONS = ("A favor", "En contra", "Abstención", "Ausente")
 
 
 def make_client(raw_dir=None):
-    client = guard(HttpClient(raw_dir or os.path.join(ROOT, "data", "raw")), FEED)
+    ctx = ssl.create_default_context()
+    if os.path.exists(EXTRA_CA):
+        ctx.load_verify_locations(cafile=EXTRA_CA)
+    opener = urllib.request.build_opener(urllib.request.HTTPSHandler(context=ctx))
+    client = guard(HttpClient(raw_dir or os.path.join(ROOT, "data", "raw"), opener=opener), FEED)
     client.set_host_throttle("sil.gobernacion.gob.mx", HOST_DELAY)
     return client
 

@@ -600,4 +600,7 @@ every page, session lists included, came back as a 730-byte "This page can't
 be displayed ... The incident ID is" page after about 290 requests. The
 reader now stops at the first such page (a gap; the session stays owed) and
 keeps one request every five seconds. The Air and the Mini share one home
-address, so the first Mini run waits until SIL answers the Air again.
+address, so the first Mini run waits until SIL answers the Air again. The
+reader asks SIL over https (its missing intermediate completed from
+config/mx-ca-intermediates.pem); the Air probe used http, so the first run
+confirms https serves the same pages.
