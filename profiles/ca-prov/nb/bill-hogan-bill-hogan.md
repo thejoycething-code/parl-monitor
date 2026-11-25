@@ -17,7 +17,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 60th Legislature: party not recorded, Carleton; 25 October 2022 to 17 October 2023 (journal-60-2)
 - 60th Legislature: party not recorded, Carleton; 17 October 2023 to 7 June 2024 (journal-60-3)
 - 61th Legislature: Progressive Conservative Party, Woodstock-Hartland (roster)
-- 61th Legislature: Progressive Conservative Party of New Brunswick, seat not recorded; 27 November 2024 to 12 June 2026 (party-hansard)
+- 61th Legislature: Progressive Conservative Party of New Brunswick, seat not recorded; 27 November 2024 to 22 October 2026 (party-hansard)
 
 ## 5CA placement
 
@@ -28,7 +28,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## Votes on our ground (5)
 
-Recorded positions (5): “Nay” 4, “Yea” 1. Only divisions whose printed totals match the names read are shown.
+Recorded positions (5): “Nay” 4, “Yea” 1. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|

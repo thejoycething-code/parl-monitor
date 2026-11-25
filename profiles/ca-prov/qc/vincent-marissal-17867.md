@@ -22,12 +22,12 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - Gender medicine children (Quebec): **-**: AUTOMATIC verdict from our settled positions, 2020-12-08; weak (automatic verdict, not signed off).
 - Conversion practices (Quebec): **-**: a vote, 6 years ago; strong (recorded vote, human-confirmed reading).
 - Sex based rights (Quebec): **-**: AUTOMATIC verdict from our settled positions, 2020-12-08; weak (automatic verdict, not signed off).
-- Freedom of religion (Quebec): **--**: a vote, 12 months ago; strong (recorded vote, human-confirmed reading).
+- Freedom of religion (Quebec): **--**: a vote, 13 months ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-qc-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (76)
 
-Recorded positions (76): “Yea” 61, “Nay” 10, “Abstain” 5. Only divisions whose printed totals match the names read are shown.
+Recorded positions (76): “Yea” 61, “Nay” 10, “Abstain” 5. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|

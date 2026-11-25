@@ -4,8 +4,8 @@ Legislative Assembly of Manitoba. One profile per member with a record on our gr
 
 | Member | Party | Constituency | Status | Placements | Votes | Debates |
 |---|---|---|---|---|---|---|
-| [Uzoma Asagwara](uzoma-asagwara-uzoma-asagwara.md) | NDP | Union Station | sitting | 3 | 8 | 30 |
-| [Wayne Balcaen](wayne-balcaen-wayne-balcaen.md) | PC | Brandon West | sitting | 3 | 6 | 12 |
+| [Uzoma Asagwara](uzoma-asagwara-uzoma-asagwara.md) | NDP | Union Station | sitting | 3 | 8 | 31 |
+| [Wayne Balcaen](wayne-balcaen-wayne-balcaen.md) | PC | Brandon West | sitting | 2 | 6 | 12 |
 | [Jeff Bereza](jeff-bereza-jeff-bereza.md) | PC | Portage la Prairie | sitting | 3 | 5 | 0 |
 | [Tyler Blashko](tyler-blashko-tyler-blashko.md) | NDP | Lagimodière | sitting | 2 | 5 | 5 |
 | [Diljeet Brar](diljeet-brar-diljeet-brar.md) | NDP | Burrows | sitting | 3 | 8 | 11 |
@@ -14,12 +14,12 @@ Legislative Assembly of Manitoba. One profile per member with a record on our gr
 | [Renée Cable](renee-cable-renee-cable.md) | NDP | Southdale | sitting | 3 | 5 | 3 |
 | [Jennifer Chen](jennifer-chen-jennifer-chen.md) | NDP | Fort Richmond | sitting | 3 | 6 | 4 |
 | [Carla Compton](carla-compton-carla-compton.md) | NDP | Tuxedo | sitting | 1 | 3 | 2 |
-| [Kathleen Cook](kathleen-cook-kathleen-cook.md) | PC | Roblin | sitting | 2 | 5 | 17 |
+| [Kathleen Cook](kathleen-cook-kathleen-cook.md) | PC | Roblin | sitting | 1 | 5 | 17 |
 | [Shannon Corbett](shannon-corbett-shannon-corbett.md) | NDP | Transcona | sitting | 1 | 1 | 1 |
 | [Billie Cross](billie-cross-billie-cross.md) | NDP | Seine River | sitting | 3 | 5 | 1 |
 | [Jelynn Dela Cruz](jelynn-dela-cruz-jelynn-dela-cruz.md) | NDP | Radisson | sitting | 3 | 6 | 4 |
 | [JD Devgan](jd-devgan-jd-devgan.md) | NDP | McPhillips | sitting | 3 | 6 | 0 |
-| [Wayne Ewasko](wayne-ewasko-wayne-ewasko.md) | PC | Lac du Bonnet | sitting | 3 | 12 | 4 |
+| [Wayne Ewasko](wayne-ewasko-wayne-ewasko.md) | PC | Lac du Bonnet | sitting | 2 | 12 | 4 |
 | [Nahanni Fontaine](nahanni-fontaine-nahanni-fontaine.md) | NDP | St. Johns | sitting | 3 | 11 | 142 |
 | [Kelvin Goertzen](kelvin-goertzen-kelvin-goertzen.md) | PC | Steinbach | sitting | 3 | 11 | 36 |
 | [Josh Guenter](josh-guenter-josh-guenter.md) | PC | Borderland | sitting | 3 | 8 | 37 |
@@ -41,11 +41,11 @@ Legislative Assembly of Manitoba. One profile per member with a record on our gr
 | [Mike Moyes](mike-moyes-mike-moyes.md) | NDP | Riel | sitting | 3 | 6 | 1 |
 | [Konrad Narth](konrad-narth-konrad-narth.md) | PC | La Vérendrye | sitting | 3 | 6 | 3 |
 | [Lisa Naylor](lisa-naylor-lisa-naylor.md) | NDP | Wolseley | sitting | 3 | 8 | 14 |
-| [Greg Nesbitt](greg-nesbitt-greg-nesbitt.md) | PC | Riding Mountain | sitting | 3 | 12 | 6 |
+| [Greg Nesbitt](greg-nesbitt-greg-nesbitt.md) | PC | Riding Mountain | sitting | 2 | 12 | 6 |
 | [Logan Oxenham](logan-oxenham-logan-oxenham.md) | NDP | Kirkfield Park | sitting | 3 | 6 | 2 |
 | [David Pankratz](david-pankratz-david-pankratz.md) | NDP | Waverley | sitting | 2 | 5 | 2 |
 | [Richard Perchotte](richard-perchotte-richard-perchotte.md) | PC | Selkirk | sitting | 3 | 5 | 2 |
-| [Doyle Piwniuk](doyle-piwniuk-doyle-piwniuk.md) | PC | Turtle Mountain | sitting | 3 | 10 | 3 |
+| [Doyle Piwniuk](doyle-piwniuk-doyle-piwniuk.md) | PC | Turtle Mountain | sitting | 2 | 10 | 3 |
 | [Eric Redhead](eric-redhead-eric-redhead.md) | NDP | Thompson | sitting | 3 | 5 | 4 |
 | [Colleen Robbins](colleen-robbins-colleen-robbins.md) | PC | Spruce Woods | sitting | 0 | 0 | 1 |
 | [Adrien Sala](adrien-sala-adrien-sala.md) | NDP | St. James | sitting | 3 | 8 | 4 |

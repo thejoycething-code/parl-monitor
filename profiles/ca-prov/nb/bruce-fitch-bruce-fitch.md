@@ -42,7 +42,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## Votes on our ground (5)
 
-Recorded positions (5): “Nay” 4, “Yea” 1. Only divisions whose printed totals match the names read are shown.
+Recorded positions (5): “Nay” 4, “Yea” 1. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -52,7 +52,7 @@ Recorded positions (5): “Nay” 4, “Yea” 1. Only divisions whose printed t
 | 31 May 2022 | Yea | Progressive Conservative Party of New Brunswick (at the vote) | [Motion (it was resolved in the affirmative, 25-18)](https://www.legnb.ca/content/house_business/60/1/journals/79210531e.pdf) | organ donation and transplant ethics |
 | 17 December 2020 | Nay | Progressive Conservative Party of New Brunswick (at the vote) | [Motion (the sub-amendment was defeated, 20-27)](https://www.legnb.ca/content/house_business/60/1/journals/13201217e.pdf) | abortion |
 
-## Debates on our ground they spoke in (2)
+## Debates on our ground they spoke in (5)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
@@ -60,3 +60,6 @@ Each day's debate on our ground where the Hansard names them as a speaker, with 
 |---|---|---|---|---|
 | 11 May 2023 | [Organ Donation](https://www.legnb.ca/content/house_business/60/2/hansard/35%202023-05-11bil.pdf) | 3 | organ donation and transplant ethics | Thank you very much, Mr. Speaker. We are well aware of the situation here in New Brunswick with respect to tissue and organ donations. Certainly, there are a nu |
 | 11 May 2023 | [Government Motions re Business of House](https://www.legnb.ca/content/house_business/60/2/hansard/35%202023-05-11bil.pdf) | 1 | organ donation and transplant ethics | You know, it goes without saying that organ donation saves lives. We have heard some moving testimonies about families who have been recipients and also testimo |
+| 5 December 2014 | Throne Speech Debate | 1 | abortion | Our concerns are shared by New Brunswickers. Already, advocates for poverty reduction, pay equity, and both sides of the abortion debate have voiced their conce |
+| 20 March 2014 | Debate on Second Reading of Bill 46 | 1 | free speech, privacy and civil liberties | That being said, what Bill 46 comes down to is that the opposition members want to add red tape to the government. They want to increase bureaucracy. They want |
+| 7 June 2013 | Gaz de schiste | 1 | free speech, privacy and civil liberties | I will certainly take that question. We support protests that are done in a lawful manner. We support freedom of speech. We do not support unlawful activity. I |

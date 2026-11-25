@@ -14,19 +14,19 @@ Legislative Assembly of the Northwest Territories. One profile per member with a
 | [George Nerysoo](george-nerysoo-george-nerysoo.md) |  | Mackenzie Delta | sitting | 0 | 0 | 1 |
 | [Kate Reid](kate-reid-kate-reid.md) |  | Great Slave | sitting | 0 | 0 | 4 |
 | [Denny Rodgers](denny-rodgers-denny-rodgers.md) |  | Inuvik Boot Lake | sitting | 0 | 0 | 1 |
-| [R.J. Simpson](r-j-simpson-r-j-simpson.md) |  | Hay River North | sitting | 0 | 0 | 7 |
+| [R.J. Simpson](r-j-simpson-r-j-simpson.md) |  | Hay River North | sitting | 0 | 0 | 8 |
 | [Kieron Testart](kieron-testart-kieron-testart.md) |  | Range Lake | sitting | 0 | 0 | 11 |
 | [Shane Thompson](shane-thompson-shane-thompson.md) |  | Nahendeh | sitting | 0 | 0 | 1 |
 | [Caroline Wawzonek](caroline-wawzonek-caroline-wawzonek.md) |  | Yellowknife South | sitting | 0 | 0 | 4 |
 | [Jane Weyallon Armstrong](jane-weyallon-armstrong-jane-weyallon-armstrong.md) |  | Monfwi | sitting | 0 | 0 | 3 |
 | [Glen Abernethy](glen-abernethy-glen-abernethy.md) |  | Great Slave | former | 0 | 0 | 14 |
-| [Tom Beaulieu](tom-beaulieu-tom-beaulieu.md) |  | Tu Nedhe-Wiilideh | former | 0 | 0 | 6 |
+| [Tom Beaulieu](tom-beaulieu-tom-beaulieu.md) |  | Tu Nedhe-Wiilideh | former | 0 | 0 | 7 |
 | [Wendy Bisaro](wendy-bisaro-wendy-bisaro.md) |  | Frame Lake | former | 0 | 0 | 1 |
 | [Frederick Blake](frederick-blake-frederick-blake.md) |  | Mackenzie Delta | former | 0 | 0 | 1 |
 | [Ronald Bonnetrouge](ronald-bonnetrouge-ronald-bonnetrouge.md) |  | Deh Cho | former | 0 | 0 | 2 |
 | [Bob Bromley](bob-bromley-bob-bromley.md) |  | Weledeh | former | 0 | 0 | 4 |
-| [Caroline Cochrane](caroline-cochrane-caroline-cochrane.md) |  | Range Lake | former | 0 | 0 | 2 |
-| [Daryl Dolynny](daryl-dolynny-daryl-dolynny.md) |  | Range Lake | former | 0 | 0 | 9 |
+| [Caroline Cochrane](caroline-cochrane-caroline-cochrane.md) |  | Range Lake | former | 0 | 0 | 3 |
+| [Daryl Dolynny](daryl-dolynny-daryl-dolynny.md) |  | Range Lake | former | 0 | 0 | 10 |
 | [Julie Green](julie-green-julie-green.md) |  | Yellowknife Centre | former | 0 | 0 | 7 |
 | [Jane Groenewegen](jane-groenewegen-jane-groenewegen.md) |  | Hay River South | former | 0 | 0 | 1 |
 | [Jackie Jacobson](jackie-jacobson-jackie-jacobson.md) |  | Nunakput | former | 0 | 0 | 1 |
@@ -34,7 +34,7 @@ Legislative Assembly of the Northwest Territories. One profile per member with a
 | [Daniel McNeely](daniel-mcneely-daniel-mcneely.md) |  | Sahtu | former | 0 | 0 | 1 |
 | [Kevin Menicoche](kevin-menicoche-kevin-menicoche.md) |  | Nahendeh | former | 0 | 0 | 1 |
 | [J. Michael Miltenberger](j-michael-miltenberger-j-michael-miltenberger.md) |  | Thebacha | former | 0 | 0 | 1 |
-| [Alfred Moses](alfred-moses-alfred-moses.md) |  | Inuvik Boot Lake | former | 0 | 0 | 7 |
+| [Alfred Moses](alfred-moses-alfred-moses.md) |  | Inuvik Boot Lake | former | 0 | 0 | 8 |
 | [Herbert Nakimayak](herbert-nakimayak-herbert-nakimayak.md) |  | Nunakput | former | 0 | 0 | 4 |
 | [Katrina Nokleby](katrina-nokleby-katrina-nokleby.md) |  | Great Slave | former | 0 | 0 | 3 |
 | [Steve Norn](steve-norn-steve-norn.md) |  | Tu Nedhe-Wiilideh | former | 0 | 0 | 2 |

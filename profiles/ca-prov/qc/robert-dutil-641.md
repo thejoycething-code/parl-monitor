@@ -21,13 +21,13 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## 5CA placement
 
-- Assisted dying (Quebec): **++**: a vote, 12 years ago; strong (recorded vote, human-confirmed reading).
+- Assisted dying (Quebec): **+**: a vote, 12 years ago; strong (recorded vote, human-confirmed reading).
 - Freedom of religion (Quebec): **+**: a vote, 16 years ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-qc-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (11)
 
-Recorded positions (11): “Yea” 7, “Nay” 4. Only divisions whose printed totals match the names read are shown.
+Recorded positions (11): “Yea” 7, “Nay” 4. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|

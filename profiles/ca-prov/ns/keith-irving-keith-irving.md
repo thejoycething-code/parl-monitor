@@ -21,9 +21,14 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 63th Legislature: Liberal, Kings South; 9 March 2021 to 17 July 2021 (roster-63-3)
 - 64th Legislature: Liberal, Kings South; 24 September 2021 to 27 October 2024 (roster-64-1)
 
+## 5CA placement
+
+- Abortion (Nova Scotia): **+**: a motion sponsored; moderate (bill sponsorship, human-confirmed reading).
+- From the provincial sheets (data/5ca/prov-5ca-ns-*.csv, tools/prov_5ca.py).
+
 ## Votes on our ground (3)
 
-Recorded positions (3): “Yea” 3. Only divisions whose printed totals match the names read are shown.
+Recorded positions (3): “Yea” 3. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|

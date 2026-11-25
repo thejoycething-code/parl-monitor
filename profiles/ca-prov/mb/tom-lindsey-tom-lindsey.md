@@ -14,7 +14,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 - 41th Legislature: NDP, Flin Flon; 16 May 2016 to 3 June 2019 (hansard-cover)
 - 42th Legislature: NDP, Flin Flon; 30 September 2019 to 1 June 2023 (hansard-cover)
-- 43th Legislature: NDP, Flin Flon; 9 November 2023 to 29 October 2026 (hansard-cover)
+- 43th Legislature: NDP, Flin Flon; 9 November 2023 to 23 November 2026 (hansard-cover)
 
 ## 5CA placement
 
@@ -23,7 +23,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## Votes on our ground (6)
 
-Recorded positions (6): “Yea” 4, “Nay” 2. Only divisions whose printed totals match the names read are shown.
+Recorded positions (6): “Yea” 4, “Nay” 2. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|

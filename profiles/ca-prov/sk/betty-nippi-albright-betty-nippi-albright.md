@@ -14,7 +14,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 - 29th Legislature: NDP, Saskatoon Centre; 30 November 2020 to 16 May 2024 (hansard-cover)
 - 30th Legislature: NDP, Saskatoon Centre; 25 November 2024 to 5 May 2026 (hansard-cover)
-- 30th Legislature: Ind, Saskatoon Centre; 6 May 2026 to 10 November 2026 (hansard-cover)
+- 30th Legislature: Ind, Saskatoon Centre; 6 May 2026 to 24 November 2026 (hansard-cover)
 
 ## 5CA placement
 
@@ -23,7 +23,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## Votes on our ground (10)
 
-Recorded positions (10): “Nay” 8, “Yea” 2. Only divisions whose printed totals match the names read are shown.
+Recorded positions (10): “Nay” 8, “Yea” 2. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|

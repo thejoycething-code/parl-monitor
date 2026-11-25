@@ -20,13 +20,13 @@ Each Legislature the store holds them in, as its source gives the party and seat
 ## 5CA placement
 
 - Abortion (Alberta): **+**: a vote, 7 years ago; strong (recorded vote, human-confirmed reading).
-- Parental rights education (Alberta): **++**: a vote, 9 years ago; strong (recorded vote, human-confirmed reading).
+- Parental rights education (Alberta): **+**: a vote, 9 years ago; strong (recorded vote, human-confirmed reading).
 - Freedom of religion (Alberta): **+**: a vote, 7 years ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-ab-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (10)
 
-Recorded positions (10): “Yea” 5, “Nay” 5. Only divisions whose printed totals match the names read are shown.
+Recorded positions (10): “Yea” 5, “Nay” 5. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|

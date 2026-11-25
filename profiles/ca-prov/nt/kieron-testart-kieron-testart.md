@@ -13,7 +13,7 @@ Northwest Territories, Legislative Assembly of the Northwest Territories. From t
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
 - 18th Legislature: party not recorded, Kam Lake (hansard-cover)
-- 20th Legislature: party not recorded, Range Lake (hansard-cover)
+- 20th Legislature: party not recorded, Range Lake; ? to 6 November 2026 (hansard-cover)
 
 ## Debates on our ground they spoke in (11)
 

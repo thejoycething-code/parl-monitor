@@ -29,7 +29,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## Votes on our ground (43)
 
-Recorded positions (43): “Yea” 39, “Nay” 4. Only divisions whose printed totals match the names read are shown.
+Recorded positions (43): “Yea” 39, “Nay” 4. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|

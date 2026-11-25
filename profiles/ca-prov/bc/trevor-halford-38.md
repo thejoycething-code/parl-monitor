@@ -16,18 +16,19 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 42th Legislature: Conservative Party of British Columbia, Surrey-White Rock; 7 December 2020 to now (api)
 - 42th Legislature: British Columbia United, seat not recorded; 17 April 2023 to 16 May 2024 (party-hansard)
 - 43th Legislature: Conservative Party of British Columbia, seat not recorded; 18 February 2025 to 28 May 2026 (party-hansard)
-- 43th Legislature: Conservative Party of British Columbia, Surrey-White Rock; 18 February 2025 to now (api)
+- 43th Legislature: Conservative Party of British Columbia, Surrey-White Rock; 18 February 2025 to 22 September 2026 (api)
+- 44th Legislature: Conservative Party of British Columbia, Surrey-White Rock; 26 October 2026 to now (api)
 
 ## 5CA placement
 
 - Gender medicine children (British Columbia): **+**: a vote, 9 months ago; strong (recorded vote, human-confirmed reading).
 - Parental rights education (British Columbia): **+**: a vote, 9 months ago; strong (recorded vote, human-confirmed reading).
-- Free speech, privacy and civil liberties (British Columbia): **+**: a vote, 8 months ago; strong (recorded vote, human-confirmed reading).
+- Free speech, privacy and civil liberties (British Columbia): **+**: a vote, 9 months ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-bc-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (5)
 
-Recorded positions (5): “Yea” 5. Only divisions whose printed totals match the names read are shown.
+Recorded positions (5): “Yea” 5. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|

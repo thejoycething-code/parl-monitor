@@ -25,8 +25,19 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## Votes on our ground (1)
 
-Recorded positions (1): “Yea” 1. Only divisions whose printed totals match the names read are shown.
+Recorded positions (1): “Yea” 1. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 11 December 2015 | Yea | Liberal (at the vote) | [Bill 112 Children and Family Services Act (amended) ∗ Third Reading (The motion is carried, 38-6)](https://nslegislature.ca/legislative-business/hansard-debates/assembly-62-session-2/house_15dec11) | sex based rights |
+
+## Debates on our ground they spoke in (4)
+
+Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
+
+| Date | Debate | Their speeches | Areas | Excerpt |
+|---|---|---|---|---|
+| 27 October 2016 | [Bill No. 44 - Maintenance Enforcement Act.](https://nslegislature.ca/legislative-business/hansard-debates/assembly-62-session-3/house_16oct27) | 1 | marriage family | It's important to note that this is about economic stability, that these families, these people, the numbers that I've given you today, are about individuals tr |
+| 10 December 2015 | [RESOLUTION NO. 2852](https://nslegislature.ca/legislative-business/hansard-debates/assembly-62-session-2/house_15dec10) | 1 | sex based rights, marriage family | Whereas we've made significant strides since the inception of International Human Rights Day to ensure we have equal opportunities, safe and accessible workplac |
+| 9 December 2010 | [Oral Questions Put By Members](https://nslegislature.ca/legislative-business/hansard-debates/assembly-61-session-2/house_10dec09) | 2 | organ donation and transplant ethics, free speech, privacy and civil liberties | Certainly then this bill, Bill No. 121, takes us to the point where there's going to be some more protocols around helping people have those wishes met. What's |
+| 19 April 2010 | [Monday, April 19, 2010](https://nslegislature.ca/legislative-business/hansard-debates/assembly-61-session-2/house_10apr19) | 1 | organ donation and transplant ethics | Whereas currently 4,000 Canadians, 120 of whom are Nova Scotian, are waiting for an organ transplant that will give them a second chance to live a full life, wh |

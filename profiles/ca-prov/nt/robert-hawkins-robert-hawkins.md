@@ -14,7 +14,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 - 16th Legislature: party not recorded, Yellowknife Centre (hansard-cover)
 - 17th Legislature: party not recorded, Yellowknife Centre (hansard-cover)
-- 20th Legislature: party not recorded, Yellowknife Centre (hansard-cover)
+- 20th Legislature: party not recorded, Yellowknife Centre; ? to 6 November 2026 (hansard-cover)
 
 ## Debates on our ground they spoke in (9)
 

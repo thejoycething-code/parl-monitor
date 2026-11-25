@@ -37,8 +37,16 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## Votes on our ground (1)
 
-Recorded positions (1): “Nay” 1. Only divisions whose printed totals match the names read are shown.
+Recorded positions (1): “Nay” 1. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 17 December 2020 | Nay | Progressive Conservative Party of New Brunswick (at the vote) | [Motion (the sub-amendment was defeated, 20-27)](https://www.legnb.ca/content/house_business/60/1/journals/13201217e.pdf) | abortion |
+
+## Debates on our ground they spoke in (1)
+
+Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
+
+| Date | Debate | Their speeches | Areas | Excerpt |
+|---|---|---|---|---|
+| 3 June 2015 | Debate on Second Reading of Bill 13 | 1 | abortion | I am disgusted to come in here today and hear the members across the way. They promised the people of New Brunswick that they would scrap this plan, and they di |

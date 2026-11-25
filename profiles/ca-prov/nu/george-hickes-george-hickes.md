@@ -14,16 +14,17 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 - 4th Legislature: party not recorded, Iqaluit-Tasiluk (hansard-cover)
 - 5th Legislature: party not recorded, Iqaluit-Tasiluk (hansard-cover)
-- 6th Legislature: party not recorded, Iqaluit-Tasiluk (hansard-cover)
-- 7th Legislature: party not recorded, Iqaluit-Tasiluk (hansard-cover)
+- 6th Legislature: party not recorded, Iqaluit-Tasiluk; ? to 31 May 2024 (hansard-cover)
+- 7th Legislature: party not recorded, Iqaluit-Tasiluk; ? to 5 November 2026 (hansard-cover)
 
-## Debates on our ground they spoke in (7)
+## Debates on our ground they spoke in (8)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
 | 7 March 2024 | [Bill 37 - Appropriation (Operations &](https://assembly.nu.ca/sites/default/files/2026-06/20240307_Hansard.pdf) | 1 | parental rights education | Thank you, Mr. Chairman. To follow up on that last comment that Mr. Ellsworth stated, that the parents have to be informed, what would happen in the case where |
+| 1 June 2023 | [Member’s Statement 350 - 6(2):](https://assembly.nu.ca/sites/default/files/2025-09/20230601_Hansard.pdf) | 1 | sex based rights | Thank you, Mr. Speaker. I would like to take a little step back in time to a little over nine years ago here in this House. Mr. Speaker, at that time, there wer |
 | 9 June 2021 | [Member’s Statement 958 - 5(2):](https://assembly.nu.ca/sites/default/files/20210609_Hansard.pdf) | 1 | free speech, privacy and civil liberties | Mr. Speaker, I would like to take this opportunity to recognize the Afzaal family, who were killed this week in a senseless act of terror and Islamophobia in Lo |
 | 3 March 2020 | [Question 849 - 5(2): Pandemic](https://assembly.nu.ca/sites/default/files/20200303_Hansard.pdf) | 1 | sex based rights | Thank you, Mr. Speaker. Our chief public health officer has been putting out regular updates to the public, as well, that information is available to all our co |
 | 19 February 2020 | [Bill 39 - Appropriation (Operations &](https://assembly.nu.ca/sites/default/files/20200219_Hansard.pdf) | 1 | abortion | It’s still not to the level where a physician could hear a fetal heartbeat, as an example, but it’s something I do look forward to a day where we could offer mo |

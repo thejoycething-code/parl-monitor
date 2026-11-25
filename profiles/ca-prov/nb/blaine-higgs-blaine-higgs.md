@@ -41,7 +41,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## Votes on our ground (5)
 
-Recorded positions (5): “Nay” 4, “Yea” 1. Only divisions whose printed totals match the names read are shown.
+Recorded positions (5): “Nay” 4, “Yea” 1. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -51,7 +51,7 @@ Recorded positions (5): “Nay” 4, “Yea” 1. Only divisions whose printed t
 | 31 May 2022 | Yea | Progressive Conservative Party of New Brunswick (at the vote) | [Motion (it was resolved in the affirmative, 25-18)](https://www.legnb.ca/content/house_business/60/1/journals/79210531e.pdf) | organ donation and transplant ethics |
 | 17 December 2020 | Nay | Progressive Conservative Party of New Brunswick (at the vote) | [Motion (the sub-amendment was defeated, 20-27)](https://www.legnb.ca/content/house_business/60/1/journals/13201217e.pdf) | abortion |
 
-## Debates on our ground they spoke in (8)
+## Debates on our ground they spoke in (10)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
@@ -65,3 +65,5 @@ Each day's debate on our ground where the Hansard names them as a speaker, with 
 | 16 May 2023 | [Schools](https://www.legnb.ca/content/house_business/60/2/hansard/37%202023-05-16bil.pdf) | 2 | parental rights education, sex based rights | Mr. Speaker, there is a provision for students who are under 16 years of age to change their preferred first name and pronoun without any communication whatsoev |
 | 17 November 2020 | [Economic and Social Recovery and Resilience](https://www.legnb.ca/content/house_business/60/1/hansard/02%202020-11-17bil.pdf) | 1 | surrogacy embryology | One of my favourites is Dot Larsen, an 82-year-old St. Stephen Elementary School cros still on the job every day, rain or shine. Dot is a surrogate grandmother |
 | 19 December 2019 | [Health Care](https://www.legnb.ca/content/house_business/59/3/hansard/15%202019-12-19b.pdf) | 1 | abortion | But I also shared with the Prime Minister some statistics that I found quite interesting in relation to how the m the abortion pill, we have actually seen the n |
+| 19 December 2014 | Abortion | 3 | abortion | I must say that I was bit surprised by your request to revisit the motion that was defeated yesterday. Having said that, I would like to revisit some of the dec |
+| 18 December 2014 | Debate on Proposed Amendment | 1 | abortion | We have all gone through that. One must always decide on the collective good and how it outweighs personal views. That, too, is democracy. I must say, however, |

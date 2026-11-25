@@ -16,7 +16,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 27th Legislature: NDP, Regina Rosemont; 5 December 2011 to 26 November 2015 (hansard-cover)
 - 28th Legislature: NDP, Regina Rosemont; 17 May 2016 to 3 July 2020 (hansard-cover)
 - 29th Legislature: NDP, Regina Rosemont; 30 November 2020 to 16 May 2024 (hansard-cover)
-- 30th Legislature: NDP, Regina Mount Royal; 25 November 2024 to 10 November 2026 (hansard-cover)
+- 30th Legislature: NDP, Regina Mount Royal; 25 November 2024 to 24 November 2026 (hansard-cover)
 
 ## 5CA placement
 
@@ -25,7 +25,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## Votes on our ground (10)
 
-Recorded positions (10): “Nay” 8, “Yea” 2. Only divisions whose printed totals match the names read are shown.
+Recorded positions (10): “Nay” 8, “Yea” 2. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -40,12 +40,13 @@ Recorded positions (10): “Nay” 8, “Yea” 2. Only divisions whose printed 
 | 19 October 2023 | Nay | NDP (at the vote) | [Bill 137 The Education (Parents’ Bill of Rights) Amendment Act, 2023 Committee of the Whole (it was agreed to, 32-11)](https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/29L3S/231019Minutes.pdf) | parental rights education |
 | 19 October 2023 | Nay | NDP (at the vote) | [Bill 137 The Education (Parents’ Bill of Rights) Amendment Act, 2023 Second Reading (it was agreed to, 37-11)](https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/29L3S/231019Minutes.pdf) | parental rights education |
 
-## Debates on our ground they spoke in (11)
+## Debates on our ground they spoke in (12)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
+| 24 November 2026 | [Bill No. 73](https://docs.legassembly.sk.ca/legdocs/Assembly/Debates/30L3S/20261124DebatesHTML.htm) | 1 | assisted dying | With that being said, at this point in time I’d move to adjourn debate on Bill No. 73, The Medical Assistance in Dying Additional Safeguards Act. |
 | 19 October 2023 | [Bill No. 137](https://docs.legassembly.sk.ca/legdocs/Assembly/Debates/29L3S/20231019Debates.pdf) | 1 | parental rights education | I’m a family law lawyer practising in the city of Regina. On October 12th, 2023, I had the opportunity to review a summary of the parents’ bill of rights on the |
 | 18 October 2023 | [Bill No. 137 - The Education (Parents’ Bill of Rights) Amendment Act, 2023](https://docs.legassembly.sk.ca/legdocs/Assembly/Debates/29L3S/20231018Debates.pdf) | 1 | parental rights education, marriage family | After the hope that marriage equality brought in 2005, I didn’t feel the need to kill myself as strongly. Little by little my hope grew. If Canadians could hold |
 | 17 November 2021 | [QUESTION PERIOD](https://docs.legassembly.sk.ca/legdocs/Assembly/Debates/29L2S/20211117Debates.pdf) | 2 | organ donation and transplant ethics | What a horrible bunch of spin from that failed Health minister, Mr. Speaker. His failures and that government’s failure have cost Saskatchewan people their live |

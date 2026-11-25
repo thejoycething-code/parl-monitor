@@ -19,15 +19,15 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 - Abortion (Alberta): **--**: a vote, 7 years ago; strong (recorded vote, human-confirmed reading).
 - Assisted dying (Alberta): **--**: a vote, 7 months ago; strong (recorded vote, human-confirmed reading).
-- Gender medicine children (Alberta): **--**: a vote, 11 months ago; strong (recorded vote, human-confirmed reading).
-- Sex based rights (Alberta): **--**: a vote, 11 months ago; strong (recorded vote, human-confirmed reading).
-- Parental rights education (Alberta): **--**: a vote, 11 months ago; strong (recorded vote, human-confirmed reading).
-- Free speech, privacy and civil liberties (Alberta): **--**: a vote, 11 months ago; strong (recorded vote, human-confirmed reading).
+- Gender medicine children (Alberta): **--**: a vote, 12 months ago; strong (recorded vote, human-confirmed reading).
+- Sex based rights (Alberta): **--**: a vote, 12 months ago; strong (recorded vote, human-confirmed reading).
+- Parental rights education (Alberta): **--**: a vote, 12 months ago; strong (recorded vote, human-confirmed reading).
+- Free speech, privacy and civil liberties (Alberta): **--**: a vote, 12 months ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-ab-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (31)
 
-Recorded positions (31): “Nay” 22, “Yea” 9. Only divisions whose printed totals match the names read are shown.
+Recorded positions (31): “Nay” 22, “Yea” 9. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|

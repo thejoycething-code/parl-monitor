@@ -26,10 +26,24 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## Votes on our ground (3)
 
-Recorded positions (3): “Yea” 3. Only divisions whose printed totals match the names read are shown.
+Recorded positions (3): “Yea” 3. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 8 March 2018 | Yea | Liberal (at the vote) | [Bill 72 Education Reform (2018) Act∗ Third Reading (The motion is carried, 25-21)](https://nslegislature.ca/legislative-business/hansard-debates/assembly-63-session-1/house_18mar08) | parental rights education |
 | 2 March 2018 | Yea | Liberal (at the vote) | [Bill 72 Education Reform (2018) Act∗ Second Reading (The motion is carried, 24-22)](https://nslegislature.ca/legislative-business/hansard-debates/assembly-63-session-1/house_18mar02) | parental rights education |
 | 11 December 2015 | Yea | Liberal (at the vote) | [Bill 112 Children and Family Services Act (amended) ∗ Third Reading (The motion is carried, 38-6)](https://nslegislature.ca/legislative-business/hansard-debates/assembly-62-session-2/house_15dec11) | sex based rights |
+
+## Debates on our ground they spoke in (7)
+
+Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
+
+| Date | Debate | Their speeches | Areas | Excerpt |
+|---|---|---|---|---|
+| 10 March 2020 | [Bill No. 242 - Protecting Access to Reproductive Health Care Act.](https://nslegislature.ca/legislative-business/hansard-debates/assembly-63-session-2/house_20mar10) | 1 | abortion | Mr. Speaker, that concludes the government business. (Interruption) Oh, wow, great catch. Great job by the member for Cumberland South on that save. That very m |
+| 6 March 2020 | [debate not named](https://nslegislature.ca/legislative-business/hansard-debates/assembly-63-session-2/house_20mar06) | 1 | abortion | This morning, there were 12 people lined up to speak on the abortion bill from the NDP - 12 people. If the Leader of the Official Opposition had filibustered, w |
+| 4 March 2020 | [Bill No. 242 - Protecting Access to Reproductive Health Care Act.](https://nslegislature.ca/legislative-business/hansard-debates/assembly-63-session-2/house_20mar04) | 1 | abortion | Thanks for that ovation, guys. I appreciate that. Very kind of my colleagues. Mr. Speaker, would you please call the order of business, Public Bills for Second |
+| 12 April 2019 | [Bill No. 133 - Human Organ and Tissue Donation Act](https://nslegislature.ca/legislative-business/hansard-debates/assembly-63-session-2/house_19apr12) | 1 | organ donation and transplant ethics | Mr. Speaker, would you please call Bill No. 136. |
+| 4 April 2019 | [Bill No. 133 - Human Organ and Tissue Donation Act.](https://nslegislature.ca/legislative-business/hansard-debates/assembly-63-session-2/house_19apr04) | 1 | organ donation and transplant ethics | Mr. Speaker, would you please call Bill No. 135. |
+| 25 September 2018 | [Bill No. 16 - Sexual Orientation and Gender Identity Protection Act.](https://nslegislature.ca/legislative-business/hansard-debates/assembly-63-session-2/house_18sep25) | 1 | conversion practices | Madam Speaker, would you please call Bill No. 23. |
+| 14 September 2018 | [Bill No. 16 - Sexual Orientation and Gender Identity Protection Act.](https://nslegislature.ca/legislative-business/hansard-debates/assembly-63-session-2/house_18sep14) | 1 | conversion practices | Mr. Speaker, would you please call Bill No. 23. |

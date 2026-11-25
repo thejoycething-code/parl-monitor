@@ -13,11 +13,11 @@ Ontario, Legislative Assembly of Ontario. From the parliamentary monitor's store
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
 - 43th Legislature: NDP, Toronto Centre; 10 August 2022 to 12 December 2024 (hansard-cover)
-- 44th Legislature: NDP, Toronto Centre; 14 April 2025 to 5 November 2026 (hansard-cover)
+- 44th Legislature: NDP, Toronto Centre; 14 April 2025 to 24 November 2026 (hansard-cover)
 
 ## Votes on our ground (3)
 
-Recorded positions (3): “Nay” 3. Only divisions whose printed totals match the names read are shown.
+Recorded positions (3): “Nay” 3. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -25,12 +25,13 @@ Recorded positions (3): “Nay” 3. Only divisions whose printed totals match t
 | 3 November 2022 | Nay | NDP (at the vote) | [Bill 28 Keeping Students in Class Act, 2022 Second Reading (Carried on the following division, 76-32)](https://www.ola.org/en/legislative-business/house-documents/parliament-43/session-1/2022-11-03/votes-proceedings) | free speech, privacy and civil liberties |
 | 3 November 2022 | Nay | NDP (at the vote) | [Bill 28 Keeping Students in Class Act, 2022 Time Allocation (Carried on the following division, 78-33)](https://www.ola.org/en/legislative-business/house-documents/parliament-43/session-1/2022-11-03/votes-proceedings) | free speech, privacy and civil liberties |
 
-## Debates on our ground they spoke in (17)
+## Debates on our ground they spoke in (18)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
+| 19 November 2026 | [Trans Day of Remembrance](https://www.ola.org/en/legislative-business/house-documents/parliament-44/session-1/2026-11-19/hansard) | 1 | gender medicine children, sex based rights, parental rights education | There is nothing that politicians can say, do or fail to do that will erase trans people, no matter how hard those attempts are. Being trans has always been a f |
 | 25 May 2026 | [2SLGBTQIA+ community supports](https://www.ola.org/en/legislative-business/house-documents/parliament-44/session-1/2026-05-25/hansard) | 1 | free speech, privacy and civil liberties | They are calling on this government to mandate the inclusion of queer and trans content in all publicly funded schools, including but not limited to curriculum, |
 | 20 November 2025 | [Trans Day of Remembrance](https://www.ola.org/en/legislative-business/house-documents/parliament-44/session-1/2025-11-20/hansard) | 1 | parental rights education | The new government of New Brunswick moved quickly to reverse a policy that would have outed trans children in schools and prevented them from choosing their own |
 | 11 December 2024 | [Persons Day Act, 2024](https://www.ola.org/en/legislative-business/house-documents/parliament-43/session-1/2024-12-11/hansard) | 1 | abortion, sex based rights | We also know that many individuals in Ontario - many, many women - face health care inequities and insufficient mental health resources, limited access to reproduct |

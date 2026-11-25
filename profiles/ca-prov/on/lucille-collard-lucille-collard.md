@@ -14,11 +14,11 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 - 42th Legislature: LIB, Ottawa - Vanier; 12 March 2020 to 28 April 2022 (hansard-cover)
 - 43th Legislature: LIB, Ottawa - Vanier; 8 August 2022 to 12 December 2024 (hansard-cover)
-- 44th Legislature: LIB, Ottawa - Vanier; 14 April 2025 to 5 November 2026 (hansard-cover)
+- 44th Legislature: LIB, Ottawa - Vanier; 14 April 2025 to 24 November 2026 (hansard-cover)
 
 ## Votes on our ground (4)
 
-Recorded positions (4): “Nay” 3, “Yea” 1. Only divisions whose printed totals match the names read are shown.
+Recorded positions (4): “Nay” 3, “Yea” 1. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|

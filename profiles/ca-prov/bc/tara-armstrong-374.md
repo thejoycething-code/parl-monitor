@@ -4,7 +4,7 @@ British Columbia, Legislative Assembly of British Columbia. From the parliamenta
 
 - **Party:** Independent; latest seen in the member list
 - **Constituency:** Kelowna-Lake Country-Coldstream
-- **Status:** sitting, on the legislature's current list
+- **Status:** former member
 - **Role:** Member of the Legislative Assembly (MLA)
 - **Source id:** `374`
 
@@ -13,7 +13,7 @@ British Columbia, Legislative Assembly of British Columbia. From the parliamenta
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
 - 43th Legislature: Conservative Party of British Columbia, seat not recorded; 18 February 2025 to 6 March 2025 (party-hansard)
-- 43th Legislature: Independent, Kelowna-Lake Country-Coldstream; 18 February 2025 to now (api)
+- 43th Legislature: Independent, Kelowna-Lake Country-Coldstream; 18 February 2025 to 22 September 2026 (api)
 - 43th Legislature: Independent, seat not recorded; 11 March 2025 to 29 May 2025 (party-hansard)
 - 43th Legislature: OneBC, seat not recorded; 6 October 2025 to 3 December 2025 (party-hansard)
 - 43th Legislature: Independent, seat not recorded; 12 February 2026 to 28 May 2026 (party-hansard)
@@ -30,7 +30,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## Votes on our ground (5)
 
-Recorded positions (5): “Yea” 3, “Nay” 2. Only divisions whose printed totals match the names read are shown.
+Recorded positions (5): “Yea” 3, “Nay” 2. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|

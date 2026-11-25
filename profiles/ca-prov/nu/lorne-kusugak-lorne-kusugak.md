@@ -14,7 +14,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 - 3th Legislature: party not recorded, Rankin Inlet South - Whale Cove (hansard-cover)
 - 5th Legislature: party not recorded, Rankin Inlet South (hansard-cover)
-- 6th Legislature: party not recorded, Rankin Inlet South (hansard-cover)
+- 6th Legislature: party not recorded, Rankin Inlet South; ? to 31 May 2024 (hansard-cover)
 
 ## Debates on our ground they spoke in (3)
 

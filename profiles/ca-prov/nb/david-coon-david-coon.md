@@ -28,7 +28,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 60th Legislature: party not recorded, Fredericton South; 25 October 2022 to 17 October 2023 (journal-60-2)
 - 60th Legislature: party not recorded, Fredericton South; 17 October 2023 to 7 June 2024 (journal-60-3)
 - 61th Legislature: Green Party, Fredericton Lincoln (roster)
-- 61th Legislature: Green Party of New Brunswick, seat not recorded; 27 November 2024 to 12 June 2026 (party-hansard)
+- 61th Legislature: Green Party of New Brunswick, seat not recorded; 27 November 2024 to 22 October 2026 (party-hansard)
 
 ## 5CA placement
 
@@ -39,7 +39,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## Votes on our ground (5)
 
-Recorded positions (5): “Yea” 4, “Nay” 1. Only divisions whose printed totals match the names read are shown.
+Recorded positions (5): “Yea” 4, “Nay” 1. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -49,7 +49,7 @@ Recorded positions (5): “Yea” 4, “Nay” 1. Only divisions whose printed t
 | 31 May 2022 | Nay | Green Party of New Brunswick (at the vote) | [Motion (it was resolved in the affirmative, 25-18)](https://www.legnb.ca/content/house_business/60/1/journals/79210531e.pdf) | organ donation and transplant ethics |
 | 17 December 2020 | Yea | Green Party of New Brunswick (at the vote) | [Motion (the sub-amendment was defeated, 20-27)](https://www.legnb.ca/content/house_business/60/1/journals/13201217e.pdf) | abortion |
 
-## Debates on our ground they spoke in (14)
+## Debates on our ground they spoke in (22)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
@@ -69,3 +69,11 @@ Each day's debate on our ground where the Hansard names them as a speaker, with 
 | 17 December 2020 | [Debate on the Proposed Amendment](https://www.legnb.ca/content/house_business/60/1/hansard/13%202020-12-17bil.pdf) | 1 | abortion | Politics are so interesting, are they not? My goodness. Up to this point in New Brunswick, the Conservatives and Liberals had a consensus on access to abortion, |
 | 26 May 2020 | [Petition 23](https://www.legnb.ca/content/house_business/59/3/hansard/23%202020-05-26b.pdf) | 1 | abortion | I stand today to table the names of New Brunswickers calling on the government to repeal the regulation that prevents abortion services from being funded by Med |
 | 10 December 2019 | [Petition 8](https://www.legnb.ca/content/house_business/59/3/hansard/09%202019-12-10b.pdf) | 1 | abortion | Thank you, Mr. Speaker. I stand today to table the names of New Brunswickers calling on the government to repeal its regulation that prevents abortion services |
+| 19 May 2016 | Déclarations de députés | 1 | sex based rights | We need to take similar action in New Brunswick to ensure that transgender New Brunswickers are protected from discrimination. This is perfect timing in New Bru |
+| 17 May 2016 | Présentation d’invités | 1 | abortion | I would like to recognize the presence in gallery this afternoon of a number of constituents of mine, many of whom are representatives of Reproductive Justice N |
+| 17 May 2016 | Petition 36 | 1 | abortion | Whereas Clinic 554 is a Fredericton-based family practice that offers an accredited integrated abortion health care service; |
+| 1 April 2016 | Petition 24 | 1 | abortion | Following the announcement by Premier Wade MacLauchlan that Prince Edward Island is going to establish a comprehensive reproductive health centre for women in t |
+| 7 May 2015 | Debate on Proposed Amendment | 1 | abortion | Removing $11 000 or $12 000 per year from the private childcare centres is undermining them. This is not about politics, beating up on the government, or scorin |
+| 6 May 2015 | Health Care System | 1 | abortion | Here is another solution that is staring the Health Minister in the face. On Monday, a reproductive health clinic providing abortion services opened within the |
+| 12 March 2015 | Debate on Second Reading of Bill 10 | 1 | abortion, parental rights education | For certain crimes, you can be sentenced by the justice system as an adult at the age of 16 in New Brunswick. Your consent for medical treatment must be sought |
+| 18 December 2014 | Debate on Proposed Amendment | 1 | abortion | I intend to fight for the expansion of our sexual and reproductive health clinical resources so that adults and youth can access this currently rationed service |

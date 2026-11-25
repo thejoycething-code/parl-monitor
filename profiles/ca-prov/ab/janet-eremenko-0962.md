@@ -18,15 +18,15 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 - Abortion (Alberta): **--**: a vote, 2 years ago; strong (recorded vote, human-confirmed reading).
 - Assisted dying (Alberta): **--**: a vote, 7 months ago; strong (recorded vote, human-confirmed reading).
-- Gender medicine children (Alberta): **--**: a vote, 11 months ago; strong (recorded vote, human-confirmed reading).
-- Sex based rights (Alberta): **--**: a vote, 11 months ago; strong (recorded vote, human-confirmed reading).
-- Parental rights education (Alberta): **--**: a vote, 11 months ago; strong (recorded vote, human-confirmed reading).
-- Free speech, privacy and civil liberties (Alberta): **--**: a vote, 11 months ago; strong (recorded vote, human-confirmed reading).
+- Gender medicine children (Alberta): **--**: a vote, 12 months ago; strong (recorded vote, human-confirmed reading).
+- Sex based rights (Alberta): **--**: a vote, 12 months ago; strong (recorded vote, human-confirmed reading).
+- Parental rights education (Alberta): **--**: a vote, 12 months ago; strong (recorded vote, human-confirmed reading).
+- Free speech, privacy and civil liberties (Alberta): **--**: a vote, 12 months ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-ab-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (30)
 
-Recorded positions (30): “Nay” 22, “Yea” 8. Only divisions whose printed totals match the names read are shown.
+Recorded positions (30): “Nay” 22, “Yea” 8. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -61,12 +61,13 @@ Recorded positions (30): “Nay” 22, “Yea” 8. Only divisions whose printed
 | 30 October 2024 | Yea | Alberta New Democratic Party (at the vote) | [Bill 24 Alberta Bill of Rights Amendment Act, 2024 Committee of the Whole (the amendment was defeated on division, 17-46 (voice vote before the division: the right of the individual to access comprehensive reproductive healthcare; The question being put, the amendment was defeated), 17-46)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_1/20241030_1200_01_vp.pdf) | sex based rights, free speech, privacy and civil liberties |
 | 30 October 2024 | Yea | Alberta New Democratic Party (at the vote) | [Bill 24 Alberta Bill of Rights Amendment Act, 2024 Committee of the Whole (the amendment was defeated on division, 18-46 (voice vote before the division: The question being put, the amendment was defeated), 18-46)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_1/20241030_1200_01_vp.pdf) | sex based rights, free speech, privacy and civil liberties |
 
-## Debates on our ground they spoke in (3)
+## Debates on our ground they spoke in (4)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
+| 18 November 2026 | [Bill 38 - Advanced Education Statutes Amendment Act, 2026](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20261118_1330_01_han.pdf) | 1 | free speech, privacy and civil liberties | On page 6 of the bill subsection (3) also talks about the institution’s new kind of legislated requirement to create a policy with respect to freedom of express |
 | 28 October 2026 | [Second Reading - Bill 33 - Justice Statutes Amendment Act, 2026 (No. 2)](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20261028_1330_01_han.pdf) | 1 | free speech, privacy and civil liberties | Some of the content in here is absolutely critical. There have been multiple justice statutes amendment acts since I have been here, since 2023. Multiple times |
 | 26 November 2025 | [Bill 9 - Protecting Alberta’s Children Statutes Amendment Act, 2025](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20251126_1330_01_han.pdf) | 1 | gender medicine children, sex based rights, parental rights education, free speech, privacy and civil liberties, freedom of religion | What is not a matter of debate in these Chambers or any other House across this country are the inalienable universal rights that are contained within the Chart |
 | 26 November 2024 | [Bill 26 - Health Statutes Amendment Act, 2024 (No. 2)](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_1/20241126_1330_01_han.pdf) | 1 | gender medicine children | I’m not sure where government has the right to interfere in what is a common practice around prescriptions, around scope of practice, around what doctors are ab |

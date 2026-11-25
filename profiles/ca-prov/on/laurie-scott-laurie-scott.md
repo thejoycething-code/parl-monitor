@@ -18,19 +18,19 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 42th Legislature: PC, Haliburton - Kawartha Lakes - Brock; 11 July 2018 to 28 April 2022 (hansard-cover)
 - 43th Legislature: PC, Haliburton - Kawartha Lakes - Brock; 8 August 2022 to 12 December 2024 (hansard-cover)
 - 43th Legislature: PC, Haliburton - Kawarth a Lak es - Brock; 16 October 2023 to 16 October 2023 (hansard-cover)
-- 44th Legislature: PC, Haliburton - Kawartha Lakes - Brock; 14 April 2025 to 5 November 2026 (hansard-cover)
+- 44th Legislature: PC, Haliburton - Kawartha Lakes - Brock; 14 April 2025 to 24 November 2026 (hansard-cover)
 
 ## 5CA placement
 
 - Abortion (Ontario): **--**: a vote, 9 years ago; strong (recorded vote, human-confirmed reading).
-- Assisted dying (Ontario): **+**: a vote, 9 years ago; strong (recorded vote, human-confirmed reading).
+- Assisted dying (Ontario): **+**: a vote, 10 years ago; strong (recorded vote, human-confirmed reading).
 - Parental rights education (Ontario): **+**: a vote, 14 years ago; strong (recorded vote, human-confirmed reading).
 - Freedom of religion (Ontario): **+**: a vote, 14 years ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-on-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (23)
 
-Recorded positions (23): “Yea” 14, “Nay” 9. Only divisions whose printed totals match the names read are shown.
+Recorded positions (23): “Yea” 14, “Nay” 9. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|

@@ -16,14 +16,9 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 43th Legislature: PLQ, Acadie; 3 October 2022 to 4 October 2026 (depcir)
 - 44th Legislature: PLQ, Acadie; 5 October 2026 to now (member-page)
 
-## 5CA placement
-
-- Freedom of religion (Quebec): **++**: a vote, 7 months ago; strong (recorded vote, human-confirmed reading).
-- From the provincial sheets (data/5ca/prov-5ca-qc-*.csv, tools/prov_5ca.py).
-
 ## Votes on our ground (47)
 
-Recorded positions (47): “Yea” 38, “Nay” 8, “Abstain” 1. Only divisions whose printed totals match the names read are shown.
+Recorded positions (47): “Yea” 38, “Nay” 8, “Abstain” 1. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|

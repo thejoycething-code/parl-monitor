@@ -29,10 +29,12 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 59th Legislature: party not recorded, Bathurst West-Beresford; 20 November 2018 to 14 June 2019 (journal-59-2)
 - 59th Legislature: party not recorded, Bathurst West-Beresford; 19 November 2019 to 18 June 2020 (journal-59-3)
 
-## Debates on our ground they spoke in (1)
+## Debates on our ground they spoke in (3)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
 | 28 November 2018 | [Throne Speech Debate](https://www.legnb.ca/content/house_business/59/2/hansard/06%202018-11-28b.pdf) | 1 | free speech, privacy and civil liberties | Whether it is social media . . . Everyone can hide behind their social media and make a comment. I guess that is free speech. I have no problem with that, but a |
+| 11 April 2014 | Debate on Second Reading of Bill 56 | 1 | organ donation and transplant ethics | It is really easy to sign a donation card. In New Brunswick, we have the New Brunswick Organ Donation Program. This decision to sign a card is very easy. It is |
+| 16 May 2012 | Introduction of Guests | 1 | parental rights education | I am about to do a first here on the floor of the Legislature - a virtual introduction of guests. In the electronic age we are in today . . . I do not have any gu |

@@ -37,7 +37,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## Votes on our ground (5)
 
-Recorded positions (5): “Yea” 3, “Nay” 2. Only divisions whose printed totals match the names read are shown.
+Recorded positions (5): “Yea” 3, “Nay” 2. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -47,7 +47,7 @@ Recorded positions (5): “Yea” 3, “Nay” 2. Only divisions whose printed t
 | 31 May 2022 | Yea | Progressive Conservative Party of New Brunswick (at the vote) | [Motion (it was resolved in the affirmative, 25-18)](https://www.legnb.ca/content/house_business/60/1/journals/79210531e.pdf) | organ donation and transplant ethics |
 | 17 December 2020 | Nay | Progressive Conservative Party of New Brunswick (at the vote) | [Motion (the sub-amendment was defeated, 20-27)](https://www.legnb.ca/content/house_business/60/1/journals/13201217e.pdf) | abortion |
 
-## Debates on our ground they spoke in (2)
+## Debates on our ground they spoke in (3)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
@@ -55,3 +55,4 @@ Each day's debate on our ground where the Hansard names them as a speaker, with 
 |---|---|---|---|---|
 | 10 May 2023 | [Shale Gas](https://www.legnb.ca/content/house_business/60/2/hansard/34%202023-05-10bil.pdf) | 1 | sex based rights, parental rights education | Can the member opposite reassure us that he will work to protect the students who are in the schools and who need modern and healthy middle school sex education |
 | 3 June 2021 | [Notice of Opposition Members’ Business](https://www.legnb.ca/content/house_business/60/1/hansard/34%202021-06-03bil.pdf) | 1 | organ donation and transplant ethics | Coincidentally - full disclosure I am taking an online biology class at college. Now, one would ask, Why would you want to dissect worms and frogs? It is more th |
+| 7 April 2016 | Debate on Proposed Amendment | 1 | abortion | For a minister of the Crown to stand on this floor and say that the previous government dropped the ball, or that it had four years . . . That stuff has to stan |

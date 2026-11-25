@@ -2,7 +2,7 @@
 
 British Columbia, Legislative Assembly of British Columbia. From the parliamentary monitor's store; positions are as the record gives them. Index: [British Columbia members](index.md).
 
-- **Party:** Independent; latest seen in the member list
+- **Party:** Conservative Party of British Columbia; latest seen in the member list
 - **Constituency:** Abbotsford South
 - **Status:** sitting, on the legislature's current list
 - **Role:** Member of the Legislative Assembly (MLA)
@@ -17,18 +17,19 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 42th Legislature: British Columbia United, seat not recorded; 17 April 2023 to 11 May 2023 (party-hansard)
 - 42th Legislature: Conservative Party of British Columbia, seat not recorded; 3 October 2023 to 16 May 2024 (party-hansard)
 - 43th Legislature: Conservative Party of British Columbia, seat not recorded; 18 February 2025 to 28 May 2026 (party-hansard)
-- 43th Legislature: Independent, Abbotsford South; 18 February 2025 to now (api)
+- 43th Legislature: Independent, Abbotsford South; 18 February 2025 to 22 September 2026 (api)
+- 44th Legislature: Conservative Party of British Columbia, Abbotsford South; 26 October 2026 to now (api)
 
 ## 5CA placement
 
 - Gender medicine children (British Columbia): **+**: a vote, 9 months ago; strong (recorded vote, human-confirmed reading).
 - Parental rights education (British Columbia): **+**: a vote, 9 months ago; strong (recorded vote, human-confirmed reading).
-- Free speech, privacy and civil liberties (British Columbia): **+**: a vote, 8 months ago; strong (recorded vote, human-confirmed reading).
+- Free speech, privacy and civil liberties (British Columbia): **+**: a vote, 9 months ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-bc-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (5)
 
-Recorded positions (5): “Yea” 5. Only divisions whose printed totals match the names read are shown.
+Recorded positions (5): “Yea” 5. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|

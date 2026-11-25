@@ -8,7 +8,7 @@ House of Assembly of Newfoundland and Labrador. One profile per member with a re
 | [Mark Butt](mark-butt-mark-butt.md) | Progressive Conservative | Lewisporte - Twillingate | sitting | 0 | 0 | 1 |
 | [Helen Conway Ottenheimer](helen-conway-ottenheimer-helen-conway-ottenheimer.md) | Progressive Conservative | Harbour Main | sitting | 0 | 0 | 7 |
 | [Bernard Davis](bernard-davis-bernard-davis.md) | Liberal | Virginia Waters - Pleasantville | sitting | 0 | 0 | 2 |
-| [Lisa Dempster](lisa-dempster-lisa-dempster.md) | Liberal | Cartwright - L'Anse au Clair | sitting | 0 | 0 | 4 |
+| [Lisa Dempster](lisa-dempster-lisa-dempster.md) | Liberal | Cartwright - L'Anse au Clair | sitting | 0 | 0 | 5 |
 | [James Dinn](james-dinn-james-dinn.md) | New Democrat | St. John's Centre | sitting | 0 | 0 | 6 |
 | [Paul Dinn](paul-dinn-paul-dinn.md) | Progressive Conservative | Topsail - Paradise | sitting | 0 | 0 | 1 |
 | [Lela Evans](lela-evans-lela-evans.md) | Progressive Conservative | Torngat Mountains | sitting | 0 | 0 | 4 |

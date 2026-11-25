@@ -16,9 +16,14 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 34th Legislature: Liberal Party, Riverdale South (past-members)
 - 35th Legislature: Liberal Party, Riverdale South (past-members)
 
+## 5CA placement
+
+- Abortion (Yukon): **-**: AUTOMATIC verdict from our settled positions, 2022-11-02; weak (automatic verdict, not signed off).
+- From the provincial sheets (data/5ca/prov-5ca-yt-*.csv, tools/prov_5ca.py).
+
 ## Votes on our ground (1)
 
-Recorded positions (1): “Yea” 1. Only divisions whose printed totals match the names read are shown.
+Recorded positions (1): “Yea” 1. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|

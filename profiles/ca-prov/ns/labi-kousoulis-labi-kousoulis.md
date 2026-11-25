@@ -22,10 +22,19 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## Votes on our ground (3)
 
-Recorded positions (3): “Yea” 3. Only divisions whose printed totals match the names read are shown.
+Recorded positions (3): “Yea” 3. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 8 March 2018 | Yea | Liberal (at the vote) | [Bill 72 Education Reform (2018) Act∗ Third Reading (The motion is carried, 25-21)](https://nslegislature.ca/legislative-business/hansard-debates/assembly-63-session-1/house_18mar08) | parental rights education |
 | 2 March 2018 | Yea | Liberal (at the vote) | [Bill 72 Education Reform (2018) Act∗ Second Reading (The motion is carried, 24-22)](https://nslegislature.ca/legislative-business/hansard-debates/assembly-63-session-1/house_18mar02) | parental rights education |
 | 11 December 2015 | Yea | Liberal (at the vote) | [Bill 112 Children and Family Services Act (amended) ∗ Third Reading (The motion is carried, 38-6)](https://nslegislature.ca/legislative-business/hansard-debates/assembly-62-session-2/house_15dec11) | sex based rights |
+
+## Debates on our ground they spoke in (2)
+
+Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
+
+| Date | Debate | Their speeches | Areas | Excerpt |
+|---|---|---|---|---|
+| 9 October 2018 | [HOSPICE HFX.: EXCEPTIONAL END-OF-LIFE CARE - COMMEND](https://nslegislature.ca/legislative-business/hansard-debates/assembly-63-session-2/house_18oct09) | 1 | assisted dying | Hospice Halifax provides compassionate end-of-life care through support groups, engagement activities, and events. They have a network of dedicated staff and vo |
+| 24 October 2014 | [Statements By Ministers](https://nslegislature.ca/legislative-business/hansard-debates/assembly-62-session-2/house_14oct24) | 1 | sex based rights | Transgender Nova Scotians have expressed concern about presenting their government-issued IDs in public out of fear of discrimination. Any time they travel, ren |

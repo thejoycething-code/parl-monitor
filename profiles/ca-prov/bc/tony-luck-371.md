@@ -13,18 +13,19 @@ British Columbia, Legislative Assembly of British Columbia. From the parliamenta
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
 - 43th Legislature: Conservative Party of British Columbia, seat not recorded; 18 February 2025 to 28 May 2026 (party-hansard)
-- 43th Legislature: Conservative Party of British Columbia, Fraser-Nicola; 18 February 2025 to now (api)
+- 43th Legislature: Conservative Party of British Columbia, Fraser-Nicola; 18 February 2025 to 22 September 2026 (api)
+- 44th Legislature: Conservative Party of British Columbia, Fraser-Nicola; 26 October 2026 to now (api)
 
 ## 5CA placement
 
 - Gender medicine children (British Columbia): **+**: a vote, 9 months ago; strong (recorded vote, human-confirmed reading).
 - Parental rights education (British Columbia): **+**: a vote, 9 months ago; strong (recorded vote, human-confirmed reading).
-- Free speech, privacy and civil liberties (British Columbia): **+**: a vote, 8 months ago; strong (recorded vote, human-confirmed reading).
+- Free speech, privacy and civil liberties (British Columbia): **+**: a vote, 9 months ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-bc-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (4)
 
-Recorded positions (4): “Yea” 4. Only divisions whose printed totals match the names read are shown.
+Recorded positions (4): “Yea” 4. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|

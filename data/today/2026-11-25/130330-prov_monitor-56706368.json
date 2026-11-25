@@ -1,0 +1,6 @@
+{
+ "at": "2026-11-25T13:03:30+00:00",
+ "source": "prov_monitor",
+ "text": ":flag-ca: *Canadian Provinces Monitor - week ending 2026-11-25*\n\n• *Alberta*: 1 recorded division, 1 bill moved, 8 speaker-debates in Hansard\n• *Saskatchewan*: 7 speaker-debates in Hansard\n• *Manitoba*: 1 speaker-debate in Hansard\n• *Ontario*: 3 speaker-debates in Hansard\n• *Newfoundland and Labrador*: 1 speaker-debate in Hansard\n• *Yukon*: 2 speaker-debates in Hansard\n• [AB] Third Reading on Advanced Education Statutes Amendment Act, 2026: the motion was carried on division, 44-16 (voice vote before the division: The question being put, the motion was agreed to) 44-16\nQuiet: British Columbia, Quebec, New Brunswick, Nova Scotia, Northwest Territories, Nunavut.\nMuted as noise (config/prov-noise.yaml): 1 item(s).\n_Scored by the provincial judge._\nFull edition: https://github.com/thejoycething-code/parl-monitor/blob/main/editions/prov-monitor-2026-11-25.md",
+ "job": "prov-weekly"
+}

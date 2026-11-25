@@ -18,7 +18,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## 5CA placement
 
-- Assisted dying (Quebec): **++**: a vote, 12 years ago; strong (recorded vote, human-confirmed reading).
+- Assisted dying (Quebec): **+**: a vote, 12 years ago; strong (recorded vote, human-confirmed reading).
 - Gender medicine children (Quebec): **-**: AUTOMATIC verdict from our settled positions, 2020-12-08; weak (automatic verdict, not signed off).
 - Conversion practices (Quebec): **-**: a vote, 6 years ago; strong (recorded vote, human-confirmed reading).
 - Sex based rights (Quebec): **-**: AUTOMATIC verdict from our settled positions, 2020-12-08; weak (automatic verdict, not signed off).
@@ -30,7 +30,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## Votes on our ground (58)
 
-Recorded positions (58): “Yea” 49, “Nay” 9. Only divisions whose printed totals match the names read are shown.
+Recorded positions (58): “Yea” 49, “Nay” 9. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
