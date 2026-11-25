@@ -4477,7 +4477,7 @@
       "sha256": "e0e7f025868db050967ce3c5d251f9db615212eedbf3d4d5ffbaae03f03f07ef"
     },
     "2026-11-23": {
-      "bytes": 325166433,
+      "bytes": 325168225,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -4542,12 +4542,13 @@
         "whatson"
       ],
       "files": 142487,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-11-25T07:50:20Z",
-      "sha256": "e80ff75a81d94c623e6354302465d9e0f5ad72ef1ab0ad1bd3fb227a467b5bd8"
+      "published_utc": "2026-11-25T17:10:34Z",
+      "sha256": "bdba60b5bbe1f00cb5259f95f1fc53dcea923af45e5769e6d3409f22a9276834"
     },
     "2026-11-24": {
-      "bytes": 312053309,
+      "bytes": 311925185,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -4636,13 +4637,13 @@
         "whatson"
       ],
       "files": 134167,
-      "parts": 6,
+      "parts": 7,
       "published_by": "local",
-      "published_utc": "2026-11-25T07:50:20Z",
-      "sha256": "17ae5a9e43eff049801926b9547d83d76458cd814309dc1bbf14f1367ab87d84"
+      "published_utc": "2026-11-25T17:10:34Z",
+      "sha256": "00dd053d9178a151ceea57b504b98f93e757fafe00967466511ca4996d940769"
     },
     "2026-11-25": {
-      "bytes": 459376382,
+      "bytes": 459430417,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -4651,6 +4652,7 @@
         "au-rollcalls",
         "au-states",
         "be-rollcalls",
+        "bills",
         "bluesky",
         "bo-rollcalls",
         "br-agenda",
@@ -4662,6 +4664,7 @@
         "ch-agenda",
         "ch-rollcalls",
         "cl-rollcalls",
+        "consultation",
         "de-agenda",
         "do-rollcalls",
         "ec-rollcalls",
@@ -4707,6 +4710,7 @@
         "prov-yt",
         "pt-govdocs",
         "pt-rollcalls",
+        "si",
         "sk-rollcalls",
         "social-posts",
         "sv-rollcalls",
@@ -4717,13 +4721,14 @@
         "us-senate-record",
         "us-states",
         "us-states-people",
-        "uy-rollcalls"
+        "uy-rollcalls",
+        "whatson"
       ],
-      "files": 82931,
-      "parts": 23,
+      "files": 82960,
+      "parts": 24,
       "published_by": "local",
-      "published_utc": "2026-11-25T16:46:54Z",
-      "sha256": "95c66b8235caa120cd30b8a976077a6a7398edf431265047993b166584060d72"
+      "published_utc": "2026-11-25T17:10:34Z",
+      "sha256": "f255016e233f37b79bd47fcb7087e77eb58f02142584b3d9e84c0975b9e87d2d"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
