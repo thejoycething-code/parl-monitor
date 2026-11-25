@@ -263,6 +263,12 @@ python3 tools/us_courts.py --budget-seconds 900 | tee "$LOG/us-courts.log" \
 # candidate-committee links. A refused source is a [gap]; stored rows stand.
 python3 tools/pull_ad_spend.py | tee "$LOG/us-ad-spend.log" \
   || echo "  [gap] ad spend step ended with gaps; stored rows stand"
+# Senate hearings and witnesses (tools/us_senate_hearings.py, 25 November
+# 2026): GovInfo's printed Senate hearing records published since the last
+# run (at most 150), each a Senate meeting with its witnesses. Keyed (the
+# api.data.gov key as a header). Never fatal.
+python3 tools/us_senate_hearings.py | tee "$LOG/us-senate-hearings.log" \
+  || echo "  [gap] senate hearings step ended with gaps; stored rows stand"
 
 # The fifty state legislatures (tools/us_states.py, 9 October 2026), through
 # Open States, before the judge so state bills that moved can be scored.
