@@ -155,6 +155,17 @@ SCHEMA = (
         first_seen   TEXT,
         last_seen    TEXT
     )""",
+    # Which positions tools/us_states_past_people.py linked, and how (25
+    # November 2026): a later decision (surname-only matches off, say) can
+    # reset exactly these rows' person_id and nothing else.
+    """CREATE TABLE IF NOT EXISTS uss_vote_links (
+        vote_id      TEXT NOT NULL,
+        seq          INTEGER NOT NULL,
+        person_id    TEXT NOT NULL,
+        kind         TEXT NOT NULL,      -- 'past-people:surname' / ':initial' / ':full name'
+        linked_on    TEXT NOT NULL,
+        PRIMARY KEY (vote_id, seq)
+    )""",
     # Sitting legislators, from the open per-state CSV
     # (data.openstates.org/people/current/<st>.csv, no key).
     """CREATE TABLE IF NOT EXISTS uss_people (
@@ -223,7 +234,7 @@ SCHEMA = (
 )
 
 TABLES = ("uss_sessions", "uss_bills", "uss_actions", "uss_sponsors", "uss_votes",
-          "uss_vote_people", "uss_people", "uss_people_past", "uss_api_ledger", "uss_bill_sources",
+          "uss_vote_people", "uss_people", "uss_people_past", "uss_vote_links", "uss_api_ledger", "uss_bill_sources",
           "uss_source_ledger")
 
 # Sources other than Open States (13 October 2026), as the edition names them.
