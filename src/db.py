@@ -3007,6 +3007,11 @@ TABLES = (
     "mx_questions",
     "mx_speeches",                  # tools/mx_chamber.py (29 October 2026; GitHub-side)
     "mx_record_reads",
+    # The Senate, from Gobernación's SIL (tools/mx_senate.py, 25 November 2026; Mac Mini).
+    "mx_sen_members",
+    "mx_sen_divisions",
+    "mx_sen_votes",
+    "mx_sen_reads",
     # Mexico's 32 state congresses (tools/mxs_collect.py, 12 October 2026),
     # created by src/mxs_store.ensure_schema -- declared from day one.
     "mxs_items",

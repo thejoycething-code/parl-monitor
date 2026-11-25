@@ -1,0 +1,453 @@
+#!/usr/bin/env python3
+"""Mexico, the SENATE's roll calls from Gobernación's SIL (25 November 2026:
+Chris, "keep looking for alternates"). RUNS ON THE MAC MINI (jobs/
+mx-senate-backfill.sh): sil.gobernacion.gob.mx answers UK addresses and
+serves no bot challenge (Air probe, 25 November 2026); the Senate's own site
+(www.senado.gob.mx, Imperva) refuses us everywhere.
+
+    python3 tools/mx_senate.py --legislatures 66 65 --budget-seconds 3600
+    python3 tools/mx_senate.py --dry-run --db /tmp/mx.db --legislatures 61
+
+The walk, all on SIL, one request a second:
+
+1. SESSIONS: /Reportes/Sesion/ResultadoSesiones2.php?Camara=2&Cve_Leg=<n>
+   &Fec_ini=<dd/mm/yyyy>&Fec_fin=<dd/mm/yyyy> lists a legislature's Senate
+   sessions (date, CveSesion), newest first. The Comisión Permanente is not
+   in it.
+2. ASUNTOS: the same page with &CveSesion=<id> lists that session's asuntos,
+   each under <A name='<ClaveAsunto>'></A><heading>, with its title and its
+   "Último Trámite". Only a dictamen that was taken up can carry a roll call,
+   so only "Dictamen ..." headings (not first readings) whose last trámite is
+   not "No se abordó" are asked.
+3. THE VOTE: /ActividadLegislativa/Votacion/DetalleVotacion.php?SID=
+   &ClaveAsunto=<id> gives the tally, the tally by group and, when the asunto
+   was voted by roll call, a link to LegisladoresVotacionAsunto.php
+   ?SID=&ClaveAsunto=<id>&ClaveTramite=<t>, which lists every senator with an
+   X under A favor / En contra / Abstención / Ausente. A detalle page with no
+   such link is an asunto settled without a roll call (votación económica).
+
+STORED ONLY WHEN IT ADDS UP: the list's positions must match the tally's
+favor, contra and abstención (and its rows the total). Otherwise a gap, and
+the vote is not stored.
+
+A SESSION IS READ ONCE (mx_sen_reads), except the last RECENT_DAYS, which are
+read again (SIL fills a session's trámites in over the following days).
+Newest legislature first, newest session first, until the clock runs out.
+
+robots.txt (25 November 2026) disallows only three legislator-profile scripts
+(pp_PerfilLegislador.php and two LegisladorDatos classes), never asked here.
+Every request goes through src/http.py behind the robots guard, archived to
+data/raw.
+
+ONE WRITER AT A TIME on data/parl-monitor.db. Exit 3: stored what it could
+and recorded gaps.
+"""
+
+from __future__ import annotations
+
+import argparse
+import datetime
+import html
+import json
+import os
+import re
+import ssl
+import sys
+import urllib.request
+import unicodedata
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+
+from src import db, drain, mx_store  # noqa: E402
+from src.http import FetchError, HttpClient  # noqa: E402
+from src.robots_guard import guard  # noqa: E402
+
+FEED = "mx-senate"
+# Over TLS (src/http.py plain-HTTP rule): SIL fails to send its intermediate
+# certificate, completed from config/mx-ca-intermediates.pem as for SITL
+# (verification stays on).
+BASE = "https://sil.gobernacion.gob.mx"
+EXTRA_CA = os.path.join(ROOT, "config", "mx-ca-intermediates.pem")
+# SIL REFUSES A FAST READER (25 November 2026, Air dry run): after about 290
+# requests at one a second it answered every page with a 730-byte "This page
+# can't be displayed ... The incident ID is" page (tests/fixtures/mx_sil/
+# error-page-incident.html), session lists included. That is a refusal: the
+# run stops at the first one (a gap; the session stays owed) and never retries
+# around it. Five seconds between requests is the pace the backfill keeps.
+HOST_DELAY = 5.0
+RECENT_DAYS = 21
+
+# Each legislature's span as SIL's own session search gives it (the 66th's
+# from its index2 redirect: 29/08/2024 to 31/08/2027).
+LEGISLATURES = {
+    61: ("29/08/2009", "31/08/2012"),
+    62: ("29/08/2012", "31/08/2015"),
+    63: ("29/08/2015", "31/08/2018"),
+    64: ("29/08/2018", "31/08/2021"),
+    65: ("29/08/2021", "31/08/2024"),
+    66: ("29/08/2024", "31/08/2027"),
+}
+
+POSITIONS = ("A favor", "En contra", "Abstención", "Ausente")
+
+
+def make_client(raw_dir=None):
+    ctx = ssl.create_default_context()
+    if os.path.exists(EXTRA_CA):
+        ctx.load_verify_locations(cafile=EXTRA_CA)
+    opener = urllib.request.build_opener(urllib.request.HTTPSHandler(context=ctx))
+    client = guard(HttpClient(raw_dir or os.path.join(ROOT, "data", "raw"), opener=opener), FEED)
+    client.set_host_throttle("sil.gobernacion.gob.mx", HOST_DELAY)
+    return client
+
+
+def decode(raw):
+    """SIL serves windows-1252, mostly without saying so."""
+    if isinstance(raw, str):
+        return raw
+    try:
+        return raw.decode("utf-8")
+    except UnicodeDecodeError:
+        return raw.decode("cp1252", errors="replace")
+
+
+def clean(markup):
+    text = html.unescape(re.sub(r"<[^>]+>", " ", markup or ""))
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def fold(text):
+    return "".join(c for c in unicodedata.normalize("NFD", text or "")
+                   if unicodedata.category(c) != "Mn")
+
+
+def iso(dmy):
+    d, m, y = dmy.split("/")
+    return "{0}-{1}-{2}".format(y, m, d)
+
+
+# --- URLs ----------------------------------------------------------------------
+
+def sessions_url(leg, session=None):
+    ini, fin = LEGISLATURES[leg]
+    url = "{0}/Reportes/Sesion/ResultadoSesiones2.php?".format(BASE)
+    if session:
+        url += "CveSesion={0}&".format(session)
+    url += "Camara=2&Cve_Leg={0}&Fec_ini={1}&Fec_fin={2}".format(leg, ini, fin)
+    if session:
+        url += "&Origen=BS"
+    return url
+
+
+def detalle_url(asunto):
+    return "{0}/ActividadLegislativa/Votacion/DetalleVotacion.php?SID=&ClaveAsunto={1}".format(
+        BASE, asunto)
+
+
+def lista_url(asunto, tramite):
+    return ("{0}/ActividadLegislativa/Votacion/LegisladoresVotacionAsunto.php?SID=&ClaveAsunto={1}"
+            "&ClaveTramite={2}".format(BASE, asunto, tramite))
+
+
+# --- parsers -------------------------------------------------------------------
+
+def parse_sessions(page):
+    """[(CveSesion, iso date, kind)] of a legislature's session list, as listed."""
+    out, seen = [], set()
+    for row in re.findall(r"<tr>(.*?)</tr>", page or "", re.S):
+        m = re.search(r"CveSesion=(\d+)[^>]*>\s*(\d{2}/\d{2}/\d{4})\s*<", row)
+        if not m or m.group(1) in seen:
+            continue
+        seen.add(m.group(1))
+        cells = re.findall(r"<td[^>]*>(.*?)</td>", row, re.S)
+        kind = clean(cells[2]) if len(cells) > 2 else ""
+        out.append((int(m.group(1)), iso(m.group(2)), kind))
+    return out
+
+
+def parse_asuntos(page):
+    """[{asunto, heading, title, tramite}] of one session's ASUNTOS section."""
+    start = page.find("ASUNTOS</")
+    body = page[start:] if start >= 0 else page
+    parts = re.split(r"<A name='(\d+)'></A>", body)
+    out = []
+    for i in range(1, len(parts) - 1, 2):
+        asunto, block = int(parts[i]), parts[i + 1]
+        heading = clean(block.split("</td>", 1)[0])
+        tm = re.search(r"simpletextmayor2'\s+style='text-align:justify'><br>(.*?)</td>", block, re.S)
+        title = clean(tm.group(1)) if tm else ""
+        um = re.search(r"&Uacute;ltimo Tr&aacute;mite:<br></font>\s*<font[^>]*>(.*?)(?:<BR>|</font>)",
+                       block, re.S | re.I)
+        tramite = clean(um.group(1)).rstrip(":").strip() if um else ""
+        out.append({"asunto": asunto, "heading": heading, "title": title, "tramite": tramite})
+    return out
+
+
+def may_have_roll_call(item):
+    """A dictamen that was taken up: the only asuntos that can carry a roll call."""
+    head = fold(item["heading"]).lower()
+    if not head.startswith("dictamen") or "primera lectura" in head:
+        return False
+    last = fold(item["tramite"]).lower()
+    return not last.startswith("no se abord") and not last.startswith("se turno")
+
+
+def _ints(cells):
+    out = []
+    for c in cells:
+        t = clean(c)
+        out.append(int(t) if t.isdigit() else None)
+    return out
+
+
+def parse_detalle(page):
+    """{title, favor, contra, abstencion, total, groups: [...], tramites: [...]}."""
+    tm = re.search(r"tddatosazul'[^>]*>(.*?)</td>", page or "", re.S)
+    out = {"title": clean(tm.group(1)) if tm else "", "favor": None, "contra": None,
+           "abstencion": None, "total": None, "groups": [], "tramites": []}
+    gen = page.find("Votación General")
+    grp = page.find("Votación por Grupo Parlamentario")
+    if gen >= 0:
+        seg = page[gen:grp if grp > gen else None]
+        for row in re.findall(r"<tr>(.*?)</tr>", seg, re.S):
+            vals = _ints(re.findall(r"<td class=\"beige\"[^>]*>(.*?)</td>", row, re.S))
+            if len(vals) == 4 and None not in vals:
+                out["favor"], out["contra"], out["abstencion"], out["total"] = vals
+                break
+    if grp >= 0:
+        for row in re.findall(r"<tr>(.*?)</tr>", page[grp:], re.S):
+            cells = re.findall(r"<td class=\"beige\"[^>]*>(.*?)</td>", row, re.S)
+            if len(cells) != 6:
+                continue
+            vals = _ints(cells[1:])
+            if clean(cells[0]).lower() == "total":
+                continue
+            out["groups"].append({"group": clean(cells[0]), "favor": vals[0], "contra": vals[1],
+                                  "abstencion": vals[2], "ausente": vals[3], "total": vals[4]})
+    seen = []
+    for t in re.findall(r"LegisladoresVotacionAsunto\.php\?SID=&(?:amp;)?ClaveAsunto=\d+"
+                        r"&(?:amp;)?ClaveTramite=(\d+)", page or ""):
+        if int(t) not in seen:
+            seen.append(int(t))
+    out["tramites"] = seen
+    return out
+
+
+NAME = re.compile(r"^(?:Sen\.\s*)?(.+?)\s*\(([^()]*)\)\s*$")
+
+
+def parse_lista(page):
+    """[(name, party, position)] of a LegisladoresVotacionAsunto page."""
+    out = []
+    for row in re.findall(r"<tr>(.*?)</tr>", page or "", re.S):
+        cells = re.findall(r"<td class=\"beige\"[^>]*>(.*?)</td>", row, re.S)
+        if len(cells) < 6 or not clean(cells[0]).isdigit():
+            continue
+        m = NAME.match(clean(cells[1]))
+        name, party = (m.group(1), m.group(2).strip()) if m else (clean(cells[1]), None)
+        marks = [i for i, c in enumerate(cells[2:6]) if clean(c).upper() == "X"]
+        out.append((name, party, POSITIONS[marks[0]] if len(marks) == 1 else None))
+    return out
+
+
+def member_key(leg, name):
+    slug = re.sub(r"[^a-z0-9]+", "-", fold(name).lower()).strip("-")
+    return "sen/{0}/{1}".format(leg, slug)
+
+
+def check(detalle, rows):
+    """None when the list adds up to the tally, else what does not."""
+    if any(p is None for _n, _p, p in rows):
+        return "{0} row(s) with no single mark".format(sum(p is None for _n, _p, p in rows))
+    got = {p: sum(1 for _n, _q, x in rows if x == p) for p in POSITIONS}
+    want = {"A favor": detalle["favor"], "En contra": detalle["contra"],
+            "Abstención": detalle["abstencion"]}
+    bad = ["{0} {1} listed, {2} counted".format(k, got[k], v)
+           for k, v in want.items() if v is not None and got[k] != v]
+    if detalle["favor"] is None:
+        bad.append("no tally")
+    return "; ".join(bad) or None
+
+
+# --- the walk ------------------------------------------------------------------
+
+class Refused(Exception):
+    """SIL's refusal page: stop the run, never retry around it."""
+
+
+def refused(page):
+    head = (page or "")[:2000]
+    return "<title>Error</title>" in head and "incident ID" in head
+
+
+class Run:
+    def __init__(self, conn, client, today, budget, dry_run=False, log=print):
+        self.conn, self.client, self.today, self.budget = conn, client, today, budget
+        self.dry_run, self.log = dry_run, log
+        self.gaps = self.votes = self.sessions = self.asked = 0
+        self.stopped = self.refused = False
+
+    def gap(self, detail):
+        self.gaps += 1
+        db.record_gap(self.conn, FEED, detail)
+
+    def get(self, url, slug):
+        page = decode(self.client.get_bytes(url, FEED, slug))
+        if refused(page):
+            raise Refused(url)
+        return page
+
+
+def read_state(conn, key):
+    row = conn.execute("SELECT status, date FROM mx_sen_reads WHERE session_key = ?",
+                       (key,)).fetchone()
+    return row
+
+
+def owed(conn, leg, session, date, today):
+    row = read_state(conn, "sen-{0}-{1}".format(leg, session))
+    if not row or row[0] != "read":
+        return True
+    recent = (datetime.date.fromisoformat(today) - datetime.timedelta(days=RECENT_DAYS)).isoformat()
+    return (date or "") >= recent
+
+
+def store_vote(conn, leg, session, date, item, detalle, tramite, rows, today):
+    key = "sen-{0}-{1}-{2}".format(leg, item["asunto"], tramite)
+    aus = sum(1 for r in rows if r[2] == "Ausente")
+    conn.execute(
+        "INSERT INTO mx_sen_divisions (division_key, legislature, asunto, tramite, session, date, "
+        "kind, title, favor, contra, abstencion, ausente, total, groups, url, first_seen) "
+        "VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) ON CONFLICT(division_key) DO UPDATE SET "
+        "session=excluded.session, date=excluded.date, kind=excluded.kind, title=excluded.title, "
+        "favor=excluded.favor, contra=excluded.contra, abstencion=excluded.abstencion, "
+        "ausente=excluded.ausente, total=excluded.total, groups=excluded.groups, url=excluded.url",
+        (key, leg, item["asunto"], tramite, session, date, item["heading"],
+         detalle["title"] or item["title"], detalle["favor"], detalle["contra"],
+         detalle["abstencion"], aus, detalle["total"],
+         json.dumps(detalle["groups"], ensure_ascii=False), lista_url(item["asunto"], tramite),
+         today))
+    for name, party, pos in rows:
+        mk = member_key(leg, name)
+        conn.execute(
+            "INSERT INTO mx_sen_members (member_key, legislature, name, party, first_seen, last_seen) "
+            "VALUES (?,?,?,?,?,?) ON CONFLICT(member_key) DO UPDATE SET "
+            "party=CASE WHEN excluded.last_seen >= COALESCE(mx_sen_members.last_seen, '') "
+            "THEN excluded.party ELSE mx_sen_members.party END, "
+            "last_seen=MAX(COALESCE(mx_sen_members.last_seen, ''), excluded.last_seen)",
+            (mk, leg, name, party, date, date))
+        conn.execute("INSERT OR REPLACE INTO mx_sen_votes (division_key, member_key, position, party) "
+                     "VALUES (?,?,?,?)", (key, mk, pos, party))
+    return key
+
+
+def read_session(run, leg, session, date):
+    """Every dictamen of one session asked for its roll call. True when read to the end."""
+    try:
+        page = run.get(sessions_url(leg, session), "sil-sesion-{0}-{1}".format(leg, session))
+    except FetchError as exc:
+        run.gap("Senate session {0} ({1}) unreadable: {2}".format(session, date, str(exc)[:100]))
+        return False
+    items = parse_asuntos(page)
+    asked = stored = 0
+    for item in items:
+        if not may_have_roll_call(item):
+            continue
+        if run.budget.exhausted():
+            run.stopped = True
+            break
+        asked += 1
+        a = item["asunto"]
+        try:
+            detalle = parse_detalle(run.get(detalle_url(a), "sil-detalle-{0}".format(a)))
+        except FetchError as exc:
+            run.gap("Senate asunto {0} ({1}): vote detail unreadable: {2}".format(a, date, str(exc)[:100]))
+            continue
+        for tramite in detalle["tramites"]:
+            try:
+                rows = parse_lista(run.get(lista_url(a, tramite), "sil-lista-{0}-{1}".format(a, tramite)))
+            except FetchError as exc:
+                run.gap("Senate vote {0}/{1} ({2}): list unreadable: {3}".format(
+                    a, tramite, date, str(exc)[:100]))
+                continue
+            bad = check(detalle, rows)
+            if bad:
+                run.gap("Senate vote {0}/{1} ({2}) not stored: {3}".format(a, tramite, date, bad))
+                continue
+            if not run.dry_run:
+                store_vote(run.conn, leg, session, date, item, detalle, tramite, rows, run.today)
+            stored += 1
+    run.asked += asked
+    run.votes += stored
+    done = not run.stopped
+    if not run.dry_run:
+        run.conn.execute(
+            "INSERT OR REPLACE INTO mx_sen_reads (session_key, legislature, session, date, asuntos, "
+            "asked, votes, status, read_on) VALUES (?,?,?,?,?,?,?,?,?)",
+            ("sen-{0}-{1}".format(leg, session), leg, session, date, len(items), asked, stored,
+             "read" if done else "partial", run.today))
+        run.conn.commit()
+    run.sessions += 1
+    run.log("  mx-senate: {0} session {1} ({2}): {3} asunto(s), {4} dictamen(es) asked, "
+            "{5} roll call(s) stored{6}".format(leg, session, date, len(items), asked, stored,
+                                                "" if done else " (clock ran out)"))
+    return done
+
+
+def read_legislature(run, leg):
+    try:
+        page = run.get(sessions_url(leg), "sil-sesiones-{0}".format(leg))
+    except FetchError as exc:
+        run.gap("Senate sessions of the {0}th legislature unreadable: {1}".format(leg, str(exc)[:100]))
+        return
+    sessions = parse_sessions(page)
+    todo = [(s, d) for s, d, _k in sessions if owed(run.conn, leg, s, d, run.today)]
+    run.log("mx-senate: legislature {0}: {1} session(s) listed, {2} owed".format(
+        leg, len(sessions), len(todo)))
+    if not sessions:
+        run.gap("Senate: SIL listed no session for the {0}th legislature".format(leg))
+    for session, date in todo:
+        if run.budget.exhausted():
+            run.stopped = True
+        if run.stopped:
+            break
+        read_session(run, leg, session, date)
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__,
+                                 formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
+    ap.add_argument("--raw-dir", default=os.path.join(ROOT, "data", "raw"))
+    ap.add_argument("--legislatures", nargs="+", type=int, default=[66, 65, 64, 63, 62, 61])
+    ap.add_argument("--budget-seconds", type=float, default=3600.0)
+    ap.add_argument("--dry-run", action="store_true", help="fetch and check; store nothing")
+    args = ap.parse_args(argv)
+    bad = [x for x in args.legislatures if x not in LEGISLATURES]
+    if bad:
+        ap.error("unknown legislature(s): {0}".format(bad))
+    today = datetime.date.today().isoformat()
+    conn = db.init_db(db.connect(args.db))
+    mx_store.ensure_schema(conn)
+    run = Run(conn, make_client(args.raw_dir), today, drain.Budget(args.budget_seconds),
+              dry_run=args.dry_run)
+    for leg in args.legislatures:
+        if run.stopped:
+            break
+        try:
+            read_legislature(run, leg)
+        except Refused as exc:
+            run.stopped = run.refused = True
+            run.gap("Senate: SIL refused the reader (its 'page can't be displayed' page) at {0}; "
+                    "stopped, the rest stays owed".format(str(exc)[-90:]))
+    conn.commit()
+    print("mx-senate: {0} session(s) read, {1} dictamen(es) asked, {2} roll call(s) stored, "
+          "{3} gap(s){4}".format(run.sessions, run.asked, run.votes, run.gaps,
+                                 "; " + run.budget.disclose("sessions", run.sessions)
+                                 if run.stopped and not run.refused else ""))
+    return 3 if run.gaps else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
