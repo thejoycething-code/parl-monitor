@@ -81,6 +81,61 @@ DIRECTIONAL = ("Yea", "Nay")
 PASSAGE = ("passage", "suspend the rules and pass", "concur", "suspend the rules and agree")
 LABELS = {"yea": "Yea", "nay": "Nay"}
 
+# PARTY LINE (25 November 2026: Chris, "do all three"; the UK rule of 14
+# November 2026, src/stance.party_lines, "Yes + or - when whipped"). A
+# sitting member with NO scored vote of their own on the area (most often a
+# member sworn in after the area's roll calls) takes + or - from their party
+# where the party plainly whipped it: at least 3 roll calls on the area this
+# Congress, each with 10 or more of the party voting and 95% of them one
+# way, every one of those the same way, and splits on no more than a tenth.
+# Never ++ or --; never on a conscience area (config/stance_overrides.yaml
+# party_line.exclude_areas: abortion, assisted dying, surrogacy); a member's
+# own vote, sponsorship or words always win. Drafts, like every US placement.
+PARTY_LINE_SINCE = "2025-01-03"            # the 119th Congress
+PARTY_NAMES = {"D": "Democrats", "R": "Republicans", "I": "Independents"}
+
+
+def party_line_cfg(root=ROOT):
+    """The party_line block of config/stance_overrides.yaml, or None (off)."""
+    import yaml
+    try:
+        with open(os.path.join(root, "config", "stance_overrides.yaml"), encoding="utf-8") as h:
+            cfg = yaml.safe_load(h) or {}
+    except OSError:
+        return None
+    return cfg.get("party_line")
+
+
+def party_lines(tally, cfg):
+    """{party: (+1|-1, note)} from {(party, roll call): [with, against]}."""
+    from src import stance
+    cfg = cfg or {}
+    return stance.lines_from_tally(
+        tally, int(cfg.get("min_divisions", stance.PARTY_LINE_MIN_DIVS)),
+        float(cfg.get("cohesion", stance.PARTY_LINE_COHESION)),
+        int(cfg.get("min_voters", stance.PARTY_LINE_MIN_VOTERS)),
+        float(cfg.get("max_split", stance.PARTY_LINE_MAX_SPLIT)),
+        PARTY_LINE_SINCE, unit="roll calls")
+
+
+def apply_party_line(row, r, line):
+    """Place a sitting member with no scored act of their own from their
+    party's line, labelled; leaves every other row as it is."""
+    if not line or not row.get("sitting") or row.get("column") != "0" or r["scored"] \
+            or row.get("speech_reading"):
+        return row
+    row["column"] = "+" if line[0] > 0 else "-"
+    note = line[1].replace("PARTY LINE: ", "PARTY LINE (draft, not the member's own record): ")
+    if isinstance(row.get("comments"), list):
+        row["comments"].insert(0, note)
+    else:
+        row["comments"] = note + (" | " + row["comments"] if row.get("comments") else "")
+    row["based_on"] = "PARTY LINE: the party's whipped-looking roll calls, not the member's own"
+    row["confidence"] = "weak (party line, not the member's own votes)"
+    row["decision_maker"] = row.get("decision_maker", "") + " [PARTY LINE]"
+    row["party_line"] = True
+    return row
+
 
 def _areas(text):
     return json.loads(text or "[]")
@@ -119,10 +174,12 @@ def chamber_roster(conn, chamber):
     return members, sitting
 
 
-def build_rows(conn, area, chamber, entries, bill_entries, today=None, automatic=None):
+def build_rows(conn, area, chamber, entries, bill_entries, today=None, automatic=None,
+               party_line=None):
     """(rows, roll calls listed, the latest decisive roll call). `automatic`:
     {division key: verdict} from src/readings5ca.automatic_verdicts (None:
-    signed readings only, as before 21 October 2026)."""
+    signed readings only, as before 21 October 2026). `party_line`: the
+    party-line rule's settings (None: config/stance_overrides.yaml's; {} off)."""
     automatic = automatic or {}
     today = today or datetime.date.today().isoformat()
     members, sitting = chamber_roster(conn, chamber)
@@ -134,6 +191,7 @@ def build_rows(conn, area, chamber, entries, bill_entries, today=None, automatic
         for d in divisions}
 
     per = {}
+    tally = {}                     # (party, roll call) -> [with us, against us]
 
     def rec(pid):
         return per.setdefault(pid, {"scored": [], "lines": [], "voted": False, "cosponsored": 0})
@@ -158,6 +216,9 @@ def build_rows(conn, area, chamber, entries, bill_entries, today=None, automatic
             label = "VOTE {0} ({1}): {2}".format(position.upper(), party or "?", base)
             side = "yea" if position == "Yea" else "nay"
             s, why, kind = r5.score(entry, side, automatic.get(d["division_key"]))
+            if s and (d["date"] or "") >= PARTY_LINE_SINCE and party:
+                t = tally.setdefault((PARTY_NAMES.get(party, party), d["division_key"]), [0, 0])
+                t[0 if s > 0 else 1] += 1
             if s is not None:
                 r["scored"].append((s, d["date"] or "", label, kind))
                 r["lines"].append("{0} [{1:+d}: {2}]".format(label, s, r5.clip(why, 120)))
@@ -237,6 +298,10 @@ def build_rows(conn, area, chamber, entries, bill_entries, today=None, automatic
             rec(pid).setdefault("read", []).extend(got)
     decisive = r5.decisive(divisions, entries)
     latest = decisive[-1] if decisive else None
+    cfg = party_line_cfg() if party_line is None else party_line
+    lines = {}
+    if cfg and area not in [int(a) for a in (cfg.get("exclude_areas") or [])]:
+        lines = party_lines(tally, cfg)
     rows = []
     for pid, r in per.items():
         m = members.get(pid) or {}
@@ -257,6 +322,7 @@ def build_rows(conn, area, chamber, entries, bill_entries, today=None, automatic
                             where, is_sitting, cap_note=cap, today=today,
                                   read=r.get("read"))
         row["cosponsored"] = r["cosponsored"]
+        apply_party_line(row, r, lines.get(PARTY_NAMES.get(m.get("party"), m.get("party"))))
         rows.append(row)
     return r5.sort_rows(rows), divisions, latest
 

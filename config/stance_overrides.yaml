@@ -179,7 +179,9 @@ champions:
 # issue takes + or - from a party that voted as one on it again and again this
 # Parliament (src/stance.party_lines). Never ++ or --; the member's own vote
 # always wins, so the floors above still make decriminalisation and assisted
-# suicide voters --. Remove this block to switch it off.
+# suicide voters --. Remove this block to switch it off. Since 25 November
+# 2026 the US sheets use it too (tools/us_5ca.py: roll calls of the 119th
+# Congress, `since` below is the UK's), as drafts labelled [PARTY LINE].
 party_line:
   min_divisions: 3     # whipped-looking divisions on the issue, all one way
   cohesion: 0.95       # share of the party's voters in one lobby

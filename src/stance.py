@@ -648,6 +648,14 @@ def party_lines(conn, events_by_member, house="Commons", cfg=None, whip_map=None
             t = tally.setdefault((party, r["ref"].rsplit(":", 1)[0]), [0, 0])
             t[0 if r["stance"] > 0 else 1] += 1
 
+    return lines_from_tally(tally, min_divs, cohesion, min_voters, max_split, since)
+
+
+def lines_from_tally(tally, min_divs=PARTY_LINE_MIN_DIVS, cohesion=PARTY_LINE_COHESION,
+                     min_voters=PARTY_LINE_MIN_VOTERS, max_split=PARTY_LINE_MAX_SPLIT,
+                     since=PARTY_LINE_SINCE, unit="divisions"):
+    """{party: (+1|-1, note)} from {(party, division): [with, against]}: the
+    rule above, shared with the US sheets (tools/us_5ca.py, 25 November 2026)."""
     per_party = {}
     for (party, _div), (w, a) in tally.items():
         if w + a < min_voters:
@@ -669,8 +677,9 @@ def party_lines(conn, events_by_member, house="Commons", cfg=None, whip_map=None
             continue
         sign = 1 if p["with"] else -1
         out[party] = (sign, "PARTY LINE: no votes of their own here; {0} voted as one {1} us "
-                            "on {2} of its {3} divisions on this issue since {4}".format(
-                                party, "with" if sign > 0 else "against", n_line, p["n"], since))
+                            "on {2} of its {3} {5} on this issue since {4}".format(
+                                party, "with" if sign > 0 else "against", n_line, p["n"], since,
+                                unit))
     return out
 
 
