@@ -178,11 +178,13 @@ function fakeStore(answers) {
     const s = fakeStore([[/country = 'ca-targets' and file = 'list\.md'/, [{ body: '# Parliament of Canada: bills with a target list' }]],
       [/file = 'bill-45-1-c-34\.md'/, [{ name: 'Targets: Bill C-34', body: '# Targets: Bill C-34 Safe Social Media Act' }]],
       [/file like 'bill-%-c-41\.md'/, [{ name: 'Targets: Bill C-41', body: '# Targets: Bill C-41 MAID' }]],
-      [/country = 'ie-targets' and file like 'bill-%'\s+and name ilike '%media%'/, [{ name: 'Targets: Media Regulation Bill 2026', body: '# Targets: Media Regulation Bill 2026' }]]]);
+      [/country = 'ie-targets' and file like 'bill-%'\s+and name ilike '%media%'/, [{ name: 'Targets: Media Regulation Bill 2026', body: '# Targets: Media Regulation Bill 2026' }]],
+      [/country = 'br-targets' and file = 'bill-pl-896-2023\.md'/, [{ name: 'Targets: PL 896/2023', body: '# Targets: PL 896/2023' }]]]);
     assert.match((await callTool(s, 'get_bill_targets', { country: 'ca' })).text, /Parliament of Canada/);
     assert.match((await callTool(s, 'get_bill_targets', { country: 'ca', bill: '45-1/C-34' })).text, /Safe Social Media/);
     assert.match((await callTool(s, 'get_bill_targets', { country: 'ca', bill: 'Bill C-41' })).text, /MAID/);
     assert.match((await callTool(s, 'get_bill_targets', { country: 'ie', bill: 'media' })).text, /Media Regulation/);
+    assert.match((await callTool(s, 'get_bill_targets', { country: 'br', bill: 'PL 896/2023' })).text, /PL 896\/2023/);
     await assert.rejects(callTool(s, 'get_bill_targets', { country: 'au', bill: 'x', asks: true }), /UK bills only/);
   });
   await test('get_response_draft lists the open calls, then gives a draft by key', async () => {
