@@ -704,8 +704,19 @@ def pull(conn, client, today, key, since=None, until=None, tax=None, budget=None
     since = since or first_date(today)
     until = until or today
     try:
-        packages = list_days(client, key, since, until) if key else \
-            list_days_sitemap(client, since, until)
+        if key:
+            try:
+                packages = list_days(client, key, since, until)
+            except (FetchError, ValueError) as exc:
+                # 22 November 2026: the 2018 history period failed nine runs
+                # running on api.govinfo.gov timing out over a year's listing
+                # (pageSize 1000); every day was already held. The keyless
+                # sitemap lists the same packages, so it stands in.
+                log("  us-record: the API listing failed ({0}); the sitemap lists the days "
+                    "instead".format(str(exc)[:160]))
+                packages = list_days_sitemap(client, since, until)
+        else:
+            packages = list_days_sitemap(client, since, until)
         # Read now, while the listing is the last reply: the page fetches
         # below run in parallel and carry no rate-limit headers anyway.
         rate = {k.lower(): v for k, v in (getattr(client, "last_headers", None) or {}).items()}

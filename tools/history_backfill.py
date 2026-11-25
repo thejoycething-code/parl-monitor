@@ -54,7 +54,7 @@ NOTHING_LEFT = 4         # --left: every period of the plan is done
 # .record), and a plan whose last run of some owed period merely ran out of
 # time or yielded is never left out.
 KIND_ORDER = ("votes", "speeches", "questions", "members", "bills", "committees",
-              "secondary", "petitions", "registers")
+              "secondary", "petitions", "registers", "states")
 AUTO_LIMIT = 12
 AUTO_MAX_RUNS = 3
 
@@ -75,7 +75,7 @@ def auto_keys(conn, plans, since, limit=AUTO_LIMIT, max_runs=AUTO_MAX_RUNS, now=
     out, stuck = [], []
     for (cc, kind), plan in sorted(plans.items(),
                                    key=lambda kv: (order.get(kv[0][1], len(order)), kv[0])):
-        if plan.status != "ready" or cc in skip:
+        if plan.status != "ready" or cc in skip or not plan.auto:
             continue
         if plan.quiet_hours and not hb.in_quiet_hours(plan, now):
             continue
