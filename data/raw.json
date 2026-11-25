@@ -4642,7 +4642,7 @@
       "sha256": "17ae5a9e43eff049801926b9547d83d76458cd814309dc1bbf14f1367ab87d84"
     },
     "2026-11-25": {
-      "bytes": 199606809,
+      "bytes": 209655036,
       "feeds": [
         "au-rollcalls",
         "au-states",
@@ -4668,11 +4668,11 @@
         "us-senate-record",
         "us-states"
       ],
-      "files": 26982,
-      "parts": 15,
+      "files": 27925,
+      "parts": 16,
       "published_by": "local",
-      "published_utc": "2026-11-25T05:46:39Z",
-      "sha256": "1b72a9ae67dcd691c07aaa186e2d8d9c27e7bf0ba0819adfe6fe30d5990782b1"
+      "published_utc": "2026-11-25T06:20:48Z",
+      "sha256": "2148e355b99424002f5ff01f086abf76d931b6c64c1b351bbb8c41d22be152a7"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
