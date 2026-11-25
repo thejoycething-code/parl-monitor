@@ -565,6 +565,22 @@ route (thread "Find another route to Dominican Senate votes"):
   `config/do-senate-named-dissent.yaml` (source and Chris's sign-off per row).
   On the five sample actas: 69 of 165 votes proven, 15 unanimous.
 - **Press sheet**: `/mnt/project-files/dominican/senado-key-votes-press-2026-11-19.md`.
+- **Press, named only** (25 November): where the press names how a
+  senator voted but the acta cannot prove who was present (so nobody else
+  can be deduced), a `named_only: true` row in the same config stores just
+  the named senators, labelled "No (según la prensa)". The names must be on
+  that day's roll calls and not outnumber the vote's not-yes count, or the
+  row is a gap. First rows: Código Penal 3 July 2024 (acta 0222 vote 016,
+  20 of 22; Raful and Lorenzo against, Diario Libre and Acento) and 31 July
+  2025 (acta 0068 vote 013, 26 of 27; Taveras against, Diario Libre).
+- **Routes checked and closed** (25 November): the acta PDFs leave the
+  "Anexo votaciones electrónicas" out (acta 0104 of 2022 ends on an empty
+  boxed page "119 de 118"; 0127 of 2022, 0160 and 0166 of 2023 and both 22
+  July 2026 actas carry no vote sheet, only the crest and speech photos);
+  the DSpace "Proyectos de Ley" expedientes (the Código Penal's is 176
+  scanned pages) hold the law text, not votes; the senators' own "Informe de
+  gestión" reports and the bulletins have no vote lists; no Senate vote
+  dataset on the open-data portals.
 - **Ally request**: a Dominican with a cédula files the Ley 200-04 request
   for the voting system's export (`/mnt/project-files/dominican/senado-saip-solicitud-aliado-2026-11.md`).
 - **Video**: the sittings stream on YouTube @SenadoRD, but YouTube's
