@@ -50,6 +50,18 @@ def moment(folder):
     return (pick["at"] + min(20, max(3, pick["seconds"] // 3))) if pick else 120
 
 
+def frames(at):
+    """The seconds to try in turn: the chosen moment, then earlier ones. A
+    frame deep into a long sitting can fail where the stream's start does not
+    (the 17 November Lords Health Bill pack, 8,348 s in, failed on every
+    deploy of 19 November, Chris: "do all four"). Three tries at most."""
+    out = []
+    for t in (at, 600, 60):
+        if t <= at and t not in out:
+            out.append(t)
+    return out
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--force", action="store_true")
@@ -69,19 +81,29 @@ def main(argv=None):
             continue
         if not meta.get("manifest"):
             continue
-        at = moment(folder)
-        # -nostdin and a closed stdin: ffmpeg otherwise reads the keyboard, and
-        # a run started from a terminal (where the job is a background process
-        # group under tools/timelimit.pl) is stopped by the terminal on that
-        # read, so even the 120s timeout never fires (23 November 2026).
-        cmd = [exe, "-nostdin", "-loglevel", "error", "-y", "-ss", str(at), "-i", meta["manifest"], "-frames:v", "1",
-               "-vf", "scale=640:-2", "-q:v", "4", out]
-        try:
-            subprocess.run(cmd, check=True, timeout=120, stdin=subprocess.DEVNULL)
-            made += 1
-            print("  {0}: frame at {1}s".format(os.path.basename(folder.rstrip(os.sep)), at))
-        except Exception as exc:                            # noqa: BLE001
-            print("  [gap] {0}: {1}".format(os.path.basename(folder.rstrip(os.sep)), exc))
+        name = os.path.basename(folder.rstrip(os.sep))
+        tried = []
+        for at in frames(moment(folder)):
+            # -nostdin and a closed stdin: ffmpeg otherwise reads the keyboard, and
+            # a run started from a terminal (where the job is a background process
+            # group under tools/timelimit.pl) is stopped by the terminal on that
+            # read, so even the 120s timeout never fires (23 November 2026).
+            cmd = [exe, "-nostdin", "-loglevel", "error", "-y", "-ss", str(at), "-i", meta["manifest"], "-frames:v", "1",
+                   "-vf", "scale=640:-2", "-q:v", "4", out]
+            try:
+                subprocess.run(cmd, check=True, timeout=120 if not tried else 60, stdin=subprocess.DEVNULL)
+            except Exception as exc:                        # noqa: BLE001
+                tried.append("{0}s: {1}".format(at, str(exc)[:160]))
+                continue
+            if os.path.exists(out) and os.path.getsize(out) > 0:
+                made += 1
+                print("  {0}: frame at {1}s{2}".format(name, at, " (after {0} failed)".format(len(tried)) if tried else ""))
+                break
+            tried.append("{0}s: no frame written".format(at))
+        else:
+            if os.path.exists(out) and not os.path.getsize(out):
+                os.remove(out)
+            print("  [gap] {0}: {1}".format(name, "; ".join(tried)))
     print("pack thumbs: {0} made".format(made))
     return 0
 
