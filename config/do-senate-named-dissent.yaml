@@ -47,3 +47,25 @@
   named_only: true
   basis: "named in the press: Diario Libre says the one vote against was Antonio Taveras (PRM, Santo Domingo)"
   source: https://www.diariolibre.com/politica/congreso-nacional/2025/07/31/senado-convierte-en-ley-el-codigo-penal/3200523
+
+- acta: 156
+  vote: 12
+  date: 2023-02-08
+  iniciativa: 01676-2022
+  subject: Código Penal, first reading (23 of 27 present in favour)
+  names: [Aris Yván Lorenzo Suero, Faride Virginia Raful Soriano, Dionis Alfonso Sánchez Carrasco]
+  position: "NO"
+  named_only: true
+  basis: "named in the press, one outlet: Diario Libre reports the pro-causales groups' account that Lorenzo, Raful and Sánchez voted against (4 did not vote yes; the fourth is unnamed). All three are on that day's roll calls."
+  source: https://diariolibre.com/actualidad/politica/2023/02/08/pro-causales-del-aborto-truenan-contra-senadores-por-cp/2221677
+
+- acta: 156
+  vote: 9
+  date: 2023-02-08
+  iniciativa: 01676-2022
+  subject: Código Penal first reading, Faride Raful's amendment to add the three abortion causales (7 yes, 21 against)
+  names: [Faride Virginia Raful Soriano, Ginnette Altagracia Bournigal Socías de Jiménez, Melania Salvador Jiménez, José Manuel del Castillo Saviñón, Aris Yván Lorenzo Suero]
+  position: "SI"
+  named_only: true
+  basis: "named in the press, one outlet: El Nuevo Diario says only Bournigal, Melania Salvador, Del Castillo Saviñón, Lorenzo and Raful backed the three causales in the votes (7 voted yes; two are unnamed). Diario Libre and El Caribe give the totals only. All five are on that day's roll calls."
+  source: https://elnuevodiario.com.do/senado-aprueba-en-primera-lectura-el-codigo-penal-sin-las-tres-causales/

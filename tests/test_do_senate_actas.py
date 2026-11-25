@@ -188,11 +188,26 @@ class StoreTest(unittest.TestCase):
             self.assertEqual(self.conn.execute(
                 "SELECT COUNT(*) FROM do_votes WHERE division_key='sen/2026-07-22/127/002'").fetchone()[0], 0)
 
+    def test_named_only_yes_on_a_minority_motion(self):
+        a = acta("2026-07-22-0127")
+        for v in a["votes"]:
+            if v["n"] == "002":
+                v["present"], v["yes"] = 27, 2         # a minority motion: 2 of 27
+        two = ["Omar Leonel Fernández Domínguez", "Félix Ramón Bautista Rosario"]
+        row = {"names": two, "position": "SI", "named_only": True, "date": "2026-07-22"}
+        tool.store_acta(self.conn, a, {"uuid": "x", "name": "x"}, self.today, {("127", "002"): row})
+        rows = self.conn.execute("SELECT position, label FROM do_votes WHERE division_key='sen/2026-07-22/127/002'").fetchall()
+        self.assertEqual([tuple(r) for r in rows], [("SI", tool.LABEL_PRESS_YES)] * 2)
+        self.conn.execute("DELETE FROM do_votes")
+        row = dict(row, names=two + ["Eduard Alexis Espiritusanto Castillo"])    # more names than yes votes
+        tool.store_acta(self.conn, a, {"uuid": "x", "name": "x"}, self.today, {("127", "002"): row})
+        self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM do_votes").fetchone()[0], 0)
+
     def test_config_press_rows_are_named_only(self):
         dissent = tool.load_dissent()
-        for key in (("222", "016"), ("68", "013")):
+        for key in (("222", "016"), ("68", "013"), ("156", "012"), ("156", "009")):
             self.assertTrue(dissent[key]["named_only"])
-            self.assertEqual(dissent[key]["position"], "NO")
+            self.assertIn(dissent[key]["position"], ("NO", "SI"))
 
     def test_same_acta_number_in_two_periods_keeps_both(self):
         a = acta("2026-07-22-0127")

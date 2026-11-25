@@ -63,6 +63,7 @@ LABEL_NO = "No (deducido del acta y prensa)"
 LABEL_NOT_YES = "No o abstención (deducido del acta y prensa)"
 LABEL_PRESS_NO = "No (según la prensa)"
 LABEL_PRESS_NOT_YES = "No o abstención (según la prensa)"
+LABEL_PRESS_YES = "Sí (según la prensa)"
 
 
 def make_client():
@@ -246,17 +247,26 @@ def store_acta(conn, acta, item, today, dissent, tax=None, wl=None):
 
 def store_named_only(conn, acta, num, v, key, date, named, today):
     """A `named_only` row: the source names how these senators voted, and
-    nothing is deduced about anyone else. Used where the acta cannot prove
+    nothing is deduced about anyone else. position "NO", "NOT_YES" or "SI".
+    Used where the acta cannot prove
     who was present for the vote (tier not 'proven'), so the yes voters stay
     unnamed. The names must be on that day's roll calls and must not
     outnumber the vote's not-yes count; otherwise nothing is stored and the
     row is a gap. Returns the rows written."""
     rolled = {sa.member_key(n) for n in acta["opening"] + acta["late"] + acta["final"]}
     keys = [sa.member_key(n) for n in named["names"]]
-    if len(set(keys)) > v["not_yes"] or not set(keys) <= rolled:
+    # position "SI" (25 November 2026): the source names the few who voted
+    # FOR a minority motion (an amendment adding the abortion causales, 7 of
+    # 28); they must not outnumber the yes count.
+    yes_row = named.get("position") == "SI"
+    room = v["yes"] if yes_row else v["not_yes"]
+    if len(set(keys)) > room or not set(keys) <= rolled:
         _gap(conn, today, "named dissent does not fit acta {0} vote {1}".format(num, v["n"]))
         return 0
-    pos, label = ("NO", LABEL_PRESS_NO) if named.get("position") == "NO" else ("NOT_YES", LABEL_PRESS_NOT_YES)
+    if yes_row:
+        pos, label = "SI", LABEL_PRESS_YES
+    else:
+        pos, label = ("NO", LABEL_PRESS_NO) if named.get("position") == "NO" else ("NOT_YES", LABEL_PRESS_NOT_YES)
     for name in named["names"]:
         conn.execute("INSERT OR REPLACE INTO do_votes (division_key, member_key, name, party, position, label) "
                      "VALUES (?,?,?,?,?,?)", (key, senator_key(name), name, None, pos, label))
