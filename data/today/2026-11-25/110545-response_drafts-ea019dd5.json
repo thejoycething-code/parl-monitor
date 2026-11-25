@@ -1,0 +1,6 @@
+{
+ "at": "2026-11-25T11:05:45+00:00",
+ "source": "response_drafts",
+ "text": "*Drafted responses ready to edit* (2026-11-25)\nAsk the Parliamentary Monitor for get_response_draft with the key, or run `tools/response_drafts.py --show KEY` on the Mini.\n• <https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3367|Poselski projekt ustawy o zmianie niektórych ustaw w celu likwidacji Funduszu Kościelnego> (consultation abroad, closes 2026-11-29): `intl:pl:b35200d00110`\n• <http://www.regulations.gov/commenton/IRS-2026-1354-0001|Federal Scholarship Tax Credit> (US public comment, closes 2026-12-01): `fr:2026-20277`\n• <https://kormany.hu/dokumentumtar/tarsadalmi-egyeztetes-egyes-szocialis-targyu-kormanyrendeletek-modositasarol|Társadalmi egyeztetés egyes szociális tárgyú kormányrendeletek módosításáról> (consultation abroad, closes 2026-12-01): `intl:hu:1514b45e9ca1`",
+ "job": "bluesky-posts"
+}
