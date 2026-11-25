@@ -5,11 +5,19 @@
 
 *Sitting this week:* House sitting (plenary Fri 20 Nov) · Senate: no plenary on the published agenda this week (committees meeting Tue 24 Nov) (published to Tue 24 Nov) · Legislature Co: on its agenda Fri 20 Nov · House floor: floor list for the week of 16 November (16 item(s)); no floor list for the week of 23 November (not sitting)
 
+## Big dates
+
+> **BIG DATE** · **Tuesday 24 November** · SENATE · religious freedom
+>
+> **[Business meeting to consider S.5289, to protect the right to the free exercise of religion, and the nominations of Trevor Scott Pemberton, to be United States District Judge for the Northern District of Oklahoma](https://www.senate.gov/committees/hearings_meetings.htm)**, Senate Judiciary.
+>
+> *Context:* Senate Judiciary markup of S.5289 on free exercise of religion is a direct lobbying window. Contact committee members before the 24 November meeting.
+
 ## This week · Fri 20 to Sun 29 November
 
 | When | Where | What | Issue |
 |---|---|---|---|
-| Tue 24 Nov | SENATE | [Business meeting to consider S.5289, to protect the right to the free exercise of religion, and the nominations of Trevor Scott Pemberton, to be United States District Judge for the Northern District of Oklahoma](https://www.senate.gov/committees/hearings_meetings.htm), Senate Judiciary | religious freedom |
+| **Tue 24 Nov · BIG DATE** | SENATE | **[Business meeting to consider S.5289, to protect the right to the free exercise of religion, and the nominations of Trevor Scott Pemberton, to be United States District Judge for the Northern District of Oklahoma](https://www.senate.gov/committees/hearings_meetings.htm)**, Senate Judiciary. *Senate Judiciary markup of S.5289 on free exercise of religion is a direct lobbying window. Contact committee members before the 24 November meeting.* | religious freedom |
 | From Wed 18 Nov | HOUSE | [H.R. 5490 Dismantle Foreign Scam Syndicates Act](https://www.congress.gov/bill/119th-congress/house-bill/5490), floor list, under suspension of the rules | prostitution and trafficking |
 
 ## Further afield · Mon 30 November to 24 January
@@ -38,17 +46,11 @@
 
 ### Bills we track
 
-| Bill or item | Where | Next | Issue | Why we track it |
-|---|---|---|---|---|
-| 119/hr/15 | - | none set | sex-based rights · religious freedom | Equality Act (218 cosponsors). |
-| 119/s/1503 | - | none set | sex-based rights · religious freedom | Equality Act, Senate companion of H.R. |
-| 119/s/278 | - | none set | parental rights and education · free speech and civil liberties | Kids Off Social Media Act: bans social media accounts under 13. |
-| house-118-2-500 | - | none set | gender medicine and children | FY2025 NDAA (H.R. 5009), House motion to concur in the Senate amendment with an amendment, 11 December 2024, passed 281-140: the conference text kept the TRICARE ban on gender-dysphoria treatments fo… |
-| senate-118-2-325 | - | none set | gender medicine and children | FY2025 NDAA (H.R. 5009), Senate motion to concur in the House amendment to the Senate amendment, 18 December 2024, agreed 85-14: the same text, the minors' TRICARE ban included. |
+*5 more entries, no change.*
 
 ### Top lines
 
-- **Congress recorded no vote on our ground this week.** The House last voted on 2026-11-19, the Senate on 2026-11-18.
+- **Congress recorded no vote on our ground this week.** The House last voted on 2026-11-19, the Senate on 2026-11-19.
 - **[2]** [H.R. 8705](https://www.congress.gov/bill/119th-congress/house-bill/8705) CHARLIE Act: reported or on the calendar.
 - **[1]** [S. 69](https://www.congress.gov/bill/119th-congress/senate-bill/69) COLLUDE Act: reported or on the calendar.
 - **[0]** [H.R. 7834](https://www.congress.gov/bill/119th-congress/house-bill/7834) Safe Cloud Storage Act: passed one chamber.
@@ -227,7 +229,7 @@ _...and 78 more._
 
 ### The states
 
-*The fifty state legislatures, through Open States: bills on our ground that were signed, vetoed, passed a chamber or were introduced this week, by state, the live fights first: a state ranks by its strongest bill (the furthest step, then the judge's score). Matched on the title, the state's subject terms and its abstract, where the state gives them (many give neither). Same-day additions this week from California's leginfo downloads (10 bill(s)), the Massachusetts Legislature's API (143 bill(s)), the Michigan Legislature's website (2 bill(s)), the Missouri House's XML exports (87 bill(s)), the New Jersey Legislature's data downloads (7 bill(s)), the Texas Legislative Council's FTP (50 bill(s)), merged with Open States' rows and replaced by them once its files catch up.*
+*The fifty state legislatures, through Open States: bills on our ground that were signed, vetoed, passed a chamber or were introduced this week, by state, the live fights first: a state ranks by its strongest bill (the furthest step, then the judge's score). Matched on the title, the state's subject terms and its abstract, where the state gives them (many give neither). Same-day additions this week from the Arkansas Legislature's bill pages (43 bill(s)), California's leginfo downloads (10 bill(s)), the Massachusetts Legislature's API (143 bill(s)), the Michigan Legislature's website (2 bill(s)), the Missouri House's XML exports (87 bill(s)), the New Jersey Legislature's data downloads (7 bill(s)), the Texas Legislative Council's FTP (50 bill(s)), merged with Open States' rows and replaced by them once its files catch up.*
 
 **1 signed into law, 1 passed a chamber, 11 introduced**, in 5 state(s).
 
@@ -238,15 +240,17 @@ _...and 78 more._
 
 #### Ohio
 
-- · [OH HB 347](https://www.legislature.ohio.gov/legislation/136/hb347): Enact SHE WINS Act. *Passed in the Senate 2026-11-18; areas: Abortion.*
+- **[3]** [OH HB 347](https://www.legislature.ohio.gov/legislation/136/hb347): Enact SHE WINS Act. *Passed in the Senate 2026-11-18; areas: Abortion.*
+  - *Passed Ohio abortion informed-consent law, so confirm enactment and mobilise supporters to defend it against legal challenge.*
 
 #### Texas
 
 - **[3]** [TX HB 1219](https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1219): Relating to unprofessional conduct by mental health providers who attempt to change the sexual orientation of… *Introduced 2026-11-18; areas: Gender medicine children.*
   - *Makes it unprofessional conduct for mental health providers to attempt to change a child's sexual orientation. This is a conversion-practice ban for minors that removes parental and therapeutic choice. Mobilise supporters now.*
+- **[2]** [TX HB 1235](https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1235): Relating to prohibiting a sex offender from entering into a gestational agreement as an intended parent. *Introduced 2026-11-18; areas: Surrogacy embryology.*
+  - *Filed Texas bill barring sex offenders from gestational surrogacy as intended parents, so track its progress under our opposition to commercial surrogacy.*
 - **[2]** [TX HB 1220](https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1220): Relating to prohibited nonconsensual medical procedures and treatment on foster children with intersex traits. *Introduced 2026-11-18; areas: Gender medicine children, Parental rights education.*
   - *Restricts non-consensual medical procedures on foster children with intersex traits. Touches youth medical intervention and consent, and gender-identity subject terms mean watch for reach into transition treatment.*
-- · [TX HB 1235](https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1235): Relating to prohibiting a sex offender from entering into a gestational agreement as an intended parent. *Introduced 2026-11-18; areas: Surrogacy embryology.*
 
 #### Montana
 
@@ -273,14 +277,14 @@ _...and 78 more._
 ### Coverage
 
 - Countdown: the tables read the shared agenda (country_agenda, src/agendas/us.py: the House's committee calendar, the Clerk's next sitting, the Senate's committee and floor schedules and the Congressional Record's next Senate meeting, read by tools/us_schedule.py), 4 row(s) on our ground or watched to Sun 24 Jan; agenda read Fri 20 Nov (agenda run 2026-11-20), 4 point(s), 1 on our ground or watched.
-- Big dates are rows the free session judge scored 3 (1 of 4 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Big dates are rows the free session judge scored 3 (2 of 4 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - **Secondary legislation:** Federal Register rules and Congressional Review Act resolutions (mirrored): read 2026-11-20, 3344 in the window, 24 on our ground.
-- **Collected:** 136024 bills and resolutions (6508 on our ground), 10887 House and 2918 Senate roll calls, every member's position on each, every cosponsorship. Last pull: 2026-11-19.
+- **Collected:** 136024 bills and resolutions (6508 on our ground), 10887 House and 3193 Senate roll calls, every member's position on each, every cosponsorship. Last pull: 2026-11-20.
 - **The week ahead** (tools/us_schedule.py): the House floor list, House and Senate committee hearings and markups, and the Senate's next sitting, keyed on bill numbers.
-- **House amendment purposes** come first from the BILLSTATUS bulk files (keyless, a few days behind the floor), then from Congress.gov for what they have not explained (with a key): 3651 of 3645 House amendment votes carry one (74 from Congress.gov). A Senate amendment vote carries its purpose in the vote file (172 of 239). An amendment vote without one, or with only "In the nature of a substitute", still takes its bill's areas.
+- **House amendment purposes** come first from the BILLSTATUS bulk files (keyless, a few days behind the floor), then from Congress.gov for what they have not explained (with a key): 3651 of 3645 House amendment votes carry one (74 from Congress.gov). A Senate amendment vote carries its purpose in the vote file (172 of 245). An amendment vote without one, or with only "In the nature of a substitute", still takes its bill's areas.
 - **Executive and Court:** 8513 Federal Register documents since 20 January 2025 (67 on our ground); 142 Supreme Court opinions and 122 certiorari grants (23 on our ground).
-- **Floor debate** (tools/us_record.py): 1297 day(s) of the Congressional Record read (2017-01-03 to 2026-11-18), 101725 member speech(es) read, 5377 on our ground kept with an excerpt. "Floor N" on a bill line counts the Record's segments about or opening on that bill.
-- **State legislatures** (Open States; since 13 October 2026 also LegiScan's free API where a key is set, and the Kansas, California and Texas legislatures' own feeds, for the last day Open States' files lag): 4504 bills on our ground kept from 50 state(s), 6186 recorded votes with every legislator's position; 50 of 50 legislatures read, the last on 2026-11-20.
+- **Floor debate** (tools/us_record.py): 1812 day(s) of the Congressional Record read (2017-01-03 to 2026-11-18), 146976 member speech(es) read, 6974 on our ground kept with an excerpt. "Floor N" on a bill line counts the Record's segments about or opening on that bill.
+- **State legislatures** (Open States; since 13 October 2026 also LegiScan's free API where a key is set, and the Kansas, California and Texas legislatures' own feeds, for the last day Open States' files lag): 4504 bills on our ground kept from 50 state(s), 6225 recorded votes with every legislator's position; 50 of 50 legislatures read, the last on 2026-11-20.
 - **Not yet collected:** Federal Register notices (only presidential documents and rules are read), and Supreme Court dockets beyond the granted cases.
 - **Migration** is matched and stored but not shown, as in every edition here.
 - Specification and decisions: [docs/us-scope.md](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/us-scope.md).
