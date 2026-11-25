@@ -4642,7 +4642,7 @@
       "sha256": "17ae5a9e43eff049801926b9547d83d76458cd814309dc1bbf14f1367ab87d84"
     },
     "2026-11-25": {
-      "bytes": 211333855,
+      "bytes": 211333843,
       "feeds": [
         "au-rollcalls",
         "au-states",
@@ -4669,10 +4669,10 @@
         "us-states"
       ],
       "files": 31181,
-      "parts": 17,
+      "parts": 18,
       "published_by": "local",
-      "published_utc": "2026-11-25T06:28:46Z",
-      "sha256": "0d8843e90dd8ee17a63b20a0cc114f12a0784baf89db3c148f62613fc8b0b74a"
+      "published_utc": "2026-11-25T06:48:27Z",
+      "sha256": "a104baa07ae69f5bea32b0c6b0252016205050b97a0d070b38b8920b9475ea08"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
