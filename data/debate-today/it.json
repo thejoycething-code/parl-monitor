@@ -23,13 +23,75 @@
  ],
  "cc": "it",
  "date": "2026-11-25",
- "debates": [],
- "documents": 1,
+ "debates": [
+  {
+   "agenda_point": false,
+   "areas": [
+    1,
+    5,
+    6,
+    7,
+    9,
+    12
+   ],
+   "chamber": null,
+   "debate_id": "401dfdddf217",
+   "speakers": 9,
+   "speeches": 9,
+   "tier": 1,
+   "title": "Si riprende la discussione",
+   "url": "https://www.camera.it/leg19/410?idSeduta=0752&tipo=stenografico#sed0752.stenografico.tit00060.sub00010.int00490"
+  },
+  {
+   "agenda_point": false,
+   "areas": [],
+   "chamber": null,
+   "debate_id": "bb3c2217968e",
+   "speakers": 2,
+   "speeches": 4,
+   "tier": 1,
+   "title": "Svolgimento di interrogazioni a risposta immediata: Elementi e iniziative in ordine alle frodi relative all'assegno di inclusione, nonché in merito all'adozione del decreto attuativo del cosiddetto «bonus AdI» per l'avvio di attività autonome - n. 3-03046",
+   "url": "https://www.camera.it/leg19/410?idSeduta=0752&tipo=stenografico#sed0752.stenografico.tit00070.sub00100.int00120"
+  },
+  {
+   "agenda_point": false,
+   "areas": [
+    5,
+    6,
+    8
+   ],
+   "chamber": null,
+   "debate_id": "567f55c0c675",
+   "speakers": 2,
+   "speeches": 2,
+   "tier": 1,
+   "title": "Seguito della discussione del disegno di legge: S. 2053 - Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n. 170, recante misure urgenti per garantire il regolare avvio dell'anno scolastico 2026/2027, per l'accompagnamento delle misure del Piano nazionale di ripresa e resilienza (PNRR) di competenza del Ministero dell'istruzione e del merito, per la promozione dell'integrazione degli studenti stranieri nell'ambito scolastico, nonché in materia di formazione superiore e ricerca (Approvato dal Senato) (A.C. 3189 ​)",
+   "url": "https://www.camera.it/leg19/410?idSeduta=0752&tipo=stenografico#sed0752.stenografico.tit00090.sub00010.int00060"
+  }
+ ],
+ "documents": 2,
  "gaps": [],
- "key": null,
+ "key": {
+  "agenda_point": false,
+  "areas": [
+   1,
+   5,
+   6,
+   7,
+   9,
+   12
+  ],
+  "chamber": null,
+  "debate_id": "401dfdddf217",
+  "speakers": 9,
+  "speeches": 9,
+  "tier": 1,
+  "title": "Si riprende la discussione",
+  "url": "https://www.camera.it/leg19/410?idSeduta=0752&tipo=stenografico#sed0752.stenografico.tit00060.sub00010.int00490"
+ },
  "key_speakers": 5,
  "live": false,
  "published": true,
- "read_at": "2026-11-25T00:43",
+ "read_at": "2026-11-25T16:55",
  "source": "resoconto stenografico (Camera dei deputati)"
 }
