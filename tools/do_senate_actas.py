@@ -285,6 +285,7 @@ def run(conn, client, today, budget_s, log=print):
         reresolve(conn, today, log=log)
     start, gaps = time.monotonic(), False
     dissent = load_dissent()
+    apply_config_rows(conn, today, dissent, log=log)
     # Read already: everything except an incomplete acta parsed by an older
     # parser (src/do_senate_actas.PARSER_VERSION), which is read again.
     seen = set()
@@ -321,6 +322,24 @@ def run(conn, client, today, budget_s, log=print):
         totals = [totals[0] + 1, totals[1] + votes, totals[2] + proven, totals[3] + rows]
     log("do-senate-actas: {0} actas, {1} votes, {2} proven, {3} senator positions".format(*totals))
     return 3 if gaps else 0
+
+
+def apply_config_rows(conn, today, dissent, log=print):
+    """Re-store each already-read acta that a named-dissent row points at, so
+    a row added to config/do-senate-named-dissent.yaml takes effect on the
+    next weekly, not only on a full --reresolve (25 November 2026: the
+    press rows of #893 and #896 named actas the store had read before)."""
+    n = 0
+    for (num, _vote), row in dissent.items():
+        for uuid, name, date, parsed in conn.execute(
+                "SELECT item_uuid, name, date, parsed FROM do_senate_actas WHERE acta=? AND date=? "
+                "AND parsed IS NOT NULL", (num, str(row.get("date") or ""))).fetchall():
+            store_acta(conn, json.loads(parsed), {"uuid": uuid, "name": name, "date": date}, today, dissent)
+            n += 1
+    conn.commit()
+    if n:
+        log("do-senate-actas: applied named-dissent rows to {0} stored actas".format(n))
+    return n
 
 
 def reresolve(conn, today, log=print):
