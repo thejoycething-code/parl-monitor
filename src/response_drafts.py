@@ -30,6 +30,7 @@ from __future__ import annotations
 import datetime
 import json
 import re
+import sqlite3
 
 MIN_LEAD_DAYS = 3
 HIDDEN = (11,)                       # migration: collated, never campaigned
@@ -110,7 +111,38 @@ def open_calls(conn, today):
             out.append({"key": "fr:" + num, "kind": "comment", "title": title, "body": body,
                         "closes": closing[:10], "url": comment_url or html_url, "areas": a,
                         "text": _plain(" ".join(x for x in (action, abstract) if x))[:MAX_TEXT]})
+    out += country_calls(conn, floor)
     return sorted(out, key=lambda c: (c["closes"] is None, c["closes"] or "", c["title"]))
+
+
+SKIP_EDITIONS = ("uk", "us")         # their own feeds above
+
+
+def country_calls(conn, floor, codes=None):
+    """Open calls in the country editions, in open_calls' shape (kind "country")."""
+    import hashlib
+    from src import country_consultations_page as ccp, country_site, latam
+    out, seen = [], set()
+    ccs = [cc for code in (codes if codes is not None else country_site.codes()) for cc in country_site.members(code)]
+    for code in ccs:
+        if code in SKIP_EDITIONS:
+            continue
+        name = "the European Union" if code == "eu" else latam.NAMES.get(code) or country_site.name_of(code)
+        try:
+            rows = ccp.entries(conn, code, {})
+        except (sqlite3.Error, KeyError):                   # an older store without an edition's columns
+            continue
+        for r in rows:
+            areas = _areas(json.dumps([int(a) for a in r["a"] if str(a).isdigit()]))
+            if not areas or not r["cl"] or r["cl"] < floor or r["x"] or not r["u"] or r["u"] in seen:
+                continue
+            seen.add(r["u"])
+            out.append({"key": "intl:{0}:{1}".format(code, hashlib.sha1(r["u"].encode()).hexdigest()[:12]),
+                        "kind": "country", "title": " ".join(r["t"].split()), "body": r["w"] or "Government",
+                        "closes": r["cl"][:10], "url": r["u"], "areas": areas,
+                        "text": _plain(r["d"])[:MAX_TEXT], "country": name,
+                        "what": r["k"] or "Consultation"})
+    return out
 
 
 def pending(conn, today, limit):
@@ -129,8 +161,10 @@ def positions(areas):
 
 
 KINDS = {"consultation": "UK Government consultation", "evidence": "UK select committee call for written evidence",
-         "comment": "US federal agency rule or notice open for public comment"}
-LABELS = {"consultation": "consultation", "evidence": "call for evidence", "comment": "US public comment"}
+         "comment": "US federal agency rule or notice open for public comment",
+         "country": "government or parliamentary text open for public comment outside the UK and US"}
+LABELS = {"consultation": "consultation", "evidence": "call for evidence", "comment": "US public comment",
+          "country": "consultation abroad"}
 RESPONDENT = {"comment": ("CitizenGO, a citizen-participation platform that campaigns for life, family and freedom, "
                           "commenting for its supporters in the United States", "American")}
 UK_RESPONDENT = ("CitizenGO UK, part of CitizenGO, a citizen-participation platform that campaigns for life, family "
@@ -140,7 +174,14 @@ UK_RESPONDENT = ("CitizenGO UK, part of CitizenGO, a citizen-participation platf
 def context(call):
     from src import mp_brief
     who, spelling = RESPONDENT.get(call["kind"], UK_RESPONDENT)
-    lines = ["- kind: {0}".format(KINDS[call["kind"]]),
+    kind = KINDS[call["kind"]]
+    if call["kind"] == "country":
+        who = ("CitizenGO, a citizen-participation platform that campaigns for life, family and freedom, "
+               "commenting for its supporters in " + call["country"])
+        spelling = ("the language the title is written in (write the whole response in it); "
+                    "British spelling if that is English")
+        kind = "{0} in {1} ({2})".format(kind, call["country"], call["what"])
+    lines = ["- kind: " + kind,
              "- respond as: " + who, "- spelling: " + spelling,
              "- title: " + call["title"], "- from: " + call["body"],
              "- closes: " + (call["closes"] or "no deadline given"), "- link: " + call["url"],

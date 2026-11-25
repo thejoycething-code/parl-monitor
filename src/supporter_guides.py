@@ -103,7 +103,7 @@ CSS = """
 def page(call, pts, today):
     from src import brand
     closes = datetime.date.fromisoformat(call["closes"]).strftime("%-d %B %Y") if call.get("closes") else None
-    kind = "consultation" if call["kind"] == "consultation" else "call for evidence"
+    kind = {"evidence": "call for evidence", "comment": "comment period"}.get(call["kind"], "consultation")
     body = (brand.header("Supporter guide · draft", e(call["title"])) + '<div class="sg">'
             '<p><span class="draft">DRAFT FOR THE CAMPAIGN TEAM: CHECK BEFORE USE</span></p>'
             '<p class="lead">{who} has opened a {kind}{closes}. Anyone can respond, and every response is read. '
@@ -119,7 +119,7 @@ def page(call, pts, today):
             '<li>Say who you are (a parent, a teacher, a patient, a carer) if it helps your answer.</li>'
             '<li>Be courteous and specific. Submit before {deadline}.</li></ol>'
             '<p><a class="go" href="{url}" target="_blank" rel="noopener">Respond to the {kind} ↗</a></p></div>'
-            '<p class="note">Drawn on {today} from CitizenGO UK\'s drafted response (src/response_drafts). The points are '
+            '<p class="note">Drawn on {today} from CitizenGO\'s drafted response (src/response_drafts). The points are '
             'drafts: check them against the {kind} before they go into any email or post. Nothing here is sent.</p>'
             '</div>').format(kind=e(kind), deadline=e(closes or "it closes"), url=e(call["url"]), today=e(today.isoformat()))
     doc = ("<!doctype html><html lang=\"en-GB\"><head><meta charset=\"utf-8\">"
