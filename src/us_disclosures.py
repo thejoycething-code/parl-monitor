@@ -54,9 +54,9 @@ The PDFs are fetched with archive=False and never written to data/raw.
 INCREMENTAL, WITHIN A BUDGET. A report already read (its PDF URL among the
 rows) is not fetched again; new reports are read until US_FD_BUDGET seconds
 (default 900) are spent, the rest on the next run, a [gap] line naming how
-many wait. The Senate's reports (efdsearch.senate.gov) are NOT read: the
-site requires accepting its terms of use every session, which we do not
-click through automatically. A gap, recorded in the log every run.
+many wait. The Senate's reports (efdsearch.senate.gov) are read by
+src/us_senate_efd.py (25 November 2026: Chris approved accepting the eFD's
+terms in code), on GitHub's Senate half of the weekly, as source 'us-efd'.
 """
 
 from __future__ import annotations
@@ -79,8 +79,9 @@ INDEX = SITE + "{0}FD.zip"
 PDF = SITE + "{0}/{1}.pdf"
 NOTICE = ("Financial disclosure data: by law (5 U.S.C. 13107(c)) not for any commercial use or "
           "for soliciting money for any political, charitable or other purpose.")
-SENATE_GAP = ("Senate financial disclosures (efdsearch.senate.gov) not read: the site requires "
-              "accepting its terms of use every session, which is not automated")
+# Until 25 November 2026 a [gap] line every run; the Senate is now src/us_senate_efd.py.
+SENATE_GAP = ("Senate financial disclosures are read separately (tools/us_senate_efd.py, "
+              "source us-efd, on GitHub's Senate half)")
 BUDGET_S = 900
 FAMILY_OWNERS = {"SP", "DC", "JT"}
 SCHEDULES = {"A": "Assets and unearned income", "C": "Earned income", "D": "Liabilities",
@@ -419,7 +420,7 @@ def match(report, keys):
 def fetch_us(conn, client, today, log=print, budget=None, **_):
     from src.robots_guard import guard
     g = guard(client, FEED)
-    log("  [gap] us-fd: " + SENATE_GAP)
+    log("  us-fd: " + SENATE_GAP)
     year = int(today[:4])
     reports = []
     for y in (year - 1, year - 2):
@@ -461,4 +462,4 @@ def fetch_us(conn, client, today, log=print, budget=None, **_):
         "kept from earlier runs, {4} scan(s) without text; {5} row(s)".format(
             len(reports), len(sitting), read, kept, scans, len(rows)))
     return {SOURCE: ([], rows, not waiting, "House annual reports {0}; {1}".format(
-        year - 1, "Senate not read (terms of use each session)"))}
+        year - 1, "Senate in us-efd"))}

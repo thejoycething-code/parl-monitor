@@ -1089,7 +1089,8 @@ class HttpClient:
             self._archive(raw, feed, slug)
         return json.loads(raw.decode("utf-8"))
 
-    def post_form(self, url, fields, feed, slug, timeout=None, archive=False, encoding="utf-8"):
+    def post_form(self, url, fields, feed, slug, timeout=None, archive=False, encoding="utf-8",
+                  headers=None):
         """POST an HTML form (application/x-www-form-urlencoded); return text.
 
         Added for the Assemblee nationale du Quebec (2 October 2026), whose
@@ -1103,6 +1104,9 @@ class HttpClient:
 
         encoding (13 October 2026): how the reply is decoded, for a listing
         served in Latin-1 (the Ceará Assembly's proposições search).
+
+        headers (25 November 2026, additive): extra request headers, for a
+        Django form that checks the Referer on HTTPS (the Senate's eFD).
         """
         from urllib.parse import urlencode
         refused = _refused_plain(url, "POST")
@@ -1115,7 +1119,7 @@ class HttpClient:
             url, data=payload, method="POST",
             headers={"User-Agent": self._ua_for(url),
                      "Content-Type": "application/x-www-form-urlencoded",
-                     "Accept": "text/html;q=0.9, */*;q=0.8"})
+                     "Accept": "text/html;q=0.9, */*;q=0.8", **(headers or {})})
         def send():
             try:
                 return self._opener.open(request, timeout=timeout).read()

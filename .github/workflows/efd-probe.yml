@@ -1,0 +1,30 @@
+# ONE-OFF SCOPING PROBE (25 November 2026): the Senate's eFD
+# (efdsearch.senate.gov) answers GitHub's runners (probe-hosts.yml run 83)
+# and refuses the Mini and the laptop. This accepts the eFD terms in code
+# (Chris, 25 November 2026: "Accept then"), then prints the search form's
+# options, the first listing rows (names, titles, dates) and the Part titles
+# and column headers of two annual reports. No report row is printed or
+# kept (they carry family holdings); no store, no secrets, no commit.
+# Senate disclosure data is never used in a donation ask (5 U.S.C. 13107(c)).
+# Delete once tools/us_senate_efd.py has run in the US weekly's Senate half.
+name: Senate eFD probe
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+defaults:
+  run:
+    shell: bash -eo pipefail {0}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: pip install pyyaml
+      - name: Probe
+        run: python3 tools/us_senate_efd.py --probe --raw "$RUNNER_TEMP/raw"
