@@ -43,3 +43,21 @@ def test_links_include_script_src():
     body = b'<script src="main.abc.js"></script><a href="/x">x</a>'
     got = p.links("https://legispan.example/", body)
     assert "https://legispan.example/main.abc.js" in got
+
+
+class RobotsRulingTests(unittest.TestCase):
+    """The Senate's 'Disallow: /#test' (Chris: treat it as a typo, 28 October
+    2026) is read as ruled only while the file reads exactly so."""
+
+    def test_the_ruled_file_reads_as_no_rules(self):
+        self.assertEqual(ph.ruled_text("www.senado.gob.mx",
+                                       "User-agent: *\r\nDisallow: /#test\r\n"), "")
+
+    def test_a_changed_file_is_read_as_written(self):
+        text = "User-agent: *\nDisallow: /#test\nDisallow: /votaciones/\n"
+        self.assertEqual(ph.ruled_text("www.senado.gob.mx", text), text)
+        self.assertEqual(ph.ruled_text("www.example.org", "User-agent: *\nDisallow: /#test"),
+                         "User-agent: *\nDisallow: /#test")
+
+    def test_imperva_is_a_challenge(self):
+        self.assertTrue(ph.CHALLENGE.search("Request unsuccessful. Incapsula incident ID: 1"))

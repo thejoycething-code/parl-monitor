@@ -25,8 +25,19 @@ WHO IS A MEMBER'S ADVERTISER. Never a name guess in the US: an advertiser is
 a member's when one of its FEC IDs is a committee the FEC links to the
 member's candidacy (the FEC's candidate-committee linkage file, ccl<yy>.zip,
 keyed on the candidate IDs congress-legislators lists for each member).
-Elsewhere (not yet built) the only link would be the name, and a page that
-shows one would say so.
+
+BY NAME ELSEWHERE (25 November 2026: Chris, "do all three"). Google's report
+covers Brazil, Argentina, Australia, Chile, Mexico and the UK among our
+countries (and India, Israel, Taiwan, New Zealand and South Africa, which we
+do not monitor); there it gives no public ID, so the only link is the name.
+`named_matches` is strict: the advertiser's name, less an election label
+('ELEICAO 2022 ... DEPUTADO FEDERAL') and titles ('The Hon.', 'MP',
+'Senador'), must be EXACTLY one member's name word for word (any order),
+unique on the country's roster; Brazil's candidate accounts, which print
+the legal full name, may instead hold every word of the member's name
+(two or more) when that member is the only one and the account names the
+member's own chamber ('DEPUTADO FEDERAL' for the Câmara, 'SENADOR'). `how` says 'name ...' and
+every page that shows such a row says it was matched by name.
 
 FEC MEDIA SPEND (source "fec", 24 November 2026). Google is one platform;
 the FEC holds what a member's own campaign spent on advertising of every kind
@@ -262,6 +273,69 @@ def us_matches(stats, links):
     return out
 
 
+# Google's region -> our country code, where we monitor the country.
+NAMED_REGIONS = {"BR": "br", "AR": "ar", "AU": "au", "CL": "cl", "MX": "mx", "GB": "uk"}
+BR_FEDERAL = re.compile(r"\bDEPUTAD[OA]\s+FEDERAL\s*$", re.I)
+BR_SENATE = re.compile(r"\bSENADOR[A]?\s*$", re.I)
+ELECTION_LABEL = re.compile(r"^\s*ELEI[CÇ][AÃ]O\s+\d{4}\s+", re.I)
+OFFICE_WORDS = {"deputado", "deputada", "federal", "estadual", "distrital", "senador", "senadora",
+                "vereador", "vereadora", "prefeito", "prefeita", "governador", "governadora",
+                "vice", "the", "hon", "mp", "mla", "mlc", "mhr", "senator", "dr", "diputado",
+                "diputada", "dip", "sen", "candidato", "candidata", "oam", "am", "ao", "obe", "mbe",
+                "cbe", "kc", "qc"}
+ORG_WORDS = {"partido", "party", "ltd", "limited", "pty", "srl", "sa", "ltda", "eireli", "me",
+             "comunicacion", "comunicacao", "news", "media", "group", "inc", "council", "union",
+             "frente", "movimiento", "movimento", "coligacao", "federacao", "alianza", "liberal",
+             "labor", "labour", "green", "greens", "nacional", "national"}
+
+
+def name_words(text):
+    """The folded words of a printed name, election labels and titles dropped."""
+    from src.noise import fold
+    t = ELECTION_LABEL.sub("", text or "")
+    words = re.sub(r"[^a-z ]", " ", fold(t).replace("-", " ")).split()
+    return frozenset(w for w in words if w not in OFFICE_WORDS and len(w) > 1)
+
+
+def named_matches(stats, rosters):
+    """[(cc, member key, row, cleaned name)]: advertisers matched to a member by
+    name alone (see BY NAME ELSEWHERE). `rosters`: {cc: [(key, name)]}."""
+    index = {}
+    for cc, members in rosters.items():
+        by = {}
+        for key, name in members:
+            w = name_words(name)
+            if len(w) >= 2:
+                by.setdefault(w, set()).add(str(key))
+        index[cc] = by
+    out = []
+    for row in stats:
+        if FEC_ID.search(row.get("Public_IDs_List") or ""):
+            continue
+        name = row.get("Advertiser_Name") or ""
+        words = name_words(name)
+        if len(words) < 2 or words & ORG_WORDS:
+            continue
+        for region in (row.get("Regions") or "").split(","):
+            cc = NAMED_REGIONS.get(region.strip())
+            if not cc or cc not in index:
+                continue
+            exact = index[cc].get(words, set())
+            hits = exact
+            if not hits and cc == "br" and ELECTION_LABEL.search(name):
+                # A candidate account for the member's own chamber only:
+                # 'DEPUTADO FEDERAL' for the Câmara, 'SENADOR' for the Senado.
+                chamber = ("camara-" if BR_FEDERAL.search(name) else
+                           "senado-" if BR_SENATE.search(name) else None)
+                within = [keys for w, keys in index[cc].items() if w <= words
+                          and chamber and all(k.startswith(chamber) for k in keys)]
+                hits = set().union(*within) if len(within) == 1 else set()
+            if len(hits) == 1:
+                out.append((cc, next(iter(hits)), row, " ".join(sorted(words))))
+                break
+    return out
+
+
 def recent_spend(weekly, ids, today, days=RECENT_DAYS):
     """{advertiser id: ({"USD": n}, latest week)} over the weeks starting in the last `days`."""
     since = (today - datetime.timedelta(days=days)).isoformat()
@@ -282,7 +356,8 @@ def recent_spend(weekly, ids, today, days=RECENT_DAYS):
     return out
 
 
-def store(conn, cc, matches, recent, today, region="US"):
+def store(conn, cc, matches, recent, today, region="US", how=lambda cid: "fec-committee " + cid):
+    """`matches`: [(member key, row, what links them)]; `how` words the link."""
     ensure(conn)
     t = today.isoformat() if hasattr(today, "isoformat") else str(today)
     for key, row, cid in matches:
@@ -294,7 +369,7 @@ def store(conn, cc, matches, recent, today, region="US"):
             "ON CONFLICT(cc, member_key, source, advertiser_id) DO UPDATE SET advertiser=excluded.advertiser, "
             "how=excluded.how, regions=excluded.regions, creatives=excluded.creatives, spend=excluded.spend, "
             "recent=excluded.recent, last_week=excluded.last_week, url=excluded.url, last_seen=excluded.last_seen",
-            (cc, key, SOURCE, aid, row.get("Advertiser_Name"), "fec-committee " + cid, row.get("Regions"),
+            (cc, key, SOURCE, aid, row.get("Advertiser_Name"), how(cid), row.get("Regions"),
              int(row.get("Total_Creatives") or 0), json.dumps(spend_of(row), sort_keys=True),
              json.dumps(rec, sort_keys=True), last or None, ADVERTISER_URL.format(aid, region), t, t))
     return len(matches)
@@ -312,20 +387,25 @@ def _money(spend):
 def summary(conn, cc, key):
     """{"advertisers": [(name, spend, recent, last_week, url)], "total": str, "recent": str} or None."""
     try:
-        rows = conn.execute("SELECT advertiser, spend, recent, last_week, url FROM ad_spend WHERE cc = ? AND "
+        rows = conn.execute("SELECT advertiser, spend, recent, last_week, url, how FROM ad_spend WHERE cc = ? AND "
                             "member_key = ? AND source = ? ORDER BY advertiser", (cc, str(key), SOURCE)).fetchall()
     except Exception:                                       # noqa: BLE001 (no table yet)
         return None
     if not rows:
         return None
     total, recent, ads = {}, {}, []
-    for name, spend, rec, last, url in rows:
+    by_name = any((r[5] or "").startswith("name ") for r in rows)
+    for name, spend, rec, last, url, _how in rows:
         s, r = json.loads(spend or "{}"), json.loads(rec or "{}")
         for d, src in ((total, s), (recent, r)):
             for k, v in src.items():
                 d[k] = d.get(k, 0) + v
         ads.append((name, _money(s), _money(r), last, url))
-    return {"advertisers": ads, "total": _money(total), "recent": _money(recent)}
+    return {"advertisers": ads, "total": _money(total), "recent": _money(recent), "by_name": by_name}
+
+
+LINKED_BY = {False: "committees the FEC links to the member",
+             True: "an advertiser of the member's exact name, matched by name only: check before relying on it"}
 
 
 def lines(s, days=RECENT_DAYS):
@@ -333,7 +413,7 @@ def lines(s, days=RECENT_DAYS):
     if not s:
         return []
     out = ["- Election ads on Google and YouTube: {0} in all since 2018, {1} in the last {2} days (Google's "
-           "political ads report; committees the FEC links to the member).".format(s["total"], s["recent"], days)]
+           "political ads report; {3}).".format(s["total"], s["recent"], days, LINKED_BY[bool(s.get("by_name"))])]
     for name, spend, _rec, last, url in s["advertisers"]:
         out.append("- {0}: {1}{2} ({3})".format(name, spend, ", latest week {0}".format(last) if last else "", url))
     return out

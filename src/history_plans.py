@@ -1319,6 +1319,27 @@ OTHER += [Plan(cc, "registers", "na", "", note="A register of interests is publi
                "read each week from then on).")
           for cc in ("uk", "ca", "us", "ie", "de", "fr", "nl", "ch", "pt", "cl")]
 
+# US STATE LEGISLATURES (25 November 2026: Chris was told on 19 November the
+# states' history would follow the Congress runs; the coordinator, 25
+# November: build it now, its hosts are not Congress's). Every past session's
+# Open States bulk file, by the year the session began, read whole through
+# the weekly's own reader (tools/us_states_history.py). Run by its own job,
+# jobs/us-states-history.sh (heartbeat "US states history"), not the nightly
+# drain (auto=False): one runner, so two lanes never read the same files.
+OTHER += [
+    Plan("us", "states", "ready", "Open States per-session bulk files (CSV zips), by the year "
+         "a session began", "2009",
+         "The fifty legislatures' sessions other than those the weekly reads: bills on our "
+         "ground with their actions, sponsors, votes and every position, as the weekly. Open "
+         "States has a file for most sessions from 2017 and few before (31 of the 386 begun "
+         "2010-2016 in uss_sessions on 25 November 2026). Stops at the first login page.",
+         periods=years("us_states_history.py", lambda y, s0, e0: ["--from-year", str(y),
+                                                                 "--to-year", str(y),
+                                                                 "--budget-seconds", B],
+                       last=int(TODAY[:4]) - 1, per=40, hosts=("data.openstates.org",)),
+         hosts=("data.openstates.org", "v3.openstates.org"), auto=False),
+]
+
 
 def all_plans():
     """Every plan, keyed (cc, kind)."""

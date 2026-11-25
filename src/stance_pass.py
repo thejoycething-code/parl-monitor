@@ -21,9 +21,13 @@ a small adapter per store instead of twenty copies:
         (es_hist_questions, the title)
     mx  nothing stored yet: no speech or question layer (listed, empty)
     latam
-        Peru's congressional questions (pe_questions, the summary), and
-        Uruguay's and Bolivia's (uy_questions, bo_questions), which have no
-        5CA to place on: counted in --pending, never queued.
+        Peru's congressional questions (pe_questions, the summary),
+        Uruguay's and Bolivia's (uy_questions, bo_questions), Panama's
+        bills by their first proponent (pa_bills) and Honduras's agenda
+        items by their author (hn_agenda_items). Since 25 November 2026
+        Uruguay, Bolivia, Panama and Honduras have words-only 5CA sheets
+        (src/country5ca.WORDS_ONLY): these readings are all that places
+        anyone there.
 
 Canada and Germany keep their own passes (tools/ca_stance.py,
 tools/de_stance.py); nothing here reads or writes their refs.
@@ -88,7 +92,7 @@ QUEUE_MARKER = "<!-- stance-pass-session-queue v1 -->"
 # The twenty editions, in the order --pending lists them.
 EDITIONS = ("us", "ie", "au", "eu", "fr", "es", "it", "pt", "nl", "be", "at", "ch", "pl",
             "sk", "hr", "hu", "br", "ar", "mx", "latam")
-LATAM = ("pe", "uy", "bo")                 # the Latam monitor's stores with members' questions
+LATAM = ("pe", "uy", "bo", "pa", "hn")     # the Latam monitor's stores with members' own words
 COMMON = ("fr", "it", "pt", "nl", "be", "at", "ch", "pl", "sk", "hr", "hu", "br", "ar")
 
 NAMES = {"us": "United States Congress", "ie": "Oireachtas (Ireland)", "au": "Parliament of Australia",
@@ -98,7 +102,8 @@ NAMES = {"us": "United States Congress", "ie": "Oireachtas (Ireland)", "au": "Pa
          "ch": "Swiss Federal Assembly", "pl": "Polish Sejm", "sk": "National Council of Slovakia",
          "hr": "Croatian Sabor", "hu": "Hungarian National Assembly", "br": "Brazilian Congress",
          "ar": "Argentine Congress", "mx": "Mexican Congress", "pe": "Congress of Peru",
-         "uy": "Uruguayan General Assembly", "bo": "Plurinational Legislative Assembly of Bolivia"}
+         "uy": "Uruguayan General Assembly", "bo": "Plurinational Legislative Assembly of Bolivia",
+         "pa": "National Assembly of Panama", "hn": "National Congress of Honduras"}
 
 # Placement tiers (Germany's tools/de_5ca.TIER, Canada's READ_TIER): a whole
 # speech over the matched passage alone, both over a question.
@@ -194,12 +199,30 @@ SOURCES = (
        Source("uy", "latam", "question", "question",
               "SELECT question_key AS id, date, chamber, autores AS who, NULL AS party, NULL AS member, "
               "organismo AS subject, tema AS text, NULL AS excerpt, areas, NULL AS role "
-              "FROM uy_questions", None, title_only=True),
+              "FROM uy_questions", "c5", title_only=True),
        Source("bo", "latam", "question", "question",
               "SELECT question_key AS id, date, chamber, askers AS who, NULL AS party, "
-              "asker_keys AS member, addressee AS subject, summary AS text, NULL AS excerpt, areas, "
-              "NULL AS role FROM bo_questions", None, title_only=True)])
+              "CASE WHEN askers LIKE '%/%' THEN askers ELSE asker_keys END AS member, "
+              "addressee AS subject, summary AS text, NULL AS excerpt, areas, "
+              "NULL AS role FROM bo_questions", "c5", title_only=True),
+       # Words-only sheets (25 November 2026, src/country5ca.WORDS_ONLY): a
+       # bill's title by its first proponent (Panama, 'H.D' the deputy's
+       # title, dropped), and an agenda item by its named author (Honduras).
+       # Read like a question held as a title: the lowest tier.
+       Source("pa", "latam", "bill", "question",
+              "SELECT ficha AS id, presented AS date, 'asamblea' AS chamber, "
+              "TRIM(CASE WHEN instr(REPLACE(proponent, 'H.D ', ''), ',') > 0 "
+              "THEN substr(REPLACE(proponent, 'H.D ', ''), 1, instr(REPLACE(proponent, 'H.D ', ''), ',') - 1) "
+              "ELSE REPLACE(proponent, 'H.D ', '') END) AS who, NULL AS party, NULL AS member, "
+              "'bill' AS subject, title AS text, NULL AS excerpt, areas, NULL AS role FROM pa_bills",
+              "c5", title_only=True),
+       Source("hn", "latam", "bill", "question",
+              "SELECT room_item_id AS id, substr(first_seen, 1, 10) AS date, 'congreso' AS chamber, "
+              "author_name AS who, NULL AS party, NULL AS member, item_type AS subject, name AS text, "
+              "NULL AS excerpt, areas, NULL AS role FROM hn_agenda_items "
+              "WHERE author_name IS NOT NULL AND author_name != ''", "c5", title_only=True)])
 
+NOUN_LABEL = {"interpellation": "INTERPELLATION", "bill": "BILL PROPOSED"}
 QUESTION_TEXT_MIN = 200   # shorter than this, a question's "text" is a rubric or a title
 PREFIXES = tuple(sorted({s.prefix for s in SOURCES}))
 _VALID_DATE = re.compile(r"^(19|20)\d\d-\d\d-\d\d")
@@ -278,6 +301,23 @@ def _display(raw):
     return _one(raw)
 
 
+# Panama's roster prints a deputy by a short name ('YARELIS RODRÍGUEZ') and
+# its bills by the full one ('H.D YARELIS ANAYANSI RODRÍGUEZ BATISTA'): there,
+# a roster name of two words or more all within the printed name, and only
+# one such, is the member (25 November 2026, the words-only sheets).
+SHORT_ROSTER_NAMES = ("pa", "hn", "uy", "bo")
+
+
+def _short_name(ros, who):
+    from src import country_debatepack as dp
+    want = dp.name_tokens(who or "")
+    hits = [m for m in ros.values()
+            if len(dp.name_tokens(m.get("name"))) >= 2 and dp.name_tokens(m.get("name")) <= want]
+    if len(hits) == 1:
+        return hits[0], "short name"
+    return None, "ambiguous name" if hits else "not on the roster"
+
+
 class Members:
     """Who an item belongs to, keyed as that country's 5CA roster keys them.
     One instance per run: the rosters are read once."""
@@ -319,6 +359,8 @@ class Members:
         member_id = _json_first(row.get("member"))
         who = _first_asker(_json_first(row.get("who")))
         m, how = cl.match_member(ros, who, row.get("party"), member_id)
+        if m is None and how == "not on the roster" and src.cc in SHORT_ROSTER_NAMES:
+            m, how = _short_name(ros, who)
         if m is None:
             return None, how
         return str(m["member_id"]), m.get("name")
@@ -446,8 +488,8 @@ def member_reads(conn, cc, area, members=None):
             date = _date(r.get("date"))
             label = "{0} {1} {2}: \"{3}\" [{4}; automatic, not signed off]".format(
                 date or "?", {"speech": "SPEECH", "excerpt": "SPEECH (passage)",
-                              "question": "QUESTION"}[src.kind] if src.noun != "interpellation"
-                else "INTERPELLATION", r5.clip(r.get("subject"), 60),
+                              "question": "QUESTION"}[src.kind] if src.noun not in NOUN_LABEL
+                else NOUN_LABEL[src.noun], r5.clip(r.get("subject"), 60),
                 r5.clip(r.get("excerpt") or r.get("text") or r.get("subject"), 100), tag(reading))
             out.setdefault(key, []).append((int(reading[0]), date, label, src.kind))
     return out

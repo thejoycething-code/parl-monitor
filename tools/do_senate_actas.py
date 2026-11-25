@@ -14,7 +14,8 @@ actas it has not read yet, oldest first, within its budget.
 www.senadord.gob.do itself is never asked (it blocks AI crawlers).
 
 WHAT IS STORED. Every electronic vote's header into do_divisions under
-'sen/<acta>/<nnn>' (yes = "votos a favor", present = "senadores presentes
+'sen/<sitting date>/<acta>/<nnn>' (acta numbers restart each
+legislative period, so the date is part of the key; yes = "votos a favor", present = "senadores presentes
 para esta votación"; no/abstain stay NULL, the acta does not give them).
 Per-senator rows into do_votes ONLY for votes whose voters are PROVEN
 (src/do_senate_actas.py: present equals everyone who was in the chamber
@@ -134,6 +135,41 @@ def load_dissent(path=DISSENT):
     return {(str(int(r["acta"])), "%03d" % int(r["vote"])): r for r in rows}
 
 
+def division_key(date, num, n):
+    """'sen/2026-07-22/127/002'. Acta numbers restart with each legislative
+    period (acta 0110 is 4 May 2022 and 6 May 2026), so the sitting's date
+    is part of the key. Two DSpace items carrying the same acta (a re-upload
+    under another title) share one key, as they should."""
+    return "sen/{0}/{1}/{2}".format(date or "undated", num, n)
+
+
+OLD_KEY = re.compile(r"^sen/(\d+)/(\d{3})$")
+
+
+def migrate_keys(conn, log=print):
+    """Rename PR #781's 'sen/<acta>/<nnn>' keys to the dated form, in place
+    (vote rows are moved, never deleted). The header's own date says which
+    sitting it is; where two periods' actas shared a key, the header carries
+    the last writer's date and the other sitting is rebuilt from its stored
+    parse by reresolve(). Returns how many headers were renamed."""
+    n = 0
+    for key, date in conn.execute("SELECT division_key, date FROM do_divisions "
+                                  "WHERE division_key LIKE 'sen/%'").fetchall():
+        m = OLD_KEY.match(key)
+        if not m:
+            continue
+        new = division_key(date, m.group(1), m.group(2))
+        if conn.execute("SELECT 1 FROM do_divisions WHERE division_key=?", (new,)).fetchone():
+            continue
+        conn.execute("UPDATE do_divisions SET division_key=? WHERE division_key=?", (new, key))
+        conn.execute("UPDATE do_votes SET division_key=? WHERE division_key=?", (new, key))
+        n += 1
+    if n:
+        conn.commit()
+        log("do-senate-actas: renamed {0} vote keys to the dated form".format(n))
+    return n
+
+
 def senator_key(name):
     return "sen/" + sa.member_key(name).replace(" ", "-")
 
@@ -152,11 +188,11 @@ def store_acta(conn, acta, item, today, dissent, tax=None, wl=None):
     proven = rows = 0
     resolved = sa.resolve(acta)
     for v in resolved:
-        key = "sen/{0}/{1}".format(num, v["n"])
+        key = division_key(date, num, v["n"])
         ref = [v["iniciativa"] + "-SEN"] if v["iniciativa"] else []
         d = {"division_key": key, "session_id": None, "session_number": "Senado acta %04d" % int(num),
              "number": v["n"], "date": date,
-             "title": "Senado, acta %04d, votación %s" % (int(num), v["n"]),
+             "title": "Senado, acta %04d del %s, votación %s" % (int(num), date, v["n"]),
              "motion": (v["motion"] + " " + v["result"]).strip(), "yes": v["yes"], "no": None, "abstain": None,
              "total_votes": v["yes"], "present": v["present"], "members": SENATE_SEATS}
         own, areas = dr.classify_division(tax, wl, d, [])
@@ -165,6 +201,8 @@ def store_acta(conn, acta, item, today, dissent, tax=None, wl=None):
             continue
         proven += 1
         named = dissent.get((num, v["n"]))
+        if named and str(named.get("date") or date) != str(date):
+            named = None        # the same acta number in another period
         positions = v["positions"]
         if not positions and named:
             positions = sa.apply_named_dissent(v, named["names"])
@@ -199,6 +237,8 @@ def store_acta(conn, acta, item, today, dissent, tax=None, wl=None):
 
 
 def run(conn, client, today, budget_s, log=print):
+    if migrate_keys(conn, log=log):
+        reresolve(conn, today, log=log)
     start, gaps = time.monotonic(), False
     dissent = load_dissent()
     seen = {r[0] for r in conn.execute("SELECT item_uuid FROM do_senate_actas")}
@@ -255,6 +295,7 @@ def main(argv=None):
     conn = db.init_db(db.connect(args.db))
     do_store.ensure_schema(conn)
     if args.reresolve:
+        migrate_keys(conn)
         reresolve(conn, today)
         return 0
     return run(conn, make_client(), today, args.budget_seconds)

@@ -293,7 +293,8 @@ SOURCE_NAMES = {"fr-hatvp": "HATVP", "ie-register": "Register of Members' Intere
                 "ca-gifts": "Conflict of Interest and Ethics Commissioner",
                 "ca-senate-disclosure": "Senate Ethics Officer",
                 "de-nebentaetigkeiten": "abgeordnetenwatch.de (Nebentätigkeiten)",
-                "us-fd": "Clerk of the House (financial disclosure reports)"}
+                "us-fd": "Clerk of the House (financial disclosure reports)",
+                "us-efd": "Secretary of the Senate (eFD financial disclosure reports)"}
 
 # Sources whose rows are DERIVED from the store, not a parliament's own list
 # (22 October 2026, src/ca_member_derived.py): the member card marks them.
@@ -322,6 +323,12 @@ SOURCE_LINES["us-fd"] = ("From the annual financial disclosure report filed with
                          "child's and joint entries never stored). Financial disclosure data: by "
                          "law (5 U.S.C. 13107(c)) not for any commercial use or for soliciting "
                          "money for any political, charitable or other purpose")
+SOURCE_LINES["us-efd"] = ("From the annual financial disclosure report filed with the Secretary "
+                          "of the Senate (eFD) on {date}; the Senator's own entries (spouse's, "
+                          "dependent child's and joint entries never stored). Financial disclosure "
+                          "data: by law (5 U.S.C. 13107(c)) not for any commercial use or for "
+                          "soliciting money for any political, charitable or other purpose; never "
+                          "used in a donation ask")
 # UK-parity package 6 (21 October 2026, src/member_registers.py).
 SOURCE_NAMES.update({"eu-dci": "European Parliament (declarations of awareness of a conflict of "
                                "interest)",

@@ -408,6 +408,7 @@ Chris, 13 October 2026: "Add the GitHub step, skip NY", and the same day: includ
 | Source | Reader | Job | Workflow input |
 |---|---|---|---|
 | senate.gov (since 9 October) | `tools/us_rollcalls.py` | `jobs/us-weekly.sh` | `senate_only` |
+| efdsearch.senate.gov (since 25 November; Senators' financial disclosures, terms accepted in code on Chris's word) | `tools/us_senate_efd.py` | `jobs/us-weekly.sh` | `senate_only` |
 | New Jersey, Massachusetts, Michigan | `tools/us_states_github.py` | `jobs/us-weekly.sh` | `states_github` |
 | Santa Catarina (ALESC e-Legis) | `tools/br_states.py --sources sc` | `jobs/br-weekly.sh` | `states_github` |
 

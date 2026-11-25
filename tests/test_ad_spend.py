@@ -97,6 +97,58 @@ class StoreTests(unittest.TestCase):
         self.assertEqual(politicians._ad_spend_card({}), "")
 
 
+NAMED = HEAD.replace("Spend_GBP", "Spend_GBP,Spend_BRL,Spend_AUD") + (
+    "AR10,Wera Hobhouse MP,,GB,,3,0,0,1200,0,0\n"
+    "AR11,David Smith,,GB,,1,0,0,50,0,0\n"                       # two David Smiths sit: nobody
+    "AR12,ELEICAO 2022 PEDRO BANDARRA WESTPHALEN DEPUTADO FEDERAL,,BR,,9,0,0,0,5000,0\n"
+    "AR13,ELEICAO 2022 JOAO DARC RAMOS DE OLIVEIRA DEPUTADO DISTRITAL,,BR,,2,0,0,0,900,0\n"
+    "AR14,Green Party of England and Wales,,GB,,80,0,0,90000,0,0\n"
+    "AR15,The Hon. Anne Aly MP,,AU,,5,0,0,0,0,7000\n"
+    "AR16,Anne Aly,,US,,1,10,0,0,0,0\n")                       # a US region: never by name
+ROSTERS = {"uk": [("4407", "Wera Hobhouse"), ("1", "David Smith"), ("2", "David Smith"),
+                  ("3", "Caroline Lucas")],
+           "br": [("camara-204406", "Pedro Westphalen"), ("camara-1", "João Oliveira")],
+           "au": [("10863", "Anne Aly")]}
+
+
+class NamedTests(unittest.TestCase):
+    """Outside the US, by exact name alone (25 November 2026)."""
+
+    def setUp(self):
+        self.got = ad_spend.named_matches(ad_spend.read_csv(NAMED.encode()), ROSTERS)
+        self.pairs = {(cc, key, row["Advertiser_ID"]) for cc, key, row, _n in self.got}
+
+    def test_exact_names_titles_dropped(self):
+        self.assertIn(("uk", "4407", "AR10"), self.pairs)
+        self.assertIn(("au", "10863", "AR15"), self.pairs)
+
+    def test_brazil_candidate_account_for_the_members_own_chamber(self):
+        self.assertIn(("br", "camara-204406", "AR12"), self.pairs)
+        # A district-assembly candidate is not the federal deputy of a shorter name.
+        self.assertFalse([p for p in self.pairs if p[2] == "AR13"])
+
+    def test_ambiguous_organisations_and_us_never_match(self):
+        ids = {p[2] for p in self.pairs}
+        self.assertNotIn("AR11", ids)
+        self.assertNotIn("AR14", ids)
+        self.assertNotIn("AR16", ids)
+        self.assertEqual(len(self.got), 3)
+
+    def test_stored_and_labelled_by_name(self):
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        uk = [(key, row, name) for cc, key, row, name in self.got if cc == "uk"]
+        ad_spend.store(conn, "uk", uk, {}, TODAY, region="GB", how=lambda n: "name " + n)
+        how, url = conn.execute("SELECT how, url FROM ad_spend").fetchone()
+        self.assertEqual(how, "name hobhouse wera")
+        self.assertIn("region=GB", url)
+        s = ad_spend.summary(conn, "uk", "4407")
+        self.assertTrue(s["by_name"])
+        self.assertIn("matched by name only", ad_spend.lines(s)[0])
+        self.assertEqual(s["total"], "1,200 GBP")
+        from src import politicians
+        self.assertIn("matched by name only", politicians._ad_spend_card({"ad_spend": s}))
+
+
 class FecTests(unittest.TestCase):
     BY_PURPOSE = {"results": [{"purpose": "ADMINISTRATIVE", "total": 8719130.15, "count": 297},
                               {"purpose": "ADVERTISING", "total": 33852473.1, "count": 55}]}

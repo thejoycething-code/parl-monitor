@@ -366,3 +366,46 @@ class RealStanceFileTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class USPartyLineTests(unittest.TestCase):
+    """The UK party-line rule on the US sheets (tools/us_5ca.py, 25 November 2026)."""
+
+    def setUp(self):
+        self.u = us5
+        self.cfg = {"min_divisions": 3, "cohesion": 0.95, "min_voters": 10, "max_split": 0.1}
+
+    def test_a_plainly_whipped_party_has_a_line(self):
+        tally = {("Democrats", "h-{0}".format(i)): [0, 200] for i in range(3)}
+        tally.update({("Republicans", "h-{0}".format(i)): [210, 3] for i in range(3)})
+        lines = self.u.party_lines(tally, self.cfg)
+        self.assertEqual(lines["Democrats"][0], -1)
+        self.assertEqual(lines["Republicans"][0], 1)
+        self.assertIn("3 of its 3 roll calls", lines["Democrats"][1])
+
+    def test_too_few_or_split_is_no_line(self):
+        self.assertEqual(self.u.party_lines({("Democrats", "a"): [0, 200], ("Democrats", "b"): [0, 200]},
+                                            self.cfg), {})
+        split = {("Democrats", str(i)): [0, 200] for i in range(5)}
+        split[("Democrats", "x")] = [100, 100]
+        self.assertEqual(self.u.party_lines(split, self.cfg), {})
+
+    def test_only_a_member_with_no_act_of_their_own(self):
+        line = (-1, "PARTY LINE: no votes of their own here; Democrats voted as one against us")
+        row = {"column": "0", "sitting": True, "comments": [], "decision_maker": "A (D)"}
+        self.u.apply_party_line(row, {"scored": []}, line)
+        self.assertEqual(row["column"], "-")
+        self.assertTrue(row["decision_maker"].endswith("[PARTY LINE]"))
+        self.assertIn("draft", row["comments"][0])
+        voted = {"column": "0", "sitting": True, "comments": [], "decision_maker": "B (D)"}
+        self.u.apply_party_line(voted, {"scored": [(1, "2025-02-01", "VOTE", "vote")]}, line)
+        self.assertEqual(voted["column"], "0")
+        spoke = {"column": "+", "sitting": True, "comments": [], "decision_maker": "C (D)",
+                 "speech_reading": True}
+        self.u.apply_party_line(spoke, {"scored": []}, line)
+        self.assertEqual(spoke["column"], "+")
+
+    def test_conscience_areas_are_excluded_in_config(self):
+        cfg = self.u.party_line_cfg()
+        self.assertIn(1, [int(a) for a in cfg.get("exclude_areas") or []])
+        self.assertIn(2, [int(a) for a in cfg.get("exclude_areas") or []])

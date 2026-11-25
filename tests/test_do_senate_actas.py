@@ -100,7 +100,7 @@ class StoreTest(unittest.TestCase):
     def test_headers_for_every_vote_rows_only_for_proven_known(self):
         votes, proven, rows = self.store("2025-07-22-0064")
         self.assertEqual((votes, proven), (13, 11))
-        n = self.conn.execute("SELECT COUNT(*) FROM do_divisions WHERE division_key LIKE 'sen/64/%'").fetchone()[0]
+        n = self.conn.execute("SELECT COUNT(*) FROM do_divisions WHERE division_key LIKE 'sen/2025-07-22/64/%'").fetchone()[0]
         self.assertEqual(n, 13)
         labels = {r[0] for r in self.conn.execute("SELECT label FROM do_votes")}
         self.assertEqual(labels, {tool.LABEL_YES})
@@ -116,12 +116,34 @@ class StoreTest(unittest.TestCase):
         dissent = tool.load_dissent()
         self.assertIn(("127", "002"), dissent)
         self.store("2026-07-22-0127", dissent)
-        rows = self.conn.execute("SELECT position, COUNT(*) FROM do_votes WHERE division_key='sen/127/002' "
+        rows = self.conn.execute("SELECT position, COUNT(*) FROM do_votes WHERE division_key='sen/2026-07-22/127/002' "
                                  "GROUP BY 1 ORDER BY 1").fetchall()
         self.assertEqual([tuple(r) for r in rows], [("NO", 3), ("SI", 25)])
         no = {r[0] for r in self.conn.execute(
-            "SELECT member_key FROM do_votes WHERE division_key='sen/127/002' AND position='NO'")}
+            "SELECT member_key FROM do_votes WHERE division_key='sen/2026-07-22/127/002' AND position='NO'")}
         self.assertIn("sen/omar-leonel-fernandes-domingues", no)
+
+    def test_same_acta_number_in_two_periods_keeps_both(self):
+        a = acta("2026-07-22-0127")
+        old = dict(a, date="2022-08-16")         # acta 0127 of the 2020-24 period
+        tool.store_acta(self.conn, old, {"uuid": "old", "name": "old"}, self.today, {})
+        tool.store_acta(self.conn, a, {"uuid": "new", "name": "new"}, self.today, tool.load_dissent())
+        keys = {r[0] for r in self.conn.execute("SELECT division_key FROM do_divisions")}
+        self.assertIn("sen/2022-08-16/127/002", keys)
+        self.assertIn("sen/2026-07-22/127/002", keys)
+        # the named dissent is dated: it applies to the 2026 sitting only
+        n = self.conn.execute("SELECT COUNT(*) FROM do_votes WHERE division_key='sen/2022-08-16/127/002'").fetchone()[0]
+        self.assertEqual(n, 0)
+
+    def test_old_keys_are_renamed_not_deleted(self):
+        self.store("2025-07-22-0064")
+        self.conn.execute("UPDATE do_divisions SET division_key='sen/64/001' WHERE division_key='sen/2025-07-22/64/001'")
+        self.conn.execute("UPDATE do_votes SET division_key='sen/64/001' WHERE division_key='sen/2025-07-22/64/001'")
+        before = self.conn.execute("SELECT COUNT(*) FROM do_votes").fetchone()[0]
+        self.assertEqual(tool.migrate_keys(self.conn, log=lambda *_: None), 1)
+        self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM do_votes").fetchone()[0], before)
+        self.assertEqual(self.conn.execute(
+            "SELECT COUNT(*) FROM do_divisions WHERE division_key LIKE 'sen/64/%'").fetchone()[0], 0)
 
     def test_reresolve_from_stored_parse_keeps_rows(self):
         self.store("2025-07-22-0064")

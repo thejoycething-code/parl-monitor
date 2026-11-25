@@ -164,6 +164,11 @@ if [ "${US_SENATE_ONLY:-}" = "true" ] || [ "${US_STATES_GITHUB:-}" = "true" ]; t
     --budget-seconds 1500 | tee "$LOG/us-rollcalls.log"
   python3 tools/us_schedule.py --senate-only | tee "$LOG/us-schedule.log" \
     || echo "  [gap] the Senate week ahead stopped early; its gaps are in the store"
+  # Senators' financial disclosures (src/us_senate_efd.py, 25 November 2026):
+  # efdsearch.senate.gov answers GitHub, not the Mini. Terms accepted in
+  # code on Chris's word; never used in a donation ask (5 U.S.C. 13107(c)).
+  US_EFD_BUDGET="${US_EFD_BUDGET:-600}" python3 tools/us_senate_efd.py | tee "$LOG/us-senate-efd.log" \
+    || echo "  [gap] the Senate's financial disclosures (eFD) ended with gaps; what was read stands"
   python3 tools/raw_state.py --push || RAW_PUSH_FAILED=1   # never skips the store push (11 Nov 2026: hu-weekly)
   python3 tools/db_state.py --push
   [ -z "${RAW_PUSH_FAILED:-}" ] || exit 1
@@ -192,6 +197,7 @@ if [ "$NEED_SENATE" = "true" ] || [ "$NEED_STATES" = "true" ]; then
   source tools/github_half.sh
   if github_half us-weekly.yml -f senate_only="$NEED_SENATE" -f states_github="$NEED_STATES"; then
     echo "GitHub published its half (senate $NEED_SENATE, states $NEED_STATES)"
+    if [ "$NEED_SENATE" = "true" ]; then EFD_DONE=1; fi
     if [ "$NEED_STATES" = "true" ]; then GH_STATES_MODE=github; fi
   else
     if [ "$NEED_SENATE" = "true" ]; then echo "  [gap] Senate half on GitHub failed, never started or could not be asked for; this week has no new Senate votes"; fi
@@ -423,12 +429,25 @@ python3 tools/pull_us_seat_results.py | tee "$LOG/us-seats.log" \
 python3 tools/us_5ca.py --all | tee "$LOG/us-5ca.log" \
   || echo "  [gap] the 5CA sheets failed; last week's stand"
 
+# Senators' financial disclosures, here only when GitHub's Senate half did
+# not read them (it does whenever senate.gov refuses this machine) and
+# efdsearch answers this machine (25 November 2026: it refuses the Mini).
+if [ -z "${EFD_DONE:-}" ]; then
+  if curl -fsS -o /dev/null -m 20 -A "$UA" https://efdsearch.senate.gov/search/home/ 2>/dev/null; then
+    python3 tools/us_senate_efd.py --budget-seconds "$(bash tools/collector_budget.sh 600 "$SECONDS")" \
+      | tee "$LOG/us-senate-efd.log" \
+      || echo "  [gap] the Senate's financial disclosures (eFD) ended with gaps; what was read stands"
+  else
+    echo "  [gap] the Senate's financial disclosures (eFD) not read this week: efdsearch refuses this machine and GitHub's half did not run"
+  fi
+fi
+
 # House Members' financial disclosures (tools/member_intel.py us,
 # src/us_disclosures.py; Chris's decision of 20 October 2026): the Clerk's
 # bulk index, then each sitting Member's latest annual report PDF not read
 # before, within the budget (the rest next week, a [gap] line). The Member's
 # own entries only (SP, DC and JT rows dropped); PDFs never archived. The
-# Senate's eFD is not read (terms accepted each session). Before the vote
+# Senate's eFD is read above (tools/us_senate_efd.py). Before the vote
 # tracker, which shows them with the 5 U.S.C. 13107(c) notice. Since 20
 # October 2026 also every committee and subcommittee seat (congress-legislators,
 # two requests) into mi_groups ('us-committees').

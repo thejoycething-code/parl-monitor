@@ -1935,6 +1935,23 @@ publications.parliament.uk, answer our reader with HTTP 403. Extent is kept by
 hand in `config/bill-extent.yaml` (or read from a title that names it) for the
 target lists and drafted asks (src/mp_brief.py `bill_extent`).
 
+## Senate eFD answers GitHub's runners (25 November 2026, tools/us_senate_efd.py)
+
+efdsearch.senate.gov refuses the laptop and (like every senate.gov host) the
+Mini with an Akamai 403, honest UA or curl's alike. From GitHub's runners
+(probe-hosts.yml run 83) `/search/home/` answers 200 and robots.txt 404 (no
+rules). The home page is the terms form (`agreement_form`: a
+`prohibition_agreement` checkbox, value 1, and a `csrfmiddlewaretoken`),
+posted to itself. Chris, 25 November 2026: "Accept then", so the reader
+posts it in code. The prohibitions are 5 U.S.C. 13107(c): no unlawful or
+commercial use (news aside), no credit rating, no soliciting money for any
+political, charitable or other purpose. Senate disclosure data is never
+used in a donation ask. The search listing (`/search/report/data/`, a
+DataTables POST) and the report pages were not yet seen when the reader was
+written; efd-probe.yml prints their shape (form options, listing rows, each
+Part's title and columns, never a report row) and is deleted once the
+weekly's Senate half has run the reader.
+
 ## legis.senado.leg.br: no plenary speech list for 2015 and 2016 (2026-11-25)
 
 `/dadosabertos/plenario/lista/discursos/{ymd}/{ymd}.json` answers 200 with

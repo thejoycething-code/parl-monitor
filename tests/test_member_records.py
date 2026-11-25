@@ -509,7 +509,8 @@ class USDisclosureTests(unittest.TestCase):
         pdfs = [(u, a) for u, a in calls if u.endswith(".pdf")]
         self.assertEqual(pdfs, [(fd.PDF.format("2025", "101"), False)])
         self.assertFalse([u for u, _ in calls if "senate" in u])
-        self.assertTrue(any("terms of use every session" in line for line in logs))
+        # The House reader never asks the Senate: tools/us_senate_efd.py reads it.
+        self.assertTrue(any("us_senate_efd" in line for line in logs))
         self.assertGreater(len(got[fd.SOURCE][1]), 5)
 
     def test_the_notice_is_on_every_page_that_shows_the_data(self):

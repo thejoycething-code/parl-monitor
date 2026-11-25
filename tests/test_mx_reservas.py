@@ -94,6 +94,9 @@ class RunTests(unittest.TestCase):
                            "GENERAL Y EN LO PARTICULAR LOS ARTÍCULOS NO RESERVADOS)", 349, 132))
         conn.execute(ins, ("dip-66-119", "diputados", 66, 119, "2025-06-24", "LEY DE LA GUARDIA NACIONAL (EN LO "
                            "PARTICULAR LOS ARTÍCULOS RESERVADOS, EN TÉRMINOS DEL DICTAMEN)", 351, 124))
+        # An earlier legislature's reserved-articles vote: not asked under /Gaceta/66/.
+        conn.execute(ins, ("dip-64-500", "diputados", 64, 500, "2020-04-29", "LEY X (EN LO PARTICULAR LOS "
+                           "ARTÍCULOS RESERVADOS)", 300, 100))
         conn.commit()
         self.assertEqual([c["division_key"] for c in mr.candidates(conn)], ["dip-66-119"])
         read, stored, gaps = mr.run(conn, Client(), "2026-10-26", None, log=lambda *a: None)
