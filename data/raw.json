@@ -4477,7 +4477,7 @@
       "sha256": "e0e7f025868db050967ce3c5d251f9db615212eedbf3d4d5ffbaae03f03f07ef"
     },
     "2026-11-23": {
-      "bytes": 325166433,
+      "bytes": 325168225,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -4542,12 +4542,13 @@
         "whatson"
       ],
       "files": 142487,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-11-24T17:19:20Z",
-      "sha256": "e80ff75a81d94c623e6354302465d9e0f5ad72ef1ab0ad1bd3fb227a467b5bd8"
+      "published_utc": "2026-11-25T07:23:12Z",
+      "sha256": "bdba60b5bbe1f00cb5259f95f1fc53dcea923af45e5769e6d3409f22a9276834"
     },
     "2026-11-24": {
-      "bytes": 312053309,
+      "bytes": 311925185,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -4636,10 +4637,10 @@
         "whatson"
       ],
       "files": 134167,
-      "parts": 4,
+      "parts": 5,
       "published_by": "local",
-      "published_utc": "2026-11-25T00:11:19Z",
-      "sha256": "17ae5a9e43eff049801926b9547d83d76458cd814309dc1bbf14f1367ab87d84"
+      "published_utc": "2026-11-25T07:23:12Z",
+      "sha256": "00dd053d9178a151ceea57b504b98f93e757fafe00967466511ca4996d940769"
     },
     "2026-11-25": {
       "bytes": 305897638,
@@ -4651,6 +4652,7 @@
         "au-rollcalls",
         "au-states",
         "be-rollcalls",
+        "bills",
         "bo-rollcalls",
         "br-agenda",
         "br-chamber",
@@ -4660,6 +4662,7 @@
         "ch-agenda",
         "ch-rollcalls",
         "cl-rollcalls",
+        "consultation",
         "de-agenda",
         "do-rollcalls",
         "ec-rollcalls",
@@ -4667,6 +4670,7 @@
         "eu-texts",
         "fr-chamber",
         "fr-rollcalls",
+        "hansard",
         "hn-rollcalls",
         "hr-rollcalls",
         "hu-gazette",
@@ -4697,7 +4701,8 @@
         "us-schedule",
         "us-senate-record",
         "us-states",
-        "uy-rollcalls"
+        "uy-rollcalls",
+        "whatson"
       ],
       "files": 40139,
       "parts": 22,
