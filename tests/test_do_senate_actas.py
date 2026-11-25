@@ -53,6 +53,45 @@ class ParseTest(unittest.TestCase):
         self.assertEqual(sa.member_key("Johnson Encarnación Díaz"), sa.member_key("Jonhson Encarnación Díaz"))
 
 
+INCOMPLETE = os.path.join(FIX, "incomplete")
+
+
+def acta_uuid(prefix):
+    name = next(f for f in os.listdir(INCOMPLETE) if f.startswith(prefix))
+    with open(os.path.join(INCOMPLETE, name), encoding="utf-8") as fh:
+        return sa.parse(fh.read())
+
+
+class ClerkSlipTest(unittest.TestCase):
+    """Parser 2 (25 November 2026): the actas the first run could not trust."""
+
+    def test_wrong_printed_count_is_absorbed_by_the_32_seats(self):
+        a = acta_uuid("030285ee")            # 0229, 23 Jul 2024: '(21)' over 20 names
+        self.assertEqual((a["opening_count"], len(a["opening"])), (21, 20))
+        self.assertTrue(sa.complete(a))
+        a = acta_uuid("22585c29")            # 0160, 15 Mar 2023: '(00)' over 11 late arrivals
+        self.assertEqual((a["late_count"], len(a["late"])), (0, 11))
+        self.assertTrue(sa.complete(a))
+
+    def test_senator_missing_from_every_list_stays_incomplete(self):
+        a = acta_uuid("0350e126")
+        drop = a["late"][0]
+        b = dict(a, late=a["late"][1:], final=[n for n in a["final"] if n != drop],
+                 final_absent=[n for n in a["final_absent"] if n != drop],
+                 opening_absent=[n for n in a["opening_absent"] if n != drop])
+        self.assertTrue(sa.complete(a))
+        self.assertFalse(sa.complete(b))
+
+    def test_no_final_roll_is_never_complete(self):
+        self.assertFalse(sa.complete(acta_uuid("30bef304")))   # 0127 of 16 Aug 2022: the Bufete election
+
+    def test_2022_vote_boxes(self):
+        a = acta_uuid("41138e5b")            # 0104, 24 Mar 2022: 'Votación 001.' and '... está adjunta'
+        self.assertEqual(len(a["votes"]), 14)
+        self.assertEqual(a["votes"][0]["result"], "Aprobadas")
+        self.assertEqual(a["parser"], sa.PARSER_VERSION)
+
+
 class ResolveTest(unittest.TestCase):
     def test_proven_when_present_is_everyone_in_the_chamber(self):
         r = {v["n"]: v for v in sa.resolve(acta("2026-07-22-0127"))}
