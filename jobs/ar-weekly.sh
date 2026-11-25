@@ -75,9 +75,17 @@ fi
 # does not answer the Mini (AR4 as changed by Chris, 22 November 2026).
 if [ "${AR_GITHUB_HALF:-}" = "true" ]; then
   echo "ar-weekly: the GitHub half: one datos.hcdn.gob.ar turn and the Boletín Oficial's week"
+  # The HCDN hold (src/hcdn_hold.py): GitHub asks robots.txt once itself, and
+  # takes no datos.hcdn.gob.ar turn while the hosts answer with a challenge.
   r=0
-  python3 tools/ar_rollcalls.py --no-senate --no-members --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" || r=$?
-  if [ "$r" -ne 0 ]; then echo "  [gap] ar-rollcalls (GitHub half) exited $r; what it stored stands"; fi
+  python3 -m src.hcdn_hold || r=$?
+  if [ "$r" -eq 0 ]; then
+    echo "ar-rollcalls (GitHub half): hcdn.gob.ar held; no datos.hcdn.gob.ar turn"
+  else
+    r=0
+    python3 tools/ar_rollcalls.py --no-senate --no-members --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" || r=$?
+    if [ "$r" -ne 0 ]; then echo "  [gap] ar-rollcalls (GitHub half) exited $r; what it stored stands"; fi
+  fi
   r=0
   python3 tools/country_gov_docs.py ar --sources bo || r=$?
   if [ "$r" -ne 0 ]; then echo "  [gap] ar-govdocs-bo (GitHub half) exited $r; what it read is stored"; fi
@@ -110,11 +118,18 @@ if [ -z "${GITHUB_ACTIONS:-}" ]; then
   # timed out; the Senate answers). Chris, 22 November 2026: "Yes, change AR4":
   # while it does not answer here, GitHub's half reads it. Any HTTP answer at
   # all, even a refusal, keeps it on the Mini as before.
+  # THE HCDN HOLD (25 November 2026, src/hcdn_hold.py): that one robots.txt
+  # request also says whether the hosts answer with a bot challenge (every
+  # hcdn host has since 24 November, to the Mini and GitHub alike). While
+  # they do, no step asks any hcdn host and GitHub is asked for no HCDN or
+  # register half; the first answer without a challenge lifts it.
   NEED_HCDN=false
-  hcdn_code=$(curl -sS -o /dev/null -m 30 -A "CitizenGO-ParlMonitor/1.0" -w '%{http_code}' \
-    "https://www.hcdn.gob.ar/robots.txt" 2>/dev/null || true)
-  if [ -z "$hcdn_code" ] || [ "$hcdn_code" = "000" ]; then
-    echo "ar-weekly: www.hcdn.gob.ar does not answer this machine"
+  r=0
+  python3 -m src.hcdn_hold || r=$?
+  if [ "$r" -eq 0 ]; then
+    HCDN_HELD=true
+    NEED_REGISTER=false
+  elif [ "$r" -eq 2 ]; then
     NEED_HCDN=true
   fi
   if [ "$NEED_BO" = "true" ] || [ "$NEED_REGISTER" = "true" ] || [ "$NEED_HCDN" = "true" ]; then
@@ -144,7 +159,9 @@ fi
 # budget plus the Mini's 15-minute store upload overran the hour (10 October).
 # The third argument keeps the provincial step's 300 s, the Diputados
 # actas probe's 300 s and the Senate chamber step's 600 s (all below) out of it.
-python3 tools/ar_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS" 1500)" "${years[@]}" || rc=$?
+hold=()
+if [ "${HCDN_HELD:-}" = "true" ]; then hold=(--no-hcdn); fi
+python3 tools/ar_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS" 1500)" "${years[@]}" "${hold[@]}" || rc=$?
 # DIPUTADOS ACTAS PROBE (21 October 2026, tools/ar_hcdn_actas.py): Chris agreed
 # that this scheduled script may probe the Cámara de Diputados' own "actas de
 # votación" on www.hcdn.gob.ar (AR4: the monitor on the Mac Mini reads that
@@ -163,7 +180,9 @@ python3 tools/ar_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh
 # data/ar-hcdn-agenda.json; tools/country_agenda.py ar (below) adds those
 # meetings to country_agenda beside the Senate's (src/agendas/ar.py).
 # When the Mini cannot reach the host, GitHub's half read it instead (above).
-if [ "${HCDN_ON_GITHUB:-}" = "true" ]; then
+if [ "${HCDN_HELD:-}" = "true" ]; then
+  echo "ar-hcdn-actas: held (www.hcdn.gob.ar answers with a bot challenge; src/hcdn_hold.py)"
+elif [ "${HCDN_ON_GITHUB:-}" = "true" ]; then
   echo "ar-hcdn-actas: read by GitHub's half this week (www.hcdn.gob.ar does not answer the Mini)"
 elif [ "${GITHUB_ACTIONS:-}" != "true" ]; then
   python3 tools/ar_hcdn_actas.py --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS" 600)" \
@@ -178,7 +197,9 @@ fi
 # back to 2010; questions on our ground go to ar_questions (kind
 # 'jgm-informe') with the answer in pq_answers. robots.txt first, no retry, a
 # 10 s floor; Mac Mini only (AR4). A gap never costs the run.
-if [ "${HCDN_ON_GITHUB:-}" = "true" ]; then
+if [ "${HCDN_HELD:-}" = "true" ]; then
+  echo "ar-jgm-informes: held (www.hcdn.gob.ar answers with a bot challenge; src/hcdn_hold.py)"
+elif [ "${HCDN_ON_GITHUB:-}" = "true" ]; then
   echo "ar-jgm-informes: read by GitHub's half this week (www.hcdn.gob.ar does not answer the Mini)"
 elif [ "${GITHUB_ACTIONS:-}" != "true" ]; then
   python3 tools/ar_jgm_informes.py --budget-seconds "$(bash tools/collector_budget.sh 420 "$SECONDS" 600)" \
