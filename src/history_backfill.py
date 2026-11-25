@@ -345,6 +345,20 @@ def only_periods(periods, env=None):
     return [p for p in periods if p.label in names]
 
 
+REDO_ENV = "HB_REDO"
+
+
+def redo_periods(plan, since, env=None):
+    """With HB_REDO=1 and HB_PERIODS, the named periods even when done: a
+    collector that learned to read more (25 November 2026: Brazil's Senate
+    speeches of 2015 and 2016, one senator at a time) reads them again.
+    Without both, None, and only what is due runs."""
+    env = os.environ if env is None else env
+    if env.get(REDO_ENV) != "1" or not env.get(PERIODS_ENV, "").strip():
+        return None
+    return [p for p in plan.periods if not (p.end and p.end < since)]
+
+
 # --- the run ---------------------------------------------------------------------------
 
 def pacing_env(plan, counts_file, cap=HOST_CAP_DEFAULT, base=None):
@@ -459,7 +473,7 @@ def run(conn, plan, since=SINCE_DEFAULT, minutes=MINUTES_DEFAULT, runner=None, c
                                                  plan.quiet_hours[1], plan.note))
         return EXIT_OK
     before = progress(conn, plan.cc, plan.kind)
-    todo = only_periods(due(plan, since, before))
+    todo = only_periods(redo_periods(plan, since) or due(plan, since, before))
     log("{0} {1}: {2} period(s) due back to {3} ({4}); {5} min, {6:.1f} s between requests "
         "to a host at least".format(plan.cc, plan.kind, len(todo), since, plan.source, minutes,
                                     plan.interval()))

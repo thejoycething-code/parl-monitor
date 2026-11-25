@@ -1951,3 +1951,14 @@ DataTables POST) and the report pages were not yet seen when the reader was
 written; efd-probe.yml prints their shape (form options, listing rows, each
 Part's title and columns, never a report row) and is deleted once the
 weekly's Senate half has run the reader.
+
+## legis.senado.leg.br: no plenary speech list for 2015 and 2016 (2026-11-25)
+
+`/dadosabertos/plenario/lista/discursos/{ymd}/{ymd}.json` answers 200 with
+`Sessoes: null` for every 2015 and 2016 window, even a single day on which
+senators spoke (probed from the Mini, 10 March 2015); 2014 and 2017 answer.
+Each senator's own list, `/dadosabertos/senador/{codigo}/discursos.json?dataInicio=&dataFim=`
+(DiscursosParlamentar v5), has the speeches with TextoResumo and Indexacao but no
+session code, and `/discurso/texto-integral/{id}` gives the text with the usual
+label. tools/br_chamber.py reads those two years one senator at a time
+(senators from `/senador/lista/legislatura/{n}.json`; 250 in the 55th).
