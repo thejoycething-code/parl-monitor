@@ -417,7 +417,8 @@ def member_service(conn, index, today):
 def member_disclosures(conn, index):
     """{bioguide: {"filed", "url", "year", "note", "items": [[category, text, detail]]}}
     from the House Members' financial disclosure reports (src/us_disclosures.py,
-    mi_interests source 'us-fd'): the Member's own entries only. Every page
+    mi_interests source 'us-fd') and the Senators' (src/us_senate_efd.py, source
+    'us-efd', 25 November 2026): the member's own entries only. Every page
     that shows them carries us_disclosures.NOTICE (5 U.S.C. 13107(c))."""
     try:
         conn.execute("SELECT 1 FROM mi_interests LIMIT 1")
@@ -425,8 +426,8 @@ def member_disclosures(conn, index):
         return {}
     out = {}
     for r in conn.execute("SELECT member_key, category, text, role, start, end, declared, url "
-                          "FROM mi_interests WHERE cc='us' AND source='us-fd' AND member_key "
-                          "IS NOT NULL ORDER BY rowid"):
+                          "FROM mi_interests WHERE cc='us' AND source IN ('us-fd', 'us-efd') "
+                          "AND member_key IS NOT NULL ORDER BY rowid"):
         if r["member_key"] not in index:
             continue
         rec = out.setdefault(r["member_key"], {"filed": r["declared"], "url": r["url"],
@@ -436,7 +437,9 @@ def member_disclosures(conn, index):
             rec["note"] = r["role"]
             continue
         detail = r["role"] or ""
-        if r["category"].startswith("Schedule H") and r["start"]:
+        whole_year = (r["start"] or "").endswith("-01-01") and (r["end"] or "").endswith("-12-31")
+        if (r["category"].startswith("Schedule H") or "Travel" in r["category"]) and r["start"] \
+                and not whole_year:
             detail = "{0} to {1}{2}".format(r["start"], r["end"] or "?",
                                            ": " + detail if detail else "")
         rec["items"].append([r["category"], " ".join((r["text"] or "").split())[:300],
