@@ -45,8 +45,9 @@ HEADER = """# Response queue, {today}
 {marker}
 
 Each item is an open UK Government consultation, a UK select committee's call
-for written evidence, or a US federal rule or notice open for public comment,
-on CitizenGO's issues. Draft CitizenGO's response, for a campaigner to check,
+for written evidence, a US federal rule or notice open for public comment, or
+a text another government, parliament or the European Commission has put out
+for comment, on CitizenGO's issues. Draft CitizenGO's response, for a campaigner to check,
 edit and submit.
 
 RULES
@@ -62,7 +63,8 @@ RULES
 - If the item lists questions, answer them in order under short headings.
   If not, use headings for the two or three points that matter most.
 - Courteous and measured, never sarcastic, no claims about anyone's motives.
-- The item's spelling (British or American). No em dashes.
+- The item's spelling (British or American), or for an item abroad its
+  language: write the whole response in it. No em dashes.
 - Write it between the "RESPONSE:" and "END RESPONSE" lines, in place of the
   placeholder line. If the item is not really on CitizenGO's issues, write
   only: SKIP
@@ -96,7 +98,7 @@ def read_queue(path):
     got, skipped, refused, blank = {}, [], [], []
     for block in text.split("### item: ")[1:]:
         key = block.splitlines()[0].strip()
-        if not re.match(r"^(govuk|committee|fr):\S+$", key):
+        if not re.match(r"^(govuk|committee|fr|intl):\S+$", key):
             refused.append((key, "not a call key"))
             continue
         body = re.search(r"^RESPONSE:[ \t]*\n(.*?)\n^END RESPONSE", block, re.M | re.S)
