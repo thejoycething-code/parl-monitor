@@ -145,6 +145,35 @@ class LinkTests(unittest.TestCase):
                               "ORDER BY 1, 2"), before)
         self.assertEqual(conn.execute("SELECT COUNT(*) FROM uss_people_past").fetchone()[0], 6)
 
+    def test_every_link_is_recorded_and_undo_resets_exactly_those(self):
+        conn = db.init_db(db.connect(":memory:"))
+        uss.ensure_schema(conn)
+        conn.executemany("INSERT INTO uss_votes (vote_id, bill_id, state, session, date, chamber) "
+                         "VALUES (?,?,?,?,?,?)",
+                         [("v1", "b", "va", "2020", "2020-09-25", "lower"),
+                          ("v2", "b", "tx", "2019", "2019-05-02", "lower")])
+        conn.executemany("INSERT INTO uss_vote_people (vote_id, seq, voter_name, person_id, option) "
+                         "VALUES (?,?,?,?,?)",
+                         [("v1", 0, "Cole", None, "yes"), ("v1", 1, "Cole", "ocd-person/kept", "no"),
+                          ("v2", 0, "Turner, C.", None, "yes")])
+        P.link(conn, people()[2], today="2026-11-25")
+        rows = lambda sql: [tuple(r) for r in conn.execute(sql).fetchall()]  # noqa: E731
+        self.assertEqual(rows("SELECT vote_id, seq, person_id, kind, linked_on FROM uss_vote_links "
+                              "ORDER BY 1, 2"),
+                         [("v1", 0, "ocd-person/a1", "past-people:surname", "2026-11-25"),
+                          ("v2", 0, "ocd-person/c1", "past-people:initial", "2026-11-25")])
+        self.assertEqual(P.undo(conn, "surname"), 1)
+        self.assertEqual(rows("SELECT vote_id, seq, person_id, option FROM uss_vote_people "
+                              "ORDER BY 1, 2"),
+                         [("v1", 0, None, "yes"), ("v1", 1, "ocd-person/kept", "no"),
+                          ("v2", 0, "ocd-person/c1", "yes")])
+        self.assertEqual(rows("SELECT kind FROM uss_vote_links"), [("past-people:initial",)])
+        # A person set since by someone else is left alone.
+        conn.execute("UPDATE uss_vote_people SET person_id='ocd-person/other' WHERE vote_id='v2'")
+        self.assertEqual(P.undo(conn, "all"), 0)
+        self.assertEqual(rows("SELECT person_id FROM uss_vote_people WHERE vote_id='v2'"),
+                         [("ocd-person/other",)])
+
     def test_main_archives_the_tarball_and_reports_before_and_after(self):
         import tempfile
         from unittest import mock

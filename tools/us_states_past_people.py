@@ -27,6 +27,9 @@ other_names and roles (type upper/lower/legislature, start and end dates).
     that day. Anything ambiguous stays unlinked.
   * NEVER changes a position's option or any other column, and never deletes:
     the only write to uss_vote_people is person_id where it is NULL.
+  * RECORDED: every link it makes is a row of uss_vote_links (the match kind,
+    the day), so --undo surname (or initial, 'full name', all) resets exactly
+    those positions' person_id to NULL and nothing else.
 
 Exit 0, or 1 when the tarball could not be fetched or read (a gap).
 Separation guarantee: writes uss_people_past, uss_vote_people.person_id
@@ -208,7 +211,10 @@ def store_retired(conn, retired, today):
              json.dumps(p["other_names"]), json.dumps(p["roles"]), today, today))
 
 
-def link(conn, people, dry_run=False):
+LINK_KIND = "past-people:"
+
+
+def link(conn, people, dry_run=False, today=None):
     """Link every unlinked position that has one match. Returns ({kind: n}, {why: n})."""
     linked, left = {}, {}
     rows = conn.execute(
@@ -222,9 +228,29 @@ def link(conn, people, dry_run=False):
             continue
         linked[kind] = linked.get(kind, 0) + 1
         if not dry_run:
-            conn.execute("UPDATE uss_vote_people SET person_id=? WHERE vote_id=? AND seq=? "
-                         "AND person_id IS NULL", (pid, vote_id, seq))
+            cur = conn.execute("UPDATE uss_vote_people SET person_id=? WHERE vote_id=? AND seq=? "
+                               "AND person_id IS NULL", (pid, vote_id, seq))
+            if cur.rowcount:
+                conn.execute("INSERT OR REPLACE INTO uss_vote_links (vote_id, seq, person_id, "
+                             "kind, linked_on) VALUES (?,?,?,?,?)",
+                             (vote_id, seq, pid, LINK_KIND + kind, today or ""))
     return linked, left
+
+
+def undo(conn, kind):
+    """Reset person_id to NULL for exactly the positions this tool linked
+    with `kind` ('surname', 'initial', 'full name', or 'all'), where the
+    person is still the one it set; drop their records. Returns how many."""
+    where, args = ("kind LIKE ?", (LINK_KIND + "%",)) if kind == "all" else \
+        ("kind = ?", (LINK_KIND + kind,))
+    rows = conn.execute("SELECT vote_id, seq, person_id FROM uss_vote_links WHERE " + where,
+                        args).fetchall()
+    n = 0
+    for vote_id, seq, pid in rows:
+        n += conn.execute("UPDATE uss_vote_people SET person_id=NULL WHERE vote_id=? AND seq=? "
+                          "AND person_id=?", (vote_id, seq, pid)).rowcount
+        conn.execute("DELETE FROM uss_vote_links WHERE vote_id=? AND seq=?", (vote_id, seq))
+    return n
 
 
 def unlinked_by_year(conn):
@@ -240,10 +266,19 @@ def main(argv=None):
     ap.add_argument("--raw-dir", default=os.path.join(ROOT, "data", "raw"))
     ap.add_argument("--tarball", help="read this local copy of the tarball instead of fetching")
     ap.add_argument("--dry-run", action="store_true", help="count what would be linked; write nothing")
+    ap.add_argument("--undo", choices=("surname", "initial", "full name", "all"),
+                    help="reset exactly the positions this tool linked by that kind of match")
     args = ap.parse_args(argv)
     today = datetime.date.today().isoformat()
     conn = db.init_db(db.connect(args.db))
     uss.ensure_schema(conn)
+    if args.undo:
+        n = undo(conn, args.undo)
+        conn.commit()
+        print("us-states-people: {0} link(s) of kind {1!r} undone; person_id back to NULL".format(
+            n, args.undo))
+        conn.close()
+        return 0
     if args.tarball:
         with open(args.tarball, "rb") as fh:
             raw = fh.read()
@@ -274,7 +309,7 @@ def main(argv=None):
     before = unlinked_by_year(conn)
     if not args.dry_run:
         store_retired(conn, retired, today)
-    linked, left = link(conn, people, dry_run=args.dry_run)
+    linked, left = link(conn, people, dry_run=args.dry_run, today=today)
     if not args.dry_run:
         conn.commit()
     after = unlinked_by_year(conn) if not args.dry_run else before

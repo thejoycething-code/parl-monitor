@@ -2708,6 +2708,7 @@ TABLES = (
     "uss_vote_people",
     "uss_people",
     "uss_people_past",
+    "uss_vote_links",
     "uss_api_ledger",
     # Alternative sources for the states (13 October 2026): LegiScan and the
     # states' own feeds, same module.
