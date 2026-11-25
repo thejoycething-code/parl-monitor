@@ -614,6 +614,12 @@ class AR(Reader):
     def collect(conn, client, since, today, log=print):
         import ar_rollcalls as arr
         from src.http import FetchError
+        from src import hcdn_hold
+        if hcdn_hold.held(today):
+            # The HCDN hold (src/hcdn_hold.py, 25 November 2026): the host answers
+            # with a bot challenge, so it is not asked; the known gap, not the day's.
+            log("ar: datos.hcdn.gob.ar held (bot challenge; access requested); not asked")
+            return 0
         start = (datetime.date.fromisoformat(since) + datetime.timedelta(days=1)).isoformat()
         end = (datetime.date.fromisoformat(today) + datetime.timedelta(days=1)).isoformat()
         _throttle(client, "datos.hcdn.gob.ar", arr.DATOS_THROTTLE_S)
