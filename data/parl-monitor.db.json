@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 5655519232,
+  "bytes": 5656498176,
   "form": "shards",
   "gz_bytes": 137639948,
-  "gz_total_bytes": 1199918229,
-  "manifest_sha256": "da3435ed81434fe8f5bff2ee0ce752541db0949b76360d3caff0a571b51bb6d1",
+  "gz_total_bytes": 1200116047,
+  "manifest_sha256": "9156eb511665ab14d653243fded6970a5e0e09fe72f5c332ed61325dba1032e0",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-11-25T02:55:07Z",
-  "sha256": "265dad681fa8f4330be2ad8cbad7f8ea30ec71e3c5c0484586e5853686f7465f",
+  "published_utc": "2026-11-25T03:04:19Z",
+  "sha256": "36adbea17ec2b687db6c9de370f9b39cc8394ad28185511cd213cb58ef7a9c6e",
   "shards": {
     "ar": {
       "asset": "store-ar-01ae6ba8e1bcc2b0.db.gz",
@@ -173,11 +173,11 @@
       "sha256": "70d04ac919aa7a83d4ed3cca8a28f4d9d82277004b6ecd56298fa031e0e303c4"
     },
     "gt": {
-      "asset": "store-gt-a4e6049515ec0287.db.gz",
-      "bytes": 23400448,
-      "gz_bytes": 4379443,
-      "gz_sha256": "a4e6049515ec02872e74ab449708b42bd08c88bf9e93d159fd6b8b7d4f311f99",
-      "sha256": "ba62420d4382fce0b539948272d17bb59cc09b4c554f2d8dfe02c10345f8a1ed"
+      "asset": "store-gt-8199b47e3b38f319.db.gz",
+      "bytes": 24379392,
+      "gz_bytes": 4577210,
+      "gz_sha256": "8199b47e3b38f319e7253c6fa41b91ab1026a972644b7922d5347c61435a7c6e",
+      "sha256": "092d77d9b9b55410065d0cd390d0b754b0ce57355ff3fb0ec55673f208165295"
     },
     "hn": {
       "asset": "store-hn-9ac7fa586ec97f3f.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "9de50e2450e67628b97c5db3e812d5b143ba31dbe21527ffb35e012959ed2f06"
     },
     "runs": {
-      "asset": "store-runs-3a0df1d50273cd2b.db.gz",
+      "asset": "store-runs-31269f1fc3f0083d.db.gz",
       "bytes": 65536,
-      "gz_bytes": 17081,
-      "gz_sha256": "3a0df1d50273cd2b15fcbd94cf96d04e5dd550f17068863b1738b0d43099e4ca",
-      "sha256": "0063b09f7848492e7efd02b5cb2554e18337e6dafafb47e6a1c259e7311e884a"
+      "gz_bytes": 17132,
+      "gz_sha256": "31269f1fc3f0083dba029ded9ee3c1dcae0ad0fd5c0b841d73e2a33978fa4cf3",
+      "sha256": "39f3c44c81c9dc244cec698e12c6db4fd41247239bac36fd889af29bbc7a3d25"
     },
     "sk": {
       "asset": "store-sk-dc67ea42282b9666.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "ca8f99289072c7c36cf754d3e8c115017f63f875e8a1db6a13d6fdb2d7ac2212"
     }
   },
-  "store_sha": "7ad9c76463b07d44ba6f58f76441cd54dab902544e6a5cd43776cdf6e08b1e8e",
+  "store_sha": "41362139e03a37c3deb8d5c613317ad16b292c6a35150d17e9adfa206b781962",
   "tables": {
-    "_delta_applied": 273,
+    "_delta_applied": 274,
     "ad_spend": 0,
     "amendment_text": 66254,
     "api_spend": 5416,
@@ -678,13 +678,13 @@
     "gov_responsibilities": 139,
     "govuk_docs": 214,
     "govuk_text_reads": 6314,
-    "gt_diario_votes": 1246,
+    "gt_diario_votes": 1452,
     "gt_divisions": 2841,
     "gt_initiatives": 557,
     "gt_members": 161,
-    "gt_record_reads": 43,
+    "gt_record_reads": 49,
     "gt_sessions": 201,
-    "gt_speeches": 57,
+    "gt_speeches": 59,
     "gt_vote_keys": 3421,
     "gt_votes": 454535,
     "gt_votes_n": 454535,
