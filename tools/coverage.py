@@ -1315,6 +1315,11 @@ AWAITING_FIRST_RUN.update({
 # is exactly how EU weekly stayed off the failure alert from the day it
 # was written, and how Member profiles was missing from this file.
 EXEMPT = {
+    # 25 November 2026: the Mexican Senate's roll calls from SIL, read by hand
+    # on the Mini (jobs/mx-senate-backfill.sh, ON_DEMAND "Mexico Senate backfill").
+    "mx_sen_members": "senators named in the Senate's roll calls on Gobernación's SIL "
+                      "(tools/mx_senate.py), a by-hand history backfill on the Mac Mini; "
+                      "last_seen is the latest vote's date, quiet between runs by design",
     # 29 October 2026: the Ministère de l'Intérieur's final results by
     # circonscription, read once per election; fr_seat_events, re-stamped
     # weekly, is watched.
@@ -1490,6 +1495,10 @@ ON_DEMAND = {
                       "reads a refused or failed morning run left empty; a week "
                       "the morning run was not refused publishes nothing, so no "
                       "cadence is expected; mini_run.sh DMs its failures.",
+    "Mexico Senate backfill": "run by hand on the Mac Mini (jobs/mx-senate-backfill.sh, "
+                              "25 November 2026): the Senate's roll calls from Gobernación's "
+                              "SIL, 2009 onwards; runs only when asked, so no cadence is "
+                              "expected.",
     "Mexico history": "dispatched by the Mac Mini by hand (jobs/mx-history-backfill.sh "
                       "-> .github/workflows/mx-history.yml, 13 November 2026): "
                       "the Chamber of Deputies' LXV and LXIV, on GitHub because "

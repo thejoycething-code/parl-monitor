@@ -1,0 +1,35 @@
+#!/bin/bash
+# Mexico: the SENATE's roll calls from Gobernación's SIL (tools/mx_senate.py,
+# 25 November 2026: Chris, "keep looking for alternates"), BY HAND on the Mac
+# Mini. sil.gobernacion.gob.mx answers UK addresses; the Senate's own site
+# refuses us everywhere. Not scheduled (no plist, no workflow) until the
+# history is read.
+#
+#   cd ~ && MX_SENATE_LEGS="66 65 64 63 62 61" JOB_TIMEOUT=14400 \
+#     nohup ~/runner/parl-monitor/tools/mini_run.sh mx-senate-backfill \
+#     >> ~/runner/logs/mx-senate-backfill.log 2>&1 &
+#
+#     MX_SENATE_LEGS      legislatures, newest first (default all six, 61-66)
+#     MX_SENATE_SECONDS   the reader's clock (default 10800); what is left
+#                         stays owed (mx_sen_reads) for the next run
+#
+# Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c): in a lane of
+# its own, on a copy of the store; the lock only to merge and publish.
+# mini_run: collect-outside-lock
+set -o pipefail
+cd "$(dirname "$0")/.."
+# Its own heartbeat, never the weekly's (tools/coverage.py ON_DEMAND).
+export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Mexico Senate backfill}"
+export PYTHONUNBUFFERED=1
+python3 tools/raw_state.py --pull || exit 1
+rc=0
+python3 tools/mx_senate.py --legislatures ${MX_SENATE_LEGS:-66 65 64 63 62 61} \
+  --budget-seconds "${MX_SENATE_SECONDS:-10800}"
+case $? in
+  0) ;;
+  3) echo "  [gap] mx-senate recorded gaps (gaps table, lines above); publishing what it stored. Not a failure." ;;
+  *) rc=1 ;;
+esac
+python3 tools/raw_state.py --push || rc=1
+python3 tools/db_state.py --push || rc=1
+exit $rc

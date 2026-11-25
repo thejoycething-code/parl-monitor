@@ -574,3 +574,21 @@ Inside the existing fortnightly `mx-weekly.yml` run (X9; no new schedule, no new
 **Third sample (29 October 2026, run 40971710008) and Chris's decision.** Three LXVI records (`Ve29oct2026-SEP`, a comparecencia; `Ve28oct2026`; `Ve27oct2026-V`, 316 KB) checked the reader: the bold often closes inside the speaker's name (`<b>La diputada Gloria Elizabeth</b> Núñez Sánchez:`), so the lead and its words are read together; ministers and the Mesa's secretary named by office (`La secretaria Laura Itzel Castillo Juárez:`) are their own turns, never a deputy's; index entries now read `Claudia Ruiz Massieu Salinas, PMC` (no "Diputada"); the chair's calls give the party in more forms (`Tiene ahora el uso de la palabra el diputado X, de Morena`; a call by a shorter form of the name). On the three records, 162 deputies' turns, 141 with a party from the record itself, the rest from `mx_members`. Fixtures: `real-ve*.html.gz` (trimmed). robots.txt allows `https://micrositios.diputados.gob.mx:4001/graphql`; **Chris approved its use ("Yes", 29 October 2026)**.
 
 **Committees via the GraphQL API: approved, refused, not used (30 October 2026).** The bundle's queries, for a future permission: `{ getAllComisiones(Legislacion: "<leg>") { Oid Nombre NombreCorto AcronimoComision IdComision } }`, `{ getIntComision(Oid: "<committee Oid>") { Oid OidDiputado DiputadoNombre Partido OidComision NombreComision Estado OrdenRol Rol Licencia OcultarNombre } }` (the bundle also selects Ubicacion and Extencion, an office location and telephone extension, which we would not ask for), `{ getReunionComision(Oid: "<committee Oid>") { Oid NombreReunion Comision NombreComision Fecha UrlConvocatoria UrlOrdenDia UrlListaAsistencia UrlActa UrlVersionEstenografica ... } }`, by POST to `https://micrositios.diputados.gob.mx:4001/graphql` (Apollo, no key or token in the bundle; the committee Oid is the uuid in `/inicio/comision/<uuid>`; the Legislacion value the site sends is in a lazily loaded chunk, not read). Chris approved its use on 29 October 2026 ("Yes"), robots.txt allowing it. **On 30 October 2026 the endpoint answered HTTP 403 Forbidden to the runner** (fourth sample, run 40979391548: both committee-list queries, LXVI and 66; the guard then stopped the rest). A refusal is a gap, never worked around (no browser headers, Origin or Referer), so the reader built for it was removed before merge and nothing asks the endpoint; the sample step only records robots.txt's verdict on it. **The route is a permission request to the Chamber** (its Dirección General de Tecnologías de Información) for programmatic read access. Meanwhile committee agendas come from the Gaceta's convocatorias and seats from the SITL curricula (`mx_profiles`).
+## The Senate's roll calls from Gobernación's SIL (25 November 2026)
+
+Chris, 25 November 2026: "keep looking for alternates". www.senado.gob.mx
+refuses the cloud, the Mini and GitHub's runners (Imperva, 403 even on
+robots.txt). OpenCodice's CC0 dataset (github.com/OpenCodice/congreso-mexicano)
+showed that the old SIL (sil.gobernacion.gob.mx) still serves the Senate's
+sessions and per-senator votes; only its home page is a stub. A probe from the
+MacBook Air (guarded client, 25 November 2026) read robots.txt (it disallows
+only three legislator-profile scripts), a vote detail, its senator list and
+an asunto's trámites, then the LXI's session list (189 sessions, 31 August
+2009 to 30 April 2012) and one session: no challenge anywhere.
+
+`tools/mx_senate.py` (jobs/mx-senate-backfill.sh, by hand on the Mini) walks
+sessions -> asuntos -> DetalleVotacion -> LegisladoresVotacionAsunto, asks
+only dictámenes that were taken up, and stores a roll call only when the list
+adds up to SIL's tally (tables mx_sen_*, src/mx_store.py). SIL itemises one
+roll call per asunto; the others keep only their tallies in the trámites.
+Not yet wired into profiles, 5CA or the editions.

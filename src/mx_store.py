@@ -164,6 +164,68 @@ SCHEMA = SCHEMA + (
     )""",
 )
 
+# THE SENATE (25 November 2026: Chris, "keep looking for alternates"). The
+# Senate's own site is closed to us (Imperva refuses the cloud, the Mini and
+# GitHub's runners), but the Secretaría de Gobernación's Legislative
+# Information System (SIL, sil.gobernacion.gob.mx) publishes the Senate's
+# sessions, the asuntos of each and, for an asunto voted by roll call, every
+# senator's vote. Written only by tools/mx_senate.py, on the Mac Mini. Kept in
+# tables of its own so nothing that reads the deputies (mx_members: SITL ids,
+# "sitting" = the newest legislature) mistakes a senator for one.
+#   * A senator is 'sen/<legislature>/<name-slug>': SIL's vote lists carry no
+#     id, and the same person in the next legislature is a new key.
+#   * A division is 'sen-<legislature>-<asunto>-<tramite>': SIL's own ids.
+#     SIL itemises one roll call per asunto (OpenCodice's notes agree); the
+#     asunto's other nominal votes keep only the tally in its trámites.
+#   * A session read is 'sen-<legislature>-<CveSesion>' in mx_sen_reads.
+SCHEMA = SCHEMA + (
+    """CREATE TABLE IF NOT EXISTS mx_sen_members (
+        member_key   TEXT PRIMARY KEY,   -- 'sen/66/heriberto-marcelo-aguilar-castillo'
+        legislature  INTEGER NOT NULL,
+        name         TEXT,               -- as SIL prints it, without 'Sen.' and the party
+        party        TEXT,               -- latest seen; see mx_sen_votes.party
+        first_seen   TEXT,
+        last_seen    TEXT
+    )""",
+    """CREATE TABLE IF NOT EXISTS mx_sen_divisions (
+        division_key TEXT PRIMARY KEY,   -- 'sen-66-5146374-5147018'
+        legislature  INTEGER NOT NULL,
+        asunto       INTEGER NOT NULL,   -- SIL ClaveAsunto
+        tramite      INTEGER NOT NULL,   -- SIL ClaveTramite
+        session      INTEGER,            -- SIL CveSesion
+        date         TEXT,               -- ISO date of the session
+        kind         TEXT,               -- the session list's heading: 'Dictamen a discusión'
+        title        TEXT,               -- SIL's denominación
+        favor        INTEGER,
+        contra       INTEGER,
+        abstencion   INTEGER,
+        ausente      INTEGER,
+        total        INTEGER,
+        groups       TEXT,               -- JSON: SIL's tally by group
+        url          TEXT,               -- the vote list on SIL
+        first_seen   TEXT
+    )""",
+    """CREATE TABLE IF NOT EXISTS mx_sen_votes (
+        division_key TEXT NOT NULL,
+        member_key   TEXT NOT NULL,
+        position     TEXT,               -- 'A favor' / 'En contra' / 'Abstención' / 'Ausente'
+        party        TEXT,               -- AT THE VOTE, as SIL prints it
+        PRIMARY KEY (division_key, member_key)
+    ) WITHOUT ROWID""",
+    "CREATE INDEX IF NOT EXISTS mx_sen_votes_member ON mx_sen_votes (member_key)",
+    """CREATE TABLE IF NOT EXISTS mx_sen_reads (
+        session_key  TEXT PRIMARY KEY,   -- 'sen-61-2723536'
+        legislature  INTEGER NOT NULL,
+        session      INTEGER NOT NULL,
+        date         TEXT,
+        asuntos      INTEGER,            -- asuntos the session lists
+        asked        INTEGER,            -- of them, dictámenes asked for a roll call
+        votes        INTEGER,            -- roll calls stored
+        status       TEXT,               -- 'read' / 'partial'
+        read_on      TEXT
+    )""",
+)
+
 # Parity package 6 (21 October 2026): the top court's rulings on our ground,
 # the shared shape (src/courts.py); written only by tools/country_courts.py mx.
 from src import courts as _courts  # noqa: E402
@@ -171,7 +233,8 @@ from src import courts as _courts  # noqa: E402
 SCHEMA = SCHEMA + _courts.schema("mx")
 
 TABLES = ("mx_members", "mx_iniciativas", "mx_divisions", "mx_votes", "mx_reservas", "mx_rulings",
-          "mx_seat_events", "mx_profiles")
+          "mx_seat_events", "mx_profiles", "mx_sen_members", "mx_sen_divisions", "mx_sen_votes",
+          "mx_sen_reads")
 
 
 def ensure_schema(conn):
