@@ -1964,6 +1964,5 @@ already in mx_iniciativas, gaceta_ref `...-III.pdf#page=N`). None holds a
 proposición con punto de acuerdo. tools/mx_gaceta.py now records such a day as
 read ("Anexo III is not proposiciones") when the anexo's title names neither
 proposiciones nor a punto de acuerdo, and keeps a gap only for a PDF whose
-title does. The recess proposiciones go to the Comisión Permanente, whose
-Gaceta the Senate publishes when it hosts the recess (www.senado.gob.mx,
-blocked).
+title does. Recess proposiciones are presented to the Comisión Permanente
+and published in its own Gaceta, which this reader does not cover (unmeasured).
