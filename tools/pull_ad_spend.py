@@ -13,6 +13,10 @@ totals for each member's own campaign committees (advertising, this cycle and
 the last; each re-read every four weeks, at most --fec-limit a run). Keyless; robots-guarded through
 src/http.py (both hosts are documented open data). A source that fails is a
 [gap] and the stored rows stand. Exit 0 read, 1 gaps.
+
+Outside the US (25 November 2026) the same read matches Google's advertisers
+to members of Brazil, Argentina, Australia, Chile, Mexico and the UK by
+exact name (src/ad_spend.named_matches); their pages say "matched by name".
 """
 
 from __future__ import annotations
@@ -109,6 +113,8 @@ def main(argv=None):
             len(links), len(matches), len({k for k, _r, _c in matches})))
         if not args.dry_run:
             ad_spend.store(conn, "us", matches, recent, today)
+    if stats is not None:
+        named(conn, stats, weekly, today, args.dry_run)
     if legislators and texts:
         gaps += fec_media(conn, client, ad_spend.us_campaign_committees(legislators, texts), today,
                           dry_run=args.dry_run, limit=args.fec_limit)
@@ -117,6 +123,46 @@ def main(argv=None):
             db.record_gap(conn, FEED, g, today.isoformat())
         conn.commit()
     return 1 if gaps else 0
+
+
+def name_rosters(conn):
+    """{cc: [(member key, name)]} for the countries Google's report covers by
+    name alone (src/ad_spend.NAMED_REGIONS), keyed as each profile keys them."""
+    import sqlite3
+    out = {}
+    try:
+        from src import member_profiles as mp
+        conn.row_factory = sqlite3.Row
+        for cc in ("br", "ar", "cl", "mx"):
+            try:
+                out[cc] = [(m.key, m.name) for m in mp.roster(conn, mp.SPECS[cc]).by_key.values()]
+            except Exception:                               # noqa: BLE001 (a store without the country)
+                pass
+    finally:
+        conn.row_factory = None
+    for cc, sql in (("au", "SELECT person_id, name FROM au_members"),
+                    ("uk", "SELECT id, name FROM members WHERE current_mp = 1")):
+        try:
+            out[cc] = [(str(k), n) for k, n in conn.execute(sql)]
+        except Exception:                                   # noqa: BLE001
+            pass
+    return out
+
+
+def named(conn, stats, weekly, today, dry_run=False):
+    """Google's advertisers matched to members by exact name outside the US."""
+    matches = ad_spend.named_matches(stats, name_rosters(conn))
+    recent = ad_spend.recent_spend(weekly or [], {r["Advertiser_ID"] for _c, _k, r, _n in matches}, today)
+    by_cc = {}
+    for cc, key, row, name in matches:
+        by_cc.setdefault(cc, []).append((key, row, name))
+    for cc in sorted(by_cc):
+        region = next(r for r, c in ad_spend.NAMED_REGIONS.items() if c == cc)
+        print("ad-spend {0}: {1} advertiser(s) matched by exact name to {2} member(s)".format(
+            cc, len(by_cc[cc]), len({k for k, _r, _n in by_cc[cc]})))
+        if not dry_run:
+            ad_spend.store(conn, cc, by_cc[cc], recent, today, region=region, how=lambda n: "name " + n)
+    return matches
 
 
 def fec_key():
