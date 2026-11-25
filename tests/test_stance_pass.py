@@ -137,14 +137,67 @@ class Items(unittest.TestCase):
         order = [it.source.cc for it in sp.queue_order(sp.items(conn))][:3]
         self.assertEqual(sorted(order[:2]), ["hr", "pl"])                 # one each before a second
 
-    def test_no_5ca_store_counted_not_queued(self):
+    def test_words_only_store_queued_for_a_roster_member(self):
+        # Uruguay has a words-only 5CA since 25 November 2026: a question by a
+        # member on the roster is queued; one by a name not on it is not.
         conn = seeded()
+        conn.execute("CREATE TABLE IF NOT EXISTS uy_members (chamber TEXT, name TEXT, party TEXT, "
+                     "departamento TEXT, hoja TEXT, genero TEXT, first_seen TEXT, last_seen TEXT)")
+        conn.execute("INSERT INTO uy_members (chamber, name, party) VALUES "
+                     "('representantes', 'SALLE LORIER, NICOLLE', 'Identidad Soberana')")
         conn.execute("INSERT INTO uy_questions (question_key, chamber, date, autores, tema, areas) "
                      "VALUES (?,?,?,?,?,?)", ("L50/1", "representantes", "2026-10-01", "Fulano", "Aborto", "[1]"))
+        conn.execute("INSERT INTO uy_questions (question_key, chamber, date, autores, tema, areas) "
+                     "VALUES (?,?,?,?,?,?)", ("L50/2", "representantes", "2026-10-02", "Nicolle Salle",
+                                              "Aborto", "[1]"))
         got = sp.pending(conn)
-        self.assertEqual(got["latam"]["uy"]["queueable"], 0)
-        self.assertEqual(got["latam"]["uy"]["not_queued"], {"no 5CA for this store": 1})
-        self.assertNotIn("uy-question:L50/1", [it.ref for it in sp.queue_order(sp.items(conn))])
+        self.assertEqual(got["latam"]["uy"]["queueable"], 1)
+        self.assertEqual(got["latam"]["uy"]["not_queued"], {"not on the roster": 1})
+        refs = [it.ref for it in sp.queue_order(sp.items(conn))]
+        self.assertIn("uy-question:L50/2", refs)
+        self.assertNotIn("uy-question:L50/1", refs)
+
+    def test_panama_bill_by_its_first_proponent_short_name(self):
+        conn = seeded()
+        conn.execute("CREATE TABLE IF NOT EXISTS pa_members (member_id INTEGER, name TEXT, party TEXT, "
+                     "province TEXT, circuit TEXT, substitutes TEXT, slug TEXT, first_seen TEXT, "
+                     "last_seen TEXT)")
+        conn.execute("CREATE TABLE IF NOT EXISTS pa_bills (ficha TEXT, term TEXT, proyecto TEXT, "
+                     "anteproyecto TEXT, presented TEXT, title TEXT, stage TEXT, proponent TEXT, "
+                     "has_document INTEGER, doc_url TEXT, stage_seen TEXT, stages_read TEXT, areas TEXT, "
+                     "matched_terms TEXT, tier INTEGER, first_seen TEXT, last_seen TEXT)")
+        conn.execute("INSERT INTO pa_members (member_id, name, party) VALUES (7, 'YARELIS RODRÍGUEZ', 'X')")
+        conn.execute("INSERT INTO pa_bills (ficha, term, presented, title, proponent, areas, first_seen, "
+                     "last_seen) VALUES ('101', '2024-2029', '2026-09-01', 'LEY SOBRE LA FAMILIA', "
+                     "'H.D YARELIS ANAYANSI RODRÍGUEZ BATISTA, H.D OTRO NOMBRE', '[9]', '2026-09-01', "
+                     "'2026-09-01')")
+        items = {it.ref: it for it in sp.items(conn)}
+        self.assertEqual(items["pa-bill:101"].member, "7")
+
+
+class WordsOnlySheets(unittest.TestCase):
+    """Uruguay's sheet (src/country5ca.WORDS_ONLY): no division at all, the
+    member placed by a reading of her own question, labelled a draft."""
+
+    def test_uruguay_sheet_from_a_question_reading(self):
+        from src import country5ca as c5
+        conn = seeded()
+        conn.execute("INSERT INTO uy_members (chamber, name, party, first_seen, last_seen) VALUES "
+                     "('representantes', 'SALLE LORIER, NICOLLE', 'Identidad Soberana', '2026-11-22', "
+                     "'2026-11-22')")
+        conn.execute("INSERT INTO uy_questions (question_key, chamber, date, autores, tema, areas) "
+                     "VALUES (?,?,?,?,?,?)", ("L50/2", "representantes", "2026-10-02", "Nicolle Salle",
+                                              "Protección de la vida desde la concepción", "[1]"))
+        conn.execute("INSERT INTO stance (ref, stance, why, model, scored_at) VALUES "
+                     "('uy-question:L50/2', 2, 'Defends the unborn child.', 'claude-code-session', "
+                     "'2026-11-25')")
+        with tempfile.TemporaryDirectory() as d:
+            sheets = [s for s in c5.publishable_sheets(conn, "uy", config_dir=d, today=TODAY)
+                      if s["rows"]]
+        self.assertEqual([(s["chamber"], s["area"]) for s in sheets], [("representantes", 1)])
+        row = next(r for r in sheets[0]["rows"] if "SALLE" in r["decision_maker"].upper())
+        self.assertNotEqual(row["column"], "0")
+        self.assertTrue(row["speech_reading"])
 
 
 class Queue(unittest.TestCase):

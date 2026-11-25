@@ -462,6 +462,8 @@ def gather(conn, today, site_dir):
                 "photo": ("https://members-api.parliament.uk/api/Members/{0}/Thumbnail".format(key) if key.isdigit() else None)
                          if code == "uk" else _devolved_photo(code, key),
                 "bio": bios.get("{0}:{1}".format(slug, key)),
+                # Google's political ads by the MP's exact name (src/ad_spend.py, 25 November 2026).
+                "ad_spend": _uk_ad_spend(conn, key) if code == "uk" else None,
             }
 
         if data:
@@ -544,6 +546,14 @@ def _ads_card(person):
             '{2} on our issues.</p>{3}</div>').format(a["ads"], e(_day(a["since"])), a["ours"], rows)
 
 
+def _uk_ad_spend(conn, key):
+    from src import ad_spend
+    try:
+        return ad_spend.summary(conn, "uk", key)
+    except Exception:                                       # noqa: BLE001 (a store without the table)
+        return None
+
+
 def _ad_spend_card(person):
     """Election ad spend on Google and YouTube by the member's own campaign committees (src/ad_spend.py)."""
     s = person.get("ad_spend")
@@ -552,10 +562,11 @@ def _ad_spend_card(person):
     rows = "".join('<div class="pp-q"><b>{0}</b>: {1}{2} <a href="{3}">Ads Transparency</a></div>'.format(
         e(name), e(spend), ", latest week {0}".format(e(_day(last))) if last else "", e(url))
         for name, spend, _rec, last, url in s["advertisers"])
+    linked = ("for an advertiser of the member's exact name, matched by name only: check before relying on it"
+              if s.get("by_name") else "for the committees the FEC links to the member")
     return ('<div class="pp-panel pp-ads"><h3>Election ad spend</h3><p>{0} on Google and YouTube since 2018, {1} in '
-            'the last 90 days.</p>{2}<p class="pp-note">Google\'s political ads report, for the committees the FEC links '
-            'to the member. Spend as Google reports it, never converted.</p></div>').format(
-        e(s["total"]), e(s["recent"]), rows)
+            'the last 90 days.</p>{2}<p class="pp-note">Google\'s political ads report, {3}. Spend as Google reports '
+            'it, never converted.</p></div>').format(e(s["total"]), e(s["recent"]), rows, e(linked))
 
 
 def _fec_media_card(person):
