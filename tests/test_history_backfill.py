@@ -429,6 +429,14 @@ class RunTests(unittest.TestCase):
         self.assertEqual(rows[("pl", "votes", "t8")]["status"], "partial")
         self.assertNotIn("t9", [p.label for p in hb.due(self.p, "2010-01-01", rows)])
 
+    def test_our_own_request_cap_is_partial_not_failed(self):
+        out = ("[gap] us-record: page x: request cap 6000 reached for this run\n"
+               "us-record: 214 day(s) read, 194 gap(s)\n")
+        self.assertEqual(hb.outcome(1, out), ("partial", True))
+        self.assertEqual(hb.outcome(1, "[breaker] h refused\nrequest cap 6000 reached\n"),
+                         ("failed", True))
+        self.assertEqual(hb.outcome(1, "Traceback\n"), ("failed", True))
+
     def test_a_rerun_that_adds_nothing_settles_the_period(self):
         # 25 November 2026: US senate-2019 to 2023 reran ten times each, 0 new
         # votes and the same gaps, while the older years never had a turn.
