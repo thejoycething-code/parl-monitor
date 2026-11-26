@@ -882,9 +882,14 @@ class SK(Reader):
     the term's two open-data lists (one call each; the API takes no date
     filter), parsed, classified and stored as the weekly does, only the
     window's rows kept. A print's documents (SK6) and its votes' positions
-    stay the weekly's."""
+    stay the weekly's.
 
-    AGENDA = False
+    The agenda too since 26 November 2026 (Chris: Slovakia daily in sitting
+    weeks): src/agendas/sk.py's sittings and programmes, so a watched print
+    put on a programme (9/1439) is alerted the next morning. It reads the
+    vote list only while a sitting may be open."""
+
+    AGENDA = True
 
     @staticmethod
     def collect(conn, client, since, today, log=print):

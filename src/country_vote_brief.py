@@ -163,7 +163,10 @@ LATAM = ("cl", "pe", "ec", "do", "sv", "gt")
 COUNTRIES = EDITIONS + LATAM
 # Countries whose positions can arrive after the result: a vote without them
 # is held (HOLD_DAYS) rather than briefed bare.
-POSITIONS_LATER = ("it", "ch", "fr", "nl", "be", "pl", "sk", "es", "br", "ar", "mx", "ca")
+# Slovakia left on 26 November 2026: no source has published who voted how
+# since 20 October 2026 (the Kancelária refused access on 17 November), so a
+# hold would only delay the brief. Put it back when a positions route opens.
+POSITIONS_LATER = ("it", "ch", "fr", "nl", "be", "pl", "es", "br", "ar", "mx", "ca")
 # Where a country's readings are signed when it is not tools/country_5ca.py's
 # guide (Canada's own 5CA, 16 October 2026).
 HOLD_DAYS = 2
