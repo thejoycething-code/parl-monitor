@@ -5,17 +5,16 @@ Colombia, Senado. From the parliamentary monitor's store; positions are as the r
 - **Party:** not given by the source
 - **Source id:** `senado/silva idrobo ferney`
 
-## Bills and items on our ground they authored or introduced (1)
+## Votes on our ground (1)
 
-| Date | Title | Key | Role | Areas |
+Recorded positions (1): “no” 1.
+By area (every vote): assisted dying: “no” 1.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-|  | PARIDAD DE GÉNERO EN LAS ALTAS CORTES | camara/2026/428 | author | sex-based rights |
-
-## Committees and groups (2)
-
-- **Committees:** Comisión de Ordenamiento Territorial (Integrante); Comisión Séptima (Integrante).
-
-As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+| 26 Mar 2025 | no | not known (as listed, not at the vote) | A los Impedimentos presentados por los honorables Senadores Carlos Julio González Villa y Andrés Felipe Guerra Hoyos al Proyecto de Ley núm… | assisted dying, tier 2 |
 
 ## Notes
 

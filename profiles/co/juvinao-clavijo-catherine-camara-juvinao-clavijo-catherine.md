@@ -6,7 +6,18 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 - **Constituency or region:** BOGOTÁ D.C
 - **Source id:** `camara/juvinao clavijo catherine`
 
-## Bills and items on our ground they authored or introduced (5)
+## Votes on our ground (1)
+
+Recorded positions (1): “yes” 1.
+By area (every vote): sex-based rights: “yes” 1.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 15 Dec 2025 | yes | ALIANZA VERDE (as listed, not at the vote) | PL.193/24 ATENCIO NMUJERES SIN REVICTIMIZACIÓN - ARTICULO NUEVO: ATENCIÓN MUJERES SIN REVICTIMIZACIÓN Por medio de la cual se establece la… | sex-based rights, tier 1 |
+
+## Bills and items on our ground they authored or introduced (6)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -14,6 +25,7 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 | 3 Sep 2025 | PARIDAD ELECTORAL | camara/2025/301 | author | sex-based rights |
 | 6 Aug 2025 | EDAD DEL CONSENTIMIENTO SEXUAL PARA MENORES | camara/2025/200 | author | sex-based rights, prostitution and trafficking |
 | 20 Jul 2025 | DERECHO A LA MUERTE DIGNA | camara/2025/6 | author | assisted dying |
+|  | LEY ANTI-CEPO | camara/2026/481 | author | free speech and civil liberties |
 |  | LEY POR ALLÁ SÍ VOY | camara/2026/430 | author | free speech and civil liberties |
 
 ## Committees and groups (3)

@@ -6,7 +6,18 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 - **Constituency or region:** ANTIOQUIA
 - **Source id:** `camara/toro ramirez david alejandro`
 
-## Bills and items on our ground they authored or introduced (6)
+## Votes on our ground (1)
+
+Recorded positions (1): “yes” 1.
+By area (every vote): sex-based rights: “yes” 1.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 15 Dec 2025 | yes | PACTO HISTÓRICO (as listed, not at the vote) | PL.193/24 ATENCIO NMUJERES SIN REVICTIMIZACIÓN - ARTICULO NUEVO: ATENCIÓN MUJERES SIN REVICTIMIZACIÓN Por medio de la cual se establece la… | sex-based rights, tier 1 |
+
+## Bills and items on our ground they authored or introduced (7)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -16,6 +27,7 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 | 12 Aug 2025 | PROTECCIÓN DE DATOS PERSONALES | camara/2025/214 | author | free speech and civil liberties |
 | 5 Aug 2025 | LENGUAJE INCLUSIVO | camara/2025/187 | author | sex-based rights |
 | 20 Jul 2025 | DERECHO A LA MUERTE DIGNA | camara/2025/6 | author | assisted dying |
+|  | LEY ANTI-CEPO | camara/2026/481 | author | free speech and civil liberties |
 
 ## Committees and groups (2)
 

@@ -6,11 +6,12 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 - **Constituency or region:** CÓRDOBA
 - **Source id:** `camara/ruiz solera martha isabel`
 
-## Bills and items on our ground they authored or introduced (3)
+## Bills and items on our ground they authored or introduced (4)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 28 Jul 2026 | PROTECCIÓN CONSTITUCIONAL DE LA VIDA EN GESTACIÓN | camara/2026/114 | author | abortion, **watched** |
+| 4 Feb 2026 | DERECHO A LA IDENTIDAD DIGITAL | camara/2026/522 | author | parental rights and education, free speech and civil liberties |
 |  | RUTA POR LA VIDA | camara/2026/473 | author | abortion |
 |  | PARIDAD DE GÉNERO EN LAS ALTAS CORTES | camara/2026/428 | author | sex-based rights |
 

@@ -26,23 +26,50 @@
    "old": "Trámite en Comisión",
    "title": "PROTECCIÓN DE LA VIDA DESDE LA FECUNDACIÓN",
    "url": "https://www.camara.gov.co/proteccion-de-la-vida-desde-la-fecundacion/"
+  },
+  {
+   "areas": [
+    5,
+    6
+   ],
+   "cc": "co",
+   "date": "2026-11-26",
+   "key": "camara/2026/367",
+   "new": "Otro",
+   "old": "Trámite en Comisión",
+   "title": "LEY ÉL ES ÉL Y ELLA ES ELLA",
+   "url": "https://www.camara.gov.co/ley-el-es-el-y-ella-es-ella/"
+  },
+  {
+   "areas": [
+    3
+   ],
+   "cc": "co",
+   "date": "2026-11-26",
+   "key": "senado/2026/211",
+   "new": "PENDIENTE RENDIR PONENCIA PARA SEGUNDO DEBATE EN SENADO",
+   "old": "PENDIENTE DISCUTIR PONENCIA PARA PRIMER DEBATE EN SENADO",
+   "title": "POR MEDIO DE LA CUAL SE ESTABLECEN MEDIDAS DE PROTECCIÓN DE LOS NIÑOS, NIÑAS Y ADOLESCENTES FRENTE A LAS INTERVENCIONES MÉDICAS DE AFIRMACIÓN DE GÉNERO Y SE DICTAN OTRAS DISPOSICIONES - LEY LAURA, NIÑOS, NO EXPERIMENTO",
+   "url": "https://leyes.senado.gov.co/api/get_detalle_pdly.php?id=10135"
   }
  ],
  "seeded": "2026-10-11",
  "sent": {
+  "co|moved|camara/2026/367|Trámite en Comisión → Otro": "2026-11-26",
   "co|moved|camara/2026/53|Trámite en Comisión → Retirado": "2026-11-12",
-  "co|moved|senado/2026/158|PENDIENTE RENDIR PONENCIA PARA PRIMER DEBATE EN SENADO → PENDIENTE DISCUTIR PONENCIA PARA PRIMER DEBATE EN SENADO": "2026-11-05"
+  "co|moved|senado/2026/158|PENDIENTE RENDIR PONENCIA PARA PRIMER DEBATE EN SENADO → PENDIENTE DISCUTIR PONENCIA PARA PRIMER DEBATE EN SENADO": "2026-11-05",
+  "co|moved|senado/2026/211|PENDIENTE DISCUTIR PONENCIA PARA PRIMER DEBATE EN SENADO → PENDIENTE RENDIR PONENCIA PARA SEGUNDO DEBATE EN SENADO": "2026-11-26"
  },
  "status": {
   "camara/2026/114": "Trámite en Comisión",
   "camara/2026/215": "Trámite en Comisión",
   "camara/2026/273": "Trámite en Comisión",
   "camara/2026/361": "Trámite en Comisión",
-  "camara/2026/367": "Trámite en Comisión",
+  "camara/2026/367": "Otro",
   "camara/2026/52": "Retirado",
   "camara/2026/53": "Retirado",
   "senado/2026/156": "ARCHIVADO POR RETIRO DEL AUTOR",
   "senado/2026/158": "PENDIENTE DISCUTIR PONENCIA PARA PRIMER DEBATE EN SENADO",
-  "senado/2026/211": "PENDIENTE DISCUTIR PONENCIA PARA PRIMER DEBATE EN SENADO"
+  "senado/2026/211": "PENDIENTE RENDIR PONENCIA PARA SEGUNDO DEBATE EN SENADO"
  }
 }

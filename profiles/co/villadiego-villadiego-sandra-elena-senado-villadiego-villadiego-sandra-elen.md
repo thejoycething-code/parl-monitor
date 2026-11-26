@@ -9,13 +9,14 @@ Colombia, Senado. From the parliamentary monitor's store; positions are as the r
 
 Recorded positions (2): “yes” 2.
 By area (every vote): free speech and civil liberties: “yes” 1; surrogacy and embryology: “yes” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 4 Apr 2018 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 58 de 2017 Senado: CONVENIO SOBRE CIBERDELINCUENCIA “POR MEDIO DE LA CUAL SE APRUEBA EL “CONVENIO SOBRE LA CIBERDELI… | free speech and civil liberties, tier 2 |
-| 20 Mar 2018 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 123 de 2016 Senado, 082 de 2015 Cámara: Infertilidad Por medio de la cual se reconoce la infertilidad como una enfer… · **watched** | surrogacy and embryology, tier 1 |
+| 20 Mar 2018 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 123 de 2016 Senado, 082 de 2015 Cámara: Infertilidad Por medio de la cual se reconoce la infertilidad como una enfer… · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | surrogacy and embryology, tier 1 |
 
 ## Notes
 

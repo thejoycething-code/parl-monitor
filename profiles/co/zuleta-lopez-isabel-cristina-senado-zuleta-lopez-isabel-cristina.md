@@ -5,16 +5,18 @@ Colombia, Senado. From the parliamentary monitor's store; positions are as the r
 - **Party:** not given by the source
 - **Source id:** `senado/zuleta lopez isabel cristina`
 
-## Votes on our ground (1)
+## Votes on our ground (2)
 
-Recorded positions (1): “yes” 1.
-By area (every vote): marriage and family: “yes” 1.
+Recorded positions (2): “yes” 2.
+By area (every vote): sex-based rights: “yes” 1; marriage and family: “yes” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 22 Nov 2023 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 064 de 2023 Senado: DIVORCIO POR MEDIO DE LA CUAL SE PERMITE EL DIVORCIO POR LA SOLA VOLUNTAD DE CUALQUIERA DE LOS D… · **watched** | marriage and family, tier 1 |
+| 2 Apr 2025 | yes | not known (as listed, not at the vote) | A la proposición positiva con que termina el informe de ponencia del Proyecto de Ley número 247 de 2024 Senado por medio de la cual se adop… | sex-based rights, tier 2 |
+| 22 Nov 2023 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 064 de 2023 Senado: DIVORCIO POR MEDIO DE LA CUAL SE PERMITE EL DIVORCIO POR LA SOLA VOLUNTAD DE CUALQUIERA DE LOS D… · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 1 |
 
 ## Committees and groups (3)
 

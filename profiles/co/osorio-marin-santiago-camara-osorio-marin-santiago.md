@@ -6,17 +6,18 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 - **Constituency or region:** CALDAS
 - **Source id:** `camara/osorio marin santiago`
 
-## Bills and items on our ground they authored or introduced (3)
+## Bills and items on our ground they authored or introduced (4)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 16 Oct 2025 | ESTRUCTURA DE DONACIONES,TRASPLANTES Y COMPONENTES ANATÓMICOS | camara/2025/428 | author | organ donation |
 | 12 Aug 2025 | PROTECCIÓN DE DATOS PERSONALES | camara/2025/214 | author | free speech and civil liberties |
 | 20 Jul 2025 | DERECHO A LA MUERTE DIGNA | camara/2025/6 | author | assisted dying |
+|  | LEY ANTI-CEPO | camara/2026/481 | author | free speech and civil liberties |
 
-## Committees and groups (1)
+## Committees and groups (2)
 
-- **Committees:** Comisión Cuarta (Integrante).
+- **Committees:** Comisión Cuarta (Integrante); Comisión Legal de Derechos Humanos y Audiencias (Integrante).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

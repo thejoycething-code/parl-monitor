@@ -6,6 +6,17 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 - **Constituency or region:** CHOCO - ANTIOQUIA
 - **Source id:** `camara/mosquera torres james hermenegildo`
 
+## Votes on our ground (1)
+
+Recorded positions (1): “yes” 1.
+By area (every vote): sex-based rights: “yes” 1.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 15 Dec 2025 | yes | CITREP 6-CONSEJO COMUNITARIO MAYOR DE NÓVITA - COCOMAN (as listed, not at the vote) | PL.193/24 ATENCIO NMUJERES SIN REVICTIMIZACIÓN - ARTICULO NUEVO: ATENCIÓN MUJERES SIN REVICTIMIZACIÓN Por medio de la cual se establece la… | sex-based rights, tier 1 |
+
 ## Bills and items on our ground they authored or introduced (2)
 
 | Date | Title | Key | Role | Areas |

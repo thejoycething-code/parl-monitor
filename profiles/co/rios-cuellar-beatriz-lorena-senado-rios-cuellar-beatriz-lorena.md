@@ -5,23 +5,20 @@ Colombia, Senado. From the parliamentary monitor's store; positions are as the r
 - **Party:** not given by the source
 - **Source id:** `senado/rios cuellar beatriz lorena`
 
-## Votes on our ground (2)
+## Votes on our ground (4)
 
-Recorded positions (2): “no” 1, “yes” 1.
-By area (every vote): sex-based rights: “yes” 1; marriage and family: “no” 1; prostitution and trafficking: “yes” 1.
+Recorded positions (4): “yes” 3, “no” 1.
+By area (every vote): sex-based rights: “yes” 3; marriage and family: “no” 1; prostitution and trafficking: “yes” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 22 Nov 2023 | no | not known (as listed, not at the vote) | Proyecto de Ley número 064 de 2023 Senado: DIVORCIO POR MEDIO DE LA CUAL SE PERMITE EL DIVORCIO POR LA SOLA VOLUNTAD DE CUALQUIERA DE LOS D… · **watched** | marriage and family, tier 1 |
+| 2 Apr 2025 | yes | not known (as listed, not at the vote) | A la proposición positiva con que termina el informe de ponencia del Proyecto de Ley número 247 de 2024 Senado por medio de la cual se adop… | sex-based rights, tier 2 |
+| 2 Apr 2025 | yes | not known (as listed, not at the vote) | A la omisión de la lectura del articulado, el bloque del articulado con las proposiciones modificativas a los artículos 2°, 4º, 10, 13, 16… | sex-based rights, tier 2 |
+| 22 Nov 2023 | no | not known (as listed, not at the vote) | Proyecto de Ley número 064 de 2023 Senado: DIVORCIO POR MEDIO DE LA CUAL SE PERMITE EL DIVORCIO POR LA SOLA VOLUNTAD DE CUALQUIERA DE LOS D… · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 1 |
 | 9 Jul 2021 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 314 de 2020 Senado, 220 de 2019 Cámara: ALERTAS TEMPRANAS POR LA CUAL SE CREA EL SISTEMA NACIONAL DE ALERTAS TEMPRAN… | sex-based rights, prostitution and trafficking, tier 2 |
-
-## Bills and items on our ground they authored or introduced (1)
-
-| Date | Title | Key | Role | Areas |
-|---|---|---|---|---|
-|  | POR MEDIO DE LA CUAL SE MODIFICA Y ADICIONA A LA LEY 1448 DE 2011, PARA LA PARTICIPACIÓN INTEGRAL DE LAS VICTIMAS DEL SECTOR RELIGIOSO EN E… | senado/2025/263 | author | religious freedom |
 
 ## Notes
 

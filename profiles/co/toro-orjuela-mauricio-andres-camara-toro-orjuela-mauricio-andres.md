@@ -6,11 +6,12 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 - **Constituency or region:** BOGOTÁ D.C
 - **Source id:** `camara/toro orjuela mauricio andres`
 
-## Bills and items on our ground they authored or introduced (3)
+## Bills and items on our ground they authored or introduced (4)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 8 Sep 2026 | COMISIÓN NACIONAL DE VERDAD Y REPARACIÓN CLERICAL | camara/2026/331 | author | religious freedom |
+| 4 Feb 2026 | DERECHO A LA IDENTIDAD DIGITAL | camara/2026/522 | author | parental rights and education, free speech and civil liberties |
 |  | LEY POR ALLÁ SÍ VOY | camara/2026/430 | author | free speech and civil liberties |
 |  | PARIDAD DE GÉNERO EN LAS ALTAS CORTES | camara/2026/428 | author | sex-based rights |
 

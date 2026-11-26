@@ -6,11 +6,12 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 - **Constituency or region:** BOGOTÁ D.C
 - **Source id:** `camara/briceno montes daniel felipe`
 
-## Bills and items on our ground they authored or introduced (3)
+## Bills and items on our ground they authored or introduced (4)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 13 Sep 2026 | LEY OLIMPIA COLOMBIA | camara/2026/217 | author | sex-based rights |
+| 4 Feb 2026 | DERECHO A LA IDENTIDAD DIGITAL | camara/2026/522 | author | parental rights and education, free speech and civil liberties |
 |  | RUTA POR LA VIDA | camara/2026/473 | author | abortion |
 |  | LEY POR ALLÁ SÍ VOY | camara/2026/430 | author | free speech and civil liberties |
 

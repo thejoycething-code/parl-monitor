@@ -6,11 +6,12 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 - **Constituency or region:** VICHADA
 - **Source id:** `camara/londono arango juan david`
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 13 Aug 2026 | PROHIBICIÓN DE LA MATERNIDAD SUBROGADA | camara/2026/215 | author | abortion, surrogacy and embryology, **watched** |
+| 4 Feb 2026 | DERECHO A LA IDENTIDAD DIGITAL | camara/2026/522 | author | parental rights and education, free speech and civil liberties |
 
 ## Committees and groups (2)
 

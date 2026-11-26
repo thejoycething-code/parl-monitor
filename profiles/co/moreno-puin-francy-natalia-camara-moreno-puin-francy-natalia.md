@@ -6,10 +6,11 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 - **Constituency or region:** CUNDINAMARCA
 - **Source id:** `camara/moreno puin francy natalia`
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+|  | LEY ANTI-CEPO | camara/2026/481 | author | free speech and civil liberties |
 |  | PARIDAD DE GÉNERO EN LAS ALTAS CORTES | camara/2026/428 | author | sex-based rights |
 
 ## Committees and groups (4)
