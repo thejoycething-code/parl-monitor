@@ -15,24 +15,24 @@ Group spells, as the source dates them: VVD (20 September 2012 to 17 March 2022)
 
 ## 5CA placement
 
-- abortion (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-03-15; weak (automatic verdict, not signed off)).
+- abortion (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-03-15; weak (automatic verdict, not signed off)).
 - assisted dying (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-07; weak (automatic verdict, not signed off)).
 - conversion practices (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-01-26; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-07; weak (automatic verdict, not signed off)).
 - gender medicine and children (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-25; weak (automatic verdict, not signed off)).
-- marriage and family (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-07; weak (automatic verdict, not signed off)).
+- parental rights and education (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-11-17; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-07; weak (automatic verdict, not signed off)).
 - religious freedom (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-07; weak (automatic verdict, not signed off)).
-- sex-based rights (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-11-23; weak (automatic verdict, not signed off)).
+- sex-based rights (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-25; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (150)
+## Votes on our ground (733)
 
-Recorded positions (5): “Niet deelgenomen” 4, “Voor” 1.
-DERIVED positions (145, from the group's vote, X5; not recorded per member): “Voor” 76, “Tegen” 69.
-By area (every vote): abortion: “Tegen” 17, “Voor” 16, “Niet deelgenomen” 4; assisted dying: “Voor” 3, “Tegen” 2; gender medicine and children: “Voor” 6, “Tegen” 4; conversion practices: “Voor” 1; sex-based rights: “Voor” 10, “Tegen” 7; parental rights and education: “Voor” 4, “Tegen” 3; free speech and civil liberties: “Voor” 7, “Tegen” 4; religious freedom: “Tegen” 16, “Voor” 7; marriage and family: “Voor” 20, “Tegen” 15; surrogacy and embryology: “Tegen” 2, “Voor” 1; prostitution and trafficking: “Voor” 9, “Tegen” 5; organ donation: “Tegen” 1, “Voor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
+Recorded positions (10): “Tegen” 5, “Niet deelgenomen” 4, “Voor” 1.
+DERIVED positions (723, from the group's vote, X5; not recorded per member): “Tegen” 391, “Voor” 332.
+By area (every vote): abortion: “Tegen” 43, “Voor” 40, “Niet deelgenomen” 4; assisted dying: “Voor” 22, “Tegen” 21; gender medicine and children: “Voor” 13, “Tegen” 10; conversion practices: “Voor” 3; sex-based rights: “Voor” 36, “Tegen” 31; parental rights and education: “Voor” 38, “Tegen” 35; free speech and civil liberties: “Tegen” 53, “Voor” 31; religious freedom: “Tegen” 75, “Voor” 40; marriage and family: “Tegen” 87, “Voor” 71; surrogacy and embryology: “Tegen” 10, “Voor” 4; prostitution and trafficking: “Voor” 46, “Tegen” 40; organ donation: “Voor” 12, “Tegen” 6.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 6 vote(s): with their party's majority 6, against it 0.
 
 The latest 20:
 
@@ -59,7 +59,7 @@ The latest 20:
 | 10 Feb 2022 | Niet deelgenomen | VVD (at the vote) | [Gewijzigd amendement van het lid Palland c.s. ter vervanging van nr. 15 over een bedenktermijn van vijf dagen als uitgangspunt met de mogel…](https://www.tweedekamer.nl/zoeken?qry=2022Z01720) · **watched** · bill's areas | abortion, tier 1 |
 | 10 Feb 2022 | Niet deelgenomen | VVD (at the vote) | [Gewijzigd amendement van het lid Van Houwelingen ter vervanging van nr. 11 over het door de ouders moeten bekijken van de echo voorafgaand…](https://www.tweedekamer.nl/zoeken?qry=2022Z01701) · **watched** · bill's areas | abortion, tier 1 |
 
-130 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+713 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (4)
 

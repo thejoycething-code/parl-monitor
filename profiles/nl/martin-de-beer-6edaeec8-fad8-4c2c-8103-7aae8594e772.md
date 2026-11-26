@@ -15,24 +15,22 @@ Group spells, as the source dates them: VVD (25 June 2025 to 11 November 2025); 
 
 ## 5CA placement
 
-- abortion (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- abortion (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-27; weak (automatic verdict, not signed off)).
 - assisted dying (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-03; weak (automatic verdict, not signed off)).
 - conversion practices (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-09-09; derived (group vote, confirmed reading; not the member's own record)).
-- free speech and civil liberties (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-06-16; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-17; weak (automatic verdict, not signed off)).
 - gender medicine and children (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-04-07; derived (group vote, confirmed reading; not the member's own record)).
 - marriage and family (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-06-16; derived (group vote, confirmed reading; not the member's own record)).
-- parental rights and education (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-10-06; derived (group vote, confirmed reading; not the member's own record)).
-- prostitution and trafficking (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-10-06; derived (group vote, confirmed reading; not the member's own record)).
-- religious freedom (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-06-11; derived (group vote, confirmed reading; not the member's own record)).
-- sex-based rights (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 weeks ago; strong (recorded vote, signed reading)).
-- surrogacy and embryology (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Tweede Kamer): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-10-06; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-13; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (229)
+## Votes on our ground (231)
 
 Recorded positions (11): “Tegen” 8, “Voor” 3.
-DERIVED positions (218, from the group's vote, X5; not recorded per member): “Voor” 122, “Tegen” 96.
-By area (every vote): abortion: “Tegen” 15, “Voor” 6; assisted dying: “Tegen” 9, “Voor” 6; gender medicine and children: “Voor” 3, “Tegen” 1; conversion practices: “Voor” 4, “Tegen” 1; sex-based rights: “Voor” 27, “Tegen” 11; parental rights and education: “Tegen” 14, “Voor” 14; free speech and civil liberties: “Voor” 26, “Tegen” 11; religious freedom: “Tegen” 22, “Voor” 15; marriage and family: “Voor” 10, “Tegen” 7; surrogacy and embryology: “Tegen” 10, “Voor” 9; prostitution and trafficking: “Voor” 18, “Tegen” 11.
+DERIVED positions (220, from the group's vote, X5; not recorded per member): “Voor” 123, “Tegen” 97.
+By area (every vote): abortion: “Tegen” 15, “Voor” 6; assisted dying: “Tegen” 9, “Voor” 6; gender medicine and children: “Voor” 3, “Tegen” 1; conversion practices: “Voor” 4, “Tegen” 1; sex-based rights: “Voor” 27, “Tegen” 11; parental rights and education: “Tegen” 14, “Voor” 14; free speech and civil liberties: “Voor” 27, “Tegen” 12; religious freedom: “Tegen” 22, “Voor” 15; marriage and family: “Voor” 10, “Tegen” 7; surrogacy and embryology: “Tegen” 10, “Voor” 9; prostitution and trafficking: “Voor” 18, “Tegen” 11.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 11 vote(s): with their party's majority 11, against it 0.
 With us or against us, on the 10 recorded vote(s) with a verdict: with us 0, against us 10 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -40,6 +38,8 @@ The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 24 Nov 2026 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Rajkowski c.s. over mogelijkheden in kaart brengen voor het opzetten van een Dutch response-account om desinformatie en v…](https://www.tweedekamer.nl/zoeken?qry=2026Z25595) | free speech and civil liberties, tier 2 |
+| 17 Nov 2026 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Lammers over inzicht in hoeveel politiecapaciteit er wordt besteed aan de beoordeling en behandeling van aangiften wegens…](https://www.tweedekamer.nl/zoeken?qry=2026Z24734) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 3 Nov 2026 | Tegen | VVD (at the vote) | [Motie van het lid Maeijer over geen financiële drempels opwerpen die het onmogelijk maken om thuis of in een hospice te sterven](https://www.tweedekamer.nl/zoeken?qry=2026Z22476) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 | 27 Oct 2026 | Tegen | VVD (at the vote) | [Motie van het lid Bikker over stoppen met de verruiming rondom het zonder medische indicatie abortus uitvoeren bij 22 of 23 weken zwangersc…](https://www.tweedekamer.nl/zoeken?qry=2026Z22495) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 27 Oct 2026 | Tegen | VVD (at the vote) | [Motie van het lid Diederik van Dijk over afkeuring uitspreken over het beleid van de regering inzake de pilot die abortussen vanaf 22 weken…](https://www.tweedekamer.nl/zoeken?qry=2026Z22489) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | abortion, tier 1 |
@@ -58,27 +58,24 @@ The latest 20:
 | 13 Oct 2026 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Clemminck over een protocol voor het identificeren van personen die worden verdacht van strafbare feiten en het veiligste…](https://www.tweedekamer.nl/zoeken?qry=2026Z21298) · bill's areas | free speech and civil liberties, tier 2 |
 | 13 Oct 2026 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Clemminck over het identificeren en strafrechtelijk aanpakken van alle deelnemers aan snelwegblokkades die aantoonbaar st…](https://www.tweedekamer.nl/zoeken?qry=2026Z21297) · bill's areas | free speech and civil liberties, tier 2 |
 | 13 Oct 2026 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Clemminck over een uitvoeringsplan voor het ondersteunen van benadeelden bij het verhalen van schade door geweld en verni…](https://www.tweedekamer.nl/zoeken?qry=2026Z21296) · bill's areas | free speech and civil liberties, tier 2 |
-| 13 Oct 2026 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Sneller over zorgen voor een verbeterde incidentregistratie](https://www.tweedekamer.nl/zoeken?qry=2026Z21294) · bill's areas | free speech and civil liberties, tier 2 |
-| 13 Oct 2026 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Martens-America over de wijziging van de Wet openbare manifestaties versneld naar de Kamer sturen](https://www.tweedekamer.nl/zoeken?qry=2026Z21292) | free speech and civil liberties, tier 2 |
 
-209 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+211 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (9)
+## Committees and groups (10)
 
-- **Committees:** **Vaste commissie voor Volksgezondheid, Welzijn en Sport (PlvLid, since 3 March 2026)** (on our ground: the health committee (euthanasia, abortion, embryo law)); Interparlementaire Commissie van de Nederlandse Taalunie (Lid, since 17 March 2026); Vaste commissie voor Asiel en Migratie (PlvLid, since 3 March 2026); Vaste commissie voor Defensie (Lid, since 31 March 2026); Vaste commissie voor Onderwijs, Cultuur en Wetenschap (Lid, since 3 March 2026); Vaste commissie voor Sociale Zaken en Werkgelegenheid (Lid, since 3 March 2026); Vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening (Lid, since 31 March 2026).
+- **Committees:** **Vaste commissie voor Volksgezondheid, Welzijn en Sport (PlvLid, since 3 March 2026)** (on our ground: the health committee (euthanasia, abortion, embryo law)); Interparlementaire Commissie van de Nederlandse Taalunie (Lid, since 17 March 2026); Vaste commissie voor Asiel en Migratie (PlvLid, since 3 March 2026); Vaste commissie voor Defensie (Lid, since 31 March 2026); Vaste commissie voor Koninkrijksrelaties (Lid, since 24 November 2026); Vaste commissie voor Onderwijs, Cultuur en Wetenschap (Lid, since 3 March 2026); Vaste commissie voor Sociale Zaken en Werkgelegenheid (Lid, since 3 March 2026); Vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening (Lid, since 31 March 2026).
 - **Cross-party groups:** Contactgroep Verenigd Koninkrijk (Lid, since 31 March 2026); Contactgroep Verenigde Staten (Lid, since 31 March 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **vaste commissie voor Volksgezondheid, Welzijn en Sport**: took part in 0 of 22 debate(s), 2026-03-09 to 2026-11-02.
-- **vaste commissie voor Onderwijs, Cultuur en Wetenschap**: took part in 8 of 21 debate(s), 2026-03-04 to 2026-11-11.
-- **vaste commissie voor Sociale Zaken en Werkgelegenheid**: took part in 7 of 14 debate(s), 2026-03-09 to 2026-10-14.
+- **vaste commissie voor Volksgezondheid, Welzijn en Sport**: took part in 0 of 24 debate(s), 2026-03-09 to 2026-11-25.
+- **vaste commissie voor Onderwijs, Cultuur en Wetenschap**: took part in 8 of 22 debate(s), 2026-03-04 to 2026-11-23.
+- **vaste commissie voor Sociale Zaken en Werkgelegenheid**: took part in 10 of 18 debate(s), 2026-03-09 to 2026-11-25.
 - **vaste commissie voor Asiel en Migratie**: took part in 0 of 12 debate(s), 2026-03-03 to 2026-10-29.
 - **vaste commissie voor Defensie**: took part in 0 of 11 debate(s), 2026-04-13 to 2026-10-29.
-- **vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening**: took part in 0 of 10 debate(s), 2026-04-08 to 2026-11-11.
-- **vaste commissie voor Koninkrijksrelaties**: took part in 1 debate(s) (not a member), 2026-04-23 to 2026-04-23.
+- **vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening**: took part in 0 of 11 debate(s), 2026-04-08 to 2026-11-19.
 
 Basis: sittings: the parliament's list of who took part; not a roll call (usually one member per party takes part in a committee debate). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

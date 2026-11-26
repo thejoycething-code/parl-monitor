@@ -15,13 +15,19 @@ Group spells, as the source dates them: VVD (11 September 2025 to 11 November 20
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
+- abortion (Tweede Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-06-16; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-06-16; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-30; weak (automatic verdict, not signed off)).
+- sex-based rights (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-06-16; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (96)
+## Votes on our ground (97)
 
 Recorded positions (6): “Tegen” 5, “Voor” 1.
-DERIVED positions (90, from the group's vote, X5; not recorded per member): “Voor” 47, “Tegen” 43.
-By area (every vote): abortion: “Tegen” 12, “Voor” 3; assisted dying: “Voor” 2; sex-based rights: “Voor” 14, “Tegen” 4; parental rights and education: “Tegen” 5, “Voor” 4; free speech and civil liberties: “Voor” 10, “Tegen” 5; religious freedom: “Tegen” 15, “Voor” 7; marriage and family: “Voor” 4, “Tegen” 3; surrogacy and embryology: “Voor” 7, “Tegen” 6; prostitution and trafficking: “Tegen” 1.
+DERIVED positions (91, from the group's vote, X5; not recorded per member): “Voor” 48, “Tegen” 43.
+By area (every vote): abortion: “Tegen” 12, “Voor” 3; assisted dying: “Voor” 2; sex-based rights: “Voor” 14, “Tegen” 4; parental rights and education: “Tegen” 5, “Voor” 4; free speech and civil liberties: “Voor” 11, “Tegen” 5; religious freedom: “Tegen” 15, “Voor” 7; marriage and family: “Voor” 4, “Tegen” 3; surrogacy and embryology: “Voor” 7, “Tegen” 6; prostitution and trafficking: “Tegen” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 6 vote(s): with their party's majority 6, against it 0.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 0, against us 5.
 
@@ -29,6 +35,7 @@ The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 24 Nov 2026 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Rajkowski c.s. over mogelijkheden in kaart brengen voor het opzetten van een Dutch response-account om desinformatie en v…](https://www.tweedekamer.nl/zoeken?qry=2026Z25595) | free speech and civil liberties, tier 2 |
 | 17 Nov 2026 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Lammers over inzicht in hoeveel politiecapaciteit er wordt besteed aan de beoordeling en behandeling van aangiften wegens…](https://www.tweedekamer.nl/zoeken?qry=2026Z24734) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 30 Jun 2026 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Nader gewijzigde motie van het lid El Abassi over incidenten tegen moskeeën en islamitische instellingen landelijk registreren (t.v.v. 3694…](https://www.tweedekamer.nl/zoeken?qry=2026Z15024) | religious freedom, tier 2 |
 | 30 Jun 2026 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Gewijzigde motie van de leden El Abassi en Mathlouti over onderzoek verrichten naar aanvallen op moskeeën en islamitische instellingen in N…](https://www.tweedekamer.nl/zoeken?qry=2026Z15002) | religious freedom, tier 2 |
@@ -48,9 +55,14 @@ The latest 20:
 | 16 Jun 2026 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Dobbe c.s. over de Ghanese wetgeving die inzet op strafbaarstelling en gevangenisstraf voor de lhbtiqa+-gemeenschap en bo…](https://www.tweedekamer.nl/zoeken?qry=2026Z12936) | sex-based rights, tier 2 |
 | 16 Jun 2026 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid El Abassi over versterking van de landelijke regie en doorzettingsmacht binnen de jeugdbescherming](https://www.tweedekamer.nl/zoeken?qry=2026Z12867) | parental rights and education, tier 2 |
 | 16 Jun 2026 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Van Meetelen over de jeugdbescherming landelijk en eenduidig organiseren](https://www.tweedekamer.nl/zoeken?qry=2026Z12864) | parental rights and education, tier 2 |
-| 16 Jun 2026 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Podt c.s. over signalen van discriminerende lhbtiq+-content door grote onlineplatforms betrekken bij het toezicht op de n…](https://www.tweedekamer.nl/zoeken?qry=2026Z12645) · their vote meant: to adopt the motion asking that reports of discriminatory LGBTIQ+ content on large online platforms be taken into account when supervising compliance with the Digital Services Act (read by the free session judge) | sex-based rights, free speech and civil liberties, tier 1 |
 
-76 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+77 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Committees and groups (5)
+
+- **Committees:** Vaste commissie voor Asiel en Migratie (PlvLid, since 24 November 2026); Vaste commissie voor Buitenlandse Handel en Ontwikkelingssamenwerking (Lid, since 24 November 2026); Vaste commissie voor Europese Zaken (Lid, since 24 November 2026); Vaste commissie voor Koninkrijksrelaties (PlvLid, since 24 November 2026); Vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening (PlvLid, since 24 November 2026).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Declared interests (2)
 

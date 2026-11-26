@@ -15,25 +15,24 @@ Group spells, as the source dates them: PVV (17 June 2010 to 31 August 2023); BB
 
 ## 5CA placement
 
-- abortion (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 years ago; strong (recorded vote, signed reading)).
-- assisted dying (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- abortion (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-03-04; weak (automatic verdict, not signed off)).
+- assisted dying (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-12-12; weak (automatic verdict, not signed off)).
 - conversion practices (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-01-26; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-01-28; weak (automatic verdict, not signed off)).
-- gender medicine and children (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-02-27; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-01-28; weak (automatic verdict, not signed off)).
+- gender medicine and children (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-26; weak (automatic verdict, not signed off)).
 - marriage and family (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-01-21; weak (automatic verdict, not signed off)).
-- parental rights and education (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-12-03; weak (automatic verdict, not signed off)).
-- prostitution and trafficking (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-12-12; weak (automatic verdict, not signed off)).
-- religious freedom (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-02-18; weak (automatic verdict, not signed off)).
-- sex-based rights (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-12-05; weak (automatic verdict, not signed off)).
-- surrogacy and embryology (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-05-09; weak (automatic verdict, not signed off)).
+- parental rights and education (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-10-15; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-11-26; weak (automatic verdict, not signed off)).
+- religious freedom (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-11-19; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (448)
+## Votes on our ground (1155)
 
-Recorded positions (11): “Tegen” 6, “Niet deelgenomen” 4, “Voor” 1.
-DERIVED positions (437, from the group's vote, X5; not recorded per member): “Voor” 251, “Tegen” 186.
-By area (every vote): abortion: “Voor” 30, “Tegen” 28, “Niet deelgenomen” 3; assisted dying: “Voor” 16, “Tegen” 8; gender medicine and children: “Voor” 10, “Tegen” 8; conversion practices: “Voor” 1; sex-based rights: “Tegen” 24, “Voor” 23; parental rights and education: “Tegen” 27, “Voor” 24; free speech and civil liberties: “Voor” 43, “Tegen” 30, “Niet deelgenomen” 1; religious freedom: “Tegen” 25, “Voor” 20; marriage and family: “Voor” 44, “Tegen” 17; surrogacy and embryology: “Voor” 13, “Tegen” 5; prostitution and trafficking: “Voor” 40, “Tegen” 29; organ donation: “Tegen” 1, “Voor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 6 vote(s): with their party's majority 5, against it 1.
+Recorded positions (20): “Tegen” 13, “Niet deelgenomen” 5, “Voor” 2.
+DERIVED positions (1135, from the group's vote, X5; not recorded per member): “Voor” 592, “Tegen” 543.
+By area (every vote): abortion: “Tegen” 57, “Voor” 57, “Niet deelgenomen” 3; assisted dying: “Voor” 52, “Tegen” 29; gender medicine and children: “Tegen” 17, “Voor” 14; conversion practices: “Voor” 2, “Tegen” 1; sex-based rights: “Tegen” 64, “Voor” 40; parental rights and education: “Voor” 71, “Tegen” 63; free speech and civil liberties: “Tegen” 81, “Voor” 69, “Niet deelgenomen” 1; religious freedom: “Voor” 80, “Tegen” 71; marriage and family: “Voor” 113, “Tegen” 89, “Niet deelgenomen” 1; surrogacy and embryology: “Voor” 18, “Tegen” 12; prostitution and trafficking: “Tegen” 91, “Voor” 91; organ donation: “Voor” 10, “Tegen” 8.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 14 vote(s): with their party's majority 13, against it 1.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 1, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +60,7 @@ The latest 20:
 | 28 Jan 2025 | Voor (DERIVED) | BBB (group's vote on the day, X5) | [Gewijzigde motie van het lid Van der Werf c.s. over boa's nationaal handelingsbevoegd maken onder de Wet seksuele misdrijven (t.v.v. 36395-…](https://www.tweedekamer.nl/zoeken?qry=2025Z01191) | prostitution and trafficking, tier 2 |
 | 28 Jan 2025 | Voor (DERIVED) | BBB (group's vote on the day, X5) | [Motie van het lid Eerdmans over met de hogeronderwijsinstellingen een plan maken met daarin concrete maatregelen die elke instelling afzond…](https://www.tweedekamer.nl/zoeken?qry=2025Z01167) · their vote meant: to adopt the motion “Motie: Motie van het lid Eerdmans over met de hogeronderwijsinstellingen een plan maken…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-428 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1135 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

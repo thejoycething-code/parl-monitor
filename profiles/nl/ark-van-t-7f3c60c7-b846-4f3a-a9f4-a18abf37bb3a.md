@@ -15,15 +15,18 @@ Group spells, as the source dates them: VVD (17 June 2010 to 25 October 2017); V
 
 ## 5CA placement
 
-- free speech and civil liberties (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-06-01; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-07-08; weak (automatic verdict, not signed off)).
+- marriage and family (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-07-06; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-06-29; weak (automatic verdict, not signed off)).
 - religious freedom (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-06-08; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (37)
+## Votes on our ground (465)
 
-DERIVED positions (37, from the group's vote, X5; not recorded per member): “Voor” 24, “Tegen” 13.
-By area (every vote): abortion: “Tegen” 1; assisted dying: “Voor” 1; gender medicine and children: “Voor” 3, “Tegen” 1; sex-based rights: “Voor” 3, “Tegen” 1; parental rights and education: “Voor” 2, “Tegen” 1; free speech and civil liberties: “Voor” 2, “Tegen” 1; religious freedom: “Voor” 5, “Tegen” 1; marriage and family: “Voor” 5, “Tegen” 4; prostitution and trafficking: “Voor” 6, “Tegen” 4.
+Recorded positions (9): “Tegen” 7, “Voor” 2.
+DERIVED positions (456, from the group's vote, X5; not recorded per member): “Tegen” 280, “Voor” 176.
+By area (every vote): abortion: “Tegen” 19, “Voor” 7; assisted dying: “Tegen” 34, “Voor” 11; gender medicine and children: “Voor” 5, “Tegen” 4; sex-based rights: “Tegen” 15, “Voor” 10; parental rights and education: “Voor” 22, “Tegen” 18; free speech and civil liberties: “Tegen” 38, “Voor” 19; religious freedom: “Tegen” 44, “Voor” 26; marriage and family: “Tegen” 66, “Voor” 36; surrogacy and embryology: “Tegen” 3, “Voor” 1; prostitution and trafficking: “Tegen” 50, “Voor” 44; organ donation: “Voor” 7, “Tegen” 5.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 9 vote(s): with their party's majority 9, against it 0.
 
 The latest 20:
 
@@ -50,7 +53,7 @@ The latest 20:
 | 8 Jun 2021 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Simons c.s. over inkomensregelingen openstellen voor sekswerkers die onder een opting-inregeling werken](https://www.tweedekamer.nl/zoeken?qry=2021Z09662) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 8 Jun 2021 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Simons c.s. over inkomenssteun voor alle zelfstandige sekswerkers](https://www.tweedekamer.nl/zoeken?qry=2021Z09661) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 
-17 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+445 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

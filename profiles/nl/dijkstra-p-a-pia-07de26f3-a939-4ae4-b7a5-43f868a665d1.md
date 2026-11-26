@@ -17,10 +17,12 @@ Group spells, as the source dates them: D66 (17 June 2010 to 30 March 2021).
 
 Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (38)
+## Votes on our ground (745)
 
-DERIVED positions (38, from the group's vote, X5; not recorded per member): “Voor” 25, “Tegen” 13.
-By area (every vote): abortion: “Voor” 8, “Tegen” 4; gender medicine and children: “Voor” 3, “Tegen” 1; conversion practices: “Voor” 1; sex-based rights: “Voor” 3, “Tegen” 1; parental rights and education: “Voor” 3; religious freedom: “Tegen” 6, “Voor” 3; marriage and family: “Voor” 6, “Tegen” 3; organ donation: “Voor” 1.
+Recorded positions (9): “Voor” 5, “Tegen” 4.
+DERIVED positions (736, from the group's vote, X5; not recorded per member): “Voor” 456, “Tegen” 280.
+By area (every vote): abortion: “Voor” 44, “Tegen” 24; assisted dying: “Voor” 37, “Tegen” 20; gender medicine and children: “Voor” 14, “Tegen” 3; conversion practices: “Voor” 3; sex-based rights: “Voor” 47, “Tegen” 14; parental rights and education: “Voor” 62, “Tegen” 24; free speech and civil liberties: “Voor” 53, “Tegen” 24; religious freedom: “Tegen” 64, “Voor” 51; marriage and family: “Voor” 83, “Tegen” 68; surrogacy and embryology: “Tegen” 8, “Voor” 4; prostitution and trafficking: “Voor” 73, “Tegen” 40; organ donation: “Voor” 15, “Tegen” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 9 vote(s): with their party's majority 9, against it 0.
 
 The latest 20:
 
@@ -47,7 +49,7 @@ The latest 20:
 | 25 Feb 2021 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Gewijzigde motie van de leden Bergkamp en Van den Berge over vervolgonderzoek naar voor- en nadelen van invoering van eenvoudige adoptie (t…](https://www.tweedekamer.nl/zoeken?qry=2021Z03535) | marriage and family, tier 2 |
 | 11 Feb 2021 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Van Toorenburg c.s. over verlagen van de drempel voor grootouders om tot omgang te kunnen verzoeken](https://www.tweedekamer.nl/zoeken?qry=2021Z03019) · bill's areas | marriage and family, tier 2 |
 
-18 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+725 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (2)
 

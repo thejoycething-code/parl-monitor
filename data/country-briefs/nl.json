@@ -43,6 +43,17 @@
   "sha": "40bbbc86bb9b719e047c6a3eee9ff67b96a52cb5b0e51e277e09de70193fa797",
   "title": "Antwoorden op vragen commissie over o.a. Inwerkingtreding Wdkb en overschrijding beroepsrichtlijn (Kamerstuk 30486-38)"
  },
+ "nl-antwoorden-op-vragen-commissie-over-o-a-kabinets-2026p19645": {
+  "changelog": [
+   "2026-11-26 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "bc4a65291a59f3bc13492d0fbad5a2cf6e1046e8af7e252a9fef75ab01473adf",
+  "generated": "2026-11-26",
+  "key": "2026P19645",
+  "ready": false,
+  "sha": "ed6a457e23165930e247c66e7b3694334afebb2c717263b275dd240dd1a160eb",
+  "title": "Antwoorden op vragen commissie over o.a. kabinetsreactie op onderzoeksresultaten RISE-onderzoek naar de oorzaken en achtergronden van de stijging van euthanasie (Kamerstuk 32647-115)"
+ },
  "nl-appreciatie-van-het-amendement-van-de-leden-fabe-2026p16137": {
   "changelog": [
    "2026-10-21 tools/country_briefs.py drafted every cell",
@@ -181,13 +192,14 @@
  },
  "nl-kabinetsreactie-advies-gezondheidsraad-transgend-2026p17580": {
   "changelog": [
-   "2026-11-19 tools/country_briefs.py drafted every cell"
+   "2026-11-19 tools/country_briefs.py drafted every cell",
+   "2026-11-26 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "5971ae6d9317a65b8b7056d0eee5cc2b37f9d588844a373be2207b067bf2fd99",
+  "content": "d1bc6538aa472e6b88f6ae7448e4ab58172d3eba15cd03650e1b3350f8e89ec7",
   "generated": "2026-11-19",
   "key": "2026P17580",
   "ready": false,
-  "sha": "eb7608f371f4862b6b921103e3d75941142a834e358e40544115decfebcb3e81",
+  "sha": "de377d9d08bc7e9aba8ed9c9ca2a9118f8ffcb492c344780b64c53857fb85dd0",
   "title": "Kabinetsreactie advies Gezondheidsraad Transgenderzorg voor Jongeren"
  },
  "nl-kabinetsreactie-op-onderzoeksresultaten-rise-ond-2026p16107": {
@@ -283,6 +295,28 @@
   "ready": false,
   "sha": "70d51bf6c342b9959116fbc745abf2f02aa56f8268dbb274c515ee1f32f941c2",
   "title": "Reactie op motie van de leden Diederik van Dijk en Bikker over waarborgen dat contractuele afspraken waar draagmoeders op terugkomen nooit mogen leiden tot feitelijke dwang of scheiding van moeder en kind (Kamerstuk 36835-22)"
+ },
+ "nl-reactie-op-verzoek-commissie-over-de-brand-brief-2026p09593": {
+  "changelog": [
+   "2026-11-26 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "a8600a653b0571a3be97dc9497ff9894dcbd8218669b5854571b59012cce2219",
+  "generated": "2026-11-26",
+  "key": "2026P09593",
+  "ready": false,
+  "sha": "06e339e93dac3eb99a8b700322ffec34886671dd6a7a7a909084d3e28db8fadf",
+  "title": "Reactie op verzoek commissie over de brand brief van Privacy First over verplichtstelling Europese digitale identiteit bij banken"
+ },
+ "nl-reactie-op-verzoek-commissie-over-de-brief-van-g-2026p19751": {
+  "changelog": [
+   "2026-11-26 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "4a7dad5e2b446b240e30b0db6ebe390b9495cda2bf11a26b9e95db1f032120cf",
+  "generated": "2026-11-26",
+  "key": "2026P19751",
+  "ready": false,
+  "sha": "418aad86628cfd1345d049520033c9633c4d6dc751f99efd4890c8349ad990df",
+  "title": "Reactie op verzoek commissie over de brief van Genspect mede namens ouders Oudergroep Gendervisie en oudergroep Troost met betrekking tot afzegging van rondetafelgesprek Transgenderzorg van 5 november 2026"
  },
  "nl-stand-van-zaken-uitvoering-moties-en-toezegging-2025p19414": {
   "changelog": [

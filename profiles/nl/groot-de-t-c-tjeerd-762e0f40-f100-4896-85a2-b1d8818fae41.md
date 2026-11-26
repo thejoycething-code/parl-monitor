@@ -17,12 +17,12 @@ Group spells, as the source dates them: D66 (23 March 2017 to 30 March 2021); D6
 
 Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (317)
+## Votes on our ground (610)
 
-Recorded positions (7): “Tegen” 4, “Voor” 3.
-DERIVED positions (310, from the group's vote, X5; not recorded per member): “Voor” 182, “Tegen” 128.
-By area (every vote): abortion: “Voor” 24, “Tegen” 23; assisted dying: “Tegen” 5, “Voor” 5; gender medicine and children: “Voor” 9, “Tegen” 7; conversion practices: “Voor” 1; sex-based rights: “Voor” 23, “Tegen” 7; parental rights and education: “Voor” 23, “Tegen” 13; free speech and civil liberties: “Tegen” 26, “Voor” 20; religious freedom: “Voor” 18, “Tegen” 12; marriage and family: “Voor” 31, “Tegen” 23; surrogacy and embryology: “Voor” 10, “Tegen” 4; prostitution and trafficking: “Voor” 33, “Tegen” 18; organ donation: “Tegen” 1, “Voor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 7 vote(s): with their party's majority 7, against it 0.
+Recorded positions (8): “Tegen” 5, “Voor” 3.
+DERIVED positions (602, from the group's vote, X5; not recorded per member): “Voor” 354, “Tegen” 248.
+By area (every vote): abortion: “Voor” 46, “Tegen” 35; assisted dying: “Voor” 19, “Tegen” 7; gender medicine and children: “Voor” 15, “Tegen” 9; conversion practices: “Voor” 3; sex-based rights: “Voor” 50, “Tegen” 18; parental rights and education: “Voor” 57, “Tegen” 26; free speech and civil liberties: “Tegen” 41, “Voor” 28; religious freedom: “Tegen” 41, “Voor” 35; marriage and family: “Voor” 59, “Tegen” 45; surrogacy and embryology: “Voor” 12, “Tegen” 10; prostitution and trafficking: “Voor” 51, “Tegen” 29; organ donation: “Voor” 5, “Tegen” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 0, against us 6 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -50,7 +50,7 @@ The latest 20:
 | 30 Jan 2024 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Diederik van Dijk over een advies van de Gezondheidsraad over in hoeverre de huidige benadering van genderbevestigende be…](https://www.tweedekamer.nl/zoeken?qry=2024Z01174) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | gender medicine and children, tier 1 |
 | 30 Jan 2024 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Bikker c.s. over een onafhankelijk onderzoek naar de oorzaken van de absolute en relatieve stijging van het aantal euthan…](https://www.tweedekamer.nl/zoeken?qry=2024Z01156) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-297 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+590 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (2)
 
