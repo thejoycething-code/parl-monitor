@@ -1750,6 +1750,9 @@ ON_DEMAND = {
                              "November 2026): state positions named without an id linked to "
                              "past legislators from Open States' people repository; no cadence "
                              "is expected.",
+    "US Senate Voteview": "Mac Mini only, by hand (jobs/us-senate-voteview-backfill.sh, 26 "
+                          "November 2026): Senate roll calls the Congressional Record left "
+                          "missing, from Voteview; no cadence is expected.",
     "US states history": "Mac Mini only, by hand (jobs/us-states-history-backfill.sh, 25 "
                          "November 2026): the state legislatures' past sessions from Open "
                          "States' bulk files, back to 2010; no cadence is expected.",
