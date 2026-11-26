@@ -4804,10 +4804,9 @@
         "uy-rollcalls"
       ],
       "files": 47950,
-      "parts": 32,
       "published_by": "local",
-      "published_utc": "2026-11-26T10:32:55Z",
-      "sha256": "2ad3c52c8085981c845e51fdca0d61881cf8ee0d6180da8e0e1bb0a63f50b95d"
+      "published_utc": "2026-11-26T11:00:43Z",
+      "sha256": "553c2b52805a09670f9c0652c9d06e8cee0b9979d7acce26fab06653422d9fb2"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
