@@ -4733,7 +4733,7 @@
       "sha256": "8388663ead6c5a18c46b644d8c3242994a28ed8c02f217d0a9ef5625447602d0"
     },
     "2026-11-26": {
-      "bytes": 510306087,
+      "bytes": 511973099,
       "feeds": [
         "attendance",
         "au-rollcalls",
@@ -4763,11 +4763,11 @@
         "us-senate-record",
         "us-senate-voteview"
       ],
-      "files": 37525,
-      "parts": 20,
+      "files": 40761,
+      "parts": 21,
       "published_by": "local",
-      "published_utc": "2026-11-26T06:42:05Z",
-      "sha256": "9f64de39b47a1674f87bd6eb06500119e6ca07627d2d87ef6465219fc177b174"
+      "published_utc": "2026-11-26T06:50:23Z",
+      "sha256": "49ae12c008e3fe27cf1909eb7ddae996ce702ffccee304f1310aef9828991c5e"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
