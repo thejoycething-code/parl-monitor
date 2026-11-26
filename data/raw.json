@@ -3910,7 +3910,7 @@
       "sha256": "294962030fcfee10166a1d3121bccf2b12ddbf3b8a2f9df832406c8b8cf5cb0c"
     },
     "2026-11-17": {
-      "bytes": 234766481,
+      "bytes": 234839573,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -3985,9 +3985,10 @@
         "whatson"
       ],
       "files": 25556,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-11-26T19:00:25Z",
-      "sha256": "8b87119acdc5f50ed60cbd94c659fe3b4a636ff9babe589a26273f6592aa87db"
+      "published_utc": "2026-11-26T19:43:02Z",
+      "sha256": "064300848d89f545c2caa1b4b04639bdd723991c10fd9fd5cc4509255523f15a"
     },
     "2026-11-18": {
       "bytes": 187827460,
@@ -4546,7 +4547,7 @@
       "sha256": "666dda2f0b289aca8eadf2b48ddb977de4214ce7215a4543059a41193e9ee46a"
     },
     "2026-11-24": {
-      "bytes": 311920372,
+      "bytes": 312053309,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -4635,12 +4636,13 @@
         "whatson"
       ],
       "files": 134167,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-11-26T19:00:25Z",
-      "sha256": "0feca0499f98134b47000b53118736823029a8c835fe94875dc1e2da78c1bfdf"
+      "published_utc": "2026-11-26T19:43:02Z",
+      "sha256": "17ae5a9e43eff049801926b9547d83d76458cd814309dc1bbf14f1367ab87d84"
     },
     "2026-11-25": {
-      "bytes": 593733658,
+      "bytes": 593894292,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -4733,12 +4735,13 @@
         "whatson"
       ],
       "files": 121953,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-11-26T19:00:25Z",
-      "sha256": "84f6f505a82caed0e29946995dde8774489301778ca57895541b1028cca3fbfb"
+      "published_utc": "2026-11-26T19:43:02Z",
+      "sha256": "3c8e51b647b6eaab8867f8c331ee3f9512db19de0d24bc41a0da061793da3343"
     },
     "2026-11-26": {
-      "bytes": 573954165,
+      "bytes": 574994193,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -4810,11 +4813,11 @@
         "us-senate-voteview",
         "uy-rollcalls"
       ],
-      "files": 70710,
-      "parts": 14,
+      "files": 72703,
+      "parts": 15,
       "published_by": "local",
-      "published_utc": "2026-11-26T19:22:28Z",
-      "sha256": "8dfffd795f630487d40f936a571220fa5ea122208fb33dec387c3a926a55fe05"
+      "published_utc": "2026-11-26T19:43:02Z",
+      "sha256": "e7fcd98304e19a852f4785effc9bc48c0b39d9448514e540c4d53d80149fd020"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
