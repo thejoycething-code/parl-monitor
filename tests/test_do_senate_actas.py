@@ -203,6 +203,14 @@ class StoreTest(unittest.TestCase):
         tool.store_acta(self.conn, a, {"uuid": "x", "name": "x"}, self.today, {("127", "002"): row})
         self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM do_votes").fetchone()[0], 0)
 
+    def test_config_row_added_after_the_acta_was_read_is_applied(self):
+        self.store("2026-07-22-0127")             # read with no named dissent
+        key = "sen/2026-07-22/127/002"
+        self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM do_votes WHERE division_key=?", (key,)).fetchone()[0], 0)
+        n = tool.apply_config_rows(self.conn, self.today, tool.load_dissent(), log=lambda *_: None)
+        self.assertEqual(n, 1)
+        self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM do_votes WHERE division_key=?", (key,)).fetchone()[0], 28)
+
     def test_config_press_rows_are_named_only(self):
         dissent = tool.load_dissent()
         for key in (("222", "016"), ("68", "013"), ("156", "012"), ("156", "009")):
