@@ -1,6 +1,8 @@
-"""src/country_bill_targets.py: target lists for live bills in Canada, Australia and Ireland (25 November 2026)."""
+"""src/country_bill_targets.py: target lists for live bills in Canada, Australia, Ireland, Italy, Brazil and Chile
+(25 November 2026)."""
 import datetime
 import os
+import re
 import sqlite3
 import sys
 import unittest
@@ -49,6 +51,33 @@ def store():
         conn.execute("INSERT INTO ie_bills (bill_key, year, number, title, status, last_stage, last_stage_house, "
                      "last_stage_at, areas, introduced, first_seen, last_seen) VALUES (?,?,?,?,?,'Second Stage',?,"
                      "'2026-11-18',?,'2026-01-20','x','x')", (key, int(year), int(num), title, status, house, areas))
+    it = [("19/C.1385", "C", "1385", "Disposizioni in materia di confessioni religiose", "esame in comm.", "[8]", None),
+          ("19/S.1090", "S", "1090", "Istituzione dell'Agenzia sulla disinformazione", "assegnato (no esame)", "[7]", None),
+          ("19/C.2830", "C", "2830", "Disposizioni per il contrasto all'antisemitismo", "approvato", "[8]", None),
+          ("19/C.9", "C", "9", "Legge", "esame in comm.", "[8]", "L. 1/2026")]
+    for key, ch, num, title, status, areas, law in it:
+        conn.execute("INSERT INTO it_bills (bill_key, legislature, chamber, number, title, status, status_date, presented, "
+                     "law, areas, first_seen, last_seen) VALUES (?,19,?,?,?,?,'2026-11-18','2024-01-01',?,?,'x','x')",
+                     (key, ch, num, title, status, law, areas))
+    conn.execute("INSERT INTO it_bills (bill_key, legislature, chamber, number, title, status, areas, first_seen, "
+                 "last_seen) VALUES ('18/C.1', 18, 'C', '1', 'Old', 'esame in comm.', '[8]', 'x', 'x')")
+    br = [("PL 896/2023", "Pronta para Pauta", 2612930, "[3]"),
+          ("PL 4709/2025", "Aguardando Apreciação pelo Senado Federal", 2500000, "[1]"),
+          ("PL 1/2020", "Transformado em Norma Jurídica", 2400000, "[1]"),
+          ("PL 2/2020", "Arquivada", 2400001, "[1]")]
+    for key, status, cid, areas in br:
+        sig, rest = key.split(" ")
+        num, year = rest.split("/")
+        conn.execute("INSERT INTO br_bills (bill_key, sigla, numero, ano, camara_id, ementa, presented, status, areas, "
+                     "first_seen, last_seen) VALUES (?,?,?,?,?,'Altera a Lei','2026-03-30',?,?,'x','x')",
+                     (key, sig, int(num), int(year), cid, status, areas))
+    cl = [("18890-18", "En tramitación", "Primer trámite constitucional (C.Diputados)", "[6]"),
+          ("11577-11", "En tramitación", "Segundo trámite constitucional (Senado)", "[2]"),
+          ("10000-07", "Publicado", "Tramitación terminada", "[2]")]
+    for bol, status, stage, areas in cl:
+        conn.execute("INSERT INTO cl_bills (boletin, number, title, introduced, stage, substage, status, areas, "
+                     "first_seen, last_seen) VALUES (?,?,'Un proyecto','2026-11-16',?,'Discusión general',?,?,'x','x')",
+                     (bol, int(bol.split("-")[0]), stage, status, areas))
     return conn
 
 
@@ -72,6 +101,28 @@ class BillsTests(unittest.TestCase):
     def test_ireland_current_bills_in_the_sitting_houses(self):
         got = {b["bill_id"]: b["houses"] for b in cbt.bills(store(), "ie")}
         self.assertEqual(got, {"2026/19": ["tds"], "2026/77": ["senators"]})
+
+    def test_italy_brazil_and_chile_live_bills_by_chamber(self):
+        conn = store()
+        self.assertEqual({b["bill_id"]: b["houses"] for b in cbt.bills(conn, "it")},
+                         {"19/C.1385": ["deputies"], "19/S.1090": ["senators"]})
+        self.assertEqual({b["bill_id"]: b["houses"] for b in cbt.bills(conn, "br")},
+                         {"PL 896/2023": ["deputies"], "PL 4709/2025": ["senators"]})
+        chile = {b["bill_id"]: b for b in cbt.bills(conn, "cl")}
+        self.assertEqual({k: b["houses"] for k, b in chile.items()}, {"18890-18": ["deputies"], "11577-11": ["senators"]})
+        self.assertEqual(chile["18890-18"]["at"], "")                 # no date of the last move recorded
+        self.assertTrue(any(re.search(n, "Boletín N° 18890-18 Votación general") for n in chile["18890-18"]["needles"]))
+        brazil = {b["bill_id"]: b for b in cbt.bills(conn, "br")}
+        self.assertTrue(re.search(brazil["PL 896/2023"]["needles"][0], "PL 896/2023: Altera a Lei"))
+        self.assertFalse(re.search(brazil["PL 896/2023"]["needles"][0], "PL 896/20234: x"))
+        camera = [b for b in cbt.bills(conn, "it") if b["bill_id"] == "19/C.1385"][0]
+        self.assertTrue(any(re.search(n, "PDL 1385 - EM 1.2") for n in camera["needles"]))
+
+    def test_gathered_chamber_slugs_map_to_houses(self):
+        self.assertEqual(cbt.house_of("br", "federal-senado"), "senators")
+        self.assertEqual(cbt.house_of("br", "camara-deputados-dos"), "deputies")
+        self.assertEqual(cbt.house_of("it", "senato"), "senators")
+        self.assertEqual(cbt.house_of("ie", "tds"), "tds")
 
     def test_votes_on_the_bill_since_it_was_introduced(self):
         p = person("1", "A", [{"d": "2022-07-11", "bill": "Online Safety and Media Regulation Bill 2022", "word": "Níl", "v": "bad"},

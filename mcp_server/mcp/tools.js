@@ -277,8 +277,8 @@ async function getUsBillTargets(store, bill) {
   return ok(rows[0].body);
 }
 
-// Canada, Australia and Ireland (src/country_bill_targets.py): <cc>-targets/, files
-// bill-<id>.md named from the store's bill id (45-1/C-34, r7553, 2026/19).
+// Canada, Australia, Ireland, Italy, Brazil and Chile (src/country_bill_targets.py): <cc>-targets/,
+// files bill-<id>.md named from the store's bill id (45-1/C-34, r7553, 2026/19, 19/C.1385, PL 896/2023, 18890-18).
 async function getCountryBillTargets(store, cc, bill) {
   const set = `${cc}-targets`;
   if (!bill) {
@@ -311,11 +311,11 @@ async function getBillTargets(store, { bill, asks, country }) {
     if (asks) throw new Error('asks: drafted asks are for UK bills only so far');
     return getUsBillTargets(store, bill);
   }
-  if (['ca', 'au', 'ie'].includes(cc)) {
+  if (['ca', 'au', 'ie', 'it', 'br', 'cl'].includes(cc)) {
     if (asks) throw new Error('asks: drafted asks are for UK bills only so far');
     return getCountryBillTargets(store, cc, bill);
   }
-  if (cc !== 'uk') throw new Error('country: target lists exist for uk, us, ca, au and ie so far');
+  if (cc !== 'uk') throw new Error('country: target lists exist for uk, us, ca, au, ie, it, br and cl so far');
   if (String(bill || '').trim().toLowerCase() === 'outcomes') {
     const [r] = await store.sql(`select body from ${T('_profiles')} where country = 'uk-targets' and file = 'outcomes.md'`, 1);
     return ok(r ? r.body : 'No outcomes report yet.');
@@ -598,7 +598,7 @@ const TOOLS = [
   },
   {
     name: 'get_bill_targets',
-    description: 'The target list for a live bill: members of the chamber it is in now who look persuadable on its issues (ranked, with the reasons; in the UK also our supporters in their seat) and the allies to mobilise. UK board bills by default; country "us" for US Congress bills; "ca", "au" or "ie" for live bills in Canada, Australia and Ireland. With no bill, lists the bills that have one. asks: true gives the drafted asks to the top targets (UK only; drafts until Chris approves them). bill "outcomes" gives what past UK lists foretold at the next division.',
+    description: 'The target list for a live bill: members of the chamber it is in now who look persuadable on its issues (ranked, with the reasons; in the UK also our supporters in their seat) and the allies to mobilise. UK board bills by default; country "us" for US Congress bills; "ca", "au", "ie", "it", "br" or "cl" for live bills in Canada, Australia, Ireland, Italy, Brazil and Chile. With no bill, lists the bills that have one. asks: true gives the drafted asks to the top targets (UK only; drafts until Chris approves them). bill "outcomes" gives what past UK lists foretold at the next division.',
     inputSchema: S({
       country: { type: 'string', description: 'uk (default), us, ca, au or ie.' },
       bill: { type: 'string', description: 'The bill id (UK: 4157; US: 119/hr/21 or H.R. 21), part of its title, or "outcomes" (UK).' },

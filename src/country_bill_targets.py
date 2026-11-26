@@ -1,4 +1,4 @@
-"""Target lists for live bills in Canada, Australia and Ireland.
+"""Target lists for live bills in Canada, Australia, Ireland, Italy, Brazil and Chile.
 
     from src import country_bill_targets as cbt
     files = cbt.lists(conn, "ca", chambers, today)   # {file: Markdown} for the MCP (<cc>-targets/)
@@ -19,8 +19,18 @@ law and still alive in the current parliament:
     neither defeated nor outside the Order of Precedence (no vote is coming);
   * au: au_bills of the latest Parliament with no assent date;
   * ie: ie_bills with status Current whose last stage is in the sitting Dail
-    or Seanad (the store's `alive` flag is not kept up to date: status is).
-At most MAX_BILLS a country, the latest to move first.
+    or Seanad (the store's `alive` flag is not kept up to date: status is);
+  * it: it_bills of the latest legislature still assigned, in committee or
+    before the Assembly (not passed, absorbed, withdrawn or rejected);
+  * br: br_bills whose Camara status is still open (not law, archived,
+    lapsed or withdrawn); in the Senate when the status says it awaits it;
+  * cl: cl_bills "En tramitacion", in the chamber its stage names
+    ("Primer tramite constitucional (Senado)").
+(Added 25 November 2026: the three other countries whose store says where a
+bill is now and whose divisions name it.)
+At most MAX_BILLS a country, the latest to move first (Brazil and Chile
+record no date of the last move: the latest presented first, and the list
+says the date is not recorded).
 
 WHICH CHAMBER. The one the bill is in now: Canada's status names it ("At
 second reading in the Senate"); Australia's and Ireland's last stage's house
@@ -33,6 +43,8 @@ tools/ca_stance.py; Australia and Ireland: src/stance_pass.py). A reading of
 
 ON THIS BILL. Canada: the sponsor, and the member's recorded divisions on it
 (by its number). Australia and Ireland: the divisions on it, by its title.
+Italy: by its title (and the Camera's "PDL <n>"); Brazil: by "PL n/yyyy";
+Chile: by its Boletin number.
 
 No supporters per seat and no drafted asks (the UK's). Read-only on the
 store; no fetch, no AI call. Everything rests on draft readings: a lead to
@@ -51,14 +63,21 @@ from src import mp_brief, politicians as pol
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-COUNTRIES = ("ca", "au", "ie")
+COUNTRIES = ("ca", "au", "ie", "it", "br", "cl")
 MAX_BILLS = 60
 SAID = "spoken or asked"
-NAMES = {"ca": "Parliament of Canada", "au": "Parliament of Australia", "ie": "Oireachtas (Ireland)"}
+NAMES = {"ca": "Parliament of Canada", "au": "Parliament of Australia", "ie": "Oireachtas (Ireland)",
+         "it": "Italian Parliament", "br": "National Congress of Brazil", "cl": "National Congress of Chile"}
 HOUSES = {"ca": {"mps": "House of Commons", "senators": "Senate"},
           "au": {"mps": "House of Representatives", "senators": "Senate"},
-          "ie": {"tds": "Dáil", "senators": "Seanad"}}
-SEAT_LABEL = {"ca": "Riding or province", "au": "Electorate or state", "ie": "Constituency or panel"}
+          "ie": {"tds": "Dáil", "senators": "Seanad"},
+          "it": {"deputies": "Camera dei deputati", "senators": "Senato"},
+          "br": {"deputies": "Câmara dos Deputados", "senators": "Senado Federal"},
+          "cl": {"deputies": "Cámara de Diputados", "senators": "Senado"}}
+SEAT_LABEL = {"ca": "Riding or province", "au": "Electorate or state", "ie": "Constituency or panel",
+              "it": "Constituency", "br": "State", "cl": "District or region"}
+IT_LIVE = ("assegnato (no esame)", "esame in comm.", "da assegn. a commis.", "all'esame assemblea")
+BR_DEAD = re.compile(r"norma jur|arquivad|perdeu a efic|retirad|vetad|prejudicad|devolvid", re.I)
 CA_DEAD = ("Bill defeated", "Bill not proceeded with", "Outside the Order of Precedence", "Royal assent received",
            "Introduced as pro forma bill", "Awaiting royal assent")
 
@@ -173,12 +192,88 @@ def ie_bills(conn):
     return out
 
 
-READERS = {"ca": ca_bills, "au": au_bills, "ie": ie_bills}
+def it_bills(conn):
+    if not _has(conn, "it_bills"):
+        return []
+    top = conn.execute("SELECT MAX(legislature) FROM it_bills").fetchone()[0]
+    out = []
+    for key, chamber, number, title, short, status, at, presented, areas in conn.execute(
+            "SELECT bill_key, chamber, number, title, short_title, status, status_date, presented, areas FROM it_bills "
+            "WHERE legislature = ? AND law IS NULL", (top,)):
+        a = _areas(areas)
+        house = {"C": "deputies", "S": "senators"}.get(chamber or "")
+        if not a or not house or (status or "") not in IT_LIVE:
+            continue
+        core = " ".join(str(title or "").split())[:60]
+        needles = [re.escape(core)] if len(core) >= 25 else []
+        if house == "deputies":
+            needles.append(r"\bPDL {0}\b".format(re.escape(str(number))))
+        label = "{0} {1}".format("C." if chamber == "C" else "S.", number)
+        out.append({"bill_id": key, "label": label, "title": short or title or key,
+                    "url": ("https://www.camera.it/leg{0}/126?leg={0}&idDocumento={1}" if chamber == "C" else
+                            "https://www.senato.it/leg/{0}/BGT/Schede/Ddliter/ricerca.htm?numero={1}").format(top, number),
+                    "houses": [house], "stage": "{0} ({1})".format(status, HOUSES["it"][house]),
+                    "at": (at or "")[:10], "areas": a, "needles": needles, "sponsor": None,
+                    "since": (presented or "")[:10]})
+    return out
+
+
+def br_bills(conn):
+    if not _has(conn, "br_bills"):
+        return []
+    out = []
+    for key, ementa, status, url, presented, camara, senado, areas in conn.execute(
+            "SELECT bill_key, ementa, status, url, presented, camara_id, senado_codigo, areas FROM br_bills "
+            "WHERE status IS NOT NULL"):
+        a = _areas(areas)
+        if not a or BR_DEAD.search(status or ""):
+            continue
+        house = "senators" if re.search(r"senado", status, re.I) else ("deputies" if camara else None)
+        if not house:
+            continue
+        out.append({"bill_id": key, "label": key, "title": _clip(ementa, 200) or key,
+                    "url": ("https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao={0}".format(camara)
+                            if camara else url or ""),
+                    "houses": [house], "stage": "{0} ({1})".format(status, HOUSES["br"][house]),
+                    "at": "", "order": (presented or "")[:10], "areas": a, "needles": [r"^" + re.escape(key) + r"\b"],
+                    "sponsor": None, "since": (presented or "")[:10]})
+    return out
+
+
+def cl_bills(conn):
+    if not _has(conn, "cl_bills"):
+        return []
+    out = []
+    for boletin, title, stage, substage, status, introduced, areas in conn.execute(
+            "SELECT boletin, title, stage, substage, status, introduced, areas FROM cl_bills "
+            "WHERE status = 'En tramitación' AND law_number IS NULL"):
+        a = _areas(areas)
+        house = "senators" if "(Senado)" in (stage or "") else ("deputies" if "Diputados" in (stage or "") else None)
+        if not a or not house:
+            continue
+        out.append({"bill_id": boletin, "label": "Boletín {0}".format(boletin), "title": _clip(title, 200) or boletin,
+                    "url": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=" + boletin,
+                    "houses": [house], "stage": "{0}: {1}".format(stage, substage or "stage not recorded"),
+                    "at": "", "order": (introduced or "")[:10], "areas": a,
+                    "needles": [r"Bolet[ií]n\s*N?°?\s*{0}\b".format(re.escape(boletin))], "sponsor": None,
+                    "since": (introduced or "")[:10]})
+    return out
+
+
+READERS = {"ca": ca_bills, "au": au_bills, "ie": ie_bills, "it": it_bills, "br": br_bills, "cl": cl_bills}
+
+
+def house_of(cc, slug):
+    """The gathered chamber's slug as HOUSES names it ('federal-senado' -> 'senators')."""
+    slug = str(slug or "")
+    if slug in HOUSES.get(cc, {}):
+        return slug
+    return "senators" if re.search(r"senat|senad", slug) else "deputies"
 
 
 def bills(conn, cc):
     got = READERS[cc](conn)
-    got.sort(key=lambda b: (_neg(b["at"]), b["bill_id"]))
+    got.sort(key=lambda b: (_neg(b.get("order") or b["at"]), b["bill_id"]))
     return got[:MAX_BILLS]
 
 
@@ -227,7 +322,7 @@ def ca_words(conn, areas):
 
 
 def pass_words(conn, cc, areas):
-    """{member key: {area: [...]}} from src/stance_pass readings (Australia, Ireland)."""
+    """{member key: {area: [...]}} from src/stance_pass readings (every country but Canada)."""
     from src import stance_pass as sp
     out = {}
     for a in areas:
@@ -317,7 +412,7 @@ def lists(conn, cc, chambers, today):
     live = bills(conn, cc)
     by_house = {}
     for ch in chambers:
-        by_house.setdefault(ch.get("slug"), []).extend(ch.get("people") or [])
+        by_house.setdefault(house_of(cc, ch.get("slug")), []).extend(ch.get("people") or [])
     said = words(conn, cc, {a for b in live for a in b["areas"]})
     for people in by_house.values():
         for p in people:
