@@ -3910,7 +3910,7 @@
       "sha256": "294962030fcfee10166a1d3121bccf2b12ddbf3b8a2f9df832406c8b8cf5cb0c"
     },
     "2026-11-17": {
-      "bytes": 234839573,
+      "bytes": 234766481,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -3985,10 +3985,9 @@
         "whatson"
       ],
       "files": 25556,
-      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-11-24T08:26:25Z",
-      "sha256": "064300848d89f545c2caa1b4b04639bdd723991c10fd9fd5cc4509255523f15a"
+      "published_utc": "2026-11-26T19:00:25Z",
+      "sha256": "8b87119acdc5f50ed60cbd94c659fe3b4a636ff9babe589a26273f6592aa87db"
     },
     "2026-11-18": {
       "bytes": 187827460,
@@ -4477,7 +4476,7 @@
       "sha256": "e0e7f025868db050967ce3c5d251f9db615212eedbf3d4d5ffbaae03f03f07ef"
     },
     "2026-11-23": {
-      "bytes": 325166433,
+      "bytes": 325208080,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -4541,13 +4540,13 @@
         "uy-rollcalls",
         "whatson"
       ],
-      "files": 142487,
+      "files": 142489,
       "published_by": "local",
-      "published_utc": "2026-11-26T17:37:09Z",
-      "sha256": "e80ff75a81d94c623e6354302465d9e0f5ad72ef1ab0ad1bd3fb227a467b5bd8"
+      "published_utc": "2026-11-26T19:00:25Z",
+      "sha256": "666dda2f0b289aca8eadf2b48ddb977de4214ce7215a4543059a41193e9ee46a"
     },
     "2026-11-24": {
-      "bytes": 312053309,
+      "bytes": 311920372,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -4636,31 +4635,35 @@
         "whatson"
       ],
       "files": 134167,
-      "parts": 12,
       "published_by": "local",
-      "published_utc": "2026-11-26T17:37:09Z",
-      "sha256": "17ae5a9e43eff049801926b9547d83d76458cd814309dc1bbf14f1367ab87d84"
+      "published_utc": "2026-11-26T19:00:25Z",
+      "sha256": "0feca0499f98134b47000b53118736823029a8c835fe94875dc1e2da78c1bfdf"
     },
     "2026-11-25": {
-      "bytes": 592070071,
+      "bytes": 593733658,
       "feeds": [
         "ar-agenda",
         "at-agenda",
         "at-rollcalls",
         "au-agenda",
+        "au-live",
         "au-rollcalls",
         "au-states",
+        "be-chamber",
         "be-rollcalls",
         "bills",
         "bluesky",
         "bo-rollcalls",
         "br-agenda",
         "br-chamber",
+        "br-live",
         "br-rollcalls",
         "ca-agenda",
         "ca-chamber",
+        "ca-live",
         "ca-regional-agenda",
         "ch-agenda",
+        "ch-chamber",
         "ch-rollcalls",
         "cl-rollcalls",
         "co-rollcalls",
@@ -4680,9 +4683,11 @@
         "hu-govdocs",
         "hu-ministers",
         "hu-wapi",
+        "ie-live",
         "ie-rollcalls",
         "igov",
         "it-agenda",
+        "it-chamber",
         "it-rollcalls",
         "member-intel",
         "mx-rollcalls",
@@ -4718,6 +4723,7 @@
         "sv-rollcalls",
         "uncal",
         "us-division-brief",
+        "us-live",
         "us-record",
         "us-schedule",
         "us-senate-record",
@@ -4726,11 +4732,10 @@
         "uy-rollcalls",
         "whatson"
       ],
-      "files": 121913,
-      "parts": 19,
+      "files": 121953,
       "published_by": "local",
-      "published_utc": "2026-11-26T17:37:09Z",
-      "sha256": "8388663ead6c5a18c46b644d8c3242994a28ed8c02f217d0a9ef5625447602d0"
+      "published_utc": "2026-11-26T19:00:25Z",
+      "sha256": "84f6f505a82caed0e29946995dde8774489301778ca57895541b1028cca3fbfb"
     },
     "2026-11-26": {
       "bytes": 564360187,
