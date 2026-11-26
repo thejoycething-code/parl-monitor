@@ -4733,7 +4733,7 @@
       "sha256": "8388663ead6c5a18c46b644d8c3242994a28ed8c02f217d0a9ef5625447602d0"
     },
     "2026-11-26": {
-      "bytes": 541167190,
+      "bytes": 541451892,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -4775,6 +4775,7 @@
         "it-rollcalls",
         "member-intel",
         "member-service",
+        "niassembly",
         "nl-agenda",
         "nl-chamber",
         "nl-courts",
@@ -4803,11 +4804,11 @@
         "us-senate-voteview",
         "uy-rollcalls"
       ],
-      "files": 51092,
-      "parts": 3,
+      "files": 51098,
+      "parts": 4,
       "published_by": "local",
-      "published_utc": "2026-11-26T11:38:26Z",
-      "sha256": "2702873a4cac8c77717b7b91a9a981c198909778ba374f54d8ad7aa24fb04d5f"
+      "published_utc": "2026-11-26T13:06:14Z",
+      "sha256": "acbe4313c429f0a83a1e4eaf6e4d944d1caf41bc868608b933b449f87732edeb"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
