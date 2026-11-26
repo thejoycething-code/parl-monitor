@@ -1,14 +1,29 @@
 {
  "agenda": [],
  "cc": "ca",
- "date": "2026-11-24",
- "debates": [],
+ "date": "2026-11-25",
+ "debates": [
+  {
+   "agenda_point": false,
+   "areas": [
+    7,
+    8
+   ],
+   "chamber": "Senate",
+   "debate_id": "senate/2026-11-25/global affairs - human rights in turkiye",
+   "speakers": 3,
+   "speeches": 3,
+   "tier": 1,
+   "title": "Global Affairs — Human Rights in Türkiye",
+   "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/106db_2026-11-25-e"
+  }
+ ],
  "documents": 1,
  "gaps": [],
  "key": null,
  "key_speakers": 5,
  "live": false,
  "published": true,
- "read_at": "2026-11-25T16:55",
+ "read_at": "2026-11-26T16:55",
  "source": "Journals of the Senate (unrevised), and the Senate Debates once out (sencanada.ca)"
 }

@@ -5,93 +5,37 @@
     8
    ],
    "body": "Camera, I Commissione (Affari Costituzionali, Della Presidenza Del Consiglio E Interni)",
-   "time": "13:30",
+   "time": null,
    "title": "Modifiche al codice penale e altre disposizioni in materia di contrasto del fondamentalismo religioso (seguito esame C. 2562 Kelany, C. 1385 Iezzi e C. 2702 Bordonali – Rel. Kelany) (Sono previste votazioni)",
-   "url": "https://www.camera.it/leg19/1099?submit1=invia&slAnnoMese=202611&slGiorno=25&shadow_organo_parlamentare=3501",
-   "watched": false
-  },
-  {
-   "areas": [
-    8
-   ],
-   "body": "Camera, XIII Commissione (Agricoltura)",
-   "time": "13:30",
-   "title": "Modifiche alla legge 11 febbraio 1992, n. 157, recante norme per la protezione della fauna selvatica omeoterma e per il prelievo venatorio (seguito esame C. 2984 , approvata dal Senato, C. 27 Brambilla, C. 54 Brambilla, C. 136 Bruzzone, C. 1002 Consiglio regionale del Friuli Venezia Giulia, C. 1081 Bof, C. 1541 Brambilla, C. 1652 Sergio Costa, C. 1670 Brambilla, C. 1673 Zanella, C. 2047 Caramiello, C. 2162 Bruzzone, C. 2413 Caramiello, C. 2422 Zanella e C. 2799 Zanella – Rell. Cavandoli e Ciaburro)",
-   "url": "https://www.camera.it/leg19/1099?submit1=invia&slAnnoMese=202611&slGiorno=25&shadow_organo_parlamentare=3513",
+   "url": "https://www.camera.it/leg19/1099?submit1=invia&slAnnoMese=202611&slGiorno=26&shadow_organo_parlamentare=3501",
    "watched": false
   }
  ],
  "cc": "it",
- "date": "2026-11-25",
+ "date": "2026-11-26",
  "debates": [
   {
    "agenda_point": false,
    "areas": [
-    1,
     5,
     6,
-    7,
-    9,
-    12
+    9
    ],
    "chamber": null,
-   "debate_id": "401dfdddf217",
-   "speakers": 9,
-   "speeches": 9,
-   "tier": 1,
-   "title": "Si riprende la discussione",
-   "url": "https://www.camera.it/leg19/410?idSeduta=0752&tipo=stenografico#sed0752.stenografico.tit00060.sub00010.int00490"
-  },
-  {
-   "agenda_point": false,
-   "areas": [],
-   "chamber": null,
-   "debate_id": "bb3c2217968e",
-   "speakers": 2,
+   "debate_id": "805152bdd789",
+   "speakers": 4,
    "speeches": 4,
    "tier": 1,
-   "title": "Svolgimento di interrogazioni a risposta immediata: Elementi e iniziative in ordine alle frodi relative all'assegno di inclusione, nonché in merito all'adozione del decreto attuativo del cosiddetto «bonus AdI» per l'avvio di attività autonome - n. 3-03046",
-   "url": "https://www.camera.it/leg19/410?idSeduta=0752&tipo=stenografico#sed0752.stenografico.tit00070.sub00100.int00120"
-  },
-  {
-   "agenda_point": false,
-   "areas": [
-    5,
-    6,
-    8
-   ],
-   "chamber": null,
-   "debate_id": "567f55c0c675",
-   "speakers": 2,
-   "speeches": 2,
-   "tier": 1,
    "title": "Seguito della discussione del disegno di legge: S. 2053 - Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n. 170, recante misure urgenti per garantire il regolare avvio dell'anno scolastico 2026/2027, per l'accompagnamento delle misure del Piano nazionale di ripresa e resilienza (PNRR) di competenza del Ministero dell'istruzione e del merito, per la promozione dell'integrazione degli studenti stranieri nell'ambito scolastico, nonché in materia di formazione superiore e ricerca (Approvato dal Senato) (A.C. 3189 ​)",
-   "url": "https://www.camera.it/leg19/410?idSeduta=0752&tipo=stenografico#sed0752.stenografico.tit00090.sub00010.int00060"
+   "url": "https://www.camera.it/leg19/410?idSeduta=0753&tipo=stenografico#sed0753.stenografico.tit00030.sub00010.int00120"
   }
  ],
  "documents": 2,
  "gaps": [],
- "key": {
-  "agenda_point": false,
-  "areas": [
-   1,
-   5,
-   6,
-   7,
-   9,
-   12
-  ],
-  "chamber": null,
-  "debate_id": "401dfdddf217",
-  "speakers": 9,
-  "speeches": 9,
-  "tier": 1,
-  "title": "Si riprende la discussione",
-  "url": "https://www.camera.it/leg19/410?idSeduta=0752&tipo=stenografico#sed0752.stenografico.tit00060.sub00010.int00490"
- },
+ "key": null,
  "key_speakers": 5,
  "live": false,
  "published": true,
- "read_at": "2026-11-25T16:55",
+ "read_at": "2026-11-26T16:55",
  "source": "resoconto stenografico (Camera dei deputati)"
 }

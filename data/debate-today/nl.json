@@ -1,20 +1,32 @@
 {
- "agenda": [],
+ "agenda": [
+  {
+   "areas": [
+    7
+   ],
+   "body": "vaste commissie voor Justitie en Veiligheid",
+   "time": "14:30",
+   "title": "Intrekking van de Rijkswet van 10 februari 2017, houdende wijziging van de Rijkswet op het Nederlanderschap in verband met het intrekken van het Nederlanderschap in het belang van de nationale veiligheid (Stb. 2017, 52) en tot wijziging van de Wet op de inlichtingen- en veiligheidsdiensten 2017",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=e1ec3ad7-8dd2-4247-8069-ae519e0cf6f2",
+   "watched": false
+  }
+ ],
  "cc": "nl",
- "date": "2026-11-25",
+ "date": "2026-11-26",
  "debates": [
   {
    "agenda_point": false,
    "areas": [
+    5,
     7
    ],
    "chamber": null,
-   "debate_id": "c2e49e965a43",
+   "debate_id": "0d7402d2400e",
    "speakers": 2,
-   "speeches": 2,
+   "speeches": 9,
    "tier": 1,
-   "title": "Telecomraad d.d. 1 december 2026 (CD d.d. 24/11)",
-   "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Verslag(e2f2c994-2dc9-4fc9-a38d-9fb950f5cff0)/resource"
+   "title": "Begroting Buitenlandse Handel en Ontwikkelingssamenwerking (voortzetting)",
+   "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Verslag(1dd62aa9-b8eb-4d39-990c-00e5bdc3e920)/resource"
   }
  ],
  "documents": 1,
@@ -23,6 +35,6 @@
  "key_speakers": 5,
  "live": true,
  "published": true,
- "read_at": "2026-11-25T16:47",
+ "read_at": "2026-11-26T16:48",
  "source": "Handelingen (Tweede Kamer open data, Verslag)"
 }

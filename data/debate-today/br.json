@@ -2,76 +2,39 @@
  "agenda": [
   {
    "areas": [
-    1
+    14
    ],
-   "body": "Câmara, Comissão de Segurança Pública e Combate ao Crime Organizado",
+   "body": "Câmara, Comissão de Previdência, Assistência Social, Infância, Adolescência e Família",
    "time": "14:00",
-   "title": "Requer a aprovação de Moção de Louvor aos policiais militares do 16º Batalhão da Polícia Militar do Rio Grande do Norte que prestaram auxílio a uma gestante durante o nascimento de sua filha, no bairro Guarapes, em Natal/RN.",
-   "url": "https://www.camara.leg.br/evento-legislativo/83425",
-   "watched": false
-  },
-  {
-   "areas": [
-    1
-   ],
-   "body": "Senado plenary, sessão deliberativa ordinária",
-   "time": "14:00",
-   "title": "Institui o Estatuto do Aprendiz; e altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943 (CLT), e as Leis nºs 6.019, de 3 de janeiro de 1974, e 14.601, de 19 de junho de 2023.",
-   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174061",
-   "watched": false
-  },
-  {
-   "areas": [
-    8
-   ],
-   "body": "Câmara, Comissão de Constituição e Justiça e de Cidadania",
-   "time": "14:30",
-   "title": "Estabelece as Igrejas, os templos religiosos de qualquer culto e as Comunidades Missionárias como atividade essencial para efeito de políticas públicas no âmbito do Poder Executivo.",
-   "url": "https://www.camara.leg.br/evento-legislativo/83357",
+   "title": "Altera a da Lei nº 13.756, de 12 de dezembro de 2018, para destinar percentual do produto da arrecadação dos operadores da loteria de apostas de quota fixa para o Fundo Nacional de Assistência Social - FNAS.",
+   "url": "https://www.camara.leg.br/evento-legislativo/83408",
    "watched": false
   }
  ],
  "cc": "br",
- "date": "2026-11-24",
+ "date": "2026-11-25",
  "debates": [
   {
    "agenda_point": false,
    "areas": [
-    5,
     6,
-    7,
     8
    ],
    "chamber": "Senado",
-   "debate_id": "sf-594181",
-   "speakers": 4,
-   "speeches": 4,
-   "tier": 1,
-   "title": "Plenário do Senado, 156ª sessão deliberativa ordinária (2026-11-24)",
-   "url": "https://legis.senado.leg.br/dadosabertos/taquigrafia/notas/sessao/594181"
-  },
-  {
-   "agenda_point": false,
-   "areas": [
-    5,
-    12,
-    14
-   ],
-   "chamber": "Senado",
-   "debate_id": "sf-574449",
+   "debate_id": "sf-reuniao-15079",
    "speakers": 3,
    "speeches": 3,
    "tier": 1,
-   "title": "Plenário do Senado, 155ª sessão especial (2026-11-24)",
-   "url": "https://legis.senado.leg.br/dadosabertos/taquigrafia/notas/sessao/574449"
+   "title": "CE: 44ª Reunião Extraordinária Semipresencial (2026-11-25)",
+   "url": "https://legis.senado.leg.br/dadosabertos/taquigrafia/notas/reuniao/15079"
   }
  ],
- "documents": 7,
+ "documents": 14,
  "gaps": [],
  "key": null,
  "key_speakers": 5,
  "live": false,
  "published": true,
- "read_at": "2026-11-25T16:56",
+ "read_at": "2026-11-26T16:56",
  "source": "Senate shorthand notes (notas taquigráficas, legis.senado.leg.br/dadosabertos)"
 }
