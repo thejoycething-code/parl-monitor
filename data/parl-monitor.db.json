@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 6096592896,
+  "bytes": 6097317888,
   "form": "shards",
-  "gz_bytes": 143055875,
-  "gz_total_bytes": 1287595276,
-  "manifest_sha256": "727b0bef31a99490dc8161038e1c4ca8de375b8e8f3e28ab2db0306740f9b020",
+  "gz_bytes": 143108508,
+  "gz_total_bytes": 1287820688,
+  "manifest_sha256": "8e06de121eefceba537ed83f6da3bd711be3daf296fcf73b03e2e7a6dc70486a",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-11-27T05:58:36Z",
-  "sha256": "e0da975c1823604e88d261ff6c926a66e40cad4058f0fff2ec02e9ef3b82d46c",
+  "published_utc": "2026-11-27T06:11:31Z",
+  "sha256": "185c61d2c0f9f14dd71d3f8d6522c1b24a229390e23e955b387f720d98565790",
   "shards": {
     "ar": {
       "asset": "store-ar-01ae6ba8e1bcc2b0.db.gz",
@@ -117,11 +117,11 @@
       "sha256": "8fe6fb60fd10e150db0c3e4e518d18fda7a0e54968bee29f3adc97ada9d8bcd2"
     },
     "core": {
-      "asset": "store-core-d852cb26c3c1c62a.db.gz",
-      "bytes": 302313472,
-      "gz_bytes": 50408592,
-      "gz_sha256": "d852cb26c3c1c62ac8f7ee7915af83fa29b713391ae12ad0acfd801adeb3d6f3",
-      "sha256": "b6afa881642a89e86008fdee2b3f9edcbd76f6819e82feaccd6784d5b5d621bd"
+      "asset": "store-core-66de927c308103ea.db.gz",
+      "bytes": 302694400,
+      "gz_bytes": 50512006,
+      "gz_sha256": "66de927c308103eafd77806d9f34e7c50c89cb2834f430c1b77a8425b1e06112",
+      "sha256": "fc89db715d080d1a84b48390f1698b50aedb7864538a8311fa123c8b76cfd19e"
     },
     "de": {
       "asset": "store-de-2060a87c613cb0b0.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "3b2fb8d732eb58838d0981328335a62506b8143781b29a2d384d3bc295dc7d74"
     },
     "runs": {
-      "asset": "store-runs-1841efd922ba0572.db.gz",
+      "asset": "store-runs-bb056938348dface.db.gz",
       "bytes": 77824,
-      "gz_bytes": 21942,
-      "gz_sha256": "1841efd922ba057258959bdfd6adfb45941074da22664d9e4f37b27d4eae48d6",
-      "sha256": "7fd92d04fbc767ff5af5f363d1871463bced6ba3adf16c19cab8744eebd24583"
+      "gz_bytes": 21941,
+      "gz_sha256": "bb056938348dface9aef44e8bf3867ac6e10ae3132069aa345fcaa32c2d15372",
+      "sha256": "ab4080c2a4e7865a5cc49e46261e41923ba1a794279a93b19e4a956146e98fae"
     },
     "sk": {
       "asset": "store-sk-84f3ff94904e5329.db.gz",
@@ -320,18 +320,18 @@
       "sha256": "4997584827ddb36dc810c2701abb59906f765c02f333f7ad34cf784635ffa1c7"
     },
     "us": {
-      "asset": "store-us-73f8dc4278f7aac4.db.gz",
-      "bytes": 606646272,
-      "gz_bytes": 143055875,
-      "gz_sha256": "73f8dc4278f7aac4089506ddd7868eb1715d6a0ea02580cb6afb11f8490bf575",
-      "sha256": "6d6d379d7c32f905ee73bc6a176e1b0ee6d3fe514a9ffcb0f74a4cb7bffe0098"
+      "asset": "store-us-914f23f1bb5c6ea6.db.gz",
+      "bytes": 606818304,
+      "gz_bytes": 143108508,
+      "gz_sha256": "914f23f1bb5c6ea6d300b202c6cb434baf20290579c64596f0d987e38a40b5fa",
+      "sha256": "d7c20c9ea5eca6ac7249f9fd1259ec86e19fa7494bd978951bc14cbfe8ed6da1"
     },
     "uss": {
-      "asset": "store-uss-662844850571d88c.db.gz",
-      "bytes": 474456064,
-      "gz_bytes": 89204275,
-      "gz_sha256": "662844850571d88ca06f1f81fe67f0967ebb1bbbf84072a15c4cccb97154650a",
-      "sha256": "97786821fb57eb4d456ba35f07ab6a2c43cc6cf563cbcff9a92d5eff4a0de157"
+      "asset": "store-uss-a3ce041691db87c5.db.gz",
+      "bytes": 474644480,
+      "gz_bytes": 89273641,
+      "gz_sha256": "a3ce041691db87c54a4e5f8e1bbdb718d217f5698267d703c8083609ddbb7f4b",
+      "sha256": "fabe0a7fe6bef4aa7dc6a95e3c733cb6673725b1f1deeedbe97a888b69b76abb"
     },
     "uy": {
       "asset": "store-uy-77de1da60535b860.db.gz",
@@ -348,7 +348,7 @@
       "sha256": "ca8f99289072c7c36cf754d3e8c115017f63f875e8a1db6a13d6fdb2d7ac2212"
     }
   },
-  "store_sha": "9e2e822a8ab8a91c6f1ca1a88b517cf5ebd8f069947a691005f07f611c304402",
+  "store_sha": "141c5f668920408f051b4f4a86a591923dde5828bdad9fdceae60ad137890b5b",
   "tables": {
     "_delta_applied": 396,
     "ad_spend": 0,
@@ -916,7 +916,7 @@
     "sec_leg": 246,
     "sec_leg_runs": 264,
     "sec_leg_steps": 525,
-    "session_scores": 29301,
+    "session_scores": 31515,
     "sitting_calendar": 60,
     "sk_bills": 9175,
     "sk_divisions": 30659,
