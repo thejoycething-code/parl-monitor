@@ -232,6 +232,34 @@ class DeployTrackerTests(unittest.TestCase):
         # The runner has neither by default: the workflow installs both.
         self.assertIn("pytest-xdist==", self._src())
 
+    def test_the_code_tests_run_alongside_the_pull_and_gate_the_deploy(self):
+        """27 November 2026 (Chris: "also run code tests during the pull"):
+        the code-only test files start before the raw pull, the site and data
+        files run after the build, and the deploy waits for both."""
+        src = self._job()
+        early = src.index('python3 -m pytest -q -n "${EARLY_TEST_WORKERS:-8}"')
+        self.assertLess(early, src.index("tools/raw_state.py --pull"))
+        self.assertIn("$CODE_TESTS", src[early:early + 200])
+        self.assertLess(src.index("make_country_votes.py"), src.index('t wait "$EARLY_PID"'))
+        self.assertLess(src.index('t wait "$EARLY_PID"'), src.index("deploy partner_site --prod"))
+        self.assertIn('[ "$rc" -eq 0 ] && rc=$code_rc', src)
+        self.assertIn('EARLY_CODE_TESTS:-1', src)
+        # An early stop takes the running code tests with it.
+        restore = src[src.index("restore() {"):src.index("trap restore EXIT")]
+        self.assertIn('kill "$EARLY_PID"', restore)
+
+    def test_the_code_and_site_test_files_together_are_every_test_file(self):
+        import glob
+        import subprocess
+        src = self._job()
+        site_line = next(l for l in src.splitlines() if l.startswith("SITE_TESTS=$(grep -lE"))
+        code_line = next(l for l in src.splitlines() if l.startswith("CODE_TESTS=$("))
+        out = subprocess.run(["bash", "-c", site_line + "\n" + code_line +
+                              '\necho "$SITE_TESTS" | wc -w; echo "$CODE_TESTS" | wc -w'],
+                             cwd=ROOT, capture_output=True, text=True, check=True).stdout.split()
+        self.assertEqual(int(out[0]) + int(out[1]), len(glob.glob(os.path.join(ROOT, "tests", "test_*.py"))))
+        self.assertGreater(int(out[1]), 0)
+
     def test_skip_suite_is_a_hand_input_off_by_default(self):
         import yaml
         doc = yaml.safe_load(self._src())
