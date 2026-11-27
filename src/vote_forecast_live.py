@@ -179,9 +179,12 @@ def score(entry, data, division, our_side):
             "accuracy": s["accuracy"], "brier": s["brier"], "members_scored": s["n"]}
 
 
-def update_ledger(ledger, target, fc_out, today, data):
+def update_ledger(ledger, target, fc_out, today, data, rebuild=None):
     """Refresh the target's entry (before its expected day only) or score it once
-    its division is in the store. Returns the entry."""
+    its division is in the store. Returns the entry. A vote already in the store
+    with no forecast before it but with sends recorded (a send logged after the
+    fact) gets a forecast rebuilt from the divisions before its day, `rebuild`
+    (entry, division) -> entry, marked as reconstructed."""
     entries = ledger.setdefault("targets", {})
     e = entries.setdefault(target["key"], {"title": target["title"], "issue": target["issue"],
                                            "our_side": target["our_side"], "forecasts": []})
@@ -189,6 +192,15 @@ def update_ledger(ledger, target, fc_out, today, data):
         return e
     division = find_division(data, target)
     if division and e.get("forecasts") and e["forecasts"][-1]["on"] < division["date"]:
+        e["scored"] = score(e, data, division, target["our_side"])
+        return e
+    if division and rebuild and pushes(target) and not e.get("forecasts"):
+        rebuild(e, division)
+        rows = [{"p": v[0], "pv": v[1]} for v in e["members"].values()]
+        w = sum(r["p"] * r["pv"] for r in rows)
+        e["forecasts"] = [{"on": "reconstructed", "model": "reconstructed", "with_us": round(w, 1),
+                           "against": round(sum(r["pv"] for r in rows) - w, 1),
+                           "p_win": round(win_chance(rows, MARGIN_SD["landmark"]), 3)}]
         e["scored"] = score(e, data, division, target["our_side"])
         return e
     if division:
@@ -241,10 +253,184 @@ def build(conn, today, ledger, cfg=None, tracker=None, free_titles=None, seat_pa
         norm = pm.norm_seat
     except Exception:                                     # noqa: BLE001  (no pressure map: no leverage)
         seats, norm = {}, None
-    out = []
+    out, pooled = [], []
+    seat_of = seats_of(conn)
     for t in tg:
         got = forecast(fc, t, members, seats, norm)
-        entry = update_ledger(ledger, t, got, today, data)
-        out.append(dict(t, forecast=got, entry=entry))
+        rebuild = (lambda e, d, t=t: reconstruct(e, data, d, free_titles, areas, signed, t["our_side"], t["issue"], t["title"]))
+        entry = update_ledger(ledger, t, got, today, data, rebuild)
+        record_pushes(entry, t, seats, norm)
+        sends = None
+        sc = entry.get("scored")
+        if sc and "with_us" in sc and norm:
+            division = next((d for d in data["divisions"] if d["id"] == sc["division"]), None)
+            rows = residuals(entry, data, division, seat_of, norm) if division else None
+            if rows:
+                sends = effect(rows)
+                pooled += [((t["key"], b), r, x, m) for b, r, x, m in rows]
+        out.append(dict(t, forecast=got, entry=entry, sends=sends))
     return {"targets": out, "candidates": candidates(conn, today, tg), "ledger": ledger,
-            "as_of": today, "signed": len(signed), "seats": bool(seats)}
+            "as_of": today, "signed": len(signed), "seats": bool(seats),
+            "sends": effect(pooled) if pooled else None,
+            "sends_votes": sum(1 for t in out if t["sends"])}
+
+
+# --- Did the sends move them? (Chris, 27 November 2026: "Build the send-tracking loop")
+#
+# A target's `pushes` record the sends that asked supporters to contact their MP
+# before the vote: a date, the seats reached ("all", or a list of seat names) and
+# a note. Only seat names and dates are kept, never anything about a supporter.
+# On first sight each send is copied into the ledger with the marketable
+# supporters it reached in each seat (data/seat-supporters.csv, that day), so a
+# later supporter count never rewrites it.
+#
+# After the vote, each member's RESIDUAL is what they did less what the forecast
+# made before the send said (voted with us: 1 - p; against: 0 - p). With no
+# effect, members in reached seats and the rest beat their forecasts by the same
+# amount. The comparison is within bands of p (the leverage list sends to the
+# unsettled, whose residuals swing most), and its significance is a permutation
+# test: the reached label shuffled within the bands, 2,000 times, fixed seed. When
+# every seat was reached, "reached" means the seats with more supporters than the
+# median, a dose comparison. Few members, or a range that spans nothing, says so.
+
+BANDS = 5
+PERMUTATIONS = 2000
+MIN_GROUP_N = 30
+
+
+def pushes(target):
+    """[{date, seats ("all" or [names]), note}] from the target, dates as text."""
+    out = []
+    for p in target.get("pushes") or []:
+        d = p.get("date")
+        d = d.isoformat() if hasattr(d, "isoformat") else (str(d) if d else None)
+        seats = p.get("seats", "all")
+        if d and (seats == "all" or isinstance(seats, list)):
+            out.append({"date": d, "seats": seats, "note": p.get("note") or ""})
+    return out
+
+
+def record_pushes(entry, target, seats, norm):
+    """Copy any new send into the ledger entry, with the supporters it reached per seat."""
+    have = {(p["date"], p["note"]) for p in entry.get("pushes") or []}
+    for p in pushes(target):
+        if (p["date"], p["note"]) in have or not norm:
+            continue
+        if p["seats"] == "all":
+            dose = {k: v[1] or 0 for k, v in seats.items()}
+        else:
+            dose = {norm(s): (seats.get(norm(s)) or (0, 0))[1] or 0 for s in p["seats"]}
+        entry.setdefault("pushes", []).append({"date": p["date"], "note": p["note"], "all": p["seats"] == "all",
+                                               "seats": {k: v for k, v in dose.items()}})
+    return entry
+
+
+def _reached(entry, before):
+    """{normalised seat: supporters reached} by the sends dated before `before`, and
+    whether every seat was reached."""
+    dose, every = {}, False
+    for p in entry.get("pushes") or []:
+        if p["date"] >= before:
+            continue
+        every = every or p["all"]
+        for k, v in p["seats"].items():
+            dose[k] = dose.get(k, 0) + v
+    return dose, every
+
+
+def residuals(entry, data, division, seat_of, norm):
+    """[(band, reached?, residual, member)] for the members who voted, from the
+    ledger's last forecast before the vote. None when no send came before it."""
+    dose, every = _reached(entry, division["date"])
+    if not dose:
+        return None
+    members = entry.get("members") or {}
+    rows = []
+    for m, (side, _) in data["votes"][division["id"]].items():
+        got = members.get(str(m))
+        if not got:
+            continue
+        p = got[0]
+        rows.append((min(int(p * BANDS), BANDS - 1), dose.get(norm(seat_of.get(m, "")), 0), int(side == entry["our_side"]) - p, m))
+    if every:
+        cut = sorted(d for _, d, _, _ in rows)[len(rows) // 2] if rows else 0
+        return [(b, d > cut, r, m) for b, d, r, m in rows]
+    return [(b, d > 0, r, m) for b, d, r, m in rows]
+
+
+def _diff(rows):
+    """Reached less not reached, mean residual, within bands, weighted by the reached."""
+    by = {}
+    for b, t, r, _ in rows:
+        by.setdefault(b, ([], []))[0 if t else 1].append(r)
+    num = den = 0.0
+    for t, c in by.values():
+        if t and c:
+            num += len(t) * (sum(t) / len(t) - sum(c) / len(c))
+            den += len(t)
+    return num / den if den else None
+
+
+def effect(rows, permutations=PERMUTATIONS, seed=0):
+    """{"estimate", "low", "high", "p", "reached", "not_reached", "verdict"} for the rows
+    of one or more votes (each row's band should already name its vote when pooled)."""
+    import random
+    n_t = sum(1 for _, t, _, _ in rows if t)
+    n_c = len(rows) - n_t
+    est = _diff(rows)
+    out = {"estimate": est, "reached": n_t, "not_reached": n_c, "low": None, "high": None, "p": None}
+    if est is None:
+        out["verdict"] = "Nothing to compare: every member who voted was on one side of the line."
+        return out
+    rnd = random.Random(seed)
+    strata = {}
+    for i, (b, t, _, _) in enumerate(rows):
+        strata.setdefault(b, []).append(i)
+    labels = [t for _, t, _, _ in rows]
+    null = []
+    for _ in range(permutations):
+        shuffled = labels[:]
+        for idx in strata.values():
+            got = [labels[i] for i in idx]
+            rnd.shuffle(got)
+            for i, v in zip(idx, got):
+                shuffled[i] = v
+        d = _diff([(b, shuffled[i], r, m) for i, (b, _, r, m) in enumerate(rows)])
+        if d is not None:
+            null.append(d)
+    if null:
+        mean = sum(null) / len(null)
+        sd = math.sqrt(sum((x - mean) ** 2 for x in null) / len(null))
+        out["low"], out["high"] = est - 1.96 * sd, est + 1.96 * sd
+        out["p"] = (1 + sum(1 for x in null if abs(x) >= abs(est))) / (1 + len(null))
+    pts = lambda x: "{0:+.1f} points".format(100 * x)
+    if min(n_t, n_c) < MIN_GROUP_N:
+        out["verdict"] = ("Too few members to say yet ({0} reached, {1} not; {2} each needed). "
+                          "The estimate so far is {3}.".format(n_t, n_c, MIN_GROUP_N, pts(est)))
+    elif out["p"] is not None and out["p"] < 0.05:
+        out["verdict"] = ("Members in reached seats beat their forecasts by {0} more than the rest (range {1} to {2}; "
+                          "a gap this size by chance about {3:.0%} of the time).".format(
+                              pts(est), pts(out["low"]), pts(out["high"]), out["p"]))
+    else:
+        out["verdict"] = ("No clear effect yet: {0} (range {1} to {2}), well within what chance gives.".format(
+            pts(est), pts(out["low"]), pts(out["high"])) if out["low"] is not None else
+            "No clear effect yet: {0}.".format(pts(est)))
+    return out
+
+
+def seats_of(conn):
+    """{member id: seat} for every member the store knows, sitting or not."""
+    return {r[0]: r[1] or "" for r in conn.execute("SELECT id, seat FROM members")}
+
+
+def reconstruct(entry, data, division, free_titles, areas, signed, our_side, issue, title):
+    """A forecast for a vote already in the store, made from the divisions before its
+    day only (as the backtest does), for a send recorded after the fact."""
+    fc = vf.history(data, signed, free_titles, areas, before=division["date"])
+    roll = data["present"][division["id"]]
+    free = fc.is_free(title)
+    model = "member+line" if free else "member"
+    entry["members"] = {str(m): [round(fc.chance(model, fc.features(m, party, issue, fc.line_with_us({}, party, our_side, free))[model], free), 4),
+                                 round(fc.turnout(m, issue, True), 4)] for m, party in roll.items()}
+    entry["reconstructed"] = True
+    return entry

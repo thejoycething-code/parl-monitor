@@ -11,6 +11,12 @@
 #   lines      whipped votes only, the parties' stated positions: {Labour: aye, Conservative: no}
 #   match      a title substring that finds the division on or after `expected` (for scoring)
 #   division   the Commons division id, once known (wins over match)
+#   pushes     the sends that asked supporters to contact their MP before the vote:
+#                - date: 2026-12-01
+#                  seats: all              # or a list of seat names: [Lewisham East, Chichester]
+#                  note: "UK list, email your MP"
+#              Seat names and dates only. Logged after the vote, a send still counts if
+#              dated before it (the forecast is then rebuilt from earlier divisions).
 #
 # Only sides CitizenGO has signed off go here. The upcoming Commons business on
 # our ground that has no target yet is listed on the page for staff to add.
