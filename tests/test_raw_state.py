@@ -983,6 +983,109 @@ class AddOnTests(RawReleaseFixture):
                          ["g.json.gz"])
 
 
+class SeedAndStatCacheTests(RawReleaseFixture):
+    """A pull copies a folder from a local copy of the archive that already
+    holds it, and trusts size and mtime to call a folder current (27 November
+    2026: the Mini's deploy lane spent 11 to 53 minutes pulling what the
+    writers' clone beside it already had, and 5 minutes re-hashing 20 GB)."""
+
+    def setUp(self):
+        super().setUp()
+        self.assertEqual(rs.push(log=lambda *a: None), 0)
+        self.digest = self.side["folders"]["2026-11-10"]["sha256"]
+        self.seed = os.path.join(self.tmp, "seed", "raw")
+        shutil.copytree(os.path.join(self.raw, "2026-11-10"), os.path.join(self.seed, "2026-11-10"))
+        shutil.rmtree(self.raw)
+        os.makedirs(self.raw)
+        self.held.clear()
+        self.downloads = []
+        real = rs.download_asset
+
+        def counting(folder, dest, part=1):
+            self.downloads.append(folder)
+            return real(folder, dest, part)
+        rs.download_asset = counting
+
+    def test_a_matching_seed_folder_is_copied_not_downloaded(self):
+        logs = []
+        self.assertEqual(rs.pull(log=logs.append, seed=self.seed), 0)
+        self.assertEqual(self.downloads, [])
+        self.assertEqual(rs.folder_digest(os.path.join(self.raw, "2026-11-10"))[0], self.digest)
+        self.assertEqual(self.held["2026-11-10"], [self.digest])
+        self.assertTrue(any("1 folder(s) copied from the local archive" in l for l in logs))
+
+    def test_a_seed_folder_that_differs_is_ignored_and_the_asset_downloaded(self):
+        with open(os.path.join(self.seed, "2026-11-10", "a.json.gz"), "wb") as fh:
+            fh.write(b"changed")
+        self.assertEqual(rs.pull(log=lambda *a: None, seed=self.seed), 0)
+        self.assertEqual(set(self.downloads), {"2026-11-10"})   # every part of it
+        self.assertEqual(rs.folder_digest(os.path.join(self.raw, "2026-11-10"))[0], self.digest)
+
+    def test_a_local_file_the_seed_lacks_stays(self):
+        mine = os.path.join(self.raw, "2026-11-10", "mine.json.gz")
+        os.makedirs(os.path.dirname(mine))
+        with open(mine, "wb") as fh:
+            fh.write(b"this lane's own payload")
+        self.assertEqual(rs.pull(log=lambda *a: None, seed=self.seed), 0)
+        self.assertEqual(self.downloads, [])
+        self.assertTrue(os.path.exists(mine))
+        self.assertTrue(os.path.exists(os.path.join(self.raw, "2026-11-10", "d", "e.pdf.gz")))
+
+    def test_the_seed_comes_from_the_environment_too(self):
+        os.environ["RAW_PULL_SEED"] = self.seed
+        try:
+            self.assertEqual(rs.pull(log=lambda *a: None), 0)
+        finally:
+            del os.environ["RAW_PULL_SEED"]
+        self.assertEqual(self.downloads, [])
+
+    def test_a_current_folder_is_judged_by_size_and_mtime_once_hashed(self):
+        self.assertEqual(rs.pull(log=lambda *a: None, seed=self.seed), 0)
+        self.assertTrue(os.path.exists(rs.stat_cache_path()))
+        # Same size, same mtime, different bytes: the cache, not a re-read, decides.
+        f = os.path.join(self.raw, "2026-11-10", "a.json.gz")
+        st = os.stat(f)
+        with open(f, "wb") as fh:
+            fh.write(b"z" * st.st_size)
+        os.utime(f, ns=(st.st_atime_ns, st.st_mtime_ns))
+        logs = []
+        self.assertEqual(rs.pull(log=logs.append), 0)
+        self.assertEqual(self.downloads, [])
+        self.assertTrue(any("0 folder(s) fetched, 1 already current" in l for l in logs))
+
+    def test_a_held_folder_with_a_file_of_its_own_is_not_downloaded_again(self):
+        self.assertEqual(rs.pull(log=lambda *a: None, seed=self.seed), 0)
+        self.side["folders"]["2026-11-10"]["files"] = len(self.FILES)
+        mine = os.path.join(self.raw, "2026-11-10", "mine.json.gz")
+        with open(mine, "wb") as fh:
+            fh.write(b"this lane's own payload")
+        self.assertNotEqual(rs.folder_digest(os.path.join(self.raw, "2026-11-10"))[0], self.digest)
+        logs = []
+        self.assertEqual(rs.pull(log=logs.append), 0)
+        self.assertEqual(self.downloads, [])
+        self.assertTrue(any("0 folder(s) fetched, 1 already current" in l for l in logs))
+
+    def test_a_held_folder_missing_files_is_pulled_again(self):
+        self.assertEqual(rs.pull(log=lambda *a: None, seed=self.seed), 0)
+        self.side["folders"]["2026-11-10"]["files"] = len(self.FILES)
+        os.remove(os.path.join(self.raw, "2026-11-10", "a.json.gz"))
+        self.assertEqual(rs.pull(log=lambda *a: None), 0)
+        self.assertEqual(set(self.downloads), {"2026-11-10"})
+        self.assertEqual(rs.folder_digest(os.path.join(self.raw, "2026-11-10"))[0], self.digest)
+
+    def test_the_cli_passes_the_seed(self):
+        got = {}
+        saved = rs.pull
+        rs.pull = lambda **kw: got.update(kw) or 0
+        argv = sys.argv
+        sys.argv = ["raw_state.py", "--pull", "--seed", self.seed]
+        try:
+            self.assertEqual(rs.main(), 0)
+        finally:
+            rs.pull, sys.argv = saved, argv
+        self.assertEqual(got["seed"], self.seed)
+
+
 class RetentionTests(RawReleaseFixture):
     """LOCAL RETENTION (12 November 2026, Chris: "Do 1 and 2"): with
     RAW_KEEP_DAYS set, a push trims fully published day folders older than
