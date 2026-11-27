@@ -4820,6 +4820,16 @@
       "published_utc": "2026-11-26T23:51:50Z",
       "sha256": "de738f3b145883799d1549ab76cb3bb71e0d216d256d3e8d8aae995732b172ab"
     },
+    "2026-11-27": {
+      "bytes": 303446,
+      "feeds": [
+        "eu-texts"
+      ],
+      "files": 7,
+      "published_by": "local",
+      "published_utc": "2026-11-27T00:08:30Z",
+      "sha256": "426c2fdf13d89766189633e46587ff0925f2b3805d448d4cf309689d05214dda"
+    },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
       "feeds": [
