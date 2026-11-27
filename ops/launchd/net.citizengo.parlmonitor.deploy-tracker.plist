@@ -4,8 +4,10 @@
      weekday at 06:45 London, so Home is rebuilt from the store each morning
      (Christopher, 24 October 2026: "I want the home page live"). The Monday
      publish still queues its own deploy after the edition; this one is the
-     daily refresh. A run takes 10-20 minutes with the test gate; it waits
-     for the state lock like every runner job.
+     daily refresh. A run takes 25-35 minutes with the test gate (the raw
+     pull alone is 11-15 minutes, and has taken 53 on a slow morning), so it
+     is allowed 90 (27 November 2026: three of five mornings timed out at
+     60 and nothing deployed). It waits for the state lock like every runner job.
      Install: cp to ~/Library/LaunchAgents, then
      launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/net.citizengo.parlmonitor.deploy-tracker.plist -->
 <plist version="1.0">
@@ -21,7 +23,7 @@
   <key>EnvironmentVariables</key>
   <dict>
     <key>JOB_TIMEOUT</key>
-    <string>3600</string>
+    <string>5400</string>
   </dict>
   <key>StartCalendarInterval</key>
   <array>
