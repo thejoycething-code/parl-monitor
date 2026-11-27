@@ -1,40 +1,28 @@
 {
- "agenda": [
-  {
-   "areas": [
-    14
-   ],
-   "body": "Câmara, Comissão de Previdência, Assistência Social, Infância, Adolescência e Família",
-   "time": "14:00",
-   "title": "Altera a da Lei nº 13.756, de 12 de dezembro de 2018, para destinar percentual do produto da arrecadação dos operadores da loteria de apostas de quota fixa para o Fundo Nacional de Assistência Social - FNAS.",
-   "url": "https://www.camara.leg.br/evento-legislativo/83408",
-   "watched": false
-  }
- ],
+ "agenda": [],
  "cc": "br",
- "date": "2026-11-25",
+ "date": "2026-11-26",
  "debates": [
   {
    "agenda_point": false,
    "areas": [
-    6,
-    8
+    5
    ],
    "chamber": "Senado",
-   "debate_id": "sf-reuniao-15079",
-   "speakers": 3,
-   "speeches": 3,
+   "debate_id": "sf-reuniao-15066",
+   "speakers": 2,
+   "speeches": 2,
    "tier": 1,
-   "title": "CE: 44ª Reunião Extraordinária Semipresencial (2026-11-25)",
-   "url": "https://legis.senado.leg.br/dadosabertos/taquigrafia/notas/reuniao/15079"
+   "title": "CDH: 79ª Reunião Extraordinária Semipresencial (2026-11-26)",
+   "url": "https://legis.senado.leg.br/dadosabertos/taquigrafia/notas/reuniao/15066"
   }
  ],
- "documents": 14,
+ "documents": 4,
  "gaps": [],
  "key": null,
  "key_speakers": 5,
  "live": false,
  "published": true,
- "read_at": "2026-11-26T16:56",
+ "read_at": "2026-11-27T16:56",
  "source": "Senate shorthand notes (notas taquigráficas, legis.senado.leg.br/dadosabertos)"
 }
