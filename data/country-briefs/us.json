@@ -131,6 +131,17 @@
   "sha": "bf4612b919dd63378c7502211f583d73855d6536717b47c83068f3f7463d73af",
   "title": "H.R. 11050: Support Through Loss Act"
  },
+ "us-h-r-1520-charlotte-woodward-organ-transplant-dis-119-hr-1520": {
+  "changelog": [
+   "2026-11-27 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "39fea031fc442a34a0133af1dd01e6d12eaa586e0560e3fd7d0ca687b290a761",
+  "generated": "2026-11-27",
+  "key": "119/hr/1520",
+  "ready": false,
+  "sha": "9590cad327f525d35bc9ceb1003470f7930bcdec1546587ed1a393224f994dc6",
+  "title": "H.R. 1520: Charlotte Woodward Organ Transplant Discrimination Prevention Act"
+ },
  "us-h-r-8705-charlie-act-119-hr-8705": {
   "changelog": [
    "2026-11-19 tools/country_briefs.py drafted every cell"
