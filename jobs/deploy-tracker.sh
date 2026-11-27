@@ -24,6 +24,8 @@
 #
 # THE SUITE IS THE GATE, after the build and before the deploy (29 Sept 2026):
 # it tests exactly the pages about to ship, and a red suite stops the deploy.
+# Since 27 November 2026 the code-only tests start with the pull and the site
+# and data tests run after the build; the deploy waits for both.
 # SKIP_SUITE=true skips it (the workflow's skip_suite input, 22 October 2026):
 # only for a GitHub retry of a deploy whose suite the Mini already ran.
 #
@@ -153,6 +155,8 @@ restore() {
     put_committed_back >/dev/null 2>&1 \
       || echo "  [warn] could not put the committed pages back; git checkout -- partner_site before committing"
   fi
+  # Code tests still running when the job stops early go with it.
+  if [ -n "${EARLY_PID:-}" ]; then pkill -TERM -P "$EARLY_PID" 2>/dev/null; kill "$EARLY_PID" 2>/dev/null; wait "$EARLY_PID" 2>/dev/null; fi
   rm -rf "$WORK"
   rm -f -- "$STEP_TIMES"
   if [ -n "$SNAP" ] && [ -f "$SNAP" ]; then
@@ -170,6 +174,33 @@ trap restore EXIT
 # archive outgrows the disk; its workflow sets it (24 October 2026: Chris,
 # "Apply all these fixes"). Unset on the Mac Mini, which keeps the archive
 # and pulls it all.
+SUITE_STAMP="$RUNNER/cache/suite-green"
+CODE_KEY=$( { for p in src tools tests config jobs; do git rev-parse "HEAD:$p" 2>/dev/null; done
+              git ls-files -s -- '*.py' ':!:*/*'; git diff HEAD -- src tools tests config jobs '*.py'; } \
+            | shasum | cut -c1-40)
+# The site and data tests read what the build writes, so they run after it;
+# every other test file reads only the code, so it runs now, alongside the
+# raw pull and the build (27 November 2026, Chris: "also run code tests
+# during the pull"). The pull waits on the network, and the code tests were
+# about 13 of the deploy's minutes run after it. EARLY_CODE_TESTS=0 runs the
+# whole suite after the build as before.
+SITE_TESTS=$(grep -lE 'partner_site|"data"|'"'"'data'"'"'|data/|profiles/' tests/test_*.py | tr '\n' ' ')
+# shellcheck disable=SC2086
+CODE_TESTS=$(printf '%s\n' tests/test_*.py | grep -vxF -f <(printf '%s\n' $SITE_TESTS) | tr '\n' ' ')
+SUITE_FULL=1
+if [ "${FULL_SUITE:-}" != 1 ] && [ -f "$SUITE_STAMP" ] && [ "$(cat "$SUITE_STAMP")" = "$CODE_KEY" ]; then
+  SUITE_FULL=0
+  echo "  code unchanged since the last green suite: the site and data tests only ($(echo $SITE_TESTS | wc -w | tr -d ' ') files)"
+fi
+EARLY_PID=
+if [ "${SKIP_SUITE:-}" != "true" ] && [ "$SUITE_FULL" = 1 ] && [ "${EARLY_CODE_TESTS:-1}" != 0 ]; then
+  # shellcheck disable=SC2086
+  ( python3 -m pytest -q -n "${EARLY_TEST_WORKERS:-8}" -p no:cacheprovider --tb=short $CODE_TESTS \
+      > "$WORK/suite-code.log" 2>&1; echo $? > "$WORK/suite-code.rc" ) &
+  EARLY_PID=$!
+  echo "  code tests started alongside the pull: $(echo $CODE_TESTS | wc -w | tr -d ' ') files, ${EARLY_TEST_WORKERS:-8} workers"
+fi
+
 # THE WRITERS' COPY AS A SEED (Mini only; 27 November 2026, Chris: "Find
 # efficiencies so it can deploy below the current 60 minute limit"). The
 # lane's changed day folders came down from GitHub every morning, 11 to 53
@@ -249,25 +280,26 @@ t python3 tools/make_country_votes.py || echo "[gap] the new-country vote pages 
 # later deploy on the same code runs only the tests that read the built site
 # or the repo's data (partner_site, data/, profiles/), which are what a
 # day's new data can break. FULL_SUITE=1 runs it all regardless.
-SUITE_STAMP="$RUNNER/cache/suite-green"
-CODE_KEY=$( { for p in src tools tests config jobs; do git rev-parse "HEAD:$p" 2>/dev/null; done
-              git ls-files -s -- '*.py' ':!:*/*'; git diff HEAD -- src tools tests config jobs '*.py'; } \
-            | shasum | cut -c1-40)
-SUITE_TARGETS=tests
-if [ "${FULL_SUITE:-}" != 1 ] && [ -f "$SUITE_STAMP" ] && [ "$(cat "$SUITE_STAMP")" = "$CODE_KEY" ]; then
-  SUITE_TARGETS=$(grep -lE 'partner_site|"data"|'"'"'data'"'"'|data/|profiles/' tests/test_*.py | tr '\n' ' ')
-  echo "  code unchanged since the last green suite: the site and data tests only ($(echo $SUITE_TARGETS | wc -w | tr -d ' ') files)"
-fi
 if [ "${SKIP_SUITE:-}" = "true" ]; then
   echo "test gate SKIPPED (SKIP_SUITE=true): the suite ran elsewhere on this commit"
 else
+  if [ -n "$EARLY_PID" ] || [ "$SUITE_FULL" = 0 ]; then SUITE_TARGETS=$SITE_TESTS; else SUITE_TARGETS=tests; fi
   # shellcheck disable=SC2086
   t python3 -m pytest -q -n auto -p no:cacheprovider --tb=short $SUITE_TARGETS > "$WORK/suite.log" 2>&1
   rc=$?
-  if [ $rc -eq 0 ] && [ "$SUITE_TARGETS" = tests ]; then
+  grep -E "^[0-9]+ (passed|failed|errors?)|[0-9]+ (passed|failed|errors?).* in [0-9.]+s" "$WORK/suite.log" | tail -1
+  if [ -n "$EARLY_PID" ]; then
+    t wait "$EARLY_PID"
+    EARLY_PID=
+    code_rc=$(cat "$WORK/suite-code.rc" 2>/dev/null || echo 1)
+    grep -E "^[0-9]+ (passed|failed|errors?)|[0-9]+ (passed|failed|errors?).* in [0-9.]+s" "$WORK/suite-code.log" \
+      | tail -1 | sed 's/^/code tests: /'
+    cat "$WORK/suite-code.log" >> "$WORK/suite.log"
+    [ "$rc" -eq 0 ] && rc=$code_rc
+  fi
+  if [ $rc -eq 0 ] && [ "$SUITE_FULL" = 1 ]; then
     mkdir -p "$(dirname "$SUITE_STAMP")" && echo "$CODE_KEY" > "$SUITE_STAMP"
   fi
-  grep -E "^[0-9]+ (passed|failed|errors?)|[0-9]+ (passed|failed|errors?).* in [0-9.]+s" "$WORK/suite.log" | tail -1
   if [ $rc -ne 0 ]; then
     echo "test gate red: nothing deployed"
     grep -nE "^(FAILED|ERROR) |^E +|^(tests|tools|src)/[^ ]+:[0-9]+: " "$WORK/suite.log" | head -60
@@ -357,6 +389,7 @@ t python3 tools/make_site_index.py partner_site || exit 1
 uk_pull python3 tools/pull_seat_results.py --if-empty || echo "seat results not pulled; seat pages show the 2024 result only"
 uk_pull python3 tools/pull_councils.py --if-empty || echo "councils not pulled; the map shows councils without control"   # until the Sunday pull fills the store (25 Oct 2026)
 t python3 tools/make_constituencies.py partner_site || exit 1
+t python3 tools/make_vote_forecast.py partner_site || echo "vote forecast not built"   # staff page and data/vote-forecast-ledger.json (27 Nov 2026)
 # Elections page (26 October 2026): Democracy Club's Every Election and Open Council
 # Data's by-elections; the Sunday pull keeps them, this fills an empty store once.
 uk_pull python3 tools/pull_elections.py --if-empty || echo "elections not pulled; the elections page shows the store's results only"

@@ -1,0 +1,26 @@
+# The live Commons vote forecast (src/vote_forecast_live.py; Chris, 27 November 2026).
+# Staff set these by hand: each target is a Commons vote still to come.
+#
+#   key        the ledger's name for it (data/vote-forecast-ledger.json); never reuse one
+#   title      what the page calls it
+#   issue      a config/vote_tracker.yaml issue id (its area is looked up there)
+#   our_side   aye | no: the lobby CitizenGO wants members in
+#   expected   YYYY-MM-DD once a date is known; the forecast stops refreshing on that day
+#   stage      landmark (Second or Third Reading, the default) | amendment: sets turnout and the margin's spread
+#   free       true | false; left out, it follows free_vote_titles in config/stance_overrides.yaml
+#   lines      whipped votes only, the parties' stated positions: {Labour: aye, Conservative: no}
+#   match      a title substring that finds the division on or after `expected` (for scoring)
+#   division   the Commons division id, once known (wins over match)
+#
+# Only sides CitizenGO has signed off go here. The upcoming Commons business on
+# our ground that has no target yet is listed on the page for staff to add.
+
+targets:
+  - key: assisted-suicide-next
+    title: "The next Commons vote on a Bill to legalise assisted suicide"
+    issue: assisted-suicide-2026
+    our_side: "no"                     # as signed for Division 2428 (Second Reading, 11 September 2026)
+    stage: landmark
+    free: true
+    expected: null
+    match: "Terminally Ill Adults"
