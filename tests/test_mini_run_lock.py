@@ -19,6 +19,14 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASH = "/bin/bash" if os.path.exists("/bin/bash") else shutil.which("bash")
 
 
+# How long the first job holds the lock in the ordering tests. Every waiter
+# must have queued before it lets go, or the order measured is the order they
+# arrived in, not the queue's. At 1 s a busy Mini queued the last waiter after
+# the holder had gone (27 November 2026: the 06:45 deploy's test gate failed
+# on test_backfills_queued_first_still_wait_behind_a_scheduled_job, which
+# passes on an idle machine).
+HOLDER = 4.0
+
 def lock_block():
     with open(os.path.join(ROOT, "tools", "mini_run.sh"), encoding="utf-8") as h:
         src = h.read()
@@ -105,7 +113,7 @@ class LockQueueTests(unittest.TestCase):
         return p.returncode, out
 
     def test_arrival_order_is_honoured(self):
-        first = self.start("hr-weekly", hold=1.0)
+        first = self.start("hr-weekly", hold=HOLDER)
         self.until(lambda: self.holder() == "hr-weekly", "the first job to take the lock")
         jobs = ["at-weekly", "latam-courts-backfill", "be-weekly", "us-division-watch"]
         procs = []
@@ -127,7 +135,7 @@ class LockQueueTests(unittest.TestCase):
     def test_backfills_queued_first_still_wait_behind_a_scheduled_job(self):
         # 14 November 2026: the 06:15 overnight-watch queued behind three
         # history-backfill tickets that had arrived before it.
-        first = self.start("co-gaceta-backfill", hold=1.0)
+        first = self.start("co-gaceta-backfill", hold=HOLDER)
         self.until(lambda: self.holder() == "co-gaceta-backfill", "the holder")
         procs = []
         for n, job in enumerate(["history-backfill", "prov-backfill", "overnight-watch"], 1):
@@ -142,7 +150,7 @@ class LockQueueTests(unittest.TestCase):
     def test_a_save_phase_goes_ahead_of_whole_jobs(self):
         # 14 November 2026: ni-weekly's first save queued behind ten jobs,
         # each holding the lock for far longer than the save's minutes.
-        first = self.start("co-gaceta-backfill", hold=1.0)
+        first = self.start("co-gaceta-backfill", hold=HOLDER)
         self.until(lambda: self.holder() == "co-gaceta-backfill", "the holder")
         procs = []
         waiters = [("history-backfill", {}), ("br-weekly", {}),
