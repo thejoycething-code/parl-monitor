@@ -188,3 +188,139 @@ def apply_named_dissent(vote, dissenters):
     if not vote["tier"] or len(keys) != vote["not_yes"] or not keys <= voters:
         return {}
     return {k: ("NO_O_ABST" if k in keys else "SI") for k in voters}
+
+
+# --- the electronic-vote sheets (27 November 2026) ----------------------------
+#
+# Each acta's index lists "Anexos (votaciones electrónicas)" and every vote box
+# says "Votación adjunta al acta", but the published PDFs leave the sheets out:
+# acta 0104 of 2022 ends on an empty boxed page, the 2026 actas end on the
+# signatures (docs/do-senate-probe-2026-11-19.md). Chris (27 November 2026):
+# "create a job that will automatically look for those sheets and do the
+# desired work when it first comes up". So every acta read is searched for a
+# sheet after its signature page, as text or (tools/do_senate_actas.py) as an
+# image read by OCR, and a sheet whose tallies fit one vote box names every
+# senator's vote. The format is unknown until one appears, so the reader is
+# lenient about layout and strict about the arithmetic: a sheet is used only
+# when its yes count and its voters equal one vote box's two numbers.
+
+# the heading in the body, not its index line ("15. Firmables del acta .....")
+SIGN_HEAD = re.compile(r"^\s*\d+\.\s+Firma(?:bles|s\s+responsables)\s+del\s+acta(?![^\n]*\.{4})", re.I | re.M)
+VOTE_WORD = (r"S[ÍIíi]|NO|No|A\s+favor|A\s+FAVOR|En\s+contra|EN\s+CONTRA|Abstenci[óo]n|ABSTENCI[ÓO]N|Abst\.?|"
+             r"ABST\.?|Se\s+abstuvo|No\s+vot[óo]|NO\s+VOT[ÓO]|Ausente|AUSENTE")
+SHEET_LINE = re.compile(
+    r"^[ \t]*(?:\d{1,2}[.)\-]?[ \t]+)?(?:Senadora?[ \t]+)?"
+    r"([A-ZÁÉÍÓÚÑ][A-Za-zÁÉÍÓÚÑáéíóúñü.'\-]+(?:[ \t][A-Za-zÁÉÍÓÚÑáéíóúñü.'\-]+){1,7})"
+    r"(?:[ \t]{2,}.*?)?[ \t]{2,}((?i:" + VOTE_WORD + r"))[ \t.]*$", re.M)   # OCR lower-cases 'sí'
+SHEET_HEAD = re.compile(r"^.*Votaci[óo]n\s+(?:electr[óo]nica\s+)?(?:n[úu]m\.?\s*|No\.?\s*|#\s*)?:?\s*(\d{1,3})\b.*$",
+                        re.I | re.M)
+SHEET_MIN_ROWS = 8           # a sheet names most of a 32-seat chamber; fewer lines is prose
+# What follows the signatures without being a sheet: the running header and
+# footer, the certification, and (on short lines only) the signatories'
+# names and posts.
+BOILER = re.compile(r"^\s*SENADO\s*$|REP[ÚU]BLICA DOMINICANA\s*$|Acta\s+n[úu]m\.\s*\d+,|Av\.\s+Enrique|"
+                    r"Domingo de Guzm|Departamento Elaboraci[óo]n de Actas|^\s*\d+\s*$|\.{4}|Certificaci[óo]n|"
+                    r"certificamos|copia fiel|Anexos?\s*\(?votaciones|os \(votaciones|Distrito Nacional, Rep[úu]blica|Tel\.:")
+# the certification paragraph that closes most actas ("Nosotros, ...,
+# certificamos que la presente acta número ... del año dos mil veinticinco (2025).")
+CERTIFICATION = re.compile(r"(?:Nosotros\b|certificamos|que la presente acta).*?\(\d{4}\)\.", re.S | re.I)
+ROLE = re.compile(r"Firma|Director|Encargad|Coordinador|Corrector|Taqu[íi]graf|Transcriptor|Bufete|Presidente|"
+                  r"Vicepresident|Secretari|legislatura|celebrada|parlamentaria", re.I)
+
+
+def position_of(word):
+    w = unicodedata.normalize("NFKD", word).encode("ascii", "ignore").decode().lower()
+    w = " ".join(w.replace(".", "").split())
+    if w in ("si", "a favor"):
+        return "SI"
+    if w in ("no", "en contra"):
+        return "NO"
+    if w.startswith("abst") or w == "se abstuvo":
+        return "ABST"
+    if w == "no voto":
+        return "NO_VOTO"
+    return "AUSENTE"
+
+
+def sheet_region(text):
+    """(first page index, text) of what follows the acta's signature page:
+    where the annexes would go. An item with no signature heading (a sheet
+    uploaded on its own) is all region."""
+    pages = text.split("\f")
+    at = None
+    for i, page in enumerate(pages):
+        if SIGN_HEAD.search(page):
+            at = i
+    if at is None:
+        return (0, text) if not ACTA_NO.search(text) else (len(pages), "")
+    # the signature page itself may carry the first sheet below the names
+    return at, "\f".join(pages[at:])
+
+
+def residual(region):
+    """The region's text that is not header, footer or signatory: what a
+    sheet would add. The 2022-2026 actas have none."""
+    out = []
+    for line in CERTIFICATION.sub("\n", region).splitlines():
+        line = line.strip()
+        if not line or BOILER.search(line) or NAME_LINE.match(line) or re.match(r"^[\d\s.,:/-]+$", line) \
+                or (len(line) < 80 and ROLE.search(line)):
+            continue
+        out.append(line)
+    return "\n".join(out)
+
+
+def parse_sheets(region):
+    """[{"n": '002' or None, "rows": [(name, position)]}] for each block of
+    at least SHEET_MIN_ROWS 'name ... vote' lines in the region. A block
+    starts at a 'Votación ... NNN' heading line, or at the region's start."""
+    cuts = [(m.start(), "%03d" % int(m.group(1))) for m in SHEET_HEAD.finditer(region)
+            if not SHEET_LINE.match(m.group(0))]
+    spans = [(0, None)] + cuts
+    out = []
+    for i, (start, n) in enumerate(spans):
+        end = spans[i + 1][0] if i + 1 < len(spans) else len(region)
+        rows, seen = [], set()
+        for m in SHEET_LINE.finditer(region[start:end]):
+            name = re.sub(r"\s+", " ", m.group(1)).strip()
+            key = member_key(name)
+            if key in seen or BOILER.search(name) or ROLE.search(name):
+                continue
+            seen.add(key)
+            rows.append((name, position_of(m.group(2))))
+        if len(rows) >= SHEET_MIN_ROWS:
+            out.append({"n": n, "rows": rows})
+    return out
+
+
+def match_sheets(sheets, votes):
+    """{vote n: rows} for the sheets whose arithmetic fits exactly one vote
+    box: yes count equal to 'votos a favor' and voters (everyone not absent)
+    equal to 'senadores presentes'. A sheet's own vote number, when it has
+    one, must be that box. Returns (matched, unmatched count)."""
+    matched, unmatched = {}, 0
+    for s in sheets:
+        yes = sum(p == "SI" for _n, p in s["rows"])
+        voters = sum(p != "AUSENTE" for _n, p in s["rows"])
+        fits = [v for v in votes if v["yes"] == yes and v["present"] == voters and v["n"] not in matched]
+        if s["n"]:
+            fits = [v for v in fits if v["n"] == s["n"]]
+        if len(fits) == 1:
+            matched[fits[0]["n"]] = s["rows"]
+        else:
+            unmatched += 1
+    return matched, unmatched
+
+
+def read_sheets(text, ocr_text="", votes=None):
+    """The sheet search for one acta: {"found": bool, "lines": n, "residual":
+    chars, "sheets": {vote n: rows}, "unmatched": n}. `found` is the alarm:
+    a sheet-like table, or anything but boilerplate after the signatures."""
+    _page, region = sheet_region(text)
+    region = region + ("\f" + ocr_text if ocr_text else "")
+    sheets = parse_sheets(region)
+    matched, unmatched = match_sheets(sheets, votes or [])
+    rest = residual(region)
+    lines = sum(len(s["rows"]) for s in sheets)
+    return {"found": bool(sheets) or len(rest) > 400, "lines": lines, "residual": len(rest),
+            "sheets": matched, "unmatched": unmatched}

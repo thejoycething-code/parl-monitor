@@ -64,6 +64,8 @@ LABEL_NOT_YES = "No o abstención (deducido del acta y prensa)"
 LABEL_PRESS_NO = "No (según la prensa)"
 LABEL_PRESS_NOT_YES = "No o abstención (según la prensa)"
 LABEL_PRESS_YES = "Sí (según la prensa)"
+LABEL_SHEET = {"SI": "Sí (hoja de votación)", "NO": "No (hoja de votación)",
+               "ABST": "Abstención (hoja de votación)", "NO_VOTO": "No votó (hoja de votación)"}
 
 
 def make_client():
@@ -98,22 +100,34 @@ def items(client, coll):
             it = ((o.get("_embedded") or {}).get("indexableObject")) or {}
             meta = it.get("metadata") or {}
             date = ((meta.get("dc.date") or [{}])[0]).get("value")
-            out.append({"uuid": it.get("uuid"), "name": it.get("name"), "date": date})
+            out.append({"uuid": it.get("uuid"), "name": it.get("name"), "date": date,
+                        "last_modified": it.get("lastModified")})
         pg = res.get("page") or {}
         page += 1
         if page >= (pg.get("totalPages") or 0):
             return out
 
 
-def pdf_url(client, item_uuid):
+def pdf_info(client, item_uuid):
+    """(the PDF's content URL, a checksum of the ORIGINAL bundle) or (None,
+    checksum). The checksum covers every file in the bundle (name, size, MD5),
+    so a sheet uploaded as a second file changes it as surely as a
+    re-uploaded PDF does."""
     bundles = client.get_json(API + "core/items/{0}/bundles".format(item_uuid), FEED, "bundles-" + item_uuid[:8])
+    url, parts = None, []
     for b in (bundles.get("_embedded") or {}).get("bundles", []):
         if b.get("name") == "ORIGINAL":
             bs = client.get_json(b["_links"]["bitstreams"]["href"], FEED, "bitstreams-" + item_uuid[:8])
             for s in (bs.get("_embedded") or {}).get("bitstreams", []):
-                if (s.get("name") or "").lower().endswith(".pdf"):
-                    return s["_links"]["content"]["href"]
-    return None
+                parts.append("{0}:{1}:{2}".format(s.get("name"), s.get("sizeBytes"),
+                                                  (s.get("checkSum") or {}).get("value")))
+                if url is None and (s.get("name") or "").lower().endswith(".pdf"):
+                    url = s["_links"]["content"]["href"]
+    return url, "|".join(sorted(parts)) or None
+
+
+def pdf_url(client, item_uuid):
+    return pdf_info(client, item_uuid)[0]
 
 
 def pdftotext(raw):
@@ -202,6 +216,11 @@ def store_acta(conn, acta, item, today, dissent, tax=None, wl=None):
              "total_votes": v["yes"], "present": v["present"], "members": SENATE_SEATS}
         own, areas = dr.classify_division(tax, wl, d, [])
         dr.store_division(conn, d, ref, own, areas, today)
+        sheet = (acta.get("sheets") or {}).get(v["n"])
+        if sheet:                   # the clerks' own sheet: every senator named, nothing deduced
+            proven += v["tier"] == "proven"
+            rows += store_sheet(conn, acta, v, key, date, sheet, today)
+            continue
         named = dissent.get((num, v["n"]))
         if named and str(named.get("date") or date) != str(date):
             named = None        # the same acta number in another period
@@ -236,8 +255,12 @@ def store_acta(conn, acta, item, today, dissent, tax=None, wl=None):
             rows += 1
         conn.execute("UPDATE do_divisions SET positions_read=1, positions=? WHERE division_key=?",
                      (len(positions), key))
-    conn.execute("INSERT OR REPLACE INTO do_senate_actas (item_uuid, acta, date, name, read_on, votes, proven, "
-                 "complete, parsed) VALUES (?,?,?,?,?,?,?,?,?)",
+    # an upsert, so the watch's columns (last_modified, pdf_checksum,
+    # sheet_found, sheet_votes) survive a re-store
+    conn.execute("INSERT INTO do_senate_actas (item_uuid, acta, date, name, read_on, votes, proven, "
+                 "complete, parsed) VALUES (?,?,?,?,?,?,?,?,?) ON CONFLICT(item_uuid) DO UPDATE SET "
+                 "acta=excluded.acta, date=excluded.date, name=excluded.name, read_on=excluded.read_on, "
+                 "votes=excluded.votes, proven=excluded.proven, complete=excluded.complete, parsed=excluded.parsed",
                  (item["uuid"], num, date, item.get("name"), today, len(resolved), proven,
                   1 if sa.complete(acta) else 0, json.dumps(acta, ensure_ascii=False)))
     if not sa.complete(acta):
@@ -280,7 +303,197 @@ def store_named_only(conn, acta, num, v, key, date, named, today):
     return len(named["names"])
 
 
-def run(conn, client, today, budget_s, log=print):
+def _member(conn, name, date, today):
+    conn.execute("INSERT INTO do_members (member_key, legislador_id, name, role, party, province, "
+                 "constituency, period, first_seen, last_seen) VALUES (?,?,?,?,?,?,?,?,?,?) "
+                 "ON CONFLICT(member_key) DO UPDATE SET last_seen=excluded.last_seen",
+                 (senator_key(name), 0, name, "Senador", None, None, None,
+                  "2024-2028" if (date or "") >= "2024-08-16" else "2020-2024", today, today))
+
+
+def store_sheet(conn, acta, v, key, date, sheet, today):
+    """One vote's rows from its electronic-vote sheet (sa.match_sheets has
+    checked its yes count and voters against the box). A name on the sheet
+    is stored as the acta's roll calls spell it when they hold it. Absent
+    senators get no row. Returns the rows written."""
+    rolled = {sa.member_key(n): n for n in acta["opening"] + acta["late"] + acta["final"]}
+    n = 0
+    for name, pos in sheet:
+        if pos == "AUSENTE":
+            continue
+        mk = sa.member_key(name)
+        if mk not in rolled:
+            # a column run into the name ('... de Jiménez Santo Domingo'):
+            # the one roll-call name it starts with
+            starts = [k for k in rolled if mk.startswith(k + " ")]
+            mk = starts[0] if len(starts) == 1 else mk
+        name = rolled.get(mk, name)
+        conn.execute("INSERT OR REPLACE INTO do_votes (division_key, member_key, name, party, position, label) "
+                     "VALUES (?,?,?,?,?,?)", (key, senator_key(name), name, None, pos, LABEL_SHEET[pos]))
+        _member(conn, name, date, today)
+        n += 1
+    conn.execute("UPDATE do_divisions SET positions_read=1, positions=? WHERE division_key=?", (n, key))
+    return n
+
+
+# --- the vote-sheet watch (27 November 2026) ----------------------------------
+
+IMAGE_MIN_PX = 300           # the crest is 147 px and the logo 250: anything bigger is content
+OCR_MAX_PAGES = 40
+
+
+def _exe(name):
+    import shutil
+    return shutil.which(name) or next(
+        (p for p in ("/opt/homebrew/bin/" + name, "/usr/local/bin/" + name) if os.path.exists(p)), None)
+
+
+def sheet_ocr(raw, first_page):
+    """OCR text of the pages after the signatures (0-based first_page on)
+    that carry an image bigger than the crest or logo: a sheet pasted as a
+    picture. '' when there is none. None when there is one but poppler or
+    tesseract is missing, so the watch can say it saw a picture it could not
+    read."""
+    import subprocess
+    import tempfile
+    pdfimages, pdftoppm, tess = _exe("pdfimages"), _exe("pdftoppm"), _exe("tesseract")
+    if not pdfimages:
+        return ""
+    with tempfile.TemporaryDirectory() as tmp:
+        pdf = os.path.join(tmp, "acta.pdf")
+        with open(pdf, "wb") as fh:
+            fh.write(raw)
+        listing = subprocess.run([pdfimages, "-list", pdf], capture_output=True, timeout=120).stdout.decode(
+            "utf-8", "replace")
+        pages = set()
+        for line in listing.splitlines()[2:]:
+            f = line.split()
+            if len(f) > 4 and f[2] == "image" and f[0].isdigit() and int(f[0]) - 1 >= first_page \
+                    and max(int(f[3]), int(f[4])) > IMAGE_MIN_PX:
+                pages.add(int(f[0]))
+        if not pages:
+            return ""
+        if not (pdftoppm and tess):
+            return None
+        langs = subprocess.run([tess, "--list-langs"], capture_output=True, timeout=60).stdout.decode()
+        lang = ["-l", "spa"] if "\nspa" in langs else []
+        out = []
+        for p in sorted(pages)[:OCR_MAX_PAGES]:
+            png = os.path.join(tmp, "p{0}".format(p))
+            subprocess.run([pdftoppm, "-q", "-f", str(p), "-l", str(p), "-r", "200", "-gray", "-png",
+                            "-singlefile", pdf, png], timeout=180, check=True)
+            res = subprocess.run([tess, png + ".png", "-", "--psm", "6", "-c", "preserve_interword_spaces=1"]
+                                 + lang, capture_output=True, timeout=300)
+            out.append(res.stdout.decode("utf-8", "replace"))
+        return "\f".join(out)
+
+
+def watch_sheets(acta, text, raw):
+    """Search one acta for its vote sheets, as text and as pictures; put the
+    matched sheets into acta['sheets'] (stored with the parse, so
+    --reresolve keeps them) and the search's summary into
+    acta['sheet_watch']."""
+    first, _region = sa.sheet_region(text)
+    ocr = sheet_ocr(raw, first) if raw else ""
+    found = sa.read_sheets(text, ocr or "", acta["votes"])
+    acta["sheets"] = found.pop("sheets")
+    found["image_unread"] = ocr is None
+    found["ocr"] = bool(ocr)
+    acta["sheet_watch"] = found
+    return acta
+
+
+def default_notify(text):
+    """A DM to Chris (src/country_edition.send_dm). DO_SENATE_SHEET_DM=0 turns
+    it off; a failure to send is logged, never fatal."""
+    if os.environ.get("DO_SENATE_SHEET_DM") == "0":
+        return False
+    try:
+        from src import country_edition
+        return country_edition.send_dm(text)
+    except Exception as exc:                # noqa: BLE001 -- the watch must not cost the run
+        print("[gap] do-senate-actas: the vote-sheet DM failed: {0}".format(exc))
+        return False
+
+
+def report_sheets(conn, it, acta, today, notify, log=print):
+    """After an acta is stored: when its watch found something, record the
+    day and say so. Chris gets a DM the first time a sheet is ever seen,
+    and for any sheet that could not be matched to its vote box or a
+    picture that could not be read (the reader needs work); later sheets
+    that read cleanly are a log line only."""
+    w = acta.get("sheet_watch") or {}
+    if not (w.get("found") or w.get("image_unread")):
+        return False
+    n = len(acta.get("sheets") or {})
+    label = "acta {0} del {1}".format(acta.get("acta") or "?", acta.get("date") or "?")
+    before = conn.execute("SELECT sheet_found FROM do_senate_actas WHERE item_uuid=?", (it["uuid"],)).fetchone()
+    first_ever = not conn.execute("SELECT 1 FROM do_senate_actas WHERE sheet_found IS NOT NULL "
+                                  "AND item_uuid != ? LIMIT 1", (it["uuid"],)).fetchone()
+    conn.execute("UPDATE do_senate_actas SET sheet_found=COALESCE(sheet_found, ?), sheet_votes=? WHERE item_uuid=?",
+                 (today, n, it["uuid"]))
+    conn.commit()
+    trouble = w.get("unmatched") or w.get("image_unread") or (w.get("found") and not n)
+    line = ("do-senate-actas: vote sheet in {0}: {1} of {2} votes named senator by senator "
+            "({3} sheet lines{4}{5})").format(
+        label, n, len(acta.get("votes") or []), w.get("lines", 0), ", by OCR" if w.get("ocr") else "",
+        ", {0} sheet(s) fit no vote box".format(w["unmatched"]) if w.get("unmatched") else "")
+    log(line)
+    if trouble:
+        _gap(conn, today, "vote sheet in {0} not fully read: {1}".format(
+            label, "a picture and no OCR" if w.get("image_unread") else
+            "{0} sheet(s) fit no vote box, {1} chars of text after the signatures".format(
+                w.get("unmatched", 0), w.get("residual", 0))))
+    if (before and before[0]) and not trouble:
+        return True                           # seen before, read cleanly: nothing new to say
+    if first_ever or trouble:
+        url = "https://memoriahistorica.senadord.gob.do/items/" + it["uuid"]
+        head = ("First Dominican Senate vote sheet found" if first_ever
+                else "Dominican Senate vote sheet needs a look")
+        notify("{0}: {1} ({2}).\n{3} of {4} votes now named senator by senator, from the sheet itself."
+               "{5}\n{6}".format(head, label, it.get("name") or "", n, len(acta.get("votes") or []),
+                                  "\nNot read: " + ("a picture, and no OCR on this machine." if w.get("image_unread")
+                                                     else "{0} sheet(s) did not fit any vote box's numbers."
+                                                     .format(w.get("unmatched", 0)) if w.get("unmatched")
+                                                     else "text after the signatures that is not a sheet I know.")
+                                  if trouble else "", url))
+    return True
+
+
+def read_item(conn, client, it, today, dissent, notify, log=print):
+    """Fetch, parse, watch and store one acta. Returns (votes, proven, rows)
+    or None on a fetch failure (already a gap)."""
+    try:
+        url, checksum = pdf_info(client, it["uuid"])
+        if not url:
+            _gap(conn, today, "no PDF for " + (it.get("name") or it["uuid"]))
+            return None
+        raw = client.get_bytes(url, FEED, "acta-" + it["uuid"][:8], archive=False)
+        text = pdftotext(raw)
+    except (FetchError, RuntimeError, OSError) as exc:
+        _gap(conn, today, "acta {0}: {1}".format(it.get("name") or it["uuid"], exc))
+        return None
+    acta = sa.parse(text)
+    try:
+        watch_sheets(acta, text, raw)
+    except Exception as exc:                # noqa: BLE001 -- the watch never costs the acta
+        _gap(conn, today, "vote-sheet watch failed on {0}: {1}".format(it.get("name") or it["uuid"], exc))
+    got = store_acta(conn, acta, it, today, dissent)
+    if not acta.get("acta"):
+        # no acta number (a sheet uploaded on its own?): keep a row so the
+        # watch can record it and the next run does not read it again
+        conn.execute("INSERT OR IGNORE INTO do_senate_actas (item_uuid, name, read_on, votes, proven, complete, "
+                     "parsed) VALUES (?,?,?,0,0,0,?)", (it["uuid"], it.get("name"), today,
+                                                        json.dumps(acta, ensure_ascii=False)))
+    conn.execute("UPDATE do_senate_actas SET last_modified=?, pdf_checksum=? WHERE item_uuid=?",
+                 (it.get("last_modified"), checksum, it["uuid"]))
+    conn.commit()
+    report_sheets(conn, it, acta, today, notify, log=log)
+    return got
+
+
+def run(conn, client, today, budget_s, log=print, notify=None):
+    notify = notify or default_notify
     if migrate_keys(conn, log=log):
         reresolve(conn, today, log=log)
     start, gaps = time.monotonic(), False
@@ -288,38 +501,66 @@ def run(conn, client, today, budget_s, log=print):
     apply_config_rows(conn, today, dissent, log=log)
     # Read already: everything except an incomplete acta parsed by an older
     # parser (src/do_senate_actas.PARSER_VERSION), which is read again.
-    seen = set()
-    for uuid, complete, parsed in conn.execute("SELECT item_uuid, complete, parsed FROM do_senate_actas").fetchall():
+    seen, known = set(), {}
+    for uuid, complete, parsed, lm, ck in conn.execute(
+            "SELECT item_uuid, complete, parsed, last_modified, pdf_checksum FROM do_senate_actas").fetchall():
         old = (json.loads(parsed or "{}").get("parser") or 1) < sa.PARSER_VERSION
         if complete or not old:
             seen.add(uuid)
-    todo = []
+        known[uuid] = (lm, ck)
+    todo, changed = [], []
     for coll, name in collections(client):
         for it in items(client, coll):
-            if it["uuid"] and it["uuid"] not in seen:
-                todo.append(it)
-    todo.sort(key=lambda it: it.get("date") or "")
-    log("do-senate-actas: {0} unread actas".format(len(todo)))
-    totals = [0, 0, 0, 0]
-    for it in todo:
-        if time.monotonic() - start > budget_s:
-            _gap(conn, today, "budget spent; {0} actas left for the next run".format(len(todo) - totals[0]))
-            log("do-senate-actas: {0} actas, {1} votes, {2} proven, {3} senator positions".format(*totals))
-            return 3
-        try:
-            url = pdf_url(client, it["uuid"])
-            if not url:
-                _gap(conn, today, "no PDF for " + (it.get("name") or it["uuid"]))
-                gaps = True
+            if not it["uuid"]:
                 continue
-            text = pdftotext(client.get_bytes(url, FEED, "acta-" + it["uuid"][:8], archive=False))
+            if it["uuid"] not in seen:
+                todo.append(it)
+                continue
+            # The vote-sheet watch (27 November 2026): an acta the archive has
+            # changed since it was read may have gained its sheets. The first
+            # sighting only records the date; a later change is checked.
+            lm, _ck = known.get(it["uuid"], (None, None))
+            if it.get("last_modified") and lm is None:
+                conn.execute("UPDATE do_senate_actas SET last_modified=? WHERE item_uuid=?",
+                             (it["last_modified"], it["uuid"]))
+            elif it.get("last_modified") and lm != it["last_modified"]:
+                changed.append(it)
+    conn.commit()
+    todo.sort(key=lambda it: it.get("date") or "")
+    log("do-senate-actas: {0} unread actas, {1} changed in the archive since read".format(len(todo), len(changed)))
+    totals, reread = [0, 0, 0, 0], 0
+    for it in changed:
+        if time.monotonic() - start > budget_s:
+            break
+        try:
+            _url, checksum = pdf_info(client, it["uuid"])
         except (FetchError, RuntimeError, OSError) as exc:
             _gap(conn, today, "acta {0}: {1}".format(it.get("name") or it["uuid"], exc))
             gaps = True
             continue
-        votes, proven, rows = store_acta(conn, sa.parse(text), it, today, dissent)
-        conn.commit()
-        totals = [totals[0] + 1, totals[1] + votes, totals[2] + proven, totals[3] + rows]
+        if checksum == known[it["uuid"]][1]:
+            conn.execute("UPDATE do_senate_actas SET last_modified=? WHERE item_uuid=?",
+                         (it["last_modified"], it["uuid"]))     # metadata only
+            conn.commit()
+            continue
+        got = read_item(conn, client, it, today, dissent, notify, log=log)
+        if got is None:
+            gaps = True
+            continue
+        reread += 1
+        totals = [totals[0] + 1, totals[1] + got[0], totals[2] + got[1], totals[3] + got[2]]
+    if reread:
+        log("do-senate-actas: read {0} changed actas again".format(reread))
+    for i, it in enumerate(todo):
+        if time.monotonic() - start > budget_s:
+            _gap(conn, today, "budget spent; {0} actas left for the next run".format(len(todo) - i))
+            log("do-senate-actas: {0} actas, {1} votes, {2} proven, {3} senator positions".format(*totals))
+            return 3
+        got = read_item(conn, client, it, today, dissent, notify, log=log)
+        if got is None:
+            gaps = True
+            continue
+        totals = [totals[0] + 1, totals[1] + got[0], totals[2] + got[1], totals[3] + got[2]]
     log("do-senate-actas: {0} actas, {1} votes, {2} proven, {3} senator positions".format(*totals))
     return 3 if gaps else 0
 
