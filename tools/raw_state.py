@@ -759,7 +759,36 @@ def _fetch_verified(folder, meta, tmp, log):
     return dest
 
 
-def pull(log=print, since_days=None, today=None, include=None, feeds=None):
+def _seed_folder(seed, folder, sha, path, seed_cache, cache):
+    """Copy a folder from another local copy of the archive instead of
+    downloading it (27 November 2026, Chris: "Find efficiencies so it can
+    deploy below the current 60 minute limit"). The Mini's deploy lane pulled
+    its 9 changed day folders from GitHub every morning, 11 to 53 minutes,
+    while the writers' clone on the same SSD already held them. Only a seed
+    folder whose content is exactly the published digest is used; its files
+    are APFS clones (no extra disk) where the volume allows, and a local file
+    is never overwritten, as with a downloaded tar. True when every published
+    file is now here as published."""
+    src = os.path.join(seed, folder)
+    if not os.path.isdir(src):
+        return False
+    want = file_shas(src, seed_cache)
+    if digest_of(want, src)[0] != sha:
+        return False
+    os.makedirs(path, exist_ok=True)
+    ok = subprocess.run(["cp", "-c", "-R", "-n", src + "/.", path + "/"],
+                        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL).returncode == 0
+    if not ok:
+        for rel in want:
+            dst = os.path.join(path, rel)
+            if not os.path.exists(dst):
+                os.makedirs(os.path.dirname(dst), exist_ok=True)
+                shutil.copy2(os.path.join(src, rel), dst)
+    have = file_shas(path, cache)
+    return all(have.get(rel) == digest for rel, digest in want.items())
+
+
+def pull(log=print, since_days=None, today=None, include=None, feeds=None, seed=None):
     install_merge_driver()
     side = load_sidecar()["folders"]
     if not side:
@@ -785,6 +814,17 @@ def pull(log=print, since_days=None, today=None, include=None, feeds=None):
     partial = load_partial()
     keep_days = keep_days_env()
     partial_files = 0
+    # THE STAT CACHE ON A PULL TOO (27 November 2026). Deciding a folder was
+    # current re-read and hashed every file of every folder, 20 GB on the
+    # Mini, about 5 minutes even when nothing had changed; a push already
+    # trusted size and mtime (file_shas). Losing it costs one full hash.
+    cache = load_stat_cache()
+    seed = seed or os.environ.get("RAW_PULL_SEED") or None
+    if seed and os.path.realpath(seed) == os.path.realpath(RAW):
+        seed = None
+    seed_cache = load_stat_cache(os.path.join(os.path.dirname(seed), os.path.basename(STAT_CACHE))) \
+        if seed else {}
+    seeded = 0
     mismatched = []
     tmp = tempfile.mkdtemp(prefix="raw-pull-")
     try:
@@ -794,8 +834,15 @@ def pull(log=print, since_days=None, today=None, include=None, feeds=None):
             if keep_days is not None and is_pruned(partial.get(folder), meta["sha256"], path):
                 kept += 1                               # trimmed here on purpose: stays so
                 continue
-            if os.path.isdir(path) and folder_digest(path)[0] == meta["sha256"]:
+            if os.path.isdir(path) and digest_of(file_shas(path, cache), path)[0] == meta["sha256"]:
                 kept += 1
+                _hold(folder, meta["sha256"])
+                partial.pop(folder, None)
+                continue
+            if seed and folder not in filtered and _seed_folder(
+                    seed, folder, meta["sha256"], path, seed_cache, cache):
+                seeded += 1
+                fetched += 1
                 _hold(folder, meta["sha256"])
                 partial.pop(folder, None)
                 continue
@@ -850,6 +897,13 @@ def pull(log=print, since_days=None, today=None, include=None, feeds=None):
         shutil.rmtree(tmp, ignore_errors=True)
         if partial or os.path.exists(PARTIAL):
             save_partial(partial)
+        try:
+            save_stat_cache(cache)
+        except OSError:
+            pass
+    if seed:
+        log("  {0} folder(s) copied from the local archive at {1} instead of "
+            "downloaded".format(seeded, seed))
     log("raw archive pulled: {0} folder(s) fetched, {1} already current, {2} local folder(s)"
         "{3}; {4}.".format(fetched, kept, len(local_folders()),
                             ", {0} file(s) held from older folders by feed".format(partial_files)
@@ -1244,7 +1298,9 @@ def pull_args(argv):
 def main():
     if "--pull" in sys.argv:
         since_days, include, feeds = pull_args(sys.argv)
-        return pull(since_days=since_days, include=include, feeds=feeds)
+        seed = list_arg(sys.argv, "--seed")
+        return pull(since_days=since_days, include=include, feeds=feeds,
+                    seed=seed[0] if seed else None)
     if "--push" in sys.argv:
         with publish_guard():
             return push(only=list_arg(sys.argv, "--only"))
