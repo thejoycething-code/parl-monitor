@@ -148,6 +148,58 @@ class TasmaniaTest(unittest.TestCase):
         self.assertTrue(s["per_region"]["tas"]["status"] == "read")
 
 
+class QueenslandTest(unittest.TestCase):
+    def test_paper(self):
+        text = fx("qld_np_261119.txt.gz")
+        self.assertEqual(au.parse_qld_paper_date(text), "2026-11-19")
+        sittings = au.parse_qld_sittings(text, "2026")
+        self.assertEqual(sittings[-3:], ["2026-12-01", "2026-12-02", "2026-12-03"])
+        self.assertIn("2026-06-26", sittings)                # the budget sitting
+        self.assertNotIn("2026-07-20", sittings)             # estimates hearings are not sittings
+        items = au.parse_qld_notice_paper(text, "u")
+        self.assertEqual(len(items), 39)
+        self.assertEqual({i["dated"] for i in items}, {"2026-11-19"})
+        first = items[0]
+        self.assertEqual(first["business"], "Domestic and Family Violence Protection and Other Legislation "
+                                            "Amendment Bill (Resumption of second reading debate)")
+        self.assertEqual(first["reference"], "Government Business, orders of the day 1")
+        strang = [i for i in items if "Non-Fatal Strangulation" in i["business"]][0]
+        self.assertIn("Referred to Justice, Integrity and Community Safety Committee", strang["business"])
+        refs = [i["reference"] for i in items]
+        self.assertEqual(len(refs), len(set(refs)))           # sub-headings keep the numbers apart
+        self.assertFalse(any("PANEL OF TEMPORARY" in (i["detail"] or "") for i in items))
+        old = au.parse_qld_notice_paper(fx("qld_np_250917.txt.gz"))
+        self.assertEqual(len(old), 18)
+        self.assertIn("(Daniel's Law)", old[9]["business"])
+
+    def test_candidates(self):
+        self.assertEqual(au.qld_candidates("2026-11-27")[:4], ["2026-11-26", "2026-11-25", "2026-11-24", "2026-11-19"])
+        self.assertEqual(au.qld_url("2026-12-01"),
+                         "https://documents.parliament.qld.gov.au/events/np/2026/261201_NP.pdf")
+
+    def test_reader(self):
+        from src.http import FetchError
+        missing = lambda d: FetchError(au.qld_url(d), "f", "s", 1, "HTTP Error 404: Not Found")  # noqa: E731
+        pages = {au.qld_url(d): missing(d) for d in ("2026-11-26", "2026-11-25", "2026-11-24")}
+        pages[au.qld_url("2026-11-19")] = b"%PDF-1119"
+        pages[au.qld_url("2026-12-01")] = b"%PDF-1201"
+        pages[au.qld_url("2026-12-02")] = missing("2026-12-02")
+        text = fx("qld_np_261119.txt.gz")
+        dec1 = text.replace("THURSDAY, 19 NOVEMBER 2026", "TUESDAY, 1 DECEMBER 2026")
+        with mock.patch("src.regional_agendas.ar.pdf_text",
+                        side_effect=lambda raw: dec1 if raw == b"%PDF-1201" else text):
+            conn = store()
+            client = FakeClient(pages)
+            s = ra.collect(conn, "au", client, "2026-11-27", days=56, regions=["qld"], log=quiet)
+        self.assertEqual(s["per_region"]["qld"]["status"], "read")
+        rows = [dict(r) for r in conn.execute("SELECT * FROM regional_agenda")]
+        self.assertEqual({r["body"] for r in rows}, {"Legislative Assembly"})
+        self.assertEqual(len([r for r in rows if r["dated"] == "2026-12-01"]), 39)
+        tba = sorted(r["dated"] for r in rows if r["item_type"] == ra.TBA)
+        self.assertEqual(tba, ["2026-12-02", "2026-12-03"])
+        self.assertFalse(any("www.parliament.qld.gov.au" in u for u in client.asked))
+
+
 class FailureTest(unittest.TestCase):
     def test_dead_host_keeps_rows(self):
         conn = store()

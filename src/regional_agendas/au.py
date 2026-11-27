@@ -26,10 +26,17 @@ What answers, and is read here:
        days the House of Assembly's Notice Paper (Word, 'NP<no><ddmmyyyy>.docx')
        found in its 'Notice Papers' database by the day's date.
 
+  qld  the Legislative Assembly's Notice Paper PDFs on the Parliament's
+       document host (documents.parliament.qld.gov.au/events/np/<yyyy>/
+       <yymmdd>_NP.pdf, robots.txt 404; 28 November 2026), asked for by exact
+       name: the latest paper (Tuesday to Thursday dates tried back from three
+       days ahead) gives the year's sitting days, and each of the next sitting
+       days' papers its orders of the day, orders referred to committees and
+       notices of motion. www.parliament.qld.gov.au (Azure WAF) is never asked.
+
 Not read (blocked): NSW (www.parliament.nsw.gov.au, Cloudflare; the Hansard
-API on api.parliament.nsw.gov.au has no forward business), Queensland and
-Western Australia (Azure WAF), the ACT and the Northern Territory
-(Cloudflare).
+API on api.parliament.nsw.gov.au has no forward business), Western Australia
+(Azure WAF), the ACT and the Northern Territory (Cloudflare).
 """
 
 from __future__ import annotations
@@ -40,11 +47,12 @@ import re
 import urllib.parse
 
 from src import regional_agenda as ra
+from src.http import FetchError
 
 CC = "au"
 TAXONOMIES = (("taxonomy.yaml", "au"),)
 FEED = ra.feed(CC)
-THROTTLES = {"www.parliament.vic.gov.au": 2.0}
+THROTTLES = {"www.parliament.vic.gov.au": 2.0, "documents.parliament.qld.gov.au": 3.0}
 
 DAYS = ("MONDAY", "TUESDAY", "WEDNESDAY", "THURSDAY", "FRIDAY", "SATURDAY", "SUNDAY")
 
@@ -359,6 +367,206 @@ def read_tas(client, ctx):
                          gaps=gaps)
 
 
+# --- Queensland ------------------------------------------------------------------
+
+QLD_NP = "https://documents.parliament.qld.gov.au/events/np/{0}/{1}_NP.pdf"
+QLD_BODY = "Legislative Assembly"
+QLD_LOOKBACK = 24          # most Tuesday-Thursday files tried to find the latest paper
+QLD_NOTICE_DAYS = 3
+QLD_MONTHS = re.compile(r"^(January|February|March|April|May|June|July|August|September|October|"
+                        r"November|December)\s*[–—-]\s*([\d,\s]+?)(?:\s*\(.*\))?\s*$")
+QLD_DATE = re.compile(r"NOTICE PAPER\s+FOR\s+[A-Z]+,\s+(\d{1,2})\s+([A-Z]+)\s+(\d{4})")
+QLD_SECTIONS = ("GOVERNMENT BUSINESS", "GENERAL BUSINESS")
+QLD_PARTS = ("ORDERS OF THE DAY", "ORDERS REFERRED TO PARLIAMENTARY COMMITTEES", "NOTICES OF MOTION")
+QLD_END = ("PARLIAMENTARY COMMITTEES", "PANEL OF TEMPORARY SPEAKERS", "QUESTIONS ON NOTICE")
+QLD_FIELDS = ("Introduced by:", "Date introduced:", "Committee report:", "Debated:", "Status:",
+              "Notice given:", "Date:", "(Explanatory Notes)", "(Statement of Compatibility)")
+
+
+def qld_url(dated):
+    return QLD_NP.format(dated[:4], dated[2:4] + dated[5:7] + dated[8:10])
+
+
+def qld_candidates(today, back=QLD_LOOKBACK):
+    """Tuesday to Thursday dates, newest first, from three days ahead back
+    until `back` of them: where the latest Notice Paper is looked for (the
+    House sits Tuesday to Thursday; a file is asked for by its exact name)."""
+    d = datetime.date.fromisoformat(today) + datetime.timedelta(days=3)
+    out = []
+    while len(out) < back:
+        if d.weekday() in (1, 2, 3):
+            out.append(d.isoformat())
+        d -= datetime.timedelta(days=1)
+    return out
+
+
+def _qld_lines(text):
+    out = []
+    for raw in (text or "").splitlines():
+        line = ra.one_line(raw)
+        if not line or "NP 070905" in line or "....." in line:
+            continue
+        if re.match(r"^Notice Paper for [A-Z][a-z]+, \d{1,2} [A-Z][a-z]+ \d{4} \d+$", line):
+            continue
+        out.append(line)
+    return out
+
+
+def parse_qld_paper_date(text):
+    m = QLD_DATE.search(" ".join(_qld_lines(text)[:20]).upper())
+    return ra.iso(m.group(1), m.group(2), m.group(3)) if m else None
+
+
+def parse_qld_sittings(text, year):
+    """The year's sitting days printed under the Thursday program
+    ('November - 17, 18, 19'); the estimates hearings that follow are not
+    sittings."""
+    out = []
+    for line in _qld_lines(text):
+        if line.lower().startswith("estimates hearings"):
+            break
+        m = QLD_MONTHS.match(line)
+        if m:
+            for dd in re.findall(r"\d{1,2}", m.group(2)):
+                d = ra.iso(dd, m.group(1), year)
+                if d:
+                    out.append(d)
+    return sorted(set(out))
+
+
+def parse_qld_notice_paper(text, url=None):
+    """Items of a Queensland Notice Paper: each numbered order of the day,
+    order referred to a committee and notice of motion, dated by the paper's
+    own day."""
+    dated = parse_qld_paper_date(text)
+    if not dated:
+        return []
+    found, section, part, sub, cur, started = [], None, None, None, None, False
+    for line in _qld_lines(text):
+        if line in QLD_SECTIONS:
+            started, section, part = True, line.title(), None
+            continue
+        if not started:
+            continue
+        if line in QLD_END:
+            break
+        if line in QLD_PARTS:
+            part, sub = line.capitalize(), None
+            continue
+        if part is None:
+            continue
+        if (not cur or not cur["in_title"]) and len(line) > 8 and line == line.upper() \
+                and re.search(r"[A-Z]{3}", line) and not re.match(r"^\d", line):
+            if cur:                               # a sub-heading ('GENERAL NOTICES OF MOTION')
+                found.append(cur)
+                cur = None
+            sub = line.capitalize()
+            continue
+        m = re.match(r"^(\d{1,3})\.\s+(\S.*)$", line)
+        if m:
+            if cur:
+                found.append(cur)
+            cur = {"section": section, "part": part, "sub": sub, "no": m.group(1), "title": [m.group(2)],
+                   "fields": [], "in_title": True}
+            continue
+        if not cur:
+            continue
+        if line.startswith(QLD_FIELDS):
+            cur["in_title"] = False
+            if not line.startswith("("):
+                cur["fields"].append(line)
+        elif cur["in_title"]:
+            cur["title"].append(line)
+        elif cur["fields"]:
+            cur["fields"][-1] += " " + line
+    if cur:
+        found.append(cur)
+    out = []
+    for n, c in enumerate(found, 1):
+        title = ra.one_line(" ".join(c["title"]))
+        status = next((f[len("Status:"):].strip() for f in c["fields"] if f.startswith("Status:")), "")
+        bill = title.endswith(" BILL") or " BILL " in title + " "
+        business = (tidy_title(title) if bill else title)
+        if status:
+            business += " ({0})".format(status.rstrip("."))
+        ref = "{0}, {1}{2} {3}".format(c["section"], c["part"].lower(),
+                                       " ({0})".format(c["sub"].lower()) if c["sub"] else "", c["no"])
+        out.append(ra.item(dated, cut(business), QLD_BODY, order=n,
+                           meeting_id="qld-{0}".format(dated),
+                           detail="{0}, {1}: {2} {3}".format(c["section"], c["part"], title,
+                                                             " ".join(c["fields"])),
+                           reference=ref, url=url))
+    return out
+
+
+def tidy_title(caps):
+    """'CRIMINAL CODE (NON-FATAL STRANGULATION) AND OTHER LEGISLATION AMENDMENT BILL'
+    -> 'Criminal Code (Non-Fatal Strangulation) and Other Legislation Amendment Bill'."""
+    small = {"and", "of", "the", "for", "in", "on", "to", "or", "a", "from"}
+    words = []
+    for i, w in enumerate(caps.split()):
+        lw = w.lower()
+        if i and lw in small:
+            words.append(lw)
+        else:
+            words.append(re.sub(r"[A-Za-z][A-Za-z'’]*", lambda m: m.group(0).capitalize(), w))
+    return " ".join(words)
+
+
+def _qld_pdf(client, dated):
+    """(text, url) of the Notice Paper for `dated`, None when there is none
+    (404); other failures raise."""
+    from src.regional_agendas.ar import pdf_text
+    url = qld_url(dated)
+    try:
+        raw = client.get_bytes(url, FEED, "qld-np-" + dated, archive=False)
+    except FetchError as exc:
+        if "404" in str(getattr(exc, "cause", "") or exc):
+            return None
+        raise
+    text = pdf_text(raw)
+    if text is None:
+        raise RuntimeError("pypdf is not installed")
+    return text, url
+
+
+def read_qld(client, ctx):
+    latest = None
+    for d in qld_candidates(ctx.today):
+        if ctx.out_of_time():
+            break
+        got = _qld_pdf(client, d)
+        if got:
+            latest = (d,) + got
+            break
+    if not latest:
+        raise RuntimeError("no Notice Paper found for the last {0} Tuesday to Thursday dates".format(QLD_LOOKBACK))
+    dated, text, url = latest
+    sittings = [d for d in parse_qld_sittings(text, dated[:4]) if ctx.in_window(d)]
+    items, gaps, papers = [], [], []
+    if ctx.in_window(dated):
+        items += parse_qld_notice_paper(text, url)
+        papers.append(dated)
+    for d in [s for s in sittings if s > dated][:QLD_NOTICE_DAYS]:
+        if ctx.out_of_time():
+            break
+        try:
+            got = _qld_pdf(client, d)
+        except Exception as exc:                  # noqa: BLE001
+            gaps.append("Queensland Notice Paper {0}: {1}".format(d, str(exc)[:160]))
+            continue
+        if got:
+            items += parse_qld_notice_paper(got[0], got[1])
+            papers.append(d)
+    items += tba_for(items, [(d, QLD_BODY) for d in sittings], "qld")
+    return ra.RegionRead(items, [ra.window(ctx.today, ctx.until)],
+                         source="documents.parliament.qld.gov.au Notice Papers",
+                         note=("Legislative Assembly Notice Paper for {0}; sitting days from the paper of {1}".format(
+                             ", ".join(papers), dated) if papers else
+                             "sitting days from the Notice Paper of {0}; no paper yet for the next sitting days".format(dated)),
+                         gaps=gaps)
+
+
 # --- the regions ---------------------------------------------------------------------
 
 REGIONS = {
@@ -368,11 +576,7 @@ REGIONS = {
                           "bypassed. The Parliament's API (api.parliament.nsw.gov.au) answers but serves "
                           "the Hansard only: past sitting days, no forward business"),
     "vic": ra.region("Victoria", reader=read_vic),
-    "qld": ra.region("Queensland", status="blocked",
-                     note="www.parliament.qld.gov.au (notice paper, sitting calendar) answers an Azure WAF "
-                          "challenge (403, 16 October 2026); documents.parliament.qld.gov.au serves files "
-                          "only by exact name (no listing) and no forward-business file name is published "
-                          "anywhere reachable"),
+    "qld": ra.region("Queensland", reader=read_qld),
     "wa": ra.region("Western Australia", status="blocked",
                     note="www.parliament.wa.gov.au answers an Azure WAF challenge (403, 16 October 2026) on "
                          "every page and on robots.txt itself; legislation.wa.gov.au carries Acts only"),
