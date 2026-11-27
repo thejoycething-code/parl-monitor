@@ -461,6 +461,91 @@ class SharedAssets(unittest.TestCase):
         self.assertIn(css, open(os.path.join(site, "committed", "3.html"), encoding="utf-8").read())
         self.assertIsNone(wrap_site.tracked(tempfile.gettempdir() + "/no-such-folder"))
 
+    def test_committed_pages_share_in_the_deploys_copy_and_come_back_byte_for_byte(self):
+        import subprocess
+        import tempfile
+        from src import partner
+        from tools import wrap_site
+        top = tempfile.mkdtemp()
+        self.addCleanup(__import__("shutil").rmtree, top, True)
+        site = os.path.join(top, "partner_site")
+        css = "body{color:red}" + " " * 500
+        os.makedirs(os.path.join(site, "committed"))
+        os.makedirs(os.path.join(site, "fr"))
+        for i in range(25):
+            with open(os.path.join(site, "committed", "{0}.html".format(i)), "w", encoding="utf-8") as handle:
+                handle.write("<html><head><style>{0}</style></head><body>{1}</body></html>".format(css, i))
+        for i in range(6):
+            with open(os.path.join(site, "fr", "k{0}.html".format(i)), "w", encoding="utf-8") as handle:
+                handle.write(partner.to_html("# Kept {0}\n\ntext".format(i), "x"))
+        # A committed archive page that already links a shared file stays exactly so.
+        old = '<html><head><link rel="stylesheet" href="/assets/0123456789ab.css" data-cgo-ext></head></html>'
+        with open(os.path.join(site, "committed", "archive.html"), "w", encoding="utf-8") as handle:
+            handle.write(old)
+        subprocess.run(["git", "init", "-q", top], check=True)
+        subprocess.run(["git", "-C", top, "add", "partner_site"], check=True)
+        wrap_site.wrap_site(site)
+        keep = wrap_site.tracked(site)
+        wrap_site.externalise(site, keep_inline=keep)
+        built = {}
+        for base, _d, names in os.walk(site):
+            for n in names:
+                if n.endswith(".html"):
+                    built[os.path.join(base, n)] = open(os.path.join(base, n), "rb").read()
+        stash = os.path.join(top, "stash")
+        changed, assets, navs = wrap_site.share_committed(site, keep, stash)
+        self.assertEqual(changed, 32)                       # 25 styles; 6 menus and the archive page's
+        self.assertGreaterEqual(assets, 1)
+        self.assertEqual(navs, 1)
+        page = open(os.path.join(site, "committed", "3.html"), encoding="utf-8").read()
+        self.assertNotIn(css, page)
+        self.assertIn("data-cgo-ext", page)
+        self.assertIn("data-cgo-nav", open(os.path.join(site, "fr", "k2.html"), encoding="utf-8").read())
+        self.assertEqual(wrap_site.restore_committed(site, stash), 32)
+        for path, raw in built.items():
+            self.assertEqual(open(path, "rb").read(), raw, path)
+        self.assertIn(old[len("<html><head>"):-len("</head></html>")],
+                      open(os.path.join(site, "committed", "archive.html"), encoding="utf-8").read())
+
+    def test_the_cli_shares_the_committed_pages_only_when_asked(self):
+        import subprocess
+        import tempfile
+        from tools import wrap_site
+        top = tempfile.mkdtemp()
+        self.addCleanup(__import__("shutil").rmtree, top, True)
+        site = os.path.join(top, "partner_site")
+        os.makedirs(os.path.join(site, "committed"))
+        css = "body{color:red}" + " " * 500
+        for i in range(25):
+            with open(os.path.join(site, "committed", "{0}.html".format(i)), "w", encoding="utf-8") as handle:
+                handle.write("<html><head><style>{0}</style></head><body>{1}</body></html>".format(css, i))
+        subprocess.run(["git", "init", "-q", top], check=True)
+        subprocess.run(["git", "-C", top, "add", "partner_site"], check=True)
+        page = os.path.join(site, "committed", "3.html")
+        self.assertEqual(wrap_site.main([site]), 0)
+        self.assertIn(css, open(page, encoding="utf-8").read())         # not asked: stays inline
+        built = open(page, "rb").read()
+        stash = os.path.join(top, "stash")
+        self.assertEqual(wrap_site.main([site, "--share-committed", stash]), 0)
+        self.assertNotIn(css, open(page, encoding="utf-8").read())
+        self.assertEqual(wrap_site.main(["--restore-committed", site, stash]), 0)
+        self.assertEqual(open(page, "rb").read(), built)
+
+    def test_the_deploy_shares_committed_pages_and_puts_them_back(self):
+        src = open(os.path.join(ROOT, "jobs", "deploy-tracker.sh"), encoding="utf-8").read()
+        share = src.index('wrap_site.py partner_site --share-committed "$WORK/committed-pages"')
+        put_back = src.index('t python3 tools/wrap_site.py --restore-committed partner_site "$WORK/committed-pages"')
+        self.assertLess(share, src.index("archive_deploy\n"))
+        self.assertLess(src.index("esac\n", share), put_back)            # after the upload
+        self.assertLess(put_back, src.index("t python3 tools/wrap_site.py --inline-data partner_site"))
+        self.assertLess(put_back, src.index('rm -rf "$WORK/committed-pages"'))
+        restore = src[src.index("restore() {"):src.index("trap restore EXIT")]
+        self.assertIn("put_committed_back", restore)
+        back = src[src.index("put_committed_back() {"):]
+        back = back[:back.index("\n}\n")]
+        self.assertIn("--restore-committed", back)
+        self.assertIn("--inline-data", back)
+
     def test_the_sidebar_menu_is_shared_and_comes_back_for_the_next_wrap(self):
         import subprocess
         import tempfile
