@@ -662,7 +662,7 @@ class WiringTests(unittest.TestCase):
         self.assertFalse(os.path.exists(os.path.join(ROOT, ".github", "workflows",
                                                      "vote-briefs-daily.yml")))
         self.assertEqual(set(vs.DAILY), {"nl", "pl", "ch", "br", "it", "de", "ca",
-                                         "hu", "fr", "hr", "be", "ar", "at", "eu"})
+                                         "hu", "fr", "hr", "be", "ar", "at", "eu", "sk"})
 
     def test_the_daily_slots_are_clear_of_every_other_mini_job(self):
         def slots(path):

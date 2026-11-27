@@ -710,3 +710,10 @@ Also found, not built: the Hugging Face dataset PiotrSty/nrsr-steno-slovak (162,
 
 **The whole term from Parlament SR's export (17 November 2026).** Kristián Zgibor answered the request the same afternoon with a separate read-only export function (`/functions/speechesExport`: from_date, to_date, updated_since, cursor pages of 500, ascending by date, no weekly limit; ~171,600 speeches). `tools/sk_parlamentsr_export.py` reads it: once for the 9th term (`jobs/sk-export-backfill.sh`, from 2023-10-25), then in sk-weekly with `updated_since` the last completed sync (the capped speeches function only runs if the export reads nothing). It stores with the speeches reader's record (`parlamentsr/<nrsr_speech_id>`, credit "Parlament SR / Civis Actum"), skipping a speech the debate record holds and one another source (SloPal, the steno dataset) holds for the same member and day with the same opening words. The Kancelária NR SR refused any exception for votes, debates and documents on 17 November 2026; it plans to widen its open data in Q1 2027.
 
+
+## Daily in sitting weeks (26 November 2026)
+
+Chris chose "Daily in sitting weeks" so CitizenGO Slovakia hears of a vote or programme change on a watched print (9/1439, the surrogacy-related Trestný poriadok bill) the next morning, not the next Tuesday. Both readers run in the existing daily job (`jobs/vote-briefs-daily.sh`, `tools/country_vote_briefs.py --daily`), read only `/opendata/`, and write nothing to the store:
+
+- **Votes** (`src/vote_brief_sources.SK`): `General/Meetings` (small) every run; `Voting/Votings` (about 3.2 MB, totals only, not archived) only when a sitting sat in the window. Prints' areas come from `data/vote-briefs/sk-parents.json`, which the weekly's brief step writes from the store; a watched print missing from it gets its watchlist areas. No member positions exist since 20 October, so Slovakia left `POSITIONS_LATER`: a vote is briefed at once, saying no positions are in the record.
+- **Programme** (`src/day_sweep_sources.SK.AGENDA = True`): `src/agendas/sk.py`, so a watched print newly on a sitting's programme is alerted once.

@@ -120,7 +120,7 @@ if TOOLS not in sys.path:
 
 from src.http import FetchError  # noqa: E402
 
-DAILY = ("nl", "pl", "ch", "br", "it", "de", "ca", "hu", "fr", "hr", "be", "ar", "at", "eu")
+DAILY = ("nl", "pl", "ch", "br", "it", "de", "ca", "hu", "fr", "hr", "be", "ar", "at", "eu", "sk")
 
 
 def _ground(areas_json, *watched):
@@ -1564,6 +1564,98 @@ class AT:
     def positions(conn, client, today, log=print, keys=None):
         return 0                      # Klub votes come with the history page
 
+# --- Slovakia (26 November 2026) -----------------------------------------------------
+
+class SK:
+    """The Národná rada's open data (www.nrsr.sk/opendata/, the only part of the
+    site the Kancelária lets programs read since 21 October 2026): the term's
+    sittings (General/Meetings, small) and, only when a sitting sat in the
+    window, the term's vote list (Voting/Votings, about 3.2 MB, totals only),
+    parsed, classified and stored by tools/sk_rollcalls.py's own functions.
+    Chris, 26 November 2026: read Slovakia daily in sitting weeks, so a vote on
+    a watched print (9/1439) is briefed the next morning, not the next Tuesday.
+
+    A vote takes its print's areas, and a print's areas come mostly from its
+    documents, which only the store holds: each weekly brief step writes
+    data/vote-briefs/sk-parents.json (every print on our ground or watched,
+    with its areas, terms and tier), and this reader seeds the scratch store
+    from it. A watched print missing from it still gets its watchlist areas.
+
+    No member positions: no source has published who voted how since
+    20 October 2026 (docs/slovakia-scope.md), so positions() reads nothing
+    and Slovakia is not in country_vote_brief.POSITIONS_LATER."""
+
+    PARENTS = "sk-parents.json"
+
+    @staticmethod
+    def export(conn):
+        """{bills: [...]} for the prints on our ground or watched, from the store."""
+        wl = _watch("sk")
+        bills = [dict(r) for r in conn.execute(
+            "SELECT bill_key, term, tlac, type_name, title, delivered, areas, matched_terms, tier "
+            "FROM sk_bills").fetchall()
+            if _ground(r["areas"], r["bill_key"] in wl)]
+        return {"bills": bills}
+
+    @staticmethod
+    def seed(conn, parents, today):
+        for b in (parents or {}).get("bills") or []:
+            conn.execute(
+                "INSERT OR REPLACE INTO sk_bills (bill_key, term, tlac, type_name, title, delivered, "
+                "areas, matched_terms, tier, first_seen, last_seen) VALUES (?,?,?,?,?,?,?,?,?,?,?)",
+                (b["bill_key"], b["term"], b["tlac"], b.get("type_name"), b.get("title"),
+                 b.get("delivered"), b.get("areas"), b.get("matched_terms"), b.get("tier"),
+                 today, today))
+
+    @staticmethod
+    def seed_watched(conn, today):
+        """A watched print the parents file does not hold yet: its watchlist areas."""
+        from src import sk_store
+        for key, (areas, _why) in sk_store.watchlist().items():
+            if conn.execute("SELECT 1 FROM sk_bills WHERE bill_key=?", (key,)).fetchone():
+                continue
+            term, _, tlac = key.partition("/")
+            conn.execute(
+                "INSERT INTO sk_bills (bill_key, term, tlac, areas, matched_terms, tier, first_seen, "
+                "last_seen) VALUES (?,?,?,?,?,?,?,?)",
+                (key, int(term), tlac, sk_store.dumps(sorted(areas)),
+                 sk_store.dumps(["watch:" + key]), 2, today, today))
+
+    @staticmethod
+    def collect(conn, client, since, today, log=print, parents_dir=None):
+        import sk_rollcalls as skr
+        from src.agendas import sk as ag
+        meetings = client.get_json(ag.MEETINGS, ag.FEED, "brief-meetings-term{0}".format(ag.TERM),
+                                   archive=False)
+        sat = [m for m in meetings or [] if ag.last_day(m) >= since]
+        if not sat:
+            log("sk: no sitting of the Národná rada since {0}; the vote list not read".format(since))
+            return 0
+        votings = client.get_json(ag.VOTINGS, skr.FEED, "brief-votings-term{0}".format(ag.TERM),
+                                  timeout=120, archive=False)
+        parents = load_parents("sk", parents_dir)
+        if parents is None:
+            log("  sk: no {0} yet (the weekly writes it); votes classified on their own words and "
+                "the watchlist".format(SK.PARENTS))
+        SK.seed(conn, parents, today)
+        SK.seed_watched(conn, today)
+        tax, wl = skr.load_taxonomy(), skr.empty_watchlist()
+        n = 0
+        for v in skr.parse_votings(votings):
+            if v["term"] != ag.TERM or (v["date"] or "")[:10] < since:
+                continue
+            skr.store_division(conn, v, tax, wl, today)
+            n += 1
+        conn.commit()
+        log("sk: {0} vote(s) since {1} at sitting(s) {2}".format(
+            n, since, ", ".join(str(m.get("meetingNr")) for m in sat)))
+        return n
+
+    @staticmethod
+    def positions(conn, client, today, log=print, keys=None):
+        return 0                      # none published since 20 October 2026
+
+
 def save_parents(cc, conn, directory=None):
     """Write data/vote-briefs/<cc>-parents.json from the store, for a reader
     that has an `export`. Returns the path, or None."""
@@ -1586,7 +1678,7 @@ def _watch(cc):
 
 
 READERS = {"nl": NL, "pl": PL, "ch": CH, "br": BR, "it": IT, "de": DE, "ca": CA,
-           "hu": HU, "fr": FR, "hr": HR, "be": BE, "ar": AR, "at": AT, "eu": EU}
+           "hu": HU, "fr": FR, "hr": HR, "be": BE, "ar": AR, "at": AT, "eu": EU, "sk": SK}
 
 
 def urlencode(**kw):
