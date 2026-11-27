@@ -994,6 +994,13 @@ VACUUM_MAX_S = 240
 VACUUM_SPACE_FACTOR = 1.2            # the copy, plus room to spare
 VACUUM_SPACE_MARGIN = 500_000_000    # never fill the disk to the last bytes
 VACUUM_CHECK_EVERY = 20000           # SQLite VM steps between looks at the clock
+# ONLY WHEN THERE IS SPACE TO WIN BACK (27 November 2026, Chris: "Look for
+# efficiency improvements across the entire stack"). The store is 6 GB now,
+# and each VACUUM took 40 to 60 s under the writers' lock: 1,112 of them in the
+# logs, 6.8 hours, and 1,066 freed under 50 MB (6132.4 MB to 6132.0 MB, every
+# social-backfill batch). The pages it would free are counted first; below this
+# the store publishes as it is, which changes nothing the shards read.
+VACUUM_MIN_FREE = 64_000_000
 
 
 def _schema(path):
@@ -1003,6 +1010,22 @@ def _schema(path):
         return sorted(conn.execute("SELECT type, name, tbl_name, sql FROM sqlite_master"))
     finally:
         conn.close()
+
+
+def _free_pages_bytes(path):
+    """Bytes a VACUUM could give back (free pages x page size), or None when
+    the file cannot be read as a store (the VACUUM then says why)."""
+    import sqlite3
+    try:
+        conn = sqlite3.connect("file:{0}?mode=ro".format(path), uri=True)
+        try:
+            free = conn.execute("PRAGMA freelist_count").fetchone()[0]
+            page = conn.execute("PRAGMA page_size").fetchone()[0]
+        finally:
+            conn.close()
+        return int(free) * int(page)
+    except sqlite3.Error:
+        return None
 
 
 def vacuum_store(path=None, log=print, max_s=None, free_bytes=None):
@@ -1028,6 +1051,11 @@ def vacuum_store(path=None, log=print, max_s=None, free_bytes=None):
     if os.path.exists(tmp):
         os.remove(tmp)                       # a crashed run's leftover
     size = os.path.getsize(path)
+    reclaim = _free_pages_bytes(path)
+    if reclaim is not None and reclaim < VACUUM_MIN_FREE:
+        log("  vacuum skipped: {0:.1f} MB to win back of {1:.1f} MB (under {2:.0f} MB)".format(
+            reclaim / 1e6, size / 1e6, VACUUM_MIN_FREE / 1e6))
+        return False
     free = shutil.disk_usage(os.path.dirname(os.path.abspath(path))).free \
         if free_bytes is None else free_bytes
     want = int(size * VACUUM_SPACE_FACTOR) + VACUUM_SPACE_MARGIN
