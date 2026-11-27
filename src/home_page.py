@@ -68,6 +68,7 @@ TOOLS = (
     ("✎", "Petitions", "/petitions.html", "petitions", False),
     ("?", "Questions and answers", "/questions.html", None, False),
     ("⚑", "Vote briefs", "/vote-briefs.html", None, False),        # the division briefs (src/vote_brief_pages.py, 22 October 2026)
+    ("⚖", "Vote forecast", "/vote-forecast.html", None, False),    # upcoming votes member by member, with leverage (tools/make_vote_forecast.py, 27 November 2026)
     ("✪", "Campaign briefs", "/campaign-briefs.html", None, False),  # RF4 briefs with their 5CA (src/campaign_brief_pages.py, 18 November 2026)
     ("✦", "Debate packs", "/debate-packs.html", None, False),     # UK library (src/debate_packs.py, 20 October 2026)
 )
@@ -277,7 +278,7 @@ ACTIVE = (
     (r"^5ca(-.*)?\.html$", "/5ca.html"),
     (r"^(home|index)\.html$", "home"), (r"^politicians(/.*)?\.html$", "/politicians.html"),
     (r"^(uk|sp|sd|ni)-votes\.html$", "/politicians.html"), (r"^(constituencies|councils)(/.*)?\.html$", "/constituencies.html"), (r"^bills(/.*)?\.html$", "/bills.html"), (r"^elections\.html$", "/elections.html"), (r"^committees\.html$", "/committees.html"), (r"^consultations(/.*)?\.html$", "/consultations.html"), (r"^edms\.html$", "/edms.html"), (r"^statements\.html$", "/statements.html"), (r"^ministers\.html$", "/ministers.html"), (r"^meetings\.html$", "/ministers.html"), (r"^courts\.html$", "/courts.html"), (r"^sittings\.html$", "/sittings.html"), (r"^petitions\.html$", "/petitions.html"), (r"^debate-packs(/.*)?\.html$", "/debate-packs.html"), (r"^questions\.html$", "/questions.html"),
-    (r"^vote-briefs(/.*)?\.html$", "/vote-briefs.html"), (r"^vote-day/.*\.html$", "/bills.html"),
+    (r"^vote-briefs(/.*)?\.html$", "/vote-briefs.html"), (r"^vote-forecast\.html$", "/vote-forecast.html"), (r"^vote-day/.*\.html$", "/bills.html"),
     (r"^today\.html$", "/today.html"), (r"^jobs\.html$", "/jobs.html"), (r"^check\.html$", "/today.html"),
     (r"^campaign-briefs(/.*)?\.html$", "/campaign-briefs.html"),
 

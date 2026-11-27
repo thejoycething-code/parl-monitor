@@ -92,11 +92,13 @@ def report(whip, results, today):
     out += ["", "## What it does not do yet", "",
             "* The party line for a whipped vote is read from the division's own result; a live forecast needs the "
             "whip, or the party's stated position, before the vote.",
-            "* Tallies on free votes run low: the individual calls are mostly right, but the chances lean "
-            "against us by several points on most Terminally Ill Adults divisions. A free-vote flag with its "
-            "own weights was tried (27 November 2026) and did worse on these few divisions, so it is not used.",
-            "* Turnout is forecast from past turnout on the issue only; it runs low on big votes, so the "
-            "forecast tallies with turnout forecast undercount.",
+            "* Tallies on free votes ran low when the models learnt mostly from whipped votes. Since 27 November "
+            "2026 free votes are recalibrated on past free votes once there are enough of them, and a member with "
+            "no vote on an issue starts from their votes on its area. A free-vote flag with its own weights was "
+            "tried and did worse on these few divisions, so it is not used.",
+            "* Turnout is each member's past turnout on the issue, shrunk towards the whole House's (the live "
+            "forecast uses the landmark divisions for a Second or Third Reading). Margins have still missed by 12 "
+            "to 33 votes on landmark divisions, more on amendments, so the live chance of winning allows for that.",
             "* Members' speeches and stances (the stance table) are not features yet; nor are new members with "
             "no record, who take their party's.",
             "* Commons only. Signed divisions are few (19 this Parliament), so the our-ground figures rest on a "
@@ -117,7 +119,8 @@ def main(argv=None):
     with open(os.path.join(ROOT, "config", "vote_tracker.yaml"), encoding="utf-8") as fh:
         tracker = yaml.safe_load(fh)
     whip = vf.backtest_whipped(data, args.split, free)
-    results = vf.backtest_our_ground(data, vf.signed_divisions(tracker, data), free)
+    areas = {i["id"]: i.get("area") for i in tracker.get("issues") or []}
+    results = vf.backtest_our_ground(data, vf.signed_divisions(tracker, data), free, areas=areas)
     text = report(whip, results, datetime.date.today().isoformat())
     with open(args.out, "w", encoding="utf-8") as fh:
         fh.write(text)

@@ -338,6 +338,7 @@ t python3 tools/make_site_index.py partner_site || exit 1
 uk_pull python3 tools/pull_seat_results.py --if-empty || echo "seat results not pulled; seat pages show the 2024 result only"
 uk_pull python3 tools/pull_councils.py --if-empty || echo "councils not pulled; the map shows councils without control"   # until the Sunday pull fills the store (25 Oct 2026)
 t python3 tools/make_constituencies.py partner_site || exit 1
+t python3 tools/make_vote_forecast.py partner_site || echo "vote forecast not built"   # staff page and data/vote-forecast-ledger.json (27 Nov 2026)
 # Elections page (26 October 2026): Democracy Club's Every Election and Open Council
 # Data's by-elections; the Sunday pull keeps them, this fills an empty store once.
 uk_pull python3 tools/pull_elections.py --if-empty || echo "elections not pulled; the elections page shows the store's results only"
