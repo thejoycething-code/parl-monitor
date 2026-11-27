@@ -4822,7 +4822,7 @@
       "sha256": "7e7f715f9ac73ce256f4a01936c04f4bf09918d3a9a061c76ab3564db5da70ac"
     },
     "2026-11-27": {
-      "bytes": 494816348,
+      "bytes": 495091267,
       "feeds": [
         "ar-agenda",
         "ar-rollcalls",
@@ -4901,11 +4901,10 @@
         "us-senate-record",
         "uy-rollcalls"
       ],
-      "files": 45832,
-      "parts": 32,
+      "files": 46367,
       "published_by": "local",
-      "published_utc": "2026-11-27T11:04:36Z",
-      "sha256": "56a7767a06074db235a7e135337c53dc8560e6f4df98aebc0deec73e398aa8e2"
+      "published_utc": "2026-11-27T11:17:30Z",
+      "sha256": "24561fa832b227078bfe0e49a65fb185f92b4e5bbf8c26f5d48f20ea60d6d2ac"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
