@@ -825,6 +825,7 @@ def pull(log=print, since_days=None, today=None, include=None, feeds=None, seed=
     seed_cache = load_stat_cache(os.path.join(os.path.dirname(seed), os.path.basename(STAT_CACHE))) \
         if seed else {}
     seeded = 0
+    held = _held()
     mismatched = []
     tmp = tempfile.mkdtemp(prefix="raw-pull-")
     try:
@@ -833,6 +834,17 @@ def pull(log=print, since_days=None, today=None, include=None, feeds=None, seed=
             path = os.path.join(RAW, folder)
             if keep_days is not None and is_pruned(partial.get(folder), meta["sha256"], path):
                 kept += 1                               # trimmed here on purpose: stays so
+                continue
+            # HELD IS CURRENT (27 November 2026). A folder unpacked at this
+            # published digest, still holding at least its published file count,
+            # is current even when its own digest differs: the difference is
+            # files only this copy has (the deploy's own payloads, one file in
+            # 2026-11-24's 134,168), which a download never removes. Each pull
+            # fetched such folders again, whole.
+            if (os.path.isdir(path) and meta["sha256"] in (held.get(folder) or [])
+                    and folder not in partial
+                    and sum(len(f) for _r, _d, f in os.walk(path)) >= int(meta.get("files") or 0)):
+                kept += 1
                 continue
             if os.path.isdir(path) and digest_of(file_shas(path, cache), path)[0] == meta["sha256"]:
                 kept += 1

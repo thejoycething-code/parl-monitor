@@ -1053,6 +1053,26 @@ class SeedAndStatCacheTests(RawReleaseFixture):
         self.assertEqual(self.downloads, [])
         self.assertTrue(any("0 folder(s) fetched, 1 already current" in l for l in logs))
 
+    def test_a_held_folder_with_a_file_of_its_own_is_not_downloaded_again(self):
+        self.assertEqual(rs.pull(log=lambda *a: None, seed=self.seed), 0)
+        self.side["folders"]["2026-11-10"]["files"] = len(self.FILES)
+        mine = os.path.join(self.raw, "2026-11-10", "mine.json.gz")
+        with open(mine, "wb") as fh:
+            fh.write(b"this lane's own payload")
+        self.assertNotEqual(rs.folder_digest(os.path.join(self.raw, "2026-11-10"))[0], self.digest)
+        logs = []
+        self.assertEqual(rs.pull(log=logs.append), 0)
+        self.assertEqual(self.downloads, [])
+        self.assertTrue(any("0 folder(s) fetched, 1 already current" in l for l in logs))
+
+    def test_a_held_folder_missing_files_is_pulled_again(self):
+        self.assertEqual(rs.pull(log=lambda *a: None, seed=self.seed), 0)
+        self.side["folders"]["2026-11-10"]["files"] = len(self.FILES)
+        os.remove(os.path.join(self.raw, "2026-11-10", "a.json.gz"))
+        self.assertEqual(rs.pull(log=lambda *a: None), 0)
+        self.assertEqual(set(self.downloads), {"2026-11-10"})
+        self.assertEqual(rs.folder_digest(os.path.join(self.raw, "2026-11-10"))[0], self.digest)
+
     def test_the_cli_passes_the_seed(self):
         got = {}
         saved = rs.pull
