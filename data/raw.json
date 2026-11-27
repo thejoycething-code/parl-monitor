@@ -4821,16 +4821,20 @@
       "sha256": "7e7f715f9ac73ce256f4a01936c04f4bf09918d3a9a061c76ab3564db5da70ac"
     },
     "2026-11-27": {
-      "bytes": 2209654,
+      "bytes": 3335368,
       "feeds": [
+        "au-rollcalls",
         "eu-texts",
-        "social-posts"
+        "social-posts",
+        "us-division-brief",
+        "us-record",
+        "us-senate-record"
       ],
-      "files": 3710,
-      "parts": 3,
+      "files": 3721,
+      "parts": 4,
       "published_by": "local",
-      "published_utc": "2026-11-27T00:59:14Z",
-      "sha256": "0ad9da73272a8bb25d91286571088075754fc8b805c44d491c93a33c8e0ca114"
+      "published_utc": "2026-11-27T01:39:34Z",
+      "sha256": "f46e2ab86eb78d5840d48221833922726a3081b5713ccbcb67b348972d7f7fd5"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
