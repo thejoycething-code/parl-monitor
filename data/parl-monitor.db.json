@@ -1,22 +1,22 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 6133923840,
+  "bytes": 6149165056,
   "form": "shards",
   "gz_bytes": 145625371,
-  "gz_total_bytes": 1292916879,
-  "manifest_sha256": "f40abf08ef20794351c9bf0603b3e70f5bba2eb7d80ddf8344515fc1720ffab9",
+  "gz_total_bytes": 1294803350,
+  "manifest_sha256": "9db583e967d1e5c1c2839c46d896adbc848f534b4ac2d8c943565eaddbc68f0b",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-11-27T23:08:39Z",
-  "sha256": "2408839b5eaa176a596e6ffde47d34a0849a7a6147d8289b65fd0677c423ea30",
+  "published_utc": "2026-11-27T23:30:48Z",
+  "sha256": "5aee7e49fb8ddad1b887162a335e01d3e0e76037c7daeb6f60b02147f0e6b5ac",
   "shards": {
     "ar": {
-      "asset": "store-ar-8daa1bb2f5746c3d.db.gz",
-      "bytes": 19582976,
-      "gz_bytes": 4953157,
-      "gz_sha256": "8daa1bb2f5746c3d6d2fe4c3a83670dcd94c30bf2c5190b20cf9b42cb6947b67",
-      "sha256": "7566457e1728300af2e258329ef77736fe40d713a39b4f39996d9c094ceede96"
+      "asset": "store-ar-e3b269bbf0e82807.db.gz",
+      "bytes": 34779136,
+      "gz_bytes": 6839079,
+      "gz_sha256": "e3b269bbf0e82807161d21f6c9c0e82f220d376c709a6cdacbbc87fce7414b97",
+      "sha256": "918e3c10c90578263b133481f8637880a486eb48192f38c5a16a958c0c10b8de"
     },
     "arp": {
       "asset": "store-arp-e0cf2563609ff0e2.db.gz",
@@ -117,11 +117,11 @@
       "sha256": "18f9811410837f09fbf0cee24e8186d6a5d6f75490ff87b5c545fd67e8951933"
     },
     "core": {
-      "asset": "store-core-5f5fbb57189e8f08.db.gz",
+      "asset": "store-core-773a96b7654015ec.db.gz",
       "bytes": 304807936,
-      "gz_bytes": 50777741,
-      "gz_sha256": "5f5fbb57189e8f08d82a30a2d376c5c4b0a91e034012231aae8dab5ca1417f5c",
-      "sha256": "7cf5f319c9842fa8206772aafb628a112e3051ca35e506127950bc5e69a4176f"
+      "gz_bytes": 50778195,
+      "gz_sha256": "773a96b7654015ec5102e20fccf18fab871783b69be43f62a584d240b5a2ee12",
+      "sha256": "cb7eba377fe7bc7daf688eeed426328c1dca1f3f1b3e94c8bc21cf812061c518"
     },
     "de": {
       "asset": "store-de-2060a87c613cb0b0.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "a997fa65a93477cfe62e986592216f7d6d5145f13eddce1ee6db3ef249debc47"
     },
     "runs": {
-      "asset": "store-runs-5a525a91f00ca971.db.gz",
+      "asset": "store-runs-18b4ebc87aad7f33.db.gz",
       "bytes": 86016,
-      "gz_bytes": 24304,
-      "gz_sha256": "5a525a91f00ca971a7077b35ebf3aa6b4001dba4de04996f35e10b84b1ab2eb9",
-      "sha256": "516cef64e62a6cd80937a099e91e07716d85ca17f6fb1319e8c20e366764b90a"
+      "gz_bytes": 24399,
+      "gz_sha256": "18b4ebc87aad7f334fc17b5b86b9d8f0a42417762dd5ca88ea38109505ef944a",
+      "sha256": "3216ae2ce1872b6ad4958890861955baa4cd65139b733b7b3fefacf353cde894"
     },
     "sk": {
       "asset": "store-sk-84f3ff94904e5329.db.gz",
@@ -348,23 +348,23 @@
       "sha256": "ca8f99289072c7c36cf754d3e8c115017f63f875e8a1db6a13d6fdb2d7ac2212"
     }
   },
-  "store_sha": "4165a9877ea51ae857062255ce97de575c4edea63ca6a9471d6f31280b91e87e",
+  "store_sha": "09db28cf0f3d8b0eed2240a802fe5581febf4956af80d6cf819cb484445edfb6",
   "tables": {
-    "_delta_applied": 460,
+    "_delta_applied": 461,
     "ad_spend": 1136,
     "amendment_text": 67444,
     "api_spend": 5416,
     "appg_officers": 24,
     "ar_bills": 721,
-    "ar_divisions": 395,
-    "ar_members": 380,
+    "ar_divisions": 1150,
+    "ar_members": 1257,
     "ar_news": 433,
     "ar_questions": 282,
-    "ar_reads": 331,
+    "ar_reads": 344,
     "ar_record_reads": 590,
     "ar_rulings": 99,
     "ar_speeches": 1493,
-    "ar_votes": 28224,
+    "ar_votes": 215003,
     "arp_bills": 5556,
     "arp_laws": 283,
     "arp_reads": 14,
@@ -667,7 +667,7 @@
     "fr_votes": 2940420,
     "fr_votes_n": 2940420,
     "fundraising_series": 15,
-    "gaps": 46388,
+    "gaps": 46394,
     "gov_departments": 27,
     "gov_doc_runs": 617,
     "gov_doc_text_reads": 3712,
@@ -929,7 +929,7 @@
     "sk_votes": 3706571,
     "social_scan": 695,
     "social_seen": 559249,
-    "source_runs": 128,
+    "source_runs": 129,
     "sp_affiliations": 977,
     "sp_agenda": 262,
     "sp_bills": 476,
