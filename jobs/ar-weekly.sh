@@ -205,6 +205,14 @@ elif [ "${GITHUB_ACTIONS:-}" != "true" ]; then
   python3 tools/ar_jgm_informes.py --budget-seconds "$(bash tools/collector_budget.sh 420 "$SECONDS" 600)" \
     || echo "  [gap] ar-jgm-informes recorded gaps or failed; the next weekly asks once more"
 fi
+# DIPUTADOS ROLL CALLS FROM ARGENTINADATOS (27 November 2026, tools/ar_argdatos.py):
+# the open copy of HCDN's actas (api.argentinadatos.com, an independent
+# project; its terms allow a local copy and publication with a citation),
+# every deputy's vote since 2010. One request for the roster and one per
+# year not yet finished, 5 s apart; never hcdn.gob.ar. A gap never costs the run.
+if [ "${GITHUB_ACTIONS:-}" != "true" ]; then
+  python3 tools/ar_argdatos.py || echo "  [gap] ar-argdatos recorded gaps or failed; the next weekly reads again"
+fi
 # CONGRESS IN THE NEWS (19 November 2026, Chris: "News watch", tools/ar_news.py):
 # Parlamentario.com's RSS back to the newest stored headline, at most twelve
 # pages, robots.txt asked, 3 s apart; headline, link, date, categories and the
