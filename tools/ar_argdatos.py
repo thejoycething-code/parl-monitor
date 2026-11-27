@@ -1,0 +1,263 @@
+#!/usr/bin/env python3
+"""Diputados roll calls from ArgentinaDatos, the open copy of HCDN's actas.
+
+    python3 tools/ar_argdatos.py                 # this year and last, plus any past year not finished
+    python3 tools/ar_argdatos.py --since-year 2010
+    python3 tools/ar_argdatos.py --dry-run       # list what a year holds, store nothing
+
+WHY (27 November 2026). Every hcdn.gob.ar host has answered with a bot
+challenge since 24 November (src/hcdn_hold.py) and access is requested (TE
+516). Diputados roll calls were never collected: votaciones.hcdn.gob.ar refused
+every client from October (docs/argentina-scope.md). ArgentinaDatos
+(argentinadatos.com, an independent open-data project, "API pública, no
+oficial") re-serves the Chamber's own actas, with every deputy's vote, from at
+least 2010. Its terms (argentinadatos.com/docs/uso, 15 October 2026) allow
+querying the API, keeping a local copy and publishing work based on the data,
+provided the service is cited ("ArgentinaDatos https://argentinadatos.com"),
+and recommend citing the original source too. Its robots.txt sets no rule.
+They ask for no more than about one query per series every three hours: this
+reader asks each year once a run, a week apart, and never asks a finished
+past year again.
+
+Read:
+  GET https://api.argentinadatos.com/v1/diputados/diputados    the deputies, with HCDN ids
+  GET https://api.argentinadatos.com/v1/diputados/actas/<year> every acta and its votos
+
+Stored as tools/ar_hcdn_actas.py stores an HCDN acta (ar_divisions/ar_votes,
+chamber 'diputados', key 'dip-acta-<HCDN acta id>', the same ids, so the two
+routes can never double a vote). source_url is the Chamber's own acta PDF
+(votaciones.hcdn.gob.ar/pdf/acta/<id>), the original source; ar_reads
+'argdatos-year/<year>' records that the year came through ArgentinaDatos.
+
+Deputies are matched by HCDN id through the roster (dip/HCDN<id>, the key the
+datos.hcdn.gob.ar roster already uses), and votes by the printed name against
+every deputy stored (tools/ar_hcdn_actas.roster_index): one match or none. A
+vote whose name matches no one, or more than one, is dropped and counted,
+never stored under a guessed key. Totals are counted from the votes (the
+2010 records carry zero totals beside full vote lists).
+"""
+
+from __future__ import annotations
+
+import argparse
+import datetime
+import json
+import os
+import re
+import sys
+import time
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+
+from src import ar_store, db  # noqa: E402
+from src.http import FetchError, HttpClient  # noqa: E402
+from src.robots_guard import guard  # noqa: E402
+
+FEED = "ar-argdatos"
+SOURCE = "ArgentinaDatos"
+CITE = "ArgentinaDatos https://argentinadatos.com"
+API = "https://api.argentinadatos.com/v1/diputados"
+ROSTER = API + "/diputados"
+ACTAS = API + "/actas/{0}"
+ACTA_PDF = "https://votaciones.hcdn.gob.ar/pdf/acta/{0}"
+FIRST_YEAR = 2010
+THROTTLE_S = 5.0
+GAPS_EXIT = 3
+AR_UTC_OFFSET = datetime.timedelta(hours=-3)   # Argentina keeps no summer time
+POSITIONS = {"afirmativo": "AFIRMATIVO", "negativo": "NEGATIVO", "abstencion": "ABSTENCION",
+             "abstención": "ABSTENCION", "ausente": "AUSENTE", "presidente": "PRESIDENTE"}
+COUNTED = {"AFIRMATIVO": "ayes", "NEGATIVO": "noes", "ABSTENCION": "abstentions", "AUSENTE": "absent"}
+EXPEDIENTE = re.compile(r"\b0*(\d{1,5})-([A-Z]{1,3})-(\d{2,4})\b")
+
+
+def _actas_tool():
+    import ar_hcdn_actas
+    return ar_hcdn_actas
+
+
+def _rollcalls():
+    import ar_rollcalls
+    return ar_rollcalls
+
+
+def local_when(fecha):
+    """'2026-02-13T02:46:00.000Z' -> ('2026-02-12', '23:46'), Buenos Aires time.
+    A date with no time is kept as it is."""
+    if not fecha:
+        return None, None
+    text = str(fecha).strip()
+    if len(text) <= 10:
+        return text[:10], None
+    try:
+        when = datetime.datetime.fromisoformat(text.replace("Z", "+00:00"))
+    except ValueError:
+        return text[:10], None
+    if when.tzinfo is not None:
+        when = (when.astimezone(datetime.timezone.utc) + AR_UTC_OFFSET).replace(tzinfo=None)
+    return when.date().isoformat(), when.strftime("%H:%M")
+
+
+def store_roster(conn, rows, today):
+    """Every deputy ArgentinaDatos lists, keyed as the HCDN roster keys them.
+    Descriptive facts are dated by the bloc's start, so an old record never
+    overwrites a newer one (store_member's as_of rule); `current` is left to
+    the HCDN roster and the Wikipedia fallback. Returns the count stored."""
+    arr = _rollcalls()
+    n = 0
+    for r in rows or []:
+        hid = str(r.get("id") or "").strip()
+        if not re.match(r"^HCDN\d+$", hid):
+            continue
+        name = ", ".join(p for p in ((r.get("apellido") or "").strip(), (r.get("nombre") or "").strip()) if p)
+        mandato, spell = r.get("periodoMandato") or {}, r.get("periodoBloque") or {}
+        as_of = (spell.get("inicio") or mandato.get("inicio") or "")[:10] or None
+        arr.store_member(conn, "dip/" + hid, "diputados", today, name=name.upper() or None,
+                         bloc=(r.get("bloque") or None), province=(r.get("provincia") or None),
+                         term_start=(mandato.get("inicio") or "")[:10] or None,
+                         term_end=(mandato.get("fin") or "")[:10] or None, as_of=as_of or "0000")
+        n += 1
+    return n
+
+
+def positions_for(votos, roster):
+    """([{member_key, name, position, bloc, province}], dropped names)."""
+    A = _actas_tool()
+    out, dropped, seen = [], [], set()
+    for v in votos or []:
+        name = (v.get("diputado") or "").strip()
+        pos = POSITIONS.get(A._fold(v.get("tipoVoto") or "").lower().strip()) or \
+            POSITIONS.get((v.get("tipoVoto") or "").lower().strip())
+        keys = roster.get(A._name_key(name), [])
+        if not name or not pos or len(keys) != 1 or keys[0] in seen:
+            dropped.append(name or "?")
+            continue
+        seen.add(keys[0])
+        out.append({"member_key": keys[0], "name": name, "position": pos,
+                    "bloc": v.get("bloque") or None, "province": v.get("distrito") or None})
+    return out, dropped
+
+
+def acta_record(a):
+    """(doc, header) for ar_hcdn_actas.store_division from one ArgentinaDatos acta."""
+    arr = _rollcalls()
+    ident = str(a.get("id") or "").strip()
+    date, clock = local_when(a.get("fecha"))
+    title = re.sub(r"\s+", " ", (a.get("titulo") or "")).strip()[:400] or None
+    exps = []
+    for num, origin, year in EXPEDIENTE.findall((title or "").upper()):
+        key = arr.dip_key("{0}-{1}-{2}".format(num, origin, year))
+        if key and key not in exps:
+            exps.append(key)
+    number = a.get("numeroActa")
+    header = {"date": date, "time": clock, "number": int(number) if str(number or "").isdigit() else None,
+              "title": title, "exp_keys": exps, "result": (str(a.get("resultado") or "").upper() or None),
+              "majority": a.get("tipoMayoria") or a.get("mayoria") or None, "counts": {}}
+    return {"url": ACTA_PDF.format(ident), "date": date}, header
+
+
+def store_year(conn, year, actas, roster, today, tax, wl):
+    """Stores every acta of a year. Returns (stored, votes, dropped)."""
+    A = _actas_tool()
+    stored = votes = dropped = 0
+    keys = []
+    for a in actas or []:
+        if not str(a.get("id") or "").isdigit():
+            continue
+        doc, header = acta_record(a)
+        pos, lost = positions_for(a.get("votos"), roster)
+        counts = {}
+        for p in pos:
+            word = COUNTED.get(p["position"])
+            if word:
+                counts[word] = counts.get(word, 0) + 1
+        header["counts"] = counts
+        keys.append(A.store_division(conn, doc, header, pos, today, tax, wl))
+        stored += 1
+        votes += len(pos)
+        dropped += len(lost)
+    conn.execute("INSERT INTO ar_reads (read_key, kind, payload, read_on) VALUES (?,?,?,?) "
+                 "ON CONFLICT(read_key) DO UPDATE SET payload=excluded.payload, read_on=excluded.read_on",
+                 ("argdatos-year/{0}".format(year), "argdatos-year",
+                  json.dumps({"source": SOURCE, "cite": CITE, "listed": len(actas or []), "stored": stored,
+                              "votes": votes, "dropped": dropped}), today))
+    conn.commit()
+    return stored, votes, dropped
+
+
+def years_to_read(conn, today, since_year=FIRST_YEAR):
+    """This year and last always; an earlier year until it has been read once
+    in a later year (so a year still being published is read again)."""
+    this = int(today[:4])
+    out = []
+    for y in range(this, since_year - 1, -1):
+        if y >= this - 1:
+            out.append(y)
+            continue
+        row = conn.execute("SELECT read_on FROM ar_reads WHERE read_key=?",
+                           ("argdatos-year/{0}".format(y),)).fetchone()
+        if not row or int((row[0] or "0")[:4]) <= y:
+            out.append(y)
+    return out
+
+
+def make_client(raw_dir=None):
+    return guard(HttpClient(raw_dir=raw_dir or os.path.join(ROOT, "data", "raw"), max_retries=1), FEED)
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
+    ap.add_argument("--raw-dir")
+    ap.add_argument("--since-year", type=int, default=FIRST_YEAR)
+    ap.add_argument("--dry-run", action="store_true")
+    args = ap.parse_args(argv)
+    today = datetime.date.today().isoformat()
+    client = make_client(args.raw_dir)
+    if args.dry_run:
+        actas = client.get_json(ACTAS.format(today[:4]), FEED, "argdatos-actas-" + today[:4])
+        dates = sorted(local_when(a.get("fecha"))[0] or "" for a in actas)
+        print("ar-argdatos: {0}: {1} acta(s), {2} to {3}".format(today[:4], len(actas),
+                                                                  dates[0] if dates else "-",
+                                                                  dates[-1] if dates else "-"))
+        return 0
+    conn = ar_store.ensure_schema(db.init_db(db.connect(args.db)))
+    arr, A = _rollcalls(), _actas_tool()
+    tax, wl = arr.load_terms(), arr.empty_watchlist()
+    gaps = 0
+    try:
+        n = store_roster(conn, client.get_json(ROSTER, FEED, "argdatos-diputados"), today)
+        conn.commit()
+        print("ar-argdatos: {0} deputies in the roster ({1})".format(n, CITE))
+    except (FetchError, ValueError, TypeError) as exc:
+        arr._gap(conn, today, "argdatos roster: {0}".format(str(exc)[:160]))  # noqa: SLF001
+        print("  [gap] argdatos roster: {0}".format(str(exc)[:120]))
+        gaps += 1
+    roster = A.roster_index(conn)
+    for i, year in enumerate(years_to_read(conn, today, args.since_year)):
+        if i:
+            time.sleep(THROTTLE_S)
+        try:
+            actas = client.get_json(ACTAS.format(year), FEED, "argdatos-actas-{0}".format(year))
+            if not isinstance(actas, list):
+                raise ValueError("not a list of actas")
+        except (FetchError, ValueError, TypeError) as exc:
+            arr._gap(conn, today, "argdatos actas {0}: {1}".format(year, str(exc)[:160]))  # noqa: SLF001
+            print("  [gap] argdatos actas {0}: {1}".format(year, str(exc)[:120]))
+            gaps += 1
+            continue
+        stored, votes, dropped = store_year(conn, year, actas, roster, today, tax, wl)
+        print("ar-argdatos: {0}: {1} acta(s) stored, {2} vote(s), {3} unmatched name(s) dropped".format(
+            year, stored, votes, dropped))
+        if actas and dropped > votes * 0.05:
+            arr._gap(conn, today, "argdatos actas {0}: {1} of {2} names unmatched".format(  # noqa: SLF001
+                year, dropped, votes + dropped))
+            gaps += 1
+    arr.reclassify(conn, tax)
+    conn.close()
+    return GAPS_EXIT if gaps else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
