@@ -1,0 +1,250 @@
+"""The live Commons vote forecast: each upcoming division in config/vote_forecast.yaml,
+forecast member by member, ranked by where CitizenGO's supporters can move it, and
+scored after the vote (Chris, 27 November 2026: "Build in all of these").
+
+    from src import vote_forecast_live as vfl
+    out = vfl.build(conn, today, ledger)       # {"targets": [...], "candidates": [...], "ledger": {...}}
+
+THE MODEL is src/vote_forecast.py's, fed every signed division in
+config/vote_tracker.yaml, the same code the backtest scores
+(docs/vote-forecast-backtest.md). A free vote uses the member's record with no
+line; a whipped vote needs the parties' stated positions (`lines` in the
+target), and without them falls back to the member's record alone, which the
+backtest found much weaker on whipped votes, and the page says so.
+
+LEVERAGE. A member's chance of voting with us, p, is least settled at 0.5:
+4p(1-p) runs from 0 (certain either way) to 1 (a coin toss). Times their chance
+of voting at all and the marketable supporters in their seat
+(data/seat-supporters.csv, projected), it ranks the members an email push could
+most plausibly move. It is a ranking,
+not a prediction of what a push would do.
+
+THE LEDGER (data/vote-forecast-ledger.json, committed by the deploy job with
+data/) keeps each target's forecast, refreshed on every build until its
+expected day and never on or after it, so what is scored is always a forecast
+made before the vote. When the division is in the store (the target's
+`division`, or a division on or after `expected` whose title contains
+`match`), the last forecast is scored against it and frozen.
+
+Staff only, like the rest of the site. Read-only on the store; no AI call.
+"""
+
+from __future__ import annotations
+
+import datetime
+import math
+import os
+
+import yaml
+
+from src import vote_forecast as vf
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CONFIG = os.path.join(ROOT, "config", "vote_forecast.yaml")
+TRACKER = os.path.join(ROOT, "config", "vote_tracker.yaml")
+OVERRIDES = os.path.join(ROOT, "config", "stance_overrides.yaml")
+LEDGER = os.path.join(ROOT, "data", "vote-forecast-ledger.json")
+SIDES = {"aye": vf.AYE, "no": vf.NO}
+TOP = 25
+NO_SEAT = ("Sinn Féin", "Speaker")          # abstentionist, or in the Chair: never in a lobby
+# How far a forecast margin (with us less against) has missed in the backtest, on
+# the assisted suicide free votes, turnout forecast too (27 November 2026): 12 and
+# 33 votes on the two landmark divisions (2071, 2428), 23 to 89 on amendments.
+# Members do not decide independently, so the chance we win adds this spread.
+MARGIN_SD = {"landmark": 30.0, "amendment": 55.0}
+
+
+def party_key(party):
+    """The member list's party as the votes name it ('Labour (Co-op)' votes as Labour)."""
+    p = (party or "").strip()
+    return "Labour" if p == "Labour (Co-op)" else p
+
+
+def _yaml(path):
+    try:
+        with open(path, encoding="utf-8") as fh:
+            return yaml.safe_load(fh) or {}
+    except OSError:
+        return {}
+
+
+def targets(cfg=None):
+    """[target dict] from config/vote_forecast.yaml, each with our_side as AYE/NO and
+    lines as {party: AYE/NO}; an entry without a key, title or our side is left out."""
+    out = []
+    for t in (cfg if cfg is not None else _yaml(CONFIG)).get("targets") or []:
+        side = SIDES.get(str(t.get("our_side", "")).lower())
+        if not (t.get("key") and t.get("title") and side and t.get("issue")):
+            continue
+        lines = {party_key(p): SIDES[str(v).lower()] for p, v in (t.get("lines") or {}).items()
+                 if str(v).lower() in SIDES}
+        exp = t.get("expected")
+        out.append(dict(t, our_side=side, lines=lines,
+                        expected=exp.isoformat() if hasattr(exp, "isoformat") else (str(exp) if exp else None)))
+    return out
+
+
+def roll(conn):
+    """{member id: {"name", "party", "seat"}} for the sitting MPs."""
+    return {r[0]: {"name": r[1], "party": party_key(r[2]), "seat": r[3] or ""}
+            for r in conn.execute("SELECT id, name, party, seat FROM members WHERE current_mp = 1")}
+
+
+def supporters(path=None):
+    """{normalised seat: (all, marketable, projected?)} from the pressure map; {} without it."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("pressure_map", os.path.join(ROOT, "tools", "pressure_map.py"))
+    pm = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(pm)
+    got = pm.split(path) if path else pm.split()
+    return pm, {k: (v[0], v[1], bool(v[3]) if len(v) > 3 else False) for k, v in got.items()}
+
+
+def win_chance(rows, margin_sd=0.0):
+    """Chance our side outvotes the other: each member votes with chance pv and with us
+    with chance p (a normal approximation), plus the spread the backtest's margins
+    missed by, since members move together. A guide, not odds."""
+    mean, var = 0.0, margin_sd ** 2
+    for r in rows:
+        e = r["pv"] * (2 * r["p"] - 1)
+        mean += e
+        var += r["pv"] - e * e
+    if var <= 0:
+        return 1.0 if mean > 0 else 0.0
+    return 0.5 * (1 + math.erf(mean / math.sqrt(2 * var)))
+
+
+def lean(p):
+    return ("likely with us" if p >= 0.7 else "leans with us" if p >= 0.5 else
+            "leans against" if p >= 0.3 else "likely against")
+
+
+def forecast(fc, target, members, seats=None, norm=None):
+    """One target: {"rows": [per member], with_us, against, voters, p_win, model, note}."""
+    free = bool(target.get("free")) if "free" in target else fc.is_free(target["title"])
+    if free:
+        model, line, note = "member+line", {}, "Free vote: each member's own record, no party line."
+    elif target["lines"]:
+        model, line, note = "member+line", target["lines"], "Whipped: each member's record and their party's stated position."
+    else:
+        model, line, note = "member", {}, ("Whipped, but no party positions are set (lines in config/vote_forecast.yaml): "
+                                           "member records alone, much weaker on whipped votes in the backtest.")
+    landmark = target.get("stage", "landmark") == "landmark"
+    rows = []
+    for m, info in members.items():
+        party = info["party"]
+        lw = fc.line_with_us(line, party, target["our_side"], free)
+        p = fc.chance(model, fc.features(m, party, target["issue"], lw)[model], free)
+        pv = 0.0 if party in NO_SEAT else fc.turnout(m, target["issue"], landmark)
+        sup = (seats or {}).get(norm(info["seat"])) if norm else None
+        mk = sup[1] if sup and sup[1] is not None else None
+        rows.append({"id": m, "name": info["name"], "party": party, "seat": info["seat"], "p": p, "pv": pv,
+                     "marketable": mk, "leverage": pv * 4 * p * (1 - p) * (mk or 0)})
+    with_us = sum(r["pv"] * r["p"] for r in rows)
+    voters = sum(r["pv"] for r in rows)
+    return {"rows": rows, "with_us": with_us, "against": voters - with_us, "voters": voters,
+            "p_win": win_chance(rows, MARGIN_SD["landmark" if landmark else "amendment"]), "model": model, "free": free, "note": note}
+
+
+def find_division(data, target):
+    """The division a target became: its `division` id, or the first division on or
+    after `expected` whose title contains `match` (case folded)."""
+    if target.get("division"):
+        return next((d for d in data["divisions"] if d["id"] == int(target["division"])), None)
+    match, exp = (target.get("match") or "").lower(), target.get("expected")
+    if not match or not exp:
+        return None
+    return next((d for d in data["divisions"] if d["date"] >= exp and match in d["title"].lower()), None)
+
+
+def score(entry, data, division, our_side):
+    """Score the ledger entry's last forecast against the division's votes."""
+    rows = data["votes"][division["id"]]
+    members = entry.get("members") or {}
+    p, y = [], []
+    for m, (side, _) in rows.items():
+        got = members.get(str(m))
+        if got:
+            p.append(got[0])
+            y.append(int(side == our_side))
+    with_us = sum(1 for side, _ in rows.values() if side == our_side)
+    s = vf.scores(p, y)
+    last = (entry.get("forecasts") or [{}])[-1]
+    return {"division": division["id"], "date": division["date"], "title": division["title"],
+            "with_us": with_us, "against": len(rows) - with_us,
+            "forecast_with_us": last.get("with_us"), "forecast_against": last.get("against"),
+            "forecast_on": last.get("on"), "p_win": last.get("p_win"),
+            "won": with_us > len(rows) - with_us,
+            "called": (last.get("p_win", 0.5) >= 0.5) == (with_us > len(rows) - with_us) if last else None,
+            "accuracy": s["accuracy"], "brier": s["brier"], "members_scored": s["n"]}
+
+
+def update_ledger(ledger, target, fc_out, today, data):
+    """Refresh the target's entry (before its expected day only) or score it once
+    its division is in the store. Returns the entry."""
+    entries = ledger.setdefault("targets", {})
+    e = entries.setdefault(target["key"], {"title": target["title"], "issue": target["issue"],
+                                           "our_side": target["our_side"], "forecasts": []})
+    if e.get("scored"):
+        return e
+    division = find_division(data, target)
+    if division and e.get("forecasts") and e["forecasts"][-1]["on"] < division["date"]:
+        e["scored"] = score(e, data, division, target["our_side"])
+        return e
+    if division:
+        e["scored"] = {"division": division["id"], "date": division["date"], "title": division["title"],
+                       "note": "no forecast was made before the vote"}
+        return e
+    if target.get("expected") and today >= target["expected"]:
+        return e                                      # the day has come: keep the forecast made before it
+    snap = {"on": today, "model": fc_out["model"], "with_us": round(fc_out["with_us"], 1),
+            "against": round(fc_out["against"], 1), "p_win": round(fc_out["p_win"], 3)}
+    if e["forecasts"] and e["forecasts"][-1]["on"] == today:
+        e["forecasts"][-1] = snap
+    else:
+        e["forecasts"].append(snap)
+    e["members"] = {str(r["id"]): [round(r["p"], 4), round(r["pv"], 4)] for r in fc_out["rows"]}
+    e["title"] = target["title"]
+    return e
+
+
+def candidates(conn, today, configured, horizon_days=56):
+    """Upcoming Commons business on our ground with no target yet: [{date, title}]."""
+    until = (datetime.date.fromisoformat(today) + datetime.timedelta(days=horizon_days)).isoformat()
+    seen = {(t.get("match") or t["title"]).lower() for t in configured}
+    out = []
+    for date, title, areas in conn.execute(
+            "SELECT event_date, title, issue_areas FROM items WHERE source_feed = 'whatson' AND event_date >= ? "
+            "AND event_date <= ? AND title LIKE '%Commons%' AND issue_areas IS NOT NULL AND issue_areas != '[]' "
+            "ORDER BY event_date", (today, until)):
+        if not any(s and s in (title or "").lower() for s in seen):
+            out.append({"date": date, "title": title})
+    return out
+
+
+def build(conn, today, ledger, cfg=None, tracker=None, free_titles=None, seat_path=None):
+    """{"targets": [target + forecast], "candidates": [...], "ledger": ledger, "as_of": ...}."""
+    tracker = tracker if tracker is not None else _yaml(TRACKER)
+    if free_titles is None:
+        free_titles = _yaml(OVERRIDES).get("free_vote_titles") or []
+    data = vf.load(conn)
+    signed = vf.signed_divisions(tracker, data)
+    areas = {i["id"]: i.get("area") for i in tracker.get("issues") or []}
+    tg = targets(cfg)
+    for t in tg:
+        if t.get("area") is not None:
+            areas.setdefault(t["issue"], t["area"])
+    fc = vf.history(data, signed, free_titles, areas)
+    members = roll(conn)
+    try:
+        pm, seats = supporters(seat_path)
+        norm = pm.norm_seat
+    except Exception:                                     # noqa: BLE001  (no pressure map: no leverage)
+        seats, norm = {}, None
+    out = []
+    for t in tg:
+        got = forecast(fc, t, members, seats, norm)
+        entry = update_ledger(ledger, t, got, today, data)
+        out.append(dict(t, forecast=got, entry=entry))
+    return {"targets": out, "candidates": candidates(conn, today, tg), "ledger": ledger,
+            "as_of": today, "signed": len(signed), "seats": bool(seats)}
