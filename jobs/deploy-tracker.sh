@@ -170,7 +170,20 @@ trap restore EXIT
 # archive outgrows the disk; its workflow sets it (24 October 2026: Chris,
 # "Apply all these fixes"). Unset on the Mac Mini, which keeps the archive
 # and pulls it all.
-t python3 tools/raw_state.py --pull ${RAW_PULL_ARGS:-} || exit 1
+# THE WRITERS' COPY AS A SEED (Mini only; 27 November 2026, Chris: "Find
+# efficiencies so it can deploy below the current 60 minute limit"). The
+# lane's changed day folders came down from GitHub every morning, 11 to 53
+# minutes of the run, while the writers' clone on the same SSD already held
+# them: a folder whose local copy there matches the published digest is
+# copied (an APFS clone) instead. Anything else is downloaded as before.
+RAW_SEED_ARGS=()
+SEED_RAW="$RUNNER/parl-monitor/data/raw"
+if [ -z "${GITHUB_ACTIONS:-}" ] && [ -d "$SEED_RAW" ] \
+   && [ "$(cd "$SEED_RAW" && pwd -P)" != "$(cd data/raw 2>/dev/null && pwd -P)" ]; then
+  RAW_SEED_ARGS=(--seed "$SEED_RAW")
+fi
+# shellcheck disable=SC2086
+t python3 tools/raw_state.py --pull ${RAW_PULL_ARGS:-} ${RAW_SEED_ARGS[@]+"${RAW_SEED_ARGS[@]}"} || exit 1
 # The build's own raw files (a division payload fetched for a newly configured
 # id) are the only thing this job ever adds to the archive. Mark the moment the
 # pull ended, so the push at the end runs only when the build wrote something
