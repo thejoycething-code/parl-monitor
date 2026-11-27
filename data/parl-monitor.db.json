@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 6127185920,
+  "bytes": 6127833088,
   "form": "shards",
-  "gz_bytes": 144737673,
-  "gz_total_bytes": 1291444928,
-  "manifest_sha256": "4ca836fcca9708377578de773b267b8ee7dae1ffc41bf13b5949c008d16583fe",
+  "gz_bytes": 144890899,
+  "gz_total_bytes": 1291598871,
+  "manifest_sha256": "4b3e2551e31045c38e0fd8ddbca4242aaf6fcdc716574b636c02160f7a140763",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-11-27T11:59:01Z",
-  "sha256": "82b58176a85795ae3bc5abe8247031129c808d5457656a2ad2d62c24eaf2a551",
+  "published_utc": "2026-11-27T12:06:21Z",
+  "sha256": "e25c4656626e55c0c2c7d0263c0e2ba4e27b7cd54a07c6acc45931633901ebd2",
   "shards": {
     "ar": {
       "asset": "store-ar-8daa1bb2f5746c3d.db.gz",
@@ -117,11 +117,11 @@
       "sha256": "8fe6fb60fd10e150db0c3e4e518d18fda7a0e54968bee29f3adc97ada9d8bcd2"
     },
     "core": {
-      "asset": "store-core-f45143d3ec5af3dd.db.gz",
-      "bytes": 304013312,
-      "gz_bytes": 50692066,
-      "gz_sha256": "f45143d3ec5af3dd29ae091cb4d88dcc613e6d1d7e3bcf701c0e32a68725c681",
-      "sha256": "d498d5912b823cb74732cc5a46ec67ceabbbf23dd4a25a6d36681df655f975ed"
+      "asset": "store-core-fe108a34414fbc91.db.gz",
+      "bytes": 304025600,
+      "gz_bytes": 50692741,
+      "gz_sha256": "fe108a34414fbc919e90b8845f94b172b563b7558a12e38dd6bdaf9b59eeaa48",
+      "sha256": "8c98aac30feca3611e1a7f82088b8068d383459dd74ebe53694d6723c53b4d5b"
     },
     "de": {
       "asset": "store-de-2060a87c613cb0b0.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "e8333803237609f0dc3400712a31e8778fcfae3f4fa75d639cfa112a658d9bed"
     },
     "runs": {
-      "asset": "store-runs-828d974b9198c495.db.gz",
+      "asset": "store-runs-cac975cad460ab7a.db.gz",
       "bytes": 77824,
-      "gz_bytes": 22752,
-      "gz_sha256": "828d974b9198c49586177e153296b7291dd03b0dcbd890df5c2838f2de610320",
-      "sha256": "849fbaf7799159e81c5bcda577d34437d5115a110df296d515e820d964ac2989"
+      "gz_bytes": 22794,
+      "gz_sha256": "cac975cad460ab7ae720ff119e70d70773e0f6704bd06cab3e941b57c7bed721",
+      "sha256": "105a6a69abd9984107fc43db065303d909063000754f8b12b3b427c7eae0ae53"
     },
     "sk": {
       "asset": "store-sk-84f3ff94904e5329.db.gz",
@@ -320,11 +320,11 @@
       "sha256": "51801dcd3827313be42e453a6f35be9fafd5934940be594ede964ca8cb59f181"
     },
     "us": {
-      "asset": "store-us-a0f78c3949bd441e.db.gz",
-      "bytes": 616202240,
-      "gz_bytes": 144737673,
-      "gz_sha256": "a0f78c3949bd441e3e33d30765bccd725202f887b57675728fc69736c047fc32",
-      "sha256": "59257f2fef74e4cef3ef214f6f5f61af17c704186fda5930517c894a22b68aeb"
+      "asset": "store-us-f01407aeabc1a975.db.gz",
+      "bytes": 616968192,
+      "gz_bytes": 144890899,
+      "gz_sha256": "f01407aeabc1a9755065840ac19a680c6e118630d5516933a890f754b45939ed",
+      "sha256": "602bc93e8fc21c2ec958d47ea3bd3e703f92b06be20f749f98fb184dbc33a975"
     },
     "uss": {
       "asset": "store-uss-47f45f6c83a3adc4.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "ca8f99289072c7c36cf754d3e8c115017f63f875e8a1db6a13d6fdb2d7ac2212"
     }
   },
-  "store_sha": "5f48d01e54656a570a43089d8c6240c59cab9d760d549842ad0df98c2a3d3a0d",
+  "store_sha": "2056b98b4f029870c2ffcfc963266a9c4876e99e1c5b911fddfc11e4f63af5bd",
   "tables": {
-    "_delta_applied": 417,
+    "_delta_applied": 418,
     "ad_spend": 1136,
     "amendment_text": 67444,
     "api_spend": 5416,
@@ -667,7 +667,7 @@
     "fr_votes": 2940420,
     "fr_votes_n": 2940420,
     "fundraising_series": 15,
-    "gaps": 46159,
+    "gaps": 46219,
     "gov_departments": 27,
     "gov_doc_runs": 617,
     "gov_doc_text_reads": 3712,
@@ -984,9 +984,9 @@
     "us_house_roll": 441,
     "us_meetings": 259,
     "us_members": 1268,
-    "us_record_bills": 59458,
+    "us_record_bills": 61825,
     "us_record_days": 3184,
-    "us_record_speeches": 12543,
+    "us_record_speeches": 12824,
     "us_schedule": 298,
     "us_schedule_weeks": 39,
     "us_seat_results": 5332,
