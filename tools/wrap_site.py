@@ -18,6 +18,7 @@ import hashlib
 import json
 import os
 import re
+import shutil
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -414,12 +415,68 @@ def biggest_folders(site_dir, n=5):
     return sorted(out, key=lambda x: -x[1])[:n]
 
 
+# THE COMMITTED PAGES TOO, IN THE DEPLOY'S COPY ONLY (27 November 2026,
+# Chris: "move the shared styles and scripts into shared files"). The 4,228
+# pages git tracks are 288 MB of the upload and kept their shared blocks
+# inline (116 MB of styles and scripts, 25 MB of sidebar menus), so a fresh
+# clone works on its own. The deploy now shares them as well, after saving
+# each one exactly as built (stash_dir), and puts every saved page back once
+# the upload is done (restore_committed), so what the deploy commits is the
+# page as built, byte for byte. Some committed archive pages already link
+# /assets/; a saved copy, not a re-inlining, is what makes the restore exact.
+def share_committed(site_dir, keep, stash_dir):
+    """(committed pages changed, asset files written, menus shared); each
+    changed page's previous bytes are under stash_dir at its site path."""
+    if not keep:
+        return 0, 0, 0
+    pages = [p for p in _all_pages(site_dir) if os.path.realpath(p) in keep]
+    before = {}
+    for path in pages:
+        with open(path, "rb") as handle:
+            before[path] = handle.read()
+    _, assets = externalise(site_dir, keep_inline=set())
+    _, navs = share_nav(site_dir, set())
+    changed = 0
+    for path in pages:
+        with open(path, "rb") as handle:
+            if handle.read() == before[path]:
+                continue
+        dest = os.path.join(stash_dir, os.path.relpath(path, site_dir))
+        os.makedirs(os.path.dirname(dest), exist_ok=True)
+        with open(dest, "wb") as handle:
+            handle.write(before[path])
+        changed += 1
+    return changed, assets, navs
+
+
+def restore_committed(site_dir, stash_dir):
+    """Every page share_committed saved, back as it was; pages restored."""
+    restored = 0
+    for base, _dirs, names in os.walk(stash_dir):
+        for name in names:
+            src = os.path.join(base, name)
+            dest = os.path.join(site_dir, os.path.relpath(src, stash_dir))
+            os.makedirs(os.path.dirname(dest), exist_ok=True)
+            shutil.copyfile(src, dest)
+            restored += 1
+    return restored
+
+
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
+    if argv and argv[0] == "--restore-committed":
+        site, stash = argv[1], argv[2]
+        print("wrap-site: {0} committed page(s) back as built".format(restore_committed(site, stash)))
+        return 0
     if argv and argv[0] == "--inline-data":
         site = argv[1] if len(argv) > 1 else os.path.join(ROOT, "partner_site")
         print("wrap-site: {0} page(s) have their data inline again".format(inline_data(site)))
         return 0
+    stash = None
+    if "--share-committed" in argv:
+        i = argv.index("--share-committed")
+        stash = argv[i + 1]
+        argv = argv[:i] + argv[i + 2:]
     site = argv[0] if argv else os.path.join(ROOT, "partner_site")
     fixed = fix_member_links(site)
     if fixed:
@@ -438,6 +495,11 @@ def main(argv=None):
             changed, navs, ASSETS))
     pages, moved = share_data(site)
     print("wrap-site: {0} page(s) load their data from /{1}/ ({2:.1f} MB)".format(pages, ASSETS, moved / 1e6))
+    if stash and keep:
+        changed, assets, navs = share_committed(site, keep, stash)
+        print("wrap-site: {0} committed page(s) share their styles, scripts and menus in this copy "
+              "({1} style/script and {2} menu file(s)); saved in {3} to go back after the upload".format(
+                  changed, assets, navs, stash))
     print(size_line(site))
     return 0
 

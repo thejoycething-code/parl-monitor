@@ -149,6 +149,12 @@ if [ -z "${GITHUB_ACTIONS:-}" ] && [ -f "$STORE" ]; then
 fi
 WORK="$(mktemp -d -t deploy-tracker.XXXXXX)"
 restore() {
+  # A job that stops between the wrap and the upload puts the committed pages
+  # back as built, so nothing shared is ever committed.
+  if [ -d "$WORK/committed-pages" ] && declare -F put_committed_back >/dev/null; then
+    put_committed_back >/dev/null 2>&1 \
+      || echo "  [warn] could not put the committed pages back; git checkout -- partner_site before committing"
+  fi
   # Code tests still running when the job stops early go with it.
   if [ -n "${EARLY_PID:-}" ]; then pkill -TERM -P "$EARLY_PID" 2>/dev/null; kill "$EARLY_PID" 2>/dev/null; wait "$EARLY_PID" 2>/dev/null; fi
   rm -rf "$WORK"
@@ -390,7 +396,15 @@ uk_pull python3 tools/pull_elections.py --if-empty || echo "elections not pulled
 t python3 tools/make_elections_page.py partner_site || exit 1
 t python3 tools/make_coverage_page.py partner_site || echo "data health page not built"   # Data health, beside Index (26 Oct 2026)
 t python3 tools/member_photos.py pack partner_site || echo "member photos not packed; cards show initials"
-t python3 tools/wrap_site.py partner_site || exit 1
+put_committed_back() {
+  python3 tools/wrap_site.py --restore-committed partner_site "$WORK/committed-pages" \
+    && python3 tools/wrap_site.py --inline-data partner_site
+}
+# The committed pages share their styles, scripts and menus in this copy too
+# (tools/wrap_site.py share_committed, 27 November 2026): each is saved
+# first, in $WORK/committed-pages, and put back after the upload below, or
+# by restore() if the job stops before then.
+t python3 tools/wrap_site.py partner_site --share-committed "$WORK/committed-pages" || exit 1
 
 # Vercel prints its labelled lines (Inspect, Production) to STDERR, so both
 # are kept (7 Sept 2026); the summary line never fails a deploy that happened.
@@ -435,6 +449,8 @@ esac
 grep -E "Production" "$WORK/deploy.log" | tail -1 || echo "deployed (see log)"
 # The vote pages' data back inline (tools/wrap_site.py share_data, 19 November
 # 2026): what this job commits is each page whole, as built.
+t python3 tools/wrap_site.py --restore-committed partner_site "$WORK/committed-pages" || exit 1
+rm -rf "$WORK/committed-pages"            # back as built: restore() must not apply them again
 t python3 tools/wrap_site.py --inline-data partner_site || exit 1
 
 # A division payload fetched for a newly configured id lands here. Only the
