@@ -1595,8 +1595,35 @@ class VacuumTests(unittest.TestCase):
         conn.commit()
         conn.close()
 
+        # The store above frees under a megabyte: these tests are about the
+        # VACUUM itself, so the space threshold is off unless a test sets it.
+        patcher = mock.patch.object(db_state, "VACUUM_MIN_FREE", 0)
+        patcher.start()
+        self.addCleanup(patcher.stop)
+
     def tearDown(self):
         self.tmp.cleanup()
+
+    def test_skipped_when_it_would_win_back_too_little(self):
+        with open(self.path, "rb") as handle:
+            raw = handle.read()
+        lines = []
+        with mock.patch.object(db_state, "VACUUM_MIN_FREE", 10 ** 9):
+            self.assertFalse(db_state.vacuum_store(self.path, log=lines.append))
+        self.assertTrue(any("vacuum skipped" in ln and "to win back" in ln for ln in lines), lines)
+        with open(self.path, "rb") as handle:
+            self.assertEqual(handle.read(), raw)
+
+    def test_runs_when_the_free_pages_reach_the_threshold(self):
+        free = db_state._free_pages_bytes(self.path)
+        self.assertGreater(free, 0)
+        with mock.patch.object(db_state, "VACUUM_MIN_FREE", free):
+            self.assertTrue(db_state.vacuum_store(self.path, log=lambda _l: None))
+        self.assertEqual(db_state._free_pages_bytes(self.path), 0)
+
+    def test_the_default_threshold_is_64_mb(self):
+        src = open(os.path.join(ROOT, "tools", "db_state.py"), encoding="utf-8").read()
+        self.assertIn("VACUUM_MIN_FREE = 64_000_000", src)
 
     def _count(self):
         import sqlite3
