@@ -4821,16 +4821,16 @@
       "sha256": "7e7f715f9ac73ce256f4a01936c04f4bf09918d3a9a061c76ab3564db5da70ac"
     },
     "2026-11-27": {
-      "bytes": 1038110,
+      "bytes": 2209654,
       "feeds": [
         "eu-texts",
         "social-posts"
       ],
-      "files": 1430,
-      "parts": 2,
+      "files": 3710,
+      "parts": 3,
       "published_by": "local",
-      "published_utc": "2026-11-27T00:19:17Z",
-      "sha256": "160470c3864c6e050603ded31fc6e8a50c76bb1461b4db32479ffe08a61bc947"
+      "published_utc": "2026-11-27T00:59:14Z",
+      "sha256": "0ad9da73272a8bb25d91286571088075754fc8b805c44d491c93a33c8e0ca114"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
