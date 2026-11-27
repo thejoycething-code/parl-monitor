@@ -15,7 +15,11 @@ Group spells, as the source dates them: 50PLUS (7 November 2018 to 26 February 2
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
+- abortion (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-06-18; weak (automatic verdict, not signed off)).
+- marriage and family (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-05-14; weak (automatic verdict, not signed off)).
+- religious freedom (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-02-12; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-12-18; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/nl-5ca-*.csv).
 
 ## Votes on our ground (41)
 

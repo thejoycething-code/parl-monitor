@@ -26,7 +26,7 @@
  },
  "https://data.niassembly.gov.uk": {
   "first": "2026-11-15",
-  "last": "2026-11-23",
+  "last": "2026-11-25",
   "reason": "502"
  },
  "https://dziennik.lodzkie.eu": {
@@ -69,6 +69,11 @@
   "last": "2026-11-22",
   "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
  },
+ "https://search.parliament.tas.gov.au": {
+  "first": "2026-11-26",
+  "last": "2026-11-26",
+  "reason": "503"
+ },
  "https://service.salzburg.gv.at": {
   "first": "2026-11-14",
   "last": "2026-11-21",
@@ -76,7 +81,7 @@
  },
  "https://sistemas.asamblea.gob.pa": {
   "first": "2026-10-12",
-  "last": "2026-11-24",
+  "last": "2026-11-26",
   "reason": "500"
  },
  "https://sjconsulta.csjn.gov.ar": {

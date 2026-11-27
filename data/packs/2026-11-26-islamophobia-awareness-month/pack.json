@@ -1,0 +1,438 @@
+{
+ "event_start": "2026-11-26T09:33:30+00:00",
+ "title": "Islamophobia Awareness Month",
+ "house": "Commons",
+ "date": "2026-11-26",
+ "ext_id": "CC1EF749-ED40-4033-9137-D4450A158F81",
+ "event": "003c9c98-5501-4236-a7bf-281398b97ee3",
+ "divisions": [],
+ "location": "Westminster Hall",
+ "manifest": "https://2F0F8Fc-az-westeurope-fsly.cdn.redbee.live/ukparliament/parliamentlive/assets/003c9c98-5501-4236-a7bf-281398b97ee3_0D62A9b/materials/3oujMyWKfS_0D62A9b/vod-idx.ism/.m3u8",
+ "directions": {
+  "5285": {
+   "stance": 2,
+   "why": "Defends free speech: criticism, mockery and satire are not violence and no religion should be shielded.",
+   "words": 1689,
+   "by": "session"
+  },
+  "5180": {
+   "stance": 0,
+   "why": "Opens debate on anti-Muslim hatred; calls for action but no stance on speech or belief shown.",
+   "words": 1522,
+   "by": "session"
+  },
+  "4131": {
+   "stance": 1,
+   "why": "Calls freedom of religion and conscience a cornerstone of democracy; links tensions to illegal migration.",
+   "words": 1449,
+   "by": "session"
+  },
+  "4409": {
+   "stance": 0,
+   "why": "Describes rising anti-Muslim hate crime and asks what is being done; no direction on our areas.",
+   "words": 1396,
+   "by": "session"
+  },
+  "4870": {
+   "stance": 0,
+   "why": "Notes freedom of expression must be upheld but mainly recounts anti-Muslim hostility; direction unclear.",
+   "words": 1389,
+   "by": "session"
+  },
+  "4268": {
+   "stance": 0,
+   "why": "Cites hate crime statistics and media coverage; calls to combat division, no clear direction.",
+   "words": 1096,
+   "by": "session"
+  },
+  "4591": {
+   "stance": 0,
+   "why": "Cites rising Islamophobic incidents and urges action; no stance on speech or religious freedom shown.",
+   "words": 978,
+   "by": "session"
+  },
+  "5360": {
+   "stance": 0,
+   "why": "Recounts online abuse and hate crime figures; no clear direction on our areas.",
+   "words": 806,
+   "by": "session"
+  },
+  "5447": {
+   "stance": 0,
+   "why": "Addresses disinformation and hostility towards Muslim communities; no direction on our areas.",
+   "words": 774,
+   "by": "session"
+  },
+  "5484": {
+   "stance": 0,
+   "why": "Raises Muslim women's experience of abuse and underreporting; no direction on our areas.",
+   "words": 680,
+   "by": "session"
+  },
+  "5268": {
+   "stance": 0,
+   "why": "Details attacks and hate crime statistics against Muslims; no direction on our areas.",
+   "words": 626,
+   "by": "session"
+  },
+  "5227": {
+   "stance": 0,
+   "why": "Personal testimony on diversity and rising anti-Muslim hate; no direction on our areas.",
+   "words": 508,
+   "by": "session"
+  },
+  "178": {
+   "stance": 0,
+   "why": "Technical point on hate crime recording and statistics; no direction on our areas.",
+   "words": 321,
+   "by": "session"
+  },
+  "4638": {
+   "stance": 0,
+   "why": "Intervention citing hate crime rise and criticising parties; no direction on our areas.",
+   "words": 118,
+   "by": "session"
+  },
+  "4790": {
+   "stance": 0,
+   "why": "Intervention asking about an anti-racist framework in higher education; direction unclear.",
+   "words": 68,
+   "by": "session"
+  }
+ },
+ "areas": [
+  6,
+  7,
+  8,
+  9
+ ],
+ "speakers": [
+  {
+   "key": "5285",
+   "name": "Katie Lam",
+   "party": "Con",
+   "seat": "Weald of Kent",
+   "spans": [
+    [
+     "2026-11-26T16:07:00+00:00",
+     "2026-11-26T16:08:49.606851+00:00"
+    ],
+    [
+     "2026-11-26T16:09:09.038536+00:00",
+     "2026-11-26T16:10:10.977034+00:00"
+    ],
+    [
+     "2026-11-26T16:10:42.553523+00:00",
+     "2026-11-26T16:11:01.074348+00:00"
+    ],
+    [
+     "2026-11-26T16:11:07.450370+00:00",
+     "2026-11-26T16:11:35.990658+00:00"
+    ],
+    [
+     "2026-11-26T16:11:43.277540+00:00",
+     "2026-11-26T16:12:02.101985+00:00"
+    ],
+    [
+     "2026-11-26T16:12:44.001557+00:00",
+     "2026-11-26T16:13:27.722849+00:00"
+    ],
+    [
+     "2026-11-26T16:13:44.725574+00:00",
+     "2026-11-26T16:14:50.003893+00:00"
+    ],
+    [
+     "2026-11-26T16:14:57.594395+00:00",
+     "2026-11-26T16:15:07.310237+00:00"
+    ],
+    [
+     "2026-11-26T16:15:14.597120+00:00",
+     "2026-11-26T16:15:34.636045+00:00"
+    ],
+    [
+     "2026-11-26T16:15:34.636045+00:00",
+     "2026-11-26T16:16:21.089918+00:00"
+    ],
+    [
+     "2026-11-26T16:16:27.465940+00:00",
+     "2026-11-26T16:17:02.382250+00:00"
+    ],
+    [
+     "2026-11-26T16:17:08.758272+00:00",
+     "2026-11-26T16:18:00.373686+00:00"
+    ],
+    [
+     "2026-11-26T16:18:33.468276+00:00",
+     "2026-11-26T16:18:59.275983+00:00"
+    ],
+    [
+     "2026-11-26T16:19:18.404048+00:00",
+     "2026-11-26T16:20:00+00:00"
+    ]
+   ],
+   "first": "2026-11-26T16:07:00+00:00"
+  },
+  {
+   "key": "5180",
+   "name": "Nesil Caliskan",
+   "party": "Lab",
+   "seat": "Barking",
+   "spans": [
+    [
+     "2026-11-26T15:00:00+00:00",
+     "2026-11-26T15:01:14+00:00"
+    ],
+    [
+     "2026-11-26T15:02:07+00:00",
+     "2026-11-26T15:07:50+00:00"
+    ],
+    [
+     "2026-11-26T15:08:23+00:00",
+     "2026-11-26T15:11:51+00:00"
+    ]
+   ],
+   "first": "2026-11-26T15:00:00+00:00"
+  },
+  {
+   "key": "4131",
+   "name": "Jim Shannon",
+   "party": "DUP",
+   "seat": "Strangford",
+   "spans": [
+    [
+     "2026-11-26T15:12:00+00:00",
+     "2026-11-26T15:16:07.979140+00:00"
+    ],
+    [
+     "2026-11-26T15:16:29.491525+00:00",
+     "2026-11-26T15:22:00+00:00"
+    ]
+   ],
+   "first": "2026-11-26T15:12:00+00:00"
+  },
+  {
+   "key": "4409",
+   "name": "Naz Shah",
+   "party": "Lab",
+   "seat": "Bradford West",
+   "spans": [
+    [
+     "2026-11-26T15:16:07.979140+00:00",
+     "2026-11-26T15:16:29.491525+00:00"
+    ],
+    [
+     "2026-11-26T15:37:06.767538+00:00",
+     "2026-11-26T15:37:10.976616+00:00"
+    ],
+    [
+     "2026-11-26T15:38:00+00:00",
+     "2026-11-26T15:45:30+00:00"
+    ],
+    [
+     "2026-11-26T16:11:01.074348+00:00",
+     "2026-11-26T16:11:07.450370+00:00"
+    ],
+    [
+     "2026-11-26T16:11:35.990658+00:00",
+     "2026-11-26T16:11:43.277540+00:00"
+    ],
+    [
+     "2026-11-26T16:12:02.101985+00:00",
+     "2026-11-26T16:12:44.001557+00:00"
+    ],
+    [
+     "2026-11-26T16:16:21.089918+00:00",
+     "2026-11-26T16:16:27.465940+00:00"
+    ],
+    [
+     "2026-11-26T16:17:02.382250+00:00",
+     "2026-11-26T16:17:08.758272+00:00"
+    ],
+    [
+     "2026-11-26T16:18:00.373686+00:00",
+     "2026-11-26T16:18:33.468276+00:00"
+    ]
+   ],
+   "first": "2026-11-26T15:16:07.979140+00:00"
+  },
+  {
+   "key": "4870",
+   "name": "Florence Eshalomi",
+   "party": null,
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-26T16:20:00+00:00",
+     "2026-11-26T16:24:22+00:00"
+    ],
+    [
+     "2026-11-26T16:24:52+00:00",
+     "2026-11-26T16:29:57+00:00"
+    ]
+   ],
+   "first": "2026-11-26T16:20:00+00:00"
+  },
+  {
+   "key": "4268",
+   "name": "Steve Reed",
+   "party": "Lab/Co-op",
+   "seat": "Streatham and Croydon North",
+   "spans": [
+    [
+     "2026-11-26T15:22:00+00:00",
+     "2026-11-26T15:29:24+00:00"
+    ]
+   ],
+   "first": "2026-11-26T15:22:00+00:00"
+  },
+  {
+   "key": "4591",
+   "name": "Sarah Olney",
+   "party": "LD",
+   "seat": "Richmond Park",
+   "spans": [
+    [
+     "2026-11-26T16:02:00+00:00",
+     "2026-11-26T16:07:00+00:00"
+    ],
+    [
+     "2026-11-26T16:13:27.722849+00:00",
+     "2026-11-26T16:13:44.725574+00:00"
+    ]
+   ],
+   "first": "2026-11-26T16:02:00+00:00"
+  },
+  {
+   "key": "5360",
+   "name": "David Pinto-Duschinsky",
+   "party": "Lab",
+   "seat": "Hendon",
+   "spans": [
+    [
+     "2026-11-26T15:47:00+00:00",
+     "2026-11-26T15:52:26+00:00"
+    ],
+    [
+     "2026-11-26T16:18:59.275983+00:00",
+     "2026-11-26T16:19:05.652005+00:00"
+    ]
+   ],
+   "first": "2026-11-26T15:47:00+00:00"
+  },
+  {
+   "key": "5447",
+   "name": "Hannah Spencer",
+   "party": "Green",
+   "seat": "Gorton and Denton",
+   "spans": [
+    [
+     "2026-11-26T15:30:00+00:00",
+     "2026-11-26T15:34:57+00:00"
+    ],
+    [
+     "2026-11-26T16:10:10.977034+00:00",
+     "2026-11-26T16:10:28.283379+00:00"
+    ],
+    [
+     "2026-11-26T16:10:37.088361+00:00",
+     "2026-11-26T16:10:42.553523+00:00"
+    ]
+   ],
+   "first": "2026-11-26T15:30:00+00:00"
+  },
+  {
+   "key": "5484",
+   "name": "Sagal Abdi-Wali",
+   "party": "Lab",
+   "seat": "Holborn and St Pancras",
+   "spans": [
+    [
+     "2026-11-26T15:35:00+00:00",
+     "2026-11-26T15:37:06.767538+00:00"
+    ],
+    [
+     "2026-11-26T15:37:10.976616+00:00",
+     "2026-11-26T15:38:00+00:00"
+    ]
+   ],
+   "first": "2026-11-26T15:35:00+00:00"
+  },
+  {
+   "key": "5268",
+   "name": "Iqbal Mohamed",
+   "party": "Ind",
+   "seat": "Dewsbury and Batley",
+   "spans": [
+    [
+     "2026-11-26T15:58:00+00:00",
+     "2026-11-26T16:01:28+00:00"
+    ],
+    [
+     "2026-11-26T16:08:49.606851+00:00",
+     "2026-11-26T16:09:09.038536+00:00"
+    ],
+    [
+     "2026-11-26T16:14:50.003893+00:00",
+     "2026-11-26T16:14:57.594395+00:00"
+    ],
+    [
+     "2026-11-26T16:24:22+00:00",
+     "2026-11-26T16:24:52+00:00"
+    ]
+   ],
+   "first": "2026-11-26T15:58:00+00:00"
+  },
+  {
+   "key": "5227",
+   "name": "Jas Athwal",
+   "party": "Lab",
+   "seat": "Ilford South",
+   "spans": [
+    [
+     "2026-11-26T15:53:00+00:00",
+     "2026-11-26T15:56:00+00:00"
+    ]
+   ],
+   "first": "2026-11-26T15:53:00+00:00"
+  },
+  {
+   "key": "178",
+   "name": "John McDonnell",
+   "party": "Lab",
+   "seat": "Hayes and Harlington",
+   "spans": [
+    [
+     "2026-11-26T15:56:00+00:00",
+     "2026-11-26T15:58:00+00:00"
+    ]
+   ],
+   "first": "2026-11-26T15:56:00+00:00"
+  },
+  {
+   "key": "4638",
+   "name": "Mr Tanmanjeet Singh Dhesi",
+   "party": "Lab",
+   "seat": "Slough",
+   "spans": [
+    [
+     "2026-11-26T15:01:14+00:00",
+     "2026-11-26T15:02:07+00:00"
+    ]
+   ],
+   "first": "2026-11-26T15:01:14+00:00"
+  },
+  {
+   "key": "4790",
+   "name": "Apsana Begum",
+   "party": "Lab",
+   "seat": "Poplar and Limehouse",
+   "spans": [
+    [
+     "2026-11-26T15:07:50+00:00",
+     "2026-11-26T15:08:23+00:00"
+    ]
+   ],
+   "first": "2026-11-26T15:07:50+00:00"
+  }
+ ]
+}

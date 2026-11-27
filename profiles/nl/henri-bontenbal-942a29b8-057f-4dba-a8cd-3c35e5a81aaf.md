@@ -15,31 +15,32 @@ Group spells, as the source dates them: CDA (1 June 2021 to 14 September 2021); 
 
 ## 5CA placement
 
-- abortion (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-03; weak (automatic verdict, not signed off)).
-- conversion practices (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-09-09; derived (group vote, confirmed reading; not the member's own record)).
-- free speech and civil liberties (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-06-16; derived (group vote, confirmed reading; not the member's own record)).
+- abortion (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-27; weak (automatic verdict, not signed off)).
+- assisted dying (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-25; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-17; weak (automatic verdict, not signed off)).
 - gender medicine and children (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-04-07; derived (group vote, confirmed reading; not the member's own record)).
-- marriage and family (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-06-16; derived (group vote, confirmed reading; not the member's own record)).
-- parental rights and education (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-10-06; derived (group vote, confirmed reading; not the member's own record)).
-- prostitution and trafficking (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-10-06; derived (group vote, confirmed reading; not the member's own record)).
-- religious freedom (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-06-11; derived (group vote, confirmed reading; not the member's own record)).
-- sex-based rights (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 weeks ago; strong (recorded vote, signed reading)).
-- surrogacy and embryology (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-17; weak (automatic verdict, not signed off)).
+- parental rights and education (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-23; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-24; weak (automatic verdict, not signed off)).
+- religious freedom (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-22; weak (automatic verdict, not signed off)).
+- sex-based rights (Tweede Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 6 weeks ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Tweede Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (717)
+## Votes on our ground (719)
 
 Recorded positions (26): “Tegen” 17, “Voor” 9.
-DERIVED positions (691, from the group's vote, X5; not recorded per member): “Voor” 405, “Tegen” 286.
-By area (every vote): abortion: “Tegen” 40, “Voor” 30; assisted dying: “Voor” 29, “Tegen” 11; gender medicine and children: “Tegen” 12, “Voor” 7; conversion practices: “Voor” 3, “Tegen” 2; sex-based rights: “Voor” 54, “Tegen” 33; parental rights and education: “Voor” 44, “Tegen” 39; free speech and civil liberties: “Voor” 62, “Tegen” 53; religious freedom: “Voor” 46, “Tegen” 39; marriage and family: “Voor” 42, “Tegen” 31; surrogacy and embryology: “Voor” 26, “Tegen” 25; prostitution and trafficking: “Voor” 91, “Tegen” 36; organ donation: “Voor” 6, “Tegen” 2.
+DERIVED positions (693, from the group's vote, X5; not recorded per member): “Voor” 406, “Tegen” 287.
+By area (every vote): abortion: “Tegen” 40, “Voor” 30; assisted dying: “Voor” 29, “Tegen” 11; gender medicine and children: “Tegen” 12, “Voor” 7; conversion practices: “Voor” 3, “Tegen” 2; sex-based rights: “Voor” 54, “Tegen” 33; parental rights and education: “Voor” 44, “Tegen” 39; free speech and civil liberties: “Voor” 63, “Tegen” 54; religious freedom: “Voor” 46, “Tegen” 39; marriage and family: “Voor” 42, “Tegen” 31; surrogacy and embryology: “Voor” 26, “Tegen” 25; prostitution and trafficking: “Voor” 91, “Tegen” 36; organ donation: “Voor” 6, “Tegen” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 26 vote(s): with their party's majority 26, against it 0.
-With us or against us, on the 20 recorded vote(s) with a verdict: with us 5, against us 15 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 21 recorded vote(s) with a verdict: with us 6, against us 15 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 24 Nov 2026 | Voor (DERIVED) | CDA (group's vote on the day, X5) | [Motie van het lid Rajkowski c.s. over mogelijkheden in kaart brengen voor het opzetten van een Dutch response-account om desinformatie en v…](https://www.tweedekamer.nl/zoeken?qry=2026Z25595) | free speech and civil liberties, tier 2 |
+| 17 Nov 2026 | Tegen (DERIVED) | CDA (group's vote on the day, X5) | [Motie van het lid Lammers over inzicht in hoeveel politiecapaciteit er wordt besteed aan de beoordeling en behandeling van aangiften wegens…](https://www.tweedekamer.nl/zoeken?qry=2026Z24734) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 3 Nov 2026 | Tegen | CDA (at the vote) | [Motie van het lid Maeijer over geen financiële drempels opwerpen die het onmogelijk maken om thuis of in een hospice te sterven](https://www.tweedekamer.nl/zoeken?qry=2026Z22476) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 | 27 Oct 2026 | Tegen | CDA (at the vote) | [Motie van het lid Bikker over stoppen met de verruiming rondom het zonder medische indicatie abortus uitvoeren bij 22 of 23 weken zwangersc…](https://www.tweedekamer.nl/zoeken?qry=2026Z22495) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 27 Oct 2026 | Tegen | CDA (at the vote) | [Motie van het lid Diederik van Dijk over afkeuring uitspreken over het beleid van de regering inzake de pilot die abortussen vanaf 22 weken…](https://www.tweedekamer.nl/zoeken?qry=2026Z22489) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | abortion, tier 1 |
@@ -58,10 +59,8 @@ The latest 20:
 | 13 Oct 2026 | Tegen (DERIVED) | CDA (group's vote on the day, X5) | [Motie van het lid Clemminck over een protocol voor het identificeren van personen die worden verdacht van strafbare feiten en het veiligste…](https://www.tweedekamer.nl/zoeken?qry=2026Z21298) · bill's areas | free speech and civil liberties, tier 2 |
 | 13 Oct 2026 | Voor (DERIVED) | CDA (group's vote on the day, X5) | [Motie van het lid Clemminck over het identificeren en strafrechtelijk aanpakken van alle deelnemers aan snelwegblokkades die aantoonbaar st…](https://www.tweedekamer.nl/zoeken?qry=2026Z21297) · bill's areas | free speech and civil liberties, tier 2 |
 | 13 Oct 2026 | Voor (DERIVED) | CDA (group's vote on the day, X5) | [Motie van het lid Clemminck over een uitvoeringsplan voor het ondersteunen van benadeelden bij het verhalen van schade door geweld en verni…](https://www.tweedekamer.nl/zoeken?qry=2026Z21296) · bill's areas | free speech and civil liberties, tier 2 |
-| 13 Oct 2026 | Voor (DERIVED) | CDA (group's vote on the day, X5) | [Motie van het lid Sneller over zorgen voor een verbeterde incidentregistratie](https://www.tweedekamer.nl/zoeken?qry=2026Z21294) · bill's areas | free speech and civil liberties, tier 2 |
-| 13 Oct 2026 | Tegen (DERIVED) | CDA (group's vote on the day, X5) | [Motie van het lid Martens-America over de wijziging van de Wet openbare manifestaties versneld naar de Kamer sturen](https://www.tweedekamer.nl/zoeken?qry=2026Z21292) | free speech and civil liberties, tier 2 |
 
-697 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+699 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (7)
 
@@ -80,7 +79,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **vaste commissie voor Klimaat en Groene Groei**: took part in 0 of 25 debate(s), 2025-11-27 to 2026-10-26.
+- **vaste commissie voor Klimaat en Groene Groei**: took part in 0 of 26 debate(s), 2025-11-27 to 2026-11-25.
 - **vaste commissie voor Financiën**: took part in 0 of 18 debate(s), 2026-03-04 to 2026-11-09.
 - **vaste commissie voor Buitenlandse Zaken**: took part in 0 of 17 debate(s), 2025-12-09 to 2026-11-05.
 - **vaste commissie voor Asiel en Migratie**: took part in 0 of 14 debate(s), 2025-12-09 to 2026-10-29.

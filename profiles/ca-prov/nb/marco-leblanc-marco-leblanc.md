@@ -16,7 +16,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 60th Legislature: Liberal Party of New Brunswick, seat not recorded; 17 May 2023 to 6 June 2024 (party-hansard)
 - 60th Legislature: party not recorded, Restigouche-Chaleur; 17 October 2023 to 7 June 2024 (journal-60-3)
 - 61th Legislature: Liberal Party, Belle-Baie-Belledune (roster)
-- 61th Legislature: Liberal Party of New Brunswick, seat not recorded; 27 November 2024 to 12 June 2026 (party-hansard)
+- 61th Legislature: Liberal Party of New Brunswick, seat not recorded; 27 November 2024 to 22 October 2026 (party-hansard)
 
 ## 5CA placement
 
@@ -26,7 +26,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## Votes on our ground (2)
 
-Recorded positions (2): “Yea” 2. Only divisions whose printed totals match the names read are shown.
+Recorded positions (2): “Yea” 2. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|

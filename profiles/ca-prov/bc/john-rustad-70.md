@@ -4,7 +4,7 @@ British Columbia, Legislative Assembly of British Columbia. From the parliamenta
 
 - **Party:** Conservative Party of British Columbia; latest seen in the member list
 - **Constituency:** Nechako Lakes
-- **Status:** sitting, on the legislature's current list
+- **Status:** former member
 - **Role:** Member of the Legislative Assembly (MLA)
 - **Source id:** `70`
 
@@ -23,7 +23,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 42th Legislature: Independent, seat not recorded; 4 October 2022 to 11 May 2023 (party-hansard)
 - 42th Legislature: Conservative Party of British Columbia, seat not recorded; 3 October 2023 to 16 May 2024 (party-hansard)
 - 43th Legislature: Conservative Party of British Columbia, seat not recorded; 18 February 2025 to 28 May 2026 (party-hansard)
-- 43th Legislature: Conservative Party of British Columbia, Nechako Lakes; 18 February 2025 to now (api)
+- 43th Legislature: Conservative Party of British Columbia, Nechako Lakes; 18 February 2025 to 22 September 2026 (api)
 
 ## 5CA placement
 
@@ -33,7 +33,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## Votes on our ground (6)
 
-Recorded positions (6): “Yea” 6. Only divisions whose printed totals match the names read are shown.
+Recorded positions (6): “Yea” 6. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|

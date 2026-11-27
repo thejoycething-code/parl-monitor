@@ -22,7 +22,9 @@ Per-senator rows into do_votes ONLY for votes whose voters are PROVEN
 that day) and whose positions are known: unanimous of those present, or
 the dissenters named by config/do-senate-named-dissent.yaml. Each such row
 carries the label "Sí (deducido del acta)" / "No (deducido del acta y
-prensa)", which is the flag the profiles print. 'Probable' votes keep their
+prensa)", which is the flag the profiles print. A `named_only` row in that
+file stores just the senators the source names ("No (según la prensa)"),
+on any vote, proven or not, and deduces nothing about the others. 'Probable' votes keep their
 header only and are never scored (Chris, 19 November 2026).
 
 Senators are keyed 'sen/<folded name>' in do_members (role 'Senador');
@@ -59,6 +61,9 @@ SENATE_SEATS = 32
 LABEL_YES = "Sí (deducido del acta)"
 LABEL_NO = "No (deducido del acta y prensa)"
 LABEL_NOT_YES = "No o abstención (deducido del acta y prensa)"
+LABEL_PRESS_NO = "No (según la prensa)"
+LABEL_PRESS_NOT_YES = "No o abstención (según la prensa)"
+LABEL_PRESS_YES = "Sí (según la prensa)"
 
 
 def make_client():
@@ -197,12 +202,16 @@ def store_acta(conn, acta, item, today, dissent, tax=None, wl=None):
              "total_votes": v["yes"], "present": v["present"], "members": SENATE_SEATS}
         own, areas = dr.classify_division(tax, wl, d, [])
         dr.store_division(conn, d, ref, own, areas, today)
-        if v["tier"] != "proven":
-            continue
-        proven += 1
         named = dissent.get((num, v["n"]))
         if named and str(named.get("date") or date) != str(date):
             named = None        # the same acta number in another period
+        if named and named.get("named_only"):
+            proven += v["tier"] == "proven"
+            rows += store_named_only(conn, acta, num, v, key, date, named, today)
+            continue
+        if v["tier"] != "proven":
+            continue
+        proven += 1
         positions = v["positions"]
         if not positions and named:
             positions = sa.apply_named_dissent(v, named["names"])
@@ -236,12 +245,54 @@ def store_acta(conn, acta, item, today, dissent, tax=None, wl=None):
     return len(resolved), proven, rows
 
 
+def store_named_only(conn, acta, num, v, key, date, named, today):
+    """A `named_only` row: the source names how these senators voted, and
+    nothing is deduced about anyone else. position "NO", "NOT_YES" or "SI".
+    Used where the acta cannot prove
+    who was present for the vote (tier not 'proven'), so the yes voters stay
+    unnamed. The names must be on that day's roll calls and must not
+    outnumber the vote's not-yes count; otherwise nothing is stored and the
+    row is a gap. Returns the rows written."""
+    rolled = {sa.member_key(n) for n in acta["opening"] + acta["late"] + acta["final"]}
+    keys = [sa.member_key(n) for n in named["names"]]
+    # position "SI" (25 November 2026): the source names the few who voted
+    # FOR a minority motion (an amendment adding the abortion causales, 7 of
+    # 28); they must not outnumber the yes count.
+    yes_row = named.get("position") == "SI"
+    room = v["yes"] if yes_row else v["not_yes"]
+    if len(set(keys)) > room or not set(keys) <= rolled:
+        _gap(conn, today, "named dissent does not fit acta {0} vote {1}".format(num, v["n"]))
+        return 0
+    if yes_row:
+        pos, label = "SI", LABEL_PRESS_YES
+    else:
+        pos, label = ("NO", LABEL_PRESS_NO) if named.get("position") == "NO" else ("NOT_YES", LABEL_PRESS_NOT_YES)
+    for name in named["names"]:
+        conn.execute("INSERT OR REPLACE INTO do_votes (division_key, member_key, name, party, position, label) "
+                     "VALUES (?,?,?,?,?,?)", (key, senator_key(name), name, None, pos, label))
+        conn.execute("INSERT INTO do_members (member_key, legislador_id, name, role, party, province, "
+                     "constituency, period, first_seen, last_seen) VALUES (?,?,?,?,?,?,?,?,?,?) "
+                     "ON CONFLICT(member_key) DO UPDATE SET last_seen=excluded.last_seen",
+                     (senator_key(name), 0, name, "Senador", None, None, None,
+                      "2024-2028" if (date or "") >= "2024-08-16" else "2020-2024", today, today))
+    # positions_read stays 0: only the named senators' positions are known
+    conn.execute("UPDATE do_divisions SET positions=? WHERE division_key=?", (len(named["names"]), key))
+    return len(named["names"])
+
+
 def run(conn, client, today, budget_s, log=print):
     if migrate_keys(conn, log=log):
         reresolve(conn, today, log=log)
     start, gaps = time.monotonic(), False
     dissent = load_dissent()
-    seen = {r[0] for r in conn.execute("SELECT item_uuid FROM do_senate_actas")}
+    apply_config_rows(conn, today, dissent, log=log)
+    # Read already: everything except an incomplete acta parsed by an older
+    # parser (src/do_senate_actas.PARSER_VERSION), which is read again.
+    seen = set()
+    for uuid, complete, parsed in conn.execute("SELECT item_uuid, complete, parsed FROM do_senate_actas").fetchall():
+        old = (json.loads(parsed or "{}").get("parser") or 1) < sa.PARSER_VERSION
+        if complete or not old:
+            seen.add(uuid)
     todo = []
     for coll, name in collections(client):
         for it in items(client, coll):
@@ -253,6 +304,7 @@ def run(conn, client, today, budget_s, log=print):
     for it in todo:
         if time.monotonic() - start > budget_s:
             _gap(conn, today, "budget spent; {0} actas left for the next run".format(len(todo) - totals[0]))
+            log("do-senate-actas: {0} actas, {1} votes, {2} proven, {3} senator positions".format(*totals))
             return 3
         try:
             url = pdf_url(client, it["uuid"])
@@ -270,6 +322,24 @@ def run(conn, client, today, budget_s, log=print):
         totals = [totals[0] + 1, totals[1] + votes, totals[2] + proven, totals[3] + rows]
     log("do-senate-actas: {0} actas, {1} votes, {2} proven, {3} senator positions".format(*totals))
     return 3 if gaps else 0
+
+
+def apply_config_rows(conn, today, dissent, log=print):
+    """Re-store each already-read acta that a named-dissent row points at, so
+    a row added to config/do-senate-named-dissent.yaml takes effect on the
+    next weekly, not only on a full --reresolve (25 November 2026: the
+    press rows of #893 and #896 named actas the store had read before)."""
+    n = 0
+    for (num, _vote), row in dissent.items():
+        for uuid, name, date, parsed in conn.execute(
+                "SELECT item_uuid, name, date, parsed FROM do_senate_actas WHERE acta=? AND date=? "
+                "AND parsed IS NOT NULL", (num, str(row.get("date") or ""))).fetchall():
+            store_acta(conn, json.loads(parsed), {"uuid": uuid, "name": name, "date": date}, today, dissent)
+            n += 1
+    conn.commit()
+    if n:
+        log("do-senate-actas: applied named-dissent rows to {0} stored actas".format(n))
+    return n
 
 
 def reresolve(conn, today, log=print):

@@ -17,18 +17,18 @@ Group spells, as the source dates them: PvdD (16 October 2018 to 3 February 2019
 
 - abortion (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-26; weak (automatic verdict, not signed off)).
 - assisted dying (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-26; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-18; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-24; weak (automatic verdict, not signed off)).
 - marriage and family (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-26; weak (automatic verdict, not signed off)).
 - parental rights and education (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-26; weak (automatic verdict, not signed off)).
-- prostitution and trafficking (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-03; weak (automatic verdict, not signed off)).
 - religious freedom (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-07-06; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-12-18; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (91)
+## Votes on our ground (112)
 
 Recorded positions (1): “Tegen” 1.
-DERIVED positions (90, from the group's vote, X5; not recorded per member): “Voor” 69, “Tegen” 21.
-By area (every vote): abortion: “Tegen” 5, “Voor” 3; assisted dying: “Voor” 3, “Tegen” 1; sex-based rights: “Voor” 6; parental rights and education: “Voor” 16, “Tegen” 3; free speech and civil liberties: “Voor” 14, “Tegen” 7; religious freedom: “Voor” 5; marriage and family: “Voor” 8, “Tegen” 3; prostitution and trafficking: “Voor” 15, “Tegen” 3.
+DERIVED positions (111, from the group's vote, X5; not recorded per member): “Voor” 86, “Tegen” 25.
+By area (every vote): abortion: “Voor” 10, “Tegen” 5; assisted dying: “Voor” 5, “Tegen” 1; sex-based rights: “Voor” 6; parental rights and education: “Voor” 17, “Tegen” 4; free speech and civil liberties: “Voor” 16, “Tegen” 8; religious freedom: “Voor” 6, “Tegen” 2; marriage and family: “Voor” 9, “Tegen” 3; surrogacy and embryology: “Voor” 1; prostitution and trafficking: “Voor” 15, “Tegen” 3; organ donation: “Voor” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -57,7 +57,7 @@ The latest 20:
 | 18 Oct 2023 | Tegen (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van de leden Slootweg en Kuik over tenminste vasthouden aan het deel van de verordening dat ziet op de verplichting aan communicatied…](https://www.tweedekamer.nl/zoeken?qry=2023Z17673) | prostitution and trafficking, tier 2 |
 | 17 Oct 2023 | Tegen (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid Stoffer over in EU- en VN-verband steun uitspreken voor het Israëlische recht op zelfverdediging](https://www.tweedekamer.nl/zoeken?qry=2023Z17214) · bill's areas · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-71 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+92 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

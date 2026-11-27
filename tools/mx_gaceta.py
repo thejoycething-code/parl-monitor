@@ -162,6 +162,11 @@ PRESENTER = re.compile(
     r"(.+?)(?:,\s*(?:del|de)\s+(?:Grupo Parlamentario|Partido)\s+(?:del?\s+)?(.+?))?\.?\s*$", re.S)
 
 
+# An Anexo III that is the proposiciones (its index title reads "Proposiciones
+# con punto de acuerdo ..." or similar).
+PROPOSICIONES_TITLE = re.compile(r"proposici|punto de acuerdo", re.I)
+
+
 def proposiciones(page, date, url):
     """[{n, title, text, asker, party, url}] of one Anexo III page (or a III-k
     page): the index lines are the titles, the blocks the texts."""
@@ -191,16 +196,24 @@ def sub_pages(page):
 def read_proposiciones(run, client, issues, wl=None):
     """Every issue's Anexo III, its group pages, each proposición classified."""
     for iso, (url, page) in sorted(issues.items()):
-        third = [(c, h) for c, h, _t in mxa.anexos(page) if c == "III"]
+        third = [(c, h, t) for c, h, t in mxa.anexos(page) if c == "III"]
         if not third:
             continue
         doc_id = "prop/{0}".format(iso)
         if not run.dry_run and cs.read_state(run.conn, CC, doc_id)[1] == "read" and iso < run.today:
             cs.seen(run.conn, CC, doc_id, run.today)
             continue
-        href = third[0][1]
+        href, title = third[0][1], third[0][2] or ""
         if not href.endswith(".html"):
-            run.gap("proposiciones of {0}: Anexo III is not a page ({1})".format(iso, href[-30:]))
+            if not PROPOSICIONES_TITLE.search(title):
+                # A PDF Anexo III that holds something else (25 November 2026,
+                # mx-annex-probe on 3 of 21 such days: a committee's acuerdo or
+                # programme, or the iniciativas received by the Comisión
+                # Permanente, which mx_iniciativas already holds from the
+                # Gaceta's lists). No proposiciones to read: the day is read.
+                run.read(doc_id, "questions", iso, "Anexo III is not proposiciones", 0, 0, 0)
+                continue
+            run.gap("proposiciones of {0}: Anexo III is a PDF ({1})".format(iso, href[-30:]))
             continue
         pages = []
         try:

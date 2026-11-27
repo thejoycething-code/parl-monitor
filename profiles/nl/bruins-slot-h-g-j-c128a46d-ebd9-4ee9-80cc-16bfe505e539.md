@@ -15,7 +15,12 @@ Group spells, as the source dates them: CDA (17 June 2010 to 4 June 2019).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
+- assisted dying (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-10-30; weak (automatic verdict, not signed off)).
+- parental rights and education (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-11-06; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-07-05; weak (automatic verdict, not signed off)).
+- religious freedom (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-03-07; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-12-18; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/nl-5ca-*.csv).
 
 ## Votes on our ground (542)
 

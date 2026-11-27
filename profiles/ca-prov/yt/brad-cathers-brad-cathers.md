@@ -19,20 +19,26 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 35th Legislature: Yukon Party, Lake Laberge (past-members)
 - 36th Legislature: Yukon Party, Lake Laberge (roster)
 
+## 5CA placement
+
+- Abortion (Yukon): **-**: AUTOMATIC verdict from our settled positions, 2022-11-02; weak (automatic verdict, not signed off).
+- From the provincial sheets (data/5ca/prov-5ca-yt-*.csv, tools/prov_5ca.py).
+
 ## Votes on our ground (1)
 
-Recorded positions (1): “Yea” 1. Only divisions whose printed totals match the names read are shown.
+Recorded positions (1): “Yea” 1. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 2 November 2022 | Yea | not dated at the vote | [motion (agreed to, 17-0)](https://yukonassembly.ca/sites/default/files/2023-03/journals-35-1-2022-10-06-2022-11-24.pdf#No.89) | abortion |
 
-## Debates on our ground they spoke in (18)
+## Debates on our ground they spoke in (19)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
+| 17 November 2026 | [Committee Of The Whole](https://yukonassembly.ca/sites/default/files/hansard/36-1-60.pdf) | 1 | parental rights education | Chair, for some parts of the member’s question, I don’t have the information at my fingertips. Again, as I noted, we are looking at this area right now with the |
 | 13 October 2026 | [Question - Organ donation](https://yukonassembly.ca/sites/default/files/hansard/36-1-42.pdf) | 3 | organ donation and transplant ethics | What I would point out to the member - perhaps she missed it - is in fact, earlier this year at my request, we began increased efforts through social media and |
 | 8 October 2026 | [Question - Health care](https://yukonassembly.ca/sites/default/files/hansard/36-1-41.pdf) | 1 | abortion | What I would first of all like to emphasize is that we have not made any changes regarding abortion services since taking office. I appreciate the issue that’s |
 | 29 April 2025 | [In recognition of Law Day](https://yukonassembly.ca/sites/default/files/hansard/35-1-253.pdf) | 1 | free speech, privacy and civil liberties, freedom of religion | Mr. Speaker, I rise on behalf of the Yukon Party Official Opposition to recognize Law Day, which is observed annually in recognition of the proclamation of the |

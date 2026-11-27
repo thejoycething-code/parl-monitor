@@ -17,12 +17,12 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## 5CA placement
 
-- Abortion (Manitoba): **++**: a vote, 8 years ago; strong (recorded vote, human-confirmed reading).
+- Abortion (Manitoba): **+**: a vote, 8 years ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-mb-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (4)
 
-Recorded positions (4): “Nay” 3, “Yea” 1. Only divisions whose printed totals match the names read are shown.
+Recorded positions (4): “Nay” 3, “Yea” 1. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|

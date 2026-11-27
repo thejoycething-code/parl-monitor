@@ -5,16 +5,20 @@ Colombia, Senado. From the parliamentary monitor's store; positions are as the r
 - **Party:** not given by the source
 - **Source id:** `senado/perez perez catalina del socorro`
 
-## Votes on our ground (6)
+## Votes on our ground (9)
 
-Recorded positions (6): “yes” 6.
-By area (every vote): abortion: “yes” 1; assisted dying: “yes” 1; sex-based rights: “yes” 3; marriage and family: “yes” 2; prostitution and trafficking: “yes” 1.
+Recorded positions (9): “yes” 8, “no” 1.
+By area (every vote): abortion: “yes” 1; assisted dying: “no” 1, “yes” 1; sex-based rights: “yes” 4; marriage and family: “yes” 3; prostitution and trafficking: “yes” 1.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 22 Nov 2023 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 064 de 2023 Senado: DIVORCIO POR MEDIO DE LA CUAL SE PERMITE EL DIVORCIO POR LA SOLA VOLUNTAD DE CUALQUIERA DE LOS D… · **watched** | marriage and family, tier 1 |
+| 2 Apr 2025 | yes | not known (as listed, not at the vote) | A la proposición positiva con que termina el informe de ponencia del Proyecto de Ley número 247 de 2024 Senado por medio de la cual se adop… | sex-based rights, tier 2 |
+| 26 Mar 2025 | no | not known (as listed, not at the vote) | A los Impedimentos presentados por los honorables Senadores Carlos Julio González Villa y Andrés Felipe Guerra Hoyos al Proyecto de Ley núm… | assisted dying, tier 2 |
+| 11 Dec 2024 | yes | not known (as listed, not at the vote) | Al informe de conciliación del Proyecto de Ley número 64 de 2023 Senado, 316 de 2023 Cámara por medio de la cual se permite el divorcio por… · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 1 |
+| 22 Nov 2023 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 064 de 2023 Senado: DIVORCIO POR MEDIO DE LA CUAL SE PERMITE EL DIVORCIO POR LA SOLA VOLUNTAD DE CUALQUIERA DE LOS D… · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 1 |
 | 9 Jul 2021 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 314 de 2020 Senado, 220 de 2019 Cámara: ALERTAS TEMPRANAS POR LA CUAL SE CREA EL SISTEMA NACIONAL DE ALERTAS TEMPRAN… | sex-based rights, prostitution and trafficking, tier 2 |
 | 29 Apr 2021 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 173 de 2020 Senado, 618 de 2021 Cámara: PROTECCIÓN Y CUIDADO NIÑEZ POR MEDIO DE LA CUAL SE ESTABLECEN PARÁMETROS PAR… | assisted dying, tier 2 |
 | 14 Apr 2021 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 129 de 2019 Senado: LACTANCIA MATERNA Por medio de la cual se protege y se incentiva la lactancia materna y las prác… | abortion, marriage and family, tier 2 |

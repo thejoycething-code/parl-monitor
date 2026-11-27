@@ -15,7 +15,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 17th Legislature: party not recorded, Inuvik Boot Lake (hansard-cover)
 - 18th Legislature: party not recorded, Inuvik Boot Lake (hansard-cover)
 
-## Debates on our ground they spoke in (7)
+## Debates on our ground they spoke in (8)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
@@ -28,3 +28,4 @@ Each day's debate on our ground where the Hansard names them as a speaker, with 
 | 6 June 2013 | [MOTION 18-17(4): ORGAN DONATION/HUMAN TISSUE ACT, CARRIED](https://www.ntlegislativeassembly.ca/sites/default/files/legacy/hn130606.pdf) | 1 | organ donation and transplant ethics | Thank you, Mr. Speaker. Last year on October 31 st, I made a Member‟s statement and asked quest ions of the Minister of Health and Social Services on stem cell |
 | 16 February 2012 | [Members' Statements](https://www.ntlegislativeassembly.ca/sites/default/files/legacy/hn120216.pdf) | 1 | abortion | Mahsi, Mr. Speaker. In one time or other, a lot of us have been bullied. In some cases, some of us may have been the bully. Today we come into the House talking |
 | 14 February 2012 | [Members' Statements](https://www.ntlegislativeassembly.ca/sites/default/files/legacy/hn120214.pdf) | 1 | abortion | I would like to commend the Stanton Territorial Health Authority for the work that they are doing in making their place of work smoke free and all of the premis |
+| 15 December 2011 | [Members' Statements](https://www.ntlegislativeassembly.ca/sites/default/files/legacy/day_9_-_december_15_2011.pdf) | 1 | abortion | Thank you, Mr. Speaker. We were fortunate enough and very privileged enough to see the launch of a new campaign, a unique campaign to combat the alcohol and dru |

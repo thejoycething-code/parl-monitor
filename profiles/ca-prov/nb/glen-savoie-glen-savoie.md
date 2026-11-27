@@ -32,7 +32,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 60th Legislature: party not recorded, Saint John East; 25 October 2022 to 17 October 2023 (journal-60-2)
 - 60th Legislature: party not recorded, Saint John East; 17 October 2023 to 7 June 2024 (journal-60-3)
 - 61th Legislature: Progressive Conservative Party, Saint John East (roster)
-- 61th Legislature: Progressive Conservative Party of New Brunswick, seat not recorded; 27 November 2024 to 12 June 2026 (party-hansard)
+- 61th Legislature: Progressive Conservative Party of New Brunswick, seat not recorded; 27 November 2024 to 22 October 2026 (party-hansard)
 
 ## 5CA placement
 
@@ -43,7 +43,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## Votes on our ground (5)
 
-Recorded positions (5): “Nay” 4, “Yea” 1. Only divisions whose printed totals match the names read are shown.
+Recorded positions (5): “Nay” 4, “Yea” 1. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -53,7 +53,7 @@ Recorded positions (5): “Nay” 4, “Yea” 1. Only divisions whose printed t
 | 31 May 2022 | Yea | Progressive Conservative Party of New Brunswick (at the vote) | [Motion (it was resolved in the affirmative, 25-18)](https://www.legnb.ca/content/house_business/60/1/journals/79210531e.pdf) | organ donation and transplant ethics |
 | 17 December 2020 | Nay | Progressive Conservative Party of New Brunswick (at the vote) | [Motion (the sub-amendment was defeated, 20-27)](https://www.legnb.ca/content/house_business/60/1/journals/13201217e.pdf) | abortion |
 
-## Debates on our ground they spoke in (3)
+## Debates on our ground they spoke in (4)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
@@ -62,3 +62,4 @@ Each day's debate on our ground where the Hansard names them as a speaker, with 
 | 13 June 2023 | [Government Motions re Business of House](https://www.legnb.ca/content/house_business/60/2/hansard/45%202023-06-13bil.pdf) | 1 | sex based rights, parental rights education | What I have heard time and time again, especially during the debate relating to Policy 713, is that when one side speaks, often the other side cuts them off, an |
 | 9 June 2023 | [Government Motions re Business of House](https://www.legnb.ca/content/house_business/60/2/hansard/44%202023-06-09bil.pdf) | 1 | sex based rights, parental rights education | Mr. McKee, after the Speaker called for third reading of Bill 39, An Act Respecting the Regional Health Authorities: Thank you, Mr. Speaker. I do not want to ta |
 | 22 November 2019 | [Government Motions for the Ordering of the Business of the House](https://www.legnb.ca/content/house_business/59/3/hansard/04%202019-11-22bil.pdf) | 1 | organ donation and transplant ethics | WHEREAS New Brunswick needs to change the organ donor program to an automatic organ donation system, with the option given to opt out of t program; |
+| 18 February 2015 | Debate on Motion 7 | 1 | free speech, privacy and civil liberties | If you have a boat and the people on one side are paddling furiously . . . I give the government members credit, and I hope that they are understanding this. I |

@@ -23,9 +23,25 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## Votes on our ground (2)
 
-Recorded positions (2): “Nay” 2. Only divisions whose printed totals match the names read are shown.
+Recorded positions (2): “Nay” 2. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 8 March 2018 | Nay | Progressive Conservative (at the vote) | [Bill 72 Education Reform (2018) Act∗ Third Reading (The motion is carried, 25-21)](https://nslegislature.ca/legislative-business/hansard-debates/assembly-63-session-1/house_18mar08) | parental rights education |
 | 2 March 2018 | Nay | Progressive Conservative (at the vote) | [Bill 72 Education Reform (2018) Act∗ Second Reading (The motion is carried, 24-22)](https://nslegislature.ca/legislative-business/hansard-debates/assembly-63-session-1/house_18mar02) | parental rights education |
+
+## Debates on our ground they spoke in (9)
+
+Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
+
+| Date | Debate | Their speeches | Areas | Excerpt |
+|---|---|---|---|---|
+| 3 March 2026 | [DNR: MIN. COMMENTS ON BUDGET CUTS - ADDRESS](https://nslegislature.ca/legislative-business/hansard-debates/assembly-65-session-1/house_26mar03) | 1 | free speech, privacy and civil liberties | One of the greatest things about being a Canadian is that there is free speech in this country. As you've seen around the world, not all countries have that pri |
+| 12 April 2023 | [INT'L DAY OF PINK: SUPPORT FOR LGBTQ+ COM. - RECOG.](https://nslegislature.ca/legislative-business/hansard-debates/assembly-64-session-1/house_23apr12) | 1 | gender medicine children, marriage family | In 2004, our province became only the ninth jurisdiction in the world to legalize same-sex marriage. Prior to that, in 2001, same-sex couples were granted the r |
+| 12 April 2023 | [Res. 622, MLA Expulsion Resolution: Need to Repeal - Recog. - notice given April 6, 2023. (Hon. Zach](https://nslegislature.ca/legislative-business/hansard-debates/assembly-64-session-1/house_23apr12) | 1 | free speech, privacy and civil liberties | I have misspoken in this House. I knew that I enjoyed the parliamentary privilege of freedom of speech, but I corrected the record, and I apologized. That's bec |
+| 26 October 2021 | [Bill No. 11 - Protecting Access to Health Services Act.](https://nslegislature.ca/legislative-business/hansard-debates/assembly-64-session-1/house_21oct26) | 1 | free speech, privacy and civil liberties | It will also respect the right to assemble at a safe distance. What will not be allowed is interference with patient access to health care. These are reasonable |
+| 12 April 2019 | [EPABA: 2ND ANN. BUS. EXPO. - THANKS](https://nslegislature.ca/legislative-business/hansard-debates/assembly-63-session-2/house_19apr12) | 1 | free speech, privacy and civil liberties | The EPABA, along with myself, will be hosting the second annual Business Expo on April 25, 2019, at our local Lions Club. Last year, the event began with repres |
+| 11 April 2019 | [Government Motions](https://nslegislature.ca/legislative-business/hansard-debates/assembly-63-session-2/house_19apr11) | 1 | organ donation and transplant ethics | We even see lack of consultation on good bills. One of those bills is the organ donation bill. What I am hearing from many is that they like the idea. One of my |
+| 12 September 2018 | [GIOVANNETTI, VANESSA: ORGAN DONATION - LIFE SAVING](https://nslegislature.ca/legislative-business/hansard-debates/assembly-63-session-2/house_18sep12) | 1 | organ donation and transplant ethics | Mr. Speaker, today, I would like to recognize Vanessa Amanda Giovannetti, the beloved daughter of a fellow physiotherapist and classmate of mine, Irma Vaughan. |
+| 10 April 2018 | [NTL. ORGAN DONATION MO. - CONSIDER DONATING](https://nslegislature.ca/legislative-business/hansard-debates/assembly-63-session-1/house_18apr10) | 1 | organ donation and transplant ethics | Today I rise to recognize national organ donation month. Here in Nova Scotia, donor week is April 23rd to 28th. |
+| 26 October 2017 | [Bill No. 16 - Adult Capacity and Decision-making Act.](https://nslegislature.ca/legislative-business/hansard-debates/assembly-63-session-1/house_17oct26) | 1 | assisted dying | I am wondering about - because we don't talk about it; I haven't heard it mentioned here in this sitting - assisted death. It took a long time to bring that leg |

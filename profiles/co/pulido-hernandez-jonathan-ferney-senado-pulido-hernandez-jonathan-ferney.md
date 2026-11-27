@@ -5,20 +5,20 @@ Colombia, Senado. From the parliamentary monitor's store; positions are as the r
 - **Party:** not given by the source
 - **Source id:** `senado/pulido hernandez jonathan ferney`
 
-## Bills and items on our ground they authored or introduced (4)
+## Votes on our ground (4)
 
-| Date | Title | Key | Role | Areas |
+Recorded positions (4): “yes” 3, “no” 1.
+By area (every vote): assisted dying: “yes” 1; sex-based rights: “yes” 2; marriage and family: “no” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 28 Jul 2026 | PROTECCIÓN CONSTITUCIONAL DE LA VIDA EN GESTACIÓN | camara/2026/114 | author | abortion, **watched** |
-| 9 Dec 2025 | CONTROL POLÍTICO A DIRECTORES DE UNIDADES ADMINISTRATIVAS | camara/2025/495 | author | free speech and civil liberties |
-| 30 Jul 2025 | LEY INFANCIA SIN PORNOGRAFÍA | camara/2025/130 | author | free speech and civil liberties, prostitution and trafficking |
-|  | LEY ÉL ES ÉL Y ELLA ES ELLA | camara/2026/367 | author | sex-based rights, parental rights and education, **watched** |
-
-## Committees and groups (1)
-
-- **Committees:** Comisión Primera (Integrante).
-
-As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+| 2 Apr 2025 | yes | not known (as listed, not at the vote) | A la proposición positiva con que termina el informe de ponencia del Proyecto de Ley número 247 de 2024 Senado por medio de la cual se adop… | sex-based rights, tier 2 |
+| 2 Apr 2025 | yes | not known (as listed, not at the vote) | A la omisión de la lectura del articulado, el bloque del articulado con las proposiciones modificativas a los artículos 2°, 4º, 10, 13, 16… | sex-based rights, tier 2 |
+| 26 Mar 2025 | yes | not known (as listed, not at the vote) | A los Impedimentos presentados por los honorables Senadores Carlos Julio González Villa y Andrés Felipe Guerra Hoyos al Proyecto de Ley núm… | assisted dying, tier 2 |
+| 11 Dec 2024 | no | not known (as listed, not at the vote) | Al informe de conciliación del Proyecto de Ley número 64 de 2023 Senado, 316 de 2023 Cámara por medio de la cual se permite el divorcio por… · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 1 |
 
 ## Notes
 

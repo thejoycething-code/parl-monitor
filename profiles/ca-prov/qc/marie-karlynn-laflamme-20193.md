@@ -18,12 +18,12 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## 5CA placement
 
-- Freedom of religion (Quebec): **--**: a vote, 7 months ago; strong (recorded vote, human-confirmed reading).
+- Freedom of religion (Quebec): **--**: a vote, 8 months ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-qc-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (5)
 
-Recorded positions (5): “Yea” 4, “Nay” 1. Only divisions whose printed totals match the names read are shown.
+Recorded positions (5): “Yea” 4, “Nay” 1. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|

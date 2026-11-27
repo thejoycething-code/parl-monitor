@@ -16,12 +16,12 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## 5CA placement
 
-- Parental rights education (Saskatchewan): **++**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
+- Parental rights education (Saskatchewan): **+**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-sk-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (2)
 
-Recorded positions (2): “Yea” 2. Only divisions whose printed totals match the names read are shown.
+Recorded positions (2): “Yea” 2. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|

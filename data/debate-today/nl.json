@@ -2,91 +2,31 @@
  "agenda": [
   {
    "areas": [
-    5
-   ],
-   "body": "vaste commissie voor Onderwijs, Cultuur en Wetenschap",
-   "time": "10:15",
-   "title": "Lhbtiqa+-monitor 2026",
-   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=cf30a47c-938d-4d2a-b2b8-d83150a8f265",
-   "watched": false
-  },
-  {
-   "areas": [
-    6
-   ],
-   "body": "vaste commissie voor Onderwijs, Cultuur en Wetenschap",
-   "time": "10:15",
-   "title": "Wijziging van de Wet educatie en beroepsonderwijs in verband met de uitwerking van de burgerschapsopdracht voor instellingen die beroepsonderwijs of een opleiding voortgezet algemeen volwassenenonderwijs verzorgen (Wet uitwerking burgerschapsopdracht WEB)",
-   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=cf30a47c-938d-4d2a-b2b8-d83150a8f265",
-   "watched": false
-  },
-  {
-   "areas": [
-    5
-   ],
-   "body": "vaste commissie voor Onderwijs, Cultuur en Wetenschap",
-   "time": "10:15",
-   "title": "Onderzoeksrapport “Een Onmenselijke Wet: Getuigenissen van schade en leed veroorzaakt door de voorwaarden in de wet op de wijziging van geslachtsregistratie in Nederland 1985-2014”",
-   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=cf30a47c-938d-4d2a-b2b8-d83150a8f265",
-   "watched": false
-  },
-  {
-   "areas": [
-    9
-   ],
-   "body": "vaste commissie voor Onderwijs, Cultuur en Wetenschap",
-   "time": "10:15",
-   "title": "Appreciatie moties van de leden Dobbe en Mutluer over de financiering van sleutelpersonen bij de preventie van en nazorg bij vrouwelijke genitale verminking structureel maken en van het lid Dobbe over onderzoeken hoe ouderschapsverlof kan worden uitgebreid en welk effect dit heeft op de loonkloof",
-   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=cf30a47c-938d-4d2a-b2b8-d83150a8f265",
-   "watched": false
-  },
-  {
-   "areas": [
-    6
-   ],
-   "body": "vaste commissie voor Onderwijs, Cultuur en Wetenschap",
-   "time": "10:15",
-   "title": "Reactie op een burgerbrief over thuisonderwijs",
-   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=cf30a47c-938d-4d2a-b2b8-d83150a8f265",
-   "watched": false
-  },
-  {
-   "areas": [
     7
    ],
-   "body": "vaste commissie voor Binnenlandse Zaken",
-   "time": "11:30",
-   "title": "Besluit tijdelijke commissie Grondrechten en Constitutionele toetsing om een adviestraject te starten voor het Voorstel van wet van de leden Flach en Eerdmans tot wijziging van de Wet openbare manifestaties in verband met het beperken van versterkte gebedsoproepen (36728)",
-   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=4b00e48f-05c1-4edc-81e4-41875a9ac8c1",
-   "watched": false
-  },
-  {
-   "areas": [
-    3,
-    5
-   ],
-   "body": "vaste commissie voor Volksgezondheid, Welzijn en Sport",
-   "time": "14:00",
-   "title": "Transgenderzorg",
-   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=94c43a16-8fa0-42b2-857b-4f29a281d0d6",
+   "body": "vaste commissie voor Justitie en Veiligheid",
+   "time": "14:30",
+   "title": "Intrekking van de Rijkswet van 10 februari 2017, houdende wijziging van de Rijkswet op het Nederlanderschap in verband met het intrekken van het Nederlanderschap in het belang van de nationale veiligheid (Stb. 2017, 52) en tot wijziging van de Wet op de inlichtingen- en veiligheidsdiensten 2017",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=e1ec3ad7-8dd2-4247-8069-ae519e0cf6f2",
    "watched": false
   }
  ],
  "cc": "nl",
- "date": "2026-11-05",
+ "date": "2026-11-26",
  "debates": [
   {
    "agenda_point": false,
    "areas": [
+    5,
     7
    ],
    "chamber": null,
-   "debate_id": "a571c35f16d6",
+   "debate_id": "0d7402d2400e",
    "speakers": 2,
-   "speeches": 2,
+   "speeches": 9,
    "tier": 1,
-   "title": "Begroting Binnenlandse Zaken (37 020-VII) (voortzetting)",
-   "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Verslag(c103eeb6-434f-43b7-8bee-df2a8387cf32)/resource"
+   "title": "Begroting Buitenlandse Handel en Ontwikkelingssamenwerking (voortzetting)",
+   "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Verslag(1dd62aa9-b8eb-4d39-990c-00e5bdc3e920)/resource"
   }
  ],
  "documents": 1,
@@ -95,6 +35,6 @@
  "key_speakers": 5,
  "live": true,
  "published": true,
- "read_at": "2026-11-05T18:34",
+ "read_at": "2026-11-26T16:48",
  "source": "Handelingen (Tweede Kamer open data, Verslag)"
 }

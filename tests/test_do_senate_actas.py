@@ -53,6 +53,45 @@ class ParseTest(unittest.TestCase):
         self.assertEqual(sa.member_key("Johnson Encarnación Díaz"), sa.member_key("Jonhson Encarnación Díaz"))
 
 
+INCOMPLETE = os.path.join(FIX, "incomplete")
+
+
+def acta_uuid(prefix):
+    name = next(f for f in os.listdir(INCOMPLETE) if f.startswith(prefix))
+    with open(os.path.join(INCOMPLETE, name), encoding="utf-8") as fh:
+        return sa.parse(fh.read())
+
+
+class ClerkSlipTest(unittest.TestCase):
+    """Parser 2 (25 November 2026): the actas the first run could not trust."""
+
+    def test_wrong_printed_count_is_absorbed_by_the_32_seats(self):
+        a = acta_uuid("030285ee")            # 0229, 23 Jul 2024: '(21)' over 20 names
+        self.assertEqual((a["opening_count"], len(a["opening"])), (21, 20))
+        self.assertTrue(sa.complete(a))
+        a = acta_uuid("22585c29")            # 0160, 15 Mar 2023: '(00)' over 11 late arrivals
+        self.assertEqual((a["late_count"], len(a["late"])), (0, 11))
+        self.assertTrue(sa.complete(a))
+
+    def test_senator_missing_from_every_list_stays_incomplete(self):
+        a = acta_uuid("0350e126")
+        drop = a["late"][0]
+        b = dict(a, late=a["late"][1:], final=[n for n in a["final"] if n != drop],
+                 final_absent=[n for n in a["final_absent"] if n != drop],
+                 opening_absent=[n for n in a["opening_absent"] if n != drop])
+        self.assertTrue(sa.complete(a))
+        self.assertFalse(sa.complete(b))
+
+    def test_no_final_roll_is_never_complete(self):
+        self.assertFalse(sa.complete(acta_uuid("30bef304")))   # 0127 of 16 Aug 2022: the Bufete election
+
+    def test_2022_vote_boxes(self):
+        a = acta_uuid("41138e5b")            # 0104, 24 Mar 2022: 'Votación 001.' and '... está adjunta'
+        self.assertEqual(len(a["votes"]), 14)
+        self.assertEqual(a["votes"][0]["result"], "Aprobadas")
+        self.assertEqual(a["parser"], sa.PARSER_VERSION)
+
+
 class ResolveTest(unittest.TestCase):
     def test_proven_when_present_is_everyone_in_the_chamber(self):
         r = {v["n"]: v for v in sa.resolve(acta("2026-07-22-0127"))}
@@ -122,6 +161,61 @@ class StoreTest(unittest.TestCase):
         no = {r[0] for r in self.conn.execute(
             "SELECT member_key FROM do_votes WHERE division_key='sen/2026-07-22/127/002' AND position='NO'")}
         self.assertIn("sen/omar-leonel-fernandes-domingues", no)
+
+    def test_named_only_stores_just_the_named_on_an_unproven_vote(self):
+        a = acta("2026-07-22-0127")
+        for v in a["votes"]:
+            if v["n"] == "002":
+                v["present"], v["yes"] = 27, 25        # no longer equals any roll: not proven
+        v = {x["n"]: x for x in sa.resolve(a)}["002"]
+        self.assertIsNone(v["tier"])
+        row = {"names": ["Omar Leonel Fernández Domínguez", "Félix Ramón Bautista Rosario"],
+               "position": "NO", "named_only": True, "date": "2026-07-22"}
+        tool.store_acta(self.conn, a, {"uuid": "x", "name": "x"}, self.today, {("127", "002"): row})
+        rows = self.conn.execute("SELECT position, label FROM do_votes WHERE division_key='sen/2026-07-22/127/002'").fetchall()
+        self.assertEqual([tuple(r) for r in rows], [("NO", tool.LABEL_PRESS_NO)] * 2)
+        read, n = self.conn.execute("SELECT positions_read, positions FROM do_divisions "
+                                    "WHERE division_key='sen/2026-07-22/127/002'").fetchone()
+        self.assertEqual((read, n), (0, 2))
+
+    def test_named_only_that_does_not_fit_is_a_gap(self):
+        a = acta("2026-07-22-0127")
+        three = ["Omar Leonel Fernández Domínguez", "Félix Ramón Bautista Rosario", "Eduard Alexis Espiritusanto Castillo"]
+        for names in (three + ["Ricardo De Los Santos Polanco"], ["Nadie Presente"]):   # too many; not on the roll
+            self.conn.execute("DELETE FROM do_votes")
+            row = {"names": names, "position": "NO", "named_only": True, "date": "2026-07-22"}
+            tool.store_acta(self.conn, a, {"uuid": "x", "name": "x"}, self.today, {("127", "002"): row})
+            self.assertEqual(self.conn.execute(
+                "SELECT COUNT(*) FROM do_votes WHERE division_key='sen/2026-07-22/127/002'").fetchone()[0], 0)
+
+    def test_named_only_yes_on_a_minority_motion(self):
+        a = acta("2026-07-22-0127")
+        for v in a["votes"]:
+            if v["n"] == "002":
+                v["present"], v["yes"] = 27, 2         # a minority motion: 2 of 27
+        two = ["Omar Leonel Fernández Domínguez", "Félix Ramón Bautista Rosario"]
+        row = {"names": two, "position": "SI", "named_only": True, "date": "2026-07-22"}
+        tool.store_acta(self.conn, a, {"uuid": "x", "name": "x"}, self.today, {("127", "002"): row})
+        rows = self.conn.execute("SELECT position, label FROM do_votes WHERE division_key='sen/2026-07-22/127/002'").fetchall()
+        self.assertEqual([tuple(r) for r in rows], [("SI", tool.LABEL_PRESS_YES)] * 2)
+        self.conn.execute("DELETE FROM do_votes")
+        row = dict(row, names=two + ["Eduard Alexis Espiritusanto Castillo"])    # more names than yes votes
+        tool.store_acta(self.conn, a, {"uuid": "x", "name": "x"}, self.today, {("127", "002"): row})
+        self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM do_votes").fetchone()[0], 0)
+
+    def test_config_row_added_after_the_acta_was_read_is_applied(self):
+        self.store("2026-07-22-0127")             # read with no named dissent
+        key = "sen/2026-07-22/127/002"
+        self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM do_votes WHERE division_key=?", (key,)).fetchone()[0], 0)
+        n = tool.apply_config_rows(self.conn, self.today, tool.load_dissent(), log=lambda *_: None)
+        self.assertEqual(n, 1)
+        self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM do_votes WHERE division_key=?", (key,)).fetchone()[0], 28)
+
+    def test_config_press_rows_are_named_only(self):
+        dissent = tool.load_dissent()
+        for key in (("222", "016"), ("68", "013"), ("156", "012"), ("156", "009")):
+            self.assertTrue(dissent[key]["named_only"])
+            self.assertIn(dissent[key]["position"], ("NO", "SI"))
 
     def test_same_acta_number_in_two_periods_keeps_both(self):
         a = acta("2026-07-22-0127")

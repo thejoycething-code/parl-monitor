@@ -4,7 +4,7 @@ Nunavut, Legislative Assembly of Nunavut. From the parliamentary monitor's store
 
 - **Party:** not recorded; latest seen in the member list
 - **Constituency:** Aivilik
-- **Status:** not recorded
+- **Status:** former member
 - **Role:** Member of the Legislative Assembly (MLA)
 - **Source id:** `patterk-netser`
 

@@ -1,0 +1,6 @@
+{
+ "at": "2026-11-27T01:37:55+00:00",
+ "source": "au_division_brief",
+ "text": ":ballot_box_with_ballot: *Senate, division 4, 2026-11-26: COMMITTEES Environment and Communications References Committee; Reference*\nQuestion: The question is that business of the Senate notion of motion No. 7, standing in the name of Senator Henderson, be agreed to. A division having been called and the bells being rung, \nResult: Negatived. Ayes 28, Noes 31, pairs 6.\nBy party (Aye–No): Australian Labor Party 0–23; Liberal Party 16–0; Australian Greens 0–8; Pauline Hanson's One Nation Party 4–0; National Party 3–0; Liberal National Party 1–0.\nMatched: own text (Free speech, privacy and civil liberties).\n5CA: no 5CA reading for this vote yet (config/au_stance.yaml has no entry).\nBrief: https://github.com/thejoycething-code/parl-monitor/blob/main/data/briefs/au-division-senate-2026-11-26-4.md\nRecord: http://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansards,hansards80%20Date%3A26%2F11%2F2026;rec=0;resCount=Default",
+ "job": "overnight-watch"
+}

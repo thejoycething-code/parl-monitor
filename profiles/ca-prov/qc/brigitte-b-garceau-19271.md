@@ -1,4 +1,4 @@
-# Brigitte B . Garceau
+# Brigitte B. Garceau
 
 Quebec, Assemblée nationale du Québec. From the parliamentary monitor's store; positions are as the record gives them. Index: [Quebec members](index.md).
 
@@ -6,7 +6,7 @@ Quebec, Assemblée nationale du Québec. From the parliamentary monitor's store;
 - **Electoral division:** Robert-Baldwin
 - **Status:** sitting, on the legislature's current list
 - **Role:** Member of the National Assembly (MNA)
-- **Legislature's page:** [Brigitte B . Garceau](https://www.assnat.qc.ca/fr/deputes/garceau-brigitte-b-19271/index.html)
+- **Legislature's page:** [Brigitte B. Garceau](https://www.assnat.qc.ca/fr/deputes/garceau-brigitte-b-19271/index.html)
 - **Source id:** `19271`
 
 ## Terms
@@ -19,12 +19,11 @@ Each Legislature the store holds them in, as its source gives the party and seat
 ## 5CA placement
 
 - Assisted dying (Quebec): **--**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
-- Freedom of religion (Quebec): **++**: a vote, 7 months ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-qc-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (50)
 
-Recorded positions (50): “Yea” 42, “Nay” 8. Only divisions whose printed totals match the names read are shown.
+Recorded positions (50): “Yea” 42, “Nay” 8. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|

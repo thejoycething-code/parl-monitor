@@ -23,9 +23,14 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 64th Legislature: Liberal, Timberlea-Prospect; 24 September 2021 to 27 October 2024 (roster-64-1)
 - 65th Legislature: Liberal, Timberlea-Prospect; 10 December 2024 to now (roster-65-1)
 
+## 5CA placement
+
+- Abortion (Nova Scotia): **+**: a motion sponsored; moderate (bill sponsorship, human-confirmed reading).
+- From the provincial sheets (data/5ca/prov-5ca-ns-*.csv, tools/prov_5ca.py).
+
 ## Votes on our ground (3)
 
-Recorded positions (3): “Yea” 3. Only divisions whose printed totals match the names read are shown.
+Recorded positions (3): “Yea” 3. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -33,10 +38,12 @@ Recorded positions (3): “Yea” 3. Only divisions whose printed totals match t
 | 2 March 2018 | Yea | Liberal (at the vote) | [Bill 72 Education Reform (2018) Act∗ Second Reading (The motion is carried, 24-22)](https://nslegislature.ca/legislative-business/hansard-debates/assembly-63-session-1/house_18mar02) | parental rights education |
 | 11 December 2015 | Yea | Liberal (at the vote) | [Bill 112 Children and Family Services Act (amended) ∗ Third Reading (The motion is carried, 38-6)](https://nslegislature.ca/legislative-business/hansard-debates/assembly-62-session-2/house_15dec11) | sex based rights |
 
-## Debates on our ground they spoke in (1)
+## Debates on our ground they spoke in (3)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
 | 14 September 2026 | [NCCM: VITAL WORK - THANKS](https://nslegislature.ca/legislative-business/hansard-debates/assembly-65-session-1/house_26sep14) | 1 | free speech, privacy and civil liberties | Let me say that we enjoyed our discussion today, and it's incumbent on all of us as elected leaders - all parties I saw this morning at the breakfast, it's grea |
+| 1 October 2025 | [ISLAMIC HERITAGE MO.: INVALUABLE CONTRIB. - RECOG.](https://nslegislature.ca/legislative-business/hansard-debates/assembly-65-session-1/house_25oct01) | 1 | free speech, privacy and civil liberties | Islamic Heritage Month is an opportunity for all Canadians to deepen our understanding of Islamic history and traditions by learning about the cultural practice |
+| 19 September 2024 | [DHW: JENNIFER BRADY - CONTACT](https://nslegislature.ca/legislative-business/hansard-debates/assembly-64-session-1/house_24sep19) | 1 | assisted dying | I also saw the CBC interview, and I heard it this morning. I have to say that I was disappointed that the minister is unwilling to look into this issue with a 4 |

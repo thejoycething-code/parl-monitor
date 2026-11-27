@@ -17,12 +17,12 @@ Group spells, as the source dates them: PvdA (23 March 2017 to 21 April 2022).
 
 Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (151)
+## Votes on our ground (444)
 
-Recorded positions (5): “Tegen” 3, “Voor” 2.
-DERIVED positions (146, from the group's vote, X5; not recorded per member): “Voor” 121, “Tegen” 25.
-By area (every vote): abortion: “Voor” 26, “Tegen” 11; assisted dying: “Voor” 4, “Tegen” 1; gender medicine and children: “Voor” 10; conversion practices: “Voor” 1; sex-based rights: “Voor” 17; parental rights and education: “Voor” 7; free speech and civil liberties: “Voor” 9, “Tegen” 2; religious freedom: “Voor” 15, “Tegen” 8; marriage and family: “Voor” 30, “Tegen” 5; surrogacy and embryology: “Tegen” 2, “Voor” 1; prostitution and trafficking: “Voor” 13, “Tegen” 2; organ donation: “Voor” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
+Recorded positions (6): “Tegen” 4, “Voor” 2.
+DERIVED positions (438, from the group's vote, X5; not recorded per member): “Voor” 343, “Tegen” 95.
+By area (every vote): abortion: “Voor” 54, “Tegen” 17; assisted dying: “Voor” 20, “Tegen” 1; gender medicine and children: “Voor” 17, “Tegen” 1; conversion practices: “Voor” 3; sex-based rights: “Voor” 52, “Tegen” 3; parental rights and education: “Voor” 46, “Tegen” 8; free speech and civil liberties: “Voor” 20, “Tegen” 14; religious freedom: “Voor” 35, “Tegen” 34; marriage and family: “Voor” 69, “Tegen” 16; surrogacy and embryology: “Voor” 7, “Tegen” 4; prostitution and trafficking: “Voor” 39, “Tegen” 5; organ donation: “Voor” 6.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 6 vote(s): with their party's majority 6, against it 0.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 0, against us 4 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -50,7 +50,7 @@ The latest 20:
 | 10 Feb 2022 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van de leden Westerveld en Ploumen over een uitwerking van het begrip "kwetsbaar"](https://www.tweedekamer.nl/zoeken?qry=2022Z01758) · **watched** · bill's areas · their vote meant: to adopt the motion 35737 (Initiative bill abolishing the compulsory minimum reflection period (beraadtermijn) for abortion) (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 10 Feb 2022 | Tegen | PvdA (at the vote) | [Gewijzigd amendement van het lid Palland c.s. ter vervanging van nr. 15 over een bedenktermijn van vijf dagen als uitgangspunt met de mogel…](https://www.tweedekamer.nl/zoeken?qry=2022Z01720) · **watched** · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 
-131 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+424 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (4)
 

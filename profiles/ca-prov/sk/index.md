@@ -8,7 +8,7 @@ Legislative Assembly of Saskatchewan. One profile per member with a record on ou
 | [Carla Beck](carla-beck-carla-beck.md) | NDP | Regina Lakeview | sitting | 1 | 11 | 11 |
 | [Brent Blakley](brent-blakley-brent-blakley.md) | NDP | Regina Wascana Plains | sitting | 0 | 0 | 1 |
 | [Bhajan Brar](bhajan-brar-bhajan-brar.md) | NDP | Regina Pasqua | sitting | 0 | 0 | 2 |
-| [Kim Breckner](kim-breckner-kim-breckner.md) | NDP | Saskatoon Riversdale | sitting | 0 | 0 | 1 |
+| [Kim Breckner](kim-breckner-kim-breckner.md) | NDP | Saskatoon Riversdale | sitting | 0 | 0 | 2 |
 | [Terri Bromm](terri-bromm-terri-bromm.md) | SP | Carrot River Valley | sitting | 0 | 0 | 2 |
 | [Noor Burki](noor-burki-noor-burki.md) | NDP | Regina Coronation Park | sitting | 1 | 11 | 3 |
 | [Lori Carr](lori-carr-lori-carr.md) | SP | Estevan-Big Muddy | sitting | 1 | 11 | 4 |
@@ -18,24 +18,25 @@ Legislative Assembly of Saskatchewan. One profile per member with a record on ou
 | [Jared Clarke](jared-clarke-jared-clarke.md) | NDP | Regina Walsh Acres | sitting | 1 | 11 | 5 |
 | [Jeremy Cockrill](jeremy-cockrill-jeremy-cockrill.md) | SP | The Battlefords | sitting | 1 | 11 | 17 |
 | [Meara Conway](meara-conway-meara-conway.md) | NDP | Regina Elphinstone-Centre | sitting | 1 | 11 | 15 |
-| [Hugh Gordon](hugh-gordon-hugh-gordon.md) | NDP | Saskatoon Silverspring | sitting | 0 | 0 | 1 |
+| [Hugh Gordon](hugh-gordon-hugh-gordon.md) | NDP | Saskatoon Silverspring | sitting | 0 | 0 | 2 |
 | [Todd Goudy](todd-goudy-todd-goudy.md) | SP | Melfort | sitting | 1 | 2 | 0 |
 | [Tajinder Grewal](tajinder-grewal-tajinder-grewal.md) | NDP | Saskatoon University-Sutherland | sitting | 0 | 0 | 2 |
 | [Daryl Harrison](daryl-harrison-daryl-harrison.md) | SP | Cannington | sitting | 1 | 11 | 1 |
-| [Jeremy Harrison](jeremy-harrison-jeremy-harrison.md) | SP | Meadow Lake | sitting | 1 | 11 | 4 |
+| [Jeremy Harrison](jeremy-harrison-jeremy-harrison.md) | SP | Meadow Lake | sitting | 1 | 11 | 5 |
 | [Everett Hindley](everett-hindley-everett-hindley.md) | SP | Swift Current | sitting | 1 | 11 | 2 |
-| [Sally Housser](sally-housser-sally-housser.md) | NDP | Regina University | sitting | 0 | 0 | 2 |
+| [Sally Housser](sally-housser-sally-housser.md) | NDP | Regina University | sitting | 0 | 0 | 3 |
 | [Terry Jenson](terry-jenson-terry-jenson.md) | SP | Warman | sitting | 1 | 11 | 1 |
 | [Keith Jorgenson](keith-jorgenson-keith-jorgenson.md) | NDP | Saskatoon Churchill-Wildwood | sitting | 0 | 0 | 1 |
-| [Warren Kaeding](warren-kaeding-warren-kaeding.md) | SP | Melville-Saltcoats | sitting | 1 | 11 | 0 |
+| [Warren Kaeding](warren-kaeding-warren-kaeding.md) | SP | Melville-Saltcoats | sitting | 1 | 11 | 1 |
 | [Travis Keisig](travis-keisig-travis-keisig.md) | SP | Last Mountain-Touchwood | sitting | 1 | 11 | 2 |
 | [Barret Kropf](barret-kropf-barret-kropf.md) | SP | Dakota-Arm River | sitting | 0 | 0 | 1 |
-| [Matt Love](matt-love-matt-love.md) | NDP | Saskatoon Eastview | sitting | 1 | 11 | 11 |
+| [Matt Love](matt-love-matt-love.md) | NDP | Saskatoon Eastview | sitting | 1 | 11 | 12 |
 | [David Marit](david-marit-david-marit.md) | SP | Wood River | sitting | 1 | 2 | 1 |
+| [Don McBean](don-mcbean-don-mcbean.md) | NDP | Saskatoon Chief Mistawasis | sitting | 0 | 0 | 1 |
 | [Blaine McLeod](blaine-mcleod-blaine-mcleod.md) | SP | Lumsden-Morse | sitting | 1 | 11 | 2 |
-| [Tim McLeod](tim-mcleod-tim-mcleod.md) | SP | Moose Jaw North | sitting | 1 | 10 | 0 |
+| [Tim McLeod](tim-mcleod-tim-mcleod.md) | SP | Moose Jaw North | sitting | 1 | 10 | 1 |
 | [Scott Moe](scott-moe-scott-moe.md) | SP | Rosthern-Shellbrook | sitting | 1 | 2 | 17 |
-| [Vicki Mowat](vicki-mowat-vicki-mowat.md) | NDP | Saskatoon Fairview | sitting | 1 | 11 | 22 |
+| [Vicki Mowat](vicki-mowat-vicki-mowat.md) | NDP | Saskatoon Fairview | sitting | 1 | 11 | 23 |
 | [Betty Nippi-Albright](betty-nippi-albright-betty-nippi-albright.md) | Ind | Saskatoon Centre | sitting | 1 | 10 | 3 |
 | [Joan Pratchler](joan-pratchler-joan-pratchler.md) | NDP | Regina Rochdale | sitting | 0 | 0 | 2 |
 | [Jim Reiter](jim-reiter-jim-reiter.md) | SP | Rosetown-Delisle | sitting | 1 | 11 | 10 |
@@ -50,8 +51,8 @@ Legislative Assembly of Saskatchewan. One profile per member with a record on ou
 | [Darcy Warrington](darcy-warrington-darcy-warrington.md) | NDP | Saskatoon Stonebridge | sitting | 0 | 0 | 1 |
 | [Kevin Weedmark](kevin-weedmark-kevin-weedmark.md) | SP | Moosomin-Montmartre | sitting | 0 | 0 | 1 |
 | [Michael Weger](michael-weger-michael-weger.md) | SP | Weyburn-Bengough | sitting | 0 | 0 | 3 |
-| [Trent Wotherspoon](trent-wotherspoon-trent-wotherspoon.md) | NDP | Regina Mount Royal | sitting | 1 | 10 | 11 |
-| [Aleana Young](aleana-young-aleana-young.md) | NDP | Regina South Albert | sitting | 1 | 11 | 9 |
+| [Trent Wotherspoon](trent-wotherspoon-trent-wotherspoon.md) | NDP | Regina Mount Royal | sitting | 1 | 10 | 12 |
+| [Aleana Young](aleana-young-aleana-young.md) | NDP | Regina South Albert | sitting | 1 | 11 | 10 |
 | [Colleen Young](colleen-young-colleen-young.md) | SP | Lloydminster | sitting | 1 | 11 | 4 |
 | [Denis Allchurch](denis-allchurch-denis-allchurch.md) |  |  | former | 0 | 0 | 1 |
 | [Pat Atkinson](pat-atkinson-pat-atkinson.md) |  |  | former | 0 | 0 | 2 |

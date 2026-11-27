@@ -16,18 +16,19 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## 5CA placement
 
-- Gender medicine children (Alberta): **--**: a vote, 11 months ago; strong (recorded vote, human-confirmed reading).
-- Sex based rights (Alberta): **--**: a vote, 11 months ago; strong (recorded vote, human-confirmed reading).
-- Parental rights education (Alberta): **--**: a vote, 11 months ago; strong (recorded vote, human-confirmed reading).
-- Free speech, privacy and civil liberties (Alberta): **--**: a vote, 11 months ago; strong (recorded vote, human-confirmed reading).
+- Gender medicine children (Alberta): **--**: a vote, 12 months ago; strong (recorded vote, human-confirmed reading).
+- Sex based rights (Alberta): **--**: a vote, 12 months ago; strong (recorded vote, human-confirmed reading).
+- Parental rights education (Alberta): **--**: a vote, 12 months ago; strong (recorded vote, human-confirmed reading).
+- Free speech, privacy and civil liberties (Alberta): **--**: a vote, 12 months ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-ab-*.csv, tools/prov_5ca.py).
 
-## Votes on our ground (26)
+## Votes on our ground (27)
 
-Recorded positions (26): “Nay” 20, “Yea” 6. Only divisions whose printed totals match the names read are shown.
+Recorded positions (27): “Nay” 21, “Yea” 6. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 19 November 2026 | Nay | Alberta New Democratic Party (at the vote) | [Bill 38 Advanced Education Statutes Amendment Act, 2026 Third Reading (the motion was carried on division, 44-16 (voice vote before the division: The question being put, the motion was agreed to), 44-16)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_2/20261119_1200_01_vp.pdf) | free speech, privacy and civil liberties |
 | 9 December 2025 | Nay | Alberta New Democratic Party (at the vote) | [Bill 9 Protecting Alberta’s Children Statutes Amendment Act, 2025 Committee of the Whole (the clauses was carried on division, 43-33 (voice vote before the division: the question was immediately put on the clauses of Bill 9, Protecting Alberta’s Children Statutes Amendment Act, 2025, which was agreed to), 43-33)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_2/20251209_1200_01_vp.pdf) | gender medicine children, sex based rights, parental rights education |
 | 9 December 2025 | Nay | Alberta New Democratic Party (at the vote) | [Bill 9 Protecting Alberta’s Children Statutes Amendment Act, 2025 Motion (the motion was carried on division, 40-32 (voice vote before the division: The question being put, the motion was agreed to), 40-32)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_2/20251209_1200_01_vp.pdf) | gender medicine children, sex based rights, parental rights education |
 | 9 December 2025 | Nay | Alberta New Democratic Party (at the vote) | [Bill 9 Protecting Alberta’s Children Statutes Amendment Act, 2025 Third Reading (the motion was carried on division, 43-34 (voice vote before the division: the question was immediately put on the motion for Third Reading of Bill 9, Protecting Alberta’s Children Statutes Amendment Act, 2025, which was agreed to), 43-34)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_2/20251209_1200_01_vp.pdf) | gender medicine children, sex based rights, parental rights education |

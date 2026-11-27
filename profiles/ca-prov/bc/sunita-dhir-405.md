@@ -4,7 +4,7 @@ British Columbia, Legislative Assembly of British Columbia. From the parliamenta
 
 - **Party:** British Columbia New Democratic Party; latest seen in the member list
 - **Constituency:** Vancouver-Langara
-- **Status:** sitting, on the legislature's current list
+- **Status:** former member
 - **Role:** Member of the Legislative Assembly (MLA)
 - **Source id:** `405`
 
@@ -13,20 +13,20 @@ British Columbia, Legislative Assembly of British Columbia. From the parliamenta
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
 - 43th Legislature: British Columbia New Democratic Party, seat not recorded; 18 February 2025 to 28 May 2026 (party-hansard)
-- 43th Legislature: British Columbia New Democratic Party, Vancouver-Langara; 18 February 2025 to now (api)
+- 43th Legislature: British Columbia New Democratic Party, Vancouver-Langara; 18 February 2025 to 22 September 2026 (api)
 
 ## 5CA placement
 
-- Abortion (British Columbia): **-**: a vote, 13 months ago; strong (recorded vote, human-confirmed reading).
+- Abortion (British Columbia): **-**: a vote, 14 months ago; strong (recorded vote, human-confirmed reading).
 - Gender medicine children (British Columbia): **-**: a vote, 9 months ago; strong (recorded vote, human-confirmed reading).
-- Sex based rights (British Columbia): **-**: a vote, 13 months ago; strong (recorded vote, human-confirmed reading).
+- Sex based rights (British Columbia): **-**: a vote, 14 months ago; strong (recorded vote, human-confirmed reading).
 - Parental rights education (British Columbia): **-**: a vote, 9 months ago; strong (recorded vote, human-confirmed reading).
-- Freedom of religion (British Columbia): **-**: a vote, 13 months ago; strong (recorded vote, human-confirmed reading).
+- Freedom of religion (British Columbia): **-**: a vote, 14 months ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-bc-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (5)
 
-Recorded positions (5): “Nay” 3, “Yea” 2. Only divisions whose printed totals match the names read are shown.
+Recorded positions (5): “Nay” 3, “Yea” 2. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|

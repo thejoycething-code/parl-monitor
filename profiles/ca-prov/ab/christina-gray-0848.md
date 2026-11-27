@@ -19,17 +19,17 @@ Each Legislature the store holds them in, as its source gives the party and seat
 ## 5CA placement
 
 - Abortion (Alberta): **--**: a vote, 8 years ago; strong (recorded vote, human-confirmed reading).
-- Gender medicine children (Alberta): **--**: a vote, 23 months ago; strong (recorded vote, human-confirmed reading).
-- Sex based rights (Alberta): **--**: a vote, 23 months ago; strong (recorded vote, human-confirmed reading).
-- Parental rights education (Alberta): **--**: a vote, 23 months ago; strong (recorded vote, human-confirmed reading).
-- Free speech, privacy and civil liberties (Alberta): **-**: a vote, 23 months ago; strong (recorded vote, human-confirmed reading).
+- Gender medicine children (Alberta): **--**: a vote, 24 months ago; strong (recorded vote, human-confirmed reading).
+- Sex based rights (Alberta): **--**: a vote, 24 months ago; strong (recorded vote, human-confirmed reading).
+- Parental rights education (Alberta): **--**: a vote, 24 months ago; strong (recorded vote, human-confirmed reading).
+- Free speech, privacy and civil liberties (Alberta): **-**: a vote, 24 months ago; strong (recorded vote, human-confirmed reading).
 - Freedom of religion (Alberta): **-**: a vote, 7 years ago; strong (recorded vote, human-confirmed reading).
 - Marriage family (Alberta): **-**: a vote, 8 years ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-ab-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (45)
 
-Recorded positions (45): “Nay” 27, “Yea” 18. Only divisions whose printed totals match the names read are shown.
+Recorded positions (45): “Nay” 27, “Yea” 18. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -79,12 +79,13 @@ Recorded positions (45): “Nay” 27, “Yea” 18. Only divisions whose printe
 | 8 November 2017 | Yea | Alberta New Democratic Party (at the vote) | [Bill 24 An Act to Support Gay-Straight Alliances Second Reading (the motion was carried on division, 44-9, 44-9)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_29/session_3/20171108_1200_01_vp.pdf) | sex based rights |
 | 1 December 2015 | Yea | Alberta New Democratic Party (at the vote) | [Bill 7 Alberta Human Rights Amendment Act, 2015 Second Reading (the motion was carried on division, 66-0, 66-0)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_29/session_1/20151201_1200_01_vp.pdf) | sex based rights |
 
-## Debates on our ground they spoke in (29)
+## Debates on our ground they spoke in (30)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
+| 24 November 2026 | [Point of Order](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20261124_1330_01_han.pdf) | 1 | free speech, privacy and civil liberties | I think a clear ruling that accusing an individual of cheating is out of order would align with 23(h), (i), and (j), but especially in this context of very comp |
 | 7 May 2026 | [Point of Order](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20260507_1000_01_han.pdf) | 1 | free speech, privacy and civil liberties | Mr. Speaker, members in this Chamber enjoy the privilege of freedom of speech, but that privilege also carries with it the freedom not to speak or to refrain fr |
 | 7 May 2026 | [Government Motions](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20260507_1000_01_han.pdf) | 1 | free speech, privacy and civil liberties | The government is chiding the Official Opposition about the quality of our debate, which is laughable given the concerns that have been brought forward by Alber |
 | 6 May 2026 | [Point of Order](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20260506_1330_01_han.pdf) | 1 | free speech, privacy and civil liberties | The back and forth in this place can be helpful or unhelpful in many different ways, but telling someone they should be talking less in this place can rise to b |

@@ -9,12 +9,13 @@ Colombia, Senado. From the parliamentary monitor's store; positions are as the r
 
 Recorded positions (2): “yes” 2.
 By area (every vote): surrogacy and embryology: “yes” 1; organ donation: “yes” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 20 Mar 2018 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 123 de 2016 Senado, 082 de 2015 Cámara: Infertilidad Por medio de la cual se reconoce la infertilidad como una enfer… · **watched** | surrogacy and embryology, tier 1 |
+| 20 Mar 2018 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 123 de 2016 Senado, 082 de 2015 Cámara: Infertilidad Por medio de la cual se reconoce la infertilidad como una enfer… · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | surrogacy and embryology, tier 1 |
 | 14 Jun 2017 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 044 de 2015 Senado, 180 de 2015 Cámara: Plasmar voluntad de ser donante de órganos Por medio de la cual se ordena a… | organ donation, tier 1 |
 
 ## Notes

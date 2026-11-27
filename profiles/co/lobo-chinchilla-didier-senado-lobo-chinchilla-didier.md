@@ -5,32 +5,23 @@ Colombia, Senado. From the parliamentary monitor's store; positions are as the r
 - **Party:** not given by the source
 - **Source id:** `senado/lobo chinchilla didier`
 
-## Votes on our ground (5)
+## Votes on our ground (7)
 
-Recorded positions (5): “yes” 5.
-By area (every vote): abortion: “yes” 1; assisted dying: “yes” 1; sex-based rights: “yes” 2; marriage and family: “yes” 2; prostitution and trafficking: “yes” 1.
+Recorded positions (7): “yes” 7.
+By area (every vote): abortion: “yes” 1; assisted dying: “yes” 1; sex-based rights: “yes” 3; marriage and family: “yes” 3; prostitution and trafficking: “yes” 1.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 22 Nov 2023 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 064 de 2023 Senado: DIVORCIO POR MEDIO DE LA CUAL SE PERMITE EL DIVORCIO POR LA SOLA VOLUNTAD DE CUALQUIERA DE LOS D… · **watched** | marriage and family, tier 1 |
+| 2 Apr 2025 | yes | not known (as listed, not at the vote) | A la omisión de la lectura del articulado, el bloque del articulado con las proposiciones modificativas a los artículos 2°, 4º, 10, 13, 16… | sex-based rights, tier 2 |
+| 11 Dec 2024 | yes | not known (as listed, not at the vote) | Al informe de conciliación del Proyecto de Ley número 64 de 2023 Senado, 316 de 2023 Cámara por medio de la cual se permite el divorcio por… · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 1 |
+| 22 Nov 2023 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 064 de 2023 Senado: DIVORCIO POR MEDIO DE LA CUAL SE PERMITE EL DIVORCIO POR LA SOLA VOLUNTAD DE CUALQUIERA DE LOS D… · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 1 |
 | 9 Jul 2021 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 314 de 2020 Senado, 220 de 2019 Cámara: ALERTAS TEMPRANAS POR LA CUAL SE CREA EL SISTEMA NACIONAL DE ALERTAS TEMPRAN… | sex-based rights, prostitution and trafficking, tier 2 |
 | 29 Apr 2021 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 173 de 2020 Senado, 618 de 2021 Cámara: PROTECCIÓN Y CUIDADO NIÑEZ POR MEDIO DE LA CUAL SE ESTABLECEN PARÁMETROS PAR… | assisted dying, tier 2 |
 | 14 Apr 2021 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 129 de 2019 Senado: LACTANCIA MATERNA Por medio de la cual se protege y se incentiva la lactancia materna y las prác… | abortion, marriage and family, tier 2 |
 | 14 Apr 2021 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 012 de 2020 Senado, 587 de 2021 Cámara: ACCESO PRIORITARIO VIVIENDA Por medio de la cual se dictan disposiciones de… | sex-based rights, tier 2 |
-
-## Bills and items on our ground they authored or introduced (1)
-
-| Date | Title | Key | Role | Areas |
-|---|---|---|---|---|
-| 23 Sep 2025 | LEY PROTECCION INTEGRAL DE VIOLENCIA DIGITAL | camara/2025/359 | author | sex-based rights, free speech and civil liberties |
-
-## Committees and groups (2)
-
-- **Committees:** Comisión de Ordenamiento Territorial (Integrante); Comisión Quinta (Integrante).
-
-As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Notes
 

@@ -6,12 +6,13 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 - **Constituency or region:** CUNDINAMARCA
 - **Source id:** `camara/gaitan parra heiner de jesus`
 
-## Bills and items on our ground they authored or introduced (2)
+## Bills and items on our ground they authored or introduced (3)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 20 Jul 2026 | REFORMA POLÍTICA | camara/2026/22 | author | sex-based rights |
 | 20 Jul 2026 | AMPLIACIÓN DE LA LICENCIA DE PATERNIDAD | camara/2026/14 | author | abortion, marriage and family |
+|  | LEY ANTI-CEPO | camara/2026/481 | author | free speech and civil liberties |
 
 ## Committees and groups (1)
 

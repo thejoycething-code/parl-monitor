@@ -17,12 +17,12 @@ Group spells, as the source dates them: CDA (20 September 2012 to 9 May 2023).
 
 Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (225)
+## Votes on our ground (808)
 
-Recorded positions (5): “Voor” 3, “Tegen” 2.
-DERIVED positions (220, from the group's vote, X5; not recorded per member): “Voor” 124, “Tegen” 96.
-By area (every vote): abortion: “Tegen” 20, “Voor” 19; assisted dying: “Voor” 4, “Tegen” 2; gender medicine and children: “Tegen” 5, “Voor” 5; conversion practices: “Voor” 1; sex-based rights: “Voor” 12, “Tegen” 11; parental rights and education: “Voor” 12, “Tegen” 7; free speech and civil liberties: “Voor” 16, “Tegen” 15; religious freedom: “Tegen” 14, “Voor” 13; marriage and family: “Voor” 29, “Tegen” 19; surrogacy and embryology: “Voor” 8, “Tegen” 6; prostitution and trafficking: “Voor” 15, “Tegen” 5; organ donation: “Tegen” 1, “Voor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
+Recorded positions (10): “Tegen” 6, “Voor” 3, “Niet deelgenomen” 1.
+DERIVED positions (798, from the group's vote, X5; not recorded per member): “Voor” 417, “Tegen” 381.
+By area (every vote): abortion: “Voor” 46, “Tegen” 43; assisted dying: “Voor” 28, “Tegen” 16; gender medicine and children: “Voor” 13, “Tegen” 10; conversion practices: “Voor” 2, “Tegen” 1; sex-based rights: “Voor” 38, “Tegen” 35; parental rights and education: “Voor” 46, “Tegen” 39; free speech and civil liberties: “Tegen” 66, “Voor” 38; religious freedom: “Tegen” 63, “Voor” 55, “Niet deelgenomen” 1; marriage and family: “Voor” 89, “Tegen” 82; surrogacy and embryology: “Tegen” 13, “Voor” 12; prostitution and trafficking: “Voor” 66, “Tegen” 26; organ donation: “Voor” 10, “Tegen” 8.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 9 vote(s): with their party's majority 9, against it 0.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 2, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -50,7 +50,7 @@ The latest 20:
 | 21 Feb 2023 | Tegen (DERIVED) | CDA (group's vote on the day, X5) | [Gewijzigde motie van het lid Omtzigt c.s. over in het Reglement van Orde een amenderende motie op Europese voorstellen toevoegen als instru…](https://www.tweedekamer.nl/zoeken?qry=2023Z03005) · bill's areas · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 21 Feb 2023 | Voor (DERIVED) | CDA (group's vote on the day, X5) | [Gewijzigde motie van het lid Drost over de Europese voorstellen inzake digitalisering scherper en krititscher toetsen aan uitgangspunten al…](https://www.tweedekamer.nl/zoeken?qry=2023Z02944) · bill's areas · their vote meant: to adopt the motion “Motie: Gewijzigde motie van het lid Drost over de Europese voorstellen inzake…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-205 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+788 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (6)
 

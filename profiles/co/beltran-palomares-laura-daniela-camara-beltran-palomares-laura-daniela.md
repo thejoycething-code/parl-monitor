@@ -6,17 +6,18 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 - **Constituency or region:** BOGOTÁ D.C
 - **Source id:** `camara/beltran palomares laura daniela`
 
-## Bills and items on our ground they authored or introduced (3)
+## Bills and items on our ground they authored or introduced (4)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 20 Jul 2026 | REFORMA POLÍTICA | camara/2026/22 | author | sex-based rights |
 | 20 Jul 2026 | AMPLIACIÓN DE LA LICENCIA DE PATERNIDAD | camara/2026/14 | author | abortion, marriage and family |
+|  | LEY ANTI-CEPO | camara/2026/481 | author | free speech and civil liberties |
 |  | PARIDAD DE GÉNERO EN LAS ALTAS CORTES | camara/2026/428 | author | sex-based rights |
 
-## Committees and groups (1)
+## Committees and groups (2)
 
-- **Committees:** Comisión Primera (Integrante).
+- **Committees:** Comisión Legal de Derechos Humanos y Audiencias (Integrante); Comisión Primera (Integrante).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

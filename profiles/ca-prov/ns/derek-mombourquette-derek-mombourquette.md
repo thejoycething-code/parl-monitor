@@ -25,10 +25,19 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## Votes on our ground (3)
 
-Recorded positions (3): “Yea” 3. Only divisions whose printed totals match the names read are shown.
+Recorded positions (3): “Yea” 3. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 8 March 2018 | Yea | Liberal (at the vote) | [Bill 72 Education Reform (2018) Act∗ Third Reading (The motion is carried, 25-21)](https://nslegislature.ca/legislative-business/hansard-debates/assembly-63-session-1/house_18mar08) | parental rights education |
 | 2 March 2018 | Yea | Liberal (at the vote) | [Bill 72 Education Reform (2018) Act∗ Second Reading (The motion is carried, 24-22)](https://nslegislature.ca/legislative-business/hansard-debates/assembly-63-session-1/house_18mar02) | parental rights education |
 | 11 December 2015 | Yea | Liberal (at the vote) | [Bill 112 Children and Family Services Act (amended) ∗ Third Reading (The motion is carried, 38-6)](https://nslegislature.ca/legislative-business/hansard-debates/assembly-62-session-2/house_15dec11) | sex based rights |
+
+## Debates on our ground they spoke in (2)
+
+Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
+
+| Date | Debate | Their speeches | Areas | Excerpt |
+|---|---|---|---|---|
+| 28 October 2022 | [Bill No. 227 - Financial Measures (Fall 2022) Act.](https://nslegislature.ca/legislative-business/hansard-debates/assembly-64-session-1/house_22oct28) | 1 | surrogacy embryology | I appreciate the opportunity to get up and say a few words on this, just about fertility and surrogacy. |
+| 31 March 2022 | [HOSPICE C.B. TEAM: FAC. OPENING - CONGRATS](https://nslegislature.ca/legislative-business/hansard-debates/assembly-64-session-1/house_22mar31) | 1 | assisted dying | I rise in my place to congratulate everyone in the community who has been involved with the new hospice that opened this past Fall in the CBRM. An amazing amoun |

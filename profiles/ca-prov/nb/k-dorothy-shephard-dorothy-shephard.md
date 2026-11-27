@@ -41,7 +41,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## Votes on our ground (5)
 
-Recorded positions (5): “Yea” 3, “Nay” 2. Only divisions whose printed totals match the names read are shown.
+Recorded positions (5): “Yea” 3, “Nay” 2. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -51,7 +51,7 @@ Recorded positions (5): “Yea” 3, “Nay” 2. Only divisions whose printed t
 | 31 May 2022 | Yea | Progressive Conservative Party of New Brunswick (at the vote) | [Motion (it was resolved in the affirmative, 25-18)](https://www.legnb.ca/content/house_business/60/1/journals/79210531e.pdf) | organ donation and transplant ethics |
 | 17 December 2020 | Nay | Progressive Conservative Party of New Brunswick (at the vote) | [Motion (the sub-amendment was defeated, 20-27)](https://www.legnb.ca/content/house_business/60/1/journals/13201217e.pdf) | abortion |
 
-## Debates on our ground they spoke in (3)
+## Debates on our ground they spoke in (10)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
@@ -60,3 +60,10 @@ Each day's debate on our ground where the Hansard names them as a speaker, with 
 | 25 March 2022 | [Legislation](https://www.legnb.ca/content/house_business/60/1/hansard/66%202022-03-25bil.pdf) | 1 | organ donation and transplant ethics | But, Mr. Speaker, I do want to say that I think that the people of New Brunswick need to know that . . . I believe, if I am not incorrect, that we have about 90 |
 | 17 December 2020 | [Langues officielles](https://www.legnb.ca/content/house_business/60/1/hansard/13%202020-12-17bil.pdf) | 1 | abortion | Ms. Thériault Speaker. My question is to the Premier. Given that members of your Cabinet and caucus have expressed support for expanding abortion services, will |
 | 31 May 2019 | [Social Programs](https://www.legnb.ca/content/house_business/59/2/hansard/32%202019-05-31b.pdf) | 1 | abortion | Abortion |
+| 19 May 2016 | Debate on Motion | 1 | parental rights education | I do not think that this is the case for many children today. In fact, two families in particular - and I am working with others - have shown me that we are willing |
+| 25 March 2015 | Petition 43 | 1 | abortion | This petition is to ask government to keep the abortion related provisions of regulations 84-20 in place and continue with the two doctor rule. |
+| 19 March 2015 | Petition 36 | 1 | abortion | This petition is to ask government to keep the abortion related provisions of regulations 84-20 in place and continue with the two doctor rule. |
+| 13 March 2015 | Petition 30 | 1 | abortion | On behalf of my colleague, I am presenting a petition that asks the government to keep the abortion-related provisions of Regulation 84-20 in place and to conti |
+| 19 December 2014 | Abortion | 1 | abortion | We spent some time debating a motion yesterday, asking the government to bring forth its proposed changes to the abortion services in our province. It is clear |
+| 18 December 2014 | Debate on Proposed Amendment | 1 | abortion | BE IT RESOLVED THAT the Legislative Assembly urge the government to cause any changes to abortion services that it has adopted or intends to adopt to be the sub |
+| 23 November 2010 | Seconder of Address in Reply | 1 | assisted dying | We took the Premier to the newly opened Residential Hospice. This is a 10-bed facility whose speciality is end-of-life care. Sandy Johnson, the executive direct |

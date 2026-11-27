@@ -6,6 +6,17 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 - **Constituency or region:** HUILA
 - **Source id:** `camara/triana quintero julio cesar`
 
+## Votes on our ground (1)
+
+Recorded positions (1): “yes” 1.
+By area (every vote): sex-based rights: “yes” 1.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 15 Dec 2025 | yes | CAMBIO RADICAL (as listed, not at the vote) | PL.193/24 ATENCIO NMUJERES SIN REVICTIMIZACIÓN - ARTICULO NUEVO: ATENCIÓN MUJERES SIN REVICTIMIZACIÓN Por medio de la cual se establece la… | sex-based rights, tier 1 |
+
 ## Bills and items on our ground they authored or introduced (2)
 
 | Date | Title | Key | Role | Areas |
@@ -13,9 +24,9 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 | 16 Oct 2025 | ESTRUCTURA DE DONACIONES,TRASPLANTES Y COMPONENTES ANATÓMICOS | camara/2025/428 | author | organ donation |
 |  | PARIDAD DE GÉNERO EN LAS ALTAS CORTES | camara/2026/428 | author | sex-based rights |
 
-## Committees and groups (1)
+## Committees and groups (2)
 
-- **Committees:** Comisión Primera (Integrante).
+- **Committees:** Comisión Legal de Derechos Humanos y Audiencias (Integrante); Comisión Primera (Integrante).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

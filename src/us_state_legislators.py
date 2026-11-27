@@ -28,6 +28,11 @@ puts the state roll calls on the judge's queue, and a verdict, signed
 (config/uss_stance.yaml) or automatic (marked *), marks each legislator's
 vote with us or against us. Nobody is placed on a 5CA sheet yet. Read-only
 on the store. No fetch, no AI call.
+
+PLACEMENTS (25 November 2026, Chris: "fill these gaps ... stance scores").
+Each legislator is placed per issue from their read votes (`place`): the
+draft 5CA mark, shown on the state page and written per state beside
+its page (/us/state-legislators/<st>-5ca.csv, `write_csvs`) for targeting.
 """
 
 from __future__ import annotations
@@ -38,6 +43,8 @@ import os
 import re
 
 MIN_SCORE = 2
+HIDDEN = (11,)              # migration: collated, never placed
+AS_AREA = 2                 # assisted suicide: one vote against us is the worst vote (Chris, 15 November 2026)
 CHAMBER = {"upper": "Senate", "lower": "House", "legislature": "Legislature"}
 OPTION = {"yes": "Yes", "no": "No", "abstain": "Abstain", "not voting": "Not voting", "other": "Other"}
 SHOWN = 40                  # rows per legislator per list; the rest are counted
@@ -78,7 +85,8 @@ def ours(conn, watch=None):
         except ValueError:
             got = []
         if key in watch or (got and score is not None and score >= MIN_SCORE):
-            out[bill_id] = {"id": ident or key, "title": _clip(title), "url": url, "state": state}
+            out[bill_id] = {"id": ident or key, "title": _clip(title), "url": url, "state": state,
+                            "areas": [a for a in got if isinstance(a, int) and a not in HIDDEN]}
     return out
 
 
@@ -105,7 +113,7 @@ def gather(conn, watch=None):
             "SELECT person_id, state, name, party, chamber, district FROM uss_people"):
         people[pid] = {"id": pid, "state": state, "name": name or pid, "party": party or "",
                        "chamber": CHAMBER.get(chamber, chamber or ""), "district": district or "",
-                       "votes": [], "bills": [], "with": 0, "against": 0}
+                       "votes": [], "bills": [], "with": 0, "against": 0, "tally": {}}
     for vote_id, bill_id, date, motion, chamber, result in conn.execute(
             "SELECT vote_id, bill_id, date, motion, chamber, result FROM uss_votes"):
         b = bills.get(bill_id)
@@ -121,6 +129,10 @@ def gather(conn, watch=None):
                     side = "with" if LOBBY[option] == ("yea" if v["side"] == "yes" else "nay") else "against"
                     side += "*" if v.get("automatic") else ""
                     p["with" if side.startswith("with") else "against"] += 1
+                    for a in b.get("areas") or []:
+                        t = p["tally"].setdefault(a, [0, 0, False])
+                        t[0 if side.startswith("with") else 1] += 1
+                        t[2] = t[2] or bool(v.get("automatic"))
                 p["votes"].append(((date or "")[:10], OPTION.get(option, option or ""), b,
                                    _clip(motion, 80), CHAMBER.get(chamber, chamber or ""), result or "", side))
     for bill_id, pid, primary, kind in conn.execute(
@@ -130,12 +142,37 @@ def gather(conn, watch=None):
             p["bills"].append(("Sponsored" if primary else "Cosponsored", b))
     out = {}
     for p in people.values():
+        p["places"] = place(p["tally"])
         p["votes"].sort(key=lambda v: v[0], reverse=True)
         p["bills"].sort(key=lambda x: (x[0] != "Sponsored", x[1]["id"]))
         out.setdefault(p["state"], []).append(p)
     for rows in out.values():
         rows.sort(key=lambda p: (p["chamber"], (p["name"].split() or [""])[-1].lower(), p["name"]))
     return out
+
+
+def place(tally):
+    """{area: (mark, with, against, automatic)} for one legislator from their read votes.
+
+    The 5CA's placement for a voting record, with the rules Chris set for
+    every parliament: a majority of votes decides (+ or -), an even split is
+    0, and on assisted suicide a single vote against us is - whatever the
+    rest. A state placement is never ++ or --: those need a member's own
+    words (speeches, questions, motions) as well as consistent votes, and the
+    store holds none for the states; and an automatic verdict never scores
+    more than 1 (src/country5ca)."""
+    out = {}
+    for a, (w, b, auto) in tally.items():
+        if not w and not b:
+            continue
+        mark = "-" if (a == AS_AREA and b) or b > w else "+" if w > b else "0"
+        out[a] = (mark, w, b, auto)
+    return out
+
+
+def _area_name(a):
+    from src import mp_brief
+    return mp_brief._area(a)
 
 
 CSS = """
@@ -172,6 +209,10 @@ def _person(p):
         counts.append("{0} bill{1}".format(len(p["bills"]), "" if len(p["bills"]) == 1 else "s"))
     if p.get("with") or p.get("against"):
         counts.append("{0} with us · {1} against".format(p["with"], p["against"]))
+    places = p.get("places") or {}
+    if places:
+        counts.append("placed: " + ", ".join("{0} {1}{2}".format(_area_name(a), m, "*" if auto else "")
+                                             for a, (m, _w, _b, auto) in sorted(places.items())))
     head = "<summary><b>{0}</b><span>{1}</span><span class=\"n\">{2}</span></summary>".format(
         e(p["name"]), e(" · ".join(bits)), e(" · ".join(counts) or "nothing on our issues yet"))
     if not counts:
@@ -197,14 +238,18 @@ def _person(p):
 NOTE = ("Votes and bills on bills our judge scored as squarely on our issues (or that we watch by hand), from Open "
         "States. A vote carries a with-us or against-us mark only once its side has been read: marked * where the "
         "judge read it (automatic, not signed off), plain where a reading is signed; the rest are shown as cast. "
-        "Nobody is placed on a 5CA sheet yet.")
+        "\"Placed\" is the draft 5CA placement per issue from the read votes: the majority decides (+ or -), an even "
+        "split is 0, and one vote against us on assisted suicide is -. Never ++ or --, which need a member's own "
+        "words too; * where it rests on automatic readings.")
 
 
 def state_page(st, name, people, today):
     body = '<div class="eb">United States · State legislators</div><h1>{0}</h1>'.format(e(name))
     body += '<p class="note">{0} {1} legislators in the store, read {2}. {3}</p>'.format(
         len(people), e(name), e(_day(str(today))), e(NOTE))
-    body += '<p class="note"><a href="/us/{0}.html">All states</a> · <a href="/us/politicians.html">Members of Congress</a></p>'.format(FOLDER)
+    placed = any(p.get("places") for p in people)
+    body += '<p class="note"><a href="/us/{0}.html">All states</a> · <a href="/us/politicians.html">Members of Congress</a>{1}</p>'.format(
+        FOLDER, ' · <a href="/us/{0}/{1}-5ca.csv" download>Placements (CSV)</a>'.format(FOLDER, st) if placed else "")
     body += '<input id="sl-find" placeholder="Find by name, party or district" aria-label="Find a legislator">'
     for chamber in sorted({p["chamber"] for p in people}, key=lambda c: (c != "Senate", c)):
         rows = [p for p in people if p["chamber"] == chamber]
@@ -278,11 +323,43 @@ def readings_page(conn, today, watch=None):
     return _shell("State vote readings · United States · CitizenGO staff", body)
 
 
+CSV_HEAD = ("state", "chamber", "person_id", "name", "party", "district", "area", "issue", "placement",
+            "votes_with_us", "votes_against_us", "automatic")
+
+
+def write_csvs(by_state, out_dir):
+    """<out_dir>/<st>-5ca.csv: every placed legislator, one row per issue; [paths].
+    Written beside the state pages on the staff site (never into data/: the
+    deploy job's runner clone must stay clean)."""
+    import csv
+    os.makedirs(out_dir, exist_ok=True)
+    paths = []
+    for st, people in sorted(by_state.items()):
+        rows = [(st, p["chamber"], p["id"], p["name"], p["party"], p["district"], a, _area_name(a), m, w, b,
+                 "yes" if auto else "no")
+                for p in people for a, (m, w, b, auto) in sorted((p.get("places") or {}).items())]
+        path = os.path.join(out_dir, st + "-5ca.csv")
+        if not rows:
+            if os.path.exists(path):
+                os.remove(path)
+            continue
+        with open(path, "w", encoding="utf-8", newline="") as h:
+            out = csv.writer(h)
+            out.writerow(CSV_HEAD)
+            out.writerows(rows)
+        paths.append(path)
+    return paths
+
+
 def write(site_dir, conn, today):
     """The index and a page per state with legislators; {"<st>": legislators}."""
     from src import home_page, us_states_store as uss
     by_state = gather(conn)
     folder = os.path.join(site_dir, "us", FOLDER)
+    try:
+        write_csvs(by_state, folder)
+    except OSError as exc:
+        print("  [gap] state legislators: 5CA CSVs not written ({0})".format(exc))
     os.makedirs(folder, exist_ok=True)
     done = {}
     for st, people in sorted(by_state.items()):

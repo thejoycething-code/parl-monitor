@@ -27,12 +27,12 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - Conversion practices (Quebec): **-**: a vote, 6 years ago; strong (recorded vote, human-confirmed reading).
 - Sex based rights (Quebec): **-**: AUTOMATIC verdict from our settled positions, 2020-12-08; weak (automatic verdict, not signed off).
 - Free speech, privacy and civil liberties (Quebec): **+**: a vote, 11 years ago; strong (recorded vote, human-confirmed reading).
-- Freedom of religion (Quebec): **++**: a vote, 7 years ago; strong (recorded vote, human-confirmed reading).
+- Freedom of religion (Quebec): **+**: a vote, 7 years ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-qc-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (64)
 
-Recorded positions (64): “Yea” 55, “Nay” 7, “Abstain” 2. Only divisions whose printed totals match the names read are shown.
+Recorded positions (64): “Yea” 55, “Nay” 7, “Abstain” 2. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|

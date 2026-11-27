@@ -1,14 +1,28 @@
 {
- "agenda": null,
+ "agenda": [],
  "cc": "au",
- "date": "2026-10-29",
- "debates": [],
+ "date": "2026-11-25",
+ "debates": [
+  {
+   "agenda_point": false,
+   "areas": [
+    7
+   ],
+   "chamber": "House",
+   "debate_id": "house-vp/2026-11-25/15",
+   "speakers": 2,
+   "speeches": 2,
+   "tier": 1,
+   "title": "SUSPENSION OF STANDING AND SESSIONAL ORDERS MOVED",
+   "url": "https://live.reps.gov.au/docs/vp/2026-11-25"
+  }
+ ],
  "documents": 1,
  "gaps": [],
  "key": null,
  "key_speakers": 5,
  "live": false,
  "published": true,
- "read_at": "2026-10-29T22:17",
+ "read_at": "2026-11-25T16:55",
  "source": "Votes and Proceedings of the House of Representatives (proof, via HouseLive, live.reps.gov.au)"
 }

@@ -12,9 +12,9 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 |---|---|---|---|---|
 | 13 Sep 2026 | LEY OLIMPIA COLOMBIA | camara/2026/217 | author | sex-based rights |
 
-## Committees and groups (1)
+## Committees and groups (2)
 
-- **Committees:** Comisión Sexta (Vicepresidente).
+- **Committees:** Comisión Legal de Derechos Humanos y Audiencias (Integrante); Comisión Sexta (Vicepresidente).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

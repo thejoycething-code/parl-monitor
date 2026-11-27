@@ -9,6 +9,7 @@ Colombia, Senado. From the parliamentary monitor's store; positions are as the r
 
 Recorded positions (4): “yes” 4.
 By area (every vote): assisted dying: “yes” 1; sex-based rights: “yes” 2; surrogacy and embryology: “yes” 1; prostitution and trafficking: “yes” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -17,7 +18,7 @@ Every vote:
 | 9 Jul 2021 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 314 de 2020 Senado, 220 de 2019 Cámara: ALERTAS TEMPRANAS POR LA CUAL SE CREA EL SISTEMA NACIONAL DE ALERTAS TEMPRAN… | sex-based rights, prostitution and trafficking, tier 2 |
 | 29 Apr 2021 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 173 de 2020 Senado, 618 de 2021 Cámara: PROTECCIÓN Y CUIDADO NIÑEZ POR MEDIO DE LA CUAL SE ESTABLECEN PARÁMETROS PAR… | assisted dying, tier 2 |
 | 9 Jul 2019 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 231 de 2018 Senado, 025 de 2017 Cámara: COMISIÓN DE LA MUJER “POR MEDIO DEL CUAL SE MODIFICA LA LEY 136 DE 1994, EL… | sex-based rights, tier 2 |
-| 20 Mar 2018 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 123 de 2016 Senado, 082 de 2015 Cámara: Infertilidad Por medio de la cual se reconoce la infertilidad como una enfer… · **watched** | surrogacy and embryology, tier 1 |
+| 20 Mar 2018 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 123 de 2016 Senado, 082 de 2015 Cámara: Infertilidad Por medio de la cual se reconoce la infertilidad como una enfer… · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | surrogacy and embryology, tier 1 |
 
 ## Notes
 

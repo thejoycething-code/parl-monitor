@@ -41,7 +41,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## Votes on our ground (5)
 
-Recorded positions (5): “Yea” 3, “Nay” 2. Only divisions whose printed totals match the names read are shown.
+Recorded positions (5): “Yea” 3, “Nay” 2. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -50,3 +50,13 @@ Recorded positions (5): “Yea” 3, “Nay” 2. Only divisions whose printed t
 | 3 June 2022 | Nay | Progressive Conservative Party of New Brunswick (at the vote) | [Bill 114 Child and Youth Well-Being Act Second Reading (it was resolved in the negative, 16-25)](https://www.legnb.ca/content/house_business/60/1/journals/82220603e.pdf) | sex based rights, parental rights education, surrogacy embryology |
 | 31 May 2022 | Yea | Progressive Conservative Party of New Brunswick (at the vote) | [Motion (it was resolved in the affirmative, 25-18)](https://www.legnb.ca/content/house_business/60/1/journals/79210531e.pdf) | organ donation and transplant ethics |
 | 17 December 2020 | Nay | Progressive Conservative Party of New Brunswick (at the vote) | [Motion (the sub-amendment was defeated, 20-27)](https://www.legnb.ca/content/house_business/60/1/journals/13201217e.pdf) | abortion |
+
+## Debates on our ground they spoke in (3)
+
+Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
+
+| Date | Debate | Their speeches | Areas | Excerpt |
+|---|---|---|---|---|
+| 17 February 2015 | Debate on Proposed Subamendment | 1 | free speech, privacy and civil liberties | I am saying to the members opposite: Stand up and be counted. Support our amendment, or defeat this motion, and stand up for democracy. My heavens, to bring thi |
+| 18 December 2014 | Debate on Motion 3 | 1 | abortion | BE IT RESOLVED THAT the Legislative Assembly urge the government to cause any changes to abortion services that it has adopted or intends to adopt to be the sub |
+| 9 December 2014 | Débat sur le discours du trône | 1 | free speech, privacy and civil liberties | I was elected to this Legislature to come and sit in this House and to be able to take part in legislation. We have a government across the way that is going to |

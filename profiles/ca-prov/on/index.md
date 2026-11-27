@@ -27,7 +27,7 @@ Legislative Assembly of Ontario. One profile per member with a record on our gro
 | [Lucille Collard](lucille-collard-lucille-collard.md) | LIB | Ottawa - Vanier | sitting | 0 | 4 | 5 |
 | [Stephen Crawford](stephen-crawford-stephen-crawford.md) | PC | Oakville | sitting | 0 | 4 | 8 |
 | [Rudy Cuzzetto](rudy-cuzzetto-rudy-cuzzetto.md) | PC | Mississauga - Lakeshore | sitting | 0 | 6 | 5 |
-| [Jess Dixon](jess-dixon-jess-dixon.md) | PC | Kitchener South - Hespeler | sitting | 0 | 3 | 1 |
+| [Jess Dixon](jess-dixon-jess-dixon.md) | PC | Kitchener South - Hespeler | sitting | 0 | 3 | 2 |
 | [Andrew Dowie](andrew-dowie-andrew-dowie.md) | PC | Windsor - Tecumseh | sitting | 0 | 3 | 2 |
 | [Doug Downey](doug-downey-doug-downey.md) | PC | Barrie - Springwater - Oro-Medonte | sitting | 0 | 3 | 0 |
 | [Jill Dunlop](jill-dunlop-jill-dunlop.md) | PC | Simcoe North | sitting | 0 | 6 | 11 |
@@ -106,12 +106,13 @@ Legislative Assembly of Ontario. One profile per member with a record on our gro
 | [Lisa M. Thompson](lisa-m-thompson-lisa-m-thompson.md) | PC | Huron - Bruce | sitting | 4 | 22 | 6 |
 | [Michael A. Tibollo](michael-a-tibollo-michael-a-tibollo.md) | PC | Vaughan - Woodbridge | sitting | 0 | 3 | 1 |
 | [Effie J. Triantafilopoulos](effie-j-triantafilopoulos-effie-j-triantafilopoulos.md) | PC | Oakville North - Burlington | sitting | 0 | 6 | 0 |
+| [Jonathan Tsao](jonathan-tsao-jonathan-tsao.md) | LIB | Don Valley North | sitting | 0 | 0 | 1 |
 | [John Vanthof](john-vanthof-john-vanthof.md) | NDP | Timiskaming - Cochrane | sitting | 4 | 23 | 8 |
 | [Lise Vaugeois](lise-vaugeois-lise-vaugeois.md) | NDP | Thunder Bay - Superior North | sitting | 0 | 3 | 6 |
 | [Daisy Wai](daisy-wai-daisy-wai.md) | PC | Richmond Hill | sitting | 0 | 6 | 6 |
 | [Jamie West](jamie-west-jamie-west.md) | NDP | Sudbury | sitting | 0 | 3 | 1 |
 | [Charmaine A. Williams](charmaine-a-williams-charmaine-a-williams.md) | PC | Brampton Centre | sitting | 0 | 3 | 2 |
-| [Kristyn Wong-Tam](kristyn-wong-tam-kristyn-wong-tam.md) | NDP | Toronto Centre | sitting | 0 | 3 | 17 |
+| [Kristyn Wong-Tam](kristyn-wong-tam-kristyn-wong-tam.md) | NDP | Toronto Centre | sitting | 0 | 3 | 18 |
 | [Laura Albanese](laura-albanese-laura-albanese.md) |  |  | former | 3 | 13 | 5 |
 | [Granville Anderson](granville-anderson-granville-anderson.md) |  |  | former | 4 | 16 | 3 |
 | [Jill Andrew](jill-andrew-jill-andrew.md) |  |  | former | 0 | 3 | 12 |

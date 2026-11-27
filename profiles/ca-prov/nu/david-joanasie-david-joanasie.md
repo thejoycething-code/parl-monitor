@@ -14,8 +14,9 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 - 4th Legislature: party not recorded, South Baffin (hansard-cover)
 - 5th Legislature: party not recorded, South Baffin (hansard-cover)
-- 6th Legislature: party not recorded, South Baffin (hansard-cover)
-- 7th Legislature: party not recorded, seat not recorded (hansard-cover)
+- 6th Legislature: party not recorded, South Baffin; ? to 31 May 2024 (hansard-cover)
+- 7th Legislature: party not recorded, South Baffin; ? to 11 June 2026 (hansard-cover)
+- 7th Legislature: party not recorded, seat not recorded; 22 October 2026 to 5 November 2026 (hansard-cover)
 
 ## Debates on our ground they spoke in (6)
 

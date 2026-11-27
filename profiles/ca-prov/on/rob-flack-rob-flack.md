@@ -13,11 +13,11 @@ Ontario, Legislative Assembly of Ontario. From the parliamentary monitor's store
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
 - 43th Legislature: PC, Elgin - Middlesex - London; 8 August 2022 to 12 December 2024 (hansard-cover)
-- 44th Legislature: PC, Elgin - Middlesex - London; 14 April 2025 to 5 November 2026 (hansard-cover)
+- 44th Legislature: PC, Elgin - Middlesex - London; 14 April 2025 to 24 November 2026 (hansard-cover)
 
 ## Votes on our ground (3)
 
-Recorded positions (3): “Yea” 3. Only divisions whose printed totals match the names read are shown.
+Recorded positions (3): “Yea” 3. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|

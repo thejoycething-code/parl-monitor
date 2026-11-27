@@ -27,10 +27,23 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## Votes on our ground (3)
 
-Recorded positions (3): “Yea” 3. Only divisions whose printed totals match the names read are shown.
+Recorded positions (3): “Yea” 3. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 8 March 2018 | Yea | Liberal (at the vote) | [Bill 72 Education Reform (2018) Act∗ Third Reading (The motion is carried, 25-21)](https://nslegislature.ca/legislative-business/hansard-debates/assembly-63-session-1/house_18mar08) | parental rights education |
 | 2 March 2018 | Yea | Liberal (at the vote) | [Bill 72 Education Reform (2018) Act∗ Second Reading (The motion is carried, 24-22)](https://nslegislature.ca/legislative-business/hansard-debates/assembly-63-session-1/house_18mar02) | parental rights education |
 | 11 December 2015 | Yea | Liberal (at the vote) | [Bill 112 Children and Family Services Act (amended) ∗ Third Reading (The motion is carried, 38-6)](https://nslegislature.ca/legislative-business/hansard-debates/assembly-62-session-2/house_15dec11) | sex based rights |
+
+## Debates on our ground they spoke in (6)
+
+Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
+
+| Date | Debate | Their speeches | Areas | Excerpt |
+|---|---|---|---|---|
+| 27 April 2017 | [RESOLUTION NO. 1118](https://nslegislature.ca/legislative-business/hansard-debates/assembly-62-session-3/house_17apr27) | 1 | organ donation and transplant ethics | Whereas last year, 52 Nova Scotians received an organ transplant that changed their lives; and |
+| 19 April 2016 | [RESOLUTION NO. 3169](https://nslegislature.ca/legislative-business/hansard-debates/62e-assemblee-2re-session/house_16apr19) | 1 | organ donation and transplant ethics | Whereas there are still 132 people in need of organ donations; |
+| 22 April 2014 | [RESOLUTION NO. 1252](https://nslegislature.ca/legislative-business/hansard-debates/assembly-62-session-1/house_14apr22) | 1 | organ donation and transplant ethics | Whereas there are as many as 140 Nova Scotians waiting for an organ transplant to save their lives; and |
+| 22 April 2013 | [RESOLUTION NO. 488](https://nslegislature.ca/legislative-business/hansard-debates/assembly-61-session-5/house_13apr22) | 1 | organ donation and transplant ethics | Whereas April 21-27, 2013 marks National Organ and Tissue Donation Awareness Week, a week which honours organ donors and their families for the precious life-sa |
+| 28 April 2011 | [debate not named](https://nslegislature.ca/legislative-business/hansard-debates/assembly-61-session-3/house_11apr28) | 1 | organ donation and transplant ethics | Whereas Crystal Taylor-Beals has been a daily reminder to all Nova Scotians to get the word out that donors are desperately needed as only 15 per cent of lungs |
+| 9 December 2010 | [Oral Questions Put By Members](https://nslegislature.ca/legislative-business/hansard-debates/assembly-61-session-2/house_10dec09) | 1 | organ donation and transplant ethics | Mr. Speaker, I'm pleased today to rise to say a few words. I also probably need to inform the minister and government that we're not filibustering. This is a ve |

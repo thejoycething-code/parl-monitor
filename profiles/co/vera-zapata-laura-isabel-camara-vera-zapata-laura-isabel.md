@@ -15,9 +15,9 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 | 20 Jul 2026 | AMPLIACIÓN DE LA LICENCIA DE PATERNIDAD | camara/2026/14 | author | abortion, marriage and family |
 |  | PARIDAD DE GÉNERO EN LAS ALTAS CORTES | camara/2026/428 | author | sex-based rights |
 
-## Committees and groups (2)
+## Committees and groups (3)
 
-- **Committees:** Comisión Legal para la Protección de los Derechos de las Comunidades Negras o Población Afrocolombiana. (Integrante); Comisión Sexta (Integrante).
+- **Committees:** Comisión Legal de Derechos Humanos y Audiencias (Integrante); Comisión Legal para la Protección de los Derechos de las Comunidades Negras o Población Afrocolombiana. (Integrante); Comisión Sexta (Integrante).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -14,18 +14,18 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 - 42th Legislature: NDP, Union Station; 30 September 2019 to 1 June 2023 (hansard-cover)
 - 43th Legislature: NDP, Hon Union Station; 9 November 2023 to 24 November 2023 (hansard-cover)
-- 43th Legislature: NDP, Union Station; 27 November 2023 to 29 October 2026 (hansard-cover)
+- 43th Legislature: NDP, Union Station; 27 November 2023 to 23 November 2026 (hansard-cover)
 
 ## 5CA placement
 
 - Abortion (Manitoba): **--**: a vote, 2 years ago; strong (recorded vote, human-confirmed reading).
 - Gender medicine children (Manitoba): **-**: a vote, 2 years ago; strong (recorded vote, human-confirmed reading).
-- Sex based rights (Manitoba): **--**: a vote, 17 months ago; strong (recorded vote, human-confirmed reading).
+- Sex based rights (Manitoba): **--**: a vote, 18 months ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-mb-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (8)
 
-Recorded positions (8): “Yea” 7, “Nay” 1. Only divisions whose printed totals match the names read are shown.
+Recorded positions (8): “Yea” 7, “Nay” 1. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -38,12 +38,13 @@ Recorded positions (8): “Yea” 7, “Nay” 1. Only divisions whose printed t
 | 10 May 2022 | Yea | NDP (at the vote) | [Motion (It was negatived, on the following division, 20-28)](https://www.gov.mb.ca/legislature/business/42nd/4th/votes_046.pdf) | abortion |
 | 14 October 2021 | Yea | NDP (at the vote) | [Bill 207 The Abortion Protest Buffer Zone Act Second Reading (It was negatived, on the following division, 20-30)](https://www.gov.mb.ca/legislature/business/42nd/3rd/votes_082.pdf) | abortion |
 
-## Debates on our ground they spoke in (30)
+## Debates on our ground they spoke in (31)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
+| 20 November 2026 | [Trans Day of Remembrance](https://www.gov.mb.ca/legislature/hansard/43rd_4th/vol_04/h04.html) | 1 | sex based rights | Our government believes that every Manitoban deserves to live safely, openly, authentically and with dignity wherever they call home. We believe that Manitoba i |
 | 19 May 2026 | [Rural and Northern Hospitals Nurse Vacancy Rate](https://www.gov.mb.ca/legislature/hansard/43rd_3rd/vol_57b/h57b.html) | 2 | abortion | of women's rights to choose? Does she support abortion as health care, yes or no? |
 | 14 May 2026 | [International Day Against Homophobia, Transphobia and Biphobia](https://www.gov.mb.ca/legislature/hansard/43rd_3rd/vol_56b/h56b.html) | 1 | sex based rights, parental rights education | The MLA for Roblin once wore a pink shirt to single-to signal support for trans people, yet she remains part of a caucus that includes four members who voted ag |
 | 9 March 2026 | [Mental Health and Addiction Treatment Services for Rural Manitoba](https://www.gov.mb.ca/legislature/hansard/43rd_3rd/vol_24/h24.html) | 2 | abortion | Abortion is health care, Honourable Speaker, full stop. And everyone on that side of the House is championing two candidates who have come forward and they are |

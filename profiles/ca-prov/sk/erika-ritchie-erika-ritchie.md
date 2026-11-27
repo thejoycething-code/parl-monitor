@@ -13,7 +13,7 @@ Saskatchewan, Legislative Assembly of Saskatchewan. From the parliamentary monit
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
 - 29th Legislature: NDP, Saskatoon Nutana; 30 November 2020 to 16 May 2024 (hansard-cover)
-- 30th Legislature: NDP, Saskatoon Nutana; 25 November 2024 to 10 November 2026 (hansard-cover)
+- 30th Legislature: NDP, Saskatoon Nutana; 25 November 2024 to 24 November 2026 (hansard-cover)
 
 ## 5CA placement
 
@@ -22,7 +22,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## Votes on our ground (1)
 
-Recorded positions (1): “Nay” 1. Only divisions whose printed totals match the names read are shown.
+Recorded positions (1): “Nay” 1. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|

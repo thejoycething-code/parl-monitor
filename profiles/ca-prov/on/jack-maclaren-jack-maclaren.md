@@ -18,14 +18,14 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## 5CA placement
 
-- Abortion (Ontario): **++**: a vote, 9 years ago; strong (recorded vote, human-confirmed reading).
-- Parental rights education (Ontario): **++**: a vote, 9 years ago; strong (recorded vote, human-confirmed reading).
-- Freedom of religion (Ontario): **++**: a vote, 9 years ago; strong (recorded vote, human-confirmed reading).
+- Abortion (Ontario): **+**: a vote, 9 years ago; strong (recorded vote, human-confirmed reading).
+- Parental rights education (Ontario): **+**: a vote, 9 years ago; strong (recorded vote, human-confirmed reading).
+- Freedom of religion (Ontario): **+**: a vote, 9 years ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-on-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (10)
 
-Recorded positions (10): “Nay” 8, “Yea” 2. Only divisions whose printed totals match the names read are shown.
+Recorded positions (10): “Nay” 8, “Yea” 2. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|

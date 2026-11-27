@@ -16,18 +16,18 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 40th Legislature: PC, Steinbach; 20 October 2011 to 15 March 2016 (hansard-cover)
 - 41th Legislature: PC, Steinbach; 16 May 2016 to 3 June 2019 (hansard-cover)
 - 42th Legislature: PC, Steinbach; 30 September 2019 to 1 June 2023 (hansard-cover)
-- 43th Legislature: PC, Steinbach; 9 November 2023 to 29 October 2026 (hansard-cover)
+- 43th Legislature: PC, Steinbach; 9 November 2023 to 23 November 2026 (hansard-cover)
 
 ## 5CA placement
 
-- Abortion (Manitoba): **++**: a vote, 2 years ago; strong (recorded vote, human-confirmed reading).
+- Abortion (Manitoba): **+**: a vote, 2 years ago; strong (recorded vote, human-confirmed reading).
 - Gender medicine children (Manitoba): **+**: a vote, 2 years ago; strong (recorded vote, human-confirmed reading).
-- Sex based rights (Manitoba): **++**: a vote, 17 months ago; strong (recorded vote, human-confirmed reading).
+- Sex based rights (Manitoba): **+**: a vote, 18 months ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-mb-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (11)
 
-Recorded positions (11): “Nay” 8, “Yea” 3. Only divisions whose printed totals match the names read are shown.
+Recorded positions (11): “Nay” 8, “Yea” 3. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|

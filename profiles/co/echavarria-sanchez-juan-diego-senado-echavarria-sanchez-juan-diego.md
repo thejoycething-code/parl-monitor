@@ -5,19 +5,24 @@ Colombia, Senado. From the parliamentary monitor's store; positions are as the r
 - **Party:** not given by the source
 - **Source id:** `senado/echavarria sanchez juan diego`
 
-## Votes on our ground (4)
+## Votes on our ground (8)
 
-Recorded positions (4): “yes” 4.
-By area (every vote): assisted dying: “yes” 1; free speech and civil liberties: “yes” 1; marriage and family: “yes” 1; surrogacy and embryology: “yes” 1.
+Recorded positions (8): “yes” 7, “no” 1.
+By area (every vote): assisted dying: “no” 1, “yes” 1; sex-based rights: “yes” 2; free speech and civil liberties: “yes” 1; marriage and family: “yes” 2; surrogacy and embryology: “yes” 1.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 0, against us 3 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 22 Nov 2023 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 064 de 2023 Senado: DIVORCIO POR MEDIO DE LA CUAL SE PERMITE EL DIVORCIO POR LA SOLA VOLUNTAD DE CUALQUIERA DE LOS D… · **watched** | marriage and family, tier 1 |
+| 2 Apr 2025 | yes | not known (as listed, not at the vote) | A la proposición positiva con que termina el informe de ponencia del Proyecto de Ley número 247 de 2024 Senado por medio de la cual se adop… | sex-based rights, tier 2 |
+| 2 Apr 2025 | yes | not known (as listed, not at the vote) | A la omisión de la lectura del articulado, el bloque del articulado con las proposiciones modificativas a los artículos 2°, 4º, 10, 13, 16… | sex-based rights, tier 2 |
+| 26 Mar 2025 | no | not known (as listed, not at the vote) | A los Impedimentos presentados por los honorables Senadores Carlos Julio González Villa y Andrés Felipe Guerra Hoyos al Proyecto de Ley núm… | assisted dying, tier 2 |
+| 11 Dec 2024 | yes | not known (as listed, not at the vote) | Al informe de conciliación del Proyecto de Ley número 64 de 2023 Senado, 316 de 2023 Cámara por medio de la cual se permite el divorcio por… · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 1 |
+| 22 Nov 2023 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 064 de 2023 Senado: DIVORCIO POR MEDIO DE LA CUAL SE PERMITE EL DIVORCIO POR LA SOLA VOLUNTAD DE CUALQUIERA DE LOS D… · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 1 |
 | 29 Apr 2021 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 173 de 2020 Senado, 618 de 2021 Cámara: PROTECCIÓN Y CUIDADO NIÑEZ POR MEDIO DE LA CUAL SE ESTABLECEN PARÁMETROS PAR… | assisted dying, tier 2 |
 | 4 Apr 2018 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 58 de 2017 Senado: CONVENIO SOBRE CIBERDELINCUENCIA “POR MEDIO DE LA CUAL SE APRUEBA EL “CONVENIO SOBRE LA CIBERDELI… | free speech and civil liberties, tier 2 |
-| 20 Mar 2018 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 123 de 2016 Senado, 082 de 2015 Cámara: Infertilidad Por medio de la cual se reconoce la infertilidad como una enfer… · **watched** | surrogacy and embryology, tier 1 |
+| 20 Mar 2018 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 123 de 2016 Senado, 082 de 2015 Cámara: Infertilidad Por medio de la cual se reconoce la infertilidad como una enfer… · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | surrogacy and embryology, tier 1 |
 
 ## Notes
 

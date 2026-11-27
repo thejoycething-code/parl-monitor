@@ -18,15 +18,15 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 - Abortion (Alberta): **--**: a vote, 2 years ago; strong (recorded vote, human-confirmed reading).
 - Assisted dying (Alberta): **--**: a vote, 7 months ago; strong (recorded vote, human-confirmed reading).
-- Gender medicine children (Alberta): **--**: a vote, 11 months ago; strong (recorded vote, human-confirmed reading).
-- Sex based rights (Alberta): **--**: a vote, 11 months ago; strong (recorded vote, human-confirmed reading).
-- Parental rights education (Alberta): **--**: a vote, 11 months ago; strong (recorded vote, human-confirmed reading).
-- Free speech, privacy and civil liberties (Alberta): **--**: a vote, 11 months ago; strong (recorded vote, human-confirmed reading).
+- Gender medicine children (Alberta): **--**: a vote, 12 months ago; strong (recorded vote, human-confirmed reading).
+- Sex based rights (Alberta): **--**: a vote, 12 months ago; strong (recorded vote, human-confirmed reading).
+- Parental rights education (Alberta): **--**: a vote, 12 months ago; strong (recorded vote, human-confirmed reading).
+- Free speech, privacy and civil liberties (Alberta): **--**: a vote, 12 months ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-ab-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (31)
 
-Recorded positions (31): “Nay” 22, “Yea” 9. Only divisions whose printed totals match the names read are shown.
+Recorded positions (31): “Nay” 22, “Yea” 9. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -62,11 +62,13 @@ Recorded positions (31): “Nay” 22, “Yea” 9. Only divisions whose printed
 | 30 October 2024 | Yea | Alberta New Democratic Party (at the vote) | [Bill 24 Alberta Bill of Rights Amendment Act, 2024 Committee of the Whole (the amendment was defeated on division, 17-46 (voice vote before the division: the right of the individual to access comprehensive reproductive healthcare; The question being put, the amendment was defeated), 17-46)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_1/20241030_1200_01_vp.pdf) | sex based rights, free speech, privacy and civil liberties |
 | 30 October 2024 | Yea | Alberta New Democratic Party (at the vote) | [Bill 24 Alberta Bill of Rights Amendment Act, 2024 Committee of the Whole (the amendment was defeated on division, 18-46 (voice vote before the division: The question being put, the amendment was defeated), 18-46)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_1/20241030_1200_01_vp.pdf) | sex based rights, free speech, privacy and civil liberties |
 
-## Debates on our ground they spoke in (2)
+## Debates on our ground they spoke in (4)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
+| 24 November 2026 | [Time Allocation on Bills 39 and 40 - 48. Mr. Schow moved: - Be it resolved that - (a) when further c](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20261124_1330_01_han.pdf) | 1 | free speech, privacy and civil liberties | Albertans deserve better. They deserve a government that will handcuff the hate speech, not the free speech. They deserve a government that will govern with a h |
+| 23 November 2026 | [Second Reading - Bill 41 - Financial Statutes Amendment Act, 2026 (No. 2)](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20261123_1930_01_han.pdf) | 1 | free speech, privacy and civil liberties | I’m not sure what kind of freedom they talk about, because when they talk about freedom of speech then they introduce time allocation motions, which is contradi |
 | 12 May 2026 | [Third Reading - Bill 25 - An Act to Remove Politics and Ideology from Classrooms - and Amend the Edu](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20260512_1930_01_han.pdf) | 1 | free speech, privacy and civil liberties | When that group of community members gathered over chai and samosas, they were not confused. They knew exactly what was happening. Teachers need resources. They |
 | 27 November 2024 | [Bill 27 - Education Amendment Act, 2024](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_1/20241127_1330_01_han.pdf) | 1 | parental rights education | Thank you, Madam Chair. Today I rise with urgency and compassion to speak against Bill 27, the Education Amendment Act, 2024. While this bill is presented as en |

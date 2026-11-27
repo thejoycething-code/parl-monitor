@@ -25,8 +25,17 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## Votes on our ground (1)
 
-Recorded positions (1): “Yea” 1. Only divisions whose printed totals match the names read are shown.
+Recorded positions (1): “Yea” 1. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 11 December 2015 | Yea | Progressive Conservative (at the vote) | [Bill 112 Children and Family Services Act (amended) ∗ Third Reading (The motion is carried, 38-6)](https://nslegislature.ca/legislative-business/hansard-debates/assembly-62-session-2/house_15dec11) | sex based rights |
+
+## Debates on our ground they spoke in (2)
+
+Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
+
+| Date | Debate | Their speeches | Areas | Excerpt |
+|---|---|---|---|---|
+| 20 April 2016 | [ANL. TISSUE DONATION CLINICAL DAY: ORGANIZERS - THANK](https://nslegislature.ca/legislative-business/hansard-debates/assembly-62-session-2/house_16apr20) | 1 | organ donation and transplant ethics | Mr. Speaker, I rise today to thank the organizers of the 6th Annual Tissue Donation Clinical Day and recognize National Organ and Tissue Donation Awareness Week |
+| 6 May 2013 | [RESOLUTION NO. 1215](https://nslegislature.ca/legislative-business/hansard-debates/assembly-61-session-5/house_13may06) | 1 | assisted dying | Whereas quality end-of-life care is something every family wants for their loved ones; and |

@@ -1,0 +1,4 @@
+User-Agent: *
+Disallow: \Librerias\pp_PerfilLegislador.php
+Disallow: \LibClases\LegisladorDatos.class.php
+Disallow: \Utilerias\LegisladorDatos.class.php 

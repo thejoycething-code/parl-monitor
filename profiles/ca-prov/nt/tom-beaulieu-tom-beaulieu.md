@@ -16,7 +16,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 17th Legislature: party not recorded, Tu Nedhe (hansard-cover)
 - 18th Legislature: party not recorded, Tu Nedhe-Wiilideh (hansard-cover)
 
-## Debates on our ground they spoke in (6)
+## Debates on our ground they spoke in (7)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
@@ -28,3 +28,4 @@ Each day's debate on our ground where the Hansard names them as a speaker, with 
 | 3 June 2013 | [MINISTER'S STATEMENT 64-17(4): REPORT OF THE MINISTER’S FORUM ON ADDICTIONS AND COMMUNITY WELLNESS](https://www.ntlegislativeassembly.ca/sites/default/files/legacy/hn130603.pdf) | 1 | marriage family | Mr. Speaker, we all know the terrible toll that addictions take on our people and our communities. Widespread addictions are one of the biggest barriers to achi |
 | 8 February 2013 | [QUESTION 26-17(4): ORGAN AND TISSUE DONATION](https://www.ntlegislativeassembly.ca/sites/default/files/legacy/hn130208.pdf) | 2 | organ donation and transplant ethics | Mahsi cho, Mr. Speaker. The hospitals in the NWT are currently unable to receive harvested organs and tissue donation; however, they are working with the Hope F |
 | 13 February 2012 | [MINISTER’S STATEMENT 13-17(2): PREVENTION AND PROMOTION](https://www.ntlegislativeassembly.ca/sites/default/files/legacy/hn120213.pdf) | 1 | abortion | Mr. Speaker, this Assembly has talked about the importance of supporting residents to be healthy, educated and free from poverty. I think most people in our ter |
+| 15 December 2011 | [MINISTER’S STATEMENT 26-17(1): MY VOICE, MY CHOICE](https://www.ntlegislativeassembly.ca/sites/default/files/legacy/day_9_-_december_15_2011.pdf) | 1 | abortion | The My Voice, My Choice campaign is a part of the Healthy Choices framework and our government’s Choose brand, and builds on the community-based Not Us! campaig |

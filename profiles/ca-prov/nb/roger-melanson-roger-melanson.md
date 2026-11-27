@@ -37,14 +37,14 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## Votes on our ground (2)
 
-Recorded positions (2): “Nay” 1, “Yea” 1. Only divisions whose printed totals match the names read are shown.
+Recorded positions (2): “Nay” 1, “Yea” 1. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 31 May 2022 | Nay | Liberal Party of New Brunswick (at the vote) | [Motion (it was resolved in the affirmative, 25-18)](https://www.legnb.ca/content/house_business/60/1/journals/79210531e.pdf) | organ donation and transplant ethics |
 | 17 December 2020 | Yea | Liberal Party of New Brunswick (at the vote) | [Motion (the sub-amendment was defeated, 20-27)](https://www.legnb.ca/content/house_business/60/1/journals/13201217e.pdf) | abortion |
 
-## Debates on our ground they spoke in (2)
+## Debates on our ground they spoke in (3)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
@@ -52,3 +52,4 @@ Each day's debate on our ground where the Hansard names them as a speaker, with 
 |---|---|---|---|---|
 | 14 May 2021 | [Oral Questions](https://www.legnb.ca/content/house_business/60/1/hansard/27%202021-05-14bil.pdf) | 3 | organ donation and transplant ethics | The question is clear: Is the Premier for or against the organ donation bill, al as Avery’s Law ? |
 | 13 May 2021 | [Rents](https://www.legnb.ca/content/house_business/60/1/hansard/26%202021-05-13bil.pdf) | 1 | organ donation and transplant ethics | I sincerely believe, Mr. Speaker, that it is urgent to pass this bill, which was tabled by my colleagues. A similar Act is in place in Nova Scotia and is workin |
+| 27 November 2012 | Comité permanent des prévisions budgétaires 228 2012 April 19 avril | 1 | organ donation and transplant ethics | Je sais que les gens du Nouveau-Brunswick ont la chance de décider de faire un don d’organes après leur décès, et ils peuvent indiquer ce choix sur leur permis |

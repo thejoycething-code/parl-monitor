@@ -7,23 +7,24 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 ## Length of service
 
-- Not in the service source read (nl-fractiezetels, 19 November 2026: every Tweede Kamer fractie seat the gegevensmagazijn records (the earliest from 1 November 1977)): nothing is said about this member's service.
+- Not in the service source read (nl-fractiezetels, 26 November 2026: every Tweede Kamer fractie seat the gegevensmagazijn records (the earliest from 1 November 1977)): nothing is said about this member's service.
 
 ## 5CA placement
 
 Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (1444)
+## Votes on our ground (1446)
 
 Recorded positions (1): “Voor” 1.
-DERIVED positions (1443, from the group's vote, X5; not recorded per member): “Voor” 1053, “Tegen” 390.
-By area (every vote): abortion: “Voor” 93, “Tegen” 35; assisted dying: “Voor” 80, “Tegen” 17; gender medicine and children: “Voor” 25, “Tegen” 10; conversion practices: “Voor” 7, “Tegen” 1; sex-based rights: “Voor” 109, “Tegen” 38; parental rights and education: “Voor” 125, “Tegen” 45; free speech and civil liberties: “Voor” 141, “Tegen” 51; religious freedom: “Voor” 107, “Tegen” 86; marriage and family: “Voor” 181, “Tegen” 50; surrogacy and embryology: “Voor” 35, “Tegen” 20; prostitution and trafficking: “Voor” 184, “Tegen” 55; organ donation: “Voor” 23, “Tegen” 3.
+DERIVED positions (1445, from the group's vote, X5; not recorded per member): “Voor” 1055, “Tegen” 390.
+By area (every vote): abortion: “Voor” 93, “Tegen” 35; assisted dying: “Voor” 80, “Tegen” 17; gender medicine and children: “Voor” 25, “Tegen” 10; conversion practices: “Voor” 7, “Tegen” 1; sex-based rights: “Voor” 109, “Tegen” 38; parental rights and education: “Voor” 125, “Tegen” 45; free speech and civil liberties: “Voor” 142, “Tegen” 51; religious freedom: “Voor” 108, “Tegen” 86; marriage and family: “Voor” 181, “Tegen” 50; surrogacy and embryology: “Voor” 35, “Tegen” 20; prostitution and trafficking: “Voor” 184, “Tegen” 55; organ donation: “Voor” 23, “Tegen” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 24 Nov 2026 | Voor (DERIVED) | SP (group's vote, X5) | [Motie van het lid Rajkowski c.s. over mogelijkheden in kaart brengen voor het opzetten van een Dutch response-account om desinformatie en v…](https://www.tweedekamer.nl/zoeken?qry=2026Z25595) | free speech and civil liberties, tier 2 |
 | 17 Nov 2026 | Tegen (DERIVED) | SP (group's vote, X5) | [Motie van het lid Lammers over inzicht in hoeveel politiecapaciteit er wordt besteed aan de beoordeling en behandeling van aangiften wegens…](https://www.tweedekamer.nl/zoeken?qry=2026Z24734) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 27 Oct 2026 | Tegen (DERIVED) | SP (group's vote, X5) | [Motie van het lid Van Houwelingen over wet- en regelgeving zo wijzigen dat Kamerleden, uitsluitend op verzoek van ouders, aanwezig mogen zi…](https://www.tweedekamer.nl/zoeken?qry=2026Z22262) | parental rights and education, tier 2 |
 | 27 Oct 2026 | Voor (DERIVED) | SP (group's vote, X5) | [Motie van het lid Vliegenthart over in overleg treden over verder onderzoek naar vroege prenatale screening](https://www.tweedekamer.nl/zoeken?qry=2026Z22229) | abortion, tier 2 |
@@ -43,9 +44,8 @@ The latest 20:
 | 13 Oct 2026 | Tegen (DERIVED) | SP (group's vote, X5) | [Motie van het lid Martens-America over de wijziging van de Wet openbare manifestaties versneld naar de Kamer sturen](https://www.tweedekamer.nl/zoeken?qry=2026Z21292) | free speech and civil liberties, tier 2 |
 | 13 Oct 2026 | Voor (DERIVED) | SP (group's vote, X5) | [Motie van het lid Abdi over onderzoeken hoe de veiligheid van journalisten op demonstraties beter beschermd kan worden](https://www.tweedekamer.nl/zoeken?qry=2026Z21290) · bill's areas | free speech and civil liberties, tier 2 |
 | 13 Oct 2026 | Tegen (DERIVED) | SP (group's vote, X5) | [Motie van het lid Van der Plas over waarborgen dat de bevoegdheid tot bestuurlijke verplaatsing geen vervanging wordt voor strafrechtelijk…](https://www.tweedekamer.nl/zoeken?qry=2026Z21289) · bill's areas | free speech and civil liberties, tier 2 |
-| 13 Oct 2026 | Tegen (DERIVED) | SP (group's vote, X5) | [Motie van het lid Van der Plas over bij vernielingen tijdens demonstraties de schade op de veroorzakers verhalen](https://www.tweedekamer.nl/zoeken?qry=2026Z21288) · bill's areas | free speech and civil liberties, tier 2 |
 
-1424 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1426 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

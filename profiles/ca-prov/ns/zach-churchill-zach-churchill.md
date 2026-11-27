@@ -27,10 +27,24 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## Votes on our ground (3)
 
-Recorded positions (3): “Yea” 3. Only divisions whose printed totals match the names read are shown.
+Recorded positions (3): “Yea” 3. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 8 March 2018 | Yea | Liberal (at the vote) | [Bill 72 Education Reform (2018) Act∗ Third Reading (The motion is carried, 25-21)](https://nslegislature.ca/legislative-business/hansard-debates/assembly-63-session-1/house_18mar08) | parental rights education |
 | 2 March 2018 | Yea | Liberal (at the vote) | [Bill 72 Education Reform (2018) Act∗ Second Reading (The motion is carried, 24-22)](https://nslegislature.ca/legislative-business/hansard-debates/assembly-63-session-1/house_18mar02) | parental rights education |
 | 11 December 2015 | Yea | Liberal (at the vote) | [Bill 112 Children and Family Services Act (amended) ∗ Third Reading (The motion is carried, 38-6)](https://nslegislature.ca/legislative-business/hansard-debates/assembly-62-session-2/house_15dec11) | sex based rights |
+
+## Debates on our ground they spoke in (7)
+
+Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
+
+| Date | Debate | Their speeches | Areas | Excerpt |
+|---|---|---|---|---|
+| 26 March 2024 | [Government Motions](https://nslegislature.ca/legislative-business/hansard-debates/assembly-64-session-1/house_24mar26) | 1 | abortion | While this might seem innocuous to people currently, we have to remind the House and people that governments change. The political climate changes. I bet you fi |
+| 12 October 2023 | [RESOLUTION NO. 700](https://nslegislature.ca/legislative-business/hansard-debates/assembly-64-session-1/house_23oct12) | 1 | free speech, privacy and civil liberties | Speaker, I, too, want to rise in support of the point of order from the member for Cumberland North. We do worry about the ability of a majority government to e |
+| 12 April 2023 | [Res. 622, MLA Expulsion Resolution: Need to Repeal - Recog. - notice given April 6, 2023. (Hon. Zach](https://nslegislature.ca/legislative-business/hansard-debates/assembly-64-session-1/house_23apr12) | 1 | free speech, privacy and civil liberties | There is precedent for expulsion and censorship. Here in Nova Scotia, those revolve around criminal activity and criminal charges, which we can agree are very d |
+| 11 April 2023 | [SNSIS: VITAL STATS. PHONE CALLS - STOP](https://nslegislature.ca/legislative-business/hansard-debates/assembly-64-session-1/house_23apr11) | 1 | free speech, privacy and civil liberties | Mr. Speaker, I rise on a point of order. We would like to know what recourse this member has. Each time she has tried to represent her constituents or an indivi |
+| 4 April 2023 | [Oral Questions Put By Members To Ministers](https://nslegislature.ca/legislative-business/hansard-debates/assembly-64-session-1/house_23apr04) | 1 | free speech, privacy and civil liberties | Thank you, Mr. Speaker. We are talking about the actions of the Minister of the Advisory Council on the Status of Women on an issue that is obviously related to |
+| 4 April 2023 | [Bill No. 256 - Patient Access to Care Act.](https://nslegislature.ca/legislative-business/hansard-debates/assembly-64-session-1/house_23apr04) | 1 | abortion, assisted dying | Doctors themselves are saying, listen, not everybody who has been trained in other countries can practise here without further training. Not everyone should be |
+| 25 October 2017 | [EECD: INDIVIDUAL STUDENTS - FUNDING TRANSFER](https://nslegislature.ca/legislative-business/hansard-debates/assembly-63-session-1/house_17oct25) | 1 | parental rights education | Mr. Speaker, in fact, when this does happen we can all recognize that this is problematic for the families. It is a challenge for the system when there are eith |

@@ -12,7 +12,7 @@ Prince Edward Island, Legislative Assembly of Prince Edward Island. From the par
 
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
-- 67th Legislature: Green, Charlottetown-Victoria Park (hansard-cover)
+- 67th Legislature: Green, Charlottetown-Victoria Park; ? to 29 May 2026 (hansard-cover)
 
 ## Debates on our ground they spoke in (1)
 

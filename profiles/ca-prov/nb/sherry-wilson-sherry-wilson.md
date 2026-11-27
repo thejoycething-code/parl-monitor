@@ -32,7 +32,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 60th Legislature: party not recorded, Moncton Southwest; 25 October 2022 to 17 October 2023 (journal-60-2)
 - 60th Legislature: party not recorded, Moncton Southwest; 17 October 2023 to 7 June 2024 (journal-60-3)
 - 61th Legislature: Progressive Conservative Party, Albert-Riverview (roster)
-- 61th Legislature: Progressive Conservative Party of New Brunswick, seat not recorded; 27 November 2024 to 12 June 2026 (party-hansard)
+- 61th Legislature: Progressive Conservative Party of New Brunswick, seat not recorded; 27 November 2024 to 22 October 2026 (party-hansard)
 
 ## 5CA placement
 
@@ -43,7 +43,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## Votes on our ground (5)
 
-Recorded positions (5): “Nay” 4, “Yea” 1. Only divisions whose printed totals match the names read are shown.
+Recorded positions (5): “Nay” 4, “Yea” 1. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -53,10 +53,11 @@ Recorded positions (5): “Nay” 4, “Yea” 1. Only divisions whose printed t
 | 31 May 2022 | Yea | Progressive Conservative Party of New Brunswick (at the vote) | [Motion (it was resolved in the affirmative, 25-18)](https://www.legnb.ca/content/house_business/60/1/journals/79210531e.pdf) | organ donation and transplant ethics |
 | 17 December 2020 | Nay | Progressive Conservative Party of New Brunswick (at the vote) | [Motion (the sub-amendment was defeated, 20-27)](https://www.legnb.ca/content/house_business/60/1/journals/13201217e.pdf) | abortion |
 
-## Debates on our ground they spoke in (1)
+## Debates on our ground they spoke in (2)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
 | 9 June 2026 | [Debate on Second Reading of Bill 46](https://www.legnb.ca/content/house_business/61/2/hansard/49%202026-06-09b.pdf) | 1 | free speech, privacy and civil liberties | This clause is designed to enforce a culture of fear and self-censorship among staff. It ensures that the people doing the grunt work of energy analysis know th |
+| 11 April 2014 | Debate on Second Reading of Bill 56 | 1 | organ donation and transplant ethics | Today, we are not involved in a debate over political views or fiscal policy. Today, we are putting in place a system to save and improve lives. I am proud to g |

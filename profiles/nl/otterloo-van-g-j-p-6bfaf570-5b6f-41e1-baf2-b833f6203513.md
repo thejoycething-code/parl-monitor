@@ -17,16 +17,19 @@ Group spells, as the source dates them: PvdA (2 September 1986 to 16 May 1994); 
 
 - abortion (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-25; weak (automatic verdict, not signed off)).
 - conversion practices (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-01-26; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-06-09; weak (automatic verdict, not signed off)).
 - gender medicine and children (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-25; weak (automatic verdict, not signed off)).
 - marriage and family (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-11; weak (automatic verdict, not signed off)).
-- religious freedom (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-03-10; weak (automatic verdict, not signed off)).
-- sex-based rights (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-25; weak (automatic verdict, not signed off)).
+- parental rights and education (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-11-17; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-12-01; weak (automatic verdict, not signed off)).
+- religious freedom (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-01-20; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-01-28; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (38)
+## Votes on our ground (203)
 
-DERIVED positions (38, from the group's vote, X5; not recorded per member): “Voor” 32, “Tegen” 6.
-By area (every vote): abortion: “Voor” 11, “Tegen” 1; gender medicine and children: “Voor” 4; conversion practices: “Voor” 1; sex-based rights: “Voor” 4; parental rights and education: “Voor” 3; religious freedom: “Tegen” 5, “Voor” 4; marriage and family: “Voor” 8, “Tegen” 1; organ donation: “Voor” 1.
+DERIVED positions (203, from the group's vote, X5; not recorded per member): “Voor” 170, “Tegen” 33.
+By area (every vote): abortion: “Voor” 30, “Tegen” 4; assisted dying: “Voor” 10; gender medicine and children: “Voor” 7, “Tegen” 1; conversion practices: “Voor” 1; sex-based rights: “Voor” 24, “Tegen” 2; parental rights and education: “Voor” 35, “Tegen” 6; free speech and civil liberties: “Voor” 7, “Tegen” 4; religious freedom: “Voor” 21, “Tegen” 11; marriage and family: “Voor” 26, “Tegen” 4; surrogacy and embryology: “Voor” 4, “Tegen” 2; prostitution and trafficking: “Voor” 13, “Tegen” 1; organ donation: “Voor” 2.
 
 The latest 20:
 
@@ -53,7 +56,7 @@ The latest 20:
 | 25 Feb 2021 | Voor (DERIVED) | 50PLUS (group's vote on the day, X5) | [Gewijzigde motie van de leden Bergkamp en Van den Berge over vervolgonderzoek naar voor- en nadelen van invoering van eenvoudige adoptie (t…](https://www.tweedekamer.nl/zoeken?qry=2021Z03535) | marriage and family, tier 2 |
 | 11 Feb 2021 | Voor (DERIVED) | 50PLUS (group's vote on the day, X5) | [Motie van het lid Van Toorenburg c.s. over verlagen van de drempel voor grootouders om tot omgang te kunnen verzoeken](https://www.tweedekamer.nl/zoeken?qry=2021Z03019) · bill's areas | marriage and family, tier 2 |
 
-18 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+183 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (6)
 

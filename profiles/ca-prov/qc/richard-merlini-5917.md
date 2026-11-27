@@ -18,7 +18,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## 5CA placement
 
-- Assisted dying (Quebec): **++**: a vote, 12 years ago; strong (recorded vote, human-confirmed reading).
+- Assisted dying (Quebec): **+**: a vote, 12 years ago; strong (recorded vote, human-confirmed reading).
 - Parental rights education (Quebec): **-**: a vote, 9 years ago; strong (recorded vote, human-confirmed reading).
 - Free speech, privacy and civil liberties (Quebec): **-**: a vote, 11 years ago; strong (recorded vote, human-confirmed reading).
 - Freedom of religion (Quebec): **+**: a vote, 9 years ago; strong (recorded vote, human-confirmed reading).
@@ -26,7 +26,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## Votes on our ground (22)
 
-Recorded positions (22): “Yea” 15, “Nay” 7. Only divisions whose printed totals match the names read are shown.
+Recorded positions (22): “Yea” 15, “Nay” 7. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|

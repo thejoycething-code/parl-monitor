@@ -90,12 +90,42 @@ class Verdicts(unittest.TestCase):
         self.assertIn("ours: No · automatic, high", readings)
         self.assertIn("A No kept the ban", readings)
         self.assertIn("Code v1", readings)
+        self.assertEqual(got["p1"]["places"], {3: ("+", 1, 0, True)})
+        self.assertIn("placed: ", page)
+        self.assertIn("+*", page)
+        site = tempfile.mkdtemp()
+        self.addCleanup(shutil.rmtree, site, True)
+        sl.write(site, conn, TODAY)
+        csv = open(os.path.join(site, "us", "state-legislators", "az-5ca.csv"), encoding="utf-8").read().splitlines()
+        self.assertEqual(csv[0].split(",")[:3], ["state", "chamber", "person_id"])
+        self.assertEqual(csv[1].split(",")[-4:], ["+", "1", "0", "yes"])
+        self.assertIn("az-5ca.csv", open(os.path.join(site, "us", "state-legislators", "az.html"), encoding="utf-8").read())
 
     def test_only_judged_bills_reach_the_queue(self):
         from src import vote_verdicts as vv
         conn = store()
         conn.execute("UPDATE uss_votes SET positions_ok = 1, yes = 0, no = 1")
         self.assertEqual([i["row"]["key"] for i in vv.pending(conn, ["uss"])], ["v1"])
+
+
+class Placement(unittest.TestCase):
+    def test_majority_decides_even_split_is_zero_never_double(self):
+        self.assertEqual(sl.place({1: [3, 1, False]}), {1: ("+", 3, 1, False)})
+        self.assertEqual(sl.place({1: [1, 3, True]}), {1: ("-", 1, 3, True)})
+        self.assertEqual(sl.place({1: [2, 2, False]}), {1: ("0", 2, 2, False)})
+        self.assertEqual(sl.place({1: [9, 0, False]})[1][0], "+")            # consistent is +, never ++
+
+    def test_one_vote_against_us_on_assisted_suicide_is_minus(self):
+        self.assertEqual(sl.place({2: [5, 1, False]})[2][0], "-")
+
+    def test_unjudged_state_bills_with_a_roll_call_are_queued_whenever_they_moved(self):
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import us_triage
+        conn = store()
+        conn.execute("UPDATE uss_bills SET triage_score = NULL, latest_action_at = '2025-03-01'")
+        conn.execute("UPDATE uss_votes SET positions_ok = 1 WHERE vote_id = 'v3'")
+        ids = [i.id for i in us_triage.pending(conn) if i.id.startswith("uss_bills:")]
+        self.assertEqual(ids, ["uss_bills:b3"])                              # old, but it has a full roll call
 
 
 if __name__ == "__main__":

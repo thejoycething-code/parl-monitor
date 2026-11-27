@@ -17,10 +17,12 @@ Group spells, as the source dates them: ChristenUnie (20 September 2012 to 30 Ma
 
 Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (38)
+## Votes on our ground (621)
 
-DERIVED positions (38, from the group's vote, X5; not recorded per member): “Voor” 23, “Tegen” 15.
-By area (every vote): abortion: “Voor” 9, “Tegen” 3; gender medicine and children: “Tegen” 3, “Voor” 1; conversion practices: “Tegen” 1; sex-based rights: “Tegen” 3, “Voor” 1; parental rights and education: “Voor” 2, “Tegen” 1; religious freedom: “Tegen” 5, “Voor” 4; marriage and family: “Voor” 7, “Tegen” 2; organ donation: “Voor” 1.
+Recorded positions (5): “Tegen” 3, “Niet deelgenomen” 1, “Voor” 1.
+DERIVED positions (616, from the group's vote, X5; not recorded per member): “Voor” 343, “Tegen” 273.
+By area (every vote): abortion: “Voor” 32, “Tegen” 30; assisted dying: “Voor” 29, “Tegen” 9; gender medicine and children: “Voor” 10, “Tegen” 7; conversion practices: “Tegen” 3; sex-based rights: “Voor” 28, “Tegen” 26; parental rights and education: “Tegen” 36, “Voor” 33; free speech and civil liberties: “Voor” 42, “Tegen” 31; religious freedom: “Tegen” 58, “Voor” 42, “Niet deelgenomen” 1; marriage and family: “Voor” 76, “Tegen” 56; surrogacy and embryology: “Tegen” 7, “Voor” 4; prostitution and trafficking: “Voor” 53, “Tegen” 19; organ donation: “Voor” 12, “Tegen” 5.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
 
 The latest 20:
 
@@ -47,7 +49,7 @@ The latest 20:
 | 25 Feb 2021 | Tegen (DERIVED) | ChristenUnie (group's vote on the day, X5) | [Gewijzigde motie van de leden Bergkamp en Van den Berge over vervolgonderzoek naar voor- en nadelen van invoering van eenvoudige adoptie (t…](https://www.tweedekamer.nl/zoeken?qry=2021Z03535) | marriage and family, tier 2 |
 | 11 Feb 2021 | Voor (DERIVED) | ChristenUnie (group's vote on the day, X5) | [Motie van het lid Van Toorenburg c.s. over verlagen van de drempel voor grootouders om tot omgang te kunnen verzoeken](https://www.tweedekamer.nl/zoeken?qry=2021Z03019) · bill's areas | marriage and family, tier 2 |
 
-18 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+601 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (7)
 

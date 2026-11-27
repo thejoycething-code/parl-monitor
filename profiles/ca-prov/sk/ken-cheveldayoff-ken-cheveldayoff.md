@@ -16,16 +16,16 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 27th Legislature: SP, Saskatoon Silver Springs; 5 December 2011 to 26 November 2015 (hansard-cover)
 - 28th Legislature: SP, Saskatoon Willowgrove; 17 May 2016 to 3 July 2020 (hansard-cover)
 - 29th Legislature: SP, Saskatoon Willowgrove; 30 November 2020 to 16 May 2024 (hansard-cover)
-- 30th Legislature: SP, Saskatoon Willowgrove; 25 November 2024 to 10 November 2026 (hansard-cover)
+- 30th Legislature: SP, Saskatoon Willowgrove; 25 November 2024 to 24 November 2026 (hansard-cover)
 
 ## 5CA placement
 
-- Parental rights education (Saskatchewan): **++**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
+- Parental rights education (Saskatchewan): **+**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-sk-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (10)
 
-Recorded positions (10): “Yea” 8, “Nay” 2. Only divisions whose printed totals match the names read are shown.
+Recorded positions (10): “Yea” 8, “Nay” 2. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|

@@ -18,18 +18,18 @@ Group spells, as the source dates them: VVD (30 January 2003 to 26 May 2003); VV
 - abortion (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-11-30; weak (automatic verdict, not signed off)).
 - assisted dying (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-07; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-07; weak (automatic verdict, not signed off)).
-- marriage and family (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-07; weak (automatic verdict, not signed off)).
+- marriage and family (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-07-06; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-07; weak (automatic verdict, not signed off)).
-- religious freedom (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-07; weak (automatic verdict, not signed off)).
 - sex-based rights (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-11-23; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (90)
+## Votes on our ground (127)
 
-Recorded positions (1): “Niet deelgenomen” 1.
-DERIVED positions (89, from the group's vote, X5; not recorded per member): “Voor” 46, “Tegen” 43.
-By area (every vote): abortion: “Tegen” 5, “Voor” 2; assisted dying: “Voor” 3, “Tegen” 2; gender medicine and children: “Voor” 4, “Tegen” 2; sex-based rights: “Voor” 7, “Tegen” 5; parental rights and education: “Tegen” 2, “Voor” 2; free speech and civil liberties: “Voor” 7, “Tegen” 3; religious freedom: “Tegen” 7, “Voor” 6; marriage and family: “Tegen” 13, “Voor” 12, “Niet deelgenomen” 1; surrogacy and embryology: “Tegen” 2, “Voor” 1; prostitution and trafficking: “Voor” 8, “Tegen” 5; organ donation: “Tegen” 1.
+Recorded positions (3): “Niet deelgenomen” 2, “Tegen” 1.
+DERIVED positions (124, from the group's vote, X5; not recorded per member): “Tegen” 64, “Voor” 60.
+By area (every vote): abortion: “Tegen” 8, “Voor” 4; assisted dying: “Voor” 6, “Tegen” 3; gender medicine and children: “Voor” 4, “Tegen” 2; sex-based rights: “Voor” 8, “Tegen” 6; parental rights and education: “Tegen” 3, “Voor” 2; free speech and civil liberties: “Voor” 7, “Tegen” 3; religious freedom: “Tegen” 11, “Voor” 6; marriage and family: “Tegen” 23, “Voor” 20, “Niet deelgenomen” 2; surrogacy and embryology: “Tegen” 2, “Voor” 1; prostitution and trafficking: “Voor” 8, “Tegen” 5; organ donation: “Tegen” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
 
 The latest 20:
 
@@ -56,7 +56,7 @@ The latest 20:
 | 30 Nov 2021 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van de leden Van Nispen en Van der Staaij over geen beroep doen op verjaringstermijnen bij rechtszaken rond binnenlandse adopties](https://www.tweedekamer.nl/zoeken?qry=2021Z21620) | marriage and family, tier 2 |
 | 30 Nov 2021 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Gewijzigde motie van het lid Ceder over een gezamenlijke bestrijding van mensenhandel in het Caribisch deel van het Koninkrijk (t.v.v. 3592…](https://www.tweedekamer.nl/zoeken?qry=2021Z21560) · their vote meant: to adopt the motion “Motie: Gewijzigde motie van het lid Ceder over een gezamenlijke bestrijding van…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 
-70 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+107 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

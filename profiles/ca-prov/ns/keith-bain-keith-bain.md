@@ -26,9 +26,17 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## Votes on our ground (2)
 
-Recorded positions (2): “Nay” 2. Only divisions whose printed totals match the names read are shown.
+Recorded positions (2): “Nay” 2. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 8 March 2018 | Nay | Progressive Conservative (at the vote) | [Bill 72 Education Reform (2018) Act∗ Third Reading (The motion is carried, 25-21)](https://nslegislature.ca/legislative-business/hansard-debates/assembly-63-session-1/house_18mar08) | parental rights education |
 | 2 March 2018 | Nay | Progressive Conservative (at the vote) | [Bill 72 Education Reform (2018) Act∗ Second Reading (The motion is carried, 24-22)](https://nslegislature.ca/legislative-business/hansard-debates/assembly-63-session-1/house_18mar02) | parental rights education |
+
+## Debates on our ground they spoke in (1)
+
+Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
+
+| Date | Debate | Their speeches | Areas | Excerpt |
+|---|---|---|---|---|
+| 20 April 2011 | [debate not named](https://nslegislature.ca/legislative-business/hansard-debates/assembly-61-session-3/house_11apr20) | 1 | marriage family | On the question of accessibility, decisions about grandparents' access to their grandchildren will be decided by a court based on the safety and the well-being |

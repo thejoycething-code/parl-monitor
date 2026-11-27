@@ -242,6 +242,16 @@ def write_us_targets(out_dir, conn, chambers, today, log=print):
     return len(lists) - 1
 
 
+def write_country_targets(out_dir, conn, cc, chambers, today, log=print):
+    """Canada's, Australia's and Ireland's live bills' target lists (<cc>-targets/;
+    src/country_bill_targets.py, 25 November 2026)."""
+    from src import country_bill_targets
+    lists = country_bill_targets.lists(conn, cc, chambers, today)
+    _replace(os.path.join(out_dir, "{0}-targets".format(cc)), lists)
+    log("mcp-profiles {0}: {1} target list(s)".format(cc, len(lists) - 1))
+    return len(lists) - 1
+
+
 def write(out_dir, conn, today, site_dir, log=print):
     """Rewrite out_dir/<cc>/ for every MCP country; {cc: profiles written}."""
     done = {}
@@ -256,6 +266,16 @@ def write(out_dir, conn, today, site_dir, log=print):
             write_us_targets(out_dir, conn, [ch for ch, _people in got["us"]], today, log)
         except Exception as exc:                            # noqa: BLE001
             log("  [gap] mcp-profiles us: target lists not built ({0}); the MCP keeps the last".format(exc))
+    from src import country_bill_targets, country_politicians
+    for cc in country_bill_targets.COUNTRIES:
+        try:
+            # Canada has no MCP profiles (COUNTRY_CODES), only its target lists.
+            chambers = ([ch for ch, _people in got[cc]] if got.get(cc)
+                        else country_politicians.gather(conn, cc, today, site_dir))
+            if chambers:
+                write_country_targets(out_dir, conn, cc, chambers, today, log)
+        except Exception as exc:                            # noqa: BLE001
+            log("  [gap] mcp-profiles {0}: target lists not built ({1}); the MCP keeps the last".format(cc, exc))
     for cc, chambers in got.items():
         folder = os.path.join(out_dir, cc)
         tmp = folder + ".tmp"

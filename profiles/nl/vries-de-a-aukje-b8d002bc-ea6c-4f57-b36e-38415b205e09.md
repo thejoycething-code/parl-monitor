@@ -17,13 +17,13 @@ Group spells, as the source dates them: VVD (8 November 2012 to 9 January 2022);
 
 Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (362)
+## Votes on our ground (929)
 
-Recorded positions (7): “Tegen” 4, “Voor” 3.
-DERIVED positions (355, from the group's vote, X5; not recorded per member): “Voor” 181, “Tegen” 174.
-By area (every vote): abortion: “Tegen” 24, “Voor” 11; assisted dying: “Tegen” 20, “Voor” 12; gender medicine and children: “Tegen” 9, “Voor” 9; conversion practices: “Voor” 1; sex-based rights: “Voor” 23, “Tegen” 20; parental rights and education: “Voor” 15, “Tegen” 12; free speech and civil liberties: “Voor” 23, “Tegen” 22; religious freedom: “Tegen” 22, “Voor” 21; marriage and family: “Voor” 29, “Tegen” 22; surrogacy and embryology: “Tegen” 6, “Voor” 3; prostitution and trafficking: “Voor” 45, “Tegen” 32; organ donation: “Voor” 5, “Tegen” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 7 vote(s): with their party's majority 7, against it 0.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (11): “Tegen” 8, “Voor” 3.
+DERIVED positions (918, from the group's vote, X5; not recorded per member): “Tegen” 487, “Voor” 431.
+By area (every vote): abortion: “Tegen” 50, “Voor” 35; assisted dying: “Tegen” 39, “Voor” 31; gender medicine and children: “Voor” 16, “Tegen” 15; conversion practices: “Voor” 3; sex-based rights: “Voor” 49, “Tegen” 44; parental rights and education: “Voor” 49, “Tegen” 44; free speech and civil liberties: “Tegen” 71, “Voor” 47; religious freedom: “Tegen” 81, “Voor” 54; marriage and family: “Tegen” 84, “Voor” 74; surrogacy and embryology: “Tegen” 14, “Voor” 6; prostitution and trafficking: “Voor” 82, “Tegen” 67; organ donation: “Voor” 16, “Tegen” 9.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 11 vote(s): with their party's majority 11, against it 0.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 0, against us 3 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 19 Jun 2025 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Ceder c.s. over pleiten voor een gezamenlijke en duidelijke veroordeling van het aanhoudende geweld in Nigeria](https://www.tweedekamer.nl/zoeken?qry=2025Z12657) · bill's areas · their vote meant: to adopt the motion “Motie: Motie van het lid Ceder c.s. over pleiten voor een gezamenlijke en duidelijke…” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 17 Jun 2025 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Diederik van Dijk over een spoedige benoeming van een nieuwe EU-gezant voor de godsdienstvrijheid](https://www.tweedekamer.nl/zoeken?qry=2025Z12098) · their vote meant: to adopt the motion “Motie: Motie van het lid Diederik van Dijk over een spoedige benoeming van een nieuwe…” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 
-342 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+909 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (1)
 

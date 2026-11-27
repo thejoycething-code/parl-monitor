@@ -28,7 +28,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 60th Legislature: party not recorded, Madawaska Les Lacs-Edmundston; 25 October 2022 to 17 October 2023 (journal-60-2)
 - 60th Legislature: party not recorded, Madawaska Les Lacs-Edmundston; 17 October 2023 to 7 June 2024 (journal-60-3)
 - 61th Legislature: Liberal Party, Madawaska Les Lacs-Edmundston (roster)
-- 61th Legislature: Liberal Party of New Brunswick, seat not recorded; 27 November 2024 to 12 June 2026 (party-hansard)
+- 61th Legislature: Liberal Party of New Brunswick, seat not recorded; 27 November 2024 to 22 October 2026 (party-hansard)
 
 ## 5CA placement
 
@@ -39,7 +39,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## Votes on our ground (5)
 
-Recorded positions (5): “Yea” 4, “Nay” 1. Only divisions whose printed totals match the names read are shown.
+Recorded positions (5): “Yea” 4, “Nay” 1. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -49,7 +49,7 @@ Recorded positions (5): “Yea” 4, “Nay” 1. Only divisions whose printed t
 | 31 May 2022 | Nay | Liberal Party of New Brunswick (at the vote) | [Motion (it was resolved in the affirmative, 25-18)](https://www.legnb.ca/content/house_business/60/1/journals/79210531e.pdf) | organ donation and transplant ethics |
 | 17 December 2020 | Yea | Liberal Party of New Brunswick (at the vote) | [Motion (the sub-amendment was defeated, 20-27)](https://www.legnb.ca/content/house_business/60/1/journals/13201217e.pdf) | abortion |
 
-## Debates on our ground they spoke in (10)
+## Debates on our ground they spoke in (11)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
@@ -65,3 +65,4 @@ Each day's debate on our ground where the Hansard names them as a speaker, with 
 | 8 December 2022 | [Statements of Condolence and Congratulation](https://www.legnb.ca/content/house_business/60/2/hansard/19%202022-12-08bil.pdf) | 1 | free speech, privacy and civil liberties | is also contributing to the local and provincial economy. MXP Electric Inc. received its award in the company of staff from CBDC Madawaska and the New Brunswick |
 | 25 November 2021 | [Statements of Condolence and Congratulation](https://www.legnb.ca/content/house_business/60/1/hansard/49%202021-11-25bil.pdf) | 1 | free speech, privacy and civil liberties | Mr. Speaker, on November 13, I had the pleasure of attending the presentation of business merit awards at the Gala de la PME, in Edmundston. The business of the |
 | 17 December 2020 | [Debate on the Proposed Amendment](https://www.legnb.ca/content/house_business/60/1/hansard/13%202020-12-17bil.pdf) | 1 | abortion, assisted dying | I will list a number of those basic criteria for you. First of all, there is accessibility. There must be free and safe services, services that respect women’s |
+| 18 December 2014 | Debate on Motion | 1 | abortion | Enfin, afin de réduire le nombre d’avortements, un certain nombre de personnes voudraient ajouter des obstacles à l’accès aux services de santé reproductive, ma |
