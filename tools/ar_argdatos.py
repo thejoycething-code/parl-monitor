@@ -69,6 +69,10 @@ AR_UTC_OFFSET = datetime.timedelta(hours=-3)   # Argentina keeps no summer time
 POSITIONS = {"afirmativo": "AFIRMATIVO", "negativo": "NEGATIVO", "abstencion": "ABSTENCION",
              "abstención": "ABSTENCION", "ausente": "AUSENTE", "presidente": "PRESIDENTE"}
 COUNTED = {"AFIRMATIVO": "ayes", "NEGATIVO": "noes", "ABSTENCION": "abstentions", "AUSENTE": "absent"}
+# Bumped when matching improves, so every year is read once more and the votes
+# the older matcher dropped are stored (2: the source's own roster names and
+# given-name prefixes, 28 November 2026).
+MATCHER = 2
 EXPEDIENTE = re.compile(r"\b0*(\d{1,5})-([A-Z]{1,3})-(\d{2,4})\b")
 
 
@@ -121,6 +125,59 @@ def store_roster(conn, rows, today):
     return n
 
 
+def source_index(rows):
+    """{name key: [member_key]} from ArgentinaDatos' own roster, spelled as its
+    votes spell names (the stored HCDN names lost some Ñ and Ü letters)."""
+    A = _actas_tool()
+    idx = {}
+    for r in rows or []:
+        hid = str(r.get("id") or "").strip()
+        if not re.match(r"^HCDN\d+$", hid):
+            continue
+        name = ", ".join(p for p in ((r.get("apellido") or "").strip(), (r.get("nombre") or "").strip()) if p)
+        key = A._name_key(name)
+        if key and "dip/" + hid not in idx.setdefault(key, []):
+            idx[key].append("dip/" + hid)
+    return idx
+
+
+def merge_index(*indexes):
+    out = {}
+    for idx in indexes:
+        for k, keys in (idx or {}).items():
+            for m in keys:
+                if m not in out.setdefault(k, []):
+                    out[k].append(m)
+    return out
+
+
+def match_name(name, roster):
+    """The one member_key a vote's printed name stands for, or None. The exact
+    key first; then, under the same surname, given names where one list starts
+    the other ('ESTEVEZ, GABRIELA' and 'ESTEVEZ, GABRIELA BEATRIZ'), only when
+    exactly one member fits."""
+    A = _actas_tool()
+    key = A._name_key(name)
+    keys = roster.get(key, [])
+    if len(keys) == 1:
+        return keys[0]
+    if keys or "," not in key:
+        return None
+    surname, given = [p.strip() for p in key.split(",", 1)]
+    words = given.split()
+    if not surname or not words:
+        return None
+    hits = set()
+    for other, ks in roster.items():
+        if "," not in other:
+            continue
+        s2, g2 = [p.strip() for p in other.split(",", 1)]
+        w2 = g2.split()
+        if s2 == surname and w2 and (w2[:len(words)] == words or words[:len(w2)] == w2):
+            hits.update(ks)
+    return hits.pop() if len(hits) == 1 else None
+
+
 def positions_for(votos, roster):
     """([{member_key, name, position, bloc, province}], dropped names)."""
     A = _actas_tool()
@@ -129,7 +186,8 @@ def positions_for(votos, roster):
         name = (v.get("diputado") or "").strip()
         pos = POSITIONS.get(A._fold(v.get("tipoVoto") or "").lower().strip()) or \
             POSITIONS.get((v.get("tipoVoto") or "").lower().strip())
-        keys = roster.get(A._name_key(name), [])
+        hit = match_name(name, roster) if name else None
+        keys = [hit] if hit else []
         if not name or not pos or len(keys) != 1 or keys[0] in seen:
             dropped.append(name or "?")
             continue
@@ -180,7 +238,8 @@ def store_year(conn, year, actas, roster, today, tax, wl):
     conn.execute("INSERT INTO ar_reads (read_key, kind, payload, read_on) VALUES (?,?,?,?) "
                  "ON CONFLICT(read_key) DO UPDATE SET payload=excluded.payload, read_on=excluded.read_on",
                  ("argdatos-year/{0}".format(year), "argdatos-year",
-                  json.dumps({"source": SOURCE, "cite": CITE, "listed": len(actas or []), "stored": stored,
+                  json.dumps({"source": SOURCE, "cite": CITE, "matcher": MATCHER,
+                              "listed": len(actas or []), "stored": stored,
                               "votes": votes, "dropped": dropped}), today))
     conn.commit()
     return stored, votes, dropped
@@ -195,9 +254,13 @@ def years_to_read(conn, today, since_year=FIRST_YEAR):
         if y >= this - 1:
             out.append(y)
             continue
-        row = conn.execute("SELECT read_on FROM ar_reads WHERE read_key=?",
+        row = conn.execute("SELECT read_on, payload FROM ar_reads WHERE read_key=?",
                            ("argdatos-year/{0}".format(y),)).fetchone()
-        if not row or int((row[0] or "0")[:4]) <= y:
+        try:
+            matcher = json.loads(row[1] or "{}").get("matcher", 1) if row else 0
+        except ValueError:
+            matcher = 1
+        if not row or int((row[0] or "0")[:4]) <= y or matcher < MATCHER:
             out.append(y)
     return out
 
@@ -226,15 +289,17 @@ def main(argv=None):
     arr, A = _rollcalls(), _actas_tool()
     tax, wl = arr.load_terms(), arr.empty_watchlist()
     gaps = 0
+    rows = []
     try:
-        n = store_roster(conn, client.get_json(ROSTER, FEED, "argdatos-diputados"), today)
+        rows = client.get_json(ROSTER, FEED, "argdatos-diputados")
+        n = store_roster(conn, rows, today)
         conn.commit()
         print("ar-argdatos: {0} deputies in the roster ({1})".format(n, CITE))
     except (FetchError, ValueError, TypeError) as exc:
         arr._gap(conn, today, "argdatos roster: {0}".format(str(exc)[:160]))  # noqa: SLF001
         print("  [gap] argdatos roster: {0}".format(str(exc)[:120]))
         gaps += 1
-    roster = A.roster_index(conn)
+    roster = merge_index(source_index(rows), A.roster_index(conn))
     for i, year in enumerate(years_to_read(conn, today, args.since_year)):
         if i:
             time.sleep(THROTTLE_S)

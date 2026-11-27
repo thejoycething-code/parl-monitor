@@ -70,9 +70,28 @@ class ArgDatosTests(unittest.TestCase):
 
     def test_finished_past_years_are_not_asked_again(self):
         self.assertEqual(AD.years_to_read(self.conn, "2026-11-27", 2023), [2026, 2025, 2024, 2023])
-        self.conn.execute("INSERT INTO ar_reads VALUES ('argdatos-year/2023','argdatos-year','{}','2026-11-27')")
-        self.conn.execute("INSERT INTO ar_reads VALUES ('argdatos-year/2024','argdatos-year','{}','2024-12-01')")
+        done = '{"matcher": %d}' % AD.MATCHER
+        self.conn.execute("INSERT INTO ar_reads VALUES ('argdatos-year/2023','argdatos-year',?,'2026-11-27')", (done,))
+        self.conn.execute("INSERT INTO ar_reads VALUES ('argdatos-year/2024','argdatos-year',?,'2024-12-01')", (done,))
         self.assertEqual(AD.years_to_read(self.conn, "2026-11-27", 2023), [2026, 2025, 2024])
+
+    def test_a_year_read_with_an_older_matcher_is_read_again(self):
+        self.conn.execute("INSERT INTO ar_reads VALUES ('argdatos-year/2023','argdatos-year','{}','2026-11-27')")
+        self.assertEqual(AD.years_to_read(self.conn, "2026-11-27", 2023), [2026, 2025, 2024, 2023])
+
+    def test_names_match_through_the_source_roster_and_given_name_prefixes(self):
+        import ar_hcdn_actas as A
+        self.conn.execute("INSERT INTO ar_members (member_key, chamber, name) VALUES "
+                          "('dip/HCDN2000','diputados','NUEZ, JOSE'), "
+                          "('dip/HCDN2001','diputados','ESTEVEZ, GABRIELA BEATRIZ')")
+        src = AD.source_index([{"id": "HCDN2000", "apellido": "Nu\u00f1ez", "nombre": "Jose"}])
+        roster = AD.merge_index(src, A.roster_index(self.conn))
+        self.assertEqual(AD.match_name("Nu\u00f1ez, Jose", roster), "dip/HCDN2000")
+        self.assertEqual(AD.match_name("Estevez, Gabriela", roster), "dip/HCDN2001")
+        self.assertEqual(AD.match_name("Valdes, Eduardo", roster), "dip/HCDN2825")
+        self.assertIsNone(AD.match_name("Lopez, Maria", roster))
+        self.assertIsNone(AD.match_name("Lopez, Maria Ines", roster))
+        self.assertIsNone(AD.match_name("Pendiente de Incorporacion", roster))
 
     def test_the_weekly_runs_it_on_the_mini_only(self):
         job = open(os.path.join(ROOT, "jobs", "ar-weekly.sh"), encoding="utf-8").read()
