@@ -583,5 +583,32 @@ route (thread "Find another route to Dominican Senate votes"):
   dataset on the open-data portals.
 - **Ally request**: a Dominican with a cédula files the Ley 200-04 request
   for the voting system's export (`/mnt/project-files/dominican/senado-saip-solicitud-aliado-2026-11.md`).
+- **The vote-sheet watch** (27 November 2026; Chris: "create a job that
+  will automatically look for those sheets and do the desired work when it
+  first comes up"). A step of the Dominican weekly, in
+  `tools/do_senate_actas.py` and `src/do_senate_actas.py`:
+  - *Where it looks.* Every acta it reads, and every acta read before that
+    the archive has changed since: the DSpace item's `lastModified` moved
+    and its ORIGINAL files (name, size, MD5) differ. A metadata-only edit
+    is not re-read. It looks after the signature page ("Firmables del acta"
+    / "Firmas responsables del acta"), where the annex would go, and at any
+    item with no acta number (a sheet uploaded on its own).
+  - *What counts.* At least eight "name ... vote" lines (Sí, No, A favor,
+    En contra, Abstención, No votó, Ausente), as text or from a picture on
+    those pages bigger than the crest, read by tesseract (`spa`, `--psm 6`,
+    interword spaces kept). Any other text after the signatures beyond 400
+    characters raises the alarm too, unread.
+  - *What it does.* A sheet is used only when its yes count and its voters
+    equal one vote box's "votos a favor" and "senadores presentes" (and its
+    own number, when it prints one). Then every senator gets a row labelled
+    "Sí / No / Abstención / No votó (hoja de votación)", which outranks the
+    deduced and press rows, and the vote is fully read. A sheet that fits
+    two boxes is not guessed.
+  - *Who hears.* Chris gets a DM the first time a sheet is ever found, and
+    for any sheet or picture it could not read; later clean sheets are a
+    log line. `do_senate_actas.sheet_found` / `sheet_votes` record it.
+  - *Checked.* None of the 17 acta fixtures (2022 to 2026) raises it; the
+    tests use a synthetic sheet for acta 0127, as text and as a tesseract
+    reading of it drawn as a picture.
 - **Video**: the sittings stream on YouTube @SenadoRD, but YouTube's
   robots.txt disallows every download path; not used.

@@ -119,6 +119,14 @@ fi
 # left. Per-senator rows only where the voters are proven (Chris: "proven
 # ones score, flagged"). The first runs work through the 262-acta backlog;
 # later weeks read the few new ones (posted two to eight months late).
+# The vote-sheet watch (27 November 2026; Chris: "a job that will
+# automatically look for those sheets and do the desired work when it first
+# comes up"): every acta read, and every acta the archive has changed since
+# (its lastModified, then its files' checksums), is searched after its
+# signatures for the electronic-vote sheets the actas promise but leave out,
+# as text or as a picture read by tesseract. A sheet whose numbers fit a vote
+# box names every senator ("Sí (hoja de votación)"); the first one ever, and
+# any that cannot be read, DMs Chris.
 # Never fatal; exit 3 is gaps recorded.
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   sen_budget=$(bash tools/collector_budget.sh 600 "$SECONDS")

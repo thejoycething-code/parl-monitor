@@ -143,9 +143,26 @@ SCHEMA = (
 TABLES = ("do_members", "do_bills", "do_sessions", "do_divisions", "do_votes", "do_senate_actas")
 
 
+# Columns added after the table was first published (ALTER, never a rebuild).
+# do_senate_actas, 27 November 2026 (the vote-sheet watch,
+# tools/do_senate_actas.py): the DSpace item's lastModified and the PDF's
+# checksum when read, so a re-uploaded acta is read again; and the day a
+# vote sheet was first seen in it, with how many votes it named.
+ADDED_COLUMNS = (
+    ("do_senate_actas", "last_modified", "TEXT"),
+    ("do_senate_actas", "pdf_checksum", "TEXT"),
+    ("do_senate_actas", "sheet_found", "TEXT"),
+    ("do_senate_actas", "sheet_votes", "INTEGER"),
+)
+
+
 def ensure_schema(conn):
     for stmt in SCHEMA:
         conn.execute(stmt)
+    for table, col, kind in ADDED_COLUMNS:
+        have = {r[1] for r in conn.execute("PRAGMA table_info({0})".format(table))}
+        if col not in have:
+            conn.execute("ALTER TABLE {0} ADD COLUMN {1} {2}".format(table, col, kind))
     conn.commit()
     return conn
 
