@@ -13,19 +13,20 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-- abortion (Kamer): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 4 weeks ago; strong (recorded vote, signed reading)).
+- abortion (Kamer): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 6 weeks ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Kamer): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 5 years ago; thin (only 1 evidence item on record)).
 - marriage and family (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-04; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-05-02; weak (automatic verdict, not signed off)).
-- religious freedom (Kamer): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-05-21; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-21; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/be-5ca-*.csv).
+- From the sheets (data/5ca/be-5ca-*.csv): 1 of these 7 rest on speech readings.
 
 ## Votes on our ground (73)
 
 Recorded positions (73): “yes” 47, “abstain” 14, “no” 12.
 By area (every vote): abortion: “no” 4, “yes” 4, “abstain” 2; assisted dying: “yes” 8, “abstain” 1, “no” 1; gender medicine and children: “abstain” 1; conversion practices: “abstain” 1; sex-based rights: “yes” 15, “abstain” 5, “no” 4; free speech and civil liberties: “abstain” 2, “yes” 2; religious freedom: “yes” 3, “no” 2; marriage and family: “yes” 9, “abstain” 2, “no” 1; surrogacy and embryology: “yes” 4, “abstain” 2; prostitution and trafficking: “yes” 3; organ donation: “yes” 2, “abstain” 1.
-With us or against us, on the 8 recorded vote(s) with a verdict: with us 4, against us 4 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 6, against us 5 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

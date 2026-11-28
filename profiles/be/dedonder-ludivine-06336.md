@@ -13,21 +13,22 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-- assisted dying (Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 4 weeks ago; strong (recorded vote, signed reading)).
+- assisted dying (Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 6 weeks ago; strong (recorded vote, signed reading)).
 - marriage and family (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-04; weak (automatic verdict, not signed off)).
-- religious freedom (Kamer): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-01-30; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/be-5ca-*.csv).
 
-## Votes on our ground (31)
+## Votes on our ground (32)
 
-Recorded positions (31): “yes” 17, “no” 13, “abstain” 1.
-By area (every vote): abortion: “yes” 3; assisted dying: “no” 3, “yes” 3, “abstain” 1; sex-based rights: “no” 8, “yes” 5; religious freedom: “no” 2, “yes” 1; marriage and family: “yes” 6; surrogacy and embryology: “yes” 3.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 1, against us 3 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (32): “yes” 17, “no” 14, “abstain” 1.
+By area (every vote): abortion: “yes” 3; assisted dying: “no” 3, “yes” 3, “abstain” 1; sex-based rights: “no” 8, “yes” 5; religious freedom: “no” 3, “yes” 1; marriage and family: “yes” 6; surrogacy and embryology: “yes” 3.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 1, against us 4 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 19 Nov 2026 | no | PS (as listed, not at the vote) | [Wetsvoorstel tot wijziging van diverse bepalingen met het oog op het opheffen van de machtigingen van schenkingen aan VZW's, IVZW's, sticht…](https://www.lachambre.be/doc/PCRI/html/56/ip151x.html) | religious freedom |
 | 8 Oct 2026 | yes | PS (as listed, not at the vote) | [Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van pallia…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · **against us** (confirmed reading) · their vote meant: to pass 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) as a whole (by rule, from the vote's wording and the bill) | assisted dying |
 | 8 Oct 2026 | abstain | PS (as listed, not at the vote) | [Aangehouden amendement en artikel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie e…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** | assisted dying |
 | 21 May 2026 | no | PS (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de politieke, veiligheids- en humanitaire situatie in Libanon (1514/1-3)…](https://www.lachambre.be/doc/PCRI/html/56/ip118x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
@@ -47,9 +48,8 @@ The latest 20:
 | 4 Jun 2020 | yes | PS (as listed, not at the vote) | [Wetsontwerp tot aanpassing van verscheidene belastingwetboeken aan de wet van 5 mei 2019 houdende diverse bepalingen in strafzaken en inzak…](https://www.lachambre.be/doc/PCRI/html/55/ip043x.html) | assisted dying, religious freedom |
 | 5 Mar 2020 | yes | PS (as listed, not at the vote) | [Geheel van het wetsvoorstel tot wijziging van de wetgeving betreffende de euthanasie (nieuw opschrift) (523/14); on: Wetsontwerp tot wijzig…](https://www.lachambre.be/doc/PCRI/html/55/ip026x.html) | assisted dying |
 | 5 Mar 2020 | no | PS (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel tot wijziging van de wetgeving betreffende de euthanasie (nieuw opschrift) (523/…](https://www.lachambre.be/doc/PCRI/html/55/ip026x.html) | assisted dying |
-| 5 Mar 2020 | no | PS (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel tot wijziging van de wetgeving betreffende de euthanasie (nieuw opschrift) (523/…](https://www.lachambre.be/doc/PCRI/html/55/ip026x.html) | assisted dying |
 
-11 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+12 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (15)
 

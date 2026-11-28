@@ -14,6 +14,7 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 ## 5CA placement
 
 - marriage and family (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-04; weak (automatic verdict, not signed off)).
+- religious freedom (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-05-21; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/be-5ca-*.csv).
 
 ## Votes on our ground (9)

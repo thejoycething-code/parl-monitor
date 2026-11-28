@@ -14,6 +14,7 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 ## 5CA placement
 
 - conversion practices (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-07-20; weak (automatic verdict, not signed off)).
+- marriage and family (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-01-30; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-21; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/be-5ca-*.csv).
 
@@ -21,7 +22,7 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 Recorded positions (63): “yes” 34, “abstain” 17, “no” 12.
 By area (every vote): abortion: “no” 5, “yes” 5; assisted dying: “yes” 6, “abstain” 1, “no” 1; gender medicine and children: “yes” 1; conversion practices: “yes” 1; sex-based rights: “yes” 10, “abstain” 5, “no” 5; free speech and civil liberties: “abstain” 3; religious freedom: “yes” 2; marriage and family: “yes” 5, “abstain” 3, “no” 1; surrogacy and embryology: “abstain” 5, “yes” 4; prostitution and trafficking: “abstain” 2, “yes” 1; organ donation: “abstain” 3, “yes” 3.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 1, against us 3 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

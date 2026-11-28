@@ -13,12 +13,20 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/be-5ca-*.csv).
+- abortion (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-10-04; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2014-02-20; weak (automatic verdict, not signed off)).
+- gender medicine and children (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2014-04-03; weak (automatic verdict, not signed off)).
+- marriage and family (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-07-19; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-04-25; weak (automatic verdict, not signed off)).
+- sex-based rights (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2014-04-03; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-03-17; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/be-5ca-*.csv).
 
 ## Votes on our ground (99)
 
 Recorded positions (99): “yes” 75, “no” 18, “abstain” 6.
 By area (every vote): abortion: “yes” 6, “abstain” 4, “no” 1; assisted dying: “no” 14, “yes” 10, “abstain” 1; gender medicine and children: “yes” 6; sex-based rights: “yes” 11; parental rights and education: “yes” 4, “no” 1; free speech and civil liberties: “yes” 2; religious freedom: “yes” 8, “abstain” 1; marriage and family: “yes” 31, “no” 2, “abstain” 1; surrogacy and embryology: “yes” 1; prostitution and trafficking: “yes” 8; organ donation: “yes” 4.
+With us or against us, on the 19 recorded vote(s) with a verdict: with us 12, against us 7 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -27,7 +35,7 @@ The latest 20:
 | 25 Apr 2019 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijzigin…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | assisted dying, religious freedom |
 | 25 Apr 2019 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijzigin…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | assisted dying, religious freedom |
 | 25 Apr 2019 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijzigin…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | assisted dying, religious freedom |
-| 25 Apr 2019 | yes | not known (as listed, not at the vote) | [Wetsvoorstel betreffende de handel in menselijke organen en betreffende het niet-bestraffingbeginsel voor slachtoffers van mensenhandel (ni…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | prostitution and trafficking, organ donation |
+| 25 Apr 2019 | yes | not known (as listed, not at the vote) | [Wetsvoorstel betreffende de handel in menselijke organen en betreffende het niet-bestraffingbeginsel voor slachtoffers van mensenhandel (ni…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | prostitution and trafficking, organ donation |
 | 25 Apr 2019 | abstain | not known (as listed, not at the vote) | [Geheel van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijziging van de wet van 28 mei 2002 be…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | assisted dying, religious freedom |
 | 25 Apr 2019 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijzigin…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | assisted dying, religious freedom |
 | 25 Apr 2019 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijzigin…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | assisted dying, religious freedom |
@@ -37,7 +45,7 @@ The latest 20:
 | 4 Apr 2019 | yes | not known (as listed, not at the vote) | [Wetsvoorstel betreffende de verandering van de vermelding "uit de echt gescheiden" en "weduwnaar/ weduwe" in de administratieve akten (nieu…](https://www.lachambre.be/doc/PCRI/html/54/ip281x.html) | marriage and family |
 | 14 Nov 2018 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot instemming met het samenwerkingsakkoord van 23 augustus 2018 tussen de Federale Staat, de Vlaamse Gemeenschap, de Franse Ge…](https://www.lachambre.be/doc/PCRI/html/54/ip254x.html) | marriage and family |
 | 4 Oct 2018 | abstain | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel betreffende de vrijwillige zwangerschapsafbreking, tot opheffing van de artikele…](https://www.lachambre.be/doc/PCRI/html/54/ip246x.html) | abortion |
-| 4 Oct 2018 | no | not known (as listed, not at the vote) | [Geheel van het wetsvoorstel betreffende de vrijwillige zwangerschapsafbreking, tot opheffing van de artikelen 350 en 351 van het Strafwetbo…](https://www.lachambre.be/doc/PCRI/html/54/ip246x.html) | abortion |
+| 4 Oct 2018 | no | not known (as listed, not at the vote) | [Geheel van het wetsvoorstel betreffende de vrijwillige zwangerschapsafbreking, tot opheffing van de artikelen 350 en 351 van het Strafwetbo…](https://www.lachambre.be/doc/PCRI/html/54/ip246x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
 | 4 Oct 2018 | abstain | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel betreffende de vrijwillige zwangerschapsafbreking, tot opheffing van de artikele…](https://www.lachambre.be/doc/PCRI/html/54/ip246x.html) | abortion |
 | 4 Oct 2018 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel betreffende de vrijwillige zwangerschapsafbreking, tot opheffing van de artikele…](https://www.lachambre.be/doc/PCRI/html/54/ip246x.html) | abortion |
 | 4 Oct 2018 | abstain | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel betreffende de vrijwillige zwangerschapsafbreking, tot opheffing van de artikele…](https://www.lachambre.be/doc/PCRI/html/54/ip246x.html) | abortion |

@@ -13,27 +13,32 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/be-5ca-*.csv).
+- assisted dying (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-06-23; weak (automatic verdict, not signed off)).
+- marriage and family (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-03-01; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-01-12; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-03-17; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/be-5ca-*.csv).
 
 ## Votes on our ground (10)
 
 Recorded positions (10): “yes” 9, “no” 1.
 By area (every vote): assisted dying: “no” 1, “yes” 1; sex-based rights: “yes” 1; marriage and family: “yes” 4; surrogacy and embryology: “yes” 1; prostitution and trafficking: “yes” 2.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 4, against us 2 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 1 Mar 2012 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot regularisatie van de adoptieprocedures die in het buitenland zijn gevoerd door personen die hun gewone verblijfplaats in B…](https://www.lachambre.be/doc/PCRI/html/53/ip073x.html) | marriage and family |
+| 1 Mar 2012 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot regularisatie van de adoptieprocedures die in het buitenland zijn gevoerd door personen die hun gewone verblijfplaats in B…](https://www.lachambre.be/doc/PCRI/html/53/ip073x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 9 Feb 2012 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot wijziging van artikel 458bis van het Strafwetboek teneinde het uit te breiden voor misdrijven van huiselijk geweld (1995/1)](https://www.lachambre.be/doc/PCRI/html/53/ip071x.html) | sex-based rights |
-| 12 Jan 2012 | yes | not known (as listed, not at the vote) | [Wetsontwerp houdende instemming met het Verdrag van de Raad van Europa inzake de bescherming van kinderen tegen seksuele uitbuiting en seks…](https://www.lachambre.be/doc/PCRI/html/53/ip063x.html) | prostitution and trafficking |
-| 23 Jun 2011 | yes | not known (as listed, not at the vote) | [Geheel van het voorstel van resolutie betreffende een verbetering van het palliatief zorgaanbod, door het beter af te stemmen op de behoeft…](https://www.lachambre.be/doc/PCRI/html/53/ip041x.html) | assisted dying |
+| 12 Jan 2012 | yes | not known (as listed, not at the vote) | [Wetsontwerp houdende instemming met het Verdrag van de Raad van Europa inzake de bescherming van kinderen tegen seksuele uitbuiting en seks…](https://www.lachambre.be/doc/PCRI/html/53/ip063x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | prostitution and trafficking |
+| 23 Jun 2011 | yes | not known (as listed, not at the vote) | [Geheel van het voorstel van resolutie betreffende een verbetering van het palliatief zorgaanbod, door het beter af te stemmen op de behoeft…](https://www.lachambre.be/doc/PCRI/html/53/ip041x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
 | 23 Jun 2011 | no | not known (as listed, not at the vote) | [Aangehouden amendement op het voorstel van resolutie betreffende een verbetering van het palliatief zorgaanbod, door het beter af te stemme…](https://www.lachambre.be/doc/PCRI/html/53/ip041x.html) | assisted dying |
 | 16 Jun 2011 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot invoeging van een artikel 134quinquies in de Nieuwe Gemeentewet, met betrekking tot de politionele bevoegdheid van de burge…](https://www.lachambre.be/doc/PCRI/html/53/ip040x.html) | prostitution and trafficking |
-| 17 Mar 2011 | yes | not known (as listed, not at the vote) | [Voorstel van resolutie betreffende een betere bescherming van vrouwen die een beroep doen op in-vitrofertilisatie (221/4); on: Voorstel van…](https://www.lachambre.be/doc/PCRI/html/53/ip023x.html) | surrogacy and embryology |
-| 17 Mar 2011 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot afschaffing van de beperkingen op de leeftijd van het gehandicapte kind inzake ouderschapsverlof (355/4); on: Wetsontwerp…](https://www.lachambre.be/doc/PCRI/html/53/ip023x.html) | marriage and family |
+| 17 Mar 2011 | yes | not known (as listed, not at the vote) | [Voorstel van resolutie betreffende een betere bescherming van vrouwen die een beroep doen op in-vitrofertilisatie (221/4); on: Voorstel van…](https://www.lachambre.be/doc/PCRI/html/53/ip023x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | surrogacy and embryology |
+| 17 Mar 2011 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot afschaffing van de beperkingen op de leeftijd van het gehandicapte kind inzake ouderschapsverlof (355/4); on: Wetsontwerp…](https://www.lachambre.be/doc/PCRI/html/53/ip023x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 17 Mar 2011 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging, wat betreft de meeouders, van de wetgeving inzake het geboorteverlof (573/3); on: Wetsontwerp tot wijziging, wa…](https://www.lachambre.be/doc/PCRI/html/53/ip023x.html) | marriage and family |
-| 3 Mar 2011 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het Gerechtelijk Wetboek wat de persoonlijke verschijning en de poging tot verzoening bij echtscheiding betr…](https://www.lachambre.be/doc/PCRI/html/53/ip021x.html) | marriage and family |
+| 3 Mar 2011 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het Gerechtelijk Wetboek wat de persoonlijke verschijning en de poging tot verzoening bij echtscheiding betr…](https://www.lachambre.be/doc/PCRI/html/53/ip021x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 
 ## Notes
 

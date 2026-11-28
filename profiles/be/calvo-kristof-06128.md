@@ -13,17 +13,22 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
+- abortion (Kamer): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
+- assisted dying (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-06-23; weak (automatic verdict, not signed off)).
 - conversion practices (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-07-20; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Kamer): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; conflicting (1 item point the other way)).
+- marriage and family (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-02-28; weak (automatic verdict, not signed off)).
+- parental rights and education (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-03-14; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Kamer): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; consistent (2 items)).
 - religious freedom (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-11-09; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-21; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/be-5ca-*.csv): 1 of these 4 rest on speech readings.
+- From the sheets (data/5ca/be-5ca-*.csv): 3 of these 9 rest on speech readings.
 
 ## Votes on our ground (160)
 
 Recorded positions (160): “yes” 109, “no” 43, “abstain” 8.
 By area (every vote): abortion: “yes” 15, “no” 10; assisted dying: “yes” 20, “no” 15, “abstain” 2; gender medicine and children: “yes” 5; conversion practices: “yes” 1; sex-based rights: “yes” 19, “no” 10; parental rights and education: “yes” 4, “abstain” 1, “no” 1; free speech and civil liberties: “no” 2, “yes” 2, “abstain” 1; religious freedom: “yes” 11, “abstain” 1; marriage and family: “yes” 28, “abstain” 3, “no” 2; surrogacy and embryology: “yes” 5, “no” 3; prostitution and trafficking: “yes” 12; organ donation: “yes” 6, “no” 3, “abstain” 1.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 1, against us 3 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 29 recorded vote(s) with a verdict: with us 18, against us 11 (29 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

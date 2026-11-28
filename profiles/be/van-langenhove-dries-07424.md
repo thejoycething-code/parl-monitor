@@ -13,12 +13,15 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/be-5ca-*.csv).
+- marriage and family (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-01-30; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-01-30; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/be-5ca-*.csv).
 
 ## Votes on our ground (41)
 
 Recorded positions (41): “yes” 28, “abstain” 8, “no” 5.
 By area (every vote): abortion: “no” 4, “yes” 3, “abstain” 2; assisted dying: “yes” 4, “abstain” 1; gender medicine and children: “abstain” 1; sex-based rights: “yes” 9, “abstain” 3, “no” 1; religious freedom: “yes” 2; marriage and family: “yes” 6, “abstain” 1; surrogacy and embryology: “yes” 5, “abstain” 2; prostitution and trafficking: “yes” 1; organ donation: “yes” 4, “abstain” 1.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -38,7 +41,7 @@ The latest 20:
 | 17 Feb 2022 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende bepalingen betreffende menselijk lichaamsmateriaal en embryo's en gamet…](https://www.lachambre.be/doc/PCRI/html/55/ip164x.html) | surrogacy and embryology, organ donation |
 | 17 Feb 2022 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende bepalingen betreffende menselijk lichaamsmateriaal en embryo's en gamet…](https://www.lachambre.be/doc/PCRI/html/55/ip164x.html) | surrogacy and embryology, organ donation |
 | 9 Dec 2021 | yes | not known (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Grondwet en Institutionele Vernieuwing van het voorstel tot herziening van artikel 7bis van…](https://www.lachambre.be/doc/PCRI/html/55/ip146x.html) | religious freedom |
-| 28 Oct 2021 | yes | not known (as listed, not at the vote) | [Wetsontwerp houdende instemming met het Verdrag van de Raad van Europa tegen de handel in menselijke organen, gedaan te Santiago de Compost…](https://www.lachambre.be/doc/PCRI/html/55/ip137x.html) | organ donation |
+| 28 Oct 2021 | yes | not known (as listed, not at the vote) | [Wetsontwerp houdende instemming met het Verdrag van de Raad van Europa tegen de handel in menselijke organen, gedaan te Santiago de Compost…](https://www.lachambre.be/doc/PCRI/html/55/ip137x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | organ donation |
 | 22 Apr 2021 | yes | not known (as listed, not at the vote) | [Geheel van het voorstel van resolutie betreffende het onderzoek naar de aanstelling van een Belgisch Speciaal Gezant voor vrouwenrechten, m…](https://www.lachambre.be/doc/PCRI/html/55/ip099x.html) | sex-based rights |
 | 22 Apr 2021 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en considerans G van het voorstel van resolutie betreffende het onderzoek naar de aanstelling van een Belgisch Spe…](https://www.lachambre.be/doc/PCRI/html/55/ip099x.html) | sex-based rights |
 | 22 Apr 2021 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en considerans G van het voorstel van resolutie betreffende het onderzoek naar de aanstelling van een Belgisch Spe…](https://www.lachambre.be/doc/PCRI/html/55/ip099x.html) | sex-based rights |

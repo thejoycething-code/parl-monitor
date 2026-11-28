@@ -13,20 +13,21 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-- abortion (Kamer): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 4 weeks ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Kamer): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (4 items)).
-- marriage and family (Kamer): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 10 years ago; thin (only 1 evidence item on record)).
+- abortion (Kamer): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Kamer): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (8 items)).
+- gender medicine and children (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2014-04-03; weak (automatic verdict, not signed off)).
+- marriage and family (Kamer): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 10 years ago; consistent (2 items)).
 - prostitution and trafficking (Kamer): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 years ago; thin (only 1 evidence item on record)).
-- religious freedom (Kamer): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
-- surrogacy and embryology (Kamer): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; thin (only 1 evidence item on record)).
-- From the sheets (data/5ca/be-5ca-*.csv): 4 of these 7 rest on speech readings.
+- religious freedom (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-05-21; weak (automatic verdict, not signed off)).
+- sex-based rights (Kamer): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; thin (only 1 evidence item on record)).
+- surrogacy and embryology (Kamer): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/be-5ca-*.csv): 5 of these 8 rest on speech readings.
 
 ## Votes on our ground (191)
 
 Recorded positions (191): “yes” 105, “abstain” 46, “no” 40.
 By area (every vote): abortion: “yes” 11, “no” 8, “abstain” 2; assisted dying: “abstain” 15, “yes” 12, “no” 10; gender medicine and children: “no” 5, “abstain” 2; conversion practices: “abstain” 1; sex-based rights: “yes” 19, “no” 10, “abstain” 7; parental rights and education: “yes” 3, “no” 2, “abstain” 1; free speech and civil liberties: “yes” 4, “abstain” 3; religious freedom: “no” 7, “abstain” 4, “yes” 3; marriage and family: “yes” 30, “abstain” 12, “no” 6; surrogacy and embryology: “yes” 7, “abstain” 2, “no” 1; prostitution and trafficking: “yes” 11, “abstain” 1, “no” 1; organ donation: “yes” 13, “abstain” 4.
-With us or against us, on the 8 recorded vote(s) with a verdict: with us 4, against us 4 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 37 recorded vote(s) with a verdict: with us 25, against us 12 (34 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

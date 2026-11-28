@@ -13,12 +13,14 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/be-5ca-*.csv).
+- marriage and family (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-03-01; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/be-5ca-*.csv).
 
 ## Votes on our ground (27)
 
 Recorded positions (27): “yes” 18, “no” 8, “abstain” 1.
 By area (every vote): sex-based rights: “yes” 3; parental rights and education: “no” 1, “yes” 1; marriage and family: “yes” 7, “no” 2, “abstain” 1; prostitution and trafficking: “yes” 6; organ donation: “no” 5, “yes” 2.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 2, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -31,15 +33,15 @@ The latest 20:
 | 25 Apr 2013 | yes | not known (as listed, not at the vote) | [Geheel van het wetsontwerp tot wijziging van het Burgerlijk Wetboek, de wet van 31 december 1851 met betrekking tot de consulaten en de con…](https://www.lachambre.be/doc/PCRI/html/53/ip139x.html) | marriage and family |
 | 25 Apr 2013 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van het Burgerlijk Wetboek, de wet van 31 december 1851 met betrekk…](https://www.lachambre.be/doc/PCRI/html/53/ip139x.html) | marriage and family |
 | 25 Apr 2013 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van het Burgerlijk Wetboek, de wet van 31 december 1851 met betrekk…](https://www.lachambre.be/doc/PCRI/html/53/ip139x.html) | marriage and family |
-| 21 Mar 2013 | yes | not known (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor de Justitie van het wetsontwerp met het oog op het uitbreiden van het bijzonder opzet van he…](https://www.lachambre.be/doc/PCRI/html/53/ip136x.html) | prostitution and trafficking, organ donation |
+| 21 Mar 2013 | yes | not known (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor de Justitie van het wetsontwerp met het oog op het uitbreiden van het bijzonder opzet van he…](https://www.lachambre.be/doc/PCRI/html/53/ip136x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | prostitution and trafficking, organ donation |
 | 21 Mar 2013 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot wijziging van artikel 433 quinquies van het Strafwetboek met het oog op het verduidelijken en het uitbreiden van de definit…](https://www.lachambre.be/doc/PCRI/html/53/ip136x.html) | prostitution and trafficking |
 | 29 Nov 2012 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot wijziging van het Burgerlijk Wetboek, het Strafwetboek en het Gerechtelijk Wetboek met betrekking tot de onwaardigheid om t…](https://www.lachambre.be/doc/PCRI/html/53/ip117x.html) | marriage and family |
 | 5 Jul 2012 | yes | not known (as listed, not at the vote) | [Wetsontwerp houdende instemming met de (Herziene) Europese Overeenkomst inzake de adoptie van kinderen, gedaan te Straatsburg op 27 novembe…](https://www.lachambre.be/doc/PCRI/html/53/ip096x.html) | marriage and family |
 | 3 May 2012 | yes | not known (as listed, not at the vote) | [Wetsontwerp betreffende het tijdelijk huisverbod ingeval van huiselijk geweld (nieuw opschrift) (1994/7)](https://www.lachambre.be/doc/PCRI/html/53/ip084x.html) | sex-based rights |
 | 3 May 2012 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot bestraffing van de overtreding van het tijdelijk huisverbod en tot wijziging van de artikelen 594 en 627 van het Gerechteli…](https://www.lachambre.be/doc/PCRI/html/53/ip084x.html) | sex-based rights |
-| 1 Mar 2012 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot regularisatie van de adoptieprocedures die in het buitenland zijn gevoerd door personen die hun gewone verblijfplaats in B…](https://www.lachambre.be/doc/PCRI/html/53/ip073x.html) | marriage and family |
+| 1 Mar 2012 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot regularisatie van de adoptieprocedures die in het buitenland zijn gevoerd door personen die hun gewone verblijfplaats in B…](https://www.lachambre.be/doc/PCRI/html/53/ip073x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 9 Feb 2012 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot wijziging van artikel 458bis van het Strafwetboek teneinde het uit te breiden voor misdrijven van huiselijk geweld (1995/1)](https://www.lachambre.be/doc/PCRI/html/53/ip071x.html) | sex-based rights |
-| 12 Jan 2012 | yes | not known (as listed, not at the vote) | [Wetsontwerp houdende instemming met het Verdrag van de Raad van Europa inzake de bescherming van kinderen tegen seksuele uitbuiting en seks…](https://www.lachambre.be/doc/PCRI/html/53/ip063x.html) | prostitution and trafficking |
+| 12 Jan 2012 | yes | not known (as listed, not at the vote) | [Wetsontwerp houdende instemming met het Verdrag van de Raad van Europa inzake de bescherming van kinderen tegen seksuele uitbuiting en seks…](https://www.lachambre.be/doc/PCRI/html/53/ip063x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | prostitution and trafficking |
 | 16 Jun 2011 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot invoeging van een artikel 134quinquies in de Nieuwe Gemeentewet, met betrekking tot de politionele bevoegdheid van de burge…](https://www.lachambre.be/doc/PCRI/html/53/ip040x.html) | prostitution and trafficking |
 | 3 Mar 2011 | abstain | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het Gerechtelijk Wetboek wat de persoonlijke verschijning en de poging tot verzoening bij echtscheiding betr…](https://www.lachambre.be/doc/PCRI/html/53/ip021x.html) | marriage and family |
 | 4 Dec 2008 | yes | not known (as listed, not at the vote) | [Geheel van het wetsontwerp inzake het verkrijgen en het gebruik van menselijk lichaamsmateriaal met het oog op de geneeskundige toepassing…](https://www.lachambre.be/doc/PCRI/html/52/ip064x.html) | organ donation |

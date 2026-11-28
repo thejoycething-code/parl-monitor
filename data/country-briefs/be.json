@@ -190,6 +190,17 @@
   "sha": "94ce3bf1a222563127f8a136b38190a5d796aa8227265a91d2525e212d05cb09",
   "title": "Vraag van Frieda Gijbels (N-VA) over \"De toename van het aantal gevallen van euthanasie bij patiënten met polypathologie\" (56019937C)"
  },
+ "be-vraag-van-frieda-gijbels-n-va-over-de-toename-va-312992217-13": {
+  "changelog": [
+   "2026-11-28 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "240a22dd72b5b4cac83faf213ed661915f4e44be74771dbf114bbe366473d17d",
+  "generated": "2026-11-28",
+  "key": "312992217-13",
+  "ready": false,
+  "sha": "6e2e5546915554706139c0ced8574cf0869dada739705bb6453370bbbecffdbe",
+  "title": "Vraag van Frieda Gijbels (N-VA) over \"De toename van het aantal gevallen van euthanasie bij patiënten met polypathologie\" (56019937C)"
+ },
  "be-vraag-van-frieda-gijbels-n-va-over-de-toename-va-53410561-124": {
   "changelog": [
    "2026-10-17 tools/country_briefs.py drafted every cell"
@@ -232,6 +243,17 @@
   "key": "29861331-27",
   "ready": false,
   "sha": "a701506923dd0a6e69ffc447e4dd6bf02e4aaa5ddd4828f8455e5119e08abfa1",
+  "title": "Vraag van Irina De Knop (Anders.) over \"Het voorontwerp van wet inzake euthanasie bij verworven wilsonbekwaamheid\" (56019750C)"
+ },
+ "be-vraag-van-irina-de-knop-anders-over-het-voorontw-312992217-5": {
+  "changelog": [
+   "2026-11-28 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "26f6b4b480393125d9ff28bfb305a9e23e9132e21e4947718bb8c92842c6203f",
+  "generated": "2026-11-28",
+  "key": "312992217-5",
+  "ready": false,
+  "sha": "b90919703d7a4df4fb11c533f7e2f31b38169566b579c51e2f1d9312fecad507",
   "title": "Vraag van Irina De Knop (Anders.) over \"Het voorontwerp van wet inzake euthanasie bij verworven wilsonbekwaamheid\" (56019750C)"
  },
  "be-vraag-van-irina-de-knop-anders-over-het-voorontw-53410561-107": {
@@ -299,6 +321,17 @@
   "ready": false,
   "sha": "363e512a8ac32fbe74eeb19aed13b3612aa006cf14a0c87389ca8c70ab9903c2",
   "title": "Vraag van Jeroen Van Lysebettens (Ecolo-Groen) over \"Het dalende aantal spermadonoren\" (56018752C)"
+ },
+ "be-vraag-van-katleen-bury-vb-over-de-spermadonorpro-312992217-96": {
+  "changelog": [
+   "2026-11-28 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "64bdf2453584d5b038dc4a4bc98ba95bd6d1f80b29da3ee8875b5bb2fba0186d",
+  "generated": "2026-11-28",
+  "key": "312992217-96",
+  "ready": false,
+  "sha": "33925eb8cbb8d1ae904d3e10bb07c24e144aa16d23bac0a583e9536c8664b17c",
+  "title": "Vraag van Katleen Bury (VB) over \"De spermadonorproblematiek en de ondersteuning van de getroffen gezinnen\" (56021144C)"
  },
  "be-vraag-van-michel-de-maegd-les-engages-over-de-do-29859971-37": {
   "changelog": [

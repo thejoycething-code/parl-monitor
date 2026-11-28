@@ -13,12 +13,19 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/be-5ca-*.csv).
+- abortion (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-10-04; weak (automatic verdict, not signed off)).
+- assisted dying (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-07-20; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-02-09; weak (automatic verdict, not signed off)).
+- marriage and family (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-02-28; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-11-24; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-03-17; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/be-5ca-*.csv).
 
 ## Votes on our ground (90)
 
 Recorded positions (90): “yes” 48, “no” 31, “abstain” 11.
 By area (every vote): abortion: “no” 11, “yes” 4; assisted dying: “abstain” 7, “no” 7, “yes” 3; gender medicine and children: “no” 4, “abstain” 1, “yes” 1; sex-based rights: “yes” 5, “no” 4, “abstain” 3; parental rights and education: “yes” 2, “abstain” 1, “no” 1; free speech and civil liberties: “yes” 2, “no” 1; marriage and family: “yes” 22, “no” 6; surrogacy and embryology: “no” 1; prostitution and trafficking: “yes” 8; organ donation: “yes” 3.
+With us or against us, on the 24 recorded vote(s) with a verdict: with us 14, against us 10 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -26,13 +33,13 @@ The latest 20:
 |---|---|---|---|---|
 | 4 Apr 2019 | yes | not known (as listed, not at the vote) | [Wetsvoorstel betreffende de verandering van de vermelding "uit de echt gescheiden" en "weduwnaar/ weduwe" in de administratieve akten (nieu…](https://www.lachambre.be/doc/PCRI/html/54/ip281x.html) | marriage and family |
 | 28 Mar 2019 | no | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het koninklijk besluit van 16 september 2013 ter vaststelling van een specifieke tegemoetkoming in de kostpr…](https://www.lachambre.be/doc/PCRI/html/54/ip278x.html) | abortion |
-| 28 Feb 2019 | yes | not known (as listed, not at the vote) | [Wetsvoorstel houdende invoering van een vaderschaps- en geboorteverlof ten gunste van zelfstandigen (3532/3); on: Wetsontwerp houdende invo…](https://www.lachambre.be/doc/PCRI/html/54/ip273x.html) | marriage and family |
-| 7 Feb 2019 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het koninklijk besluit nr. 38 van 27 juli 1967 houdende inrichting van het sociaal statuut der zelfstandigen…](https://www.lachambre.be/doc/PCRI/html/54/ip269x.html) | marriage and family |
+| 28 Feb 2019 | yes | not known (as listed, not at the vote) | [Wetsvoorstel houdende invoering van een vaderschaps- en geboorteverlof ten gunste van zelfstandigen (3532/3); on: Wetsontwerp houdende invo…](https://www.lachambre.be/doc/PCRI/html/54/ip273x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
+| 7 Feb 2019 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het koninklijk besluit nr. 38 van 27 juli 1967 houdende inrichting van het sociaal statuut der zelfstandigen…](https://www.lachambre.be/doc/PCRI/html/54/ip269x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 14 Nov 2018 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot instemming met het samenwerkingsakkoord van 23 augustus 2018 tussen de Federale Staat, de Vlaamse Gemeenschap, de Franse Ge…](https://www.lachambre.be/doc/PCRI/html/54/ip254x.html) | marriage and family |
 | 18 Oct 2018 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot wijziging van de wet van 19 december 2008 inzake het verkrijgen en het gebruik van menselijk lichaamsmateriaal met het oog…](https://www.lachambre.be/doc/PCRI/html/54/ip251x.html) | organ donation |
 | 4 Oct 2018 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel betreffende de vrijwillige zwangerschapsafbreking, tot opheffing van de artikele…](https://www.lachambre.be/doc/PCRI/html/54/ip246x.html) | abortion |
 | 4 Oct 2018 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel betreffende de vrijwillige zwangerschapsafbreking, tot opheffing van de artikele…](https://www.lachambre.be/doc/PCRI/html/54/ip246x.html) | abortion |
-| 4 Oct 2018 | yes | not known (as listed, not at the vote) | [Geheel van het wetsvoorstel betreffende de vrijwillige zwangerschapsafbreking, tot opheffing van de artikelen 350 en 351 van het Strafwetbo…](https://www.lachambre.be/doc/PCRI/html/54/ip246x.html) | abortion |
+| 4 Oct 2018 | yes | not known (as listed, not at the vote) | [Geheel van het wetsvoorstel betreffende de vrijwillige zwangerschapsafbreking, tot opheffing van de artikelen 350 en 351 van het Strafwetbo…](https://www.lachambre.be/doc/PCRI/html/54/ip246x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
 | 4 Oct 2018 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel betreffende de vrijwillige zwangerschapsafbreking, tot opheffing van de artikele…](https://www.lachambre.be/doc/PCRI/html/54/ip246x.html) | abortion |
 | 4 Oct 2018 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel betreffende de vrijwillige zwangerschapsafbreking, tot opheffing van de artikele…](https://www.lachambre.be/doc/PCRI/html/54/ip246x.html) | abortion |
 | 4 Oct 2018 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel betreffende de vrijwillige zwangerschapsafbreking, tot opheffing van de artikele…](https://www.lachambre.be/doc/PCRI/html/54/ip246x.html) | abortion |
@@ -42,8 +49,8 @@ The latest 20:
 | 4 Oct 2018 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel betreffende de vrijwillige zwangerschapsafbreking, tot opheffing van de artikele…](https://www.lachambre.be/doc/PCRI/html/54/ip246x.html) | abortion |
 | 4 Oct 2018 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel betreffende de vrijwillige zwangerschapsafbreking, tot opheffing van de artikele…](https://www.lachambre.be/doc/PCRI/html/54/ip246x.html) | abortion |
 | 19 Jul 2018 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het Burgerlijk Wetboek en diverse andere bepalingen wat het huwelijksvermogensrecht betreft en tot wijziging…](https://www.lachambre.be/doc/PCRI/html/54/ip243x.html) | marriage and family |
-| 19 Jul 2018 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de regelgeving met het oog op de versterking van het adoptieverlof en tot invoering van het pleegouderverlof…](https://www.lachambre.be/doc/PCRI/html/54/ip243x.html) | marriage and family |
-| 19 Jul 2018 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de wet van 22 januari 1985 houdende sociale bepalingen wat het ouderschapsverlof betreft (313/7); on: Wetson…](https://www.lachambre.be/doc/PCRI/html/54/ip243x.html) | marriage and family |
+| 19 Jul 2018 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de regelgeving met het oog op de versterking van het adoptieverlof en tot invoering van het pleegouderverlof…](https://www.lachambre.be/doc/PCRI/html/54/ip243x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
+| 19 Jul 2018 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de wet van 22 januari 1985 houdende sociale bepalingen wat het ouderschapsverlof betreft (313/7); on: Wetson…](https://www.lachambre.be/doc/PCRI/html/54/ip243x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 
 70 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

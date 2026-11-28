@@ -21,7 +21,7 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 Recorded positions (41): “yes” 21, “abstain” 11, “no” 9.
 By area (every vote): abortion: “no” 4, “yes” 3; assisted dying: “yes” 2, “no” 1; gender medicine and children: “yes” 1; sex-based rights: “yes” 7, “abstain” 3, “no” 2; free speech and civil liberties: “abstain” 3; religious freedom: “no” 1, “yes” 1; marriage and family: “yes” 3, “abstain” 1, “no” 1; surrogacy and embryology: “abstain” 3, “yes” 3; prostitution and trafficking: “abstain” 1; organ donation: “abstain” 3, “yes” 3.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

@@ -13,14 +13,17 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
+- assisted dying (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-06-23; weak (automatic verdict, not signed off)).
 - conversion practices (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-07-20; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/be-5ca-*.csv).
+- marriage and family (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-02-28; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Kamer): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/be-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Votes on our ground (101)
 
 Recorded positions (101): “yes” 52, “abstain” 30, “no” 19.
 By area (every vote): abortion: “no” 6, “yes” 4, “abstain” 1; assisted dying: “abstain” 10, “yes” 7, “no” 6; gender medicine and children: “abstain” 1, “yes” 1; conversion practices: “yes” 1; sex-based rights: “yes” 10, “abstain” 7, “no” 1; parental rights and education: “yes” 2, “abstain” 1, “no” 1; free speech and civil liberties: “no” 1, “yes” 1; religious freedom: “yes” 2; marriage and family: “yes” 16, “abstain” 6, “no” 3; surrogacy and embryology: “abstain” 5, “yes” 2, “no” 1; prostitution and trafficking: “yes” 7, “abstain” 2; organ donation: “abstain” 3, “yes” 3.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 16 recorded vote(s) with a verdict: with us 9, against us 7 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

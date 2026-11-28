@@ -15,15 +15,16 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 Not placed on any 5CA sheet (data/5ca/be-5ca-*.csv).
 
-## Votes on our ground (1)
+## Votes on our ground (2)
 
-Recorded positions (1): “yes” 1.
-By area (every vote): sex-based rights: “yes” 1.
+Recorded positions (2): “yes” 2.
+By area (every vote): sex-based rights: “yes” 1; religious freedom: “yes” 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 19 Nov 2026 | yes | MR (as listed, not at the vote) | [Wetsvoorstel tot wijziging van diverse bepalingen met het oog op het opheffen van de machtigingen van schenkingen aan VZW's, IVZW's, sticht…](https://www.lachambre.be/doc/PCRI/html/56/ip151x.html) | religious freedom |
 | 18 Dec 2025 | yes | MR (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel teneinde vrouwenmoord in het Strafwetboek op te nemen (355/1-2…](https://www.lachambre.be/doc/PCRI/html/56/ip088x.html) | sex-based rights |
 
 ## Committees and groups (10)

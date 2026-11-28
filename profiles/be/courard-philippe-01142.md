@@ -13,22 +13,21 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-- abortion (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 4 weeks ago; strong (recorded vote, signed reading)).
+- abortion (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-04; weak (automatic verdict, not signed off)).
-- religious freedom (Kamer): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/be-5ca-*.csv).
 
-## Votes on our ground (19)
+## Votes on our ground (20)
 
-Recorded positions (19): “yes” 10, “no” 9.
-By area (every vote): abortion: “no” 1; assisted dying: “yes” 3, “no” 1; sex-based rights: “no” 3, “yes” 2; free speech and civil liberties: “yes” 1; religious freedom: “no” 2; marriage and family: “yes” 3, “no” 1; prostitution and trafficking: “no” 1, “yes” 1.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 1, against us 4 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (20): “no” 10, “yes” 10.
+By area (every vote): abortion: “no” 1; assisted dying: “yes” 3, “no” 1; sex-based rights: “no” 3, “yes” 2; free speech and civil liberties: “yes” 1; religious freedom: “no” 3; marriage and family: “yes” 3, “no” 1; prostitution and trafficking: “no” 1, “yes” 1.
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 2, against us 5 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 19 Nov 2026 | no | PS (as listed, not at the vote) | [Wetsvoorstel tot wijziging van diverse bepalingen met het oog op het opheffen van de machtigingen van schenkingen aan VZW's, IVZW's, sticht…](https://www.lachambre.be/doc/PCRI/html/56/ip151x.html) | religious freedom |
 | 15 Oct 2026 | yes | PS (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de wet van 19 juli 1991 betreffende de bevolkingsregisters, de identiteitskaarten, de vreemdelingenkaarten e…](https://www.lachambre.be/doc/PCRI/html/56/ip145x.html) | free speech and civil liberties |
 | 8 Oct 2026 | yes | PS (as listed, not at the vote) | [Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van pallia…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · **against us** (confirmed reading) · their vote meant: to pass 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) as a whole (by rule, from the vote's wording and the bill) | assisted dying |
 | 8 Oct 2026 | yes | PS (as listed, not at the vote) | [Aangehouden amendement en artikel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie e…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · their vote meant: to adopt the amendment and article held over from the earlier vote to 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) (by rule, from the vote's wording and the bill) | assisted dying |
@@ -44,10 +43,10 @@ Every vote:
 | 18 Dec 2025 | no | PS (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel teneinde vrouwenmoord in het Strafwetboek op te nemen (355/1-2…](https://www.lachambre.be/doc/PCRI/html/56/ip088x.html) | sex-based rights |
 | 4 Dec 2025 | yes | PS (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het Burgerlijk Wetboek, teneinde bij een echtscheiding de mogelijkheden tot toewijzing van de gezinswoning t…](https://www.lachambre.be/doc/PCRI/html/56/ip080x.html) | marriage and family |
 | 4 Dec 2025 | yes | PS (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Sociale Zaken, Werk en Pensioenen van het voorstel van resolutie betreffende de overdraagbaa…](https://www.lachambre.be/doc/PCRI/html/56/ip080x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
-| 23 Jun 2011 | yes | PS (as listed, not at the vote) | [Geheel van het voorstel van resolutie betreffende een verbetering van het palliatief zorgaanbod, door het beter af te stemmen op de behoeft…](https://www.lachambre.be/doc/PCRI/html/53/ip041x.html) | assisted dying |
+| 23 Jun 2011 | yes | PS (as listed, not at the vote) | [Geheel van het voorstel van resolutie betreffende een verbetering van het palliatief zorgaanbod, door het beter af te stemmen op de behoeft…](https://www.lachambre.be/doc/PCRI/html/53/ip041x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
 | 23 Jun 2011 | no | PS (as listed, not at the vote) | [Aangehouden amendement op het voorstel van resolutie betreffende een verbetering van het palliatief zorgaanbod, door het beter af te stemme…](https://www.lachambre.be/doc/PCRI/html/53/ip041x.html) | assisted dying |
 | 16 Jun 2011 | yes | PS (as listed, not at the vote) | [Wetsontwerp tot invoeging van een artikel 134quinquies in de Nieuwe Gemeentewet, met betrekking tot de politionele bevoegdheid van de burge…](https://www.lachambre.be/doc/PCRI/html/53/ip040x.html) | prostitution and trafficking |
-| 3 Mar 2011 | yes | PS (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het Gerechtelijk Wetboek wat de persoonlijke verschijning en de poging tot verzoening bij echtscheiding betr…](https://www.lachambre.be/doc/PCRI/html/53/ip021x.html) | marriage and family |
+| 3 Mar 2011 | yes | PS (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het Gerechtelijk Wetboek wat de persoonlijke verschijning en de poging tot verzoening bij echtscheiding betr…](https://www.lachambre.be/doc/PCRI/html/53/ip021x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 
 ## Bills and items on our ground they authored or introduced (2)
 

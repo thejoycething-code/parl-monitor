@@ -13,25 +13,26 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-- abortion (Kamer): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-07-20; weak (automatic verdict, not signed off)).
 - conversion practices (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-07-20; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Kamer): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 10 years ago; thin (only 1 evidence item on record)).
-- marriage and family (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-04; weak (automatic verdict, not signed off)).
-- prostitution and trafficking (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-05-02; weak (automatic verdict, not signed off)).
-- religious freedom (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Kamer): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; conflicting (1 item point the other way)).
+- marriage and family (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-14; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-11-24; weak (automatic verdict, not signed off)).
+- religious freedom (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-21; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/be-5ca-*.csv): 1 of these 7 rest on speech readings.
 
-## Votes on our ground (137)
+## Votes on our ground (138)
 
-Recorded positions (137): “yes” 88, “no” 49.
-By area (every vote): abortion: “yes” 6, “no” 4; assisted dying: “no” 15, “yes” 9; gender medicine and children: “no” 4, “yes” 2; conversion practices: “yes” 1; sex-based rights: “no” 16, “yes” 16; parental rights and education: “yes” 4, “no” 1; free speech and civil liberties: “yes” 4, “no” 2; religious freedom: “yes” 2, “no” 1; marriage and family: “yes” 30, “no” 6; surrogacy and embryology: “yes” 4, “no” 3; prostitution and trafficking: “yes” 10, “no” 1; organ donation: “yes” 5, “no” 3.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 1, against us 6 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (138): “yes” 89, “no” 49.
+By area (every vote): abortion: “yes” 6, “no” 4; assisted dying: “no” 15, “yes” 9; gender medicine and children: “no” 4, “yes” 2; conversion practices: “yes” 1; sex-based rights: “no” 16, “yes” 16; parental rights and education: “yes” 4, “no” 1; free speech and civil liberties: “yes” 4, “no” 2; religious freedom: “yes” 3, “no” 1; marriage and family: “yes” 30, “no” 6; surrogacy and embryology: “yes” 4, “no” 3; prostitution and trafficking: “yes” 10, “no” 1; organ donation: “yes” 5, “no” 3.
+With us or against us, on the 28 recorded vote(s) with a verdict: with us 14, against us 14 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 19 Nov 2026 | yes | MR (as listed, not at the vote) | [Wetsvoorstel tot wijziging van diverse bepalingen met het oog op het opheffen van de machtigingen van schenkingen aan VZW's, IVZW's, sticht…](https://www.lachambre.be/doc/PCRI/html/56/ip151x.html) | religious freedom |
 | 15 Oct 2026 | yes | MR (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de wet van 19 juli 1991 betreffende de bevolkingsregisters, de identiteitskaarten, de vreemdelingenkaarten e…](https://www.lachambre.be/doc/PCRI/html/56/ip145x.html) | free speech and civil liberties |
 | 25 Jun 2026 | yes | MR (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel tot wijziging van de regelgeving met betrekking tot de vrijwil…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) · **watched** · **with us** (confirmed reading) · their vote meant: to reject 56/40 (Bill amending the abortion rules) outright at this stage (a motion to reject) (by rule, from the vote's wording and the bill) | abortion |
 | 25 Jun 2026 | no | MR (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp houdende de eerste aanpassing van de Algemene uitgavenbegroting voor het begrotings…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) | prostitution and trafficking |
@@ -50,10 +51,9 @@ The latest 20:
 | 18 Apr 2024 | yes | MR (as listed, not at the vote) | [Geheel van het wetsvoorstel tot wijziging van de wet van 4 april 2014 betreffende de verzekeringen, wat de uitsluitingsgronden in de niet-v…](https://www.lachambre.be/doc/PCRI/html/55/ip300x.html) | assisted dying |
 | 18 Apr 2024 | no | MR (as listed, not at the vote) | [Aangehouden amendement en artikel van het wetsvoorstel tot wijziging van de wet van 4 april 2014 betreffende de verzekeringen, wat de uitsl…](https://www.lachambre.be/doc/PCRI/html/55/ip300x.html) | assisted dying |
 | 21 Mar 2024 | yes | MR (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de arbeidswet van 16 maart 1971 en van de wet van 10 mei 2007 ter bestrijding van discriminatie tussen vrouw…](https://www.lachambre.be/doc/PCRI/html/55/ip295x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | surrogacy and embryology |
-| 14 Dec 2023 | yes | MR (as listed, not at the vote) | [Geheel van het voorstel van resolutie met betrekking tot de verlenging van het geboorte­verlof voor vaders en co-ouders bij de zieken­huis­…](https://www.lachambre.be/doc/PCRI/html/55/ip276x.html) | marriage and family |
-| 14 Dec 2023 | no | MR (as listed, not at the vote) | [Aangehouden amendement op het voorstel van resolutie met betrekking tot de verlenging van het geboorteverlof voor vaders en co-ouders bij d…](https://www.lachambre.be/doc/PCRI/html/55/ip276x.html) | marriage and family |
+| 14 Dec 2023 | yes | MR (as listed, not at the vote) | [Geheel van het voorstel van resolutie met betrekking tot de verlenging van het geboorte­verlof voor vaders en co-ouders bij de zieken­huis­…](https://www.lachambre.be/doc/PCRI/html/55/ip276x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 
-117 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+118 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (36)
 
@@ -82,9 +82,10 @@ The latest 20:
 
 16 earlier item(s) are in the store.
 
-## Committees and groups (10)
+## Committees and groups (11)
 
 - **Committees:** BINNENLANDSE ZAKEN, VEILIGHEID, MIGRATIE EN BESTUURSZAKEN (Vaste Leden); EUROPESE AANGELEGENHEDEN (Plaatsvervangers); LANDSVERDEDIGING (Plaatsvervangers); LEGERAANKOPEN EN -VERKOPEN (Vaste Leden); PARLEMENTAIRE VERGADERING VAN DE ORGANISATIE VOOR DE VEILIGHEID EN DE SAMENWERKING IN EUROPA (Vaste Leden); SOCIALE ZAKEN, WERK EN PENSIOENEN (Vaste Leden); SOCIALE ZAKEN, WERK EN PENSIOENEN (Voorzitter(s)); VAST COMITÉ P EN I (Vaste Leden).
+- **Cross-party groups:** Section bilatérale Kosovo (groupe de travail) (Président(e)).
 - **Other bodies:** VERMOEDEN VAN FRAUDE BIJ HET OCMW VAN ANDERLECHT (Vaste Leden); VERMOEDEN VAN FRAUDE BIJ HET OCMW VAN ANDERLECHT (Voorzitter(s)).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

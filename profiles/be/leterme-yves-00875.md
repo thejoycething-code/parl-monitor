@@ -13,19 +13,22 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/be-5ca-*.csv).
+- marriage and family (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-03-17; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-03-17; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/be-5ca-*.csv).
 
 ## Votes on our ground (3)
 
 Recorded positions (3): “yes” 3.
 By area (every vote): marriage and family: “yes” 2; surrogacy and embryology: “yes” 1.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 17 Mar 2011 | yes | not known (as listed, not at the vote) | [Voorstel van resolutie betreffende een betere bescherming van vrouwen die een beroep doen op in-vitrofertilisatie (221/4); on: Voorstel van…](https://www.lachambre.be/doc/PCRI/html/53/ip023x.html) | surrogacy and embryology |
-| 17 Mar 2011 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot afschaffing van de beperkingen op de leeftijd van het gehandicapte kind inzake ouderschapsverlof (355/4); on: Wetsontwerp…](https://www.lachambre.be/doc/PCRI/html/53/ip023x.html) | marriage and family |
+| 17 Mar 2011 | yes | not known (as listed, not at the vote) | [Voorstel van resolutie betreffende een betere bescherming van vrouwen die een beroep doen op in-vitrofertilisatie (221/4); on: Voorstel van…](https://www.lachambre.be/doc/PCRI/html/53/ip023x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | surrogacy and embryology |
+| 17 Mar 2011 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot afschaffing van de beperkingen op de leeftijd van het gehandicapte kind inzake ouderschapsverlof (355/4); on: Wetsontwerp…](https://www.lachambre.be/doc/PCRI/html/53/ip023x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 17 Mar 2011 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging, wat betreft de meeouders, van de wetgeving inzake het geboorteverlof (573/3); on: Wetsontwerp tot wijziging, wa…](https://www.lachambre.be/doc/PCRI/html/53/ip023x.html) | marriage and family |
 
 ## Notes

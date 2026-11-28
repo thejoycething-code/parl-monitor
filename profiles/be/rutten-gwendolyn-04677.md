@@ -13,12 +13,16 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/be-5ca-*.csv).
+- assisted dying (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2014-02-13; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2014-02-20; weak (automatic verdict, not signed off)).
+- marriage and family (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-12-19; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/be-5ca-*.csv).
 
 ## Votes on our ground (38)
 
 Recorded positions (38): “yes” 22, “no” 16.
 By area (every vote): abortion: “yes” 1; assisted dying: “no” 13, “yes” 1; sex-based rights: “yes” 4; parental rights and education: “yes” 3, “no” 1; free speech and civil liberties: “yes” 1; marriage and family: “yes” 7, “no” 2; prostitution and trafficking: “yes” 4; organ donation: “yes” 2.
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 5, against us 3 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -27,8 +31,8 @@ The latest 20:
 | 23 Apr 2014 | yes | not known (as listed, not at the vote) | [Wetsontwerp houdende de vaststelling van de afstamming van de meemoeder (3532/3); on: Wetsontwerp houdende de vaststelling van de afstammin…](https://www.lachambre.be/doc/PCRI/html/53/ip198x.html) | marriage and family |
 | 22 Apr 2014 | yes | not known (as listed, not at the vote) | [Voorstel van resolutie betreffende de bestrijding van de discriminatie van de LGBT-gemeenschap in Oeganda (nieuw opschrift) (3385/6); on: V…](https://www.lachambre.be/doc/PCRI/html/53/ip196x.html) | sex-based rights |
 | 27 Feb 2014 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot wijziging van de samengeordende wetten van 19 december 1939 betreffende de kinderbijslag voor loonarbeiders (3339/4); on: W…](https://www.lachambre.be/doc/PCRI/html/53/ip188x.html) | marriage and family |
-| 20 Feb 2014 | yes | not known (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor de Buitenlandse Betrekkingen van het voorstel van resolutie betreffende de naleving van de p…](https://www.lachambre.be/doc/PCRI/html/53/ip187x.html) | free speech and civil liberties |
-| 13 Feb 2014 | yes | not known (as listed, not at the vote) | [Geheel van het wetsontwerp tot wijziging van de wet van 28 mei 2002 betreffende de euthanasie, teneinde euthanasie voor minderjarigen mogel…](https://www.lachambre.be/doc/PCRI/html/53/ip186x.html) | assisted dying |
+| 20 Feb 2014 | yes | not known (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor de Buitenlandse Betrekkingen van het voorstel van resolutie betreffende de naleving van de p…](https://www.lachambre.be/doc/PCRI/html/53/ip187x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties |
+| 13 Feb 2014 | yes | not known (as listed, not at the vote) | [Geheel van het wetsontwerp tot wijziging van de wet van 28 mei 2002 betreffende de euthanasie, teneinde euthanasie voor minderjarigen mogel…](https://www.lachambre.be/doc/PCRI/html/53/ip186x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
 | 13 Feb 2014 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 28 mei 2002 betreffende de euthanasie, teneinde euth…](https://www.lachambre.be/doc/PCRI/html/53/ip186x.html) | assisted dying |
 | 13 Feb 2014 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 28 mei 2002 betreffende de euthanasie, teneinde euth…](https://www.lachambre.be/doc/PCRI/html/53/ip186x.html) | assisted dying |
 | 13 Feb 2014 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 28 mei 2002 betreffende de euthanasie, teneinde euth…](https://www.lachambre.be/doc/PCRI/html/53/ip186x.html) | assisted dying |
@@ -42,7 +46,7 @@ The latest 20:
 | 13 Feb 2014 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 28 mei 2002 betreffende de euthanasie, teneinde euth…](https://www.lachambre.be/doc/PCRI/html/53/ip186x.html) | assisted dying |
 | 13 Feb 2014 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 28 mei 2002 betreffende de euthanasie, teneinde euth…](https://www.lachambre.be/doc/PCRI/html/53/ip186x.html) | assisted dying |
 | 13 Feb 2014 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 28 mei 2002 betreffende de euthanasie, teneinde euth…](https://www.lachambre.be/doc/PCRI/html/53/ip186x.html) | assisted dying |
-| 19 Dec 2013 | yes | not known (as listed, not at the vote) | [Ontwerp tot herziening van artikel 23 van de Grondwet om het recht op kinderbijslag te waarborgen (3209/1+3); on: Herziening van de Grondwe…](https://www.lachambre.be/doc/PCRI/html/53/ip178x.html) | marriage and family |
+| 19 Dec 2013 | yes | not known (as listed, not at the vote) | [Ontwerp tot herziening van artikel 23 van de Grondwet om het recht op kinderbijslag te waarborgen (3209/1+3); on: Herziening van de Grondwe…](https://www.lachambre.be/doc/PCRI/html/53/ip178x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 19 Dec 2013 | yes | not known (as listed, not at the vote) | [Wetsontwerp houdende instemming met het Facultatief Protocol bij het Verdrag inzake de rechten van het kind betreffende een mededelingsproc…](https://www.lachambre.be/doc/PCRI/html/53/ip178x.html) | parental rights and education |
 
 18 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.

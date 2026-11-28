@@ -13,22 +13,23 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-- abortion (Kamer): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 4 weeks ago; strong (recorded vote, signed reading)).
-- marriage and family (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-04; weak (automatic verdict, not signed off)).
-- religious freedom (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- abortion (Kamer): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-05-31; weak (automatic verdict, not signed off)).
+- religious freedom (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-03-17; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/be-5ca-*.csv).
 
-## Votes on our ground (30)
+## Votes on our ground (31)
 
-Recorded positions (30): “yes” 22, “no” 8.
-By area (every vote): abortion: “yes” 1; assisted dying: “yes” 3, “no” 2; sex-based rights: “yes” 4, “no” 3; free speech and civil liberties: “yes” 1; religious freedom: “no” 1, “yes” 1; marriage and family: “yes” 9, “no” 1; surrogacy and embryology: “yes” 1; prostitution and trafficking: “no” 1, “yes” 1; organ donation: “yes” 1.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 1, against us 4 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (31): “yes” 23, “no” 8.
+By area (every vote): abortion: “yes” 1; assisted dying: “yes” 3, “no” 2; sex-based rights: “yes” 4, “no” 3; free speech and civil liberties: “yes” 1; religious freedom: “yes” 2, “no” 1; marriage and family: “yes” 9, “no” 1; surrogacy and embryology: “yes” 1; prostitution and trafficking: “no” 1, “yes” 1; organ donation: “yes” 1.
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 5, against us 6 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 19 Nov 2026 | yes | MR (as listed, not at the vote) | [Wetsvoorstel tot wijziging van diverse bepalingen met het oog op het opheffen van de machtigingen van schenkingen aan VZW's, IVZW's, sticht…](https://www.lachambre.be/doc/PCRI/html/56/ip151x.html) | religious freedom |
 | 15 Oct 2026 | yes | MR (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de wet van 19 juli 1991 betreffende de bevolkingsregisters, de identiteitskaarten, de vreemdelingenkaarten e…](https://www.lachambre.be/doc/PCRI/html/56/ip145x.html) | free speech and civil liberties |
 | 8 Oct 2026 | yes | MR (as listed, not at the vote) | [Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van pallia…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · **against us** (confirmed reading) · their vote meant: to pass 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) as a whole (by rule, from the vote's wording and the bill) | assisted dying |
 | 8 Oct 2026 | no | MR (as listed, not at the vote) | [Aangehouden amendement en artikel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie e…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | assisted dying |
@@ -48,13 +49,13 @@ The latest 20:
 | 29 Nov 2012 | yes | MR (as listed, not at the vote) | [Wetsontwerp tot wijziging van het Burgerlijk Wetboek, het Strafwetboek en het Gerechtelijk Wetboek met betrekking tot de onwaardigheid om t…](https://www.lachambre.be/doc/PCRI/html/53/ip117x.html) | marriage and family |
 | 5 Jul 2012 | yes | MR (as listed, not at the vote) | [Wetsontwerp houdende instemming met de (Herziene) Europese Overeenkomst inzake de adoptie van kinderen, gedaan te Straatsburg op 27 novembe…](https://www.lachambre.be/doc/PCRI/html/53/ip096x.html) | marriage and family |
 | 31 May 2012 | yes | MR (as listed, not at the vote) | [Wetsontwerp tot wijziging van de wet van 13 juni 1986 betreffende het wegnemen en transplanteren van organen en de wet van 19 december 2008…](https://www.lachambre.be/doc/PCRI/html/53/ip089x.html) | organ donation |
-| 31 May 2012 | yes | MR (as listed, not at the vote) | [Wetsontwerp tot wijziging van het Burgerlijk Wetboek teneinde de procedure bij landelijke of interlandelijke adoptie vanaf een tweede kind…](https://www.lachambre.be/doc/PCRI/html/53/ip089x.html) | marriage and family |
 
-10 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+11 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (11)
+## Committees and groups (14)
 
 - **Committees:** BENELUX INTERPARLEMENTAIRE ASSEMBLEE (Vaste Leden); CONTROLE BETREFFENDE DE VERKIEZINGSUITGAVEN EN DE BOEKHOUDING VAN DE POLITIEKE PARTIJEN (Plaatsvervangers); ECONOMIE, CONSUMENTENBESCHERMING EN DIGITALISERING (Vaste Leden); ENERGIE, LEEFMILIEU EN KLIMAAT (Plaatsvervangers); EUROPOL CONTROLEGROEP (Plaatsvervangers); JUSTITIE (Plaatsvervangers); LANDSVERDEDIGING (Plaatsvervangers); MAATSCHAPPELIJKE EMANCIPATIE (Vaste Leden); OPVOLGING VAN DE MILITAIRE MISSIES (Vaste Leden); REGLEMENT EN HERVORMING VAN DE PARLEMENTAIRE WERKZAAMHEDEN (Plaatsvervangers); WETENSCHAPPELIJKE EN TECHNOLOGISCHE VRAAGSTUKKEN (Plaatsvervangers).
+- **Cross-party groups:** Section bilatérale Egypte (Vice-président(e)); Section bilatérale Mexique (Vice-président(e)); Section bilatérale Venezuela (Président(e)).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
