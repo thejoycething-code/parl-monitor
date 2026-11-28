@@ -16,6 +16,14 @@ RUNNER="${RUNNER:-$HOME/runner}"
 CLONE="$RUNNER/parl-monitor"
 max="${SOCIAL_LOOP_MAX:-1000}"
 fails=0
+# A reading pass that reads nothing (X refusing our first requests) waits
+# before the next (28 November 2026, Chris: "yes, fix it": 50 passes in a row
+# asked X every 8 minutes for 8 hours and read 3 links each). The wait starts
+# at SOCIAL_IDLE_WAIT seconds (default 1800) and doubles to at most
+# SOCIAL_IDLE_WAIT_MAX (default 14400); a pass that reads resets it.
+idle_wait="${SOCIAL_IDLE_WAIT:-1800}"
+idle_max="${SOCIAL_IDLE_WAIT_MAX:-14400}"
+wait_s="$idle_wait"
 for ((pass = 1; pass <= max; pass++)); do
   # Two kinds of pass (22 November 2026, Chris: "Make all three changes"):
   # while accounts are left, a finding pass of SOCIAL_BATCH accounts with
@@ -42,11 +50,20 @@ for ((pass = 1; pass <= max; pass++)); do
     export SOCIAL_READ="${SOCIAL_FIND_READ:-375}" SOCIAL_READ_FB="${SOCIAL_FIND_READ_FB:-25}" JOB_TIMEOUT=7200
     kind="finding"
   fi
+  unread_before="${unread:-}"
   echo "$(date -u +%FT%TZ) social backfill: pass $pass ($kind; ${accts:-?} account(s) to find, ${unread:-?} link(s) unread)"
   if bash "$CLONE/tools/mini_run.sh" social-backfill; then fails=0; else fails=$((fails + 1)); fi
   [ "$fails" -ge 2 ] && { echo "social backfill: two failed passes in a row; stopping"; exit 1; }
   read -r accts unread < <(cd "$CLONE" && python3 tools/social_posts.py --left 2>/dev/null) || true
   echo "social backfill: ${accts:-?} account(s) still to backfill, ${unread:-?} link(s) unread"
+  if [ "$kind" = reading ] && [ -n "$unread_before" ] && [ "${unread:-}" = "$unread_before" ] \
+      && [ "${unread:-0}" != 0 ]; then
+    echo "social backfill: nothing read this pass; waiting ${wait_s}s before the next"
+    sleep "$wait_s"
+    wait_s=$((wait_s * 2)); [ "$wait_s" -gt "$idle_max" ] && wait_s="$idle_max"
+  else
+    wait_s="$idle_wait"
+  fi
   [ "${accts:-1}" = 0 ] && { [ "${SOCIAL_LOOP_READS:-1}" = 0 ] || [ "${unread:-1}" = 0 ]; } && {
     echo "social backfill: done"; exit 0; }
 done

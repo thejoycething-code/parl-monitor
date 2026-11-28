@@ -352,3 +352,79 @@ class QueueOrderTests(unittest.TestCase):
                           "'archive', '2026-11-22', '2024-07-10')")
         self.run_with(C(), cap=10)
         self.assertEqual(len(calls), 3)
+
+
+class HostBlockTests(unittest.TestCase):
+    """Three refusals in a row are X refusing us, not the posts (28 November
+    2026, Chris: "yes, fix it")."""
+
+    def setUp(self):
+        self.conn = sqlite3.connect(":memory:")
+        self.conn.execute(db.SOCIAL_SEEN_SQL)
+        self.conn.execute(db.MEMBER_POSTS_SQL)
+        for pid in range(1, 7):
+            self.conn.execute("INSERT INTO social_seen (url, member_id, platform, account, post_id, found_via, "
+                              "found_on, posted, outcome) VALUES (?, 1, 'X', 'AnMP', ?, 'archive', '2026-11-22', ?, ?)",
+                              ("https://x.com/AnMP/status/{0}".format(pid), str(pid), "2025-01-{0:02d}".format(pid),
+                               sp.REFUSED_ONCE if pid % 2 else None))
+
+    def read(self, client):
+        return sp.read_queue(self.conn, client, TAX, WL, "2026-11-28", {"X": 6}, log=lambda *_: None)["X"]
+
+    def outcomes(self):
+        return dict(self.conn.execute("SELECT post_id, COALESCE(outcome, '-') || '/' || COALESCE(fetched_on, '-') "
+                                      "FROM social_seen"))
+
+    def test_a_host_block_leaves_every_refused_link_as_it_was(self):
+        before = self.outcomes()
+
+        class C:
+            def get_json(self, url, feed, slug, **kw):
+                raise FetchError(url, feed, slug, 1, "HTTP Error 403: Forbidden")
+        t = self.read(C())
+        self.assertEqual((t["gap"], t["unavailable"]), (3, 0))
+        self.assertEqual(self.outcomes(), before)
+
+    def test_one_refusal_between_answers_still_counts(self):
+        class C:
+            def get_json(self, url, feed, slug, **kw):
+                if slug in ("x-5", "x-4"):                # x-5 was refused once already, x-4 not
+                    raise FetchError(url, feed, slug, 1, "HTTP Error 403: Forbidden")
+                return oembed("Lovely day")
+        t = self.read(C())
+        self.assertEqual(t["unavailable"], 1)
+        got = self.outcomes()
+        self.assertEqual((got["5"], got["4"]), ("unavailable/2026-11-28", sp.REFUSED_ONCE + "/-"))
+
+    def test_the_streak_after_answers_is_put_back_and_the_answers_kept(self):
+        class C:
+            def get_json(self, url, feed, slug, **kw):
+                if slug == "x-6":
+                    return oembed("Lovely day")
+                raise FetchError(url, feed, slug, 1, "HTTP Error 403: Forbidden")
+        before = self.outcomes()
+        t = self.read(C())
+        got = self.outcomes()
+        self.assertEqual((t["not ours"], t["unavailable"]), (1, 0))
+        self.assertEqual(got["6"], "not ours/2026-11-28")
+        self.assertEqual({k: v for k, v in got.items() if k != "6"}, {k: v for k, v in before.items() if k != "6"})
+
+    def test_requeue_puts_the_days_unavailable_back_and_no_others(self):
+        self.conn.execute("UPDATE social_seen SET outcome = 'unavailable', fetched_on = '2026-11-28' WHERE post_id IN ('1', '2')")
+        self.conn.execute("UPDATE social_seen SET outcome = 'unavailable', fetched_on = '2026-11-20' WHERE post_id = '3'")
+        self.assertEqual(sp.requeue_unavailable(self.conn, "2026-11-28"), 2)
+        got = self.outcomes()
+        self.assertEqual((got["1"], got["2"], got["3"]),
+                         (sp.REFUSED_ONCE + "/-", sp.REFUSED_ONCE + "/-", "unavailable/2026-11-20"))
+
+
+class BackfillLoopTests(unittest.TestCase):
+    def test_the_loop_waits_after_a_pass_that_reads_nothing(self):
+        src = open(os.path.join(ROOT, "tools", "social_backfill_loop.sh")).read()
+        self.assertIn('SOCIAL_READ_BIG:-3450', src)
+        self.assertIn('nothing read this pass; waiting', src)
+        self.assertIn('SOCIAL_IDLE_WAIT_MAX:-14400', src)
+
+    def test_the_job_passes_the_requeue_day_through(self):
+        src = open(os.path.join(ROOT, "jobs", "social-backfill.sh")).read()
+        self.assertIn('--requeue-unavailable "$SOCIAL_REQUEUE_SINCE"', src)
