@@ -4918,17 +4918,17 @@
       "sha256": "3fd54cba99ff7deabe8eb9d4c7009e977a7d05b099d4f718f507f9ba8bec4b07"
     },
     "2026-11-28": {
-      "bytes": 8380393,
+      "bytes": 9025146,
       "feeds": [
         "mx-senate",
         "social-posts",
         "whatson"
       ],
-      "files": 2727,
-      "parts": 3,
+      "files": 4011,
+      "parts": 4,
       "published_by": "local",
-      "published_utc": "2026-11-28T01:08:50Z",
-      "sha256": "a6dc81688d74e29c47a0aa5736668113a85520cbdf2c61d5889e6430648db856"
+      "published_utc": "2026-11-28T01:29:24Z",
+      "sha256": "fcc4275a871cecc0a817a45fb9b03de23dffb08f791286678222a0d2f1d071ea"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
