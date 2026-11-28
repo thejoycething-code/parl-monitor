@@ -95,6 +95,7 @@ def target_card(t, has_seats, top=vfl.TOP):
         out.append("</table>")
     else:
         out.append('<p class="vf-note">No supporter counts (data/seat-supporters.csv), so no leverage ranking.</p>')
+    out.append(sends_block(t))
     hist = entry.get("forecasts") or []
     if len(hist) > 1:
         out.append("<h3>The forecast over time</h3><table class=\"vf-t\"><tr><th>On</th><th class=\"n\">With us</th>"
@@ -105,6 +106,28 @@ def target_card(t, has_seats, top=vfl.TOP):
     return "".join(out)
 
 
+def sends_block(t):
+    """The target's sends, and once scored whether reached seats beat their forecasts."""
+    entry, got = t["entry"], t.get("sends")
+    sent = entry.get("pushes") or []
+    if not sent:
+        return ""
+    rows = "".join("<li>{0}: {1}{2}</li>".format(
+        e(p["date"]), "every seat" if p["all"] else "{0} seats".format(len(p["seats"])),
+        " (" + e(p["note"]) + ")" if p["note"] else "") for p in sent)
+    out = '<h3>Sends</h3><ul class="vf-note">' + rows + "</ul>"
+    if got:
+        how = ("seats with more supporters than the median against the rest" if any(p["all"] for p in sent)
+               else "the seats reached against the rest")
+        out += ('<p><b>Did they move?</b> Comparing {0}, members of like forecast side by side: {1}</p>'.format(how, e(got["verdict"])))
+        if entry.get("reconstructed"):
+            out += ('<p class="vf-note">The forecast here was rebuilt after the vote from the divisions before it, '
+                    "not kept beforehand, and the supporter counts are those of the day the send was logged.</p>")
+    else:
+        out += '<p class="vf-note">Scored against the vote once it is held.</p>'
+    return out
+
+
 def page(out):
     from src import brand
     body = [brand.header("Vote forecast", "Upcoming Commons votes, member by member"),
@@ -113,6 +136,13 @@ def page(out):
             '19 votes in 20 right, against two in three from the party\'s record. Whipped votes need the parties\' stated '
             'positions in config/vote_forecast.yaml. The chance we win allows for the backtest\'s misses (about 30 votes on the margin of a Second or Third Reading), so read it as a guide, not odds. '
             'Each forecast is kept in a ledger until the vote and scored after it. Built {1}.</p>'.format(out["signed"], e(out["as_of"]))]
+    if out.get("sends"):
+        g = out["sends"]
+        body.append('<section class="vf-card"><h2>Did the sends move them?</h2><p>Across {0} vote{1}: {2}</p>'
+                    '<p class="vf-note">Each member\'s vote less the forecast made before the send, compared between '
+                    'reached seats and the rest within bands of forecast (so the unsettled are compared with the '
+                    'unsettled), and tested by shuffling which seats were reached. Only seat names and dates of sends '
+                    'are kept.</p></section>'.format(out["sends_votes"], "" if out["sends_votes"] == 1 else "s", e(g["verdict"])))
     body += [target_card(t, out["seats"]) for t in out["targets"]] or ['<p>No targets in config/vote_forecast.yaml.</p>']
     if out["candidates"]:
         body.append('<section class="vf-card"><h2>Coming up on our ground, no forecast yet</h2><p class="vf-note">Commons business in '

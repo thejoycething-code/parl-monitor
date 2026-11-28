@@ -167,6 +167,91 @@ class LedgerTests(unittest.TestCase):
         self.assertIn("no forecast", ledger["targets"]["as-next"]["scored"]["note"])
 
 
+class SendsTests(unittest.TestCase):
+    """Did the sends move them? (Chris, 27 November 2026: "Build the send-tracking loop")."""
+
+    def test_effect_finds_a_real_gap_and_not_a_made_up_one(self):
+        import random
+        rnd = random.Random(5)
+        rows = []
+        for i in range(600):
+            p = rnd.random()
+            reached = i % 2 == 0
+            y = int(rnd.random() < min(1.0, p + (0.15 if reached else 0)))
+            rows.append((min(int(p * 5), 4), reached, y - p, i))
+        got = vfl.effect(rows, permutations=400)
+        self.assertGreater(got["estimate"], 0.05)
+        self.assertLess(got["p"], 0.05)
+        self.assertIn("beat their forecasts", got["verdict"])
+        null = []
+        for i in range(600):
+            p = rnd.random()
+            null.append((min(int(p * 5), 4), i % 2 == 0, int(rnd.random() < p) - p, i))
+        got = vfl.effect(null, permutations=400)
+        self.assertGreater(got["p"], 0.05)
+        self.assertIn("No clear effect", got["verdict"])
+
+    def test_too_few_members_says_so(self):
+        rows = [(0, i < 5, 0.3 if i < 5 else -0.1, i) for i in range(50)]
+        self.assertIn("Too few members", vfl.effect(rows, permutations=50)["verdict"])
+
+    def test_sends_after_the_vote_do_not_count(self):
+        entry = {"our_side": vf.NO, "members": {"1": [0.5, 1.0]},
+                 "pushes": [{"date": "2026-12-02", "note": "", "all": True, "seats": {"seat 1": 10}}]}
+        data = {"votes": {9: {1: ("N", "Lab")}}}
+        self.assertIsNone(vfl.residuals(entry, data, {"id": 9, "date": "2026-12-01"}, {1: "Seat 1"}, lambda x: x.lower()))
+
+
+class SendsBuildTests(unittest.TestCase):
+    def setUp(self):
+        self.b = BuildTests()
+        self.b.addCleanup = self.addCleanup
+
+    def test_send_recorded_before_the_vote_is_scored_after_it(self):
+        reached = ["Seat {0}".format(m) for m in range(0, 60, 2)]
+        target = dict(TARGET, expected="2026-12-01", pushes=[{"date": "2026-11-28", "seats": reached, "note": "test send"}])
+        _, out, ledger = self.b.build(today="2026-11-28", target=target)
+        e = ledger["targets"]["as-next"]
+        self.assertEqual(len(e["pushes"]), 1)
+        self.assertEqual(e["pushes"][0]["seats"]["seat 2"], 52)          # marketable in Seat 2, that day
+        self.assertIsNone(out["targets"][0]["sends"])                     # not voted yet
+        self.b.build(ledger=ledger, today="2026-11-29", target=target)
+        self.assertEqual(len(ledger["targets"]["as-next"]["pushes"]), 1)  # copied once
+        conn2, tracker, path = world()
+        self.addCleanup(lambda: os.remove(path))
+        conn2.execute("INSERT INTO cv_divisions VALUES (999, '2026-12-01', 'Terminally Ill Adults (End of Life) Bill: Second Reading', 0, 0)")
+        conn2.executemany("INSERT INTO cv_votes VALUES (999, ?, ?, ?)",
+                          [(m, "N" if m % 2 == 0 else "A", "Lab" if m % 2 else "Con") for m in range(60)])
+        got = vfl.build(conn2, "2026-12-02", ledger, cfg={"targets": [target]}, tracker=tracker,
+                        free_titles=FREE, seat_path=path)
+        sends = got["targets"][0]["sends"]
+        self.assertEqual((sends["reached"], sends["not_reached"]), (30, 30))
+        self.assertGreater(sends["estimate"], 0)
+        self.assertEqual(got["sends_votes"], 1)
+        self.assertIsNotNone(got["sends"])
+
+    def test_a_send_logged_after_the_vote_rebuilds_the_forecast_from_before_it(self):
+        conn, tracker, path = world()
+        self.addCleanup(lambda: os.remove(path))
+        conn.execute("INSERT INTO cv_divisions VALUES (999, '2026-12-01', 'Terminally Ill Adults (End of Life) Bill: Second Reading', 0, 0)")
+        conn.executemany("INSERT INTO cv_votes VALUES (999, ?, ?, ?)",
+                         [(m, "N" if m < 30 else "A", "Lab" if m % 2 else "Con") for m in range(60)])
+        ledger = {}
+        target = dict(TARGET, division=999, pushes=[{"date": datetime.date(2026, 11, 20), "seats": "all"}])
+        got = vfl.build(conn, "2026-12-05", ledger, cfg={"targets": [target]}, tracker=tracker,
+                        free_titles=FREE, seat_path=path)
+        e = ledger["targets"]["as-next"]
+        self.assertTrue(e["reconstructed"])
+        self.assertEqual(e["forecasts"][0]["on"], "reconstructed")
+        self.assertEqual(e["scored"]["with_us"], 30)
+        self.assertIsNotNone(got["targets"][0]["sends"])
+        import make_vote_forecast as tool
+        text = tool.page(got)
+        self.assertIn("Did the sends move them?", text)
+        self.assertIn("rebuilt after the vote", text)
+        self.assertNotIn("—", text)
+
+
 class PageTests(unittest.TestCase):
     def test_the_page_names_the_members_links_them_and_has_no_em_dash(self):
         import make_vote_forecast as tool
