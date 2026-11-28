@@ -18,9 +18,10 @@ Group spells, as the source dates them: PS (23 October 2015 to 25 March 2024); P
 ## 5CA placement
 
 - abortion (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-11; derived (group vote, confirmed reading; not the member's own record)).
-- free speech and civil liberties (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-09-25; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2022-06-09; derived (group vote, confirmed reading; not the member's own record)).
 - gender medicine and children (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
-- marriage and family (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-18; weak (automatic verdict, not signed off)).
+- marriage and family (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-25; weak (automatic verdict, not signed off)).
+- parental rights and education (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-12; weak (automatic verdict, not signed off)).
 - religious freedom (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-17; derived (group vote, confirmed reading; not the member's own record)).
 - sex-based rights (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-16; weak (automatic verdict, not signed off)).
@@ -66,10 +67,10 @@ The latest 20:
 | 18 Sep 2026 | [Recomenda ao Governo que reforce a indução profissional e o trabalho em equipas pedagógicas, no ensino público e no ensino particular e coo…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377256) | XVII/R/1265 | author | parental rights and education |
 | 27 May 2026 | [Recomenda ao Governo que garanta a sustentabilidade financeira e operacional das respostas de apoio a vítimas de violência doméstica e de t…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356825) | XVII/R/1008 | author | prostitution and trafficking |
 
-## Committees and groups (12)
+## Committees and groups (13)
 
 - **Committees:** Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias (Suplente, since 26 June 2025); Comissão de Educação e Ciência (Efetivo, since 26 June 2025); Comissão de Negócios Estrangeiros e Comunidades Portuguesas (Suplente, since 25 September 2025); Comissão Eventual para a Resiliência Nacional, Prevenção de Catástrofes Naturais e Acompanhamento do Portugal Transformação, Recuperação e Resiliência (PTRR) (Efetivo, since 27 May 2026); Subcomissão para a Igualdade e Não Discriminação (Suplente, since 22 October 2025); Subcomissão para a Reinserção Social e Assuntos Prisionais (Suplente, since 26 September 2025).
-- **Cross-party groups:** Grupo Parlamentar de Amizade Portugal - Chile (Membro, since 19 December 2025); Grupo Parlamentar de Amizade Portugal - Cuba (Membro, since 19 December 2025); Grupo Parlamentar de Amizade Portugal - México (Membro, since 19 December 2025).
+- **Cross-party groups:** Grupo Parlamentar de Amizade Portugal - Chile (Membro, since 19 December 2025); Grupo Parlamentar de Amizade Portugal - Cuba (Membro, since 19 December 2025); Grupo Parlamentar de Amizade Portugal - México (Membro, since 19 December 2025); Grupo Parlamentar de Amizade Portugal - São Tomé e Príncipe (Membro, since 19 December 2025).
 - **Inquiries:** Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais (Efetivo, since 11 December 2025).
 - **Other bodies:** Grupo de Trabalho - Audição de Peticionários e Audiências (Suplente, since 9 July 2025); Grupo de Trabalho - Parlamento dos Jovens (Suplente, since 16 July 2025).
 
@@ -77,7 +78,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 128 of 128 sitting(s), 2025-06-03 to 2026-10-28.
+- **Plenary**: present at 134 of 134 sitting(s), 2025-06-03 to 2026-11-25.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

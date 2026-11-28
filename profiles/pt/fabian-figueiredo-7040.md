@@ -17,11 +17,16 @@ Group spells, as the source dates them: BE (25 October 2019 to 28 March 2022); B
 
 ## 5CA placement
 
+- abortion (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-01-10; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-26; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-06-12; derived (group vote, confirmed reading; not the member's own record)).
 - gender medicine and children (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
-- marriage and family (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-25; weak (automatic verdict, not signed off)).
+- marriage and family (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-25; weak (automatic verdict, not signed off)).
+- parental rights and education (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-02-14; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-02-28; weak (automatic verdict, not signed off)).
 - religious freedom (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-17; derived (group vote, confirmed reading; not the member's own record)).
 - sex-based rights (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2024-09-27; derived (group vote, confirmed reading; not the member's own record)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
 ## Votes on our ground (135)
@@ -89,7 +94,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 78 of 78 sitting(s), 2026-01-07 to 2026-10-28.
+- **Plenary**: present at 84 of 84 sitting(s), 2026-01-07 to 2026-11-25.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

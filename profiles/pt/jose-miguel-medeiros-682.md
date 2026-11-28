@@ -17,7 +17,13 @@ Group spells, as the source dates them: PS (25 October 1999 to 19 June 2011); PS
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/pt-5ca-*.csv).
+- assisted dying (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-05-29; weak (automatic verdict, not signed off)).
+- marriage and family (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-05-12; weak (automatic verdict, not signed off)).
+- parental rights and education (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-04-07; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-03-02; weak (automatic verdict, not signed off)).
+- sex-based rights (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-04-13; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-01-28; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/pt-5ca-*.csv).
 
 ## Votes on our ground (102)
 
@@ -25,6 +31,7 @@ Recorded positions (3): “A Favor” 3.
 DERIVED positions (99, from the group's vote, X5; not recorded per member): “A Favor” 71, “Contra” 24, “Abstenção” 4.
 By area (every vote): abortion: “A Favor” 9, “Abstenção” 1; assisted dying: “A Favor” 7, “Contra” 3, “Abstenção” 2; sex-based rights: “A Favor” 23, “Contra” 4; parental rights and education: “Contra” 12, “A Favor” 10; religious freedom: “A Favor” 1, “Abstenção” 1; marriage and family: “A Favor” 17, “Contra” 4; surrogacy and embryology: “A Favor” 6, “Contra” 1; prostitution and trafficking: “A Favor” 4; organ donation: “A Favor” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 0, against us 3 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -39,9 +46,9 @@ The latest 20:
 | 12 Jul 2018 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação na especialidade: Votação da proposta, apresentada pelo PSD, de substituição do artigo 8.º do Decreto; on: Estabelece o direito à a…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41320) · bill's areas | sex-based rights |
 | 12 Jul 2018 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na especialidade: Votação da proposta, apresentada pelo PS, BE e PAN, de emenda do n.º 2 do artigo 7.º do Decreto; on: Estabelece o…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41320) · bill's areas | sex-based rights |
 | 12 Jul 2018 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação na especialidade: Votação da proposta, apresentada pelo PSD, de emenda do n.º 1 do artigo 6.º do Decreto; on: Estabelece o direito…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41320) · bill's areas | sex-based rights |
-| 29 May 2018 | A Favor | PS (at the vote) | [Votação na generalidade; on: Define o regime e as condições em que a morte medicamente assistida não é punível](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=42476) · bill's areas | assisted dying |
-| 29 May 2018 | A Favor | PS (at the vote) | [Votação na generalidade; on: Define e regula as condições em que a antecipação da morte, por decisão da própria pessoa com lesão definitiva…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=42165) · bill's areas | assisted dying |
-| 29 May 2018 | A Favor | PS (at the vote) | [Votação na generalidade; on: Regula o acesso à morte medicamente assistida](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41038) · bill's areas | assisted dying |
+| 29 May 2018 | A Favor | PS (at the vote) | [Votação na generalidade; on: Define o regime e as condições em que a morte medicamente assistida não é punível](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=42476) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
+| 29 May 2018 | A Favor | PS (at the vote) | [Votação na generalidade; on: Define e regula as condições em que a antecipação da morte, por decisão da própria pessoa com lesão definitiva…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=42165) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
+| 29 May 2018 | A Favor | PS (at the vote) | [Votação na generalidade; on: Regula o acesso à morte medicamente assistida](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41038) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
 | 4 May 2018 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Saúde relativo ao Projeto de Lei n.º 565/XIII/2.ª (CDS-PP); on: Direitos das…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41529) · bill's areas | assisted dying |
 | 13 Apr 2018 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação final global: Texto de substituição apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias relativ…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40691) · bill's areas | sex-based rights |
 | 13 Apr 2018 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação final global: Texto de substituição apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias relativ…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41320) · bill's areas | sex-based rights |

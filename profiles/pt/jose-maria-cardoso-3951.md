@@ -17,7 +17,10 @@ Group spells, as the source dates them: BE (15 October 2009 to 19 June 2011); BE
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/pt-5ca-*.csv).
+- free speech and civil liberties (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-07-20; weak (automatic verdict, not signed off)).
+- religious freedom (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-10-16; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-11-26; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/pt-5ca-*.csv).
 
 ## Votes on our ground (70)
 

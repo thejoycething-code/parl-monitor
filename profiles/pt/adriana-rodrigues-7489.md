@@ -17,11 +17,13 @@ Group spells, as the source dates them: PSD (29 March 2022 to 25 March 2024); PS
 ## 5CA placement
 
 - abortion (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-11; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-02-27; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-09-25; derived (group vote, confirmed reading; not the member's own record)).
-- gender medicine and children (Assembleia da República): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
-- marriage and family (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-18; weak (automatic verdict, not signed off)).
-- religious freedom (Assembleia da República): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-17; derived (group vote, confirmed reading; not the member's own record)).
-- sex-based rights (Assembleia da República): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
+- gender medicine and children (Assembleia da República): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-18; weak (automatic verdict, not signed off)).
+- parental rights and education (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-30; weak (automatic verdict, not signed off)).
+- religious freedom (Assembleia da República): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-17; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Assembleia da República): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
 ## Votes on our ground (73)
@@ -62,17 +64,17 @@ The latest 20:
 |---|---|---|---|---|
 | 6 Oct 2026 | [Reforça a proteção dos advogados em matéria de parentalidade, doença grave e gravidez de risco](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377345) | XVII/J/804 | author | marriage and family |
 
-## Committees and groups (5)
+## Committees and groups (6)
 
 - **Committees:** Comissão de Assuntos Europeus (Vice-CGP, since 26 June 2025); Comissão de Economia e Coesão Territorial (Suplente, since 29 June 2025); Comissão de Orçamento, Finanças e Administração Pública (Efetivo, since 26 June 2025).
-- **Cross-party groups:** Grupo Parlamentar de Amizade Portugal - Alemanha (Membro, since 17 July 2025).
+- **Cross-party groups:** Grupo Parlamentar de Amizade Portugal - Alemanha (Membro, since 17 July 2025); Grupo Parlamentar de Amizade Portugal - Ucrânia (Membro, since 19 December 2025).
 - **Inquiries:** Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais (Efetivo, since 11 December 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 123 of 128 sitting(s) (5 excused or with a reason given), 2025-06-03 to 2026-10-28.
+- **Plenary**: present at 129 of 134 sitting(s) (5 excused or with a reason given), 2025-06-03 to 2026-11-25.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

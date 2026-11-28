@@ -16,11 +16,13 @@ Group spells, as the source dates them: CH (26 March 2024 to 13 November 2026).
 
 ## 5CA placement
 
-- free speech and civil liberties (Assembleia da República): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-09-25; derived (group vote, confirmed reading; not the member's own record)).
-- gender medicine and children (Assembleia da República): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-26; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assembleia da República): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-09-25; derived (group vote, confirmed reading; not the member's own record)).
+- gender medicine and children (Assembleia da República): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
 - marriage and family (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-18; weak (automatic verdict, not signed off)).
-- religious freedom (Assembleia da República): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-17; derived (group vote, confirmed reading; not the member's own record)).
-- sex-based rights (Assembleia da República): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-12; weak (automatic verdict, not signed off)).
+- religious freedom (Assembleia da República): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-17; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Assembleia da República): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-16; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
@@ -76,16 +78,16 @@ The latest 20:
 | 21 Jan 2026 | [Actualiza a regulação do procedimento de mudança de sexo e de nome próprio no registo civil, em particular no que diz respeito à protecção…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=346025) | XVII/J/391 | author | sex-based rights, **watched** |
 | 12 Nov 2025 | [Recomenda ao Governo que suspenda imediatamente o Manual de Recomendações Técnicas Relativo ao Acompanhamento de Pessoas Transgénero Privad…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315762) | XVII/R/364 | author | gender medicine and children, sex-based rights, **watched** |
 
-## Committees and groups (4)
+## Committees and groups (5)
 
 - **Committees:** Comissão de Economia e Coesão Territorial (Suplente, since 7 May 2026); Comissão de Educação e Ciência (Efetivo, since 22 October 2025); Comissão Eventual para a Resiliência Nacional, Prevenção de Catástrofes Naturais e Acompanhamento do Portugal Transformação, Recuperação e Resiliência (PTRR) (Efetivo, since 27 May 2026).
-- **Cross-party groups:** Grupo Parlamentar de Amizade Portugal - Uruguai (Membro, since 19 December 2025).
+- **Cross-party groups:** Grupo Parlamentar de Amizade Portugal - Finlândia (Membro, since 19 December 2025); Grupo Parlamentar de Amizade Portugal - Uruguai (Membro, since 19 December 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 106 of 111 sitting(s) (5 excused or with a reason given), 2025-09-24 to 2026-10-28.
+- **Plenary**: present at 112 of 117 sitting(s) (5 excused or with a reason given), 2025-09-24 to 2026-11-25.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

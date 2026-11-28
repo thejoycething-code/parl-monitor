@@ -17,7 +17,14 @@ Group spells, as the source dates them: PSD (20 June 2011 to 24 October 2019).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/pt-5ca-*.csv).
+- abortion (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-07-22; weak (automatic verdict, not signed off)).
+- assisted dying (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-02-01; weak (automatic verdict, not signed off)).
+- marriage and family (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-05-03; weak (automatic verdict, not signed off)).
+- parental rights and education (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-07-05; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-03-15; weak (automatic verdict, not signed off)).
+- religious freedom (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-06-21; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-05-03; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/pt-5ca-*.csv).
 
 ## Votes on our ground (245)
 

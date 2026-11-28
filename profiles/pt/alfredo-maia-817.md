@@ -18,11 +18,16 @@ Group spells, as the source dates them: PCP (27 October 1995 to 24 October 1999)
 ## 5CA placement
 
 - abortion (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-11; derived (group vote, confirmed reading; not the member's own record)).
-- free speech and civil liberties (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-06-12; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-26; weak (automatic verdict, not signed off)).
+- conversion practices (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2023-12-21; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-07-04; weak (automatic verdict, not signed off)).
 - gender medicine and children (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
-- marriage and family (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-18; weak (automatic verdict, not signed off)).
+- marriage and family (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-25; weak (automatic verdict, not signed off)).
+- parental rights and education (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-02-14; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-02-28; weak (automatic verdict, not signed off)).
 - religious freedom (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-17; derived (group vote, confirmed reading; not the member's own record)).
 - sex-based rights (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-01-31; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
 ## Votes on our ground (199)
@@ -57,10 +62,11 @@ The latest 20:
 
 179 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (12)
+## Bills and items on our ground they authored or introduced (13)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 16 Nov 2026 | [Regula as relações de trabalho no exercício profissional da advocacia e reforça a proteção social dos advogados na parentalidade, na doença…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377389) | XVII/J/820 | author | marriage and family |
 | 18 Sep 2026 | [Reforço dos direitos dos docentes do Ensino Particular e Cooperativo (2.º alteração ao Decreto-Lei n.º 152/2013, de 4 de novembro)](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377229) | XVII/J/761 | author | parental rights and education |
 | 13 Feb 2026 | [Reforço da resposta em cuidados paliativos pediátricos](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356169) | XVII/R/604 | author | assisted dying |
 | 24 Jul 2025 | [Pela efetiva implementação da Educação Sexual transversal e interdisciplinar em meio escolar](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315413) | XVII/R/205 | author | parental rights and education, **watched** |
@@ -85,7 +91,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 111 of 128 sitting(s) (16 excused or with a reason given), 2025-06-03 to 2026-10-28.
+- **Plenary**: present at 116 of 134 sitting(s) (16 excused or with a reason given), 2025-06-03 to 2026-11-25.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

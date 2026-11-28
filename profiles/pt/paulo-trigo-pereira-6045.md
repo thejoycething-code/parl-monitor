@@ -17,7 +17,13 @@ Group spells, as the source dates them: PS (23 October 2015 to 5 December 2018);
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/pt-5ca-*.csv).
+- abortion (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-03-08; weak (automatic verdict, not signed off)).
+- marriage and family (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-05-03; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-03-02; weak (automatic verdict, not signed off)).
+- religious freedom (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-06-21; weak (automatic verdict, not signed off)).
+- sex-based rights (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-04-13; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-05-03; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/pt-5ca-*.csv).
 
 ## Votes on our ground (149)
 
@@ -25,6 +31,7 @@ Recorded positions (80): “A Favor” 74, “Contra” 4, “Abstenção” 2.
 DERIVED positions (69, from the group's vote, X5; not recorded per member): “A Favor” 53, “Contra” 12, “Abstenção” 4.
 By area (every vote): abortion: “A Favor” 14, “Abstenção” 1; assisted dying: “A Favor” 9, “Abstenção” 2, “Contra” 1; sex-based rights: “A Favor” 31, “Contra” 4; parental rights and education: “A Favor” 12, “Contra” 3; free speech and civil liberties: “A Favor” 1; religious freedom: “A Favor” 2, “Abstenção” 1; marriage and family: “A Favor” 39, “Contra” 7, “Abstenção” 2; surrogacy and embryology: “A Favor” 28, “Contra” 1; prostitution and trafficking: “A Favor” 4; organ donation: “A Favor” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
+With us or against us, on the 18 recorded vote(s) with a verdict: with us 6, against us 12 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -48,8 +55,8 @@ The latest 20:
 | 19 Jul 2019 | A Favor | Ninsc (at the vote) | [Votação na generalidade: Texto de substituição apresentado pela Comissão de Saúde relativo ao Projeto de Lei n.º 1030/XIII/4.ª (BE); on: Al…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43154) · bill's areas | surrogacy and embryology |
 | 19 Jul 2019 | A Favor | Ninsc (at the vote) | [Votação final global: Texto Final apresentado pela Comissão de Educação e Ciência relativo aos Projetos de Lei n.ºs 1216/XIII/4.ª (PCP) e 1…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43775) · bill's areas | parental rights and education |
 | 19 Jul 2019 | A Favor | Ninsc (at the vote) | [Votação final global: Texto Final apresentado pela Comissão de Educação e Ciência relativo aos Projetos de Lei n.ºs 1216/XIII/4.ª (PCP) e 1…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43762) · bill's areas | parental rights and education |
-| 5 Jul 2019 | Contra | Ninsc (at the vote) | [Votação na generalidade; on: Recomenda ao Governo que aumente o número de turmas em contratos de associação na freguesia de Fátima](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43104) · bill's areas | parental rights and education |
-| 21 Jun 2019 | A Favor | Ninsc (at the vote) | [Votação final global: Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias relativo à Propos…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43403) · bill's areas | organ donation |
+| 5 Jul 2019 | Contra | Ninsc (at the vote) | [Votação na generalidade; on: Recomenda ao Governo que aumente o número de turmas em contratos de associação na freguesia de Fátima](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43104) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | parental rights and education |
+| 21 Jun 2019 | A Favor | Ninsc (at the vote) | [Votação final global: Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias relativo à Propos…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43403) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | organ donation |
 
 129 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

@@ -18,9 +18,14 @@ Group spells, as the source dates them: L (29 March 2022 to 13 November 2026).
 ## 5CA placement
 
 - abortion (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-11; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-02-27; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-09-25; derived (group vote, confirmed reading; not the member's own record)).
 - marriage and family (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-25; weak (automatic verdict, not signed off)).
+- parental rights and education (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-12; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-02-28; weak (automatic verdict, not signed off)).
 - religious freedom (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-17; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-02-28; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2024-09-27; derived (group vote, confirmed reading; not the member's own record)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
 ## Votes on our ground (137)
@@ -55,10 +60,12 @@ The latest 20:
 
 117 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (20)
+## Bills and items on our ground they authored or introduced (22)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 26 Nov 2026 | [Recomenda medidas para proteger as pessoas contra deepfakes e conteúdos íntimos não consentidos gerados ou manipulados por inteligência art…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377412) | XVII/R/1352 | author | prostitution and trafficking |
+| 26 Nov 2026 | [Alarga a proteção dos advogados em matéria de assistência a filho, luto e interrupção da gravidez](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377420) | XVII/J/830 | author | abortion |
 | 25 Sep 2026 | [Recomenda ao Governo o reforço das competências do Conselho Nacional de Procriação Medicamente Assistida em caso de encerramento súbito de…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377312) | XVII/R/1294 | author | surrogacy and embryology |
 | 18 Sep 2026 | [Garante pessoal não docente suficiente nos estabelecimentos de ensino particular e cooperativo financiados pelo Estado](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377249) | XVII/J/772 | author | parental rights and education |
 | 19 Jun 2026 | [Apoio à infância e equidade fiscal: criação de um crédito fiscal que incentiva a natalidade, apoia as famílias e combate a pobreza infantil](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356951) | XVII/J/677 | author | marriage and family |
@@ -77,13 +84,13 @@ The latest 20:
 | 13 Sep 2024 | [Recomenda ao Governo a criação de um Plano Nacional de Apoio à Fertilidade](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=284048) | XVI/R/277 | author | surrogacy and embryology |
 | 13 Sep 2024 | [Alarga os períodos de gozo da licença parental e revê a majoração das remunerações de referência para atribuição do subsídio parental inici…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=284047) | XVI/J/249 | author | marriage and family |
 | 13 Sep 2024 | [Alarga os períodos de gozo da licença parental inicial, da licença parental exclusiva do pai, da licença parental em caso de deficiência da…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=284046) | XVI/J/248 | author | marriage and family |
-| 22 Aug 2024 | [Recomenda ao Governo que condene a aprovação de legislação anti-LGBTI+ na Bulgária e que desenvolva esforços junto da Comissão Europeia e C…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=283999) | XVI/R/254 | author | sex-based rights |
-| 17 May 2024 | [Recomenda ao Governo que condene a aprovação de legislação anti-LGBTI+ no Gana e que inclua informação sobre questões LGBTI+ no Portal Dipl…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=263752) | XVI/R/112 | author | sex-based rights |
 
-## Committees and groups (13)
+2 earlier item(s) are in the store.
+
+## Committees and groups (14)
 
 - **Committees:** Comissão de Ambiente e Energia (Suplente, since 13 April 2026); Comissão de Economia e Coesão Territorial (Suplente, since 13 April 2026); Comissão de Educação e Ciência (Suplente, since 13 April 2026); Comissão de Infraestruturas, Mobilidade e Habitação (Suplente, since 13 April 2026); Comissão de Saúde (Suplente, since 13 April 2026); Comissão de Trabalho, Segurança Social e Inclusão (CGP, since 13 April 2026); Comissão Eventual para a Resiliência Nacional, Prevenção de Catástrofes Naturais e Acompanhamento do Portugal Transformação, Recuperação e Resiliência (PTRR) (Efetivo, since 27 May 2026).
-- **Cross-party groups:** Grupo Parlamentar de Amizade Portugal - México (Membro, since 19 December 2025); Grupo Parlamentar de Amizade Portugal - Timor-Leste (Vice-Presidente, since 19 December 2025).
+- **Cross-party groups:** Grupo Parlamentar de Amizade Portugal - Finlândia (Membro, since 19 December 2025); Grupo Parlamentar de Amizade Portugal - México (Membro, since 19 December 2025); Grupo Parlamentar de Amizade Portugal - Timor-Leste (Vice-Presidente, since 19 December 2025).
 - **Inquiries:** Comissão Parlamentar de Inquérito relativa às decisões, contratações e responsabilidades na conceção e execução da classificação digital dos exames nacionais de 2025 e 2026 (Efetivo, since 14 October 2026).
 - **Other bodies:** Grupo de Trabalho - Alargamento da Licença Parental Inicial (Efetivo, since 14 May 2026); Grupo de Trabalho - Audiências e Audição de Peticionários (Efetivo, since 14 May 2026); Grupo de Trabalho - Inclusão e Direitos das Pessoas com Deficiência (Efetivo, since 14 May 2026).
 
@@ -91,7 +98,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 112 of 116 sitting(s) (4 excused or with a reason given), 2025-06-03 to 2026-10-28.
+- **Plenary**: present at 116 of 122 sitting(s) (6 excused or with a reason given), 2025-06-03 to 2026-11-25.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

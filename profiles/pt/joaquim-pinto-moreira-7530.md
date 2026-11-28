@@ -17,7 +17,11 @@ Group spells, as the source dates them: PSD (29 March 2022 to 25 March 2024).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/pt-5ca-*.csv).
+- assisted dying (Assembleia da República): **+** (with us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-07-19; weak (automatic verdict, not signed off)).
+- marriage and family (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-07-04; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-02-17; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/pt-5ca-*.csv).
 
 ## Votes on our ground (70)
 
@@ -25,7 +29,7 @@ Recorded positions (8): “Contra” 8.
 DERIVED positions (62, from the group's vote, X5; not recorded per member): “A Favor” 23, “Abstenção” 23, “Contra” 16.
 By area (every vote): abortion: “A Favor” 1, “Abstenção” 1, “Contra” 1; assisted dying: “Contra” 13, “A Favor” 4, “Abstenção” 4; sex-based rights: “Abstenção” 3, “A Favor” 1, “Contra” 1; parental rights and education: “A Favor” 4, “Abstenção” 4; free speech and civil liberties: “A Favor” 8, “Abstenção” 4, “Contra” 2; marriage and family: “Contra” 4, “A Favor” 3, “Abstenção” 3; surrogacy and embryology: “A Favor” 1; prostitution and trafficking: “Abstenção” 5, “Contra” 5, “A Favor” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
-With us or against us, on the 8 recorded vote(s) with a verdict: with us 8, against us 0 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 8, against us 0.
 
 The latest 20:
 

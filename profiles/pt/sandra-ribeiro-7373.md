@@ -16,12 +16,14 @@ Group spells, as the source dates them: CH (29 March 2022 to 13 November 2026).
 
 ## 5CA placement
 
-- abortion (Assembleia da República): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-11; derived (group vote, confirmed reading; not the member's own record)).
-- free speech and civil liberties (Assembleia da República): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-09-25; derived (group vote, confirmed reading; not the member's own record)).
-- gender medicine and children (Assembleia da República): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
+- abortion (Assembleia da República): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-11; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Assembleia da República): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2024-09-27; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Assembleia da República): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-09-25; derived (group vote, confirmed reading; not the member's own record)).
+- gender medicine and children (Assembleia da República): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
 - marriage and family (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-18; weak (automatic verdict, not signed off)).
-- religious freedom (Assembleia da República): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-17; derived (group vote, confirmed reading; not the member's own record)).
-- sex-based rights (Assembleia da República): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Assembleia da República): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-02-14; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Assembleia da República): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-17; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Assembleia da República): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-16; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
@@ -84,10 +86,10 @@ The latest 20:
 
 5 earlier item(s) are in the store.
 
-## Committees and groups (7)
+## Committees and groups (8)
 
 - **Committees:** Comissão de Ambiente e Energia (Suplente, since 26 June 2025); Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias (Suplente, since 26 June 2025); Comissão de Defesa Nacional (Efetivo, since 26 June 2025); Subcomissão para a Reinserção Social e Assuntos Prisionais (Suplente, since 26 September 2025).
-- **Cross-party groups:** Grupo Parlamentar de Amizade Portugal - Andorra (Membro, since 17 July 2025).
+- **Cross-party groups:** Grupo Parlamentar de Amizade Portugal - Andorra (Membro, since 17 July 2025); Grupo Parlamentar de Amizade Portugal - Ucrânia (Membro, since 19 December 2025).
 - **Inquiries:** Comissão Parlamentar de Inquérito para avaliação da intervenção de Luís Neves enquanto diretor da Polícia Judiciária durante todos os seus mandatos (2018-2026) e eventual responsabilidade de membros do Governo que o nomearam e tutelaram (Efetivo, since 14 October 2026).
 - **Other bodies:** Grupo de Trabalho para Acompanhamento da Condição Militar (Coordenador, since 16 July 2025).
 
@@ -95,7 +97,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 125 of 128 sitting(s) (3 excused or with a reason given), 2025-06-03 to 2026-10-28.
+- **Plenary**: present at 131 of 134 sitting(s) (3 excused or with a reason given), 2025-06-03 to 2026-11-25.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

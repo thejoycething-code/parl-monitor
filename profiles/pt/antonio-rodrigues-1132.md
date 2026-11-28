@@ -59,10 +59,9 @@ The latest 20:
 | 22 Apr 2026 | [Recomenda ao Governo a autonomização dos crimes de ódio no Relatório Anual de Segurança Interna](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356618) | XVII/R/874 | author | free speech and civil liberties |
 | 20 Jun 2024 | [Recomenda ao Governo a autonomização dos crimes de ódio no Relatório Anual de Segurança Interna](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=263857) | XVI/R/162 | author | free speech and civil liberties |
 
-## Committees and groups (6)
+## Committees and groups (5)
 
 - **Committees:** Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias (Efetivo, since 26 June 2025); Comissão de Assuntos Europeus (Suplente, since 26 June 2025); Comissão de Transparência e Estatuto dos Deputados (Suplente, since 26 June 2025).
-- **Cross-party groups:** Grupo Parlamentar de Amizade Portugal - Finlândia (Presidente, since 1 July 2025).
 - **Inquiries:** Comissão Parlamentar de Inquérito para avaliação da intervenção de Luís Neves enquanto diretor da Polícia Judiciária durante todos os seus mandatos (2018-2026) e eventual responsabilidade de membros do Governo que o nomearam e tutelaram (Suplente, since 14 October 2026).
 - **Other bodies:** Grupo de Trabalho para a Implementação da Lei n.º 5-A 2026, de 28 de janeiro - Representação de Interesses (Efetivo, since 12 March 2026).
 
@@ -70,7 +69,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 110 of 128 sitting(s) (18 excused or with a reason given), 2025-06-03 to 2026-10-28.
+- **Plenary**: present at 116 of 134 sitting(s) (18 excused or with a reason given), 2025-06-03 to 2026-11-25.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

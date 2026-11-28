@@ -18,14 +18,15 @@ Group spells, as the source dates them: PS (15 October 2009 to 28 March 2022); P
 ## 5CA placement
 
 - abortion (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-11; derived (group vote, confirmed reading; not the member's own record)).
-- free speech and civil liberties (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-09-25; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-26; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-07-20; weak (automatic verdict, not signed off)).
 - gender medicine and children (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
-- marriage and family (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-18; weak (automatic verdict, not signed off)).
-- parental rights and education (Assembleia da República): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; thin (only 1 evidence item on record)).
-- religious freedom (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-17; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Assembleia da República): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 weeks ago; consistent (2 items)).
+- prostitution and trafficking (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-02-28; weak (automatic verdict, not signed off)).
+- religious freedom (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-06-21; weak (automatic verdict, not signed off)).
 - sex-based rights (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-16; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/pt-5ca-*.csv): 1 of these 8 rest on speech readings.
+- From the sheets (data/5ca/pt-5ca-*.csv): 1 of these 9 rest on speech readings.
 
 ## Votes on our ground (544)
 
@@ -33,6 +34,7 @@ Recorded positions (11): “A Favor” 7, “Abstenção” 4.
 DERIVED positions (533, from the group's vote, X5; not recorded per member): “A Favor” 345, “Contra” 99, “Abstenção” 89.
 By area (every vote): abortion: “A Favor” 44, “Contra” 19, “Abstenção” 10; assisted dying: “A Favor” 27, “Abstenção” 19, “Contra” 5; gender medicine and children: “Contra” 1; sex-based rights: “A Favor” 54, “Contra” 11, “Abstenção” 4; parental rights and education: “A Favor” 60, “Contra” 21, “Abstenção” 14; free speech and civil liberties: “A Favor” 8, “Contra” 8, “Abstenção” 3; religious freedom: “A Favor” 15, “Contra” 4, “Abstenção” 3; marriage and family: “A Favor” 64, “Abstenção” 25, “Contra” 22; surrogacy and embryology: “A Favor” 65, “Abstenção” 11, “Contra” 3; prostitution and trafficking: “A Favor” 35, “Contra” 8, “Abstenção” 4; organ donation: “A Favor” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 7 vote(s): with their party's majority 7, against it 0.
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 0, against us 7 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -98,7 +100,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 103 of 128 sitting(s) (24 excused or with a reason given), 2025-06-03 to 2026-10-28.
+- **Plenary**: present at 109 of 134 sitting(s) (24 excused or with a reason given), 2025-06-03 to 2026-11-25.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

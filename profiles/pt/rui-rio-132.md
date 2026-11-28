@@ -17,7 +17,12 @@ Group spells, as the source dates them: PSD (4 November 1991 to 4 April 2002); P
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/pt-5ca-*.csv).
+- assisted dying (Assembleia da República): **+** (with us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-07-21; weak (automatic verdict, not signed off)).
+- marriage and family (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-11-26; weak (automatic verdict, not signed off)).
+- religious freedom (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-10-16; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-11-26; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/pt-5ca-*.csv).
 
 ## Votes on our ground (88)
 
@@ -25,7 +30,7 @@ Recorded positions (5): “Contra” 5.
 DERIVED positions (83, from the group's vote, X5; not recorded per member): “A Favor” 40, “Contra” 25, “Abstenção” 18.
 By area (every vote): abortion: “Contra” 2, “A Favor” 1; assisted dying: “Contra” 5; sex-based rights: “Abstenção” 9, “A Favor” 6, “Contra” 4; parental rights and education: “A Favor” 16, “Contra” 7, “Abstenção” 4; free speech and civil liberties: “A Favor” 8, “Contra” 2; religious freedom: “A Favor” 1, “Contra” 1; marriage and family: “Contra” 3, “Abstenção” 1; surrogacy and embryology: “A Favor” 8, “Contra” 4; prostitution and trafficking: “Abstenção” 4, “Contra” 3, “A Favor” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0.
 
 The latest 20:
 
@@ -47,7 +52,7 @@ The latest 20:
 | 30 Jun 2022 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Simplifica o regime de proteção contra a desinformação, assegurando a sua articulação com o Plano Europeu de A…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=131655) · bill's areas | free speech and civil liberties |
 | 24 Jun 2022 | Abstenção (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Novo regime jurídico da lecionação e da organização da disciplina e área curricular de Cidadania e Desenvolvim…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121518) · bill's areas | parental rights and education |
 | 24 Jun 2022 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Altera o modelo de nomeação dos Conselhos de Administração das Entidades Reguladoras por forma a assegurar um…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121558) · bill's areas | sex-based rights |
-| 9 Jun 2022 | Contra | PSD (at the vote) | [Votação na generalidade; on: Regula as condições em que a morte medicamente assistida não é punível e altera o Código Penal](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121331) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: against approving it in principle (by rule, from the vote's wording and the bill) | assisted dying |
+| 9 Jun 2022 | Contra | PSD (at the vote) | [Votação na generalidade; on: Regula as condições em que a morte medicamente assistida não é punível e altera o Código Penal](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121331) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: against approving it in principle (by rule, from the vote's wording and the bill) | assisted dying |
 | 9 Jun 2022 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Dispensa da Tentativa de Conciliação nos processos de divórcio sem consentimento do outro cônjuge nos casos de…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121496) · bill's areas | marriage and family |
 | 26 Nov 2021 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Saúde relativo aos Projetos de Resolução n.ºs 1019/XIV/2.ª (BE); 1093/XIV/2.…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110505) · bill's areas | surrogacy and embryology |
 | 26 Nov 2021 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Saúde relativo aos Projetos de Resolução n.ºs 1019/XIV/2.ª (BE); 1093/XIV/2.…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110497) · bill's areas | surrogacy and embryology |

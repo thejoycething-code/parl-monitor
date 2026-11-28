@@ -18,12 +18,17 @@ Group spells, as the source dates them: PCP (15 October 2009 to 13 November 2026
 ## 5CA placement
 
 - abortion (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-11; derived (group vote, confirmed reading; not the member's own record)).
-- free speech and civil liberties (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-06-12; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-26; weak (automatic verdict, not signed off)).
+- conversion practices (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2023-12-21; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-07-04; weak (automatic verdict, not signed off)).
 - gender medicine and children (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
-- marriage and family (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-18; weak (automatic verdict, not signed off)).
-- religious freedom (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-17; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Assembleia da República): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 weeks ago; thin (only 1 evidence item on record)).
+- parental rights and education (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-30; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-02-28; weak (automatic verdict, not signed off)).
+- religious freedom (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-01-10; weak (automatic verdict, not signed off)).
 - sex-based rights (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
-- From the sheets (data/5ca/pt-5ca-*.csv).
+- surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-01-31; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/pt-5ca-*.csv): 1 of these 11 rest on speech readings.
 
 ## Votes on our ground (680)
 
@@ -31,6 +36,7 @@ Recorded positions (4): “Contra” 4.
 DERIVED positions (676, from the group's vote, X5; not recorded per member): “A Favor” 411, “Contra” 159, “Abstenção” 106.
 By area (every vote): abortion: “A Favor” 43, “Contra” 11, “Abstenção” 4; assisted dying: “A Favor” 40, “Contra” 38, “Abstenção” 18; gender medicine and children: “Contra” 1; conversion practices: “A Favor” 2, “Abstenção” 2; sex-based rights: “A Favor” 63, “Abstenção” 26, “Contra” 12; parental rights and education: “A Favor” 62, “Abstenção” 31, “Contra” 27; free speech and civil liberties: “A Favor” 18, “Contra” 10, “Abstenção” 7; religious freedom: “A Favor” 14, “Contra” 7, “Abstenção” 1; marriage and family: “A Favor” 92, “Contra” 29, “Abstenção” 12; surrogacy and embryology: “A Favor” 62, “Contra” 15, “Abstenção” 5; prostitution and trafficking: “A Favor” 41, “Contra” 18, “Abstenção” 6; organ donation: “A Favor” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -59,10 +65,11 @@ The latest 20:
 
 660 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (43)
+## Bills and items on our ground they authored or introduced (44)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 16 Nov 2026 | [Regula as relações de trabalho no exercício profissional da advocacia e reforça a proteção social dos advogados na parentalidade, na doença…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377389) | XVII/J/820 | author | marriage and family |
 | 18 Sep 2026 | [Reforço dos direitos dos docentes do Ensino Particular e Cooperativo (2.º alteração ao Decreto-Lei n.º 152/2013, de 4 de novembro)](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377229) | XVII/J/761 | author | parental rights and education |
 | 13 Feb 2026 | [Reforço da resposta em cuidados paliativos pediátricos](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356169) | XVII/R/604 | author | assisted dying |
 | 24 Jul 2025 | [Pela efetiva implementação da Educação Sexual transversal e interdisciplinar em meio escolar](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315413) | XVII/R/205 | author | parental rights and education, **watched** |
@@ -82,9 +89,8 @@ The latest 20:
 | 29 Apr 2021 | [Pela efetiva implementação da Educação Sexual transversal e interdisciplinar em meio escolar](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110733) | XIV/R/1233 | author | parental rights and education |
 | 12 Mar 2021 | [Reforço da resposta dos Centros Públicos de Procriação Medicamente Assistida](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110492) | XIV/R/1093 | author | surrogacy and embryology |
 | 16 Oct 2020 | [Determina as circunstâncias em que é permitida a inseminação post mortem e altera a Lei n.º 32/2006, de 26 de julho relativa à procriação m…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=45419) | XIV/J/572 | author | surrogacy and embryology |
-| 4 Jul 2019 | [Define o regime de avaliação, certificação e adoção dos manuais escolares do ensino básico e secundário, garantindo a sua gratuitidade](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43921) | XIII/J/1247 | author | parental rights and education |
 
-23 earlier item(s) are in the store.
+24 earlier item(s) are in the store.
 
 ## Committees and groups (32)
 
@@ -97,7 +103,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 122 of 128 sitting(s) (5 excused or with a reason given), 2025-06-03 to 2026-10-28.
+- **Plenary**: present at 127 of 134 sitting(s) (5 excused or with a reason given), 2025-06-03 to 2026-11-25.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

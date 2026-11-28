@@ -17,7 +17,10 @@ Group spells, as the source dates them: PSD (5 April 2002 to 9 March 2005); PSD 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/pt-5ca-*.csv).
+- assisted dying (Assembleia da República): **+** (with us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-07-21; weak (automatic verdict, not signed off)).
+- marriage and family (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-06-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/pt-5ca-*.csv).
 
 ## Votes on our ground (17)
 
@@ -25,7 +28,7 @@ Recorded positions (4): “Contra” 4.
 DERIVED positions (13, from the group's vote, X5; not recorded per member): “A Favor” 6, “Abstenção” 4, “Contra” 3.
 By area (every vote): abortion: “A Favor” 1; assisted dying: “Contra” 4; sex-based rights: “A Favor” 1; parental rights and education: “Abstenção” 1; free speech and civil liberties: “A Favor” 4, “Contra” 1; marriage and family: “Contra” 1; prostitution and trafficking: “Abstenção” 3, “Contra” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0.
 
 Every vote:
 
@@ -43,10 +46,10 @@ Every vote:
 | 30 Jun 2022 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Simplifica o regime de proteção contra a desinformação, assegurando a sua articulação com o Plano Europeu de A…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=131655) · bill's areas | free speech and civil liberties |
 | 24 Jun 2022 | Abstenção (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Novo regime jurídico da lecionação e da organização da disciplina e área curricular de Cidadania e Desenvolvim…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121518) · bill's areas | parental rights and education |
 | 24 Jun 2022 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Altera o modelo de nomeação dos Conselhos de Administração das Entidades Reguladoras por forma a assegurar um…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121558) · bill's areas | sex-based rights |
-| 9 Jun 2022 | Contra | PSD (at the vote) | [Votação na generalidade; on: Regula as condições em que a morte medicamente assistida não é punível e altera o Código Penal](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121545) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: against approving it in principle (by rule, from the vote's wording and the bill) | assisted dying |
-| 9 Jun 2022 | Contra | PSD (at the vote) | [Votação na generalidade; on: Regula as condições em que a morte medicamente assistida não é punível e procede à alteração do Código Penal](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121482) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: against approving it in principle (by rule, from the vote's wording and the bill) | assisted dying |
-| 9 Jun 2022 | Contra | PSD (at the vote) | [Votação na generalidade; on: Regula as condições em que a morte medicamente assistida não é punível e altera o Código Penal](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121331) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: against approving it in principle (by rule, from the vote's wording and the bill) | assisted dying |
-| 9 Jun 2022 | Contra | PSD (at the vote) | [Votação na generalidade; on: Regula as condições em que a morte medicamente assistida não é punível, e altera o Código Penal](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121467) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: against approving it in principle (by rule, from the vote's wording and the bill) | assisted dying |
+| 9 Jun 2022 | Contra | PSD (at the vote) | [Votação na generalidade; on: Regula as condições em que a morte medicamente assistida não é punível e altera o Código Penal](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121545) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: against approving it in principle (by rule, from the vote's wording and the bill) | assisted dying |
+| 9 Jun 2022 | Contra | PSD (at the vote) | [Votação na generalidade; on: Regula as condições em que a morte medicamente assistida não é punível e procede à alteração do Código Penal](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121482) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: against approving it in principle (by rule, from the vote's wording and the bill) | assisted dying |
+| 9 Jun 2022 | Contra | PSD (at the vote) | [Votação na generalidade; on: Regula as condições em que a morte medicamente assistida não é punível e altera o Código Penal](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121331) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: against approving it in principle (by rule, from the vote's wording and the bill) | assisted dying |
+| 9 Jun 2022 | Contra | PSD (at the vote) | [Votação na generalidade; on: Regula as condições em que a morte medicamente assistida não é punível, e altera o Código Penal](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121467) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: against approving it in principle (by rule, from the vote's wording and the bill) | assisted dying |
 | 9 Jun 2022 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Dispensa da Tentativa de Conciliação nos processos de divórcio sem consentimento do outro cônjuge nos casos de…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121496) · bill's areas | marriage and family |
 
 ## Notes

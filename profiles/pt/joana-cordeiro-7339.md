@@ -17,12 +17,17 @@ Group spells, as the source dates them: IL (29 March 2022 to 13 November 2026).
 ## 5CA placement
 
 - abortion (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-11; derived (group vote, confirmed reading; not the member's own record)).
-- free speech and civil liberties (Assembleia da República): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-06-12; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-26; weak (automatic verdict, not signed off)).
+- conversion practices (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2023-12-21; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-07-04; weak (automatic verdict, not signed off)).
 - gender medicine and children (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
-- marriage and family (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-18; weak (automatic verdict, not signed off)).
-- religious freedom (Assembleia da República): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-17; derived (group vote, confirmed reading; not the member's own record)).
-- sex-based rights (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
-- From the sheets (data/5ca/pt-5ca-*.csv).
+- marriage and family (Assembleia da República): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 weeks ago; thin (only 1 evidence item on record)).
+- parental rights and education (Assembleia da República): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-02-14; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-02-28; weak (automatic verdict, not signed off)).
+- religious freedom (Assembleia da República): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-17; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-05; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2024-09-27; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/pt-5ca-*.csv): 1 of these 11 rest on speech readings.
 
 ## Votes on our ground (256)
 
@@ -86,7 +91,7 @@ The latest 20:
 ## Committees and groups (12)
 
 - **Committees:** Comissão de Educação e Ciência (Suplente, since 26 June 2025); Comissão de Saúde (Vice-Presidente, CGP, since 26 June 2025); Comissão de Trabalho, Segurança Social e Inclusão (Suplente, since 26 June 2025).
-- **Cross-party groups:** Grupo Parlamentar de Amizade Portugal - Finlândia (Membro, since 1 July 2025); Grupo Parlamentar de Amizade Portugal - Japão (Membro, since 19 December 2025); Grupo Parlamentar de Amizade Portugal - Tailândia (Membro, since 19 December 2025).
+- **Cross-party groups:** Grupo Parlamentar de Amizade Portugal - Finlândia (Membro, since 19 December 2025); Grupo Parlamentar de Amizade Portugal - Japão (Membro, since 19 December 2025); Grupo Parlamentar de Amizade Portugal - Tailândia (Membro, since 19 December 2025).
 - **Inquiries:** Comissão Parlamentar de Inquérito ao Instituto Nacional de Emergência Médica, I.P. (Suplente, since 18 September 2025).
 - **Other bodies:** Grupo de Trabalho - Alargamento da Licença Parental Inicial (Efetivo, since 29 January 2026); Grupo de Trabalho - Audiências (Efetivo, since 2 July 2025); Grupo de Trabalho - Criação da Carreira de Medicina Dentária no SNS (Efetivo, since 29 April 2026); Grupo de Trabalho - Pagamento dos retroativos aos enfermeiros (Efetivo, since 21 October 2026); Grupo de Trabalho - Saúde Sexual e Reprodutiva (Efetivo, since 17 September 2025).
 
@@ -94,7 +99,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 111 of 128 sitting(s) (17 excused or with a reason given), 2025-06-03 to 2026-10-28.
+- **Plenary**: present at 117 of 134 sitting(s) (17 excused or with a reason given), 2025-06-03 to 2026-11-25.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

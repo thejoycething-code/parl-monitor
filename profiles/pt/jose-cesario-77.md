@@ -18,11 +18,15 @@ Group spells, as the source dates them: PSD (31 May 1983 to 28 March 2022); PSD 
 ## 5CA placement
 
 - abortion (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-11; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-02-27; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-09-25; derived (group vote, confirmed reading; not the member's own record)).
-- gender medicine and children (Assembleia da República): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
-- marriage and family (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-18; weak (automatic verdict, not signed off)).
-- religious freedom (Assembleia da República): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-17; derived (group vote, confirmed reading; not the member's own record)).
-- sex-based rights (Assembleia da República): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
+- gender medicine and children (Assembleia da República): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-18; weak (automatic verdict, not signed off)).
+- parental rights and education (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-07-05; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-03-02; weak (automatic verdict, not signed off)).
+- religious freedom (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-06-21; weak (automatic verdict, not signed off)).
+- sex-based rights (Assembleia da República): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-11-26; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
 ## Votes on our ground (339)
@@ -31,6 +35,7 @@ Recorded positions (4): “Contra” 4.
 DERIVED positions (335, from the group's vote, X5; not recorded per member): “A Favor” 178, “Contra” 91, “Abstenção” 66.
 By area (every vote): abortion: “A Favor” 11, “Abstenção” 6, “Contra” 5; assisted dying: “A Favor” 13, “Abstenção” 11, “Contra” 7; gender medicine and children: “A Favor” 1; sex-based rights: “A Favor” 29, “Contra” 23, “Abstenção” 11; parental rights and education: “A Favor” 29, “Abstenção” 21, “Contra” 14; free speech and civil liberties: “A Favor” 8, “Contra” 7, “Abstenção” 1; religious freedom: “A Favor” 8, “Contra” 4, “Abstenção” 1; marriage and family: “A Favor” 49, “Contra” 25, “Abstenção” 6; surrogacy and embryology: “A Favor” 36, “Contra” 8, “Abstenção” 6; prostitution and trafficking: “A Favor” 8, “Contra” 4, “Abstenção” 3; organ donation: “A Favor” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -65,16 +70,16 @@ The latest 20:
 |---|---|---|---|---|
 | 20 Dec 2018 | [Pelo Respeito e Valorização do Ensino particular e Cooperativo](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43221) | XIII/R/1886 | author | parental rights and education |
 
-## Committees and groups (5)
+## Committees and groups (6)
 
 - **Committees:** Comissão de Assuntos Europeus (Suplente, since 26 June 2025); Comissão de Negócios Estrangeiros e Comunidades Portuguesas (Presidente, since 26 June 2025).
-- **Cross-party groups:** Grupo Parlamentar de Amizade Portugal - Brasil (Membro, since 19 December 2025); Grupo Parlamentar de Amizade Portugal - Indonésia (Membro, since 19 December 2025); Grupo Parlamentar de Amizade Portugal - Venezuela (Membro, since 19 December 2025).
+- **Cross-party groups:** Grupo Parlamentar de Amizade Portugal - Brasil (Membro, since 19 December 2025); Grupo Parlamentar de Amizade Portugal - Cazaquistão (Membro, since 19 December 2025); Grupo Parlamentar de Amizade Portugal - Indonésia (Membro, since 19 December 2025); Grupo Parlamentar de Amizade Portugal - Venezuela (Membro, since 19 December 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 82 of 127 sitting(s) (45 excused or with a reason given), 2025-06-17 to 2026-10-28.
+- **Plenary**: present at 88 of 133 sitting(s) (45 excused or with a reason given), 2025-06-17 to 2026-11-25.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

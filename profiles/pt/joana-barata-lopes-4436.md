@@ -17,7 +17,17 @@ Group spells, as the source dates them: PSD (20 June 2011 to 25 March 2024).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/pt-5ca-*.csv).
+- abortion (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-07-22; weak (automatic verdict, not signed off)).
+- assisted dying (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-13; weak (automatic verdict, not signed off)).
+- conversion practices (Assembleia da República): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2023-12-21; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-11-30; weak (automatic verdict, not signed off)).
+- marriage and family (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-07-04; weak (automatic verdict, not signed off)).
+- parental rights and education (Assembleia da República): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2023-12-15; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-11-30; weak (automatic verdict, not signed off)).
+- religious freedom (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-06-21; weak (automatic verdict, not signed off)).
+- sex-based rights (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-05; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-02-17; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/pt-5ca-*.csv).
 
 ## Votes on our ground (465)
 
@@ -25,7 +35,7 @@ Recorded positions (36): “Contra” 24, “Abstenção” 8, “A Favor” 4.
 DERIVED positions (429, from the group's vote, X5; not recorded per member): “A Favor” 256, “Contra” 114, “Abstenção” 59.
 By area (every vote): abortion: “A Favor” 30, “Contra” 20, “Abstenção” 6; assisted dying: “Contra” 31, “A Favor” 27, “Abstenção” 7; conversion practices: “A Favor” 2, “Contra” 2; sex-based rights: “A Favor” 42, “Contra” 26, “Abstenção” 8; parental rights and education: “Contra” 30, “A Favor” 20, “Abstenção” 13; free speech and civil liberties: “A Favor” 9, “Abstenção” 5, “Contra” 5; religious freedom: “A Favor” 9; marriage and family: “A Favor” 64, “Contra” 14, “Abstenção” 10; surrogacy and embryology: “A Favor” 46, “Abstenção” 12, “Contra” 5; prostitution and trafficking: “A Favor” 29, “Contra” 11, “Abstenção” 7; organ donation: “A Favor” 3, “Contra” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 28 vote(s): with their party's majority 28, against it 0.
-With us or against us, on the 8 recorded vote(s) with a verdict: with us 8, against us 0 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 18 recorded vote(s) with a verdict: with us 16, against us 2 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

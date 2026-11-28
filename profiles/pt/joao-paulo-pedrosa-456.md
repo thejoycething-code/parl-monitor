@@ -17,7 +17,11 @@ Group spells, as the source dates them: PS (15 October 2009 to 28 March 2022).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/pt-5ca-*.csv).
+- abortion (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-07-22; weak (automatic verdict, not signed off)).
+- parental rights and education (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-07-05; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-07-24; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-03-25; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/pt-5ca-*.csv).
 
 ## Votes on our ground (276)
 
@@ -25,6 +29,7 @@ Recorded positions (3): “A Favor” 3.
 DERIVED positions (273, from the group's vote, X5; not recorded per member): “A Favor” 181, “Contra” 63, “Abstenção” 29.
 By area (every vote): abortion: “A Favor” 24, “Contra” 14, “Abstenção” 5; assisted dying: “A Favor” 15, “Contra” 4, “Abstenção” 1; sex-based rights: “A Favor” 29, “Contra” 3, “Abstenção” 2; parental rights and education: “A Favor” 43, “Contra” 27, “Abstenção” 8; free speech and civil liberties: “A Favor” 2; religious freedom: “A Favor” 5, “Contra” 1; marriage and family: “A Favor” 20, “Abstenção” 12, “Contra” 8; surrogacy and embryology: “A Favor” 24, “Abstenção” 1, “Contra” 1; prostitution and trafficking: “A Favor” 21, “Contra” 7; organ donation: “A Favor” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 0, against us 3 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

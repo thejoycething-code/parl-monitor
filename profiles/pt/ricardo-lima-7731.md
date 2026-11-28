@@ -60,15 +60,16 @@ The latest 20:
 | 17 Jun 2022 | [Simplifica o regime de proteção contra a desinformação, assegurando a sua articulação com o Plano Europeu de Ação Contra a Desinformação, p…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=131655) | XV/J/180 | author | free speech and civil liberties |
 | 17 May 2022 | [Regula as condições em que a morte medicamente assistida não é punível, e altera o Código Penal](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121467) | XV/J/74 | author | assisted dying, **watched** |
 
-## Committees and groups (3)
+## Committees and groups (4)
 
 - **Committees:** Comissão da Reforma do Estado e Poder Local (Efetivo, since 26 June 2025); Comissão de Infraestruturas, Mobilidade e Habitação (Suplente, since 26 June 2025); Comissão de Saúde (Suplente, since 26 June 2025).
+- **Cross-party groups:** Grupo Parlamentar de Amizade Portugal - Ucrânia (Membro, since 19 December 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 113 of 128 sitting(s) (15 excused or with a reason given), 2025-06-03 to 2026-10-28.
+- **Plenary**: present at 117 of 134 sitting(s) (16 excused or with a reason given), 2025-06-03 to 2026-11-25.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

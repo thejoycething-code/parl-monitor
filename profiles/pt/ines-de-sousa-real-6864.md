@@ -17,12 +17,17 @@ Group spells, as the source dates them: PAN (25 October 2019 to 13 November 2026
 ## 5CA placement
 
 - abortion (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-11; derived (group vote, confirmed reading; not the member's own record)).
-- free speech and civil liberties (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-09-25; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-26; weak (automatic verdict, not signed off)).
+- conversion practices (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2023-12-21; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-07-04; weak (automatic verdict, not signed off)).
 - gender medicine and children (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
-- marriage and family (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-18; weak (automatic verdict, not signed off)).
+- marriage and family (Assembleia da República): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 2 months ago; thin (only 1 evidence item on record)).
+- parental rights and education (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-02-14; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-02-28; weak (automatic verdict, not signed off)).
+- religious freedom (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-01-10; derived (group vote, confirmed reading; not the member's own record)).
 - sex-based rights (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
-- surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-16; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/pt-5ca-*.csv).
+- surrogacy and embryology (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2024-09-27; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/pt-5ca-*.csv): 1 of these 11 rest on speech readings.
 
 ## Votes on our ground (327)
 
@@ -56,10 +61,11 @@ The latest 20:
 
 307 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (61)
+## Bills and items on our ground they authored or introduced (62)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 27 Nov 2026 | [Garante a advogados e solicitadores o direito a suspender prazos e a adiar atos processuais na parentalidade, na doença, nas complicações d…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377436) | XVII/J/841 | author | marriage and family |
 | 12 Jun 2026 | [Reforça os direitos laborais em matéria de parentalidade, saúde, bem-estar e conciliação da vida profissional, pessoal e familiar, incluind…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356911) | XVII/J/663 | author | marriage and family |
 | 8 May 2026 | [Pela adoção de medidas de prevenção do suicídio nas forças de segurança](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356731) | XVII/R/949 | author | assisted dying |
 | 14 Apr 2026 | [Pela isenção de IRS das compensações financeiras atribuídas a vítimas de abusos sexuais ocorridos no contexto da Igreja Católica em Portugal](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356554) | XVII/R/835 | author | religious freedom |
@@ -79,9 +85,8 @@ The latest 20:
 | 24 Jan 2025 | [Aprova o regime especial de direitos de parentalidade aplicável aos profissionais de saúde](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314630) | XVI/J/472 | author | marriage and family |
 | 13 Jan 2025 | [Recomenda ao Governo que apele à República do Iraque que não legalize os casamentos infantis e não diminua os direitos das mulheres no casa…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314562) | XVI/R/567 | author | parental rights and education, marriage and family |
 | 10 Jan 2025 | [Recomenda ao Governo que garanta os direitos de parentalidade das enfermeiras em cumprimento do Despacho n.º 7/2024, de 9 de agosto](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314510) | XVI/R/533 | author | marriage and family |
-| 10 Jan 2025 | [Inclui o casamento infantil, precoce e/ou forçado no conjunto das categorias de perigo das comissões de proteção de crianças e jovens, alte…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314519) | XVI/J/427 | author | marriage and family, prostitution and trafficking |
 
-41 earlier item(s) are in the store.
+42 earlier item(s) are in the store.
 
 ## Committees and groups (16)
 
@@ -92,7 +97,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 126 of 128 sitting(s) (2 excused or with a reason given), 2025-06-03 to 2026-10-28.
+- **Plenary**: present at 132 of 134 sitting(s) (2 excused or with a reason given), 2025-06-03 to 2026-11-25.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -17,9 +17,11 @@ Group spells, as the source dates them: PS (29 March 2022 to 13 November 2026).
 ## 5CA placement
 
 - abortion (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-11; derived (group vote, confirmed reading; not the member's own record)).
-- free speech and civil liberties (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-09-25; derived (group vote, confirmed reading; not the member's own record)).
+- conversion practices (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2023-12-21; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-07-04; weak (automatic verdict, not signed off)).
 - gender medicine and children (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
-- marriage and family (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-18; weak (automatic verdict, not signed off)).
+- marriage and family (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-25; weak (automatic verdict, not signed off)).
+- parental rights and education (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-12; weak (automatic verdict, not signed off)).
 - religious freedom (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-17; derived (group vote, confirmed reading; not the member's own record)).
 - sex-based rights (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-16; weak (automatic verdict, not signed off)).
@@ -63,10 +65,10 @@ The latest 20:
 |---|---|---|---|---|
 | 4 Dec 2025 | [Esclarece a criminalização da esterilização forçada, nomeadamente das pessoas com deficiência, e implementa medidas de garantia dos direito…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315823) | XVII/J/313 | author | abortion |
 
-## Committees and groups (7)
+## Committees and groups (8)
 
 - **Committees:** Comissão de Defesa Nacional (Efetivo, since 26 June 2025); Comissão de Orçamento, Finanças e Administração Pública (Suplente, since 26 June 2025); Comissão de Trabalho, Segurança Social e Inclusão (Vice-CGP, since 26 June 2025).
-- **Cross-party groups:** Grupo Parlamentar de Amizade Portugal - Moçambique (Membro, since 19 December 2025).
+- **Cross-party groups:** Grupo Parlamentar de Amizade Portugal - Arménia (Presidente, since 19 December 2025); Grupo Parlamentar de Amizade Portugal - Moçambique (Membro, since 19 December 2025).
 - **Inquiries:** Comissão Parlamentar de Inquérito relativa às decisões, contratações e responsabilidades na conceção e execução da classificação digital dos exames nacionais de 2025 e 2026 (Efetivo, since 14 October 2026).
 - **Other bodies:** Grupo de Trabalho - Alargamento da Licença Parental Inicial (Efetivo, since 29 January 2026); Grupo de Trabalho para as Audiências (Coordenador, since 16 July 2025).
 
@@ -74,7 +76,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 123 of 128 sitting(s) (5 excused or with a reason given), 2025-06-03 to 2026-10-28.
+- **Plenary**: present at 129 of 134 sitting(s) (5 excused or with a reason given), 2025-06-03 to 2026-11-25.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

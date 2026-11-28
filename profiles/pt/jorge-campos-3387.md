@@ -17,7 +17,12 @@ Group spells, as the source dates them: PCP (31 May 1983 to 3 November 1985); BE
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/pt-5ca-*.csv).
+- assisted dying (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-05-29; weak (automatic verdict, not signed off)).
+- marriage and family (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-10-26; weak (automatic verdict, not signed off)).
+- parental rights and education (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-04-07; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-03-02; weak (automatic verdict, not signed off)).
+- sex-based rights (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-04-13; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/pt-5ca-*.csv).
 
 ## Votes on our ground (74)
 
@@ -25,6 +30,7 @@ Recorded positions (4): “A Favor” 4.
 DERIVED positions (70, from the group's vote, X5; not recorded per member): “A Favor” 54, “Contra” 11, “Abstenção” 5.
 By area (every vote): abortion: “A Favor” 7; assisted dying: “A Favor” 6, “Abstenção” 2, “Contra” 1; sex-based rights: “A Favor” 19, “Contra” 4; parental rights and education: “A Favor” 8, “Abstenção” 2; religious freedom: “A Favor” 1, “Abstenção” 1; marriage and family: “A Favor” 9, “Contra” 6; surrogacy and embryology: “A Favor” 7; prostitution and trafficking: “A Favor” 4; organ donation: “A Favor” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 0, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -49,7 +55,7 @@ The latest 20:
 | 12 Jul 2018 | Contra (DERIVED) | BE (group's vote on the day, X5) | [Votação na especialidade: Votação da proposta, apresentada pelo PSD, de substituição do artigo 8.º do Decreto; on: Estabelece o direito à a…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41320) · bill's areas | sex-based rights |
 | 12 Jul 2018 | A Favor (DERIVED) | BE (group's vote on the day, X5) | [Votação na especialidade: Votação da proposta, apresentada pelo PS, BE e PAN, de emenda do n.º 2 do artigo 7.º do Decreto; on: Estabelece o…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41320) · bill's areas | sex-based rights |
 | 12 Jul 2018 | Contra (DERIVED) | BE (group's vote on the day, X5) | [Votação na especialidade: Votação da proposta, apresentada pelo PSD, de emenda do n.º 1 do artigo 6.º do Decreto; on: Estabelece o direito…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41320) · bill's areas | sex-based rights |
-| 29 May 2018 | A Favor | BE (at the vote) | [Votação na generalidade; on: Define o regime e as condições em que a morte medicamente assistida não é punível](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=42476) · bill's areas | assisted dying |
+| 29 May 2018 | A Favor | BE (at the vote) | [Votação na generalidade; on: Define o regime e as condições em que a morte medicamente assistida não é punível](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=42476) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
 
 54 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

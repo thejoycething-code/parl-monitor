@@ -18,11 +18,16 @@ Group spells, as the source dates them: IL (29 March 2022 to 13 November 2026).
 ## 5CA placement
 
 - abortion (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-11; derived (group vote, confirmed reading; not the member's own record)).
-- free speech and civil liberties (Assembleia da República): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-06-12; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-26; weak (automatic verdict, not signed off)).
+- conversion practices (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2023-12-21; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-07-04; weak (automatic verdict, not signed off)).
 - gender medicine and children (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
 - marriage and family (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-18; weak (automatic verdict, not signed off)).
-- religious freedom (Assembleia da República): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-17; derived (group vote, confirmed reading; not the member's own record)).
-- sex-based rights (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Assembleia da República): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-02-14; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-02-28; weak (automatic verdict, not signed off)).
+- religious freedom (Assembleia da República): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-17; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-05; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2024-09-27; derived (group vote, confirmed reading; not the member's own record)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
 ## Votes on our ground (233)
@@ -80,17 +85,17 @@ The latest 20:
 | 2 Jun 2022 | [Regula as condições em que a morte medicamente assistida não é punível e altera o Código Penal](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121545) | XV/J/111 | author | assisted dying, **watched** |
 | 20 May 2022 | [Dispensa da Tentativa de Conciliação nos processos de divórcio sem consentimento do outro cônjuge nos casos de condenação por crime de viol…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121496) | XV/J/96 | author | marriage and family |
 
-## Committees and groups (10)
+## Committees and groups (11)
 
 - **Committees:** Comissão da Reforma do Estado e Poder Local (CGP, since 20 February 2026); Comissão de Defesa Nacional (Suplente, since 20 February 2026); Comissão de Economia e Coesão Territorial (Suplente, since 20 February 2026); Comissão de Infraestruturas, Mobilidade e Habitação (Suplente, since 20 February 2026); Comissão de Orçamento, Finanças e Administração Pública (Suplente, since 20 February 2026).
-- **Cross-party groups:** Grupo Parlamentar de Amizade Portugal - Coreia do Sul (Membro, since 19 December 2025); Grupo Parlamentar de Amizade Portugal - Índia (Vice-Presidente, since 19 December 2025).
+- **Cross-party groups:** Grupo Parlamentar de Amizade Portugal - Coreia do Sul (Membro, since 19 December 2025); Grupo Parlamentar de Amizade Portugal - Índia (Vice-Presidente, since 19 December 2025); Grupo Parlamentar de Amizade Portugal - São Tomé e Príncipe (Membro, since 19 December 2025).
 - **Other bodies:** Grupo de Trabalho de Acompanhamento Parlamentar do processo de reprivatização parcial do capital social da TAP (Efetivo, since 28 May 2026); Grupo de Trabalho para a análise e acompanhamento das iniciativas no âmbito do Código do Direito de Autor e Direitos Conexos que incidem na reprodução de partituras musicais (Efetivo, since 13 January 2026); Grupo de Trabalho para Avaliação dos Benefícios Fiscais (Efetivo, since 30 January 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 111 of 118 sitting(s) (7 excused or with a reason given), 2025-06-03 to 2026-10-28.
+- **Plenary**: present at 117 of 124 sitting(s) (7 excused or with a reason given), 2025-06-03 to 2026-11-25.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

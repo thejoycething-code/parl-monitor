@@ -18,13 +18,14 @@ Not placed on any 5CA sheet (data/5ca/pt-5ca-*.csv).
 Recorded positions (3): “A Favor” 2, “Abstenção” 1.
 By area (every vote): surrogacy and embryology: “A Favor” 2, “Abstenção” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 24 Feb 2012 | A Favor | PS (at the vote) | [Votação na generalidade; on: Altera o Código do Registo Civil, tendo em conta a Procriação Medicamente Assistida, a adopção e o apadrinhame…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=36642) · bill's areas | surrogacy and embryology |
-| 20 Jan 2012 | A Favor | PS (at the vote) | [Votação na generalidade; on: Segunda Alteração à Lei n.º 32/2006, de 26 de Julho, alargando o âmbito dos beneficiários das técnicas de Proc…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=36675) · bill's areas | surrogacy and embryology |
+| 24 Feb 2012 | A Favor | PS (at the vote) | [Votação na generalidade; on: Altera o Código do Registo Civil, tendo em conta a Procriação Medicamente Assistida, a adopção e o apadrinhame…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=36642) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | surrogacy and embryology |
+| 20 Jan 2012 | A Favor | PS (at the vote) | [Votação na generalidade; on: Segunda Alteração à Lei n.º 32/2006, de 26 de Julho, alargando o âmbito dos beneficiários das técnicas de Proc…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=36675) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | surrogacy and embryology |
 | 20 Jan 2012 | Abstenção | PS (at the vote) | [Votação na generalidade; on: Garante o acesso de todas as mulheres à Procriação Medicamente Assistida (PMA) e regula o recurso à maternidad…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=36633) · bill's areas | surrogacy and embryology |
 
 ## Notes

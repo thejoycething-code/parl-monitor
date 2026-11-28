@@ -17,7 +17,14 @@ Group spells, as the source dates them: PSD (15 October 2009 to 24 October 2019)
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/pt-5ca-*.csv).
+- abortion (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-07-22; weak (automatic verdict, not signed off)).
+- assisted dying (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-02-01; weak (automatic verdict, not signed off)).
+- marriage and family (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-12-13; weak (automatic verdict, not signed off)).
+- parental rights and education (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-07-05; weak (automatic verdict, not signed off)).
+- religious freedom (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-06-21; weak (automatic verdict, not signed off)).
+- sex-based rights (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-04-13; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-05-03; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/pt-5ca-*.csv).
 
 ## Votes on our ground (330)
 
@@ -25,6 +32,7 @@ Recorded positions (4): “Contra” 4.
 DERIVED positions (326, from the group's vote, X5; not recorded per member): “A Favor” 204, “Contra” 90, “Abstenção” 32.
 By area (every vote): abortion: “A Favor” 29, “Contra” 19, “Abstenção” 4; assisted dying: “A Favor” 19, “Contra” 6, “Abstenção” 1; sex-based rights: “A Favor” 28, “Contra” 14, “Abstenção” 2; parental rights and education: “Contra” 26, “A Favor” 16, “Abstenção” 9; free speech and civil liberties: “Contra” 2, “Abstenção” 1; religious freedom: “A Favor” 8; marriage and family: “A Favor” 60, “Contra” 10, “Abstenção” 6; surrogacy and embryology: “A Favor” 34, “Contra” 11, “Abstenção” 7; prostitution and trafficking: “A Favor” 23, “Contra” 5, “Abstenção” 2; organ donation: “A Favor” 3, “Contra” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

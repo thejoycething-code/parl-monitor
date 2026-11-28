@@ -1,4 +1,15 @@
 {
+ "pt-alarga-a-protecao-dos-advogados-em-materia-de-as-xvii-j-830": {
+  "changelog": [
+   "2026-11-28 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "cc99a1c4ceb07f04d00e3d72fdc263ab0b9b085fbe1583eb53526d75372065cf",
+  "generated": "2026-11-28",
+  "key": "XVII/J/830",
+  "ready": false,
+  "sha": "db5966aaaa09caa10c5a2962b02d7131a0122e11930b1f2441a5032ea844cceb",
+  "title": "Alarga a proteção dos advogados em matéria de assistência a filho, luto e interrupção da gravidez"
+ },
  "pt-apresentacao-discussao-e-votacao-do-projeto-de-v-48445-14": {
   "changelog": [
    "2026-10-21 tools/country_briefs.py drafted every cell"
@@ -23,6 +34,17 @@
   "ready": false,
   "sha": "1b29f932dd432ae0460fafd1cf485d867b71677ba64abe82d098034b3e4242b4",
   "title": "Aprova o estatuto do Conselho Nacional de Procriação Medicamente Assistida e procede à nona alteração à Lei n.º 32/2006, de 26 de julho"
+ },
+ "pt-audicao-do-conselho-nacional-de-procriacao-medic-48789-1": {
+  "changelog": [
+   "2026-11-28 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "32a5700d11abfe02c2b5c15d58a40c75030f95eb11d6cca94e491bd6da72052a",
+  "generated": "2026-11-28",
+  "key": "48789-1",
+  "ready": false,
+  "sha": "94048643b2e80baf6ce5a1431f447685dba3f5c16d17936cceea89d2bbf70640",
+  "title": "Audição do Conselho Nacional de Procriação Medicamente Assistida no âmbito da apreciação do Projeto de Lei n.º 623/XVII/1.ª (PSD) - «Aprova o estatuto do Conselho Nacional de Procriação Medicamente Assistida e procede à nona alteração à Lei n.º 32/2006, de 26 de julho»."
  },
  "pt-definicao-da-metodologia-de-apreciacao-na-especi-48488-5": {
   "changelog": [

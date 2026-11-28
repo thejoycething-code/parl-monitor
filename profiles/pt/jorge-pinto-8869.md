@@ -51,10 +51,12 @@ The latest 20:
 
 91 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (18)
+## Bills and items on our ground they authored or introduced (20)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 26 Nov 2026 | [Recomenda medidas para proteger as pessoas contra deepfakes e conteúdos íntimos não consentidos gerados ou manipulados por inteligência art…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377412) | XVII/R/1352 | author | prostitution and trafficking |
+| 26 Nov 2026 | [Alarga a proteção dos advogados em matéria de assistência a filho, luto e interrupção da gravidez](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377420) | XVII/J/830 | author | abortion |
 | 25 Sep 2026 | [Recomenda ao Governo o reforço das competências do Conselho Nacional de Procriação Medicamente Assistida em caso de encerramento súbito de…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377312) | XVII/R/1294 | author | surrogacy and embryology |
 | 18 Sep 2026 | [Garante pessoal não docente suficiente nos estabelecimentos de ensino particular e cooperativo financiados pelo Estado](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377249) | XVII/J/772 | author | parental rights and education |
 | 19 Jun 2026 | [Apoio à infância e equidade fiscal: criação de um crédito fiscal que incentiva a natalidade, apoia as famílias e combate a pobreza infantil](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356951) | XVII/J/677 | author | marriage and family |
@@ -85,7 +87,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 111 of 128 sitting(s) (17 excused or with a reason given), 2025-06-03 to 2026-10-28.
+- **Plenary**: present at 117 of 134 sitting(s) (17 excused or with a reason given), 2025-06-03 to 2026-11-25.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

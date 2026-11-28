@@ -24,6 +24,7 @@ Not placed on any 5CA sheet (data/5ca/pt-5ca-*.csv).
 Recorded positions (4): “A Favor” 4.
 DERIVED positions (190, from the group's vote, X5; not recorded per member): “A Favor” 159, “Abstenção” 13, “Contra” 13, “Ausente” 5.
 By area (every vote): abortion: “A Favor” 15; assisted dying: “A Favor” 9, “Abstenção” 3; sex-based rights: “A Favor” 40, “Contra” 4, “Abstenção” 1; parental rights and education: “A Favor” 24, “Contra” 8, “Ausente” 5, “Abstenção” 4; religious freedom: “Abstenção” 2, “A Favor” 1; marriage and family: “A Favor” 47, “Abstenção” 3; surrogacy and embryology: “A Favor” 35, “Abstenção” 1, “Contra” 1; prostitution and trafficking: “A Favor” 6; organ donation: “A Favor” 3.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 0, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

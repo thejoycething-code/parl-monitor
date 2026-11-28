@@ -17,12 +17,17 @@ Group spells, as the source dates them: L (25 October 2019 to 28 March 2022); L 
 ## 5CA placement
 
 - abortion (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-11; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-26; weak (automatic verdict, not signed off)).
+- conversion practices (Assembleia da República): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 months ago; thin (only 1 evidence item on record)).
 - free speech and civil liberties (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-09-25; derived (group vote, confirmed reading; not the member's own record)).
 - gender medicine and children (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
-- marriage and family (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-25; weak (automatic verdict, not signed off)).
+- marriage and family (Assembleia da República): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 weeks ago; thin (only 1 evidence item on record)).
+- parental rights and education (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-12; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-02-28; weak (automatic verdict, not signed off)).
 - religious freedom (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-17; derived (group vote, confirmed reading; not the member's own record)).
 - sex-based rights (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
-- From the sheets (data/5ca/pt-5ca-*.csv).
+- surrogacy and embryology (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2024-09-27; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/pt-5ca-*.csv): 2 of these 11 rest on speech readings.
 
 ## Votes on our ground (143)
 
@@ -56,10 +61,12 @@ The latest 20:
 
 123 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (21)
+## Bills and items on our ground they authored or introduced (23)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 26 Nov 2026 | [Recomenda medidas para proteger as pessoas contra deepfakes e conteúdos íntimos não consentidos gerados ou manipulados por inteligência art…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377412) | XVII/R/1352 | author | prostitution and trafficking |
+| 26 Nov 2026 | [Alarga a proteção dos advogados em matéria de assistência a filho, luto e interrupção da gravidez](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377420) | XVII/J/830 | author | abortion |
 | 25 Sep 2026 | [Recomenda ao Governo o reforço das competências do Conselho Nacional de Procriação Medicamente Assistida em caso de encerramento súbito de…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377312) | XVII/R/1294 | author | surrogacy and embryology |
 | 18 Sep 2026 | [Garante pessoal não docente suficiente nos estabelecimentos de ensino particular e cooperativo financiados pelo Estado](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377249) | XVII/J/772 | author | parental rights and education |
 | 19 Jun 2026 | [Apoio à infância e equidade fiscal: criação de um crédito fiscal que incentiva a natalidade, apoia as famílias e combate a pobreza infantil](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356951) | XVII/J/677 | author | marriage and family |
@@ -78,10 +85,8 @@ The latest 20:
 | 27 Sep 2024 | [Alarga o âmbito da consulta de planeamento familiar, que passa a abranger a saúde sexual e reprodutiva, da puberdade à menopausa e andropau…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=294139) | XVI/J/287 | author | abortion |
 | 13 Sep 2024 | [Recomenda ao Governo a criação de um Plano Nacional de Apoio à Fertilidade](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=284048) | XVI/R/277 | author | surrogacy and embryology |
 | 13 Sep 2024 | [Alarga os períodos de gozo da licença parental e revê a majoração das remunerações de referência para atribuição do subsídio parental inici…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=284047) | XVI/J/249 | author | marriage and family |
-| 13 Sep 2024 | [Alarga os períodos de gozo da licença parental inicial, da licença parental exclusiva do pai, da licença parental em caso de deficiência da…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=284046) | XVI/J/248 | author | marriage and family |
-| 22 Aug 2024 | [Recomenda ao Governo que condene a aprovação de legislação anti-LGBTI+ na Bulgária e que desenvolva esforços junto da Comissão Europeia e C…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=283999) | XVI/R/254 | author | sex-based rights |
 
-1 earlier item(s) are in the store.
+3 earlier item(s) are in the store.
 
 ## Committees and groups (19)
 
@@ -94,7 +99,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 118 of 128 sitting(s) (10 excused or with a reason given), 2025-06-03 to 2026-10-28.
+- **Plenary**: present at 124 of 134 sitting(s) (10 excused or with a reason given), 2025-06-03 to 2026-11-25.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
