@@ -27,6 +27,39 @@ sys.path.insert(0, ROOT)
 from src import home_page  # noqa: E402
 
 
+# ONE READ A PAGE (28 November 2026, Chris: "Do all 5" of the deploy
+# speed-ups). A wrap run's passes (member links, data inline, sidebar,
+# shared blocks, menus, data) each opened all 32,000 pages again: 208,000
+# reads, 70 of the step's 168 seconds. During main() a page is read once and
+# kept; every write still goes straight to disk and updates the kept copy, so
+# each pass sees exactly what it saw before. Pages over PAGE_CACHE_CHARS are
+# read from disk each time (the 12 MB vote pages), to keep memory in bounds.
+PAGE_CACHE_CHARS = 2_000_000
+_PAGES = None
+
+
+def _read(path):
+    key = os.path.abspath(path) if _PAGES is not None else None
+    if key is not None and key in _PAGES:
+        return _PAGES[key]
+    with open(path, encoding="utf-8") as handle:
+        text = handle.read()
+    if key is not None and len(text) <= PAGE_CACHE_CHARS:
+        _PAGES[key] = text
+    return text
+
+
+def _write(path, text):
+    with open(path, "w", encoding="utf-8") as handle:
+        handle.write(text)
+    if _PAGES is not None:
+        key = os.path.abspath(path)
+        if len(text) <= PAGE_CACHE_CHARS:
+            _PAGES[key] = text
+        else:
+            _PAGES.pop(key, None)
+
+
 def wrap_site(site_dir):
     """Returns (wrapped, already) counts."""
     from src import country_site
@@ -40,14 +73,12 @@ def wrap_site(site_dir):
                 continue
             path = os.path.join(base, name)
             rel = os.path.relpath(path, site_dir).replace(os.sep, "/")
-            with open(path, encoding="utf-8") as handle:
-                page = handle.read()
+            page = _read(path)
             out = home_page.wrap(expand_nav(page, site_dir), rel)
             if out == page:
                 already += 1
                 continue
-            with open(path, "w", encoding="utf-8") as handle:
-                handle.write(out)
+            _write(path, out)
             wrapped += 1
     return wrapped, already
 
@@ -154,12 +185,10 @@ def externalise(site_dir, dirs=SHARED_DIRS, at_least=SHARED_MIN, keep_inline=Non
         return '<script src="/{0}/{1}" data-cgo-ext></script>'.format(ASSETS, name)
 
     for path in pages:
-        with open(path, encoding="utf-8") as handle:
-            page = handle.read()
+        page = _read(path)
         out = _BLOCK.sub(swap, page)
         if out != page:
-            with open(path, "w", encoding="utf-8") as handle:
-                handle.write(out)
+            _write(path, out)
             changed += 1
     return changed, len(written)
 
@@ -209,8 +238,7 @@ def share_nav(site_dir, keep_inline, at_least=5):
     os.makedirs(os.path.join(site_dir, ASSETS), exist_ok=True)
     written, changed = set(), 0
     for path in pages:
-        with open(path, encoding="utf-8") as handle:
-            page = handle.read()
+        page = _read(path)
         m = home_page._NAV.search(page)
         h = _digest(m.group(0)) if m else None
         if h not in shared:
@@ -219,8 +247,7 @@ def share_nav(site_dir, keep_inline, at_least=5):
             with open(os.path.join(site_dir, ASSETS, h + ".js"), "w", encoding="utf-8") as handle:
                 handle.write(_NAV_JS.format(json.dumps(m.group(0), ensure_ascii=False)))
             written.add(h)
-        with open(path, "w", encoding="utf-8") as handle:
-            handle.write(page[:m.start()] + '<script src="/{0}/{1}.js" data-cgo-nav></script>'.format(ASSETS, h)
+        _write(path, page[:m.start()] + '<script src="/{0}/{1}.js" data-cgo-nav></script>'.format(ASSETS, h)
                          + page[m.end():])
         changed += 1
     return changed, len(written)
@@ -243,8 +270,7 @@ def inline_data(site_dir, paths=None):
     """Put every block share_data moved back into its page; pages changed."""
     changed = 0
     for path in paths or _all_pages(site_dir):
-        with open(path, encoding="utf-8") as handle:
-            page = handle.read()
+        page = _read(path)
         if "data-cgo-data" not in page:
             continue
 
@@ -256,8 +282,7 @@ def inline_data(site_dir, paths=None):
                 return m.group(0)
         out = _DATA_TAG.sub(back, page)
         if out != page:
-            with open(path, "w", encoding="utf-8") as handle:
-                handle.write(out)
+            _write(path, out)
             changed += 1
     return changed
 
@@ -270,8 +295,7 @@ def share_data(site_dir, at_least=DATA_BYTES):
     for path in _all_pages(site_dir):
         if os.path.getsize(path) < at_least:
             continue
-        with open(path, encoding="utf-8") as handle:
-            page = handle.read()
+        page = _read(path)
         count = [0]
 
         def swap(m):
@@ -287,8 +311,7 @@ def share_data(site_dir, at_least=DATA_BYTES):
             return '<script src="/{0}/{1}.js" data-cgo-data></script>'.format(ASSETS, h)
         out = _BIG.sub(swap, page)
         if out != page:
-            with open(path, "w", encoding="utf-8") as handle:
-                handle.write(out)
+            _write(path, out)
             changed += 1
             moved += count[0]
     return changed, moved
@@ -344,14 +367,12 @@ def fix_member_links(site_dir):
             if not name.endswith(".html"):
                 continue
             path = os.path.join(base, name)
-            with open(path, encoding="utf-8") as handle:
-                page = handle.read()
+            page = _read(path)
             if "/members/" not in page:
                 continue
             out = _MEMBER_URL.sub(bare, _MEMBER_A.sub(anchor, page))
             if out != page:
-                with open(path, "w", encoding="utf-8") as handle:
-                    handle.write(out)
+                _write(path, out)
                 changed += 1
     return changed
 
@@ -478,6 +499,15 @@ def main(argv=None):
         stash = argv[i + 1]
         argv = argv[:i] + argv[i + 2:]
     site = argv[0] if argv else os.path.join(ROOT, "partner_site")
+    global _PAGES
+    _PAGES = {}
+    try:
+        return _wrap_all(site, stash)
+    finally:
+        _PAGES = None
+
+
+def _wrap_all(site, stash):
     fixed = fix_member_links(site)
     if fixed:
         print("wrap-site: {0} page(s) had links to retired member pages pointed at the Politician Profiles".format(fixed))

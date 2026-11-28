@@ -168,6 +168,7 @@ import re
 import sqlite3
 from typing import Callable, Optional
 
+from src import run_cache  # noqa: E402
 from src import country_edition as ce
 from src import latam
 
@@ -1350,6 +1351,7 @@ def watchlist(cc, config_dir=None):
     return latam.watchlist(cc, config_dir)
 
 
+@run_cache.cached("member_profiles.edition_items", row_factory=sqlite3.Row)
 def edition_items(conn, cc, today, config_dir=None):
     """The edition's items over the whole store: the country's adapter,
     noise rules, mutes and session-judge scores, exactly as an edition."""

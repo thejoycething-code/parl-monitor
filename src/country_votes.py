@@ -131,6 +131,7 @@ import os
 import re
 import sqlite3
 
+from src import run_cache  # noqa: E402
 from src import country5ca as c5
 from src import country_edition as ce
 from src import member_profiles as mp
@@ -318,6 +319,7 @@ def rebels(cc, rows, side=None):
     return sorted(pl.against(counted, side or (lambda w: side_of(cc, w)), REBEL_MIN_GROUP))
 
 
+@run_cache.cached("country_votes.build", row_factory=sqlite3.Row)
 def build(conn, cc, today, config_dir=None, max_divisions=MAX_DIVISIONS):
     """One country's vote page data. Read-only."""
     spec = mp.SPECS[cc]
@@ -1128,6 +1130,7 @@ def agenda_rows(conn, cc):
     return dp.agenda_points(conn, cc, "0000-00-00", "9999-12-31") or []
 
 
+@run_cache.cached("country_votes.timelines", row_factory=sqlite3.Row)
 def timelines(conn, cc, today, config_dir=None):
     """Every watched key of the country with at least one dated event, newest
     activity first: {key, title, url, areas, introduced, stage, events}.

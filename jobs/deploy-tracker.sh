@@ -157,6 +157,7 @@ restore() {
   fi
   # Code tests still running when the job stops early go with it.
   if [ -n "${EARLY_PID:-}" ]; then pkill -TERM -P "$EARLY_PID" 2>/dev/null; kill "$EARLY_PID" 2>/dev/null; wait "$EARLY_PID" 2>/dev/null; fi
+  if [ -n "${SITE_PID:-}" ]; then pkill -TERM -P "$SITE_PID" 2>/dev/null; kill "$SITE_PID" 2>/dev/null; wait "$SITE_PID" 2>/dev/null; fi
   rm -rf "$WORK"
   rm -f -- "$STEP_TIMES"
   if [ -n "$SNAP" ] && [ -f "$SNAP" ]; then
@@ -222,6 +223,13 @@ t python3 tools/raw_state.py --pull ${RAW_PULL_ARGS:-} ${RAW_SEED_ARGS[@]+"${RAW
 # about 1 GB and 9 minutes, though no file in them had changed).
 RAW_MARK="$WORK/raw-pulled"
 touch "$RAW_MARK"
+# ONE BUILD, SHARED (28 November 2026, Chris: "Do all 5" of the deploy
+# speed-ups): make_country_votes and make_politicians each built every
+# country's vote data, edition items and older vote pages from the same store,
+# about 290 s twice. src/run_cache keeps the first build of each for the later
+# steps of this run, keyed on the store's size and time, so a step that writes
+# the store between them is a miss, never a stale page.
+export PM_RUN_CACHE="$WORK/run-cache"
 
 # Build the tracker, the country pages (the what-changed snapshots stay with
 # the Monday publish: --no-snapshot) and the countries' vote pages, so the
@@ -265,10 +273,35 @@ t python3 tools/pull_it_seat_results.py --if-empty || echo "Italy collegio resul
 # Germany's Wahlkreis results (29 October 2026): the Germany weekly keeps them; until the store
 # first has them, read them here (three files, about 4 MB, ten seconds).
 t python3 tools/pull_de_seat_results.py --if-empty || echo "Germany Wahlkreis results not pulled; no Constituencies pages yet"
-t python3 tools/make_country_tracker.py --no-snapshot || exit 1
-# Germany's, the US's, Ireland's and Australia's pages too, from their data
-# adapter (src/older_vote_pages.py) (23 October 2026: Chris, 'Move them onto the shared template'); their own tools are gone.
-t python3 tools/make_country_votes.py || echo "[gap] the new-country vote pages failed; the committed ones stand"
+# SIDE BY SIDE (28 November 2026, Chris: "Do all 5"): the country editions
+# and the countries' vote pages write different pages and only read the
+# store, so they build at once; each step's own lines are printed together
+# when both are done. Germany's, the US's, Ireland's and Australia's vote
+# pages too, from their data adapter (src/older_vote_pages.py) (23 October
+# 2026: Chris, 'Move them onto the shared template'); their own tools are gone.
+side_by_side() {
+  # side_by_side NAME CMD... -- NAME CMD... : run each in the background, print
+  # each one's output in order once all are done; SIDE_RC_<NAME> holds its rc.
+  local names=() pids=() name
+  while [ $# -gt 0 ]; do
+    name=$1; shift
+    local cmd=()
+    while [ $# -gt 0 ] && [ "$1" != "--" ]; do cmd+=("$1"); shift; done
+    [ "${1:-}" = "--" ] && shift
+    ( t "${cmd[@]}" ) > "$WORK/side-$name.log" 2>&1 &
+    names+=("$name"); pids+=($!)
+  done
+  local i rc
+  for i in "${!pids[@]}"; do
+    wait "${pids[$i]}"; rc=$?
+    cat "$WORK/side-${names[$i]}.log"
+    printf -v "SIDE_RC_${names[$i]}" '%s' "$rc"
+  done
+}
+side_by_side tracker python3 tools/make_country_tracker.py --no-snapshot \
+  -- votes python3 tools/make_country_votes.py
+[ "$SIDE_RC_tracker" -eq 0 ] || exit 1
+[ "$SIDE_RC_votes" -eq 0 ] || echo "[gap] the new-country vote pages failed; the committed ones stand"
 
 # THE TEST GATE, in parallel (pytest-xdist, one process per worker; 20 October
 # 2026). Keep the whole log; on red show the verdict, the failing tests and
@@ -280,13 +313,25 @@ t python3 tools/make_country_votes.py || echo "[gap] the new-country vote pages 
 # later deploy on the same code runs only the tests that read the built site
 # or the repo's data (partner_site, data/, profiles/), which are what a
 # day's new data can break. FULL_SUITE=1 runs it all regardless.
-if [ "${SKIP_SUITE:-}" = "true" ]; then
-  echo "test gate SKIPPED (SKIP_SUITE=true): the suite ran elsewhere on this commit"
-else
-  if [ -n "$EARLY_PID" ] || [ "$SUITE_FULL" = 0 ]; then SUITE_TARGETS=$SITE_TESTS; else SUITE_TARGETS=tests; fi
-  # shellcheck disable=SC2086
-  t python3 -m pytest -q -n auto -p no:cacheprovider --tb=short $SUITE_TARGETS > "$WORK/suite.log" 2>&1
-  rc=$?
+# THE GATE BESIDE THE BUILD (28 November 2026, Chris: "Do all 5"). The site
+# tests read the pages built so far and the repo's data; they held up the
+# rest of the build and the upload for 5 to 8 minutes. They now run on an
+# instant copy of this tree (APFS clones; data/raw linked, never written by
+# a test) while the build goes on, and the upload is staged without its
+# domains: only when these and the code tests are green is it promoted, so a
+# red gate still puts nothing live.
+SITE_PID=
+gate_finish() {
+  # Wait for the site tests and the code tests; exit (nothing goes live) on red.
+  [ "${SKIP_SUITE:-}" = "true" ] && return 0
+  [ "${GATE_DONE:-}" = 1 ] && return 0
+  GATE_DONE=1
+  if [ -n "$SITE_PID" ]; then
+    t wait "$SITE_PID"; rc=$?
+    SITE_PID=
+  else
+    rc=$(cat "$WORK/suite.rc" 2>/dev/null || echo 1)
+  fi
   grep -E "^[0-9]+ (passed|failed|errors?)|[0-9]+ (passed|failed|errors?).* in [0-9.]+s" "$WORK/suite.log" | tail -1
   if [ -n "$EARLY_PID" ]; then
     t wait "$EARLY_PID"
@@ -304,6 +349,34 @@ else
     echo "test gate red: nothing deployed"
     grep -nE "^(FAILED|ERROR) |^E +|^(tests|tools|src)/[^ ]+:[0-9]+: " "$WORK/suite.log" | head -60
     exit $rc
+  fi
+}
+test_tree() {
+  # An instant copy of this checkout for the tests: every entry cloned but
+  # data/raw, which is linked.
+  local dest=$1 e
+  mkdir -p "$dest/data" || return 1
+  for e in $(ls -A | grep -vx data); do cp -c -R "$e" "$dest/" || return 1; done
+  for e in $(ls -A data | grep -vx raw); do cp -c -R "data/$e" "$dest/data/" || return 1; done
+  [ -e data/raw ] && ln -s "$PWD/data/raw" "$dest/data/raw"
+  return 0
+}
+if [ "${SKIP_SUITE:-}" = "true" ]; then
+  echo "test gate SKIPPED (SKIP_SUITE=true): the suite ran elsewhere on this commit"
+else
+  if [ -n "$EARLY_PID" ] || [ "$SUITE_FULL" = 0 ]; then SUITE_TARGETS=$SITE_TESTS; else SUITE_TARGETS=tests; fi
+  if [ "${GATE_BESIDE_BUILD:-1}" != 0 ] && t test_tree "$WORK/test-tree"; then
+    # shellcheck disable=SC2086
+    ( cd "$WORK/test-tree" && python3 -m pytest -q -n "${SITE_TEST_WORKERS:-6}" -p no:cacheprovider --tb=short \
+        $SUITE_TARGETS > "$WORK/suite.log" 2>&1 ) &
+    SITE_PID=$!
+    echo "  site tests started beside the build on a copy of this tree ($(echo $SUITE_TARGETS | wc -w | tr -d ' ') file(s))"
+  else
+    rm -rf "$WORK/test-tree"
+    # shellcheck disable=SC2086
+    t python3 -m pytest -q -n auto -p no:cacheprovider --tb=short $SUITE_TARGETS > "$WORK/suite.log" 2>&1
+    echo $? > "$WORK/suite.rc"
+    gate_finish
   fi
 fi
 
@@ -345,8 +418,10 @@ t python3 tools/make_vote_briefs.py partner_site || exit 1
 t python3 tools/make_campaign_briefs.py partner_site || exit 1   # the UK RF4 campaign briefs with their 5CA (18 Nov 2026)
 # Politician Profiles: every sitting MP, peer, MSP, MS and MLA (src/politicians.py,
 # 23 October 2026), from the vote pages' own data, the 5CA and the tracker built above.
-t python3 tools/make_politicians.py partner_site || exit 1
-t python3 tools/make_vote_day.py partner_site || echo "[gap] vote-day sheets not built"   # D2 (22 Nov 2026)
+side_by_side politicians python3 tools/make_politicians.py partner_site \
+  -- voteday python3 tools/make_vote_day.py partner_site                  # D2 (22 Nov 2026)
+[ "$SIDE_RC_politicians" -eq 0 ] || exit 1
+[ "$SIDE_RC_voteday" -eq 0 ] || echo "[gap] vote-day sheets not built"
 t python3 -c "from src import db, meetings_page; print('meetings page:', meetings_page.build('partner_site', db.connect('data/parl-monitor.db'))[1])" || echo "[gap] ministers' meetings page not built"   # G2 (22 Nov 2026)
 t python3 tools/make_petitions_page.py partner_site || exit 1
 # Consultations and calls for evidence (26 October 2026): the Sunday pull keeps
@@ -422,6 +497,22 @@ archive_deploy() {
   [ "${PIPESTATUS[0]}" -eq 0 ] || { echo "vercel deploy failed"; exit 1; }
 }
 slowest
+if [ -n "$SITE_PID" ] && [ "${VERCEL_API_DEPLOY:-0}" = 0 ]; then
+  # Staged: production files without the domains, promoted once the gate is green.
+  t npx --yes "$VERCEL_CLI" deploy partner_site --prod --skip-domain --yes --archive=tgz \
+    --token "$VERCEL_TOKEN" > "$WORK/deploy.out" 2> "$WORK/deploy.log"
+  rc=$?
+  cat "$WORK/deploy.out" >> "$WORK/deploy.log"
+  [ "$rc" -eq 0 ] || { tail -20 "$WORK/deploy.log"; echo "vercel deploy failed"; exit 1; }
+  STAGED_URL=$(grep -Eo 'https://[A-Za-z0-9.-]+\.vercel\.app' "$WORK/deploy.out" | tail -1)
+  [ -n "$STAGED_URL" ] || { tail -20 "$WORK/deploy.log"; echo "vercel deploy gave no URL"; exit 1; }
+  echo "  staged (not live): $STAGED_URL"
+  gate_finish
+  t npx --yes "$VERCEL_CLI" promote "$STAGED_URL" --yes --token "$VERCEL_TOKEN" 2>&1 | tee -a "$WORK/deploy.log"
+  [ "${PIPESTATUS[0]}" -eq 0 ] || { echo "vercel promote failed: the staged deployment is not live"; exit 1; }
+  echo "  Production      $STAGED_URL"
+else
+gate_finish
 case "${VERCEL_API_DEPLOY:-0}" in
   1)
     t python3 tools/vercel_deploy.py partner_site --prod 2>&1 | tee "$WORK/deploy.log"
@@ -446,6 +537,7 @@ case "${VERCEL_API_DEPLOY:-0}" in
   *)
     archive_deploy ;;
 esac
+fi
 grep -E "Production" "$WORK/deploy.log" | tail -1 || echo "deployed (see log)"
 # The vote pages' data back inline (tools/wrap_site.py share_data, 19 November
 # 2026): what this job commits is each page whole, as built.
