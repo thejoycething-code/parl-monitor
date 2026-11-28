@@ -58,7 +58,7 @@ LAST_YEAR = 2019
 THROTTLE_S = 5.0
 GAPS_EXIT = 3
 SAME_MINUTES = 3
-MATCHER = 2
+MATCHER = 3                  # ar_argdatos.MATCHER: a better matcher reads every year again
 
 
 def _argdatos():
@@ -132,16 +132,17 @@ def division_record(head, stamp):
     return {"url": (head.get("recordUrl") or "").strip() or None, "date": stamp[:10]}, header
 
 
-def positions_for(rows, roster):
+def positions_for(rows, roster, dated=None, terms=None):
     AD = _argdatos()
     votos = [{"diputado": r.get("legislator"), "tipoVoto": r.get("vote"), "bloque": r.get("party"),
               "distrito": r.get("region")} for r in rows]
-    return AD.positions_for(votos, roster)
+    return AD.positions_for(votos, roster, dated, terms)
 
 
 def store_year(conn, year, votaciones, votos, roster, held, today, tax, wl):
     """Stores a year's votes not held elsewhere. Returns (stored, skipped, votes, dropped)."""
     A = _argdatos()._actas_tool()
+    terms = _argdatos().terms_index(conn)
     stored = skipped = votes = dropped = 0
     for vid, rows in sorted(votos.items(), key=lambda kv: int(kv[0]) if kv[0].isdigit() else 0):
         stamp = (rows[0].get("date") or "").strip()
@@ -154,7 +155,7 @@ def store_year(conn, year, votaciones, votos, roster, held, today, tax, wl):
         doc, header = division_record(head, stamp)
         if not doc["url"]:
             doc["url"] = "https://votaciones.hcdn.gob.ar/votacion/{0}".format(vid)
-        pos, lost = positions_for(rows, roster)
+        pos, lost = positions_for(rows, roster, stamp[:10], terms)
         A.store_division(conn, doc, header, pos, today, tax, wl, key="dip-vot-{0}".format(vid))
         stored += 1
         votes += len(pos)
