@@ -9,17 +9,18 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## Length of service
 
+- **Serving since:** at least 1 April 2026 (Sabor; saziv 11; HSS; the current unbroken run of periods, as the source dates them)
 - **Terms in the source:** saziv 11, HSS (the source says which terms the member sat in, not when they took or left the seat)
-- **What the source covers:** the 6th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
+- **What the source covers:** the 6th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates; each current member's own page on sabor.hr: the day the mandate began and each dated change (in abeyance, resumed, ended) in the 11th saziv; earlier sazivi are not dated. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
 
-- marriage and family (Sabor): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Sabor): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/hr-5ca-*.csv).
 
 ## Party history
 
-- HSS: 8 April 2026 to 22 October 2026 (the Sabor's transcripts, seen in debate 25 time(s))
+- HSS: 8 April 2026 to 20 November 2026 (the Sabor's transcripts, seen in debate 29 time(s))
 
 ## Votes on our ground (2)
 

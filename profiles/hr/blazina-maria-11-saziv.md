@@ -15,8 +15,9 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## 5CA placement
 
-- free speech and civil liberties (Sabor): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Sabor): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Sabor): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Sabor): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-27; weak (automatic verdict, not signed off)).
+- parental rights and education (Sabor): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/hr-5ca-*.csv).
 
 ## Party history
@@ -27,13 +28,13 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 Recorded positions (8): “against” 6, “for” 2.
 By area (every vote): sex-based rights: “against” 1, “for” 1; parental rights and education: “against” 3; free speech and civil liberties: “against” 3; marriage and family: “for” 1.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 27 Mar 2026 | for | SDP (seen in debate, transcripts) | [PRIJEDLOG ODLUKE O PROGLAŠENJU „NACIONALNOG DANA POSVOJITELJA“ - predlagateljica: Vlada Republike Hrvatske](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-odluke-o-proglasenju-nacionalnog-dana-posvojitelja-predlagateljica-vlada?t=159521&tid=214322) | marriage and family, tier 2 |
+| 27 Mar 2026 | for | SDP (seen in debate, transcripts) | [PRIJEDLOG ODLUKE O PROGLAŠENJU „NACIONALNOG DANA POSVOJITELJA“ - predlagateljica: Vlada Republike Hrvatske](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-odluke-o-proglasenju-nacionalnog-dana-posvojitelja-predlagateljica-vlada?t=159521&tid=214322) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 27 Mar 2026 | for | SDP (seen in debate, transcripts) | [PRIJEDLOG ODLUKE O OSNIVANJU ISTRAŽNOG POVJERENSTVA ZA UTVRĐIVANJE INSTITUCIONALNIH PROPUSTA U SUSTAVU ZAŠTITE OD NASILJA NAD ŽENAMA KOJI R…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-odluke-o-osnivanju-istraznog-povjerenstva-za-utvrdivanje-institucionalnih?t=158760&tid=214240) · **watched** · their vote meant: to adopt the resolution or decision item 214240 (Proposal to set up an inquiry into institutional failures in protecting women from violence, 'resulting in a…) (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
 | 6 Mar 2026 | against | SDP (seen in debate, transcripts) | [KONAČNI PRIJEDLOG ZAKONA O PROVEDBI UREDBE (EU) 2024/1083 O USPOSTAVI ZAJEDNIČKOG OKVIRA ZA MEDIJSKE USLUGE NA UNUTARNJEM TRŽIŠTU I IZMJENI…](https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-provedbi-uredbe-eu-2024/1083-o-uspostavi-zajednickog?t=159362&tid=214304) · their vote meant: voting against passing the government law that implements the EU European Media Freedom Act in Croatia (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 6 Mar 2026 | against | SDP (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O DIGITALNOJ ZAŠTITI DJECE, prvo čitanje, P.Z. br. 213 - predlagatelj: Klub zastupnika Možemo!](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-digitalnoj-zastiti-djece-prvo-citanje-pz-br-213-predlagatelj?t=158537&tid=214147) · **watched** · question put: a conclusion not to accept the bill, so 'for' was to reject it · **against us** (confirmed reading) · their vote meant: against rejecting it (by rule, from the vote's wording and the bill) | parental rights and education, free speech and civil liberties, tier 1 |

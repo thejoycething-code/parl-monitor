@@ -100,6 +100,7 @@ BUILDER TAB
 "Tier: B (open parliamentary data, the HR store). Drafted by tools/country_briefs.py (rules and the record; no AI model)."
 "Subject: tier 1 `6/314`, https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopunama-zakona-o-uzimanju-i-presadivanju-dijelova-0?t=36410&tid=201031, areas 13 (organ donation)."
 Store takeaway: Put on the agenda of session 9
+"Session judge: Croatia voted on transplant law amendments under urgent procedure. Obtain the final text and check for opt-out or deemed consent, which we oppose."
 Key dates: introduced 2026-11-20; last recorded event 2026-11-20; next none in the store (no Urgent proposed: news-only dates never trigger it).
 Launch window: earliest 2026-11-25; delivery 2026-12-16 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 "SIGN-OFF: no bill direction on file for `6/314`. Add a `bill_directions` line (direction with/against, why) to config/hr_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc hr --confirm-direction 6/314 --by NAME`."
@@ -108,3 +109,4 @@ Language: campaigner text in English (rulebook rule 6); the petition itself is i
 "Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list."
 Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Main Purposes; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Why is it urgent that we take action now?; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
 Changelog: 2026-11-21 tools/country_briefs.py drafted every cell
+Changelog: 2026-11-28 tools/country_briefs.py refreshed by the builder

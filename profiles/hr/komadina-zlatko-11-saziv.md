@@ -19,7 +19,7 @@ Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 
 ## Party history
 
-- SDP: 16 June 2025 to 17 September 2026 (the Sabor's transcripts, seen in debate 22 time(s))
+- SDP: 16 June 2025 to 17 November 2026 (the Sabor's transcripts, seen in debate 23 time(s))
 
 ## Votes on our ground (4)
 
@@ -35,9 +35,9 @@ Every vote:
 | 5 Dec 2025 | against | SDP (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O PROVEDBI UREDBE (EU) 2024/1083 O USPOSTAVI ZAJEDNIČKOG OKVIRA ZA MEDIJSKE USLUGE NA UNUTARNJEM TRŽIŠTU I IZMJENI DIREKTI…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-provedbi-uredbe-eu-2024/1083-o-uspostavi-zajednickog-okvira-za?t=157443&tid=214089) · their vote meant: to reject that bill at first reading (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 15 Jul 2025 | abstained | SDP (seen in debate, transcripts) | [KONAČNI PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O UDŽBENICIMA I DRUGIM OBRAZOVNIM MATERIJALIMA ZA OSNOVNU I SREDNJU ŠKOLU, drugo čit…](https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-izmjenama-i-dopunama-zakona-o-udzbenicima-i-drugim?t=155236&tid=213693) | parental rights and education, tier 2 |
 
-## Committees and groups (2)
+## Committees and groups (3)
 
-- **Committees:** Odbor za pomorstvo, promet i infrastrukturu (Članovi); Odbor za turizam (Članovi).
+- **Committees:** Odbor za pomorstvo, promet i infrastrukturu (Članovi); Odbor za predstavke i pritužbe (Predsjednik); Odbor za turizam (Članovi).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

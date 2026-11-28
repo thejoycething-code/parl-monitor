@@ -9,8 +9,9 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## Length of service
 
+- **Serving since:** at least 16 May 2024 (Sabor; saziv 11; SDP; the current unbroken run of periods, as the source dates them)
 - **Terms in the source:** saziv 10, SDP; saziv 11, SDP (the source says which terms the member sat in, not when they took or left the seat)
-- **What the source covers:** the 6th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
+- **What the source covers:** the 6th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates; each current member's own page on sabor.hr: the day the mandate began and each dated change (in abeyance, resumed, ended) in the 11th saziv; earlier sazivi are not dated. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
 
@@ -18,20 +19,20 @@ Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 
 ## Party history
 
-- SDP: 16 May 2024 to 29 October 2026 (the Sabor's transcripts, seen in debate 84 time(s))
+- SDP: 16 May 2024 to 12 November 2026 (the Sabor's transcripts, seen in debate 85 time(s))
 
 ## Votes on our ground (10)
 
 Recorded positions (10): “against” 5, “for” 4, “abstained” 1.
 By area (every vote): sex-based rights: “for” 1; parental rights and education: “against” 2, “abstained” 1, “for” 1; free speech and civil liberties: “against” 3, “for” 1; marriage and family: “against” 1, “for” 1.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 0, against us 3 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 1, against us 3 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 30 Apr 2026 | against | SDP (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O DOPUNI OBITELJSKOG ZAKONA, prvo čitanje, P.Z. br. 244 - predlagatelj: Klub zastupnika SDP-a](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-dopuni-obiteljskog-zakona-prvo-citanje-pz-br-244-predlagatelj?t=159616&tid=214348) · **watched** · question put: a conclusion not to accept the bill, so 'for' was to reject it · **against us** (confirmed reading) · their vote meant: against rejecting it (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
-| 27 Mar 2026 | for | SDP (seen in debate, transcripts) | [PRIJEDLOG ODLUKE O PROGLAŠENJU „NACIONALNOG DANA POSVOJITELJA“ - predlagateljica: Vlada Republike Hrvatske](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-odluke-o-proglasenju-nacionalnog-dana-posvojitelja-predlagateljica-vlada?t=159521&tid=214322) | marriage and family, tier 2 |
+| 27 Mar 2026 | for | SDP (seen in debate, transcripts) | [PRIJEDLOG ODLUKE O PROGLAŠENJU „NACIONALNOG DANA POSVOJITELJA“ - predlagateljica: Vlada Republike Hrvatske](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-odluke-o-proglasenju-nacionalnog-dana-posvojitelja-predlagateljica-vlada?t=159521&tid=214322) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 27 Mar 2026 | for | SDP (seen in debate, transcripts) | [PRIJEDLOG ODLUKE O OSNIVANJU ISTRAŽNOG POVJERENSTVA ZA UTVRĐIVANJE INSTITUCIONALNIH PROPUSTA U SUSTAVU ZAŠTITE OD NASILJA NAD ŽENAMA KOJI R…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-odluke-o-osnivanju-istraznog-povjerenstva-za-utvrdivanje-institucionalnih?t=158760&tid=214240) · **watched** · their vote meant: to adopt the resolution or decision item 214240 (Proposal to set up an inquiry into institutional failures in protecting women from violence, 'resulting in a…) (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
 | 6 Mar 2026 | against | SDP (seen in debate, transcripts) | [KONAČNI PRIJEDLOG ZAKONA O PROVEDBI UREDBE (EU) 2024/1083 O USPOSTAVI ZAJEDNIČKOG OKVIRA ZA MEDIJSKE USLUGE NA UNUTARNJEM TRŽIŠTU I IZMJENI…](https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-provedbi-uredbe-eu-2024/1083-o-uspostavi-zajednickog?t=159362&tid=214304) · their vote meant: voting against passing the government law that implements the EU European Media Freedom Act in Croatia (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 6 Mar 2026 | against | SDP (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O DIGITALNOJ ZAŠTITI DJECE, prvo čitanje, P.Z. br. 213 - predlagatelj: Klub zastupnika Možemo!](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-digitalnoj-zastiti-djece-prvo-citanje-pz-br-213-predlagatelj?t=158537&tid=214147) · **watched** · question put: a conclusion not to accept the bill, so 'for' was to reject it · **against us** (confirmed reading) · their vote meant: against rejecting it (by rule, from the vote's wording and the bill) | parental rights and education, free speech and civil liberties, tier 1 |
@@ -41,9 +42,9 @@ Every vote:
 | 11 Oct 2024 | for | SDP (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O PROVEDBI UREDBE (EU) 2022/2065 EUROPSKOG PARLAMENTA I VIJEĆA OD 19. LISTOPADA 2022. O JEDINSTVENOM TRŽIŠTU DIGITALNIH US…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-provedbi-uredbe-eu-2022/2065-europskog-parlamenta-i-vijeca-od-19?t=149408&tid=212876) · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: voted to accept at first reading the government's bill implementing the EU Digital Services Act in Croatia (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 24 May 2024 | for | SDP (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA DJECU ZA 2022. GODINU - podnositeljica: pravobraniteljica za djecu](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-djecu-za-2022-godinu-podnositeljica-4?t=145970&tid=212661) | parental rights and education, tier 2 |
 
-## Committees and groups (18)
+## Committees and groups (19)
 
-- **Committees:** Odbor za turizam (Predsjednica).
+- **Committees:** Odbor za regionalni razvoj i fondove Europske unije (Članovi); Odbor za turizam (Predsjednica).
 - **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Albanija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Bosna i Hercegovina (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Crna Gora (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Francuska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Grčka (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Island (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Italija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Izrael (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kanada (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kolumbija (Voditeljica); Međuparlamentarna skupina prijateljstva Hrvatska - Kuba (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Luksemburg (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Meksiko (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - SAD (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Slovenija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Španjolska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Srbija (Članovi).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

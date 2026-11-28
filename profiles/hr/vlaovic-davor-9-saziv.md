@@ -9,7 +9,7 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## Length of service
 
-- Not in the service source read (hr-sazivi, 21 November 2026: the 6th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates; hr-zastupnici, 21 November 2026: each current member's own page on sabor.hr: the day the mandate began and each dated change (in abeyance, resumed, ended) in the 11th saziv; earlier sazivi are not dated): nothing is said about this member's service.
+- Not in the service source read (hr-sazivi, 28 November 2026: the 6th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates; hr-zastupnici, 28 November 2026: each current member's own page on sabor.hr: the day the mandate began and each dated change (in abeyance, resumed, ended) in the 11th saziv; earlier sazivi are not dated): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -19,6 +19,7 @@ Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 
 Recorded positions (23): “for” 11, “against” 9, “abstained” 3.
 By area (every vote): sex-based rights: “for” 5, “against” 1; parental rights and education: “against” 6, “abstained” 1, “for” 1; marriage and family: “for” 6, “abstained” 2, “against” 2.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -35,7 +36,7 @@ The latest 20:
 | 12 Jul 2019 | for | HSS (as listed, not at the vote) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2018. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2018-godinu?t=109325&tid=207795) | sex-based rights, tier 2 |
 | 9 May 2019 | for | HSS (as listed, not at the vote) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA DJECU ZA 2018. GODINU - podnositeljica: pravobraniteljica za djecu](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-djecu-za-2018-godinu-podnositeljica?t=109329&tid=207797) | parental rights and education, tier 2 |
 | 13 Jul 2018 | against | HSS (as listed, not at the vote) | [KONAČNI PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O ODGOJU I OBRAZOVANJU U OSNOVNOJ I SREDNJOJ ŠKOLI, drugo čitanje, P.Z. br. 334 - pr…](https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-izmjenama-i-dopunama-zakona-o-odgoju-i-obrazovanju-u-0?t=46002&tid=205827) | parental rights and education, tier 2 |
-| 29 Jun 2018 | for | HSS (as listed, not at the vote) | [KONAČNI PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O DOPLATKU ZA DJECU, drugo čitanje, P.Z. 337 - predlagateljica: Vlada Republike Hrva…](https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-izmjenama-i-dopunama-zakona-o-doplatku-za-djecu-drugo-0?t=45884&tid=205768) | marriage and family, tier 2 |
+| 29 Jun 2018 | for | HSS (as listed, not at the vote) | [KONAČNI PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O DOPLATKU ZA DJECU, drugo čitanje, P.Z. 337 - predlagateljica: Vlada Republike Hrva…](https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-izmjenama-i-dopunama-zakona-o-doplatku-za-djecu-drugo-0?t=45884&tid=205768) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 14 Jun 2018 | for | HSS (as listed, not at the vote) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2017. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova;](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2017-godinu-0?t=45690&tid=205671) | sex-based rights, tier 2 |
 | 14 Jun 2018 | abstained | HSS (as listed, not at the vote) | [PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O DOPLATKU ZA DJECU, prvo čitanje, P.Z. br. 337 - predlagateljica: Vlada Republike Hrvatske;](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopunama-zakona-o-doplatku-za-djecu-prvo-citanje-0?t=45758&tid=205705) | marriage and family, tier 2 |
 | 14 Jun 2018 | against | HSS (as listed, not at the vote) | [PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O ODGOJU I OBRAZOVANJU U OSNOVNOJ I SREDNJOJ ŠKOLI, prvo čitanje, P.Z. br. 334 - predlagatel…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopunama-zakona-o-odgoju-i-obrazovanju-u-osnovnoj-10?t=45754&tid=205703) | parental rights and education, tier 2 |

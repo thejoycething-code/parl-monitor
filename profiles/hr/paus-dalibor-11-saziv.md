@@ -15,26 +15,25 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## 5CA placement
 
-- free speech and civil liberties (Sabor): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; neutral (spoke, no stance)).
-- marriage and family (Sabor): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/hr-5ca-*.csv): 1 of these 2 rest on speech readings.
+- free speech and civil liberties (Sabor): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; neutral (spoke, no stance)).
+- From the sheets (data/5ca/hr-5ca-*.csv): 1 of these 1 rest on speech readings.
 
 ## Party history
 
-- IDS: 16 May 2024 to 11 November 2026 (the Sabor's transcripts, seen in debate 153 time(s))
+- IDS: 16 May 2024 to 20 November 2026 (the Sabor's transcripts, seen in debate 157 time(s))
 
 ## Votes on our ground (7)
 
 Recorded positions (7): “for” 5, “against” 2.
 By area (every vote): sex-based rights: “for” 2, “against” 1; parental rights and education: “for” 2; marriage and family: “against” 1, “for” 1.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 30 Apr 2026 | against | IDS (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O DOPUNI OBITELJSKOG ZAKONA, prvo čitanje, P.Z. br. 244 - predlagatelj: Klub zastupnika SDP-a](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-dopuni-obiteljskog-zakona-prvo-citanje-pz-br-244-predlagatelj?t=159616&tid=214348) · **watched** · question put: a conclusion not to accept the bill, so 'for' was to reject it · **against us** (confirmed reading) · their vote meant: against rejecting it (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
-| 27 Mar 2026 | for | IDS (seen in debate, transcripts) | [PRIJEDLOG ODLUKE O PROGLAŠENJU „NACIONALNOG DANA POSVOJITELJA“ - predlagateljica: Vlada Republike Hrvatske](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-odluke-o-proglasenju-nacionalnog-dana-posvojitelja-predlagateljica-vlada?t=159521&tid=214322) | marriage and family, tier 2 |
+| 27 Mar 2026 | for | IDS (seen in debate, transcripts) | [PRIJEDLOG ODLUKE O PROGLAŠENJU „NACIONALNOG DANA POSVOJITELJA“ - predlagateljica: Vlada Republike Hrvatske](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-odluke-o-proglasenju-nacionalnog-dana-posvojitelja-predlagateljica-vlada?t=159521&tid=214322) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 27 Mar 2026 | for | IDS (seen in debate, transcripts) | [PRIJEDLOG ODLUKE O OSNIVANJU ISTRAŽNOG POVJERENSTVA ZA UTVRĐIVANJE INSTITUCIONALNIH PROPUSTA U SUSTAVU ZAŠTITE OD NASILJA NAD ŽENAMA KOJI R…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-odluke-o-osnivanju-istraznog-povjerenstva-za-utvrdivanje-institucionalnih?t=158760&tid=214240) · **watched** · their vote meant: to adopt the resolution or decision item 214240 (Proposal to set up an inquiry into institutional failures in protecting women from violence, 'resulting in a…) (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
 | 24 Oct 2025 | against | IDS (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O IZMJENI I DOPUNI ZAKONA O RAVNOPRAVNOSTI SPOLOVA, prvo čitanje, P.Z. br. 169 - predlagateljice: zastupnice Anka Mrak-Tar…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjeni-i-dopuni-zakona-o-ravnopravnosti-spolova-prvo-citanje-pz?t=155681&tid=213747) · **watched** · question put: a conclusion not to accept the bill, so 'for' was to reject it · their vote meant: against rejecting it (by rule, from the vote's wording and the bill) | sex-based rights, tier 2 |
 | 15 Jul 2025 | for | IDS (seen in debate, transcripts) | [KONAČNI PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O UDŽBENICIMA I DRUGIM OBRAZOVNIM MATERIJALIMA ZA OSNOVNU I SREDNJU ŠKOLU, drugo čit…](https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-izmjenama-i-dopunama-zakona-o-udzbenicima-i-drugim?t=155236&tid=213693) | parental rights and education, tier 2 |

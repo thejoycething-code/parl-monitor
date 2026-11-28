@@ -9,11 +9,14 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## Length of service
 
-- Not in the service source read (hr-sazivi, 21 November 2026: the 6th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates; hr-zastupnici, 21 November 2026: each current member's own page on sabor.hr: the day the mandate began and each dated change (in abeyance, resumed, ended) in the 11th saziv; earlier sazivi are not dated): nothing is said about this member's service.
+- Not in the service source read (hr-sazivi, 28 November 2026: the 6th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates; hr-zastupnici, 28 November 2026: each current member's own page on sabor.hr: the day the mandate began and each dated change (in abeyance, resumed, ended) in the 11th saziv; earlier sazivi are not dated): nothing is said about this member's service.
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
+- abortion (Sabor): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-07-15; weak (automatic verdict, not signed off)).
+- assisted dying (Sabor): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- marriage and family (Sabor): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-03-31; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/hr-5ca-*.csv).
 
 ## Votes on our ground (23)
 

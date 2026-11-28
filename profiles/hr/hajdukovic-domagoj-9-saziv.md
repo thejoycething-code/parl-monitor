@@ -9,7 +9,7 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## Length of service
 
-- Not in the service source read (hr-sazivi, 21 November 2026: the 6th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates; hr-zastupnici, 21 November 2026: each current member's own page on sabor.hr: the day the mandate began and each dated change (in abeyance, resumed, ended) in the 11th saziv; earlier sazivi are not dated): nothing is said about this member's service.
+- Not in the service source read (hr-sazivi, 28 November 2026: the 6th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates; hr-zastupnici, 28 November 2026: each current member's own page on sabor.hr: the day the mandate began and each dated change (in abeyance, resumed, ended) in the 11th saziv; earlier sazivi are not dated): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -19,6 +19,7 @@ Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 
 Recorded positions (25): “for” 19, “against” 4, “abstained” 2.
 By area (every vote): sex-based rights: “for” 4; parental rights and education: “against” 3, “abstained” 1, “for” 1; religious freedom: “for” 1; marriage and family: “for” 14, “abstained” 1, “against” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -36,7 +37,7 @@ The latest 20:
 | 8 Feb 2019 | for | SDP (as listed, not at the vote) | [PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O RODILJNIM I RODITELJSKIM POTPORAMA, prvo čitanje, P.Z. br. 305 - predlagatelj: Klub zastup…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopunama-zakona-o-rodiljnim-i-roditeljskim-7?t=107237&tid=207593) | marriage and family, tier 2 |
 | 14 Dec 2018 | abstained | SDP (as listed, not at the vote) | [KONAČNI PRIJEDLOG ZAKONA O UDŽBENICIMA I DRUGIM OBRAZOVNIM MATERIJALIMA ZA OSNOVNU I SREDNJU ŠKOLU, drugo čitanje, P.Z. br. 451 - predlagat…](https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-udzbenicima-i-drugim-obrazovnim-materijalima-za-osnovnu?t=100549&tid=207471) | parental rights and education, tier 2 |
 | 6 Jul 2018 | abstained | SDP (as listed, not at the vote) | [PRIJEDLOG ZAKONA O UDOMITELJSTVU, prvo čitanje, P.Z. br. 376 - predlagateljica: Vlada Republike Hrvatske](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-udomiteljstvu-prvo-citanje-pz-br-376-predlagateljica-vlada-0?t=45916&tid=205784) | marriage and family, tier 2 |
-| 29 Jun 2018 | for | SDP (as listed, not at the vote) | [KONAČNI PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O DOPLATKU ZA DJECU, drugo čitanje, P.Z. 337 - predlagateljica: Vlada Republike Hrva…](https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-izmjenama-i-dopunama-zakona-o-doplatku-za-djecu-drugo-0?t=45884&tid=205768) | marriage and family, tier 2 |
+| 29 Jun 2018 | for | SDP (as listed, not at the vote) | [KONAČNI PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O DOPLATKU ZA DJECU, drugo čitanje, P.Z. 337 - predlagateljica: Vlada Republike Hrva…](https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-izmjenama-i-dopunama-zakona-o-doplatku-za-djecu-drugo-0?t=45884&tid=205768) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 14 Jun 2018 | for | SDP (as listed, not at the vote) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2017. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova;](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2017-godinu-0?t=45690&tid=205671) | sex-based rights, tier 2 |
 | 13 Apr 2018 | for | SDP (as listed, not at the vote) | [PRIJEDLOG ZAKONA O POTVRĐIVANJU KONVENCIJE VIJEĆA EUROPE O SPREČAVANJU I BORBI PROTIV NASILJA NAD ŽENAMA I NASILJA U OBITELJI, S KONAČNIM P…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-potvrdivanju-konvencije-vijeca-europe-o-sprecavanju-i-borbi-3?t=45512&tid=205582) | sex-based rights, marriage and family, tier 1 |
 | 17 Nov 2017 | for | SDP (as listed, not at the vote) | [PRIJEDLOG ZAKONA O OBITELJSKOM POLJOPRIVREDNOM GOSPODARSTVU, prvo čitanje, P.Z. br. 213 - predlagateljica: Vlada Republike Hrvatske;](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-obiteljskom-poljoprivrednom-gospodarstvu-prvo-citanje-pz-br-0?t=44872&tid=205262) | marriage and family, tier 2 |

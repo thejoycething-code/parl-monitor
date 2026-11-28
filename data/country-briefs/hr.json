@@ -1,25 +1,60 @@
 {
+ "hr-prijedlog-obiteljskog-zakona-prvo-citanje-p-z-e-7-544": {
+  "changelog": [
+   "2026-11-28 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "1b4ff00ecd9d2ddcded9da5ccd1b8e0a2316f8b56f0652eb4f9c7270b90f61cb",
+  "generated": "2026-11-28",
+  "key": "7/544",
+  "ready": false,
+  "sha": "56b4286baff2d350a3869267f987f01a5a23bf1525069a642626c7c24543fd88",
+  "title": "PRIJEDLOG OBITELJSKOG ZAKONA, prvo čitanje, P.Z.E. br. 544"
+ },
+ "hr-prijedlog-obiteljskog-zakona-prvo-citanje-p-z-e-7-847": {
+  "changelog": [
+   "2026-11-28 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "5472e94ca34dea24bc50d716c3e04c62f12608b9cde7b6e797e6ab55c8541fa9",
+  "generated": "2026-11-28",
+  "key": "7/847",
+  "ready": false,
+  "sha": "8bfe83169f39053dcfcfc440b6da0a1e867a3cba0569b5670022f8db06298e2f",
+  "title": "PRIJEDLOG OBITELJSKOG ZAKONA, prvo čitanje, P.Z.E. br. 847"
+ },
  "hr-prijedlog-zakona-o-biomedicinski-potpomognutoj-o-6-470": {
   "changelog": [
-   "2026-11-21 tools/country_briefs.py drafted every cell"
+   "2026-11-21 tools/country_briefs.py drafted every cell",
+   "2026-11-28 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "f90b15c2558e415d2d0cfc536ed288ba1e34591fdb16ef024a063ddc02921f48",
+  "content": "5215a865eb42d867fa20f3ef801c8ff0e36ce84b99ea163a2052b228968ab02b",
   "generated": "2026-11-21",
   "key": "6/470",
   "ready": false,
-  "sha": "52dd6b992d016544a9581f75e800a0242028968fe08a0bb450300669a04bdf00",
+  "sha": "94336f3e681988cc02362267684f0255ccccbf4e9d9aab5b6eee7056a3020de7",
   "title": "PRIJEDLOG ZAKONA O BIOMEDICINSKI POTPOMOGNUTOJ OPLODNJI - predlagatelj Klub zastupnika SDP-a, prvo čitanje, P.Z. br. 470;"
  },
  "hr-prijedlog-zakona-o-dopunama-obiteljskog-zakona-p-6-522": {
   "changelog": [
-   "2026-11-21 tools/country_briefs.py drafted every cell"
+   "2026-11-21 tools/country_briefs.py drafted every cell",
+   "2026-11-28 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "8495b514acc5bf9c25059fa747a810db9f02c49f17b3bf28fe75b1b5f718a36c",
+  "content": "79c0059aaa470eeafd92b247cecc2cc613093933b408dc3ec490972832ef1c47",
   "generated": "2026-11-21",
   "key": "6/522",
   "ready": false,
-  "sha": "09925a85d1875b39a59f4067301ad70278445d0ed0ba888c51e98f7fb8bbcd65",
+  "sha": "c1fd79c732bf5957b7587f2a75f1ef9cafdab9d1d2a315358a1e1186f6c20c85",
   "title": "PRIJEDLOG ZAKONA O DOPUNAMA OBITELJSKOG ZAKONA - predlagatelj zastupnik Dragutin Lesar, prvo čitanje, P. Z. br. 522;"
+ },
+ "hr-prijedlog-zakona-o-dopunama-obiteljskog-zakona-p-9-340": {
+  "changelog": [
+   "2026-11-28 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "5d8bfb25c0f329b7e276ef90221f3b524b1bab2b036fc1391355db2b420ee10f",
+  "generated": "2026-11-28",
+  "key": "9/340",
+  "ready": false,
+  "sha": "98068b2607adaa7debd2f597f2b8b9ee1e55a754581919f4c2bd6255763c02cf",
+  "title": "PRIJEDLOG ZAKONA O DOPUNAMA OBITELJSKOG ZAKONA, prvo čitanje, P.Z. br. 340 - predlagatelj: Klub zastupnika GLAS-a i HSU-a"
  },
  "hr-prijedlog-zakona-o-dopunama-zakona-o-provedbi-ur-11-273": {
   "changelog": [
@@ -39,13 +74,14 @@
  },
  "hr-prijedlog-zakona-o-izmjenama-i-dopunama-zakona-o-6-314": {
   "changelog": [
-   "2026-11-21 tools/country_briefs.py drafted every cell"
+   "2026-11-21 tools/country_briefs.py drafted every cell",
+   "2026-11-28 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "6ec3d5eb4a12dbd6019a644c670eeab0ef04607f85d3ed65fbe6ae21433f11b5",
+  "content": "d7da6bd217adf979fa6de5055d51060d03e31f0799ce6d01d27a523618075b28",
   "generated": "2026-11-21",
   "key": "6/314",
   "ready": false,
-  "sha": "d7b8c4235c6166efb91fa4e783dd66ee1254ddd58fe1faef0cac4ef16e79c046",
+  "sha": "f63bf8c443725e62d542759457c6f8b1c70aba71da18ea6ebc423b761e085005",
   "title": "PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O UZIMANJU I PRESAĐIVANJU DIJELOVA LJUDSKOG TIJELA U SVRHU LIJEČENJA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P.Z.E. br. 314;"
  },
  "hr-prijedlog-zakona-o-izmjenama-i-dopuni-zakona-o-m-11-214": {
@@ -65,15 +101,27 @@
   "sha": "322b4d7d9c14f3b3ce1a94a9f65ec25178352202cd81a35bdea1df5a86590cd6",
   "title": "PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNI ZAKONA O MEDICINSKI POMOGNUTOJ OPLODNJI, prvo čitanje, P.Z. br. 214 - predlagateljice: zastupnice Anka Mrak-Taritaš i Dalija Orešković"
  },
+ "hr-prijedlog-zakona-o-izmjenama-obiteljskog-zakona-9-228": {
+  "changelog": [
+   "2026-11-28 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "bda7a10ad84a0574668b98a9056decc5b4d2a2f4ff1fa4ee484a382951c00ebb",
+  "generated": "2026-11-28",
+  "key": "9/228",
+  "ready": false,
+  "sha": "fbd95d2253ececf04721a67a15a4807f7ab74e48f16fed2cc01b2b6cb1131859",
+  "title": "PRIJEDLOG ZAKONA O IZMJENAMA OBITELJSKOG ZAKONA, prvo čitanje, P.Z. br. 228 - predlagatelj: zastupnik Ivan Pernar;"
+ },
  "hr-prijedlog-zakona-o-izmjeni-obiteljskog-zakona-s-6-762": {
   "changelog": [
-   "2026-11-21 tools/country_briefs.py drafted every cell"
+   "2026-11-21 tools/country_briefs.py drafted every cell",
+   "2026-11-28 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "24aa50e5fecbac22f1fa46a3684e324db3493df1d0c3c3864b3793dc1cc81c8d",
+  "content": "44d4bac50c3914931cad614b20d575543fe2eaef0490b8164d3bef66138745e9",
   "generated": "2026-11-21",
   "key": "6/762",
   "ready": false,
-  "sha": "dceccf4cfd4db505893907dcdeae30e66ddd0f7a01f1b608ac2ca35fceabee20",
+  "sha": "bcfa393374269866a9261ed1329330a753a792f49bcb85a16db0df2b91527ddb",
   "title": "PRIJEDLOG ZAKONA O IZMJENI OBITELJSKOG ZAKONA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P.Z. br. 762;"
  },
  "hr-prijedlog-zakona-o-medicinski-pomognutoj-oplodnj-7-71": {
@@ -89,24 +137,48 @@
  },
  "hr-prijedlog-zakona-o-potvrdivanju-konvencije-vijec-6-853": {
   "changelog": [
-   "2026-11-21 tools/country_briefs.py drafted every cell"
+   "2026-11-21 tools/country_briefs.py drafted every cell",
+   "2026-11-28 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "f9d0cbf6c93c8201facbcf386b1401a18474af5595345811d4bdacfbd12578cf",
+  "content": "d2db892576381642686fe1d82843d2edab926d973ad022521a5c2947f893d091",
   "generated": "2026-11-21",
   "key": "6/853",
   "ready": false,
-  "sha": "86eddf547ec07caffcf5f4f6e5b70501a859a7a0cbb9e702e2e1fb6b0ffb919d",
+  "sha": "19a5abf14e738063192846b3c58b401b0488bad3df282ab45eb1728a312aceca",
   "title": "PRIJEDLOG ZAKONA O POTVRĐIVANJU KONVENCIJE VIJEĆA EUROPE O ZAŠTITI DJECE OD SEKSUALNOG ISKORIŠTAVANJA I SEKSUALNOG ZLOSTAVLJANJA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P.Z. br. 853;"
+ },
+ "hr-prijedlog-zakona-o-potvrdivanju-konvencije-vijec-9-105": {
+  "changelog": [
+   "2026-11-28 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "df5cd63d5bfb51c780a38798d9a6c64c4fff4d38d431cdf2ca9369d5b05a1326",
+  "generated": "2026-11-28",
+  "key": "9/105",
+  "ready": false,
+  "sha": "bdc9d5beb83b1fd3837c0b3ac0161ee6c6c165fb0fa66d1f342e35c46550a58f",
+  "title": "PRIJEDLOG ZAKONA O POTVRĐIVANJU KONVENCIJE VIJEĆA EUROPE O SPREČAVANJU I BORBI PROTIV NASILJA NAD ŽENAMA I NASILJA U OBITELJI, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P.Z. br. 105 - predlagatelj: Klub zastupnika SDP-a;"
+ },
+ "hr-prijedlog-zakona-o-potvrdivanju-konvencije-vijec-9-318": {
+  "changelog": [
+   "2026-11-28 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "46a22e4eac6a3bf97ee8594ea37d63fa573ed150005290e4dfc32fea34999bdb",
+  "generated": "2026-11-28",
+  "key": "9/318",
+  "ready": false,
+  "sha": "5b2a8066139bc3fe3d3a0b2a4d2a52adefa2e623e55d0638bc82b94998eaec62",
+  "title": "PRIJEDLOG ZAKONA O POTVRĐIVANJU KONVENCIJE VIJEĆA EUROPE O SPREČAVANJU I BORBI PROTIV NASILJA NAD ŽENAMA I NASILJA U OBITELJI, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P.Z. br. 318 - predlagateljica: Vlada Republike Hrvatske;"
  },
  "hr-prijedlog-zakona-o-presadivanju-ljudskih-organau-7-227": {
   "changelog": [
-   "2026-11-21 tools/country_briefs.py drafted every cell"
+   "2026-11-21 tools/country_briefs.py drafted every cell",
+   "2026-11-28 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "e10702cebdfe0abd50ba4076830dcc7be959b30c724d8f27f6e8a722ceba955a",
+  "content": "2c3b0f4a4e39463f7e617dabc0f7f190341e36fab64f0cb387cc325be26a4ecd",
   "generated": "2026-11-21",
   "key": "7/227",
   "ready": false,
-  "sha": "f9918e5d8844fbcb8f158e1c90298fe4811693383bc0add214275e727b94e470",
+  "sha": "2800bfb394d06327df2854b0a7ded6b9ccac96640350e7e9ac72a005e7c9cde2",
   "title": "PRIJEDLOG ZAKONA O PRESAĐIVANJU LJUDSKIH ORGANAU SVRHU LIJEČENJA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P.Z.E. br. 227"
  },
  "hr-prijedlog-zakona-o-prestanku-vazenja-zakona-o-po-11-41": {
@@ -127,13 +199,36 @@
  },
  "hr-prijedlog-zakona-o-provedbi-uredbe-vijeca-ez-br-7-453": {
   "changelog": [
-   "2026-11-21 tools/country_briefs.py drafted every cell"
+   "2026-11-21 tools/country_briefs.py drafted every cell",
+   "2026-11-28 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "ef57641307cd3159d1e085c33ba145fe772ad45d30865d093aef32b46344640c",
+  "content": "60c3f77c09cee4428d2216634875d71a76c485acc21217bf6d36ee3c2a16bb60",
   "generated": "2026-11-21",
   "key": "7/453",
   "ready": false,
-  "sha": "65b4a13607fcc79dcf6b4fa3b39c10cca08ed8d52c30e51308fc54a04079c1a5",
+  "sha": "0b42e6b968b23c0140f76eb39e28896a907a52607dfd1da68a424bc3ad152e7f",
   "title": "PRIJEDLOG ZAKONA O PROVEDBI UREDBE VIJEĆA (EZ) BR. 2201/2003 OD 27. STUDENOGA 2003. O NADLEŽNOSTI, PRIZNANJU I IZVRŠENJU SUDSKIH ODLUKA U BRAČNIM SPOROVIMA I U STVARIMA POVEZANIM S RODITELJSKOM ODGOVORNOŠĆU, KOJOM SE STAVLJA IZVAN SNAGE UREDBA (EZ) BR. 1347/2000, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P. Z. E. br. 453;"
+ },
+ "hr-prijedlog-zakona-o-zdravstvenim-mjerama-za-ostva-9-567": {
+  "changelog": [
+   "2026-11-28 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "8351286b6f6b5a8a95d97e69e6a8a1cf2b3dfbd3e3d321b2dc4e6c137cd0c2f8",
+  "generated": "2026-11-28",
+  "key": "9/567",
+  "ready": false,
+  "sha": "19be4898a6d3990b11aa6ec1ad186cfa30776cb2355a91b76fa15b8c27cf4d94",
+  "title": "PRIJEDLOG ZAKONA O ZDRAVSTVENIM MJERAMA ZA OSTVARIVANJE PRAVA NA SLOBODNO ODLUČIVANJE O RAĐANJU DJECE, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje P. Z. br. 567 - predlagatelj: zastupnik Mirando Mrsić;"
+ },
+ "hr-prijedlog-zakona-o-zivotnom-partnerstvu-prvo-cit-7-584": {
+  "changelog": [
+   "2026-11-28 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "b5082dff5df2890d7ef9ab2f32cead5ae8890eafa89dd49f4e620868da96dbe4",
+  "generated": "2026-11-28",
+  "key": "7/584",
+  "ready": false,
+  "sha": "1778f4751f57524d5b27ab3d7dfcae4ad59b2d76feddadc5aaa2df83083a68e9",
+  "title": "PRIJEDLOG ZAKONA O ŽIVOTNOM PARTNERSTVU, prvo čitanje, P. Z. br. 584;"
  }
 }

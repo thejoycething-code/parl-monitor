@@ -35,13 +35,13 @@ Family & Education
 
 What: PRIJEDLOG ZAKONA O IZMJENI OBITELJSKOG ZAKONA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P.Z. br. 762;. Who: [CAMPAIGNER: who brought it]. The decision lies with the Sabor. Where it stands: voted (last recorded event: 2026-11-20). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 223 with us, 6 against, 678 undecided or with no record (Sabor). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 315 with us, 6 against, 586 undecided or with no record (Sabor). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: PRIJEDLOG ZAKONA O IZMJENI OBITELJSKOG ZAKONA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P.Z. br. 762; (6/762)
 - Who: [CAMPAIGNER: who brought it]; Sabor
 - Stage: voted (2026-11-20)
 - Next date: none published
-- 5CA summary: 223 with us, 6 against, 678 undecided or with no record (Sabor).
+- 5CA summary: 315 with us, 6 against, 586 undecided or with no record (Sabor).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 901; al
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 223 with us, 6 against, 678 undecided or with no record (Sabor).
+1. **Vote arithmetic:** 315 with us, 6 against, 586 undecided or with no record (Sabor).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -152,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Sabor): ++ x0  + x223  0 x678  - x0  -- x6. Targets (Y): 901. The sheet is beside this file: hr-prijedlog-zakona-o-izmjeni-obiteljskog-zakona-s-6-762-5ca.csv.
+Five Column Analysis (Sabor): ++ x0  + x315  0 x586  - x0  -- x6. Targets (Y): 901. The sheet is beside this file: hr-prijedlog-zakona-o-izmjeni-obiteljskog-zakona-s-6-762-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -163,11 +163,12 @@ Left blank at build time (rulebook cell 35).
 - Tier: B (open parliamentary data, the HR store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `6/762`, https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjeni-obiteljskog-zakona-s-konacnim-prijedlogom-zakona-hitni-0?t=38322&tid=201987, areas 9 (marriage and family).
 - Store takeaway: Put on the agenda of session 23
+- Session judge: Croatian Family Act amendment fast-tracked through both readings in one sitting; check whether it changes marriage or family definitions before the Sabor concludes.
 - Key dates: introduced 2026-11-20; last recorded event 2026-11-20; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-11-25; delivery 2026-12-16 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `6/762`. Add a `bill_directions` line (direction with/against, why) to config/hr_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc hr --confirm-direction 6/762 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
-- 5CA: sabor marriage and family, from CONFIRMED readings only. Readings for area 9: 1 signed, 3 unsigned; 3 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
+- 5CA: sabor marriage and family, from CONFIRMED readings only. Readings for area 9: 1 signed, 12 unsigned; 4 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Croatian.
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Main Purposes; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Why is it urgent that we take action now?; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
@@ -175,3 +176,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-11-21 tools/country_briefs.py drafted every cell
+- 2026-11-28 tools/country_briefs.py refreshed by the builder

@@ -15,12 +15,12 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## 5CA placement
 
-- marriage and family (Sabor): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Sabor): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/hr-5ca-*.csv).
 
 ## Party history
 
-- IDS: 29 January 2026 to 28 October 2026 (the Sabor's transcripts, seen in debate 24 time(s))
+- IDS: 29 January 2026 to 12 November 2026 (the Sabor's transcripts, seen in debate 25 time(s))
 
 ## Votes on our ground (3)
 
@@ -36,9 +36,9 @@ Every vote:
 | 6 Mar 2026 | against | IDS (seen in debate, transcripts) | [KONAČNI PRIJEDLOG ZAKONA O PROVEDBI UREDBE (EU) 2024/1083 O USPOSTAVI ZAJEDNIČKOG OKVIRA ZA MEDIJSKE USLUGE NA UNUTARNJEM TRŽIŠTU I IZMJENI…](https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-provedbi-uredbe-eu-2024/1083-o-uspostavi-zajednickog?t=159362&tid=214304) · their vote meant: voting against passing the government law that implements the EU European Media Freedom Act in Croatia (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 20 Feb 2026 | against | IDS (seen in debate, transcripts) | [KONAČNI PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNI ZAKONA O PREDŠKOLSKOM ODGOJU I OBRAZOVANJU, drugo čitanje, P.Z. br. 211 - predlagateljica: Vl…](https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-izmjenama-i-dopuni-zakona-o-predskolskom-odgoju-i?t=159037&tid=214278) | parental rights and education, tier 2 |
 
-## Committees and groups (1)
+## Committees and groups (2)
 
-- **Committees:** Odbor za prostorno uređenje i graditeljstvo (Članovi).
+- **Committees:** Odbor za prostorno uređenje i graditeljstvo (Članovi); Odbor za regionalni razvoj i fondove Europske unije (Članovi).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

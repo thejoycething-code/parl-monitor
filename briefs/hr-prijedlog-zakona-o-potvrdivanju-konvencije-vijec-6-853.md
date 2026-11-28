@@ -162,6 +162,7 @@ Left blank at build time (rulebook cell 35).
 - Tier: B (open parliamentary data, the HR store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `6/853`, https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-potvrdivanju-konvencije-vijeca-europe-o-zastiti-djece-od-0?t=38616&tid=202134, areas 12 (prostitution and trafficking).
 - Store takeaway: Put on the agenda of session 23
+- Session judge: Ratification of the Lanzarote child-protection convention; broadly consensual and not a CitizenGO position point, so background only.
 - Key dates: introduced 2026-11-20; last recorded event 2026-11-20; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-11-25; delivery 2026-12-16 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `6/853`. Add a `bill_directions` line (direction with/against, why) to config/hr_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc hr --confirm-direction 6/853 --by NAME`.
@@ -173,3 +174,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-11-21 tools/country_briefs.py drafted every cell
+- 2026-11-28 tools/country_briefs.py refreshed by the builder

@@ -9,7 +9,7 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## Length of service
 
-- Not in the service source read (hr-sazivi, 21 November 2026: the 6th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates; hr-zastupnici, 21 November 2026: each current member's own page on sabor.hr: the day the mandate began and each dated change (in abeyance, resumed, ended) in the 11th saziv; earlier sazivi are not dated): nothing is said about this member's service.
+- Not in the service source read (hr-sazivi, 28 November 2026: the 6th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates; hr-zastupnici, 28 November 2026: each current member's own page on sabor.hr: the day the mandate began and each dated change (in abeyance, resumed, ended) in the 11th saziv; earlier sazivi are not dated): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -19,6 +19,7 @@ Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 
 Recorded positions (14): “against” 7, “for” 7.
 By area (every vote): sex-based rights: “for” 2, “against” 1; parental rights and education: “against” 3; marriage and family: “for” 6, “against” 3.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -31,7 +32,7 @@ Every vote:
 | 2 Oct 2019 | against | HSS (as listed, not at the vote) | [PRIJEDLOG ZAKONA O IZMJENAMA OBITELJSKOG ZAKONA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P.Z. br. 714 - predla…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-obiteljskog-zakona-s-konacnim-prijedlogom-zakona-hitni?t=111441&tid=208135) | marriage and family, tier 1 |
 | 2 Oct 2019 | against | HSS (as listed, not at the vote) | [PRIJEDLOG ZAKONA O IZMJENAMA ZAKONA O DRŽAVNIM MATICAMA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P.Z. br. 698…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-zakona-o-drzavnim-maticama-s-konacnim-prijedlogom?t=111409&tid=208119) | sex-based rights, tier 2 |
 | 2 Oct 2019 | against | HSS (as listed, not at the vote) | [PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O ŽIVOTNOM PARTNERSTVU OSOBA ISTOG SPOLA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prv…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopunama-zakona-o-zivotnom-partnerstvu-osoba-istog?t=111407&tid=208118) | marriage and family, tier 1 |
-| 29 Jun 2018 | for | HSS (as listed, not at the vote) | [KONAČNI PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O DOPLATKU ZA DJECU, drugo čitanje, P.Z. 337 - predlagateljica: Vlada Republike Hrva…](https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-izmjenama-i-dopunama-zakona-o-doplatku-za-djecu-drugo-0?t=45884&tid=205768) | marriage and family, tier 2 |
+| 29 Jun 2018 | for | HSS (as listed, not at the vote) | [KONAČNI PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O DOPLATKU ZA DJECU, drugo čitanje, P.Z. 337 - predlagateljica: Vlada Republike Hrva…](https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-izmjenama-i-dopunama-zakona-o-doplatku-za-djecu-drugo-0?t=45884&tid=205768) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 13 Apr 2018 | for | HSS (as listed, not at the vote) | [PRIJEDLOG ZAKONA O POTVRĐIVANJU KONVENCIJE VIJEĆA EUROPE O SPREČAVANJU I BORBI PROTIV NASILJA NAD ŽENAMA I NASILJA U OBITELJI, S KONAČNIM P…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-potvrdivanju-konvencije-vijeca-europe-o-sprecavanju-i-borbi-3?t=45512&tid=205582) | sex-based rights, marriage and family, tier 1 |
 | 16 Mar 2018 | for | HSS (as listed, not at the vote) | [PRIJEDLOG ZAKONA O IZMJENI ZAKONA O DOPLATKU ZA DJECU, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P.Z. br. 251 -…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjeni-zakona-o-doplatku-za-djecu-s-konacnim-prijedlogom-0?t=45226&tid=205439) | marriage and family, tier 2 |
 | 17 Nov 2017 | against | HSS (as listed, not at the vote) | [PRIJEDLOG ZAKONA O OBITELJSKOM POLJOPRIVREDNOM GOSPODARSTVU, prvo čitanje, P.Z. br. 213 - predlagateljica: Vlada Republike Hrvatske;](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-obiteljskom-poljoprivrednom-gospodarstvu-prvo-citanje-pz-br-0?t=44872&tid=205262) | marriage and family, tier 2 |

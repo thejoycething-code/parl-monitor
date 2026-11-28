@@ -162,6 +162,7 @@ Left blank at build time (rulebook cell 35).
 - Tier: B (open parliamentary data, the HR store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `7/227`, https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-presadivanju-ljudskih-organau-svrhu-lijecenja-s-konacnim-0?t=39810&tid=202731, areas 13 (organ donation).
 - Store takeaway: Put on the agenda of session 6
+- Session judge: Croatia's transplant law passed urgent first and second readings; check for opt-out or deemed consent, which would trigger our organ donation opposition at once.
 - Key dates: introduced 2026-11-18; last recorded event 2026-11-18; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-11-25; delivery 2026-12-16 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `7/227`. Add a `bill_directions` line (direction with/against, why) to config/hr_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc hr --confirm-direction 7/227 --by NAME`.
@@ -173,3 +174,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-11-21 tools/country_briefs.py drafted every cell
+- 2026-11-28 tools/country_briefs.py refreshed by the builder

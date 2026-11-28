@@ -9,8 +9,9 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## Length of service
 
+- **Serving since:** at least 16 May 2024 (Sabor; saziv 11; Centar; the current unbroken run of periods, as the source dates them)
 - **Terms in the source:** saziv 10, Centar; saziv 11, Centar (the source says which terms the member sat in, not when they took or left the seat)
-- **What the source covers:** the 6th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
+- **What the source covers:** the 6th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates; each current member's own page on sabor.hr: the day the mandate began and each dated change (in abeyance, resumed, ended) in the 11th saziv; earlier sazivi are not dated. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
 
@@ -18,7 +19,7 @@ Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 
 ## Party history
 
-- Centar: 16 May 2024 to 11 November 2026 (the Sabor's transcripts, seen in debate 174 time(s))
+- Centar: 16 May 2024 to 17 November 2026 (the Sabor's transcripts, seen in debate 175 time(s))
 
 ## Votes on our ground (13)
 
@@ -46,8 +47,8 @@ Every vote:
 
 ## Committees and groups (14)
 
-- **Committees:** Odbor za financije i državni proračun (Članovi); Odbor za gospodarstvo (Članovi); Odbor za međuparlamentarnu suradnju (Članovi); Odbor za obrazovanje, znanost i kulturu (Članovi).
-- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Australija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Estonija (Voditeljica); Međuparlamentarna skupina prijateljstva Hrvatska - Finska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Francuska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kanada (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kina (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Nizozemska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - SAD (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Švicarska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Uzbekistan (Članovi).
+- **Committees:** Odbor za financije i državni proračun (Članovi); Odbor za gospodarstvo (Članovi); Odbor za obrazovanje, znanost i kulturu (Članovi).
+- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Australija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Estonija (Voditeljica); Međuparlamentarna skupina prijateljstva Hrvatska - Finska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Francuska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Irska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kanada (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kina (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Nizozemska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - SAD (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Švicarska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Uzbekistan (Članovi).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
