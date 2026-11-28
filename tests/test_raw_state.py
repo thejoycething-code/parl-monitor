@@ -1031,6 +1031,20 @@ class SeedAndStatCacheTests(RawReleaseFixture):
         self.assertTrue(os.path.exists(mine))
         self.assertTrue(os.path.exists(os.path.join(self.raw, "2026-11-10", "d", "e.pdf.gz")))
 
+    def test_a_local_file_that_differs_stays_and_the_seed_is_still_used(self):
+        # 28 November 2026: the lane's own copy of two published files
+        # differed, so the seed gave up and 570 MB came down from GitHub.
+        mine = os.path.join(self.raw, "2026-11-10", "a.json.gz")
+        os.makedirs(os.path.dirname(mine))
+        with open(mine, "wb") as fh:
+            fh.write(b"this lane's own bytes")
+        self.assertEqual(rs.pull(log=lambda *a: None, seed=self.seed), 0)
+        self.assertEqual(self.downloads, [])
+        with open(mine, "rb") as fh:
+            self.assertEqual(fh.read(), b"this lane's own bytes")      # never overwritten
+        self.assertTrue(os.path.exists(os.path.join(self.raw, "2026-11-10", "d", "e.pdf.gz")))
+        self.assertEqual(self.held["2026-11-10"], [self.digest])
+
     def test_the_seed_comes_from_the_environment_too(self):
         os.environ["RAW_PULL_SEED"] = self.seed
         try:
