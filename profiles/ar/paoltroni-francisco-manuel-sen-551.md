@@ -51,7 +51,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 205 of 215 recorded vote(s) (10 absent), 2025-12-26 to 2026-11-26.
+- **Plenary votes** (derived): cast a vote in 201 of 211 recorded vote(s) (10 absent), 2025-12-26 to 2026-11-26.
 
 Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-11-27. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

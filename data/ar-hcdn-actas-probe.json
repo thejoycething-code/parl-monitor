@@ -10,6 +10,18 @@
    "member_by_member": null,
    "newest_date": null,
    "requests": 1,
+   "run_at": "2026-11-28T19:43Z",
+   "verdict": "blocked"
+  },
+  {
+   "actas_listed": 0,
+   "date": "2026-11-28",
+   "divisions_stored": 0,
+   "formats": {},
+   "listing_status": null,
+   "member_by_member": null,
+   "newest_date": null,
+   "requests": 1,
    "run_at": "2026-11-28T18:45Z",
    "verdict": "blocked"
   },
@@ -151,7 +163,7 @@
     "disallows_for_us": []
    }
   },
-  "run_at": "2026-11-28T18:45Z",
+  "run_at": "2026-11-28T19:43Z",
   "verdict": "blocked"
  }
 }
