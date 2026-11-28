@@ -6,10 +6,10 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 - **Constituency or region:** Guayas
 - **Source id:** `JARAMILLO MICHAEL PAOLA ZURITA`
 
-## Votes on our ground (3)
+## Votes on our ground (4)
 
-Recorded positions (3): “SI” 2, “ABSTENCION” 1.
-By area (every vote): sex-based rights: “SI” 1; prostitution and trafficking: “ABSTENCION” 1, “SI” 1.
+Recorded positions (4): “SI” 3, “ABSTENCION” 1.
+By area (every vote): sex-based rights: “SI” 1; free speech and civil liberties: “SI” 1; prostitution and trafficking: “ABSTENCION” 1, “SI” 1.
 
 Every vote:
 
@@ -17,6 +17,7 @@ Every vote:
 |---|---|---|---|---|
 | 20 Oct 2026 | SI | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de… · their vote meant: to approve the text “Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica…” at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 9 Dec 2025 | ABSTENCION | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Conocer el Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de personas y el tráfico… | prostitution and trafficking, tier 1 |
+| 26 Jan 2021 | SI | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Informe No Vinculante de la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica Reformatoria de la Ley Orgánica de… | free speech and civil liberties, tier 1 |
 | 26 Nov 2017 | SI | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica Integral para Prevenir y Erradicar la Violencia de Género contra las Mujeres / Aprobación del P… | sex-based rights, tier 2 |
 
 ## Committees and groups (2)

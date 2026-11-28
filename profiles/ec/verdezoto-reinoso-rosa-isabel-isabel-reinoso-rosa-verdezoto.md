@@ -5,15 +5,28 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 - **Party:** not given by the source
 - **Source id:** `ISABEL REINOSO ROSA VERDEZOTO`
 
-## Votes on our ground (1)
+## Votes on our ground (13)
 
-Recorded positions (1): “SI” 1.
-By area (every vote): sex-based rights: “SI” 1.
+Recorded positions (13): “SI” 12, “NO” 1.
+By area (every vote): abortion: “NO” 1, “SI” 1; sex-based rights: “SI” 4; parental rights and education: “SI” 1; free speech and civil liberties: “SI” 8; prostitution and trafficking: “SI” 2.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 10 May 2021 | SI | not known (as listed, not at the vote) | Informe para Segundo Debate del Proyecto de Ley Orgánica de Protección de Datos Personales / Aprobación del Proyecto de Ley Orgánica de Pro… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
+| 10 May 2021 | SI | not known (as listed, not at the vote) | Informe que recomienda la ratificación del Acuerdo entre el Gobierno de la República del Ecuador y el Gobierno de los Emiratos Árabes Unido… | sex-based rights, free speech and civil liberties, prostitution and trafficking, tier 2 |
+| 6 May 2021 | SI | not known (as listed, not at the vote) | Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria del Código Orgánico Integral Penal, para Prevenir y Combatir la Viole… | sex-based rights, free speech and civil liberties, prostitution and trafficking, tier 2 |
+| 9 Mar 2021 | SI | not known (as listed, not at the vote) | Informe de Segundo Debate del Proyecto de Ley Orgánica Reformatoria de la Ley Orgánica de Educación Intercultural / Aprobación del Proyecto… | parental rights and education, tier 2 |
+| 27 Aug 2020 | SI | not known (as listed, not at the vote) | Conocer y resolver sobre el Informe No Vinculante de la Comisión Multipartidista de Investigación de las denuncias presentadas en contra de… | free speech and civil liberties, tier 1 |
+| 25 Aug 2020 | SI | not known (as listed, not at the vote) | Conocer y resolver sobre el Informe para Segundo Debate del Proyecto de Código Orgánico de Salud / Aprobación del Proyecto de Código Orgáni… | abortion, tier 2 |
+| 17 Sep 2019 | NO | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica Reformatoria del Código Integral Penal / Moción Número Dos: Aprobación de los artículos 33, 34… · their vote meant: against approving it (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 4 Apr 2019 | SI | not known (as listed, not at the vote) | Proyecto de Resolución de rechazo a los actos violentos y femicidio en la ciudad de Latacunga, provincia de Cotopaxi; y convocatoria de ent… | sex-based rights, tier 2 |
+| 14 Feb 2019 | SI | not known (as listed, not at the vote) | Conocer y resolver sobre la Objeción Parcial al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación / Moción para el al… | free speech and civil liberties, tier 1 |
+| 14 Feb 2019 | SI | not known (as listed, not at the vote) | Conocer y resolver sobre la Objeción Parcial al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación / Moción para la ra… | free speech and civil liberties, tier 1 |
+| 14 Feb 2019 | SI | not known (as listed, not at the vote) | Conocer y resolver sobre la Objeción Parcial al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación / Moción presentada… | free speech and civil liberties, tier 1 |
+| 14 Feb 2019 | SI | not known (as listed, not at the vote) | Conocer y resolver sobre la Objeción Parcial al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación / Moción presentada… | free speech and civil liberties, tier 1 |
 | 26 Nov 2017 | SI | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica Integral para Prevenir y Erradicar la Violencia de Género contra las Mujeres / Aprobación del P… | sex-based rights, tier 2 |
 
 ## Notes

@@ -6,12 +6,12 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 - **Constituency or region:** Nacional
 - **Source id:** `AGUILAR DURAN ELIZABETH LILIANA`
 
-## Votes on our ground (8)
+## Votes on our ground (26)
 
-Recorded positions (8): “SI” 6, “NO” 2.
-By area (every vote): sex-based rights: “SI” 3; marriage and family: “SI” 1; prostitution and trafficking: “NO” 1, “SI” 1; organ donation: “NO” 1, “SI” 1.
+Recorded positions (26): “SI” 19, “NO” 5, “ABSTENCION” 2.
+By area (every vote): abortion: “SI” 2, “NO” 1; sex-based rights: “SI” 7, “ABSTENCION” 1; parental rights and education: “ABSTENCION” 1, “SI” 1; free speech and civil liberties: “SI” 6, “NO” 2; marriage and family: “SI” 1; prostitution and trafficking: “NO” 1, “SI” 1; organ donation: “NO” 1, “SI” 1.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -20,9 +20,23 @@ Every vote:
 | 9 Dec 2025 | NO | Revolución Ciudadana (as listed, not at the vote) | Conocer el Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de personas y el tráfico… | prostitution and trafficking, tier 1 |
 | 10 Sep 2025 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Donación y Trasp… · their vote meant: to reconsider the decision to archive the organ donation and transplant reform bill, reopening that decision (read by the free session judge) | organ donation, tier 1 |
 | 10 Sep 2025 | NO | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Donación y Trasp… · their vote meant: against archiving the bill, so it stays alive (read by the free session judge) | organ donation, tier 1 |
-| 28 Nov 2017 | SI | Revolución Ciudadana (as listed, not at the vote) | Informe de la Comisión Especializada Permanente del Régimen Económico y Tributario y su Regulación y Control referente a la Proforma Presup… | sex-based rights, tier 2 |
-| 28 Nov 2017 | SI | Revolución Ciudadana (as listed, not at the vote) | Informe de la Comisión Especializada Permanente del Régimen Económico y Tributario y su Regulación y Control referente a la Proforma Presup… | sex-based rights, tier 2 |
-| 26 Nov 2017 | SI | Revolución Ciudadana (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica Integral para Prevenir y Erradicar la Violencia de Género contra las Mujeres / Aprobación del P… | sex-based rights, tier 2 |
+| 9 Mar 2021 | ABSTENCION | Revolución Ciudadana (as listed, not at the vote) | Informe de Segundo Debate del Proyecto de Ley Orgánica Reformatoria de la Ley Orgánica de Educación Intercultural / Aprobación del Proyecto… | parental rights and education, tier 2 |
+| 10 Dec 2020 | SI | Revolución Ciudadana (as listed, not at the vote) | Informe de Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación / Aprobación del Proyecto de Ley Orgá… · their vote meant: to approve the text “Informe de Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de…” at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 27 Aug 2020 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver sobre el Informe No Vinculante de la Comisión Multipartidista de Investigación de las denuncias presentadas en contra de… | free speech and civil liberties, tier 1 |
+| 25 Aug 2020 | NO | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver sobre el Informe para Segundo Debate del Proyecto de Código Orgánico de Salud / Reconsideración de lo resuelto por el Pl… | abortion, tier 2 |
+| 25 Aug 2020 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver sobre el Informe para Segundo Debate del Proyecto de Código Orgánico de Salud / Aprobación del Proyecto de Código Orgáni… | abortion, tier 2 |
+| 17 Sep 2019 | SI | Revolución Ciudadana (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica Reformatoria del Código Integral Penal / Moción Número Dos: Aprobación de los artículos 33, 34… · their vote meant: to approve the text “Segundo Debate del Proyecto de Ley Orgánica Reformatoria del Código Integral Penal” at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 14 Feb 2019 | NO | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver sobre la Objeción Parcial al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación / Moción para el al… | free speech and civil liberties, tier 1 |
+| 14 Feb 2019 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver sobre la Objeción Parcial al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación / Moción para la ra… | free speech and civil liberties, tier 1 |
+| 14 Feb 2019 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver sobre la Objeción Parcial al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación / Moción presentada… | free speech and civil liberties, tier 1 |
+| 14 Feb 2019 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver sobre la Objeción Parcial al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación / Moción presentada… | free speech and civil liberties, tier 1 |
+| 10 Jan 2019 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver sobre el Informe No Vinculante respecto de la Objeción Parcial al Proyecto de Ley Orgánica Interpretativa a la Disposici… | parental rights and education, tier 2 |
+| 18 Dec 2018 | NO | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver sobre el Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a Ley Orgánica de Comunicación / Aprobaci… · their vote meant: against approving it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 12 Mar 2018 | SI | Revolución Ciudadana (as listed, not at the vote) | Juicio político al Ex Superintendente de la Información y Comunicación, Lcdo. Carlos Alberto Ochoa Hernández / Moción para sancionar con la… | free speech and civil liberties, tier 1 |
+| 23 Jan 2018 | ABSTENCION | Revolución Ciudadana (as listed, not at the vote) | Objeción Parcial del Proyecto de Ley Orgánica Integral para Prevenir y Erradicar la Violencia contra las Mujeres / Moción de allanamiento a… | sex-based rights, tier 2 |
+| 23 Jan 2018 | SI | Revolución Ciudadana (as listed, not at the vote) | Objeción Parcial del Proyecto de Ley Orgánica Integral para Prevenir y Erradicar la Violencia contra las Mujeres / Bloque 3: Ratificaciones… | sex-based rights, tier 2 |
+
+6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (1)
 

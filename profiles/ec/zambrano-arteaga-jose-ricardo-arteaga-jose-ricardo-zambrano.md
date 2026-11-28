@@ -5,18 +5,37 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 - **Party:** not given by the source
 - **Source id:** `ARTEAGA JOSE RICARDO ZAMBRANO`
 
-## Votes on our ground (3)
+## Votes on our ground (25)
 
-Recorded positions (3): “SI” 3.
-By area (every vote): sex-based rights: “SI” 3.
+Recorded positions (25): “SI” 23, “NO” 2.
+By area (every vote): sex-based rights: “SI” 9; parental rights and education: “SI” 4, “NO” 1; free speech and civil liberties: “SI” 9, “NO” 1; organ donation: “SI” 1.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 28 Nov 2017 | SI | not known (as listed, not at the vote) | Informe de la Comisión Especializada Permanente del Régimen Económico y Tributario y su Regulación y Control referente a la Proforma Presup… | sex-based rights, tier 2 |
 | 31 Aug 2017 | SI | not known (as listed, not at the vote) | Aprobación e integración de la Comisión Especializada Ocasional para el tratamiento del Proyecto de Ley Orgánica Integral para Prevenir y E… | sex-based rights, tier 2 |
 | 31 Aug 2017 | SI | not known (as listed, not at the vote) | Aprobación e integración de la Comisión Especializada Ocasional para el tratamiento del Proyecto de Ley Orgánica Integral para Prevenir y E… | sex-based rights, tier 2 |
+| 11 Oct 2016 | SI | not known (as listed, not at the vote) | Proyecto de Resolución para declarar el 14 de octubre como el Día del Donante de Órganos, Tejidos y Células / Aprobación del Proyecto de Re… | organ donation, tier 2 |
+| 13 Jul 2016 | SI | not known (as listed, not at the vote) | Designación de los delegados para la selección y designación de las y los Consejeros principales y suplentes, representantes de la sociedad… | sex-based rights, tier 1 |
+| 13 Jul 2016 | SI | not known (as listed, not at the vote) | Designación de los delegados para la selección y designación de las y los Consejeros principales y suplentes, representantes de la sociedad… | sex-based rights, tier 1 |
+| 5 Jul 2016 | SI | not known (as listed, not at the vote) | Proyecto de Resolución para la Erradicación y Prevención de la Violencia de Género ejercida contra Niñas, Niños, Adolescentes y Mujeres en… | sex-based rights, tier 2 |
+| 28 Jan 2016 | SI | not known (as listed, not at the vote) | Objeción Parcial del señor Presidente de la República al Proyecto de Ley Orgánica de Gestión de la Identidad y Datos Civiles / Allanamiento… | sex-based rights, tier 2 |
+| 25 Nov 2015 | SI | not known (as listed, not at the vote) | Proyecto de Resolución por el Día Internacional de la eliminación de la violencia contra la Mujer / Aprobación del Proyecto de Resolución p… | sex-based rights, tier 2 |
+| 18 Aug 2015 | SI | not known (as listed, not at the vote) | Objeción Parcial al Proyecto de Ley Reformatoria a la Ley Orgánica de Educación Intercultural / Allanamiento total a la Objeción Parcial al… | parental rights and education, tier 2 |
+| 25 Nov 2014 | SI | not known (as listed, not at the vote) | Proyecto de Resolución referente al "Día Internacional de la Eliminación de la Violencia contra la Mujer" / Aprobación del Proyecto de Reso… | sex-based rights, tier 2 |
+| 17 Dec 2013 | NO | not known (as listed, not at the vote) | Disposiciones Generales, Transitorias, Reformatorias, Derogatorias y Final COIP / Reconsideración del Libro III, Ejecución, que contiene ci… | parental rights and education, tier 2 |
+| 17 Dec 2013 | SI | not known (as listed, not at the vote) | Disposiciones Generales, Transitorias, Reformatorias, Derogatorias y Final COIP / Reformas al Código Orgánico de la Niñez y Adolescencia, C… | parental rights and education, tier 2 |
+| 29 Oct 2013 | SI | not known (as listed, not at the vote) | Primer debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Educación Intercultural y a la Ley Orgánica de Educación Super… | parental rights and education, tier 2 |
+| 11 Sep 2013 | SI | not known (as listed, not at the vote) | Primer debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Educación Intercultural / Archivo del Proyecto de Ley Orgánica… | parental rights and education, tier 2 |
+| 14 Jun 2013 | NO | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / RECONSIDERACION DE LAS VOTACIONES DE LA LEY DE COMUNICACION · their vote meant: against approving it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 14 Jun 2013 | SI | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / DISPOSICIONES DEROGATORIAS, TRANSITORIAS Y FINALES · their vote meant: to approve the text “Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación” at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 14 Jun 2013 | SI | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO VI · their vote meant: to approve the text “Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación” at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 14 Jun 2013 | SI | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO V · their vote meant: to approve the text “Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación” at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 14 Jun 2013 | SI | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO IV · their vote meant: to approve the text “Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación” at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+
+5 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -5,15 +5,18 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 - **Party:** not given by the source
 - **Source id:** `HOMERO JORGE MACHADO YUNDA`
 
-## Votes on our ground (5)
+## Votes on our ground (8)
 
-Recorded positions (5): “SI” 5.
-By area (every vote): sex-based rights: “SI” 5.
+Recorded positions (8): “SI” 8.
+By area (every vote): sex-based rights: “SI” 7; free speech and civil liberties: “SI” 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 12 Mar 2018 | SI | not known (as listed, not at the vote) | Juicio político al Ex Superintendente de la Información y Comunicación, Lcdo. Carlos Alberto Ochoa Hernández / Moción para sancionar con la… | free speech and civil liberties, tier 1 |
+| 23 Jan 2018 | SI | not known (as listed, not at the vote) | Objeción Parcial del Proyecto de Ley Orgánica Integral para Prevenir y Erradicar la Violencia contra las Mujeres / Bloque 1: Allanamientos… | sex-based rights, tier 2 |
+| 23 Jan 2018 | SI | not known (as listed, not at the vote) | Objeción Parcial del Proyecto de Ley Orgánica Integral para Prevenir y Erradicar la Violencia contra las Mujeres / Moción presentada por el… | sex-based rights, tier 2 |
 | 28 Nov 2017 | SI | not known (as listed, not at the vote) | Informe de la Comisión Especializada Permanente del Régimen Económico y Tributario y su Regulación y Control referente a la Proforma Presup… | sex-based rights, tier 2 |
 | 28 Nov 2017 | SI | not known (as listed, not at the vote) | Informe de la Comisión Especializada Permanente del Régimen Económico y Tributario y su Regulación y Control referente a la Proforma Presup… | sex-based rights, tier 2 |
 | 26 Nov 2017 | SI | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica Integral para Prevenir y Erradicar la Violencia de Género contra las Mujeres / Aprobación del P… | sex-based rights, tier 2 |

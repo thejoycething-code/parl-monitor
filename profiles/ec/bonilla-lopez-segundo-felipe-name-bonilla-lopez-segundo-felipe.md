@@ -5,15 +5,16 @@ Ecuador. From the parliamentary monitor's store; positions are as the record giv
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
 
-## Votes on our ground (1)
+## Votes on our ground (2)
 
-Recorded positions (1): “SI” 1.
-By area (every vote): sex-based rights: “SI” 1.
+Recorded positions (2): “SI” 2.
+By area (every vote): sex-based rights: “SI” 1; free speech and civil liberties: “SI” 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 26 Jan 2021 | SI | not known (as listed, not at the vote) | Informe No Vinculante de la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica Reformatoria de la Ley Orgánica de… | free speech and civil liberties, tier 1 |
 | 26 Nov 2017 | SI | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica Integral para Prevenir y Erradicar la Violencia de Género contra las Mujeres / Aprobación del P… | sex-based rights, tier 2 |
 
 ## Notes

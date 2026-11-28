@@ -1,57 +1,57 @@
 # Ecuador: member profiles
 
-Store read 14 November 2026. 884 member(s) listed (sitting, or with a record), 379 with a record on our ground (a profile each); 65 vote(s) on our ground in the store.
-122 vote position(s) name someone not matched to exactly one listed member; they are shown under the printed name.
+Store read 28 November 2026. 1029 member(s) listed (sitting, or with a record), 744 with a record on our ground (a profile each); 65 vote(s) on our ground in the store.
+778 vote position(s) name someone not matched to exactly one listed member; they are shown under the printed name.
 
 | Member | Party | Chamber | Constituency or region | Votes | Authored | Questions |
 |---|---|---|---|---|---|---|
 | ABAD MOROCHO MERCEDES LUZMILA |  | Asamblea Nacional |  |  |  |  |
-| ABAD VELEZ RAUL |  | Asamblea Nacional |  |  |  |  |
+| [ABAD VELEZ RAUL](abad-velez-raul-abad-raul-velez.md) |  | Asamblea Nacional |  | 25 |  |  |
 | ABAD VERDUGO JOEL EDUARDO |  | Asamblea Nacional |  |  |  |  |
 | ABEDRABBO GARCÍA JORGE FARAH |  | Asamblea Nacional |  |  |  |  |
-| ABRIL ABRIL JAIME HERIBERTO |  | Asamblea Nacional |  |  |  |  |
-| ACACHO GONZALEZ PEPE LUIS |  | Asamblea Nacional |  |  |  |  |
+| [ABRIL ABRIL JAIME HERIBERTO](abril-abril-jaime-heriberto-abril-abril-heriberto-jaime.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [ACACHO GONZALEZ PEPE LUIS](acacho-gonzalez-pepe-luis-acacho-gonzalez-luis-pepe.md) |  | Asamblea Nacional |  | 24 |  |  |
 | ACAITURRI VILLA VARAS JORGE ENRIQUE |  | Asamblea Nacional |  |  |  |  |
-| ACERO LANCHIMBA ESTHELA LILIANA |  | Asamblea Nacional |  |  |  |  |
+| [ACERO LANCHIMBA ESTHELA LILIANA](acero-lanchimba-esthela-liliana-acero-esthela-lanchimba-liliana.md) |  | Asamblea Nacional |  | 21 |  |  |
 | ACHI SIBRI AUDY MARCELO |  | Asamblea Nacional |  |  |  |  |
 | ACOSTA ESPINOZA ALBERTO JOSE |  | Asamblea Nacional |  |  |  |  |
 | ACOSTA JARAMILLO DIANA |  | Asamblea Nacional |  |  |  |  |
 | [Adrián Ernesto Castro Piedra](adrian-ernesto-castro-piedra-adrian-castro-ernesto-piedra.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Azuay | 5 |  |  |
-| [AGUALSACA GUAMAN JOSE CLEMENTE](agualsaca-guaman-jose-clemente-agualsaca-clemente-guaman-jose.md) |  | Asamblea Nacional |  | 2 |  |  |
+| [AGUALSACA GUAMAN JOSE CLEMENTE](agualsaca-guaman-jose-clemente-agualsaca-clemente-guaman-jose.md) |  | Asamblea Nacional |  | 11 |  |  |
 | AGUILAR JIMÉNEZ SANTIAGO DAVID |  | Asamblea Nacional |  |  |  |  |
-| AGUILAR PLACIDO ARMANDO |  | Asamblea Nacional |  |  |  |  |
-| AGUILAR TORRES MANUEL RAMIRO |  | Asamblea Nacional |  |  |  |  |
-| [AGUIÑAGA VALLEJO MARCELA PAOLA](aguinaga-vallejo-marcela-paola-aguinaga-marcela-paola-vallejo.md) |  | Asamblea Nacional |  | 4 |  |  |
-| AGUIRRE CORDERO ESTUARDO FERNANDO |  | Asamblea Nacional |  |  |  |  |
-| AGUIRRE HIDALGO DORA ANADELA |  | Asamblea Nacional |  |  |  |  |
+| [AGUILAR PLACIDO ARMANDO](aguilar-placido-armando-aguilar-armando-placido.md) |  | Asamblea Nacional |  | 25 |  |  |
+| [AGUILAR TORRES MANUEL RAMIRO](aguilar-torres-manuel-ramiro-aguilar-manuel-ramiro-torres.md) |  | Asamblea Nacional |  | 23 |  |  |
+| [AGUIÑAGA VALLEJO MARCELA PAOLA](aguinaga-vallejo-marcela-paola-aguinaga-marcela-paola-vallejo.md) |  | Asamblea Nacional |  | 49 |  |  |
+| [AGUIRRE CORDERO ESTUARDO FERNANDO](aguirre-cordero-estuardo-fernando.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [AGUIRRE HIDALGO DORA ANADELA](aguirre-hidalgo-dora-anadela-aguirre-anadela-dora-hidalgo.md) |  | Asamblea Nacional |  | 27 |  |  |
 | ALARCON ESTUPIÑAN FERNANDO |  | Asamblea Nacional |  |  |  |  |
-| [ALARCÓN GUILLÍN FREDY OSCAR](alarcon-guillin-fredy-oscar-alarcon-fredy-guillin-oscar.md) |  | Asamblea Nacional |  | 5 |  |  |
+| [ALARCÓN GUILLÍN FREDY OSCAR](alarcon-guillin-fredy-oscar-alarcon-fredy-guillin-oscar.md) |  | Asamblea Nacional |  | 26 |  |  |
 | ÁLAVA MOREIRA MARÍA VANESSA |  | Asamblea Nacional |  |  |  |  |
-| ALBAN TORRES MARIANA DEL ROCIO |  | Asamblea Nacional |  |  |  |  |
-| [ALBORNOZ VINTIMILLA CLAUDIO ESTEBAN](albornoz-vintimilla-claudio-esteban-albornoz-claudio-esteban-vintimilla.md) |  | Asamblea Nacional |  | 4 |  |  |
+| [ALBAN TORRES MARIANA DEL ROCIO](alban-torres-mariana-del-rocio-alban-del-mariana-rocio-torres.md) |  | Asamblea Nacional |  | 20 |  |  |
+| [ALBORNOZ VINTIMILLA CLAUDIO ESTEBAN](albornoz-vintimilla-claudio-esteban-albornoz-claudio-esteban-vintimilla.md) |  | Asamblea Nacional |  | 27 |  |  |
 | ALCIVAR JAIME EDUARDO |  | Asamblea Nacional |  |  |  |  |
 | ALCIVAR MERA FELIX ANDRES |  | Asamblea Nacional |  |  |  |  |
-| [ALEAGA SANTOS RONNY XAVIER](aleaga-santos-ronny-xavier-aleaga-ronny-santos-xavier.md) |  | Asamblea Nacional |  | 2 |  |  |
+| [ALEAGA SANTOS RONNY XAVIER](aleaga-santos-ronny-xavier-aleaga-ronny-santos-xavier.md) |  | Asamblea Nacional |  | 14 |  |  |
 | [Alejandro Lorenzo Vanegas Cortazar](alejandro-lorenzo-vanegas-cortazar-alejandro-cortazar-lorenzo-vanegas.md) | Revolución Ciudadana | Asamblea Nacional | Guayas | 5 |  |  |
 | [Alex Fabricio Toapanta Jami](alex-fabricio-toapanta-jami-alex-fabricio-jami-toapanta.md) | Pachakutik | Asamblea Nacional | Cotopaxi | 5 |  |  |
 | [Alex Steven Morán Galarza](alex-steven-moran-galarza-alex-galarza-moran-steven.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Guayas | 4 |  |  |
-| ALMEIDA MORAN LUIS FERNANDO |  | Asamblea Nacional |  |  |  |  |
-| ALTAFUYA LOOR LINDER MAXIMILIANO |  | Asamblea Nacional |  |  |  |  |
+| [ALMEIDA MORAN LUIS FERNANDO](almeida-moran-luis-fernando-almeida-fernando-luis-moran.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [ALTAFUYA LOOR LINDER MAXIMILIANO](altafuya-loor-linder-maximiliano-altafuya-linder-loor-maximiliano.md) |  | Asamblea Nacional |  | 3 |  |  |
 | ALVARADO CAMPI LUIS RICARDO |  | Asamblea Nacional |  |  |  |  |
-| ALVARADO CARRION ROSANA |  | Asamblea Nacional |  |  |  |  |
+| [ALVARADO CARRION ROSANA](alvarado-carrion-rosana.md) |  | Asamblea Nacional |  | 25 |  |  |
 | ALVARADO HUMBERTO |  | Asamblea Nacional |  |  |  |  |
 | ÁLVAREZ GRANDA JORGE HERMEL |  | Asamblea Nacional |  |  |  |  |
 | [Amable Antonio Chica Valencia](amable-antonio-chica-valencia.md) | Revolución Ciudadana | Asamblea Nacional | Esmeraldas | 1 |  |  |
-| AMORES FLORES BETTY MERCEDES |  | Asamblea Nacional |  |  |  |  |
+| [AMORES FLORES BETTY MERCEDES](amores-flores-betty-mercedes-amores-betty-flores-mercedes.md) |  | Asamblea Nacional |  | 3 |  |  |
 | [Ana Belén Terán Lamán](ana-belen-teran-laman-ana-belen-laman-teran.md) | Partido Social Cristiano | Asamblea Nacional | Los Ríos | 1 |  |  |
 | [Ana Belén Yela Duarte](ana-belen-yela-duarte-ana-belen-duarte-yela.md) | Revolución Ciudadana | Asamblea Nacional | Guayas | 5 |  |  |
 | [Ana Cecilia Herrera Gómez](ana-cecilia-herrera-gomez-ana-cecilia-gomez-herrera.md) | Revolución Ciudadana | Asamblea Nacional | Cotopaxi | 5 |  |  |
 | [Ana Cristina Guim Alfago](ana-cristina-guim-alfago-alfago-ana-cristina-guim.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Guayas | 1 |  |  |
 | [Ana María Raffo Guevara](ana-maria-raffo-guevara-ana-guevara-maria-raffo.md) | Revolución Ciudadana | Asamblea Nacional | Guayas | 4 |  |  |
-| ANDINO REINOSO MAURO EDMUNDO |  | Asamblea Nacional |  |  |  |  |
-| ANDINO ROBALINO ANGELICA MARIA |  | Asamblea Nacional |  |  |  |  |
-| [ANDRADE MUÑOZ WILMA PIEDAD](andrade-munoz-wilma-piedad-andrade-munoz-piedad-wilma.md) |  | Asamblea Nacional |  | 5 |  |  |
-| ANDRADE VARELA JUPITER GOZOSO DE LA CRUZ |  | Asamblea Nacional |  |  |  |  |
+| [ANDINO REINOSO MAURO EDMUNDO](andino-reinoso-mauro-edmundo-andino-edmundo-mauro-reinoso.md) |  | Asamblea Nacional |  | 26 |  |  |
+| [ANDINO ROBALINO ANGELICA MARIA](andino-robalino-angelica-maria-andino-angelica-maria-robalino.md) |  | Asamblea Nacional |  | 2 |  |  |
+| [ANDRADE MUÑOZ WILMA PIEDAD](andrade-munoz-wilma-piedad-andrade-munoz-piedad-wilma.md) |  | Asamblea Nacional |  | 20 |  |  |
+| [ANDRADE VARELA JUPITER GOZOSO DE LA CRUZ](andrade-varela-jupiter-gozoso-de-la-cruz-andrade-cruz-de-gozoso-jupiter-la-varela.md) |  | Asamblea Nacional |  | 17 |  |  |
 | ANDRADE VITERI TRAJANO |  | Asamblea Nacional |  |  |  |  |
 | [Andres Felipe Castillo Maldonado](andres-felipe-castillo-maldonado-andres-castillo-felipe-maldonado.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Pichincha | 2 |  |  |
 | [Anelisse Josebeth Jaramillo Rodríguez](anelisse-josebeth-jaramillo-rodriguez-anelisse-jaramillo-josebeth-rodriguez.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Loja | 5 |  |  |
@@ -62,85 +62,85 @@ Store read 14 November 2026. 884 member(s) listed (sitting, or with a record), 3
 | AQUINO MERCHÁN MARÍA DEL CARMEN |  | Asamblea Nacional |  |  |  |  |
 | ARAUJO NOBOA MARÍA FERNANDA |  | Asamblea Nacional |  |  |  |  |
 | ARBOLEDA AMANDA GUADALUPE |  | Asamblea Nacional |  |  |  |  |
-| ARCE PLUAS ALEXANDRA MANUELA |  | Asamblea Nacional |  |  |  |  |
+| [ARCE PLUAS ALEXANDRA MANUELA](arce-pluas-alexandra-manuela-alexandra-arce-manuela-pluas.md) |  | Asamblea Nacional |  | 12 |  |  |
 | ARCENTALES DUEÑAS OSCAR EDUARDO |  | Asamblea Nacional |  |  |  |  |
-| ARGUELLO TROYA BLANCA AZUCENA |  | Asamblea Nacional |  |  |  |  |
+| [ARGUELLO TROYA BLANCA AZUCENA](arguello-troya-blanca-azucena-arguello-azucena-blanca-troya.md) |  | Asamblea Nacional |  | 21 |  |  |
 | ARIAS ARIAS NATHALIE ANDREA |  | Asamblea Nacional |  |  |  |  |
-| [ARIAS FERNÁNDEZ VERÓNICA ELIZABETH](arias-fernandez-veronica-elizabeth-arias-elizabeth-fernandez-veronica.md) |  | Asamblea Nacional |  | 4 |  |  |
-| [ARIAS RAMÍREZ ALBERTO JESÚS](arias-ramirez-alberto-jesus-alberto-arias-jesus-ramirez.md) |  | Asamblea Nacional |  | 4 |  |  |
+| [ARIAS FERNÁNDEZ VERÓNICA ELIZABETH](arias-fernandez-veronica-elizabeth-arias-elizabeth-fernandez-veronica.md) |  | Asamblea Nacional |  | 30 |  |  |
+| [ARIAS RAMÍREZ ALBERTO JESÚS](arias-ramirez-alberto-jesus-alberto-arias-jesus-ramirez.md) |  | Asamblea Nacional |  | 35 |  |  |
 | [Arisdely Paola Parrales Yagual](arisdely-paola-parrales-yagual.md) | Revolución Ciudadana | Asamblea Nacional | Santa Elena | 2 |  |  |
 | AROTINGO CUSHCAGUA ROSA MARGARITA |  | Asamblea Nacional |  |  |  |  |
-| [ARREGUI RUEDA MARCIA CECILIA](arregui-rueda-marcia-cecilia-arregui-cecilia-marcia-rueda.md) |  | Asamblea Nacional |  | 3 |  |  |
-| [ARTEAGA MUÑOZ KARINA CECILIA](arteaga-munoz-karina-cecilia-arteaga-cecilia-karina-munoz.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [ARREGUI RUEDA MARCIA CECILIA](arregui-rueda-marcia-cecilia-arregui-cecilia-marcia-rueda.md) |  | Asamblea Nacional |  | 39 |  |  |
+| [ARTEAGA MUÑOZ KARINA CECILIA](arteaga-munoz-karina-cecilia-arteaga-cecilia-karina-munoz.md) |  | Asamblea Nacional |  | 22 |  |  |
 | ASAN FRANCISCO |  | Asamblea Nacional |  |  |  |  |
-| [ASÁN WONSANG JOSÉ FRANCISCO](asan-wonsang-jose-francisco-asan-francisco-jose-wonsang.md) |  | Asamblea Nacional |  | 5 |  |  |
+| [ASÁN WONSANG JOSÉ FRANCISCO](asan-wonsang-jose-francisco-asan-francisco-jose-wonsang.md) |  | Asamblea Nacional |  | 13 |  |  |
 | ASTUDILLO BARREZUETA MARÍA FERNANDA |  | Asamblea Nacional |  |  |  |  |
-| [ASTUDILLO LOOR LINA GLORIA](astudillo-loor-lina-gloria-astudillo-gloria-lina-loor.md) |  | Asamblea Nacional |  | 3 |  |  |
-| ATAMAINT WAMPUTSAR SHIRAM DIANA |  | Asamblea Nacional |  |  |  |  |
+| [ASTUDILLO LOOR LINA GLORIA](astudillo-loor-lina-gloria-astudillo-gloria-lina-loor.md) |  | Asamblea Nacional |  | 25 |  |  |
+| [ATAMAINT WAMPUTSAR SHIRAM DIANA](atamaint-wamputsar-shiram-diana-atamaint-diana-shiram-wamputsar.md) |  | Asamblea Nacional |  | 3 |  |  |
 | AULLA LLERENA CARLOS PAÚL |  | Asamblea Nacional |  |  |  |  |
-| AUQUILLA ORTEGA RAÚL VICENTE |  | Asamblea Nacional |  |  |  |  |
+| [AUQUILLA ORTEGA RAÚL VICENTE](auquilla-ortega-raul-vicente.md) |  | Asamblea Nacional |  | 47 |  |  |
 | AVILA PORTOCARRERO ABEL PATRICIO |  | Asamblea Nacional |  |  |  |  |
-| [AZUERO RODAS ELISEO ALEXIS](azuero-rodas-eliseo-alexis-alexis-azuero-eliseo-rodas.md) |  | Asamblea Nacional |  | 4 |  |  |
+| [AZUERO RODAS ELISEO ALEXIS](azuero-rodas-eliseo-alexis-alexis-azuero-eliseo-rodas.md) |  | Asamblea Nacional |  | 14 |  |  |
 | BACIGALUPO BUENAVENTURA DALTON EMORY |  | Asamblea Nacional |  |  |  |  |
 | [BAYAS URIARTE JADIRA DEL ROSARIO](bayas-uriarte-jadira-del-rosario-bayas-del-jadira-rosario-uriarte.md) |  | Asamblea Nacional |  | 3 |  |  |
 | BEDÓN ÁLVAREZ GABRIEL HUMBERTO |  | Asamblea Nacional |  |  |  |  |
-| [BENAVIDES ZAMBRANO ZOILA TERESA](benavides-zambrano-zoila-teresa-benavides-teresa-zambrano-zoila.md) |  | Asamblea Nacional |  | 4 |  |  |
+| [BENAVIDES ZAMBRANO ZOILA TERESA](benavides-zambrano-zoila-teresa-benavides-teresa-zambrano-zoila.md) |  | Asamblea Nacional |  | 50 |  |  |
 | BENÍTEZ CALVA EDGAR GEOVANNY |  | Asamblea Nacional |  |  |  |  |
-| [BERGMANN REYNA CARLOS ALBERTO](bergmann-reyna-carlos-alberto-alberto-bergmann-carlos-reyna.md) |  | Asamblea Nacional |  | 4 |  |  |
-| [BERNAL BERNAL ESTEBAN REMIGIO](bernal-bernal-esteban-remigio.md) |  | Asamblea Nacional |  | 2 |  |  |
+| [BERGMANN REYNA CARLOS ALBERTO](bergmann-reyna-carlos-alberto-alberto-bergmann-carlos-reyna.md) |  | Asamblea Nacional |  | 47 |  |  |
+| [BERNAL BERNAL ESTEBAN REMIGIO](bernal-bernal-esteban-remigio.md) |  | Asamblea Nacional |  | 6 |  |  |
 | BERREZUETA CARRIÓN LEONARDO RENATO |  | Asamblea Nacional |  |  |  |  |
 | [Bertha Betsabé Vélez Vélez](bertha-betsabe-velez-velez.md) | Revolución Ciudadana | Asamblea Nacional | Manabí | 4 |  |  |
 | [Blasco Remigio Luna Arévalo](blasco-remigio-luna-arevalo-arevalo-blasco-luna-remigio.md) | Revolución Ciudadana | Asamblea Nacional | Cañar | 5 |  |  |
 | BOHORQUEZ BORBUA ELSA XIMENA |  | Asamblea Nacional |  |  |  |  |
 | BOHÓRQUEZ TAPIA MANUEL OSWAL |  | Asamblea Nacional |  |  |  |  |
-| BONILLA SALCEDO VIVIANA |  | Asamblea Nacional |  |  |  |  |
+| [BONILLA SALCEDO VIVIANA](bonilla-salcedo-viviana.md) |  | Asamblea Nacional |  | 14 |  |  |
 | BORJA DIEGO |  | Asamblea Nacional |  |  |  |  |
-| BORJA PEREZ GALO |  | Asamblea Nacional |  |  |  |  |
+| [BORJA PEREZ GALO](borja-perez-galo-borja-galo-perez.md) |  | Asamblea Nacional |  | 24 |  |  |
 | BORRAR BORRAR BORRAR |  | Asamblea Nacional |  |  |  |  |
 | BORRAR BORRAR BORRAR BORRAR |  | Asamblea Nacional |  |  |  |  |
 | BORRAR BURBANO MONTENETRO FELIX FERNANDO |  | Asamblea Nacional |  |  |  |  |
-| BRAVO RAMIREZ MARIA LORENA |  | Asamblea Nacional |  |  |  |  |
-| BRITO MENDOZA MÓNICA CRISTINA |  | Asamblea Nacional |  |  |  |  |
-| BRUNNER ARDILA YANDRI GUSTAVO |  | Asamblea Nacional |  |  |  |  |
-| BUCARAM PULLEY ABDALA JAIME |  | Asamblea Nacional |  |  |  |  |
+| [BRAVO RAMIREZ MARIA LORENA](bravo-ramirez-maria-lorena-bravo-lorena-maria-ramirez.md) |  | Asamblea Nacional |  | 6 |  |  |
+| [BRITO MENDOZA MÓNICA CRISTINA](brito-mendoza-monica-cristina-brito-cristina-mendoza-monica.md) |  | Asamblea Nacional |  | 29 |  |  |
+| [BRUNNER ARDILA YANDRI GUSTAVO](brunner-ardila-yandri-gustavo-ardila-brunner-gustavo-yandri.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [BUCARAM PULLEY ABDALA JAIME](bucaram-pulley-abdala-jaime-abdala-bucaram-jaime-pulley.md) |  | Asamblea Nacional |  | 4 |  |  |
 | BUENAÑO RUGEL AMINTA DEL ROSARIO |  | Asamblea Nacional |  |  |  |  |
-| [BUENDÍA HERDOÍZA MARÍA SOLEDAD](buendia-herdoiza-maria-soledad.md) |  | Asamblea Nacional |  | 2 |  |  |
+| [BUENDÍA HERDOÍZA MARÍA SOLEDAD](buendia-herdoiza-maria-soledad.md) |  | Asamblea Nacional |  | 36 |  |  |
 | BUESTAN CARABAJO PAÚL FERNANDO |  | Asamblea Nacional |  |  |  |  |
-| [BURBANO MONTENEGRO FÉLIX FERNANDO](burbano-montenegro-felix-fernando-burbano-felix-fernando-montenegro.md) |  | Asamblea Nacional |  | 5 |  |  |
+| [BURBANO MONTENEGRO FÉLIX FERNANDO](burbano-montenegro-felix-fernando-burbano-felix-fernando-montenegro.md) |  | Asamblea Nacional |  | 30 |  |  |
 | BURGOS CARRERA ARIANNA STEPHANY |  | Asamblea Nacional |  |  |  |  |
-| BUSTAMANTE GARCÍA JUAN FRANCISCO |  | Asamblea Nacional |  |  |  |  |
-| [BUSTAMANTE MONTEROS RUBÉN ALEJANDRO](bustamante-monteros-ruben-alejandro-alejandro-bustamante-monteros-ruben.md) |  | Asamblea Nacional |  | 5 |  |  |
-| BUSTAMANTE PONCE FERNANDO XAVIER |  | Asamblea Nacional |  |  |  |  |
-| BUSTOS CHILIQUINGA ARCADIO |  | Asamblea Nacional |  |  |  |  |
+| [BUSTAMANTE GARCÍA JUAN FRANCISCO](bustamante-garcia-juan-francisco-bustamante-francisco-garcia-juan.md) |  | Asamblea Nacional |  | 14 |  |  |
+| [BUSTAMANTE MONTEROS RUBÉN ALEJANDRO](bustamante-monteros-ruben-alejandro-alejandro-bustamante-monteros-ruben.md) |  | Asamblea Nacional |  | 27 |  |  |
+| [BUSTAMANTE PONCE FERNANDO XAVIER](bustamante-ponce-fernando-xavier-bustamante-fernando-ponce-xavier.md) |  | Asamblea Nacional |  | 15 |  |  |
+| [BUSTOS CHILIQUINGA ARCADIO](bustos-chiliquinga-arcadio-arcadio-bustos-chiliquinga.md) |  | Asamblea Nacional |  | 19 |  |  |
 | [BUSTOS SALAZAR JANETH KATHERINE](bustos-salazar-janeth-katherine-bustos-janeth-katherine-salazar.md) |  | Asamblea Nacional |  | 2 |  |  |
 | CABASCANGO COLLAGUAZO JOSÉ FERNANDO |  | Asamblea Nacional |  |  |  |  |
-| [CABEZAS GUERRERO ELIZABETH ENRIQUETA](cabezas-guerrero-elizabeth-enriqueta-cabezas-elizabeth-enriqueta-guerrero.md) |  | Asamblea Nacional |  | 3 |  |  |
-| CABEZAS RODRIGUEZ CARMEN IRINA |  | Asamblea Nacional |  |  |  |  |
+| [CABEZAS GUERRERO ELIZABETH ENRIQUETA](cabezas-guerrero-elizabeth-enriqueta-cabezas-elizabeth-enriqueta-guerrero.md) |  | Asamblea Nacional |  | 26 |  |  |
+| [CABEZAS RODRIGUEZ CARMEN IRINA](cabezas-rodriguez-carmen-irina-cabezas-carmen-irina-rodriguez.md) |  | Asamblea Nacional |  | 3 |  |  |
 | CABRERA PALACIOS HUGO MARCELO |  | Asamblea Nacional |  |  |  |  |
-| CACERES CORTEZ ROMULO FERNANDO |  | Asamblea Nacional |  |  |  |  |
+| [CACERES CORTEZ ROMULO FERNANDO](caceres-cortez-romulo-fernando-caceres-cortez-fernando-romulo.md) |  | Asamblea Nacional |  | 3 |  |  |
 | CADENA CARRERA MARLON WULESTER |  | Asamblea Nacional |  |  |  |  |
-| [CADENA HUERTAS FRANCISCO JAVIER](cadena-huertas-francisco-javier-cadena-francisco-huertas-javier.md) |  | Asamblea Nacional |  | 5 |  |  |
-| [CADENA VÉLEZ KARLA GABRIELA](cadena-velez-karla-gabriela-cadena-gabriela-karla-velez.md) |  | Asamblea Nacional |  | 2 |  |  |
-| CADENA VILLAREAL JOHNATAN LEANDRO |  | Asamblea Nacional |  |  |  |  |
+| [CADENA HUERTAS FRANCISCO JAVIER](cadena-huertas-francisco-javier-cadena-francisco-huertas-javier.md) |  | Asamblea Nacional |  | 27 |  |  |
+| [CADENA VÉLEZ KARLA GABRIELA](cadena-velez-karla-gabriela-cadena-gabriela-karla-velez.md) |  | Asamblea Nacional |  | 14 |  |  |
+| [CADENA VILLAREAL JOHNATAN LEANDRO](cadena-villareal-johnatan-leandro-cadena-johnatan-leandro-villareal.md) |  | Asamblea Nacional |  | 3 |  |  |
 | CAICEDO LALY YADIRA |  | Asamblea Nacional |  |  |  |  |
 | CALAPUCHA GREFA EFRÉN NOÉ |  | Asamblea Nacional |  |  |  |  |
-| CALDERON SALTOS RICHARD OSWALDO |  | Asamblea Nacional |  |  |  |  |
-| CALLE ANDRADE MARIA AUGUSTA |  | Asamblea Nacional |  |  |  |  |
-| [CALLE VERZOZI HERMUY](calle-verzozi-hermuy-calle-hermuy-verzozi.md) |  | Asamblea Nacional |  | 2 |  |  |
-| [CALLEJAS BARONA FERNANDO](callejas-barona-fernando-barona-callejas-fernando.md) |  | Asamblea Nacional |  | 4 |  |  |
+| [CALDERON SALTOS RICHARD OSWALDO](calderon-saltos-richard-oswaldo-calderon-oswaldo-richard-saltos.md) |  | Asamblea Nacional |  | 8 |  |  |
+| [CALLE ANDRADE MARIA AUGUSTA](calle-andrade-maria-augusta-andrade-augusta-calle-maria.md) |  | Asamblea Nacional |  | 25 |  |  |
+| [CALLE VERZOZI HERMUY](calle-verzozi-hermuy-calle-hermuy-verzozi.md) |  | Asamblea Nacional |  | 26 |  |  |
+| [CALLEJAS BARONA FERNANDO](callejas-barona-fernando-barona-callejas-fernando.md) |  | Asamblea Nacional |  | 25 |  |  |
 | CALO CAISALITIN PETER FERNANDO |  | Asamblea Nacional |  |  |  |  |
 | CALVAS JORGE EDUARDO |  | Asamblea Nacional |  |  |  |  |
 | CAMACHO DÁVILA JUAN CARLOS |  | Asamblea Nacional |  |  |  |  |
-| [CAMBALA MONTECE CARLOS ALBERTO](cambala-montece-carlos-alberto-alberto-cambala-carlos-montece.md) |  | Asamblea Nacional |  | 5 |  |  |
+| [CAMBALA MONTECE CARLOS ALBERTO](cambala-montece-carlos-alberto-alberto-cambala-carlos-montece.md) |  | Asamblea Nacional |  | 31 |  |  |
 | [Camila Anahi Cueva Toro](camila-anahi-cueva-toro-anahi-camila-cueva-toro.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Cotopaxi | 5 |  |  |
 | Camila León | Acción Democrática Nacional (ADN) | Asamblea Nacional | Azuay |  |  |  |
-| [CAMPAIN BRAMBILLA RINA ASUNCIÓN](campain-brambilla-rina-asuncion-asuncion-brambilla-campain-rina.md) |  | Asamblea Nacional |  | 3 |  |  |
-| [CAMPOVERDE GONZÁLEZ RAÚL FREDDY BOLÍVAR](campoverde-gonzalez-raul-freddy-bolivar-bolivar-campoverde-freddy-gonzalez-raul.md) |  | Asamblea Nacional |  | 1 |  |  |
-| [CAMPOVERDE ROBLES EMILIO ABSALÓN](campoverde-robles-emilio-absalon-absalon-campoverde-emilio-robles.md) |  | Asamblea Nacional |  | 5 |  |  |
+| [CAMPAIN BRAMBILLA RINA ASUNCIÓN](campain-brambilla-rina-asuncion-asuncion-brambilla-campain-rina.md) |  | Asamblea Nacional |  | 26 |  |  |
+| [CAMPOVERDE GONZÁLEZ RAÚL FREDDY BOLÍVAR](campoverde-gonzalez-raul-freddy-bolivar-bolivar-campoverde-freddy-gonzalez-raul.md) |  | Asamblea Nacional |  | 19 |  |  |
+| [CAMPOVERDE ROBLES EMILIO ABSALÓN](campoverde-robles-emilio-absalon-absalon-campoverde-emilio-robles.md) |  | Asamblea Nacional |  | 28 |  |  |
 | CANALES PROAÑO ELVIRA MARCHIE |  | Asamblea Nacional |  |  |  |  |
-| [CANDELL SOTO JAIME ENRIQUE JIMMY](candell-soto-jaime-enrique-jimmy-candell-enrique-jaime-jimmy-soto.md) |  | Asamblea Nacional |  | 5 |  |  |
+| [CANDELL SOTO JAIME ENRIQUE JIMMY](candell-soto-jaime-enrique-jimmy-candell-enrique-jaime-jimmy-soto.md) |  | Asamblea Nacional |  | 25 |  |  |
 | CANDO DIONICIO |  | Asamblea Nacional |  |  |  |  |
-| [CÁRDENAS ESPINOZA JUAN JORGE](cardenas-espinoza-juan-jorge-cardenas-espinoza-jorge-juan.md) |  | Asamblea Nacional |  | 5 |  |  |
+| [CÁRDENAS ESPINOZA JUAN JORGE](cardenas-espinoza-juan-jorge-cardenas-espinoza-jorge-juan.md) |  | Asamblea Nacional |  | 29 |  |  |
 | [Carlos Alberto Gavilánez Muñoz](carlos-alberto-gavilanez-munoz-alberto-carlos-gavilanez-munoz.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Los Ríos | 2 |  |  |
 | [Carlos Alfredo Pulley Iturralde](carlos-alfredo-pulley-iturralde-alfredo-carlos-iturralde-pulley.md) | Partido Social Cristiano | Asamblea Nacional | Santa Elena | 1 |  |  |
 | [Carlos Enrique Vargas Quijano](carlos-enrique-vargas-quijano-carlos-enrique-quijano-vargas.md) |  | Asamblea Nacional | Guayas | 3 |  |  |
@@ -148,41 +148,41 @@ Store read 14 November 2026. 884 member(s) listed (sitting, or with a record), 3
 | [Carlos Steve Villacrés Salazar](carlos-steve-villacres-salazar-carlos-salazar-steve-villacres.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Sucumbíos | 5 |  |  |
 | Carmen Tiupul Urquizo | Pachakutik | Asamblea Nacional | Chimborazo |  |  |  |
 | CARRASCO YEPEZ MARIA DEL CARMEN |  | Asamblea Nacional |  |  |  |  |
-| CARRILLO BETTY |  | Asamblea Nacional |  |  |  |  |
+| [CARRILLO BETTY](carrillo-betty-betty-carrillo.md) |  | Asamblea Nacional |  | 27 |  |  |
 | CARRILLO ROSERO HERNÁN PATRICIO |  | Asamblea Nacional |  |  |  |  |
-| [CARRIÓN CEVALLOS MARÍA JOSÉ](carrion-cevallos-maria-jose-carrion-cevallos-jose-maria.md) |  | Asamblea Nacional |  | 2 |  |  |
-| [CARRIÓN MORENO CÉSAR ATAULFO](carrion-moreno-cesar-ataulfo-ataulfo-carrion-cesar-moreno.md) |  | Asamblea Nacional |  | 5 |  |  |
-| CARVAJAL AGUIRRE MIGUEL ÁNGEL |  | Asamblea Nacional |  |  |  |  |
-| [CASANOVA CEPEDA XAVIER IVAN](casanova-cepeda-xavier-ivan-casanova-cepeda-ivan-xavier.md) |  | Asamblea Nacional |  | 1 |  |  |
+| [CARRIÓN CEVALLOS MARÍA JOSÉ](carrion-cevallos-maria-jose-carrion-cevallos-jose-maria.md) |  | Asamblea Nacional |  | 42 |  |  |
+| [CARRIÓN MORENO CÉSAR ATAULFO](carrion-moreno-cesar-ataulfo-ataulfo-carrion-cesar-moreno.md) |  | Asamblea Nacional |  | 31 |  |  |
+| [CARVAJAL AGUIRRE MIGUEL ÁNGEL](carvajal-aguirre-miguel-angel-aguirre-angel-carvajal-miguel.md) |  | Asamblea Nacional |  | 20 |  |  |
+| [CASANOVA CEPEDA XAVIER IVAN](casanova-cepeda-xavier-ivan-casanova-cepeda-ivan-xavier.md) |  | Asamblea Nacional |  | 12 |  |  |
 | [CASANOVA MONTESINO LIZARDO MANUEL](casanova-montesino-lizardo-manuel-casanova-lizardo-manuel-montesino.md) |  | Asamblea Nacional |  | 5 |  |  |
-| CASSINELLI CALI JUAN CARLOS |  | Asamblea Nacional |  |  |  |  |
-| [CASTANIER JARAMILLO XAVIER HOMERO](castanier-jaramillo-xavier-homero-castanier-homero-jaramillo-xavier.md) |  | Asamblea Nacional |  | 2 |  |  |
+| [CASSINELLI CALI JUAN CARLOS](cassinelli-cali-juan-carlos-cali-carlos-cassinelli-juan.md) |  | Asamblea Nacional |  | 19 |  |  |
+| [CASTANIER JARAMILLO XAVIER HOMERO](castanier-jaramillo-xavier-homero-castanier-homero-jaramillo-xavier.md) |  | Asamblea Nacional |  | 26 |  |  |
 | CASTILLO CAMPOVERDE ALEXANDRA ANDREA |  | Asamblea Nacional |  |  |  |  |
 | CASTILLO CÁRDENAS JESSICA CAROLINA |  | Asamblea Nacional |  |  |  |  |
-| CASTILLO VIVANCO JOSE BOLIVAR |  | Asamblea Nacional |  |  |  |  |
-| CAYAMBE TIPAN FAUSTO HERIBERTO |  | Asamblea Nacional |  |  |  |  |
-| CEDEÑO BARBERAN RAMON VICENTE |  | Asamblea Nacional |  |  |  |  |
-| [CEDEÑO ZAMBRANO JOHANNA ELIZABETH](cedeno-zambrano-johanna-elizabeth-cedeno-elizabeth-johanna-zambrano.md) |  | Asamblea Nacional |  | 1 |  |  |
-| [CELI SANTOS GUILLERMO ALEJANDRO](celi-santos-guillermo-alejandro-alejandro-celi-guillermo-santos.md) |  | Asamblea Nacional |  | 4 |  |  |
+| [CASTILLO VIVANCO JOSE BOLIVAR](castillo-vivanco-jose-bolivar-bolivar-castillo-jose-vivanco.md) |  | Asamblea Nacional |  | 12 |  |  |
+| [CAYAMBE TIPAN FAUSTO HERIBERTO](cayambe-tipan-fausto-heriberto-cayambe-fausto-heriberto-tipan.md) |  | Asamblea Nacional |  | 19 |  |  |
+| [CEDEÑO BARBERAN RAMON VICENTE](cedeno-barberan-ramon-vicente-barberan-cedeno-ramon-vicente.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [CEDEÑO ZAMBRANO JOHANNA ELIZABETH](cedeno-zambrano-johanna-elizabeth-cedeno-elizabeth-johanna-zambrano.md) |  | Asamblea Nacional |  | 30 |  |  |
+| [CELI SANTOS GUILLERMO ALEJANDRO](celi-santos-guillermo-alejandro-alejandro-celi-guillermo-santos.md) |  | Asamblea Nacional |  | 19 |  |  |
 | [CELLERI GÓMEZ SAMUEL ELIAS](celleri-gomez-samuel-elias-celleri-elias-gomez-samuel.md) |  | Asamblea Nacional |  | 3 |  |  |
 | CERDA CERDA ROSA ELIZABETH |  | Asamblea Nacional |  |  |  |  |
-| [CERDA MIRANDA GABRIELA PAMELA](cerda-miranda-gabriela-pamela-cerda-gabriela-miranda-pamela.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [CERDA MIRANDA GABRIELA PAMELA](cerda-miranda-gabriela-pamela-cerda-gabriela-miranda-pamela.md) |  | Asamblea Nacional |  | 25 |  |  |
 | CERDA TAPUY ROBERTO CARLOS |  | Asamblea Nacional |  |  |  |  |
 | CERVANTES VILLALBA LUIS PATRICIO |  | Asamblea Nacional |  |  |  |  |
 | [César Gustavo Palacios Alejandro](cesar-gustavo-palacios-alejandro-alejandro-cesar-gustavo-palacios.md) | Revolución Ciudadana | Asamblea Nacional | Santa Elena | 5 |  |  |
 | [CEVALLOS MACÍAS FRANCISCO ANDRÉS](cevallos-macias-francisco-andres-andres-cevallos-francisco-macias.md) |  | Asamblea Nacional |  | 4 |  |  |
 | CEVALLOS PEÑA OMAR VICENTE |  | Asamblea Nacional |  |  |  |  |
 | CHACON PADILLA SERGIO ENRIQUE |  | Asamblea Nacional |  |  |  |  |
-| CHACTONG VELASCO MARTHA XIMENA |  | Asamblea Nacional |  |  |  |  |
-| [CHALÁ CRUZ JOSÉ FRANKLIN](chala-cruz-jose-franklin-chala-cruz-franklin-jose.md) |  | Asamblea Nacional |  | 5 |  |  |
+| [CHACTONG VELASCO MARTHA XIMENA](chactong-velasco-martha-ximena-chactong-martha-velasco-ximena.md) |  | Asamblea Nacional |  | 10 |  |  |
+| [CHALÁ CRUZ JOSÉ FRANKLIN](chala-cruz-jose-franklin-chala-cruz-franklin-jose.md) |  | Asamblea Nacional |  | 29 |  |  |
 | CHÁVEZ ANGAMARCA HUMBERTO AMADO |  | Asamblea Nacional |  |  |  |  |
-| [CHÁVEZ BAJAÑA KHARLA DEL ROCÍO](chavez-bajana-kharla-del-rocio-bajana-chavez-del-kharla-rocio.md) |  | Asamblea Nacional |  | 2 |  |  |
-| CHAVEZ CANALES HOLGER EZEQUIEL |  | Asamblea Nacional |  |  |  |  |
+| [CHÁVEZ BAJAÑA KHARLA DEL ROCÍO](chavez-bajana-kharla-del-rocio-bajana-chavez-del-kharla-rocio.md) |  | Asamblea Nacional |  | 18 |  |  |
+| [CHAVEZ CANALES HOLGER EZEQUIEL](chavez-canales-holger-ezequiel-canales-chavez-ezequiel-holger.md) |  | Asamblea Nacional |  | 25 |  |  |
 | CHÁVEZ MACÍAS MARJORIE DE LOS ÁNGELES |  | Asamblea Nacional |  |  |  |  |
-| CHICA AREVALO VINICIO VETHOWEN |  | Asamblea Nacional |  |  |  |  |
-| CHICA ARTEAGA GUNTARD PAVEL |  | Asamblea Nacional |  |  |  |  |
-| CHICA ARTEAGA LENIN |  | Asamblea Nacional |  |  |  |  |
-| CHICAIZA TOAPANTA WILSON ALFONSO |  | Asamblea Nacional |  |  |  |  |
+| [CHICA AREVALO VINICIO VETHOWEN](chica-arevalo-vinicio-vethowen-arevalo-chica-vethowen-vinicio.md) |  | Asamblea Nacional |  | 25 |  |  |
+| [CHICA ARTEAGA GUNTARD PAVEL](chica-arteaga-guntard-pavel-arteaga-chica-guntard-pavel.md) |  | Asamblea Nacional |  | 6 |  |  |
+| [CHICA ARTEAGA LENIN](chica-arteaga-lenin-arteaga-chica-lenin.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [CHICAIZA TOAPANTA WILSON ALFONSO](chicaiza-toapanta-wilson-alfonso-alfonso-chicaiza-toapanta-wilson.md) |  | Asamblea Nacional |  | 26 |  |  |
 | CHIMBO CHIMBO SEGUNDO JOSÉ |  | Asamblea Nacional |  |  |  |  |
 | CHIRIBOGA HIGH GUIDO ALBERTO |  | Asamblea Nacional |  |  |  |  |
 | [Christian Alberto Hernández Yunda](christian-alberto-hernandez-yunda-alberto-christian-hernandez-yunda.md) | Revolución Ciudadana | Asamblea Nacional | Pichincha | 5 |  |  |
@@ -190,72 +190,72 @@ Store read 14 November 2026. 884 member(s) listed (sitting, or with a record), 3
 | CHUJI GUALINGA MONICA PATRICIA |  | Asamblea Nacional |  |  |  |  |
 | CHUMPI JUA JOSÉ CELESTINO |  | Asamblea Nacional |  |  |  |  |
 | CISNEROS GRANIZO PATRICIO BENJAMÍN |  | Asamblea Nacional |  |  |  |  |
-| CISNEROS RUIZ GILBERTO FRANCISCO |  | Asamblea Nacional |  |  |  |  |
-| CISNEROS SORIA OSWALDO DANIEL |  | Asamblea Nacional |  |  |  |  |
-| COBO MONTALVO FAUSTO ANTONIO |  | Asamblea Nacional |  |  |  |  |
+| [CISNEROS RUIZ GILBERTO FRANCISCO](cisneros-ruiz-gilberto-francisco-cisneros-francisco-gilberto-ruiz.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [CISNEROS SORIA OSWALDO DANIEL](cisneros-soria-oswaldo-daniel-cisneros-daniel-oswaldo-soria.md) |  | Asamblea Nacional |  | 10 |  |  |
+| [COBO MONTALVO FAUSTO ANTONIO](cobo-montalvo-fausto-antonio-antonio-cobo-fausto-montalvo.md) |  | Asamblea Nacional |  | 3 |  |  |
 | COKA BASTIDAS DENISE MARIA |  | Asamblea Nacional |  |  |  |  |
-| COLAMARCO VERA PINUCCIA MAGALY |  | Asamblea Nacional |  |  |  |  |
-| [COLLAGUAZO PILCO RODRIGO](collaguazo-pilco-rodrigo.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [COLAMARCO VERA PINUCCIA MAGALY](colamarco-vera-pinuccia-magaly-colamarco-magaly-pinuccia-vera.md) |  | Asamblea Nacional |  | 12 |  |  |
+| [COLLAGUAZO PILCO RODRIGO](collaguazo-pilco-rodrigo.md) |  | Asamblea Nacional |  | 18 |  |  |
 | [Comps Pascacio Córdova Díaz](comps-pascacio-cordova-diaz-comps-cordova-diaz-pascacio.md) | Revolución Ciudadana | Asamblea Nacional | Sucumbíos | 4 |  |  |
-| CONSTANTE NIETO MARIANA DE LAS MERCEDES |  | Asamblea Nacional |  |  |  |  |
+| [CONSTANTE NIETO MARIANA DE LAS MERCEDES](constante-nieto-mariana-de-las-mercedes-constante-de-las-mariana-mercedes-nieto.md) |  | Asamblea Nacional |  | 6 |  |  |
 | CORDERO CUESTA ANA BELÉN |  | Asamblea Nacional |  |  |  |  |
-| CORDERO CUEVA JUAN FERNANDO |  | Asamblea Nacional |  |  |  |  |
-| CORDOVA ENCALADA EDGAR EDUARDO |  | Asamblea Nacional |  |  |  |  |
-| [COROZO AYOVÍ JORGE WILBER](corozo-ayovi-jorge-wilber-ayovi-corozo-jorge-wilber.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [CORDERO CUEVA JUAN FERNANDO](cordero-cueva-juan-fernando-cordero-cueva-fernando-juan.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [CORDOVA ENCALADA EDGAR EDUARDO](cordova-encalada-edgar-eduardo-cordova-edgar-eduardo-encalada.md) |  | Asamblea Nacional |  | 18 |  |  |
+| [COROZO AYOVÍ JORGE WILBER](corozo-ayovi-jorge-wilber-ayovi-corozo-jorge-wilber.md) |  | Asamblea Nacional |  | 29 |  |  |
 | CORRAL ALAVA RAISA IRINA |  | Asamblea Nacional |  |  |  |  |
 | CORREA DELGADO PIERINA SARA MERCEDES |  | Asamblea Nacional |  |  |  |  |
 | CORREA PADRON ROMMEL SANTIAGO |  | Asamblea Nacional |  |  |  |  |
 | [Cristian Andrés Benavides Fuentes](cristian-andres-benavides-fuentes-andres-benavides-cristian-fuentes.md) |  | Asamblea Nacional | Carchi | 5 |  |  |
 | CRUZ ANDRADE HUGO BENJAMÍN |  | Asamblea Nacional |  |  |  |  |
-| CRUZ PLAZA YEYO WASHINGTON |  | Asamblea Nacional |  |  |  |  |
-| CRUZ PROAÑO LUDOVICO ISRAEL |  | Asamblea Nacional |  |  |  |  |
-| CRUZ RAMIREZ GUILLERMINA ENRIQUETA |  | Asamblea Nacional |  |  |  |  |
-| [CRUZ VACA JEANNINE DEL CISNE](cruz-vaca-jeannine-del-cisne-cisne-cruz-del-jeannine-vaca.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [CRUZ PLAZA YEYO WASHINGTON](cruz-plaza-yeyo-washington-cruz-plaza-washington-yeyo.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [CRUZ PROAÑO LUDOVICO ISRAEL](cruz-proano-ludovico-israel-cruz-israel-ludovico-proano.md) |  | Asamblea Nacional |  | 22 |  |  |
+| [CRUZ RAMIREZ GUILLERMINA ENRIQUETA](cruz-ramirez-guillermina-enriqueta-cruz-enriqueta-guillermina-ramirez.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [CRUZ VACA JEANNINE DEL CISNE](cruz-vaca-jeannine-del-cisne-cisne-cruz-del-jeannine-vaca.md) |  | Asamblea Nacional |  | 26 |  |  |
 | CRUZ ZAMBRANO CARLA MAGALY |  | Asamblea Nacional |  |  |  |  |
-| [CUCALÓN CAMACHO HENRY EDUARDO](cucalon-camacho-henry-eduardo-camacho-cucalon-eduardo-henry.md) |  | Asamblea Nacional |  | 5 |  |  |
-| [CUESTA CONCARI MARÍA MERCEDES](cuesta-concari-maria-mercedes-concari-cuesta-maria-mercedes.md) |  | Asamblea Nacional |  | 3 |  |  |
-| [CUESTA ORELLANA MARÍA DE LOURDES](cuesta-orellana-maria-de-lourdes-cuesta-de-lourdes-maria-orellana.md) |  | Asamblea Nacional |  | 5 |  |  |
-| [CUESTA RÍOS LIUBA ELISA](cuesta-rios-liuba-elisa-cuesta-elisa-liuba-rios.md) |  | Asamblea Nacional |  | 2 |  |  |
-| [CUESTA SANTANA ESTHER ADELINA](cuesta-santana-esther-adelina-adelina-cuesta-esther-santana.md) |  | Asamblea Nacional |  | 2 |  |  |
-| CUJI COELLO HENRY ALBERTO |  | Asamblea Nacional |  |  |  |  |
+| [CUCALÓN CAMACHO HENRY EDUARDO](cucalon-camacho-henry-eduardo-camacho-cucalon-eduardo-henry.md) |  | Asamblea Nacional |  | 53 |  |  |
+| [CUESTA CONCARI MARÍA MERCEDES](cuesta-concari-maria-mercedes-concari-cuesta-maria-mercedes.md) |  | Asamblea Nacional |  | 21 |  |  |
+| [CUESTA ORELLANA MARÍA DE LOURDES](cuesta-orellana-maria-de-lourdes-cuesta-de-lourdes-maria-orellana.md) |  | Asamblea Nacional |  | 28 |  |  |
+| [CUESTA RÍOS LIUBA ELISA](cuesta-rios-liuba-elisa-cuesta-elisa-liuba-rios.md) |  | Asamblea Nacional |  | 35 |  |  |
+| [CUESTA SANTANA ESTHER ADELINA](cuesta-santana-esther-adelina-adelina-cuesta-esther-santana.md) |  | Asamblea Nacional |  | 17 |  |  |
+| [CUJI COELLO HENRY ALBERTO](cuji-coello-henry-alberto-alberto-coello-cuji-henry.md) |  | Asamblea Nacional |  | 3 |  |  |
 | CURICAMA GUAMÁN MARIANO |  | Asamblea Nacional |  |  |  |  |
-| [CURICHUMBI YUPANQUI PEDRO](curichumbi-yupanqui-pedro-curichumbi-pedro-yupanqui.md) |  | Asamblea Nacional |  | 4 |  |  |
-| DAHIK ASTUDILLO REYTA GIOMAR |  | Asamblea Nacional |  |  |  |  |
+| [CURICHUMBI YUPANQUI PEDRO](curichumbi-yupanqui-pedro-curichumbi-pedro-yupanqui.md) |  | Asamblea Nacional |  | 25 |  |  |
+| [DAHIK ASTUDILLO REYTA GIOMAR](dahik-astudillo-reyta-giomar-astudillo-dahik-giomar-reyta.md) |  | Asamblea Nacional |  | 3 |  |  |
 | DARQUEA DARQUEA GUSTAVO HUMBERTO |  | Asamblea Nacional |  |  |  |  |
-| DAVILA EGUEZ RAFAEL ANTONIO |  | Asamblea Nacional |  |  |  |  |
-| DE LA CRUZ BERNARDO HERMAN ULISES |  | Asamblea Nacional |  |  |  |  |
-| DE LA CRUZ GASPAR ADRIANA MIOSOTI |  | Asamblea Nacional |  |  |  |  |
-| DE LA CRUZ JOSE PEDRO |  | Asamblea Nacional |  |  |  |  |
+| [DAVILA EGUEZ RAFAEL ANTONIO](davila-eguez-rafael-antonio-antonio-davila-eguez-rafael.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [DE LA CRUZ BERNARDO HERMAN ULISES](de-la-cruz-bernardo-herman-ulises-bernardo-cruz-de-herman-la-ulises.md) |  | Asamblea Nacional |  | 24 |  |  |
+| [DE LA CRUZ GASPAR ADRIANA MIOSOTI](de-la-cruz-gaspar-adriana-miosoti-adriana-cruz-de-gaspar-la-miosoti.md) |  | Asamblea Nacional |  | 17 |  |  |
+| [DE LA CRUZ JOSE PEDRO](de-la-cruz-jose-pedro-cruz-de-jose-la-pedro.md) |  | Asamblea Nacional |  | 3 |  |  |
 | DE LA TORRE ROSA ELENA |  | Asamblea Nacional |  |  |  |  |
 | DE LUCA URTA MARIA JOSE |  | Asamblea Nacional |  |  |  |  |
-| DELGADO CHALA AGUSTIN JAVIER |  | Asamblea Nacional |  |  |  |  |
+| [DELGADO CHALA AGUSTIN JAVIER](delgado-chala-agustin-javier-agustin-chala-delgado-javier.md) |  | Asamblea Nacional |  | 22 |  |  |
 | DIAB AGUILAR MARÍA SOLEDAD |  | Asamblea Nacional |  |  |  |  |
 | [Diana Angélica Jácome Silva](diana-angelica-jacome-silva-angelica-diana-jacome-silva.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Nacional | 5 |  |  |
 | [Diana Patricia Blacio Carrión](diana-patricia-blacio-carrion-blacio-carrion-diana-patricia.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Nacional | 5 |  |  |
 | DIAZ ASQUE JOSEPH SANTIAGO |  | Asamblea Nacional |  |  |  |  |
-| DIAZ COKA MARIA GABRIELA |  | Asamblea Nacional |  |  |  |  |
+| [DIAZ COKA MARIA GABRIELA](diaz-coka-maria-gabriela-coka-diaz-gabriela-maria.md) |  | Asamblea Nacional |  | 9 |  |  |
 | [Diego Enrique Salas Barriga](diego-enrique-salas-barriga-barriga-diego-enrique-salas.md) | Revolución Ciudadana | Asamblea Nacional | El Oro | 5 |  |  |
 | [Diego Martín Franco Hanze](diego-martin-franco-hanze-diego-franco-hanze-martin.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Manabí | 4 |  |  |
-| DIMINICH SOUSA ELENA MERCEDES |  | Asamblea Nacional |  |  |  |  |
+| [DIMINICH SOUSA ELENA MERCEDES](diminich-sousa-elena-mercedes-diminich-elena-mercedes-sousa.md) |  | Asamblea Nacional |  | 3 |  |  |
 | [Dina Maribel Farinango Quilumbaquin](dina-maribel-farinango-quilumbaquin-dina-farinango-maribel-quilumbaquin.md) | Pachakutik | Asamblea Nacional | Pichincha | 5 |  |  |
 | [Doménica Carolina Escobar Galarza](domenica-carolina-escobar-galarza-carolina-domenica-escobar-galarza.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Tungurahua | 5 |  |  |
 | [Dominique Elian Serrano Molina](dominique-elian-serrano-molina-dominique-elian-molina-serrano.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Pichincha | 5 |  |  |
-| [DONOSO CHIRIBOGA PATRICIO](donoso-chiriboga-patricio-chiriboga-donoso-patricio.md) |  | Asamblea Nacional |  | 5 |  |  |
-| [DOUMET CHEDRAUI MICHEL ANDRÉS](doumet-chedraui-michel-andres-andres-chedraui-doumet-michel.md) |  | Asamblea Nacional |  | 4 |  |  |
-| [DUCHI GUAMÁN MARÍA ENCARNACIÓN](duchi-guaman-maria-encarnacion-duchi-encarnacion-guaman-maria.md) |  | Asamblea Nacional |  | 5 |  |  |
+| [DONOSO CHIRIBOGA PATRICIO](donoso-chiriboga-patricio-chiriboga-donoso-patricio.md) |  | Asamblea Nacional |  | 51 |  |  |
+| [DOUMET CHEDRAUI MICHEL ANDRÉS](doumet-chedraui-michel-andres-andres-chedraui-doumet-michel.md) |  | Asamblea Nacional |  | 25 |  |  |
+| [DUCHI GUAMÁN MARÍA ENCARNACIÓN](duchi-guaman-maria-encarnacion-duchi-encarnacion-guaman-maria.md) |  | Asamblea Nacional |  | 24 |  |  |
 | [Eckenner Reader Recalde Álava](eckenner-reader-recalde-alava-alava-eckenner-reader-recalde.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Pichincha | 5 |  |  |
 | [Edmundo Jorge Cerda Tapuy](edmundo-jorge-cerda-tapuy-cerda-edmundo-jorge-tapuy.md) | Pachakutik | Asamblea Nacional | Napo | 5 |  |  |
 | [Edwin Estuardo Jarrín Rivadeneira](edwin-estuardo-jarrin-rivadeneira.md) |  | Asamblea Nacional | Morona Santiago | 2 |  |  |
 | [Eliana Katherine Correa González](eliana-katherine-correa-gonzalez-correa-eliana-gonzalez-katherine.md) | Revolución Ciudadana | Asamblea Nacional | América Latina El Caribe y África | 5 |  |  |
 | [Elizabeth Juliette Vega Segura](elizabeth-juliette-vega-segura-elizabeth-juliette-segura-vega.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Pichincha | 5 |  |  |
-| ENCALADA ZAMORA MAX EDUARDO |  | Asamblea Nacional |  |  |  |  |
+| [ENCALADA ZAMORA MAX EDUARDO](encalada-zamora-max-eduardo-eduardo-encalada-max-zamora.md) |  | Asamblea Nacional |  | 3 |  |  |
 | ENRRÍQUEZ JAYA ISABEL MARÍA |  | Asamblea Nacional |  |  |  |  |
 | ERBS ESTUPIÑÁN MARÍA MERCEDES |  | Asamblea Nacional |  |  |  |  |
 | ESPARZA AGUIRRE DIEGO FERNANDO |  | Asamblea Nacional |  |  |  |  |
 | [Esperanza del Cisne Rogel](esperanza-del-cisne-rogel-cisne-del-esperanza-rogel.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Zamora Chinchipe | 4 |  |  |
-| [ESPÍN REYES EUGENIA SOFÍA](espin-reyes-eugenia-sofia-espin-eugenia-reyes-sofia.md) |  | Asamblea Nacional |  | 2 |  |  |
+| [ESPÍN REYES EUGENIA SOFÍA](espin-reyes-eugenia-sofia-espin-eugenia-reyes-sofia.md) |  | Asamblea Nacional |  | 3 |  |  |
 | ESPINEL ROBERTO |  | Asamblea Nacional |  |  |  |  |
-| [ESPINOSA ANDRADE AUGUSTO XAVIER](espinosa-andrade-augusto-xavier-andrade-augusto-espinosa-xavier.md) |  | Asamblea Nacional |  | 5 |  |  |
+| [ESPINOSA ANDRADE AUGUSTO XAVIER](espinosa-andrade-augusto-xavier-andrade-augusto-espinosa-xavier.md) |  | Asamblea Nacional |  | 31 |  |  |
 | ESTACIO VALENCIA SINDULFO BALERIO |  | Asamblea Nacional |  |  |  |  |
 | Esteban Torres Cobo | Acción Democrática Nacional (ADN) | Asamblea Nacional | Nacional |  |  |  |
 | [Estefanía Elizabeth López Pico](estefania-elizabeth-lopez-pico-elizabeth-estefania-lopez-pico.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Tungurahua | 1 |  |  |
@@ -263,117 +263,117 @@ Store read 14 November 2026. 884 member(s) listed (sitting, or with a record), 3
 | [ESTRADA MEDRANDA JAIME DAVID](estrada-medranda-jaime-david-david-estrada-jaime-medranda.md) |  | Asamblea Nacional |  | 3 |  |  |
 | ESTRADA VIZUETE KATHERINE VANESSA |  | Asamblea Nacional |  |  |  |  |
 | [Fabiola Maribel Sanmartín Parra](fabiola-maribel-sanmartin-parra-fabiola-maribel-parra-sanmartin.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Cañar | 3 |  |  |
-| FADUL FRANCO JORGE SALOMON |  | Asamblea Nacional |  |  |  |  |
+| [FADUL FRANCO JORGE SALOMON](fadul-franco-jorge-salomon.md) |  | Asamblea Nacional |  | 3 |  |  |
 | FAJARDO CAMPOVERDE RODRIGO OLMEDO |  | Asamblea Nacional |  |  |  |  |
-| FAJARDO MOSQUERA LETTY VANESSA |  | Asamblea Nacional |  |  |  |  |
-| FALCONI LOQUI EVELYN PAMELA |  | Asamblea Nacional |  |  |  |  |
-| FALQUEZ BATALLAS PEDRO CARLOS |  | Asamblea Nacional |  |  |  |  |
-| FARFAN APONTE RICHARD WILSON |  | Asamblea Nacional |  |  |  |  |
+| [FAJARDO MOSQUERA LETTY VANESSA](fajardo-mosquera-letty-vanessa-fajardo-letty-mosquera-vanessa.md) |  | Asamblea Nacional |  | 27 |  |  |
+| [FALCONI LOQUI EVELYN PAMELA](falconi-loqui-evelyn-pamela-evelyn-falconi-loqui-pamela.md) |  | Asamblea Nacional |  | 24 |  |  |
+| [FALQUEZ BATALLAS PEDRO CARLOS](falquez-batallas-pedro-carlos-batallas-carlos-falquez-pedro.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [FARFAN APONTE RICHARD WILSON](farfan-aponte-richard-wilson-aponte-farfan-richard-wilson.md) |  | Asamblea Nacional |  | 21 |  |  |
 | [Ferdinan Arturo Álvarez Zambrano](ferdinan-arturo-alvarez-zambrano-alvarez-arturo-ferdinan-zambrano.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Guayas | 4 |  |  |
 | [Fernanda Mabel Méndez Rojas](fernanda-mabel-mendez-rojas.md) | Revolución Ciudadana | Asamblea Nacional | Azuay | 5 |  |  |
-| FERNANDEZ DOUMET SCHEZNARDA SEIRINA |  | Asamblea Nacional |  |  |  |  |
+| [FERNANDEZ DOUMET SCHEZNARDA SEIRINA](fernandez-doumet-scheznarda-seirina-doumet-fernandez-scheznarda-seirina.md) |  | Asamblea Nacional |  | 3 |  |  |
 | FERNANDEZ ESCOBAR JUAN ERNESTO |  | Asamblea Nacional |  |  |  |  |
 | FERNÁNDEZ ROSALES FAUSTO ARMANDO |  | Asamblea Nacional |  |  |  |  |
 | [Fernando de la Torre de la Torre](fernando-de-la-torre-de-la-torre-de-de-fernando-la-la-torre-torre.md) | Revolución Ciudadana | Asamblea Nacional | Imbabura | 5 |  |  |
 | [Fernando Enrique Cedeño Rivadeneira](fernando-enrique-cedeno-rivadeneira-cedeno-enrique-fernando-rivadeneira.md) | Revolución Ciudadana | Asamblea Nacional | Manabí | 5 |  |  |
-| FIERRO OVIEDO PACO |  | Asamblea Nacional |  |  |  |  |
-| [FLOR GIL BRENDA AZUCENA](flor-gil-brenda-azucena-azucena-brenda-flor-gil.md) |  | Asamblea Nacional |  | 4 |  |  |
+| [FIERRO OVIEDO PACO](fierro-oviedo-paco.md) |  | Asamblea Nacional |  | 19 |  |  |
+| [FLOR GIL BRENDA AZUCENA](flor-gil-brenda-azucena-azucena-brenda-flor-gil.md) |  | Asamblea Nacional |  | 23 |  |  |
 | FLORES ARROYO JUAN FERNANDO |  | Asamblea Nacional |  |  |  |  |
-| FLORES CARRERA CONSUELO PIEDAD |  | Asamblea Nacional |  |  |  |  |
-| [FLORES VÁSQUEZ FERNANDO PATRICIO](flores-vasquez-fernando-patricio-fernando-flores-patricio-vasquez.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [FLORES CARRERA CONSUELO PIEDAD](flores-carrera-consuelo-piedad-carrera-consuelo-flores-piedad.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [FLORES VÁSQUEZ FERNANDO PATRICIO](flores-vasquez-fernando-patricio-fernando-flores-patricio-vasquez.md) |  | Asamblea Nacional |  | 28 |  |  |
 | FRANCO CORREA IGNACIO FULTON ALBERTO |  | Asamblea Nacional |  |  |  |  |
 | FRANCO MALDONADO NECKER |  | Asamblea Nacional |  |  |  |  |
-| [Franklin Omar Samaniego Maigua](franklin-omar-samaniego-maigua-franklin-maigua-omar-samaniego.md) | Revolución Ciudadana | Asamblea Nacional | Pichincha | 7 |  |  |
+| [Franklin Omar Samaniego Maigua](franklin-omar-samaniego-maigua-franklin-maigua-omar-samaniego.md) | Revolución Ciudadana | Asamblea Nacional | Pichincha | 32 |  |  |
 | FREIRE VERGARA VANESSA LORENA |  | Asamblea Nacional |  |  |  |  |
 | FRIAS BORJA EDWIN RAMIRO |  | Asamblea Nacional |  |  |  |  |
 | [FRITSCHI NARANJO SADE RASHEL](fritschi-naranjo-sade-rashel-fritschi-naranjo-rashel-sade.md) |  | Asamblea Nacional |  | 3 |  |  |
-| GAGLIARDO LOOR GASTON |  | Asamblea Nacional |  |  |  |  |
-| [GALARZA AÑAZCO ANA MERCEDES](galarza-anazco-ana-mercedes-ana-anazco-galarza-mercedes.md) |  | Asamblea Nacional |  | 2 |  |  |
-| GALVAN GRACIA MARIA ESPERANZA |  | Asamblea Nacional |  |  |  |  |
-| [GARCÍA GAIBOR CARMEN MERCEDES](garcia-gaibor-carmen-mercedes-carmen-gaibor-garcia-mercedes.md) |  | Asamblea Nacional |  | 2 |  |  |
-| GARCIA GALLEGOS KLEVER HERNAN |  | Asamblea Nacional |  |  |  |  |
+| [GAGLIARDO LOOR GASTON](gagliardo-loor-gaston-gagliardo-gaston-loor.md) |  | Asamblea Nacional |  | 20 |  |  |
+| [GALARZA AÑAZCO ANA MERCEDES](galarza-anazco-ana-mercedes-ana-anazco-galarza-mercedes.md) |  | Asamblea Nacional |  | 9 |  |  |
+| [GALVAN GRACIA MARIA ESPERANZA](galvan-gracia-maria-esperanza-esperanza-galvan-gracia-maria.md) |  | Asamblea Nacional |  | 15 |  |  |
+| [GARCÍA GAIBOR CARMEN MERCEDES](garcia-gaibor-carmen-mercedes-carmen-gaibor-garcia-mercedes.md) |  | Asamblea Nacional |  | 27 |  |  |
+| [GARCIA GALLEGOS KLEVER HERNAN](garcia-gallegos-klever-hernan-gallegos-garcia-hernan-klever.md) |  | Asamblea Nacional |  | 3 |  |  |
 | GARCÍA MEJÍA ADRIANA DENISSE |  | Asamblea Nacional |  |  |  |  |
-| [GARCÍA POZO DIEGO OSWALDO](garcia-pozo-diego-oswaldo-diego-garcia-oswaldo-pozo.md) |  | Asamblea Nacional |  | 5 |  |  |
+| [GARCÍA POZO DIEGO OSWALDO](garcia-pozo-diego-oswaldo-diego-garcia-oswaldo-pozo.md) |  | Asamblea Nacional |  | 30 |  |  |
 | [GARCÍA VELÁSQUEZ LUIGI EDU](garcia-velasquez-luigi-edu-edu-garcia-luigi-velasquez.md) |  | Asamblea Nacional |  | 3 |  |  |
 | GARZÓN MONTEROS GISSELA SIOMARA |  | Asamblea Nacional |  |  |  |  |
-| [GARZÓN RICAURTE WILLIAM ANTONIO](garzon-ricaurte-william-antonio-antonio-garzon-ricaurte-william.md) |  | Asamblea Nacional |  | 2 |  |  |
-| [GAVILÁNEZ CAMACHO FAFO HOLGUÍN](gavilanez-camacho-fafo-holguin-camacho-fafo-gavilanez-holguin.md) |  | Asamblea Nacional |  | 4 |  |  |
+| [GARZÓN RICAURTE WILLIAM ANTONIO](garzon-ricaurte-william-antonio-antonio-garzon-ricaurte-william.md) |  | Asamblea Nacional |  | 45 |  |  |
+| [GAVILÁNEZ CAMACHO FAFO HOLGUÍN](gavilanez-camacho-fafo-holguin-camacho-fafo-gavilanez-holguin.md) |  | Asamblea Nacional |  | 24 |  |  |
 | [Gema Karolina Dueñas Palma](gema-karolina-duenas-palma-duenas-gema-karolina-palma.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Esmeraldas | 5 |  |  |
-| [GENDE CALAZACÓN ANGEL MESÍAS](gende-calazacon-angel-mesias-angel-calazacon-gende-mesias.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [GENDE CALAZACÓN ANGEL MESÍAS](gende-calazacon-angel-mesias-angel-calazacon-gende-mesias.md) |  | Asamblea Nacional |  | 26 |  |  |
 | GENDE CÓRDOVA AMY YAJANUA |  | Asamblea Nacional |  |  |  |  |
 | [GEORGE TENORIO FRICSON VINICIO](george-tenorio-fricson-vinicio-fricson-george-tenorio-vinicio.md) |  | Asamblea Nacional |  | 4 |  |  |
 | [Gerardo Eugenio Machado Clavijo](gerardo-eugenio-machado-clavijo-clavijo-eugenio-gerardo-machado.md) | Revolución Ciudadana | Asamblea Nacional | Azuay | 4 |  |  |
 | [Glenda Vanessa Imaicela Camacho](glenda-vanessa-imaicela-camacho-camacho-glenda-imaicela-vanessa.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | El Oro | 2 |  |  |
-| GODOY ANDRADE GINA JAKELINE |  | Asamblea Nacional |  |  |  |  |
-| [GÓMEZ ALCÍVAR ROBERTO ANDRÉS](gomez-alcivar-roberto-andres-alcivar-andres-gomez-roberto.md) |  | Asamblea Nacional |  | 4 |  |  |
+| [GODOY ANDRADE GINA JAKELINE](godoy-andrade-gina-jakeline-andrade-gina-godoy-jakeline.md) |  | Asamblea Nacional |  | 17 |  |  |
+| [GÓMEZ ALCÍVAR ROBERTO ANDRÉS](gomez-alcivar-roberto-andres-alcivar-andres-gomez-roberto.md) |  | Asamblea Nacional |  | 23 |  |  |
 | GOMEZ GOMEZ HECTOR HONORATO |  | Asamblea Nacional |  |  |  |  |
 | GOMEZ MARIA ELENA |  | Asamblea Nacional |  |  |  |  |
-| GOMEZ WALFANDERY IRMA |  | Asamblea Nacional |  |  |  |  |
+| [GOMEZ WALFANDERY IRMA](gomez-walfandery-irma-gomez-irma-walfandery.md) |  | Asamblea Nacional |  | 4 |  |  |
 | GONZÁLEZ ALCÍVAR LUISA MAGDALENA |  | Asamblea Nacional |  |  |  |  |
 | GONZALEZ MARTINEZ GUILLERMO TOUMA |  | Asamblea Nacional |  |  |  |  |
-| GONZALEZ MAYORGA FERNANDO AURELIO |  | Asamblea Nacional |  |  |  |  |
-| GONZALEZ ROSADO DALIA SUSANA |  | Asamblea Nacional |  |  |  |  |
-| GONZALEZ SERRANO MIRYAM CATARINA |  | Asamblea Nacional |  |  |  |  |
+| [GONZALEZ MAYORGA FERNANDO AURELIO](gonzalez-mayorga-fernando-aurelio-aurelio-fernando-gonzalez-mayorga.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [GONZALEZ ROSADO DALIA SUSANA](gonzalez-rosado-dalia-susana-dalia-gonzalez-rosado-susana.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [GONZALEZ SERRANO MIRYAM CATARINA](gonzalez-serrano-miryam-catarina-catarina-gonzalez-miryam-serrano.md) |  | Asamblea Nacional |  | 21 |  |  |
 | [Grace Alexandra Suarez Morales](grace-alexandra-suarez-morales-alexandra-grace-morales-suarez.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Nacional | 1 |  |  |
-| GRACIA GAMEZ CESAR WASHINGTON |  | Asamblea Nacional |  |  |  |  |
+| [GRACIA GAMEZ CESAR WASHINGTON](gracia-gamez-cesar-washington-cesar-gamez-gracia-washington.md) |  | Asamblea Nacional |  | 3 |  |  |
 | [Graciela Janeth Ramírez Chalán](graciela-janeth-ramirez-chalan-chalan-graciela-janeth-ramirez.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Europa - Asia y Oceanía | 5 |  |  |
 | GREFA AVILES CESAR NEPTALI |  | Asamblea Nacional |  |  |  |  |
-| GUALAN JAPA MILTON RODRIGO |  | Asamblea Nacional |  |  |  |  |
-| GUAMAN CASTRO ALEX FRANCISCO |  | Asamblea Nacional |  |  |  |  |
+| [GUALAN JAPA MILTON RODRIGO](gualan-japa-milton-rodrigo.md) |  | Asamblea Nacional |  | 8 |  |  |
+| [GUAMAN CASTRO ALEX FRANCISCO](guaman-castro-alex-francisco-alex-castro-francisco-guaman.md) |  | Asamblea Nacional |  | 22 |  |  |
 | GUAMÁN RIVERA AUGUSTO ALEJANDRO |  | Asamblea Nacional |  |  |  |  |
-| GUAMANGATE ANTE LUIS GILBERTO |  | Asamblea Nacional |  |  |  |  |
+| [GUAMANGATE ANTE LUIS GILBERTO](guamangate-ante-luis-gilberto-ante-gilberto-guamangate-luis.md) |  | Asamblea Nacional |  | 21 |  |  |
 | GUAMANÍ VÁSQUEZ LUDVIA YESEÑA |  | Asamblea Nacional |  |  |  |  |
-| GUAMBA DÍAZ NANCY JEANNETH |  | Asamblea Nacional |  |  |  |  |
+| [GUAMBA DÍAZ NANCY JEANNETH](guamba-diaz-nancy-jeanneth-diaz-guamba-jeanneth-nancy.md) |  | Asamblea Nacional |  | 17 |  |  |
 | GUANOLUISA FARINANGO AMPARO ROCÍO |  | Asamblea Nacional |  |  |  |  |
-| GUDIÑO MENA ZOBEIDA GUISELA |  | Asamblea Nacional |  |  |  |  |
+| [GUDIÑO MENA ZOBEIDA GUISELA](gudino-mena-zobeida-guisela-gudino-guisela-mena-zobeida.md) |  | Asamblea Nacional |  | 21 |  |  |
 | GUEVARA BLASCHKE JAIME PATRICIO |  | Asamblea Nacional |  |  |  |  |
-| [GUEVARA LOZADA FLERIDA YOVANA](guevara-lozada-flerida-yovana-flerida-guevara-lozada-yovana.md) |  | Asamblea Nacional |  | 1 |  |  |
-| [GUEVARA VILLACRÉS VERÓNICA MARGARITA](guevara-villacres-veronica-margarita-guevara-margarita-veronica-villacres.md) |  | Asamblea Nacional |  | 2 |  |  |
+| [GUEVARA LOZADA FLERIDA YOVANA](guevara-lozada-flerida-yovana-flerida-guevara-lozada-yovana.md) |  | Asamblea Nacional |  | 15 |  |  |
+| [GUEVARA VILLACRÉS VERÓNICA MARGARITA](guevara-villacres-veronica-margarita-guevara-margarita-veronica-villacres.md) |  | Asamblea Nacional |  | 42 |  |  |
 | [Guido Andrés Mendoza Andrade](guido-andres-mendoza-andrade-andrade-andres-guido-mendoza.md) | Revolución Ciudadana | Asamblea Nacional | Manabí | 3 |  |  |
 | GUILLEN MURILLO HUMBERTO MANABI |  | Asamblea Nacional |  |  |  |  |
-| GUILLEN ZAMBRANO RICHARD TIRONE |  | Asamblea Nacional |  |  |  |  |
+| [GUILLEN ZAMBRANO RICHARD TIRONE](guillen-zambrano-richard-tirone-guillen-richard-tirone-zambrano.md) |  | Asamblea Nacional |  | 3 |  |  |
 | [Guillermo Vicente Baez Mera](guillermo-vicente-baez-mera-baez-guillermo-mera-vicente.md) | Revolución Ciudadana | Asamblea Nacional | Orellana | 4 |  |  |
 | [GUSCHMER TAMARIZ MARCELO ANDRÉS](guschmer-tamariz-marcelo-andres-andres-guschmer-marcelo-tamariz.md) |  | Asamblea Nacional |  | 3 |  |  |
 | [Gustavo Enrique Mateus Acosta](gustavo-enrique-mateus-acosta-acosta-enrique-gustavo-mateus.md) | Revolución Ciudadana | Asamblea Nacional | Europa - Asia y Oceanía | 5 |  |  |
-| GUTIERREZ BORBUA FAUSTO GILMAR |  | Asamblea Nacional |  |  |  |  |
+| [GUTIERREZ BORBUA FAUSTO GILMAR](gutierrez-borbua-fausto-gilmar-borbua-fausto-gilmar-gutierrez.md) |  | Asamblea Nacional |  | 21 |  |  |
 | GUTIÉRREZ BORBÚA LUCIO EDWIN |  | Asamblea Nacional |  |  |  |  |
 | [GUZMÁN CRUZ JUAN KLEINER](guzman-cruz-juan-kleiner-cruz-guzman-juan-kleiner.md) |  | Asamblea Nacional |  | 5 |  |  |
-| GUZMAN OCHOA LILIANA MAURA |  | Asamblea Nacional |  |  |  |  |
+| [GUZMAN OCHOA LILIANA MAURA](guzman-ochoa-liliana-maura-guzman-liliana-maura-ochoa.md) |  | Asamblea Nacional |  | 20 |  |  |
 | GUZMAN SEGOVIA JOSE FRANCISCO |  | Asamblea Nacional |  |  |  |  |
-| HAGO CELI FRANCISCO WAIKING |  | Asamblea Nacional |  |  |  |  |
+| [HAGO CELI FRANCISCO WAIKING](hago-celi-francisco-waiking-celi-francisco-hago-waiking.md) |  | Asamblea Nacional |  | 4 |  |  |
 | [Héctor Eduardo Rodríguez Chávez](hector-eduardo-rodriguez-chavez-chavez-eduardo-hector-rodriguez.md) | Revolución Ciudadana | Asamblea Nacional | Pichincha | 5 |  |  |
 | [Héctor Guillermo Valladarez González](hector-guillermo-valladarez-gonzalez-gonzalez-guillermo-hector-valladarez.md) | Revolución Ciudadana | Asamblea Nacional | Zamora Chinchipe | 5 |  |  |
-| [HENRÍQUEZ JAIME PATRICIA IVONNE](henriquez-jaime-patricia-ivonne-henriquez-ivonne-jaime-patricia.md) |  | Asamblea Nacional |  | 4 |  |  |
+| [HENRÍQUEZ JAIME PATRICIA IVONNE](henriquez-jaime-patricia-ivonne-henriquez-ivonne-jaime-patricia.md) |  | Asamblea Nacional |  | 27 |  |  |
 | [Henry Saúl Bósquez Villena](henry-saul-bosquez-villena-bosquez-henry-saul-villena.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Bolívar | 5 |  |  |
 | [Hermel Andres Campos Tobar](hermel-andres-campos-tobar-andres-campos-hermel-tobar.md) | Revolución Ciudadana | Asamblea Nacional | Santo Domingo de los Tsáchilas | 3 |  |  |
 | HERMIDA TANIA |  | Asamblea Nacional |  |  |  |  |
 | [Hernán Patricio Zapata Rojas](hernan-patricio-zapata-rojas-hernan-patricio-rojas-zapata.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Pichincha | 2 |  |  |
-| HERNANDEZ ENRIQUEZ VIRGILIO HUMBERTO |  | Asamblea Nacional |  |  |  |  |
+| [HERNANDEZ ENRIQUEZ VIRGILIO HUMBERTO](hernandez-enriquez-virgilio-humberto-enriquez-hernandez-humberto-virgilio.md) |  | Asamblea Nacional |  | 22 |  |  |
 | HERNANDEZ PEÑAHERRERA LUIS BOLIVAR |  | Asamblea Nacional |  |  |  |  |
-| HERRERIA BONNET PABLO ENRIQUE |  | Asamblea Nacional |  |  |  |  |
+| [HERRERIA BONNET PABLO ENRIQUE](herreria-bonnet-pablo-enrique-bonnet-enrique-herreria-pablo.md) |  | Asamblea Nacional |  | 3 |  |  |
 | HIDROVO QUIÑONEZ TATIANA MARIA DEL CARMEN |  | Asamblea Nacional |  |  |  |  |
-| [HOLGUÍN NARANJO MARCELA PRISCILA](holguin-naranjo-marcela-priscila-holguin-marcela-naranjo-priscila.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [HOLGUÍN NARANJO MARCELA PRISCILA](holguin-naranjo-marcela-priscila-holguin-marcela-naranjo-priscila.md) |  | Asamblea Nacional |  | 28 |  |  |
 | HURTADO AGUIRRE JAIME LENIN |  | Asamblea Nacional |  |  |  |  |
-| HURTADO ANGULO IVAN JACINTO |  | Asamblea Nacional |  |  |  |  |
+| [HURTADO ANGULO IVAN JACINTO](hurtado-angulo-ivan-jacinto-angulo-hurtado-ivan-jacinto.md) |  | Asamblea Nacional |  | 11 |  |  |
 | [Inés Margarita Alarcón Bueno](ines-margarita-alarcon-bueno-alarcon-bueno-ines-margarita.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Pichincha | 4 |  |  |
 | INTRIAGO ALCÍVAR JAMINTON ENRIQUE |  | Asamblea Nacional |  |  |  |  |
 | [Isaac Vladimir Solano Calle](isaac-vladimir-solano-calle-calle-isaac-solano-vladimir.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Guayas | 5 |  |  |
-| ISSA WAGNER NICOLAS JOSE |  | Asamblea Nacional |  |  |  |  |
+| [ISSA WAGNER NICOLAS JOSE](issa-wagner-nicolas-jose-issa-jose-nicolas-wagner.md) |  | Asamblea Nacional |  | 18 |  |  |
 | JACHERO ROBALINO WASHINGTON ELÍAS |  | Asamblea Nacional |  |  |  |  |
 | [Jahiren Elizabeth Noriega Donoso](jahiren-elizabeth-noriega-donoso-donoso-elizabeth-jahiren-noriega.md) | Revolución Ciudadana | Asamblea Nacional | Pichincha | 4 |  |  |
 | [Janeth Paola Cabezas Castillo](janeth-paola-cabezas-castillo-cabezas-castillo-janeth-paola.md) | Revolución Ciudadana | Asamblea Nacional | Nacional | 5 |  |  |
 | [Janina Jadira Rizzo Alvear](janina-jadira-rizzo-alvear-alvear-jadira-janina-rizzo.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Guayas | 5 |  |  |
-| JARAMILLO ESCOBAR EMILIA MARUJA |  | Asamblea Nacional |  |  |  |  |
+| [JARAMILLO ESCOBAR EMILIA MARUJA](jaramillo-escobar-emilia-maruja-emilia-escobar-jaramillo-maruja.md) |  | Asamblea Nacional |  | 3 |  |  |
 | JARAMILLO GÓMEZ CESAR ALEJANDRO |  | Asamblea Nacional |  |  |  |  |
-| JARAMILLO RODRIGUEZ VICTOR HUGO |  | Asamblea Nacional |  |  |  |  |
+| [JARAMILLO RODRIGUEZ VICTOR HUGO](jaramillo-rodriguez-victor-hugo-hugo-jaramillo-rodriguez-victor.md) |  | Asamblea Nacional |  | 1 |  |  |
 | JARRÍN TERÁN FAUSTO ALEJANDRO |  | Asamblea Nacional |  |  |  |  |
 | JATIVA REYES MARIO FRANCISCO |  | Asamblea Nacional |  |  |  |  |
 | [Jennifer Noelia Guillen Rodriguez](jennifer-noelia-guillen-rodriguez-guillen-jennifer-noelia-rodriguez.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Carchi | 1 |  |  |
-| JEREZ PILLA BETTY MARICELA |  | Asamblea Nacional |  |  |  |  |
+| [JEREZ PILLA BETTY MARICELA](jerez-pilla-betty-maricela-betty-jerez-maricela-pilla.md) |  | Asamblea Nacional |  | 20 |  |  |
 | [Jesús David Arias Montalvo](jesus-david-arias-montalvo-arias-david-jesus-montalvo.md) |  | Asamblea Nacional | Galápagos | 5 |  |  |
 | [Jhajaira Estefania Urresta Guzman](jhajaira-estefania-urresta-guzman-estefania-guzman-jhajaira-urresta.md) |  | Asamblea Nacional | Pichincha | 5 |  |  |
-| JIJON BUENDIA ITALIA LUISA |  | Asamblea Nacional |  |  |  |  |
-| JIMENEZ CABRERA JOSE CLEVER |  | Asamblea Nacional |  |  |  |  |
+| [JIJON BUENDIA ITALIA LUISA](jijon-buendia-italia-luisa-buendia-italia-jijon-luisa.md) |  | Asamblea Nacional |  | 12 |  |  |
+| [JIMENEZ CABRERA JOSE CLEVER](jimenez-cabrera-jose-clever-cabrera-clever-jimenez-jose.md) |  | Asamblea Nacional |  | 15 |  |  |
 | JIMÉNEZ SÁNCHEZ FRANCISCO EDUARDO |  | Asamblea Nacional |  |  |  |  |
 | JIMÉNEZ TORRES BELLA DANIELA |  | Asamblea Nacional |  |  |  |  |
 | JIMÉNEZ VÁSQUEZ MARÍA FERNANDA |  | Asamblea Nacional |  |  |  |  |
@@ -392,49 +392,49 @@ Store read 14 November 2026. 884 member(s) listed (sitting, or with a record), 3
 | Juan Guzmán Cruz | Revolución Ciudadana | Asamblea Nacional | Orellana |  |  |  |
 | [Juan Marco Gonzaga Salazar](juan-marco-gonzaga-salazar-gonzaga-juan-marco-salazar.md) |  | Asamblea Nacional | Sucumbíos | 5 |  |  |
 | [Juan Pablo Molina Saldaña](juan-pablo-molina-saldana-juan-molina-pablo-saldana.md) | Revolución Ciudadana | Asamblea Nacional | Guayas | 4 |  |  |
-| JUEZ JUEZ OMAR JUSEPH |  | Asamblea Nacional |  |  |  |  |
+| [JUEZ JUEZ OMAR JUSEPH](juez-juez-omar-juseph-juez-juez-juseph-omar.md) |  | Asamblea Nacional |  | 21 |  |  |
 | [Julio Vicente Patricio Xavier Lasso Mendoza](julio-vicente-patricio-xavier-lasso-mendoza-julio-lasso-mendoza-patricio-vicente-xav.md) | Revolución Ciudadana | Asamblea Nacional | Nacional | 5 |  |  |
 | JURADO BEDRAN XAVIER ANDRÉS |  | Asamblea Nacional |  |  |  |  |
 | [Katherine Alexandra Pacheco Machuca](katherine-alexandra-pacheco-machuca-alexandra-katherine-machuca-pacheco.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | El Oro | 4 |  |  |
 | [Keevin Fernando Gallardo Ruiz](keevin-fernando-gallardo-ruiz-fernando-gallardo-keevin-ruiz.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Chimborazo | 5 |  |  |
-| KON CEDEÑO SYLVIA SOPHIA |  | Asamblea Nacional |  |  |  |  |
-| KRONFLE GOMEZ MARIA CRISTINA |  | Asamblea Nacional |  |  |  |  |
-| [KRONFLE KOZHAYA HENRY FABIÁN](kronfle-kozhaya-henry-fabian-fabian-henry-kozhaya-kronfle.md) |  | Asamblea Nacional |  | 4 |  |  |
-| LAPENTTI CARRION NICOLAS EDUARDO |  | Asamblea Nacional |  |  |  |  |
+| [KON CEDEÑO SYLVIA SOPHIA](kon-cedeno-sylvia-sophia-cedeno-kon-sophia-sylvia.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [KRONFLE GOMEZ MARIA CRISTINA](kronfle-gomez-maria-cristina-cristina-gomez-kronfle-maria.md) |  | Asamblea Nacional |  | 11 |  |  |
+| [KRONFLE KOZHAYA HENRY FABIÁN](kronfle-kozhaya-henry-fabian-fabian-henry-kozhaya-kronfle.md) |  | Asamblea Nacional |  | 21 |  |  |
+| [LAPENTTI CARRION NICOLAS EDUARDO](lapentti-carrion-nicolas-eduardo-carrion-eduardo-lapentti-nicolas.md) |  | Asamblea Nacional |  | 3 |  |  |
 | [LARA PÉREZ LENIN ALEJANDRO](lara-perez-lenin-alejandro-alejandro-lara-lenin-perez.md) |  | Asamblea Nacional |  | 4 |  |  |
 | LARA QUIÑONEZ ANTONIO |  | Asamblea Nacional |  |  |  |  |
-| LARA RIVADENEIRA LENIN JOSE |  | Asamblea Nacional |  |  |  |  |
-| LARA YEPEZ TITO GALO |  | Asamblea Nacional |  |  |  |  |
-| LARREA VITERI LIDICE VANESSA |  | Asamblea Nacional |  |  |  |  |
-| [LARREÁTEGUI FABARA MARÍA GABRIELA](larreategui-fabara-maria-gabriela-fabara-gabriela-larreategui-maria.md) |  | Asamblea Nacional |  | 5 |  |  |
-| LARRIVA ALVARADO OSCAR OSWALDO |  | Asamblea Nacional |  |  |  |  |
-| LEDESMA ZAMORA DARWIN GERMAN |  | Asamblea Nacional |  |  |  |  |
-| LEDESMA ZAMORA OSCAR ALFONSO |  | Asamblea Nacional |  |  |  |  |
+| [LARA RIVADENEIRA LENIN JOSE](lara-rivadeneira-lenin-jose-jose-lara-lenin-rivadeneira.md) |  | Asamblea Nacional |  | 10 |  |  |
+| [LARA YEPEZ TITO GALO](lara-yepez-tito-galo-galo-lara-tito-yepez.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [LARREA VITERI LIDICE VANESSA](larrea-viteri-lidice-vanessa-larrea-lidice-vanessa-viteri.md) |  | Asamblea Nacional |  | 11 |  |  |
+| [LARREÁTEGUI FABARA MARÍA GABRIELA](larreategui-fabara-maria-gabriela-fabara-gabriela-larreategui-maria.md) |  | Asamblea Nacional |  | 29 |  |  |
+| [LARRIVA ALVARADO OSCAR OSWALDO](larriva-alvarado-oscar-oswaldo-alvarado-larriva-oscar-oswaldo.md) |  | Asamblea Nacional |  | 17 |  |  |
+| [LEDESMA ZAMORA DARWIN GERMAN](ledesma-zamora-darwin-german-darwin-german-ledesma-zamora.md) |  | Asamblea Nacional |  | 9 |  |  |
+| [LEDESMA ZAMORA OSCAR ALFONSO](ledesma-zamora-oscar-alfonso-alfonso-ledesma-oscar-zamora.md) |  | Asamblea Nacional |  | 24 |  |  |
 | [Ledy Andrea Zuñiga Rocha](ledy-andrea-zuniga-rocha-andrea-ledy-rocha-zuniga.md) | Revolución Ciudadana | Asamblea Nacional | Pichincha | 5 |  |  |
 | [Lenin Daniel Barreto Zambrano](lenin-daniel-barreto-zambrano-barreto-daniel-lenin-zambrano.md) | Revolución Ciudadana | Asamblea Nacional | Manabí | 3 |  |  |
 | [LEÓN CUEVA CAMILA](leon-cueva-camila-camila-cueva-leon.md) |  | Asamblea Nacional |  | 5 |  |  |
 | LEÓN FLORES FRANCISCO JAVIER |  | Asamblea Nacional |  |  |  |  |
-| [Liliana Elizabeth Durán Aguilar](liliana-elizabeth-duran-aguilar-aguilar-duran-elizabeth-liliana.md) | Revolución Ciudadana | Asamblea Nacional | Nacional | 8 |  |  |
-| [LITARDO CAICEDO CÉSAR ERNESTO](litardo-caicedo-cesar-ernesto-caicedo-cesar-ernesto-litardo.md) |  | Asamblea Nacional |  | 4 |  |  |
-| [LLORET VALDIVIESO JUAN CRISTÓBAL](lloret-valdivieso-juan-cristobal-cristobal-juan-lloret-valdivieso.md) |  | Asamblea Nacional |  | 5 |  |  |
+| [Liliana Elizabeth Durán Aguilar](liliana-elizabeth-duran-aguilar-aguilar-duran-elizabeth-liliana.md) | Revolución Ciudadana | Asamblea Nacional | Nacional | 26 |  |  |
+| [LITARDO CAICEDO CÉSAR ERNESTO](litardo-caicedo-cesar-ernesto-caicedo-cesar-ernesto-litardo.md) |  | Asamblea Nacional |  | 26 |  |  |
+| [LLORET VALDIVIESO JUAN CRISTÓBAL](lloret-valdivieso-juan-cristobal-cristobal-juan-lloret-valdivieso.md) |  | Asamblea Nacional |  | 29 |  |  |
 | LLORI ABARCA ESPERANZA GUADALUPE |  | Asamblea Nacional |  |  |  |  |
 | LOGROÑO 2 JULIO 2 |  | Asamblea Nacional |  |  |  |  |
 | LOGROÑO JULIO |  | Asamblea Nacional |  |  |  |  |
-| LOOR ALCÍVAR LEXI LIDUVINA |  | Asamblea Nacional |  |  |  |  |
+| [LOOR ALCÍVAR LEXI LIDUVINA](loor-alcivar-lexi-liduvina-alcivar-lexi-liduvina-loor.md) |  | Asamblea Nacional |  | 14 |  |  |
 | LÓPEZ ALBÁN PATRICIA ELIZABETH |  | Asamblea Nacional |  |  |  |  |
-| LÓPEZ GÓMEZ DE LA TORRE MARÍA CRISTINA |  | Asamblea Nacional |  |  |  |  |
+| [LÓPEZ GÓMEZ DE LA TORRE MARÍA CRISTINA](lopez-gomez-de-la-torre-maria-cristina-cristina-de-gomez-la-lopez-maria-torre.md) |  | Asamblea Nacional |  | 8 |  |  |
 | LOPEZ JACOME NELSON FERNANDO |  | Asamblea Nacional |  |  |  |  |
-| LOPEZ VELASCO JUAN CARLOS |  | Asamblea Nacional |  |  |  |  |
+| [LOPEZ VELASCO JUAN CARLOS](lopez-velasco-juan-carlos-carlos-juan-lopez-velasco.md) |  | Asamblea Nacional |  | 3 |  |  |
 | LUCERO SISA RAFAEL |  | Asamblea Nacional |  |  |  |  |
 | [Lucía Lizbeth Jaramillo Zurita](lucia-lizbeth-jaramillo-zurita-jaramillo-lizbeth-lucia-zurita.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Guayas | 5 |  |  |
 | Luigi García Velásquez | Acción Democrática Nacional (ADN) | Asamblea Nacional | Nacional |  |  |  |
 | [Luis Fernando Jácome Mejía](luis-fernando-jacome-mejia-fernando-jacome-luis-mejia.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Pichincha | 5 |  |  |
-| [Luis Fernando Molina Onofa](luis-fernando-molina-onofa-fernando-luis-molina-onofa.md) | Revolución Ciudadana | Asamblea Nacional | Pichincha | 5 |  |  |
+| [Luis Fernando Molina Onofa](luis-fernando-molina-onofa-fernando-luis-molina-onofa.md) | Revolución Ciudadana | Asamblea Nacional | Pichincha | 6 |  |  |
 | LUPERA MARTINEZ FAUSTO RODRIGO |  | Asamblea Nacional |  |  |  |  |
-| MACHUCA MOSCOSO LINDA MARICELA |  | Asamblea Nacional |  |  |  |  |
+| [MACHUCA MOSCOSO LINDA MARICELA](machuca-moscoso-linda-maricela-linda-machuca-maricela-moscoso.md) |  | Asamblea Nacional |  | 24 |  |  |
 | MAITA ZAPATA ANGEL SALVADOR |  | Asamblea Nacional |  |  |  |  |
 | [Maite del Carmen Levi Cabello](maite-del-carmen-levi-cabello-cabello-carmen-del-levi-maite.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Guayas | 1 |  |  |
-| MALDONADO ARBOLEDA CELSO PABLO |  | Asamblea Nacional |  |  |  |  |
+| [MALDONADO ARBOLEDA CELSO PABLO](maldonado-arboleda-celso-pablo-arboleda-celso-maldonado-pablo.md) |  | Asamblea Nacional |  | 3 |  |  |
 | MALDONADO CÓRDOVA JOSÉ ERNESTO |  | Asamblea Nacional |  |  |  |  |
 | MALDONADO ONTANEDA BYRON VINICIO |  | Asamblea Nacional |  |  |  |  |
 | [MANCHENO DÁVILA MISHEL ANDREA](mancheno-davila-mishel-andrea-andrea-davila-mancheno-mishel.md) |  | Asamblea Nacional |  | 3 |  |  |
@@ -451,69 +451,69 @@ Store read 14 November 2026. 884 member(s) listed (sitting, or with a record), 3
 | [María Paula Villacreses Herrera](maria-paula-villacreses-herrera-herrera-maria-paula-villacreses.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Tungurahua | 4 |  |  |
 | [María Verónica Iñiguez Gallardo](maria-veronica-iniguez-gallardo-gallardo-iniguez-maria-veronica.md) | Revolución Ciudadana | Asamblea Nacional | Loja | 3 |  |  |
 | [Mariana Yumbay Yallico](mariana-yumbay-yallico-mariana-yallico-yumbay.md) | Pachakutik | Asamblea Nacional | Bolívar | 4 |  |  |
-| [MARÍN AGUIRRE ANA BELÉN](marin-aguirre-ana-belen-aguirre-ana-belen-marin.md) |  | Asamblea Nacional |  | 5 |  |  |
-| MARÍN LAVAYEN DENNIS GUSTAVO |  | Asamblea Nacional |  |  |  |  |
+| [MARÍN AGUIRRE ANA BELÉN](marin-aguirre-ana-belen-aguirre-ana-belen-marin.md) |  | Asamblea Nacional |  | 22 |  |  |
+| [MARÍN LAVAYEN DENNIS GUSTAVO](marin-lavayen-dennis-gustavo-dennis-gustavo-lavayen-marin.md) |  | Asamblea Nacional |  | 16 |  |  |
 | [Mario Amado Zambrano Vera](mario-amado-zambrano-vera-amado-mario-vera-zambrano.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Manabí | 5 |  |  |
 | [Marjorie Lorena Rosado Sánchez](marjorie-lorena-rosado-sanchez-lorena-marjorie-rosado-sanchez.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Guayas | 5 |  |  |
 | MARTINEZ FLORES MARCOS |  | Asamblea Nacional |  |  |  |  |
 | MARURI MIRANDA EDUARDO AQUILES |  | Asamblea Nacional |  |  |  |  |
 | MASAQUIZA CHICAIZA VICENT4 |  | Asamblea Nacional |  |  |  |  |
-| MATIAS APOLINARIO RITA AZUCENA |  | Asamblea Nacional |  |  |  |  |
+| [MATIAS APOLINARIO RITA AZUCENA](matias-apolinario-rita-azucena-apolinario-azucena-matias-rita.md) |  | Asamblea Nacional |  | 9 |  |  |
 | [Mauricio Xavier Ordoñez Fuentes](mauricio-xavier-ordonez-fuentes-fuentes-mauricio-ordonez-xavier.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | América Latina El Caribe y África | 5 |  |  |
 | MAYORGA TAPIA ROSA BELÉN |  | Asamblea Nacional |  |  |  |  |
 | MEDINA QUIZHPE MANUEL ASUNCIÓN |  | Asamblea Nacional |  |  |  |  |
-| [MELO GARZÓN ESTEBAN ANDRÉS](melo-garzon-esteban-andres-andres-esteban-garzon-melo.md) |  | Asamblea Nacional |  | 5 |  |  |
-| [MENDOZA ARÉVALO DANIEL ISAAC](mendoza-arevalo-daniel-isaac-arevalo-daniel-isaac-mendoza.md) |  | Asamblea Nacional |  | 5 |  |  |
+| [MELO GARZÓN ESTEBAN ANDRÉS](melo-garzon-esteban-andres-andres-esteban-garzon-melo.md) |  | Asamblea Nacional |  | 46 |  |  |
+| [MENDOZA ARÉVALO DANIEL ISAAC](mendoza-arevalo-daniel-isaac-arevalo-daniel-isaac-mendoza.md) |  | Asamblea Nacional |  | 30 |  |  |
 | MENDOZA COBEÑA MANUEL DE JESUS |  | Asamblea Nacional |  |  |  |  |
 | MENDOZA GUILLEN TITO NILTON |  | Asamblea Nacional |  |  |  |  |
 | MENDOZA HURTADO EDUARDO ISRAEL |  | Asamblea Nacional |  |  |  |  |
 | MENDOZA JIMÉNEZ PATRICIA MONSERRAT |  | Asamblea Nacional |  |  |  |  |
 | [MENDOZA PALMA ERWIN EDUARDO](mendoza-palma-erwin-eduardo-eduardo-erwin-mendoza-palma.md) |  | Asamblea Nacional |  | 3 |  |  |
-| [MENDOZA PALMA JOFFRE PATRICIO](mendoza-palma-joffre-patricio-joffre-mendoza-palma-patricio.md) |  | Asamblea Nacional |  | 2 |  |  |
+| [MENDOZA PALMA JOFFRE PATRICIO](mendoza-palma-joffre-patricio-joffre-mendoza-palma-patricio.md) |  | Asamblea Nacional |  | 7 |  |  |
 | MERIZALDE JORGE |  | Asamblea Nacional |  |  |  |  |
 | MIELES PINARGOTE SIMÓN BOLÍVAR |  | Asamblea Nacional |  |  |  |  |
 | [Milena Cristina Jácome Benites](milena-cristina-jacome-benites-benites-cristina-jacome-milena.md) | Revolución Ciudadana | Asamblea Nacional | Guayas | 3 |  |  |
 | [Milton Javier Aguas Flores](milton-javier-aguas-flores-aguas-flores-javier-milton.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Galápagos | 2 |  |  |
-| [MINCHALA MURILLO RÓMULO MARCELO](minchala-murillo-romulo-marcelo-marcelo-minchala-murillo-romulo.md) |  | Asamblea Nacional |  | 4 |  |  |
+| [MINCHALA MURILLO RÓMULO MARCELO](minchala-murillo-romulo-marcelo-marcelo-minchala-murillo-romulo.md) |  | Asamblea Nacional |  | 7 |  |  |
 | MIRANDA GILER LYNE KATIUSKA |  | Asamblea Nacional |  |  |  |  |
 | [Mireya Katerine Pazmiño Arregui](mireya-katerine-pazmino-arregui-arregui-katerine-mireya-pazmino.md) | Revolución Ciudadana | Asamblea Nacional | Bolívar | 5 |  |  |
 | Mishel Mancheno Dávila | Acción Democrática Nacional (ADN) | Asamblea Nacional | Chimborazo |  |  |  |
 | MOLINA ÁLVAREZ GISSELLA CECIBEL |  | Asamblea Nacional |  |  |  |  |
-| MOLINA CRESPO MARIA ELIZABETH |  | Asamblea Nacional |  |  |  |  |
+| [MOLINA CRESPO MARIA ELIZABETH](molina-crespo-maria-elizabeth-crespo-elizabeth-maria-molina.md) |  | Asamblea Nacional |  | 3 |  |  |
 | MOLINA JURADO MARCOS RAÚL LUIS |  | Asamblea Nacional |  |  |  |  |
-| MONCAYO CEVALLOS JOSE RICARDO |  | Asamblea Nacional |  |  |  |  |
-| MONCAYO PACO ROSENDO |  | Asamblea Nacional |  |  |  |  |
+| [MONCAYO CEVALLOS JOSE RICARDO](moncayo-cevallos-jose-ricardo-cevallos-jose-moncayo-ricardo.md) |  | Asamblea Nacional |  | 19 |  |  |
+| [MONCAYO PACO ROSENDO](moncayo-paco-rosendo.md) |  | Asamblea Nacional |  | 3 |  |  |
 | MONGE ORTEGA CESAR SANTIAGO |  | Asamblea Nacional |  |  |  |  |
 | [Mónica Estefania Palacios Zambrano](monica-estefania-palacios-zambrano-estefania-monica-palacios-zambrano.md) | Revolución Ciudadana | Asamblea Nacional | EEUU - Canadá | 1 |  |  |
-| [Mónica Rocío Alemán Mármol](monica-rocio-aleman-marmol-aleman-marmol-monica-rocio.md) | Revolución Ciudadana | Asamblea Nacional | Pichincha | 9 |  |  |
+| [Mónica Rocío Alemán Mármol](monica-rocio-aleman-marmol-aleman-marmol-monica-rocio.md) | Revolución Ciudadana | Asamblea Nacional | Pichincha | 37 |  |  |
 | Mónica Salazar Hidalgo |  | Asamblea Nacional | Los Ríos |  |  |  |
-| [MONTAÑO GUISAMANO MAYRA MIGDONIA](montano-guisamano-mayra-migdonia-guisamano-mayra-migdonia-montano.md) |  | Asamblea Nacional |  | 4 |  |  |
-| [MONTAÑO VALENCIA MAE](montano-valencia-mae-mae-montano-valencia.md) |  | Asamblea Nacional |  | 5 |  |  |
-| MONTENEGRO NUÑEZ CHRISTIAN SANTIAGO |  | Asamblea Nacional |  |  |  |  |
-| MONTUFAR MANCHENO CESAR |  | Asamblea Nacional |  |  |  |  |
+| [MONTAÑO GUISAMANO MAYRA MIGDONIA](montano-guisamano-mayra-migdonia-guisamano-mayra-migdonia-montano.md) |  | Asamblea Nacional |  | 11 |  |  |
+| [MONTAÑO VALENCIA MAE](montano-valencia-mae-mae-montano-valencia.md) |  | Asamblea Nacional |  | 56 |  |  |
+| [MONTENEGRO NUÑEZ CHRISTIAN SANTIAGO](montenegro-nunez-christian-santiago-christian-montenegro-nunez-santiago.md) |  | Asamblea Nacional |  | 5 |  |  |
+| [MONTUFAR MANCHENO CESAR](montufar-mancheno-cesar-cesar-mancheno-montufar.md) |  | Asamblea Nacional |  | 3 |  |  |
 | MORALES MOROCHO SEGUNDO PEDRO |  | Asamblea Nacional |  |  |  |  |
-| MORALES SOLIS LUIS ULPIANO |  | Asamblea Nacional |  |  |  |  |
-| MORAN ARCINIEGA VICTOR GERARDO |  | Asamblea Nacional |  |  |  |  |
+| [MORALES SOLIS LUIS ULPIANO](morales-solis-luis-ulpiano-luis-morales-solis-ulpiano.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [MORAN ARCINIEGA VICTOR GERARDO](moran-arciniega-victor-gerardo-arciniega-gerardo-moran-victor.md) |  | Asamblea Nacional |  | 3 |  |  |
 | MOREIRA CÓRDOVA JOHANNA NICOLE |  | Asamblea Nacional |  |  |  |  |
-| MOREIRA MACIAS GRACE HOLANDA |  | Asamblea Nacional |  |  |  |  |
+| [MOREIRA MACIAS GRACE HOLANDA](moreira-macias-grace-holanda-grace-holanda-macias-moreira.md) |  | Asamblea Nacional |  | 7 |  |  |
 | MORENO ENCALADA ARTURO GERMÁN |  | Asamblea Nacional |  |  |  |  |
 | MORENO FELIX JAIME |  | Asamblea Nacional |  |  |  |  |
-| [MORENO GUERRERO HENRY FREDY](moreno-guerrero-henry-fredy-fredy-guerrero-henry-moreno.md) |  | Asamblea Nacional |  | 5 |  |  |
-| MORENO LARA MAO BOLIVAR |  | Asamblea Nacional |  |  |  |  |
-| MORETA PANCHEZ MIGUEL ANGEL |  | Asamblea Nacional |  |  |  |  |
+| [MORENO GUERRERO HENRY FREDY](moreno-guerrero-henry-fredy-fredy-guerrero-henry-moreno.md) |  | Asamblea Nacional |  | 29 |  |  |
+| [MORENO LARA MAO BOLIVAR](moreno-lara-mao-bolivar-bolivar-lara-mao-moreno.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [MORETA PANCHEZ MIGUEL ANGEL](moreta-panchez-miguel-angel-angel-miguel-moreta-panchez.md) |  | Asamblea Nacional |  | 25 |  |  |
 | MORETA TERÁN ESPERANZA DEL ROCÍO |  | Asamblea Nacional |  |  |  |  |
 | [MORILLO SOLORZANO LOURDES NATALY](morillo-solorzano-lourdes-nataly-lourdes-morillo-nataly-solorzano.md) |  | Asamblea Nacional |  | 2 |  |  |
 | MOROCHO NAULA MARGARITA GRACIELA |  | Asamblea Nacional |  |  |  |  |
-| MOROCHO VELAÑA NANCY BEATRIZ |  | Asamblea Nacional |  |  |  |  |
+| [MOROCHO VELAÑA NANCY BEATRIZ](morocho-velana-nancy-beatriz-beatriz-morocho-nancy-velana.md) |  | Asamblea Nacional |  | 13 |  |  |
 | MOSER ANA |  | Asamblea Nacional |  |  |  |  |
-| MOSQUERA YANEZ ISABEL PIEDAD |  | Asamblea Nacional |  |  |  |  |
-| MOYA DUQUE HERMAN ANIBAL |  | Asamblea Nacional |  |  |  |  |
+| [MOSQUERA YANEZ ISABEL PIEDAD](mosquera-yanez-isabel-piedad-isabel-mosquera-piedad-yanez.md) |  | Asamblea Nacional |  | 9 |  |  |
+| [MOYA DUQUE HERMAN ANIBAL](moya-duque-herman-anibal-anibal-duque-herman-moya.md) |  | Asamblea Nacional |  | 12 |  |  |
 | MUENTES ALARCÓN PABLO BOLÍVAR |  | Asamblea Nacional |  |  |  |  |
-| [MUÑOZ ALARCÓN HÉCTOR PATRICIO](munoz-alarcon-hector-patricio-alarcon-hector-munoz-patricio.md) |  | Asamblea Nacional |  | 5 |  |  |
-| MUÑOZ AVENDAÑO ROSA ELVIRA |  | Asamblea Nacional |  |  |  |  |
-| [MUÑOZ LÓPEZ CHRISTIAN PABEL](munoz-lopez-christian-pabel-christian-lopez-munoz-pabel.md) |  | Asamblea Nacional |  | 5 |  |  |
-| MUÑOZ VICUÑA MARIANGEL |  | Asamblea Nacional |  |  |  |  |
-| MURILLO MARCO RAMIRO |  | Asamblea Nacional |  |  |  |  |
+| [MUÑOZ ALARCÓN HÉCTOR PATRICIO](munoz-alarcon-hector-patricio-alarcon-hector-munoz-patricio.md) |  | Asamblea Nacional |  | 29 |  |  |
+| [MUÑOZ AVENDAÑO ROSA ELVIRA](munoz-avendano-rosa-elvira-avendano-elvira-munoz-rosa.md) |  | Asamblea Nacional |  | 21 |  |  |
+| [MUÑOZ LÓPEZ CHRISTIAN PABEL](munoz-lopez-christian-pabel-christian-lopez-munoz-pabel.md) |  | Asamblea Nacional |  | 28 |  |  |
+| [MUÑOZ VICUÑA MARIANGEL](munoz-vicuna-mariangel-mariangel-munoz-vicuna.md) |  | Asamblea Nacional |  | 26 |  |  |
+| [MURILLO MARCO RAMIRO](murillo-marco-ramiro-marco-murillo-ramiro.md) |  | Asamblea Nacional |  | 3 |  |  |
 | [Naila Victoria Quintana Tapia](naila-victoria-quintana-tapia-naila-quintana-tapia-victoria.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Guayas | 5 |  |  |
 | [Nanki Lauro Saant Juank](nanki-lauro-saant-juank-juank-lauro-nanki-saant.md) | Revolución Ciudadana | Asamblea Nacional | Morona Santiago | 5 |  |  |
 | NARVÁEZ GARZÓN RAMIRO VLADIMIR |  | Asamblea Nacional |  |  |  |  |
@@ -527,118 +527,118 @@ Store read 14 November 2026. 884 member(s) listed (sitting, or with a record), 3
 | NUÑEZ CAÑIZARES PILAR |  | Asamblea Nacional |  |  |  |  |
 | [Nuria Susana Butiña Martinez](nuria-susana-butina-martinez-butina-martinez-nuria-susana.md) | Revolución Ciudadana | Asamblea Nacional | Guayas | 5 |  |  |
 | [Nuvia Rocío Vega Morillo](nuvia-rocio-vega-morillo-morillo-nuvia-rocio-vega.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Orellana | 3 |  |  |
-| [OCHOA MORANTE MANUEL ALFREDO](ochoa-morante-manuel-alfredo-alfredo-manuel-morante-ochoa.md) |  | Asamblea Nacional |  | 4 |  |  |
-| OCLES PADILLA ALEXANDRA |  | Asamblea Nacional |  |  |  |  |
-| [OLIVO PALLO JAIME FERNANDO](olivo-pallo-jaime-fernando-fernando-jaime-olivo-pallo.md) |  | Asamblea Nacional |  | 5 |  |  |
+| [OCHOA MORANTE MANUEL ALFREDO](ochoa-morante-manuel-alfredo-alfredo-manuel-morante-ochoa.md) |  | Asamblea Nacional |  | 33 |  |  |
+| [OCLES PADILLA ALEXANDRA](ocles-padilla-alexandra-alexandra-ocles-padilla.md) |  | Asamblea Nacional |  | 23 |  |  |
+| [OLIVO PALLO JAIME FERNANDO](olivo-pallo-jaime-fernando-fernando-jaime-olivo-pallo.md) |  | Asamblea Nacional |  | 28 |  |  |
 | [OLSEN PEET NIELS ANTHONEZ](olsen-peet-niels-anthonez-anthonez-niels-olsen-peet.md) |  | Asamblea Nacional |  | 3 |  |  |
 | ONOFA CÁRDENAS DANIEL SIGIFREDO |  | Asamblea Nacional |  |  |  |  |
 | [ORDÓÑEZ BRAVO STEVEN LEONARDO](ordonez-bravo-steven-leonardo-bravo-leonardo-ordonez-steven.md) |  | Asamblea Nacional |  | 3 |  |  |
 | ORDOÑEZ GUERRERO DIEGO HERNÁN |  | Asamblea Nacional |  |  |  |  |
-| ORELLANA MARQUINEZ MAGALI MARGOT |  | Asamblea Nacional |  |  |  |  |
-| [ORELLANA ROMÁN ROSA GINA](orellana-roman-rosa-gina-gina-orellana-roman-rosa.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [ORELLANA MARQUINEZ MAGALI MARGOT](orellana-marquinez-magali-margot-magali-margot-marquinez-orellana.md) |  | Asamblea Nacional |  | 21 |  |  |
+| [ORELLANA ROMÁN ROSA GINA](orellana-roman-rosa-gina-gina-orellana-roman-rosa.md) |  | Asamblea Nacional |  | 20 |  |  |
 | ORRALA MUÑOZ OSWALDO EDGAR |  | Asamblea Nacional |  |  |  |  |
-| [ORTEGA ALVAREZ CARLOS UREL](ortega-alvarez-carlos-urel-alvarez-carlos-ortega-urel.md) |  | Asamblea Nacional |  | 2 |  |  |
-| ORTIZ COBOS LUIS ALFREDO |  | Asamblea Nacional |  |  |  |  |
-| ORTIZ GASPAR ESTHER FLAVIA |  | Asamblea Nacional |  |  |  |  |
+| [ORTEGA ALVAREZ CARLOS UREL](ortega-alvarez-carlos-urel-alvarez-carlos-ortega-urel.md) |  | Asamblea Nacional |  | 8 |  |  |
+| [ORTIZ COBOS LUIS ALFREDO](ortiz-cobos-luis-alfredo-alfredo-cobos-luis-ortiz.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [ORTIZ GASPAR ESTHER FLAVIA](ortiz-gaspar-esther-flavia-esther-flavia-gaspar-ortiz.md) |  | Asamblea Nacional |  | 10 |  |  |
 | ORTIZ JARRÍN JAVIER EDUARDO |  | Asamblea Nacional |  |  |  |  |
 | ORTIZ OLAYA AMADA MARÍA |  | Asamblea Nacional |  |  |  |  |
-| ORTIZ ORTIZ BLANCA NUBE |  | Asamblea Nacional |  |  |  |  |
+| [ORTIZ ORTIZ BLANCA NUBE](ortiz-ortiz-blanca-nube-blanca-nube-ortiz-ortiz.md) |  | Asamblea Nacional |  | 3 |  |  |
 | ORTIZ VILLAVICENCIO JOHANNA CECIBEL |  | Asamblea Nacional |  |  |  |  |
 | [Pablo Aníbal Jurado Moreno](pablo-anibal-jurado-moreno-anibal-jurado-moreno-pablo.md) |  | Asamblea Nacional | Imbabura | 5 |  |  |
-| PABON CARANQUI PAOLA VERENICE |  | Asamblea Nacional |  |  |  |  |
-| [PACHALA POMA LUIS ALBERTO](pachala-poma-luis-alberto-alberto-luis-pachala-poma.md) |  | Asamblea Nacional |  | 3 |  |  |
-| PACHECO ORDOÑEZ BAYRON EDUARDO |  | Asamblea Nacional |  |  |  |  |
-| PADRON SAETEROS GLADYS PAULINA |  | Asamblea Nacional |  |  |  |  |
-| PAEZ BENALCAZAR ANDRES TARQUINO |  | Asamblea Nacional |  |  |  |  |
+| [PABON CARANQUI PAOLA VERENICE](pabon-caranqui-paola-verenice-caranqui-pabon-paola-verenice.md) |  | Asamblea Nacional |  | 17 |  |  |
+| [PACHALA POMA LUIS ALBERTO](pachala-poma-luis-alberto-alberto-luis-pachala-poma.md) |  | Asamblea Nacional |  | 24 |  |  |
+| [PACHECO ORDOÑEZ BAYRON EDUARDO](pacheco-ordonez-bayron-eduardo-bayron-eduardo-ordonez-pacheco.md) |  | Asamblea Nacional |  | 18 |  |  |
+| [PADRON SAETEROS GLADYS PAULINA](padron-saeteros-gladys-paulina-gladys-padron-paulina-saeteros.md) |  | Asamblea Nacional |  | 23 |  |  |
+| [PAEZ BENALCAZAR ANDRES TARQUINO](paez-benalcazar-andres-tarquino-andres-benalcazar-paez-tarquino.md) |  | Asamblea Nacional |  | 24 |  |  |
 | PALACIOS MARIA DEL ROSARIO |  | Asamblea Nacional |  |  |  |  |
-| [PALACIOS MUÑOZ JUAN SEBASTIÁN](palacios-munoz-juan-sebastian-juan-munoz-palacios-sebastian.md) |  | Asamblea Nacional |  | 5 |  |  |
-| [PALACIOS VELÁSQUEZ SONIA LUCRECIA](palacios-velasquez-sonia-lucrecia-lucrecia-palacios-sonia-velasquez.md) |  | Asamblea Nacional |  | 5 |  |  |
+| [PALACIOS MUÑOZ JUAN SEBASTIÁN](palacios-munoz-juan-sebastian-juan-munoz-palacios-sebastian.md) |  | Asamblea Nacional |  | 29 |  |  |
+| [PALACIOS VELÁSQUEZ SONIA LUCRECIA](palacios-velasquez-sonia-lucrecia-lucrecia-palacios-sonia-velasquez.md) |  | Asamblea Nacional |  | 8 |  |  |
 | [Pamela Alejandra Aguirre Zambonino](pamela-alejandra-aguirre-zambonino-aguirre-alejandra-pamela-zambonino.md) | Revolución Ciudadana | Asamblea Nacional | Imbabura | 4 |  |  |
-| PANCHANA FARRA ROLANDO JOSE |  | Asamblea Nacional |  |  |  |  |
+| [PANCHANA FARRA ROLANDO JOSE](panchana-farra-rolando-jose-farra-jose-panchana-rolando.md) |  | Asamblea Nacional |  | 3 |  |  |
 | PANTA MERCEDES |  | Asamblea Nacional |  |  |  |  |
-| [Paola Michael Jaramillo Zurita](paola-michael-jaramillo-zurita-jaramillo-michael-paola-zurita.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Guayas | 3 |  |  |
+| [Paola Michael Jaramillo Zurita](paola-michael-jaramillo-zurita-jaramillo-michael-paola-zurita.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Guayas | 4 |  |  |
 | PAREDES FERNANDEZ PABLO LUCIO |  | Asamblea Nacional |  |  |  |  |
 | PAREDES GARCES SARA ELIZABETH |  | Asamblea Nacional |  |  |  |  |
-| [PAREDES TORRES WASHINGTON ARTURO](paredes-torres-washington-arturo-arturo-paredes-torres-washington.md) |  | Asamblea Nacional |  | 2 |  |  |
+| [PAREDES TORRES WASHINGTON ARTURO](paredes-torres-washington-arturo-arturo-paredes-torres-washington.md) |  | Asamblea Nacional |  | 23 |  |  |
 | PARRA TOVAR SIXTO ANTONIO |  | Asamblea Nacional |  |  |  |  |
 | PARRA VILLACIS JONATHAN EMANUEL |  | Asamblea Nacional |  |  |  |  |
 | PASQUEL ANDRADE MARÍA TERESA DEL CARMEN |  | Asamblea Nacional |  |  |  |  |
-| [PASSAILAIGUE MANOSALVAS DALLYANA MARIANELA](passailaigue-manosalvas-dallyana-marianela-dallyana-manosalvas-marianela-passailaig.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [PASSAILAIGUE MANOSALVAS DALLYANA MARIANELA](passailaigue-manosalvas-dallyana-marianela-dallyana-manosalvas-marianela-passailaig.md) |  | Asamblea Nacional |  | 22 |  |  |
 | PATIÑO AROCA RAUL LEONARDO |  | Asamblea Nacional |  |  |  |  |
 | [Patricio Alberto Chávez Zavala](patricio-alberto-chavez-zavala-alberto-chavez-patricio-zavala.md) | Revolución Ciudadana | Asamblea Nacional | Pichincha | 2 |  |  |
 | PAVON MESA EDGAR ANDRES |  | Asamblea Nacional |  |  |  |  |
 | PAZMIÑO CORRALES GERMANICO PATRICIO |  | Asamblea Nacional |  |  |  |  |
 | PAZMIÑO GARCIA MARIA DIOSELINA |  | Asamblea Nacional |  |  |  |  |
 | PAZMIÑO PINO MARIA GABRIELA |  | Asamblea Nacional |  |  |  |  |
-| PEÑA CARRASCO DIANA LUCIA |  | Asamblea Nacional |  |  |  |  |
-| [PEÑA ONTANEDA ELIO GERMÁN](pena-ontaneda-elio-german-elio-german-ontaneda-pena.md) |  | Asamblea Nacional |  | 5 |  |  |
-| [PEÑA PACHECO XIMENA DEL ROCÍO](pena-pacheco-ximena-del-rocio-del-pacheco-pena-rocio-ximena.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [PEÑA CARRASCO DIANA LUCIA](pena-carrasco-diana-lucia-carrasco-diana-lucia-pena.md) |  | Asamblea Nacional |  | 17 |  |  |
+| [PEÑA ONTANEDA ELIO GERMÁN](pena-ontaneda-elio-german-elio-german-ontaneda-pena.md) |  | Asamblea Nacional |  | 26 |  |  |
+| [PEÑA PACHECO XIMENA DEL ROCÍO](pena-pacheco-ximena-del-rocio-del-pacheco-pena-rocio-ximena.md) |  | Asamblea Nacional |  | 40 |  |  |
 | PEÑA TORO OSCAR FABIÁN |  | Asamblea Nacional |  |  |  |  |
 | PEÑAFIEL CEDEÑO JORGE ANDRÉS |  | Asamblea Nacional |  |  |  |  |
-| [PEÑAFIEL IZQUIERDO EDDY COLÓN](penafiel-izquierdo-eddy-colon-colon-eddy-izquierdo-penafiel.md) |  | Asamblea Nacional |  | 4 |  |  |
-| PEÑAFIEL MONTESDEOCA JUANA MARISOL |  | Asamblea Nacional |  |  |  |  |
+| [PEÑAFIEL IZQUIERDO EDDY COLÓN](penafiel-izquierdo-eddy-colon-colon-eddy-izquierdo-penafiel.md) |  | Asamblea Nacional |  | 19 |  |  |
+| [PEÑAFIEL MONTESDEOCA JUANA MARISOL](penafiel-montesdeoca-juana-marisol-juana-marisol-montesdeoca-penafiel.md) |  | Asamblea Nacional |  | 13 |  |  |
 | PEREIRA CHAMBA DARWIN STALIN |  | Asamblea Nacional |  |  |  |  |
 | PESANTEZ SALTO DIANA ELIZABETH |  | Asamblea Nacional |  |  |  |  |
-| PICOITA QUEZADA JOSE GREGORIO |  | Asamblea Nacional |  |  |  |  |
-| PINOARGOTE PARRA MILTON JIMMY |  | Asamblea Nacional |  |  |  |  |
+| [PICOITA QUEZADA JOSE GREGORIO](picoita-quezada-jose-gregorio-gregorio-jose-picoita-quezada.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [PINOARGOTE PARRA MILTON JIMMY](pinoargote-parra-milton-jimmy-jimmy-milton-parra-pinoargote.md) |  | Asamblea Nacional |  | 3 |  |  |
 | PINTO DÁVILA JORGE WASHINGTON |  | Asamblea Nacional |  |  |  |  |
 | PINTO GERMANICO |  | Asamblea Nacional |  |  |  |  |
 | PLACENCIA TAPIA LUCIA SHADIRA |  | Asamblea Nacional |  |  |  |  |
-| [PLAZA CASTILLO LENIN](plaza-castillo-lenin-castillo-lenin-plaza.md) |  | Asamblea Nacional |  | 4 |  |  |
+| [PLAZA CASTILLO LENIN](plaza-castillo-lenin-castillo-lenin-plaza.md) |  | Asamblea Nacional |  | 30 |  |  |
 | PLAZA GÓMEZ DE LA TORRE MARÍA JOSÉ |  | Asamblea Nacional |  |  |  |  |
 | PLÚAS ARIAS NELLY ZOLANDA |  | Asamblea Nacional |  |  |  |  |
-| [POMA HERRERA YOFRE MARTÍN](poma-herrera-yofre-martin-herrera-martin-poma-yofre.md) |  | Asamblea Nacional |  | 2 |  |  |
-| PONCE LEON XIMENA MERCEDES |  | Asamblea Nacional |  |  |  |  |
+| [POMA HERRERA YOFRE MARTÍN](poma-herrera-yofre-martin-herrera-martin-poma-yofre.md) |  | Asamblea Nacional |  | 23 |  |  |
+| [PONCE LEON XIMENA MERCEDES](ponce-leon-ximena-mercedes-leon-mercedes-ponce-ximena.md) |  | Asamblea Nacional |  | 20 |  |  |
 | PONCE ROBERTO |  | Asamblea Nacional |  |  |  |  |
 | PONTON TRUJILLO MARIA ELENA |  | Asamblea Nacional |  |  |  |  |
 | POSSO NARANJO LUCIA ANABELLE |  | Asamblea Nacional |  |  |  |  |
-| POSSO SALGADO LUIS ANTONIO |  | Asamblea Nacional |  |  |  |  |
+| [POSSO SALGADO LUIS ANTONIO](posso-salgado-luis-antonio-antonio-luis-posso-salgado.md) |  | Asamblea Nacional |  | 17 |  |  |
 | [POZO MORETA BRIGIDA LUCÍA](pozo-moreta-brigida-lucia-brigida-lucia-moreta-pozo.md) |  | Asamblea Nacional |  | 4 |  |  |
-| [PROAÑO CIFUENTES ROBERTH MAURICIO](proano-cifuentes-roberth-mauricio-cifuentes-mauricio-proano-roberth.md) |  | Asamblea Nacional |  | 1 |  |  |
-| [PUANCHIR PAYASHÑA TITO PEDRO](puanchir-payashna-tito-pedro-payashna-pedro-puanchir-tito.md) |  | Asamblea Nacional |  | 5 |  |  |
+| [PROAÑO CIFUENTES ROBERTH MAURICIO](proano-cifuentes-roberth-mauricio-cifuentes-mauricio-proano-roberth.md) |  | Asamblea Nacional |  | 47 |  |  |
+| [PUANCHIR PAYASHÑA TITO PEDRO](puanchir-payashna-tito-pedro-payashna-pedro-puanchir-tito.md) |  | Asamblea Nacional |  | 24 |  |  |
 | PUENTE PEÑARANDA FRANKLIN |  | Asamblea Nacional |  |  |  |  |
 | QUEIROLO ANDA ROSANA MARIA |  | Asamblea Nacional |  |  |  |  |
-| QUEVEDO QUIROZ FABIAN PATRICIO |  | Asamblea Nacional |  |  |  |  |
+| [QUEVEDO QUIROZ FABIAN PATRICIO](quevedo-quiroz-fabian-patricio-fabian-patricio-quevedo-quiroz.md) |  | Asamblea Nacional |  | 3 |  |  |
 | QUEZADA CALDERON GABRIELA BELEN |  | Asamblea Nacional |  |  |  |  |
 | QUEZADA PATIÑO EDGAR PATRICIO |  | Asamblea Nacional |  |  |  |  |
-| [QUIJIJE DELGADO LUIS RAFAEL](quijije-delgado-luis-rafael-delgado-luis-quijije-rafael.md) |  | Asamblea Nacional |  | 4 |  |  |
-| [QUIÑONEZ OCAMPO JULIO CÉSAR](quinonez-ocampo-julio-cesar-cesar-julio-ocampo-quinonez.md) |  | Asamblea Nacional |  | 4 |  |  |
-| QUIROLA FERNANDEZ VICTOR |  | Asamblea Nacional |  |  |  |  |
+| [QUIJIJE DELGADO LUIS RAFAEL](quijije-delgado-luis-rafael-delgado-luis-quijije-rafael.md) |  | Asamblea Nacional |  | 30 |  |  |
+| [QUIÑONEZ OCAMPO JULIO CÉSAR](quinonez-ocampo-julio-cesar-cesar-julio-ocampo-quinonez.md) |  | Asamblea Nacional |  | 20 |  |  |
+| [QUIROLA FERNANDEZ VICTOR](quirola-fernandez-victor-fernandez-quirola-victor.md) |  | Asamblea Nacional |  | 3 |  |  |
 | QUISHPE LOZANO SALVADOR |  | Asamblea Nacional |  |  |  |  |
 | [Raúl Arturo Chávez Nuñez del Arco](raul-arturo-chavez-nunez-del-arco-arco-arturo-chavez-del-nunez-raul.md) | Revolución Ciudadana | Asamblea Nacional | Nacional | 3 |  |  |
 | REGALADO SILVA RORY FABIAN |  | Asamblea Nacional |  |  |  |  |
-| REINOSO LESCANO MARIA ELIZABETH |  | Asamblea Nacional |  |  |  |  |
+| [REINOSO LESCANO MARIA ELIZABETH](reinoso-lescano-maria-elizabeth-elizabeth-lescano-maria-reinoso.md) |  | Asamblea Nacional |  | 14 |  |  |
 | REMACHE MORENO SIMÓN BOLÍVAR |  | Asamblea Nacional |  |  |  |  |
 | [REYES BAQUERIZO JUAN JOSÉ](reyes-baquerizo-juan-jose-baquerizo-jose-juan-reyes.md) |  | Asamblea Nacional |  | 4 |  |  |
-| [REYES HIDALGO CRISTINA EUGENIA](reyes-hidalgo-cristina-eugenia-cristina-eugenia-hidalgo-reyes.md) |  | Asamblea Nacional |  | 2 |  |  |
+| [REYES HIDALGO CRISTINA EUGENIA](reyes-hidalgo-cristina-eugenia-cristina-eugenia-hidalgo-reyes.md) |  | Asamblea Nacional |  | 39 |  |  |
 | REYES MERINO CRISTINA |  | Asamblea Nacional |  |  |  |  |
 | RHON CESAR EDUARDO |  | Asamblea Nacional |  |  |  |  |
 | [Ricardo Armando Patiño Aroca](ricardo-armando-patino-aroca-armando-aroca-patino-ricardo.md) | Revolución Ciudadana | Asamblea Nacional | Guayas | 4 |  |  |
-| RIVADENEIRA BURBANO GABRIELA ALEJANDRA |  | Asamblea Nacional |  |  |  |  |
-| [RIVADENEIRA BUSTOS CARMEN MERCEDES](rivadeneira-bustos-carmen-mercedes-bustos-carmen-mercedes-rivadeneira.md) |  | Asamblea Nacional |  | 1 |  |  |
+| [RIVADENEIRA BURBANO GABRIELA ALEJANDRA](rivadeneira-burbano-gabriela-alejandra-alejandra-burbano-gabriela-rivadeneira.md) |  | Asamblea Nacional |  | 40 |  |  |
+| [RIVADENEIRA BUSTOS CARMEN MERCEDES](rivadeneira-bustos-carmen-mercedes-bustos-carmen-mercedes-rivadeneira.md) |  | Asamblea Nacional |  | 25 |  |  |
 | RIVADENEIRA CALDERÓN ANDREA YALU |  | Asamblea Nacional |  |  |  |  |
 | RIVAS VASCONEZ GUIDO HUGO |  | Asamblea Nacional |  |  |  |  |
 | RIVERA CARVAJAL ROMEL EDUARDO |  | Asamblea Nacional |  |  |  |  |
-| RIVERA LOPEZ JOSE GABRIEL |  | Asamblea Nacional |  |  |  |  |
-| RIVERO DOGUER ANGEL ARMANDO |  | Asamblea Nacional |  |  |  |  |
+| [RIVERA LOPEZ JOSE GABRIEL](rivera-lopez-jose-gabriel-gabriel-jose-lopez-rivera.md) |  | Asamblea Nacional |  | 14 |  |  |
+| [RIVERO DOGUER ANGEL ARMANDO](rivero-doguer-angel-armando-angel-armando-doguer-rivero.md) |  | Asamblea Nacional |  | 10 |  |  |
 | [Roberto Emilio Cuero Medina](roberto-emilio-cuero-medina-cuero-emilio-medina-roberto.md) | Revolución Ciudadana | Asamblea Nacional | Guayas | 2 |  |  |
 | [Roberto Fernando Jaramillo Martínez](roberto-fernando-jaramillo-martinez-fernando-jaramillo-martinez-roberto.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Imbabura | 3 |  |  |
-| ROBLES ANDRADE DENISSE PRISCILA |  | Asamblea Nacional |  |  |  |  |
+| [ROBLES ANDRADE DENISSE PRISCILA](robles-andrade-denisse-priscila-andrade-denisse-priscila-robles.md) |  | Asamblea Nacional |  | 11 |  |  |
 | ROCA BOSQUEZ HILDA DOLORES |  | Asamblea Nacional |  |  |  |  |
-| ROCHE PESANTEZ ANDRES FERNANDO |  | Asamblea Nacional |  |  |  |  |
-| RODRIGUEZ CESAR PATRICIO |  | Asamblea Nacional |  |  |  |  |
-| RODRIGUEZ DELGADO MARIA VERONICA |  | Asamblea Nacional |  |  |  |  |
+| [ROCHE PESANTEZ ANDRES FERNANDO](roche-pesantez-andres-fernando-andres-fernando-pesantez-roche.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [RODRIGUEZ CESAR PATRICIO](rodriguez-cesar-patricio-cesar-patricio-rodriguez.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [RODRIGUEZ DELGADO MARIA VERONICA](rodriguez-delgado-maria-veronica-delgado-maria-rodriguez-veronica.md) |  | Asamblea Nacional |  | 24 |  |  |
 | RODRIGUEZ EDGAR IVAN |  | Asamblea Nacional |  |  |  |  |
-| RODRIGUEZ FELIX SARUKA MARIA |  | Asamblea Nacional |  |  |  |  |
+| [RODRIGUEZ FELIX SARUKA MARIA](rodriguez-felix-saruka-maria-felix-maria-rodriguez-saruka.md) |  | Asamblea Nacional |  | 3 |  |  |
 | RODRÍGUEZ RIOFRÍO CARLOS ALBERTO |  | Asamblea Nacional |  |  |  |  |
 | ROGEL VILLACÍS JOSE LENÍN |  | Asamblea Nacional |  |  |  |  |
-| [ROHON HERVAS CÉSAR EDUARDO](rohon-hervas-cesar-eduardo-cesar-eduardo-hervas-rohon.md) |  | Asamblea Nacional |  | 4 |  |  |
+| [ROHON HERVAS CÉSAR EDUARDO](rohon-hervas-cesar-eduardo-cesar-eduardo-hervas-rohon.md) |  | Asamblea Nacional |  | 24 |  |  |
 | ROJAS CUENCA FREDY RAMIRO |  | Asamblea Nacional |  |  |  |  |
 | ROLDOS AGUILERA LEON1 |  | Asamblea Nacional |  |  |  |  |
 | ROLDOS BUCARAM MARTHA |  | Asamblea Nacional |  |  |  |  |
-| [ROMERO LOAYZA FRANCO SEGUNDO](romero-loayza-franco-segundo-franco-loayza-romero-segundo.md) |  | Asamblea Nacional |  | 4 |  |  |
-| ROMO CARPIO WILSON FERNANDO |  | Asamblea Nacional |  |  |  |  |
-| ROMO RODRIGUEZ MARIA PAULA |  | Asamblea Nacional |  |  |  |  |
+| [ROMERO LOAYZA FRANCO SEGUNDO](romero-loayza-franco-segundo-franco-loayza-romero-segundo.md) |  | Asamblea Nacional |  | 42 |  |  |
+| [ROMO CARPIO WILSON FERNANDO](romo-carpio-wilson-fernando-carpio-fernando-romo-wilson.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [ROMO RODRIGUEZ MARIA PAULA](romo-rodriguez-maria-paula-maria-paula-rodriguez-romo.md) |  | Asamblea Nacional |  | 3 |  |  |
 | ROMO ROMULO |  | Asamblea Nacional |  |  |  |  |
 | ROMO SACOTO ROMULO ROSENDO |  | Asamblea Nacional |  |  |  |  |
 | RON VITERI MARIO ANDRES |  | Asamblea Nacional |  |  |  |  |
@@ -656,28 +656,28 @@ Store read 14 November 2026. 884 member(s) listed (sitting, or with a record), 3
 | SACA BALDEÓN NICOLE ANAHIS |  | Asamblea Nacional |  |  |  |  |
 | SACANCELA QUISHPE BLANCA LUCRECIA |  | Asamblea Nacional |  |  |  |  |
 | Sade Fritschi Naranjo | Acción Democrática Nacional (ADN) | Asamblea Nacional | Nacional |  |  |  |
-| SAENZ DE VITERI LAUTARO ENRIQUE |  | Asamblea Nacional |  |  |  |  |
-| [SALAZAR CEDEÑO GUADALUPE DOLORES](salazar-cedeno-guadalupe-dolores-cedeno-dolores-guadalupe-salazar.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [SAENZ DE VITERI LAUTARO ENRIQUE](saenz-de-viteri-lautaro-enrique-de-enrique-lautaro-saenz-viteri.md) |  | Asamblea Nacional |  | 8 |  |  |
+| [SALAZAR CEDEÑO GUADALUPE DOLORES](salazar-cedeno-guadalupe-dolores-cedeno-dolores-guadalupe-salazar.md) |  | Asamblea Nacional |  | 45 |  |  |
 | SALAZAR CEDEÑO INGRID CATALINA |  | Asamblea Nacional |  |  |  |  |
 | SALAZAR GRANDA LUIS FERNANDO |  | Asamblea Nacional |  |  |  |  |
 | [SALAZAR HIDALGO MÓNICA DE JESÚS](salazar-hidalgo-monica-de-jesus-de-hidalgo-jesus-monica-salazar.md) |  | Asamblea Nacional |  | 3 |  |  |
-| [SALGADO ANDRADE SILVIA BETZABETH](salgado-andrade-silvia-betzabeth-andrade-betzabeth-salgado-silvia.md) |  | Asamblea Nacional |  | 5 |  |  |
-| SALINAS OCHOA CAMILO AURELIO |  | Asamblea Nacional |  |  |  |  |
-| SALTOS ESPINOZA GIOCONDA MARIA |  | Asamblea Nacional |  |  |  |  |
-| SALTOS MOREIRA DIANA GABRIELA |  | Asamblea Nacional |  |  |  |  |
-| SAMANIEGO ESCUDERO CARLOS BISMARK |  | Asamblea Nacional |  |  |  |  |
+| [SALGADO ANDRADE SILVIA BETZABETH](salgado-andrade-silvia-betzabeth-andrade-betzabeth-salgado-silvia.md) |  | Asamblea Nacional |  | 33 |  |  |
+| [SALINAS OCHOA CAMILO AURELIO](salinas-ochoa-camilo-aurelio-aurelio-camilo-ochoa-salinas.md) |  | Asamblea Nacional |  | 1 |  |  |
+| [SALTOS ESPINOZA GIOCONDA MARIA](saltos-espinoza-gioconda-maria-espinoza-gioconda-maria-saltos.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [SALTOS MOREIRA DIANA GABRIELA](saltos-moreira-diana-gabriela-diana-gabriela-moreira-saltos.md) |  | Asamblea Nacional |  | 8 |  |  |
+| [SAMANIEGO ESCUDERO CARLOS BISMARK](samaniego-escudero-carlos-bismark-bismark-carlos-escudero-samaniego.md) |  | Asamblea Nacional |  | 3 |  |  |
 | Samuel Celleri Gómez | Partido Social Cristiano | Asamblea Nacional | Esmeraldas |  |  |  |
-| SANANGO AUCACAMA LUIS LORENZO |  | Asamblea Nacional |  |  |  |  |
+| [SANANGO AUCACAMA LUIS LORENZO](sanango-aucacama-luis-lorenzo-aucacama-lorenzo-luis-sanango.md) |  | Asamblea Nacional |  | 1 |  |  |
 | SANCHEZ GALLEGOS BERTHA PATRICIA |  | Asamblea Nacional |  |  |  |  |
-| SANCHEZ MIÑO ALEXIS REYNALDO |  | Asamblea Nacional |  |  |  |  |
-| SANCHEZ ORDOÑEZ MONTGOMERY LUIS |  | Asamblea Nacional |  |  |  |  |
+| [SANCHEZ MIÑO ALEXIS REYNALDO](sanchez-mino-alexis-reynaldo-alexis-mino-reynaldo-sanchez.md) |  | Asamblea Nacional |  | 11 |  |  |
+| [SANCHEZ ORDOÑEZ MONTGOMERY LUIS](sanchez-ordonez-montgomery-luis-luis-montgomery-ordonez-sanchez.md) |  | Asamblea Nacional |  | 20 |  |  |
 | SANCHEZ PAREDES CARLOS |  | Asamblea Nacional |  |  |  |  |
 | SANCHEZ PAREDES EDGAR EDUARDO |  | Asamblea Nacional |  |  |  |  |
-| [SÁNCHEZ REYES MONTGOMERY](sanchez-reyes-montgomery-montgomery-reyes-sanchez.md) |  | Asamblea Nacional |  | 4 |  |  |
+| [SÁNCHEZ REYES MONTGOMERY](sanchez-reyes-montgomery-montgomery-reyes-sanchez.md) |  | Asamblea Nacional |  | 12 |  |  |
 | SÁNCHEZ SARANGO MARIUXI CLEOPATRA |  | Asamblea Nacional |  |  |  |  |
 | SANCHEZ URGILES SANDRA SOFÍA |  | Asamblea Nacional |  |  |  |  |
 | [Sandra Elizabeth Figueroa Aguilar](sandra-elizabeth-figueroa-aguilar-aguilar-elizabeth-figueroa-sandra.md) | Revolución Ciudadana | Asamblea Nacional | Guayas | 4 |  |  |
-| SANMIGUEL PALACIOS GINA ZITA |  | Asamblea Nacional |  |  |  |  |
+| [SANMIGUEL PALACIOS GINA ZITA](sanmiguel-palacios-gina-zita-gina-palacios-sanmiguel-zita.md) |  | Asamblea Nacional |  | 11 |  |  |
 | SANTOS SABANDO XAVIER ADOLFO |  | Asamblea Nacional |  |  |  |  |
 | SAQUICELA ESPINOZA JAVIER VIRGILIO |  | Asamblea Nacional |  |  |  |  |
 | [Sara Noemí Cabrera Chacón](sara-noemi-cabrera-chacon-cabrera-chacon-noemi-sara.md) | Revolución Ciudadana | Asamblea Nacional | El Oro | 4 |  |  |
@@ -688,214 +688,359 @@ Store read 14 November 2026. 884 member(s) listed (sitting, or with a record), 3
 | [Segundo Eustaquio Tuala Muntza](segundo-eustaquio-tuala-muntza-eustaquio-muntza-segundo-tuala.md) | Revolución Ciudadana | Asamblea Nacional | Nacional | 5 |  |  |
 | [Segundo Manuel Choro Duchi](segundo-manuel-choro-duchi-choro-duchi-manuel-segundo.md) | Pachakutik | Asamblea Nacional | Cañar | 5 |  |  |
 | [Sergio Jesús Peña Veloz](sergio-jesus-pena-veloz-jesus-pena-sergio-veloz.md) |  | Asamblea Nacional | Nacional | 5 |  |  |
-| SERRANO REYES NELSON ALCIDES |  | Asamblea Nacional |  |  |  |  |
-| [SERRANO SALGADO JOSÉ RICARDO](serrano-salgado-jose-ricardo-jose-ricardo-salgado-serrano.md) |  | Asamblea Nacional |  | 5 |  |  |
-| [SERRANO VITERI MERCEDES MARITZA](serrano-viteri-mercedes-maritza-maritza-mercedes-serrano-viteri.md) |  | Asamblea Nacional |  | 3 |  |  |
-| SILVA MALDONADO SOFIA IRENE |  | Asamblea Nacional |  |  |  |  |
+| [SERRANO REYES NELSON ALCIDES](serrano-reyes-nelson-alcides-alcides-nelson-reyes-serrano.md) |  | Asamblea Nacional |  | 20 |  |  |
+| [SERRANO SALGADO JOSÉ RICARDO](serrano-salgado-jose-ricardo-jose-ricardo-salgado-serrano.md) |  | Asamblea Nacional |  | 26 |  |  |
+| [SERRANO VITERI MERCEDES MARITZA](serrano-viteri-mercedes-maritza-maritza-mercedes-serrano-viteri.md) |  | Asamblea Nacional |  | 34 |  |  |
+| [SILVA MALDONADO SOFIA IRENE](silva-maldonado-sofia-irene-irene-maldonado-silva-sofia.md) |  | Asamblea Nacional |  | 1 |  |  |
 | [Silvia Patricia Nuñez Ramos](silvia-patricia-nunez-ramos-nunez-patricia-ramos-silvia.md) | Revolución Ciudadana | Asamblea Nacional | Chimborazo | 5 |  |  |
-| [SIMBAÑA VILLARREAL ABDÓN MARCELO](simbana-villarreal-abdon-marcelo-abdon-marcelo-simbana-villarreal.md) |  | Asamblea Nacional |  | 5 |  |  |
-| [SINMALEZA SÁNCHEZ ÁNGEL RUPERTO](sinmaleza-sanchez-angel-ruperto-angel-ruperto-sanchez-sinmaleza.md) |  | Asamblea Nacional |  | 5 |  |  |
-| SOLANO MORENO ALEX FABIAN |  | Asamblea Nacional |  |  |  |  |
-| [SOLIZ CARRIÓN DORIS JOSEFINA](soliz-carrion-doris-josefina-carrion-doris-josefina-soliz.md) |  | Asamblea Nacional |  | 5 |  |  |
-| [SOLÓRZANO SARRIA CÉSAR FAUSTO](solorzano-sarria-cesar-fausto-cesar-fausto-sarria-solorzano.md) |  | Asamblea Nacional |  | 4 |  |  |
+| [SIMBAÑA VILLARREAL ABDÓN MARCELO](simbana-villarreal-abdon-marcelo-abdon-marcelo-simbana-villarreal.md) |  | Asamblea Nacional |  | 27 |  |  |
+| [SINMALEZA SÁNCHEZ ÁNGEL RUPERTO](sinmaleza-sanchez-angel-ruperto-angel-ruperto-sanchez-sinmaleza.md) |  | Asamblea Nacional |  | 28 |  |  |
+| [SOLANO MORENO ALEX FABIAN](solano-moreno-alex-fabian-alex-fabian-moreno-solano.md) |  | Asamblea Nacional |  | 17 |  |  |
+| [SOLIZ CARRIÓN DORIS JOSEFINA](soliz-carrion-doris-josefina-carrion-doris-josefina-soliz.md) |  | Asamblea Nacional |  | 26 |  |  |
+| [SOLÓRZANO SARRIA CÉSAR FAUSTO](solorzano-sarria-cesar-fausto-cesar-fausto-sarria-solorzano.md) |  | Asamblea Nacional |  | 38 |  |  |
 | SOTOMAYOR MORAN FANNY |  | Asamblea Nacional |  |  |  |  |
 | SUAREZ RIOS SONIA AMARILIS |  | Asamblea Nacional |  |  |  |  |
 | SUBÍA DÁVALOS KARINA DEL CARMEN |  | Asamblea Nacional |  |  |  |  |
-| [SUQUILANDA VALDIVIESO BYRON VINICIO](suquilanda-valdivieso-byron-vinicio-byron-suquilanda-valdivieso-vinicio.md) |  | Asamblea Nacional |  | 5 |  |  |
-| TACLE GALARRAGA MOISES FERNANDO |  | Asamblea Nacional |  |  |  |  |
-| [TACLE GARCÍA SAMIA](tacle-garcia-samia-garcia-samia-tacle.md) |  | Asamblea Nacional |  | 2 |  |  |
-| TAIANO ALVAREZ JOSE VICENTE |  | Asamblea Nacional |  |  |  |  |
-| TAIANO BASANTE VICENTE GIOVANNY |  | Asamblea Nacional |  |  |  |  |
+| [SUQUILANDA VALDIVIESO BYRON VINICIO](suquilanda-valdivieso-byron-vinicio-byron-suquilanda-valdivieso-vinicio.md) |  | Asamblea Nacional |  | 27 |  |  |
+| [TACLE GALARRAGA MOISES FERNANDO](tacle-galarraga-moises-fernando-fernando-galarraga-moises-tacle.md) |  | Asamblea Nacional |  | 21 |  |  |
+| [TACLE GARCÍA SAMIA](tacle-garcia-samia-garcia-samia-tacle.md) |  | Asamblea Nacional |  | 19 |  |  |
+| [TAIANO ALVAREZ JOSE VICENTE](taiano-alvarez-jose-vicente-alvarez-jose-taiano-vicente.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [TAIANO BASANTE VICENTE GIOVANNY](taiano-basante-vicente-giovanny-basante-giovanny-taiano-vicente.md) |  | Asamblea Nacional |  | 2 |  |  |
 | TAPIA ESCALANTE MANUEL HUMBERTO |  | Asamblea Nacional |  |  |  |  |
-| TAPIA LOMBEYDA LUIS FERNANDO |  | Asamblea Nacional |  |  |  |  |
+| [TAPIA LOMBEYDA LUIS FERNANDO](tapia-lombeyda-luis-fernando-fernando-lombeyda-luis-tapia.md) |  | Asamblea Nacional |  | 11 |  |  |
 | [TAPIA VALLEJO ANA BELÉN](tapia-vallejo-ana-belen-ana-belen-tapia-vallejo.md) |  | Asamblea Nacional |  | 4 |  |  |
-| [TELLO BENALCÁZAR RAÚL ESTUPIÑAN](tello-benalcazar-raul-estupinan-benalcazar-estupinan-raul-tello.md) |  | Asamblea Nacional |  | 5 |  |  |
-| TENELEMA ROMERO EDMUNDO RAMIRO |  | Asamblea Nacional |  |  |  |  |
-| TERAN ACOSTO MARCO RAMIRO |  | Asamblea Nacional |  |  |  |  |
+| [TELLO BENALCÁZAR RAÚL ESTUPIÑAN](tello-benalcazar-raul-estupinan-benalcazar-estupinan-raul-tello.md) |  | Asamblea Nacional |  | 29 |  |  |
+| [TENELEMA ROMERO EDMUNDO RAMIRO](tenelema-romero-edmundo-ramiro-edmundo-ramiro-romero-tenelema.md) |  | Asamblea Nacional |  | 9 |  |  |
+| [TERAN ACOSTO MARCO RAMIRO](teran-acosto-marco-ramiro-acosto-marco-ramiro-teran.md) |  | Asamblea Nacional |  | 3 |  |  |
 | TERAN AGUIRRE HECTOR NEPTALI |  | Asamblea Nacional |  |  |  |  |
 | [TERÁN BARRAGÁN JOHNNY ENRIQUE](teran-barragan-johnny-enrique-barragan-enrique-johnny-teran.md) |  | Asamblea Nacional |  | 1 |  |  |
-| TERAN SALCEDO JONNY ENRIQUE |  | Asamblea Nacional |  |  |  |  |
-| [TERÁN SALCEDO RAMÓN FORTUNATO](teran-salcedo-ramon-fortunato-fortunato-ramon-salcedo-teran.md) |  | Asamblea Nacional |  | 2 |  |  |
-| TERÁN SARZOSA SEGUNDO FAUSTO |  | Asamblea Nacional |  |  |  |  |
-| TIBAN GUALA LOURDES LICENIA |  | Asamblea Nacional |  |  |  |  |
+| [TERAN SALCEDO JONNY ENRIQUE](teran-salcedo-jonny-enrique-enrique-jonny-salcedo-teran.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [TERÁN SALCEDO RAMÓN FORTUNATO](teran-salcedo-ramon-fortunato-fortunato-ramon-salcedo-teran.md) |  | Asamblea Nacional |  | 32 |  |  |
+| [TERÁN SARZOSA SEGUNDO FAUSTO](teran-sarzosa-segundo-fausto-fausto-sarzosa-segundo-teran.md) |  | Asamblea Nacional |  | 42 |  |  |
+| [TIBAN GUALA LOURDES LICENIA](tiban-guala-lourdes-licenia-guala-licenia-lourdes-tiban.md) |  | Asamblea Nacional |  | 21 |  |  |
 | [TIUPUL URQUIZO CARMEN YOLANDA](tiupul-urquizo-carmen-yolanda-carmen-tiupul-urquizo-yolanda.md) |  | Asamblea Nacional |  | 4 |  |  |
-| TOBAR NUÑEZ RAUL IGNACIO |  | Asamblea Nacional |  |  |  |  |
+| [TOBAR NUÑEZ RAUL IGNACIO](tobar-nunez-raul-ignacio-ignacio-nunez-raul-tobar.md) |  | Asamblea Nacional |  | 10 |  |  |
 | TOLA ANA |  | Asamblea Nacional |  |  |  |  |
-| TOMALA MONTENEGRO XAVIER |  | Asamblea Nacional |  |  |  |  |
-| TORRES CEDEÑO KERLLY ANABEL |  | Asamblea Nacional |  |  |  |  |
-| [TORRES COBO LUIS ESTEBAN](torres-cobo-luis-esteban-cobo-esteban-luis-torres.md) |  | Asamblea Nacional |  | 5 |  |  |
-| TORRES LARA JOSE EDUARDO |  | Asamblea Nacional |  |  |  |  |
-| [TORRES TORRES LUIS FERNANDO](torres-torres-luis-fernando-fernando-luis-torres-torres.md) |  | Asamblea Nacional |  | 4 |  |  |
+| [TOMALA MONTENEGRO XAVIER](tomala-montenegro-xavier-montenegro-tomala-xavier.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [TORRES CEDEÑO KERLLY ANABEL](torres-cedeno-kerlly-anabel-anabel-cedeno-kerlly-torres.md) |  | Asamblea Nacional |  | 14 |  |  |
+| [TORRES COBO LUIS ESTEBAN](torres-cobo-luis-esteban-cobo-esteban-luis-torres.md) |  | Asamblea Nacional |  | 19 |  |  |
+| [TORRES LARA JOSE EDUARDO](torres-lara-jose-eduardo-eduardo-jose-lara-torres.md) |  | Asamblea Nacional |  | 6 |  |  |
+| [TORRES TORRES LUIS FERNANDO](torres-torres-luis-fernando-fernando-luis-torres-torres.md) |  | Asamblea Nacional |  | 36 |  |  |
 | TROYA FUERTES MARCO STALIN |  | Asamblea Nacional |  |  |  |  |
-| [UGARTE GUZMÁN BLANCA ROSANA](ugarte-guzman-blanca-rosana-blanca-guzman-rosana-ugarte.md) |  | Asamblea Nacional |  | 4 |  |  |
+| [UGARTE GUZMÁN BLANCA ROSANA](ugarte-guzman-blanca-rosana-blanca-guzman-rosana-ugarte.md) |  | Asamblea Nacional |  | 10 |  |  |
 | UGSHA TOAQUIZA CÉSAR ARTURO |  | Asamblea Nacional |  |  |  |  |
 | ULCUANGO FARINANGO RICARDO |  | Asamblea Nacional |  |  |  |  |
 | ULLOA ENRIQUEZ FRANCISCO |  | Asamblea Nacional |  |  |  |  |
-| UMAJINGA GUAMAN CESAR |  | Asamblea Nacional |  |  |  |  |
-| URIBE LOPEZ FANNY ESTHER |  | Asamblea Nacional |  |  |  |  |
+| [UMAJINGA GUAMAN CESAR](umajinga-guaman-cesar-cesar-guaman-umajinga.md) |  | Asamblea Nacional |  | 19 |  |  |
+| [URIBE LOPEZ FANNY ESTHER](uribe-lopez-fanny-esther-esther-fanny-lopez-uribe.md) |  | Asamblea Nacional |  | 18 |  |  |
 | USUARIO INHABILITADO |  | Asamblea Nacional |  |  |  |  |
-| VACA JACOME GALO FERNANDO |  | Asamblea Nacional |  |  |  |  |
-| VACA ORTEGA EDWIN GERMAN |  | Asamblea Nacional |  |  |  |  |
-| VALAREZO ORDOÑEZ ROCIO DEL CARMEN |  | Asamblea Nacional |  |  |  |  |
+| [VACA JACOME GALO FERNANDO](vaca-jacome-galo-fernando-fernando-galo-jacome-vaca.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [VACA ORTEGA EDWIN GERMAN](vaca-ortega-edwin-german-edwin-german-ortega-vaca.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [VALAREZO ORDOÑEZ ROCIO DEL CARMEN](valarezo-ordonez-rocio-del-carmen-carmen-del-ordonez-rocio-valarezo.md) |  | Asamblea Nacional |  | 27 |  |  |
 | [Valentina Centeno Arteaga](valentina-centeno-arteaga-arteaga-centeno-valentina.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Manabí | 2 |  |  |
-| [VALLE PINARGOTE BAIRON LEONARDO](valle-pinargote-bairon-leonardo-bairon-leonardo-pinargote-valle.md) |  | Asamblea Nacional |  | 2 |  |  |
+| [VALLE PINARGOTE BAIRON LEONARDO](valle-pinargote-bairon-leonardo-bairon-leonardo-pinargote-valle.md) |  | Asamblea Nacional |  | 43 |  |  |
 | [VALLEJO AYALA JOSÉ LUIS](vallejo-ayala-jose-luis-ayala-jose-luis-vallejo.md) |  | Asamblea Nacional |  | 3 |  |  |
-| [VALLEJO JARAMILLO NORMA MARLENE](vallejo-jaramillo-norma-marlene-jaramillo-marlene-norma-vallejo.md) |  | Asamblea Nacional |  | 5 |  |  |
+| [VALLEJO JARAMILLO NORMA MARLENE](vallejo-jaramillo-norma-marlene-jaramillo-marlene-norma-vallejo.md) |  | Asamblea Nacional |  | 13 |  |  |
 | VANEGAS CORTAZAR RICARDO XAVIER |  | Asamblea Nacional |  |  |  |  |
 | VARELA SALAZAR WASHINGTON JULIO DARWIN |  | Asamblea Nacional |  |  |  |  |
-| VARGAS ANDA LUIS WLADIMIR |  | Asamblea Nacional |  |  |  |  |
-| VARGAS OCAÑA GUIDO GILBERTO |  | Asamblea Nacional |  |  |  |  |
-| VASCONEZ ARTEAGA ANNY MARLLELY |  | Asamblea Nacional |  |  |  |  |
+| [VARGAS ANDA LUIS WLADIMIR](vargas-anda-luis-wladimir-anda-luis-vargas-wladimir.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [VARGAS OCAÑA GUIDO GILBERTO](vargas-ocana-guido-gilberto-gilberto-guido-ocana-vargas.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [VASCONEZ ARTEAGA ANNY MARLLELY](vasconez-arteaga-anny-marllely-anny-arteaga-marllely-vasconez.md) |  | Asamblea Nacional |  | 26 |  |  |
 | VEGA CUESTA JUAN FERNANDO |  | Asamblea Nacional |  |  |  |  |
 | VEGA OLMEDO LIGIA DEL CONSUELO |  | Asamblea Nacional |  |  |  |  |
 | VEGA QUEZADA CRISTHIAN ANTONIO |  | Asamblea Nacional |  |  |  |  |
-| VELA CAIZAPANTA ANGEL RAMIRO |  | Asamblea Nacional |  |  |  |  |
-| VELA CHERONI MARIA SOLEDAD |  | Asamblea Nacional |  |  |  |  |
+| [VELA CAIZAPANTA ANGEL RAMIRO](vela-caizapanta-angel-ramiro-angel-caizapanta-ramiro-vela.md) |  | Asamblea Nacional |  | 22 |  |  |
+| [VELA CHERONI MARIA SOLEDAD](vela-cheroni-maria-soledad-cheroni-maria-soledad-vela.md) |  | Asamblea Nacional |  | 28 |  |  |
 | VELA JIMÉNEZ JOSÉ RAMIRO |  | Asamblea Nacional |  |  |  |  |
-| VELASCO ANDRADE FRANCISCO |  | Asamblea Nacional |  |  |  |  |
-| VELASCO ENRIQUEZ CARLOS ALBERTO |  | Asamblea Nacional |  |  |  |  |
+| [VELASCO ANDRADE FRANCISCO](velasco-andrade-francisco-andrade-francisco-velasco.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [VELASCO ENRIQUEZ CARLOS ALBERTO](velasco-enriquez-carlos-alberto-alberto-carlos-enriquez-velasco.md) |  | Asamblea Nacional |  | 22 |  |  |
 | VELASCO ERAZO PEDRO RAMIRO |  | Asamblea Nacional |  |  |  |  |
-| VELEZ CABEZAS JOSE LUIS FERNANDO |  | Asamblea Nacional |  |  |  |  |
-| VELEZ PALACIO NIVEA LUZ MARIA |  | Asamblea Nacional |  |  |  |  |
-| [VELIN CORTÉS JUAN PABLO](velin-cortes-juan-pablo-cortes-juan-pablo-velin.md) |  | Asamblea Nacional |  | 4 |  |  |
-| VELIZ BRIONES JOSE FELIX |  | Asamblea Nacional |  |  |  |  |
+| [VELEZ CABEZAS JOSE LUIS FERNANDO](velez-cabezas-jose-luis-fernando-cabezas-fernando-jose-luis-velez.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [VELEZ PALACIO NIVEA LUZ MARIA](velez-palacio-nivea-luz-maria-luz-maria-nivea-palacio-velez.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [VELIN CORTÉS JUAN PABLO](velin-cortes-juan-pablo-cortes-juan-pablo-velin.md) |  | Asamblea Nacional |  | 26 |  |  |
+| [VELIZ BRIONES JOSE FELIX](veliz-briones-jose-felix-briones-felix-jose-veliz.md) |  | Asamblea Nacional |  | 20 |  |  |
 | [VELOZ RAMÍREZ REBECA VIVIANA](veloz-ramirez-rebeca-viviana-ramirez-rebeca-veloz-viviana.md) |  | Asamblea Nacional |  | 4 |  |  |
-| VERA CALDERÓN SILVIA LORENA |  | Asamblea Nacional |  |  |  |  |
-| [VERA FLORES WENDY VANESSA](vera-flores-wendy-vanessa-flores-vanessa-vera-wendy.md) |  | Asamblea Nacional |  | 2 |  |  |
-| [VERA MENDOZA TANLLY JANELA](vera-mendoza-tanlly-janela-janela-mendoza-tanlly-vera.md) |  | Asamblea Nacional |  | 5 |  |  |
+| [VERA CALDERÓN SILVIA LORENA](vera-calderon-silvia-lorena-calderon-lorena-silvia-vera.md) |  | Asamblea Nacional |  | 17 |  |  |
+| [VERA FLORES WENDY VANESSA](vera-flores-wendy-vanessa-flores-vanessa-vera-wendy.md) |  | Asamblea Nacional |  | 22 |  |  |
+| [VERA MENDOZA TANLLY JANELA](vera-mendoza-tanlly-janela-janela-mendoza-tanlly-vera.md) |  | Asamblea Nacional |  | 25 |  |  |
 | VERA MORA CARLOS EDILBERTO |  | Asamblea Nacional |  |  |  |  |
 | [VERA PALACIOS OTTO SANTIAGO](vera-palacios-otto-santiago-otto-palacios-santiago-vera.md) |  | Asamblea Nacional |  | 3 |  |  |
-| [VERA RODRÍGUEZ CARLOS ALFREDO](vera-rodriguez-carlos-alfredo-alfredo-carlos-rodriguez-vera.md) |  | Asamblea Nacional |  | 1 |  |  |
+| [VERA RODRÍGUEZ CARLOS ALFREDO](vera-rodriguez-carlos-alfredo-alfredo-carlos-rodriguez-vera.md) |  | Asamblea Nacional |  | 27 |  |  |
 | VERA SOCRATES |  | Asamblea Nacional |  |  |  |  |
-| [VERDEZOTO REINOSO ROSA ISABEL](verdezoto-reinoso-rosa-isabel-isabel-reinoso-rosa-verdezoto.md) |  | Asamblea Nacional |  | 1 |  |  |
-| VERDUGA CEDEÑO MARY |  | Asamblea Nacional |  |  |  |  |
+| [VERDEZOTO REINOSO ROSA ISABEL](verdezoto-reinoso-rosa-isabel-isabel-reinoso-rosa-verdezoto.md) |  | Asamblea Nacional |  | 13 |  |  |
+| [VERDUGA CEDEÑO MARY](verduga-cedeno-mary-cedeno-mary-verduga.md) |  | Asamblea Nacional |  | 24 |  |  |
 | [Victoria Tatiana Desintonio Malave](victoria-tatiana-desintonio-malave-desintonio-malave-tatiana-victoria.md) | Revolución Ciudadana | Asamblea Nacional | Guayas | 2 |  |  |
-| VICUÑA MUÑOZ MARIA ALEJANDRA |  | Asamblea Nacional |  |  |  |  |
-| VILEMA FREIRE ANGEL RAMIRO |  | Asamblea Nacional |  |  |  |  |
-| VILLACRES BARAHONA MERCEDES DEL SOCORRO |  | Asamblea Nacional |  |  |  |  |
-| VILLACRESES PEÑA OCTAVIO XAVIER ENRIQUE |  | Asamblea Nacional |  |  |  |  |
-| [VILLALVA MIRANDA LIRA DE LA PAZ](villalva-miranda-lira-de-la-paz-de-la-lira-miranda-paz-villalva.md) |  | Asamblea Nacional |  | 5 |  |  |
-| [VILLAMAR JÁCOME PEDRO FABRICIO](villamar-jacome-pedro-fabricio-fabricio-jacome-pedro-villamar.md) |  | Asamblea Nacional |  | 5 |  |  |
-| VILLAO PANCHANA RAUL ELIAS |  | Asamblea Nacional |  |  |  |  |
+| [VICUÑA MUÑOZ MARIA ALEJANDRA](vicuna-munoz-maria-alejandra-alejandra-maria-munoz-vicuna.md) |  | Asamblea Nacional |  | 24 |  |  |
+| [VILEMA FREIRE ANGEL RAMIRO](vilema-freire-angel-ramiro-angel-freire-ramiro-vilema.md) |  | Asamblea Nacional |  | 22 |  |  |
+| [VILLACRES BARAHONA MERCEDES DEL SOCORRO](villacres-barahona-mercedes-del-socorro-barahona-del-mercedes-socorro-villacres.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [VILLACRESES PEÑA OCTAVIO XAVIER ENRIQUE](villacreses-pena-octavio-xavier-enrique-enrique-octavio-pena-villacreses-xavier.md) |  | Asamblea Nacional |  | 21 |  |  |
+| [VILLALVA MIRANDA LIRA DE LA PAZ](villalva-miranda-lira-de-la-paz-de-la-lira-miranda-paz-villalva.md) |  | Asamblea Nacional |  | 27 |  |  |
+| [VILLAMAR JÁCOME PEDRO FABRICIO](villamar-jacome-pedro-fabricio-fabricio-jacome-pedro-villamar.md) |  | Asamblea Nacional |  | 22 |  |  |
+| [VILLAO PANCHANA RAUL ELIAS](villao-panchana-raul-elias-elias-panchana-raul-villao.md) |  | Asamblea Nacional |  | 2 |  |  |
 | VILLAO VERA BRIANA ALEJANDRA |  | Asamblea Nacional |  |  |  |  |
 | VILLAVICENCIO VALENCIA FERNANDO ALCIBIADES |  | Asamblea Nacional |  |  |  |  |
-| VINTIMILLA JARRIN DIEGO ARMANDO |  | Asamblea Nacional |  |  |  |  |
-| [VINTIMILLA MOSCOSO PAOLA](vintimilla-moscoso-paola-moscoso-paola-vintimilla.md) |  | Asamblea Nacional |  | 5 |  |  |
+| [VINTIMILLA JARRIN DIEGO ARMANDO](vintimilla-jarrin-diego-armando-armando-diego-jarrin-vintimilla.md) |  | Asamblea Nacional |  | 20 |  |  |
+| [VINTIMILLA MOSCOSO PAOLA](vintimilla-moscoso-paola-moscoso-paola-vintimilla.md) |  | Asamblea Nacional |  | 13 |  |  |
 | VINUEZA SALINAS JOHN HENRY |  | Asamblea Nacional |  |  |  |  |
-| [VITERI GUALINGA CARLOS ELOY](viteri-gualinga-carlos-eloy-carlos-eloy-gualinga-viteri.md) |  | Asamblea Nacional |  | 4 |  |  |
-| VITERI JIMENEZ CYNTHIA |  | Asamblea Nacional |  |  |  |  |
+| [VITERI GUALINGA CARLOS ELOY](viteri-gualinga-carlos-eloy-carlos-eloy-gualinga-viteri.md) |  | Asamblea Nacional |  | 43 |  |  |
+| [VITERI JIMENEZ CYNTHIA](viteri-jimenez-cynthia-cynthia-jimenez-viteri.md) |  | Asamblea Nacional |  | 20 |  |  |
 | VITERI JIMENEZ NATHALIE MARIA |  | Asamblea Nacional |  |  |  |  |
-| VITERI LOPEZ CHRISTIAN HUMBERTO |  | Asamblea Nacional |  |  |  |  |
-| VITERI VELASCO LEONARDO OCTAVIO |  | Asamblea Nacional |  |  |  |  |
+| [VITERI LOPEZ CHRISTIAN HUMBERTO](viteri-lopez-christian-humberto-christian-humberto-lopez-viteri.md) |  | Asamblea Nacional |  | 6 |  |  |
+| [VITERI VELASCO LEONARDO OCTAVIO](viteri-velasco-leonardo-octavio-leonardo-octavio-velasco-viteri.md) |  | Asamblea Nacional |  | 3 |  |  |
 | Viviana Veloz R. | Revolución Ciudadana | Asamblea Nacional | Santo Domingo de los Tsáchilas |  |  |  |
 | WEBER MORENO GERALDINE |  | Asamblea Nacional |  |  |  |  |
 | WISUM SAANT PAYAR CELESTINO |  | Asamblea Nacional |  |  |  |  |
 | WRAY REYES NORMAN STEF |  | Asamblea Nacional |  |  |  |  |
-| [YAGUANA ECHEVERRÍA ANDREA ALEXANDRA](yaguana-echeverria-andrea-alexandra-alexandra-andrea-echeverria-yaguana.md) |  | Asamblea Nacional |  | 1 |  |  |
-| [YANDÚN POZO CÁSTULO RENÉ](yandun-pozo-castulo-rene-castulo-pozo-rene-yandun.md) |  | Asamblea Nacional |  | 2 |  |  |
-| YANTALEMA CAIN GERONIMO CASIMIRO |  | Asamblea Nacional |  |  |  |  |
-| [YAR ARAUJO JUAN CARLOS](yar-araujo-juan-carlos-araujo-carlos-juan-yar.md) |  | Asamblea Nacional |  | 4 |  |  |
-| [YÉPEZ MARTÍNEZ HÉCTOR JOSÉ](yepez-martinez-hector-jose-hector-jose-martinez-yepez.md) |  | Asamblea Nacional |  | 2 |  |  |
+| [YAGUANA ECHEVERRÍA ANDREA ALEXANDRA](yaguana-echeverria-andrea-alexandra-alexandra-andrea-echeverria-yaguana.md) |  | Asamblea Nacional |  | 16 |  |  |
+| [YANDÚN POZO CÁSTULO RENÉ](yandun-pozo-castulo-rene-castulo-pozo-rene-yandun.md) |  | Asamblea Nacional |  | 48 |  |  |
+| [YANTALEMA CAIN GERONIMO CASIMIRO](yantalema-cain-geronimo-casimiro-cain-casimiro-geronimo-yantalema.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [YAR ARAUJO JUAN CARLOS](yar-araujo-juan-carlos-araujo-carlos-juan-yar.md) |  | Asamblea Nacional |  | 26 |  |  |
+| [YÉPEZ MARTÍNEZ HÉCTOR JOSÉ](yepez-martinez-hector-jose-hector-jose-martinez-yepez.md) |  | Asamblea Nacional |  | 22 |  |  |
 | YUCAILLA YUCAILLA CRISTIAN OMAR |  | Asamblea Nacional |  |  |  |  |
-| [YUNDA MACHADO JORGE HOMERO](yunda-machado-jorge-homero-homero-jorge-machado-yunda.md) |  | Asamblea Nacional |  | 5 |  |  |
+| [YUNDA MACHADO JORGE HOMERO](yunda-machado-jorge-homero-homero-jorge-machado-yunda.md) |  | Asamblea Nacional |  | 8 |  |  |
 | YUQUILEMA CHIMBOLEMA DAYSI MARILIN |  | Asamblea Nacional |  |  |  |  |
-| ZAMBRANO ALCÍVAR MAGDA XIOMARA |  | Asamblea Nacional |  |  |  |  |
-| [ZAMBRANO ARTEAGA JOSE RICARDO](zambrano-arteaga-jose-ricardo-arteaga-jose-ricardo-zambrano.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [ZAMBRANO ALCÍVAR MAGDA XIOMARA](zambrano-alcivar-magda-xiomara-alcivar-magda-xiomara-zambrano.md) |  | Asamblea Nacional |  | 13 |  |  |
+| [ZAMBRANO ARTEAGA JOSE RICARDO](zambrano-arteaga-jose-ricardo-arteaga-jose-ricardo-zambrano.md) |  | Asamblea Nacional |  | 25 |  |  |
 | ZAMBRANO AZUA GRUBER CESARIO |  | Asamblea Nacional |  |  |  |  |
-| ZAMBRANO CABANILLA EDUARDO ALFONSO |  | Asamblea Nacional |  |  |  |  |
-| [ZAMBRANO CASTRO NORALMA ELIZABETH](zambrano-castro-noralma-elizabeth-castro-elizabeth-noralma-zambrano.md) |  | Asamblea Nacional |  | 5 |  |  |
-| [ZAMBRANO CHACHA ALBERTO ALEXANDER](zambrano-chacha-alberto-alexander-alberto-alexander-chacha-zambrano.md) |  | Asamblea Nacional |  | 4 |  |  |
+| [ZAMBRANO CABANILLA EDUARDO ALFONSO](zambrano-cabanilla-eduardo-alfonso-alfonso-cabanilla-eduardo-zambrano.md) |  | Asamblea Nacional |  | 16 |  |  |
+| [ZAMBRANO CASTRO NORALMA ELIZABETH](zambrano-castro-noralma-elizabeth-castro-elizabeth-noralma-zambrano.md) |  | Asamblea Nacional |  | 54 |  |  |
+| [ZAMBRANO CHACHA ALBERTO ALEXANDER](zambrano-chacha-alberto-alexander-alberto-alexander-chacha-zambrano.md) |  | Asamblea Nacional |  | 44 |  |  |
 | ZAMBRANO GONZÁLEZ VIVIANA JACQUELINE |  | Asamblea Nacional |  |  |  |  |
-| ZAMBRANO LANDIN CARLOS VICTOR |  | Asamblea Nacional |  |  |  |  |
+| [ZAMBRANO LANDIN CARLOS VICTOR](zambrano-landin-carlos-victor-carlos-landin-victor-zambrano.md) |  | Asamblea Nacional |  | 3 |  |  |
 | ZAMBRANO ORTIZ EITEL JAMES |  | Asamblea Nacional |  |  |  |  |
-| [ZAMBRANO ORTIZ MARÍA ROBERTA](zambrano-ortiz-maria-roberta-maria-ortiz-roberta-zambrano.md) |  | Asamblea Nacional |  | 4 |  |  |
-| [ZAMBRANO VALLE EDUARDO MAURICIO](zambrano-valle-eduardo-mauricio-eduardo-mauricio-valle-zambrano.md) |  | Asamblea Nacional |  | 5 |  |  |
-| [ZAMBRANO VERA MARIANO](zambrano-vera-mariano-mariano-vera-zambrano.md) |  | Asamblea Nacional |  | 5 |  |  |
-| ZAPATA MANTILLA JOSE LEONIDAS |  | Asamblea Nacional |  |  |  |  |
+| [ZAMBRANO ORTIZ MARÍA ROBERTA](zambrano-ortiz-maria-roberta-maria-ortiz-roberta-zambrano.md) |  | Asamblea Nacional |  | 8 |  |  |
+| [ZAMBRANO VALLE EDUARDO MAURICIO](zambrano-valle-eduardo-mauricio-eduardo-mauricio-valle-zambrano.md) |  | Asamblea Nacional |  | 25 |  |  |
+| [ZAMBRANO VERA MARIANO](zambrano-vera-mariano-mariano-vera-zambrano.md) |  | Asamblea Nacional |  | 27 |  |  |
+| [ZAPATA MANTILLA JOSE LEONIDAS](zapata-mantilla-jose-leonidas-jose-leonidas-mantilla-zapata.md) |  | Asamblea Nacional |  | 13 |  |  |
 | ZAPATA RUMIPAMBA PEDRO ANÍBAL |  | Asamblea Nacional |  |  |  |  |
-| ZEVALLOS VERA TOMAS TUPACYUPANQUI |  | Asamblea Nacional |  |  |  |  |
+| [ZEVALLOS VERA TOMAS TUPACYUPANQUI](zevallos-vera-tomas-tupacyupanqui-tomas-tupacyupanqui-vera-zevallos.md) |  | Asamblea Nacional |  | 2 |  |  |
 | [Zoila Isabel Zambrano Rodríguez](zoila-isabel-zambrano-rodriguez-isabel-rodriguez-zambrano-zoila.md) | Revolución Ciudadana | Asamblea Nacional | Manabí | 1 |  |  |
+| [AGUAS SAN MIGUEL MILTON CAMILO](aguas-san-miguel-milton-camilo-name-aguas-san-miguel-milton-camilo.md) |  |  |  | 1 |  |  |
+| [AGUINDA TAPUY DIANA YOLANDA](aguinda-tapuy-diana-yolanda-name-aguinda-tapuy-diana-yolanda.md) |  |  |  | 2 |  |  |
+| [AGUIRRE RODRIGUEZ FRANCISCO XAVIER](aguirre-rodriguez-francisco-xavier-name-aguirre-rodriguez-francisco-xavier.md) |  |  |  | 1 |  |  |
 | [ALARCON CAMPUZANO MARIA DE LOURDES](alarcon-campuzano-maria-de-lourdes-name-alarcon-campuzano-maria-de-lourdes.md) |  |  |  | 1 |  |  |
-| [ALONSO FERNÁNDEZ FÉLIX FREDY](alonso-fernandez-felix-fredy-name-alonso-fernandez-felix-fredy.md) |  |  |  | 2 |  |  |
+| [ALBAN GALLO MARINA ELIZABETH](alban-gallo-marina-elizabeth-name-alban-gallo-marina-elizabeth.md) |  |  |  | 5 |  |  |
+| [ALEJANDRO MEDINA CRISTINA SORAYA](alejandro-medina-cristina-soraya-name-alejandro-medina-cristina-soraya.md) |  |  |  | 3 |  |  |
+| [ALMAN COROZO MARIA DEL CARMEN](alman-corozo-maria-del-carmen-name-alman-corozo-maria-del-carmen.md) |  |  |  | 1 |  |  |
+| [ALMEIDA ALARCÓN KAREM MICHELLE](almeida-alarcon-karem-michelle-name-almeida-alarcon-karem-michelle.md) |  |  |  | 1 |  |  |
+| [ALMEIDA MANOSALVAS MARIA DEL PILAR](almeida-manosalvas-maria-del-pilar-name-almeida-manosalvas-maria-del-pilar.md) |  |  |  | 4 |  |  |
+| [ALMEYDA JALIL VICENTE FERNANDO](almeyda-jalil-vicente-fernando-name-almeyda-jalil-vicente-fernando.md) |  |  |  | 11 |  |  |
+| [ALONSO FERNÁNDEZ FÉLIX FREDY](alonso-fernandez-felix-fredy-name-alonso-fernandez-felix-fredy.md) |  |  |  | 8 |  |  |
+| [ÁLVAREZ TOBAR RODRIGO CÉSAR](alvarez-tobar-rodrigo-cesar-name-alvarez-tobar-rodrigo-cesar.md) |  |  |  | 1 |  |  |
 | [ALVAREZ UYAGUARI LOURDES VERONICA](alvarez-uyaguari-lourdes-veronica-name-alvarez-uyaguari-lourdes-veronica.md) |  |  |  | 2 |  |  |
 | [AÑAZCO ROMERO DOLORES LETICIA](anazco-romero-dolores-leticia-name-anazco-romero-dolores-leticia.md) |  |  |  | 2 |  |  |
 | [ANDINO CAJAS CÉSAR AUGUSTO](andino-cajas-cesar-augusto-name-andino-cajas-cesar-augusto.md) |  |  |  | 1 |  |  |
 | [ANDRADE VILLAPRADO NELLY LISSETH](andrade-villaprado-nelly-lisseth-name-andrade-villaprado-nelly-lisseth.md) |  |  |  | 2 |  |  |
 | [ANRANGO FARINANGO SAIRI DAVID](anrango-farinango-sairi-david-name-anrango-farinango-sairi-david.md) |  |  |  | 1 |  |  |
+| [ARANA COELLO YIMABEL MARIA](arana-coello-yimabel-maria-name-arana-coello-yimabel-maria.md) |  |  |  | 3 |  |  |
 | [ARISTEGUIETA LOGROÑO MIRTHA STEPHANIE](aristeguieta-logrono-mirtha-stephanie-name-aristeguieta-logrono-mirtha-stephan.md) |  |  |  | 1 |  |  |
-| [ASPIAZU INFANTE CARMEN MARJORIE](aspiazu-infante-carmen-marjorie-name-aspiazu-infante-carmen-marjorie.md) |  |  |  | 1 |  |  |
+| [ARREGUI SÁNCHEZ NORMA OFELIA](arregui-sanchez-norma-ofelia-name-arregui-sanchez-norma-ofelia.md) |  |  |  | 5 |  |  |
+| [ARTEAGA ARTEAGA ZOBEIDA MELINA](arteaga-arteaga-zobeida-melina-name-arteaga-arteaga-zobeida-melina.md) |  |  |  | 1 |  |  |
+| [ASPIAZU INFANTE CARMEN MARJORIE](aspiazu-infante-carmen-marjorie-name-aspiazu-infante-carmen-marjorie.md) |  |  |  | 5 |  |  |
+| [ASTUDILLO BANEGAS HERNAN VINICIO](astudillo-banegas-hernan-vinicio-name-astudillo-banegas-hernan-vinicio.md) |  |  |  | 1 |  |  |
 | [AZIN ARCE ELEANA RAFFAELLA](azin-arce-eleana-raffaella-name-azin-arce-eleana-raffaella.md) |  |  |  | 1 |  |  |
-| [BONILLA LÓPEZ SEGUNDO FELIPE](bonilla-lopez-segundo-felipe-name-bonilla-lopez-segundo-felipe.md) |  |  |  | 1 |  |  |
-| [CALDERÓN JARAMILLO ALDRIN YUBER](calderon-jaramillo-aldrin-yuber-name-calderon-jaramillo-aldrin-yuber.md) |  |  |  | 1 |  |  |
+| [BARAHONA REVELO ANITA PATRICIA](barahona-revelo-anita-patricia-name-barahona-revelo-anita-patricia.md) |  |  |  | 10 |  |  |
+| [BARRIGA ROCIO](barriga-rocio-name-barriga-rocio.md) |  |  |  | 1 |  |  |
+| [BASTIDAS GUERRA BRENDA DANIELA](bastidas-guerra-brenda-daniela-name-bastidas-guerra-brenda-daniela.md) |  |  |  | 1 |  |  |
+| [BAZURTO ROLDAN NANCIS CELESTE](bazurto-roldan-nancis-celeste-name-bazurto-roldan-nancis-celeste.md) |  |  |  | 8 |  |  |
+| [BOHÓRQUEZ PANTOJA VALERIA DEL CARMEN](bohorquez-pantoja-valeria-del-carmen-name-bohorquez-pantoja-valeria-del-carme.md) |  |  |  | 1 |  |  |
+| [BOMBON LOPEZ BLANCA CECILIA](bombon-lopez-blanca-cecilia-name-bombon-lopez-blanca-cecilia.md) |  |  |  | 3 |  |  |
+| [BONILLA LÓPEZ SEGUNDO FELIPE](bonilla-lopez-segundo-felipe-name-bonilla-lopez-segundo-felipe.md) |  |  |  | 2 |  |  |
+| [BRIONES KUSACTAY ODALIA LETICIA](briones-kusactay-odalia-leticia-name-briones-kusactay-odalia-leticia.md) |  |  |  | 3 |  |  |
+| [BURI ADRIÁN MARÍA IVONNE](buri-adrian-maria-ivonne-name-buri-adrian-maria-ivonne.md) |  |  |  | 1 |  |  |
+| [BUSTAMANTE BRICEÑO YONY ESPERANZA](bustamante-briceno-yony-esperanza-name-bustamante-briceno-yony-esperanza.md) |  |  |  | 9 |  |  |
+| [CABRERA FAJARDO SEGUNDO CESAR](cabrera-fajardo-segundo-cesar-name-cabrera-fajardo-segundo-cesar.md) |  |  |  | 3 |  |  |
+| [CABRERA MENDOZA KETTY PAQUITA](cabrera-mendoza-ketty-paquita-name-cabrera-mendoza-ketty-paquita.md) |  |  |  | 1 |  |  |
+| [CAIZA NIAMA OSCAR ALAN](caiza-niama-oscar-alan-name-caiza-niama-oscar-alan.md) |  |  |  | 1 |  |  |
+| [CAJAS ARCOS PAOLA DE LOS ANGELES](cajas-arcos-paola-de-los-angeles-name-cajas-arcos-paola-de-los-angeles.md) |  |  |  | 1 |  |  |
+| [CAJAS LARA SUSANA VALERIA](cajas-lara-susana-valeria-name-cajas-lara-susana-valeria.md) |  |  |  | 6 |  |  |
+| [CALAZACON AGUAVIL MARIA ALBERTINA](calazacon-aguavil-maria-albertina-name-calazacon-aguavil-maria-albertina.md) |  |  |  | 4 |  |  |
+| [CALDERÓN CHANCAY DORIS DAISY](calderon-chancay-doris-daisy-name-calderon-chancay-doris-daisy.md) |  |  |  | 5 |  |  |
+| [CALDERÓN JARAMILLO ALDRIN YUBER](calderon-jaramillo-aldrin-yuber-name-calderon-jaramillo-aldrin-yuber.md) |  |  |  | 2 |  |  |
 | [CAMINO SANCHEZ CLARA GRACIELA](camino-sanchez-clara-graciela-name-camino-sanchez-clara-graciela.md) |  |  |  | 2 |  |  |
+| [CAMPOS QUIÑONEZ LIDDA MERARI](campos-quinonez-lidda-merari-name-campos-quinonez-lidda-merari.md) |  |  |  | 1 |  |  |
+| [CAMPOVERDE CALVA SEGUNDO MODESTO](campoverde-calva-segundo-modesto-name-campoverde-calva-segundo-modesto.md) |  |  |  | 5 |  |  |
 | [CARBO AGUIRRE JONATHAN ALEXI](carbo-aguirre-jonathan-alexi-name-carbo-aguirre-jonathan-alexi.md) |  |  |  | 2 |  |  |
 | [CÁRDENAS GONZÁLEZ ORFA VIVIANA](cardenas-gonzalez-orfa-viviana-name-cardenas-gonzalez-orfa-viviana.md) |  |  |  | 1 |  |  |
+| [CARRILLO CRESPO HUGO FERNANDO](carrillo-crespo-hugo-fernando-name-carrillo-crespo-hugo-fernando.md) |  |  |  | 5 |  |  |
+| [CASTRO AJILA GLADYS LUCIA](castro-ajila-gladys-lucia-name-castro-ajila-gladys-lucia.md) |  |  |  | 5 |  |  |
+| [CAZA TIPANTA HUGO RENE](caza-tipanta-hugo-rene-name-caza-tipanta-hugo-rene.md) |  |  |  | 10 |  |  |
+| [CEDEÑO LOOR LENIN PAÚL](cedeno-loor-lenin-paul-name-cedeno-loor-lenin-paul.md) |  |  |  | 4 |  |  |
 | [CEDEÑO RODRIGUEZ RONALD RENATO](cedeno-rodriguez-ronald-renato-name-cedeno-rodriguez-ronald-renato.md) |  |  |  | 1 |  |  |
+| [CEDEÑO ZAMBRANO FELISITA MONCERRATE](cedeno-zambrano-felisita-moncerrate-name-cedeno-zambrano-felisita-moncerrate.md) |  |  |  | 1 |  |  |
+| [CEVALLOS GUEVARA LESLIE MARCELA](cevallos-guevara-leslie-marcela-name-cevallos-guevara-leslie-marcela.md) |  |  |  | 1 |  |  |
+| [CHAMORRO HIDALGO YOLANDA JOSEFINA](chamorro-hidalgo-yolanda-josefina-name-chamorro-hidalgo-yolanda-josefina.md) |  |  |  | 5 |  |  |
+| [CHANG CUESTA LEONARDO PAULINO](chang-cuesta-leonardo-paulino-name-chang-cuesta-leonardo-paulino.md) |  |  |  | 1 |  |  |
 | [CHIMARRO QUISHPE SEGUNDO GONZALO](chimarro-quishpe-segundo-gonzalo-name-chimarro-quishpe-segundo-gonzalo.md) |  |  |  | 1 |  |  |
+| [COELLO JARAMILLO DIANA ANGELINA](coello-jaramillo-diana-angelina-name-coello-jaramillo-diana-angelina.md) |  |  |  | 1 |  |  |
 | [CÓRDOVA GRANDA JAHILYN MADELINE](cordova-granda-jahilyn-madeline-name-cordova-granda-jahilyn-madeline.md) |  |  |  | 4 |  |  |
+| [CORRAL DAVALOS PATRICIO](corral-davalos-patricio-name-corral-davalos-patricio.md) |  |  |  | 4 |  |  |
+| [CUADRO GASTEZZI DEYSI MARIA](cuadro-gastezzi-deysi-maria-name-cuadro-gastezzi-deysi-maria.md) |  |  |  | 5 |  |  |
+| [CUELLAR ARAUJO DANIEL ERNESTO](cuellar-araujo-daniel-ernesto-name-cuellar-araujo-daniel-ernesto.md) |  |  |  | 2 |  |  |
 | [DÁVILA ARTEAGA CARLOS ANDRÉS](davila-arteaga-carlos-andres-name-davila-arteaga-carlos-andres.md) |  |  |  | 3 |  |  |
+| [DAVILA RAMIREZ BELGICA ELIZABETH](davila-ramirez-belgica-elizabeth-name-davila-ramirez-belgica-elizabeth.md) |  |  |  | 3 |  |  |
+| [DE LA TORRE RAMIREZ PABLO ANTONIO](de-la-torre-ramirez-pablo-antonio-name-de-la-torre-ramirez-pablo-antonio.md) |  |  |  | 8 |  |  |
 | [DEL CIOPPO RANGEL VITTORIA ISABELLA](del-cioppo-rangel-vittoria-isabella-name-del-cioppo-rangel-vittoria-isabella.md) |  |  |  | 2 |  |  |
+| [DELGADO GUTIERREZ ALEXANDRA ISABEL](delgado-gutierrez-alexandra-isabel-name-delgado-gutierrez-alexandra-isabel.md) |  |  |  | 3 |  |  |
+| [DELGADO ORELLANA SUSANA DEL CARMEN](delgado-orellana-susana-del-carmen-name-delgado-orellana-susana-del-carmen.md) |  |  |  | 1 |  |  |
+| [DELGADO ORLANDO CÉSAR ANTONIO](delgado-orlando-cesar-antonio-name-delgado-orlando-cesar-antonio.md) |  |  |  | 1 |  |  |
 | [DONOSO TOVAR NEYDA TATIANA](donoso-tovar-neyda-tatiana-name-donoso-tovar-neyda-tatiana.md) |  |  |  | 1 |  |  |
 | [EGAS LEDESMA JOSÉ ANTONIO](egas-ledesma-jose-antonio-name-egas-ledesma-jose-antonio.md) |  |  |  | 3 |  |  |
+| [ESCALA ZAMBRANO JORGE ELIAS](escala-zambrano-jorge-elias-name-escala-zambrano-jorge-elias.md) |  |  |  | 3 |  |  |
+| [ESPINOZA CASTILLO JACINTO ALBERTO](espinoza-castillo-jacinto-alberto-name-espinoza-castillo-jacinto-alberto.md) |  |  |  | 1 |  |  |
+| [ESTRADA BONILLA CARLOS ROMÁN](estrada-bonilla-carlos-roman-name-estrada-bonilla-carlos-roman.md) |  |  |  | 1 |  |  |
+| [ESTUPIÑÁN ORTIZ BORIS EFRÉN](estupinan-ortiz-boris-efren-name-estupinan-ortiz-boris-efren.md) |  |  |  | 13 |  |  |
 | [FALCONÍ LINDAO CARLOS FAUSTINO](falconi-lindao-carlos-faustino-name-falconi-lindao-carlos-faustino.md) |  |  |  | 2 |  |  |
+| [FARES GUAILLAS MARIA SEBASTIANA](fares-guaillas-maria-sebastiana-name-fares-guaillas-maria-sebastiana.md) |  |  |  | 3 |  |  |
+| [GALLARDO CHEME CARLOS DAVID](gallardo-cheme-carlos-david-name-gallardo-cheme-carlos-david.md) |  |  |  | 1 |  |  |
+| [GARCIA CANO LUIGI FRANCISCO](garcia-cano-luigi-francisco-name-garcia-cano-luigi-francisco.md) |  |  |  | 13 |  |  |
 | [GARCÍA ESPINEL KERLY BEATRIZ](garcia-espinel-kerly-beatriz-name-garcia-espinel-kerly-beatriz.md) |  |  |  | 1 |  |  |
+| [GARCÍA MARTÍNEZ INGRID VANESSA](garcia-martinez-ingrid-vanessa-name-garcia-martinez-ingrid-vanessa.md) |  |  |  | 2 |  |  |
+| [GARCIA PLUAS BEATRIZ CANDELARIA](garcia-pluas-beatriz-candelaria-name-garcia-pluas-beatriz-candelaria.md) |  |  |  | 11 |  |  |
+| [GARZÓN SANTAMARIA VICTOR FRANCISCO](garzon-santamaria-victor-francisco-name-garzon-santamaria-victor-francisco.md) |  |  |  | 1 |  |  |
 | [GILER CEDEÑO FRANCISCO ZAHID](giler-cedeno-francisco-zahid-name-giler-cedeno-francisco-zahid.md) |  |  |  | 1 |  |  |
+| [GOMEZ ALCIVAR ROSA MERCEDES](gomez-alcivar-rosa-mercedes-name-gomez-alcivar-rosa-mercedes.md) |  |  |  | 5 |  |  |
 | [GÓMEZ LOZANO RICHARD GARIS](gomez-lozano-richard-garis-name-gomez-lozano-richard-garis.md) |  |  |  | 2 |  |  |
-| [GONZÁLEZ CLERQUE JULIA ELIZABETH](gonzalez-clerque-julia-elizabeth-name-gonzalez-clerque-julia-elizabeth.md) |  |  |  | 2 |  |  |
-| [GREFA AVILEZ FLAVIO PATRICIO](grefa-avilez-flavio-patricio-name-grefa-avilez-flavio-patricio.md) |  |  |  | 2 |  |  |
+| [GONZÁLEZ CLERQUE JULIA ELIZABETH](gonzalez-clerque-julia-elizabeth-name-gonzalez-clerque-julia-elizabeth.md) |  |  |  | 3 |  |  |
+| [GONZÁLEZ VÁSCONEZ TERESITA XIMENA](gonzalez-vasconez-teresita-ximena-name-gonzalez-vasconez-teresita-ximena.md) |  |  |  | 1 |  |  |
+| [GREFA AVILEZ FLAVIO PATRICIO](grefa-avilez-flavio-patricio-name-grefa-avilez-flavio-patricio.md) |  |  |  | 5 |  |  |
+| [GUTIERREZ MOSCOSO MARIA EUGENIA](gutierrez-moscoso-maria-eugenia-name-gutierrez-moscoso-maria-eugenia.md) |  |  |  | 6 |  |  |
+| [HENRIQUES JORGE](henriques-jorge-name-henriques-jorge.md) |  |  |  | 3 |  |  |
+| [HIDALGO JARAMILLO EDITH MARLENE](hidalgo-jaramillo-edith-marlene-name-hidalgo-jaramillo-edith-marlene.md) |  |  |  | 1 |  |  |
 | [HIDALGO NEIRA ROCIO MARIELA](hidalgo-neira-rocio-mariela-name-hidalgo-neira-rocio-mariela.md) |  |  |  | 1 |  |  |
-| [JÁTIVA MARTÍNEZ BLANCA RUTH](jativa-martinez-blanca-ruth-name-jativa-martinez-blanca-ruth.md) |  |  |  | 3 |  |  |
+| [HURTADO BRAVO WASHINGTON OMAR](hurtado-bravo-washington-omar-name-hurtado-bravo-washington-omar.md) |  |  |  | 3 |  |  |
+| [IÑIGUEZ IÑIGUEZ MAX BLADIMIR](iniguez-iniguez-max-bladimir-name-iniguez-iniguez-max-bladimir.md) |  |  |  | 1 |  |  |
+| [INTRIAGO MACIAS CARMEN ELENA](intriago-macias-carmen-elena-name-intriago-macias-carmen-elena.md) |  |  |  | 4 |  |  |
+| [INTRIAGO ZAMBRANO FAUSTO PATRICIO](intriago-zambrano-fausto-patricio-name-intriago-zambrano-fausto-patricio.md) |  |  |  | 1 |  |  |
+| [JAIGUA ALVARADO CELIA MARIA](jaigua-alvarado-celia-maria-name-jaigua-alvarado-celia-maria.md) |  |  |  | 3 |  |  |
+| [JÁTIVA MARTÍNEZ BLANCA RUTH](jativa-martinez-blanca-ruth-name-jativa-martinez-blanca-ruth.md) |  |  |  | 7 |  |  |
 | [JUCA SALAZAR MERCEDES DEL ROCÍO](juca-salazar-mercedes-del-rocio-name-juca-salazar-mercedes-del-rocio.md) |  |  |  | 1 |  |  |
+| [LANDAZURI OLMEDO LUDIS CLAUDINA](landazuri-olmedo-ludis-claudina-name-landazuri-olmedo-ludis-claudina.md) |  |  |  | 3 |  |  |
+| [LEÓN ZAVALA MARCO ANTONIO](leon-zavala-marco-antonio-name-leon-zavala-marco-antonio.md) |  |  |  | 1 |  |  |
+| [LLANES SUAREZ HENRY MANUEL](llanes-suarez-henry-manuel-name-llanes-suarez-henry-manuel.md) |  |  |  | 7 |  |  |
+| [LOOR CEVALLOS JORGE SEBASTIAN](loor-cevallos-jorge-sebastian-name-loor-cevallos-jorge-sebastian.md) |  |  |  | 1 |  |  |
+| [LOOR ZAMBRANO QUINCHE CONSUELO](loor-zambrano-quinche-consuelo-name-loor-zambrano-quinche-consuelo.md) |  |  |  | 4 |  |  |
 | [LOPEZ ALVARADO LEONARDO RONNIE](lopez-alvarado-leonardo-ronnie-name-lopez-alvarado-leonardo-ronnie.md) |  |  |  | 1 |  |  |
+| [LÓPEZ CARRILLO WASHINGTON EDUARDO](lopez-carrillo-washington-eduardo-name-lopez-carrillo-washington-eduardo.md) |  |  |  | 1 |  |  |
+| [LÓPEZ JIMÉNEZ MAYLING](lopez-jimenez-mayling-name-lopez-jimenez-mayling.md) |  |  |  | 1 |  |  |
 | [LÓPEZ LAPO CARLOS VÍCTOR](lopez-lapo-carlos-victor-name-lopez-lapo-carlos-victor.md) |  |  |  | 2 |  |  |
+| [MACAS PACHECO JOSE LUIS](macas-pacheco-jose-luis-name-macas-pacheco-jose-luis.md) |  |  |  | 5 |  |  |
 | [MALDONADO GRIJALVA SANTIAGO XAVIER](maldonado-grijalva-santiago-xavier-name-maldonado-grijalva-santiago-xavier.md) |  |  |  | 3 |  |  |
-| [MIÑO ESCOBAR JORGE EDUARDO](mino-escobar-jorge-eduardo-name-mino-escobar-jorge-eduardo.md) |  |  |  | 2 |  |  |
+| [MARIN AVILA MAYTE SORAYA](marin-avila-mayte-soraya-name-marin-avila-mayte-soraya.md) |  |  |  | 10 |  |  |
+| [MARQUEZ LOPEZ JOSE LENIN](marquez-lopez-jose-lenin-name-marquez-lopez-jose-lenin.md) |  |  |  | 1 |  |  |
+| [MARTILLO GUERRERO PEDRO ANDRES](martillo-guerrero-pedro-andres-name-martillo-guerrero-pedro-andres.md) |  |  |  | 11 |  |  |
+| [MEDINA MERA VICTOR CLEMENTE](medina-mera-victor-clemente-name-medina-mera-victor-clemente.md) |  |  |  | 9 |  |  |
+| [MEDINA TAMBACO EMILY JESUS](medina-tambaco-emily-jesus-name-medina-tambaco-emily-jesus.md) |  |  |  | 5 |  |  |
+| [MEJIA PLUAS NILDA CECIBEL](mejia-pluas-nilda-cecibel-name-mejia-pluas-nilda-cecibel.md) |  |  |  | 2 |  |  |
+| [MENDOZA MACÍAS MANUEL VIRGILIO](mendoza-macias-manuel-virgilio-name-mendoza-macias-manuel-virgilio.md) |  |  |  | 5 |  |  |
+| [MERA RODRIGUEZ MARIA PAULINA](mera-rodriguez-maria-paulina-name-mera-rodriguez-maria-paulina.md) |  |  |  | 14 |  |  |
+| [MIÑO ESCOBAR JORGE EDUARDO](mino-escobar-jorge-eduardo-name-mino-escobar-jorge-eduardo.md) |  |  |  | 3 |  |  |
+| [MOLINA CELI KARLA ELIZABETH](molina-celi-karla-elizabeth-name-molina-celi-karla-elizabeth.md) |  |  |  | 1 |  |  |
+| [MONGE ESPINEL LUIS HUMBERTO](monge-espinel-luis-humberto-name-monge-espinel-luis-humberto.md) |  |  |  | 2 |  |  |
 | [MONGE TIPÁN OSCAR VINICIO](monge-tipan-oscar-vinicio-name-monge-tipan-oscar-vinicio.md) |  |  |  | 2 |  |  |
-| [MONTESDEOCA PALACIOS JOSÉ DANIEL](montesdeoca-palacios-jose-daniel-name-montesdeoca-palacios-jose-daniel.md) |  |  |  | 2 |  |  |
+| [MONTESDEOCA PALACIOS JOSÉ DANIEL](montesdeoca-palacios-jose-daniel-name-montesdeoca-palacios-jose-daniel.md) |  |  |  | 3 |  |  |
+| [MONTIEL ARREAGA ROSAISELA DE LAS MERCEDES](montiel-arreaga-rosaisela-de-las-mercedes-name-montiel-arreaga-rosaisela-de-las-me.md) |  |  |  | 4 |  |  |
+| [MORALES POZO LENIN ALBERTO](morales-pozo-lenin-alberto-name-morales-pozo-lenin-alberto.md) |  |  |  | 5 |  |  |
+| [MORAN AMALIA](moran-amalia-name-moran-amalia.md) |  |  |  | 1 |  |  |
+| [MORENO CHIRIBOGA AMPARO DIANA](moreno-chiriboga-amparo-diana-name-moreno-chiriboga-amparo-diana.md) |  |  |  | 10 |  |  |
+| [MORENO INTRIAGO MARIA LUISA](moreno-intriago-maria-luisa-name-moreno-intriago-maria-luisa.md) |  |  |  | 2 |  |  |
 | [MORENO LASCANO JOSE ALBERTO](moreno-lascano-jose-alberto-name-moreno-lascano-jose-alberto.md) |  |  |  | 1 |  |  |
-| [MUENTES ALVARADO PABLO ANDRES](muentes-alvarado-pablo-andres-name-muentes-alvarado-pablo-andres.md) |  |  |  | 2 |  |  |
+| [MUENTES ALVARADO PABLO ANDRES](muentes-alvarado-pablo-andres-name-muentes-alvarado-pablo-andres.md) |  |  |  | 4 |  |  |
 | [MUÑOZ CADENA JAMES SMITH](munoz-cadena-james-smith-name-munoz-cadena-james-smith.md) |  |  |  | 1 |  |  |
-| [NARANJO ALVARADO PRISCILA AMAPOLA](naranjo-alvarado-priscila-amapola-name-naranjo-alvarado-priscila-amapola.md) |  |  |  | 5 |  |  |
+| [NARANJO ALVARADO PRISCILA AMAPOLA](naranjo-alvarado-priscila-amapola-name-naranjo-alvarado-priscila-amapola.md) |  |  |  | 29 |  |  |
+| [NAREA MORALES JUAN](narea-morales-juan-name-narea-morales-juan.md) |  |  |  | 3 |  |  |
 | [NÚÑEZ CRIOLLO JAIRO PATRICIO](nunez-criollo-jairo-patricio-name-nunez-criollo-jairo-patricio.md) |  |  |  | 2 |  |  |
-| [ORDOÑEZ JARAMILLO DIANA MARINA](ordonez-jaramillo-diana-marina-name-ordonez-jaramillo-diana-marina.md) |  |  |  | 1 |  |  |
+| [NUÑEZ MANSSUR LUIS ANTONIO](nunez-manssur-luis-antonio-name-nunez-manssur-luis-antonio.md) |  |  |  | 1 |  |  |
+| [OBANDO MORALES SANTA FELICITA](obando-morales-santa-felicita-name-obando-morales-santa-felicita.md) |  |  |  | 4 |  |  |
+| [OCHOA MALDONADO KATTY MAGALY](ochoa-maldonado-katty-magaly-name-ochoa-maldonado-katty-magaly.md) |  |  |  | 1 |  |  |
+| [OLAYA LIDER](olaya-lider-name-olaya-lider.md) |  |  |  | 3 |  |  |
+| [OLLAGUE VALAREZO ZOILA PIEDAD](ollague-valarezo-zoila-piedad-name-ollague-valarezo-zoila-piedad.md) |  |  |  | 5 |  |  |
+| [OÑATE LOMBEIDA WIMPER BOLIVAR](onate-lombeida-wimper-bolivar-name-onate-lombeida-wimper-bolivar.md) |  |  |  | 5 |  |  |
+| [ORDOÑEZ JARAMILLO DIANA MARINA](ordonez-jaramillo-diana-marina-name-ordonez-jaramillo-diana-marina.md) |  |  |  | 2 |  |  |
+| [ORDOÑEZ QUEZADA ANDREINA SILVANA](ordonez-quezada-andreina-silvana-name-ordonez-quezada-andreina-silvana.md) |  |  |  | 1 |  |  |
+| [ORTIZ LARA LEONARDO](ortiz-lara-leonardo-name-ortiz-lara-leonardo.md) |  |  |  | 1 |  |  |
+| [OSTAIZA CEDEÑO JUANA BEATRIZ](ostaiza-cedeno-juana-beatriz-name-ostaiza-cedeno-juana-beatriz.md) |  |  |  | 3 |  |  |
 | [OVIEDO NUMERABLE MAURA DEL CARMEN](oviedo-numerable-maura-del-carmen-name-oviedo-numerable-maura-del-carmen.md) |  |  |  | 1 |  |  |
 | [OYARVIDE SORIANO ANDREA NICOLE](oyarvide-soriano-andrea-nicole-name-oyarvide-soriano-andrea-nicole.md) |  |  |  | 2 |  |  |
-| [PADILLA SIERRA MAGGIE DOLORES](padilla-sierra-maggie-dolores-name-padilla-sierra-maggie-dolores.md) |  |  |  | 3 |  |  |
+| [PADILLA SIERRA MAGGIE DOLORES](padilla-sierra-maggie-dolores-name-padilla-sierra-maggie-dolores.md) |  |  |  | 9 |  |  |
+| [PALACIOS BARRIGA ENMA ROSANA](palacios-barriga-enma-rosana-name-palacios-barriga-enma-rosana.md) |  |  |  | 3 |  |  |
+| [PAREDES BENAVIDES LIDIA VICTORIA](paredes-benavides-lidia-victoria-name-paredes-benavides-lidia-victoria.md) |  |  |  | 16 |  |  |
+| [PASPUEL GARCÍA REBECA SILVANA](paspuel-garcia-rebeca-silvana-name-paspuel-garcia-rebeca-silvana.md) |  |  |  | 1 |  |  |
+| [PILLAJO TUQUERES JENNY ELIZABETH](pillajo-tuqueres-jenny-elizabeth-name-pillajo-tuqueres-jenny-elizabeth.md) |  |  |  | 5 |  |  |
+| [PIÑAN CAJAS MARIA ALEGRIA](pinan-cajas-maria-alegria-name-pinan-cajas-maria-alegria.md) |  |  |  | 2 |  |  |
 | [PINO FLORENCIA BRUNO](pino-florencia-bruno-name-pino-florencia-bruno.md) |  |  |  | 1 |  |  |
+| [PONCE RUBIO ELVIA AZUCENA](ponce-rubio-elvia-azucena-name-ponce-rubio-elvia-azucena.md) |  |  |  | 4 |  |  |
+| [POVEDA ALVARADO ERIKA SOPHIA](poveda-alvarado-erika-sophia-name-poveda-alvarado-erika-sophia.md) |  |  |  | 7 |  |  |
+| [POVEDA SALTOS YENNY MARIA](poveda-saltos-yenny-maria-name-poveda-saltos-yenny-maria.md) |  |  |  | 2 |  |  |
+| [POZO CASTILLO RITA DEL CARMEN](pozo-castillo-rita-del-carmen-name-pozo-castillo-rita-del-carmen.md) |  |  |  | 1 |  |  |
+| [QUIMBIULCO BEDON LORENA GABRIELA](quimbiulco-bedon-lorena-gabriela-name-quimbiulco-bedon-lorena-gabriela.md) |  |  |  | 14 |  |  |
+| [QUINCHIGUANGO GISELA](quinchiguango-gisela-name-quinchiguango-gisela.md) |  |  |  | 14 |  |  |
+| [QUINDIGALLE LICTAPUZON GUILLERMO ORLANDO](quindigalle-lictapuzon-guillermo-orlando-name-quindigalle-lictapuzon-guillermo-or.md) |  |  |  | 6 |  |  |
+| [QUIROZ VALLEJO HECTOR HUGO](quiroz-vallejo-hector-hugo-name-quiroz-vallejo-hector-hugo.md) |  |  |  | 1 |  |  |
+| [RAMIREZ ANDRE](ramirez-andre-name-ramirez-andre.md) |  |  |  | 3 |  |  |
+| [RAMÓN GUAMANQUISHPE ALEXANDRA LORENA](ramon-guamanquishpe-alexandra-lorena-name-ramon-guamanquishpe-alexandra-loren.md) |  |  |  | 1 |  |  |
 | [REINA CHAMORRO LUIS EUCEVIO](reina-chamorro-luis-eucevio-name-reina-chamorro-luis-eucevio.md) |  |  |  | 1 |  |  |
+| [REYES MACHUCA EFREN RODRIGO](reyes-machuca-efren-rodrigo-name-reyes-machuca-efren-rodrigo.md) |  |  |  | 1 |  |  |
+| [RIVAS ALAVA ELIANA LISSET](rivas-alava-eliana-lisset-name-rivas-alava-eliana-lisset.md) |  |  |  | 8 |  |  |
 | [RIVERA LÓPEZ MIRIAN ISABEL](rivera-lopez-mirian-isabel-name-rivera-lopez-mirian-isabel.md) |  |  |  | 1 |  |  |
-| [RODRÍGUEZ CEDEÑO ROSA ELENA](rodriguez-cedeno-rosa-elena-name-rodriguez-cedeno-rosa-elena.md) |  |  |  | 1 |  |  |
+| [RODAS MARCA CARLOS EDUARDO](rodas-marca-carlos-eduardo-name-rodas-marca-carlos-eduardo.md) |  |  |  | 5 |  |  |
+| [RODRÍGUEZ CEDEÑO ROSA ELENA](rodriguez-cedeno-rosa-elena-name-rodriguez-cedeno-rosa-elena.md) |  |  |  | 8 |  |  |
+| [RODRÍGUEZ CUESTA JORGE IGNACIO](rodriguez-cuesta-jorge-ignacio-name-rodriguez-cuesta-jorge-ignacio.md) |  |  |  | 1 |  |  |
+| [RODRÍGUEZ PÉREZ SORAYA MARIBEL](rodriguez-perez-soraya-maribel-name-rodriguez-perez-soraya-maribel.md) |  |  |  | 1 |  |  |
 | [ROMERO ANDRADE JACINTA FILOMENA](romero-andrade-jacinta-filomena-name-romero-andrade-jacinta-filomena.md) |  |  |  | 1 |  |  |
+| [ROMERO HARO CRISTIAN RODOLFO](romero-haro-cristian-rodolfo-name-romero-haro-cristian-rodolfo.md) |  |  |  | 1 |  |  |
 | [ROMERO ORDOÑEZ FELIX DARIO](romero-ordonez-felix-dario-name-romero-ordonez-felix-dario.md) |  |  |  | 1 |  |  |
-| [RUIZ CEDEÑO ANA BELÉN](ruiz-cedeno-ana-belen-name-ruiz-cedeno-ana-belen.md) |  |  |  | 1 |  |  |
-| [SAAVEDRA MARTÍNEZ VIOLETA LEONOR](saavedra-martinez-violeta-leonor-name-saavedra-martinez-violeta-leonor.md) |  |  |  | 1 |  |  |
+| [RUIZ CEDEÑO ANA BELÉN](ruiz-cedeno-ana-belen-name-ruiz-cedeno-ana-belen.md) |  |  |  | 2 |  |  |
+| [SAAVEDRA MARTÍNEZ VIOLETA LEONOR](saavedra-martinez-violeta-leonor-name-saavedra-martinez-violeta-leonor.md) |  |  |  | 6 |  |  |
+| [SALAS SALAS MARÍA CECILIA](salas-salas-maria-cecilia-name-salas-salas-maria-cecilia.md) |  |  |  | 1 |  |  |
 | [SALAZAR ALVARADO ROSA LASTENIA](salazar-alvarado-rosa-lastenia-name-salazar-alvarado-rosa-lastenia.md) |  |  |  | 1 |  |  |
+| [SALAZAR MARTINEZ KARINA MARITZA](salazar-martinez-karina-maritza-name-salazar-martinez-karina-maritza.md) |  |  |  | 2 |  |  |
+| [SALAZAR PAUCAR MARGOD ELISAVED](salazar-paucar-margod-elisaved-name-salazar-paucar-margod-elisaved.md) |  |  |  | 3 |  |  |
+| [SALGADO RIVADENEIRA DIEGO](salgado-rivadeneira-diego-name-salgado-rivadeneira-diego.md) |  |  |  | 19 |  |  |
+| [SANCHEZ LARREA NORYAN KARINA](sanchez-larrea-noryan-karina-name-sanchez-larrea-noryan-karina.md) |  |  |  | 1 |  |  |
+| [SANCHEZ PERALTA EDUARDO JOSE](sanchez-peralta-eduardo-jose-name-sanchez-peralta-eduardo-jose.md) |  |  |  | 10 |  |  |
+| [SARZOSA MONTENEGRO JOHANNA MARCELA](sarzosa-montenegro-johanna-marcela-name-sarzosa-montenegro-johanna-marcela.md) |  |  |  | 1 |  |  |
+| [SERRANO SEGURA GRACE MARISOL](serrano-segura-grace-marisol-name-serrano-segura-grace-marisol.md) |  |  |  | 10 |  |  |
 | [SERRANO VALLEJO JORGE ERNESTO](serrano-vallejo-jorge-ernesto-name-serrano-vallejo-jorge-ernesto.md) |  |  |  | 1 |  |  |
 | [SEVILLA CHING MARÍA JOSÉ](sevilla-ching-maria-jose-name-sevilla-ching-maria-jose.md) |  |  |  | 2 |  |  |
+| [SOLORZANO MANUEL ANTONIO](solorzano-manuel-antonio-name-solorzano-manuel-antonio.md) |  |  |  | 1 |  |  |
 | [SUAREZ ARELLANO ERIKA NICOLE](suarez-arellano-erika-nicole-name-suarez-arellano-erika-nicole.md) |  |  |  | 1 |  |  |
-| [SUAREZ HUAYAMAVE CARLOS ALBERTO](suarez-huayamave-carlos-alberto-name-suarez-huayamave-carlos-alberto.md) |  |  |  | 2 |  |  |
-| [TENEZACA LOPEZ MABEL MICHELL](tenezaca-lopez-mabel-michell-name-tenezaca-lopez-mabel-michell.md) |  |  |  | 2 |  |  |
+| [SUAREZ HUAYAMAVE CARLOS ALBERTO](suarez-huayamave-carlos-alberto-name-suarez-huayamave-carlos-alberto.md) |  |  |  | 7 |  |  |
+| [SUBIA BARREIRO BOLIVAR STALIN](subia-barreiro-bolivar-stalin-name-subia-barreiro-bolivar-stalin.md) |  |  |  | 6 |  |  |
+| [SUQUILANDA LIMA CARMEN MARGARITA](suquilanda-lima-carmen-margarita-name-suquilanda-lima-carmen-margarita.md) |  |  |  | 4 |  |  |
+| [TENEZACA LOPEZ MABEL MICHELL](tenezaca-lopez-mabel-michell-name-tenezaca-lopez-mabel-michell.md) |  |  |  | 4 |  |  |
+| [TENORIO VALENCIA CALLETANO](tenorio-valencia-calletano-name-tenorio-valencia-calletano.md) |  |  |  | 14 |  |  |
+| [TOALOMBO CHIMBORAZO JOSE SEGUNDO](toalombo-chimborazo-jose-segundo-name-toalombo-chimborazo-jose-segundo.md) |  |  |  | 2 |  |  |
 | [TORRES BENALCAZAR SILVIA ALEXANDRA](torres-benalcazar-silvia-alexandra-name-torres-benalcazar-silvia-alexandra.md) |  |  |  | 1 |  |  |
 | [TORRES CABRERA ANA GABRIELA](torres-cabrera-ana-gabriela-name-torres-cabrera-ana-gabriela.md) |  |  |  | 1 |  |  |
-| [TORRES TORRES EURO IGNACIO](torres-torres-euro-ignacio-name-torres-torres-euro-ignacio.md) |  |  |  | 2 |  |  |
-| [UGARTE HENRÍQUEZ JOSÉ FERNANDO](ugarte-henriquez-jose-fernando-name-ugarte-henriquez-jose-fernando.md) |  |  |  | 1 |  |  |
-| [VEGAY JIPA LUZ AIDA](vegay-jipa-luz-aida-name-vegay-jipa-luz-aida.md) |  |  |  | 1 |  |  |
+| [TORRES LEÓN IRINA XIOMAR](torres-leon-irina-xiomar-name-torres-leon-irina-xiomar.md) |  |  |  | 1 |  |  |
+| [TORRES PINEDA CLINTON ELIUD](torres-pineda-clinton-eliud-name-torres-pineda-clinton-eliud.md) |  |  |  | 2 |  |  |
+| [TORRES TORRES EURO IGNACIO](torres-torres-euro-ignacio-name-torres-torres-euro-ignacio.md) |  |  |  | 7 |  |  |
+| [TUPIZA OBANDO CARLOS ROGELIO](tupiza-obando-carlos-rogelio-name-tupiza-obando-carlos-rogelio.md) |  |  |  | 2 |  |  |
+| [UGARTE HENRÍQUEZ JOSÉ FERNANDO](ugarte-henriquez-jose-fernando-name-ugarte-henriquez-jose-fernando.md) |  |  |  | 4 |  |  |
+| [VACA COJITAMBO ELENA ANA DEL ROCIO](vaca-cojitambo-elena-ana-del-rocio-name-vaca-cojitambo-elena-ana-del-rocio.md) |  |  |  | 3 |  |  |
+| [VEGAY JIPA LUZ AIDA](vegay-jipa-luz-aida-name-vegay-jipa-luz-aida.md) |  |  |  | 2 |  |  |
+| [VELASTEGUI NARANJO OLGUER FABRICIO](velastegui-naranjo-olguer-fabricio-name-velastegui-naranjo-olguer-fabricio.md) |  |  |  | 1 |  |  |
+| [VELEZ MARLENE MARGARITA](velez-marlene-margarita-name-velez-marlene-margarita.md) |  |  |  | 2 |  |  |
 | [VELEZ ROMERO YOSSELIN GUADALUPE](velez-romero-yosselin-guadalupe-name-velez-romero-yosselin-guadalupe.md) |  |  |  | 1 |  |  |
 | [VERDESOTO PALADINES ARIEL STEVEN](verdesoto-paladines-ariel-steven-name-verdesoto-paladines-ariel-steven.md) |  |  |  | 3 |  |  |
 | [VERDEZOTO RAZA ISABEL ANTONELLA](verdezoto-raza-isabel-antonella-name-verdezoto-raza-isabel-antonella.md) |  |  |  | 1 |  |  |
+| [VILLAMAR CASAL JOSE LEONIDAS](villamar-casal-jose-leonidas-name-villamar-casal-jose-leonidas.md) |  |  |  | 3 |  |  |
 | [YAGUACHE TORRES FRANKLIN ENRIQUE](yaguache-torres-franklin-enrique-name-yaguache-torres-franklin-enrique.md) |  |  |  | 1 |  |  |
-| [YELA ACOSTA WERNER ANTONIO](yela-acosta-werner-antonio-name-yela-acosta-werner-antonio.md) |  |  |  | 3 |  |  |
+| [YANZA MANUEL](yanza-manuel-name-yanza-manuel.md) |  |  |  | 3 |  |  |
+| [YELA ACOSTA WERNER ANTONIO](yela-acosta-werner-antonio-name-yela-acosta-werner-antonio.md) |  |  |  | 9 |  |  |
 | [YUNGA NAULA SEGUNDO JULIÁN](yunga-naula-segundo-julian-name-yunga-naula-segundo-julian.md) |  |  |  | 2 |  |  |
 | [ZAMBRANO CHÁVEZ EVELYN MELISSA](zambrano-chavez-evelyn-melissa-name-zambrano-chavez-evelyn-melissa.md) |  |  |  | 2 |  |  |
 | [ZAPATA ALBAN LUCIANA SALOME](zapata-alban-luciana-salome-name-zapata-alban-luciana-salome.md) |  |  |  | 3 |  |  |
-| [ZÁRATE CASTRO JORGE EDUARDO](zarate-castro-jorge-eduardo-name-zarate-castro-jorge-eduardo.md) |  |  |  | 2 |  |  |
+| [ZAPATA GÓMEZ DALILA MONSERRATH](zapata-gomez-dalila-monserrath-name-zapata-gomez-dalila-monserrath.md) |  |  |  | 3 |  |  |
+| [ZÁRATE CASTRO JORGE EDUARDO](zarate-castro-jorge-eduardo-name-zarate-castro-jorge-eduardo.md) |  |  |  | 4 |  |  |
 
 ## Notes
 
 - On our ground means what the Ecuador edition shows: the collector's classification (taxonomy and watchlist), the edition's noise rules and mutes, and the session judge's score where it has read the vote. Titles are the source's own, verbatim.
 - Party: The vote service prints no party; the party shown is the Asamblea's current roster's, as listed, not party at the vote.
 - In the vote table, the party's basis: 'at the vote' (the record names it), 'as listed, not at the vote' (X6: the record names none), 'group's vote, X5' (the position is DERIVED from the group's vote, never recorded per member), or the party-history source that covers the day.
-- No verdicts: which way a vote cut for our side is a signed judgement (5CA) or an automatic verdict from our settled positions, and no vote here has either yet.
+- Verdicts: a recorded Yes or No is marked with us or against us only where the vote has a verdict: a signed reading (5CA), or an AUTOMATIC verdict from our settled positions (src/vote_verdicts.py), which every line marks as automatic and not signed off. A DERIVED (X5) position is never marked.
 - 'Their vote meant' (watched and tier-1 votes) says what the member's Yes or No did, in English, by rule from the vote's wording and the bill, by the free session judge, or as a person wrote it in config/vote-meanings-ec.yaml (which wins); it is what the vote did, never whose side it was on.
-- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; ec-grupos-amistad read 2026-11-14 (154 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml).
+- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; ec-grupos-amistad read 2026-11-28 (154 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml).
 - Generated by tools/member_profiles.py from the store each week; do not edit by hand.

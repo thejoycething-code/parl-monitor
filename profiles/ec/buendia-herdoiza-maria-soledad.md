@@ -5,17 +5,37 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 - **Party:** not given by the source
 - **Source id:** `BUENDIA HERDOIZA MARIA SOLEDAD`
 
-## Votes on our ground (2)
+## Votes on our ground (36)
 
-Recorded positions (2): “SI” 2.
-By area (every vote): sex-based rights: “SI” 2.
+Recorded positions (36): “SI” 32, “NO” 3, “ABSTENCION” 1.
+By area (every vote): abortion: “SI” 1; sex-based rights: “SI” 11, “ABSTENCION” 1; parental rights and education: “SI” 8, “NO” 1; free speech and civil liberties: “SI” 12, “NO” 2; religious freedom: “SI” 1; prostitution and trafficking: “SI” 1.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 17 Sep 2019 | SI | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica Reformatoria del Código Integral Penal / Moción Número Dos: Aprobación de los artículos 33, 34… · their vote meant: to approve the text “Segundo Debate del Proyecto de Ley Orgánica Reformatoria del Código Integral Penal” at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 4 Apr 2019 | SI | not known (as listed, not at the vote) | Proyecto de Resolución de rechazo a los actos violentos y femicidio en la ciudad de Latacunga, provincia de Cotopaxi; y convocatoria de ent… | sex-based rights, tier 2 |
+| 14 Feb 2019 | NO | not known (as listed, not at the vote) | Conocer y resolver sobre la Objeción Parcial al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación / Moción para el al… | free speech and civil liberties, tier 1 |
+| 14 Feb 2019 | SI | not known (as listed, not at the vote) | Conocer y resolver sobre la Objeción Parcial al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación / Moción para la ra… | free speech and civil liberties, tier 1 |
+| 14 Feb 2019 | SI | not known (as listed, not at the vote) | Conocer y resolver sobre la Objeción Parcial al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación / Moción presentada… | free speech and civil liberties, tier 1 |
+| 14 Feb 2019 | SI | not known (as listed, not at the vote) | Conocer y resolver sobre la Objeción Parcial al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación / Moción presentada… | free speech and civil liberties, tier 1 |
+| 10 Jan 2019 | SI | not known (as listed, not at the vote) | Conocer y resolver sobre el Informe No Vinculante respecto de la Objeción Parcial al Proyecto de Ley Orgánica Interpretativa a la Disposici… | parental rights and education, tier 2 |
+| 13 Nov 2018 | SI | not known (as listed, not at the vote) | Conocer y resolver sobre el Informe para Segundo Debate del Proyecto de Ley Orgánica Interpretativa a la Disposición General Novena de la L… | parental rights and education, tier 2 |
+| 13 Sep 2018 | SI | not known (as listed, not at the vote) | Proyecto de Resolución para rechazar los delitos de violencia sexual cometidos en contra de los niños, niñas y adolescentes y exhortar a la… · their vote meant: to adopt the resolution or decision “Proyecto de Resolución para rechazar los delitos de violencia sexual cometidos en contra…” (by rule, from the vote's wording and the bill) | sex-based rights, religious freedom, prostitution and trafficking, tier 1 |
+| 23 Jan 2018 | ABSTENCION | not known (as listed, not at the vote) | Objeción Parcial del Proyecto de Ley Orgánica Integral para Prevenir y Erradicar la Violencia contra las Mujeres / Moción de allanamiento a… | sex-based rights, tier 2 |
+| 23 Jan 2018 | SI | not known (as listed, not at the vote) | Objeción Parcial del Proyecto de Ley Orgánica Integral para Prevenir y Erradicar la Violencia contra las Mujeres / Bloque 3: Ratificaciones… | sex-based rights, tier 2 |
+| 23 Jan 2018 | SI | not known (as listed, not at the vote) | Objeción Parcial del Proyecto de Ley Orgánica Integral para Prevenir y Erradicar la Violencia contra las Mujeres / Bloque 2: Ratificaciones… | sex-based rights, tier 2 |
+| 23 Jan 2018 | SI | not known (as listed, not at the vote) | Objeción Parcial del Proyecto de Ley Orgánica Integral para Prevenir y Erradicar la Violencia contra las Mujeres / Bloque 1: Allanamientos… | sex-based rights, tier 2 |
+| 23 Jan 2018 | SI | not known (as listed, not at the vote) | Objeción Parcial del Proyecto de Ley Orgánica Integral para Prevenir y Erradicar la Violencia contra las Mujeres / Moción presentada por el… | sex-based rights, tier 2 |
 | 28 Nov 2017 | SI | not known (as listed, not at the vote) | Informe de la Comisión Especializada Permanente del Régimen Económico y Tributario y su Regulación y Control referente a la Proforma Presup… | sex-based rights, tier 2 |
 | 28 Nov 2017 | SI | not known (as listed, not at the vote) | Informe de la Comisión Especializada Permanente del Régimen Económico y Tributario y su Regulación y Control referente a la Proforma Presup… | sex-based rights, tier 2 |
+| 28 Jan 2016 | SI | not known (as listed, not at the vote) | Objeción Parcial del señor Presidente de la República al Proyecto de Ley Orgánica de Gestión de la Identidad y Datos Civiles / Allanamiento… | sex-based rights, tier 2 |
+| 25 Nov 2015 | SI | not known (as listed, not at the vote) | Proyecto de Resolución por el Día Internacional de la eliminación de la violencia contra la Mujer / Aprobación del Proyecto de Resolución p… | sex-based rights, tier 2 |
+| 13 Oct 2015 | SI | not known (as listed, not at the vote) | Primer debate del Proyecto de Ley Reformatoria a la Ley Orgánica de Educación Intercultural / Archivo del Proyecto de Ley Reformatoria a la… | parental rights and education, tier 2 |
+| 18 Aug 2015 | SI | not known (as listed, not at the vote) | Objeción Parcial al Proyecto de Ley Reformatoria a la Ley Orgánica de Educación Intercultural / Allanamiento total a la Objeción Parcial al… | parental rights and education, tier 2 |
+
+16 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 
