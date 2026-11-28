@@ -11,21 +11,22 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## 5CA placement
 
-- assisted dying (Senato): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Senato): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Senato): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-09-09; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Senato): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
 - M5S: 18 October 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: M5S (first 24 November 2022, last 11 November 2026).
+- Recorded at votes in the store: M5S (first 20 November 2018, last 26 November 2026).
 
-## Votes on our ground (52)
+## Votes on our ground (203)
 
-Recorded positions (52): “aye” 28, “present” 18, “mission” 4, “abstain” 1, “no” 1.
-By area (every vote): assisted dying: “no” 1; sex-based rights: “aye” 21, “mission” 4, “abstain” 1, “present” 1; surrogacy and embryology: “present” 17, “aye” 7.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 29 vote(s): with their party's majority 29, against it 0.
-With us or against us, on the 8 recorded vote(s) with a verdict: with us 0, against us 8.
+Recorded positions (203): “no” 100, “aye” 72, “present” 25, “mission” 4, “abstain” 2.
+By area (every vote): assisted dying: “no” 1; sex-based rights: “no” 96, “aye” 54, “present” 8, “mission” 4, “abstain” 2; parental rights and education: “no” 3, “aye” 2; religious freedom: “no” 92, “aye” 29, “present” 6; marriage and family: “no” 92, “aye” 21, “present” 6; surrogacy and embryology: “present” 17, “aye” 7; organ donation: “aye” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 172 vote(s): with their party's majority 171, against it 1.
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 1, against us 8 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -52,13 +53,13 @@ The latest 20:
 | 16 Oct 2024 | present | M5S (at the vote) | [ODG G1.104, Scalfarotto; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'est…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas | surrogacy and embryology |
 | 16 Oct 2024 | present | M5S (at the vote) | [ODG G1.102, Maiorino e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso al…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas | surrogacy and embryology |
 
-32 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+183 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 465 of 564 recorded vote(s) (27 excused or on leave, 72 present, not voting), 2025-11-26 to 2026-11-11.
+- **Plenary votes** (derived): cast a vote in 534 of 644 recorded vote(s) (27 excused or on leave, 83 present, not voting), 2025-11-26 to 2026-11-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-12. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-26. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

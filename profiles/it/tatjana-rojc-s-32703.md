@@ -11,22 +11,23 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## 5CA placement
 
-- assisted dying (Senato): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Senato): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Senato): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Senato): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Senato): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-09-09; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Senato): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
 - PD-IDP: 18 October 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: PD-IDP (first 24 November 2022, last 11 November 2026).
+- Recorded at votes in the store: PD-IDP (first 20 November 2018, last 26 November 2026).
 
-## Votes on our ground (77)
+## Votes on our ground (238)
 
-Recorded positions (77): “aye” 55, “mission” 12, “abstain” 5, “no” 5.
-By area (every vote): assisted dying: “no” 1; sex-based rights: “aye” 22, “mission” 12, “abstain” 1; parental rights and education: “aye” 13, “no” 2; surrogacy and embryology: “aye” 19, “abstain” 3, “no” 2; prostitution and trafficking: “abstain” 1, “aye” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 59 vote(s): with their party's majority 59, against it 0.
-With us or against us, on the 34 recorded vote(s) with a verdict: with us 0, against us 34 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (238): “aye” 169, “abstain” 31, “no” 18, “mission” 17, “present” 3.
+By area (every vote): assisted dying: “no” 1; sex-based rights: “aye” 117, “abstain” 27, “no” 13, “mission” 12, “present” 3; parental rights and education: “aye” 13, “mission” 5, “no” 2; religious freedom: “aye” 91, “abstain” 25, “no” 8, “present” 3; marriage and family: “aye” 83, “abstain” 25, “no” 8, “present” 3; surrogacy and embryology: “aye” 19, “abstain” 3, “no” 2; prostitution and trafficking: “abstain” 1, “aye” 1; organ donation: “aye” 11.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 186 vote(s): with their party's majority 186, against it 0.
+With us or against us, on the 35 recorded vote(s) with a verdict: with us 1, against us 34 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -53,13 +54,13 @@ The latest 20:
 | 12 Feb 2025 | abstain | PD-IDP (at the vote) | Mozione n. 109 (testo 2) (prem.), Pucciarelli ed altri, sui reati di violenza sessuale con ausilio sostanze stupefacenti | prostitution and trafficking, tier 2 |
 | 16 Oct 2024 | aye | PD-IDP (at the vote) | [Em. 1.13, Bilotti e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'e…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: to adopt amendment 1.13, a change to the bill that makes surrogacy carried out abroad a criminal offence (read by the free session judge) | surrogacy and embryology |
 
-57 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+218 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 516 of 601 recorded vote(s) (32 excused or on leave, 53 present, not voting), 2025-11-26 to 2026-11-11.
+- **Plenary votes** (derived): cast a vote in 592 of 687 recorded vote(s) (34 excused or on leave, 61 present, not voting), 2025-11-26 to 2026-11-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-12. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-26. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

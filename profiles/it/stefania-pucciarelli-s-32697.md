@@ -11,20 +11,21 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## 5CA placement
 
-- assisted dying (Senato): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Senato): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Senato): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-09-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
 - LSP-PSd'Az: 18 October 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: LSP-PSd'Az (first 24 November 2022, last 11 November 2026).
+- Recorded at votes in the store: LSP-PSd'Az (first 20 November 2018, last 26 November 2026).
 
-## Votes on our ground (77)
+## Votes on our ground (236)
 
-Recorded positions (77): “mission” 39, “aye” 37, “no” 1.
-By area (every vote): assisted dying: “aye” 1; sex-based rights: “aye” 34, “no” 1; parental rights and education: “mission” 15; surrogacy and embryology: “mission” 24; prostitution and trafficking: “aye” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 38 vote(s): with their party's majority 38, against it 0.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0.
+Recorded positions (236): “no” 99, “aye” 93, “mission” 41, “present” 2, “abstain” 1.
+By area (every vote): assisted dying: “aye” 1; sex-based rights: “no” 98, “aye” 67, “mission” 2, “present” 2, “abstain” 1; parental rights and education: “mission” 15, “aye” 4, “no” 1; religious freedom: “no” 97, “aye” 30; marriage and family: “no” 97, “aye” 22; surrogacy and embryology: “mission” 24; prostitution and trafficking: “aye” 2; organ donation: “aye” 11.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 192 vote(s): with their party's majority 192, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -51,13 +52,13 @@ The latest 20:
 | 12 Feb 2025 | aye | LSP-PSd'Az (at the vote) | Mozione n. 109 (testo 2) (prem.), Pucciarelli ed altri, sui reati di violenza sessuale con ausilio sostanze stupefacenti | prostitution and trafficking, tier 2 |
 | 16 Oct 2024 | mission | LSP-PSd'Az (at the vote) | [Em. 1.13, Bilotti e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'e…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas | surrogacy and embryology |
 
-57 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+216 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 550 of 662 recorded vote(s) (98 excused or on leave, 14 present, not voting), 2025-11-26 to 2026-11-11.
+- **Plenary votes** (derived): cast a vote in 624 of 744 recorded vote(s) (99 excused or on leave, 21 present, not voting), 2025-11-26 to 2026-11-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-12. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-26. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

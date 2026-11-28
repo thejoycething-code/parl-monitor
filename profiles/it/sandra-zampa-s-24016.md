@@ -11,8 +11,8 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## 5CA placement
 
-- assisted dying (Senato): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Senato): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Senato): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Senato): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Senato): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/it-5ca-*.csv).
 
@@ -20,7 +20,7 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 - PD-IDP: 18 October 2022 to 24 October 2022 (the Senate's group spells)
 - PD-IDP: 25 October 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: PD-IDP (first 24 November 2022, last 11 November 2026).
+- Recorded at votes in the store: PD-IDP (first 24 November 2022, last 26 November 2026).
 
 ## Votes on our ground (53)
 
@@ -64,9 +64,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 415 of 668 recorded vote(s) (192 excused or on leave, 61 present, not voting), 2025-11-26 to 2026-11-11.
+- **Plenary votes** (derived): cast a vote in 486 of 754 recorded vote(s) (202 excused or on leave, 66 present, not voting), 2025-11-26 to 2026-11-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-12. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-26. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

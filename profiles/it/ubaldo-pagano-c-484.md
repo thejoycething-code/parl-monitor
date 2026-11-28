@@ -17,11 +17,13 @@ Group spells, as the source dates them: PARTITO DEMOCRATICO (27 March 2018 to 12
 
 - abortion (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - assisted dying (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 22 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Camera): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
-- prostitution and trafficking (Camera): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- religious freedom (Camera): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- surrogacy and embryology (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-26; weak (automatic verdict, not signed off)).
+- parental rights and education (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- religious freedom (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- sex-based rights (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-26; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
@@ -33,7 +35,7 @@ Group spells, as the source dates them: PARTITO DEMOCRATICO (27 March 2018 to 12
 Recorded positions (380): “aye” 245, “absent” 116, “no” 12, “abstain” 6, “mission” 1.
 By area (every vote): abortion: “aye” 12, “absent” 3; assisted dying: “aye” 15, “absent” 2, “abstain” 1; gender medicine and children: “aye” 1; sex-based rights: “aye” 69, “absent” 59, “abstain” 1, “no” 1; parental rights and education: “aye” 65, “absent” 17, “no” 4, “abstain” 1, “mission” 1; free speech and civil liberties: “aye” 19, “absent” 1, “no” 1; religious freedom: “aye” 7; marriage and family: “absent” 40, “aye” 26, “abstain” 4, “no” 3; surrogacy and embryology: “aye” 40, “no” 3, “absent” 1; prostitution and trafficking: “aye” 11, “absent” 7, “abstain” 1, “no” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 257 vote(s): with their party's majority 257, against it 0.
-With us or against us, on the 101 recorded vote(s) with a verdict: with us 12, against us 89 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 108 recorded vote(s) with a verdict: with us 16, against us 92 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -64,9 +66,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 976 of 1394 recorded vote(s) (418 absent), 2025-11-12 to 2026-01-29.
+- **Plenary votes** (derived): cast a vote in 976 of 1248 recorded vote(s) (272 absent), 2025-11-26 to 2026-01-29.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-12. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-26. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

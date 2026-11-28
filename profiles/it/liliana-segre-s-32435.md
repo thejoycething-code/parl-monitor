@@ -16,12 +16,12 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 ## Party history
 
 - Misto: 18 October 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: Misto (first 24 November 2022, last 11 November 2026).
+- Recorded at votes in the store: Misto (first 27 November 2018, last 26 November 2026).
 
-## Votes on our ground (77)
+## Votes on our ground (109)
 
-Recorded positions (77): “mission” 77.
-By area (every vote): assisted dying: “mission” 1; sex-based rights: “mission” 35; parental rights and education: “mission” 15; surrogacy and embryology: “mission” 24; prostitution and trafficking: “mission” 2.
+Recorded positions (109): “mission” 109.
+By area (every vote): assisted dying: “mission” 1; sex-based rights: “mission” 54; parental rights and education: “mission” 20; religious freedom: “mission” 8; surrogacy and embryology: “mission” 24; prostitution and trafficking: “mission” 2.
 
 The latest 20:
 
@@ -48,13 +48,13 @@ The latest 20:
 | 12 Feb 2025 | mission | Misto (at the vote) | Mozione n. 109 (testo 2) (prem.), Pucciarelli ed altri, sui reati di violenza sessuale con ausilio sostanze stupefacenti | prostitution and trafficking, tier 2 |
 | 16 Oct 2024 | mission | Misto (at the vote) | [Em. 1.13, Bilotti e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'e…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas | surrogacy and embryology |
 
-57 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+89 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 0 of 712 recorded vote(s) (712 excused or on leave), 2025-11-26 to 2026-11-11.
+- **Plenary votes** (derived): cast a vote in 0 of 799 recorded vote(s) (799 excused or on leave), 2025-11-26 to 2026-11-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-12. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-26. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

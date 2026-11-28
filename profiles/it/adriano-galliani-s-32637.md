@@ -11,18 +11,18 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## 5CA placement
 
-- assisted dying (Senato): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Senato): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
 - FI-BP-PPE: 2 November 2023 to now (the Senate's group spells)
-- Recorded at votes in the store: FI-BP-PPE (first 22 November 2023, last 11 November 2026).
+- Recorded at votes in the store: FI-BP-PPE (first 20 November 2018, last 26 November 2026).
 
-## Votes on our ground (65)
+## Votes on our ground (217)
 
-Recorded positions (65): “mission” 40, “aye” 24, “no” 1.
-By area (every vote): assisted dying: “aye” 1; sex-based rights: “aye” 21, “mission” 1, “no” 1; parental rights and education: “mission” 15; surrogacy and embryology: “mission” 24; prostitution and trafficking: “aye” 2.
+Recorded positions (217): “mission” 191, “aye” 24, “no” 1, “present” 1.
+By area (every vote): assisted dying: “aye” 1; sex-based rights: “mission” 136, “aye” 21, “no” 1, “present” 1; parental rights and education: “mission” 20; religious freedom: “mission” 119; marriage and family: “mission” 119; surrogacy and embryology: “mission” 24; prostitution and trafficking: “aye” 2; organ donation: “mission” 11.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 25 vote(s): with their party's majority 25, against it 0.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0.
 
@@ -51,13 +51,13 @@ The latest 20:
 | 12 Feb 2025 | aye | FI-BP-PPE (at the vote) | Mozione n. 109 (testo 2) (prem.), Pucciarelli ed altri, sui reati di violenza sessuale con ausilio sostanze stupefacenti | prostitution and trafficking, tier 2 |
 | 16 Oct 2024 | mission | FI-BP-PPE (at the vote) | [Em. 1.13, Bilotti e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'e…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas | surrogacy and embryology |
 
-45 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+197 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 351 of 614 recorded vote(s) (194 excused or on leave, 69 present, not voting), 2025-12-03 to 2026-11-11.
+- **Plenary votes** (derived): cast a vote in 401 of 697 recorded vote(s) (210 excused or on leave, 86 present, not voting), 2025-12-03 to 2026-11-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-12. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-26. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

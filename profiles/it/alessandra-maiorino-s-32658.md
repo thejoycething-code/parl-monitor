@@ -11,7 +11,8 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## 5CA placement
 
-- assisted dying (Senato): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Senato): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Senato): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-09-09; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Senato): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/it-5ca-*.csv).
 
@@ -19,14 +20,14 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 - M5S: 18 October 2022 to 25 February 2026 (the Senate's group spells)
 - M5S: 26 February 2026 to now (the Senate's group spells)
-- Recorded at votes in the store: M5S (first 24 November 2022, last 11 November 2026).
+- Recorded at votes in the store: M5S (first 20 November 2018, last 26 November 2026).
 
-## Votes on our ground (58)
+## Votes on our ground (214)
 
-Recorded positions (58): “aye” 52, “no” 3, “abstain” 2, “present” 1.
-By area (every vote): assisted dying: “no” 1; sex-based rights: “aye” 30, “abstain” 1; surrogacy and embryology: “aye” 21, “no” 2, “present” 1; prostitution and trafficking: “abstain” 1, “aye” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 55 vote(s): with their party's majority 55, against it 0.
-With us or against us, on the 24 recorded vote(s) with a verdict: with us 0, against us 24.
+Recorded positions (214): “no” 108, “aye” 99, “abstain” 4, “present” 3.
+By area (every vote): assisted dying: “no” 1; sex-based rights: “no” 102, “aye” 63, “abstain” 3, “present” 1; parental rights and education: “no” 3, “aye” 2; religious freedom: “no” 97, “aye” 23, “present” 1; marriage and family: “no” 97, “aye” 22; surrogacy and embryology: “aye” 21, “no” 2, “present” 1; prostitution and trafficking: “abstain” 1, “aye” 1; organ donation: “aye” 11.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 207 vote(s): with their party's majority 207, against it 0.
+With us or against us, on the 25 recorded vote(s) with a verdict: with us 1, against us 24 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -53,13 +54,13 @@ The latest 20:
 | 16 Oct 2024 | aye | M5S (at the vote) | [ODG G1.106, Castellone e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: to adopt order of the day G1.106, a non-binding motion attached to the bill making surrogacy carried out abroad a criminal offence (read by the free session judge) | surrogacy and embryology |
 | 16 Oct 2024 | aye | M5S (at the vote) | [ODG G1.105, Maiorino e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso al…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: to adopt order of the day G1.105, a non-binding motion attached to the bill making surrogacy carried out abroad a criminal offence (read by the free session judge) | surrogacy and embryology |
 
-38 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+194 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 388 of 574 recorded vote(s) (59 excused or on leave, 127 present, not voting), 2025-11-26 to 2026-11-11.
+- **Plenary votes** (derived): cast a vote in 449 of 647 recorded vote(s) (59 excused or on leave, 139 present, not voting), 2025-11-26 to 2026-11-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-12. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-26. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

@@ -17,10 +17,12 @@ Group spells, as the source dates them: FORZA ITALIA - BERLUSCONI PRESIDENTE (27
 
 - abortion (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, signed reading)).
 - assisted dying (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 16 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
-- prostitution and trafficking (Camera): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- surrogacy and embryology (Camera): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 17 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-26; weak (automatic verdict, not signed off)).
+- parental rights and education (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- sex-based rights (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-26; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
@@ -32,7 +34,7 @@ Group spells, as the source dates them: FORZA ITALIA - BERLUSCONI PRESIDENTE (27
 Recorded positions (422): “absent” 230, “no” 140, “aye” 51, “abstain” 1.
 By area (every vote): abortion: “absent” 11, “aye” 3, “no” 2; assisted dying: “no” 11, “absent” 5, “aye” 2; gender medicine and children: “no” 1; sex-based rights: “absent” 59, “no” 43, “aye” 30; parental rights and education: “absent” 52, “no” 40, “aye” 2, “abstain” 1; free speech and civil liberties: “absent” 16, “no” 6, “aye” 5; religious freedom: “absent” 26; marriage and family: “absent” 64, “no” 14, “aye” 5, “abstain” 1; surrogacy and embryology: “no” 34, “aye” 6, “absent” 5; prostitution and trafficking: “absent” 9, “no” 7, “aye” 5, “abstain” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 191 vote(s): with their party's majority 183, against it 8.
-With us or against us, on the 67 recorded vote(s) with a verdict: with us 62, against us 5.
+With us or against us, on the 71 recorded vote(s) with a verdict: with us 64, against us 7 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -63,9 +65,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1296 of 3780 recorded vote(s) (2484 absent), 2025-11-12 to 2026-07-23.
+- **Plenary votes** (derived): cast a vote in 1221 of 3634 recorded vote(s) (2413 absent), 2025-11-26 to 2026-07-23.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-12. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-26. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

@@ -2,7 +2,7 @@
 
 Italy, Senato della Repubblica. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Italy members](index.md).
 
-- **Party:** Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP; latest seen in the member list
+- **Party:** Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP-SCN; latest seen in the member list
 - **Source id:** `S:29291`
 
 ## Length of service
@@ -15,8 +15,8 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP: 18 October 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP (first 24 November 2022, last 11 November 2026).
+- Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP-SCN: 18 October 2022 to now (the Senate's group spells)
+- Recorded at votes in the store: Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP (first 24 November 2022, last 19 November 2026); Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP-SCN (first 15 January 2025, last 26 November 2026).
 
 ## Votes on our ground (77)
 
@@ -59,9 +59,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 244 of 666 recorded vote(s) (268 excused or on leave, 154 present, not voting), 2025-11-26 to 2026-11-11.
+- **Plenary votes** (derived): cast a vote in 322 of 745 recorded vote(s) (268 excused or on leave, 155 present, not voting), 2025-11-26 to 2026-11-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-12. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-26. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

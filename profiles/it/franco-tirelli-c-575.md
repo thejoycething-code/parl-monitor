@@ -14,31 +14,44 @@ Group spells, as the source dates them: MISTO (18 October 2022 to 27 October 202
 
 ## 5CA placement
 
-- abortion (Camera): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
+- abortion (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - assisted dying (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 22 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 16 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
-- prostitution and trafficking (Camera): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 17 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-25; weak (automatic verdict, not signed off)).
+- parental rights and education (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-02-12; weak (automatic verdict, not signed off)).
-- surrogacy and embryology (Camera): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- sex-based rights (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-25; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: NM(N-C-U-I)-M (first 10 November 2022, last 12 November 2026); NM-M-C (first 17 February 2025, last 11 November 2026).
+- Recorded at votes in the store: NM(N-C-U-I)-M (first 10 November 2022, last 12 November 2026); NM-M-C (first 16 January 2025, last 26 November 2026).
 
-## Votes on our ground (431)
+## Votes on our ground (443)
 
-Recorded positions (431): “no” 193, “absent” 157, “aye” 78, “secret” 2, “abstain” 1.
-By area (every vote): abortion: “no” 7, “absent” 6, “aye” 3; assisted dying: “absent” 11, “no” 9; gender medicine and children: “no” 1; sex-based rights: “no” 64, “aye” 39, “absent” 29; parental rights and education: “no” 63, “absent” 25, “aye” 5, “secret” 2, “abstain” 1; free speech and civil liberties: “absent” 17, “no” 10, “aye” 3; religious freedom: “aye” 16, “absent” 11; marriage and family: “absent” 59, “no” 20, “aye” 6, “abstain” 1; surrogacy and embryology: “no” 37, “aye” 6, “absent” 2; prostitution and trafficking: “no” 11, “absent” 5, “aye” 5, “abstain” 1.
+Recorded positions (443): “no” 197, “absent” 165, “aye” 78, “secret” 2, “abstain” 1.
+By area (every vote): abortion: “no” 7, “absent” 6, “aye” 3; assisted dying: “absent” 11, “no” 9; gender medicine and children: “no” 1; sex-based rights: “no” 65, “aye” 39, “absent” 29; parental rights and education: “no” 63, “absent” 29, “aye” 5, “secret” 2, “abstain” 1; free speech and civil liberties: “absent” 19, “no” 13, “aye” 3; religious freedom: “aye” 16, “absent” 11; marriage and family: “absent” 60, “no” 20, “aye” 6, “abstain” 1; surrogacy and embryology: “no” 37, “aye” 6, “absent” 2; prostitution and trafficking: “no” 11, “absent” 6, “aye” 5, “abstain” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 237 vote(s): with their party's majority 235, against it 2.
-With us or against us, on the 99 recorded vote(s) with a verdict: with us 90, against us 9 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 109 recorded vote(s) with a verdict: with us 96, against us 13 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 11 Nov 2026 | absent | NM-M-C (at the vote) | [ODG 9/3121-A/31 - Votazione Ordine del giorno 9/3121-A/31; on: Conversione in legge, con modificazioni, del decreto-legge 29 settembre 2026…](https://www.camera.it/leg19/126?leg=19&idDocumento=3121) · bill's areas | parental rights and education, tier 1 |
+| 25 Nov 2026 | absent | NM-M-C (at the vote) | [ODG 9/3189/114 - Votazione Ordine del giorno 9/3189/114; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026,…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas | parental rights and education, tier 1 |
+| 25 Nov 2026 | absent | NM-M-C (at the vote) | [ODG 9/3189/88 - Votazione Ordine del giorno 9/3189/88; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n.…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas | parental rights and education, tier 1 |
+| 25 Nov 2026 | absent | NM-M-C (at the vote) | MOZ 1-619 CPV 39 DISP - Votazione · bill's areas | free speech and civil liberties, tier 1 |
+| 25 Nov 2026 | absent | NM-M-C (at the vote) | MOZ 1-619 CPV 38 DISP - Votazione · bill's areas | parental rights and education, tier 1 |
+| 25 Nov 2026 | absent | NM-M-C (at the vote) | MOZ 1-619 CPV 7 DISP - Votazione · bill's areas | marriage and family, tier 1 |
+| 25 Nov 2026 | absent | NM-M-C (at the vote) | MOZ 1-611 CPV 1 DISP - Votazione · bill's areas | parental rights and education, tier 1 |
+| 25 Nov 2026 | absent | NM-M-C (at the vote) | MOZ 1-611 NO CPV 1 DISP - Votazione · bill's areas | prostitution and trafficking, tier 1 |
+| 17 Nov 2026 | no | NM-M-C (at the vote) | [ODG 9/2830 E ABB/10 - Votazione Ordine del giorno 9/2830 E ABB/10; on: Disposizioni per il contrasto all'antisemitismo e per l'adozione del…](https://www.camera.it/leg19/126?leg=19&idDocumento=2830) · bill's areas · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 17 Nov 2026 | no | NM-M-C (at the vote) | [ODG 9/2830 E ABB/5 - Votazione Ordine del giorno 9/2830 E ABB/5; on: Disposizioni per il contrasto all'antisemitismo e per l'adozione della…](https://www.camera.it/leg19/126?leg=19&idDocumento=2830) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 17 Nov 2026 | absent | NM-M-C (at the vote) | [EM 1.1001 - Votazione; on: Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione operativa di antisemitismo](https://www.camera.it/leg19/126?leg=19&idDocumento=2830) · bill's areas | free speech and civil liberties, tier 1 |
+| 17 Nov 2026 | no | NM-M-C (at the vote) | [EM 1.2 - Votazione; on: Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione operativa di antisemitismo](https://www.camera.it/leg19/126?leg=19&idDocumento=2830) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
+| 17 Nov 2026 | no | NM-M-C (at the vote) | [PDL 2830 E ABB - EM 1.1002 - Votazione; on: Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione operativa di…](https://www.camera.it/leg19/126?leg=19&idDocumento=2830) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 11 Nov 2026 | absent | NM-M-C (at the vote) | [ODG 9/3121-A/31 - Votazione Ordine del giorno 9/3121-A/31; on: Conversione in legge del decreto-legge 29 settembre 2026, n. 168, recante mi…](https://www.camera.it/leg19/126?leg=19&idDocumento=3121) · bill's areas | parental rights and education, tier 1 |
 | 28 Oct 2026 | no | NM-M-C (at the vote) | [ODG 9/2700-A/34 - Votazione Ordine del giorno 9/2700-A/34; on: Delega al Governo in materia di professioni sanitarie e disposizioni relativ…](https://www.camera.it/leg19/126?leg=19&idDocumento=2700) · bill's areas · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 27 Oct 2026 | no | NM-M-C (at the vote) | [EM 3.52 - Votazione; on: Delega al Governo in materia di professioni sanitarie e disposizioni relative alla responsabilità professionale de…](https://www.camera.it/leg19/126?leg=19&idDocumento=2700) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 27 Oct 2026 | absent | NM-M-C (at the vote) | [EM 3.16 - Votazione; on: Delega al Governo in materia di professioni sanitarie e disposizioni relative alla responsabilità professionale de…](https://www.camera.it/leg19/126?leg=19&idDocumento=2700) · bill's areas | free speech and civil liberties, tier 1 |
@@ -46,33 +59,21 @@ The latest 20:
 | 13 Oct 2026 | absent | NM-M-C (at the vote) | [Articolo aggiuntivo 12.01000 SPORTIELLO GILDA (M5S) - Votazione Emendamento 12.01000 DDL n. 2789; on: Riconoscimento e tutela delle persone…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas | assisted dying, tier 1 |
 | 13 Oct 2026 | absent | NM-M-C (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas | marriage and family, tier 1 |
 | 1 Oct 2026 | absent | NM(N-C-U-I)-M (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas | assisted dying, tier 1 |
-| 5 Aug 2026 | absent | NM(N-C-U-I)-M (at the vote) | [ODG 9/3053/40 - Votazione Ordine del giorno 9/3053/40; on: Conversione in legge del decreto-legge 12 giugno 2026, n. 100, recante misure ur…](https://www.camera.it/leg19/126?leg=19&idDocumento=3053) · bill's areas | religious freedom, tier 1 |
-| 8 Jul 2026 | absent | NM(N-C-U-I)-M (at the vote) | [EM 1.33 - Votazione; on: Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per il riordino della materia](https://www.camera.it/leg19/126?leg=19&idDocumento=2825) · bill's areas | parental rights and education, tier 1 |
-| 8 Jul 2026 | absent | NM(N-C-U-I)-M (at the vote) | [EM 1.32 - Votazione; on: Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per il riordino della materia](https://www.camera.it/leg19/126?leg=19&idDocumento=2825) · bill's areas | marriage and family, tier 1 |
-| 8 Jul 2026 | absent | NM(N-C-U-I)-M (at the vote) | [EM 1.31 - Votazione; on: Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per il riordino della materia](https://www.camera.it/leg19/126?leg=19&idDocumento=2825) · bill's areas | marriage and family, tier 1 |
-| 8 Jul 2026 | absent | NM(N-C-U-I)-M (at the vote) | [EM 1.30 - Votazione; on: Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per il riordino della materia](https://www.camera.it/leg19/126?leg=19&idDocumento=2825) · bill's areas | marriage and family, tier 1 |
-| 8 Jul 2026 | absent | NM(N-C-U-I)-M (at the vote) | [EM 1.29 - Votazione; on: Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per il riordino della materia](https://www.camera.it/leg19/126?leg=19&idDocumento=2825) · bill's areas | marriage and family, tier 1 |
-| 8 Jul 2026 | absent | NM(N-C-U-I)-M (at the vote) | [EM 1.28 - Votazione; on: Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per il riordino della materia](https://www.camera.it/leg19/126?leg=19&idDocumento=2825) · bill's areas | sex-based rights, parental rights and education, marriage and family, tier 1 |
-| 8 Jul 2026 | absent | NM(N-C-U-I)-M (at the vote) | [EM 1.27 - Votazione; on: Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per il riordino della materia](https://www.camera.it/leg19/126?leg=19&idDocumento=2825) · bill's areas | marriage and family, tier 1 |
-| 8 Jul 2026 | absent | NM(N-C-U-I)-M (at the vote) | [EM 1.26 - Votazione; on: Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per il riordino della materia](https://www.camera.it/leg19/126?leg=19&idDocumento=2825) · bill's areas | marriage and family, tier 1 |
-| 8 Jul 2026 | absent | NM(N-C-U-I)-M (at the vote) | [EM 1.25 - Votazione; on: Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per il riordino della materia](https://www.camera.it/leg19/126?leg=19&idDocumento=2825) · bill's areas | marriage and family, tier 1 |
-| 30 Jun 2026 | absent | NM(N-C-U-I)-M (at the vote) | MOZ 1-586 - Votazione · bill's areas | marriage and family, tier 1 |
-| 27 May 2026 | absent | NM(N-C-U-I)-M (at the vote) | [ODG 9/632-A E ABB/6 - Votazione Ordine del giorno 9/632-A E ABB/6; on: Modifiche al codice di cui al decreto legislativo 30 giugno 2003, n.…](https://www.camera.it/leg19/126?leg=19&idDocumento=632) · bill's areas | free speech and civil liberties, tier 1 |
 
-411 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 
-- **Committees:** IX COMMISSIONE (TRASPORTI, POSTE E TELECOMUNICAZIONI) (Titolare, since 27 February 2025).
+- **Committees:** VII COMMISSIONE (CULTURA, SCIENZA E ISTRUZIONE) (Titolare, since 20 November 2026).
 - **Inquiries:** COMMISSIONE PARLAMENTARE DI INCHIESTA SUGLI EFFETTI ECONOMICI E SOCIALI DERIVANTI DALLA TRANSIZIONE DEMOGRAFICA IN ATTO (Titolare, since 16 January 2025); COMMISSIONE PARLAMENTARE DI INCHIESTA SULLE CAUSE DEL DISASTRO DELLA NAVE "MOBY PRINCE" (Titolare, since 29 February 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1943 of 5317 recorded vote(s) (3374 absent), 2025-11-12 to 2026-11-12.
+- **Plenary votes** (derived): cast a vote in 2015 of 5524 recorded vote(s) (3509 absent), 2025-11-26 to 2026-11-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-12. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-26. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

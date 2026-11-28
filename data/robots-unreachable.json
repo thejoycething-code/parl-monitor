@@ -99,11 +99,6 @@
   "last": "2026-11-24",
   "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
  },
- "https://www.consiglio.regione.lazio.it": {
-  "first": "2026-11-14",
-  "last": "2026-11-21",
-  "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
- },
  "https://www.cortsvalencianes.es": {
   "first": "2026-11-21",
   "last": "2026-11-21",

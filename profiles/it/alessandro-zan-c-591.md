@@ -17,8 +17,10 @@ Group spells, as the source dates them: SINISTRA ECOLOGIA LIBERTA' (19 March 201
 
 - abortion (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - assisted dying (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, signed reading)).
+- marriage and family (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-26; weak (automatic verdict, not signed off)).
 - parental rights and education (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- prostitution and trafficking (Camera): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- sex-based rights (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-26; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/it-5ca-*.csv).
 
@@ -31,7 +33,7 @@ Group spells, as the source dates them: SINISTRA ECOLOGIA LIBERTA' (19 March 201
 Recorded positions (170): “aye” 137, “absent” 26, “abstain” 4, “no” 3.
 By area (every vote): abortion: “aye” 8, “absent” 2; assisted dying: “aye” 3, “absent” 2; sex-based rights: “aye” 69, “absent” 12, “abstain” 1; parental rights and education: “aye” 14, “abstain” 1; free speech and civil liberties: “absent” 3, “aye” 2; religious freedom: “absent” 1; marriage and family: “aye” 15, “absent” 3, “abstain” 3, “no” 1; surrogacy and embryology: “aye” 39, “absent” 2, “no” 2; prostitution and trafficking: “aye” 5, “absent” 3, “abstain” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 140 vote(s): with their party's majority 140, against it 0.
-With us or against us, on the 50 recorded vote(s) with a verdict: with us 1, against us 49.
+With us or against us, on the 54 recorded vote(s) with a verdict: with us 2, against us 52 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

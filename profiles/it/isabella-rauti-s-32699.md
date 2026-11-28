@@ -11,6 +11,7 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## 5CA placement
 
+- religious freedom (Senato): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-09-09; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Senato): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/it-5ca-*.csv).
 
@@ -18,14 +19,14 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 - FdI: 18 October 2022 to 8 November 2022 (the Senate's group spells)
 - FdI: 9 November 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: FdI (first 24 November 2022, last 11 November 2026).
+- Recorded at votes in the store: FdI (first 20 November 2018, last 26 November 2026).
 
-## Votes on our ground (77)
+## Votes on our ground (239)
 
-Recorded positions (77): “mission” 45, “aye” 31, “no” 1.
-By area (every vote): assisted dying: “mission” 1; sex-based rights: “aye” 30, “mission” 4, “no” 1; parental rights and education: “mission” 15; surrogacy and embryology: “mission” 23, “aye” 1; prostitution and trafficking: “mission” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 32 vote(s): with their party's majority 32, against it 0.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0.
+Recorded positions (239): “aye” 148, “mission” 45, “abstain” 33, “present” 7, “no” 6.
+By area (every vote): assisted dying: “mission” 1; sex-based rights: “aye” 124, “abstain” 33, “present” 7, “no” 5, “mission” 4; parental rights and education: “mission” 15, “aye” 4, “no” 1; religious freedom: “aye” 89, “abstain” 30, “present” 6, “no” 2; marriage and family: “aye” 81, “abstain” 30, “present” 6, “no” 2; surrogacy and embryology: “mission” 23, “aye” 1; prostitution and trafficking: “mission” 2; organ donation: “aye” 11.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 154 vote(s): with their party's majority 154, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -52,13 +53,13 @@ The latest 20:
 | 12 Feb 2025 | mission | FdI (at the vote) | Mozione n. 109 (testo 2) (prem.), Pucciarelli ed altri, sui reati di violenza sessuale con ausilio sostanze stupefacenti | prostitution and trafficking, tier 2 |
 | 16 Oct 2024 | mission | FdI (at the vote) | [Em. 1.13, Bilotti e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'e…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas | surrogacy and embryology |
 
-57 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+219 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 203 of 664 recorded vote(s) (448 excused or on leave, 13 present, not voting), 2025-11-26 to 2026-11-11.
+- **Plenary votes** (derived): cast a vote in 255 of 748 recorded vote(s) (472 excused or on leave, 21 present, not voting), 2025-11-26 to 2026-11-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-12. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-26. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

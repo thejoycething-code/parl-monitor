@@ -11,18 +11,21 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
+- religious freedom (Senato): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-09-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
 - PD-IDP: 18 October 2022 to 24 October 2022 (the Senate's group spells)
 - PD-IDP: 25 October 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: PD-IDP (first 24 November 2022, last 11 November 2026).
+- Recorded at votes in the store: PD-IDP (first 20 November 2018, last 26 November 2026).
 
-## Votes on our ground (77)
+## Votes on our ground (212)
 
-Recorded positions (77): “mission” 77.
-By area (every vote): assisted dying: “mission” 1; sex-based rights: “mission” 35; parental rights and education: “mission” 15; surrogacy and embryology: “mission” 24; prostitution and trafficking: “mission” 2.
+Recorded positions (212): “aye” 90, “mission” 88, “abstain” 19, “no” 14, “present” 1.
+By area (every vote): assisted dying: “mission” 1; sex-based rights: “aye” 80, “mission” 35, “abstain” 19, “no” 11, “present” 1; parental rights and education: “mission” 15, “no” 3, “aye” 2; religious freedom: “aye” 76, “abstain” 18, “no” 6; marriage and family: “aye” 68, “abstain” 18, “no” 6; surrogacy and embryology: “mission” 24; prostitution and trafficking: “mission” 2; organ donation: “mission” 11.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 104 vote(s): with their party's majority 104, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -49,13 +52,13 @@ The latest 20:
 | 12 Feb 2025 | mission | PD-IDP (at the vote) | Mozione n. 109 (testo 2) (prem.), Pucciarelli ed altri, sui reati di violenza sessuale con ausilio sostanze stupefacenti | prostitution and trafficking, tier 2 |
 | 16 Oct 2024 | mission | PD-IDP (at the vote) | [Em. 1.13, Bilotti e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'e…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas | surrogacy and embryology |
 
-57 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+192 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 0 of 641 recorded vote(s) (641 excused or on leave), 2025-11-26 to 2026-11-11.
+- **Plenary votes** (derived): cast a vote in 0 of 663 recorded vote(s) (663 excused or on leave), 2025-11-26 to 2026-11-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-12. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-26. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

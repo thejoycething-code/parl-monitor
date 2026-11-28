@@ -2,7 +2,7 @@
 
 Italy, Senato della Repubblica. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Italy members](index.md).
 
-- **Party:** Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP; latest seen in the member list
+- **Party:** Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP-SCN; latest seen in the member list
 - **Source id:** `S:25429`
 
 ## Length of service
@@ -11,22 +11,22 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## 5CA placement
 
-- assisted dying (Senato): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Senato): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- surrogacy and embryology (Senato): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
+- assisted dying (Senato): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Senato): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Senato): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP: 18 October 2022 to 7 November 2022 (the Senate's group spells)
-- Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP: 8 November 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP (first 1 February 2023, last 11 November 2026).
+- Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP-SCN: 18 October 2022 to 7 November 2022 (the Senate's group spells)
+- Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP-SCN: 8 November 2022 to now (the Senate's group spells)
+- Recorded at votes in the store: FdI (first 9 July 2019, last 13 September 2022); Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP (first 1 February 2023, last 19 November 2026); Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP-SCN (first 15 January 2025, last 25 November 2026).
 
-## Votes on our ground (69)
+## Votes on our ground (201)
 
-Recorded positions (69): “no” 36, “aye” 28, “present” 5.
-By area (every vote): assisted dying: “aye” 1; sex-based rights: “aye” 22, “present” 4, “no” 1; parental rights and education: “no” 13, “aye” 1, “present” 1; surrogacy and embryology: “no” 22, “aye” 2; prostitution and trafficking: “aye” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 63 vote(s): with their party's majority 63, against it 0.
+Recorded positions (201): “aye” 113, “no” 38, “abstain” 32, “present” 18.
+By area (every vote): assisted dying: “aye” 1; sex-based rights: “aye” 107, “abstain” 32, “present” 17, “no” 3; parental rights and education: “no” 13, “aye” 1, “present” 1; religious freedom: “aye” 76, “abstain” 30, “present” 11, “no” 2; marriage and family: “aye” 76, “abstain” 30, “present” 11, “no” 2; surrogacy and embryology: “no” 22, “aye” 2; prostitution and trafficking: “aye” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 150 vote(s): with their party's majority 150, against it 0.
 With us or against us, on the 36 recorded vote(s) with a verdict: with us 36, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,13 +54,13 @@ The latest 20:
 | 12 Feb 2025 | aye | Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP (at the vote) | Mozione n. 109 (testo 2) (prem.), Pucciarelli ed altri, sui reati di violenza sessuale con ausilio sostanze stupefacenti | prostitution and trafficking, tier 2 |
 | 16 Oct 2024 | no | Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP (at the vote) | [Em. 1.13, Bilotti e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'e…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: against adopting amendment 1.13, leaving the bill's text as it stood (read by the free session judge) | surrogacy and embryology |
 
-49 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+181 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 509 of 597 recorded vote(s) (48 excused or on leave, 40 present, not voting), 2025-11-26 to 2026-11-11.
+- **Plenary votes** (derived): cast a vote in 583 of 676 recorded vote(s) (48 excused or on leave, 45 present, not voting), 2025-11-26 to 2026-11-25.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-12. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-26. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

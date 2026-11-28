@@ -16,6 +16,7 @@ Group spells, as the source dates them: MARGHERITA, DL-L'ULIVO (4 June 2001 to 1
 ## 5CA placement
 
 - assisted dying (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, signed reading)).
+- marriage and family (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-11-10; weak (automatic verdict, not signed off)).
 - parental rights and education (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/it-5ca-*.csv).
 
@@ -28,7 +29,7 @@ Group spells, as the source dates them: MARGHERITA, DL-L'ULIVO (4 June 2001 to 1
 Recorded positions (200): “mission” 140, “absent” 44, “aye” 13, “abstain” 3.
 By area (every vote): abortion: “absent” 7, “mission” 6; assisted dying: “mission” 11, “aye” 2; gender medicine and children: “absent” 1; sex-based rights: “mission” 70, “absent” 13, “aye” 1; parental rights and education: “absent” 9, “mission” 8, “aye” 2, “abstain” 1; free speech and civil liberties: “mission” 5, “absent” 4, “aye” 1; religious freedom: “mission” 1; marriage and family: “mission” 11, “absent” 6, “aye” 6, “abstain” 3; surrogacy and embryology: “mission” 41, “absent” 2; prostitution and trafficking: “absent” 4, “mission” 4, “aye” 3, “abstain” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 13 vote(s): with their party's majority 13, against it 0.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

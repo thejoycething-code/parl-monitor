@@ -11,21 +11,22 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## 5CA placement
 
-- assisted dying (Senato): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Senato): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Senato): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Senato): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Senato): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-09-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
 - FdI: 18 October 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: FdI (first 24 November 2022, last 11 November 2026).
+- Recorded at votes in the store: FdI (first 20 November 2018, last 26 November 2026).
 
-## Votes on our ground (77)
+## Votes on our ground (218)
 
-Recorded positions (77): “mission” 55, “no” 13, “aye” 8, “present” 1.
-By area (every vote): assisted dying: “aye” 1; sex-based rights: “mission” 29, “aye” 6; parental rights and education: “no” 13, “aye” 1, “present” 1; surrogacy and embryology: “mission” 24; prostitution and trafficking: “mission” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 21 vote(s): with their party's majority 21, against it 0.
-With us or against us, on the 12 recorded vote(s) with a verdict: with us 12, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (218): “aye” 90, “mission” 72, “abstain” 32, “no” 16, “present” 8.
+By area (every vote): assisted dying: “aye” 1; sex-based rights: “aye” 76, “mission” 35, “abstain” 32, “present” 7, “no” 2; parental rights and education: “no” 14, “aye” 5, “present” 1; religious freedom: “aye” 69, “abstain” 31, “present” 5, “no” 2; marriage and family: “aye” 61, “abstain” 31, “present” 5, “no” 2; surrogacy and embryology: “mission” 24; prostitution and trafficking: “mission” 2; organ donation: “mission” 11.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 106 vote(s): with their party's majority 106, against it 0.
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 13, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -52,13 +53,13 @@ The latest 20:
 | 12 Feb 2025 | mission | FdI (at the vote) | Mozione n. 109 (testo 2) (prem.), Pucciarelli ed altri, sui reati di violenza sessuale con ausilio sostanze stupefacenti | prostitution and trafficking, tier 2 |
 | 16 Oct 2024 | mission | FdI (at the vote) | [Em. 1.13, Bilotti e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'e…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas | surrogacy and embryology |
 
-57 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+198 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 424 of 638 recorded vote(s) (95 excused or on leave, 119 present, not voting), 2025-11-26 to 2026-11-11.
+- **Plenary votes** (derived): cast a vote in 491 of 718 recorded vote(s) (95 excused or on leave, 132 present, not voting), 2025-11-26 to 2026-11-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-12. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-26. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

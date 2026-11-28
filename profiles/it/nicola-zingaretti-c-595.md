@@ -17,10 +17,11 @@ Group spells, as the source dates them: PARTITO DEMOCRATICO - ITALIA DEMOCRATICA
 
 - abortion (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - assisted dying (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, signed reading)).
+- marriage and family (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-11-10; weak (automatic verdict, not signed off)).
 - parental rights and education (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- prostitution and trafficking (Camera): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- religious freedom (Camera): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- surrogacy and embryology (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- religious freedom (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
@@ -32,7 +33,7 @@ Group spells, as the source dates them: PARTITO DEMOCRATICO - ITALIA DEMOCRATICA
 Recorded positions (170): “absent” 87, “aye” 73, “abstain” 5, “no” 5.
 By area (every vote): abortion: “aye” 7, “absent” 3; assisted dying: “aye” 3, “absent” 1, “abstain” 1; sex-based rights: “absent” 72, “aye” 10; parental rights and education: “aye” 9, “absent” 5, “abstain” 1; free speech and civil liberties: “absent” 3, “aye” 2; religious freedom: “aye” 1; marriage and family: “aye” 11, “absent” 5, “abstain” 4, “no” 2; surrogacy and embryology: “aye” 33, “absent” 7, “no” 3; prostitution and trafficking: “aye” 4, “absent” 3, “abstain” 1, “no” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 78 vote(s): with their party's majority 78, against it 0.
-With us or against us, on the 43 recorded vote(s) with a verdict: with us 3, against us 40.
+With us or against us, on the 44 recorded vote(s) with a verdict: with us 4, against us 40 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

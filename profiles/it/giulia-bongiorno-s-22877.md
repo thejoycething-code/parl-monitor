@@ -11,19 +11,19 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## 5CA placement
 
-- assisted dying (Senato): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Senato): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
 - LSP-PSd'Az: 18 October 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: LSP-PSd'Az (first 24 November 2022, last 11 November 2026).
+- Recorded at votes in the store: LSP-PSd'Az (first 20 November 2018, last 26 November 2026).
 
-## Votes on our ground (77)
+## Votes on our ground (216)
 
-Recorded positions (77): “mission” 48, “aye” 24, “present” 4, “no” 1.
-By area (every vote): assisted dying: “aye” 1; sex-based rights: “aye” 23, “mission” 7, “present” 4, “no” 1; parental rights and education: “mission” 15; surrogacy and embryology: “mission” 24; prostitution and trafficking: “mission” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 25 vote(s): with their party's majority 25, against it 0.
+Recorded positions (216): “mission” 91, “no” 78, “aye” 42, “present” 5.
+By area (every vote): assisted dying: “aye” 1; sex-based rights: “no” 78, “aye” 41, “mission” 39, “present” 5; parental rights and education: “mission” 15; religious freedom: “no” 77, “mission” 26, “aye” 16; marriage and family: “no” 77, “mission” 26, “aye” 16; surrogacy and embryology: “mission” 24; prostitution and trafficking: “mission” 2; organ donation: “mission” 11.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 120 vote(s): with their party's majority 120, against it 0.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0.
 
 The latest 20:
@@ -51,13 +51,13 @@ The latest 20:
 | 12 Feb 2025 | mission | LSP-PSd'Az (at the vote) | Mozione n. 109 (testo 2) (prem.), Pucciarelli ed altri, sui reati di violenza sessuale con ausilio sostanze stupefacenti | prostitution and trafficking, tier 2 |
 | 16 Oct 2024 | mission | LSP-PSd'Az (at the vote) | [Em. 1.13, Bilotti e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'e…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas | surrogacy and embryology |
 
-57 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+196 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 137 of 697 recorded vote(s) (413 excused or on leave, 147 present, not voting), 2025-11-26 to 2026-11-11.
+- **Plenary votes** (derived): cast a vote in 179 of 773 recorded vote(s) (445 excused or on leave, 149 present, not voting), 2025-11-26 to 2026-11-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-12. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-26. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

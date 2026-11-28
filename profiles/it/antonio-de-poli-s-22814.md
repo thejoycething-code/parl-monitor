@@ -2,7 +2,7 @@
 
 Italy, Senato della Repubblica. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Italy members](index.md).
 
-- **Party:** Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP; latest seen in the member list
+- **Party:** Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP-SCN; latest seen in the member list
 - **Source id:** `S:22814`
 
 ## Length of service
@@ -11,21 +11,21 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## 5CA placement
 
-- assisted dying (Senato): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Senato): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Senato): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP: 18 October 2022 to 28 March 2023 (the Senate's group spells)
-- Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP: 29 March 2023 to now (the Senate's group spells)
-- Recorded at votes in the store: Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP (first 24 November 2022, last 11 November 2026).
+- Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP-SCN: 18 October 2022 to 28 March 2023 (the Senate's group spells)
+- Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP-SCN: 29 March 2023 to now (the Senate's group spells)
+- Recorded at votes in the store: FI-BP-PPE (first 20 November 2018, last 13 September 2022); Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP (first 24 November 2022, last 19 November 2026); Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP-SCN (first 15 January 2025, last 26 November 2026).
 
-## Votes on our ground (77)
+## Votes on our ground (238)
 
-Recorded positions (77): “aye” 30, “present” 24, “mission” 21, “no” 2.
-By area (every vote): assisted dying: “aye” 1; sex-based rights: “aye” 29, “mission” 4, “no” 1, “present” 1; parental rights and education: “mission” 15; surrogacy and embryology: “present” 23, “no” 1; prostitution and trafficking: “mission” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 32 vote(s): with their party's majority 32, against it 0.
+Recorded positions (238): “mission” 159, “aye” 47, “present” 25, “no” 5, “abstain” 2.
+By area (every vote): assisted dying: “aye” 1; sex-based rights: “mission” 123, “aye” 42, “no” 3, “abstain” 2, “present” 2; parental rights and education: “mission” 15, “aye” 4, “no” 1; religious freedom: “mission” 127; marriage and family: “mission” 119; surrogacy and embryology: “present” 23, “no” 1; prostitution and trafficking: “mission” 2; organ donation: “mission” 11.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 52 vote(s): with their party's majority 52, against it 0.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0.
 
 The latest 20:
@@ -53,13 +53,13 @@ The latest 20:
 | 12 Feb 2025 | mission | Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP (at the vote) | Mozione n. 109 (testo 2) (prem.), Pucciarelli ed altri, sui reati di violenza sessuale con ausilio sostanze stupefacenti | prostitution and trafficking, tier 2 |
 | 16 Oct 2024 | present | Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP (at the vote) | [Em. 1.13, Bilotti e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'e…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas | surrogacy and embryology |
 
-57 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+218 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 278 of 660 recorded vote(s) (320 excused or on leave, 62 present, not voting), 2025-11-26 to 2026-11-11.
+- **Plenary votes** (derived): cast a vote in 320 of 734 recorded vote(s) (351 excused or on leave, 63 present, not voting), 2025-11-26 to 2026-11-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-12. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-26. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

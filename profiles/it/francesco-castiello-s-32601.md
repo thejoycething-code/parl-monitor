@@ -17,13 +17,13 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 ## Party history
 
 - M5S: 18 October 2022 to 31 December 2024 (the Senate's group spells)
-- Recorded at votes in the store: M5S (first 1 February 2023, last 16 October 2024).
+- Recorded at votes in the store: M5S (first 20 November 2018, last 16 October 2024).
 
-## Votes on our ground (49)
+## Votes on our ground (211)
 
-Recorded positions (49): “aye” 47, “abstain” 1, “no” 1.
-By area (every vote): sex-based rights: “aye” 25, “abstain” 1; surrogacy and embryology: “aye” 22, “no” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 48 vote(s): with their party's majority 48, against it 0.
+Recorded positions (211): “mission” 100, “aye” 80, “no” 27, “abstain” 2, “present” 2.
+By area (every vote): sex-based rights: “mission” 92, “aye” 45, “no” 23, “abstain” 2, “present” 2; parental rights and education: “no” 3, “aye” 2; religious freedom: “mission” 100, “no” 18, “aye” 8, “present” 1; marriage and family: “mission” 92, “no” 18, “aye” 8, “present” 1; surrogacy and embryology: “aye” 22, “no” 1; organ donation: “aye” 11.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 107 vote(s): with their party's majority 107, against it 0.
 With us or against us, on the 23 recorded vote(s) with a verdict: with us 0, against us 23.
 
 The latest 20:
@@ -51,7 +51,7 @@ The latest 20:
 | 16 Oct 2024 | aye | M5S (at the vote) | [ODG G1.100, Castellone e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: to adopt order of the day G1.100, a non-binding motion attached to the bill making surrogacy carried out abroad a criminal offence (read by the free session judge) | surrogacy and embryology |
 | 16 Oct 2024 | aye | M5S (at the vote) | [Em. 1.17, Bilotti e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'e…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: to adopt amendment 1.17, a change to the bill that makes surrogacy carried out abroad a criminal offence (read by the free session judge) | surrogacy and embryology |
 
-29 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+191 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

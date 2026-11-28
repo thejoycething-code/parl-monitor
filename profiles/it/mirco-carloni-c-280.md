@@ -15,9 +15,9 @@ Group spells, as the source dates them: LEGA - SALVINI PREMIER (18 October 2022 
 
 ## 5CA placement
 
-- abortion (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, signed reading)).
 - assisted dying (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-11-10; weak (automatic verdict, not signed off)).
 - parental rights and education (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/it-5ca-*.csv).
@@ -31,7 +31,7 @@ Group spells, as the source dates them: LEGA - SALVINI PREMIER (18 October 2022 
 Recorded positions (427): “mission” 342, “absent” 43, “no” 24, “aye” 18.
 By area (every vote): abortion: “mission” 6, “absent” 5, “aye” 4, “no” 1; assisted dying: “mission” 10, “absent” 6, “no” 4; gender medicine and children: “mission” 1; sex-based rights: “mission” 119, “aye” 9, “absent” 3, “no” 1; parental rights and education: “mission” 75, “absent” 14, “no” 6; free speech and civil liberties: “absent” 10, “mission” 10, “no” 4, “aye” 3; religious freedom: “mission” 27; marriage and family: “mission” 70, “absent” 7, “no” 7, “aye” 2; surrogacy and embryology: “mission” 42, “absent” 1, “aye” 1, “no” 1; prostitution and trafficking: “mission” 17, “absent” 4, “no” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 42 vote(s): with their party's majority 42, against it 0.
-With us or against us, on the 11 recorded vote(s) with a verdict: with us 5, against us 6.
+With us or against us, on the 12 recorded vote(s) with a verdict: with us 5, against us 7 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -62,9 +62,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 186 of 4762 recorded vote(s) (2565 absent, 2011 excused or on leave), 2025-11-12 to 2026-10-14.
+- **Plenary votes** (derived): cast a vote in 177 of 4616 recorded vote(s) (2478 absent, 1961 excused or on leave), 2025-11-26 to 2026-10-14.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-12. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-26. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

@@ -16,14 +16,14 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 ## Party history
 
 - IV-CR: 18 October 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: IV-CR (first 24 November 2022, last 11 September 2026).
+- Recorded at votes in the store: PD-IDP (first 27 November 2018, last 13 August 2019); IV-CR (first 24 November 2022, last 19 November 2026).
 
-## Votes on our ground (8)
+## Votes on our ground (21)
 
-Recorded positions (8): “mission” 8.
-By area (every vote): sex-based rights: “mission” 8.
+Recorded positions (21): “mission” 21.
+By area (every vote): sex-based rights: “mission” 10; organ donation: “mission” 11.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -35,12 +35,26 @@ Every vote:
 | 24 Nov 2022 | mission | IV-CR (at the vote) | [Articolo 3; on: Istituzione di una Commissione parlamentare di inchiesta sul femminicidio, nonché su ogni forma di violenza di genere](https://www.senato.it/leg/19/BGT/Schede/Ddliter/50953.htm) · bill's areas | sex-based rights |
 | 24 Nov 2022 | mission | IV-CR (at the vote) | [Articolo 2; on: Istituzione di una Commissione parlamentare di inchiesta sul femminicidio, nonché su ogni forma di violenza di genere](https://www.senato.it/leg/19/BGT/Schede/Ddliter/50953.htm) · bill's areas | sex-based rights |
 | 24 Nov 2022 | mission | IV-CR (at the vote) | [Articolo 1; on: Istituzione di una Commissione parlamentare di inchiesta sul femminicidio, nonché su ogni forma di violenza di genere](https://www.senato.it/leg/19/BGT/Schede/Ddliter/50953.htm) · bill's areas | sex-based rights |
+| 27 Oct 2021 | mission | IV-CR (as listed, not at the vote) | [Votazione di non passaggio ad esame articoli; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fonda…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
+| 14 Jul 2021 | mission | IV-CR (as listed, not at the vote) | [Votazione questione sospensiva; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fondati sul sesso,…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
+| 29 Apr 2019 | mission | PD-IDP (at the vote) | [Articolo 9; on: Disposizioni in materia di donazione del corpo post mortem e di utilizzo dei cadaveri a fini di studio, di ricerca scientif…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/44865.htm) · bill's areas | organ donation |
+| 29 Apr 2019 | mission | PD-IDP (at the vote) | [Articolo 8; on: Disposizioni in materia di donazione del corpo post mortem e di utilizzo dei cadaveri a fini di studio, di ricerca scientif…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/44865.htm) · bill's areas | organ donation |
+| 29 Apr 2019 | mission | PD-IDP (at the vote) | [Articolo 7; on: Disposizioni in materia di donazione del corpo post mortem e di utilizzo dei cadaveri a fini di studio, di ricerca scientif…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/44865.htm) · bill's areas | organ donation |
+| 29 Apr 2019 | mission | PD-IDP (at the vote) | [Articolo 6; on: Disposizioni in materia di donazione del corpo post mortem e di utilizzo dei cadaveri a fini di studio, di ricerca scientif…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/44865.htm) · bill's areas | organ donation |
+| 29 Apr 2019 | mission | PD-IDP (at the vote) | [Articolo 5; on: Disposizioni in materia di donazione del corpo post mortem e di utilizzo dei cadaveri a fini di studio, di ricerca scientif…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/44865.htm) · bill's areas | organ donation |
+| 29 Apr 2019 | mission | PD-IDP (at the vote) | [Articolo 4; on: Disposizioni in materia di donazione del corpo post mortem e di utilizzo dei cadaveri a fini di studio, di ricerca scientif…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/44865.htm) · bill's areas | organ donation |
+| 29 Apr 2019 | mission | PD-IDP (at the vote) | [Articolo 3; on: Disposizioni in materia di donazione del corpo post mortem e di utilizzo dei cadaveri a fini di studio, di ricerca scientif…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/44865.htm) · bill's areas | organ donation |
+| 29 Apr 2019 | mission | PD-IDP (at the vote) | [Articolo 2; on: Disposizioni in materia di donazione del corpo post mortem e di utilizzo dei cadaveri a fini di studio, di ricerca scientif…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/44865.htm) · bill's areas | organ donation |
+| 29 Apr 2019 | mission | PD-IDP (at the vote) | [Votazione finale; on: Disposizioni in materia di donazione del corpo post mortem e di utilizzo dei cadaveri a fini di studio, di ricerca sc…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/44865.htm) · bill's areas | organ donation |
+| 29 Apr 2019 | mission | PD-IDP (at the vote) | [Articolo 10; on: Disposizioni in materia di donazione del corpo post mortem e di utilizzo dei cadaveri a fini di studio, di ricerca scienti…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/44865.htm) · bill's areas | organ donation |
+
+1 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 12 of 35 recorded vote(s) (23 present, not voting), 2025-12-23 to 2026-09-11.
+- **Plenary votes** (derived): cast a vote in 13 of 47 recorded vote(s) (34 present, not voting), 2025-12-23 to 2026-11-19.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-12. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-26. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

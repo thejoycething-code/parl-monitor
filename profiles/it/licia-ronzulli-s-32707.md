@@ -11,20 +11,20 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## 5CA placement
 
-- parental rights and education (Senato): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Senato): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
 - FI-BP-PPE: 18 October 2022 to 21 November 2023 (the Senate's group spells)
 - FI-BP-PPE: 21 November 2023 to now (the Senate's group spells)
-- Recorded at votes in the store: FI-BP-PPE (first 24 November 2022, last 11 November 2026).
+- Recorded at votes in the store: FI-BP-PPE (first 20 November 2018, last 26 November 2026).
 
-## Votes on our ground (75)
+## Votes on our ground (237)
 
-Recorded positions (75): “aye” 30, “mission” 29, “no” 13, “present” 3.
-By area (every vote): sex-based rights: “aye” 26, “mission” 5, “present” 3, “no” 1; parental rights and education: “no” 12, “aye” 2; surrogacy and embryology: “mission” 24; prostitution and trafficking: “aye” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 43 vote(s): with their party's majority 43, against it 0.
+Recorded positions (237): “mission” 167, “aye” 44, “no” 16, “present” 8, “abstain” 2.
+By area (every vote): sex-based rights: “mission” 124, “aye” 39, “present” 5, “no” 3, “abstain” 2; parental rights and education: “no” 13, “aye” 3, “present” 3; religious freedom: “mission” 127; marriage and family: “mission” 119; surrogacy and embryology: “mission” 24; prostitution and trafficking: “aye” 2; organ donation: “mission” 11.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 60 vote(s): with their party's majority 60, against it 0.
 With us or against us, on the 11 recorded vote(s) with a verdict: with us 11, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,13 +52,13 @@ The latest 20:
 | 16 Oct 2024 | mission | FI-BP-PPE (at the vote) | [Em. 1.12, Maiorino e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas | surrogacy and embryology |
 | 16 Oct 2024 | mission | FI-BP-PPE (at the vote) | [Em. 1.11, Castellone e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso al…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas | surrogacy and embryology |
 
-55 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+217 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 204 of 288 recorded vote(s) (47 excused or on leave, 37 present, not voting), 2025-11-26 to 2026-11-11.
+- **Plenary votes** (derived): cast a vote in 260 of 355 recorded vote(s) (52 excused or on leave, 43 present, not voting), 2025-11-26 to 2026-11-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-12. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-26. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

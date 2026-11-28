@@ -17,10 +17,11 @@ Group spells, as the source dates them: MOVIMENTO 5 STELLE (27 March 2018 to 12 
 
 - abortion (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
+- marriage and family (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-11-10; weak (automatic verdict, not signed off)).
 - parental rights and education (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 23 months ago; strong (recorded vote, signed reading)).
-- prostitution and trafficking (Camera): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- religious freedom (Camera): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- surrogacy and embryology (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- religious freedom (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
@@ -32,7 +33,7 @@ Group spells, as the source dates them: MOVIMENTO 5 STELLE (27 March 2018 to 12 
 Recorded positions (211): “aye” 102, “absent” 96, “no” 7, “abstain” 4, “mission” 2.
 By area (every vote): abortion: “aye” 11, “absent” 1, “abstain” 1; assisted dying: “aye” 10, “absent” 4, “abstain” 1; gender medicine and children: “aye” 1; sex-based rights: “absent” 71, “aye” 12, “mission” 1; parental rights and education: “aye” 12, “absent” 9, “mission” 1, “no” 1; free speech and civil liberties: “aye” 7, “absent” 3, “no” 1; religious freedom: “aye” 1; marriage and family: “absent” 13, “aye” 13, “no” 3, “abstain” 1; surrogacy and embryology: “aye” 39, “absent” 2, “no” 2, “abstain” 1; prostitution and trafficking: “aye” 6, “absent” 3, “abstain” 1, “mission” 1, “no” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 109 vote(s): with their party's majority 109, against it 0.
-With us or against us, on the 55 recorded vote(s) with a verdict: with us 6, against us 49.
+With us or against us, on the 56 recorded vote(s) with a verdict: with us 7, against us 49 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

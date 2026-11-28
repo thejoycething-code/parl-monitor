@@ -11,23 +11,24 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## 5CA placement
 
-- assisted dying (Senato): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Senato): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- surrogacy and embryology (Senato): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
+- assisted dying (Senato): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Senato): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Senato): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-09-09; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Senato): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
 - LSP-PSd'Az: 18 October 2022 to 24 February 2025 (the Senate's group spells)
 - LSP-PSd'Az: 25 February 2025 to now (the Senate's group spells)
-- Recorded at votes in the store: LSP-PSd'Az (first 1 February 2023, last 11 November 2026).
+- Recorded at votes in the store: LSP-PSd'Az (first 20 November 2018, last 24 November 2026).
 
-## Votes on our ground (69)
+## Votes on our ground (231)
 
-Recorded positions (69): “no” 36, “aye” 33.
-By area (every vote): assisted dying: “aye” 1; sex-based rights: “aye” 26, “no” 1; parental rights and education: “no” 13, “aye” 2; surrogacy and embryology: “no” 22, “aye” 2; prostitution and trafficking: “aye” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 69 vote(s): with their party's majority 69, against it 0.
-With us or against us, on the 37 recorded vote(s) with a verdict: with us 37, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (231): “no” 136, “aye” 92, “abstain” 2, “present” 1.
+By area (every vote): assisted dying: “aye” 1; sex-based rights: “no” 100, “aye” 62, “abstain” 2, “present” 1; parental rights and education: “no” 14, “aye” 6; religious freedom: “no” 97, “aye” 30; marriage and family: “no” 97, “aye” 22; surrogacy and embryology: “no” 22, “aye” 2; prostitution and trafficking: “aye” 2; organ donation: “aye” 11.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 228 vote(s): with their party's majority 228, against it 0.
+With us or against us, on the 38 recorded vote(s) with a verdict: with us 38, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,13 +55,13 @@ The latest 20:
 | 12 Feb 2025 | aye | LSP-PSd'Az (at the vote) | Mozione n. 109 (testo 2) (prem.), Pucciarelli ed altri, sui reati di violenza sessuale con ausilio sostanze stupefacenti | prostitution and trafficking, tier 2 |
 | 16 Oct 2024 | no | LSP-PSd'Az (at the vote) | [Em. 1.13, Bilotti e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'e…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: against adopting amendment 1.13, leaving the bill's text as it stood (read by the free session judge) | surrogacy and embryology |
 
-49 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+211 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 582 of 659 recorded vote(s) (43 excused or on leave, 34 present, not voting), 2025-11-26 to 2026-11-11.
+- **Plenary votes** (derived): cast a vote in 588 of 727 recorded vote(s) (105 excused or on leave, 34 present, not voting), 2025-11-26 to 2026-11-24.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-12. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-26. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

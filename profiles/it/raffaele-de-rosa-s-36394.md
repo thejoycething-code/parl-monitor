@@ -2,7 +2,7 @@
 
 Italy, Senato della Repubblica. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Italy members](index.md).
 
-- **Party:** FI-BP-PPE; latest seen in the member list
+- **Party:** Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP-SCN; latest seen in the member list
 - **Source id:** `S:36394`
 
 ## Length of service
@@ -11,15 +11,16 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## 5CA placement
 
-- assisted dying (Senato): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Senato): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Senato): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Senato): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
 - M5S: 18 October 2022 to 8 February 2024 (the Senate's group spells)
-- FI-BP-PPE: 21 February 2024 to now (the Senate's group spells)
-- Recorded at votes in the store: M5S (first 24 November 2022, last 22 November 2023); FI-BP-PPE (first 16 October 2024, last 4 November 2026).
+- FI-BP-PPE: 21 February 2024 to 15 November 2026 (the Senate's group spells)
+- Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP-SCN: 19 November 2026 to now (the Senate's group spells)
+- Recorded at votes in the store: M5S (first 24 November 2022, last 22 November 2023); FI-BP-PPE (first 16 October 2024, last 4 November 2026); Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP-SCN (first 24 November 2026, last 26 November 2026).
 
 ## Votes on our ground (76)
 
@@ -63,9 +64,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 372 of 605 recorded vote(s) (171 excused or on leave, 62 present, not voting), 2025-11-26 to 2026-11-04.
+- **Plenary votes** (derived): cast a vote in 385 of 619 recorded vote(s) (172 excused or on leave, 62 present, not voting), 2025-11-26 to 2026-11-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-12. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-26. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

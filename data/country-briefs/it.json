@@ -267,6 +267,17 @@
   "sha": "31b5329a851fcd54d4f099809e8c8bb8e07052a0bb0e12955e3947c1605c1342",
   "title": "Modifiche al codice penale e altre disposizioni in materia di contrasto del fondamentalismo religioso (seguito esame C. 2562 Kelany, C. 1385 Iezzi e C. 2702 Bordonali - Rel. Kelany) (Sono previste votazioni)"
  },
+ "it-modifiche-alla-legge-19-febbraio-2004-n-40-in-ma-19-s-2101": {
+  "changelog": [
+   "2026-11-28 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "e08823a012c24471f4a971a013bfe6c267669f71900e896b47e7eef4b6877a68",
+  "generated": "2026-11-28",
+  "key": "19/S.2101",
+  "ready": false,
+  "sha": "d533702ad25af68269038d8b4b43a26e73cd4d52d3ccca3609b17ec8865444ac",
+  "title": "Modifiche alla legge 19 febbraio 2004, n. 40, in materia di accesso alle tecniche di procreazione medicalmente assistita"
+ },
  "it-modifiche-alla-legge-4-maggio-1983-n-184-in-mate-19-c-3003": {
   "changelog": [
    "2026-10-12 tools/country_briefs.py drafted every cell",

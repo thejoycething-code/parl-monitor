@@ -11,23 +11,24 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## 5CA placement
 
-- assisted dying (Senato): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Senato): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Senato): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Senato): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Senato): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-09-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
 - M5S: 9 January 2025 to now (the Senate's group spells)
-- Recorded at votes in the store: M5S (first 12 February 2025, last 11 November 2026).
+- Recorded at votes in the store: M5S (first 20 November 2018, last 25 November 2026).
 
-## Votes on our ground (19)
+## Votes on our ground (181)
 
-Recorded positions (19): “aye” 15, “no” 2, “abstain” 1, “present” 1.
-By area (every vote): assisted dying: “no” 1; sex-based rights: “aye” 1; parental rights and education: “aye” 13, “no” 1, “present” 1; prostitution and trafficking: “abstain” 1, “aye” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 17 vote(s): with their party's majority 17, against it 0.
-With us or against us, on the 12 recorded vote(s) with a verdict: with us 0, against us 12 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (181): “no” 105, “aye” 70, “abstain” 2, “mission” 2, “present” 2.
+By area (every vote): assisted dying: “no” 1; sex-based rights: “no” 100, “aye” 35, “mission” 2, “abstain” 1, “present” 1; parental rights and education: “aye” 15, “no” 4, “present” 1; religious freedom: “no” 97, “aye” 30; marriage and family: “no” 97, “aye” 22; prostitution and trafficking: “abstain” 1, “aye” 1; organ donation: “aye” 11.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 175 vote(s): with their party's majority 175, against it 0.
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 1, against us 12 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -50,12 +51,15 @@ Every vote:
 | 23 Jul 2025 | aye | M5S (at the vote) | [Votazione finale; on: Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto alla violenza nei confronti de…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54411.htm) · bill's areas | sex-based rights |
 | 12 Feb 2025 | aye | M5S (at the vote) | Mozione n. 109 (testo 2) (disp.), Pucciarelli ed altri, sui reati di violenza sessuale con ausilio sostanze stupefacenti | prostitution and trafficking, tier 2 |
 | 12 Feb 2025 | abstain | M5S (at the vote) | Mozione n. 109 (testo 2) (prem.), Pucciarelli ed altri, sui reati di violenza sessuale con ausilio sostanze stupefacenti | prostitution and trafficking, tier 2 |
+| 27 Oct 2021 | present | M5S (at the vote) | [Votazione di non passaggio ad esame articoli; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fonda…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
+
+161 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 644 of 702 recorded vote(s) (58 present, not voting), 2025-11-26 to 2026-11-11.
+- **Plenary votes** (derived): cast a vote in 721 of 788 recorded vote(s) (67 present, not voting), 2025-11-26 to 2026-11-25.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-12. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-26. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

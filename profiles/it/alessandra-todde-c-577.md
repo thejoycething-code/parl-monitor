@@ -17,8 +17,9 @@ Group spells, as the source dates them: MOVIMENTO 5 STELLE (18 October 2022 to 9
 
 - abortion (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, signed reading)).
 - assisted dying (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, signed reading)).
+- marriage and family (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-11-10; weak (automatic verdict, not signed off)).
 - parental rights and education (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- surrogacy and embryology (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
@@ -30,7 +31,7 @@ Group spells, as the source dates them: MOVIMENTO 5 STELLE (18 October 2022 to 9
 Recorded positions (165): “absent” 108, “aye” 53, “abstain” 2, “no” 2.
 By area (every vote): abortion: “absent” 5, “aye” 2, “abstain” 1; assisted dying: “absent” 3, “aye” 1; sex-based rights: “absent” 78, “aye” 4; parental rights and education: “absent” 12, “aye” 3; free speech and civil liberties: “absent” 4, “aye” 1; marriage and family: “absent” 11, “aye” 9, “abstain” 1; surrogacy and embryology: “aye” 36, “absent” 4, “no” 2, “abstain” 1; prostitution and trafficking: “absent” 5, “aye” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 55 vote(s): with their party's majority 55, against it 0.
-With us or against us, on the 40 recorded vote(s) with a verdict: with us 1, against us 39.
+With us or against us, on the 41 recorded vote(s) with a verdict: with us 2, against us 39 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

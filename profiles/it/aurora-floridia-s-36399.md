@@ -18,7 +18,7 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 - Misto: 18 October 2022 to 18 February 2025 (the Senate's group spells)
 - Aut (SVP-PATT, Cb): 19 February 2025 to now (the Senate's group spells)
-- Recorded at votes in the store: Misto (first 24 November 2022, last 18 February 2025); Aut (SVP-PATT, Cb) (first 19 February 2025, last 11 November 2026).
+- Recorded at votes in the store: Misto (first 24 November 2022, last 18 February 2025); Aut (SVP-PATT, Cb) (first 19 February 2025, last 25 November 2026).
 
 ## Votes on our ground (74)
 
@@ -56,9 +56,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 242 of 556 recorded vote(s) (254 excused or on leave, 60 present, not voting), 2025-12-03 to 2026-11-11.
+- **Plenary votes** (derived): cast a vote in 249 of 642 recorded vote(s) (324 excused or on leave, 69 present, not voting), 2025-12-03 to 2026-11-25.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-12. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-26. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

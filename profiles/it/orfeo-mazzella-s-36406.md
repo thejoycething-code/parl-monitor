@@ -17,7 +17,7 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 ## Party history
 
 - M5S: 18 October 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: M5S (first 24 November 2022, last 4 November 2026).
+- Recorded at votes in the store: M5S (first 24 November 2022, last 25 November 2026).
 
 ## Votes on our ground (61)
 
@@ -55,9 +55,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 323 of 490 recorded vote(s) (167 present, not voting), 2025-11-26 to 2026-11-04.
+- **Plenary votes** (derived): cast a vote in 331 of 516 recorded vote(s) (185 present, not voting), 2025-11-26 to 2026-11-25.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-12. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-26. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 
