@@ -47,6 +47,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -267,7 +268,33 @@ NEWEST_FIRST = ("ORDER BY (outcome IS NOT NULL), "
                 "substr(capture, 7, 2)) DESC, url")
 
 
-def read_queue(conn, client, tax, wl, today, caps=None, log=print):
+def _fetch(client, plat, url, key, capture):
+    """One link's read: ('ok', text, posted, author) or ('err', FetchError)."""
+    try:
+        if plat == "X":
+            text, posted, author = read_x(client, url, key)
+        else:
+            text, posted = read_facebook(client, capture)
+            author = None
+        return ("ok", text, posted, author)
+    except FetchError as exc:
+        return ("err", exc)
+
+
+# FASTER BACKFILL READS (28 November 2026, Chris: "find a much quicker way of
+# doing the backfill"). The loop read one X link at a time, about 0.5 s each,
+# and three refusals in a row ended the pass: 600 to 800 reads, then some 8
+# minutes of lane set-up, save and publish before the next pass began, about
+# 0.84 links a second in all. With `workers`, that many reads are in flight
+# at once (the client still spaces the starts on a host, 0.2 s apart); with
+# `pauses`, three refusals in a row wait `pause_s` and carry on, up to
+# `pauses` times, instead of ending the platform's reads. The weekly job
+# passes neither and reads as before.
+PAUSE_S = 180.0
+
+
+def read_queue(conn, client, tax, wl, today, caps=None, log=print, workers=1, pauses=0,
+               pause_s=PAUSE_S, sleep=None):
     """Read unread links, NEWEST FIRST (22 November 2026, Chris: recent posts
     matter most for said versus voted), up to each platform's cap.
 
@@ -275,52 +302,96 @@ def read_queue(conn, client, tax, wl, today, caps=None, log=print):
     the queue ("refused once"); refused a second time it is recorded as
     unavailable (a protected account, a capture that will not load). Three
     refusals in a row stop that platform's reads for the run: then it is the
-    host refusing us, not one post. {platform: tally}"""
+    host refusing us, not one post. With `pauses`, the run waits `pause_s`
+    and goes on instead, that many times; a host robots.txt refuses always
+    stops. A read the client never sent (the host closed) leaves the link as
+    it was. {platform: tally}"""
     caps = CAPS if caps is None else caps
+    sleep = sleep or time.sleep
+    workers = max(1, int(workers or 1))
     out = {}
-    for platform, cap in caps.items():
-        tally = {"kept": 0, "not ours": 0, "gone": 0, "no text": 0, "wrong author": 0, "unavailable": 0,
-                 "gap": 0}
-        rows = conn.execute(
-            "SELECT url, member_id, platform, account, post_id, capture, outcome FROM social_seen "
-            "WHERE platform = ? AND fetched_on IS NULL AND (? = 'X' OR capture IS NOT NULL) "
-            + NEWEST_FIRST + " LIMIT ?", (platform, platform, max(0, cap))).fetchall()
-        refused = 0
-        for n, (url, mid, plat, handle, key, capture, before) in enumerate(rows, 1):
-            try:
-                if plat == "X":
-                    text, posted, author = read_x(client, url, key)
-                    outcome = "wrong author" if author and author.lower() != handle.lower() else None
-                else:
-                    text, posted = read_facebook(client, capture)
-                    outcome = None if text else "no text"
-            except FetchError as exc:
-                if "404" in str(getattr(exc, "cause", "")) or "Not Found" in str(exc):
-                    text, posted, outcome = None, None, "gone"
-                else:
-                    tally["gap"] += 1
-                    refused += 1
-                    log("  [gap] {0}: {1}: {2}".format(FEED, url, getattr(exc, "cause", exc)))
-                    if before == REFUSED_ONCE:
-                        tally["unavailable"] += 1
-                        conn.execute("UPDATE social_seen SET fetched_on = ?, outcome = 'unavailable' WHERE url = ?",
-                                     (today, url))
+    pool = None
+    if workers > 1:
+        from concurrent.futures import ThreadPoolExecutor
+        pool = ThreadPoolExecutor(max_workers=workers)
+    try:
+        for platform, cap in caps.items():
+            tally = {"kept": 0, "not ours": 0, "gone": 0, "no text": 0, "wrong author": 0, "unavailable": 0,
+                     "gap": 0}
+            rows = conn.execute(
+                "SELECT url, member_id, platform, account, post_id, capture, outcome FROM social_seen "
+                "WHERE platform = ? AND fetched_on IS NULL AND (? = 'X' OR capture IS NOT NULL) "
+                + NEWEST_FIRST + " LIMIT ?", (platform, platform, max(0, cap))).fetchall()
+            refused, left_pauses, done = 0, max(0, int(pauses or 0)), 0
+            i = 0
+            while i < len(rows):
+                chunk = rows[i:i + workers]
+                i += len(chunk)
+
+                def one(r):
+                    return _fetch(client, r[2], r[0], r[4], r[5])
+                results = list(pool.map(one, chunk)) if pool else [one(r) for r in chunk]
+                stop, hard = False, False
+                for (url, mid, plat, handle, key, capture, before), res in zip(chunk, results):
+                    if res[0] == "err":
+                        exc = res[1]
+                        if getattr(exc, "host_closed", False):
+                            stop = True                   # never sent: the link stays as it was
+                            continue
+                        if "404" in str(getattr(exc, "cause", "")) or "Not Found" in str(exc):
+                            text, posted, outcome = None, None, "gone"
+                        else:
+                            tally["gap"] += 1
+                            refused += 1
+                            log("  [gap] {0}: {1}: {2}".format(FEED, url, getattr(exc, "cause", exc)))
+                            if before == REFUSED_ONCE:
+                                tally["unavailable"] += 1
+                                conn.execute("UPDATE social_seen SET fetched_on = ?, outcome = 'unavailable' "
+                                             "WHERE url = ?", (today, url))
+                            else:
+                                conn.execute("UPDATE social_seen SET outcome = ? WHERE url = ?",
+                                             (REFUSED_ONCE, url))
+                            if getattr(exc, "host_skipped", False) and not getattr(exc, "host_closed", False):
+                                stop = hard = True        # robots.txt refuses us: no pause helps
+                            elif refused >= 3:
+                                stop = True
+                            continue
                     else:
-                        conn.execute("UPDATE social_seen SET outcome = ? WHERE url = ?", (REFUSED_ONCE, url))
-                    if getattr(exc, "host_skipped", False) or refused >= 3:
-                        break                         # the host refuses us: the rest wait for next run
+                        _ok, text, posted, author = res
+                        outcome = "wrong author" if plat == "X" and author and author.lower() != handle.lower() \
+                            else (None if plat == "X" or text else "no text")
+                    refused = 0
+                    if outcome is None:
+                        outcome = "kept" if text and keep(conn, (url, mid, plat, handle), text, posted, tax, wl,
+                                                          today) else "not ours"
+                    tally[outcome] += 1
+                    conn.execute("UPDATE social_seen SET fetched_on = ?, outcome = ?, posted = COALESCE(posted, ?) "
+                                 "WHERE url = ?", (today, outcome, posted, url))
+                    done += 1
+                    if done % 200 == 0:
+                        conn.commit()
+                if not stop:
                     continue
-            refused = 0
-            if outcome is None:
-                outcome = "kept" if text and keep(conn, (url, mid, plat, handle), text, posted, tax, wl,
-                                                  today) else "not ours"
-            tally[outcome] += 1
-            conn.execute("UPDATE social_seen SET fetched_on = ?, outcome = ?, posted = COALESCE(posted, ?) "
-                         "WHERE url = ?", (today, outcome, posted, url))
-            if n % 200 == 0:
+                if hard or not left_pauses:
+                    break                             # the host refuses us: the rest wait for next run
+                left_pauses -= 1
                 conn.commit()
-        conn.commit()
-        out[platform] = tally
+                log("  {0}: {1} refused in a row; waiting {2:.0f}s and going on ({3} pause(s) left)".format(
+                    platform, refused or "host closed,", pause_s, left_pauses))
+                sleep(pause_s)
+                refused = 0
+                reopen = getattr(client, "reopen_host", None)
+                if callable(reopen):
+                    reopen(chunk[0][0])
+                # the reads the closed host never answered go round again
+                unsent = [r for r, res in zip(chunk, results)
+                          if res[0] == "err" and getattr(res[1], "host_closed", False)]
+                rows = rows[:i] + unsent + rows[i:]
+            conn.commit()
+            out[platform] = tally
+    finally:
+        if pool:
+            pool.shutdown(wait=True)
     return out
 
 
@@ -329,7 +400,8 @@ def status(conn):
                         "GROUP BY 1, 2 ORDER BY 1, 2").fetchall()
 
 
-def run(conn, client, tax, wl, today, backfill=False, read=True, caps=None, batch=None, log=print):
+def run(conn, client, tax, wl, today, backfill=False, read=True, caps=None, batch=None, log=print,
+        workers=1, pauses=0):
     """One run. With `backfill`, only the next `batch` accounts not yet read back to
     the Parliament's start (all of them when `batch` is None)."""
     conn.execute(db.SOCIAL_SEEN_SQL)
@@ -348,7 +420,8 @@ def run(conn, client, tax, wl, today, backfill=False, read=True, caps=None, batc
     w_found, w_gaps = find_websites(conn, client, accts, today, log=log)
     log("social posts: {0} account(s); {1} new link(s) from the archive, {2} from members' websites; "
         "{3} gap(s)".format(len(accts), a_found, w_found, a_gaps + w_gaps))
-    tallies = read_queue(conn, client, tax, wl, today, caps, log=log) if read else {}
+    tallies = read_queue(conn, client, tax, wl, today, caps, log=log, workers=workers,
+                         pauses=pauses) if read else {}
     for platform, t in tallies.items():
         log("  {0}: read {1}: {2}".format(platform, sum(v for k, v in t.items() if k != "gap"),
                                           ", ".join("{0} {1}".format(v, k) for k, v in t.items() if v)))
@@ -363,6 +436,10 @@ def main(argv=None):
     ap.add_argument("--read", type=int, metavar="N", help="read at most N per platform this run (0: find only)")
     ap.add_argument("--read-facebook", type=int, metavar="N", help="Facebook's cap when it differs from --read")
     ap.add_argument("--batch", type=int, metavar="N", help="with --backfill: only the next N accounts")
+    ap.add_argument("--workers", type=int, default=1, metavar="N",
+                    help="reads in flight at once (the backfill; default 1)")
+    ap.add_argument("--pauses", type=int, default=0, metavar="N",
+                    help="on three refusals in a row, wait and go on, up to N times (default 0: stop)")
     ap.add_argument("--status", action="store_true")
     ap.add_argument("--left", action="store_true", help="print: accounts not backfilled, links unread")
     args = ap.parse_args(argv)
@@ -384,7 +461,8 @@ def main(argv=None):
     if caps is not None and args.read_facebook is not None:
         caps["Facebook"] = args.read_facebook
     run(conn, client, tax, wl, datetime.date.today().isoformat(), backfill=args.backfill,
-        read=bool(caps is None or any(caps.values())), caps=caps, batch=args.batch)
+        read=bool(caps is None or any(caps.values())), caps=caps, batch=args.batch,
+        workers=args.workers, pauses=args.pauses)
     return 0
 
 

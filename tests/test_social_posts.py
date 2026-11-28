@@ -167,6 +167,138 @@ class RulesTests(unittest.TestCase):
         self.assertIn("social_seen", db.TABLES)
 
 
+class FasterReadTests(unittest.TestCase):
+    """Reads in flight at once, and pauses on refusals (28 November 2026,
+    Chris: "find a much quicker way of doing the backfill")."""
+
+    def setUp(self):
+        self.conn = sqlite3.connect(":memory:")
+        self.conn.execute(db.SOCIAL_SEEN_SQL)
+        self.conn.execute(db.MEMBER_POSTS_SQL)
+        for pid in range(1, 21):
+            self.conn.execute("INSERT INTO social_seen (url, member_id, platform, account, post_id, found_via, "
+                              "found_on, posted) VALUES (?, 1, 'X', 'AnMP', ?, 'archive', '2026-11-22', ?)",
+                              ("https://x.com/AnMP/status/{0}".format(pid), str(pid),
+                               "2025-01-{0:02d}".format(pid)))
+        self.slept = []
+
+    def read(self, client, **kw):
+        return sp.read_queue(self.conn, client, TAX, WL, "2026-11-22", {"X": 20}, log=lambda *_: None,
+                             sleep=self.slept.append, **kw)["X"]
+
+    def unread(self):
+        return self.conn.execute("SELECT COUNT(*) FROM social_seen WHERE fetched_on IS NULL").fetchone()[0]
+
+    def test_four_in_flight_read_every_link_as_one_at_a_time_does(self):
+        import threading
+        live, peak, lock = [0], [0], threading.Lock()
+
+        class C:
+            def get_json(self, url, feed, slug, **kw):
+                import time as _t
+                with lock:
+                    live[0] += 1
+                    peak[0] = max(peak[0], live[0])
+                _t.sleep(0.01)
+                with lock:
+                    live[0] -= 1
+                n = int(slug.split("-")[1])
+                if n % 5 == 0:
+                    return oembed("Assisted dying bill: I will vote for it")
+                if n == 7:
+                    return oembed("Lovely day", handle="Someone")
+                return oembed("Lovely day")
+        t = self.read(C(), workers=4)
+        self.assertEqual(self.unread(), 0)
+        self.assertEqual((t["kept"], t["wrong author"], t["not ours"]), (4, 1, 15))
+        self.assertGreater(peak[0], 1)
+        self.assertLessEqual(peak[0], 4)
+        self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM member_posts").fetchone()[0], 4)
+
+    def test_refusals_wait_and_go_on_when_pauses_are_allowed(self):
+        state = {"calls": 0}
+
+        class C:
+            def get_json(self, url, feed, slug, **kw):
+                state["calls"] += 1
+                if 3 <= state["calls"] <= 5:
+                    raise FetchError(url, feed, slug, 1, "HTTP Error 403: Forbidden")
+                return oembed("Lovely day")
+        t = self.read(C(), pauses=2)
+        self.assertEqual(self.slept, [sp.PAUSE_S])
+        self.assertEqual((t["gap"], t["not ours"]), (3, 17))
+        self.assertEqual(self.unread(), 3)                  # the three refused go to the back
+
+    def test_without_pauses_three_refusals_still_stop(self):
+        class C:
+            def get_json(self, url, feed, slug, **kw):
+                raise FetchError(url, feed, slug, 1, "HTTP Error 403: Forbidden")
+        t = self.read(C())
+        self.assertEqual((t["gap"], self.slept), (3, []))
+
+    def test_pauses_run_out(self):
+        class C:
+            def get_json(self, url, feed, slug, **kw):
+                raise FetchError(url, feed, slug, 1, "HTTP Error 403: Forbidden")
+        t = self.read(C(), pauses=2)
+        self.assertEqual((t["gap"], len(self.slept)), (9, 2))
+
+    def test_a_closed_host_is_reopened_after_the_wait_and_unsent_reads_retried(self):
+        from src.http import HostClosed
+        state = {"closed": False, "reopened": [], "calls": 0}
+
+        class C:
+            def get_json(self, url, feed, slug, **kw):
+                state["calls"] += 1
+                if state["calls"] == 2:
+                    state["closed"] = True
+                if state["closed"]:
+                    raise HostClosed(url, feed, slug, "publish.twitter.com", "refused 3 request(s) in a row")
+                return oembed("Lovely day")
+
+            def reopen_host(self, url):
+                state["reopened"].append(url)
+                state["closed"] = False
+        t = self.read(C(), pauses=1)
+        self.assertEqual(len(state["reopened"]), 1)
+        self.assertEqual((t["gap"], t["not ours"]), (0, 20))      # the unsent read is not a refusal
+        self.assertEqual(self.unread(), 0)
+
+    def test_robots_refusal_never_pauses(self):
+        from src.http import FetchError as FE
+
+        class Robots(FE):
+            host_skipped = True
+
+        class C:
+            def get_json(self, url, feed, slug, **kw):
+                raise Robots(url, feed, slug, 1, "robots.txt disallows")
+        self.read(C(), pauses=5)
+        self.assertEqual(self.slept, [])
+
+
+class ReopenHostTests(unittest.TestCase):
+    def test_reopen_clears_the_breaker_and_the_jobs_shared_file(self):
+        import tempfile
+        from src import http
+        d = tempfile.mkdtemp()
+        shared = os.path.join(d, "breaker.json")
+        old = os.environ.get(http.BREAKER_ENV)
+        os.environ[http.BREAKER_ENV] = shared
+        try:
+            c = http.HttpClient(raw_dir=d)
+            c.close_host("publish.twitter.com", "refused 3 request(s) in a row (HTTP 403)")
+            self.assertTrue(c.host_closed("publish.twitter.com"))
+            c.reopen_host("https://publish.twitter.com/oembed?url=x")
+            self.assertIsNone(c.host_closed("publish.twitter.com"))
+            self.assertNotIn("publish.twitter.com", json.load(open(shared)))
+        finally:
+            if old is None:
+                os.environ.pop(http.BREAKER_ENV, None)
+            else:
+                os.environ[http.BREAKER_ENV] = old
+
+
 if __name__ == "__main__":
     unittest.main()
 
