@@ -15,13 +15,14 @@ Group spells, as the source dates them: FPÖ (24 October 2024 to now).
 
 ## 5CA placement
 
-- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- abortion (Nationalrat): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
 - assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
-- gender medicine and children (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
-- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
-- parental rights and education (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
-- religious freedom (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
-- sex-based rights (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-02-26; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Nationalrat): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
 - From the sheets (data/5ca/at-5ca-*.csv).
 
 ## Votes on our ground (56)
@@ -56,10 +57,11 @@ The latest 20:
 
 36 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (5)
+## Questions on our ground (6)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 19 Nov 2026 | [Chatkontrolle, automatisierte Überwachung privater Kommunikation und Auswirkungen auf die Grundrechte in Österreich - Frist für die Beantwo…](https://www.parlament.gv.at/gegenstand/XXVIII/J/7531) | XXVIII/J/7531 | named on the item (Schriftliche Anfrage) | free speech and civil liberties |
 | 28 Sep 2026 | [EU-weite Altersverifikation, mögliche Integration auf Betriebssystemebene und Auswirkungen auf die digitale Identität - Frist für die Beant…](https://www.parlament.gv.at/gegenstand/XXVIII/J/6990) | XXVIII/J/6990 | named on the item (Schriftliche Anfrage) | parental rights and education |
 | 14 Sep 2026 | [Folgeanfrage zu 2366/J "Rolle der 'Faktenchecker' als 'vertrauenswürdige Hinweisgeber (Trusted Flagger)' zur Überwachung von Hassrede und D…](https://www.parlament.gv.at/gegenstand/XXVIII/J/6867) | XXVIII/J/6867 | named on the item (Schriftliche Anfrage) | free speech and civil liberties |
 | 26 Aug 2026 | [Sexualpädagogik - Transparenz, Elternrechte und wissenschaftliche Grundlagen - beantwortet durch 6203/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/6818) | XXVIII/J/6818 | named on the item (Schriftliche Anfrage) | parental rights and education |

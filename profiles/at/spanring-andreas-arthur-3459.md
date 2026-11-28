@@ -15,7 +15,7 @@ Group spells, as the source dates them: FPÖ (22 March 2018 to now).
 
 ## 5CA placement
 
-- assisted dying (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-22; weak (automatic verdict, not signed off)).
+- assisted dying (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-03-09; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-20; weak (automatic verdict, not signed off)).
 - marriage and family (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-07-17; weak (automatic verdict, not signed off)).
 - religious freedom (Bundesrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-18; weak (automatic verdict, not signed off)).

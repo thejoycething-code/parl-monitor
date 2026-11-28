@@ -16,15 +16,15 @@ Group spells, as the source dates them: FPÖ (29 October 2013 to 22 October 2019
 
 ## 5CA placement
 
-- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- abortion (Nationalrat): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
 - assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
 - conversion practices (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-07-02; weak (automatic verdict, not signed off)).
-- gender medicine and children (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
-- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
-- parental rights and education (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-02-26; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-09; weak (automatic verdict, not signed off)).
+- parental rights and education (Nationalrat): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
 - prostitution and trafficking (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2019-03-27; derived (group vote, confirmed reading; not the member's own record)).
-- religious freedom (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
-- sex-based rights (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
 - surrogacy and embryology (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2015-01-21; derived (group vote, confirmed reading; not the member's own record)).
 - From the sheets (data/5ca/at-5ca-*.csv).
 
@@ -76,9 +76,9 @@ The latest 20:
 |---|---|---|---|---|
 | 17 Jun 2025 | [Islamistische Sittenwächter an österreichischen Schulen - beantwortet durch 2098/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2619) | XXVIII/J/2619 | named on the item (Schriftliche Anfrage) | religious freedom |
 
-## Committees and groups (11)
+## Committees and groups (12)
 
-- **Committees:** Ausschuss für Bauten und Wohnen (Mitglied, since 26 February 2025); Ausschuss für Wissenschaft, Forschung und Digitalisierung (Ersatzmitglied, since 26 February 2025); Ausschuss für Wissenschaft, Forschung und Digitalisierung (Mitglied, since 24 September 2026); Außenpolitischer Ausschuss (Ersatzmitglied, since 26 February 2025); Bildungsausschuss (Mitglied, since 26 February 2025); Kulturausschuss (Mitglied, since 26 February 2025); Kulturausschuss (Obmann, since 26 February 2025); Sportausschuss (Ersatzmitglied, since 26 February 2025); Ständiger Unterausschuss in Angelegenheiten der Europäischen Union (Ersatzmitglied, since 19 March 2025); Tourismusausschuss (Ersatzmitglied, since 26 February 2025).
+- **Committees:** Ausschuss für Bauten und Wohnen (Mitglied, since 26 February 2025); Ausschuss für Wissenschaft, Forschung und Digitalisierung (Ersatzmitglied, since 26 February 2025); Ausschuss für Wissenschaft, Forschung und Digitalisierung (Mitglied, since 24 September 2026); Außenpolitischer Ausschuss (Ersatzmitglied, since 26 February 2025); Bildungsausschuss (Mitglied, since 26 February 2025); Geschäftsordnungsausschuss (Ersatzmitglied, since 18 November 2026); Kulturausschuss (Mitglied, since 26 February 2025); Kulturausschuss (Obmann, since 26 February 2025); Sportausschuss (Ersatzmitglied, since 26 February 2025); Ständiger Unterausschuss in Angelegenheiten der Europäischen Union (Ersatzmitglied, since 19 March 2025); Tourismusausschuss (Ersatzmitglied, since 26 February 2025).
 - **Cross-party groups:** Parlamentarische Gruppe Österreich-Nordafrika (Ägypten, Algerien, Libyen, Marokko, Tunesien) (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

@@ -17,9 +17,8 @@ Group spells, as the source dates them: SPÃ– (21 March 2018 to 7 July 2020); SPÃ
 ## 5CA placement
 
 - free speech and civil liberties (Bundesrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-20; weak (automatic verdict, not signed off)).
-- marriage and family (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-07-17; weak (automatic verdict, not signed off)).
+- marriage and family (Bundesrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-10-23; weak (automatic verdict, not signed off)).
 - religious freedom (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-18; weak (automatic verdict, not signed off)).
-- sex-based rights (Bundesrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-20; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Bundesrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-20; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/at-5ca-*.csv).
 

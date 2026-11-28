@@ -16,17 +16,16 @@ Group spells, as the source dates them: GRÜNE (23 October 2019 to now).
 ## 5CA placement
 
 - abortion (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
-- assisted dying (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
-- conversion practices (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2021-06-16; derived (group vote, confirmed reading; not the member's own record)).
-- free speech and civil liberties (Nationalrat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; thin (only 1 evidence item on record)).
+- assisted dying (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-02-24; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Nationalrat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 weeks ago; thin (only 1 evidence item on record)).
 - gender medicine and children (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
-- marriage and family (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
-- parental rights and education (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-06-12; weak (automatic verdict, not signed off)).
+- parental rights and education (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-03-01; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-07-09; weak (automatic verdict, not signed off)).
-- religious freedom (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
-- sex-based rights (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
-- surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/at-5ca-*.csv): 1 of these 11 rest on speech readings.
+- religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-25; weak (automatic verdict, not signed off)).
+- sex-based rights (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-04-17; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/at-5ca-*.csv): 1 of these 10 rest on speech readings.
 
 ## Votes on our ground (185)
 
@@ -60,10 +59,11 @@ The latest 20:
 
 165 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (9)
+## Bills and items on our ground they authored or introduced (10)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 18 Nov 2026 | [Klares Nein Österreichs zu einer anlasslosen Vorratsdatenspeicherung auf EU-Ebene (GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVIII/A/1181) | XXVIII/A/1181 | named on the item (Selbständiger Entschließungsantrag) | free speech and civil liberties |
 | 14 Oct 2026 | [Europäisches Moratorium für Staatstrojaner und kommerzielle Spähsoftware (GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVIII/A/1068) | XXVIII/A/1068 | named on the item (Selbständiger Entschließungsantrag) | free speech and civil liberties |
 | 15 Oct 2025 | [Desinformation bekämpfen - Digital-Kompetenzen der Bevölkerung erhöhen - Demokratie sichern (GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVIII/A/515) | XXVIII/A/515 | named on the item (Selbständiger Entschließungsantrag) | free speech and civil liberties |
 | 24 Apr 2025 | [Achtung Massenüberwachung - nein zu flächendeckender Chatkontrolle (GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVIII/A/212) | XXVIII/A/212 | named on the item (Selbständiger Entschließungsantrag) | free speech and civil liberties |

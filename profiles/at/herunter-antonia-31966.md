@@ -15,7 +15,6 @@ Group spells, as the source dates them: ÖVP (18 December 2024 to now).
 
 ## 5CA placement
 
-- marriage and family (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-07-17; weak (automatic verdict, not signed off)).
 - religious freedom (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-18; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/at-5ca-*.csv).
 

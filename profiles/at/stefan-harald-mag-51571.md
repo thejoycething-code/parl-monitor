@@ -15,16 +15,16 @@ Group spells, as the source dates them: FPÖ (28 October 2008 to now).
 
 ## 5CA placement
 
-- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
-- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
-- conversion practices (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2021-06-16; derived (group vote, confirmed reading; not the member's own record)).
-- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
-- gender medicine and children (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
-- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
-- parental rights and education (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
-- prostitution and trafficking (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2019-03-27; derived (group vote, confirmed reading; not the member's own record)).
-- religious freedom (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
-- sex-based rights (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- abortion (Nationalrat): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-02-24; weak (automatic verdict, not signed off)).
+- conversion practices (Nationalrat): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2021-06-16; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-02-26; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-09; weak (automatic verdict, not signed off)).
+- parental rights and education (Nationalrat): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-07-09; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-15; weak (automatic verdict, not signed off)).
+- sex-based rights (Nationalrat): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
 - surrogacy and embryology (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2015-01-21; derived (group vote, confirmed reading; not the member's own record)).
 - From the sheets (data/5ca/at-5ca-*.csv).
 
@@ -76,10 +76,11 @@ The latest 20:
 | 18 Mar 2015 | [Valorisierungsbericht über die Umsetzung des "Islamgesetzes" (FPÖ)](https://www.parlament.gv.at/gegenstand/XXV/A/983) | XXV/A/983 | named on the item (Selbständiger Entschließungsantrag) | religious freedom |
 | 11 Mar 2009 | [Zweites Gewaltschutzgesetz - 2. GeSchG (FPÖ)](https://www.parlament.gv.at/gegenstand/XXIV/AA/15) | XXIV/AA/15 | named on the item (Abänderungsantrag im Plenum) | sex-based rights |
 
-## Questions on our ground (16)
+## Questions on our ground (17)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 18 Nov 2026 | [Terrorlistung des Grazer Moscheevereins "Liga Kultur" in Ägypten - Frist für die Beantwortung 18.01.2027 (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/7522) | XXVIII/J/7522 | named on the item (Schriftliche Anfrage) | religious freedom |
 | 16 Oct 2026 | [Inkonsequente Vollziehung des Anti-Gesichtsverhüllungsgesetzes - Frist für die Beantwortung 16.12.2026 (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/7312) | XXVIII/J/7312 | named on the item (Schriftliche Anfrage) | religious freedom |
 | 22 Jul 2026 | [Dokumentations- und Beratungsstelle Islamfeindlichkeit & antimuslimischer Rassismus - beantwortet durch 6091/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/6710) | XXVIII/J/6710 | named on the item (Schriftliche Anfrage) | religious freedom |
 | 21 May 2026 | [Folgeanfrage zu 3479/J "Einstellung der Ermittlungen gegen 'Jüdische österreichische Hochschüler:innen (JöH)' wegen des Verdachts der Verhe…](https://www.parlament.gv.at/gegenstand/XXVIII/J/6122) | XXVIII/J/6122 | named on the item (Schriftliche Anfrage) | free speech and civil liberties |

@@ -103,13 +103,14 @@
  },
  "at-klares-nein-osterreichs-zu-einer-anlasslosen-vor-xxviii-a-1181": {
   "changelog": [
-   "2026-11-21 tools/country_briefs.py drafted every cell"
+   "2026-11-21 tools/country_briefs.py drafted every cell",
+   "2026-11-28 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "384de4835b68f5edd60cdd54fc717400253f872fd744f593d8a0c5c7fabb67e7",
+  "content": "f67aea279ebd0c4270567357b2f9d6e3f419642b0bfc421ae75356adf8a50dda",
   "generated": "2026-11-21",
   "key": "XXVIII/A/1181",
   "ready": false,
-  "sha": "85e48626922dae5c5016c214e564094a49468f808165581a36a42adfd07b930e",
+  "sha": "52baca993c1fe6ed6b19b4d675bc340a15e871d90c83c3e6de768ab3cd0e55de",
   "title": "Klares Nein Österreichs zu einer anlasslosen Vorratsdatenspeicherung auf EU-Ebene (GRÜNE)"
  },
  "at-mehr-transparenz-bei-der-schulischen-sexualerzie-xxviii-a-1120": {

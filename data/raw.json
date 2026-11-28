@@ -4918,8 +4918,18 @@
       "sha256": "3fd54cba99ff7deabe8eb9d4c7009e977a7d05b099d4f718f507f9ba8bec4b07"
     },
     "2026-11-28": {
-      "bytes": 27479531,
+      "bytes": 33148636,
       "feeds": [
+        "at-agenda",
+        "at-chamber",
+        "at-courts",
+        "at-govdocs",
+        "at-landtage",
+        "at-ministers",
+        "at-petitions",
+        "at-regional-agenda",
+        "at-ris",
+        "at-rollcalls",
         "be-agenda",
         "be-chamber",
         "be-govdocs-health",
@@ -4956,11 +4966,11 @@
         "social-posts",
         "whatson"
       ],
-      "files": 7381,
-      "parts": 9,
+      "files": 7716,
+      "parts": 10,
       "published_by": "local",
-      "published_utc": "2026-11-28T03:17:45Z",
-      "sha256": "2bfd28350da44a6a68781ba069245fffcea01f38b534e1faa5eae42b1b6a98cf"
+      "published_utc": "2026-11-28T03:30:11Z",
+      "sha256": "67ef28433b626912e244f4026fd1ad016cdbff4bf5fe68bf4db7eba893af2ea6"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

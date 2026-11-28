@@ -163,6 +163,7 @@ Left blank at build time (rulebook cell 35).
 - Tier: B (open parliamentary data, the AT store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `XXVIII/A/1181`, https://www.parlament.gv.at/gegenstand/XXVIII/A/1181, areas 7 (free speech and civil liberties).
 - Store takeaway: Motion for a resolution (Entschließungsantrag), 1181/A(E); in progress (stage 3 of 5)
+- Session judge: A Green motion opposing indiscriminate EU-level data retention, now at stage three of five. A privacy-policy item with little bearing on our campaigns; file as background only.
 - Key dates: introduced 2026-11-18; last recorded event 2026-11-18; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-11-25; delivery 2026-12-16 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `XXVIII/A/1181`. Add a `bill_directions` line (direction with/against, why) to config/at_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc at --confirm-direction XXVIII/A/1181 --by NAME`.
@@ -176,3 +177,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-11-21 tools/country_briefs.py drafted every cell
+- 2026-11-28 tools/country_briefs.py refreshed by the builder

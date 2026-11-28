@@ -15,7 +15,6 @@ Group spells, as the source dates them: ÖVP (12 June 2025 to now).
 
 ## 5CA placement
 
-- marriage and family (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-07-17; weak (automatic verdict, not signed off)).
 - religious freedom (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-18; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/at-5ca-*.csv).
 
@@ -51,19 +50,21 @@ Every vote:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (7)
+## Declared interests (9)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 1 voraussichtlich (von 1 bis 1.150 Euro) für 2026 |  | 1 voraussichtlich (von 1 bis 1.150 Euro) | 2026-01-01 to now |
 | Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 2 (von 1.151 bis 4.000 Euro) für 2025 |  | 2 (von 1.151 bis 4.000 Euro) | 2025-01-01 to now |
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Bundesjugendvertretung | Vorsitzender (bis 26.03.2026) | keine Vermögensvorteile |  |
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Junge Volkspartei | Bundesobfrau Stellvertreter | keine Vermögensvorteile |  |
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Junge Volkspartei Niederösterreich | Landesobmann | keine Vermögensvorteile |  |
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Niederösterreichischer Jugendrat | Stellvertretender Vorsitzender | keine Vermögensvorteile |  |
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Volkspartei Niederösterreich | Mitglied des Landesparteivorstands | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Capvise.ai FlexCo | Start-Up Gründer (ab 01.10.2026) | Vermögensvorteile (lit. b) |  |
 | Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | STRABAG AG | Baukaufmann | Vermögensvorteile (lit. a) |  |
 
-From the declaration lodged with the the register on 16 April 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-BR.html).
+From the declaration lodged with the the register on 19 November 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-BR.html).
 
 The register's own words; nothing here is a judgement of the interest.
 

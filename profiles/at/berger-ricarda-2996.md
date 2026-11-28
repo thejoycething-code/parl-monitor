@@ -16,15 +16,15 @@ Group spells, as the source dates them: FPÖ (20 December 2017 to 22 October 201
 
 ## 5CA placement
 
-- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- abortion (Nationalrat): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
 - assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
 - conversion practices (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-07-02; weak (automatic verdict, not signed off)).
-- gender medicine and children (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
-- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
-- parental rights and education (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-02-26; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-09; weak (automatic verdict, not signed off)).
+- parental rights and education (Nationalrat): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
 - prostitution and trafficking (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2019-03-27; derived (group vote, confirmed reading; not the member's own record)).
-- religious freedom (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
-- sex-based rights (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
 - From the sheets (data/5ca/at-5ca-*.csv).
 
 ## Votes on our ground (112)
@@ -77,7 +77,7 @@ The latest 20:
 | 9 Nov 2026 | [Konsequenzen der OGH-Entscheidung zum Wochengeld nach Schwangerschaftsabbruch - Frist für die Beantwortung 09.01.2027 (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/7468) | XXVIII/J/7468 | named on the item (Schriftliche Anfrage) | abortion |
 | 9 Nov 2026 | [Konsequenzen der OGH-Entscheidung zum Wochengeld nach Schwangerschaftsabbruch - Frist für die Beantwortung 09.01.2027 (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/7467) | XXVIII/J/7467 | named on the item (Schriftliche Anfrage) | abortion |
 | 2 Nov 2026 | [Benachteiligung christlicher Schüler und organisatorische Missstände beim Religionsunterricht an Wiener Pflichtschulen - Frist für die Bean…](https://www.parlament.gv.at/gegenstand/XXVIII/J/7447) | XXVIII/J/7447 | named on the item (Schriftliche Anfrage) | religious freedom |
-| 18 Sep 2026 | [Prognostizierte Bezieherzahlen der Familienbeihilfe per 1. Jänner 2027 aufgeschlüsselt nach Staatsbürgerschaften - Frist für die Beantwortu…](https://www.parlament.gv.at/gegenstand/XXVIII/J/6897) | XXVIII/J/6897 | named on the item (Schriftliche Anfrage) | marriage and family |
+| 18 Sep 2026 | [Prognostizierte Bezieherzahlen der Familienbeihilfe per 1. Jänner 2027 aufgeschlüsselt nach Staatsbürgerschaften - beantwortet durch 6288/A…](https://www.parlament.gv.at/gegenstand/XXVIII/J/6897) | XXVIII/J/6897 | named on the item (Schriftliche Anfrage) | marriage and family |
 | 25 Aug 2026 | [Bundesweite Schutzzonen vor Einrichtungen, in denen Schwangerschaftsabbrüche durchgeführt werden - Datengrundlage, konkrete Vorfälle und Au…](https://www.parlament.gv.at/gegenstand/XXVIII/J/6815) | XXVIII/J/6815 | named on the item (Schriftliche Anfrage) | abortion |
 | 25 Aug 2026 | [Bundesweite Schutzzonen vor Einrichtungen, in denen Schwangerschaftsabbrüche durchgeführt werden - Datengrundlage, konkrete Vorfälle und Au…](https://www.parlament.gv.at/gegenstand/XXVIII/J/6814) | XXVIII/J/6814 | named on the item (Schriftliche Anfrage) | abortion |
 | 18 May 2026 | [NGO-Business: Förderpraxis und Mittelverwendung des Vereins "Queer Base - Welcome and Support for LGBTIQ Refugees" - beantwortet durch 5477…](https://www.parlament.gv.at/gegenstand/XXVIII/J/6086) | XXVIII/J/6086 | named on the item (Schriftliche Anfrage) | sex-based rights |
