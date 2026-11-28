@@ -1,0 +1,53 @@
+# PARADA, LILIANA BEATRIZ
+
+Argentina, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Argentina members](index.md).
+
+- **Party:** Unidad Popular; latest seen in the member list
+- **Constituency or region:** Ciudad de Buenos Aires
+- **Source id:** `dip/HCDN1199`
+
+## Length of service
+
+- **Last period ended:** 9 December 2013
+- **Periods:** at least from 10 December 2009 to 9 December 2013 (Cámara de Diputados; Unidad Popular)
+- **What the source covers:** each sitting member's current mandate on the Senate and Diputados rosters (the member's own mandate dates); earlier mandates are not read. Service outside it is not in it, and nothing here says whether this is a first term.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: Movimiento Proyecto Sur (first 18 March 2010, last 3 August 2011); Unidad Popular (first 7 September 2011, last 28 November 2013).
+
+## Votes on our ground (16)
+
+Recorded positions (16): “AFIRMATIVO” 11, “AUSENTE” 5.
+By area (every vote): assisted dying: “AFIRMATIVO” 1; sex-based rights: “AFIRMATIVO” 3, “AUSENTE” 1; free speech and civil liberties: “AUSENTE” 1; marriage and family: “AFIRMATIVO” 1; surrogacy and embryology: “AFIRMATIVO” 2, “AUSENTE” 1; prostitution and trafficking: “AFIRMATIVO” 3, “AUSENTE” 2; organ donation: “AFIRMATIVO” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 6 vote(s): with their party's majority 6, against it 0.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 11 Sep 2013 | AFIRMATIVO | Unidad Popular (as listed, not at the vote) | [Código Penal. Modificación en materia de delitos contra la integridad sexual de un menor utilizando medios de comunicación electrónica.](https://votaciones.hcdn.gob.ar/pdf/acta/216) | prostitution and trafficking, tier 2 |
+| 3 Jul 2013 | AUSENTE | Unidad Popular (as listed, not at the vote) | [Creación del registro nacional de datos genéticos vinculados a delitos contra la integridad sexual, en el ámbito del Ministerio de Justicia…](https://votaciones.hcdn.gob.ar/pdf/acta/224) | prostitution and trafficking, tier 2 |
+| 5 Jun 2013 | AFIRMATIVO | Unidad Popular (as listed, not at the vote) | [Técnicas de reproducción humana asistida. Aceptación de las modificaciones introducidas por el Honorable Senado.](https://votaciones.hcdn.gob.ar/pdf/acta/231) | surrogacy and embryology, tier 2 |
+| 13 Mar 2013 | AFIRMATIVO | Unidad Popular (as listed, not at the vote) | [Donación de órganos y material anatómico para trasplante: educación para su promoción.](https://votaciones.hcdn.gob.ar/pdf/acta/284) | organ donation, tier 1 |
+| 28 Nov 2012 | AUSENTE | Unidad Popular (as listed, not at the vote) | [Ley 24.660, sobre reincidencia y re inserción al medio social de condenados por delitos contra la integridad sexual. aceptación de las modi…](https://votaciones.hcdn.gob.ar/pdf/acta/290) | prostitution and trafficking, tier 2 |
+| 14 Nov 2012 | AFIRMATIVO | Unidad Popular (as listed, not at the vote) | [Medidas informativas y preventivas sobre la prohibición y las consecuencias de la explotación sexual de niños, niñas y adolescentes y la tr…](https://votaciones.hcdn.gob.ar/pdf/acta/319) | prostitution and trafficking, tier 1 |
+| 27 Jun 2012 | AUSENTE | Unidad Popular (as listed, not at the vote) | [Régimen de Contrato de Trabajo. Modificación sobre prohibición y libertad de expresión.](https://votaciones.hcdn.gob.ar/pdf/acta/357) | free speech and civil liberties, tier 1 |
+| 27 Jun 2012 | AUSENTE | Unidad Popular (as listed, not at the vote) | [Reproducción Médicamente Asistida. Garantizar el acceso integral a los tratamientos médico asistenciales. Dictamen de Mayoría. Las Diputada…](https://votaciones.hcdn.gob.ar/pdf/acta/353) | surrogacy and embryology, tier 1 |
+| 21 Mar 2012 | AFIRMATIVO | Unidad Popular (as listed, not at the vote) | [Proyecto de Ley en Revisión por el que se sustituye el Artículo 132 del Código Penal sobre ejercicio de la acción penal pública en los deli…](https://votaciones.hcdn.gob.ar/pdf/acta/385) | prostitution and trafficking, tier 2 |
+| 1 Dec 2011 | AFIRMATIVO | Unidad Popular (at the vote) | [Fertilización Asistida. Incorporar al programa médico obligatorio la infertilidad como enfermedad y su tratamiento.](https://votaciones.hcdn.gob.ar/proxy/pdf/2011/129OE07_09_R10.pdf) | surrogacy and embryology, tier 1 |
+| 1 Dec 2011 | AFIRMATIVO | Unidad Popular (at the vote) | [Ley 26.529 - derechos del paciente en su relación con los profesionales e instituciones de la salud-. Incorporación de la muerte digna. Dic…](https://votaciones.hcdn.gob.ar/proxy/pdf/2011/129OE07_08_R10.pdf) | assisted dying, tier 1 |
+| 30 Nov 2011 | AFIRMATIVO | Unidad Popular (at the vote) | [Derecho a la Identidad de Género.](https://votaciones.hcdn.gob.ar/proxy/pdf/2011/129OE07_06_R10.pdf) | sex-based rights, tier 1 |
+| 30 Nov 2011 | AFIRMATIVO | Unidad Popular (at the vote) | [Derecho a la Identidad de Género.](https://votaciones.hcdn.gob.ar/proxy/pdf/2011/129OE07_05_R10.pdf) | sex-based rights, tier 1 |
+| 30 Nov 2011 | AFIRMATIVO | Unidad Popular (at the vote) | [Derecho a la Identidad de Género.](https://votaciones.hcdn.gob.ar/proxy/pdf/2011/129OE07_04_R10.pdf) | sex-based rights, tier 1 |
+| 7 Sep 2011 | AUSENTE | Unidad Popular (at the vote) | [Convención Interamericana para prevenir, sancionar y erradicar la violencia contra la mujer, aprobada por la Asamblea General de la Organiz…](https://votaciones.hcdn.gob.ar/proxy/pdf/2011/129OE06_02_R08.pdf) | sex-based rights, tier 2 |
+| 5 May 2010 | AFIRMATIVO | Movimiento Proyecto Sur (at the vote) | [Proyecto de Ley sobre modificaciones al Código Civil, sobre matrimonio.](https://votaciones.hcdn.gob.ar/proxy/pdf/2010/128OE04_01_R07.pdf) | marriage and family, tier 2 |
+
+## Notes
+
+- Party: The bloc the Senate's acta names at each vote. Diputados votes are not collected (the chamber's site answers from nowhere we can reach).
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

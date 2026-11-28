@@ -16,6 +16,28 @@ Argentina, Cámara de Diputados. From the parliamentary monitor's store; positio
 
 Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
+## Votes on our ground (12)
+
+Recorded positions (12): “AFIRMATIVO” 6, “NEGATIVO” 6.
+By area (every vote): assisted dying: “AFIRMATIVO” 1; sex-based rights: “AFIRMATIVO” 1; parental rights and education: “AFIRMATIVO” 1; free speech and civil liberties: “AFIRMATIVO” 1; prostitution and trafficking: “NEGATIVO” 6, “AFIRMATIVO” 4.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 14 Aug 2024 | NEGATIVO | UNIN POR LA PATRIA (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ARTS. 13 AL 1…](https://votaciones.hcdn.gob.ar/pdf/acta/5294) | prostitution and trafficking, tier 2 |
+| 14 Aug 2024 | AFIRMATIVO | UNIN POR LA PATRIA (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ART. 12.](https://votaciones.hcdn.gob.ar/pdf/acta/5293) | prostitution and trafficking, tier 2 |
+| 14 Aug 2024 | NEGATIVO | UNIN POR LA PATRIA (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ARTS. 7 AL 11.](https://votaciones.hcdn.gob.ar/pdf/acta/5292) | prostitution and trafficking, tier 2 |
+| 14 Aug 2024 | AFIRMATIVO | UNIN POR LA PATRIA (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ART. 6.](https://votaciones.hcdn.gob.ar/pdf/acta/5291) | prostitution and trafficking, tier 2 |
+| 14 Aug 2024 | NEGATIVO | UNIN POR LA PATRIA (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ART. 5.](https://votaciones.hcdn.gob.ar/pdf/acta/5290) | prostitution and trafficking, tier 2 |
+| 14 Aug 2024 | AFIRMATIVO | UNIN POR LA PATRIA (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ART. 4.](https://votaciones.hcdn.gob.ar/pdf/acta/5289) | prostitution and trafficking, tier 2 |
+| 14 Aug 2024 | NEGATIVO | UNIN POR LA PATRIA (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ART. 3.](https://votaciones.hcdn.gob.ar/pdf/acta/5288) | prostitution and trafficking, tier 2 |
+| 14 Aug 2024 | NEGATIVO | UNIN POR LA PATRIA (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ART. 2.](https://votaciones.hcdn.gob.ar/pdf/acta/5286) | prostitution and trafficking, tier 2 |
+| 14 Aug 2024 | NEGATIVO | UNIN POR LA PATRIA (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. VOT EN GRAL.](https://votaciones.hcdn.gob.ar/pdf/acta/5285) | prostitution and trafficking, tier 2 |
+| 10 Nov 2022 | AFIRMATIVO | UNIN POR LA PATRIA (as listed, not at the vote) | [O.D. 388 - PROTOCOLO VIOLENCIA DE GÉNERO Y/O DISCRIMINACIÓN EN EL DEPORTE - VOT. GRAL. Y PART.](https://votaciones.hcdn.gob.ar/pdf/acta/4659) | sex-based rights, tier 2 |
+| 6 Jul 2022 | AFIRMATIVO | UNIN POR LA PATRIA (as listed, not at the vote) | [o.d. 65 - Acceso de los pacientes a las prestaciones integrales sobre cuidados paliativos en sus distintas modalidades.](https://votaciones.hcdn.gob.ar/pdf/acta/4556) | assisted dying, tier 2 |
+| 12 Nov 2020 | AFIRMATIVO | UNIN POR LA PATRIA (as listed, not at the vote) | [Exp. 84-S-20. Programa Nacional de concientización del Grooming o ciberacoso contra niños, niñas y adolescentes.](https://votaciones.hcdn.gob.ar/pdf/acta/4040) | parental rights and education, free speech and civil liberties, prostitution and trafficking, tier 1 |
+
 ## Bills and items on our ground they authored or introduced (1)
 
 | Date | Title | Key | Role | Areas |
@@ -47,6 +69,12 @@ Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 From the public part of the member's 2024 Declaración Jurada Patrimonial Integral (Ley 25.188), published by the Oficina Anticorrupción as open data; the family group's file is never read.
 
 The register's own words; nothing here is a judgement of the interest.
+
+## Attendance
+
+- **Plenary votes** (derived): cast a vote in 164 of 175 recorded vote(s) (11 absent), 2025-12-17 to 2026-11-27.
+
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-11-27. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

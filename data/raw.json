@@ -4918,10 +4918,20 @@
       "sha256": "3fd54cba99ff7deabe8eb9d4c7009e977a7d05b099d4f718f507f9ba8bec4b07"
     },
     "2026-11-28": {
-      "bytes": 553571152,
+      "bytes": 582156454,
       "feeds": [
         "ar-agenda",
+        "ar-amendment-text",
+        "ar-argdatos",
+        "ar-chamber",
+        "ar-courts",
+        "ar-govdocs",
+        "ar-news",
+        "ar-petitions",
+        "ar-regional-agenda",
+        "ar-regions",
         "ar-rollcalls",
+        "ar-votaciones-ds",
         "at-agenda",
         "at-chamber",
         "at-courts",
@@ -5057,11 +5067,11 @@
         "uy-rollcalls",
         "whatson"
       ],
-      "files": 36956,
-      "parts": 26,
+      "files": 37136,
+      "parts": 27,
       "published_by": "local",
-      "published_utc": "2026-11-28T17:46:04Z",
-      "sha256": "c9ec54140c9664938f9769ee9afe23dad795d2f1d8fe6a01a580992e979f0bed"
+      "published_utc": "2026-11-28T19:17:48Z",
+      "sha256": "4fdfad7614e1bfa0cd190d495feef0d4b29dbad753fef4b4853bf4b24b4a4877"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

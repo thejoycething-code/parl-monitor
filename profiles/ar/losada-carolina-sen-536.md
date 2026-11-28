@@ -20,7 +20,7 @@ Argentina, Senado. From the parliamentary monitor's store; positions are as the 
 
 ## Party history
 
-- Recorded at votes in the store: UCR - UNIÓN CÍVICA RADICAL (first 13 April 2023, last 19 November 2026).
+- Recorded at votes in the store: UCR - UNIÓN CÍVICA RADICAL (first 13 April 2023, last 26 November 2026).
 
 ## Votes on our ground (8)
 
@@ -42,18 +42,18 @@ Every vote:
 | 28 Sep 2023 | AUSENTE | UCR - UNIÓN CÍVICA RADICAL (at the vote) | [Violencia digital hacia las mujeres. (ley Olimpia); on: PROYECTO DE LEY EN REVISION QUE MODIFICA SU SIMILAR 26.485 (PROTECCION INTEGRAL A L…](https://www.senado.gob.ar/votaciones/detalleActa/2429) · bill's areas | sex-based rights |
 | 28 Sep 2023 | AUSENTE | UCR - UNIÓN CÍVICA RADICAL (at the vote) | [Proyectos varios relacionados a la salud. (; on: CATALFAMO Y OTROS: PROYECTO DE LEY QUE CREA EL "PROGRAMA NACIONAL REMEDIAR".](https://www.senado.gob.ar/votaciones/detalleActa/2427) · bill's areas | abortion |
 
-## Committees and groups (18)
+## Committees and groups (19)
 
-- **Committees:** Banca de la Mujer (Vocal); Bicameral Permanente de Fiscalización de los Órganos y Actividades de Seguridad Interior (Ley 24.059 y Sus Modificatorias Leyes 24.194 y 25.520) (Vocal); De Acuerdos (Vocal); De Defensa Nacional (Vocal); De Justicia y Asuntos Penales (Vocal); De Relaciones Exteriores y Culto (Vocal); De Seguridad Interior y Narcotráfico (Presidente); De Sistemas, Medios de Comunicación y Libertad de Expresión (Vocal).
+- **Committees:** Banca de la Mujer (Vocal); Bicameral Permanente de Fiscalización de los Órganos y Actividades de Seguridad Interior (Ley 24.059 y Sus Modificatorias Leyes 24.194 y 25.520) (Vocal); De Acuerdos (Vocal); De Defensa Nacional (Vocal); De Justicia y Asuntos Penales (Vocal); De Población y Desarrollo Humano (Vocal); De Relaciones Exteriores y Culto (Vocal); De Seguridad Interior y Narcotráfico (Presidente); De Sistemas, Medios de Comunicación y Libertad de Expresión (Vocal).
 - **Cross-party groups:** Grupo de Amistad con Estado de Israel (Integrante); Grupo de Amistad con Estados Unidos de América (Presidencia); Grupo de Amistad con Europea (Integrante); Grupo de Amistad con Japón (Integrante); Grupo de Amistad con Oceanía (Integrante); Grupo de Amistad con República de Azerbaiyán (Integrante); Grupo de Amistad con República de la India (Integrante); Grupo de Amistad con República Federal de Alemania (Integrante); Grupo de Amistad con República Italiana (Integrante); Grupo de Amistad con República Popular China (Integrante).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 198 of 198 recorded vote(s), 2025-12-26 to 2026-11-19.
+- **Plenary votes** (derived): cast a vote in 215 of 215 recorded vote(s), 2025-12-26 to 2026-11-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-11-19. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-11-27. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

@@ -25,7 +25,7 @@ Argentina, Senado. From the parliamentary monitor's store; positions are as the 
 
 ## Party history
 
-- Recorded at votes in the store: JUSTICIALISTA (first 26 December 2025, last 19 November 2026).
+- Recorded at votes in the store: JUSTICIALISTA (first 26 December 2025, last 26 November 2026).
 
 ## Votes on our ground (8)
 
@@ -54,9 +54,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 165 of 198 recorded vote(s) (33 absent), 2025-12-26 to 2026-11-19.
+- **Plenary votes** (derived): cast a vote in 180 of 215 recorded vote(s) (35 absent), 2025-12-26 to 2026-11-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-11-19. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-11-27. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

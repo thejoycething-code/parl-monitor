@@ -9,12 +9,11 @@ Argentina, Senado. From the parliamentary monitor's store; positions are as the 
 
 ## Length of service
 
-- Not in the service source read (ar-roster, 21 November 2026: each sitting member's current mandate on the Senate and Diputados rosters (the member's own mandate dates); earlier mandates are not read): nothing is said about this member's service.
+- Not in the service source read (ar-roster, 28 November 2026: each sitting member's current mandate on the Senate and Diputados rosters (the member's own mandate dates); earlier mandates are not read): nothing is said about this member's service.
 
 ## 5CA placement
 
-- prostitution and trafficking (Senado): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/ar-5ca-*.csv).
+Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
@@ -39,29 +38,6 @@ Every vote:
 | 18 Apr 2024 | AFIRMATIVO | UNIDAD CIUDADANA (at the vote) | [Acuerdos internacionales relacionados con el Mercosur, servicios aéreos, asistencia jurídica y tratados de extradición. Establecimiento del…](https://www.senado.gob.ar/votaciones/detalleActa/2443) | religious freedom, tier 2 |
 | 28 Sep 2023 | AFIRMATIVO | UNIDAD CIUDADANA (at the vote) | [Violencia digital hacia las mujeres. (ley Olimpia); on: PROYECTO DE LEY EN REVISION QUE MODIFICA SU SIMILAR 26.485 (PROTECCION INTEGRAL A L…](https://www.senado.gob.ar/votaciones/detalleActa/2429) · bill's areas | sex-based rights |
 | 28 Sep 2023 | AFIRMATIVO | UNIDAD CIUDADANA (at the vote) | [Proyectos varios relacionados a la salud. (; on: CATALFAMO Y OTROS: PROYECTO DE LEY QUE CREA EL "PROGRAMA NACIONAL REMEDIAR".](https://www.senado.gob.ar/votaciones/detalleActa/2427) · bill's areas | abortion |
-
-## Declared interests (14)
-
-| Category | Interest | Function | Paid | Period |
-|---|---|---|---|---|
-| Automotores en el pais | NISSAN/KICKS 1.6 EXCLUSIVE CVT/SEDAN 5 PUERTAS Año de Fabricación: 2021 -Fecha de ingreso al patrimonio: 10/2021 | origen: INGRESOS PROPIOS; titularidad: 100.00% | ARS 22.330.000,00 |  |
-| Bienes del hogar | Otros Bienes | origen: INGRESOS PROPIOS; titularidad: 100.00% | ARS 40.604.814,01 |  |
-| Creditos en el pais | COMUN Anticipos Bienes Personales | origen: INGRESOS PROPIOS; titularidad: 100.00% | ARS 0,01 |  |
-| Creditos en el pais | COMUN Retenciones AFIP | origen: INGRESOS PROPIOS; titularidad: 100.00% | ARS 12.537.294,48 |  |
-| Declaración jurada patrimonial integral 2024 (Anual) | Bienes al cierre: ARS 963.493.364,35; deudas al cierre: ARS 1.249.073,65; ingresos netos: ARS 47.963.329,00 | SENADORA DE LA PROVINCIA DE RIO NEGRO |  |  |
-| Deposito de dinero en el pais | CAJA DE AHORRO EN DOLARES (USA) | origen: INGRESOS PROPIOS | ARS 586.447,58 |  |
-| Deposito de dinero en el pais | CAJA DE AHORRO EN MONEDA LOCAL | origen: INGRESOS PROPIOS | ARS 20.640.189,01 |  |
-| Deposito de dinero en el pais | PLAZO FIJO MONEDA LOCAL | origen: INGRESOS PROPIOS | ARS 0,00 |  |
-| Dinero efectivo en el pais | DOLAR U.S.A. DOLARES | origen: INGRESOS PROPIOS; titularidad: 100.00% | ARS 32.484.904,00 |  |
-| Dinero efectivo en el pais | PESOS PESOS | origen: INGRESOS PROPIOS; titularidad: 100.00% | ARS 2.000,00 |  |
-| Inmuebles en el pais | Tipo: CASA -Destino: CASA HABITACION -Localidad: SAN CARLOS DE BARILOCHE -Fecha de ingreso al patrimonio: 01/07/2008 | origen: INGRESOS PROPIOS; titularidad: 100.00% | ARS 77.497.438,00 |  |
-| Inmuebles en el pais | Tipo: DEPARTAMENTO -Destino: INVERSION -Localidad: CIUDAD AUTONOMA DE BUENOS AIRES -Fecha de ingreso al patrimonio: 01/01/2023 | origen: INGRESOS PROPIOS; titularidad: 100.00% | ARS 388.280.237,25 |  |
-| Inmuebles en el pais | Tipo: DEPARTAMENTO -Destino: INVERSION -Localidad: CIUDAD AUTONOMA DE BUENOS AIRES -Fecha de ingreso al patrimonio: 10/01/2013 | origen: INGRESOS PROPIOS; titularidad: 100.00% | ARS 317.906.884,65 |  |
-| Inmuebles en el pais | Tipo: DEPARTAMENTO -Destino: INVERSION -Localidad: SAN CARLOS DE BARILOCHE -Fecha de ingreso al patrimonio: 10/04/2013 | origen: INGRESOS PROPIOS; titularidad: 100.00% | ARS 50.504.555,53 |  |
-
-From the public part of the member's 2024 Declaración Jurada Patrimonial Integral (Ley 25.188), published by the Oficina Anticorrupción as open data; the family group's file is never read.
-
-The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

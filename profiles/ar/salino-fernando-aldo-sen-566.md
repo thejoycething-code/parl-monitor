@@ -14,15 +14,11 @@ Argentina, Senado. From the parliamentary monitor's store; positions are as the 
 
 ## 5CA placement
 
-- abortion (Senado): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 months ago; thin (only 1 evidence item on record)).
-- marriage and family (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 months ago; neutral (spoke, no stance)).
-- parental rights and education (Senado): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 11 months ago; thin (only 1 evidence item on record)).
-- prostitution and trafficking (Senado): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/ar-5ca-*.csv): 3 of these 4 rest on speech readings.
+Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: JUSTICIA SOCIAL FEDERAL (first 23 February 2024, last 19 November 2026).
+- Recorded at votes in the store: JUSTICIA SOCIAL FEDERAL (first 23 February 2024, last 26 November 2026).
 
 ## Votes on our ground (6)
 
@@ -50,9 +46,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 193 of 198 recorded vote(s) (5 absent), 2025-12-26 to 2026-11-19.
+- **Plenary votes** (derived): cast a vote in 210 of 215 recorded vote(s) (5 absent), 2025-12-26 to 2026-11-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-11-19. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-11-27. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

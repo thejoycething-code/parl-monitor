@@ -29,6 +29,12 @@ Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Attendance
+
+- **Plenary votes** (derived): cast a vote in 172 of 175 recorded vote(s) (3 absent), 2025-12-17 to 2026-11-27.
+
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-11-27. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+
 ## Notes
 
 - Party: The bloc the Senate's acta names at each vote. Diputados votes are not collected (the chamber's site answers from nowhere we can reach).

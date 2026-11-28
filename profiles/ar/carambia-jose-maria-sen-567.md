@@ -19,7 +19,7 @@ Argentina, Senado. From the parliamentary monitor's store; positions are as the 
 
 ## Party history
 
-- Recorded at votes in the store: MOVERE SANTA CRUZ (first 23 February 2024, last 19 November 2026).
+- Recorded at votes in the store: MOVERE SANTA CRUZ (first 23 February 2024, last 26 November 2026).
 
 ## Votes on our ground (6)
 
@@ -38,17 +38,17 @@ Every vote:
 | 4 Jul 2024 | AFIRMATIVO | MOVERE SANTA CRUZ (at the vote) | [Modificación del art. 139 del Código Penal tipificando la sustracción y/o comercialización de menores de edad.; on: LOSADA Y GALARETTO: PRO…](https://www.senado.gob.ar/votaciones/detalleActa/2480) · **with us** (confirmed reading) · their vote meant: to adopt the amendment or part put to the vote (“EN GENERAL: Modificación del art. 139 del Código Penal tipificando la…”) on the text “Modificación del art. 139 del Código Penal tipificando la sustracción y/o…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 18 Apr 2024 | AFIRMATIVO | MOVERE SANTA CRUZ (at the vote) | [Acuerdos internacionales relacionados con el Mercosur, servicios aéreos, asistencia jurídica y tratados de extradición. Establecimiento del…](https://www.senado.gob.ar/votaciones/detalleActa/2443) | religious freedom, tier 2 |
 
-## Committees and groups (4)
+## Committees and groups (3)
 
-- **Committees:** De Infraestructura, Vivienda y Transporte (Vocal); De Legislación General (Vocal); De Minería, Energía y Combustibles (Vocal); De Trabajo y Previsión Social (Vocal).
+- **Committees:** De Infraestructura, Vivienda y Transporte (Vocal); De Minería, Energía y Combustibles (Vocal); De Trabajo y Previsión Social (Vocal).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 184 of 198 recorded vote(s) (14 absent), 2025-12-26 to 2026-11-19.
+- **Plenary votes** (derived): cast a vote in 199 of 215 recorded vote(s) (16 absent), 2025-12-26 to 2026-11-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-11-19. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-11-27. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

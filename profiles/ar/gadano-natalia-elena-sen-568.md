@@ -19,7 +19,7 @@ Argentina, Senado. From the parliamentary monitor's store; positions are as the 
 
 ## Party history
 
-- Recorded at votes in the store: MOVERE SANTA CRUZ (first 23 February 2024, last 19 November 2026).
+- Recorded at votes in the store: MOVERE SANTA CRUZ (first 23 February 2024, last 26 November 2026).
 
 ## Votes on our ground (6)
 
@@ -38,18 +38,18 @@ Every vote:
 | 4 Jul 2024 | AFIRMATIVO | MOVERE SANTA CRUZ (at the vote) | [Modificación del art. 139 del Código Penal tipificando la sustracción y/o comercialización de menores de edad.; on: LOSADA Y GALARETTO: PRO…](https://www.senado.gob.ar/votaciones/detalleActa/2480) · **with us** (confirmed reading) · their vote meant: to adopt the amendment or part put to the vote (“EN GENERAL: Modificación del art. 139 del Código Penal tipificando la…”) on the text “Modificación del art. 139 del Código Penal tipificando la sustracción y/o…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 18 Apr 2024 | AFIRMATIVO | MOVERE SANTA CRUZ (at the vote) | [Acuerdos internacionales relacionados con el Mercosur, servicios aéreos, asistencia jurídica y tratados de extradición. Establecimiento del…](https://www.senado.gob.ar/votaciones/detalleActa/2443) | religious freedom, tier 2 |
 
-## Committees and groups (15)
+## Committees and groups (16)
 
-- **Committees:** Banca de la Mujer (Vocal); De Agricultura, Ganadería y Pesca (Vocal); De Ambiente y Desarrollo Sustentable (Vocal); De Defensa Nacional (Vocal); De Industria y Comercio (Vicepresidenta); De Población y Desarrollo Humano (Vocal).
+- **Committees:** Banca de la Mujer (Vocal); De Agricultura, Ganadería y Pesca (Vocal); De Ambiente y Desarrollo Sustentable (Vocal); De Defensa Nacional (Vocal); De Industria y Comercio (Vicepresidenta); De Legislación General (Vocal); De Población y Desarrollo Humano (Vocal).
 - **Cross-party groups:** Grupo de Amistad con África del Norte y Medio Oriente (Integrante); Grupo de Amistad con Canadá (Presidencia); Grupo de Amistad con Estados Unidos de América (Integrante); Grupo de Amistad con Japón (Integrante); Grupo de Amistad con Reino de España (Integrante); Grupo de Amistad con Reino Unido de Gran Bretaña e Irlanda del Norte (Integrante); Grupo de Amistad con República de la India (Integrante); Grupo de Amistad con República Federal de Alemania (Integrante); Grupo de Amistad con República Popular China (Integrante).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 190 of 198 recorded vote(s) (8 absent), 2025-12-26 to 2026-11-19.
+- **Plenary votes** (derived): cast a vote in 205 of 215 recorded vote(s) (10 absent), 2025-12-26 to 2026-11-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-11-19. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-11-27. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

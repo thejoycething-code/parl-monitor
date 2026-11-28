@@ -22,6 +22,12 @@ Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 |---|---|---|---|---|
 | 5 Oct 2026 | MODIFICACION DEL CODIGO PENAL DE LA NACION, SOBRE AGRAVAMIENTO Y PRESCRIPCION DE PENAS POR DELITOS CONTRA LA INTEGRIDAD SEXUAL. | dip/5323-D-2026 | author | prostitution and trafficking |
 
+## Attendance
+
+- **Plenary votes** (derived): cast a vote in 175 of 175 recorded vote(s), 2025-12-17 to 2026-11-27.
+
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-11-27. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+
 ## Notes
 
 - Party: The bloc the Senate's acta names at each vote. Diputados votes are not collected (the chamber's site answers from nowhere we can reach).

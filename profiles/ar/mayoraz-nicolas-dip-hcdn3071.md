@@ -16,6 +16,25 @@ Argentina, Cámara de Diputados. From the parliamentary monitor's store; positio
 
 Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
+## Votes on our ground (9)
+
+Recorded positions (9): “AFIRMATIVO” 9.
+By area (every vote): prostitution and trafficking: “AFIRMATIVO” 9.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 14 Aug 2024 | AFIRMATIVO | LA LIBERTAD AVANZA (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ARTS. 13 AL 1…](https://votaciones.hcdn.gob.ar/pdf/acta/5294) | prostitution and trafficking, tier 2 |
+| 14 Aug 2024 | AFIRMATIVO | LA LIBERTAD AVANZA (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ART. 12.](https://votaciones.hcdn.gob.ar/pdf/acta/5293) | prostitution and trafficking, tier 2 |
+| 14 Aug 2024 | AFIRMATIVO | LA LIBERTAD AVANZA (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ARTS. 7 AL 11.](https://votaciones.hcdn.gob.ar/pdf/acta/5292) | prostitution and trafficking, tier 2 |
+| 14 Aug 2024 | AFIRMATIVO | LA LIBERTAD AVANZA (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ART. 6.](https://votaciones.hcdn.gob.ar/pdf/acta/5291) | prostitution and trafficking, tier 2 |
+| 14 Aug 2024 | AFIRMATIVO | LA LIBERTAD AVANZA (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ART. 5.](https://votaciones.hcdn.gob.ar/pdf/acta/5290) | prostitution and trafficking, tier 2 |
+| 14 Aug 2024 | AFIRMATIVO | LA LIBERTAD AVANZA (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ART. 4.](https://votaciones.hcdn.gob.ar/pdf/acta/5289) | prostitution and trafficking, tier 2 |
+| 14 Aug 2024 | AFIRMATIVO | LA LIBERTAD AVANZA (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ART. 3.](https://votaciones.hcdn.gob.ar/pdf/acta/5288) | prostitution and trafficking, tier 2 |
+| 14 Aug 2024 | AFIRMATIVO | LA LIBERTAD AVANZA (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ART. 2.](https://votaciones.hcdn.gob.ar/pdf/acta/5286) | prostitution and trafficking, tier 2 |
+| 14 Aug 2024 | AFIRMATIVO | LA LIBERTAD AVANZA (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. VOT EN GRAL.](https://votaciones.hcdn.gob.ar/pdf/acta/5285) | prostitution and trafficking, tier 2 |
+
 ## Bills and items on our ground they authored or introduced (1)
 
 | Date | Title | Key | Role | Areas |
@@ -27,6 +46,12 @@ Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 - **Committees:** Bicameral Permanente de la Defensoría del Pueblo (Vocal); Bicameral Permanente de Trámite Legislativo (Ley 26.122) (Vocal); Bicameral Permanente del Defensor de los Derechos de Niñas, Niños y Adolescentes (Ley 26.061) (Vicepresidente).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Attendance
+
+- **Plenary votes** (derived): cast a vote in 174 of 175 recorded vote(s) (1 absent), 2025-12-17 to 2026-11-27.
+
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-11-27. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

@@ -1,0 +1,43 @@
+# SCALESI, JUAN CARLOS
+
+Argentina, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Argentina members](index.md).
+
+- **Party:** Consenso Federal; latest seen in the member list
+- **Constituency or region:** Rio Negro
+- **Source id:** `dip/HCDN1040`
+
+## Length of service
+
+- **Last period ended:** 9 December 2011
+- **Periods:** at least from 10 December 2007 to 9 December 2011 (Cámara de Diputados; Consenso Federal)
+- **What the source covers:** each sitting member's current mandate on the Senate and Diputados rosters (the member's own mandate dates); earlier mandates are not read. Service outside it is not in it, and nothing here says whether this is a first term.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: Consenso Federal (first 18 March 2010, last 1 December 2011).
+
+## Votes on our ground (7)
+
+Recorded positions (7): “AUSENTE” 3, “AFIRMATIVO” 2, “ABSTENCION” 1, “NEGATIVO” 1.
+By area (every vote): assisted dying: “AUSENTE” 1; sex-based rights: “ABSTENCION” 1, “AFIRMATIVO” 1, “AUSENTE” 1, “NEGATIVO” 1; marriage and family: “AUSENTE” 1; surrogacy and embryology: “AFIRMATIVO” 1.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 1 Dec 2011 | AFIRMATIVO | Consenso Federal (at the vote) | [Fertilización Asistida. Incorporar al programa médico obligatorio la infertilidad como enfermedad y su tratamiento.](https://votaciones.hcdn.gob.ar/proxy/pdf/2011/129OE07_09_R10.pdf) | surrogacy and embryology, tier 1 |
+| 1 Dec 2011 | AUSENTE | Consenso Federal (at the vote) | [Ley 26.529 - derechos del paciente en su relación con los profesionales e instituciones de la salud-. Incorporación de la muerte digna. Dic…](https://votaciones.hcdn.gob.ar/proxy/pdf/2011/129OE07_08_R10.pdf) | assisted dying, tier 1 |
+| 30 Nov 2011 | ABSTENCION | Consenso Federal (at the vote) | [Derecho a la Identidad de Género.](https://votaciones.hcdn.gob.ar/proxy/pdf/2011/129OE07_06_R10.pdf) | sex-based rights, tier 1 |
+| 30 Nov 2011 | NEGATIVO | Consenso Federal (at the vote) | [Derecho a la Identidad de Género.](https://votaciones.hcdn.gob.ar/proxy/pdf/2011/129OE07_05_R10.pdf) | sex-based rights, tier 1 |
+| 30 Nov 2011 | AFIRMATIVO | Consenso Federal (at the vote) | [Derecho a la Identidad de Género.](https://votaciones.hcdn.gob.ar/proxy/pdf/2011/129OE07_04_R10.pdf) | sex-based rights, tier 1 |
+| 7 Sep 2011 | AUSENTE | Consenso Federal (at the vote) | [Convención Interamericana para prevenir, sancionar y erradicar la violencia contra la mujer, aprobada por la Asamblea General de la Organiz…](https://votaciones.hcdn.gob.ar/proxy/pdf/2011/129OE06_02_R08.pdf) | sex-based rights, tier 2 |
+| 5 May 2010 | AUSENTE | Consenso Federal (at the vote) | [Proyecto de Ley sobre modificaciones al Código Civil, sobre matrimonio.](https://votaciones.hcdn.gob.ar/proxy/pdf/2010/128OE04_01_R07.pdf) | marriage and family, tier 2 |
+
+## Notes
+
+- Party: The bloc the Senate's acta names at each vote. Diputados votes are not collected (the chamber's site answers from nowhere we can reach).
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

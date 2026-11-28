@@ -2,13 +2,14 @@
  "ar-codigo-civil-y-comercial-de-la-nacion-ley-26994-dip-4642-d-2026": {
   "changelog": [
    "2026-10-29 tools/country_briefs.py drafted every cell",
-   "2026-10-31 tools/country_briefs.py refreshed by the builder"
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-28 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "9bdade5ffe2e7bdd962403e30752f6c59a0462a26ec1b92ff719ac158db5d524",
+  "content": "2f40f5294101110fb37255f047ab9bc303312b57fe1b7dc9b9f21c98424b34f2",
   "generated": "2026-10-29",
   "key": "dip/4642-D-2026",
   "ready": false,
-  "sha": "3bb9ce055c2c251ec912993d13ba7027c9a66c3cbdba3235fa0dc3d9c86d62db",
+  "sha": "0aba116104a91f4a3e6ada6a3892e119b312cedcc36f6bdb8b047ab86d90af47",
   "title": "CODIGO CIVIL Y COMERCIAL DE LA NACION - LEY 26994 -. MODIFICACIONES SOBRE EMANCIPACION, NULIDAD MATRIMONIAL Y RESPONSABILIDAD PARENTAL."
  },
  "ar-codigo-penal-de-la-nacion-modificaciones-sobre-t-dip-3943-d-2026": {
@@ -45,25 +46,27 @@
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
    "2026-10-24 tools/country_briefs.py refreshed by the builder",
    "2026-10-29 tools/country_briefs.py refreshed by the builder",
-   "2026-10-31 tools/country_briefs.py refreshed by the builder"
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-28 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "7b967ceb1a8774e5b7abbad78fc94c3c65097a4e6dc128902f3ceac60395fe59",
+  "content": "abc6f31c3a50ac7df514467ef3a3a1839a5f48cab0d160426989dadd4e4a78a1",
   "generated": "2026-10-10",
   "key": "dip/5270-D-2026",
   "ready": false,
-  "sha": "3889162d0d811f2e86b9ea4507980a51eb8963a2ba62b4d3a6d4d9fe30ab1283",
+  "sha": "2d11682fba95129897cf38ba113bd1519352142646e1b5c645867426502f1665",
   "title": "EXPRESAR BENEPLACITO POR EL 20° ANIVERSARIO DE LA LEY 26150 DE EDUCACION SEXUAL INTEGRAL (ESI), SANCIONADA EL 4 DE OCTUBRE DE 2006."
  },
  "ar-expresar-beneplacito-por-el-comunicado-del-colec-dip-4772-d-2026": {
   "changelog": [
    "2026-10-29 tools/country_briefs.py drafted every cell",
-   "2026-10-31 tools/country_briefs.py refreshed by the builder"
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-28 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "bba4d63e06120d080f738812644037e9f53b61cebf90af1a9b0d6dca8ce813a7",
+  "content": "8eee4b1d5cc4c1940d6ddd8680a38c17b97aa53b57e59a5e4655253c601b8f6d",
   "generated": "2026-10-29",
   "key": "dip/4772-D-2026",
   "ready": false,
-  "sha": "832a69388f079028c05e8c32a18af192311562f287013ac9e3534e7a7fd2d13f",
+  "sha": "d6921f681249cfb7358a7b8bcfa59f2f9f1bc69fcbea72b1a72800ccbfcebdc2",
   "title": "EXPRESAR BENEPLACITO POR EL COMUNICADO DEL COLECTIVO ECUMENICO \"SORORIDAD Y FE\" MENIFESTANDO SU RECHAZO A LAS LLAMADAS \"TERAPIAS DE CONVERSION\"."
  },
  "ar-expresar-beneplacito-por-el-vigesimo-aniversario-dip-5342-d-2026": {
@@ -72,49 +75,53 @@
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
    "2026-10-24 tools/country_briefs.py refreshed by the builder",
    "2026-10-29 tools/country_briefs.py refreshed by the builder",
-   "2026-10-31 tools/country_briefs.py refreshed by the builder"
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-28 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "2be2fe7494511ce06fb8662ac5eef6749c0353cbad2220377568b6359d4a744d",
+  "content": "25374ccfff77797414638f0b5c6be1faff04fb3b9fd7da001840366e112abdf6",
   "generated": "2026-10-10",
   "key": "dip/5342-D-2026",
   "ready": false,
-  "sha": "23bd0b18b9ef383e1656db5e60e4b6ca5f98cc557dff48ccdd35e33cddc6a3d2",
+  "sha": "6cc3f13ac51a3e8593ee3b4b22c0c572977a2c401d464bd7ddc6e380a3d609ae",
   "title": "EXPRESAR BENEPLÁCITO POR EL VIGÉSIMO ANIVERSARIO DE LA SANCIÓN DE LA LEY 26150, DE EDUCACIÓN SEXUAL INTEGRAL, Y EXHORTAR AL PODER EJECUTIVO NACIONAL A GARANTIZAR SU EFECTIVO CUMPLIMIENTO."
  },
  "ar-expresar-beneplacito-por-la-adhesion-de-la-repub-dip-4139-d-2026": {
   "changelog": [
    "2026-10-29 tools/country_briefs.py drafted every cell",
-   "2026-10-31 tools/country_briefs.py refreshed by the builder"
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-28 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "40e69f15314f4025f97abf75b3faccc9cd0df8f62d75dc9156cac0543c846274",
+  "content": "9b1cdc2b2e779cf117c523c7407bc3501850566bb87fbec832154bd40c984e55",
   "generated": "2026-10-29",
   "key": "dip/4139-D-2026",
   "ready": false,
-  "sha": "906694a9dd60f0a16cda608c6dd9bdc2c40a4f4586780ef7f9417b3509e10cf6",
+  "sha": "202aef3df1db68ecdc31bb339699d6e2d89c612ef99242b3b5c4f34624bd39b4",
   "title": "EXPRESAR BENEPLACITO POR LA ADHESION DE LA REPUBLICA ARGENTINA A LA \"DECLARACION DEL CONSENSO DE GINEBRA SOBRE LA PROMOCION DE LA SALUD DE LA MUJER Y EL FORTALECIMIENTO DE LA FAMILIA\"."
  },
  "ar-pedido-de-informes-al-poder-ejecutivo-sobre-dive-dip-4645-d-2026": {
   "changelog": [
    "2026-10-29 tools/country_briefs.py drafted every cell",
-   "2026-10-31 tools/country_briefs.py refreshed by the builder"
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-28 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "570f3a6a0b6b7ddc56e515162c78d8f55477f7e942bfd3ea5d4ba34784590142",
+  "content": "fe2dbff744eea06c2c3566ce65792e111aec49a00d1c531fe3adf9c39b0e48f4",
   "generated": "2026-10-29",
   "key": "dip/4645-D-2026",
   "ready": false,
-  "sha": "5c2791b20b2acc4a49d024f5b2c2703117e731dbedc972cce9d3c94942cace55",
+  "sha": "ba217cb233c93ac9f69b4a6706225e5f0d8437b2e805927e2c4a027978c692a7",
   "title": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LA INCORPORACION DE LA REPUBLICA ARGENTINA A LA DECLARACION DEL CONSENSO DE GINEBRA SOBRE LA PROMOCION DE LA SALUD DE LA MUJER Y EL FORTALECIMIENTO DE LA FAMILIA."
  },
  "ar-regulacion-del-acceso-de-los-ninos-ninas-y-adole-dip-4477-d-2026": {
   "changelog": [
    "2026-10-29 tools/country_briefs.py drafted every cell",
-   "2026-10-31 tools/country_briefs.py refreshed by the builder"
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-28 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "fbab1d9eee644b6dc9708ced7554b13905af0f68f2a58e3b768455959afc399a",
+  "content": "3f8ee10ac7123fbfbfdfd6c93d766f72f576f23aa75c7bf7b952ca777ab9ea3d",
   "generated": "2026-10-29",
   "key": "dip/4477-D-2026",
   "ready": false,
-  "sha": "bb5256c8f90f4d08fbed6986d7a767fbd53658bac2cdf1b6decb73de0d5de419",
+  "sha": "957bab591502cadf58ad3e1db11e23b2fddf3c8668dc71155b67ea714c1db6bb",
   "title": "REGULACION DEL ACCESO DE LOS NIÑOS, NIÑAS Y ADOLESCENTES A LAS REDES SOCIALES. ESTABLECER LA MAYORIA DIGITAL A LOS QUINCE AÑOS."
  },
  "ar-reunion-conjunta-hcdn-2026-11-12-9ced7b0155": {

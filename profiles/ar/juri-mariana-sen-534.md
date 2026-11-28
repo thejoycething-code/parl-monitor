@@ -14,14 +14,11 @@ Argentina, Senado. From the parliamentary monitor's store; positions are as the 
 
 ## 5CA placement
 
-- free speech and civil liberties (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 19 months ago; neutral (spoke, no stance)).
-- prostitution and trafficking (Senado): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
-- sex-based rights (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 19 months ago; neutral (spoke, no stance)).
-- From the sheets (data/5ca/ar-5ca-*.csv): 2 of these 3 rest on speech readings.
+Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: UCR - UNIÓN CÍVICA RADICAL (first 13 April 2023, last 19 November 2026).
+- Recorded at votes in the store: UCR - UNIÓN CÍVICA RADICAL (first 13 April 2023, last 26 November 2026).
 
 ## Votes on our ground (8)
 
@@ -43,9 +40,9 @@ Every vote:
 | 28 Sep 2023 | AFIRMATIVO | UCR - UNIÓN CÍVICA RADICAL (at the vote) | [Violencia digital hacia las mujeres. (ley Olimpia); on: PROYECTO DE LEY EN REVISION QUE MODIFICA SU SIMILAR 26.485 (PROTECCION INTEGRAL A L…](https://www.senado.gob.ar/votaciones/detalleActa/2429) · bill's areas | sex-based rights |
 | 28 Sep 2023 | AFIRMATIVO | UCR - UNIÓN CÍVICA RADICAL (at the vote) | [Proyectos varios relacionados a la salud. (; on: CATALFAMO Y OTROS: PROYECTO DE LEY QUE CREA EL "PROGRAMA NACIONAL REMEDIAR".](https://www.senado.gob.ar/votaciones/detalleActa/2427) · bill's areas | abortion |
 
-## Committees and groups (17)
+## Committees and groups (16)
 
-- **Committees:** Banca de la Mujer (Vocal); De Acuerdos (Vocal); De Ciencia y Tecnología (Vocal); De Deporte (Vocal); De Economía Nacional e Inversión (Vocal); De Infraestructura, Vivienda y Transporte (Vocal); De Minería, Energía y Combustibles (Vocal); De Población y Desarrollo Humano (Vocal); De Presupuesto y Hacienda (Vocal); De Turismo (Presidenta).
+- **Committees:** Banca de la Mujer (Vocal); De Acuerdos (Vocal); De Ciencia y Tecnología (Vocal); De Deporte (Vocal); De Economía Nacional e Inversión (Vocal); De Infraestructura, Vivienda y Transporte (Vocal); De Minería, Energía y Combustibles (Vocal); De Presupuesto y Hacienda (Vocal); De Turismo (Presidenta).
 - **Cross-party groups:** Grupo de Amistad con Europea (Integrante); Grupo de Amistad con Georgia (Integrante); Grupo de Amistad con Oceanía (Integrante); Grupo de Amistad con Países limítrofes con Argentina (Integrante); Grupo de Amistad con Reino Unido de Gran Bretaña e Irlanda del Norte (Vicepresidencia); Grupo de Amistad con República Francesa (Presidencia); Grupo de Amistad con República Italiana (Integrante).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -68,9 +65,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 197 of 198 recorded vote(s) (1 absent), 2025-12-26 to 2026-11-19.
+- **Plenary votes** (derived): cast a vote in 214 of 215 recorded vote(s) (1 absent), 2025-12-26 to 2026-11-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-11-19. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-11-27. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 
