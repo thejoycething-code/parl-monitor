@@ -1,0 +1,6 @@
+{
+ "at": "2026-11-28T07:55:54+00:00",
+ "source": "iterable_export",
+ "text": "Pressure map: Iterable has signed the Mac Mini out, so this week's map was not refreshed. At the Mini, run: python3 tools/iterable_export.py --sign-in (in ~/runner/parl-monitor).",
+ "job": "pressure-map"
+}
