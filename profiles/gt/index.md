@@ -1,6 +1,6 @@
 # Guatemala: member profiles
 
-Store read 22 November 2026. 166 member(s) listed (sitting, or with a record), 164 with a record on our ground (a profile each); 40 vote(s) on our ground in the store.
+Store read 28 November 2026. 166 member(s) listed (sitting, or with a record), 164 with a record on our ground (a profile each); 40 vote(s) on our ground in the store.
 139 vote position(s) name someone not matched to exactly one listed member; they are shown under the printed name.
 
 | Member | Party | Chamber | Constituency or region | Votes | Authored | Questions |

@@ -4918,7 +4918,7 @@
       "sha256": "3fd54cba99ff7deabe8eb9d4c7009e977a7d05b099d4f718f507f9ba8bec4b07"
     },
     "2026-11-28": {
-      "bytes": 405417565,
+      "bytes": 406168185,
       "feeds": [
         "ar-agenda",
         "ar-rollcalls",
@@ -4960,6 +4960,7 @@
         "ec-rollcalls",
         "fr-chamber",
         "fr-rollcalls",
+        "gt-rollcalls",
         "hansard",
         "hn-rollcalls",
         "hr-agenda",
@@ -5010,11 +5011,10 @@
         "uy-rollcalls",
         "whatson"
       ],
-      "files": 23266,
-      "parts": 22,
-      "published_by": "local",
-      "published_utc": "2026-11-28T07:28:53Z",
-      "sha256": "b7e39318f6a3b4d2946193ca6028b3c35a978dd083851c93de1f8a8bf87e91da"
+      "files": 23311,
+      "published_by": "run 46121624544",
+      "published_utc": "2026-11-28T07:38:30Z",
+      "sha256": "4f4ed3a54616742225b77cd7c465d2fb995a68a283f69a5316ddd5e67d1452ad"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
