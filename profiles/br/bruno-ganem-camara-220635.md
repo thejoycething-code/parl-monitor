@@ -16,12 +16,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PODE (first 14 March 2023, last 14 October 2026).
+- Recorded at votes in the store: PODE (first 14 March 2023, last 25 November 2026).
 
 ## Votes on our ground (40)
 
@@ -56,10 +56,10 @@ The latest 20:
 
 20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (25)
+## Committees and groups (36)
 
-- **Committees:** **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família (Presidente, since 4 February 2026)** (on our ground: the Câmara's family committee (CPASF)); Comissão de Meio Ambiente e Desenvolvimento Sustentável (Titular, since 3 March 2026); Comissão Especial sobre o Plano Nacional de Educação 2024-2034 (PL 2614/24) (Suplente, since 25 April 2025).
-- **Cross-party groups:** **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar de Combate ao Câncer Infantil (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa do Livro, da Leitura e da Escrita (Membro); Frente Parlamentar em Defesa dos Animais (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Criança, do Adolescentes e dos Conselhos Tutelares (Membro); Frente Parlamentar Mista em Defesa dos Cuidados Paliativos (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
+- **Committees:** **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família (Presidente, since 4 February 2026)** (on our ground: the Câmara's family committee (CPASF)); Comissão de Meio Ambiente e Desenvolvimento Sustentável (Titular, since 3 March 2026).
+- **Cross-party groups:** **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar de Combate à Violência em Ambiente Digital contra Crianças e Adolescentes (Membro); Frente Parlamentar de Combate ao Câncer Infantil (Membro); Frente Parlamentar de Proteção às Pessoas com Transtorno do Espectro Autista (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa das Bacias Hidrográficas Brasileiras (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa do Benefício de Prestação Continuada (BPC) (Membro); Frente Parlamentar em Defesa do Livro, da Leitura e da Escrita (Membro); Frente Parlamentar em Defesa dos Animais (Membro); Frente Parlamentar em Defesa dos Municípios da Amazônia Legal (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar ESG na prática do Congresso Nacional (FPESG) (Membro); Frente Parlamentar Mista da Economia e Cidadania Digitais (Frente Digital) (Membro); Frente Parlamentar Mista da Energia Limpa (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista dos Portos Nacionais (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Criança, do Adolescentes e dos Conselhos Tutelares (Membro); Frente Parlamentar Mista em Defesa do Saneamento Público (Membro); Frente Parlamentar Mista em Defesa do Turismo - Frentur (Membro); Frente Parlamentar Mista em Defesa dos Cuidados Paliativos (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -88,9 +88,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 77 of 78 sitting(s), 2026-02-02 to 2026-11-05.
-- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 26 of 27 sitting(s), 2026-02-04 to 2026-11-04.
-- **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 20 of 24 sitting(s), 2026-03-04 to 2026-11-04.
+- **Plenary**: present at 85 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 30 of 31 sitting(s), 2026-02-04 to 2026-11-25.
+- **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 22 of 28 sitting(s), 2026-03-04 to 2026-11-26.
 - **Comissão de Trabalho**: attended 6 sitting(s) (not a member), 2026-04-29 to 2026-07-02.
 - **Comissão de Desenvolvimento Econômico**: attended 1 sitting(s) (not a member), 2026-05-13 to 2026-05-13.
 

@@ -9,7 +9,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -50,15 +50,15 @@ Every vote:
 | 21 Dec 2023 | Não | UNIÃO (at the vote) | [Rejeitado o Requerimento. Sim: 100; não: 275; total: 375.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 | 21 Dec 2023 | Não | UNIÃO (at the vote) | [Rejeitado o Requerimento. Sim: 106; não: 281; total: 387.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 
-## Committees and groups (9)
+## Committees and groups (13)
 
-- **Cross-party groups:** Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa das Universidades Públicas (Membro); Frente Parlamentar em Defesa do Futebol Feminino (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
+- **Cross-party groups:** Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar do Desporto Escolar (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa das Bacias Hidrográficas Brasileiras (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa das Universidades Públicas (Membro); Frente Parlamentar em Defesa do Futebol Feminino (Membro); Frente Parlamentar em Defesa do Mutualismo (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar ESG na prática do Congresso Nacional (FPESG) (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 14 of 78 sitting(s), 2026-02-02 to 2026-11-05.
+- **Plenary**: present at 14 of 86 sitting(s), 2026-02-02 to 2026-11-26.
 - **Comissão do Esporte**: attended 4 sitting(s) (not a member), 2026-02-04 to 2026-03-11.
 - **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 1 sitting(s) (not a member), 2026-02-24 to 2026-02-24.
 

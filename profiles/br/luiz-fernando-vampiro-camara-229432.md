@@ -9,7 +9,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -43,15 +43,15 @@ Every vote:
 | 28 May 2025 | Não | MDB (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei nº 3.224, de 2024, adotado pela relatora da Comissão de Previdência, Assistência Social, Infância…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 28 May 2025 | Sim | MDB (at the vote) | [Rejeitado o Requerimento. Sim: 64; Não: 197; Abstenção: 1; Total: 262.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consci…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-## Committees and groups (6)
+## Committees and groups (8)
 
-- **Cross-party groups:** Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa do Futebol Feminino (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro).
+- **Cross-party groups:** Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar Brasil - Israel (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Combate à Violência em Ambiente Digital contra Crianças e Adolescentes (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa do Futebol Feminino (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 1 of 78 sitting(s), 2026-02-02 to 2026-11-05.
+- **Plenary**: present at 1 of 86 sitting(s), 2026-02-02 to 2026-11-26.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -16,11 +16,18 @@ Party spells, as the source dates them: REDE (1 January 2019 to 13 December 2021
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+- conversion practices (Senado): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; thin (only 1 evidence item on record)).
+- free speech and civil liberties (Senado): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; conflicting (1 item point the other way)).
+- gender medicine and children (Senado): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; consistent (2 items)).
+- marriage and family (Senado): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (6 items)).
+- prostitution and trafficking (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 months ago; neutral (spoke, no stance)).
+- religious freedom (Senado): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; thin (only 1 evidence item on record)).
+- sex-based rights (Senado): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 18 months ago; consistent (10 items)).
+- From the sheets (data/5ca/br-5ca-*.csv): 7 of these 7 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: REDE (first 26 February 2019, last 9 December 2021); PT (first 14 December 2021, last 3 November 2026).
+- Recorded at votes in the store: REDE (first 26 February 2019, last 9 December 2021); PT (first 14 December 2021, last 18 November 2026).
 
 ## Votes on our ground (13)
 

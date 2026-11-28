@@ -9,23 +9,24 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
+- free speech and civil liberties (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-10-20; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-16; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 7 December 2010, last 31 March 2022).
+- Recorded at votes in the store: PSDB (first 23 February 2010, last 31 March 2022).
 
-## Votes on our ground (33)
+## Votes on our ground (34)
 
-Recorded positions (33): “Sim” 17, “Não” 15, “Obstrução” 1.
-By area (every vote): abortion: “Não” 7, “Sim” 3; parental rights and education: “Sim” 2; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 8, “Não” 4, “Obstrução” 1; surrogacy and embryology: “Não” 1; gambling and betting: “Sim” 3, “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 31 vote(s): followed 29, differed 2.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (34): “Sim” 18, “Não” 15, “Obstrução” 1.
+By area (every vote): abortion: “Não” 7, “Sim” 4; parental rights and education: “Sim” 2; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 8, “Não” 4, “Obstrução” 1; surrogacy and embryology: “Não” 1; gambling and betting: “Sim” 3, “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 32 vote(s): followed 29, differed 2, free vote 1.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 2, against us 2 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -52,7 +53,7 @@ The latest 20:
 | 6 Jul 2021 | Sim | PSDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 428; não: 8; total: 436.; on: PL 2112/2021: Altera a Lei nº 14.124, de 10 de m…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2288319) · bill's areas · party line: Sim | abortion, tier 2 |
 | 4 May 2021 | Não | PSDB (at the vote) | [Rejeitada a Emenda de Plenário nº 3. Sim: 53; não: 364; abstenção: 1; total: 418.; on: PL 2462/1991: Define os crimes contra o Estado Democ…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=18156) · bill's areas · party line: Não | religious freedom, tier 2 |
 
-13 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+14 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

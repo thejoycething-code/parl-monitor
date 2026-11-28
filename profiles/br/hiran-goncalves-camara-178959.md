@@ -9,24 +9,25 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
-- parental rights and education (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-10-20; weak (automatic verdict, not signed off)).
+- parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-16; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PMN (first 25 March 2015, last 24 November 2015); PMB (first 15 December 2015, last 2 March 2016); S.PART. (first 9 March 2016, last 17 March 2016); PP (first 21 March 2016, last 21 December 2022).
+- Recorded at votes in the store: PMN (first 3 February 2015, last 24 November 2015); PMB (first 15 December 2015, last 2 March 2016); S.PART. (first 9 March 2016, last 17 March 2016); PP (first 21 March 2016, last 21 December 2022).
 
-## Votes on our ground (82)
+## Votes on our ground (83)
 
-Recorded positions (82): “Sim” 44, “Não” 38.
-By area (every vote): abortion: “Sim” 9, “Não” 5; sex-based rights: “Sim” 3; parental rights and education: “Não” 7, “Sim” 6; free speech and civil liberties: “Sim” 2; religious freedom: “Sim” 12, “Não” 8; marriage and family: “Não” 13, “Sim” 8; surrogacy and embryology: “Sim” 2; gambling and betting: “Não” 5, “Sim” 4.
+Recorded positions (83): “Sim” 45, “Não” 38.
+By area (every vote): abortion: “Sim” 10, “Não” 5; sex-based rights: “Sim” 3; parental rights and education: “Não” 7, “Sim” 6; free speech and civil liberties: “Sim” 2; religious freedom: “Sim” 12, “Não” 8; marriage and family: “Não” 13, “Sim” 8; surrogacy and embryology: “Sim” 2; gambling and betting: “Não” 5, “Sim” 4.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 64 vote(s): followed 61, differed 2, free vote 1.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 7, against us 1 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -53,7 +54,7 @@ The latest 20:
 | 23 Feb 2022 | Sim | PP (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei 442, de 1991, adotada pelo relator da Comissão Especial, ressalvados os Destaque…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
 | 23 Feb 2022 | Não | PP (at the vote) | [Rejeitado o Requerimento. Sim: 211; não: 243; abstenção: 1; total: 455.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , ref…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não | gambling and betting, tier 2 |
 
-62 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+63 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -17,19 +17,19 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - free speech and civil liberties (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
 - parental rights and education (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PMDB (first 16 February 2016, last 10 April 2018); DEM (first 11 April 2018, last 17 November 2021); PSD (first 5 April 2022, last 14 October 2026).
+- Recorded at votes in the store: PMDB (first 16 February 2011, last 10 April 2018); DEM (first 11 April 2018, last 17 November 2021); PSD (first 5 April 2022, last 23 November 2026).
 
-## Votes on our ground (54)
+## Votes on our ground (55)
 
-Recorded positions (54): “Sim” 38, “Não” 16.
-By area (every vote): abortion: “Sim” 8; sex-based rights: “Sim” 1; parental rights and education: “Sim” 10, “Não” 2; free speech and civil liberties: “Sim” 2; religious freedom: “Sim” 12, “Não” 4; marriage and family: “Não” 8, “Sim” 8; gambling and betting: “Não” 2, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 30 vote(s): followed 23, differed 6, free vote 1.
-With us or against us, on the 8 recorded vote(s) with a verdict: with us 5, against us 3 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (55): “Sim” 38, “Não” 17.
+By area (every vote): abortion: “Sim” 8; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Sim” 10, “Não” 2; free speech and civil liberties: “Sim” 2; religious freedom: “Sim” 12, “Não” 4; marriage and family: “Não” 8, “Sim” 8; gambling and betting: “Não” 2, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 31 vote(s): followed 24, differed 6, free vote 1.
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 5, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,12 +56,12 @@ The latest 20:
 | 30 Oct 2023 | Sim | PSD (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 401; não: 37; total: 438.; on: PL 2275/2022: Dispõe sobre medidas para prevenç…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2391621) · bill's areas | abortion, tier 2 |
 | 1 Aug 2023 | Sim | PSD (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 328; não: 48; total: 376.; on: PL 1037/2023: Altera a Lei nº 8.036, de 11 de m…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2350875) · bill's areas | abortion, tier 2 |
 
-34 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+35 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (20)
+## Committees and groups (32)
 
 - **Committees:** Comissão de Finanças e Tributação (Titular, since 18 March 2026); Comissão de Segurança Pública e Combate ao Crime Organizado (Titular, since 3 February 2026).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Apoio ao Produtor de Leite (Membro); Frente Parlamentar em Defesa do Futebol Feminino (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa da Transição Climática Justa (Membro); Frente Parlamentar Mista em Defesa das APAES (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar da Vacina - FPV (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar de Combate à Violência em Ambiente Digital contra Crianças e Adolescentes (Membro); Frente Parlamentar de Representação dos Importadores e Comércio Internacional (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Apoio ao Produtor de Leite (Membro); Frente Parlamentar em Defesa do Futebol Feminino (Membro); Frente Parlamentar em Defesa do Mutualismo (Membro); Frente Parlamentar ESG na prática do Congresso Nacional (FPESG) (Membro); Frente Parlamentar Mista da Causa QESA (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista de Fiscalização, Integridade e Transparência - FIT (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa da Transição Climática Justa (Membro); Frente Parlamentar Mista em Defesa das APAES (Membro); Frente Parlamentar Mista pela Transparência Pública (Membro); Frente Parlamentar Mista pelo Fortalecimento das Entidades Fechadas de Previdência Complementar (EFPC) (Membro); Frente Parlamentar para a Modernização do Futebol Brasileiro (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -86,9 +86,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 73 of 78 sitting(s), 2026-02-02 to 2026-11-05.
-- **Comissão de Finanças e Tributação**: attended 6 of 29 sitting(s), 2026-03-19 to 2026-11-04.
-- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 0 of 29 sitting(s), 2026-02-03 to 2026-10-27.
+- **Plenary**: present at 78 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 0 of 35 sitting(s), 2026-02-03 to 2026-11-25.
+- **Comissão de Finanças e Tributação**: attended 6 of 33 sitting(s), 2026-03-19 to 2026-11-25.
 - **Grupo de Trabalho sobre Comercialização de Suplementos Alimentares**: attended 1 sitting(s) (not a member), 2026-03-24 to 2026-03-24.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

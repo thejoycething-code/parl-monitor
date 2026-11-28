@@ -9,7 +9,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -20,11 +20,11 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - Recorded at votes in the store: PSL (first 12 February 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 16 March 2022); PL (first 22 March 2022, last 21 December 2022).
 
-## Votes on our ground (66)
+## Votes on our ground (67)
 
-Recorded positions (66): “Sim” 31, “Não” 29, “Abstenção” 6.
-By area (every vote): abortion: “Não” 12, “Sim” 8; sex-based rights: “Não” 1; parental rights and education: “Sim” 2, “Não” 1; religious freedom: “Sim” 13, “Não” 5; marriage and family: “Não” 9, “Sim” 9; gambling and betting: “Abstenção” 6, “Não” 2, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 65 vote(s): followed 54, differed 11.
+Recorded positions (67): “Sim” 31, “Não” 30, “Abstenção” 6.
+By area (every vote): abortion: “Não” 12, “Sim” 8; sex-based rights: “Não” 2; parental rights and education: “Sim” 2, “Não” 1; religious freedom: “Sim” 13, “Não” 5; marriage and family: “Não” 9, “Sim” 9; gambling and betting: “Abstenção” 6, “Não” 2, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 66 vote(s): followed 55, differed 11.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 16 Feb 2022 | Não | PSL (at the vote) | [Rejeitado o Requerimento. Sim: 115; não: 286; abstenção: 1; total: 402.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, p…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
 | 16 Feb 2022 | Não | PSL (at the vote) | [Rejeitado o Requerimento. Sim: 113; não: 288; abstenção: 1; total: 402.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, p…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
 
-46 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+47 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

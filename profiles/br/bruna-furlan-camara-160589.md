@@ -9,23 +9,24 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
-- religious freedom (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-16; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/br-5ca-*.csv).
+- free speech and civil liberties (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; thin (only 1 evidence item on record)).
+- religious freedom (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 years ago; consistent (2 items)).
+- From the sheets (data/5ca/br-5ca-*.csv): 2 of these 2 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 20 March 2012, last 21 December 2022).
+- Recorded at votes in the store: PSDB (first 15 February 2011, last 21 December 2022).
 
-## Votes on our ground (56)
+## Votes on our ground (58)
 
-Recorded positions (56): “Sim” 27, “Não” 22, “Abstenção” 6, “Obstrução” 1.
-By area (every vote): abortion: “Sim” 7, “Não” 6; sex-based rights: “Sim” 1; parental rights and education: “Sim” 1; free speech and civil liberties: “Não” 2; religious freedom: “Sim” 12, “Não” 4, “Obstrução” 1; marriage and family: “Não” 9, “Sim” 6; surrogacy and embryology: “Sim” 1; gambling and betting: “Abstenção” 6, “Não” 2, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 53 vote(s): followed 43, differed 10.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (58): “Sim” 28, “Não” 23, “Abstenção” 6, “Obstrução” 1.
+By area (every vote): abortion: “Sim” 8, “Não” 6; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Sim” 1; free speech and civil liberties: “Não” 2; religious freedom: “Sim” 12, “Não” 4, “Obstrução” 1; marriage and family: “Não” 9, “Sim” 6; surrogacy and embryology: “Sim” 1; gambling and betting: “Abstenção” 6, “Não” 2, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 55 vote(s): followed 44, differed 10, free vote 1.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 2, against us 2 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -52,7 +53,7 @@ The latest 20:
 | 24 Nov 2021 | Sim | PSDB (at the vote) | [Rejeitada a Emenda do Senado Federal nº 3. Sim: 178; não: 234; total: 412.; on: PLP 134/2019: Estabelece as condições legais requeridas pel…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas · party line: Sim | religious freedom, tier 2 |
 | 24 Nov 2021 | Sim | PSDB (at the vote) | [Rejeitada a Emenda do Senado Federal nº 2. Sim: 58; não: 269; total: 327.; on: PLP 134/2019: Estabelece as condições legais requeridas pelo…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas · party line: Sim | religious freedom, tier 2 |
 
-36 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+38 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

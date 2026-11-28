@@ -9,24 +9,26 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
+- abortion (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; thin (only 1 evidence item on record)).
+- free speech and civil liberties (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-10-20; weak (automatic verdict, not signed off)).
 - parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-16; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/br-5ca-*.csv).
+- From the sheets (data/5ca/br-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 10 May 2011, last 22 February 2022); UNIÃO (first 7 July 2021, last 21 December 2022).
+- Recorded at votes in the store: DEM (first 15 February 2011, last 22 February 2022); UNIÃO (first 7 July 2021, last 21 December 2022).
 
-## Votes on our ground (68)
+## Votes on our ground (69)
 
-Recorded positions (68): “Sim” 42, “Não” 25, “Obstrução” 1.
-By area (every vote): abortion: “Sim” 11, “Não” 5, “Obstrução” 1; sex-based rights: “Sim” 1; parental rights and education: “Não” 4, “Sim” 3; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 17, “Não” 5; marriage and family: “Não” 7, “Sim” 4, “Obstrução” 1; surrogacy and embryology: “Sim” 1; gambling and betting: “Sim” 4, “Não” 3.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 63 vote(s): followed 45, differed 17, free vote 1.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (69): “Sim” 42, “Não” 26, “Obstrução” 1.
+By area (every vote): abortion: “Sim” 11, “Não” 6, “Obstrução” 1; sex-based rights: “Sim” 1; parental rights and education: “Não” 4, “Sim” 3; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 17, “Não” 5; marriage and family: “Não” 7, “Sim” 4, “Obstrução” 1; surrogacy and embryology: “Sim” 1; gambling and betting: “Sim” 4, “Não” 3.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 64 vote(s): followed 45, differed 18, free vote 1.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -53,11 +55,11 @@ The latest 20:
 | 16 Dec 2021 | Sim | DEM (at the vote) | [Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 200, de 2016. Sim: 376; não: 30; abstenção: 5; total: 411.; on: PEC 200/…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080470) · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 2 |
 | 16 Dec 2021 | Sim | DEM (at the vote) | [Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 200, de 2016. Sim: 393; não: 37; abstenção: 4; total: 434.; on: PEC 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080470) · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 2 |
 
-48 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+49 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary**: present at 0 of 75 sitting(s), 2026-02-10 to 2026-11-05.
+- **Plenary**: present at 0 of 83 sitting(s), 2026-02-10 to 2026-11-26.
 - **Representação Brasileira no Parlamento do Mercosul**: attended 1 sitting(s) (not a member), 2026-02-10 to 2026-02-10.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

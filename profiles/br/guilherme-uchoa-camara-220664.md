@@ -16,12 +16,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSB (first 14 March 2023, last 25 March 2026); PSD (first 8 April 2026, last 14 October 2026).
+- Recorded at votes in the store: PSB (first 14 March 2023, last 25 March 2026); PSD (first 8 April 2026, last 25 November 2026).
 
 ## Votes on our ground (34)
 
@@ -57,19 +57,20 @@ The latest 20:
 
 14 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (18)
+## Committees and groups (24)
 
 - **Committees:** Comissão de Relações Exteriores e de Defesa Nacional (Suplente, since 17 April 2026); Comissão de Viação e Transportes (Titular, since 22 April 2026); Comissão Especial da Imunidade sobre IPVA de Veículos Específicos (PEC 072/23) (Titular, since 20 October 2025); Comissão Especial da Imunidade Tributária (PEC005/23) (Titular, since 7 February 2024).
-- **Cross-party groups:** **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Combate ao Câncer Infantil (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista de Enfrentamento as IST/HIV/AIDS e Hepatites Virais (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa das APAES (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa dos Fretadores - FrenFret (Membro); Frente Parlamentar para o Fortalecimento do Nordeste (Membro).
+- **Cross-party groups:** **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Combate ao Câncer Infantil (Membro); Frente Parlamentar em Defesa da Cirurgia Reparadora de Pessoas com Fissura Labiopalatina (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa das Cooperativas e Pequenos Laticínios do Brasil com Leite Nacional e da Pecuária Leiteira Brasileira (FPDCPLB) (Membro); Frente Parlamentar em Defesa do Nordeste (Membro); Frente Parlamentar Mista da Economia Criativa - FECriativa (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista de Enfrentamento as IST/HIV/AIDS e Hepatites Virais (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa das APAES (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa dos Direitos dos Povos Indígenas (Membro); Frente Parlamentar Mista em Defesa dos Fretadores - FrenFret (Membro); Frente Parlamentar para a Modernização do Futebol Brasileiro (Membro); Frente Parlamentar para o Fortalecimento do Nordeste (Membro).
 - **Other bodies:** SEC. DE PARTICIPAÇÃO,INTERAÇÃO E MÍDIAS DIGITAIS (Sec de Part Inter e Mídias Digitais, since 9 April 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 75 of 78 sitting(s), 2026-02-02 to 2026-11-05.
-- **Comissão de Viação e Transportes**: attended 15 of 28 sitting(s), 2026-04-28 to 2026-11-04.
-- **Comissão de Relações Exteriores e de Defesa Nacional**: attended 8 of 17 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-11-04.
+- **Plenary**: present at 83 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Comissão de Viação e Transportes**: attended 18 of 33 sitting(s), 2026-04-28 to 2026-11-25.
+- **Comissão de Relações Exteriores e de Defesa Nacional**: attended 11 of 22 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-11-25.
+- **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 2 sitting(s) (not a member), 2026-11-17 to 2026-11-17.
 - **Comissão de Desenvolvimento Econômico**: attended 2 sitting(s) (not a member), 2026-05-20 to 2026-05-20.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 1 sitting(s) (not a member), 2026-05-20 to 2026-05-20.
 

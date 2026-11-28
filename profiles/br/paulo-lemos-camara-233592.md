@@ -16,12 +16,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSOL (first 7 August 2025, last 8 April 2026); PT (first 15 April 2026, last 14 October 2026).
+- Recorded at votes in the store: PSOL (first 7 August 2025, last 8 April 2026); PT (first 15 April 2026, last 25 November 2026).
 
 ## Votes on our ground (18)
 
@@ -78,9 +78,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 57 of 57 sitting(s), 2026-04-07 to 2026-11-05.
-- **Comissão de Educação**: attended 22 of 47 sitting(s), 2026-04-29 to 2026-11-04.
-- **Comissão de Administração e Serviço Público**: attended 14 of 18 sitting(s), 2026-04-28 to 2026-08-04.
+- **Plenary**: present at 65 of 65 sitting(s), 2026-04-07 to 2026-11-26.
+- **Comissão de Educação**: attended 27 of 55 sitting(s), 2026-04-29 to 2026-11-25.
+- **Comissão de Administração e Serviço Público**: attended 19 of 23 sitting(s), 2026-04-28 to 2026-11-23.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 4 sitting(s) (not a member), 2026-07-15 to 2026-09-01.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 1 sitting(s) (not a member), 2026-05-05 to 2026-05-05.
 - **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 1 sitting(s) (not a member), 2026-04-28 to 2026-04-28.

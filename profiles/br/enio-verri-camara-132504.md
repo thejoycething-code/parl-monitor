@@ -9,24 +9,25 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
+- free speech and civil liberties (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; conflicting (1 item point the other way)).
 - parental rights and education (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-16; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/br-5ca-*.csv).
+- From the sheets (data/5ca/br-5ca-*.csv): 1 of these 3 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 25 March 2015, last 21 December 2022).
+- Recorded at votes in the store: PT (first 3 February 2015, last 21 December 2022).
 
-## Votes on our ground (70)
+## Votes on our ground (72)
 
-Recorded positions (70): “Sim” 46, “Não” 19, “Obstrução” 5.
-By area (every vote): abortion: “Sim” 12, “Não” 3; sex-based rights: “Sim” 1; parental rights and education: “Não” 5, “Obstrução” 3, “Sim” 3; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 17, “Não” 7, “Obstrução” 2; marriage and family: “Sim” 4, “Não” 1; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Sim” 8, “Não” 2.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 70 vote(s): followed 66, differed 1, free vote 3.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 2, against us 2 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (72): “Sim” 47, “Não” 20, “Obstrução” 5.
+By area (every vote): abortion: “Sim” 12, “Não” 4; sex-based rights: “Sim” 2; parental rights and education: “Não” 5, “Obstrução” 3, “Sim” 3; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 17, “Não” 7, “Obstrução” 2; marriage and family: “Sim” 4, “Não” 1; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Sim” 8, “Não” 2.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 72 vote(s): followed 68, differed 1, free vote 3.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 4, against us 2 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -53,11 +54,11 @@ The latest 20:
 | 24 Feb 2022 | Sim | PT (at the vote) | [Rejeitada a Emenda de Plenário nº 37. Sim: 162; não: 224; abstenção: 5; total: 391.; on: PL 2234/2022: Revoga os dispositivos legais que me…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
 | 23 Feb 2022 | Não | PT (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei 442, de 1991, adotada pelo relator da Comissão Especial, ressalvados os Destaque…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não | gambling and betting, tier 2 |
 
-50 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+52 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (4)
+## Committees and groups (7)
 
-- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa dos Cuidados Paliativos (Membro).
+- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Lavoura Cacaueira, da CEPLAC e do Cacau Cabruca (Membro); Frente Parlamentar Mista em Defesa do Turismo - Frentur (Membro); Frente Parlamentar Mista em Defesa dos Cuidados Paliativos (Membro); Frente Parlamentar Mista em Defesa dos Direitos dos Povos Indígenas (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -17,19 +17,19 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
 - parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PR (first 28 April 2015, last 21 May 2019); PL (first 22 May 2019, last 14 October 2026).
+- Recorded at votes in the store: PR (first 3 February 2015, last 21 May 2019); PL (first 22 May 2019, last 25 November 2026).
 
-## Votes on our ground (135)
+## Votes on our ground (137)
 
-Recorded positions (135): “Não” 69, “Sim” 66.
-By area (every vote): abortion: “Não” 15, “Sim” 14; sex-based rights: “Não” 2, “Sim” 1; parental rights and education: “Não” 12, “Sim” 9; free speech and civil liberties: “Não” 5, “Sim” 2; religious freedom: “Sim” 21, “Não” 13; marriage and family: “Não” 13, “Sim” 11; surrogacy and embryology: “Não” 1, “Sim” 1; prostitution and trafficking: “Não” 1; gambling and betting: “Não” 9, “Sim” 9; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 127 vote(s): followed 108, differed 5, free vote 14.
-With us or against us, on the 14 recorded vote(s) with a verdict: with us 14, against us 0 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (137): “Não” 70, “Sim” 67.
+By area (every vote): abortion: “Não” 15, “Sim” 15; sex-based rights: “Não” 3, “Sim” 1; parental rights and education: “Não” 12, “Sim” 9; free speech and civil liberties: “Não” 5, “Sim” 2; religious freedom: “Sim” 21, “Não” 13; marriage and family: “Não” 13, “Sim” 11; surrogacy and embryology: “Não” 1, “Sim” 1; prostitution and trafficking: “Não” 1; gambling and betting: “Não” 9, “Sim” 9; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 129 vote(s): followed 109, differed 5, free vote 15.
+With us or against us, on the 17 recorded vote(s) with a verdict: with us 17, against us 0 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,12 +56,12 @@ The latest 20:
 | 8 Oct 2025 | Sim | PL (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 | 12 Aug 2025 | Não | PL (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
 
-115 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+117 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (26)
+## Committees and groups (44)
 
 - **Committees:** Comissão de Defesa dos Direitos das Pessoas com Deficiência (Suplente, since 3 February 2026); Comissão de Finanças e Tributação (Titular, since 18 March 2026); Comissão Mista de Orçamento (Suplente, since 16 June 2026).
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Combate ao Câncer Infantil (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Apoio ao Produtor de Leite (Membro); Frente Parlamentar em Defesa da BR-319, ligando Manaus, no Amazonas, a Porto Velho, em Rondônia (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar em Defesa dos Direitos dos Idosos (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Setor de Serviços - FPS (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista em Apoio ao Bambu - Frente do Bambu (Membro); Frente Parlamentar Mista em Apoio aos Consórcios Públicos (Membro); Frente Parlamentar Mista em Defesa da Transição Climática Justa (Membro); Frente Parlamentar Mista em Defesa das APAES (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar para o Fomento da Qualificação, Inclusão e Subsistência das Mulheres na Construção Civil (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar Brasil - Líbano (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Juventude (Membro); Frente Parlamentar de Combate ao Câncer Infantil (Membro); Frente Parlamentar de Proteção às Pessoas com Transtorno do Espectro Autista (Membro); Frente Parlamentar de Representação dos Importadores e Comércio Internacional (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Apoio ao Produtor de Leite (Membro); Frente Parlamentar em Defesa da BR-319, ligando Manaus, no Amazonas, a Porto Velho, em Rondônia (Membro); Frente Parlamentar em Defesa da Gestão e Revitalização do Rio São Francisco (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa das Zonas de Processamento de Exportação - ZPE com vista ao seu Desenvolvimento e Aprimoramento no Marco Legal (Membro); Frente Parlamentar em Defesa do Ciclista (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar em Defesa dos Direitos dos Idosos (Membro); Frente Parlamentar em Defesa dos Municípios da Amazônia Legal (Membro); Frente Parlamentar em Defesa dos Usuários do Sistema Único de Saúde (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista da Indústria (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista de Apoio e Fortalecimento das Defensorias Públicas dos Estados e da União (Membro); Frente Parlamentar Mista de Combate à Corrupção (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Setor de Serviços - FPS (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista dos Portos Nacionais (Membro); Frente Parlamentar Mista em Apoio ao Bambu - Frente do Bambu (Membro); Frente Parlamentar Mista em Apoio ao Programa Antártico Brasileiro (Membro); Frente Parlamentar Mista em Apoio aos Consórcios Públicos (Membro); Frente Parlamentar Mista em Defesa da Lavoura Cacaueira, da CEPLAC e do Cacau Cabruca (Membro); Frente Parlamentar Mista em Defesa da Transição Climática Justa (Membro); Frente Parlamentar Mista em Defesa das APAES (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Defesa e Valorização dos Servidores da Segurança Pública Civil (Membro); Frente Parlamentar Mista José Alencar para o Desenvolvimento da Indústria Têxtil e de Confecção do Brasil (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar para o Fomento da Qualificação, Inclusão e Subsistência das Mulheres na Construção Civil (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -79,10 +79,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 76 of 78 sitting(s), 2026-02-02 to 2026-11-05.
-- **Comissão de Finanças e Tributação**: attended 7 of 29 sitting(s), 2026-03-19 to 2026-11-04.
-- **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 0 of 26 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-11-03.
-- **Comissão Mista de Orçamento**: attended 1 of 9 sitting(s) as a substitute (Suplente), 2026-06-16 to 2026-11-03.
+- **Plenary**: present at 84 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Comissão de Finanças e Tributação**: attended 10 of 33 sitting(s), 2026-03-19 to 2026-11-25.
+- **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 0 of 29 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-11-17.
+- **Comissão Mista de Orçamento**: attended 1 of 17 sitting(s) as a substitute (Suplente), 2026-06-16 to 2026-11-25.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

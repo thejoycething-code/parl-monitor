@@ -15,21 +15,21 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-10-20; weak (automatic verdict, not signed off)).
 - parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 25 March 2015, last 7 April 2026); PSB (first 8 April 2026, last 14 October 2026).
+- Recorded at votes in the store: PP (first 3 February 2015, last 7 April 2026); PSB (first 8 April 2026, last 25 November 2026).
 
-## Votes on our ground (115)
+## Votes on our ground (116)
 
-Recorded positions (115): “Sim” 60, “Não” 55.
-By area (every vote): abortion: “Não” 13, “Sim” 13; sex-based rights: “Sim” 3; parental rights and education: “Não” 11, “Sim” 9; free speech and civil liberties: “Sim” 7, “Não” 2; religious freedom: “Sim” 18, “Não” 10; marriage and family: “Não” 9, “Sim” 7; surrogacy and embryology: “Não” 2, “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 8, “Sim” 4; drug decriminalisation: “Sim” 2.
+Recorded positions (116): “Sim” 60, “Não” 56.
+By area (every vote): abortion: “Não” 13, “Sim” 13; sex-based rights: “Sim” 3, “Não” 1; parental rights and education: “Não” 11, “Sim” 9; free speech and civil liberties: “Sim” 7, “Não” 2; religious freedom: “Sim” 18, “Não” 10; marriage and family: “Não” 9, “Sim” 7; surrogacy and embryology: “Não” 2, “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 8, “Sim” 4; drug decriminalisation: “Sim” 2.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 68 vote(s): followed 67, free vote 1.
-With us or against us, on the 13 recorded vote(s) with a verdict: with us 11, against us 2 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 13, against us 2 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,20 +56,20 @@ The latest 20:
 | 27 Oct 2025 | Sim | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 | 8 Oct 2025 | Não | PP (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 
-95 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+96 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (16)
+## Committees and groups (27)
 
 - **Committees:** Comissão de Finanças e Tributação (Titular, since 18 March 2026); Comissão de Minas e Energia (Suplente, since 3 February 2026).
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); Frente Parlamentar Brasil-América Latina, Caribe e África. (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Apoio ao Produtor de Leite (Membro); Frente Parlamentar Mista da Indústria de Máquinas e Equipamentos - FPMaq (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa da Propriedade Intelectual e Combate à Pirataria (Membro); Frente Parlamentar Mista em Defesa das APAES (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); Frente Parlamentar Brasil-América Latina, Caribe e África. (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Combate à Violência em Ambiente Digital contra Crianças e Adolescentes (Membro); Frente Parlamentar de Representação dos Importadores e Comércio Internacional (Membro); Frente Parlamentar do Desporto Escolar (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Apoio ao Produtor de Leite (Membro); Frente Parlamentar em Defesa do Benefício de Prestação Continuada (BPC) (Membro); Frente Parlamentar em Defesa do Nordeste (Membro); Frente Parlamentar em Defesa do Sistema de Modelagem da Informação da Construção (FPBIM) (Membro); Frente Parlamentar Mista da Economia e Cidadania Digitais (Frente Digital) (Membro); Frente Parlamentar Mista da Indústria de Máquinas e Equipamentos - FPMaq (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Lavoura Cacaueira, da CEPLAC e do Cacau Cabruca (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa da Propriedade Intelectual e Combate à Pirataria (Membro); Frente Parlamentar Mista em Defesa das APAES (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista José Alencar para o Desenvolvimento da Indústria Têxtil e de Confecção do Brasil (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 77 of 78 sitting(s), 2026-02-02 to 2026-11-05.
-- **Comissão de Minas e Energia**: attended 7 of 33 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-11-04.
-- **Comissão de Finanças e Tributação**: attended 9 of 29 sitting(s), 2026-03-19 to 2026-11-04.
+- **Plenary**: present at 85 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Comissão de Minas e Energia**: attended 10 of 39 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-11-26.
+- **Comissão de Finanças e Tributação**: attended 10 of 33 sitting(s), 2026-03-19 to 2026-11-25.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -15,12 +15,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **-** (against us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 14 March 2023, last 14 October 2026).
+- Recorded at votes in the store: MDB (first 14 March 2023, last 25 November 2026).
 
 ## Votes on our ground (35)
 
@@ -55,10 +55,10 @@ The latest 20:
 
 15 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (22)
+## Committees and groups (33)
 
 - **Committees:** Comissão de Desenvolvimento Urbano (Titular, since 4 February 2026); Comissão Externa sobre Obras Públicas Paralisadas e Inacabadas no País (Titular, since 17 March 2023).
-- **Cross-party groups:** Frente Parlamentar Brasil-China (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar em Apoio ao Produtor de Leite (Membro); Frente Parlamentar em Defesa da Saúde Mental e Emocional (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista de Soberania e Segurança Alimentar e Nutricional e de Combate à Fome no Brasil (Membro); Frente Parlamentar Mista do Setor de Serviços - FPS (Membro); Frente Parlamentar Mista em Apoio ao Bambu - Frente do Bambu (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa do profissional Nutricionista (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar para o Fortalecimento do Nordeste (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro).
+- **Cross-party groups:** Frente Parlamentar Brasil-China (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Apoio aos Conselhos Profissionais (Membro); Frente Parlamentar de Combate à Violência em Ambiente Digital contra Crianças e Adolescentes (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar de Prevenção de Desastres e Apoio Humanitário (Membro); Frente Parlamentar do Congresso Nacional BRICS (Membro); Frente Parlamentar do Norte (Membro); Frente Parlamentar do Serviço Notarial e Registral (Membro); Frente Parlamentar em Apoio ao Produtor de Leite (Membro); Frente Parlamentar em Defesa da Saúde Mental e Emocional (Membro); Frente Parlamentar Mista da Contabilidade Brasileira (FCB) (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Portos e Aeroportos (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista de Soberania e Segurança Alimentar e Nutricional e de Combate à Fome no Brasil (Membro); Frente Parlamentar Mista do Setor de Serviços - FPS (Membro); Frente Parlamentar Mista em Apoio ao Bambu - Frente do Bambu (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa das Práticas Integrativas e Complementares em Saúde e da Felicidade - Frente Holística (Membro); Frente Parlamentar Mista em Defesa do profissional Nutricionista (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista pela Transparência Pública (Membro); Frente Parlamentar para o Fortalecimento da COP-30 no Brasil (Membro); Frente Parlamentar para o Fortalecimento do Nordeste (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -81,8 +81,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 74 of 78 sitting(s), 2026-02-02 to 2026-11-05.
-- **Comissão de Desenvolvimento Urbano**: attended 20 of 27 sitting(s), 2026-02-04 to 2026-11-04.
+- **Plenary**: present at 82 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Comissão de Desenvolvimento Urbano**: attended 24 of 31 sitting(s), 2026-02-04 to 2026-11-25.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

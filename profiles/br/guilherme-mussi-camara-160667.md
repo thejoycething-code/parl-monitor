@@ -9,7 +9,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -18,14 +18,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PV (first 10 May 2011, last 10 May 2011); PSD (first 20 March 2012, last 20 March 2012); PP (first 25 March 2015, last 21 December 2022).
+- Recorded at votes in the store: PV (first 15 February 2011, last 19 October 2011); PSD (first 26 October 2011, last 12 June 2013); PP (first 7 August 2013, last 21 December 2022).
 
-## Votes on our ground (46)
+## Votes on our ground (47)
 
-Recorded positions (46): “Sim” 26, “Não” 20.
-By area (every vote): abortion: “Não” 8, “Sim” 7; parental rights and education: “Sim” 3, “Não” 1; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 9, “Não” 3; marriage and family: “Não” 1, “Sim” 1; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Não” 6, “Sim” 4.
+Recorded positions (47): “Sim” 27, “Não” 20.
+By area (every vote): abortion: “Não” 8, “Sim” 8; parental rights and education: “Sim” 3, “Não” 1; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 9, “Não” 3; marriage and family: “Não” 1, “Sim” 1; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Não” 6, “Sim” 4.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 32 vote(s): followed 31, differed 1.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 3, against us 1 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -52,7 +52,7 @@ The latest 20:
 | 16 Dec 2021 | Sim | PP (at the vote) | [Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 200, de 2016. Sim: 393; não: 37; abstenção: 4; total: 434.; on: PEC 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080470) · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 2 |
 | 6 Oct 2021 | Sim | PP (at the vote) | [Mantido o texto. Sim: 272; não: 108; total: 380.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, para disciplinar as ativ…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Sim | abortion, tier 2 |
 
-26 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+27 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

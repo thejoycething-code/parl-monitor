@@ -15,19 +15,20 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
+- free speech and civil liberties (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-10-20; weak (automatic verdict, not signed off)).
 - parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PTdoB (first 10 May 2011, last 20 September 2017); AVANTE (first 26 September 2017, last 14 October 2026).
+- Recorded at votes in the store: PTdoB (first 15 February 2011, last 20 September 2017); AVANTE (first 26 September 2017, last 25 November 2026).
 
-## Votes on our ground (65)
+## Votes on our ground (66)
 
-Recorded positions (65): “Sim” 37, “Não” 27, “Obstrução” 1.
-By area (every vote): abortion: “Sim” 7, “Não” 3; sex-based rights: “Sim” 2; parental rights and education: “Não” 9, “Sim” 7; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 9, “Não” 5, “Obstrução” 1; marriage and family: “Sim” 4, “Não” 3; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 7, “Sim” 3; drug decriminalisation: “Sim” 1.
+Recorded positions (66): “Sim” 37, “Não” 28, “Obstrução” 1.
+By area (every vote): abortion: “Sim” 7, “Não” 4; sex-based rights: “Sim” 2; parental rights and education: “Não” 9, “Sim” 7; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 9, “Não” 5, “Obstrução” 1; marriage and family: “Sim” 4, “Não” 3; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 7, “Sim” 3; drug decriminalisation: “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 27 vote(s): followed 25, free vote 2.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -52,14 +53,15 @@ The latest 20:
 | 13 Sep 2023 | Não | AVANTE (at the vote) | [Rejeitada a Emenda de Plenário nº 26. Sim: 82; não: 342; abstenção: 8; total: 432.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-3…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 | 8 Aug 2023 | Sim | AVANTE (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 287; não: 95; abstenção: 1; total: 383.; on: PL 1246/2021: Dispõe sobre a cria…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2277019) · bill's areas | sex-based rights, tier 2 |
 | 19 May 2022 | Não | AVANTE (at the vote) | [Rejeitada a Emenda de Plenário n° 5. Sim: 99; não: 229; total: 328.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
-| 19 May 2022 | Não | AVANTE (at the vote) | [Rejeitada a Emenda de Plenário n° 12. Sim: 96; não: 197; total: 293.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
+| 19 May 2022 | Não | AVANTE (at the vote) | [Rejeitada a Emenda de Plenário n° 12. Sim: 96; não: 197; total: 293.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 
-45 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+46 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (19)
+## Committees and groups (36)
 
-- **Committees:** Comissão de Fiscalização Financeira e Controle (Titular, since 11 August 2026).
-- **Cross-party groups:** Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa da Regularização Fundiária Rural no Brasil (Membro); Frente Parlamentar em Defesa das Guardas Municipais (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista do Artesão e Apoio do Artesanato Brasileiro (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Defesa das APAES (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista pela Educação no Campo - FPMEDOC (Membro); Frente Parlamentar pela Administração (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
+- **Committees:** Comissão de Administração e Serviço Público (Titular, since 13 November 2026); Comissão de Fiscalização Financeira e Controle (Titular, since 11 August 2026).
+- **Cross-party groups:** Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar Brasil-EUA (Membro); Frente Parlamentar da Odontologia (Membro); Frente Parlamentar da Vacina - FPV (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar de Prevenção de Desastres e Apoio Humanitário (Membro); Frente Parlamentar de Representação dos Importadores e Comércio Internacional (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa da Regularização Fundiária Rural no Brasil (Membro); Frente Parlamentar em Defesa das Guardas Municipais (Membro); Frente Parlamentar em Defesa do Mutualismo (Membro); Frente Parlamentar em Defesa dos Usuários do Sistema Único de Saúde (Membro); Frente Parlamentar Mista da Contabilidade Brasileira (FCB) (Membro); Frente Parlamentar Mista da Economia e Cidadania Digitais (Frente Digital) (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Energia Limpa (Membro); Frente Parlamentar Mista do Artesão e Apoio do Artesanato Brasileiro (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Apoio ao Programa Antártico Brasileiro (Membro); Frente Parlamentar Mista em Defesa das APAES (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Direitos dos Povos Indígenas (Membro); Frente Parlamentar Mista pela Educação no Campo - FPMEDOC (Membro); Frente Parlamentar Mista pela Transparência Pública (Membro); Frente Parlamentar pela Administração (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
+- **Other bodies:** Grupo de Trabalho destinado a discutir a regulamentação da Propaganda Eleitoral em Plataformas Digitais (Titular, since 11 November 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -91,8 +93,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 25 of 78 sitting(s), 2026-02-02 to 2026-11-05.
-- **Comissão de Fiscalização Financeira e Controle**: attended 0 of 4 sitting(s), 2026-08-12 to 2026-11-04.
+- **Plenary**: present at 31 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Comissão de Fiscalização Financeira e Controle**: attended 0 of 7 sitting(s), 2026-08-12 to 2026-11-18.
+- **Comissão de Administração e Serviço Público**: attended 0 of 4 sitting(s), 2026-11-17 to 2026-11-23.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

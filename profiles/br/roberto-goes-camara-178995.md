@@ -9,7 +9,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -17,18 +17,19 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PDT (first 28 April 2015, last 12 December 2018).
+- Recorded at votes in the store: PDT (first 3 February 2015, last 12 December 2018).
 
-## Votes on our ground (3)
+## Votes on our ground (4)
 
-Recorded positions (3): “Não” 2, “Sim” 1.
-By area (every vote): free speech and civil liberties: “Não” 1; religious freedom: “Sim” 1; surrogacy and embryology: “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 3 vote(s): followed 2, free vote 1.
+Recorded positions (4): “Não” 3, “Sim” 1.
+By area (every vote): abortion: “Não” 1; free speech and civil liberties: “Não” 1; religious freedom: “Sim” 1; surrogacy and embryology: “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 4 vote(s): followed 3, free vote 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 27 Apr 2016 | Não | PDT (at the vote) | [Mantido o texto. Sim: 259; não: 122; abstenção: 5; total: 386.; on: PRC 8/2007: Cria, no âmbito da Câmara dos Deputados, a Comissão da Mulh…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=340812) · bill's areas · party line: Não · their vote meant: to strike the challenged part out (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 20 Oct 2015 | Não | PDT (at the vote) | [Rejeitada a Emenda de Plenário nº 1. Sim: 206; não: 219; abstenção: 1; total: 426 (votação nominal, de ofício); on: PL 3232/1992: Dispõe so…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas · party line: Não | free speech and civil liberties, tier 2 |
 | 12 Aug 2015 | Sim | PDT (at the vote) | [Aprovada a Emenda Aglutinativa nº 4. Sim: 362; não: 85; abstenção: 3; total: 450.; on: PL 2016/2015: Altera a Lei nº 12.850, de 2 de agosto…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1514014) · bill's areas · party line: Sim | religious freedom, tier 2 |
 | 28 Apr 2015 | Não | PDT (at the vote) | [Aprovada a Subemenda Substitutiva Global oferecida pelo Relator da Comissão de Desenvolvimento Econômico, Indústria e Comércio ao Projeto d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=412728) · bill's areas · party line: Liberado | surrogacy and embryology, tier 2 |

@@ -17,11 +17,17 @@ Party spells, as the source dates them: PSD (1 January 2019 to 19 December 2021)
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+- abortion (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (2 items)).
+- free speech and civil liberties (Senado): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; conflicting (1 item point the other way)).
+- gambling and betting (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 16 months ago; consistent (2 items)).
+- parental rights and education (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; thin (only 1 evidence item on record)).
+- prostitution and trafficking (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
+- religious freedom (Senado): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 16 months ago; consistent (9 items)).
+- From the sheets (data/5ca/br-5ca-*.csv): 6 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 26 February 2019, last 3 November 2026); MDB (first 20 December 2021, last 30 March 2022); PL (first 6 April 2022, last 20 December 2022); PODE (first 8 February 2023, last 25 March 2026).
+- Recorded at votes in the store: PSD (first 26 February 2019, last 18 November 2026); MDB (first 20 December 2021, last 30 March 2022); PL (first 6 April 2022, last 20 December 2022); PODE (first 8 February 2023, last 25 March 2026).
 
 ## Votes on our ground (13)
 

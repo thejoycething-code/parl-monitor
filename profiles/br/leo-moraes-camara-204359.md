@@ -9,7 +9,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -21,10 +21,10 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - Recorded at votes in the store: PODE (first 12 February 2019, last 21 December 2022).
 
-## Votes on our ground (84)
+## Votes on our ground (85)
 
-Recorded positions (84): “Sim” 44, “Não” 40.
-By area (every vote): abortion: “Não” 12, “Sim” 7; sex-based rights: “Sim” 3; parental rights and education: “Sim” 6, “Não” 5; religious freedom: “Sim” 17, “Não” 8; marriage and family: “Não” 12, “Sim” 8; gambling and betting: “Sim” 5, “Não” 3.
+Recorded positions (85): “Sim” 44, “Não” 41.
+By area (every vote): abortion: “Não” 12, “Sim” 7; sex-based rights: “Sim” 3, “Não” 1; parental rights and education: “Sim” 6, “Não” 5; religious freedom: “Sim” 17, “Não” 8; marriage and family: “Não” 12, “Sim” 8; gambling and betting: “Sim” 5, “Não” 3.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 20 vote(s): followed 18, differed 2.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -53,11 +53,11 @@ The latest 20:
 | 23 Feb 2022 | Não | PODE (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei 442, de 1991, adotada pelo relator da Comissão Especial, ressalvados os Destaque…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas | gambling and betting, tier 2 |
 | 17 Feb 2022 | Sim | PODE (at the vote) | [Rejeitada a Emenda de Plenário n° 14. Sim: 136; não: 310; abstenção: 1; total: 447.; on: PL 9432/2017: Altera dispositivos do Decreto-lei n…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2166877) · bill's areas | parental rights and education, tier 2 |
 
-64 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+65 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary**: present at 0 of 52 sitting(s), 2026-04-16 to 2026-11-05.
+- **Plenary**: present at 0 of 60 sitting(s), 2026-04-16 to 2026-11-26.
 - **Comissão de Saúde**: attended 1 sitting(s) (not a member), 2026-04-16 to 2026-04-16.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

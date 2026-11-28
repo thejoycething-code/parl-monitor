@@ -17,12 +17,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **-** (against us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PL (first 14 March 2023, last 30 October 2023); MDB (first 19 April 2023, last 14 October 2026); S.PART. (first 31 October 2023, last 7 December 2023).
+- Recorded at votes in the store: PL (first 14 March 2023, last 30 October 2023); MDB (first 19 April 2023, last 23 November 2026); S.PART. (first 31 October 2023, last 7 December 2023).
 
 ## Votes on our ground (27)
 
@@ -58,17 +58,16 @@ The latest 20:
 
 7 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (14)
+## Committees and groups (23)
 
-- **Committees:** Comissão de Turismo (Suplente, since 12 June 2026).
-- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar Brasil-América Latina, Caribe e África. (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar em Apoio ao Produtor de Leite (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro).
+- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar Brasil-América Latina, Caribe e África. (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar do Sistema Único de Saúde - FRENTE SUS (Membro); Frente Parlamentar em Apoio ao Produtor de Leite (Membro); Frente Parlamentar em Defesa da Duplicação da BR - 235 (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa do Nordeste (Membro); Frente Parlamentar em Defesa dos Caminhoneiros Autônomos (Membro); Frente Parlamentar Mista da Indústria (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro); Frente Parlamentar Mista dos Portos Nacionais (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Prol da Luta Contra o Câncer (Membro); Frente Parlamentar Mista em Prol do Combate às Doenças Cardiovasculares (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista José Alencar para o Desenvolvimento da Indústria Têxtil e de Confecção do Brasil (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 47 of 47 sitting(s), 2026-04-29 to 2026-11-05.
-- **Comissão de Turismo**: attended 7 of 14 sitting(s) as a substitute (Suplente), 2026-06-17 to 2026-10-28.
+- **Plenary**: present at 55 of 55 sitting(s), 2026-04-29 to 2026-11-26.
+- **Comissão de Turismo**: attended 7 sitting(s) (not a member), 2026-06-17 to 2026-08-12.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

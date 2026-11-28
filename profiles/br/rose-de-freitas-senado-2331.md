@@ -9,7 +9,7 @@ Brazil, Senado Federal. From the parliamentary monitor's store; positions are as
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -23,6 +23,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 Recorded positions (5): “Sim” 5.
 By area (every vote): free speech and civil liberties: “Sim” 3; religious freedom: “Sim” 1; prostitution and trafficking: “Sim” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -32,7 +33,7 @@ Every vote:
 | 30 Jun 2020 | Sim | PODE (at the vote) | [Votação do Art. 10 do Substitutivo ao Projeto de Lei nº 2.630, de 2020, destacado.; on: PL 2630/2020: Institui a Lei Brasileira de Liberdad…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735) · **watched** · bill's areas · their vote meant: to adopt the amendment or part put to the vote (“Votação do Art. 10 do Substitutivo ao Projeto de Lei nº 2.630, de…”) on PL 2630/2020 (platform regulation) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 2 |
 | 30 Jun 2020 | Sim | PODE (at the vote) | [Votação da Emenda nº 142 - PLEN ao Projeto de Lei nº 2.630, de 2020, destacada.; on: PL 2630/2020: Institui a Lei Brasileira de Liberdade,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735) · **watched** · bill's areas · their vote meant: to adopt amendment 142 to PL 2630/2020 (platform regulation) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 2 |
 | 30 Jun 2020 | Sim | PODE (at the vote) | [Votação da Emenda 153 (Subst.) ao PL 2630/2020, com os ajustes propostos pelo Relator, ressalvados os destaques.; on: PL 2630/2020: Institu…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735) · **watched** · bill's areas · their vote meant: to adopt amendment 153 to PL 2630/2020 (platform regulation) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 2 |
-| 19 Apr 2017 | Sim | MDB (at the vote) | [Votação que torna inelegível agente público denunciado por envolvimento com prostituição infantil.; on: SF PLS 209/2008: Altera a Lei nº 64…](https://www25.senado.leg.br/web/atividade/materias/-/materia/85326) | prostitution and trafficking, tier 1 |
+| 19 Apr 2017 | Sim | MDB (at the vote) | [Votação que torna inelegível agente público denunciado por envolvimento com prostituição infantil.; on: SF PLS 209/2008: Altera a Lei nº 64…](https://www25.senado.leg.br/web/atividade/materias/-/materia/85326) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | prostitution and trafficking, tier 1 |
 
 ## Notes
 

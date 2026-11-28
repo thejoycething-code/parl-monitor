@@ -9,7 +9,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -17,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 10 May 2011, last 10 May 2011); PSD (first 20 March 2012, last 18 October 2017); PSDB (first 31 October 2017, last 11 April 2018).
+- Recorded at votes in the store: PP (first 15 February 2011, last 19 October 2011); PSD (first 26 October 2011, last 18 October 2017); PSDB (first 31 October 2017, last 11 April 2018).
 
 ## Votes on our ground (3)
 

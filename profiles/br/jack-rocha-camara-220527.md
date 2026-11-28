@@ -14,14 +14,18 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
-- abortion (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/br-5ca-*.csv).
+- abortion (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 months ago; thin (only 1 evidence item on record)).
+- free speech and civil liberties (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 months ago; consistent (5 items)).
+- gambling and betting (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 months ago; consistent (2 items)).
+- parental rights and education (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 months ago; consistent (3 items)).
+- prostitution and trafficking (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 months ago; consistent (2 items)).
+- religious freedom (Câmara): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- sex-based rights (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; consistent (2 items)).
+- From the sheets (data/5ca/br-5ca-*.csv): 6 of these 7 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 14 March 2023, last 14 October 2026).
+- Recorded at votes in the store: PT (first 14 March 2023, last 25 November 2026).
 
 ## Votes on our ground (48)
 
@@ -57,10 +61,10 @@ The latest 20:
 
 28 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (39)
+## Committees and groups (54)
 
 - **Committees:** **Comissão de Defesa dos Direitos da Mulher (Suplente, since 10 March 2026)** (on our ground: the women's rights committee, where abortion bills are read); Comissão de Cultura (Suplente, since 4 February 2026); Comissão de Indústria, Comércio e Serviços (Suplente, since 14 April 2026); Comissão de Integração Nacional e Desenvolvimento Regional (Titular, since 3 February 2026); Comissão Especial sobre o Fundo Nacional da Igualdade Racial (PEC 027/24) (Suplente, since 10 September 2025).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar Brasil-América Latina, Caribe e África. (Membro); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Soberania Nacional (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa das Favelas e Respeito à Cidadania dos seus Moradores (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa das Universidades Públicas (Membro); Frente Parlamentar em Defesa do Futebol Feminino (Membro); Frente Parlamentar em Defesa do Livro, da Leitura e da Escrita (Membro); Frente Parlamentar em Defesa do Pantanal (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar em Defesa dos Trabalhadores por Aplicativo (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Enfrentamento as IST/HIV/AIDS e Hepatites Virais (Membro); Frente Parlamentar Mista de Soberania e Segurança Alimentar e Nutricional e de Combate à Fome no Brasil (Membro); Frente Parlamentar Mista do Artesão e Apoio do Artesanato Brasileiro (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Reforma Psiquiátrica e da Luta Antimanicomial (Membro); Frente Parlamentar Mista em Defesa da Transição Climática Justa (Membro); Frente Parlamentar Mista em Defesa do Movimento Hip Hop (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa dos Institutos Federais de Educação, Ciência e Tecnologia (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista pela Educação no Campo - FPMEDOC (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar Brasil-América Latina, Caribe e África. (Membro); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Economia Popular e Solidária (Membro); Frente Parlamentar de Apoio aos Conselhos Profissionais (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar de Representação dos Importadores e Comércio Internacional (Membro); Frente Parlamentar do MERCOSUL (Membro); Frente Parlamentar do Sistema Único de Saúde - FRENTE SUS (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Gestão e Revitalização do Rio São Francisco (Membro); Frente Parlamentar em Defesa da Indústria Naval Brasileira (Membro); Frente Parlamentar em Defesa da Soberania Nacional (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa das Bacias Hidrográficas Brasileiras (Membro); Frente Parlamentar em Defesa das Favelas e Respeito à Cidadania dos seus Moradores (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa das Universidades Públicas (Membro); Frente Parlamentar em Defesa das Zonas de Processamento de Exportação - ZPE com vista ao seu Desenvolvimento e Aprimoramento no Marco Legal (Membro); Frente Parlamentar em Defesa do Futebol Feminino (Membro); Frente Parlamentar em Defesa do Livro, da Leitura e da Escrita (Membro); Frente Parlamentar em Defesa do Pantanal (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar em Defesa dos Trabalhadores por Aplicativo (Membro); Frente Parlamentar ESG na prática do Congresso Nacional (FPESG) (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista da Economia Criativa - FECriativa (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Enfrentamento as IST/HIV/AIDS e Hepatites Virais (Membro); Frente Parlamentar Mista de Soberania e Segurança Alimentar e Nutricional e de Combate à Fome no Brasil (Membro); Frente Parlamentar Mista do Artesão e Apoio do Artesanato Brasileiro (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Reforma Psiquiátrica e da Luta Antimanicomial (Membro); Frente Parlamentar Mista em Defesa da Transição Climática Justa (Membro); Frente Parlamentar Mista em Defesa do Movimento Hip Hop (Membro); Frente Parlamentar Mista em Defesa do Saneamento Público (Membro); Frente Parlamentar Mista em Defesa do Sistema Nacional de Auditoria do SUS (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa dos Institutos Federais de Educação, Ciência e Tecnologia (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista pela Educação no Campo - FPMEDOC (Membro); Frente Parlamentar Mista pela Transparência Pública (Membro); Frente Parlamentar Mista pelo Fortalecimento das Entidades Fechadas de Previdência Complementar (EFPC) (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 2 November 2023); COORDENADORIA DOS DIREITOS DA MULHER (Coordenador-Geral, since 21 May 2025); SECRETARIA DA MULHER (Titular, since 4 May 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -80,19 +84,19 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 74 of 78 sitting(s), 2026-02-02 to 2026-11-05.
-- **Comissão de Cultura**: attended 9 of 35 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-11-04.
-- **Comissão de Defesa dos Direitos da Mulher**: attended 14 of 28 sitting(s) as a substitute (Suplente), 2026-03-11 to 2026-11-04.
-- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 0 of 27 sitting(s), 2026-02-04 to 2026-10-28.
-- **Comissão de Indústria, Comércio e Serviços**: attended 2 of 15 sitting(s) as a substitute (Suplente), 2026-04-14 to 2026-11-03.
+- **Plenary**: present at 82 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Comissão de Cultura**: attended 13 of 42 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-11-25.
+- **Comissão de Defesa dos Direitos da Mulher**: attended 20 of 34 sitting(s) as a substitute (Suplente), 2026-03-11 to 2026-11-25.
+- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 0 of 31 sitting(s), 2026-02-04 to 2026-11-25.
+- **Comissão de Indústria, Comércio e Serviços**: attended 4 of 17 sitting(s) as a substitute (Suplente), 2026-04-14 to 2026-11-17.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 4 sitting(s) (not a member), 2026-05-06 to 2026-05-27.
+- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 4 sitting(s) (not a member), 2026-03-18 to 2026-11-18.
+- **Comissão de Turismo**: attended 4 sitting(s) (not a member), 2026-06-17 to 2026-11-18.
 - **Comissão de Legislação Participativa**: attended 3 sitting(s) (not a member), 2026-02-04 to 2026-05-19.
 - **Comissão do Esporte**: attended 3 sitting(s) (not a member), 2026-03-18 to 2026-03-18.
 - **Comissão da Amazônia e dos Povos Originários e Tradicionais**: attended 2 sitting(s) (not a member), 2026-02-04 to 2026-02-10.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 2 sitting(s) (not a member), 2026-02-10 to 2026-06-10.
-- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 2 sitting(s) (not a member), 2026-05-20 to 2026-05-20.
-- **Comissão de Turismo**: attended 2 sitting(s) (not a member), 2026-06-17 to 2026-06-17.
-- 8 more body(ies) in the store.
+- 9 more body(ies) in the store.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

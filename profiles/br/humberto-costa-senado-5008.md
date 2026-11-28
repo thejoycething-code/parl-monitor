@@ -16,16 +16,25 @@ Party spells, as the source dates them: PT (27 January 2011 to now).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+- abortion (Senado): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 years ago; consistent (2 items)).
+- conversion practices (Senado): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 years ago; consistent (2 items)).
+- free speech and civil liberties (Senado): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 months ago; consistent (10 items)).
+- gambling and betting (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 months ago; neutral (spoke, no stance)).
+- parental rights and education (Senado): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 months ago; consistent (2 items)).
+- prostitution and trafficking (Senado): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 16 years ago; thin (only 1 evidence item on record)).
+- religious freedom (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 weeks ago; conflicting (2 items point the other way)).
+- sex-based rights (Senado): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (7 items)).
+- From the sheets (data/5ca/br-5ca-*.csv): 8 of these 8 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 8 February 2011, last 3 November 2026).
+- Recorded at votes in the store: PT (first 8 February 2011, last 18 November 2026).
 
 ## Votes on our ground (15)
 
 Recorded positions (15): “Sim” 8, “Não” 4, “MIS” 2, “Abstenção” 1.
 By area (every vote): abortion: “MIS” 1, “Não” 1, “Sim” 1; sex-based rights: “Sim” 1; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 2, “MIS” 1; marriage and family: “MIS” 1, “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 2, “Abstenção” 1, “Sim” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -44,7 +53,7 @@ Every vote:
 | 30 Jun 2020 | Não | PT (at the vote) | [Votação da Emenda nº 142 - PLEN ao Projeto de Lei nº 2.630, de 2020, destacada.; on: PL 2630/2020: Institui a Lei Brasileira de Liberdade,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735) · **watched** · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 2 |
 | 30 Jun 2020 | Sim | PT (at the vote) | [Votação da Emenda 153 (Subst.) ao PL 2630/2020, com os ajustes propostos pelo Relator, ressalvados os destaques.; on: PL 2630/2020: Institu…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735) · **watched** · bill's areas · their vote meant: to adopt amendment 153 to PL 2630/2020 (platform regulation) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 2 |
 | 4 Dec 2019 | Sim | PT (at the vote) | [Permite a prorrogação, por até 15 anos, das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais vinculados ao ICMS e de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) · their vote meant: to extend a deadline (on the text “Altera a Lei Complementar 160 de 07 de agosto de 2017 permitindo que convênios…”) (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
-| 19 Apr 2017 | Sim | PT (at the vote) | [Votação que torna inelegível agente público denunciado por envolvimento com prostituição infantil.; on: SF PLS 209/2008: Altera a Lei nº 64…](https://www25.senado.leg.br/web/atividade/materias/-/materia/85326) | prostitution and trafficking, tier 1 |
+| 19 Apr 2017 | Sim | PT (at the vote) | [Votação que torna inelegível agente público denunciado por envolvimento com prostituição infantil.; on: SF PLS 209/2008: Altera a Lei nº 64…](https://www25.senado.leg.br/web/atividade/materias/-/materia/85326) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | prostitution and trafficking, tier 1 |
 | 3 Jun 2014 | Sim | PT (at the vote) | [Votação do Projeto de Lei da Câmara de 62, de 2009 (Complentar) que estende a estabilidade provisória prevista na alínea "B" do inciso II d…](https://www25.senado.leg.br/web/atividade/materias/-/materia/90932) | abortion, tier 2 |
 
 ## Notes

@@ -9,29 +9,33 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+- abortion (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 years ago; thin (only 1 evidence item on record)).
+- free speech and civil liberties (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 years ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/br-5ca-*.csv): 2 of these 2 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 14 December 2010, last 11 December 2018).
+- Recorded at votes in the store: DEM (first 13 April 2010, last 11 December 2018).
 
-## Votes on our ground (10)
+## Votes on our ground (11)
 
-Recorded positions (10): “Sim” 6, “Não” 3, “Obstrução” 1.
-By area (every vote): abortion: “Sim” 2; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Obstrução” 1, “Sim” 1; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 10 vote(s): followed 9, free vote 1.
+Recorded positions (11): “Sim” 7, “Não” 3, “Obstrução” 1.
+By area (every vote): abortion: “Sim” 3; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Obstrução” 1, “Sim” 1; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 11 vote(s): followed 10, free vote 1.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 20 Oct 2015 | Não | DEM (at the vote) | [Mantida a expressão destacada. Sim: 273; não: 145; abstenção: 1; total: 419.; on: PL 3232/1992: Dispõe sobre a liberdade de imprensa, de op…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas · party line: Não | free speech and civil liberties, tier 2 |
+| 27 Apr 2016 | Sim | DEM (at the vote) | [Mantido o texto. Sim: 259; não: 122; abstenção: 5; total: 386.; on: PRC 8/2007: Cria, no âmbito da Câmara dos Deputados, a Comissão da Mulh…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=340812) · bill's areas · party line: Sim · their vote meant: to keep the challenged part of the text “Cria, no âmbito da Câmara dos Deputados, a Comissão da Mulher, do Idoso, da Criança e do…” as drafted (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 20 Oct 2015 | Não | DEM (at the vote) | [Mantida a expressão destacada. Sim: 273; não: 145; abstenção: 1; total: 419.; on: PL 3232/1992: Dispõe sobre a liberdade de imprensa, de op…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas · party line: Não · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 | 20 Oct 2015 | Sim | DEM (at the vote) | [Rejeitada a Emenda de Plenário nº 1. Sim: 206; não: 219; abstenção: 1; total: 426 (votação nominal, de ofício); on: PL 3232/1992: Dispõe so…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas · party line: Sim | free speech and civil liberties, tier 2 |
-| 20 Oct 2015 | Sim | DEM (at the vote) | [Aprovado o Projeto de Lei nº 6.446 de 2013, apensado, ressalvados os destaques. Sim: 318; não: 79; abstenção: 1; total: 398.; on: PL 3232/1…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas · party line: Liberado | free speech and civil liberties, tier 2 |
+| 20 Oct 2015 | Sim | DEM (at the vote) | [Aprovado o Projeto de Lei nº 6.446 de 2013, apensado, ressalvados os destaques. Sim: 318; não: 79; abstenção: 1; total: 398.; on: PL 3232/1…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas · party line: Liberado · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 | 12 Aug 2015 | Sim | DEM (at the vote) | [Aprovada a Emenda Aglutinativa nº 4. Sim: 362; não: 85; abstenção: 3; total: 450.; on: PL 2016/2015: Altera a Lei nº 12.850, de 2 de agosto…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1514014) · bill's areas · party line: Sim | religious freedom, tier 2 |
 | 28 Apr 2015 | Sim | DEM (at the vote) | [Aprovada a Subemenda Substitutiva Global oferecida pelo Relator da Comissão de Desenvolvimento Econômico, Indústria e Comércio ao Projeto d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=412728) · bill's areas · party line: Sim | surrogacy and embryology, tier 2 |
 | 16 Apr 2015 | Sim | DEM (at the vote) | [Aprovado o Projeto de Lei Complementar nº 13 de 2015. Sim: 377; não: 10; total: 387.; on: PLP 13/2015: Altera a redação do art. 3.º da Lei…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=946620) · bill's areas · party line: Sim | abortion, tier 2 |

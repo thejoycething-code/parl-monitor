@@ -15,21 +15,22 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; conflicting (2 items point the other way)).
+- gambling and betting (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 months ago; neutral (spoke, no stance)).
 - parental rights and education (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/br-5ca-*.csv).
+- religious freedom (Câmara): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/br-5ca-*.csv): 2 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 14 December 2010, last 14 October 2026).
+- Recorded at votes in the store: PT (first 24 February 2010, last 25 November 2026).
 
-## Votes on our ground (120)
+## Votes on our ground (122)
 
-Recorded positions (120): “Sim” 69, “Não” 48, “Obstrução” 3.
-By area (every vote): abortion: “Sim” 21, “Não” 11; sex-based rights: “Sim” 3; parental rights and education: “Sim” 10, “Não” 9, “Obstrução” 3; free speech and civil liberties: “Sim” 6, “Não” 2; religious freedom: “Sim” 15, “Não” 12; marriage and family: “Sim” 8, “Não” 6; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 9, “Não” 8; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 115 vote(s): followed 109, differed 2, free vote 4.
-With us or against us, on the 12 recorded vote(s) with a verdict: with us 0, against us 12 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (122): “Sim” 70, “Não” 49, “Obstrução” 3.
+By area (every vote): abortion: “Sim” 21, “Não” 12; sex-based rights: “Sim” 4; parental rights and education: “Sim” 10, “Não” 9, “Obstrução” 3; free speech and civil liberties: “Sim” 6, “Não” 2; religious freedom: “Sim” 15, “Não” 12; marriage and family: “Sim” 8, “Não” 6; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 9, “Não” 8; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 117 vote(s): followed 111, differed 2, free vote 4.
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 2, against us 13 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,12 +57,12 @@ The latest 20:
 | 8 Oct 2025 | Não | PT (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas · party line (Fdr PT-PCdoB-PV): Não | gambling and betting, tier 2 |
 | 12 Aug 2025 | Sim | PT (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
 
-100 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+102 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (32)
+## Committees and groups (42)
 
 - **Committees:** Comissão de Desenvolvimento Econômico (Suplente, since 10 August 2026); Comissão de Relações Exteriores e de Defesa Nacional (Titular, since 3 February 2026); Comissão de Saúde (Suplente, since 3 February 2026).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar Brasil-América Latina, Caribe e África. (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Polícia Judiciária (Civil) (Membro); Frente Parlamentar em Defesa da Soberania Nacional (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa das Favelas e Respeito à Cidadania dos seus Moradores (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa do Livro, da Leitura e da Escrita (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar em Defesa dos Trabalhadores por Aplicativo (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista do Artesão e Apoio do Artesanato Brasileiro (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa da Reforma Psiquiátrica e da Luta Antimanicomial (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa do Movimento Hip Hop (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar Mista pela Educação no Campo - FPMEDOC (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar Brasil-América Latina, Caribe e África. (Membro); Frente Parlamentar do MERCOSUL (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Gestão e Revitalização do Rio São Francisco (Membro); Frente Parlamentar em Defesa da Polícia Judiciária (Civil) (Membro); Frente Parlamentar em Defesa da Soberania Nacional (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa das Bacias Hidrográficas Brasileiras (Membro); Frente Parlamentar em Defesa das Favelas e Respeito à Cidadania dos seus Moradores (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa das Zonas de Processamento de Exportação - ZPE com vista ao seu Desenvolvimento e Aprimoramento no Marco Legal (Membro); Frente Parlamentar em Defesa do Livro, da Leitura e da Escrita (Membro); Frente Parlamentar em Defesa do Mutualismo (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar em Defesa dos Trabalhadores por Aplicativo (Membro); Frente Parlamentar ESG na prática do Congresso Nacional (FPESG) (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista da Economia e Cidadania Digitais (Frente Digital) (Membro); Frente Parlamentar Mista do Artesão e Apoio do Artesanato Brasileiro (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa da Reforma Psiquiátrica e da Luta Antimanicomial (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa do Movimento Hip Hop (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa dos Direitos dos Povos Indígenas (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar Mista pela Educação no Campo - FPMEDOC (Membro); Frente Parlamentar Mista pelo Fortalecimento das Entidades Fechadas de Previdência Complementar (EFPC) (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
 - **Other bodies:** Representação Brasileira no Parlamento do Mercosul (Titular, since 23 August 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -83,10 +84,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 76 of 78 sitting(s), 2026-02-02 to 2026-11-05.
-- **Comissão de Saúde**: attended 0 of 44 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-11-04.
-- **Comissão de Relações Exteriores e de Defesa Nacional**: attended 13 of 29 sitting(s), 2026-02-03 to 2026-11-04.
-- **Comissão de Desenvolvimento Econômico**: attended 0 of 8 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-11-04.
+- **Plenary**: present at 84 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Comissão de Saúde**: attended 0 of 54 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-11-25.
+- **Comissão de Relações Exteriores e de Defesa Nacional**: attended 14 of 34 sitting(s), 2026-02-03 to 2026-11-25.
+- **Comissão de Desenvolvimento Econômico**: attended 0 of 14 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-11-25.
 - **Representação Brasileira no Parlamento do Mercosul**: attended 7 sitting(s) (not a member), 2026-02-10 to 2026-08-11.
 - **Comissão de Finanças e Tributação**: attended 1 sitting(s) (not a member), 2026-04-13 to 2026-04-13.
 

@@ -9,11 +9,13 @@ Brazil, Senado Federal. From the parliamentary monitor's store; positions are as
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+- free speech and civil liberties (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; neutral (spoke, no stance)).
+- prostitution and trafficking (Senado): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-04-19; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/br-5ca-*.csv): 1 of these 2 rest on speech readings.
 
 ## Party history
 
@@ -23,6 +25,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 Recorded positions (7): “Sim” 5, “Não” 2.
 By area (every vote): abortion: “Não” 1; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 2; marriage and family: “Não” 1; prostitution and trafficking: “Sim” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -34,7 +37,7 @@ Every vote:
 | 30 Jun 2020 | Não | MDB (at the vote) | [Votação da Emenda nº 142 - PLEN ao Projeto de Lei nº 2.630, de 2020, destacada.; on: PL 2630/2020: Institui a Lei Brasileira de Liberdade,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735) · **watched** · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 2 |
 | 30 Jun 2020 | Sim | MDB (at the vote) | [Votação da Emenda 153 (Subst.) ao PL 2630/2020, com os ajustes propostos pelo Relator, ressalvados os destaques.; on: PL 2630/2020: Institu…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735) · **watched** · bill's areas · their vote meant: to adopt amendment 153 to PL 2630/2020 (platform regulation) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 2 |
 | 4 Dec 2019 | Sim | MDB (at the vote) | [Permite a prorrogação, por até 15 anos, das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais vinculados ao ICMS e de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) · their vote meant: to extend a deadline (on the text “Altera a Lei Complementar 160 de 07 de agosto de 2017 permitindo que convênios…”) (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
-| 19 Apr 2017 | Sim | MDB (at the vote) | [Votação que torna inelegível agente público denunciado por envolvimento com prostituição infantil.; on: SF PLS 209/2008: Altera a Lei nº 64…](https://www25.senado.leg.br/web/atividade/materias/-/materia/85326) | prostitution and trafficking, tier 1 |
+| 19 Apr 2017 | Sim | MDB (at the vote) | [Votação que torna inelegível agente público denunciado por envolvimento com prostituição infantil.; on: SF PLS 209/2008: Altera a Lei nº 64…](https://www25.senado.leg.br/web/atividade/materias/-/materia/85326) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | prostitution and trafficking, tier 1 |
 
 ## Notes
 

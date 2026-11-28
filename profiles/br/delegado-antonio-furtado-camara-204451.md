@@ -9,11 +9,10 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
-- parental rights and education (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-16; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
@@ -21,11 +20,11 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - Recorded at votes in the store: PSL (first 12 February 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 21 December 2022).
 
-## Votes on our ground (84)
+## Votes on our ground (85)
 
-Recorded positions (84): “Não” 44, “Sim” 33, “Abstenção” 7.
-By area (every vote): abortion: “Não” 13, “Sim” 6, “Abstenção” 1; sex-based rights: “Não” 1; parental rights and education: “Não” 9, “Sim” 4; religious freedom: “Sim” 13, “Não” 9, “Abstenção” 2; marriage and family: “Não” 9, “Sim” 7, “Abstenção” 4; gambling and betting: “Sim” 5, “Não” 4.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 82 vote(s): followed 71, differed 11.
+Recorded positions (85): “Não” 45, “Sim” 33, “Abstenção” 7.
+By area (every vote): abortion: “Não” 13, “Sim” 6, “Abstenção” 1; sex-based rights: “Não” 2; parental rights and education: “Não” 9, “Sim” 4; religious freedom: “Sim” 13, “Não” 9, “Abstenção” 2; marriage and family: “Não” 9, “Sim” 7, “Abstenção” 4; gambling and betting: “Sim” 5, “Não” 4.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 83 vote(s): followed 72, differed 11.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 4, against us 2 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -53,7 +52,7 @@ The latest 20:
 | 24 Feb 2022 | Sim | UNIÃO (at the vote) | [Mantido o texto. Sim: 355; não: 36; abstenção: 5; total: 396.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
 | 24 Feb 2022 | Não | UNIÃO (at the vote) | [Rejeitada a Emenda de Plenário nº 37. Sim: 162; não: 224; abstenção: 5; total: 391.; on: PL 2234/2022: Revoga os dispositivos legais que me…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não | gambling and betting, tier 2 |
 
-64 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+65 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

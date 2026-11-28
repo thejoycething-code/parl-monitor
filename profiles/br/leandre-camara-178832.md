@@ -15,20 +15,22 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
+- free speech and civil liberties (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-10-20; weak (automatic verdict, not signed off)).
 - parental rights and education (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/br-5ca-*.csv).
+- prostitution and trafficking (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; neutral (spoke, no stance)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/br-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PV (first 25 March 2015, last 10 March 2022); PSD (first 7 July 2021, last 14 October 2026).
+- Recorded at votes in the store: PV (first 3 February 2015, last 10 March 2022); PSD (first 7 July 2021, last 24 November 2026).
 
-## Votes on our ground (74)
+## Votes on our ground (75)
 
-Recorded positions (74): “Sim” 47, “Não” 27.
-By area (every vote): abortion: “Sim” 9, “Não” 7; sex-based rights: “Sim” 2; parental rights and education: “Sim” 7, “Não” 4; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 19, “Não” 8; marriage and family: “Sim” 5, “Não” 4; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Sim” 5, “Não” 2.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 34 vote(s): followed 27, differed 7.
-With us or against us, on the 9 recorded vote(s) with a verdict: with us 5, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (75): “Sim” 47, “Não” 28.
+By area (every vote): abortion: “Sim” 9, “Não” 8; sex-based rights: “Sim” 2; parental rights and education: “Sim” 7, “Não” 4; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 19, “Não” 8; marriage and family: “Sim” 5, “Não” 4; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Sim” 5, “Não” 2.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 35 vote(s): followed 27, differed 8.
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 7, against us 4 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,12 +57,12 @@ The latest 20:
 | 18 May 2022 | Não | PSD (at the vote) | [Aprovado o Requerimento. Sim: 290; não: 144; abstenção: 1; total: 435.; on: PL 2401/2019: Dispõe sobre o exercício do direito à educação do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2198615) · bill's areas · party line: Sim | parental rights and education, tier 2 |
 | 24 Feb 2022 | Sim | PV (at the vote) | [Mantido o texto. Sim: 327; não: 48; abstenção: 6; total: 377.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas | gambling and betting, tier 2 |
 
-54 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+55 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (6)
+## Committees and groups (8)
 
 - **Committees:** **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família (Suplente, since 7 April 2026)** (on our ground: the Câmara's family committee (CPASF)); Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Titular, since 17 April 2026); Comissão de Defesa dos Direitos da Pessoa Idosa (Titular, since 17 April 2026).
-- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa do Livro, da Leitura e da Escrita (Membro).
+- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa do Livro, da Leitura e da Escrita (Membro); Frente Parlamentar Mista dos Portos Nacionais (Membro); Frente Parlamentar Mista em Defesa do Turismo - Frentur (Membro).
 - **Other bodies:** SECRETARIA DA MULHER (Titular, since 6 April 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -81,10 +83,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 54 of 56 sitting(s), 2026-04-08 to 2026-11-05.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 9 of 47 sitting(s), 2026-04-25 to 2026-11-04.
-- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 9 of 21 sitting(s) as a substitute (Suplente), 2026-04-07 to 2026-11-04.
-- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 9 of 13 sitting(s), 2026-04-29 to 2026-10-28.
+- **Plenary**: present at 62 of 64 sitting(s), 2026-04-08 to 2026-11-26.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 12 of 54 sitting(s), 2026-04-25 to 2026-11-25.
+- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 11 of 25 sitting(s) as a substitute (Suplente), 2026-04-07 to 2026-11-25.
+- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 12 of 18 sitting(s), 2026-04-29 to 2026-11-25.
 - **Comissão de Educação**: attended 1 sitting(s) (not a member), 2026-07-08 to 2026-07-08.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

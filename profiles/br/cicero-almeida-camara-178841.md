@@ -9,29 +9,31 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+- free speech and civil liberties (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-10-20; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PRTB (first 25 March 2015, last 6 October 2015); PSD (first 7 October 2015, last 10 March 2016); PMDB (first 21 March 2016, last 8 August 2017); PODE (first 16 August 2017, last 28 February 2018); PHS (first 20 March 2018, last 11 December 2018).
+- Recorded at votes in the store: PRTB (first 3 February 2015, last 6 October 2015); PSD (first 7 October 2015, last 10 March 2016); PMDB (first 21 March 2016, last 8 August 2017); PODE (first 16 August 2017, last 28 February 2018); PHS (first 20 March 2018, last 11 December 2018).
 
 ## Votes on our ground (6)
 
 Recorded positions (6): “Sim” 5, “Não” 1.
 By area (every vote): free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 1; surrogacy and embryology: “Sim” 2.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 3 vote(s): followed 3.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 20 Oct 2015 | Sim | PSD (at the vote) | [Mantida a expressão destacada. Sim: 273; não: 145; abstenção: 1; total: 419.; on: PL 3232/1992: Dispõe sobre a liberdade de imprensa, de op…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas · party line: Sim | free speech and civil liberties, tier 2 |
+| 20 Oct 2015 | Sim | PSD (at the vote) | [Mantida a expressão destacada. Sim: 273; não: 145; abstenção: 1; total: 419.; on: PL 3232/1992: Dispõe sobre a liberdade de imprensa, de op…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 | 20 Oct 2015 | Não | PSD (at the vote) | [Rejeitada a Emenda de Plenário nº 1. Sim: 206; não: 219; abstenção: 1; total: 426 (votação nominal, de ofício); on: PL 3232/1992: Dispõe so…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas · party line: Não | free speech and civil liberties, tier 2 |
-| 20 Oct 2015 | Sim | PSD (at the vote) | [Aprovado o Projeto de Lei nº 6.446 de 2013, apensado, ressalvados os destaques. Sim: 318; não: 79; abstenção: 1; total: 398.; on: PL 3232/1…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas · party line: Sim | free speech and civil liberties, tier 2 |
+| 20 Oct 2015 | Sim | PSD (at the vote) | [Aprovado o Projeto de Lei nº 6.446 de 2013, apensado, ressalvados os destaques. Sim: 318; não: 79; abstenção: 1; total: 398.; on: PL 3232/1…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 | 12 Aug 2015 | Sim | PRTB (at the vote) | [Aprovada a Emenda Aglutinativa nº 4. Sim: 362; não: 85; abstenção: 3; total: 450.; on: PL 2016/2015: Altera a Lei nº 12.850, de 2 de agosto…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1514014) · bill's areas | religious freedom, tier 2 |
 | 28 Apr 2015 | Sim | PRTB (at the vote) | [Aprovada a Subemenda Substitutiva Global oferecida pelo Relator da Comissão de Desenvolvimento Econômico, Indústria e Comércio ao Projeto d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=412728) · bill's areas | surrogacy and embryology, tier 2 |
 | 25 Mar 2015 | Sim | PRTB (at the vote) | [Aprovado o Requerimento. Sim: 202; Não: 173; abstenção: 3; total: 377.; on: PL 34/2015: Altera e acresce dispositivos à Lei nº 11.105, de 2…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=412728) · bill's areas | surrogacy and embryology, tier 2 |

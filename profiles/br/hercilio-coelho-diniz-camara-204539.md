@@ -15,17 +15,17 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 13 February 2019, last 14 October 2026).
+- Recorded at votes in the store: MDB (first 13 February 2019, last 25 November 2026).
 
-## Votes on our ground (88)
+## Votes on our ground (89)
 
-Recorded positions (88): “Sim” 53, “Não” 35.
-By area (every vote): abortion: “Sim” 14, “Não” 13; sex-based rights: “Sim” 2; parental rights and education: “Sim” 7, “Não” 2; free speech and civil liberties: “Sim” 4; religious freedom: “Sim” 18, “Não” 11; marriage and family: “Sim” 2, “Não” 1; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 8, “Sim” 8; drug decriminalisation: “Não” 1.
+Recorded positions (89): “Sim” 53, “Não” 36.
+By area (every vote): abortion: “Sim” 14, “Não” 13; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Sim” 7, “Não” 2; free speech and civil liberties: “Sim” 4; religious freedom: “Sim” 18, “Não” 11; marriage and family: “Sim” 2, “Não” 1; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 8, “Sim” 8; drug decriminalisation: “Não” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 45 vote(s): followed 41, differed 1, free vote 3.
 With us or against us, on the 8 recorded vote(s) with a verdict: with us 7, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -54,12 +54,12 @@ The latest 20:
 | 28 May 2025 | Sim | MDB (at the vote) | [Suprimido o texto. Sim: 152; Não: 220; Abstenção: 1; Total: 373.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 28 May 2025 | Sim | MDB (at the vote) | [Mantido o texto. Sim: 264; Não: 110; Abstenção: 1; Total: 375.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-68 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+69 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (26)
+## Committees and groups (44)
 
 - **Committees:** Comissão de Saúde (Titular, since 3 February 2026).
-- **Cross-party groups:** Frente Parlamentar Brasil-América Latina, Caribe e África. (Membro); Frente Parlamentar Brasil-China (Membro); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Combate ao Câncer Infantil (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Apoio ao Produtor de Leite (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa do Pantanal (Membro); Frente Parlamentar em Defesa dos Animais (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa das APAES (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa dos Fretadores - FrenFret (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
+- **Cross-party groups:** Frente Parlamentar Brasil-América Latina, Caribe e África. (Membro); Frente Parlamentar Brasil-China (Membro); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Economia Popular e Solidária (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Apoio aos Conselhos Profissionais (Membro); Frente Parlamentar de Combate ao Câncer Infantil (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar do Congresso Nacional BRICS (Membro); Frente Parlamentar do MERCOSUL (Membro); Frente Parlamentar do Norte (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar do Serviço Notarial e Registral (Membro); Frente Parlamentar em Apoio ao Produtor de Leite (Membro); Frente Parlamentar em Defesa da Cirurgia Reparadora de Pessoas com Fissura Labiopalatina (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa das Cooperativas e Pequenos Laticínios do Brasil com Leite Nacional e da Pecuária Leiteira Brasileira (FPDCPLB) (Membro); Frente Parlamentar em Defesa do Ciclista (Membro); Frente Parlamentar em Defesa do Mutualismo (Membro); Frente Parlamentar em Defesa do Pantanal (Membro); Frente Parlamentar em Defesa do Sistema de Modelagem da Informação da Construção (FPBIM) (Membro); Frente Parlamentar em Defesa dos Animais (Membro); Frente Parlamentar em Defesa dos Caminhoneiros Autônomos (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar Mista da Economia e Cidadania Digitais (Frente Digital) (Membro); Frente Parlamentar Mista da Energia Limpa (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da União Nacional dos Legisladores e Legislativos Estaduais (Membro); Frente Parlamentar Mista em Defesa das APAES (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa dos Fretadores - FrenFret (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Defesa e Valorização dos Servidores da Segurança Pública Civil (Membro); Frente Parlamentar Mista pela Transparência Pública (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar para o Fortalecimento da COP-30 no Brasil (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 - **Other bodies:** Representação Brasileira no Parlamento do Mercosul (Suplente, since 29 August 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -102,19 +102,19 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 69 of 78 sitting(s), 2026-02-02 to 2026-11-05.
-- **Comissão de Saúde**: attended 23 of 44 sitting(s), 2026-02-04 to 2026-11-04.
-- **Comissão de Relações Exteriores e de Defesa Nacional**: attended 11 sitting(s) (not a member), 2026-03-25 to 2026-11-04.
+- **Plenary**: present at 77 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Comissão de Saúde**: attended 26 of 54 sitting(s), 2026-02-04 to 2026-11-25.
+- **Comissão de Relações Exteriores e de Defesa Nacional**: attended 12 sitting(s) (not a member), 2026-03-25 to 2026-11-11.
+- **Comissão de Viação e Transportes**: attended 4 sitting(s) (not a member), 2026-09-02 to 2026-11-11.
 - **Comissão de Cultura**: attended 2 sitting(s) (not a member), 2026-11-04 to 2026-11-04.
 - **Comissão de Desenvolvimento Econômico**: attended 2 sitting(s) (not a member), 2026-10-28 to 2026-11-04.
 - **Comissão de Finanças e Tributação**: attended 2 sitting(s) (not a member), 2026-09-02 to 2026-10-28.
-- **Comissão de Viação e Transportes**: attended 2 sitting(s) (not a member), 2026-09-02 to 2026-10-28.
+- **Comissão de Minas e Energia**: attended 2 sitting(s) (not a member), 2026-11-04 to 2026-11-24.
+- **Comissão Mista de Orçamento**: attended 1 sitting(s) (not a member), 2026-11-24 to 2026-11-24.
 - **Comissão da Amazônia e dos Povos Originários e Tradicionais**: attended 1 sitting(s) (not a member), 2026-10-27 to 2026-10-27.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 1 sitting(s) (not a member), 2026-09-02 to 2026-09-02.
-- **Comissão de Defesa do Consumidor**: attended 1 sitting(s) (not a member), 2026-09-02 to 2026-09-02.
-- **Comissão de Desenvolvimento Urbano**: attended 1 sitting(s) (not a member), 2026-10-28 to 2026-10-28.
-- **Comissão de Educação**: attended 1 sitting(s) (not a member), 2026-11-04 to 2026-11-04.
-- 7 more body(ies) in the store.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 1 sitting(s) (not a member), 2026-11-10 to 2026-11-10.
+- 11 more body(ies) in the store.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -15,12 +15,15 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
-- religious freedom (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; neutral (spoke, no stance)).
-- From the sheets (data/5ca/br-5ca-*.csv): 1 of these 1 rest on speech readings.
+- abortion (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 16 years ago; thin (only 1 evidence item on record)).
+- free speech and civil liberties (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; conflicting (1 item point the other way)).
+- gambling and betting (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; neutral (spoke, no stance)).
+- religious freedom (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 years ago; consistent (2 items)).
+- From the sheets (data/5ca/br-5ca-*.csv): 4 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 7 December 2010, last 14 October 2026).
+- Recorded at votes in the store: PT (first 23 February 2010, last 25 November 2026).
 
 ## Votes on our ground (4)
 
@@ -37,8 +40,9 @@ Every vote:
 | 14 Dec 2010 | Sim | PT (at the vote) | [Rejeitada a Subemenda Aglutinativa Global adotada pela Comissão de Finanças e Tributação. Sim: 144; não: 212; abstenção: 5; total: 361.; on…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=153275) · bill's areas · party line: Liberado | gambling and betting, tier 2 |
 | 7 Dec 2010 | Sim | PT (at the vote) | [Rejeitado o Requerimento de urgência. Sim: 226; não: 120; abstenção: 1; total: 347; on: PL 2944/2004: Institui normas sobre jogos de bingo…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=153275) · bill's areas · party line: Sim | gambling and betting, tier 2 |
 
-## Committees and groups (1)
+## Committees and groups (2)
 
+- **Committees:** Comissão Mista de Orçamento (Titular, since 4 November 2026).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 15 September 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -59,7 +63,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 8 of 8 sitting(s), 2026-10-13 to 2026-11-05.
+- **Plenary**: present at 16 of 16 sitting(s), 2026-10-13 to 2026-11-26.
+- **Comissão Mista de Orçamento**: attended 2 of 9 sitting(s), 2026-11-09 to 2026-11-25.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

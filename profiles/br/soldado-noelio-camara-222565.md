@@ -9,7 +9,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -40,7 +40,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 17 of 74 sitting(s), 2026-02-11 to 2026-11-05.
+- **Plenary**: present at 17 of 82 sitting(s), 2026-02-11 to 2026-11-26.
 - **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 6 sitting(s) (not a member), 2026-02-24 to 2026-03-24.
 - **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 5 sitting(s) (not a member), 2026-02-24 to 2026-03-17.
 - **Comissão de Administração e Serviço Público**: attended 3 sitting(s) (not a member), 2026-02-24 to 2026-03-17.

@@ -9,26 +9,28 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+- abortion (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 11 years ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/br-5ca-*.csv): 1 of these 1 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PTB (first 28 April 2015, last 5 December 2018).
+- Recorded at votes in the store: PTB (first 3 February 2015, last 5 December 2018).
 
-## Votes on our ground (2)
+## Votes on our ground (3)
 
-Recorded positions (2): “Não” 1, “Sim” 1.
-By area (every vote): abortion: “Não” 1; surrogacy and embryology: “Sim” 1.
+Recorded positions (3): “Não” 2, “Sim” 1.
+By area (every vote): abortion: “Não” 2; surrogacy and embryology: “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 1 vote(s): differed 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 27 Apr 2016 | Não | PTB (at the vote) | [Mantido o texto. Sim: 259; não: 122; abstenção: 5; total: 386.; on: PRC 8/2007: Cria, no âmbito da Câmara dos Deputados, a Comissão da Mulh…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=340812) · bill's areas · their vote meant: to strike the challenged part out (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 21 Oct 2015 | Não | PTB (at the vote) | [Aprovado o Parecer, com Complementação de Voto, mantidos os textos destacados pelas Bancadas do PT (1 de 2), do PSOL, do PSDB, do PT (2 de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=565882) · bill's areas · party line: Sim | abortion, tier 2 |
 | 28 Apr 2015 | Sim | PTB (at the vote) | [Aprovada a Subemenda Substitutiva Global oferecida pelo Relator da Comissão de Desenvolvimento Econômico, Indústria e Comércio ao Projeto d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=412728) · bill's areas | surrogacy and embryology, tier 2 |
 

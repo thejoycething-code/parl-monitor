@@ -15,20 +15,22 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
-- parental rights and education (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/br-5ca-*.csv).
+- free speech and civil liberties (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 years ago; conflicting (1 item point the other way)).
+- parental rights and education (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 years ago; thin (only 1 evidence item on record)).
+- prostitution and trafficking (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 years ago; thin (only 1 evidence item on record)).
+- religious freedom (Câmara): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/br-5ca-*.csv): 3 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 8 December 2010, last 14 October 2026).
+- Recorded at votes in the store: PT (first 23 February 2010, last 25 November 2026).
 
-## Votes on our ground (97)
+## Votes on our ground (99)
 
-Recorded positions (97): “Sim” 51, “Não” 39, “Obstrução” 5, “Abstenção” 2.
-By area (every vote): abortion: “Sim” 14, “Não” 7; sex-based rights: “Não” 2, “Sim” 1; parental rights and education: “Não” 8, “Sim” 5, “Obstrução” 3; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 14, “Não” 13, “Abstenção” 2, “Obstrução” 2; marriage and family: “Não” 4, “Sim” 3; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Sim” 8, “Não” 3; drug decriminalisation: “Sim” 4, “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 97 vote(s): followed 87, differed 6, free vote 4.
-With us or against us, on the 9 recorded vote(s) with a verdict: with us 0, against us 9 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (99): “Sim” 52, “Não” 40, “Obstrução” 5, “Abstenção” 2.
+By area (every vote): abortion: “Sim” 14, “Não” 8; sex-based rights: “Não” 2, “Sim” 2; parental rights and education: “Não” 8, “Sim” 5, “Obstrução” 3; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 14, “Não” 13, “Abstenção” 2, “Obstrução” 2; marriage and family: “Não” 4, “Sim” 3; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Sim” 8, “Não” 3; drug decriminalisation: “Sim” 4, “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 99 vote(s): followed 89, differed 6, free vote 4.
+With us or against us, on the 12 recorded vote(s) with a verdict: with us 2, against us 10 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -44,7 +46,7 @@ The latest 20:
 | 28 May 2026 | Não | PT (at the vote) | [Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 5, de 2023, na forma da Emenda Aglutinativa Substitutiva nº 3. Sim: 385…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · party line (Fdr PT-PCdoB-PV): Não · **against us** (confirmed reading) · their vote meant: against approving it in the first round (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
 | 28 May 2026 | Sim | PT (at the vote) | [Aprovada a preferência. Sim: 467; Não: 4; Abstenção: 1; Total: 472.; on: PEC 5/2023: Acrescenta § 4º-A ao art. 150 da Constituição Federal,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · party line (Fdr PT-PCdoB-PV): Sim · their vote meant: to agree the procedural motion (“Aprovada a preferência. Sim: 467; Não: 4; Abstenção: 1…”) on PEC 5/2023 (Extends tax immunity for religious organisations (art. 150 of the Constitution)): the handling, not the substance (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
 | 19 May 2022 | Sim | PT (at the vote) | [Rejeitada a Emenda de Plenário n° 5. Sim: 99; não: 229; total: 328.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Sim · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the amendment or part put to the vote (“Rejeitada a Emenda de Plenário n° 5. Sim: 99; não: 229; total: 328.”) on PL 1338/2022 (Home education (educação domiciliar)) (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
-| 19 May 2022 | Sim | PT (at the vote) | [Rejeitada a Emenda de Plenário n° 12. Sim: 96; não: 197; total: 293.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Sim · their vote meant: to adopt the amendment or part put to the vote (“Rejeitada a Emenda de Plenário n° 12. Sim: 96; não: 197; total: 293.”) on PL 1338/2022 (Home education (educação domiciliar)) (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
+| 19 May 2022 | Sim | PT (at the vote) | [Rejeitada a Emenda de Plenário n° 12. Sim: 96; não: 197; total: 293.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Sim · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the amendment or part put to the vote (“Rejeitada a Emenda de Plenário n° 12. Sim: 96; não: 197; total: 293.”) on PL 1338/2022 (Home education (educação domiciliar)) (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 | 19 May 2022 | Não | PT (at the vote) | [Mantido o texto. Sim: 206; não: 89; total: 295.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de 1996, de diretrizes…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to strike the challenged part out (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 | 19 May 2022 | Não | PT (at the vote) | [Rejeitada a Emenda de Plenário n° 3. Sim: 47; não: 283; total: 330.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 | 19 May 2022 | Sim | PT (at the vote) | [Rejeitada a Emenda de Plenário n° 14. Sim: 123; não: 220; total: 343.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Sim · their vote meant: to adopt the amendment or part put to the vote (“Rejeitada a Emenda de Plenário n° 14. Sim: 123; não: 220; total: 343.”) on PL 1338/2022 (Home education (educação domiciliar)) (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
@@ -55,7 +57,7 @@ The latest 20:
 | 18 May 2022 | Não | PT (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 3.179, de 2012, adotada pela Relatora da Comissão Especial, ressalvados os de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 | 18 May 2022 | Obstrução | PT (at the vote) | [Rejeitado o Requerimento. Sim: 47; não: 275; abstenção: 2; total: 324.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Obstrução | parental rights and education, tier 2 |
 
-77 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+79 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (2)
 
@@ -77,9 +79,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 56 of 57 sitting(s), 2026-04-07 to 2026-11-05.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 1 of 47 sitting(s) as a substitute (Suplente), 2026-04-25 to 2026-11-04.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 18 of 28 sitting(s), 2026-04-22 to 2026-11-04.
+- **Plenary**: present at 63 of 65 sitting(s), 2026-04-07 to 2026-11-26.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 4 of 54 sitting(s) as a substitute (Suplente), 2026-04-25 to 2026-11-25.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 18 of 33 sitting(s), 2026-04-22 to 2026-11-25.
 - **Subcomissão Especial Direito de Propriedade (CAPADR/SUBPROP)**: attended 1 sitting(s) (not a member), 2026-04-08 to 2026-04-08.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

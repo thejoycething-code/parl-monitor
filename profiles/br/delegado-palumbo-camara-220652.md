@@ -14,14 +14,19 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
-- abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/br-5ca-*.csv).
+- abortion (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 years ago; consistent (9 items)).
+- drug decriminalisation (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
+- free speech and civil liberties (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 months ago; consistent (5 items)).
+- gambling and betting (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
+- gender medicine and children (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (2 items)).
+- parental rights and education (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; thin (only 1 evidence item on record)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- sex-based rights (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (7 items)).
+- From the sheets (data/5ca/br-5ca-*.csv): 7 of these 8 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 14 March 2023, last 24 March 2026); PODE (first 25 March 2026, last 14 October 2026).
+- Recorded at votes in the store: MDB (first 14 March 2023, last 24 March 2026); PODE (first 25 March 2026, last 25 November 2026).
 
 ## Votes on our ground (45)
 
@@ -56,10 +61,10 @@ The latest 20:
 
 25 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (18)
+## Committees and groups (30)
 
 - **Committees:** Comissão de Segurança Pública e Combate ao Crime Organizado (Suplente, since 27 April 2026).
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar de Combate à Ludopatia e de Proteção de Crianças e Adolescentes contra os Riscos das Apostas e Jogos de Azar. (Membro); Frente Parlamentar em Apoio ao Produtor de Leite (Membro); Frente Parlamentar em Defesa das Guardas Municipais (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Indústria de Máquinas e Equipamentos - FPMaq (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista para a Defesa e Valorização das Polícias Institucionais (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar Brasil - Israel (Membro); Frente Parlamentar de Combate à Ludopatia e de Proteção de Crianças e Adolescentes contra os Riscos das Apostas e Jogos de Azar. (Membro); Frente Parlamentar de Combate à Violência em Ambiente Digital contra Crianças e Adolescentes (Membro); Frente Parlamentar do Norte (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Apoio ao Produtor de Leite (Membro); Frente Parlamentar em Defesa da Cirurgia Reparadora de Pessoas com Fissura Labiopalatina (Membro); Frente Parlamentar em Defesa das Guardas Municipais (Membro); Frente Parlamentar em Defesa do Benefício de Prestação Continuada (BPC) (Membro); Frente Parlamentar em Defesa dos Caminhoneiros Autônomos (Membro); Frente Parlamentar em Defesa dos Lotéricos (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Indústria de Máquinas e Equipamentos - FPMaq (Membro); Frente Parlamentar Mista de Combate à Corrupção (Membro); Frente Parlamentar Mista de Combate às Drogas (Membro); Frente Parlamentar Mista de Fiscalização, Integridade e Transparência - FIT (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista em Apoio ao Acolhimento Humanitário de Migrantes Transnacionais e Refugiados (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista para a Defesa e Valorização das Polícias Institucionais (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -89,10 +94,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 78 of 78 sitting(s), 2026-02-02 to 2026-11-05.
-- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 15 of 16 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-10-27.
+- **Plenary**: present at 86 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 21 of 22 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-11-25.
+- **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 4 sitting(s) (not a member), 2026-08-12 to 2026-11-24.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 3 sitting(s) (not a member), 2026-05-13 to 2026-06-10.
-- **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 1 sitting(s) (not a member), 2026-08-12 to 2026-08-12.
+- **Comissão Externa sobre fiscalização dos rompimentos de barragens e repactuação**: attended 1 sitting(s) (not a member), 2026-11-18 to 2026-11-18.
 - **Subcomissão Especial das Leis Orgânicas dos Policiais e Bombeiros (CSPCCO/SUBLOR)**: attended 1 sitting(s) (not a member), 2026-04-29 to 2026-04-29.
 - **Subcomissão Especial dos Direitos dos Presos do 8 de Janeiro (CSPCCO/SUB8J)**: attended 1 sitting(s) (not a member), 2026-05-05 to 2026-05-05.
 

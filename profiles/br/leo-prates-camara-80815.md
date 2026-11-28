@@ -9,17 +9,20 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- **Serving since:** 25 October 2026 (Câmara dos Deputados; legislature 57; REPUBLICANOS; the current unbroken run of periods, as the source dates them)
+- **Earlier periods:** 1 February 2023 to 26 June 2026 (legislature 57; PDT)
+- **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
 
 - free speech and civil liberties (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/br-5ca-*.csv).
+- prostitution and trafficking (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/br-5ca-*.csv): 1 of these 3 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PDT (first 14 March 2023, last 28 April 2026); REPUBLICANOS (first 29 April 2026, last 17 June 2026).
+- Recorded at votes in the store: PDT (first 14 March 2023, last 28 April 2026); REPUBLICANOS (first 29 April 2026, last 25 November 2026).
 
 ## Votes on our ground (35)
 
@@ -55,10 +58,10 @@ The latest 20:
 
 15 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (30)
+## Committees and groups (54)
 
 - **Committees:** Comissão de Saúde (Titular, since 29 October 2026); Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20) (Titular, since 28 October 2026).
-- **Cross-party groups:** **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar Brasil-América Latina, Caribe e África. (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa das Universidades Públicas (Membro); Frente Parlamentar em Defesa do Futebol Feminino (Membro); Frente Parlamentar em Defesa do Livro, da Leitura e da Escrita (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Indústria de Máquinas e Equipamentos - FPMaq (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Reforma Psiquiátrica e da Luta Antimanicomial (Membro); Frente Parlamentar Mista em Defesa do profissional Nutricionista (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
+- **Cross-party groups:** **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar Brasil - Líbano (Membro); Frente Parlamentar Brasil-América Latina, Caribe e África. (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Economia Popular e Solidária (Membro); Frente Parlamentar de Combate à Violência em Ambiente Digital contra Crianças e Adolescentes (Membro); Frente Parlamentar de Representação dos Importadores e Comércio Internacional (Membro); Frente Parlamentar do Desporto Escolar (Membro); Frente Parlamentar do Sistema Único de Saúde - FRENTE SUS (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa da Indústria Naval Brasileira (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa das Bacias Hidrográficas Brasileiras (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa das Universidades Públicas (Membro); Frente Parlamentar em Defesa do Benefício de Prestação Continuada (BPC) (Membro); Frente Parlamentar em Defesa do Futebol Feminino (Membro); Frente Parlamentar em Defesa do Livro, da Leitura e da Escrita (Membro); Frente Parlamentar em Defesa do Mutualismo (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar ESG na prática do Congresso Nacional (FPESG) (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Causa QESA (Membro); Frente Parlamentar Mista da Indústria de Máquinas e Equipamentos - FPMaq (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista de Apoio à Habitação de Interesse Social, Regularização Fundiária, Urbanização e Saneamento para Favelas e Assentamentos Precários (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista de Fiscalização, Integridade e Transparência - FIT (Membro); Frente Parlamentar Mista em Apoio ao Acolhimento Humanitário de Migrantes Transnacionais e Refugiados (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Lavoura Cacaueira, da CEPLAC e do Cacau Cabruca (Membro); Frente Parlamentar Mista em Defesa da Reforma Psiquiátrica e da Luta Antimanicomial (Membro); Frente Parlamentar Mista em Defesa da União Nacional dos Legisladores e Legislativos Estaduais (Membro); Frente Parlamentar Mista em Defesa do profissional Nutricionista (Membro); Frente Parlamentar Mista em Defesa do Saneamento Público (Membro); Frente Parlamentar Mista em Defesa do Sistema Nacional de Auditoria do SUS (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Direitos dos Povos Indígenas (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista José Alencar para o Desenvolvimento da Indústria Têxtil e de Confecção do Brasil (Membro); Frente Parlamentar Mista pela Transparência Pública (Membro); Frente Parlamentar Mista pelo Fortalecimento das Entidades Fechadas de Previdência Complementar (EFPC) (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -80,14 +83,16 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 59 of 78 sitting(s), 2026-02-02 to 2026-11-05.
-- **Comissão de Trabalho**: attended 14 sitting(s) (not a member), 2026-02-03 to 2026-06-17.
+- **Plenary**: present at 67 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Comissão de Trabalho**: attended 15 sitting(s) (not a member), 2026-02-03 to 2026-11-11.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 13 sitting(s) (not a member), 2026-04-29 to 2026-05-27.
+- **Comissão de Saúde**: attended 8 of 11 sitting(s), 2026-11-04 to 2026-11-25.
+- **Comissão de Viação e Transportes**: attended 2 sitting(s) (not a member), 2026-11-11 to 2026-11-11.
+- **Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20)**: attended 1 of 1 sitting(s), 2026-11-24 to 2026-11-24.
 - **Comissão Especial sobre Prevenção e Auxílio a Desastres e Calamidades Naturais**: attended 1 sitting(s) (not a member), 2026-03-04 to 2026-03-04.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 1 sitting(s) (not a member), 2026-05-27 to 2026-05-27.
 - **Comissão de Defesa do Consumidor**: attended 1 sitting(s) (not a member), 2026-06-09 to 2026-06-09.
 - **Comissão de Finanças e Tributação**: attended 1 sitting(s) (not a member), 2026-04-28 to 2026-04-28.
-- **Comissão de Saúde**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.
 - **Comissão de Turismo**: attended 1 sitting(s) (not a member), 2026-10-28 to 2026-10-28.
 - **Subcomissão Permanente do Fundo de Garantia do Tempo de Serviço (CTRAB/SUBFGTS)**: attended 1 sitting(s) (not a member), 2026-04-08 to 2026-04-08.
 

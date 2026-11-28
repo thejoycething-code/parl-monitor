@@ -14,14 +14,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
-- abortion (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 23 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/br-5ca-*.csv).
+- abortion (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 24 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 months ago; thin (only 1 evidence item on record)).
+- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/br-5ca-*.csv): 1 of these 3 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 14 March 2023, last 3 September 2026).
+- Recorded at votes in the store: PSD (first 14 March 2023, last 25 November 2026).
 
 ## Votes on our ground (34)
 
@@ -57,10 +57,10 @@ The latest 20:
 
 14 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (32)
+## Committees and groups (53)
 
 - **Committees:** Comissão de Administração e Serviço Público (Titular, since 4 February 2026); Comissão de Constituição e Justiça e de Cidadania (Suplente, since 9 February 2026); Comissão de Desenvolvimento Econômico (Titular, since 4 May 2026); Comissão de Fiscalização Financeira e Controle (Suplente, since 10 February 2026); Comissão de Minas e Energia (1º Vice-Presidente, since 11 February 2026); Comissão de Minas e Energia (Titular, since 3 February 2026); Comissão Especial sobre Agentes de Saúde e de Combate às Endemias (PEC 014/21) (Titular, since 21 May 2025); Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25) (Suplente, since 3 September 2025); Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21) (Suplente, since 4 May 2026); Comissão Externa sobre a situação dos municípios que perderam recursos do FPM (Titular, since 31 August 2023); Comissão Externa sobre os atos de pirataria e a agenda do "Brasil Legal" (Titular, since 27 February 2026); Subcomissão Permanente do Fundo de Garantia do Tempo de Serviço (CTRAB/SUBFGTS) (Presidente, since 25 March 2026).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Coordenador)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar de Combate à Ludopatia e de Proteção de Crianças e Adolescentes contra os Riscos das Apostas e Jogos de Azar. (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa dos Animais (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Artesão e Apoio do Artesanato Brasileiro (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Propriedade Intelectual e Combate à Pirataria (Membro); Frente Parlamentar Mista em Defesa do profissional Nutricionista (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Cuidados Paliativos (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Coordenador)** (on our ground: a Catholic or Christian front); Frente Parlamentar Brasil - Líbano (Membro); Frente Parlamentar Brasil-EUA (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Economia Popular e Solidária (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar de Apoio aos Conselhos Profissionais (Membro); Frente Parlamentar de Combate à Ludopatia e de Proteção de Crianças e Adolescentes contra os Riscos das Apostas e Jogos de Azar. (Membro); Frente Parlamentar de Combate à Violência em Ambiente Digital contra Crianças e Adolescentes (Membro); Frente Parlamentar de Luta contra a Tuberculose (Membro); Frente Parlamentar do Norte (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa das Bacias Hidrográficas Brasileiras (Membro); Frente Parlamentar em Defesa das Cooperativas e Pequenos Laticínios do Brasil com Leite Nacional e da Pecuária Leiteira Brasileira (FPDCPLB) (Membro); Frente Parlamentar em Defesa das Pessoas com Doenças Reumáticas (Membro); Frente Parlamentar em Defesa do Nordeste (Membro); Frente Parlamentar em Defesa dos Animais (Membro); Frente Parlamentar em Defesa dos Lotéricos (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista da Contabilidade Brasileira (FCB) (Membro); Frente Parlamentar Mista da Economia Criativa - FECriativa (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Artesão e Apoio do Artesanato Brasileiro (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Propriedade Intelectual e Combate à Pirataria (Membro); Frente Parlamentar Mista em Defesa do profissional Nutricionista (Membro); Frente Parlamentar Mista em Defesa do Serviço Público (Membro); Frente Parlamentar Mista em Defesa do Turismo - Frentur (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Cuidados Paliativos (Membro); Frente Parlamentar Mista em Defesa dos Direitos dos Povos Indígenas (Membro); Frente Parlamentar Mista José Alencar para o Desenvolvimento da Indústria Têxtil e de Confecção do Brasil (Membro); Frente Parlamentar Mista pelo Fortalecimento das Entidades Fechadas de Previdência Complementar (EFPC) (Membro); Frente Parlamentar Mista pelo Fortalecimento das Relações Comerciais Brasil-Texas (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 2 November 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -88,14 +88,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 75 of 78 sitting(s), 2026-02-02 to 2026-11-05.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 43 of 45 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-11-04.
-- **Comissão de Minas e Energia**: attended 29 of 33 sitting(s), 2026-02-03 to 2026-11-04.
-- **Comissão de Administração e Serviço Público**: attended 24 of 27 sitting(s), 2026-02-04 to 2026-08-04.
-- **Comissão de Fiscalização Financeira e Controle**: attended 18 of 25 sitting(s) as a substitute (Suplente), 2026-02-11 to 2026-11-04.
-- **Comissão de Trabalho**: attended 21 sitting(s) (not a member), 2026-02-03 to 2026-07-07.
-- **Comissão de Desenvolvimento Econômico**: attended 15 of 20 sitting(s), 2026-05-06 to 2026-11-04.
-- **Comissão Externa sobre os atos de pirataria e a agenda do "Brasil Legal"**: attended 14 of 18 sitting(s), 2026-03-10 to 2026-09-01.
+- **Plenary**: present at 83 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 48 of 50 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-11-25.
+- **Comissão de Minas e Energia**: attended 34 of 39 sitting(s), 2026-02-03 to 2026-11-26.
+- **Comissão de Administração e Serviço Público**: attended 29 of 32 sitting(s), 2026-02-04 to 2026-11-23.
+- **Comissão de Fiscalização Financeira e Controle**: attended 20 of 28 sitting(s) as a substitute (Suplente), 2026-02-11 to 2026-11-18.
+- **Comissão de Desenvolvimento Econômico**: attended 19 of 26 sitting(s), 2026-05-06 to 2026-11-25.
+- **Comissão de Trabalho**: attended 25 sitting(s) (not a member), 2026-02-03 to 2026-11-25.
+- **Comissão Externa sobre os atos de pirataria e a agenda do "Brasil Legal"**: attended 14 of 19 sitting(s), 2026-03-10 to 2026-11-17.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 12 sitting(s) (not a member), 2026-04-29 to 2026-05-27.
 - **Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21)**: attended 3 of 11 sitting(s) as a substitute (Suplente), 2026-05-13 to 2026-07-08.
 - **Comissão de Finanças e Tributação**: attended 2 sitting(s) (not a member), 2026-04-28 to 2026-05-12.

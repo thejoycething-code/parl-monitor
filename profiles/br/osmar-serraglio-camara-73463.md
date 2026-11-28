@@ -9,24 +9,25 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
+- free speech and civil liberties (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-10-20; weak (automatic verdict, not signed off)).
 - parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-16; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/br-5ca-*.csv).
+- religious freedom (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 years ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/br-5ca-*.csv): 1 of these 3 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PMDB (first 10 May 2011, last 10 April 2018); PP (first 11 April 2018, last 21 December 2022).
+- Recorded at votes in the store: PMDB (first 9 March 2010, last 10 April 2018); PP (first 11 April 2018, last 21 December 2022).
 
-## Votes on our ground (67)
+## Votes on our ground (68)
 
-Recorded positions (67): “Sim” 36, “Não” 31.
-By area (every vote): abortion: “Não” 12, “Sim” 8; parental rights and education: “Não” 10, “Sim” 7; free speech and civil liberties: “Sim” 3; religious freedom: “Sim” 11, “Não” 5; marriage and family: “Sim” 2, “Não” 1; surrogacy and embryology: “Sim” 1; gambling and betting: “Sim” 6, “Não” 4.
+Recorded positions (68): “Sim” 37, “Não” 31.
+By area (every vote): abortion: “Não” 12, “Sim” 9; parental rights and education: “Não” 10, “Sim” 7; free speech and civil liberties: “Sim” 3; religious freedom: “Sim” 11, “Não” 5; marriage and family: “Sim” 2, “Não” 1; surrogacy and embryology: “Sim” 1; gambling and betting: “Sim” 6, “Não” 4.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 60 vote(s): followed 59, differed 1.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 10 recorded vote(s) with a verdict: with us 9, against us 1 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -35,7 +36,7 @@ The latest 20:
 | 30 Aug 2022 | Sim | PP (at the vote) | [Mantido o texto. Sim: 238; não:100; total: 338.; on: MPV 1116/2022: Institui o Programa Emprega + Mulheres e Jovens e altera a Lei nº 11.77…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2321689) · bill's areas · party line: Sim | abortion, marriage and family, tier 2 |
 | 30 Aug 2022 | Sim | PP (at the vote) | [Aprovada a Medida Provisória nº 1.116 de 2022, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 395; não: 7; total:…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2321689) · bill's areas · party line: Sim | abortion, marriage and family, tier 2 |
 | 19 May 2022 | Não | PP (at the vote) | [Rejeitada a Emenda de Plenário n° 5. Sim: 99; não: 229; total: 328.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
-| 19 May 2022 | Não | PP (at the vote) | [Rejeitada a Emenda de Plenário n° 12. Sim: 96; não: 197; total: 293.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
+| 19 May 2022 | Não | PP (at the vote) | [Rejeitada a Emenda de Plenário n° 12. Sim: 96; não: 197; total: 293.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 | 19 May 2022 | Sim | PP (at the vote) | [Mantido o texto. Sim: 206; não: 89; total: 295.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de 1996, de diretrizes…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to keep the challenged part of PL 1338/2022 (Home education (educação domiciliar)) as drafted (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 | 19 May 2022 | Não | PP (at the vote) | [Rejeitada a Emenda de Plenário n° 3. Sim: 47; não: 283; total: 330.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 | 19 May 2022 | Não | PP (at the vote) | [Rejeitada a Emenda de Plenário n° 14. Sim: 123; não: 220; total: 343.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
@@ -53,7 +54,7 @@ The latest 20:
 | 24 Feb 2022 | Sim | PP (at the vote) | [Rejeitada a Emenda de Plenário nº 7. Sim: 166; não: 255; abstenção: 6; total: 427.; on: PL 2234/2022: Revoga os dispositivos legais que men…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não | gambling and betting, tier 2 |
 | 24 Feb 2022 | Sim | PP (at the vote) | [Mantido o texto. Sim: 234; não: 175; abstenção: 9; total: 418.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
 
-47 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+48 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

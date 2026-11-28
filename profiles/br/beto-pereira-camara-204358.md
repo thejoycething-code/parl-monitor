@@ -16,19 +16,19 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
 - parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 12 February 2019, last 8 April 2026); REPUBLICANOS (first 15 April 2026, last 14 October 2026).
+- Recorded at votes in the store: PSDB (first 12 February 2019, last 8 April 2026); REPUBLICANOS (first 15 April 2026, last 25 November 2026).
 
-## Votes on our ground (118)
+## Votes on our ground (119)
 
-Recorded positions (118): “Sim” 69, “Não” 49.
-By area (every vote): abortion: “Sim” 14, “Não” 11; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Sim” 10, “Não” 9; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 24, “Não” 7; marriage and family: “Não” 10, “Sim” 8; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 10, “Não” 9; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 65 vote(s): followed 62, differed 3.
-With us or against us, on the 12 recorded vote(s) with a verdict: with us 11, against us 1 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (119): “Sim” 69, “Não” 50.
+By area (every vote): abortion: “Sim” 14, “Não” 11; sex-based rights: “Não” 2, “Sim” 2; parental rights and education: “Sim” 10, “Não” 9; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 24, “Não” 7; marriage and family: “Não” 10, “Sim” 8; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 10, “Não” 9; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 66 vote(s): followed 63, differed 3.
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 12, against us 1 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,12 +55,12 @@ The latest 20:
 | 27 Oct 2025 | Sim | PSDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 | 8 Oct 2025 | Sim | PSDB (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 
-98 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+99 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (28)
+## Committees and groups (40)
 
 - **Committees:** Comissão de Minas e Energia (Titular, since 22 April 2026); Comissão do Esporte (Suplente, since 22 April 2026); Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14) (Suplente, since 27 February 2026); Comissão Especial sobre o Sistema Portuário Brasileiro (PL 0733/25) (Suplente, since 7 July 2025); Comissão Especial sobre Regulamentação dos Trabalhadores por App (PLP 152/25) (Suplente, since 13 August 2025).
-- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa do Pantanal (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista da Indústria de Máquinas e Equipamentos - FPMaq (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa da Propriedade Intelectual e Combate à Pirataria (Membro); Frente Parlamentar Mista em Defesa do profissional Nutricionista (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Fretadores - FrenFret (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista para a Defesa e Valorização das Polícias Institucionais (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
+- **Cross-party groups:** Frente Parlamentar Brasil - Líbano (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Vacina - FPV (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar de Representação dos Importadores e Comércio Internacional (Membro); Frente Parlamentar do Serviço Notarial e Registral (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa do Mutualismo (Membro); Frente Parlamentar em Defesa do Pantanal (Membro); Frente Parlamentar em Defesa dos Municípios da Amazônia Legal (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista da Causa QESA (Membro); Frente Parlamentar Mista da Energia Limpa (Membro); Frente Parlamentar Mista da Indústria de Máquinas e Equipamentos - FPMaq (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Portos e Aeroportos (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Apoio às Rádios Comunitárias (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa da Propriedade Intelectual e Combate à Pirataria (Membro); Frente Parlamentar Mista em Defesa do profissional Nutricionista (Membro); Frente Parlamentar Mista em Defesa do Turismo - Frentur (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Fretadores - FrenFret (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista para a Defesa e Valorização das Polícias Institucionais (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 2 November 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -85,10 +85,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 78 of 78 sitting(s), 2026-02-02 to 2026-11-05.
-- **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 0 of 21 sitting(s) as a substitute (Suplente), 2026-03-04 to 2026-09-02.
-- **Comissão de Minas e Energia**: attended 9 of 20 sitting(s), 2026-04-28 to 2026-11-04.
-- **Comissão do Esporte**: attended 6 of 18 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-10-14.
+- **Plenary**: present at 86 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Comissão de Minas e Energia**: attended 14 of 26 sitting(s), 2026-04-28 to 2026-11-26.
+- **Comissão do Esporte**: attended 6 of 25 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-11-25.
+- **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 0 of 22 sitting(s) as a substitute (Suplente), 2026-03-04 to 2026-11-11.
 - **Comissão Especial sobre Regulamentação dos Trabalhadores por App (PLP 152/25)**: attended 0 of 1 sitting(s) as a substitute (Suplente), 2026-02-24 to 2026-02-24.
 - **Comissão de Saúde**: attended 1 sitting(s) (not a member), 2026-05-19 to 2026-05-19.
 

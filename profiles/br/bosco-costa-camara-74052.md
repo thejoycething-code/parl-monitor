@@ -9,7 +9,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -21,11 +21,11 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - Recorded at votes in the store: PROS (first 12 July 2016, last 9 November 2016); PR (first 12 February 2019, last 21 May 2019); PL (first 22 May 2019, last 30 October 2024).
 
-## Votes on our ground (82)
+## Votes on our ground (83)
 
-Recorded positions (82): “Não” 42, “Sim” 40.
-By area (every vote): abortion: “Não” 12, “Sim” 8; sex-based rights: “Sim” 1; parental rights and education: “Não” 7, “Sim” 6; religious freedom: “Sim” 13, “Não” 10; marriage and family: “Não” 10, “Sim” 7; surrogacy and embryology: “Não” 1; gambling and betting: “Sim” 8, “Não” 2.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 80 vote(s): followed 71, free vote 9.
+Recorded positions (83): “Não” 43, “Sim” 40.
+By area (every vote): abortion: “Não” 12, “Sim” 8; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 7, “Sim” 6; religious freedom: “Sim” 13, “Não” 10; marriage and family: “Não” 10, “Sim” 7; surrogacy and embryology: “Não” 1; gambling and betting: “Sim” 8, “Não” 2.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 81 vote(s): followed 72, free vote 9.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -53,7 +53,7 @@ The latest 20:
 | 24 Feb 2022 | Não | PL (at the vote) | [Rejeitada a Emenda de Plenário nº 6. Sim: 129; não: 265; abstenção: 7; total: 401.; on: PL 2234/2022: Revoga os dispositivos legais que men…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Liberado · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | gambling and betting, tier 1 |
 | 24 Feb 2022 | Sim | PL (at the vote) | [Mantido o texto. Sim: 355; não: 36; abstenção: 5; total: 396.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Liberado | gambling and betting, tier 2 |
 
-62 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+63 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -21,13 +21,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PR (first 12 February 2019, last 21 May 2019); PL (first 22 May 2019, last 14 October 2026).
+- Recorded at votes in the store: PR (first 12 February 2019, last 21 May 2019); PL (first 22 May 2019, last 25 November 2026).
 
-## Votes on our ground (51)
+## Votes on our ground (52)
 
-Recorded positions (51): “Não” 27, “Sim” 24.
-By area (every vote): abortion: “Não” 9, “Sim” 4; parental rights and education: “Sim” 3, “Não” 2; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 9, “Não” 7; marriage and family: “Sim” 5, “Não” 1; surrogacy and embryology: “Não” 1; gambling and betting: “Não” 6, “Sim” 5.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 46 vote(s): followed 37, free vote 9.
+Recorded positions (52): “Não” 28, “Sim” 24.
+By area (every vote): abortion: “Não” 9, “Sim” 4; sex-based rights: “Não” 1; parental rights and education: “Sim” 3, “Não” 2; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 9, “Não” 7; marriage and family: “Sim” 5, “Não” 1; surrogacy and embryology: “Não” 1; gambling and betting: “Não” 6, “Sim” 5.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 47 vote(s): followed 38, free vote 9.
 With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,11 +55,11 @@ The latest 20:
 | 24 Feb 2022 | Não | PL (at the vote) | [Rejeitada a Emenda de Plenário nº 6. Sim: 129; não: 265; abstenção: 7; total: 401.; on: PL 2234/2022: Revoga os dispositivos legais que men…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Liberado · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | gambling and betting, tier 1 |
 | 24 Feb 2022 | Sim | PL (at the vote) | [Mantido o texto. Sim: 355; não: 36; abstenção: 5; total: 396.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Liberado | gambling and betting, tier 2 |
 
-31 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+32 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (15)
+## Committees and groups (20)
 
-- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa das APAES (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
+- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar do Sistema Único de Saúde - FRENTE SUS (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa das Cooperativas e Pequenos Laticínios do Brasil com Leite Nacional e da Pecuária Leiteira Brasileira (FPDCPLB) (Membro); Frente Parlamentar em Defesa do Mutualismo (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista de Portos e Aeroportos (Membro); Frente Parlamentar Mista dos Portos Nacionais (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa das APAES (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -116,7 +116,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 26 of 78 sitting(s), 2026-02-02 to 2026-11-05.
+- **Plenary**: present at 34 of 86 sitting(s), 2026-02-02 to 2026-11-26.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -16,11 +16,16 @@ Party spells, as the source dates them: CIDADANIA (1 January 2019 to 1 August 20
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+- abortion (Senado): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (3 items)).
+- drug decriminalisation (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
+- free speech and civil liberties (Senado): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 years ago; consistent (16 items)).
+- marriage and family (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 years ago; thin (only 1 evidence item on record)).
+- prostitution and trafficking (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 years ago; consistent (2 items)).
+- From the sheets (data/5ca/br-5ca-*.csv): 5 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: CIDADANIA (first 26 February 2019, last 10 July 2019); Sem registro (first 6 August 2019, last 7 August 2019); PODE (first 13 August 2019, last 25 March 2026); AVANTE (first 8 April 2026, last 3 November 2026).
+- Recorded at votes in the store: CIDADANIA (first 26 February 2019, last 10 July 2019); Sem registro (first 6 August 2019, last 7 August 2019); PODE (first 13 August 2019, last 25 March 2026); AVANTE (first 8 April 2026, last 18 November 2026).
 
 ## Votes on our ground (13)
 

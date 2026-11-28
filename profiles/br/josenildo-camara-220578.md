@@ -15,12 +15,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - free speech and civil liberties (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PDT (first 14 March 2023, last 14 October 2026).
+- Recorded at votes in the store: PDT (first 14 March 2023, last 25 November 2026).
 
 ## Votes on our ground (39)
 
@@ -56,10 +56,10 @@ The latest 20:
 
 19 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (34)
+## Committees and groups (52)
 
 - **Committees:** Comissão de Ciência, Tecnologia e Inovação (Suplente, since 28 April 2026); Comissão de Finanças e Tributação (Suplente, since 18 March 2026); Comissão de Fiscalização Financeira e Controle (Suplente, since 10 February 2026); Comissão de Indústria, Comércio e Serviços (3º Vice-Presidente, since 14 April 2026); Comissão Especial da Imunidade Tributária (PEC005/23) (Titular, since 29 October 2024); Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21) (Titular, since 29 April 2026); Comissão Especial sobre Prevenção e Auxílio a Desastres e Calamidades Naturais (Suplente, since 7 February 2024); Comissão Especial sobre Regulamentação dos Trabalhadores por App (PLP 152/25) (Suplente, since 13 August 2025); Conselho de Ética e Decoro Parlamentar (Titular, since 30 June 2025).
-- **Cross-party groups:** **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar de Combate à Ludopatia e de Proteção de Crianças e Adolescentes contra os Riscos das Apostas e Jogos de Azar. (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa das Favelas e Respeito à Cidadania dos seus Moradores (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa do Livro, da Leitura e da Escrita (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar em Defesa dos Animais (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar em Defesa dos Trabalhadores por Aplicativo (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Escola Pública (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa das APAES (Membro); Frente Parlamentar Mista em Defesa do profissional Nutricionista (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa dos Institutos Federais de Educação, Ciência e Tecnologia (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
+- **Cross-party groups:** **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar de Combate à Ludopatia e de Proteção de Crianças e Adolescentes contra os Riscos das Apostas e Jogos de Azar. (Membro); Frente Parlamentar de Proteção às Pessoas com Transtorno do Espectro Autista (Membro); Frente Parlamentar de Representação dos Importadores e Comércio Internacional (Membro); Frente Parlamentar do Norte (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Defesa da Cirurgia Reparadora de Pessoas com Fissura Labiopalatina (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa da Indústria Naval Brasileira (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa das Bacias Hidrográficas Brasileiras (Membro); Frente Parlamentar em Defesa das Favelas e Respeito à Cidadania dos seus Moradores (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa do Livro, da Leitura e da Escrita (Membro); Frente Parlamentar em Defesa do Mutualismo (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar em Defesa dos Animais (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar em Defesa dos Trabalhadores por Aplicativo (Membro); Frente Parlamentar ESG na prática do Congresso Nacional (FPESG) (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista de Portos e Aeroportos (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Escola Pública (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa da Lavoura Cacaueira, da CEPLAC e do Cacau Cabruca (Membro); Frente Parlamentar Mista em Defesa das APAES (Membro); Frente Parlamentar Mista em Defesa do profissional Nutricionista (Membro); Frente Parlamentar Mista em Defesa do Serviço Público (Membro); Frente Parlamentar Mista em Defesa do Turismo - Frentur (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa dos Direitos dos Povos Indígenas (Membro); Frente Parlamentar Mista em Defesa dos Institutos Federais de Educação, Ciência e Tecnologia (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista pela Transparência Pública (Membro); Frente Parlamentar Mista pelo Fortalecimento das Entidades Fechadas de Previdência Complementar (EFPC) (Membro); Frente Parlamentar Mista pelo Fortalecimento das Relações Comerciais Brasil-Texas (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 2 November 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -80,18 +80,19 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 78 of 78 sitting(s), 2026-02-02 to 2026-11-05.
-- **Comissão de Finanças e Tributação**: attended 28 of 29 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-11-04.
-- **Comissão de Fiscalização Financeira e Controle**: attended 18 of 25 sitting(s) as a substitute (Suplente), 2026-02-11 to 2026-11-04.
-- **Comissão de Indústria, Comércio e Serviços**: attended 15 of 15 sitting(s), 2026-04-14 to 2026-11-03.
+- **Plenary**: present at 86 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Comissão de Finanças e Tributação**: attended 32 of 33 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-11-25.
+- **Comissão de Fiscalização Financeira e Controle**: attended 21 of 28 sitting(s) as a substitute (Suplente), 2026-02-11 to 2026-11-18.
+- **Comissão de Indústria, Comércio e Serviços**: attended 17 of 17 sitting(s), 2026-04-14 to 2026-11-17.
+- **Comissão de Ciência, Tecnologia e Inovação**: attended 13 of 14 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-11-18.
 - **Conselho de Ética e Decoro Parlamentar**: attended 12 of 14 sitting(s), 2026-02-03 to 2026-08-11.
 - **Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21)**: attended 3 of 12 sitting(s), 2026-04-29 to 2026-07-08.
-- **Comissão de Ciência, Tecnologia e Inovação**: attended 9 of 10 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-11-04.
 - **Comissão Especial sobre Prevenção e Auxílio a Desastres e Calamidades Naturais**: attended 2 of 2 sitting(s) as a substitute (Suplente), 2026-03-04 to 2026-07-14.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 2 sitting(s) (not a member), 2026-09-01 to 2026-09-01.
 - **Comissão Especial sobre Regulamentação dos Trabalhadores por App (PLP 152/25)**: attended 0 of 1 sitting(s) as a substitute (Suplente), 2026-02-24 to 2026-02-24.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 1 sitting(s) (not a member), 2026-05-26 to 2026-05-26.
 - **Comissão de Defesa do Consumidor**: attended 1 sitting(s) (not a member), 2026-04-07 to 2026-04-07.
+- 1 more body(ies) in the store.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

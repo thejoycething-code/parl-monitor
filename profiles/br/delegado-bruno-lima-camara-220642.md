@@ -16,12 +16,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 12 August 2024, last 25 March 2026); PODE (first 7 April 2026, last 14 October 2026).
+- Recorded at votes in the store: PP (first 12 August 2024, last 25 March 2026); PODE (first 7 April 2026, last 25 November 2026).
 
 ## Votes on our ground (27)
 
@@ -56,10 +56,10 @@ The latest 20:
 
 7 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (13)
+## Committees and groups (19)
 
 - **Committees:** **Comissão de Defesa dos Direitos da Mulher (Suplente, since 6 May 2026)** (on our ground: the women's rights committee, where abortion bills are read); Comissão de Legislação Participativa (Titular, since 4 February 2026); Comissão de Relações Exteriores e de Defesa Nacional (Titular, since 9 June 2026); Comissão de Segurança Pública e Combate ao Crime Organizado (Suplente, since 3 February 2026); Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25) (Titular, since 3 September 2025); Comissão Especial sobre Inteligência Artificial (PL 2338/23) (Suplente, since 29 April 2025); Comissão Externa sobre Prevenção e Enfrentamento da Violência Sexual Infantojuvenil (Titular, since 11 May 2026).
-- **Cross-party groups:** Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar de Combate à Ludopatia e de Proteção de Crianças e Adolescentes contra os Riscos das Apostas e Jogos de Azar. (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa do Futebol Feminino (Membro); Frente Parlamentar em Defesa dos Animais (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro).
+- **Cross-party groups:** Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar Brasil - Israel (Membro); Frente Parlamentar de Combate à Ludopatia e de Proteção de Crianças e Adolescentes contra os Riscos das Apostas e Jogos de Azar. (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa do Futebol Feminino (Membro); Frente Parlamentar em Defesa do Mutualismo (Membro); Frente Parlamentar em Defesa dos Animais (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista de Portos e Aeroportos (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro); Frente Parlamentar Mista em Defesa da União Nacional dos Legisladores e Legislativos Estaduais (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -77,12 +77,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 76 of 78 sitting(s), 2026-02-02 to 2026-11-05.
-- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 20 of 29 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-10-27.
-- **Comissão de Legislação Participativa**: attended 10 of 22 sitting(s), 2026-02-04 to 2026-11-04.
-- **Comissão de Defesa dos Direitos da Mulher**: attended 5 of 21 sitting(s) as a substitute (Suplente), 2026-05-06 to 2026-11-04.
-- **Comissão de Relações Exteriores e de Defesa Nacional**: attended 3 of 10 sitting(s), 2026-06-09 to 2026-11-04.
-- **Comissão Externa sobre Prevenção e Enfrentamento da Violência Sexual Infantojuvenil**: attended 6 of 7 sitting(s), 2026-05-12 to 2026-11-04.
+- **Plenary**: present at 84 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 24 of 35 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-11-25.
+- **Comissão de Defesa dos Direitos da Mulher**: attended 7 of 27 sitting(s) as a substitute (Suplente), 2026-05-06 to 2026-11-25.
+- **Comissão de Legislação Participativa**: attended 11 of 25 sitting(s), 2026-02-04 to 2026-11-25.
+- **Comissão de Relações Exteriores e de Defesa Nacional**: attended 6 of 15 sitting(s), 2026-06-09 to 2026-11-25.
+- **Comissão Externa sobre Prevenção e Enfrentamento da Violência Sexual Infantojuvenil**: attended 7 of 10 sitting(s), 2026-05-12 to 2026-11-26.
 - **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 5 sitting(s) (not a member), 2026-03-04 to 2026-04-15.
 - **Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25)**: attended 1 of 1 sitting(s), 2026-03-04 to 2026-03-04.
 - **Subcomissão Especial dos Direitos dos Presos do 8 de Janeiro (CSPCCO/SUB8J)**: attended 1 sitting(s) (not a member), 2026-05-05 to 2026-05-05.

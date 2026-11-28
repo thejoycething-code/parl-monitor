@@ -15,12 +15,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 21 March 2023, last 25 March 2026); PSD (first 8 April 2026, last 14 October 2026).
+- Recorded at votes in the store: MDB (first 21 March 2023, last 25 March 2026); PSD (first 8 April 2026, last 25 November 2026).
 
 ## Votes on our ground (34)
 
@@ -55,20 +55,20 @@ The latest 20:
 
 14 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (28)
+## Committees and groups (45)
 
 - **Committees:** Comissão de Minas e Energia (Suplente, since 17 April 2026); Comissão de Viação e Transportes (Titular, since 17 April 2026); Comissão do Esporte (Suplente, since 17 April 2026).
-- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar Brasil-América Latina, Caribe e África. (Membro); Frente Parlamentar Brasil-China (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa das Universidades Públicas (Membro); Frente Parlamentar em Defesa do Futebol Feminino (Membro); Frente Parlamentar em Defesa do Livro, da Leitura e da Escrita (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista em Defesa da Criança, do Adolescentes e dos Conselhos Tutelares (Membro); Frente Parlamentar Mista em Defesa do Movimento Hip Hop (Membro); Frente Parlamentar Mista em Defesa do profissional Nutricionista (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista para a Defesa e Valorização das Polícias Institucionais (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
+- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar Brasil-América Latina, Caribe e África. (Membro); Frente Parlamentar Brasil-China (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar do Congresso Nacional BRICS (Membro); Frente Parlamentar do Desporto Escolar (Membro); Frente Parlamentar do Norte (Membro); Frente Parlamentar do Serviço Notarial e Registral (Membro); Frente Parlamentar em Defesa da Cirurgia Reparadora de Pessoas com Fissura Labiopalatina (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa das Bacias Hidrográficas Brasileiras (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa das Universidades Públicas (Membro); Frente Parlamentar em Defesa do Benefício de Prestação Continuada (BPC) (Membro); Frente Parlamentar em Defesa do Futebol Feminino (Membro); Frente Parlamentar em Defesa do Livro, da Leitura e da Escrita (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em Defesa dos Municípios da Amazônia Legal (Membro); Frente Parlamentar ESG na prática do Congresso Nacional (FPESG) (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista da Economia Criativa - FECriativa (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista de Portos e Aeroportos (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista em Apoio ao Acolhimento Humanitário de Migrantes Transnacionais e Refugiados (Membro); Frente Parlamentar Mista em Defesa da Criança, do Adolescentes e dos Conselhos Tutelares (Membro); Frente Parlamentar Mista em Defesa das Práticas Integrativas e Complementares em Saúde e da Felicidade - Frente Holística (Membro); Frente Parlamentar Mista em Defesa do Movimento Hip Hop (Membro); Frente Parlamentar Mista em Defesa do profissional Nutricionista (Membro); Frente Parlamentar Mista em Defesa do Sistema Nacional de Auditoria do SUS (Membro); Frente Parlamentar Mista em Defesa dos Direitos dos Povos Indígenas (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista para a Defesa e Valorização das Polícias Institucionais (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar Mista pela Transparência Pública (Membro); Frente Parlamentar Mista pelo Fortalecimento das Entidades Fechadas de Previdência Complementar (EFPC) (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 2 November 2023); SECRETARIA DA MULHER (Titular, since 4 May 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 73 of 78 sitting(s), 2026-02-02 to 2026-11-05.
-- **Comissão de Viação e Transportes**: attended 10 of 28 sitting(s), 2026-04-28 to 2026-11-04.
-- **Comissão de Minas e Energia**: attended 8 of 20 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-11-04.
-- **Comissão do Esporte**: attended 9 of 18 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-10-14.
+- **Plenary**: present at 81 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Comissão de Viação e Transportes**: attended 14 of 33 sitting(s), 2026-04-28 to 2026-11-25.
+- **Comissão de Minas e Energia**: attended 11 of 26 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-11-26.
+- **Comissão do Esporte**: attended 9 of 25 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-11-25.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 8 sitting(s) (not a member), 2026-02-25 to 2026-05-13.
 - **Comissão de Trabalho**: attended 2 sitting(s) (not a member), 2026-03-18 to 2026-03-18.
 - **Comissão de Desenvolvimento Urbano**: attended 1 sitting(s) (not a member), 2026-03-18 to 2026-03-18.

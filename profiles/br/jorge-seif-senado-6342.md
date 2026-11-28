@@ -17,11 +17,18 @@ Party spells, as the source dates them: PL (2 October 2022 to now).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+- abortion (Senado): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 11 months ago; consistent (7 items)).
+- drug decriminalisation (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
+- free speech and civil liberties (Senado): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 20 months ago; consistent (8 items)).
+- gambling and betting (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 24 months ago; neutral (spoke, no stance)).
+- gender medicine and children (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (2 items)).
+- religious freedom (Senado): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 11 months ago; consistent (3 items)).
+- sex-based rights (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 months ago; consistent (2 items)).
+- From the sheets (data/5ca/br-5ca-*.csv): 7 of these 7 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PL (first 8 February 2023, last 3 November 2026).
+- Recorded at votes in the store: PL (first 8 February 2023, last 18 November 2026).
 
 ## Votes on our ground (7)
 

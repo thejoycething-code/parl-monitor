@@ -9,7 +9,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -21,10 +21,10 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - Recorded at votes in the store: PRB (first 13 February 2019, last 14 August 2019); REPUBLICANOS (first 20 August 2019, last 31 March 2022); MDB (first 5 April 2022, last 21 December 2022).
 
-## Votes on our ground (61)
+## Votes on our ground (62)
 
-Recorded positions (61): “Não” 34, “Sim” 27.
-By area (every vote): abortion: “Não” 5, “Sim” 3; sex-based rights: “Não” 1; parental rights and education: “Não” 8, “Sim” 4; religious freedom: “Não” 10, “Sim” 10; marriage and family: “Não” 6, “Sim” 6; gambling and betting: “Não” 5, “Sim” 5.
+Recorded positions (62): “Não” 35, “Sim” 27.
+By area (every vote): abortion: “Não” 5, “Sim” 3; sex-based rights: “Não” 2; parental rights and education: “Não” 8, “Sim” 4; religious freedom: “Não” 10, “Sim” 10; marriage and family: “Não” 6, “Sim” 6; gambling and betting: “Não” 5, “Sim” 5.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 26 vote(s): followed 24, free vote 2.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 5, against us 1 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -53,7 +53,7 @@ The latest 20:
 | 24 Feb 2022 | Não | REPUBLICANOS (at the vote) | [Rejeitada a Emenda de Plenário nº 37. Sim: 162; não: 224; abstenção: 5; total: 391.; on: PL 2234/2022: Revoga os dispositivos legais que me…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas | gambling and betting, tier 2 |
 | 23 Feb 2022 | Sim | REPUBLICANOS (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei 442, de 1991, adotada pelo relator da Comissão Especial, ressalvados os Destaque…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas | gambling and betting, tier 2 |
 
-41 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+42 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

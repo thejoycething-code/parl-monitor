@@ -9,26 +9,28 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+- abortion (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; consistent (7 items)).
+- From the sheets (data/5ca/br-5ca-*.csv): 1 of these 1 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PSB (first 7 December 2010, last 26 March 2013); PROS (first 25 March 2015, last 10 March 2016); PHS (first 15 March 2016, last 21 March 2018); AVANTE (first 10 April 2018, last 11 December 2018).
+- Recorded at votes in the store: PSB (first 23 February 2010, last 3 September 2013); PROS (first 1 October 2013, last 10 March 2016); PHS (first 15 March 2016, last 21 March 2018); AVANTE (first 10 April 2018, last 11 December 2018).
 
-## Votes on our ground (8)
+## Votes on our ground (9)
 
-Recorded positions (8): “Sim” 7, “Não” 1.
-By area (every vote): abortion: “Não” 1, “Sim” 1; religious freedom: “Sim” 2; marriage and family: “Não” 1; surrogacy and embryology: “Sim” 2; gambling and betting: “Sim” 2.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 4 vote(s): followed 4.
+Recorded positions (9): “Sim” 8, “Não” 1.
+By area (every vote): abortion: “Sim” 2, “Não” 1; religious freedom: “Sim” 2; marriage and family: “Não” 1; surrogacy and embryology: “Sim” 2; gambling and betting: “Sim” 2.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 5 vote(s): followed 5.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 27 Apr 2016 | Sim | PHS (at the vote) | [Mantido o texto. Sim: 259; não: 122; abstenção: 5; total: 386.; on: PRC 8/2007: Cria, no âmbito da Câmara dos Deputados, a Comissão da Mulh…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=340812) · bill's areas · party line: Sim · their vote meant: to keep the challenged part of the text “Cria, no âmbito da Câmara dos Deputados, a Comissão da Mulher, do Idoso, da Criança e do…” as drafted (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 12 Aug 2015 | Sim | PROS (at the vote) | [Aprovada a Emenda Aglutinativa nº 4. Sim: 362; não: 85; abstenção: 3; total: 450.; on: PL 2016/2015: Altera a Lei nº 12.850, de 2 de agosto…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1514014) · bill's areas · party line: Sim | religious freedom, tier 2 |
 | 28 Apr 2015 | Sim | PROS (at the vote) | [Aprovada a Subemenda Substitutiva Global oferecida pelo Relator da Comissão de Desenvolvimento Econômico, Indústria e Comércio ao Projeto d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=412728) · bill's areas · party line: Sim | surrogacy and embryology, tier 2 |
 | 25 Mar 2015 | Sim | PROS (at the vote) | [Aprovado o Requerimento. Sim: 202; Não: 173; abstenção: 3; total: 377.; on: PL 34/2015: Altera e acresce dispositivos à Lei nº 11.105, de 2…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=412728) · bill's areas · party line: Sim | surrogacy and embryology, tier 2 |

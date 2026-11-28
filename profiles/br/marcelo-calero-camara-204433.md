@@ -9,21 +9,22 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+- sex-based rights (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 7 years ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/br-5ca-*.csv): 1 of these 1 rest on speech readings.
 
 ## Party history
 
 - Recorded at votes in the store: PPS (first 12 February 2019, last 2 April 2019); CIDADANIA (first 24 April 2019, last 24 February 2022); PSD (first 5 April 2022, last 16 April 2024).
 
-## Votes on our ground (35)
+## Votes on our ground (36)
 
-Recorded positions (35): “Sim” 18, “Não” 17.
-By area (every vote): abortion: “Sim” 2, “Não” 1; sex-based rights: “Sim” 1; religious freedom: “Sim” 5, “Não” 3; marriage and family: “Sim” 10, “Não” 8; gambling and betting: “Não” 5, “Sim” 3.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 35 vote(s): followed 32, differed 3.
+Recorded positions (36): “Sim” 19, “Não” 17.
+By area (every vote): abortion: “Sim” 2, “Não” 1; sex-based rights: “Sim” 2; religious freedom: “Sim” 5, “Não” 3; marriage and family: “Sim” 10, “Não” 8; gambling and betting: “Não” 5, “Sim” 3.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 36 vote(s): followed 33, differed 3.
 
 The latest 20:
 
@@ -50,7 +51,7 @@ The latest 20:
 | 3 Dec 2020 | Não | CIDADANIA (at the vote) | [Rejeitado o Requerimento. Sim: 1: não: 290; total: 291.; on: MPV 996/2020: Institui o Programa Casa Verde e Amarela NOVA EMENTA: Institui o…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
 | 3 Dec 2020 | Não | CIDADANIA (at the vote) | [Rejeitado o Requerimento. Sim: 3; não: 328; total: 331.; on: MPV 996/2020: Institui o Programa Casa Verde e Amarela NOVA EMENTA: Institui o…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
 
-15 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+16 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -16,20 +16,25 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
+- drug decriminalisation (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; thin (only 1 evidence item on record)).
+- free speech and civil liberties (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 19 months ago; consistent (2 items)).
+- gambling and betting (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 months ago; neutral (spoke, no stance)).
+- marriage and family (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 years ago; neutral (spoke, no stance)).
 - parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/br-5ca-*.csv).
+- prostitution and trafficking (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), last week; neutral (spoke, no stance)).
+- religious freedom (Câmara): **-** (against us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/br-5ca-*.csv): 5 of these 8 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PMDB (first 16 April 2015, last 16 May 2018); MDB (first 22 May 2018, last 14 October 2026).
+- Recorded at votes in the store: PMDB (first 3 February 2015, last 16 May 2018); MDB (first 22 May 2018, last 25 November 2026).
 
-## Votes on our ground (99)
+## Votes on our ground (101)
 
-Recorded positions (99): “Sim” 54, “Não” 45.
-By area (every vote): abortion: “Não” 13, “Sim” 13; sex-based rights: “Sim” 1; parental rights and education: “Não” 9, “Sim” 9; free speech and civil liberties: “Sim” 5, “Não” 2; religious freedom: “Sim” 17, “Não” 12; marriage and family: “Sim” 4; surrogacy and embryology: “Sim” 1; gambling and betting: “Não” 6, “Sim” 5; drug decriminalisation: “Não” 3, “Sim” 2.
+Recorded positions (101): “Sim” 55, “Não” 46.
+By area (every vote): abortion: “Sim” 14, “Não” 13; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 9, “Sim” 9; free speech and civil liberties: “Sim” 5, “Não” 2; religious freedom: “Sim” 17, “Não” 12; marriage and family: “Sim” 4; surrogacy and embryology: “Sim” 1; gambling and betting: “Não” 6, “Sim” 5; drug decriminalisation: “Não” 3, “Sim” 2.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 63 vote(s): followed 56, differed 2, free vote 5.
-With us or against us, on the 13 recorded vote(s) with a verdict: with us 8, against us 5 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 16 recorded vote(s) with a verdict: with us 11, against us 5 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,12 +61,13 @@ The latest 20:
 | 27 Oct 2025 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 | 8 Oct 2025 | Não | MDB (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 
-79 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+81 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (11)
+## Committees and groups (18)
 
-- **Committees:** Comissão de Constituição e Justiça e de Cidadania (Suplente, since 1 September 2026); Comissão de Desenvolvimento Urbano (Suplente, since 1 September 2026); Comissão de Finanças e Tributação (Titular, since 1 September 2026); Comissão de Fiscalização Financeira e Controle (Suplente, since 1 September 2026); Comissão de Viação e Transportes (Suplente, since 22 October 2026); Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14) (Suplente, since 2 September 2026).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
+- **Committees:** Comissão de Comunicação (Suplente, since 25 November 2026); Comissão de Constituição e Justiça e de Cidadania (Suplente, since 1 September 2026); Comissão de Desenvolvimento Urbano (Suplente, since 1 September 2026); Comissão de Finanças e Tributação (Titular, since 1 September 2026); Comissão de Fiscalização Financeira e Controle (Suplente, since 1 September 2026); Comissão de Viação e Transportes (Suplente, since 22 October 2026); Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14) (Suplente, since 2 September 2026).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); Frente Parlamentar Brasil - Israel (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar em Defesa das Bacias Hidrográficas Brasileiras (Membro); Frente Parlamentar em Defesa do Mutualismo (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista pelo Fortalecimento das Entidades Fechadas de Previdência Complementar (EFPC) (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
+- **Other bodies:** Grupo de Trabalho destinado a discutir a regulamentação da Propaganda Eleitoral em Plataformas Digitais (Titular, since 11 November 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -83,19 +89,19 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 74 of 78 sitting(s), 2026-02-02 to 2026-11-05.
+- **Plenary**: present at 81 of 86 sitting(s), 2026-02-02 to 2026-11-26.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 12 sitting(s) (not a member), 2026-04-29 to 2026-05-27.
-- **Comissão de Finanças e Tributação**: attended 5 of 5 sitting(s), 2026-09-01 to 2026-11-04.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 4 of 4 sitting(s) as a substitute (Suplente), 2026-09-01 to 2026-11-04.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 9 of 9 sitting(s) as a substitute (Suplente), 2026-09-01 to 2026-11-25.
+- **Comissão de Finanças e Tributação**: attended 8 of 9 sitting(s), 2026-09-01 to 2026-11-25.
+- **Comissão de Desenvolvimento Urbano**: attended 7 of 7 sitting(s) as a substitute (Suplente), 2026-10-14 to 2026-11-25.
+- **Comissão de Viação e Transportes**: attended 7 of 7 sitting(s) as a substitute (Suplente), 2026-10-28 to 2026-11-25.
+- **Comissão de Fiscalização Financeira e Controle**: attended 5 of 6 sitting(s) as a substitute (Suplente), 2026-09-02 to 2026-11-18.
 - **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 4 sitting(s) (not a member), 2026-05-27 to 2026-07-01.
-- **Comissão de Desenvolvimento Urbano**: attended 3 of 3 sitting(s) as a substitute (Suplente), 2026-10-14 to 2026-11-04.
-- **Comissão de Fiscalização Financeira e Controle**: attended 2 of 3 sitting(s) as a substitute (Suplente), 2026-09-02 to 2026-11-04.
+- **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 2 of 2 sitting(s) as a substitute (Suplente), 2026-09-02 to 2026-11-11.
 - **Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19)**: attended 2 sitting(s) (not a member), 2026-03-17 to 2026-06-10.
-- **Comissão de Viação e Transportes**: attended 2 of 2 sitting(s) as a substitute (Suplente), 2026-10-28 to 2026-11-04.
-- **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 1 of 1 sitting(s) as a substitute (Suplente), 2026-09-02 to 2026-09-02.
+- **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 1 sitting(s) (not a member), 2026-11-10 to 2026-11-10.
 - **Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21)**: attended 1 sitting(s) (not a member), 2026-05-13 to 2026-05-13.
-- **Comissão Mista de Orçamento**: attended 1 sitting(s) (not a member), 2026-11-03 to 2026-11-03.
-- 1 more body(ies) in the store.
+- 3 more body(ies) in the store.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -9,23 +9,24 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
+- free speech and civil liberties (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-10-20; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-16; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PMDB (first 8 December 2010, last 16 May 2018); MDB (first 28 May 2018, last 6 April 2022); PP (first 11 December 2019, last 21 December 2022).
+- Recorded at votes in the store: PMDB (first 9 March 2010, last 16 May 2018); MDB (first 28 May 2018, last 6 April 2022); PP (first 11 December 2019, last 21 December 2022).
 
-## Votes on our ground (77)
+## Votes on our ground (78)
 
-Recorded positions (77): “Sim” 44, “Não” 33.
-By area (every vote): abortion: “Não” 11, “Sim” 7; sex-based rights: “Sim” 1; parental rights and education: “Sim” 4, “Não” 2; free speech and civil liberties: “Sim” 2; religious freedom: “Sim” 16, “Não” 4; marriage and family: “Não” 11, “Sim” 8; surrogacy and embryology: “Sim” 1; gambling and betting: “Sim” 7, “Não” 5.
+Recorded positions (78): “Sim” 44, “Não” 34.
+By area (every vote): abortion: “Não” 11, “Sim” 7; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Sim” 4, “Não” 2; free speech and civil liberties: “Sim” 2; religious freedom: “Sim” 16, “Não” 4; marriage and family: “Não” 11, “Sim” 8; surrogacy and embryology: “Sim” 1; gambling and betting: “Sim” 7, “Não” 5.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 66 vote(s): followed 63, differed 1, free vote 2.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -52,7 +53,7 @@ The latest 20:
 | 16 Feb 2022 | Não | MDB (at the vote) | [Rejeitado o destaque. Sim: 116; não: 258; abstenção: 1; total: 375.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, para…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
 | 16 Feb 2022 | Não | MDB (at the vote) | [Rejeitado o destaque. Sim: 128; não: 255; abstenção: 1; total: 384.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, para…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
 
-57 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+58 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

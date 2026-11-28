@@ -16,21 +16,25 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
-- parental rights and education (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-16; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/br-5ca-*.csv).
+- free speech and civil liberties (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 years ago; thin (only 1 evidence item on record)).
+- gambling and betting (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 months ago; neutral (spoke, no stance)).
+- marriage and family (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-09-24; weak (automatic verdict, not signed off)).
+- parental rights and education (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; consistent (8 items)).
+- prostitution and trafficking (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 years ago; neutral (spoke, no stance)).
+- religious freedom (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (2 items)).
+- sex-based rights (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (2 items)).
+- From the sheets (data/5ca/br-5ca-*.csv): 6 of these 8 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PSB (first 20 March 2012, last 22 September 2015); PSOL (first 23 September 2015, last 14 October 2026).
+- Recorded at votes in the store: PSB (first 23 February 2010, last 22 September 2015); PSOL (first 23 September 2015, last 25 November 2026).
 
-## Votes on our ground (113)
+## Votes on our ground (115)
 
-Recorded positions (113): “Sim” 59, “Não” 46, “Obstrução” 7, “Abstenção” 1.
-By area (every vote): abortion: “Sim” 19, “Não” 8; sex-based rights: “Sim” 2; parental rights and education: “Não” 11, “Sim” 9, “Obstrução” 3; free speech and civil liberties: “Sim” 5, “Abstenção” 1, “Não” 1; religious freedom: “Não” 14, “Sim” 10, “Obstrução” 4; marriage and family: “Sim” 7, “Não” 5; surrogacy and embryology: “Não” 1, “Sim” 1; prostitution and trafficking: “Abstenção” 1; gambling and betting: “Sim” 9, “Não” 6.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 107 vote(s): followed 102, differed 3, free vote 2.
-With us or against us, on the 9 recorded vote(s) with a verdict: with us 0, against us 9 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (115): “Sim” 60, “Não” 47, “Obstrução” 7, “Abstenção” 1.
+By area (every vote): abortion: “Sim” 19, “Não” 9; sex-based rights: “Sim” 3; parental rights and education: “Não” 11, “Sim” 9, “Obstrução” 3; free speech and civil liberties: “Sim” 5, “Abstenção” 1, “Não” 1; religious freedom: “Não” 14, “Sim” 10, “Obstrução” 4; marriage and family: “Sim” 7, “Não” 5; surrogacy and embryology: “Não” 1, “Sim” 1; prostitution and trafficking: “Abstenção” 1; gambling and betting: “Sim” 9, “Não” 6.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 109 vote(s): followed 104, differed 3, free vote 2.
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 2, against us 11 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,19 +61,19 @@ The latest 20:
 | 21 Dec 2023 | Sim | PSOL (at the vote) | [Aprovadas as Emendas do Senado Federal nº 1 (na parte em que altera os arts. 1º e 14 do PL 3.626, de 2023); e das Emendas nºs 2, 4 a 7, 10…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · party line (Fdr PSOL-REDE): Sim | gambling and betting, tier 2 |
 | 21 Dec 2023 | Não | PSOL (at the vote) | [Rejeitado o Requerimento. Sim: 100; não: 275; total: 375.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · party line (Fdr PSOL-REDE): Não | gambling and betting, tier 2 |
 
-93 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+95 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (21)
+## Committees and groups (29)
 
 - **Committees:** Comissão de Legislação Participativa (Titular, since 16 June 2026).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Soberania Nacional (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa das Favelas e Respeito à Cidadania dos seus Moradores (Membro); Frente Parlamentar em Defesa do Futebol Feminino (Membro); Frente Parlamentar em Defesa do Livro, da Leitura e da Escrita (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista de Enfrentamento as IST/HIV/AIDS e Hepatites Virais (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Reforma Psiquiátrica e da Luta Antimanicomial (Membro); Frente Parlamentar Mista em Defesa do Movimento Hip Hop (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa dos Institutos Federais de Educação, Ciência e Tecnologia (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar da Economia Popular e Solidária (Membro); Frente Parlamentar do Sistema Único de Saúde - FRENTE SUS (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Soberania Nacional (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa das Favelas e Respeito à Cidadania dos seus Moradores (Membro); Frente Parlamentar em Defesa do Benefício de Prestação Continuada (BPC) (Membro); Frente Parlamentar em Defesa do Futebol Feminino (Membro); Frente Parlamentar em Defesa do Livro, da Leitura e da Escrita (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar ESG na prática do Congresso Nacional (FPESG) (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista da Causa QESA (Membro); Frente Parlamentar Mista de Enfrentamento as IST/HIV/AIDS e Hepatites Virais (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Reforma Psiquiátrica e da Luta Antimanicomial (Membro); Frente Parlamentar Mista em Defesa do Movimento Hip Hop (Membro); Frente Parlamentar Mista em Defesa do Saneamento Público (Membro); Frente Parlamentar Mista em Defesa do Serviço Público (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa dos Direitos dos Povos Indígenas (Membro); Frente Parlamentar Mista em Defesa dos Institutos Federais de Educação, Ciência e Tecnologia (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 25 of 25 sitting(s), 2026-06-16 to 2026-11-05.
-- **Comissão de Legislação Participativa**: attended 4 of 7 sitting(s), 2026-06-17 to 2026-11-04.
+- **Plenary**: present at 33 of 33 sitting(s), 2026-06-16 to 2026-11-26.
+- **Comissão de Legislação Participativa**: attended 6 of 10 sitting(s), 2026-06-17 to 2026-11-25.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

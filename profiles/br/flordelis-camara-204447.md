@@ -9,7 +9,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -19,11 +19,11 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 - Recorded at votes in the store: PSD (first 12 February 2019, last 10 August 2021).
 
-## Votes on our ground (27)
+## Votes on our ground (28)
 
-Recorded positions (27): “Não” 16, “Sim” 11.
-By area (every vote): abortion: “Sim” 1; sex-based rights: “Não” 1; religious freedom: “Não” 6, “Sim” 4; marriage and family: “Não” 10, “Sim” 6.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 25 vote(s): followed 23, differed 1, free vote 1.
+Recorded positions (28): “Não” 17, “Sim” 11.
+By area (every vote): abortion: “Sim” 1; sex-based rights: “Não” 2; religious freedom: “Não” 6, “Sim” 4; marriage and family: “Não” 10, “Sim” 6.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 26 vote(s): followed 24, differed 1, free vote 1.
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 3 Dec 2020 | Sim | PSD (at the vote) | [Mantido o texto. Sim: 280; não: 108; abstenção: 1; total: 389.; on: MPV 996/2020: Institui o Programa Casa Verde e Amarela NOVA EMENTA: Ins…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Sim | marriage and family, tier 2 |
 | 3 Dec 2020 | Não | PSD (at the vote) | [Rejeitada a Emenda de Comissão nº 50. Sim: 96; não: 222; total: 318.; on: MPV 996/2020: Institui o Programa Casa Verde e Amarela NOVA EMENT…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
 
-7 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+8 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -9,7 +9,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -31,15 +31,15 @@ Every vote:
 | 1 Jul 2026 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 293; Não: 158; Abstenção: 3; Total: 454.; on: PL 896/2023: Altera a Lei nº 7.7…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612930) · bill's areas | free speech and civil liberties, religious freedom, tier 2 |
 | 27 Feb 2024 | Sim | REPUBLICANOS (at the vote) | [Rejeitado o Requerimento. Sim: 237; não: 171; abstenção: 3; total: 411.; on: PL 5996/2023: Altera a Lei no 9.394, de 20 de dezembro de 1996…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2412941) · bill's areas | parental rights and education, tier 2 |
 
-## Committees and groups (4)
+## Committees and groups (6)
 
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista para a Defesa e Valorização das Polícias Institucionais (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Odontologia (Membro); Frente Parlamentar em Defesa dos Oficiais de Justiça (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista para a Defesa e Valorização das Polícias Institucionais (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 21 of 29 sitting(s), 2026-06-02 to 2026-11-05.
+- **Plenary**: present at 21 of 37 sitting(s), 2026-06-02 to 2026-11-26.
 - **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 5 sitting(s) (not a member), 2026-06-16 to 2026-09-01.
 - **Comissão de Finanças e Tributação**: attended 5 sitting(s) (not a member), 2026-06-10 to 2026-09-02.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 3 sitting(s) (not a member), 2026-06-10 to 2026-09-02.

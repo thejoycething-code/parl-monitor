@@ -15,12 +15,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 3 October 2023, last 14 October 2026).
+- Recorded at votes in the store: PSD (first 3 October 2023, last 23 November 2026).
 
 ## Votes on our ground (28)
 
@@ -55,10 +55,10 @@ The latest 20:
 
 8 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (13)
+## Committees and groups (17)
 
 - **Committees:** Comissão de Ciência, Tecnologia e Inovação (Suplente, since 3 February 2026); Comissão de Desenvolvimento Econômico (Suplente, since 3 February 2026); Comissão de Desenvolvimento Urbano (Titular, since 4 February 2026); Comissão do Esporte (Presidente, since 4 February 2026); Comissão do Esporte (Titular, since 3 February 2026); Comissão Especial sobre Inteligência Artificial (PL 2338/23) (Titular, since 29 April 2025).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); Frente Parlamentar Brasil - Israel (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar de Combate à Violência em Ambiente Digital contra Crianças e Adolescentes (Coordenador); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista pelo Fortalecimento das Entidades Fechadas de Previdência Complementar (EFPC) (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -79,11 +79,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 77 of 78 sitting(s), 2026-02-02 to 2026-11-05.
-- **Comissão de Desenvolvimento Econômico**: attended 4 of 33 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-11-04.
-- **Comissão do Esporte**: attended 27 of 28 sitting(s), 2026-02-04 to 2026-10-14.
-- **Comissão de Desenvolvimento Urbano**: attended 15 of 27 sitting(s), 2026-02-04 to 2026-11-04.
-- **Comissão de Ciência, Tecnologia e Inovação**: attended 2 of 16 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-11-04.
+- **Plenary**: present at 81 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Comissão de Desenvolvimento Econômico**: attended 4 of 39 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-11-25.
+- **Comissão do Esporte**: attended 27 of 35 sitting(s), 2026-02-04 to 2026-11-25.
+- **Comissão de Desenvolvimento Urbano**: attended 15 of 31 sitting(s), 2026-02-04 to 2026-11-25.
+- **Comissão de Ciência, Tecnologia e Inovação**: attended 2 of 20 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-11-18.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -9,7 +9,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -17,18 +17,19 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 20 March 2012, last 20 March 2012); SD (first 26 May 2015, last 21 March 2018); PSL (first 27 March 2018, last 12 December 2018).
+- Recorded at votes in the store: PSDB (first 15 February 2011, last 4 July 2012); PEN (first 4 September 2012, last 1 October 2013); SDD (first 8 October 2013, last 23 April 2014); SD (first 29 April 2014, last 21 March 2018); PSL (first 27 March 2018, last 12 December 2018).
 
-## Votes on our ground (2)
+## Votes on our ground (3)
 
-Recorded positions (2): “Não” 1, “Sim” 1.
-By area (every vote): religious freedom: “Não” 1, “Sim” 1.
+Recorded positions (3): “Sim” 2, “Não” 1.
+By area (every vote): abortion: “Sim” 1; religious freedom: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 1 vote(s): differed 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 27 Apr 2016 | Sim | SD (at the vote) | [Mantido o texto. Sim: 259; não: 122; abstenção: 5; total: 386.; on: PRC 8/2007: Cria, no âmbito da Câmara dos Deputados, a Comissão da Mulh…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=340812) · bill's areas · their vote meant: to keep the challenged part of the text “Cria, no âmbito da Câmara dos Deputados, a Comissão da Mulher, do Idoso, da Criança e do…” as drafted (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 12 Aug 2015 | Sim | SD (at the vote) | [Aprovada a Emenda Aglutinativa nº 4. Sim: 362; não: 85; abstenção: 3; total: 450.; on: PL 2016/2015: Altera a Lei nº 12.850, de 2 de agosto…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1514014) · bill's areas | religious freedom, tier 2 |
 | 20 Mar 2012 | Não | PSDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 307; não: 18; abstenção: 04; total: 329. DCD do dia 21/03/12 PÁG 7584 COL 02.;…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=343615) · bill's areas · party line: Obstrução | religious freedom, tier 2 |
 

@@ -17,11 +17,15 @@ Party spells, as the source dates them: MDB (28 January 2011 to now).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+- drug decriminalisation (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
+- free speech and civil liberties (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 years ago; thin (only 1 evidence item on record)).
+- gambling and betting (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 18 months ago; neutral (spoke, no stance)).
+- religious freedom (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/br-5ca-*.csv): 4 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 8 February 2011, last 3 November 2026).
+- Recorded at votes in the store: MDB (first 8 February 2011, last 18 November 2026).
 
 ## Votes on our ground (15)
 

@@ -9,11 +9,16 @@ Brazil, Senado Federal. From the parliamentary monitor's store; positions are as
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- **Periods:** 19 November 2026 to ? (Senado Federal; 57-58); 28 April 2026 to 6 May 2026 (Senado Federal; 57-58); 1 February 2025 to 2 February 2025 (Senado Federal; 57-58); 13 December 2023 to 13 December 2023 (Senado Federal; 57-58); 1 February 2023 to 3 February 2023 (Senado Federal; 57-58); 1 February 2011 to 1 January 2015 (Senado Federal; 54-55)
+- **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Party spells, as the source dates them: PT (31 January 2011 to now).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+- free speech and civil liberties (Senado): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 years ago; conflicting (1 item point the other way)).
+- religious freedom (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 years ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/br-5ca-*.csv): 2 of these 2 rest on speech readings.
 
 ## Party history
 

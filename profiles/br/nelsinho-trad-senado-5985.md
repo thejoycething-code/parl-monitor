@@ -16,11 +16,12 @@ Party spells, as the source dates them: PSD (1 January 2019 to now).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+- religious freedom (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; neutral (spoke, no stance)).
+- From the sheets (data/5ca/br-5ca-*.csv): 1 of these 1 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 26 February 2019, last 3 November 2026).
+- Recorded at votes in the store: PSD (first 26 February 2019, last 18 November 2026).
 
 ## Votes on our ground (13)
 

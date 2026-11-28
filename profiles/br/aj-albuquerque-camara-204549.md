@@ -16,19 +16,19 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - free speech and civil liberties (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
 - parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 12 February 2019, last 14 October 2026).
+- Recorded at votes in the store: PP (first 12 February 2019, last 25 November 2026).
 
 ## Votes on our ground (120)
 
 Recorded positions (120): “Sim” 62, “Não” 57, “Abstenção” 1.
 By area (every vote): abortion: “Sim” 14, “Não” 12, “Abstenção” 1; sex-based rights: “Sim” 2; parental rights and education: “Não” 11, “Sim” 5; free speech and civil liberties: “Sim” 5, “Não” 1; religious freedom: “Sim” 20, “Não” 11; marriage and family: “Não” 10, “Sim” 10; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 11, “Sim” 8; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 78 vote(s): followed 76, differed 2.
-With us or against us, on the 13 recorded vote(s) with a verdict: with us 11, against us 2 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 14 recorded vote(s) with a verdict: with us 12, against us 2 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,10 +57,10 @@ The latest 20:
 
 100 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (17)
+## Committees and groups (22)
 
 - **Committees:** Comissão de Educação (Suplente, since 10 March 2026); Comissão de Viação e Transportes (Titular, since 3 February 2026); Comissão Especial da Imunidade sobre IPVA de Veículos Específicos (PEC 072/23) (Suplente, since 20 October 2025); Comissão Especial sobre Inteligência Artificial (PL 2338/23) (Suplente, since 29 April 2025); Comissão Mista de Orçamento (Titular, since 15 June 2026); Conselho de Ética e Decoro Parlamentar (Titular, since 5 May 2026).
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); Frente Parlamentar Brasil-China (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Combate à Ludopatia e de Proteção de Crianças e Adolescentes contra os Riscos das Apostas e Jogos de Azar. (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa do profissional Nutricionista (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); Frente Parlamentar Brasil-China (Membro); Frente Parlamentar Brasil-EUA (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Combate à Ludopatia e de Proteção de Crianças e Adolescentes contra os Riscos das Apostas e Jogos de Azar. (Membro); Frente Parlamentar do Congresso Nacional BRICS (Membro); Frente Parlamentar Mista de Portos e Aeroportos (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa do profissional Nutricionista (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa do Turismo - Frentur (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 - **Other bodies:** CENTRO DE ESTUDOS E DEBATES ESTRATÉGICOS (Titular, since 7 February 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -93,17 +93,17 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 77 of 78 sitting(s), 2026-02-02 to 2026-11-05.
-- **Comissão de Educação**: attended 5 of 52 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-11-04.
-- **Comissão de Viação e Transportes**: attended 36 of 46 sitting(s), 2026-02-03 to 2026-11-04.
-- **Comissão Mista de Orçamento**: attended 6 of 9 sitting(s), 2026-06-16 to 2026-11-03.
+- **Plenary**: present at 85 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Comissão de Educação**: attended 7 of 60 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-11-25.
+- **Comissão de Viação e Transportes**: attended 41 of 51 sitting(s), 2026-02-03 to 2026-11-25.
+- **Comissão Mista de Orçamento**: attended 7 of 17 sitting(s), 2026-06-16 to 2026-11-25.
 - **Conselho de Ética e Decoro Parlamentar**: attended 5 of 6 sitting(s), 2026-05-05 to 2026-08-11.
-- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 3 sitting(s) (not a member), 2026-07-01 to 2026-08-12.
-- **Comissão de Relações Exteriores e de Defesa Nacional**: attended 3 sitting(s) (not a member), 2026-07-08 to 2026-08-12.
-- **Comissão de Saúde**: attended 3 sitting(s) (not a member), 2026-07-01 to 2026-11-04.
-- **Comissão de Ciência, Tecnologia e Inovação**: attended 2 sitting(s) (not a member), 2026-07-01 to 2026-08-12.
-- **Comissão de Finanças e Tributação**: attended 2 sitting(s) (not a member), 2026-07-07 to 2026-11-04.
-- **Comissão de Minas e Energia**: attended 2 sitting(s) (not a member), 2026-07-08 to 2026-11-04.
+- **Comissão de Saúde**: attended 5 sitting(s) (not a member), 2026-07-01 to 2026-11-25.
+- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 4 sitting(s) (not a member), 2026-07-01 to 2026-11-11.
+- **Comissão de Minas e Energia**: attended 4 sitting(s) (not a member), 2026-07-08 to 2026-11-25.
+- **Comissão de Relações Exteriores e de Defesa Nacional**: attended 4 sitting(s) (not a member), 2026-07-08 to 2026-11-25.
+- **Comissão de Ciência, Tecnologia e Inovação**: attended 3 sitting(s) (not a member), 2026-07-01 to 2026-11-11.
+- **Comissão de Finanças e Tributação**: attended 3 sitting(s) (not a member), 2026-07-07 to 2026-11-11.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 1 sitting(s) (not a member), 2026-11-04 to 2026-11-04.
 - 3 more body(ies) in the store.
 

@@ -16,20 +16,21 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
-- parental rights and education (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/br-5ca-*.csv).
+- free speech and civil liberties (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; thin (only 1 evidence item on record)).
+- parental rights and education (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; thin (only 1 evidence item on record)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/br-5ca-*.csv): 2 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 10 May 2011, last 17 March 2016); PCdoB (first 22 March 2016, last 14 October 2026).
+- Recorded at votes in the store: PT (first 15 February 2011, last 17 March 2016); PCdoB (first 22 March 2016, last 25 November 2026).
 
-## Votes on our ground (96)
+## Votes on our ground (98)
 
-Recorded positions (96): “Sim” 63, “Não” 31, “Obstrução” 2.
-By area (every vote): abortion: “Sim” 17, “Não” 10; sex-based rights: “Sim” 2; parental rights and education: “Não” 8, “Sim” 7, “Obstrução” 1; free speech and civil liberties: “Sim” 4, “Não” 2; religious freedom: “Sim” 23, “Não” 3, “Obstrução” 1; marriage and family: “Não” 6, “Sim” 6; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Sim” 6, “Não” 3.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 87 vote(s): followed 79, differed 8.
-With us or against us, on the 13 recorded vote(s) with a verdict: with us 7, against us 6 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (98): “Sim” 64, “Não” 32, “Obstrução” 2.
+By area (every vote): abortion: “Sim” 17, “Não” 11; sex-based rights: “Sim” 3; parental rights and education: “Não” 8, “Sim” 7, “Obstrução” 1; free speech and civil liberties: “Sim” 4, “Não” 2; religious freedom: “Sim” 23, “Não” 3, “Obstrução” 1; marriage and family: “Não” 6, “Sim” 6; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Sim” 6, “Não” 3.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 89 vote(s): followed 81, differed 8.
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 8, against us 7 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,7 +57,7 @@ The latest 20:
 | 30 Aug 2022 | Não | PCdoB (at the vote) | [Mantido o texto. Sim: 238; não:100; total: 338.; on: MPV 1116/2022: Institui o Programa Emprega + Mulheres e Jovens e altera a Lei nº 11.77…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2321689) · bill's areas | abortion, marriage and family, tier 2 |
 | 30 Aug 2022 | Sim | PCdoB (at the vote) | [Aprovada a Medida Provisória nº 1.116 de 2022, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 395; não: 7; total:…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2321689) · bill's areas | abortion, marriage and family, tier 2 |
 
-76 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+78 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (5)
 
@@ -77,9 +78,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 78 of 78 sitting(s), 2026-02-02 to 2026-11-05.
-- **Comissão de Educação**: attended 1 of 52 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-11-04.
-- **Comissão de Trabalho**: attended 30 of 34 sitting(s), 2026-02-11 to 2026-09-01.
+- **Plenary**: present at 86 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Comissão de Educação**: attended 1 of 60 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-11-25.
+- **Comissão de Trabalho**: attended 34 of 38 sitting(s), 2026-02-11 to 2026-11-25.
 - **Subcomissão Permanente do Fundo de Garantia do Tempo de Serviço (CTRAB/SUBFGTS)**: attended 1 sitting(s) (not a member), 2026-04-08 to 2026-04-08.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

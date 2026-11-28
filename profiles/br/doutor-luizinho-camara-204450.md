@@ -15,17 +15,18 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/br-5ca-*.csv).
+- parental rights and education (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 months ago; neutral (spoke, no stance)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/br-5ca-*.csv): 1 of these 2 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 12 February 2019, last 2 September 2026).
+- Recorded at votes in the store: PP (first 12 February 2019, last 25 November 2026).
 
-## Votes on our ground (68)
+## Votes on our ground (69)
 
-Recorded positions (68): “Sim” 35, “Não” 33.
-By area (every vote): abortion: “Sim” 8, “Não” 7; parental rights and education: “Não” 3, “Sim” 2; religious freedom: “Sim” 12, “Não” 9; marriage and family: “Sim” 9, “Não” 5; gambling and betting: “Não” 9, “Sim” 6.
+Recorded positions (69): “Sim” 35, “Não” 34.
+By area (every vote): abortion: “Sim” 8, “Não” 7; sex-based rights: “Não” 1; parental rights and education: “Não” 3, “Sim” 2; religious freedom: “Sim” 12, “Não” 9; marriage and family: “Sim” 9, “Não” 5; gambling and betting: “Não” 9, “Sim” 6.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 47 vote(s): followed 43, differed 4.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -54,12 +55,12 @@ The latest 20:
 | 4 May 2022 | Sim | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 358; não: 32; abstenção: 1; total: 391.; on: PL 4606/2019: Veda qualquer alter…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2216376) · bill's areas · party line: Sim | religious freedom, tier 2 |
 | 24 Feb 2022 | Não | PP (at the vote) | [Rejeitada a Emenda de Plenário nº 11. Sim: 166; não: 240; abstenção: 6; total: 412.; on: PL 2234/2022: Revoga os dispositivos legais que me…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não | gambling and betting, tier 2 |
 
-48 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+49 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (9)
+## Committees and groups (15)
 
 - **Committees:** Comissão Especial sobre Agentes de Saúde e de Combate às Endemias (PEC 014/21) (Presidente, since 10 June 2025); Comissão Especial sobre Agentes de Saúde e de Combate às Endemias (PEC 014/21) (Titular, since 21 May 2025); Comissão Especial sobre Maioridade Penal (PEC 032/15) (Suplente, since 12 August 2026); Comissão Especial sobre o Fundo Nacional da Igualdade Racial (PEC 027/24) (Suplente, since 10 September 2025).
-- **Cross-party groups:** Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar de Combate à Ludopatia e de Proteção de Crianças e Adolescentes contra os Riscos das Apostas e Jogos de Azar. (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista para a Defesa e Valorização das Polícias Institucionais (Membro).
+- **Cross-party groups:** Frente Parlamentar Brasil - Israel (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar de Combate à Ludopatia e de Proteção de Crianças e Adolescentes contra os Riscos das Apostas e Jogos de Azar. (Membro); Frente Parlamentar de Combate à Violência em Ambiente Digital contra Crianças e Adolescentes (Membro); Frente Parlamentar em Defesa do Mutualismo (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista do Jogo Responsável (Coordenador); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da União Nacional dos Legisladores e Legislativos Estaduais (Membro); Frente Parlamentar Mista para a Defesa e Valorização das Polícias Institucionais (Membro); Frente Parlamentar Mista pelo Fortalecimento das Entidades Fechadas de Previdência Complementar (EFPC) (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -93,8 +94,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 19 of 77 sitting(s), 2026-02-03 to 2026-11-05.
-- **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 1 of 3 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-11-04.
+- **Plenary**: present at 21 of 85 sitting(s), 2026-02-03 to 2026-11-26.
+- **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 1 of 9 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-11-25.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 1 sitting(s) (not a member), 2026-02-03 to 2026-02-03.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

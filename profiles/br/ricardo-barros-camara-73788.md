@@ -16,20 +16,21 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
-- parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/br-5ca-*.csv).
+- free speech and civil liberties (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; thin (only 1 evidence item on record)).
+- parental rights and education (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; consistent (3 items)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/br-5ca-*.csv): 2 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 8 December 2010, last 14 October 2026).
+- Recorded at votes in the store: PP (first 27 April 2010, last 25 November 2026).
 
-## Votes on our ground (94)
+## Votes on our ground (95)
 
-Recorded positions (94): “Sim” 49, “Não” 45.
-By area (every vote): abortion: “Não” 11, “Sim” 8; sex-based rights: “Sim” 2; parental rights and education: “Não” 10, “Sim” 7; free speech and civil liberties: “Sim” 5, “Não” 1; religious freedom: “Sim” 17, “Não” 7; marriage and family: “Não” 9, “Sim” 6; surrogacy and embryology: “Não” 1; gambling and betting: “Sim” 6, “Não” 5; drug decriminalisation: “Não” 1, “Sim” 1.
+Recorded positions (95): “Sim” 49, “Não” 46.
+By area (every vote): abortion: “Não” 11, “Sim” 8; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Não” 10, “Sim” 7; free speech and civil liberties: “Sim” 5, “Não” 1; religious freedom: “Sim” 17, “Não” 7; marriage and family: “Não” 9, “Sim” 6; surrogacy and embryology: “Não” 1; gambling and betting: “Sim” 6, “Não” 5; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 66 vote(s): followed 64, differed 1, free vote 1.
-With us or against us, on the 11 recorded vote(s) with a verdict: with us 10, against us 1 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 14 recorded vote(s) with a verdict: with us 13, against us 1 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,12 +57,12 @@ The latest 20:
 | 28 May 2025 | Sim | PP (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei nº 3.224, de 2024, adotado pela relatora da Comissão de Previdência, Assistência Social, Infância…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 28 May 2025 | Não | PP (at the vote) | [Rejeitado o Requerimento. Sim: 64; Não: 197; Abstenção: 1; Total: 262.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consci…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-74 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+75 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (5)
+## Committees and groups (7)
 
 - **Committees:** Comissão de Ciência, Tecnologia e Inovação (Titular, since 3 February 2026); Comissão de Saúde (Suplente, since 3 February 2026); Comissão Especial sobre Maioridade Penal (PEC 032/15) (Suplente, since 12 August 2026); Comissão Mista de Orçamento (Titular, since 15 June 2026).
-- **Cross-party groups:** Frente Parlamentar Mista Brasil - Espanha (Membro).
+- **Cross-party groups:** Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista em Defesa da União Nacional dos Legisladores e Legislativos Estaduais (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -106,11 +107,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 78 of 78 sitting(s), 2026-02-02 to 2026-11-05.
-- **Comissão de Saúde**: attended 5 of 44 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-11-04.
-- **Comissão de Ciência, Tecnologia e Inovação**: attended 10 of 16 sitting(s), 2026-02-03 to 2026-11-04.
-- **Comissão Mista de Orçamento**: attended 8 of 9 sitting(s), 2026-06-16 to 2026-11-03.
-- **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 2 of 3 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-11-04.
+- **Plenary**: present at 85 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Comissão de Saúde**: attended 8 of 54 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-11-25.
+- **Comissão de Ciência, Tecnologia e Inovação**: attended 12 of 20 sitting(s), 2026-02-03 to 2026-11-18.
+- **Comissão Mista de Orçamento**: attended 10 of 17 sitting(s), 2026-06-16 to 2026-11-25.
+- **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 4 of 9 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-11-25.
 - **Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19)**: attended 1 sitting(s) (not a member), 2026-04-13 to 2026-04-13.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

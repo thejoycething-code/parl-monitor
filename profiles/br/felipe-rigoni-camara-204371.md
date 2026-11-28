@@ -9,7 +9,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -21,12 +21,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - Recorded at votes in the store: PSB (first 12 February 2019, last 15 December 2021); PSL (first 16 December 2021, last 22 February 2022); UNIÃO (first 23 February 2022, last 21 December 2022).
 
-## Votes on our ground (76)
+## Votes on our ground (77)
 
-Recorded positions (76): “Não” 39, “Sim” 37.
-By area (every vote): abortion: “Sim” 9, “Não” 7; sex-based rights: “Sim” 1; parental rights and education: “Não” 8, “Sim” 6; religious freedom: “Não” 11, “Sim” 10; marriage and family: “Sim” 9, “Não” 7; gambling and betting: “Não” 6, “Sim” 4.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 72 vote(s): followed 39, differed 31, free vote 2.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 0, against us 6 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (77): “Não” 39, “Sim” 38.
+By area (every vote): abortion: “Sim” 9, “Não” 7; sex-based rights: “Sim” 2; parental rights and education: “Não” 8, “Sim” 6; religious freedom: “Não” 11, “Sim” 10; marriage and family: “Sim” 9, “Não” 7; gambling and betting: “Não” 6, “Sim” 4.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 73 vote(s): followed 40, differed 31, free vote 2.
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 0, against us 7 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -34,7 +34,7 @@ The latest 20:
 |---|---|---|---|---|
 | 30 Aug 2022 | Sim | UNIÃO (at the vote) | [Mantido o texto. Sim: 238; não:100; total: 338.; on: MPV 1116/2022: Institui o Programa Emprega + Mulheres e Jovens e altera a Lei nº 11.77…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2321689) · bill's areas · party line: Sim | abortion, marriage and family, tier 2 |
 | 19 May 2022 | Sim | UNIÃO (at the vote) | [Rejeitada a Emenda de Plenário n° 5. Sim: 99; não: 229; total: 328.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the amendment or part put to the vote (“Rejeitada a Emenda de Plenário n° 5. Sim: 99; não: 229; total: 328.”) on PL 1338/2022 (Home education (educação domiciliar)) (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
-| 19 May 2022 | Sim | UNIÃO (at the vote) | [Rejeitada a Emenda de Plenário n° 12. Sim: 96; não: 197; total: 293.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · their vote meant: to adopt the amendment or part put to the vote (“Rejeitada a Emenda de Plenário n° 12. Sim: 96; não: 197; total: 293.”) on PL 1338/2022 (Home education (educação domiciliar)) (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
+| 19 May 2022 | Sim | UNIÃO (at the vote) | [Rejeitada a Emenda de Plenário n° 12. Sim: 96; não: 197; total: 293.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the amendment or part put to the vote (“Rejeitada a Emenda de Plenário n° 12. Sim: 96; não: 197; total: 293.”) on PL 1338/2022 (Home education (educação domiciliar)) (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 | 19 May 2022 | Não | UNIÃO (at the vote) | [Rejeitada a Emenda de Plenário n° 3. Sim: 47; não: 283; total: 330.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 | 19 May 2022 | Sim | UNIÃO (at the vote) | [Rejeitada a Emenda de Plenário n° 14. Sim: 123; não: 220; total: 343.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · their vote meant: to adopt the amendment or part put to the vote (“Rejeitada a Emenda de Plenário n° 14. Sim: 123; não: 220; total: 343.”) on PL 1338/2022 (Home education (educação domiciliar)) (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 | 19 May 2022 | Sim | UNIÃO (at the vote) | [Rejeitada a Emenda de Plenário n° 6. Sim: 111; não: 252: total: 363.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the amendment or part put to the vote (“Rejeitada a Emenda de Plenário n° 6. Sim: 111; não: 252: total: 363.”) on PL 1338/2022 (Home education (educação domiciliar)) (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
@@ -53,7 +53,7 @@ The latest 20:
 | 24 Feb 2022 | Não | UNIÃO (at the vote) | [Mantido o texto. Sim: 355; não: 36; abstenção: 5; total: 396.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
 | 24 Feb 2022 | Não | UNIÃO (at the vote) | [Rejeitada a Emenda de Plenário nº 37. Sim: 162; não: 224; abstenção: 5; total: 391.; on: PL 2234/2022: Revoga os dispositivos legais que me…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não | gambling and betting, tier 2 |
 
-56 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+57 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

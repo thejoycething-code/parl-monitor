@@ -19,14 +19,14 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSB (first 8 December 2010, last 14 October 2026).
+- Recorded at votes in the store: PSB (first 23 February 2010, last 25 November 2026).
 
 ## Votes on our ground (24)
 
 Recorded positions (24): “Sim” 16, “Não” 8.
 By area (every vote): abortion: “Não” 3, “Sim” 2; sex-based rights: “Sim” 1; free speech and civil liberties: “Sim” 3, “Não” 2; religious freedom: “Sim” 7, “Não” 1; marriage and family: “Sim” 1; gambling and betting: “Não” 2, “Sim” 1; drug decriminalisation: “Sim” 2.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 3 vote(s): followed 3.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 4, against us 3 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -51,13 +51,13 @@ The latest 20:
 | 4 Nov 2025 | Sim | PSB (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · party line: Sim | marriage and family, tier 2 |
 | 27 Oct 2025 | Sim | PSB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 | 8 Oct 2025 | Não | PSB (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas · party line: Não | gambling and betting, tier 2 |
-| 20 Aug 2025 | Não | PSB (at the vote) | [Aprovado o Parecer, ressalvado(s) o(s) Destaque(s) com o seguinte resultado: 28 votos "Sim", 17 votos "Não". Quórum de votação: 45 votos, a…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2428122) · bill's areas | free speech and civil liberties, tier 2 |
+| 20 Aug 2025 | Não | PSB (at the vote) | [Aprovado o Parecer, ressalvado(s) o(s) Destaque(s) com o seguinte resultado: 28 votos "Sim", 17 votos "Não". Quórum de votação: 45 votos, a…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2428122) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 
 4 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (10)
 
-- **Committees:** Comissão da Amazônia e dos Povos Originários e Tradicionais (Suplente, since 12 May 2026); Comissão de Ciência, Tecnologia e Inovação (Titular, since 3 February 2026); Comissão de Defesa dos Direitos das Pessoas com Deficiência (Presidente, since 4 February 2026); Comissão de Defesa dos Direitos das Pessoas com Deficiência (Titular, since 3 February 2026); Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde (Titular, since 6 August 2025).
+- **Committees:** Comissão da Amazônia e dos Povos Originários e Tradicionais (Suplente, since 12 May 2026); Comissão de Ciência, Tecnologia e Inovação (Suplente, since 12 November 2026); Comissão de Defesa dos Direitos das Pessoas com Deficiência (Presidente, since 4 February 2026); Comissão de Defesa dos Direitos das Pessoas com Deficiência (Titular, since 3 February 2026); Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde (Titular, since 6 August 2025).
 - **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -81,11 +81,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 76 of 78 sitting(s), 2026-02-02 to 2026-11-05.
-- **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 21 of 26 sitting(s), 2026-02-04 to 2026-11-03.
-- **Comissão de Ciência, Tecnologia e Inovação**: attended 10 of 16 sitting(s), 2026-02-03 to 2026-11-04.
-- **Comissão da Amazônia e dos Povos Originários e Tradicionais**: attended 4 of 14 sitting(s) as a substitute (Suplente), 2026-05-12 to 2026-11-03.
+- **Plenary**: present at 84 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 24 of 29 sitting(s), 2026-02-04 to 2026-11-17.
+- **Comissão da Amazônia e dos Povos Originários e Tradicionais**: attended 5 of 19 sitting(s) as a substitute (Suplente), 2026-05-12 to 2026-11-24.
 - **Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde**: attended 1 of 3 sitting(s), 2026-02-25 to 2026-11-03.
+- **Comissão de Ciência, Tecnologia e Inovação**: attended 2 of 3 sitting(s) as a substitute (Suplente), 2026-11-17 to 2026-11-18.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 1 sitting(s) (not a member), 2026-05-27 to 2026-05-27.
 - **Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21)**: attended 1 sitting(s) (not a member), 2026-07-01 to 2026-07-01.
 

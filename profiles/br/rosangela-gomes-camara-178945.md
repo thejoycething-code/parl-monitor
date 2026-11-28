@@ -15,20 +15,22 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
-- parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/br-5ca-*.csv).
+- abortion (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; thin (only 1 evidence item on record)).
+- prostitution and trafficking (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; neutral (spoke, no stance)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- sex-based rights (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; neutral (spoke, no stance)).
+- From the sheets (data/5ca/br-5ca-*.csv): 3 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PRB (first 25 March 2015, last 14 August 2019); REPUBLICANOS (first 20 August 2019, last 14 October 2026).
+- Recorded at votes in the store: PRB (first 3 February 2015, last 14 August 2019); REPUBLICANOS (first 20 August 2019, last 25 November 2026).
 
-## Votes on our ground (70)
+## Votes on our ground (71)
 
-Recorded positions (70): “Sim” 38, “Não” 27, “Artigo 17” 5.
-By area (every vote): abortion: “Não” 8, “Sim” 6; sex-based rights: “Não” 1; parental rights and education: “Sim” 5, “Artigo 17” 2, “Não” 2; free speech and civil liberties: “Não” 2, “Sim” 2; religious freedom: “Sim” 17, “Não” 11, “Artigo 17” 3; marriage and family: “Sim” 1; surrogacy and embryology: “Sim” 2; gambling and betting: “Não” 5, “Sim” 5.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 7 vote(s): followed 7.
-With us or against us, on the 9 recorded vote(s) with a verdict: with us 8, against us 1 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (71): “Sim” 39, “Não” 27, “Artigo 17” 5.
+By area (every vote): abortion: “Não” 8, “Sim” 7; sex-based rights: “Não” 1; parental rights and education: “Sim” 5, “Artigo 17” 2, “Não” 2; free speech and civil liberties: “Não” 2, “Sim” 2; religious freedom: “Sim” 17, “Não” 11, “Artigo 17” 3; marriage and family: “Sim” 1; surrogacy and embryology: “Sim” 2; gambling and betting: “Não” 5, “Sim” 5.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 8 vote(s): followed 8.
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 9, against us 2 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,7 +57,7 @@ The latest 20:
 | 24 Feb 2022 | Não | REPUBLICANOS (at the vote) | [Mantido o texto. Sim: 327; não: 48; abstenção: 6; total: 377.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas | gambling and betting, tier 2 |
 | 24 Feb 2022 | Não | REPUBLICANOS (at the vote) | [Rejeitada a Emenda de Plenário nº 11. Sim: 166; não: 240; abstenção: 6; total: 412.; on: PL 2234/2022: Revoga os dispositivos legais que me…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas | gambling and betting, tier 2 |
 
-50 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+51 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (5)
 
@@ -79,10 +81,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 59 of 59 sitting(s), 2026-03-25 to 2026-11-05.
-- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 4 of 18 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-11-04.
-- **Comissão de Saúde**: attended 1 of 12 sitting(s) as a substitute (Suplente), 2026-06-10 to 2026-11-04.
-- **Comissão Mista de Orçamento**: attended 4 of 9 sitting(s), 2026-06-16 to 2026-11-03.
+- **Plenary**: present at 67 of 67 sitting(s), 2026-03-25 to 2026-11-26.
+- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 5 of 22 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-11-25.
+- **Comissão de Saúde**: attended 1 of 22 sitting(s) as a substitute (Suplente), 2026-06-10 to 2026-11-25.
+- **Comissão Mista de Orçamento**: attended 6 of 17 sitting(s), 2026-06-16 to 2026-11-25.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

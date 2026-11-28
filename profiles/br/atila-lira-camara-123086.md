@@ -18,14 +18,14 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 14 March 2023, last 14 October 2026).
+- Recorded at votes in the store: PP (first 14 March 2023, last 25 November 2026).
 
 ## Votes on our ground (44)
 
 Recorded positions (44): “Sim” 31, “Não” 13.
 By area (every vote): abortion: “Sim” 9, “Não” 1; sex-based rights: “Sim” 2; parental rights and education: “Sim” 4, “Não” 2; free speech and civil liberties: “Sim” 5, “Não” 1; religious freedom: “Sim” 7, “Não” 1; marriage and family: “Sim” 2; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 6, “Sim” 3; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 3 vote(s): followed 3.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,20 +54,20 @@ The latest 20:
 
 24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (24)
+## Committees and groups (36)
 
-- **Committees:** Comissão de Ciência, Tecnologia e Inovação (Presidente, since 3 February 2026); Comissão de Constituição e Justiça e de Cidadania (Suplente, since 26 May 2026); Comissão de Educação (Suplente, since 10 March 2026); Comissão Especial sobre Direito Digital (Titular, since 7 February 2024); Comissão Especial sobre o Fundo Nacional da Igualdade Racial (PEC 027/24) (Suplente, since 10 September 2025); Comissão Especial sobre o Plano Nacional de Educação 2024-2034 (PL 2614/24) (Titular, since 25 April 2025); Comissão Mista de Orçamento (Suplente, since 15 June 2026).
-- **Cross-party groups:** Frente Parlamentar Brasil-China (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar em Apoio ao Produtor de Leite (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa do profissional Nutricionista (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Institutos Federais de Educação, Ciência e Tecnologia (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar para o Fortalecimento da Mulher (Membro).
+- **Committees:** Comissão de Ciência, Tecnologia e Inovação (Presidente, since 3 February 2026); Comissão de Constituição e Justiça e de Cidadania (Suplente, since 26 May 2026); Comissão de Educação (Suplente, since 10 March 2026); Comissão Especial sobre Direito Digital (Titular, since 7 February 2024); Comissão Especial sobre o Fundo Nacional da Igualdade Racial (PEC 027/24) (Suplente, since 10 September 2025); Comissão Mista de Orçamento (Suplente, since 15 June 2026).
+- **Cross-party groups:** Frente Parlamentar Brasil-China (Membro); Frente Parlamentar Brasil-EUA (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar de Apoio aos Conselhos Profissionais (Membro); Frente Parlamentar do Sistema Único de Saúde - FRENTE SUS (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Apoio ao Produtor de Leite (Membro); Frente Parlamentar em Defesa das Cooperativas e Pequenos Laticínios do Brasil com Leite Nacional e da Pecuária Leiteira Brasileira (FPDCPLB) (Membro); Frente Parlamentar em Defesa das Zonas de Processamento de Exportação - ZPE com vista ao seu Desenvolvimento e Aprimoramento no Marco Legal (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar em Defesa dos Oficiais de Justiça (Membro); Frente Parlamentar ESG na prática do Congresso Nacional (FPESG) (Membro); Frente Parlamentar Mista da Contabilidade Brasileira (FCB) (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro); Frente Parlamentar Mista em Apoio ao Acolhimento Humanitário de Migrantes Transnacionais e Refugiados (Membro); Frente Parlamentar Mista em Apoio às Rádios Comunitárias (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa do profissional Nutricionista (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Institutos Federais de Educação, Ciência e Tecnologia (Membro); Frente Parlamentar Mista José Alencar para o Desenvolvimento da Indústria Têxtil e de Confecção do Brasil (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar para o Fortalecimento da Mulher (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 77 of 78 sitting(s), 2026-02-02 to 2026-11-05.
-- **Comissão de Educação**: attended 10 of 52 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-11-04.
-- **Comissão de Ciência, Tecnologia e Inovação**: attended 14 of 16 sitting(s), 2026-02-03 to 2026-11-04.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 10 of 16 sitting(s) as a substitute (Suplente), 2026-05-27 to 2026-11-04.
-- **Comissão Mista de Orçamento**: attended 4 of 9 sitting(s) as a substitute (Suplente), 2026-06-16 to 2026-11-03.
+- **Plenary**: present at 84 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Comissão de Educação**: attended 12 of 60 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-11-25.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 14 of 21 sitting(s) as a substitute (Suplente), 2026-05-27 to 2026-11-25.
+- **Comissão de Ciência, Tecnologia e Inovação**: attended 17 of 20 sitting(s), 2026-02-03 to 2026-11-18.
+- **Comissão Mista de Orçamento**: attended 8 of 17 sitting(s) as a substitute (Suplente), 2026-06-16 to 2026-11-25.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 6 sitting(s) (not a member), 2026-05-05 to 2026-05-27.
 - **Comissão de Saúde**: attended 2 sitting(s) (not a member), 2026-06-17 to 2026-06-17.
 

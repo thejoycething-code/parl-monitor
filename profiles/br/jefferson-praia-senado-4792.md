@@ -9,11 +9,12 @@ Brazil, Senado Federal. From the parliamentary monitor's store; positions are as
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+- marriage and family (Senado): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-07-07; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
@@ -23,6 +24,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 Recorded positions (3): “Sim” 3.
 By area (every vote): abortion: “Sim” 2; marriage and family: “Sim” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -30,7 +32,7 @@ Every vote:
 |---|---|---|---|---|
 | 3 Aug 2010 | Sim | PDT (at the vote) | [Votação da Proposta de Emenda à Constituição nº 64, de 2007 (2º Turno) - Altera a redação do inciso XVIII do art. 7º da Constituição Federa…](https://www25.senado.leg.br/web/atividade/materias/-/materia/82056) | abortion, tier 2 |
 | 7 Jul 2010 | Sim | PDT (at the vote) | [Votação da PEC nº 64, de 2007 - Altera a redação do inciso XVIII do art. 7º da Constituição Federal, para aumentar para 180 (cento e oitent…](https://www25.senado.leg.br/web/atividade/materias/-/materia/82056) | abortion, tier 2 |
-| 7 Jul 2010 | Sim | PDT (at the vote) | [Votação da PEC nº 28, de 2009 (2º turno) - Dá nova redação ao § 6º do art. 226 da Constituição Federal, que dispõe sobre a dissolubilidade…](https://www25.senado.leg.br/web/atividade/materias/-/materia/91651) · their vote meant: to adopt the amendment or part put to the vote (“Votação da PEC nº 28, de 2009 (2º turno) - Dá nova redação ao § 6º do…”) on the text “Dá nova redação ao § 6º do art. 226 da Constituição Federal, que dispõe sobre a…” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 7 Jul 2010 | Sim | PDT (at the vote) | [Votação da PEC nº 28, de 2009 (2º turno) - Dá nova redação ao § 6º do art. 226 da Constituição Federal, que dispõe sobre a dissolubilidade…](https://www25.senado.leg.br/web/atividade/materias/-/materia/91651) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the amendment or part put to the vote (“Votação da PEC nº 28, de 2009 (2º turno) - Dá nova redação ao § 6º do…”) on the text “Dá nova redação ao § 6º do art. 226 da Constituição Federal, que dispõe sobre a…” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 
 ## Notes
 

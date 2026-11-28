@@ -17,12 +17,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PODE (first 14 March 2023, last 14 October 2026).
+- Recorded at votes in the store: PODE (first 14 March 2023, last 25 November 2026).
 
 ## Votes on our ground (39)
 
@@ -57,10 +57,10 @@ The latest 20:
 
 19 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (22)
+## Committees and groups (33)
 
 - **Committees:** **Comissão de Defesa dos Direitos da Mulher (Titular, since 22 April 2026)** (on our ground: the women's rights committee, where abortion bills are read); **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família (Titular, since 23 March 2026)** (on our ground: the Câmara's family committee (CPASF)); Comissão de Defesa dos Direitos da Pessoa Idosa (Suplente, since 19 March 2026); Comissão de Educação (Suplente, since 19 March 2026); Comissão do Esporte (Titular, since 19 March 2026); Comissão Externa sobre os impactos das chuvas intensas ocorridas na Zona da Mata - MG (Titular, since 26 March 2026); Conselho de Ética e Decoro Parlamentar (Titular, since 27 April 2026); Subcomissão Especial para debater e acompanhar a tramitação do Projeto de Lei nº 657, de 2025, que altera que altera a Lei nº 9.394, de 20 de dezembro de 1996, de diretrizes e bases da educação nacional (LDB), para dispensar a existência de diagnóstico clínico ou apresentação de laudo médico para educação especial (Suplente, since 23 July 2026).
-- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar em Apoio ao Produtor de Leite (Membro); Frente Parlamentar em Defesa do Futebol Feminino (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Defesa dos Fretadores - FrenFret (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
+- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Economia Popular e Solidária (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Combate à Violência em Ambiente Digital contra Crianças e Adolescentes (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar de Prevenção de Desastres e Apoio Humanitário (Membro); Frente Parlamentar do Desporto Escolar (Membro); Frente Parlamentar em Apoio ao Produtor de Leite (Membro); Frente Parlamentar em Defesa das Pessoas com Doenças Reumáticas (Membro); Frente Parlamentar em Defesa do Benefício de Prestação Continuada (BPC) (Membro); Frente Parlamentar em Defesa do Futebol Feminino (Membro); Frente Parlamentar em Defesa dos Municípios da Amazônia Legal (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Defesa do Sistema Nacional de Auditoria do SUS (Membro); Frente Parlamentar Mista em Defesa do Turismo - Frentur (Membro); Frente Parlamentar Mista em Defesa dos Fretadores - FrenFret (Membro); Frente Parlamentar Mista em Prol da Luta Contra o Câncer (Membro); Frente Parlamentar Mista pela Transparência Pública (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 19 March 2026); SECRETARIA DA MULHER (Titular, since 19 March 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -78,16 +78,16 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 61 of 61 sitting(s), 2026-03-19 to 2026-11-05.
-- **Comissão de Educação**: attended 18 of 51 sitting(s) as a substitute (Suplente), 2026-04-08 to 2026-11-04.
-- **Comissão de Defesa dos Direitos da Mulher**: attended 13 of 22 sitting(s), 2026-04-29 to 2026-11-04.
-- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 14 of 22 sitting(s), 2026-03-25 to 2026-11-04.
-- **Comissão do Esporte**: attended 14 of 21 sitting(s), 2026-03-25 to 2026-10-14.
-- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 11 of 15 sitting(s) as a substitute (Suplente), 2026-04-08 to 2026-10-28.
+- **Plenary**: present at 69 of 69 sitting(s), 2026-03-19 to 2026-11-26.
+- **Comissão de Educação**: attended 22 of 59 sitting(s) as a substitute (Suplente), 2026-04-08 to 2026-11-25.
+- **Comissão de Defesa dos Direitos da Mulher**: attended 15 of 28 sitting(s), 2026-04-29 to 2026-11-25.
+- **Comissão do Esporte**: attended 16 of 28 sitting(s), 2026-03-25 to 2026-11-25.
+- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 15 of 26 sitting(s), 2026-03-25 to 2026-11-25.
+- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 12 of 20 sitting(s) as a substitute (Suplente), 2026-04-08 to 2026-11-25.
 - **Conselho de Ética e Decoro Parlamentar**: attended 4 of 8 sitting(s), 2026-04-28 to 2026-08-11.
 - **Grupo de Trabalho sobre Crimes Praticados em Razão de Misoginia**: attended 5 sitting(s) (not a member), 2026-05-05 to 2026-06-16.
+- **Subcomissão Especial para debater e acompanhar a tramitação do Projeto de Lei nº 657, de 2025, que altera que altera a Lei nº 9.394, de 20 de dezembro de 1996, de diretrizes e bases da educação nacional (LDB), para dispensar a existência de diagnóstico clínico ou apresentação de laudo médico para educação especial**: attended 1 of 5 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-11-24.
 - **Comissão Externa sobre os impactos das chuvas intensas ocorridas na Zona da Mata - MG**: attended 2 of 4 sitting(s), 2026-04-29 to 2026-05-26.
-- **Subcomissão Especial para debater e acompanhar a tramitação do Projeto de Lei nº 657, de 2025, que altera que altera a Lei nº 9.394, de 20 de dezembro de 1996, de diretrizes e bases da educação nacional (LDB), para dispensar a existência de diagnóstico clínico ou apresentação de laudo médico para educação especial**: attended 1 of 2 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-11-04.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 1 sitting(s) (not a member), 2026-05-20 to 2026-05-20.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

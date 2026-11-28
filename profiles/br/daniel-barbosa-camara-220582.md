@@ -15,12 +15,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **-** (against us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 11 April 2023, last 14 October 2026).
+- Recorded at votes in the store: PP (first 11 April 2023, last 25 November 2026).
 
 ## Votes on our ground (36)
 
@@ -55,10 +55,10 @@ The latest 20:
 
 16 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (14)
+## Committees and groups (22)
 
-- **Committees:** Comissão de Educação (1º Vice-Presidente, since 18 March 2026); Comissão de Educação (Titular, since 10 March 2026); Comissão de Saúde (Suplente, since 22 April 2026); Comissão Especial sobre o Plano Nacional de Educação 2024-2034 (PL 2614/24) (Titular, since 25 April 2025); Comissão Externa sobre o Colapso do Solo em Bairros de Maceió-AL (Titular, since 31 March 2023); Subcomissão Especial para debater e acompanhar a tramitação do Projeto de Lei nº 657, de 2025, que altera que altera a Lei nº 9.394, de 20 de dezembro de 1996, de diretrizes e bases da educação nacional (LDB), para dispensar a existência de diagnóstico clínico ou apresentação de laudo médico para educação especial (Suplente, since 24 July 2026).
-- **Cross-party groups:** Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa do Pantanal (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa da Transição Climática Justa (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro).
+- **Committees:** Comissão de Educação (1º Vice-Presidente, since 18 March 2026); Comissão de Educação (Titular, since 10 March 2026); Comissão de Saúde (Suplente, since 22 April 2026); Comissão Externa sobre o Colapso do Solo em Bairros de Maceió-AL (Titular, since 31 March 2023); Subcomissão Especial para debater e acompanhar a tramitação do Projeto de Lei nº 657, de 2025, que altera que altera a Lei nº 9.394, de 20 de dezembro de 1996, de diretrizes e bases da educação nacional (LDB), para dispensar a existência de diagnóstico clínico ou apresentação de laudo médico para educação especial (Suplente, since 24 July 2026).
+- **Cross-party groups:** Frente Parlamentar de Combate à Violência em Ambiente Digital contra Crianças e Adolescentes (Membro); Frente Parlamentar do Congresso Nacional BRICS (Membro); Frente Parlamentar do Sistema Único de Saúde - FRENTE SUS (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa do Pantanal (Membro); Frente Parlamentar Mista da Contabilidade Brasileira (FCB) (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Combate às Drogas (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa da Transição Climática Justa (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista pela Transparência Pública (Membro); Frente Parlamentar Mista pelo Fortalecimento das Entidades Fechadas de Previdência Complementar (EFPC) (Membro); Frente Parlamentar para o Fortalecimento da COP-30 no Brasil (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -76,11 +76,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 72 of 78 sitting(s), 2026-02-02 to 2026-11-05.
-- **Comissão de Educação**: attended 7 of 52 sitting(s), 2026-03-18 to 2026-11-04.
-- **Comissão de Saúde**: attended 6 of 25 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-11-04.
+- **Plenary**: present at 80 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Comissão de Educação**: attended 9 of 60 sitting(s), 2026-03-18 to 2026-11-25.
+- **Comissão de Saúde**: attended 8 of 35 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-11-25.
+- **Subcomissão Especial para debater e acompanhar a tramitação do Projeto de Lei nº 657, de 2025, que altera que altera a Lei nº 9.394, de 20 de dezembro de 1996, de diretrizes e bases da educação nacional (LDB), para dispensar a existência de diagnóstico clínico ou apresentação de laudo médico para educação especial**: attended 0 of 5 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-11-24.
 - **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 3 sitting(s) (not a member), 2026-03-04 to 2026-05-28.
-- **Subcomissão Especial para debater e acompanhar a tramitação do Projeto de Lei nº 657, de 2025, que altera que altera a Lei nº 9.394, de 20 de dezembro de 1996, de diretrizes e bases da educação nacional (LDB), para dispensar a existência de diagnóstico clínico ou apresentação de laudo médico para educação especial**: attended 0 of 2 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-11-04.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

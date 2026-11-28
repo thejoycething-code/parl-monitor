@@ -9,23 +9,24 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
+- free speech and civil liberties (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-10-20; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-16; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PMDB (first 10 May 2011, last 26 March 2013); SD (first 25 March 2015, last 5 December 2018); SOLIDARIEDADE (first 12 February 2019, last 5 April 2022); PL (first 6 April 2022, last 21 December 2022).
+- Recorded at votes in the store: PMDB (first 15 February 2011, last 1 October 2013); SDD (first 8 October 2013, last 23 April 2014); SD (first 6 May 2014, last 5 December 2018); SOLIDARIEDADE (first 12 February 2019, last 5 April 2022); PL (first 6 April 2022, last 21 December 2022).
 
-## Votes on our ground (71)
+## Votes on our ground (72)
 
-Recorded positions (71): “Sim” 36, “Não” 35.
-By area (every vote): abortion: “Não” 9, “Sim” 9; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Não” 1, “Sim” 1; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 13, “Não” 8; marriage and family: “Não” 12, “Sim” 8; surrogacy and embryology: “Não” 1; gambling and betting: “Não” 4, “Sim” 4.
+Recorded positions (72): “Não” 36, “Sim” 36.
+By area (every vote): abortion: “Não” 9, “Sim” 9; sex-based rights: “Não” 2, “Sim” 2; parental rights and education: “Não” 1, “Sim” 1; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 13, “Não” 8; marriage and family: “Não” 12, “Sim” 8; surrogacy and embryology: “Não” 1; gambling and betting: “Não” 4, “Sim” 4.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 22 vote(s): followed 21, differed 1.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -52,7 +53,7 @@ The latest 20:
 | 16 Dec 2021 | Sim | SOLIDARIEDADE (at the vote) | [Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 200, de 2016. Sim: 393; não: 37; abstenção: 4; total: 434.; on: PEC 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080470) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 2 |
 | 24 Nov 2021 | Sim | SOLIDARIEDADE (at the vote) | [Aprovada Emenda do Senado Federal nº 5. Sim: 408; não: 21; abstenção: 1; total: 430.; on: PLP 134/2019: Estabelece as condições legais requ…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas | religious freedom, tier 2 |
 
-51 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+52 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -9,7 +9,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -20,11 +20,11 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - Recorded at votes in the store: PSDB (first 12 February 2019, last 4 May 2022); UNIÃO (first 24 May 2022, last 21 December 2022).
 
-## Votes on our ground (51)
+## Votes on our ground (52)
 
-Recorded positions (51): “Sim” 26, “Não” 25.
-By area (every vote): abortion: “Sim” 3, “Não” 1; sex-based rights: “Não” 1; parental rights and education: “Não” 2, “Sim” 1; religious freedom: “Sim” 9, “Não” 8; marriage and family: “Não” 12, “Sim” 9; gambling and betting: “Sim” 5, “Não” 3.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 49 vote(s): followed 40, differed 9.
+Recorded positions (52): “Não” 26, “Sim” 26.
+By area (every vote): abortion: “Sim” 3, “Não” 1; sex-based rights: “Não” 2; parental rights and education: “Não” 2, “Sim” 1; religious freedom: “Sim” 9, “Não” 8; marriage and family: “Não” 12, “Sim” 9; gambling and betting: “Sim” 5, “Não” 3.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 50 vote(s): followed 41, differed 9.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 21 Sep 2021 | Sim | PSDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 413; não: 6; total: 419.; on: PLP 134/2019: Estabelece as condições legais req…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas · party line: Sim | religious freedom, tier 2 |
 | 15 Jul 2021 | Sim | PSDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 334; não: 103; total: 437.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Sim | abortion, tier 2 |
 
-31 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+32 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

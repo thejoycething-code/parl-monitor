@@ -9,11 +9,11 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
-- parental rights and education (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
+- parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-16; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
@@ -21,10 +21,10 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - Recorded at votes in the store: PRP (first 23 May 2016, last 11 July 2018); PTB (first 30 October 2018, last 9 March 2022); REPUBLICANOS (first 15 March 2022, last 21 December 2022); UNIÃO (first 14 July 2026, last 1 September 2026).
 
-## Votes on our ground (61)
+## Votes on our ground (62)
 
-Recorded positions (61): “Não” 31, “Sim” 30.
-By area (every vote): abortion: “Sim” 6, “Não” 3; sex-based rights: “Não” 1; parental rights and education: “Não” 9, “Sim” 5; religious freedom: “Sim” 10, “Não” 7; marriage and family: “Não” 8, “Sim” 5; gambling and betting: “Sim” 5, “Não” 4.
+Recorded positions (62): “Não” 32, “Sim” 30.
+By area (every vote): abortion: “Sim” 6, “Não” 3; sex-based rights: “Não” 2; parental rights and education: “Não” 9, “Sim” 5; religious freedom: “Sim” 10, “Não” 7; marriage and family: “Não” 8, “Sim” 5; gambling and betting: “Sim” 5, “Não” 4.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 31 vote(s): followed 29, differed 2.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 5, against us 1 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -53,11 +53,11 @@ The latest 20:
 | 24 Feb 2022 | Sim | PTB (at the vote) | [Mantido o texto. Sim: 355; não: 36; abstenção: 5; total: 396.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
 | 24 Feb 2022 | Não | PTB (at the vote) | [Rejeitada a Emenda de Plenário nº 37. Sim: 162; não: 224; abstenção: 5; total: 391.; on: PL 2234/2022: Revoga os dispositivos legais que me…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não | gambling and betting, tier 2 |
 
-41 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+42 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary**: present at 6 of 18 sitting(s), 2026-07-14 to 2026-11-05.
+- **Plenary**: present at 6 of 26 sitting(s), 2026-07-14 to 2026-11-26.
 - **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 1 sitting(s) (not a member), 2026-08-12 to 2026-08-12.
 - **Comissão de Saúde**: attended 1 sitting(s) (not a member), 2026-08-12 to 2026-08-12.
 

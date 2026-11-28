@@ -16,20 +16,21 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-10-20; weak (automatic verdict, not signed off)).
 - parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PTB (first 10 May 2011, last 10 May 2011); PSD (first 20 March 2012, last 1 September 2026).
+- Recorded at votes in the store: PTB (first 15 February 2011, last 19 October 2011); PSD (first 26 October 2011, last 24 November 2026).
 
-## Votes on our ground (55)
+## Votes on our ground (57)
 
-Recorded positions (55): “Sim” 32, “Não” 23.
-By area (every vote): abortion: “Sim” 5, “Não” 3; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 10, “Sim” 5; free speech and civil liberties: “Sim” 3, “Não” 2; religious freedom: “Sim” 11, “Não” 5; marriage and family: “Sim” 6, “Não” 3; surrogacy and embryology: “Não” 1, “Sim” 1; drug decriminalisation: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 32 vote(s): followed 28, differed 2, free vote 2.
-With us or against us, on the 10 recorded vote(s) with a verdict: with us 9, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (57): “Sim” 33, “Não” 24.
+By area (every vote): abortion: “Sim” 6, “Não” 3; sex-based rights: “Não” 2, “Sim” 1; parental rights and education: “Não” 10, “Sim” 5; free speech and civil liberties: “Sim” 3, “Não” 2; religious freedom: “Sim” 11, “Não” 5; marriage and family: “Sim” 6, “Não” 3; surrogacy and embryology: “Não” 1, “Sim” 1; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 34 vote(s): followed 30, differed 2, free vote 2.
+With us or against us, on the 12 recorded vote(s) with a verdict: with us 11, against us 1 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,12 +57,12 @@ The latest 20:
 | 28 May 2025 | Não | PSD (at the vote) | [Mantido o texto. Sim: 264; Não: 110; Abstenção: 1; Total: 375.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 28 May 2025 | Não | PSD (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei nº 3.224, de 2024, adotado pela relatora da Comissão de Previdência, Assistência Social, Infância…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-35 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+37 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (5)
+## Committees and groups (6)
 
 - **Committees:** Comissão de Viação e Transportes (Titular, since 3 February 2026); Comissão do Esporte (Titular, since 3 February 2026); Comissão Especial da Lei de Incentivo ao Esporte (PLP 234/24) (Titular, since 8 May 2025).
-- **Cross-party groups:** Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro).
+- **Cross-party groups:** Frente Parlamentar de Combate à Violência em Ambiente Digital contra Crianças e Adolescentes (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro).
 - **Other bodies:** Representação Brasileira no Parlamento do Mercosul (Titular, since 18 November 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -85,9 +86,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 69 of 78 sitting(s), 2026-02-02 to 2026-11-05.
-- **Comissão de Viação e Transportes**: attended 7 of 46 sitting(s), 2026-02-03 to 2026-11-04.
-- **Comissão do Esporte**: attended 12 of 28 sitting(s), 2026-02-04 to 2026-10-14.
+- **Plenary**: present at 75 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Comissão de Viação e Transportes**: attended 7 of 51 sitting(s), 2026-02-03 to 2026-11-25.
+- **Comissão do Esporte**: attended 13 of 35 sitting(s), 2026-02-04 to 2026-11-25.
 - **Representação Brasileira no Parlamento do Mercosul**: attended 3 sitting(s) (not a member), 2026-02-10 to 2026-06-09.
 - **Comissão Externa sobre os Feminicídios ocorridos no Estado do Rio Grande do Sul**: attended 1 sitting(s) (not a member), 2026-02-24 to 2026-02-24.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 1 sitting(s) (not a member), 2026-02-10 to 2026-02-10.

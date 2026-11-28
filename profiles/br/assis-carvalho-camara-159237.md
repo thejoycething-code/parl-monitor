@@ -9,29 +9,34 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+- free speech and civil liberties (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-10-20; weak (automatic verdict, not signed off)).
+- sex-based rights (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 16 years ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/br-5ca-*.csv): 1 of these 2 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 20 March 2012, last 1 July 2020).
+- Recorded at votes in the store: PT (first 15 February 2011, last 1 July 2020).
 
-## Votes on our ground (9)
+## Votes on our ground (11)
 
-Recorded positions (9): “Sim” 6, “Não” 3.
-By area (every vote): abortion: “Sim” 2; parental rights and education: “Sim” 1; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 2, “Não” 1; surrogacy and embryology: “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 9 vote(s): followed 8, free vote 1.
+Recorded positions (11): “Sim” 7, “Não” 4.
+By area (every vote): abortion: “Sim” 2, “Não” 1; sex-based rights: “Sim” 1; parental rights and education: “Sim” 1; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 2, “Não” 1; surrogacy and embryology: “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 11 vote(s): followed 10, free vote 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 15 Oct 2019 | Sim | PT (at the vote) | [Rejeitada a Emenda n° 72. Sim 114, não 284, total 398.; on: MPV 886/2019: Altera a Lei nº 13.844, de 18 junho de 2019, a Lei nº 8.171, de 1…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2208720) · bill's areas · party line: Sim · their vote meant: to adopt amendment 72 to the text “Altera a Lei nº 13.844, de 18 junho de 2019, a Lei nº 8.171, de 17 de janeiro de 1991, a…” (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
 | 26 Mar 2019 | Não | PT (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 329; não: 47; abstenção: 4 ; total: 380.; on: PLP 55/2019: Altera a Lei Comple…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) · bill's areas · party line: Liberado | religious freedom, tier 2 |
 | 15 Feb 2017 | Sim | PT (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 274; não: 15; abstenção: 1; total: 290.; on: PL 5850/2016: Altera a Lei nº 8.0…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2092189) · bill's areas · party line: Sim | parental rights and education, tier 2 |
-| 20 Oct 2015 | Sim | PT (at the vote) | [Mantida a expressão destacada. Sim: 273; não: 145; abstenção: 1; total: 419.; on: PL 3232/1992: Dispõe sobre a liberdade de imprensa, de op…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas · party line: Sim | free speech and civil liberties, tier 2 |
+| 27 Apr 2016 | Não | PT (at the vote) | [Mantido o texto. Sim: 259; não: 122; abstenção: 5; total: 386.; on: PRC 8/2007: Cria, no âmbito da Câmara dos Deputados, a Comissão da Mulh…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=340812) · bill's areas · party line: Não · their vote meant: to strike the challenged part out (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 20 Oct 2015 | Sim | PT (at the vote) | [Mantida a expressão destacada. Sim: 273; não: 145; abstenção: 1; total: 419.; on: PL 3232/1992: Dispõe sobre a liberdade de imprensa, de op…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 | 20 Oct 2015 | Não | PT (at the vote) | [Rejeitada a Emenda de Plenário nº 1. Sim: 206; não: 219; abstenção: 1; total: 426 (votação nominal, de ofício); on: PL 3232/1992: Dispõe so…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas · party line: Não | free speech and civil liberties, tier 2 |
 | 12 Aug 2015 | Sim | PT (at the vote) | [Aprovada a Emenda Aglutinativa nº 4. Sim: 362; não: 85; abstenção: 3; total: 450.; on: PL 2016/2015: Altera a Lei nº 12.850, de 2 de agosto…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1514014) · bill's areas · party line: Sim | religious freedom, tier 2 |
 | 28 Apr 2015 | Não | PT (at the vote) | [Aprovada a Subemenda Substitutiva Global oferecida pelo Relator da Comissão de Desenvolvimento Econômico, Indústria e Comércio ao Projeto d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=412728) · bill's areas · party line: Não | surrogacy and embryology, tier 2 |

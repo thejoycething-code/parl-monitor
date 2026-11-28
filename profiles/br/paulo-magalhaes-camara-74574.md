@@ -16,20 +16,21 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-10-20; weak (automatic verdict, not signed off)).
 - parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 7 December 2010, last 14 December 2010); PSD (first 20 March 2012, last 14 October 2026).
+- Recorded at votes in the store: DEM (first 23 February 2010, last 19 October 2011); PSD (first 26 October 2011, last 25 November 2026).
 
-## Votes on our ground (133)
+## Votes on our ground (134)
 
-Recorded positions (133): “Sim” 80, “Não” 53.
-By area (every vote): abortion: “Sim” 17, “Não” 6; sex-based rights: “Sim” 4; parental rights and education: “Sim” 12, “Não” 9; free speech and civil liberties: “Sim” 5, “Não” 3; religious freedom: “Sim” 26, “Não” 10; marriage and family: “Não” 13, “Sim” 10; surrogacy and embryology: “Sim” 2; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 12, “Sim” 8; drug decriminalisation: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 92 vote(s): followed 84, differed 5, free vote 3.
-With us or against us, on the 12 recorded vote(s) with a verdict: with us 11, against us 1 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (134): “Sim” 81, “Não” 53.
+By area (every vote): abortion: “Sim” 18, “Não” 6; sex-based rights: “Sim” 4; parental rights and education: “Sim” 12, “Não” 9; free speech and civil liberties: “Sim” 5, “Não” 3; religious freedom: “Sim” 26, “Não” 10; marriage and family: “Não” 13, “Sim” 10; surrogacy and embryology: “Sim” 2; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 12, “Sim” 8; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 93 vote(s): followed 85, differed 5, free vote 3.
+With us or against us, on the 16 recorded vote(s) with a verdict: with us 14, against us 2 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,12 +57,12 @@ The latest 20:
 | 27 Oct 2025 | Sim | PSD (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 | 8 Oct 2025 | Não | PSD (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 
-113 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+114 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (18)
+## Committees and groups (34)
 
 - **Committees:** Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Suplente, since 3 February 2026); Comissão de Comunicação (Suplente, since 3 February 2026); Comissão de Constituição e Justiça e de Cidadania (Titular, since 9 February 2026); Comissão de Minas e Energia (Suplente, since 3 February 2026); Comissão Especial sobre o Sistema Portuário Brasileiro (PL 0733/25) (Titular, since 6 August 2025).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar de Combate ao Câncer Infantil (Membro); Frente Parlamentar em Apoio ao Produtor de Leite (Membro); Frente Parlamentar em Defesa do Futebol Feminino (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista de Soberania e Segurança Alimentar e Nutricional e de Combate à Fome no Brasil (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar pela Administração (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar Brasil - Líbano (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar de Apoio aos Conselhos Profissionais (Membro); Frente Parlamentar de Combate ao Câncer Infantil (Membro); Frente Parlamentar de Luta contra a Tuberculose (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Apoio ao Produtor de Leite (Membro); Frente Parlamentar em Defesa das Bacias Hidrográficas Brasileiras (Membro); Frente Parlamentar em Defesa do Futebol Feminino (Membro); Frente Parlamentar em Defesa dos Oficiais de Justiça (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Contabilidade Brasileira (FCB) (Membro); Frente Parlamentar Mista da Indústria (Membro); Frente Parlamentar Mista de Soberania e Segurança Alimentar e Nutricional e de Combate à Fome no Brasil (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Apoio ao Programa Antártico Brasileiro (Membro); Frente Parlamentar Mista em Apoio às Rádios Comunitárias (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Lavoura Cacaueira, da CEPLAC e do Cacau Cabruca (Membro); Frente Parlamentar Mista em Defesa do Serviço Público (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar Mista em Prol da Luta Contra o Câncer (Membro); Frente Parlamentar Mista em Prol do Combate às Doenças Cardiovasculares (Membro); Frente Parlamentar Mista pelo Fortalecimento das Entidades Fechadas de Previdência Complementar (EFPC) (Membro); Frente Parlamentar para o Fortalecimento da COP-30 no Brasil (Membro); Frente Parlamentar pela Administração (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -105,16 +106,17 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 77 of 78 sitting(s), 2026-02-02 to 2026-11-05.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 2 of 56 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-11-04.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 32 of 45 sitting(s), 2026-02-10 to 2026-11-04.
-- **Comissão de Minas e Energia**: attended 10 of 33 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-11-04.
-- **Comissão de Comunicação**: attended 5 of 20 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-08-12.
-- **Comissão de Relações Exteriores e de Defesa Nacional**: attended 5 sitting(s) (not a member), 2026-03-25 to 2026-11-04.
+- **Plenary**: present at 85 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 4 of 63 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-11-25.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 37 of 50 sitting(s), 2026-02-10 to 2026-11-25.
+- **Comissão de Minas e Energia**: attended 14 of 39 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-11-26.
+- **Comissão de Comunicação**: attended 5 of 24 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-11-25.
+- **Comissão de Relações Exteriores e de Defesa Nacional**: attended 6 sitting(s) (not a member), 2026-03-25 to 2026-11-25.
 - **Comissão de Finanças e Tributação**: attended 2 sitting(s) (not a member), 2026-04-08 to 2026-05-27.
 - **Comissão de Fiscalização Financeira e Controle**: attended 2 sitting(s) (not a member), 2026-06-17 to 2026-11-04.
 - **Comissão Especial sobre a 1ª Infância Direitos Garantias Constitucionais (PEC 034/24)**: attended 1 sitting(s) (not a member), 2026-06-17 to 2026-06-17.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 1 sitting(s) (not a member), 2026-05-05 to 2026-05-05.
+- **Comissão de Defesa do Consumidor**: attended 1 sitting(s) (not a member), 2026-11-25 to 2026-11-25.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -15,20 +15,20 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-08-20; weak (automatic verdict, not signed off)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 12 February 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 31 March 2022); MDB (first 5 April 2022, last 25 March 2026); PODE (first 8 April 2026, last 14 October 2026).
+- Recorded at votes in the store: DEM (first 12 February 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 31 March 2022); MDB (first 5 April 2022, last 25 March 2026); PODE (first 8 April 2026, last 25 November 2026).
 
-## Votes on our ground (99)
+## Votes on our ground (100)
 
-Recorded positions (99): “Sim” 51, “Não” 48.
-By area (every vote): abortion: “Não” 14, “Sim” 13; sex-based rights: “Não” 2, “Sim” 1; parental rights and education: “Sim” 3, “Não” 1; free speech and civil liberties: “Não” 3, “Sim” 2; religious freedom: “Sim” 19, “Não” 13; marriage and family: “Não” 12, “Sim” 11; surrogacy and embryology: “Não” 1; gambling and betting: “Sim” 4, “Não” 3; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 63 vote(s): followed 58, differed 4, free vote 1.
-With us or against us, on the 9 recorded vote(s) with a verdict: with us 9, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (100): “Sim” 51, “Não” 49.
+By area (every vote): abortion: “Não” 14, “Sim” 13; sex-based rights: “Não” 3, “Sim” 1; parental rights and education: “Sim” 3, “Não” 1; free speech and civil liberties: “Não” 3, “Sim” 2; religious freedom: “Sim” 19, “Não” 13; marriage and family: “Não” 12, “Sim” 11; surrogacy and embryology: “Não” 1; gambling and betting: “Sim” 4, “Não” 3; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 64 vote(s): followed 59, differed 4, free vote 1.
+With us or against us, on the 10 recorded vote(s) with a verdict: with us 10, against us 0 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,12 +55,12 @@ The latest 20:
 | 5 Nov 2025 | Não | MDB (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 4 Nov 2025 | Sim | MDB (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
 
-79 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+80 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (15)
+## Committees and groups (20)
 
 - **Committees:** Comissão de Desenvolvimento Econômico (Titular, since 28 April 2026); Comissão de Turismo (Suplente, since 28 April 2026).
-- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar em Defesa dos Direitos dos Idosos (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Apoio aos Consórcios Públicos (Membro); Frente Parlamentar Mista em Defesa da Criança, do Adolescentes e dos Conselhos Tutelares (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa das APAES (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
+- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar da Juventude (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar de Luta contra a Tuberculose (Membro); Frente Parlamentar em Defesa dos Direitos dos Idosos (Membro); Frente Parlamentar Mista da Contabilidade Brasileira (FCB) (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro); Frente Parlamentar Mista em Apoio aos Consórcios Públicos (Membro); Frente Parlamentar Mista em Defesa da Criança, do Adolescentes e dos Conselhos Tutelares (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa das APAES (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar para o Fortalecimento da COP-30 no Brasil (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 2 November 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -93,9 +93,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 74 of 78 sitting(s), 2026-02-02 to 2026-11-05.
-- **Comissão de Turismo**: attended 7 of 24 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-10-28.
-- **Comissão de Desenvolvimento Econômico**: attended 5 of 21 sitting(s), 2026-04-29 to 2026-11-04.
+- **Plenary**: present at 81 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Comissão de Turismo**: attended 7 of 28 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-11-25.
+- **Comissão de Desenvolvimento Econômico**: attended 5 of 27 sitting(s), 2026-04-29 to 2026-11-25.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 8 sitting(s) (not a member), 2026-02-24 to 2026-04-15.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

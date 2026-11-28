@@ -9,20 +9,20 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- **Last period ended:** 1 February 2024
-- **Periods:** 23 November 2023 to 1 February 2024 (Câmara dos Deputados; legislature 57; UNIÃO); 3 October 2023 to 21 November 2023 (Câmara dos Deputados; legislature 57; UNIÃO); 3 February 2023 to 17 July 2023 (Câmara dos Deputados; legislature 57; UNIÃO)
+- **Serving since:** 25 April 2025 (Câmara dos Deputados; legislature 57; UNIÃO; the current unbroken run of periods, as the source dates them)
+- **Earlier periods:** 23 November 2023 to 1 February 2024 (legislature 57; UNIÃO); 3 October 2023 to 21 November 2023 (legislature 57; UNIÃO); 3 February 2023 to 17 July 2023 (legislature 57; UNIÃO)
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: UNIÃO (first 14 March 2023, last 8 April 2026); PSDB (first 15 April 2026, last 14 October 2026).
+- Recorded at votes in the store: UNIÃO (first 14 March 2023, last 8 April 2026); PSDB (first 15 April 2026, last 25 November 2026).
 
 ## Votes on our ground (27)
 
@@ -58,10 +58,10 @@ The latest 20:
 
 7 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (31)
+## Committees and groups (45)
 
 - **Committees:** Comissão de Ciência, Tecnologia e Inovação (Suplente, since 5 May 2026); Comissão de Defesa dos Direitos da Pessoa Idosa (Suplente, since 22 April 2026); Comissão de Finanças e Tributação (Suplente, since 22 April 2026); Comissão de Minas e Energia (Titular, since 17 April 2026); Comissão de Saúde (Suplente, since 17 April 2026); Comissão de Turismo (Titular, since 28 April 2026); Comissão Especial da Imunidade sobre IPVA de Veículos Específicos (PEC 072/23) (Suplente, since 20 October 2025); Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21) (Suplente, since 29 April 2026).
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa das Favelas e Respeito à Cidadania dos seus Moradores (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Artesão e Apoio do Artesanato Brasileiro (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Criança, do Adolescentes e dos Conselhos Tutelares (Membro); Frente Parlamentar Mista em Defesa da Escola Pública (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista para o Fortalecimento da Gestão Pública (Membro); Frente Parlamentar para o Fortalecimento do Nordeste (Membro); Frente Parlamentar pela Administração (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar da Odontologia (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar de Luta contra a Tuberculose (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa da Gestão e Revitalização do Rio São Francisco (Membro); Frente Parlamentar em Defesa da Indústria Naval Brasileira (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa das Cooperativas e Pequenos Laticínios do Brasil com Leite Nacional e da Pecuária Leiteira Brasileira (FPDCPLB) (Membro); Frente Parlamentar em Defesa das Favelas e Respeito à Cidadania dos seus Moradores (Membro); Frente Parlamentar em Defesa das Zonas de Processamento de Exportação - ZPE com vista ao seu Desenvolvimento e Aprimoramento no Marco Legal (Membro); Frente Parlamentar em Defesa do Ciclista (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar em Defesa dos Lotéricos (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista da Contabilidade Brasileira (FCB) (Membro); Frente Parlamentar Mista da Economia Criativa - FECriativa (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Artesão e Apoio do Artesanato Brasileiro (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Criança, do Adolescentes e dos Conselhos Tutelares (Membro); Frente Parlamentar Mista em Defesa da Escola Pública (Membro); Frente Parlamentar Mista em Defesa do Saneamento Público (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista para o Fortalecimento da Gestão Pública (Membro); Frente Parlamentar Mista pela Transparência Pública (Membro); Frente Parlamentar para a Modernização do Futebol Brasileiro (Membro); Frente Parlamentar para o Fortalecimento do Nordeste (Membro); Frente Parlamentar pela Administração (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -105,18 +105,18 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 74 of 78 sitting(s), 2026-02-02 to 2026-11-05.
-- **Comissão de Saúde**: attended 18 of 25 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-11-04.
-- **Comissão de Turismo**: attended 24 of 24 sitting(s), 2026-04-29 to 2026-10-28.
-- **Comissão de Finanças e Tributação**: attended 21 of 23 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-11-04.
-- **Comissão de Minas e Energia**: attended 19 of 20 sitting(s), 2026-04-28 to 2026-11-04.
-- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 10 of 13 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-10-28.
+- **Plenary**: present at 81 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Comissão de Saúde**: attended 25 of 35 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-11-25.
+- **Comissão de Turismo**: attended 28 of 28 sitting(s), 2026-04-29 to 2026-11-25.
+- **Comissão de Finanças e Tributação**: attended 24 of 27 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-11-25.
+- **Comissão de Minas e Energia**: attended 25 of 26 sitting(s), 2026-04-28 to 2026-11-26.
+- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 14 of 18 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-11-25.
+- **Comissão de Ciência, Tecnologia e Inovação**: attended 12 of 13 sitting(s) as a substitute (Suplente), 2026-05-13 to 2026-11-18.
 - **Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21)**: attended 3 of 12 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-07-08.
-- **Comissão de Ciência, Tecnologia e Inovação**: attended 8 of 9 sitting(s) as a substitute (Suplente), 2026-05-13 to 2026-11-04.
 - **Grupo de Trabalho sobre Crimes Praticados em Razão de Misoginia**: attended 6 sitting(s) (not a member), 2026-05-13 to 2026-06-16.
+- **Comissão de Fiscalização Financeira e Controle**: attended 5 sitting(s) (not a member), 2026-05-13 to 2026-11-18.
 - **Comissão de Defesa dos Direitos da Mulher**: attended 4 sitting(s) (not a member), 2026-05-20 to 2026-11-04.
 - **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 4 sitting(s) (not a member), 2026-06-10 to 2026-08-12.
-- **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 3 sitting(s) (not a member), 2026-03-18 to 2026-06-17.
 - 9 more body(ies) in the store.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

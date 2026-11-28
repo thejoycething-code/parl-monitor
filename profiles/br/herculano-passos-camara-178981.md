@@ -9,23 +9,25 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
-- religious freedom (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-16; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/br-5ca-*.csv).
+- free speech and civil liberties (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-10-20; weak (automatic verdict, not signed off)).
+- gambling and betting (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; consistent (2 items)).
+- religious freedom (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/br-5ca-*.csv): 2 of these 3 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 16 April 2015, last 10 April 2018); PMDB (first 11 April 2018, last 16 May 2018); MDB (first 22 May 2018, last 29 March 2022); REPUBLICANOS (first 30 March 2022, last 21 December 2022).
+- Recorded at votes in the store: PSD (first 3 February 2015, last 10 April 2018); PMDB (first 11 April 2018, last 16 May 2018); MDB (first 22 May 2018, last 29 March 2022); REPUBLICANOS (first 30 March 2022, last 21 December 2022).
 
-## Votes on our ground (68)
+## Votes on our ground (69)
 
-Recorded positions (68): “Sim” 37, “Não” 31.
-By area (every vote): abortion: “Não” 12, “Sim” 9; sex-based rights: “Não” 1; parental rights and education: “Sim” 3, “Não” 1; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 12, “Não” 6; marriage and family: “Sim” 8, “Não” 7; surrogacy and embryology: “Sim” 1; gambling and betting: “Sim” 5, “Não” 4.
+Recorded positions (69): “Sim” 37, “Não” 32.
+By area (every vote): abortion: “Não” 12, “Sim” 9; sex-based rights: “Não” 2; parental rights and education: “Sim” 3, “Não” 1; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 12, “Não” 6; marriage and family: “Sim” 8, “Não” 7; surrogacy and embryology: “Sim” 1; gambling and betting: “Sim” 5, “Não” 4.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 60 vote(s): followed 55, differed 1, free vote 4.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -52,7 +54,7 @@ The latest 20:
 | 16 Feb 2022 | Não | MDB (at the vote) | [Rejeitado o Requerimento. Sim: 106; não: 267; abstenção: 1; total: 374.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, p…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
 | 16 Feb 2022 | Não | MDB (at the vote) | [Rejeitado o Requerimento. Sim: 115; não: 286; abstenção: 1; total: 402.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, p…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
 
-48 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+49 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

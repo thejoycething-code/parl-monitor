@@ -9,7 +9,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -18,12 +18,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PMDB (first 20 March 2012, last 16 May 2018); MDB (first 22 May 2018, last 31 March 2022).
+- Recorded at votes in the store: PMDB (first 13 April 2010, last 16 May 2018); MDB (first 22 May 2018, last 31 March 2022).
 
-## Votes on our ground (24)
+## Votes on our ground (25)
 
-Recorded positions (24): “Sim” 18, “Não” 5, “Abstenção” 1.
-By area (every vote): abortion: “Sim” 6, “Não” 4; parental rights and education: “Sim” 2, “Não” 1; religious freedom: “Sim” 5, “Abstenção” 1; surrogacy and embryology: “Sim” 1; gambling and betting: “Sim” 4.
+Recorded positions (25): “Sim” 18, “Não” 6, “Abstenção” 1.
+By area (every vote): abortion: “Sim” 6, “Não” 5; parental rights and education: “Sim” 2, “Não” 1; religious freedom: “Sim” 5, “Abstenção” 1; surrogacy and embryology: “Sim” 1; gambling and betting: “Sim” 4.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 18 vote(s): followed 15, differed 3.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -50,9 +50,9 @@ The latest 20:
 | 5 Oct 2021 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 315; não: 97; total: 412.; on: PL 9432/2017: Altera dispositivos do Decreto-le…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2166877) · bill's areas · party line: Sim | parental rights and education, tier 2 |
 | 15 Jul 2021 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 334; não: 103; total: 437.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Sim | abortion, tier 2 |
 | 6 Jul 2021 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 428; não: 8; total: 436.; on: PL 2112/2021: Altera a Lei nº 14.124, de 10 de m…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2288319) · bill's areas · party line: Sim | abortion, tier 2 |
-| 12 Aug 2015 | Sim | PMDB (at the vote) | [Aprovada a Emenda Aglutinativa nº 4. Sim: 362; não: 85; abstenção: 3; total: 450.; on: PL 2016/2015: Altera a Lei nº 12.850, de 2 de agosto…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1514014) · bill's areas | religious freedom, tier 2 |
+| 27 Apr 2016 | Não | PMDB (at the vote) | [Mantido o texto. Sim: 259; não: 122; abstenção: 5; total: 386.; on: PRC 8/2007: Cria, no âmbito da Câmara dos Deputados, a Comissão da Mulh…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=340812) · bill's areas · their vote meant: to strike the challenged part out (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 
-4 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+5 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

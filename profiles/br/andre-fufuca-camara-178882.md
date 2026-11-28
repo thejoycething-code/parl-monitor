@@ -15,20 +15,19 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
-- free speech and civil liberties (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PEN (first 25 March 2015, last 10 March 2016); PP (first 17 March 2016, last 14 October 2026).
+- Recorded at votes in the store: PEN (first 3 February 2015, last 10 March 2016); PP (first 17 March 2016, last 25 November 2026).
 
 ## Votes on our ground (58)
 
 Recorded positions (58): “Sim” 33, “Não” 25.
 By area (every vote): abortion: “Sim” 6, “Não” 1; sex-based rights: “Sim” 2; parental rights and education: “Não” 1, “Sim” 1; free speech and civil liberties: “Sim” 3; religious freedom: “Não” 11, “Sim” 10; marriage and family: “Sim” 7, “Não” 6; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Não” 5, “Sim” 5.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 40 vote(s): followed 38, differed 2.
-With us or against us, on the 8 recorded vote(s) with a verdict: with us 6, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 7, against us 2 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,10 +56,10 @@ The latest 20:
 
 38 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (9)
+## Committees and groups (13)
 
 - **Committees:** Comissão do Esporte (Titular, since 22 April 2026).
-- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Apoio ao Produtor de Leite (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Tecnologia e Atividades Nucleares (FPN) (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa da Transição Climática Justa (Membro).
+- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar do Sistema Único de Saúde - FRENTE SUS (Membro); Frente Parlamentar em Apoio ao Produtor de Leite (Membro); Frente Parlamentar em Defesa do Nordeste (Membro); Frente Parlamentar em Defesa do Sistema de Modelagem da Informação da Construção (FPBIM) (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Tecnologia e Atividades Nucleares (FPN) (Membro); Frente Parlamentar Mista de Apoio e Fortalecimento das Defensorias Públicas dos Estados e da União (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa da Transição Climática Justa (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -82,8 +81,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 47 of 57 sitting(s), 2026-04-07 to 2026-11-05.
-- **Comissão do Esporte**: attended 4 of 18 sitting(s), 2026-04-28 to 2026-10-14.
+- **Plenary**: present at 55 of 65 sitting(s), 2026-04-07 to 2026-11-26.
+- **Comissão do Esporte**: attended 4 of 25 sitting(s), 2026-04-28 to 2026-11-25.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

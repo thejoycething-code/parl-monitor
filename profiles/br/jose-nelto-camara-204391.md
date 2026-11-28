@@ -14,20 +14,22 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
-- abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
+- abortion (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 years ago; consistent (4 items)).
+- drug decriminalisation (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (2 items)).
+- free speech and civil liberties (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; conflicting (3 items point the other way)).
+- gambling and betting (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 months ago; neutral (spoke, no stance)).
 - parental rights and education (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/br-5ca-*.csv).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/br-5ca-*.csv): 4 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PODE (first 12 February 2019, last 6 April 2022); UNIÃO (first 11 December 2019, last 14 October 2026); PP (first 11 April 2022, last 14 August 2024).
+- Recorded at votes in the store: PODE (first 12 February 2019, last 6 April 2022); UNIÃO (first 11 December 2019, last 25 November 2026); PP (first 11 April 2022, last 14 August 2024).
 
-## Votes on our ground (67)
+## Votes on our ground (68)
 
-Recorded positions (67): “Sim” 39, “Não” 28.
-By area (every vote): abortion: “Sim” 9, “Não” 6; sex-based rights: “Sim” 1; parental rights and education: “Sim” 6, “Não” 5; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 13, “Não” 5; marriage and family: “Não” 7, “Sim” 4; gambling and betting: “Sim” 4, “Não” 3; drug decriminalisation: “Não” 1, “Sim” 1.
+Recorded positions (68): “Sim” 40, “Não” 28.
+By area (every vote): abortion: “Sim” 9, “Não” 6; sex-based rights: “Sim” 2; parental rights and education: “Sim” 6, “Não” 5; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 13, “Não” 5; marriage and family: “Não” 7, “Sim” 4; gambling and betting: “Sim” 4, “Não” 3; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 17 vote(s): followed 12, differed 5.
 With us or against us, on the 9 recorded vote(s) with a verdict: with us 6, against us 3 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -56,12 +58,12 @@ The latest 20:
 | 30 Oct 2023 | Sim | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 358; não: 55; total: 413.; on: PL 4968/2020: Altera a Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2305739) · bill's areas | abortion, tier 2 |
 | 13 Sep 2023 | Não | PP (at the vote) | [Suprimido o texto. Sim: 222; não: 242; abstenção: 2; total: 466.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de agosto…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 
-47 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+48 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (19)
+## Committees and groups (32)
 
-- **Committees:** Comissão de Educação (Suplente, since 11 March 2026); Comissão de Saúde (Titular, since 11 March 2026); Comissão de Viação e Transportes (Suplente, since 3 February 2026).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Saúde Mental e Emocional (Membro); Frente Parlamentar em Defesa da Soberania Nacional (Membro); Frente Parlamentar em Defesa dos Animais (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista da Tecnologia e Atividades Nucleares (FPN) (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Setor de Serviços - FPS (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa das APAES (Membro); Frente Parlamentar Mista pela Educação no Campo - FPMEDOC (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
+- **Committees:** Comissão de Educação (Suplente, since 11 March 2026); Comissão de Saúde (Titular, since 11 March 2026).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar Brasil - Líbano (Membro); Frente Parlamentar Brasil-EUA (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar do Serviço Notarial e Registral (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Saúde Mental e Emocional (Membro); Frente Parlamentar em Defesa da Soberania Nacional (Membro); Frente Parlamentar em Defesa das Cooperativas e Pequenos Laticínios do Brasil com Leite Nacional e da Pecuária Leiteira Brasileira (FPDCPLB) (Membro); Frente Parlamentar em Defesa do Benefício de Prestação Continuada (BPC) (Membro); Frente Parlamentar em Defesa do Nordeste (Membro); Frente Parlamentar em Defesa dos Animais (Membro); Frente Parlamentar em Defesa dos Caminhoneiros Autônomos (Membro); Frente Parlamentar em Defesa dos Usuários do Sistema Único de Saúde (Membro); Frente Parlamentar Mista da Economia e Cidadania Digitais (Frente Digital) (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista da Tecnologia e Atividades Nucleares (FPN) (Membro); Frente Parlamentar Mista de Apoio e Fortalecimento das Defensorias Públicas dos Estados e da União (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Setor de Serviços - FPS (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa das APAES (Membro); Frente Parlamentar Mista em Defesa do Saneamento Público (Membro); Frente Parlamentar Mista em Defesa do Turismo - Frentur (Membro); Frente Parlamentar Mista pela Educação no Campo - FPMEDOC (Membro); Frente Parlamentar Mista pela Transparência Pública (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 - **Other bodies:** Bancada do Partido União Brasil (Titular, since 16 December 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -101,10 +103,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 68 of 78 sitting(s), 2026-02-02 to 2026-11-05.
-- **Comissão de Educação**: attended 0 of 52 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-11-04.
-- **Comissão de Viação e Transportes**: attended 0 of 46 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-11-04.
-- **Comissão de Saúde**: attended 2 of 40 sitting(s), 2026-03-11 to 2026-11-04.
+- **Plenary**: present at 75 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Comissão de Educação**: attended 0 of 60 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-11-25.
+- **Comissão de Saúde**: attended 2 of 50 sitting(s), 2026-03-11 to 2026-11-25.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

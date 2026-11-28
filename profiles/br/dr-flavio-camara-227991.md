@@ -9,18 +9,19 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- **Last period ended:** 4 September 2024
-- **Periods:** 7 May 2024 to 4 September 2024 (Câmara dos Deputados; legislature 57; PL)
+- **Serving since:** 29 December 2025 (Câmara dos Deputados; legislature 57; PL; the current unbroken run of periods, as the source dates them)
+- **Earlier periods:** 7 May 2024 to 4 September 2024 (legislature 57; PL)
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
 
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/br-5ca-*.csv).
+- abortion (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 years ago; thin (only 1 evidence item on record)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/br-5ca-*.csv): 1 of these 2 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PL (first 7 May 2024, last 14 October 2026).
+- Recorded at votes in the store: PL (first 7 May 2024, last 25 November 2026).
 
 ## Votes on our ground (11)
 
@@ -45,10 +46,10 @@ Every vote:
 | 16 Mar 2026 | Não | PL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD).; on: PL 759/2026: Altera a redação do § 9º do artigo 26 da Lei n° 9.394 de 20 de de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604749) · bill's areas · party line: Não | free speech and civil liberties, tier 2 |
 | 3 Mar 2026 | Sim | PL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 317; Não: 117; Total: 434.; on: PL 4183/2024: Garante o internamento voluntári…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2466097) · bill's areas · party line: Sim | drug decriminalisation, tier 2 |
 
-## Committees and groups (5)
+## Committees and groups (6)
 
 - **Committees:** Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Titular, since 3 February 2026); Comissão de Ciência, Tecnologia e Inovação (Suplente, since 9 March 2026); Comissão de Saúde (Suplente, since 3 February 2026).
-- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro).
+- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar ESG na prática do Congresso Nacional (FPESG) (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 29 December 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -72,10 +73,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 76 of 78 sitting(s), 2026-02-02 to 2026-11-05.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 14 of 56 sitting(s), 2026-02-04 to 2026-11-04.
-- **Comissão de Saúde**: attended 19 of 44 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-11-04.
-- **Comissão de Ciência, Tecnologia e Inovação**: attended 11 of 14 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-11-04.
+- **Plenary**: present at 84 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 18 of 63 sitting(s), 2026-02-04 to 2026-11-25.
+- **Comissão de Saúde**: attended 22 of 54 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-11-25.
+- **Comissão de Ciência, Tecnologia e Inovação**: attended 14 of 18 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-11-18.
 - **Comissão de Fiscalização Financeira e Controle**: attended 6 sitting(s) (not a member), 2026-02-25 to 2026-04-15.
 - **Comissão de Desenvolvimento Econômico**: attended 1 sitting(s) (not a member), 2026-11-04 to 2026-11-04.
 - **Comissão de Finanças e Tributação**: attended 1 sitting(s) (not a member), 2026-06-17 to 2026-06-17.

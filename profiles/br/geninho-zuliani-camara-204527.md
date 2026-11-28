@@ -9,7 +9,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -20,11 +20,11 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - Recorded at votes in the store: DEM (first 12 February 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 21 December 2022).
 
-## Votes on our ground (42)
+## Votes on our ground (43)
 
-Recorded positions (42): “Não” 24, “Sim” 18.
-By area (every vote): abortion: “Não” 3, “Sim” 3; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 5, “Sim” 4; religious freedom: “Não” 6, “Sim” 4; marriage and family: “Não” 4, “Sim” 4; gambling and betting: “Não” 6, “Sim” 2.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 38 vote(s): followed 37, differed 1.
+Recorded positions (43): “Não” 25, “Sim” 18.
+By area (every vote): abortion: “Não” 3, “Sim” 3; sex-based rights: “Não” 2, “Sim” 1; parental rights and education: “Não” 5, “Sim” 4; religious freedom: “Não” 6, “Sim” 4; marriage and family: “Não” 4, “Sim” 4; gambling and betting: “Não” 6, “Sim” 2.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 39 vote(s): followed 38, differed 1.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 6 Oct 2021 | Sim | DEM (at the vote) | [Mantido o texto. Sim: 272; não: 108; total: 380.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, para disciplinar as ativ…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Sim | abortion, tier 2 |
 | 6 Oct 2021 | Sim | DEM (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 2.058, de 2021, adotada pela relatora da Comissão de Defesa dos Direitos da M…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Sim | abortion, tier 2 |
 
-22 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+23 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

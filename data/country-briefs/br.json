@@ -1,4 +1,15 @@
 {
+ "br-acrescenta-o-art-27-a-a-lei-n-15-211-de-17-de-se-camara-85521-41": {
+  "changelog": [
+   "2026-11-28 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "afccf2032f2b70c7c2cb52ccaf1a227cada5caf97b35ae0f138221eb755092f7",
+  "generated": "2026-11-28",
+  "key": "camara-85521-41",
+  "ready": false,
+  "sha": "d642012b7245481d660a213884dbf6e9c75662532e6d76c54ca661caeee45329",
+  "title": "Acrescenta o art. 27-A à Lei nº 15.211, de 17 de setembro de 2025 (ECA digital), para dispor sobre o dever de comunicação, preservação e encaminhamento de denúncias de graves violações de direitos contra crianças e adolescentes em ambiente digital."
+ },
  "br-altera-a-da-lei-n-13-756-de-12-de-dezembro-de-20-camara-83069-9": {
   "changelog": [
    "2026-10-24 tools/country_briefs.py drafted every cell",
@@ -45,6 +56,17 @@
   "sha": "e057366c3637a994413bdbd87804beab004e7d45a3d88748ae4a210393bb9503",
   "title": "Altera a da Lei nº 13.756, de 12 de dezembro de 2018, para destinar percentual do produto da arrecadação dos operadores da loteria de apostas de quota fixa para o Fundo Nacional de Assistência Social - FNAS."
  },
+ "br-altera-a-da-lei-n-13-756-de-12-de-dezembro-de-20-camara-85517-8": {
+  "changelog": [
+   "2026-11-28 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "a2f149cc9e7a1cdc97076ed31dbbf702e290a3e497bc980fd2f8e7c702aba59c",
+  "generated": "2026-11-28",
+  "key": "camara-85517-8",
+  "ready": false,
+  "sha": "12b74a9a3657569f766c83e1fe6c62fff648b9d78a21036bab2a13cc42c79724",
+  "title": "Altera a da Lei nº 13.756, de 12 de dezembro de 2018, para destinar percentual do produto da arrecadação dos operadores da loteria de apostas de quota fixa para o Fundo Nacional de Assistência Social - FNAS."
+ },
  "br-altera-a-lei-n-11-343-2006-lei-de-drogas-para-cr-camara-83054-2": {
   "changelog": [
    "2026-10-29 tools/country_briefs.py drafted every cell",
@@ -67,6 +89,17 @@
   "key": "camara-83131-3",
   "ready": false,
   "sha": "f136a4a3c1c29a4e4878c50bad5cc16cef034c3d76d91ba3f53e90874aa7a174",
+  "title": "Altera a Lei nº 14.597, de 14 de junho de 2023, Lei Geral do Esporte, para dispor sobre a prevenção e o enfrentamento ao abuso, ao assédio e à exploração sexual no esporte."
+ },
+ "br-altera-a-lei-n-14-597-de-14-de-junho-de-2023-lei-camara-85538-4": {
+  "changelog": [
+   "2026-11-28 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "1c0331f931f73866c4c97614657a949dbaa9198ee8e5b5d36964f3520daf5cad",
+  "generated": "2026-11-28",
+  "key": "camara-85538-4",
+  "ready": false,
+  "sha": "e691bcbc5e29a50d40585696fc7c4d092b385905ad648241b2c672cef09dbfc4",
   "title": "Altera a Lei nº 14.597, de 14 de junho de 2023, Lei Geral do Esporte, para dispor sobre a prevenção e o enfrentamento ao abuso, ao assédio e à exploração sexual no esporte."
  },
  "br-altera-a-lei-n-14-597-de-14-de-junho-de-2023-par-camara-83045-3": {

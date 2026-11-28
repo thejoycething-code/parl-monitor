@@ -17,11 +17,13 @@ Party spells, as the source dates them: PSD (10 April 2020 to now).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+- gambling and betting (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 months ago; neutral (spoke, no stance)).
+- parental rights and education (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 months ago; neutral (spoke, no stance)).
+- From the sheets (data/5ca/br-5ca-*.csv): 2 of these 2 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 17 April 2020, last 3 November 2026).
+- Recorded at votes in the store: PSD (first 17 April 2020, last 18 November 2026).
 
 ## Votes on our ground (4)
 

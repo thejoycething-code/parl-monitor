@@ -15,19 +15,19 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - free speech and civil liberties (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 25 March 2015, last 22 February 2022); UNIÃO (first 23 February 2022, last 14 October 2026).
+- Recorded at votes in the store: DEM (first 3 February 2015, last 22 February 2022); UNIÃO (first 23 February 2022, last 25 November 2026).
 
-## Votes on our ground (61)
+## Votes on our ground (62)
 
-Recorded positions (61): “Sim” 32, “Não” 29.
-By area (every vote): abortion: “Sim” 7, “Não” 4; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 2, “Sim” 1; free speech and civil liberties: “Sim” 5, “Não” 2; religious freedom: “Não” 8, “Sim” 8; marriage and family: “Não” 5, “Sim” 5; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Não” 7, “Sim” 5; drug decriminalisation: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 40 vote(s): followed 38, differed 1, free vote 1.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 3, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (62): “Sim” 33, “Não” 29.
+By area (every vote): abortion: “Sim” 8, “Não” 4; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 2, “Sim” 1; free speech and civil liberties: “Sim” 5, “Não” 2; religious freedom: “Não” 8, “Sim” 8; marriage and family: “Não” 5, “Sim” 5; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Não” 7, “Sim” 5; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 41 vote(s): followed 39, differed 1, free vote 1.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 3, against us 2 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,11 +54,11 @@ The latest 20:
 | 14 Jun 2023 | Sim | UNIÃO (at the vote) | [Aprovada a Medida Provisória nº 1.165 de 2023, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 353; não: 58; absten…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351990) · bill's areas | abortion, marriage and family, tier 2 |
 | 25 Apr 2023 | Sim | UNIÃO (at the vote) | [Aprovado o Requerimento de Urgência (Art. 154 do RICD). Sim: 238; não: 192; total: 430.; on: PL 2630/2020: Institui a Lei Brasileira de Lib…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735) · **watched** · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to grant urgency procedure to the bill regulating internet platforms and online disinformation (the "fake news" bill), so it could be taken up faster (read by the free session judge) | free speech and civil liberties, tier 2 |
 
-41 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+42 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (11)
+## Committees and groups (19)
 
-- **Cross-party groups:** Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista em prol da Luta pela Prevenção de Cegueira - FPPC (Membro); Frente Parlamentar para o Fortalecimento da Mulher (Membro).
+- **Cross-party groups:** Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Proteção às Pessoas com Transtorno do Espectro Autista (Membro); Frente Parlamentar do Serviço Notarial e Registral (Membro); Frente Parlamentar em Defesa do Ciclista (Membro); Frente Parlamentar em Defesa do Mutualismo (Membro); Frente Parlamentar em Defesa dos Municípios da Amazônia Legal (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro); Frente Parlamentar Mista em Apoio ao Programa Antártico Brasileiro (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista em prol da Luta pela Prevenção de Cegueira - FPPC (Membro); Frente Parlamentar Mista pela Transparência Pública (Membro); Frente Parlamentar para o Fortalecimento da Mulher (Membro).
 - **Other bodies:** 2ª Vice-Presidência da Câmara dos Deputados (2º Vice-Presidente, since 1 February 2025); Bancada do Partido União Brasil (Titular, since 16 December 2024); Mesa Diretora (2º Vice-Presidente, since 1 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -82,7 +82,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 71 of 78 sitting(s), 2026-02-02 to 2026-11-05.
+- **Plenary**: present at 78 of 86 sitting(s), 2026-02-02 to 2026-11-26.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -16,11 +16,16 @@ Party spells, as the source dates them: REPUBLICANOS (31 January 2023 to now).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+- abortion (Senado): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 years ago; consistent (6 items)).
+- drug decriminalisation (Senado): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 years ago; consistent (4 items)).
+- free speech and civil liberties (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
+- gambling and betting (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 16 months ago; thin (only 1 evidence item on record)).
+- sex-based rights (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/br-5ca-*.csv): 5 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: REPUBLICANOS (first 8 February 2023, last 3 November 2026).
+- Recorded at votes in the store: REPUBLICANOS (first 8 February 2023, last 18 November 2026).
 
 ## Votes on our ground (7)
 

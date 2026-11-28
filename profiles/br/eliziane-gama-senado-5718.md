@@ -21,7 +21,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: CIDADANIA (first 26 February 2019, last 20 December 2022); PSD (first 8 February 2023, last 3 November 2026).
+- Recorded at votes in the store: CIDADANIA (first 26 February 2019, last 20 December 2022); PSD (first 8 February 2023, last 18 November 2026).
 
 ## Votes on our ground (13)
 

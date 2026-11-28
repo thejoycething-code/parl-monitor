@@ -14,12 +14,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PL (first 13 May 2026, last 14 October 2026).
+- Recorded at votes in the store: PL (first 13 May 2026, last 24 November 2026).
 
 ## Votes on our ground (9)
 
@@ -42,13 +42,6 @@ Every vote:
 | 28 May 2026 | Sim | PL (at the vote) | [Aprovada a preferência. Sim: 467; Não: 4; Abstenção: 1; Total: 472.; on: PEC 5/2023: Acrescenta § 4º-A ao art. 150 da Constituição Federal,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · party line: Sim · their vote meant: to agree the procedural motion (“Aprovada a preferência. Sim: 467; Não: 4; Abstenção: 1…”) on PEC 5/2023 (Extends tax immunity for religious organisations (art. 150 of the Constitution)): the handling, not the substance (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
 | 26 May 2026 | Sim | PL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 358; Não: 68; Total: 426.; on: PL 68/2025: Altera a Lei nº 14.192, de 2021, qu…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482275) · bill's areas · party line: Liberado | sex-based rights, tier 2 |
 
-## Committees and groups (4)
-
-- **Committees:** Comissão de Defesa dos Direitos da Pessoa Idosa (Titular, since 17 June 2026); Comissão de Defesa dos Direitos das Pessoas com Deficiência (Titular, since 17 June 2026); Comissão Especial sobre Maioridade Penal (PEC 032/15) (Titular, since 11 August 2026).
-- **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 5 May 2026).
-
-As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
-
 ## Declared interests (3)
 
 | Category | Interest | Function | Paid | Period |
@@ -63,11 +56,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 45 of 45 sitting(s), 2026-05-05 to 2026-11-05.
-- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 5 of 6 sitting(s), 2026-06-17 to 2026-10-28.
-- **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 3 of 5 sitting(s), 2026-06-30 to 2026-11-03.
+- **Plenary**: present at 50 of 53 sitting(s), 2026-05-05 to 2026-11-26.
+- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 6 sitting(s) (not a member), 2026-06-17 to 2026-11-11.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 4 sitting(s) (not a member), 2026-06-09 to 2026-09-01.
-- **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 3 of 3 sitting(s), 2026-08-12 to 2026-11-04.
+- **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 3 sitting(s) (not a member), 2026-08-12 to 2026-11-04.
+- **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 3 sitting(s) (not a member), 2026-07-07 to 2026-11-03.
 - **Comissão do Esporte**: attended 2 sitting(s) (not a member), 2026-07-08 to 2026-07-08.
 - **Comissão da Amazônia e dos Povos Originários e Tradicionais**: attended 1 sitting(s) (not a member), 2026-09-01 to 2026-09-01.
 - **Comissão de Desenvolvimento Urbano**: attended 1 sitting(s) (not a member), 2026-07-08 to 2026-07-08.

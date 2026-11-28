@@ -16,11 +16,15 @@ Party spells, as the source dates them: UNIÃO (2 October 2022 to 23 March 2026)
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+- drug decriminalisation (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
+- free speech and civil liberties (Senado): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 months ago; consistent (3 items)).
+- gambling and betting (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 16 months ago; thin (only 1 evidence item on record)).
+- religious freedom (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 16 months ago; neutral (spoke, no stance)).
+- From the sheets (data/5ca/br-5ca-*.csv): 4 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: UNIÃO (first 8 February 2023, last 25 February 2026); PL (first 24 March 2026, last 3 November 2026).
+- Recorded at votes in the store: UNIÃO (first 8 February 2023, last 25 February 2026); PL (first 24 March 2026, last 18 November 2026).
 
 ## Votes on our ground (7)
 

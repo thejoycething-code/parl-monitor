@@ -16,12 +16,12 @@
  },
  "https://brasilparticipativo.presidencia.gov.br": {
   "first": "2026-11-21",
-  "last": "2026-11-21",
+  "last": "2026-11-28",
   "reason": "<urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:1082)>"
  },
  "https://dadosabertos.almg.gov.br": {
   "first": "2026-11-21",
-  "last": "2026-11-22",
+  "last": "2026-11-28",
   "reason": "<urlopen error timed out>"
  },
  "https://data.niassembly.gov.uk": {
@@ -61,13 +61,8 @@
  },
  "https://sapl.al.ma.leg.br": {
   "first": "2026-11-21",
-  "last": "2026-11-21",
+  "last": "2026-11-28",
   "reason": "<urlopen error timed out>"
- },
- "https://sapl.al.to.leg.br": {
-  "first": "2026-11-21",
-  "last": "2026-11-22",
-  "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
  },
  "https://service.salzburg.gv.at": {
   "first": "2026-11-14",
@@ -86,7 +81,7 @@
  },
  "https://www.almg.gov.br": {
   "first": "2026-11-21",
-  "last": "2026-11-21",
+  "last": "2026-11-28",
   "reason": "<urlopen error timed out>"
  },
  "https://www.annaturley.org": {

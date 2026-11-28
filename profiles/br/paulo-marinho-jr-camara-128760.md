@@ -9,17 +9,17 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
 - parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PL (first 31 March 2020, last 3 June 2026).
+- Recorded at votes in the store: PMDB (first 12 June 2012, last 16 July 2012); PL (first 31 March 2020, last 3 June 2026).
 
 ## Votes on our ground (31)
 
@@ -57,7 +57,7 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary**: present at 45 of 76 sitting(s), 2026-02-09 to 2026-11-05.
+- **Plenary**: present at 45 of 84 sitting(s), 2026-02-09 to 2026-11-26.
 - **Comissão de Fiscalização Financeira e Controle**: attended 12 sitting(s) (not a member), 2026-02-11 to 2026-05-27.
 - **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 10 sitting(s) (not a member), 2026-04-08 to 2026-06-10.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 5 sitting(s) (not a member), 2026-05-12 to 2026-05-27.

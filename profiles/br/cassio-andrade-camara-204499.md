@@ -9,7 +9,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -20,11 +20,11 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - Recorded at votes in the store: PSB (first 12 February 2019, last 21 December 2022).
 
-## Votes on our ground (35)
+## Votes on our ground (36)
 
-Recorded positions (35): “Sim” 27, “Não” 8.
-By area (every vote): abortion: “Sim” 9, “Não” 1; sex-based rights: “Sim” 1; parental rights and education: “Não” 1, “Sim” 1; religious freedom: “Sim” 12, “Não” 4; marriage and family: “Sim” 4, “Não” 1; gambling and betting: “Sim” 2, “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 31 vote(s): followed 24, differed 4, free vote 3.
+Recorded positions (36): “Sim” 28, “Não” 8.
+By area (every vote): abortion: “Sim” 9, “Não” 1; sex-based rights: “Sim” 2; parental rights and education: “Não” 1, “Sim” 1; religious freedom: “Sim” 12, “Não” 4; marriage and family: “Sim” 4, “Não” 1; gambling and betting: “Sim” 2, “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 32 vote(s): followed 25, differed 4, free vote 3.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 28 Oct 2021 | Sim | PSB (at the vote) | [Aprovada a Submenda Substitutiva Global ao Projeto de Lei Complementar nº 134, de 2019, adotado pelo relator da Comissão de Seguridade Soci…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas · party line: Sim | religious freedom, tier 2 |
 | 6 Oct 2021 | Não | PSB (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 2.058, de 2021, adotada pela relatora da Comissão de Defesa dos Direitos da M…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
 
-15 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+16 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

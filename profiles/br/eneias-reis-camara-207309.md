@@ -9,21 +9,22 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+- sex-based rights (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/br-5ca-*.csv): 1 of these 1 rest on speech readings.
 
 ## Party history
 
 - Recorded at votes in the store: PSL (first 12 February 2019, last 10 December 2020).
 
-## Votes on our ground (24)
+## Votes on our ground (25)
 
-Recorded positions (24): “Não” 16, “Sim” 8.
-By area (every vote): religious freedom: “Não” 3, “Sim” 2; marriage and family: “Não” 13, “Sim” 6.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 22 vote(s): followed 21, differed 1.
+Recorded positions (25): “Não” 17, “Sim” 8.
+By area (every vote): sex-based rights: “Não” 1; religious freedom: “Não” 3, “Sim” 2; marriage and family: “Não” 13, “Sim” 6.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 23 vote(s): followed 22, differed 1.
 
 The latest 20:
 
@@ -48,9 +49,9 @@ The latest 20:
 | 3 Dec 2020 | Não | PSL (at the vote) | [Rejeitada a Emenda de Comissão nº 137. Sim: 115; não: 242; abstenção: 1; total: 358.; on: MPV 996/2020: Institui o Programa Casa Verde e Am…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
 | 3 Dec 2020 | Não | PSL (at the vote) | [Rejeitada a Emenda de Comissão nº 408. Sim: 87; não: 220; abstenção: 1; total: 308.; on: MPV 996/2020: Institui o Programa Casa Verde e Ama…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
 | 3 Dec 2020 | Sim | PSL (at the vote) | [Mantido o texto. Sim: 224; não: 93; total: 317.; on: MPV 996/2020: Institui o Programa Casa Verde e Amarela NOVA EMENTA: Institui o Program…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
-| 8 May 2019 | Sim | PSL (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei Complementar nº 55, de 2019, adotado pelo Relator da Comissão de Finanças e Tributação. Sim: 382;…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) · bill's areas · party line: Sim | religious freedom, tier 2 |
+| 15 Oct 2019 | Não | PSL (at the vote) | [Rejeitada a Emenda n° 72. Sim 114, não 284, total 398.; on: MPV 886/2019: Altera a Lei nº 13.844, de 18 junho de 2019, a Lei nº 8.171, de 1…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2208720) · bill's areas · party line: Não · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
 
-4 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+5 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

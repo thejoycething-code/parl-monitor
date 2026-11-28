@@ -9,11 +9,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-21; weak (automatic verdict, not signed off)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
@@ -25,7 +26,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (19): “Sim” 13, “Não” 6.
 By area (every vote): sex-based rights: “Sim” 1; parental rights and education: “Não” 1; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 6, “Não” 1; marriage and family: “Sim” 1; gambling and betting: “Sim” 3, “Não” 2; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 19 vote(s): followed 18, free vote 1.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -49,11 +50,11 @@ Every vote:
 | 21 Dec 2023 | Não | PL (at the vote) | [Aprovadas as Emendas do Senado Federal nº 1 (na parte em que altera os arts. 1º e 14 do PL 3.626, de 2023); e das Emendas nºs 2, 4 a 7, 10…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · party line: Não | gambling and betting, tier 2 |
 | 21 Dec 2023 | Sim | PL (at the vote) | [Rejeitado o Requerimento. Sim: 100; não: 275; total: 375.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · party line: Sim | gambling and betting, tier 2 |
 | 21 Dec 2023 | Sim | PL (at the vote) | [Rejeitado o Requerimento. Sim: 106; não: 281; total: 387.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · party line: Sim | gambling and betting, tier 2 |
-| 21 Dec 2023 | Sim | PL (at the vote) | [Aprovado o Parecer com o seguinte resultado: 9 votos "Sim", 3 votos "Não". Quórum de votação: 12 votos.; on: PL 4302/2016: Proíbe o reconhe…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2076754) · bill's areas · party line: Sim | marriage and family, tier 2 |
+| 21 Dec 2023 | Sim | PL (at the vote) | [Aprovado o Parecer com o seguinte resultado: 9 votos "Sim", 3 votos "Não". Quórum de votação: 12 votos.; on: PL 4302/2016: Proíbe o reconhe…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2076754) · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 
 ## Attendance
 
-- **Plenary**: present at 49 of 76 sitting(s), 2026-02-09 to 2026-11-05.
+- **Plenary**: present at 49 of 84 sitting(s), 2026-02-09 to 2026-11-26.
 - **Comissão de Saúde**: attended 15 sitting(s) (not a member), 2026-02-25 to 2026-06-10.
 - **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 12 sitting(s) (not a member), 2026-02-11 to 2026-06-10.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 1 sitting(s) (not a member), 2026-06-10 to 2026-06-10.

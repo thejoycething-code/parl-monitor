@@ -9,21 +9,23 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+- free speech and civil liberties (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-10-20; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 16 April 2015, last 21 December 2022).
+- Recorded at votes in the store: PSDB (first 3 February 2015, last 21 December 2022).
 
-## Votes on our ground (47)
+## Votes on our ground (48)
 
-Recorded positions (47): “Não” 26, “Sim” 21.
-By area (every vote): abortion: “Não” 5, “Sim” 4; sex-based rights: “Não” 1; parental rights and education: “Sim” 1; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Não” 7, “Sim” 7; marriage and family: “Sim” 10, “Não” 7; gambling and betting: “Não” 5.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 43 vote(s): followed 38, differed 5.
+Recorded positions (48): “Não” 26, “Sim” 22.
+By area (every vote): abortion: “Não” 5, “Sim” 5; sex-based rights: “Não” 1; parental rights and education: “Sim” 1; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Não” 7, “Sim” 7; marriage and family: “Sim” 10, “Não” 7; gambling and betting: “Não” 5.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 44 vote(s): followed 38, differed 5, free vote 1.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -50,7 +52,7 @@ The latest 20:
 | 4 May 2021 | Sim | PSDB (at the vote) | [Mantido o texto. Sim: 390; não: 52; total: 442.; on: PL 2462/1991: Define os crimes contra o Estado Democrático de Direito e a Humanidade N…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=18156) · bill's areas · party line: Sim | religious freedom, tier 2 |
 | 4 May 2021 | Sim | PSDB (at the vote) | [Mantido o texto. Sim: 343; não: 75; abstenção: 1; total: 419.; on: PL 2462/1991: Define os crimes contra o Estado Democrático de Direito e…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=18156) · bill's areas · party line: Sim | religious freedom, tier 2 |
 
-27 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+28 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

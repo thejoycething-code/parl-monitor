@@ -16,12 +16,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 14 March 2023, last 14 October 2026).
+- Recorded at votes in the store: MDB (first 14 March 2023, last 25 November 2026).
 
 ## Votes on our ground (40)
 
@@ -56,9 +56,10 @@ The latest 20:
 
 20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (4)
+## Committees and groups (5)
 
 - **Committees:** Comissão de Comunicação (Titular, since 3 February 2026); Comissão de Defesa do Consumidor (Suplente, since 24 February 2026); Comissão de Finanças e Tributação (Titular, since 18 March 2026); Comissão Especial sobre Inteligência Artificial (PL 2338/23) (Titular, since 5 May 2025).
+- **Cross-party groups:** Frente Parlamentar do Norte (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -81,10 +82,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 78 of 78 sitting(s), 2026-02-02 to 2026-11-05.
-- **Comissão de Finanças e Tributação**: attended 28 of 29 sitting(s), 2026-03-19 to 2026-11-04.
-- **Comissão de Defesa do Consumidor**: attended 20 of 25 sitting(s) as a substitute (Suplente), 2026-03-04 to 2026-11-04.
-- **Comissão de Comunicação**: attended 18 of 20 sitting(s), 2026-02-04 to 2026-08-12.
+- **Plenary**: present at 86 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Comissão de Finanças e Tributação**: attended 30 of 33 sitting(s), 2026-03-19 to 2026-11-25.
+- **Comissão de Defesa do Consumidor**: attended 21 of 28 sitting(s) as a substitute (Suplente), 2026-03-04 to 2026-11-25.
+- **Comissão de Comunicação**: attended 22 of 24 sitting(s), 2026-02-04 to 2026-11-25.
 - **Comissão de Fiscalização Financeira e Controle**: attended 3 sitting(s) (not a member), 2026-03-11 to 2026-11-04.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 2 sitting(s) (not a member), 2026-05-06 to 2026-05-27.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 1 sitting(s) (not a member), 2026-03-25 to 2026-03-25.

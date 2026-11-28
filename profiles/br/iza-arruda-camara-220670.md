@@ -16,12 +16,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 14 March 2023, last 14 October 2026).
+- Recorded at votes in the store: MDB (first 14 March 2023, last 24 November 2026).
 
 ## Votes on our ground (31)
 
@@ -56,10 +56,10 @@ The latest 20:
 
 11 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (25)
+## Committees and groups (37)
 
 - **Committees:** Comissão de Educação (Suplente, since 10 March 2026); Comissão de Saúde (Titular, since 4 March 2026); Comissão do Esporte (Suplente, since 4 February 2026); Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20) (Suplente, since 20 October 2025); Comissão Especial sobre a 1ª Infância Direitos Garantias Constitucionais (PEC 034/24) (Titular, since 2 October 2025); Comissão Especial sobre Agentes de Saúde e de Combate às Endemias (PEC 014/21) (Titular, since 21 May 2025); Comissão Especial sobre Violência Obstétrica e Morte Materna (Titular, since 7 February 2024); Comissão Externa sobre Propostas para Análise do Enfrentamento da Tuberculose (Titular, since 5 September 2023).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Combate ao Câncer Infantil (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar em Defesa do Futebol Feminino (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista de Soberania e Segurança Alimentar e Nutricional e de Combate à Fome no Brasil (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa do Movimento Hip Hop (Membro); Frente Parlamentar Mista em Defesa dos Cuidados Paliativos (Membro); Frente Parlamentar Mista para a Defesa e Valorização das Polícias Institucionais (Membro); Frente Parlamentar para o Fortalecimento da Mulher (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar da Vacina - FPV (Membro); Frente Parlamentar de Combate ao Câncer Infantil (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar de Proteção às Pessoas com Transtorno do Espectro Autista (Membro); Frente Parlamentar do Congresso Nacional BRICS (Membro); Frente Parlamentar do Norte (Membro); Frente Parlamentar em Defesa da Cirurgia Reparadora de Pessoas com Fissura Labiopalatina (Membro); Frente Parlamentar em Defesa da Empreendedora e Microempreendedora no Mercado Formal, Informal e E-commerce (Membro); Frente Parlamentar em Defesa do Futebol Feminino (Membro); Frente Parlamentar em Defesa do Nordeste (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista da Economia Criativa - FECriativa (Membro); Frente Parlamentar Mista da Energia Limpa (Membro); Frente Parlamentar Mista de Fiscalização, Integridade e Transparência - FIT (Membro); Frente Parlamentar Mista de Soberania e Segurança Alimentar e Nutricional e de Combate à Fome no Brasil (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa do Movimento Hip Hop (Membro); Frente Parlamentar Mista em Defesa dos Cuidados Paliativos (Membro); Frente Parlamentar Mista para a Defesa e Valorização das Polícias Institucionais (Membro); Frente Parlamentar para o Fortalecimento da COP-30 no Brasil (Membro); Frente Parlamentar para o Fortalecimento da Mulher (Membro).
 - **Other bodies:** Coordenadoria-Geral do Observatório Nacional da Mulher na Política (Coordenador-Geral, since 21 May 2025); SECRETARIA DA MULHER (Titular, since 4 May 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -80,11 +80,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 77 of 78 sitting(s), 2026-02-02 to 2026-11-05.
-- **Comissão de Educação**: attended 7 of 52 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-11-04.
-- **Comissão de Saúde**: attended 30 of 42 sitting(s), 2026-03-04 to 2026-11-04.
-- **Comissão do Esporte**: attended 5 of 28 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-14.
-- **Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20)**: attended 2 of 13 sitting(s) as a substitute (Suplente), 2026-02-24 to 2026-08-11.
+- **Plenary**: present at 85 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Comissão de Educação**: attended 10 of 60 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-11-25.
+- **Comissão de Saúde**: attended 32 of 52 sitting(s), 2026-03-04 to 2026-11-25.
+- **Comissão do Esporte**: attended 6 of 35 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-11-25.
+- **Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20)**: attended 2 of 14 sitting(s) as a substitute (Suplente), 2026-02-24 to 2026-11-24.
 - **Comissão Especial sobre a 1ª Infância Direitos Garantias Constitucionais (PEC 034/24)**: attended 1 of 1 sitting(s), 2026-06-17 to 2026-06-17.
 - **Comissão de Defesa dos Direitos da Mulher**: attended 1 sitting(s) (not a member), 2026-08-11 to 2026-08-11.
 - **SECRETARIA DA MULHER**: attended 1 sitting(s) (not a member), 2026-02-25 to 2026-02-25.

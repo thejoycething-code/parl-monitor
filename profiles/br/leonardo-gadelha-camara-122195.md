@@ -19,7 +19,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSC (first 20 March 2012, last 15 June 2022); PODE (first 19 June 2024, last 14 October 2026).
+- Recorded at votes in the store: PSC (first 14 February 2012, last 15 June 2022); PODE (first 19 June 2024, last 14 October 2026).
 
 ## Votes on our ground (27)
 
@@ -57,7 +57,7 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary**: present at 18 of 18 sitting(s), 2026-07-14 to 2026-11-05.
+- **Plenary**: present at 18 of 26 sitting(s), 2026-07-14 to 2026-11-26.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

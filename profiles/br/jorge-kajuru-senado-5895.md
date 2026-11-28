@@ -16,11 +16,17 @@ Party spells, as the source dates them: PSB (1 January 2019 to 8 August 2019); P
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+- abortion (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; thin (only 1 evidence item on record)).
+- drug decriminalisation (Senado): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
+- free speech and civil liberties (Senado): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 years ago; conflicting (4 items point the other way)).
+- gambling and betting (Senado): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
+- marriage and family (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
+- religious freedom (Senado): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 19 months ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/br-5ca-*.csv): 6 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PSB (first 26 February 2019, last 3 November 2026); PATRIOTA (first 13 August 2019, last 11 September 2019); CIDADANIA (first 17 September 2019, last 14 April 2021); PODE (first 15 April 2021, last 20 December 2022).
+- Recorded at votes in the store: PSB (first 26 February 2019, last 18 November 2026); PATRIOTA (first 13 August 2019, last 11 September 2019); CIDADANIA (first 17 September 2019, last 14 April 2021); PODE (first 15 April 2021, last 20 December 2022).
 
 ## Votes on our ground (13)
 

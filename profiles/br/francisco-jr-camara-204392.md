@@ -9,7 +9,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -20,11 +20,11 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - Recorded at votes in the store: PSD (first 12 February 2019, last 21 December 2022).
 
-## Votes on our ground (75)
+## Votes on our ground (76)
 
-Recorded positions (75): “Não” 38, “Sim” 37.
-By area (every vote): abortion: “Não” 11, “Sim” 8; sex-based rights: “Não” 1; parental rights and education: “Sim” 3, “Não” 1; religious freedom: “Sim” 13, “Não” 10; marriage and family: “Não” 12, “Sim” 8; gambling and betting: “Sim” 6, “Não” 4.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 72 vote(s): followed 64, differed 6, free vote 2.
+Recorded positions (76): “Não” 39, “Sim” 37.
+By area (every vote): abortion: “Não” 11, “Sim” 8; sex-based rights: “Não” 2; parental rights and education: “Sim” 3, “Não” 1; religious freedom: “Sim” 13, “Não” 10; marriage and family: “Não” 12, “Sim” 8; gambling and betting: “Sim” 6, “Não” 4.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 73 vote(s): followed 65, differed 6, free vote 2.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 16 Feb 2022 | Não | PSD (at the vote) | [Rejeitado o Requerimento. Sim: 106; não: 267; abstenção: 1; total: 374.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, p…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
 | 16 Feb 2022 | Não | PSD (at the vote) | [Rejeitado o Requerimento. Sim: 113; não: 288; abstenção: 1; total: 402.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, p…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
 
-55 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+56 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

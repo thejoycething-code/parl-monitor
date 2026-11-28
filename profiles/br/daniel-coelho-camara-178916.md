@@ -9,24 +9,26 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
+- free speech and civil liberties (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 years ago; thin (only 1 evidence item on record)).
 - parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-16; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/br-5ca-*.csv).
+- sex-based rights (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 7 years ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/br-5ca-*.csv): 2 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 25 March 2015, last 27 March 2018); PPS (first 10 April 2018, last 2 April 2019); CIDADANIA (first 24 April 2019, last 21 December 2022).
+- Recorded at votes in the store: PSDB (first 3 February 2015, last 27 March 2018); PPS (first 10 April 2018, last 2 April 2019); CIDADANIA (first 24 April 2019, last 21 December 2022).
 
-## Votes on our ground (79)
+## Votes on our ground (81)
 
-Recorded positions (79): “Não” 42, “Sim” 37.
-By area (every vote): abortion: “Não” 7, “Sim” 7; sex-based rights: “Sim” 1; parental rights and education: “Não” 8, “Sim” 7; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 13, “Não” 7; marriage and family: “Não” 10, “Sim” 6; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Não” 7, “Sim” 2; drug decriminalisation: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 67 vote(s): followed 57, differed 10.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 5, against us 2 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (81): “Não” 42, “Sim” 39.
+By area (every vote): abortion: “Sim” 8, “Não” 7; sex-based rights: “Sim” 2; parental rights and education: “Não” 8, “Sim” 7; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 13, “Não” 7; marriage and family: “Não” 10, “Sim” 6; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Não” 7, “Sim” 2; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 69 vote(s): followed 58, differed 10, free vote 1.
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 5, against us 4 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -53,7 +55,7 @@ The latest 20:
 | 24 Feb 2022 | Não | CIDADANIA (at the vote) | [Mantido o texto. Sim: 234; não: 175; abstenção: 9; total: 418.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
 | 24 Feb 2022 | Não | CIDADANIA (at the vote) | [Rejeitada a Emenda de Plenário nº 6. Sim: 129; não: 265; abstenção: 7; total: 401.; on: PL 2234/2022: Revoga os dispositivos legais que men…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | gambling and betting, tier 1 |
 
-59 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+61 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

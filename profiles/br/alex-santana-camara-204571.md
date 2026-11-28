@@ -4,12 +4,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - **Party:** REPUBLICANOS; latest seen in the member list
 - **Constituency or region:** BA
-- **Status:** not on the source's current list
+- **Status:** sitting, on the source's current list
 - **Source id:** `camara-204571`
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- **Serving since:** 18 November 2026 (Câmara dos Deputados; legislature 57; REPUBLICANOS; the current unbroken run of periods, as the source dates them)
+- **Earlier periods:** 1 February 2019 to 8 April 2026 (legislature 56, 57; PDT / REPUBLICANOS)
+- **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
 
@@ -21,14 +23,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PDT (first 12 February 2019, last 22 March 2022); REPUBLICANOS (first 23 March 2022, last 25 March 2026).
+- Recorded at votes in the store: PDT (first 12 February 2019, last 22 March 2022); REPUBLICANOS (first 23 March 2022, last 24 November 2026).
 
-## Votes on our ground (92)
+## Votes on our ground (93)
 
-Recorded positions (92): “Sim” 49, “Não” 40, “Abstenção” 2, “Obstrução” 1.
-By area (every vote): abortion: “Sim” 15, “Não” 11; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 8, “Sim” 5; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 13, “Não” 8, “Obstrução” 1; marriage and family: “Sim” 9, “Não” 8; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 6, “Não” 3, “Abstenção” 2; drug decriminalisation: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 56 vote(s): followed 24, differed 31, free vote 1.
-With us or against us, on the 8 recorded vote(s) with a verdict: with us 7, against us 1 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (93): “Sim” 49, “Não” 41, “Abstenção” 2, “Obstrução” 1.
+By area (every vote): abortion: “Sim” 15, “Não” 11; sex-based rights: “Não” 2, “Sim” 1; parental rights and education: “Não” 8, “Sim” 5; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 13, “Não” 8, “Obstrução” 1; marriage and family: “Sim” 9, “Não” 8; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 6, “Não” 3, “Abstenção” 2; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 57 vote(s): followed 24, differed 32, free vote 1.
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 8, against us 1 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,17 +57,33 @@ The latest 20:
 | 21 Mar 2023 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 397; não: 1 ; total: 398.; on: PRC 31/2023: Altera o Regimento Interno da Câma…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2349730) · bill's areas | abortion, tier 2 |
 | 30 Aug 2022 | Sim | REPUBLICANOS (at the vote) | [Mantido o texto. Sim: 238; não:100; total: 338.; on: MPV 1116/2022: Institui o Programa Emprega + Mulheres e Jovens e altera a Lei nº 11.77…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2321689) · bill's areas | abortion, marriage and family, tier 2 |
 
-72 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+73 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (16)
+## Committees and groups (30)
 
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa da Polícia Judiciária (Civil) (Membro); Frente Parlamentar em Defesa da Saúde Mental e Emocional (Membro); Frente Parlamentar em Defesa dos Animais (Membro); Frente Parlamentar em Defesa dos Direitos dos Idosos (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Juventude (Membro); Frente Parlamentar de Representação dos Importadores e Comércio Internacional (Membro); Frente Parlamentar em Defesa da Polícia Judiciária (Civil) (Membro); Frente Parlamentar em Defesa da Saúde Mental e Emocional (Membro); Frente Parlamentar em Defesa do Mutualismo (Membro); Frente Parlamentar em Defesa dos Animais (Membro); Frente Parlamentar em Defesa dos Direitos dos Idosos (Membro); Frente Parlamentar em Defesa dos Lotéricos (Membro); Frente Parlamentar Mista da Contabilidade Brasileira (FCB) (Membro); Frente Parlamentar Mista da Economia e Cidadania Digitais (Frente Digital) (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista de Apoio e Fortalecimento das Defensorias Públicas dos Estados e da União (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista em Apoio às Rádios Comunitárias (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa da Lavoura Cacaueira, da CEPLAC e do Cacau Cabruca (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Defesa da União Nacional dos Legisladores e Legislativos Estaduais (Membro); Frente Parlamentar Mista em Defesa do Sistema Nacional de Auditoria do SUS (Membro); Frente Parlamentar Mista em Defesa do Turismo - Frentur (Membro); Frente Parlamentar Mista em Defesa e Valorização dos Servidores da Segurança Pública Civil (Membro); Frente Parlamentar Mista José Alencar para o Desenvolvimento da Indústria Têxtil e de Confecção do Brasil (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (7)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Depósito bancário em conta corrente no país | DINHEIRO EM CONTA BRADESCO |  | R$ 59.074,49 |  |
+| Depósito bancário em conta corrente no país | DINHEIRO EM CONTA CAIXA ECONOMICA FEDERAL |  | R$ 15.393,07 |  |
+| Dinheiro em espécie - moeda nacional | DINHEIRO PRÓPRIO |  | R$ 79.520,00 |  |
+| Outros bens imóveis | DUAS PROPRIEDADES AGRÍCULAS CONJUGADAS, DENOMINADAS ¨ FAZENDAS REUNIDAS ÁGUA BELA E LUZITANIA SITUADA NO DISTRITO DE BRAÇO DO NORTE, GANDU/BA |  | R$ 292.000,00 |  |
+| Outros fundos | CAPITAL SOCIAL DE EMPRESA CAD ADMINISTRADORA E CORRETORA DE SEGUROS LTDA, CNPJ 14582849/0001-25 COM ATOS CONSTRUTIVO E ARQUIVO NA JUNTA COMERCIAL DA BAHIA. |  | R$ 10.000,00 |  |
+| Outros fundos | COTA CAPITAL DE EMPRESA SISTEMA CEADEB DE COMUNICAÇÃO LTDA, CNPJ 23044745/0001-58 COM ATOS CONSTRUTIVO E ARQUIVO NA JUNTA COMERCIAL DA BAHIA |  | R$ 10.000,00 |  |
+| Terreno | TERRAS ALPHAVILLE CAMAÇARI, LOTE UNIDADE Q1 LCNPJ 00446918/000169, ADQUERIDO NO ANO DE 2012 COM ENTRADA DE R$ 17.841,00 - 93.62272 |  | R$ 93.622,72 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 21 of 78 sitting(s), 2026-02-02 to 2026-11-05.
+- **Plenary**: present at 24 of 86 sitting(s), 2026-02-02 to 2026-11-26.
 - **Comissão de Minas e Energia**: attended 2 sitting(s) (not a member), 2026-02-11 to 2026-02-11.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

@@ -15,12 +15,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **-** (against us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 11 February 2025, last 14 October 2026).
+- Recorded at votes in the store: MDB (first 11 February 2025, last 24 November 2026).
 
 ## Votes on our ground (17)
 
@@ -90,9 +90,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 76 of 78 sitting(s), 2026-02-02 to 2026-11-05.
-- **Comissão de Desenvolvimento Urbano**: attended 7 of 27 sitting(s), 2026-02-04 to 2026-11-04.
-- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 0 of 26 sitting(s) as a substitute (Suplente), 2026-02-11 to 2026-10-28.
+- **Plenary**: present at 84 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Comissão de Desenvolvimento Urbano**: attended 9 of 31 sitting(s), 2026-02-04 to 2026-11-25.
+- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 2 of 30 sitting(s) as a substitute (Suplente), 2026-02-11 to 2026-11-25.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

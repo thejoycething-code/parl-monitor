@@ -9,7 +9,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -20,11 +20,11 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - Recorded at votes in the store: PSL (first 12 February 2019, last 22 February 2022); PL (first 11 December 2019, last 16 July 2025); UNIÃO (first 23 February 2022, last 16 March 2022).
 
-## Votes on our ground (69)
+## Votes on our ground (70)
 
-Recorded positions (69): “Não” 38, “Sim” 31.
-By area (every vote): abortion: “Sim” 8, “Não” 7; sex-based rights: “Não” 1; parental rights and education: “Não” 7, “Sim” 5; religious freedom: “Sim” 9, “Não” 8; marriage and family: “Não” 11, “Sim” 9; gambling and betting: “Não” 5, “Sim” 2.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 67 vote(s): followed 63, differed 4.
+Recorded positions (70): “Não” 39, “Sim” 31.
+By area (every vote): abortion: “Sim” 8, “Não” 7; sex-based rights: “Não” 2; parental rights and education: “Não” 7, “Sim” 5; religious freedom: “Sim” 9, “Não” 8; marriage and family: “Não” 11, “Sim” 9; gambling and betting: “Não” 5, “Sim” 2.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 68 vote(s): followed 64, differed 4.
 With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 23 Feb 2022 | Não | UNIÃO (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei 442, de 1991, adotada pelo relator da Comissão Especial, ressalvados os Destaque…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
 | 23 Feb 2022 | Sim | UNIÃO (at the vote) | [Rejeitado o Requerimento. Sim: 211; não: 243; abstenção: 1; total: 455.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , ref…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não | gambling and betting, tier 2 |
 
-49 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+50 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

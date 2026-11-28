@@ -9,7 +9,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -19,12 +19,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 7 December 2010, last 21 December 2022).
+- Recorded at votes in the store: PP (first 23 February 2010, last 21 December 2022).
 
-## Votes on our ground (87)
+## Votes on our ground (88)
 
-Recorded positions (87): “Não” 43, “Sim” 41, “Abstenção” 3.
-By area (every vote): abortion: “Não” 10, “Sim” 4, “Abstenção” 1; sex-based rights: “Sim” 3; parental rights and education: “Não” 7, “Sim” 4; religious freedom: “Sim” 13, “Não” 9, “Abstenção” 1; marriage and family: “Sim” 12, “Não” 10; gambling and betting: “Sim” 6, “Não” 5, “Abstenção” 1; drug decriminalisation: “Não” 2, “Sim” 2.
+Recorded positions (88): “Não” 44, “Sim” 41, “Abstenção” 3.
+By area (every vote): abortion: “Não” 10, “Sim” 4, “Abstenção” 1; sex-based rights: “Sim” 3, “Não” 1; parental rights and education: “Não” 7, “Sim” 4; religious freedom: “Sim” 13, “Não” 9, “Abstenção” 1; marriage and family: “Sim” 12, “Não” 10; gambling and betting: “Sim” 6, “Não” 5, “Abstenção” 1; drug decriminalisation: “Não” 2, “Sim” 2.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 78 vote(s): followed 67, differed 10, free vote 1.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 5, against us 1 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -53,7 +53,7 @@ The latest 20:
 | 23 Feb 2022 | Abstenção | PP (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei 442, de 1991, adotada pelo relator da Comissão Especial, ressalvados os Destaque…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
 | 17 Feb 2022 | Não | PP (at the vote) | [Rejeitada a Emenda de Plenário n° 14. Sim: 136; não: 310; abstenção: 1; total: 447.; on: PL 9432/2017: Altera dispositivos do Decreto-lei n…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2166877) · bill's areas · party line: Não | parental rights and education, tier 2 |
 
-67 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+68 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

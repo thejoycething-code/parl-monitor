@@ -9,7 +9,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -19,11 +19,11 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 - Recorded at votes in the store: PSDB (first 19 February 2019, last 9 December 2020).
 
-## Votes on our ground (14)
+## Votes on our ground (15)
 
-Recorded positions (14): “Não” 8, “Sim” 6.
-By area (every vote): marriage and family: “Não” 8, “Sim” 6.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 14 vote(s): followed 13, differed 1.
+Recorded positions (15): “Não” 9, “Sim” 6.
+By area (every vote): sex-based rights: “Não” 1; marriage and family: “Não” 8, “Sim” 6.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 15 vote(s): followed 14, differed 1.
 
 Every vote:
 
@@ -43,6 +43,7 @@ Every vote:
 | 3 Dec 2020 | Sim | PSDB (at the vote) | [Mantido o texto. Sim: 291; não: 111; total: 402.; on: MPV 996/2020: Institui o Programa Casa Verde e Amarela NOVA EMENTA: Institui o Progra…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Sim | marriage and family, tier 2 |
 | 3 Dec 2020 | Não | PSDB (at the vote) | [Rejeitada a Emenda de Comissão nº 137. Sim: 115; não: 242; abstenção: 1; total: 358.; on: MPV 996/2020: Institui o Programa Casa Verde e Am…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
 | 3 Dec 2020 | Sim | PSDB (at the vote) | [Mantido o texto. Sim: 224; não: 93; total: 317.; on: MPV 996/2020: Institui o Programa Casa Verde e Amarela NOVA EMENTA: Institui o Program…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
+| 15 Oct 2019 | Não | PSDB (at the vote) | [Rejeitada a Emenda n° 72. Sim 114, não 284, total 398.; on: MPV 886/2019: Altera a Lei nº 13.844, de 18 junho de 2019, a Lei nº 8.171, de 1…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2208720) · bill's areas · party line: Não · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
 
 ## Notes
 

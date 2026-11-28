@@ -9,7 +9,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 7 December 2010, last 8 December 2010); PSD (first 12 July 2016, last 21 December 2022).
+- Recorded at votes in the store: DEM (first 24 February 2010, last 8 December 2010); PSD (first 19 March 2014, last 21 December 2022).
 
-## Votes on our ground (52)
+## Votes on our ground (53)
 
-Recorded positions (52): “Sim” 28, “Não” 24.
-By area (every vote): abortion: “Não” 4, “Sim” 3; sex-based rights: “Sim” 1; parental rights and education: “Sim” 3, “Não” 2; religious freedom: “Sim” 9, “Não” 4; marriage and family: “Não” 11, “Sim” 8; gambling and betting: “Sim” 6, “Não” 4.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 51 vote(s): followed 46, differed 4, free vote 1.
+Recorded positions (53): “Sim” 28, “Não” 25.
+By area (every vote): abortion: “Não” 4, “Sim” 3; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Sim” 3, “Não” 2; religious freedom: “Sim” 9, “Não” 4; marriage and family: “Não” 11, “Sim” 8; gambling and betting: “Sim” 6, “Não” 4.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 52 vote(s): followed 47, differed 4, free vote 1.
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 24 Nov 2021 | Sim | PSD (at the vote) | [Rejeitada a Emenda do Senado Federal nº 1. Sim: 181; não: 258; total: 439.; on: PLP 134/2019: Estabelece as condições legais requeridas pel…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas · party line: Sim | religious freedom, tier 2 |
 | 24 Nov 2021 | Não | PSD (at the vote) | [Rejeitadas a Emenda do Senado Federal nº 4, com exceção do § 5º do art. 32, e a Emenda nº 6 ao Projeto de Lei Complementar nº 134, de 2019,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas · party line: Não | religious freedom, tier 2 |
 
-32 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+33 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

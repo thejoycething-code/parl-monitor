@@ -9,7 +9,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -17,19 +17,20 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 10 May 2011, last 20 March 2012); PR (first 28 April 2015, last 5 December 2018).
+- Recorded at votes in the store: PSDB (first 15 February 2011, last 7 November 2012); PR (first 21 November 2012, last 5 December 2018).
 
-## Votes on our ground (5)
+## Votes on our ground (6)
 
-Recorded positions (5): “Sim” 3, “Não” 1, “Obstrução” 1.
-By area (every vote): abortion: “Obstrução” 1; parental rights and education: “Sim” 1; religious freedom: “Não” 1, “Sim” 1; marriage and family: “Obstrução” 1; surrogacy and embryology: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 5 vote(s): followed 4, differed 1.
+Recorded positions (6): “Sim” 4, “Não” 1, “Obstrução” 1.
+By area (every vote): abortion: “Obstrução” 1, “Sim” 1; parental rights and education: “Sim” 1; religious freedom: “Não” 1, “Sim” 1; marriage and family: “Obstrução” 1; surrogacy and embryology: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 6 vote(s): followed 4, differed 1, free vote 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 15 Feb 2017 | Sim | PR (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 274; não: 15; abstenção: 1; total: 290.; on: PL 5850/2016: Altera a Lei nº 8.0…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2092189) · bill's areas · party line: Sim | parental rights and education, tier 2 |
+| 27 Apr 2016 | Sim | PR (at the vote) | [Mantido o texto. Sim: 259; não: 122; abstenção: 5; total: 386.; on: PRC 8/2007: Cria, no âmbito da Câmara dos Deputados, a Comissão da Mulh…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=340812) · bill's areas · party line: Liberado · their vote meant: to keep the challenged part of the text “Cria, no âmbito da Câmara dos Deputados, a Comissão da Mulher, do Idoso, da Criança e do…” as drafted (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 12 Aug 2015 | Sim | PR (at the vote) | [Aprovada a Emenda Aglutinativa nº 4. Sim: 362; não: 85; abstenção: 3; total: 450.; on: PL 2016/2015: Altera a Lei nº 12.850, de 2 de agosto…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1514014) · bill's areas · party line: Sim | religious freedom, tier 2 |
 | 28 Apr 2015 | Sim | PR (at the vote) | [Aprovada a Subemenda Substitutiva Global oferecida pelo Relator da Comissão de Desenvolvimento Econômico, Indústria e Comércio ao Projeto d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=412728) · bill's areas · party line: Sim | surrogacy and embryology, tier 2 |
 | 20 Mar 2012 | Não | PSDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 307; não: 18; abstenção: 04; total: 329. DCD do dia 21/03/12 PÁG 7584 COL 02.;…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=343615) · bill's areas · party line: Obstrução | religious freedom, tier 2 |

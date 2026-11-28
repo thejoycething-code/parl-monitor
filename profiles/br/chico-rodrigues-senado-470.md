@@ -17,11 +17,18 @@ Party spells, as the source dates them: DEM (1 January 2019 to 11 April 2022); U
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+- abortion (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
+- drug decriminalisation (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
+- free speech and civil liberties (Senado): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 years ago; conflicting (1 item point the other way)).
+- gambling and betting (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 months ago; neutral (spoke, no stance)).
+- marriage and family (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; neutral (spoke, no stance)).
+- prostitution and trafficking (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
+- religious freedom (Senado): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (4 items)).
+- From the sheets (data/5ca/br-5ca-*.csv): 7 of these 7 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 26 February 2019, last 7 April 2022); UNIÃO (first 12 April 2022, last 20 December 2022); PSB (first 8 February 2023, last 3 November 2026).
+- Recorded at votes in the store: DEM (first 26 February 2019, last 7 April 2022); UNIÃO (first 12 April 2022, last 20 December 2022); PSB (first 8 February 2023, last 18 November 2026).
 
 ## Votes on our ground (13)
 

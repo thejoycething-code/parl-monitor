@@ -16,19 +16,22 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; conflicting (2 items point the other way)).
+- parental rights and education (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 years ago; thin (only 1 evidence item on record)).
 - religious freedom (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-16; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/br-5ca-*.csv).
+- sex-based rights (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 years ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/br-5ca-*.csv): 3 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 14 December 2010, last 14 October 2026).
+- Recorded at votes in the store: PT (first 23 February 2010, last 25 November 2026).
 
-## Votes on our ground (90)
+## Votes on our ground (92)
 
-Recorded positions (90): “Sim” 55, “Não” 31, “Abstenção” 4.
-By area (every vote): abortion: “Sim” 17, “Não” 9; sex-based rights: “Sim” 2; parental rights and education: “Não” 3, “Sim” 3; free speech and civil liberties: “Sim” 4, “Não” 3; religious freedom: “Sim” 16, “Não” 8, “Abstenção” 1; marriage and family: “Sim” 7, “Não” 5, “Abstenção” 1; surrogacy and embryology: “Não” 1; gambling and betting: “Sim” 8, “Abstenção” 2, “Não” 2; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 88 vote(s): followed 80, differed 5, free vote 3.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 0, against us 3 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (92): “Sim” 56, “Não” 32, “Abstenção” 4.
+By area (every vote): abortion: “Sim” 17, “Não” 10; sex-based rights: “Sim” 3; parental rights and education: “Não” 3, “Sim” 3; free speech and civil liberties: “Sim” 4, “Não” 3; religious freedom: “Sim” 16, “Não” 8, “Abstenção” 1; marriage and family: “Sim” 7, “Não” 5, “Abstenção” 1; surrogacy and embryology: “Não” 1; gambling and betting: “Sim” 8, “Abstenção” 2, “Não” 2; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 90 vote(s): followed 82, differed 5, free vote 3.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 2, against us 3 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,12 +58,12 @@ The latest 20:
 | 30 Aug 2022 | Sim | PT (at the vote) | [Aprovada a Medida Provisória nº 1.116 de 2022, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 395; não: 7; total:…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2321689) · bill's areas · party line: Sim | abortion, marriage and family, tier 2 |
 | 11 May 2022 | Sim | PT (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 334; não: 17; abstenção: 1; total: 352.; on: PL 4188/2020: Dispõe sobre as Gar…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2259975) · bill's areas · party line: Sim | religious freedom, tier 2 |
 
-70 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+72 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (7)
+## Committees and groups (9)
 
 - **Committees:** Comissão de Defesa do Consumidor (Suplente, since 4 February 2026); Comissão de Fiscalização Financeira e Controle (Titular, since 10 February 2026); Comissão Especial sobre Agentes de Saúde e de Combate às Endemias (PEC 014/21) (Titular, since 21 May 2025); Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25) (Suplente, since 3 September 2025); Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19) (Titular, since 4 November 2025).
-- **Cross-party groups:** Frente Parlamentar em Defesa do Futebol Feminino (Membro).
+- **Cross-party groups:** Frente Parlamentar em Defesa do Futebol Feminino (Membro); Frente Parlamentar em Defesa do Mutualismo (Membro); Frente Parlamentar Mista pelo Fortalecimento das Entidades Fechadas de Previdência Complementar (EFPC) (Membro).
 - **Other bodies:** CENTRO DE ESTUDOS E DEBATES ESTRATÉGICOS (Titular, since 11 August 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -79,9 +82,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 78 of 78 sitting(s), 2026-02-02 to 2026-11-05.
-- **Comissão de Defesa do Consumidor**: attended 1 of 26 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-11-04.
-- **Comissão de Fiscalização Financeira e Controle**: attended 1 of 25 sitting(s), 2026-02-11 to 2026-11-04.
+- **Plenary**: present at 86 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Comissão de Defesa do Consumidor**: attended 1 of 29 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-11-25.
+- **Comissão de Fiscalização Financeira e Controle**: attended 1 of 28 sitting(s), 2026-02-11 to 2026-11-18.
 - **Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19)**: attended 0 of 6 sitting(s), 2026-03-03 to 2026-07-02.
 - **Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25)**: attended 0 of 1 sitting(s) as a substitute (Suplente), 2026-03-04 to 2026-03-04.
 

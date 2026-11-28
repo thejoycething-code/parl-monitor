@@ -9,7 +9,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -20,10 +20,10 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - Recorded at votes in the store: PTB (first 12 February 2019, last 29 March 2022); PSD (first 7 July 2021, last 21 December 2022).
 
-## Votes on our ground (72)
+## Votes on our ground (73)
 
-Recorded positions (72): “Não” 37, “Sim” 35.
-By area (every vote): abortion: “Não” 10, “Sim” 7; sex-based rights: “Não” 1; parental rights and education: “Sim” 2, “Não” 1; religious freedom: “Sim” 13, “Não” 10; marriage and family: “Não” 11, “Sim” 8; gambling and betting: “Não” 4, “Sim” 3; drug decriminalisation: “Sim” 3, “Não” 1.
+Recorded positions (73): “Não” 38, “Sim” 35.
+By area (every vote): abortion: “Não” 10, “Sim” 7; sex-based rights: “Não” 2; parental rights and education: “Sim” 2, “Não” 1; religious freedom: “Sim” 13, “Não” 10; marriage and family: “Não” 11, “Sim” 8; gambling and betting: “Não” 4, “Sim” 3; drug decriminalisation: “Sim” 3, “Não” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 52 vote(s): followed 51, differed 1.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -52,7 +52,7 @@ The latest 20:
 | 16 Dec 2021 | Sim | PTB (at the vote) | [Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 200, de 2016. Sim: 393; não: 37; abstenção: 4; total: 434.; on: PEC 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080470) · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 2 |
 | 30 Nov 2021 | Sim | PTB (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei nº 1.749, de 2015, adotado pelo Relator da Comissão de Constituição e Justiça e de Cidadania. Sim…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1301128) · bill's areas | religious freedom, tier 2 |
 
-52 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+53 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

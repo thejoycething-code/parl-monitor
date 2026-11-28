@@ -9,24 +9,26 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
+- free speech and civil liberties (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 years ago; consistent (2 items)).
 - parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-16; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/br-5ca-*.csv).
+- sex-based rights (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 10 years ago; neutral (spoke, no stance)).
+- From the sheets (data/5ca/br-5ca-*.csv): 2 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PV (first 10 May 2011, last 10 May 2011); PSD (first 20 March 2012, last 17 March 2016); PP (first 21 March 2016, last 10 March 2022); REPUBLICANOS (first 10 March 2022, last 14 December 2022).
+- Recorded at votes in the store: PV (first 15 February 2011, last 19 October 2011); PSD (first 8 November 2011, last 17 March 2016); PP (first 21 March 2016, last 10 March 2022); REPUBLICANOS (first 10 March 2022, last 14 December 2022).
 
-## Votes on our ground (66)
+## Votes on our ground (68)
 
-Recorded positions (66): “Não” 34, “Sim” 32.
-By area (every vote): abortion: “Não” 11, “Sim” 5; parental rights and education: “Não” 7, “Sim” 5; free speech and civil liberties: “Sim” 2; religious freedom: “Sim” 13, “Não” 5; marriage and family: “Não” 5, “Sim” 1; surrogacy and embryology: “Não” 2, “Sim” 1; gambling and betting: “Não” 5, “Sim” 5.
+Recorded positions (68): “Não” 35, “Sim” 33.
+By area (every vote): abortion: “Não” 11, “Sim” 6; sex-based rights: “Não” 1; parental rights and education: “Não” 7, “Sim” 5; free speech and civil liberties: “Sim” 2; religious freedom: “Sim” 13, “Não” 5; marriage and family: “Não” 5, “Sim” 1; surrogacy and embryology: “Não” 2, “Sim” 1; gambling and betting: “Não” 5, “Sim” 5.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 49 vote(s): followed 42, differed 6, free vote 1.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -53,7 +55,7 @@ The latest 20:
 | 23 Feb 2022 | Não | PP (at the vote) | [Rejeitado o Requerimento. Sim: 211; não: 243; abstenção: 1; total: 455.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , ref…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não | gambling and betting, tier 2 |
 | 17 Feb 2022 | Não | PP (at the vote) | [Rejeitada a Emenda de Plenário n° 14. Sim: 136; não: 310; abstenção: 1; total: 447.; on: PL 9432/2017: Altera dispositivos do Decreto-lei n…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2166877) · bill's areas · party line: Não | parental rights and education, tier 2 |
 
-46 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+48 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -2,14 +2,14 @@
 
 Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Brazil members](index.md).
 
-- **Party:** PPS; latest seen in the member list
+- **Party:** PMDB; latest seen in the member list
 - **Constituency or region:** SE
 - **Status:** not on the source's current list
 - **Source id:** `camara-160626`
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -17,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PPS (first 20 March 2012, last 20 March 2012).
+- Recorded at votes in the store: PMDB (first 15 February 2011, last 15 July 2014); PPS (first 8 November 2011, last 10 September 2013); S.PART. (first 25 September 2013, last 25 September 2013).
 
 ## Votes on our ground (1)
 

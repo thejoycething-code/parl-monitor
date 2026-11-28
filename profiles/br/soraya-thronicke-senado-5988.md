@@ -16,11 +16,16 @@ Party spells, as the source dates them: PSL (1 January 2019 to 11 April 2022); U
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+- abortion (Senado): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 months ago; consistent (2 items)).
+- free speech and civil liberties (Senado): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 months ago; conflicting (1 item point the other way)).
+- gambling and betting (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 16 months ago; thin (only 1 evidence item on record)).
+- prostitution and trafficking (Senado): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 months ago; thin (only 1 evidence item on record)).
+- religious freedom (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 months ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/br-5ca-*.csv): 5 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PSL (first 26 February 2019, last 7 April 2022); UNIÃO (first 12 April 2022, last 21 June 2023); PODE (first 4 July 2023, last 25 March 2026); PSB (first 8 April 2026, last 3 November 2026).
+- Recorded at votes in the store: PSL (first 26 February 2019, last 7 April 2022); UNIÃO (first 12 April 2022, last 21 June 2023); PODE (first 4 July 2023, last 25 March 2026); PSB (first 8 April 2026, last 18 November 2026).
 
 ## Votes on our ground (13)
 

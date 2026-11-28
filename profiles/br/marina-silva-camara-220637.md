@@ -19,7 +19,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: REDE (first 7 April 2026, last 14 October 2026).
+- Recorded at votes in the store: REDE (first 7 April 2026, last 25 November 2026).
 
 ## Votes on our ground (9)
 
@@ -66,12 +66,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 57 of 57 sitting(s), 2026-04-07 to 2026-11-05.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 28 of 28 sitting(s), 2026-04-22 to 2026-11-04.
-- **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 20 of 22 sitting(s), 2026-04-08 to 2026-11-04.
-- **Comissão de Relações Exteriores e de Defesa Nacional**: attended 15 of 17 sitting(s), 2026-04-28 to 2026-11-04.
+- **Plenary**: present at 61 of 65 sitting(s), 2026-04-07 to 2026-11-26.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 30 of 33 sitting(s), 2026-04-22 to 2026-11-25.
+- **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 20 of 26 sitting(s), 2026-04-08 to 2026-11-26.
+- **Comissão de Relações Exteriores e de Defesa Nacional**: attended 16 of 22 sitting(s), 2026-04-28 to 2026-11-25.
 - **Comissão de Defesa dos Direitos da Mulher**: attended 2 sitting(s) (not a member), 2026-05-06 to 2026-05-06.
 - **Comissão Externa sobre fiscalização dos rompimentos de barragens e repactuação**: attended 1 sitting(s) (not a member), 2026-04-16 to 2026-04-16.
+- **Comissão da Amazônia e dos Povos Originários e Tradicionais**: attended 1 sitting(s) (not a member), 2026-11-24 to 2026-11-24.
 - **Comissão de Desenvolvimento Urbano**: attended 1 sitting(s) (not a member), 2026-07-01 to 2026-07-01.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

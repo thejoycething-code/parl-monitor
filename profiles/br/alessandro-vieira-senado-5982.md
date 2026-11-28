@@ -16,11 +16,15 @@ Party spells, as the source dates them: CIDADANIA (1 January 2019 to 20 March 20
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+- free speech and civil liberties (Senado): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 months ago; consistent (3 items)).
+- parental rights and education (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 months ago; neutral (spoke, no stance)).
+- prostitution and trafficking (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 months ago; neutral (spoke, no stance)).
+- religious freedom (Senado): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 months ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/br-5ca-*.csv): 4 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: CIDADANIA (first 26 February 2019, last 16 March 2022); PSDB (first 22 March 2022, last 20 June 2023); MDB (first 21 June 2023, last 3 November 2026).
+- Recorded at votes in the store: CIDADANIA (first 26 February 2019, last 16 March 2022); PSDB (first 22 March 2022, last 20 June 2023); MDB (first 21 June 2023, last 18 November 2026).
 
 ## Votes on our ground (13)
 

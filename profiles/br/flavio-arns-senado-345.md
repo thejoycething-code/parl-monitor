@@ -17,11 +17,17 @@ Party spells, as the source dates them: PT (1 February 2003 to 10 September 2009
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+- abortion (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (2 items)).
+- free speech and civil liberties (Senado): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 months ago; thin (only 1 evidence item on record)).
+- gambling and betting (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 months ago; neutral (spoke, no stance)).
+- parental rights and education (Senado): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 months ago; thin (only 1 evidence item on record)).
+- prostitution and trafficking (Senado): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 months ago; thin (only 1 evidence item on record)).
+- religious freedom (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; consistent (3 items)).
+- From the sheets (data/5ca/br-5ca-*.csv): 6 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 24 February 2010, last 15 December 2010); REDE (first 26 February 2019, last 27 August 2020); PODE (first 1 September 2020, last 20 December 2022); PSB (first 8 February 2023, last 3 November 2026).
+- Recorded at votes in the store: PSDB (first 24 February 2010, last 15 December 2010); REDE (first 26 February 2019, last 27 August 2020); PODE (first 1 September 2020, last 20 December 2022); PSB (first 8 February 2023, last 18 November 2026).
 
 ## Votes on our ground (16)
 

@@ -9,11 +9,11 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
@@ -49,7 +49,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 41 of 57 sitting(s), 2026-04-07 to 2026-11-05.
+- **Plenary**: present at 41 of 65 sitting(s), 2026-04-07 to 2026-11-26.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 18 sitting(s) (not a member), 2026-04-28 to 2026-07-08.
 - **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 7 sitting(s) (not a member), 2026-05-13 to 2026-06-30.
 - **Comissão de Indústria, Comércio e Serviços**: attended 6 sitting(s) (not a member), 2026-04-28 to 2026-07-14.

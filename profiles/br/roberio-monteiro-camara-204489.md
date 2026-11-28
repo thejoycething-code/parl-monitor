@@ -16,18 +16,18 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PDT (first 12 February 2019, last 7 April 2026); PSB (first 8 April 2026, last 14 October 2026).
+- Recorded at votes in the store: PDT (first 12 February 2019, last 7 April 2026); PSB (first 8 April 2026, last 25 November 2026).
 
-## Votes on our ground (88)
+## Votes on our ground (89)
 
-Recorded positions (88): “Sim” 59, “Não” 27, “Obstrução” 2.
-By area (every vote): abortion: “Sim” 16, “Não” 7; sex-based rights: “Sim” 1; parental rights and education: “Sim” 4, “Não” 3; free speech and civil liberties: “Sim” 2; religious freedom: “Sim” 23, “Não” 5, “Obstrução” 2; marriage and family: “Sim” 6, “Não” 5; surrogacy and embryology: “Sim” 1; gambling and betting: “Sim” 8, “Não” 7; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 64 vote(s): followed 60, differed 3, free vote 1.
+Recorded positions (89): “Sim” 60, “Não” 27, “Obstrução” 2.
+By area (every vote): abortion: “Sim” 16, “Não” 7; sex-based rights: “Sim” 2; parental rights and education: “Sim” 4, “Não” 3; free speech and civil liberties: “Sim” 2; religious freedom: “Sim” 23, “Não” 5, “Obstrução” 2; marriage and family: “Sim” 6, “Não” 5; surrogacy and embryology: “Sim” 1; gambling and betting: “Sim” 8, “Não” 7; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 65 vote(s): followed 61, differed 3, free vote 1.
 With us or against us, on the 8 recorded vote(s) with a verdict: with us 8, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,12 +55,12 @@ The latest 20:
 | 12 Aug 2025 | Sim | PDT (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
 | 28 May 2025 | Sim | PDT (at the vote) | [Suprimido o texto. Sim: 152; Não: 220; Abstenção: 1; Total: 373.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-68 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+69 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (7)
+## Committees and groups (8)
 
 - **Committees:** Comissão de Integração Nacional e Desenvolvimento Regional (Titular, since 3 February 2026); Comissão de Saúde (Titular, since 3 February 2026).
-- **Cross-party groups:** Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa dos Animais (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
+- **Cross-party groups:** Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa dos Animais (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa do Turismo - Frentur (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 21 June 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -87,9 +87,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 77 of 78 sitting(s), 2026-02-02 to 2026-11-05.
-- **Comissão de Saúde**: attended 15 of 44 sitting(s), 2026-02-04 to 2026-11-04.
-- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 11 of 27 sitting(s), 2026-02-04 to 2026-10-28.
+- **Plenary**: present at 84 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Comissão de Saúde**: attended 20 of 54 sitting(s), 2026-02-04 to 2026-11-25.
+- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 15 of 31 sitting(s), 2026-02-04 to 2026-11-25.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

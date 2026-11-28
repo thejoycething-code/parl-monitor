@@ -9,7 +9,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -18,7 +18,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PMDB (first 7 December 2010, last 20 March 2012); REPUBLICANOS (first 14 October 2025, last 25 March 2026).
+- Recorded at votes in the store: PMDB (first 23 February 2010, last 16 December 2014); REPUBLICANOS (first 14 October 2025, last 25 March 2026).
 
 ## Votes on our ground (14)
 
@@ -46,9 +46,15 @@ Every vote:
 | 8 Dec 2010 | Não | PMDB (at the vote) | [Aprovado o Requerimento de Urgência. Sim: 258; não: 98; abstenção: 3; total: 359.; on: PL 2944/2004: Institui normas sobre jogos de bingo e…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=153275) · bill's areas | gambling and betting, tier 2 |
 | 7 Dec 2010 | Sim | PMDB (at the vote) | [Rejeitado o Requerimento de urgência. Sim: 226; não: 120; abstenção: 1; total: 347; on: PL 2944/2004: Institui normas sobre jogos de bingo…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=153275) · bill's areas | gambling and betting, tier 2 |
 
+## Committees and groups (2)
+
+- **Cross-party groups:** Frente Parlamentar Brasil - Israel (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Attendance
 
-- **Plenary**: present at 21 of 78 sitting(s), 2026-02-02 to 2026-11-05.
+- **Plenary**: present at 21 of 86 sitting(s), 2026-02-02 to 2026-11-26.
 - **Comissão de Saúde**: attended 12 sitting(s) (not a member), 2026-02-04 to 2026-03-25.
 - **Comissão de Minas e Energia**: attended 9 sitting(s) (not a member), 2026-02-03 to 2026-03-25.
 - **SECRETARIA DA MULHER**: attended 1 sitting(s) (not a member), 2026-02-25 to 2026-02-25.

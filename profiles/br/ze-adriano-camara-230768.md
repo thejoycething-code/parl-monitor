@@ -15,12 +15,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 11 February 2025, last 14 October 2026).
+- Recorded at votes in the store: PP (first 11 February 2025, last 25 November 2026).
 
 ## Votes on our ground (22)
 
@@ -55,20 +55,20 @@ The latest 20:
 
 2 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (6)
+## Committees and groups (7)
 
 - **Committees:** Comissão de Desenvolvimento Econômico (Titular, since 18 May 2026); Comissão de Indústria, Comércio e Serviços (Suplente, since 14 April 2026); Comissão de Trabalho (Titular, since 3 February 2026).
-- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro).
+- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 1 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 77 of 78 sitting(s), 2026-02-02 to 2026-11-05.
-- **Comissão de Trabalho**: attended 8 of 35 sitting(s), 2026-02-03 to 2026-09-01.
-- **Comissão de Desenvolvimento Econômico**: attended 7 of 17 sitting(s), 2026-05-20 to 2026-11-04.
-- **Comissão de Indústria, Comércio e Serviços**: attended 2 of 15 sitting(s) as a substitute (Suplente), 2026-04-14 to 2026-11-03.
+- **Plenary**: present at 85 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Comissão de Trabalho**: attended 12 of 39 sitting(s), 2026-02-03 to 2026-11-25.
+- **Comissão de Desenvolvimento Econômico**: attended 9 of 23 sitting(s), 2026-05-20 to 2026-11-25.
+- **Comissão de Indústria, Comércio e Serviços**: attended 3 of 17 sitting(s) as a substitute (Suplente), 2026-04-14 to 2026-11-17.
 - **Subcomissão Permanente do Fundo de Garantia do Tempo de Serviço (CTRAB/SUBFGTS)**: attended 1 sitting(s) (not a member), 2026-04-08 to 2026-04-08.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

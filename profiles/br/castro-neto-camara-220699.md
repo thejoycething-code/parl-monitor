@@ -16,12 +16,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 14 March 2023, last 25 March 2026); MDB (first 7 April 2026, last 14 October 2026).
+- Recorded at votes in the store: PSD (first 14 March 2023, last 25 March 2026); MDB (first 7 April 2026, last 25 November 2026).
 
 ## Votes on our ground (37)
 
@@ -56,10 +56,10 @@ The latest 20:
 
 17 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (14)
+## Committees and groups (25)
 
-- **Committees:** **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família (Suplente, since 20 May 2026)** (on our ground: the Câmara's family committee (CPASF)); Comissão de Cultura (Suplente, since 23 April 2026); Comissão de Defesa dos Direitos da Pessoa Idosa (Titular, since 22 April 2026); Comissão de Indústria, Comércio e Serviços (Titular, since 20 May 2026); Conselho de Ética e Decoro Parlamentar (Titular, since 1 July 2025).
-- **Cross-party groups:** Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa do profissional Nutricionista (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro).
+- **Committees:** **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família (Suplente, since 20 May 2026)** (on our ground: the Câmara's family committee (CPASF)); Comissão de Cultura (Suplente, since 23 April 2026); Comissão de Defesa dos Direitos da Pessoa Idosa (Titular, since 22 April 2026); Comissão de Indústria, Comércio e Serviços (Titular, since 20 May 2026); Comissão de Integração Nacional e Desenvolvimento Regional (Titular, since 9 November 2026); Comissão de Segurança Pública e Combate ao Crime Organizado (Titular, since 9 November 2026); Comissão do Esporte (Suplente, since 9 November 2026); Conselho de Ética e Decoro Parlamentar (Titular, since 1 July 2025).
+- **Cross-party groups:** Frente Parlamentar de Combate à Violência em Ambiente Digital contra Crianças e Adolescentes (Membro); Frente Parlamentar de Luta contra a Tuberculose (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa do Mutualismo (Membro); Frente Parlamentar ESG na prática do Congresso Nacional (FPESG) (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista da Contabilidade Brasileira (FCB) (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista em Apoio às Rádios Comunitárias (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa do profissional Nutricionista (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista pelo Fortalecimento das Entidades Fechadas de Previdência Complementar (EFPC) (Membro); Frente Parlamentar para a Modernização do Futebol Brasileiro (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -80,12 +80,15 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 76 of 78 sitting(s), 2026-02-02 to 2026-11-05.
-- **Comissão de Cultura**: attended 9 of 24 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-11-04.
+- **Plenary**: present at 84 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Comissão de Cultura**: attended 12 of 31 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-11-25.
+- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 16 of 18 sitting(s), 2026-04-29 to 2026-11-25.
+- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 10 of 17 sitting(s) as a substitute (Suplente), 2026-05-20 to 2026-11-25.
 - **Conselho de Ética e Decoro Parlamentar**: attended 11 of 14 sitting(s), 2026-02-03 to 2026-08-11.
-- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 11 of 13 sitting(s), 2026-04-29 to 2026-10-28.
-- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 9 of 13 sitting(s) as a substitute (Suplente), 2026-05-20 to 2026-11-04.
-- **Comissão de Indústria, Comércio e Serviços**: attended 7 of 11 sitting(s), 2026-05-26 to 2026-11-03.
+- **Comissão de Indústria, Comércio e Serviços**: attended 7 of 13 sitting(s), 2026-05-26 to 2026-11-17.
+- **Comissão do Esporte**: attended 3 of 7 sitting(s) as a substitute (Suplente), 2026-11-11 to 2026-11-25.
+- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 1 of 6 sitting(s), 2026-11-10 to 2026-11-25.
+- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 2 of 4 sitting(s), 2026-11-11 to 2026-11-25.
 - **Comissão de Trabalho**: attended 1 sitting(s) (not a member), 2026-05-27 to 2026-05-27.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

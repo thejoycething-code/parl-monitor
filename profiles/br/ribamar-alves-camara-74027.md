@@ -9,7 +9,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -17,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSB (first 7 December 2010, last 14 December 2010).
+- Recorded at votes in the store: PSB (first 23 February 2010, last 4 December 2012).
 
 ## Votes on our ground (3)
 
@@ -34,7 +34,7 @@ Every vote:
 
 ## Attendance
 
-- **Plenary**: present at 0 of 24 sitting(s), 2026-06-17 to 2026-11-05.
+- **Plenary**: present at 0 of 32 sitting(s), 2026-06-17 to 2026-11-26.
 - **Comissão de Saúde**: attended 1 sitting(s) (not a member), 2026-06-17 to 2026-06-17.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

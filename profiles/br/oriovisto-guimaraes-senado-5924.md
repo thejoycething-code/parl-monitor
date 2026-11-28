@@ -16,11 +16,12 @@ Party spells, as the source dates them: PODE (1 January 2019 to 31 January 2025)
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+- free speech and civil liberties (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; consistent (2 items)).
+- From the sheets (data/5ca/br-5ca-*.csv): 1 of these 1 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PODE (first 26 February 2019, last 19 December 2024); PSDB (first 19 February 2025, last 3 November 2026).
+- Recorded at votes in the store: PODE (first 26 February 2019, last 19 December 2024); PSDB (first 19 February 2025, last 18 November 2026).
 
 ## Votes on our ground (13)
 

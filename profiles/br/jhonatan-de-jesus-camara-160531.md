@@ -9,7 +9,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -19,14 +19,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PRB (first 10 May 2011, last 14 August 2019); REPUBLICANOS (first 20 August 2019, last 21 December 2022).
+- Recorded at votes in the store: PRB (first 15 February 2011, last 14 August 2019); REPUBLICANOS (first 20 August 2019, last 21 December 2022).
 
-## Votes on our ground (76)
+## Votes on our ground (78)
 
-Recorded positions (76): “Não” 39, “Sim” 37.
-By area (every vote): abortion: “Não” 9, “Sim” 8; parental rights and education: “Não” 8, “Sim” 6; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 13, “Não” 8; marriage and family: “Não” 9, “Sim” 4; surrogacy and embryology: “Sim” 1; gambling and betting: “Não” 5, “Sim” 4.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 15 vote(s): followed 15.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (78): “Não” 40, “Sim” 38.
+By area (every vote): abortion: “Não” 9, “Sim” 9; sex-based rights: “Não” 1; parental rights and education: “Não” 8, “Sim” 6; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 13, “Não” 8; marriage and family: “Não” 9, “Sim” 4; surrogacy and embryology: “Sim” 1; gambling and betting: “Não” 5, “Sim” 4.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 16 vote(s): followed 16.
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 7, against us 2 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -53,11 +53,11 @@ The latest 20:
 | 24 Feb 2022 | Sim | REPUBLICANOS (at the vote) | [Mantido o texto. Sim: 355; não: 36; abstenção: 5; total: 396.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas | gambling and betting, tier 2 |
 | 24 Feb 2022 | Não | REPUBLICANOS (at the vote) | [Rejeitada a Emenda de Plenário nº 37. Sim: 162; não: 224; abstenção: 5; total: 391.; on: PL 2234/2022: Revoga os dispositivos legais que me…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas | gambling and betting, tier 2 |
 
-56 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+58 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (1)
+## Committees and groups (2)
 
-- **Cross-party groups:** Frente Parlamentar em Defesa dos Direitos dos Idosos (Membro).
+- **Cross-party groups:** Frente Parlamentar da Juventude (Membro); Frente Parlamentar em Defesa dos Direitos dos Idosos (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

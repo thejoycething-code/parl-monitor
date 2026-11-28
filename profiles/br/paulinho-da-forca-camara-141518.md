@@ -15,19 +15,20 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-10-20; weak (automatic verdict, not signed off)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PDT (first 7 December 2010, last 20 March 2012); SD (first 28 April 2015, last 5 December 2018); SOLIDARIEDADE (first 12 February 2019, last 14 October 2026).
+- Recorded at votes in the store: PDT (first 23 February 2010, last 25 September 2013); SDD (first 1 October 2013, last 23 April 2014); SD (first 29 April 2014, last 5 December 2018); SOLIDARIEDADE (first 12 February 2019, last 25 November 2026).
 
-## Votes on our ground (59)
+## Votes on our ground (60)
 
-Recorded positions (59): “Sim” 35, “Não” 24.
-By area (every vote): abortion: “Sim” 7, “Não” 5; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 3, “Sim” 3; free speech and civil liberties: “Sim” 4; religious freedom: “Sim” 10, “Não” 4; marriage and family: “Não” 9, “Sim” 2; surrogacy and embryology: “Sim” 1; gambling and betting: “Sim” 7, “Não” 4; drug decriminalisation: “Sim” 1.
+Recorded positions (60): “Sim” 35, “Não” 25.
+By area (every vote): abortion: “Sim” 7, “Não” 5; sex-based rights: “Não” 2, “Sim” 1; parental rights and education: “Não” 3, “Sim” 3; free speech and civil liberties: “Sim” 4; religious freedom: “Sim” 10, “Não” 4; marriage and family: “Não” 9, “Sim” 2; surrogacy and embryology: “Sim” 1; gambling and betting: “Sim” 7, “Não” 4; drug decriminalisation: “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 14 vote(s): followed 13, differed 1.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,12 +55,12 @@ The latest 20:
 | 24 Feb 2022 | Sim | SOLIDARIEDADE (at the vote) | [Mantido o texto. Sim: 327; não: 48; abstenção: 6; total: 377.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas | gambling and betting, tier 2 |
 | 24 Feb 2022 | Não | SOLIDARIEDADE (at the vote) | [Rejeitada a Emenda de Plenário nº 11. Sim: 166; não: 240; abstenção: 6; total: 412.; on: PL 2234/2022: Revoga os dispositivos legais que me…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas | gambling and betting, tier 2 |
 
-39 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+40 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (2)
+## Committees and groups (3)
 
 - **Committees:** Comissão de Trabalho (Suplente, since 3 February 2026).
-- **Cross-party groups:** Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro).
+- **Cross-party groups:** Frente Parlamentar em Defesa do Mutualismo (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -79,8 +80,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 60 of 78 sitting(s), 2026-02-02 to 2026-11-05.
-- **Comissão de Trabalho**: attended 1 of 35 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-09-01.
+- **Plenary**: present at 67 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Comissão de Trabalho**: attended 1 of 39 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-11-25.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 3 sitting(s) (not a member), 2026-05-19 to 2026-05-27.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

@@ -17,19 +17,19 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
 - parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SOLIDARIEDADE (first 12 February 2019, last 31 March 2022); PODE (first 5 April 2022, last 14 October 2026).
+- Recorded at votes in the store: SOLIDARIEDADE (first 12 February 2019, last 31 March 2022); PODE (first 5 April 2022, last 25 November 2026).
 
-## Votes on our ground (102)
+## Votes on our ground (103)
 
-Recorded positions (102): “Não” 51, “Sim” 50, “Artigo 17” 1.
-By area (every vote): abortion: “Não” 14, “Sim” 11; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 11, “Sim” 3, “Artigo 17” 1; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 21, “Não” 11; marriage and family: “Sim” 10, “Não” 8; gambling and betting: “Não” 5, “Sim” 3; drug decriminalisation: “Não” 1, “Sim” 1.
+Recorded positions (103): “Não” 52, “Sim” 50, “Artigo 17” 1.
+By area (every vote): abortion: “Não” 14, “Sim” 11; sex-based rights: “Não” 2, “Sim” 1; parental rights and education: “Não” 11, “Sim” 3, “Artigo 17” 1; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 21, “Não” 11; marriage and family: “Sim” 10, “Não” 8; gambling and betting: “Não” 5, “Sim” 3; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 14 vote(s): followed 12, differed 2.
-With us or against us, on the 13 recorded vote(s) with a verdict: with us 12, against us 1 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 14 recorded vote(s) with a verdict: with us 13, against us 1 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,12 +56,12 @@ The latest 20:
 | 4 Nov 2025 | Sim | PODE (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
 | 27 Oct 2025 | Não | PODE (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 
-82 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+83 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (8)
+## Committees and groups (9)
 
 - **Committees:** **Comissão de Direitos Humanos, Minorias e Igualdade Racial (Suplente, since 4 February 2026)** (on our ground: the human rights committee); Comissão de Defesa do Consumidor (Titular, since 4 February 2026); Comissão de Finanças e Tributação (Suplente, since 18 March 2026); Comissão de Minas e Energia (Suplente, since 3 February 2026); Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21) (Titular, since 29 April 2026); Comissão Mista de Orçamento (Titular, since 15 June 2026).
-- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro).
+- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -86,13 +86,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 77 of 78 sitting(s), 2026-02-02 to 2026-11-05.
-- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 0 of 53 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-11-04.
-- **Comissão de Minas e Energia**: attended 1 of 33 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-11-04.
-- **Comissão de Finanças e Tributação**: attended 3 of 29 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-11-04.
-- **Comissão de Defesa do Consumidor**: attended 5 of 26 sitting(s), 2026-02-04 to 2026-11-04.
+- **Plenary**: present at 85 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 0 of 58 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-11-26.
+- **Comissão de Minas e Energia**: attended 3 of 39 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-11-26.
+- **Comissão de Finanças e Tributação**: attended 4 of 33 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-11-25.
+- **Comissão de Defesa do Consumidor**: attended 6 of 29 sitting(s), 2026-02-04 to 2026-11-25.
+- **Comissão Mista de Orçamento**: attended 7 of 17 sitting(s), 2026-06-16 to 2026-11-25.
 - **Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21)**: attended 3 of 12 sitting(s), 2026-04-29 to 2026-07-08.
-- **Comissão Mista de Orçamento**: attended 6 of 9 sitting(s), 2026-06-16 to 2026-11-03.
 - **Comissão de Desenvolvimento Econômico**: attended 2 sitting(s) (not a member), 2026-07-01 to 2026-07-01.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

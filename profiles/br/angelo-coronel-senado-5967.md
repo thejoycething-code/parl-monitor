@@ -16,11 +16,13 @@ Party spells, as the source dates them: PSD (1 January 2019 to 16 March 2026); R
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+- free speech and civil liberties (Senado): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; thin (only 1 evidence item on record)).
+- gambling and betting (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
+- From the sheets (data/5ca/br-5ca-*.csv): 2 of these 2 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 26 February 2019, last 25 February 2026); REPUBLICANOS (first 24 March 2026, last 3 November 2026).
+- Recorded at votes in the store: PSD (first 26 February 2019, last 25 February 2026); REPUBLICANOS (first 24 March 2026, last 18 November 2026).
 
 ## Votes on our ground (13)
 

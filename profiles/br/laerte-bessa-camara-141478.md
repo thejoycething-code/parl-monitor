@@ -9,21 +9,23 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+- free speech and civil liberties (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-10-20; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PR (first 25 March 2015, last 12 December 2018); PL (first 20 April 2021, last 31 March 2022).
+- Recorded at votes in the store: PSC (first 23 February 2010, last 4 August 2010); PR (first 3 February 2015, last 12 December 2018); PL (first 20 April 2021, last 31 March 2022).
 
 ## Votes on our ground (37)
 
 Recorded positions (37): “Sim” 20, “Não” 16, “Abstenção” 1.
 By area (every vote): abortion: “Não” 10, “Sim” 6, “Abstenção” 1; parental rights and education: “Não” 1, “Sim” 1; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 4, “Não” 3; surrogacy and embryology: “Sim” 2; gambling and betting: “Sim” 6, “Não” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 37 vote(s): followed 30, differed 1, free vote 6.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

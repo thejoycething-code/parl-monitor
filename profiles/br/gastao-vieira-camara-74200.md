@@ -9,7 +9,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -18,12 +18,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PMDB (first 7 December 2010, last 10 May 2011); PROS (first 19 March 2019, last 31 March 2022).
+- Recorded at votes in the store: PMDB (first 13 April 2010, last 16 December 2014); PROS (first 19 March 2019, last 31 March 2022).
 
-## Votes on our ground (45)
+## Votes on our ground (46)
 
-Recorded positions (45): “Não” 24, “Sim” 20, “Abstenção” 1.
-By area (every vote): abortion: “Não” 12, “Sim” 4; parental rights and education: “Não” 1, “Sim” 1; religious freedom: “Sim” 11, “Não” 9, “Abstenção” 1; marriage and family: “Não” 1; gambling and betting: “Sim” 4, “Não” 2.
+Recorded positions (46): “Não” 25, “Sim” 20, “Abstenção” 1.
+By area (every vote): abortion: “Não” 12, “Sim” 4; sex-based rights: “Não” 1; parental rights and education: “Não” 1, “Sim” 1; religious freedom: “Sim” 11, “Não” 9, “Abstenção” 1; marriage and family: “Não” 1; gambling and betting: “Sim” 4, “Não” 2.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 25 vote(s): followed 23, differed 1, free vote 1.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -52,7 +52,7 @@ The latest 20:
 | 24 Nov 2021 | Não | PROS (at the vote) | [Rejeitadas a Emenda do Senado Federal nº 4, com exceção do § 5º do art. 32, e a Emenda nº 6 ao Projeto de Lei Complementar nº 134, de 2019,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas · party line: Não | religious freedom, tier 2 |
 | 24 Nov 2021 | Sim | PROS (at the vote) | [Aprovadas as Emendas do Senado Federal nºs 1, 2, 3, 5 e o § 5º do art. 32 contido na Emenda nº 4 ao Projeto de Lei Complementar nº 134, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas · party line: Sim | religious freedom, tier 2 |
 
-25 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+26 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

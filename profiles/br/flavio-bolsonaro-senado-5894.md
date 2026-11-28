@@ -16,11 +16,14 @@ Party spells, as the source dates them: PSL (1 January 2019 to 19 November 2019)
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+- abortion (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 years ago; thin (only 1 evidence item on record)).
+- drug decriminalisation (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
+- free speech and civil liberties (Senado): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 years ago; consistent (3 items)).
+- From the sheets (data/5ca/br-5ca-*.csv): 3 of these 3 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PSL (first 26 February 2019, last 19 November 2019); S/Partido (first 4 December 2019, last 27 May 2021); PATRIOTA (first 8 June 2021, last 24 November 2021); PL (first 30 November 2021, last 3 November 2026).
+- Recorded at votes in the store: PSL (first 26 February 2019, last 19 November 2019); S/Partido (first 4 December 2019, last 27 May 2021); PATRIOTA (first 8 June 2021, last 24 November 2021); PL (first 30 November 2021, last 18 November 2026).
 
 ## Votes on our ground (13)
 

@@ -21,7 +21,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 26 February 2019, last 29 September 2021); PSL (first 30 September 2021, last 7 April 2022); UNIÃO (first 12 April 2022, last 20 August 2025); PL (first 2 September 2025, last 3 November 2026).
+- Recorded at votes in the store: MDB (first 26 February 2019, last 29 September 2021); PSL (first 30 September 2021, last 7 April 2022); UNIÃO (first 12 April 2022, last 20 August 2025); PL (first 2 September 2025, last 18 November 2026).
 
 ## Votes on our ground (12)
 

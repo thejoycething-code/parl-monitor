@@ -15,12 +15,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
-- religious freedom (Câmara): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSOL (first 7 April 2026, last 14 October 2026).
+- Recorded at votes in the store: PSOL (first 7 April 2026, last 25 November 2026).
 
 ## Votes on our ground (9)
 
@@ -64,9 +64,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 57 of 57 sitting(s), 2026-04-07 to 2026-11-05.
-- **Comissão de Cultura**: attended 3 of 24 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-11-04.
-- **Comissão da Amazônia e dos Povos Originários e Tradicionais**: attended 16 of 21 sitting(s), 2026-04-07 to 2026-11-03.
+- **Plenary**: present at 62 of 65 sitting(s), 2026-04-07 to 2026-11-26.
+- **Comissão de Cultura**: attended 3 of 31 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-11-25.
+- **Comissão da Amazônia e dos Povos Originários e Tradicionais**: attended 19 of 26 sitting(s), 2026-04-07 to 2026-11-24.
 - **Subcomissão Especial Exploração Minerais Críticos (CPOVOS/SUBTRAMZ)**: attended 1 of 2 sitting(s), 2026-05-12 to 2026-05-19.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 1 sitting(s) (not a member), 2026-05-27 to 2026-05-27.
 
