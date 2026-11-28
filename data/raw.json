@@ -4918,7 +4918,7 @@
       "sha256": "3fd54cba99ff7deabe8eb9d4c7009e977a7d05b099d4f718f507f9ba8bec4b07"
     },
     "2026-11-28": {
-      "bytes": 404500836,
+      "bytes": 405094843,
       "feeds": [
         "ar-agenda",
         "ar-rollcalls",
@@ -4981,9 +4981,12 @@
         "it-regions",
         "it-rollcalls",
         "it-secleg",
+        "legislation-gov-uk",
         "member-intel",
         "member-service",
         "mx-senate",
+        "ni-speeches",
+        "niassembly",
         "nl-agenda",
         "nl-chamber",
         "nl-rollcalls",
@@ -5007,11 +5010,11 @@
         "uy-rollcalls",
         "whatson"
       ],
-      "files": 22455,
-      "parts": 20,
+      "files": 22622,
+      "parts": 21,
       "published_by": "local",
-      "published_utc": "2026-11-28T07:13:36Z",
-      "sha256": "f2514fb1c5aa1598f9fcfbd8202b579e345c083282731fc27acf3fa7a531fd14"
+      "published_utc": "2026-11-28T07:16:47Z",
+      "sha256": "2b80e75759bbe41656e7f08d389c27b4a0808d0ca7af2eaff14d87d8e5c1b39a"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
