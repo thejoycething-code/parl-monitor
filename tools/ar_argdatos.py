@@ -161,6 +161,10 @@ def match_name(name, roster):
     keys = roster.get(key, [])
     if len(keys) == 1:
         return keys[0]
+    if not keys:                                  # a stored name that lost its Ñ or Ü ('NUEZ')
+        lost = roster.get(A._name_key(re.sub(r"[ñÑüÜ]", "", name or "")), [])
+        if len(lost) == 1:
+            return lost[0]
     if keys or "," not in key:
         return None
     surname, given = [p.strip() for p in key.split(",", 1)]

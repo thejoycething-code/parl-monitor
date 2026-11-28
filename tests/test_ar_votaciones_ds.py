@@ -1,0 +1,99 @@
+"""Diputados roll calls from votaciones-ar-datasets (tools/ar_votaciones_ds.py, 28 November 2026)."""
+
+import io
+import os
+import sys
+import unittest
+from contextlib import redirect_stdout
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+
+import ar_argdatos as AD  # noqa: E402
+import ar_hcdn_actas as A  # noqa: E402
+import ar_rollcalls as arr  # noqa: E402
+import ar_votaciones_ds as VDS  # noqa: E402
+from src import ar_store, db  # noqa: E402
+
+VOTACIONES = (
+    '"id","date","period","meeting","record","title","type","president","affirmativeCount","negativeCount",'
+    '"abstentionCount","absentCount","result","recordUrl","detailsUrl","videoUrl"\n'
+    '1839,"2016-04-06 15:37:26",134,2,3,"Moción de Orden solicitada por la Diputada BREGMAN, Myriam.",'
+    '"Votación Nominal","MONZÓ, Emilio",1,2,1,0,"NEGATIVO",'
+    '"https://votaciones.hcdn.gob.ar/proxy/pdf/2016/134OT01_03_R02.pdf","/votacion/1839",\n'
+    '1839,"2016-04-06 15:37:26",134,2,3,"Moción de Orden solicitada por la Diputada BREGMAN, Myriam.",'
+    '"Votación Nominal","MONZÓ, Emilio",1,2,1,0,"NEGATIVO",'
+    '"https://votaciones.hcdn.gob.ar/proxy/pdf/2016/134OT01_03_R02.pdf","/votacion/1839",\n'
+    '1900,"2016-05-04 18:10:02",134,5,1,"Expediente 0012-PE-2016. Votación en general.","Votación Nominal",'
+    '"MONZÓ, Emilio",1,0,0,0,"AFIRMATIVO","https://votaciones.hcdn.gob.ar/proxy/pdf/2016/x.pdf",'
+    '"/votacion/1900",\n')
+HEAD = '"date","votingId","legislator","party","region","vote","photoUrl","videoUrl"\n'
+VOTOS = HEAD + (
+    '"2016-04-06 15:37:26",1839,"ABRAHAM, Alejandro","Frente para la Victoria - PJ","Mendoza","AFIRMATIVO",,\n'
+    '"2016-04-06 15:37:26",1839,"NUÑEZ, José Carlos","Unión PRO","Santa Fe","NEGATIVO",,\n'
+    '"2016-04-06 15:37:26",1839,"ACERENZA, Samanta","Unión PRO","Buenos Aires","NEGATIVO",,\n'
+    '"2016-04-06 15:37:26",1839,"LOPEZ, Maria","X","Salta","ABSTENCION",,\n'
+    '"2016-05-04 18:10:02",1900,"ABRAHAM, Alejandro","Frente para la Victoria - PJ","Mendoza","AFIRMATIVO",,\n')
+
+
+class VotacionesDsTests(unittest.TestCase):
+    def setUp(self):
+        self.conn = ar_store.ensure_schema(db.init_db(db.connect(":memory:")))
+        for key, name in (("dip/HCDN1", "ABRAHAM, ALEJANDRO"), ("dip/HCDN2", "NUEZ, JOSE CARLOS"),
+                          ("dip/HCDN3", "ACERENZA, SAMANTA MARIA CELESTE"), ("dip/HCDN4", "LOPEZ, MARIA"),
+                          ("dip/HCDN5", "LOPEZ, MARIA")):
+            self.conn.execute("INSERT INTO ar_members (member_key, chamber, name) VALUES (?,?,?)",
+                              (key, "diputados", name))
+
+    def store(self, held=None):
+        with redirect_stdout(io.StringIO()):
+            return VDS.store_year(self.conn, 2016, VDS.parse_votaciones(VOTACIONES), VDS.parse_votos(VOTOS),
+                                  A.roster_index(self.conn), held or {}, "2026-11-28",
+                                  arr.load_terms(), arr.empty_watchlist())
+
+    def test_a_year_is_stored_once_per_vote_with_names_matched(self):
+        self.assertEqual(self.store(), (2, 0, 4, 1))
+        d = tuple(self.conn.execute(
+            "SELECT chamber, date, time, ayes, noes, source_url FROM ar_divisions "
+            "WHERE division_key='dip-vot-1839'").fetchone())
+        self.assertEqual(d, ("diputados", "2016-04-06", "15:37", 1, 2,
+                             "https://votaciones.hcdn.gob.ar/proxy/pdf/2016/134OT01_03_R02.pdf"))
+        votes = sorted(tuple(r) for r in self.conn.execute(
+            "SELECT member_key, position FROM ar_votes WHERE division_key='dip-vot-1839'"))
+        # The lost Ñ ('NUEZ') and the shorter given names match; two LOPEZ, MARIA: dropped.
+        self.assertEqual(votes, [("dip/HCDN1", "AFIRMATIVO"), ("dip/HCDN2", "NEGATIVO"),
+                                 ("dip/HCDN3", "NEGATIVO")])
+        exp = self.conn.execute("SELECT exp_keys FROM ar_divisions WHERE division_key='dip-vot-1900'").fetchone()[0]
+        self.assertIn("dip/12-PE-2016", exp)
+        read = self.conn.execute("SELECT payload FROM ar_reads WHERE read_key='vds-year/2016'").fetchone()[0]
+        self.assertIn("MIT", read)
+
+    def test_a_vote_another_route_holds_is_not_doubled(self):
+        self.conn.execute("INSERT INTO ar_divisions (division_key, chamber, date, time, first_seen, last_seen) "
+                          "VALUES ('dip-acta-1', 'diputados', '2016-04-06', '15:39', 'x', 'x')")
+        held = VDS.held_times(self.conn)
+        self.assertEqual(self.store(held)[:2], (1, 1))
+        self.assertIsNone(self.conn.execute("SELECT 1 FROM ar_divisions WHERE division_key='dip-vot-1839'").fetchone())
+        self.assertTrue(VDS.already_held({"2016-05-04": [VDS._minutes("2016-05-04", "21:11")]},
+                                         "2016-05-04 18:10:02"))      # a UTC reading, three hours out
+        self.assertFalse(VDS.already_held(held, "2016-04-06 16:00:00"))
+
+    def test_years_read_once(self):
+        self.assertEqual(VDS.years_to_read(self.conn, 2018), [2018, 2019])
+        self.store()
+        self.assertEqual(VDS.years_to_read(self.conn, 2016), [2017, 2018, 2019])
+
+    def test_lost_letters_match_in_argdatos_too(self):
+        roster = A.roster_index(self.conn)
+        self.assertEqual(AD.match_name("Nuñez, José Carlos", roster), "dip/HCDN2")
+        self.assertIsNone(AD.match_name("Lopez, Maria", roster))
+
+    def test_the_weekly_runs_it_on_the_mini_only(self):
+        job = open(os.path.join(ROOT, "jobs", "ar-weekly.sh"), encoding="utf-8").read()
+        self.assertIn("python3 tools/ar_votaciones_ds.py", job)
+        self.assertNotIn("hcdn", VDS.BASE)
+
+
+if __name__ == "__main__":
+    unittest.main()
