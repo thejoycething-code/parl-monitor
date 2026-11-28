@@ -53,6 +53,7 @@ Datenlizenz Deutschland - Namensnennung - 2.0; credited on the pages.
 from __future__ import annotations
 
 import csv
+import functools
 import io
 import re
 import unicodedata
@@ -100,6 +101,7 @@ def decode(raw):
         return raw.decode("cp1252")
 
 
+@functools.lru_cache(maxsize=None)
 def fold(name):
     """A Wahlkreis name for matching across elections: no case, accents, dashes or spaces."""
     name = unicodedata.normalize("NFD", (name or "").lower().replace("ß", "ss"))

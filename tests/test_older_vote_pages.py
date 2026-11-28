@@ -429,7 +429,8 @@ class NoJobBuildsTheOldPagesTests(unittest.TestCase):
     def test_the_deploy_builds_and_commits_the_four_through_the_shared_builder(self):
         with open(os.path.join(ROOT, "jobs", "deploy-tracker.sh"), encoding="utf-8") as fh:
             script = fh.read()
-        self.assertIn("python3 tools/make_country_votes.py ||", script)
+        # built side by side with the country editions since 28 November 2026
+        self.assertRegex(script, r"python3 tools/make_country_votes.py( \|\||\n)")
         with open(os.path.join(ROOT, ".github", "workflows", "deploy-tracker.yml"), encoding="utf-8") as fh:
             wf = fh.read()
         for cc in cv.ADAPTED:

@@ -789,9 +789,26 @@ def _seed_folder(seed, folder, sha, path, seed_cache, cache):
             if not os.path.exists(dst):
                 os.makedirs(os.path.dirname(dst), exist_ok=True)
                 shutil.copy2(os.path.join(src, rel), dst)
-    have = file_shas(path, cache)
-    return all(have.get(rel) == digest or (rel in before and rel in have)
-               for rel, digest in want.items())
+    # A clone or a copy of a seed file is that file's bytes: its sha is the
+    # seed's, recorded in this copy's stat cache instead of hashing the folder
+    # again (28 November 2026, Chris: "Do all 5": re-hashing each freshly
+    # copied 80,000-file day folder was about half the seed's time). A size
+    # that differs from the seed's means the copy did not happen: not current.
+    for rel, digest in want.items():
+        dst = os.path.join(path, rel)
+        if rel in before:
+            if not os.path.exists(dst):
+                return False
+            continue
+        try:
+            st, src_st = os.stat(dst), os.stat(os.path.join(src, rel))
+        except OSError:
+            return False
+        if st.st_size != src_st.st_size:
+            return False
+        if cache is not None:
+            cache[dst] = [st.st_size, st.st_mtime_ns, digest]
+    return True
 
 
 def pull(log=print, since_days=None, today=None, include=None, feeds=None, seed=None):

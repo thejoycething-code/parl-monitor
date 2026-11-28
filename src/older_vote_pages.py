@@ -72,6 +72,7 @@ import os
 import re
 import sqlite3
 
+from src import run_cache  # noqa: E402
 from src import country_edition as ce
 from src import country_votes as cv
 from src import member_profiles as mp
@@ -1010,6 +1011,7 @@ def _page(cc, today, b, members, divisions, cards, extra):
     return data
 
 
+@run_cache.cached("older_vote_pages.build", row_factory=sqlite3.Row)
 def build(conn, cc, today, config_dir=None, stance_path=None):
     """One older edition's vote page data, in src/country_votes.build's shape
     plus the template's generic sections. Read-only."""
