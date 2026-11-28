@@ -20,7 +20,13 @@ Party spells, as the source dates them: SP (5 December 2011 to 1 December 2019).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
+- abortion (Nationalrat): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 years ago; thin (only 1 evidence item on record)).
+- free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-09-25; weak (automatic verdict, not signed off)).
+- marriage and family (Nationalrat): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 years ago; thin (only 1 evidence item on record)).
+- religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-03-15; weak (automatic verdict, not signed off)).
+- sex-based rights (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-09-25; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-03-19; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ch-5ca-*.csv): 2 of these 6 rest on speech readings.
 
 ## Party history
 

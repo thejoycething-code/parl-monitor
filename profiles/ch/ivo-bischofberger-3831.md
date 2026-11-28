@@ -20,7 +20,9 @@ Party spells, as the source dates them: CVP (4 June 2007 to 2 June 2019).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
+- marriage and family (Ständerat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-09-28; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Ständerat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 years ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 2 rest on speech readings.
 
 ## Party history
 

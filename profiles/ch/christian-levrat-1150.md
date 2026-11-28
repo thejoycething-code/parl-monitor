@@ -21,7 +21,11 @@ Party spells, as the source dates them: SP (1 December 2003 to 1 October 2021).
 ## 5CA placement
 
 - conversion practices (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-12-18; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/ch-5ca-*.csv).
+- free speech and civil liberties (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-06-04; weak (automatic verdict, not signed off)).
+- marriage and family (Ständerat): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 years ago; consistent (2 items)).
+- religious freedom (Ständerat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-06-19; weak (automatic verdict, not signed off)).
+- sex-based rights (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-12-18; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 

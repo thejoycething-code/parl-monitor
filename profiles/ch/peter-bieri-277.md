@@ -20,7 +20,8 @@ Party spells, as the source dates them: CVP (23 January 1995 to 29 November 2015
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
+- surrogacy and embryology (Ständerat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 years ago; conflicting (2 items point the other way)).
+- From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 1 rest on speech readings.
 
 ## Party history
 

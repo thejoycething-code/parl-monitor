@@ -20,7 +20,11 @@ Party spells, as the source dates them: SP (1 December 2003 to 28 May 2018).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
+- free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-03-06; weak (automatic verdict, not signed off)).
+- marriage and family (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-09-18; weak (automatic verdict, not signed off)).
+- parental rights and education (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-05-03; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-09-29; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ch-5ca-*.csv).
 
 ## Party history
 

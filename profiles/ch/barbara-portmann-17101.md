@@ -19,9 +19,10 @@ Party spells, as the source dates them: glp (1 June 2026 to now).
 
 ## 5CA placement
 
-- marriage and family (Nationalrat): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 5 weeks ago; thin (only 1 evidence item on record)).
+- assisted dying (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-24; weak (automatic verdict, not signed off)).
+- marriage and family (Nationalrat): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 months ago; thin (only 1 evidence item on record)).
 - surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-09; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 2 rest on speech readings.
+- From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 3 rest on speech readings.
 
 ## Party history
 
@@ -61,7 +62,7 @@ Every vote:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 2 Oct 2026 | [ZEFIX-Personensuche und Transparenzregister (TJPG) - Stand der Umsetzung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264588) | 26.4588 | submitted by | free speech and civil liberties |
+| 2 Oct 2026 | [Zefix-Personensuche und Transparenzregister (TJPG). Stand der Umsetzung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264588) | 26.4588 | submitted by | free speech and civil liberties |
 
 ## Committees and groups (6)
 

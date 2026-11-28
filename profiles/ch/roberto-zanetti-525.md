@@ -21,7 +21,13 @@ Party spells, as the source dates them: SP (6 December 1999 to 30 November 2003)
 ## 5CA placement
 
 - conversion practices (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-12-18; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/ch-5ca-*.csv).
+- free speech and civil liberties (Ständerat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-06-04; weak (automatic verdict, not signed off)).
+- marriage and family (Ständerat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-21; weak (automatic verdict, not signed off)).
+- parental rights and education (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-14; weak (automatic verdict, not signed off)).
+- religious freedom (Ständerat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-06-19; weak (automatic verdict, not signed off)).
+- sex-based rights (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-12-18; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Ständerat): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 years ago; consistent (2 items)).
+- From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 7 rest on speech readings.
 
 ## Party history
 

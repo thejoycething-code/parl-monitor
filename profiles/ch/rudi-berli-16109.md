@@ -20,8 +20,8 @@ Party spells, as the source dates them: GRÜNE (1 December 2025 to now).
 ## 5CA placement
 
 - abortion (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-29; weak (automatic verdict, not signed off)).
-- assisted dying (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-19; weak (automatic verdict, not signed off)).
+- assisted dying (Nationalrat): **+** (with us): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-18; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/ch-5ca-*.csv).
 
@@ -34,7 +34,7 @@ Party spells, as the source dates them: GRÜNE (1 December 2025 to now).
 Recorded positions (47): “Ja” 27, “Nein” 17, “Nicht teilgenommen” 2, “Enthaltung” 1.
 By area (every vote): abortion: “Ja” 3, “Nein” 1; assisted dying: “Nein” 3, “Ja” 1; sex-based rights: “Ja” 7, “Nein” 2; parental rights and education: “Ja” 6, “Nein” 1, “Nicht teilgenommen” 1; free speech and civil liberties: “Ja” 4, “Enthaltung” 1, “Nein” 1, “Nicht teilgenommen” 1; religious freedom: “Ja” 1; marriage and family: “Nein” 9, “Ja” 7, “Nicht teilgenommen” 1; surrogacy and embryology: “Ja” 1; prostitution and trafficking: “Ja” 1, “Nicht teilgenommen” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 43 vote(s): with their party's majority 43, against it 0.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 4, against us 2 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 5, against us 3 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

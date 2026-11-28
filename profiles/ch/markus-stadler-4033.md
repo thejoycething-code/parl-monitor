@@ -11,16 +11,17 @@ Switzerland, Ständerat. From the parliamentary monitor's store; positions are a
 ## Length of service
 
 - **Last period ended:** 29 November 2015
-- **Periods:** 1 June 2010 to 29 November 2015 (Ständerat; FRAKTIONSLOS / M-E / GL)
+- **Periods:** 1 June 2010 to 29 November 2015 (Ständerat; M-E / FRAKTIONSLOS / GL)
 - **What the source covers:** every Nationalrat and Ständerat period since 1848 (MemberCouncilHistory). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: FRAKTIONSLOS (1 June 2010 to 4 December 2011); M-E (1 June 2010 to 4 December 2011); GL (5 December 2011 to 29 November 2015).
+Group spells, as the source dates them: M-E (1 June 2010 to 4 December 2011); FRAKTIONSLOS (1 June 2010 to 4 December 2011); GL (5 December 2011 to 29 November 2015).
 
 Party spells, as the source dates them: glp (1 June 2010 to 29 November 2015).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
+- marriage and family (Ständerat): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 years ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 1 rest on speech readings.
 
 ## Party history
 

@@ -33,13 +33,13 @@ Family & Education
 
 ### 🔒 Background / Context
 
-What: Aufrufe zu Hass und Gewalt aufgrund des Geschlechts müssen strafbar werden. Who: [CAMPAIGNER: who brought it]. The decision lies with the Nationalrat. Where it stands: Beratung in Kommission des Nationalrates abgeschlossen (last recorded event: 2026-11-20). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: Aufrufe zu Hass und Gewalt aufgrund des Geschlechts müssen strafbar werden. Who: [CAMPAIGNER: who brought it]. The decision lies with the Nationalrat. Where it stands: In Nationalrat geplant (last recorded event: 2026-11-23). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
 Path to victory: 66 with us, 102 against, 33 undecided or with no record (Nationalrat). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Aufrufe zu Hass und Gewalt aufgrund des Geschlechts müssen strafbar werden (21.516)
 - Who: [CAMPAIGNER: who brought it]; Nationalrat
-- Stage: Beratung in Kommission des Nationalrates abgeschlossen (2026-11-20)
+- Stage: In Nationalrat geplant (2026-11-23)
 - Next date: none published
 - 5CA summary: 66 with us, 102 against, 33 undecided or with no record (Nationalrat).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
@@ -97,7 +97,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 201; al
 
 ### 🔒 What is happening that we are responding to?
 
-2026-11-20: Aufrufe zu Hass und Gewalt aufgrund des Geschlechts müssen strafbar werden, stage 'Beratung in Kommission des Nationalrates abgeschlossen'.
+2026-11-23: Aufrufe zu Hass und Gewalt aufgrund des Geschlechts müssen strafbar werden, stage 'In Nationalrat geplant'.
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -163,8 +163,8 @@ Left blank at build time (rulebook cell 35).
 - Tier: B (open parliamentary data, the CH store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `21.516`, https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210516, areas 5 (sex-based rights), 7 (free speech and civil liberties).
 - Topic runner-up: Freedom.
-- Store takeaway: Parliamentary initiative 21.516, submitted by Arslan Sibel in the Nationalrat; status changed on 20 November 2026
-- Key dates: introduced 2021-12-15; last recorded event 2026-11-20; next none in the store (no Urgent proposed: news-only dates never trigger it).
+- Store takeaway: Parliamentary initiative 21.516, submitted by Arslan Sibel in the Nationalrat; status changed on 23 November 2026
+- Key dates: introduced 2021-12-15; last recorded event 2026-11-23; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-11-25; delivery 2026-12-16 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `21.516`. Add a `bill_directions` line (direction with/against, why) to config/ch_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc ch --confirm-direction 21.516 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
@@ -177,3 +177,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-11-21 tools/country_briefs.py drafted every cell
+- 2026-11-28 tools/country_briefs.py refreshed by the builder

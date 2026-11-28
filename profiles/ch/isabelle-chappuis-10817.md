@@ -19,11 +19,10 @@ Party spells, as the source dates them: M-E (4 December 2023 to now).
 
 ## 5CA placement
 
-- abortion (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-29; weak (automatic verdict, not signed off)).
-- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 16 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-24; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-20; weak (automatic verdict, not signed off)).
+- marriage and family (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-19; weak (automatic verdict, not signed off)).
+- parental rights and education (Nationalrat): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-13; weak (automatic verdict, not signed off)).
 - sex-based rights (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-06; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-09; weak (automatic verdict, not signed off)).
@@ -38,7 +37,7 @@ Party spells, as the source dates them: M-E (4 December 2023 to now).
 Recorded positions (199): “Ja” 142, “Nein” 51, “Enthaltung” 5, “Nicht teilgenommen” 1.
 By area (every vote): abortion: “Ja” 15, “Nein” 4; assisted dying: “Nein” 4, “Ja” 2, “Enthaltung” 1; conversion practices: “Enthaltung” 1; sex-based rights: “Ja” 23, “Nein” 9, “Enthaltung” 1; parental rights and education: “Ja” 12, “Nein” 4; free speech and civil liberties: “Ja” 14, “Nein” 3, “Enthaltung” 1, “Nicht teilgenommen” 1; religious freedom: “Ja” 11, “Nein” 3; marriage and family: “Ja” 91, “Nein” 24, “Enthaltung” 1; surrogacy and embryology: “Ja” 1; prostitution and trafficking: “Ja” 11, “Enthaltung” 1, “Nein” 1; organ donation: “Nein” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 193 vote(s): with their party's majority 185, against it 8.
-With us or against us, on the 26 recorded vote(s) with a verdict: with us 14, against us 12 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 47 recorded vote(s) with a verdict: with us 29, against us 18 (38 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -71,8 +70,8 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 30 Sep 2026 | [Agentenbasierte KI: Wer entscheidet für uns?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264335) | 26.4335 | submitted by | parental rights and education, free speech and civil liberties |
-| 14 Sep 2026 | [Intelligente Brillen und nicht erkennbare Erfassungstechnologien - rechtzeitig Rahmenbedingungen schaffen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264099) | 26.4099 | submitted by | free speech and civil liberties |
+| 30 Sep 2026 | [Agentenbasierte KI. Wer entscheidet für uns?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264335) | 26.4335 | submitted by | parental rights and education, free speech and civil liberties |
+| 14 Sep 2026 | [Intelligente Brillen und nicht erkennbare Erfassungstechnologien. Rechtzeitig Rahmenbedingungen schaffen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264099) | 26.4099 | submitted by | free speech and civil liberties |
 | 1 Jun 2026 | [Intelligente Brillen: eine neue Dimension des Voyeurismus. Ist das Schweizer Recht den Anforderungen gewachsen?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20263542) | 26.3542 | submitted by | free speech and civil liberties |
 | 20 Dec 2024 | [Schutz der kognitiven Integrität und der Denkfreiheit](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20240479) | 24.479 | submitted by | free speech and civil liberties |
 | 18 Dec 2024 | [Aktivierung der Fünften Schweiz für eine innovative nationale Widerstandsfähigkeit. Projekt Resint.ch](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244397) | 24.4397 | submitted by | free speech and civil liberties |

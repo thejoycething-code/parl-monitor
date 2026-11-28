@@ -11,16 +11,17 @@ Switzerland, Nationalrat. From the parliamentary monitor's store; positions are 
 ## Length of service
 
 - **Last period ended:** 23 November 2014
-- **Periods:** 6 December 1999 to 23 November 2014 (Nationalrat; V / BD / FRAKTIONSLOS)
+- **Periods:** 6 December 1999 to 23 November 2014 (Nationalrat; V / FRAKTIONSLOS / BD)
 - **What the source covers:** every Nationalrat and Ständerat period since 1848 (MemberCouncilHistory). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: V (6 December 1999 to 2 December 2007); BD (3 December 2007 to 4 December 2011); FRAKTIONSLOS (3 December 2007 to 4 December 2011); V (3 December 2007 to 4 December 2011); BD (5 December 2011 to 23 November 2014).
+Group spells, as the source dates them: V (6 December 1999 to 2 December 2007); FRAKTIONSLOS (3 December 2007 to 4 December 2011); V (3 December 2007 to 4 December 2011); BD (3 December 2007 to 23 November 2014).
 
 Party spells, as the source dates them: SVP (6 December 1999 to 4 December 2011); BDP (5 December 2011 to 23 November 2014).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
+- abortion (Nationalrat): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 years ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 1 rest on speech readings.
 
 ## Party history
 

@@ -20,9 +20,8 @@ Party spells, as the source dates them: SVP (20 March 2026 to now).
 ## 5CA placement
 
 - abortion (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-29; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-19; weak (automatic verdict, not signed off)).
-- parental rights and education (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/ch-5ca-*.csv).
 
@@ -35,7 +34,7 @@ Party spells, as the source dates them: SVP (20 March 2026 to now).
 Recorded positions (28): “Nein” 19, “Ja” 9.
 By area (every vote): abortion: “Nein” 3, “Ja” 1; assisted dying: “Nein” 2, “Ja” 1; sex-based rights: “Nein” 4, “Ja” 2; parental rights and education: “Nein” 7; free speech and civil liberties: “Nein” 4, “Ja” 1; marriage and family: “Ja” 4, “Nein” 2; surrogacy and embryology: “Nein” 1; prostitution and trafficking: “Nein” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 28 vote(s): with their party's majority 27, against it 1.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 2, against us 4 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 3, against us 5 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

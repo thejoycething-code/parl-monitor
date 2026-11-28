@@ -10,33 +10,33 @@ Switzerland, Ständerat. From the parliamentary monitor's store; positions are a
 
 ## Length of service
 
-- **Serving since:** 4 December 2023 (Ständerat; V / FRAKTIONSLOS; the current unbroken run of periods, as the source dates them)
+- **Serving since:** 4 December 2023 (Ständerat; FRAKTIONSLOS / V; the current unbroken run of periods, as the source dates them)
 - **Earlier periods:** 5 December 2011 to 29 November 2013 (Nationalrat; MCR)
 - **What the source covers:** every Nationalrat and Ständerat period since 1848 (MemberCouncilHistory). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: V (4 December 2023 to now); FRAKTIONSLOS (4 December 2023 to now).
+Group spells, as the source dates them: FRAKTIONSLOS (4 December 2023 to now); V (4 December 2023 to now).
 
 Party spells, as the source dates them: MCR (5 December 2011 to 29 November 2013); MCG (4 December 2023 to now).
 
 ## 5CA placement
 
-- abortion (Ständerat): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 14 years ago; thin (only 1 evidence item on record)).
-- assisted dying (Ständerat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 14 months ago; strong (recorded vote, signed reading)).
+- abortion (Ständerat): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 years ago; thin (only 1 evidence item on record)).
+- assisted dying (Ständerat): **+** (with us): from votes or bills a named person signed off (a vote, 14 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-09; weak (automatic verdict, not signed off)).
-- marriage and family (Ständerat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 16 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Ständerat): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 14 years ago; thin (only 1 evidence item on record)).
+- marriage and family (Ständerat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-04; weak (automatic verdict, not signed off)).
+- parental rights and education (Ständerat): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 years ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/ch-5ca-*.csv): 2 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: V (first 5 December 2023, last 2 October 2026).
+- Recorded at votes in the store: - (first 5 December 2011, last 27 November 2013); V (first 5 December 2023, last 2 October 2026).
 
-## Votes on our ground (102)
+## Votes on our ground (195)
 
-Recorded positions (102): “Ja” 60, “Nein” 32, “Enthaltung” 9, “Nicht teilgenommen” 1.
-By area (every vote): abortion: “Nein” 5, “Ja” 2; assisted dying: “Ja” 3; sex-based rights: “Nein” 6, “Ja” 5, “Enthaltung” 3; parental rights and education: “Ja” 2; free speech and civil liberties: “Ja” 6, “Enthaltung” 3, “Nein” 3; religious freedom: “Nicht teilgenommen” 1; marriage and family: “Ja” 46, “Nein” 28, “Enthaltung” 3; prostitution and trafficking: “Nein” 5, “Ja” 2, “Enthaltung” 1.
+Recorded positions (195): “Ja” 121, “Nein” 58, “Enthaltung” 9, “Nicht teilgenommen” 7.
+By area (every vote): abortion: “Nein” 5, “Ja” 4; assisted dying: “Ja” 6; sex-based rights: “Ja” 8, “Nein” 6, “Enthaltung” 3, “Nicht teilgenommen” 1; parental rights and education: “Ja” 26, “Nein” 14, “Nicht teilgenommen” 2; free speech and civil liberties: “Ja” 12, “Nein” 8, “Enthaltung” 3; religious freedom: “Ja” 3, “Nein” 2, “Nicht teilgenommen” 2; marriage and family: “Ja” 62, “Nein” 33, “Enthaltung” 3, “Nicht teilgenommen” 2; prostitution and trafficking: “Ja” 17, “Nein” 8, “Enthaltung” 1; organ donation: “Ja” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 91 vote(s): with their party's majority 66, against it 25.
-With us or against us, on the 18 recorded vote(s) with a verdict: with us 12, against us 6 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 27 recorded vote(s) with a verdict: with us 19, against us 8 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -44,8 +44,8 @@ The latest 20:
 |---|---|---|---|---|
 | 24 Sep 2026 | Enthaltung | V (at the vote) | [Abstimmung über die Motion; on: Geschlechtsspezifische Gewalt. Kein Opfer ohne Gerechtigkeit, kein Täter ohne Verurteilung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254224) | sex-based rights, tier 2 |
 | 24 Sep 2026 | Ja | V (at the vote) | [Abstimmung über die Motion; on: Gleichstellungsgesetz präzisieren](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20233238) · **against their party's majority** (derived from the roll call) | sex-based rights, tier 2 |
-| 19 Jun 2026 | Nein | V (at the vote) | [Schlussabstimmung; on: «Ja zu fairen Bundessteuern auch für Ehepaare - Diskriminierung der Ehe endlich abschaffen!». Volksinitiative](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250018) · bill's areas | marriage and family |
-| 4 Jun 2026 | Nein | V (at the vote) | [Art. 2; on: «Ja zu fairen Bundessteuern auch für Ehepaare - Diskriminierung der Ehe endlich abschaffen!». Volksinitiative](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250018) · bill's areas | marriage and family |
+| 19 Jun 2026 | Nein | V (at the vote) | [Schlussabstimmung; on: «Ja zu fairen Bundessteuern auch für Ehepaare - Diskriminierung der Ehe endlich abschaffen!». Volksinitiative](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250018) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
+| 4 Jun 2026 | Nein | V (at the vote) | [Art. 2; on: «Ja zu fairen Bundessteuern auch für Ehepaare - Diskriminierung der Ehe endlich abschaffen!». Volksinitiative](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250018) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 20 Mar 2026 | Ja | V (at the vote) | [Schlussabstimmung; on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: passing the final law that lets married people combine both surnames into a double-barrelled name (read by the free session judge) | marriage and family, tier 1 |
 | 16 Mar 2026 | Ja | V (at the vote) | [Abstimmung über alle noch offenen Bestimmungen; on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · **against their party's majority** (derived from the roll call) · their vote meant: backing the committee majority's wording, matching the National Council, for the remaining provisions of the double-surname marriage law (read by the free session judge) | marriage and family, tier 1 |
 | 10 Mar 2026 | Ja | V (at the vote) | [Abstimmung über die Motion; on: Häusliche Gewalt. Täterprävention und -monitoring verbessern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254558) | sex-based rights, tier 2 |
@@ -63,13 +63,14 @@ The latest 20:
 | 23 Sep 2025 | Nein | V (at the vote) | [Art. 160 (gilt auch für die Bestimmungen in der Klammer); on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · **against their party's majority** (derived from the roll call) · their vote meant: for the alternative wording of article 160 put forward by Michel as an individual proposal (read by the free session judge) | marriage and family, tier 1 |
 | 23 Sep 2025 | Ja | V (at the vote) | [Art. 160 (gilt auch für die Bestimmungen in der Klammer); on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · **against their party's majority** (derived from the roll call) · their vote meant: for the committee majority's wording of article 160 in the double-surnames marriage bill (read by the free session judge) | marriage and family, tier 1 |
 
-82 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+175 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 22 Dec 2023 | [Bekämpfung von Hassreden im Internet. Öffentliche Gelder sollten nicht zur Unterstützung anonymer Kommentare eingesetzt werden](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20234530) | 23.4530 | submitted by | free speech and civil liberties |
+| 12 Dec 2012 | [Sensibilisierung von Kindern und Jugendlichen für die Gefahren des Internets. Was macht der Bund?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20121113) | 12.1113 | submitted by | parental rights and education |
 
 ## Committees and groups (11)
 

@@ -20,27 +20,35 @@ Party spells, as the source dates them: SP (31 May 2010 to 17 December 2020).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
+- conversion practices (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-06-11; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-09-25; weak (automatic verdict, not signed off)).
+- parental rights and education (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-05-03; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-12-09; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-06-19; weak (automatic verdict, not signed off)).
+- sex-based rights (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-06-11; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-03-19; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ch-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: S (first 2 December 2019, last 17 December 2020).
+- Recorded at votes in the store: S (first 31 May 2010, last 17 December 2020).
 
-## Votes on our ground (49)
+## Votes on our ground (413)
 
-Recorded positions (49): “Ja” 34, “Nein” 12, “Nicht teilgenommen” 3.
-By area (every vote): abortion: “Ja” 1; gender medicine and children: “Ja” 8, “Nein” 2; conversion practices: “Ja” 5, “Nein” 1; sex-based rights: “Ja” 9, “Nein” 5, “Nicht teilgenommen” 1; parental rights and education: “Ja” 2; free speech and civil liberties: “Nein” 1; religious freedom: “Ja” 7, “Nein” 2; marriage and family: “Ja” 9, “Nein” 4; prostitution and trafficking: “Ja” 2; organ donation: “Nicht teilgenommen” 2, “Ja” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 46 vote(s): with their party's majority 46, against it 0.
+Recorded positions (413): “Ja” 251, “Nein” 137, “Nicht teilgenommen” 22, “Enthaltung” 3.
+By area (every vote): abortion: “Ja” 4, “Nein” 1; assisted dying: “Ja” 4; gender medicine and children: “Ja” 8, “Nein” 3; conversion practices: “Ja” 7, “Nein” 1; sex-based rights: “Ja” 45, “Nein” 16, “Nicht teilgenommen” 2; parental rights and education: “Ja” 29, “Nein” 28, “Nicht teilgenommen” 8; free speech and civil liberties: “Nein” 33, “Ja” 30, “Nicht teilgenommen” 2; religious freedom: “Nein” 18, “Ja” 16, “Nicht teilgenommen” 1; marriage and family: “Ja” 112, “Nein” 35, “Nicht teilgenommen” 3; surrogacy and embryology: “Nein” 8, “Ja” 6, “Enthaltung” 1; prostitution and trafficking: “Ja” 21, “Nein” 4, “Nicht teilgenommen” 1; organ donation: “Ja” 6, “Nicht teilgenommen” 5, “Enthaltung” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 388 vote(s): with their party's majority 385, against it 3.
+With us or against us, on the 43 recorded vote(s) with a verdict: with us 20, against us 23 (43 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 17 Dec 2020 | Nein | S (at the vote) | [Annahme der Motion; on: Steuerfreie Kinderzulagen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20193027) · bill's areas | marriage and family |
+| 17 Dec 2020 | Nein | S (at the vote) | [Annahme der Motion; on: Steuerfreie Kinderzulagen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20193027) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 17 Dec 2020 | Ja | S (at the vote) | [Antrag der Mehrheit (Folge geben); on: Lohngleichheit. Übermittlung der Analyseergebnisse an den Bund](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20200400) · bill's areas | sex-based rights |
 | 16 Dec 2020 | Ja | S (at the vote) | [Art. 30b Abs. 4; on: ZGB. Änderung des Geschlechts im Personenstandsregister](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20190081) · bill's areas | gender medicine and children |
 | 14 Dec 2020 | Ja | S (at the vote) | [Annahme des Postulates; on: Zugang zu Verhütung für alle garantieren](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20184228) · bill's areas | abortion |
-| 9 Dec 2020 | Ja | S (at the vote) | [Annahme der Motion; on: Ressourcen für einen effektiven Kampf gegen den Menschenhandel](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20193265) · bill's areas | prostitution and trafficking |
+| 9 Dec 2020 | Ja | S (at the vote) | [Annahme der Motion; on: Ressourcen für einen effektiven Kampf gegen den Menschenhandel](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20193265) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | prostitution and trafficking |
 | 9 Dec 2020 | Ja | S (at the vote) | [Art. 252 Abs. 2 (gilt auch für Gliederungstitel vor Art. 255, Art. 255 Randtitel, Art. 255a, Art. 256 Randtitel und Art. 259a ZGB, Art. 16…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130468) · their vote meant: for the committee majority's proposal (as the Council of States decided) on the text “Ehe für alle” (by rule, from the vote's wording and the bill) | conversion practices, sex-based rights, marriage and family, tier 1 |
 | 9 Dec 2020 | Ja | S (at the vote) | [Art. 252 Abs. 2 (gilt auch für Art. 255 Randtitel I, Art. 255a, Art. 256 Randtitel und Art. 24 Abs. 3 FMedG); on: Ehe für alle](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130468) · their vote meant: for the committee majority's proposal (as the Council of States decided) on the text “Ehe für alle” (by rule, from the vote's wording and the bill) | conversion practices, sex-based rights, marriage and family, tier 1 |
 | 7 Dec 2020 | Ja | S (at the vote) | [Art. 30b Abs. 4 Ziff. 1; on: ZGB. Änderung des Geschlechts im Personenstandsregister](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20190081) · bill's areas | gender medicine and children |
@@ -57,7 +65,7 @@ The latest 20:
 | 24 Sep 2020 | Ja | S (at the vote) | [Art. 30b, al. 1; on: ZGB. Änderung des Geschlechts im Personenstandsregister](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20190081) · bill's areas | gender medicine and children |
 | 24 Sep 2020 | Nein | S (at the vote) | [Art. 30b, al. 1; on: ZGB. Änderung des Geschlechts im Personenstandsregister](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20190081) · bill's areas | gender medicine and children |
 
-29 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+393 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 

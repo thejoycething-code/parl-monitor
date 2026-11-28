@@ -11,16 +11,21 @@ Switzerland, Nationalrat. From the parliamentary monitor's store; positions are 
 ## Length of service
 
 - **Last period ended:** 1 December 2019
-- **Periods:** 3 December 2007 to 1 December 2019 (Nationalrat; BD / FRAKTIONSLOS / V)
+- **Periods:** 3 December 2007 to 1 December 2019 (Nationalrat; FRAKTIONSLOS / V / BD)
 - **What the source covers:** every Nationalrat and Ständerat period since 1848 (MemberCouncilHistory). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: BD (3 December 2007 to 4 December 2011); FRAKTIONSLOS (3 December 2007 to 4 December 2011); V (3 December 2007 to 4 December 2011); BD (5 December 2011 to 1 December 2019).
+Group spells, as the source dates them: FRAKTIONSLOS (3 December 2007 to 4 December 2011); V (3 December 2007 to 4 December 2011); BD (3 December 2007 to 1 December 2019).
 
 Party spells, as the source dates them: SVP (3 December 2007 to 4 December 2011); BDP (5 December 2011 to 1 December 2019).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
+- free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-09-27; weak (automatic verdict, not signed off)).
+- marriage and family (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-03-07; weak (automatic verdict, not signed off)).
+- parental rights and education (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-05-03; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-03-15; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-09-29; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ch-5ca-*.csv).
 
 ## Party history
 

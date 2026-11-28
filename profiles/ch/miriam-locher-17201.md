@@ -20,9 +20,9 @@ Party spells, as the source dates them: SP (27 April 2026 to now).
 ## 5CA placement
 
 - abortion (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-29; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-19; weak (automatic verdict, not signed off)).
-- parental rights and education (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-24; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Nationalrat): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Nationalrat): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/ch-5ca-*.csv).
 
@@ -35,7 +35,7 @@ Party spells, as the source dates them: SP (27 April 2026 to now).
 Recorded positions (26): “Ja” 19, “Nein” 7.
 By area (every vote): abortion: “Ja” 3, “Nein” 1; assisted dying: “Nein” 2, “Ja” 1; sex-based rights: “Ja” 5, “Nein” 1; parental rights and education: “Ja” 7; free speech and civil liberties: “Ja” 4; marriage and family: “Nein” 3, “Ja” 2; surrogacy and embryology: “Ja” 1; prostitution and trafficking: “Ja” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 26 vote(s): with their party's majority 26, against it 0.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 4, against us 2 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 5, against us 2 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -70,7 +70,7 @@ The latest 20:
 |---|---|---|---|---|
 | 1 Oct 2026 | [Schwangerschaftsberatung, vertrauliche Geburt und die Zusammenarbeit öffentlicher Spitäler mit der SHMK](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264443) | 26.4443 | submitted by | abortion |
 | 30 Sep 2026 | [Griffige Regeln für Medfluencing. Gesundheits- und Konsumentenschutz auf sozialen Medien stärken](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264362) | 26.4362 | submitted by | parental rights and education, free speech and civil liberties |
-| 30 Sep 2026 | [ADHS und ASS: Wird der Einfluss der Bildschirmnutzung bei Diagnosen genügend berücksichtigt](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264342) | 26.4342 | submitted by | parental rights and education |
+| 30 Sep 2026 | [ADHS und ASS. Wird der Einfluss der Bildschirmnutzung bei Diagnosen genügend berücksichtigt?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264342) | 26.4342 | submitted by | parental rights and education |
 | 23 Sep 2026 | [Nihilistische Online-Netzwerke und ihr Handeln in der Schweiz](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264232) | 26.4232 | submitted by | prostitution and trafficking |
 | 17 Sep 2026 | [Rassismus, Sexismus und Diskriminierung im Schweizer Fussball und wer trägt die Verantwortung?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264183) | 26.4183 | submitted by | sex-based rights |
 | 18 Jun 2026 | [Ausmass, Ursachen und Handlungsbedarf bei geschlechterspezifischer Preisgestaltung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20263787) | 26.3787 | submitted by | sex-based rights |

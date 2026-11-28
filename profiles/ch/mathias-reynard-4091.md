@@ -20,23 +20,33 @@ Party spells, as the source dates them: SP (5 December 2011 to 31 May 2021).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
+- abortion (Nationalrat): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 years ago; thin (only 1 evidence item on record)).
+- conversion practices (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-12-18; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Nationalrat): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 years ago; thin (only 1 evidence item on record)).
+- marriage and family (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-05-31; weak (automatic verdict, not signed off)).
+- parental rights and education (Nationalrat): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 years ago; consistent (2 items)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-12-09; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-06-19; weak (automatic verdict, not signed off)).
+- sex-based rights (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-12-18; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Nationalrat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 years ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/ch-5ca-*.csv): 4 of these 9 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: S (first 2 December 2019, last 31 May 2021).
+- Recorded at votes in the store: S (first 5 December 2011, last 31 May 2021).
 
-## Votes on our ground (217)
+## Votes on our ground (540)
 
-Recorded positions (217): “Ja” 134, “Nein” 65, “Nicht teilgenommen” 17, “Entschuldigt” 1.
-By area (every vote): abortion: “Ja” 2; assisted dying: “Ja” 1; gender medicine and children: “Ja” 9, “Nein” 2, “Nicht teilgenommen” 1; conversion practices: “Ja” 6, “Nein” 1; sex-based rights: “Ja” 11, “Nein” 5, “Nicht teilgenommen” 3; parental rights and education: “Ja” 3; free speech and civil liberties: “Entschuldigt” 1, “Ja” 1; religious freedom: “Ja” 7, “Nein” 2, “Entschuldigt” 1; marriage and family: “Ja” 102, “Nein” 57; prostitution and trafficking: “Ja” 2; organ donation: “Nicht teilgenommen” 13, “Ja” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 199 vote(s): with their party's majority 199, against it 0.
+Recorded positions (540): “Ja” 324, “Nein” 184, “Nicht teilgenommen” 26, “Enthaltung” 5, “Entschuldigt” 1.
+By area (every vote): abortion: “Ja” 4, “Nicht teilgenommen” 1; assisted dying: “Ja” 5; gender medicine and children: “Ja” 9, “Nein” 2, “Nicht teilgenommen” 1; conversion practices: “Ja” 8, “Nein” 1; sex-based rights: “Ja” 45, “Nein” 16, “Nicht teilgenommen” 5; parental rights and education: “Ja” 30, “Nein” 30; free speech and civil liberties: “Nein” 32, “Ja” 26, “Nicht teilgenommen” 3, “Enthaltung” 1, “Entschuldigt” 1; religious freedom: “Ja” 17, “Nein” 15, “Entschuldigt” 1; marriage and family: “Ja” 189, “Nein” 82, “Nicht teilgenommen” 2, “Enthaltung” 1; surrogacy and embryology: “Nein” 8, “Ja” 5, “Enthaltung” 2; prostitution and trafficking: “Ja” 18, “Nein” 4, “Enthaltung” 1, “Nicht teilgenommen” 1; organ donation: “Nicht teilgenommen” 13, “Ja” 7, “Nein” 3, “Enthaltung” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 507 vote(s): with their party's majority 504, against it 3.
+With us or against us, on the 47 recorded vote(s) with a verdict: with us 21, against us 26 (47 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 31 May 2021 | Ja | S (at the vote) | [Annahme der Motion; on: Individualbesteuerung endlich auch in der Schweiz einführen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20193630) · bill's areas | marriage and family |
+| 31 May 2021 | Ja | S (at the vote) | [Annahme der Motion; on: Individualbesteuerung endlich auch in der Schweiz einführen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20193630) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 5 May 2021 | Nicht teilgenommen | S (at the vote) | [Annahme der Motion; on: Homo mensura. Der Mann, das Mass in Forschung und Medizin?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20193577) · bill's areas | gender medicine and children |
 | 5 May 2021 | Nicht teilgenommen | S (at the vote) | [Annahme der Motion; on: 24-Stunden-Beratungsangebot für von Gewalt betroffene Personen gemäss Istanbul-Konvention](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204452) · bill's areas | sex-based rights |
 | 5 May 2021 | Nicht teilgenommen | S (at the vote) | [Annahme der Motion; on: 24-Stunden-Beratungsangebot für von Gewalt betroffene Personen gemäss Istanbul-Konvention](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204451) · bill's areas | sex-based rights |
@@ -57,9 +67,9 @@ The latest 20:
 | 19 Mar 2021 | Ja | S (at the vote) | [Schlussabstimmung; on: Covid-19-Gesetz. Änderung und Zusatzkredit](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210016) | marriage and family, tier 2 |
 | 18 Mar 2021 | Ja | S (at the vote) | [Dringlichkeitsklausel; on: Covid-19-Gesetz. Änderung und Zusatzkredit](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210016) · bill's areas | marriage and family |
 
-197 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+520 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (14)
+## Bills and items on our ground they authored or introduced (29)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -74,9 +84,17 @@ The latest 20:
 | 20 Dec 2019 | [Menschenhandel. Bilanz und zukünftige Strategie](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20194588) | 19.4588 | submitted by | prostitution and trafficking |
 | 10 Dec 2019 | [Strafrechtliches Instrumentarium gegen häusliche Gewalt verstärken](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20194418) | 19.4418 | submitted by | sex-based rights |
 | 10 Dec 2019 | [Aktionsplan gegen häusliche Gewalt und Gewalt gegen Frauen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20194417) | 19.4417 | submitted by | sex-based rights, prostitution and trafficking |
+| 27 Sep 2019 | [Welche rechtlichen Ansprüche haben Frauen, die eine Fehlgeburt oder Totgeburt erlitten haben?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20194302) | 19.4302 | submitted by | abortion |
 | 19 Jun 2019 | [Gleicher Lohn für Frau und Mann. Ein griffiges Gesetz für die Mehrheit der Arbeitnehmenden tut not!](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20190453) | 19.453 | submitted by | sex-based rights |
 | 19 Jun 2019 | [Schwarze Liste für Unternehmen, die sich nicht an die Lohngleichheit von Frau und Mann halten](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20190452) | 19.452 | submitted by | sex-based rights |
 | 21 Mar 2019 | [Förderung des Zugangs zu Verhütungsmitteln für junge Menschen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20193197) | 19.3197 | submitted by | abortion |
+| 28 Sep 2018 | [Massnahmen zur Umsetzung der Empfehlungen des Uno-Kinderrechtsausschusses vom 4. Februar 2015](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20184045) | 18.4045 | submitted by | parental rights and education |
+| 28 Sep 2018 | [Menschenhandel. Zukunft der KSMM und Vorgehen der Schweiz](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20181066) | 18.1066 | submitted by | prostitution and trafficking |
+| 29 Nov 2017 | [Sexuelle Belästigung. Beweislast erleichtern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170501) | 17.501 | submitted by | sex-based rights |
+| 7 Jun 2017 | [Bekämpfung der Kinderarbeit. Rolle der Schweizer Unternehmen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20173398) | 17.3398 | submitted by | parental rights and education |
+| 16 Mar 2017 | [Belästigung im Alltag. Wie gedenkt der Bundesrat gegen diese Plage anzukämpfen?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20173150) | 17.3150 | submitted by | sex-based rights |
+
+9 earlier item(s) are in the store.
 
 ## Notes
 

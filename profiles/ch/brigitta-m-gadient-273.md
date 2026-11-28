@@ -11,10 +11,10 @@ Switzerland, Nationalrat. From the parliamentary monitor's store; positions are 
 ## Length of service
 
 - **Last period ended:** 4 December 2011
-- **Periods:** 23 January 1995 to 4 December 2011 (Nationalrat; V / BD / FRAKTIONSLOS)
+- **Periods:** 23 January 1995 to 4 December 2011 (Nationalrat; V / FRAKTIONSLOS / BD)
 - **What the source covers:** every Nationalrat and Ständerat period since 1848 (MemberCouncilHistory). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: V (23 January 1995 to 2 December 2007); BD (3 December 2007 to 4 December 2011); FRAKTIONSLOS (3 December 2007 to 4 December 2011); V (3 December 2007 to 4 December 2011).
+Group spells, as the source dates them: V (23 January 1995 to 2 December 2007); FRAKTIONSLOS (3 December 2007 to 4 December 2011); V (3 December 2007 to 4 December 2011); BD (3 December 2007 to 4 December 2011).
 
 Party spells, as the source dates them: SVP (23 January 1995 to 4 December 2011).
 

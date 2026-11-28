@@ -20,21 +20,25 @@ Party spells, as the source dates them: GPS (2 December 2019 to 3 December 2023)
 
 ## 5CA placement
 
+- conversion practices (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-12-01; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-03-19; weak (automatic verdict, not signed off)).
-- marriage and family (Ständerat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 20 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Ständerat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-12-11; weak (automatic verdict, not signed off)).
+- parental rights and education (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-14; weak (automatic verdict, not signed off)).
+- religious freedom (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-29; weak (automatic verdict, not signed off)).
 - sex-based rights (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-12-18; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-09-13; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/ch-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: G (first 5 December 2023, last 21 March 2025).
+- Recorded at votes in the store: G (first 2 December 2019, last 21 March 2025).
 
-## Votes on our ground (62)
+## Votes on our ground (133)
 
-Recorded positions (62): “Ja” 44, “Nein” 15, “Enthaltung” 1, “Entschuldigt” 1, “Nicht teilgenommen” 1.
-By area (every vote): abortion: “Ja” 6, “Nein” 1; assisted dying: “Ja” 1; sex-based rights: “Ja” 8, “Nein” 2; free speech and civil liberties: “Ja” 8, “Nein” 3; religious freedom: “Ja” 1; marriage and family: “Ja” 31, “Nein” 12, “Enthaltung” 1, “Entschuldigt” 1, “Nicht teilgenommen” 1; prostitution and trafficking: “Ja” 7, “Nein” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 51 vote(s): with their party's majority 50, against it 1.
-With us or against us, on the 11 recorded vote(s) with a verdict: with us 2, against us 9 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (133): “Ja” 85, “Nein” 28, “Nicht teilgenommen” 17, “Enthaltung” 2, “Entschuldigt” 1.
+By area (every vote): abortion: “Ja” 6, “Nein” 2; assisted dying: “Ja” 1; gender medicine and children: “Enthaltung” 1, “Nicht teilgenommen” 1; conversion practices: “Ja” 1, “Nicht teilgenommen” 1; sex-based rights: “Ja” 12, “Nein” 3, “Nicht teilgenommen” 1; parental rights and education: “Ja” 7, “Nein” 3; free speech and civil liberties: “Ja” 8, “Nein” 3; religious freedom: “Ja” 6, “Nein” 4, “Nicht teilgenommen” 1; marriage and family: “Ja” 48, “Nein” 15, “Nicht teilgenommen” 15, “Enthaltung” 1, “Entschuldigt” 1; surrogacy and embryology: “Ja” 1; prostitution and trafficking: “Ja” 8, “Nein” 2; organ donation: “Ja” 7.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 105 vote(s): with their party's majority 103, against it 2.
+With us or against us, on the 33 recorded vote(s) with a verdict: with us 16, against us 17 (29 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -52,7 +56,7 @@ The latest 20:
 | 4 Mar 2025 | Ja | G (at the vote) | [Abstimmung über das Eintreten; on: «Für eine zivilstandsunabhängige Individualbesteuerung (Steuergerechtigkeits-Initiative)». Volksinitiati…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20240026) · **watched** · **against us** (confirmed reading) · their vote meant: for the committee majority's proposal (Eintreten) on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…) (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 20 Dec 2024 | Ja | G (at the vote) | [Schlussabstimmung; on: Bundesgesetz über den elektronischen Identitätsnachweis und andere elektronische Nachweise](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20230073) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 | 18 Dec 2024 | Nein | G (at the vote) | [Abstimmung über die pa. Iv. 21.513, 21.514, 21.515, 21.516, 21.522 und 21.527; on: Aufrufe zu Hass und Gewalt aufgrund des Geschlechts müss…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210527) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: for the committee minority's proposal (Folge geben) (by rule, from the vote's wording and the bill) | sex-based rights, free speech and civil liberties, tier 1 |
-| 11 Dec 2024 | Ja | G (at the vote) | [Abstimmung über das Eintreten; on: Überführung der Anstossfinanzierung in eine zeitgemässe Lösung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210403) | marriage and family, tier 2 |
+| 11 Dec 2024 | Ja | G (at the vote) | [Abstimmung über das Eintreten; on: Überführung der Anstossfinanzierung in eine zeitgemässe Lösung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210403) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 11 Dec 2024 | Ja | G (at the vote) | [Gesamtabstimmung; on: Überführung der Anstossfinanzierung in eine zeitgemässe Lösung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210403) | marriage and family, tier 2 |
 | 11 Dec 2024 | Ja | G (at the vote) | [Art. 22 Abs. 4 AVIG; on: Überführung der Anstossfinanzierung in eine zeitgemässe Lösung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210403) | marriage and family, tier 2 |
 | 11 Dec 2024 | Ja | G (at the vote) | [Art. 18 Abs. 1 FLG; on: Überführung der Anstossfinanzierung in eine zeitgemässe Lösung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210403) | marriage and family, tier 2 |
@@ -61,7 +65,7 @@ The latest 20:
 | 11 Dec 2024 | Enthaltung | G (at the vote) | [Art. 24 Abs. 5 FamZG; on: Überführung der Anstossfinanzierung in eine zeitgemässe Lösung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210403) | marriage and family, tier 2 |
 | 11 Dec 2024 | Nein | G (at the vote) | [Art. 16a, 16b, 16c, 16d und 16e FamZG; on: Überführung der Anstossfinanzierung in eine zeitgemässe Lösung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210403) | marriage and family, tier 2 |
 
-42 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+113 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (3)
 

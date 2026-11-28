@@ -11,16 +11,20 @@ Switzerland, Ständerat. From the parliamentary monitor's store; positions are a
 ## Length of service
 
 - **Last period ended:** 1 December 2019
-- **Periods:** 3 December 2007 to 1 December 2019 (Ständerat; BD / FRAKTIONSLOS / V)
+- **Periods:** 3 December 2007 to 1 December 2019 (Ständerat; V / FRAKTIONSLOS / BD)
 - **What the source covers:** every Nationalrat and Ständerat period since 1848 (MemberCouncilHistory). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: BD (3 December 2007 to 4 December 2011); FRAKTIONSLOS (3 December 2007 to 4 December 2011); V (3 December 2007 to 4 December 2011); BD (5 December 2011 to 1 December 2019).
+Group spells, as the source dates them: V (3 December 2007 to 4 December 2011); FRAKTIONSLOS (3 December 2007 to 4 December 2011); BD (3 December 2007 to 1 December 2019).
 
 Party spells, as the source dates them: SVP (3 December 2007 to 4 December 2011); BDP (5 December 2011 to 1 December 2019).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
+- free speech and civil liberties (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-09-27; weak (automatic verdict, not signed off)).
+- marriage and family (Ständerat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 years ago; thin (only 1 evidence item on record)).
+- religious freedom (Ständerat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-09-26; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Ständerat): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 years ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/ch-5ca-*.csv): 2 of these 4 rest on speech readings.
 
 ## Party history
 

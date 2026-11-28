@@ -20,19 +20,26 @@ Party spells, as the source dates them: FDP-Liberale (5 December 2011 to 12 June
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
+- free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-09-27; weak (automatic verdict, not signed off)).
+- marriage and family (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-03-07; weak (automatic verdict, not signed off)).
+- parental rights and education (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-05-03; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-12-12; weak (automatic verdict, not signed off)).
+- sex-based rights (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-09-25; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-09-29; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ch-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RL (first 2 December 2019, last 11 June 2020).
+- Recorded at votes in the store: RL (first 5 December 2011, last 11 June 2020).
 
-## Votes on our ground (14)
+## Votes on our ground (337)
 
-Recorded positions (14): “Entschuldigt” 6, “Nein” 5, “Ja” 3.
-By area (every vote): conversion practices: “Entschuldigt” 4; sex-based rights: “Entschuldigt” 4, “Nein” 1; religious freedom: “Nein” 4, “Ja” 1; marriage and family: “Entschuldigt” 5; prostitution and trafficking: “Entschuldigt” 1; organ donation: “Ja” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
+Recorded positions (337): “Ja” 150, “Nein” 148, “Entschuldigt” 26, “Nicht teilgenommen” 11, “Enthaltung” 2.
+By area (every vote): abortion: “Ja” 2, “Nein” 1; assisted dying: “Ja” 2, “Nein” 2; conversion practices: “Entschuldigt” 4, “Ja” 1, “Nein” 1; sex-based rights: “Nein” 25, “Ja” 22, “Entschuldigt” 4, “Enthaltung” 1; parental rights and education: “Ja” 32, “Nein” 24, “Nicht teilgenommen” 1; free speech and civil liberties: “Ja” 29, “Entschuldigt” 15, “Nein” 15, “Nicht teilgenommen” 2; religious freedom: “Nein” 19, “Ja” 8, “Nicht teilgenommen” 1; marriage and family: “Nein” 59, “Ja” 43, “Entschuldigt” 9, “Nicht teilgenommen” 8, “Enthaltung” 1; surrogacy and embryology: “Ja” 9, “Nein” 5, “Entschuldigt” 1; prostitution and trafficking: “Ja” 15, “Nein” 7, “Entschuldigt” 1; organ donation: “Ja” 8, “Nein” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 296 vote(s): with their party's majority 269, against it 27.
+With us or against us, on the 31 recorded vote(s) with a verdict: with us 8, against us 23 (31 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -43,13 +50,21 @@ Every vote:
 | 11 Jun 2020 | Entschuldigt | RL (at the vote) | [Proposition de la majorité (entrer en matière); on: Ehe für alle](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130468) | conversion practices, sex-based rights, marriage and family, tier 1 |
 | 5 May 2020 | Entschuldigt | RL (at the vote) | [Proposition de la commission (adopter); on: Bei der familienergänzenden Kinderbetreuung sind alle in der Pflicht](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20203128) · bill's areas | marriage and family |
 | 5 Mar 2020 | Nein | RL (at the vote) | [Adopter le postulat; on: Umsetzung des Verfassungsauftrages zur Gleichstellung von Frau und Mann](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20183120) · bill's areas | sex-based rights |
-| 12 Dec 2019 | Nein | RL (at the vote) | [Vote sur l'ensemble; on: Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20190023) · their vote meant: for rejecting the bill (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 12 Dec 2019 | Nein | RL (at the vote) | [Vote sur l'ensemble; on: Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20190023) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: for rejecting the bill (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 12 Dec 2019 | Nein | RL (at the vote) | [Art. 3a. 3. Loi fédérale sur la coopération au développement et l'aide humanitaire internationales: art. 5, al. 2, let. f; on: Ja zum Verhü…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20190023) · their vote meant: for the committee minority's proposal (biffer) (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 12 Dec 2019 | Nein | RL (at the vote) | [Art. 3a. 2. Loi sur l'égalité: art. 14, al. 2, let. e; on: Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20190023) · their vote meant: for the committee minority's proposal (biffer) (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 12 Dec 2019 | Nein | RL (at the vote) | [Art. 3a. 1. Loi fédérale sur les étrangers et l'intégration: art. 58, al. 3; on: Ja zum Verhüllungsverbot. Volksinitiative und indirekter G…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20190023) · their vote meant: for the committee minority's proposal (biffer) (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 12 Dec 2019 | Ja | RL (at the vote) | [Entrer en matière; on: Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20190023) · their vote meant: for the committee majority's proposal (ne pas entrer en matière) on the text “Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
-| 10 Dec 2019 | Ja | RL (at the vote) | [Vote sur l'ensemble; on: Übereinkommen des Europarats gegen den Handel mit menschlichen Organen. Genehmigung und Umsetzung (Änderung des Tr…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20190047) · their vote meant: for adopting the text “Übereinkommen des Europarats gegen den Handel mit menschlichen Organen. Genehmigung und…” (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
+| 10 Dec 2019 | Ja | RL (at the vote) | [Vote sur l'ensemble; on: Übereinkommen des Europarats gegen den Handel mit menschlichen Organen. Genehmigung und Umsetzung (Änderung des Tr…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20190047) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: for adopting the text “Übereinkommen des Europarats gegen den Handel mit menschlichen Organen. Genehmigung und…” (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
 | 10 Dec 2019 | Ja | RL (at the vote) | [Art. 1; on: Übereinkommen des Europarats gegen den Handel mit menschlichen Organen. Genehmigung und Umsetzung (Änderung des Transplantation…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20190047) · their vote meant: for the committee majority's proposal (selon CF) on the text “Übereinkommen des Europarats gegen den Handel mit menschlichen Organen. Genehmigung und…” (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
+| 27 Sep 2019 | Ja | RL (at the vote) | [Votazione finale; on: Bundesgesetz über die Familienzulagen. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20180091) | marriage and family, tier 2 |
+| 27 Sep 2019 | Ja | RL (at the vote) | [Votazione finale; on: Bundesgesetz über elektronische Identifizierungsdienste](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20180049) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
+| 26 Sep 2019 | Nein | RL (at the vote) | [Accettare la mozione; on: Statistische Erfassung von "hate crimes" aufgrund von sexueller Orientierung, Geschlechtsidentität, Geschlechtsau…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20173667) · bill's areas · **against their party's majority** (derived from the roll call) | sex-based rights, free speech and civil liberties |
+| 18 Sep 2019 | Nein | RL (at the vote) | [Accettare la mozione; on: Keine Entwicklungshilfe bei Christenverfolgung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20183666) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 17 Sep 2019 | Ja | RL (at the vote) | [Art.. 13 (vale ancher per art. 13 cpv. 3, art. 14 cpv. 2 e 5, art. 15 cpv. 1 lett. g, k e l, art. 17, art. 19 cpv. 1 e 2, sezione 7 art. 25…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20180049) | free speech and civil liberties, tier 2 |
+| 17 Sep 2019 | Nicht teilgenommen | RL (at the vote) | [Ar. 13 (vale anche per art. 13 cpv. 3, art. 14 cpv. 2 e 5, art. 15 cpv. 1 lett. g, k e l, art. 17, art. 19 cpv. 1 e 2, sezione 7 art. 25, a…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20180049) | free speech and civil liberties, tier 2 |
+
+317 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

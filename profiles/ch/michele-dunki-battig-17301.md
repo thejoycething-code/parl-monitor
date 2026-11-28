@@ -20,9 +20,9 @@ Party spells, as the source dates them: SP (27 April 2026 to now).
 ## 5CA placement
 
 - abortion (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-29; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-19; weak (automatic verdict, not signed off)).
-- parental rights and education (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-24; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Nationalrat): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Nationalrat): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/ch-5ca-*.csv).
 
@@ -35,7 +35,7 @@ Party spells, as the source dates them: SP (27 April 2026 to now).
 Recorded positions (26): “Ja” 17, “Nein” 7, “Nicht teilgenommen” 2.
 By area (every vote): abortion: “Ja” 3, “Nein” 1; assisted dying: “Nein” 2, “Ja” 1; sex-based rights: “Ja” 5, “Nein” 1; parental rights and education: “Ja” 7; free speech and civil liberties: “Ja” 3, “Nicht teilgenommen” 1; marriage and family: “Nein” 3, “Ja” 2; surrogacy and embryology: “Ja” 1; prostitution and trafficking: “Ja” 1, “Nicht teilgenommen” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 24 vote(s): with their party's majority 24, against it 0.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 4, against us 2 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 5, against us 2 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -68,7 +68,7 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 29 Sep 2026 | [Femizide im Alter: Erreichen Prävention und Opferhilfe ältere Frauen?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264292) | 26.4292 | submitted by | assisted dying, sex-based rights |
+| 29 Sep 2026 | [Femizide im Alter. Erreichen Prävention und Opferhilfe ältere Frauen?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264292) | 26.4292 | submitted by | assisted dying, sex-based rights |
 | 23 Sep 2026 | [Digitale Gewalt gegen Kinder. Ist die Schweiz für Netzwerke wie "764" gerüstet?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264225) | 26.4225 | submitted by | assisted dying, free speech and civil liberties, prostitution and trafficking |
 | 19 Jun 2026 | [Ausgebürgert durch Heirat. Aufarbeitung und Wiedergutmachung für betroffene Schweizerinnen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20260433) | 26.433 | submitted by | marriage and family |
 | 17 Jun 2026 | [Restriktive Männlichkeitsbilder als Risiko für Gleichstellung und Gewaltprävention. Welche Lehren zieht der Bundesrat?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20263696) | 26.3696 | submitted by | sex-based rights |

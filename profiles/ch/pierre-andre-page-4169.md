@@ -20,25 +20,25 @@ Party spells, as the source dates them: SVP (30 November 2015 to now).
 ## 5CA placement
 
 - abortion (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-09-24; weak (automatic verdict, not signed off)).
-- conversion practices (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-05; weak (automatic verdict, not signed off)).
+- conversion practices (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-12-18; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-09-26; weak (automatic verdict, not signed off)).
-- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 16 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-09-21; weak (automatic verdict, not signed off)).
-- prostitution and trafficking (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-06-16; weak (automatic verdict, not signed off)).
+- marriage and family (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-09-17; weak (automatic verdict, not signed off)).
+- parental rights and education (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-25; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-25; weak (automatic verdict, not signed off)).
 - sex-based rights (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-05; weak (automatic verdict, not signed off)).
-- surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-09-22; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-03-19; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/ch-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: V (first 2 December 2019, last 2 October 2026).
+- Recorded at votes in the store: V (first 30 November 2015, last 2 October 2026).
 
-## Votes on our ground (502)
+## Votes on our ground (780)
 
-Recorded positions (502): “Nein” 249, “Ja” 190, “Präsident” 46, “Enthaltung” 9, “Entschuldigt” 5, “Nicht teilgenommen” 3.
-By area (every vote): abortion: “Nein” 16, “Ja” 4, “Präsident” 4, “Enthaltung” 1, “Entschuldigt” 1; assisted dying: “Nein” 5, “Präsident” 3, “Entschuldigt” 1, “Ja” 1; gender medicine and children: “Nein” 6, “Ja” 5, “Enthaltung” 1; conversion practices: “Ja” 5, “Nein” 2, “Enthaltung” 1; sex-based rights: “Nein” 39, “Ja” 15, “Präsident” 9, “Entschuldigt” 2, “Enthaltung” 1, “Nicht teilgenommen” 1; parental rights and education: “Nein” 22, “Präsident” 7, “Ja” 4, “Entschuldigt” 1; free speech and civil liberties: “Nein” 14, “Ja” 12, “Präsident” 7; religious freedom: “Nein” 15, “Ja” 12, “Entschuldigt” 1, “Nicht teilgenommen” 1, “Präsident” 1; marriage and family: “Nein” 149, “Ja” 132, “Präsident” 18, “Enthaltung” 5, “Nicht teilgenommen” 1; surrogacy and embryology: “Enthaltung” 1, “Ja” 1, “Nein” 1, “Präsident” 1; prostitution and trafficking: “Nein” 17, “Ja” 6, “Präsident” 2; organ donation: “Ja” 13, “Nein” 5, “Enthaltung” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 439 vote(s): with their party's majority 417, against it 22.
-With us or against us, on the 28 recorded vote(s) with a verdict: with us 20, against us 8 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (780): “Nein” 406, “Ja” 293, “Präsident” 46, “Nicht teilgenommen” 17, “Enthaltung” 13, “Entschuldigt” 5.
+By area (every vote): abortion: “Nein” 22, “Ja” 5, “Präsident” 4, “Enthaltung” 1, “Entschuldigt” 1, “Nicht teilgenommen” 1; assisted dying: “Nein” 5, “Präsident” 3, “Ja” 2, “Entschuldigt” 1; gender medicine and children: “Nein” 6, “Ja” 5, “Enthaltung” 2; conversion practices: “Ja” 5, “Nein” 3, “Enthaltung” 2; sex-based rights: “Nein” 82, “Ja” 31, “Präsident” 9, “Enthaltung” 2, “Entschuldigt” 2, “Nicht teilgenommen” 2; parental rights and education: “Nein” 40, “Ja” 13, “Präsident” 7, “Entschuldigt” 1; free speech and civil liberties: “Ja” 42, “Nein” 27, “Nicht teilgenommen” 7, “Präsident” 7, “Enthaltung” 1; religious freedom: “Ja” 27, “Nein” 22, “Enthaltung” 1, “Entschuldigt” 1, “Nicht teilgenommen” 1, “Präsident” 1; marriage and family: “Nein” 222, “Ja” 160, “Präsident” 18, “Enthaltung” 6, “Nicht teilgenommen” 1; surrogacy and embryology: “Nein” 5, “Ja” 4, “Enthaltung” 1, “Präsident” 1; prostitution and trafficking: “Nein” 25, “Ja” 10, “Nicht teilgenommen” 6, “Präsident” 2; organ donation: “Ja” 15, “Nein” 5, “Enthaltung” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 699 vote(s): with their party's majority 675, against it 24.
+With us or against us, on the 117 recorded vote(s) with a verdict: with us 69, against us 48 (110 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -65,13 +65,14 @@ The latest 20:
 | 30 Apr 2026 | Präsident | V (at the vote) | [Adopter le postulat; on: Die Ost-West-Bahnverbindung über den Jurasüdfuss stärken, ohne andere Verbindungen zu verschlechtern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20243483) · bill's areas | assisted dying |
 | 29 Apr 2026 | Präsident | V (at the vote) | [Adopter la motion; on: Für den Schutz werdender Mütter und ihrer ungeborenen Kinder gegen Ende der Schwangerschaft](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244492) · bill's areas | abortion |
 
-482 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+760 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 21 Sep 2021 | [Afghanische Asylsuchende. Verbindungen zu terroristischen und islamistischen Kreisen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20214047) | 21.4047 | submitted by | religious freedom |
+| 20 Sep 2017 | [Aufhebung des Verbots, eine religiöse Eheschliessung vor der Ziviltrauung durchzuführen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20173693) | 17.3693 | submitted by | marriage and family |
 
 ## Committees and groups (35)
 

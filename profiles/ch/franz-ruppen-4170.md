@@ -20,17 +20,25 @@ Party spells, as the source dates them: SVP (30 November 2015 to 30 April 2021).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
+- conversion practices (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-12-18; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-09-25; weak (automatic verdict, not signed off)).
+- marriage and family (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-03-10; weak (automatic verdict, not signed off)).
+- parental rights and education (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-05-03; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-06-19; weak (automatic verdict, not signed off)).
+- sex-based rights (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-12-18; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-03-19; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ch-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: V (first 2 December 2019, last 19 March 2021).
+- Recorded at votes in the store: V (first 30 November 2015, last 19 March 2021).
 
-## Votes on our ground (200)
+## Votes on our ground (364)
 
-Recorded positions (200): “Ja” 106, “Nein” 92, “Nicht teilgenommen” 2.
-By area (every vote): abortion: “Nein” 2; assisted dying: “Nein” 1; gender medicine and children: “Nein” 9, “Ja” 2; conversion practices: “Nein” 6, “Ja” 1; sex-based rights: “Nein” 12, “Ja” 5; parental rights and education: “Nein” 3; free speech and civil liberties: “Ja” 1, “Nein” 1; religious freedom: “Nein” 8, “Ja” 2; marriage and family: “Ja” 95, “Nein” 62, “Nicht teilgenommen” 1; prostitution and trafficking: “Nein” 1, “Nicht teilgenommen” 1; organ donation: “Ja” 2, “Nein” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 198 vote(s): with their party's majority 163, against it 35.
+Recorded positions (364): “Nein” 180, “Ja” 179, “Nicht teilgenommen” 4, “Enthaltung” 1.
+By area (every vote): abortion: “Nein” 2; assisted dying: “Nein” 1; gender medicine and children: “Nein” 9, “Ja” 2; conversion practices: “Nein” 7, “Ja” 1; sex-based rights: “Nein” 39, “Ja” 15; parental rights and education: “Nein” 11, “Ja” 7; free speech and civil liberties: “Ja” 30, “Nein” 14, “Nicht teilgenommen” 2, “Enthaltung” 1; religious freedom: “Nein” 14, “Ja” 12; marriage and family: “Ja” 113, “Nein” 102, “Nicht teilgenommen” 1; surrogacy and embryology: “Ja” 2, “Nein” 2; prostitution and trafficking: “Nein” 2, “Ja” 1, “Nicht teilgenommen” 1; organ donation: “Ja” 2, “Nein” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 359 vote(s): with their party's majority 323, against it 36.
+With us or against us, on the 44 recorded vote(s) with a verdict: with us 27, against us 17 (44 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,7 +65,14 @@ The latest 20:
 | 17 Mar 2021 | Ja | V (at the vote) | [Art. 3 Bst. e (gilt auch für Ziffer römisch II Abs. 14); on: Covid-19-Gesetz. Änderung und Zusatzkredit](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210016) · **against their party's majority** (derived from the roll call) | marriage and family, tier 2 |
 | 15 Mar 2021 | Ja | V (at the vote) | [Antrag der Mehrheit (keine Folge geben); on: Im Interesse der Rechtsstaatlichkeit, der Souveränität und der Neutralität der Schweiz die Cry…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20200403) · bill's areas | religious freedom |
 
-180 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+344 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 22 Mar 2019 | [Petition "Abtreibungsfolgen öffentlich machen". Ist der Bundesrat bereit, den Forderungen dieser Petition nachzukommen?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20193396) | 19.3396 | submitted by | abortion |
+| 15 Mar 2018 | [Eidgenössische Finanzkontrolle. Unglückliche Kommunikation und fragwürdige Personalie](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20183226) | 18.3226 | submitted by | religious freedom |
 
 ## Notes
 

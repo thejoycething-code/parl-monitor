@@ -19,13 +19,12 @@ Party spells, as the source dates them: M-E (4 December 2023 to now).
 
 ## 5CA placement
 
-- abortion (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-29; weak (automatic verdict, not signed off)).
-- assisted dying (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Nationalrat): **+** (with us): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-05; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 16 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
-- sex-based rights (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-05; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-20; weak (automatic verdict, not signed off)).
+- marriage and family (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-19; weak (automatic verdict, not signed off)).
+- parental rights and education (Nationalrat): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/ch-5ca-*.csv).
 
 ## Party history
@@ -37,7 +36,7 @@ Party spells, as the source dates them: M-E (4 December 2023 to now).
 Recorded positions (199): “Ja” 132, “Nein” 60, “Nicht teilgenommen” 4, “Enthaltung” 3.
 By area (every vote): abortion: “Ja” 13, “Nein” 5, “Nicht teilgenommen” 1; assisted dying: “Nein” 4, “Ja” 2, “Enthaltung” 1; conversion practices: “Nein” 1; sex-based rights: “Ja” 27, “Nein” 5, “Enthaltung” 1; parental rights and education: “Ja” 14, “Nein” 2; free speech and civil liberties: “Ja” 14, “Nein” 4, “Enthaltung” 1; religious freedom: “Ja” 10, “Nein” 3, “Nicht teilgenommen” 1; marriage and family: “Ja” 79, “Nein” 36, “Nicht teilgenommen” 1; surrogacy and embryology: “Nicht teilgenommen” 1; prostitution and trafficking: “Ja” 11, “Nein” 2; organ donation: “Nein” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 192 vote(s): with their party's majority 162, against it 30.
-With us or against us, on the 25 recorded vote(s) with a verdict: with us 15, against us 10 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 48 recorded vote(s) with a verdict: with us 32, against us 16 (39 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -70,7 +69,7 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 28 Sep 2026 | [Gewaltfreie Erziehung: Wie kohärent sind Zivilgesetzbuch und Strafgesetzbuch?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264272) | 26.4272 | submitted by | parental rights and education |
+| 28 Sep 2026 | [Gewaltfreie Erziehung. Wie kohärent sind Zivilgesetzbuch und Strafgesetzbuch?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264272) | 26.4272 | submitted by | parental rights and education |
 | 3 Jun 2026 | [Schutz von Minderjährigen vor den Gefahren, die mit den sozialen Medien verbunden sind. Welche Strategie will der Bundesrat verfolgen?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20263554) | 26.3554 | submitted by | parental rights and education, free speech and civil liberties |
 | 10 Mar 2026 | [Die psychophysische Entwicklung von Kindern ins Zentrum stellen. Die Nutzung von Smartphones unter 12 Jahren begrenzen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20263074) | 26.3074 | submitted by | parental rights and education |
 | 5 Mar 2025 | [Auftrag des Bundesrates an das EJPD, bis Ende 2026 eine Gesetzesvorlage auszuarbeiten, die internationale Adoptionen künftig verbietet](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20257098) | 25.7098 | submitted by | marriage and family |

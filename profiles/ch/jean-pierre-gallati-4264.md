@@ -20,7 +20,8 @@ Party spells, as the source dates them: SVP (2 December 2019 to 1 March 2020).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
+- religious freedom (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-12-12; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ch-5ca-*.csv).
 
 ## Party history
 
@@ -31,12 +32,13 @@ Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
 Recorded positions (7): “Nein” 4, “Nicht teilgenommen” 3.
 By area (every vote): religious freedom: “Nein” 4, “Nicht teilgenommen” 1; organ donation: “Nicht teilgenommen” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 12 Dec 2019 | Nein | V (at the vote) | [Vote sur l'ensemble; on: Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20190023) · their vote meant: for rejecting the bill (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 12 Dec 2019 | Nein | V (at the vote) | [Vote sur l'ensemble; on: Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20190023) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: for rejecting the bill (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 12 Dec 2019 | Nein | V (at the vote) | [Art. 3a. 3. Loi fédérale sur la coopération au développement et l'aide humanitaire internationales: art. 5, al. 2, let. f; on: Ja zum Verhü…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20190023) · their vote meant: for the committee minority's proposal (biffer) (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 12 Dec 2019 | Nein | V (at the vote) | [Art. 3a. 2. Loi sur l'égalité: art. 14, al. 2, let. e; on: Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20190023) · their vote meant: for the committee minority's proposal (biffer) (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 12 Dec 2019 | Nein | V (at the vote) | [Art. 3a. 1. Loi fédérale sur les étrangers et l'intégration: art. 58, al. 3; on: Ja zum Verhüllungsverbot. Volksinitiative und indirekter G…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20190023) · their vote meant: for the committee minority's proposal (biffer) (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |

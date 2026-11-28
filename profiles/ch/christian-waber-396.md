@@ -14,7 +14,7 @@ Switzerland, Nationalrat. From the parliamentary monitor's store; positions are 
 - **Periods:** 2 June 1997 to 31 August 2009 (Nationalrat; FRAKTIONSLOS / E / V)
 - **What the source covers:** every Nationalrat and Ständerat period since 1848 (MemberCouncilHistory). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: FRAKTIONSLOS (2 June 1997 to 5 December 1999); E (6 December 1999 to 2 December 2007); FRAKTIONSLOS (3 December 2007 to 31 August 2009); V (3 December 2007 to 31 August 2009).
+Group spells, as the source dates them: FRAKTIONSLOS (2 June 1997 to 5 December 1999); E (6 December 1999 to 2 December 2007); V (3 December 2007 to 31 August 2009); FRAKTIONSLOS (3 December 2007 to 31 August 2009).
 
 Party spells, as the source dates them: EDU (6 December 1999 to 31 August 2009).
 

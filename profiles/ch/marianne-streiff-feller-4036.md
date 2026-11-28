@@ -4,7 +4,7 @@ Switzerland, Nationalrat. From the parliamentary monitor's store; positions are 
 
 - **Party:** EVP; latest seen in the member list
 - **Constituency or region:** Bern
-- **Parliamentary group (latest):** M-E
+- **Parliamentary group (latest):** CEg
 - **Status:** not on the source's current list
 - **Source id:** `4036`
 
@@ -21,8 +21,10 @@ Party spells, as the source dates them: EVP (13 September 2010 to 27 November 20
 ## 5CA placement
 
 - abortion (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-06-08; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-09-21; weak (automatic verdict, not signed off)).
-- marriage and family (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-09-22; weak (automatic verdict, not signed off)).
+- assisted dying (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-06-08; weak (automatic verdict, not signed off)).
+- conversion practices (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-12-18; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-06-08; weak (automatic verdict, not signed off)).
+- marriage and family (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-09-30; weak (automatic verdict, not signed off)).
 - parental rights and education (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-09-21; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-06-16; weak (automatic verdict, not signed off)).
 - religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-06-16; weak (automatic verdict, not signed off)).
@@ -31,43 +33,43 @@ Party spells, as the source dates them: EVP (13 September 2010 to 27 November 20
 
 ## Party history
 
-- Recorded at votes in the store: M-E (first 2 December 2019, last 17 June 2022).
+- Recorded at votes in the store: CEg (first 13 September 2010, last 30 September 2011); CE (first 5 December 2011, last 25 September 2015); C (first 30 November 2015, last 27 September 2019); M-E (first 2 December 2019, last 30 September 2022).
 
-## Votes on our ground (303)
+## Votes on our ground (671)
 
-Recorded positions (303): “Ja” 196, “Nein” 100, “Enthaltung” 6, “Nicht teilgenommen” 1.
-By area (every vote): abortion: “Nein” 4, “Ja” 3; assisted dying: “Ja” 2, “Nein” 1; gender medicine and children: “Ja” 5, “Nein” 4, “Enthaltung” 3; conversion practices: “Nein” 6, “Ja” 1; sex-based rights: “Ja” 18, “Nein” 15, “Enthaltung” 1; parental rights and education: “Ja” 17, “Nein” 1; free speech and civil liberties: “Ja” 13, “Nein” 1; religious freedom: “Ja” 9, “Nein” 6, “Enthaltung” 1; marriage and family: “Ja” 124, “Nein” 64, “Nicht teilgenommen” 1; surrogacy and embryology: “Nein” 2, “Ja” 1; prostitution and trafficking: “Ja” 10, “Nein” 2; organ donation: “Ja” 9, “Nein” 8, “Enthaltung” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 295 vote(s): with their party's majority 225, against it 70.
-With us or against us, on the 13 recorded vote(s) with a verdict: with us 8, against us 5 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (671): “Ja” 441, “Nein” 200, “Enthaltung” 21, “Nicht teilgenommen” 7, “Entschuldigt” 2.
+By area (every vote): abortion: “Nein” 7, “Ja” 6, “Enthaltung” 1; assisted dying: “Ja” 6, “Nein” 1; gender medicine and children: “Ja” 5, “Nein” 5, “Enthaltung” 3; conversion practices: “Nein” 7, “Entschuldigt” 1, “Ja” 1; sex-based rights: “Ja” 55, “Nein” 25, “Enthaltung” 2, “Entschuldigt” 2; parental rights and education: “Ja” 63, “Nein” 27, “Enthaltung” 1; free speech and civil liberties: “Ja” 56, “Nein” 20, “Entschuldigt” 2, “Enthaltung” 1; religious freedom: “Ja” 22, “Nein” 15, “Enthaltung” 4, “Nicht teilgenommen” 1; marriage and family: “Ja” 215, “Nein” 88, “Enthaltung” 6, “Nicht teilgenommen” 5; surrogacy and embryology: “Nein” 12, “Enthaltung” 3, “Ja” 3; prostitution and trafficking: “Ja” 34, “Nein” 4, “Nicht teilgenommen” 1; organ donation: “Ja” 18, “Nein” 9, “Enthaltung” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 635 vote(s): with their party's majority 500, against it 135.
+With us or against us, on the 70 recorded vote(s) with a verdict: with us 44, against us 26 (70 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 17 Jun 2022 | Nein | M-E (at the vote) | [Antrag der Mehrheit (keine Folge geben); on: 0,1 Prozent des BIP für den Schutz vor geschlechtsspezifischer Gewalt](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20212043) · bill's areas · **against their party's majority** (derived from the roll call) | sex-based rights |
-| 16 Jun 2022 | Nein | M-E (at the vote) | [Annahme der Motion; on: Kopftuchverbot an den Schaltern der Bundesverwaltung und der vom Bund beherrschten Betriebe](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204209) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
-| 16 Jun 2022 | Nein | M-E (at the vote) | [Antrag der Kommission (keine Folge geben); on: Gleichstellung von Witwen und Witwern über 45 Jahren](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210512) · bill's areas | marriage and family |
-| 16 Jun 2022 | Nein | M-E (at the vote) | [Antrag der Mehrheit (keine Folge geben); on: Entschädigung für Opfer von Menschenhandel (Art. 182 StGB)](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210468) · bill's areas · **against their party's majority** (derived from the roll call) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: for the committee minority's proposal (Folge geben) (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
-| 16 Jun 2022 | Ja | M-E (at the vote) | [Antrag der Mehrheit und des Bundesrates (Anahme der Motion); on: Präventionskampagnen gegen Gewalt](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20214418) · bill's areas · their vote meant: for the committee majority's and the Federal Council's proposal (Anahme der Motion) on the text “Präventionskampagnen gegen Gewalt” (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
-| 15 Jun 2022 | Ja | M-E (at the vote) | [Antrag der Mehrheit (keine Folge geben); on: Den Laizismus in der Bundesverfassung verankern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210419) · bill's areas | religious freedom |
-| 15 Jun 2022 | Ja | M-E (at the vote) | [Eintreten (gilt auch für Entwurf 2); on: Gleichstellung der eingetragenen Partnerschaft und der Ehe im Einbürgerungsverfahren](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130418) · bill's areas | marriage and family, tier 2 |
-| 9 Jun 2022 | Enthaltung | M-E (at the vote) | [Annahme des Postulates; on: Forschung und Erkenntnisse über Fundamentalismus in Parallelgesellschaften](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20214304) · bill's areas | religious freedom |
-| 8 Jun 2022 | Ja | M-E (at the vote) | [Annahme der Motion; on: Schützen wir unsere Institutionen vor "Hate Speech"](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204357) · bill's areas · **against their party's majority** (derived from the roll call) | free speech and civil liberties |
-| 8 Jun 2022 | Ja | M-E (at the vote) | [Annahme der Motion; on: Menschen sind keine Ware. Nordisches Modell für die Schweiz (Sexkaufverbot)](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204216) · bill's areas · **against their party's majority** (derived from the roll call) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | prostitution and trafficking |
-| 8 Jun 2022 | Nein | M-E (at the vote) | [Annahme der Motion; on: Recht auf Schwangerschaftsabbruch. Eine bevormundende Gesetzgebung ändern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204140) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
-| 8 Jun 2022 | Ja | M-E (at the vote) | [Annahme der Motion; on: Nationale Strategie zur Bekämpfung der Cyber-Pädokriminalität](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204084) · bill's areas | prostitution and trafficking |
-| 8 Jun 2022 | Ja | M-E (at the vote) | [Annahme des Postulates; on: Evaluation der Revision der elterlichen Verantwortung nach Trennung oder Scheidung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20203972) · bill's areas · **against their party's majority** (derived from the roll call) | sex-based rights, parental rights and education, marriage and family |
-| 8 Jun 2022 | Ja | M-E (at the vote) | [Antrag der Mehrheit und des Bundesrates (Annahme des Postulates); on: Für ein Familiengericht](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20223380) · bill's areas | marriage and family |
-| 8 Jun 2022 | Nein | M-E (at the vote) | [Antrag der Mehrheit (Annahme der Motion); on: Alle Kinder ab Geburt rechtlich absichern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20223383) · bill's areas | marriage and family, surrogacy and embryology |
-| 8 Jun 2022 | Ja | M-E (at the vote) | [Antrag der Mehrheit (Anahme der Motion); on: Schaffung einer Datengrundlage zu Unterhaltsentscheiden im Familienrecht](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20214191) · bill's areas | parental rights and education, marriage and family |
-| 7 Jun 2022 | Enthaltung | M-E (at the vote) | [Annahme der Motion; on: Die Beachtung der Regeln der französischen Sprache ist wichtiger als Ideologie](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20213143) · bill's areas | sex-based rights |
-| 1 Jun 2022 | Ja | M-E (at the vote) | [Annahme des Postulates; on: Nationaler Aktionsplan gegen LGBTQ-feindliche "hate crimes"](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20203820) · bill's areas | sex-based rights, free speech and civil liberties |
-| 1 Jun 2022 | Nein | M-E (at the vote) | [Annahme des Postulates; on: Anders in die Institutionen der familienergänzenden Kinderbetreuung investieren](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20203806) · bill's areas | marriage and family |
-| 1 Jun 2022 | Ja | M-E (at the vote) | [Annahme der Motion; on: Statistik über Kinder, die Zeuginnen und Zeugen von häuslicher Gewalt sind](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20203772) · bill's areas | sex-based rights |
+| 30 Sep 2022 | Ja | M-E (at the vote) | [Schlussabstimmung; on: Verlängerung der Bundesbeiträge an die familienergänzende Kinderbetreuung bis Ende des Jahres 2024](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20220403) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
+| 30 Sep 2022 | Ja | M-E (at the vote) | [Schlussabstimmung; on: Bundesgesetz über die Familienzulagen in der Landwirtschaft. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20220018) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
+| 30 Sep 2022 | Ja | M-E (at the vote) | [Schlussabstimmung; on: Jugendschutz in den Bereichen Film und Videospiele. Bundesgesetz](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20200069) | parental rights and education, tier 2 |
+| 30 Sep 2022 | Ja | M-E (at the vote) | [Antrag der Mehrheit (Abschreibung); on: Kaufkraftbereinigte Familienzulagen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170483) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
+| 29 Sep 2022 | Ja | M-E (at the vote) | [Antrag Kommission (Annahme); on: Analyse der Standards im Bereich der schulischen Sexualaufklärung in der Schweiz](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20223877) · bill's areas · **against their party's majority** (derived from the roll call) | parental rights and education, prostitution and trafficking |
+| 29 Sep 2022 | Ja | M-E (at the vote) | [Antrag der Mehrheit (Annahme des Postulates); on: Bericht und Strategie zur Steigerung des Frauenanteils in Mint-Berufen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20223878) · bill's areas | sex-based rights |
+| 29 Sep 2022 | Ja | M-E (at the vote) | [Antrag der Kommission (Annahme des Postulates); on: Analyse der Standards im Bereich der schulischen Sexualaufklärung in der Schweiz](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20223877) · bill's areas · **against their party's majority** (derived from the roll call) | parental rights and education, prostitution and trafficking |
+| 29 Sep 2022 | Ja | M-E (at the vote) | [Ordnungsantrag Cottier auf Wiederholung der Abstimmung; on: Analyse der Standards im Bereich der schulischen Sexualaufklärung in der Schweiz](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20223877) · bill's areas | parental rights and education, prostitution and trafficking |
+| 27 Sep 2022 | Nein | M-E (at the vote) | [Annahme der Motion; on: Zugang zu Verhütungsmitteln für alle sicherstellen, auch während einer Krise](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20203998) · bill's areas | abortion |
+| 22 Sep 2022 | Ja | M-E (at the vote) | [Annahme des Postulates; on: Kindeswohl im Asyl- und Ausländerrecht](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204421) · bill's areas | parental rights and education |
+| 22 Sep 2022 | Ja | M-E (at the vote) | [Annahme der Motion; on: Krisenzentren gegen Gewalt](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20223334) · bill's areas | abortion |
+| 22 Sep 2022 | Ja | M-E (at the vote) | [Annahme der Motion; on: Krisenzentren gegen Gewalt](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20223333) · bill's areas | abortion |
+| 22 Sep 2022 | Ja | M-E (at the vote) | [Annahme des Postulates; on: Digitale Gewalt eindämmen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20223201) · bill's areas | free speech and civil liberties |
+| 22 Sep 2022 | Ja | M-E (at the vote) | [Art. 27a (gilt auch für den Ingress und Art. 4 Bst. e); on: Jugendschutz in den Bereichen Film und Videospiele. Bundesgesetz](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20200069) | parental rights and education, tier 2 |
+| 21 Sep 2022 | Ja | M-E (at the vote) | [Antrag der Mehrheit (keine Folge geben); on: Beitritt der Ehegattin oder des Ehegatten zum Mietvertrag einer Mieterin oder eines Mieters](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20200449) · bill's areas | marriage and family |
+| 14 Sep 2022 | Ja | M-E (at the vote) | [Art. 27a (gilt auch für Ingress und Art. 4 Bst. e); on: Jugendschutz in den Bereichen Film und Videospiele. Bundesgesetz](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20200069) · bill's areas | parental rights and education |
+| 14 Sep 2022 | Ja | M-E (at the vote) | [Art. 11 Bst. cbis (gilt auch für Art. 1, Art. 5 Bst. h und Art. 8 Abs. 2bis); on: Jugendschutz in den Bereichen Film und Videospiele. Bunde…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20200069) · bill's areas | parental rights and education |
+| 14 Sep 2022 | Ja | M-E (at the vote) | [Art. 10 Abs. 1 Bst. f; on: Jugendschutz in den Bereichen Film und Videospiele. Bundesgesetz](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20200069) · bill's areas | parental rights and education |
+| 14 Sep 2022 | Ja | M-E (at the vote) | [Art. 7 Abs. 2 Bst. a Ziff. 2; on: Jugendschutz in den Bereichen Film und Videospiele. Bundesgesetz](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20200069) · bill's areas · **against their party's majority** (derived from the roll call) | parental rights and education |
+| 12 Sep 2022 | Nein | M-E (at the vote) | [Annahme der Motion; on: Keine Besteuerung von Entschädigungen, die infolge einer Diskriminierung oder einer missbräuchlichen Kündigung empf…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204614) · bill's areas | sex-based rights |
 
-283 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+651 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (9)
+## Bills and items on our ground they authored or introduced (23)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -80,6 +82,19 @@ The latest 20:
 | 18 Jun 2020 | [Wird zur Organentnahme nach Herz-Kreislauf-Stillstand der Hirntod aktiv sichergestellt?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20203784) | 20.3784 | submitted by | organ donation |
 | 20 Dec 2019 | [Ist die Organentnahme nach einem Herz-Kreislauf-Stillstand legal?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20194569) | 19.4569 | submitted by | assisted dying, organ donation |
 | 21 Mar 2019 | [Ressourcen für einen effektiven Kampf gegen den Menschenhandel](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20193265) | 19.3265 | submitted by | prostitution and trafficking |
+| 19 Mar 2019 | [Bund finanziert Sexportale](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20193145) | 19.3145 | submitted by | prostitution and trafficking |
+| 13 Jun 2018 | [Erhöhung des Strafmasses für Menschenhandel](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20183527) | 18.3527 | submitted by | prostitution and trafficking |
+| 13 Jun 2018 | [Eigener Straftatbestand für Arbeitsausbeutung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20183526) | 18.3526 | submitted by | prostitution and trafficking |
+| 11 Jun 2018 | [Prävention gegen Loverboys in der Schweiz](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20183485) | 18.3485 | submitted by | free speech and civil liberties, prostitution and trafficking |
+| 30 Nov 2017 | [Überprüfung der Neuregelung der No-Touch-Time bei Organentnahmen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20171081) | 17.1081 | submitted by | organ donation |
+| 27 Feb 2017 | [Vorfälle bei der UNRWA. Zieht der Bundesrat Konsequenzen?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20175008) | 17.5008 | submitted by | religious freedom |
+| 17 Jun 2015 | [Zwangsprostitution im Asylwesen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20153592) | 15.3592 | submitted by | prostitution and trafficking |
+| 17 Jun 2015 | [Uno-Blauhelme im Visier](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20153590) | 15.3590 | submitted by | prostitution and trafficking |
+| 25 Sep 2014 | [Thematisierung der Religionsfreiheit in bilateralen und multilateralen Kontakten und Gremien](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20143824) | 14.3824 | submitted by | religious freedom |
+| 8 Sep 2014 | [Religiöse Minderheiten in Irak und in Syrien. Was unternimmt der Bundesrat?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20145300) | 14.5300 | submitted by | religious freedom |
+| 5 Jun 2014 | [Fehlstart der Stop-Aids-Kampagne 2014](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20143419) | 14.3419 | submitted by | parental rights and education, free speech and civil liberties, prostitution and trafficking |
+
+3 earlier item(s) are in the store.
 
 ## Notes
 

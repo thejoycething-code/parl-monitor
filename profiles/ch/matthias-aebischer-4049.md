@@ -21,25 +21,27 @@ Party spells, as the source dates them: SP (5 December 2011 to 3 March 2025).
 ## 5CA placement
 
 - abortion (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-09-24; weak (automatic verdict, not signed off)).
+- conversion practices (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-12; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-12-20; weak (automatic verdict, not signed off)).
-- marriage and family (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
-- parental rights and education (Nationalrat): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 12 years ago; thin (only 1 evidence item on record)).
-- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-06-16; weak (automatic verdict, not signed off)).
-- religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-06-16; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-12; weak (automatic verdict, not signed off)).
+- marriage and family (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-06-14; weak (automatic verdict, not signed off)).
+- parental rights and education (Nationalrat): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 years ago; thin (only 1 evidence item on record)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-25; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-29; weak (automatic verdict, not signed off)).
 - sex-based rights (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-06; weak (automatic verdict, not signed off)).
-- surrogacy and embryology (Nationalrat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 12 years ago; thin (only 1 evidence item on record)).
-- From the sheets (data/5ca/ch-5ca-*.csv): 2 of these 8 rest on speech readings.
+- surrogacy and embryology (Nationalrat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 years ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/ch-5ca-*.csv): 2 of these 10 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: S (first 2 December 2019, last 3 March 2025).
+- Recorded at votes in the store: S (first 5 December 2011, last 3 March 2025).
 
-## Votes on our ground (395)
+## Votes on our ground (832)
 
-Recorded positions (395): “Ja” 271, “Nein” 106, “Nicht teilgenommen” 17, “Enthaltung” 1.
-By area (every vote): abortion: “Ja” 16, “Nein” 3, “Nicht teilgenommen” 2; assisted dying: “Ja” 5; gender medicine and children: “Ja” 10, “Nein” 2; conversion practices: “Ja” 6, “Nein” 1, “Nicht teilgenommen” 1; sex-based rights: “Ja” 38, “Nein” 11, “Nicht teilgenommen” 6; parental rights and education: “Ja” 23, “Nein” 1; free speech and civil liberties: “Ja” 17, “Nein” 3; religious freedom: “Ja” 13, “Nein” 10, “Nicht teilgenommen” 2; marriage and family: “Ja” 160, “Nein” 79, “Nicht teilgenommen” 6; surrogacy and embryology: “Ja” 2, “Nicht teilgenommen” 1; prostitution and trafficking: “Ja” 18, “Nein” 4, “Enthaltung” 1; organ donation: “Ja” 17, “Nein” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 377 vote(s): with their party's majority 373, against it 4.
-With us or against us, on the 20 recorded vote(s) with a verdict: with us 4, against us 16 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (832): “Ja” 557, “Nein” 248, “Nicht teilgenommen” 25, “Enthaltung” 2.
+By area (every vote): abortion: “Ja” 26, “Nein” 4, “Nicht teilgenommen” 2; assisted dying: “Ja” 9, “Nein” 1; gender medicine and children: “Ja” 11, “Nein” 2; conversion practices: “Ja” 9, “Nein” 1, “Nicht teilgenommen” 1; sex-based rights: “Ja” 89, “Nein” 28, “Nicht teilgenommen” 9; parental rights and education: “Ja” 62, “Nein” 31; free speech and civil liberties: “Ja” 47, “Nein” 38, “Nicht teilgenommen” 2; religious freedom: “Ja” 27, “Nein” 26, “Nicht teilgenommen” 2; marriage and family: “Ja” 287, “Nein” 109, “Nicht teilgenommen” 8; surrogacy and embryology: “Ja” 12, “Nein” 8, “Nicht teilgenommen” 1; prostitution and trafficking: “Ja” 45, “Nein” 15, “Enthaltung” 1; organ donation: “Ja” 25, “Nein” 2, “Enthaltung” 1, “Nicht teilgenommen” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 804 vote(s): with their party's majority 797, against it 7.
+With us or against us, on the 99 recorded vote(s) with a verdict: with us 48, against us 51 (96 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -66,7 +68,14 @@ The latest 20:
 | 24 Sep 2024 | Nein | S (at the vote) | [Antrag der Mehrheit (Abschreibung); on: Für eine Übernahme der Arztkosten bei Schwangerschaftsabbrüchen vor der dreizehnten Woche](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20190308) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: for the committee minority's proposal (keine Abschreibung) (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 19 Sep 2024 | Ja | S (at the vote) | [Annahme des Postulates; on: Kennzeichnungspflicht für retuschierte Personenbilder](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20233620) · bill's areas | parental rights and education |
 
-375 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+812 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 27 Sep 2017 | [Radikalisierungstendenzen früher und besser bekämpfen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20173745) | 17.3745 | submitted by | religious freedom |
+| 27 Nov 2013 | [Harmonisierung des Schulwesens](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20134025) | 13.4025 | submitted by | parental rights and education |
 
 ## Notes
 

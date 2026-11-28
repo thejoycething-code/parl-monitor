@@ -19,28 +19,28 @@ Party spells, as the source dates them: FDP-Liberale (30 November 2015 to now).
 
 ## 5CA placement
 
-- abortion (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-29; weak (automatic verdict, not signed off)).
-- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
-- conversion practices (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-05; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 16 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
-- prostitution and trafficking (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-06-16; weak (automatic verdict, not signed off)).
+- assisted dying (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-24; weak (automatic verdict, not signed off)).
+- conversion practices (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-12; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-20; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-12; weak (automatic verdict, not signed off)).
+- marriage and family (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-19; weak (automatic verdict, not signed off)).
+- parental rights and education (Nationalrat): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-25; weak (automatic verdict, not signed off)).
 - religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-13; weak (automatic verdict, not signed off)).
-- sex-based rights (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-05; weak (automatic verdict, not signed off)).
+- sex-based rights (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-06; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/ch-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RL (first 2 December 2019, last 2 October 2026).
+- Recorded at votes in the store: RL (first 30 November 2015, last 2 October 2026).
 
-## Votes on our ground (502)
+## Votes on our ground (780)
 
-Recorded positions (502): “Ja” 272, “Nein” 217, “Nicht teilgenommen” 7, “Enthaltung” 6.
-By area (every vote): abortion: “Ja” 15, “Nein” 11; assisted dying: “Nein” 6, “Ja” 4; gender medicine and children: “Ja” 9, “Nein” 3; conversion practices: “Ja” 6, “Nein” 2; sex-based rights: “Ja” 33, “Nein” 31, “Enthaltung” 3; parental rights and education: “Nein” 24, “Ja” 9, “Nicht teilgenommen” 1; free speech and civil liberties: “Ja” 17, “Nein” 16; religious freedom: “Nein” 19, “Ja” 10, “Enthaltung” 1; marriage and family: “Ja” 185, “Nein” 112, “Nicht teilgenommen” 7, “Enthaltung” 1; surrogacy and embryology: “Ja” 2, “Nein” 2; prostitution and trafficking: “Nein” 14, “Ja” 10, “Enthaltung” 1; organ donation: “Ja” 15, “Nein” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 488 vote(s): with their party's majority 449, against it 39.
-With us or against us, on the 40 recorded vote(s) with a verdict: with us 8, against us 32 (31 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (780): “Ja” 399, “Nein” 359, “Enthaltung” 11, “Nicht teilgenommen” 11.
+By area (every vote): abortion: “Ja” 19, “Nein” 15; assisted dying: “Nein” 7, “Ja” 4; gender medicine and children: “Ja” 10, “Nein” 3; conversion practices: “Ja” 8, “Nein” 2; sex-based rights: “Ja” 64, “Nein” 61, “Enthaltung” 3; parental rights and education: “Nein” 39, “Ja” 21, “Nicht teilgenommen” 1; free speech and civil liberties: “Ja” 52, “Nein” 30, “Nicht teilgenommen” 2; religious freedom: “Nein” 29, “Ja” 21, “Enthaltung” 3; marriage and family: “Ja” 219, “Nein” 175, “Nicht teilgenommen” 9, “Enthaltung” 4; surrogacy and embryology: “Nein” 7, “Ja” 4; prostitution and trafficking: “Nein” 22, “Ja” 19, “Enthaltung” 1, “Nicht teilgenommen” 1; organ donation: “Ja” 18, “Nein” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 756 vote(s): with their party's majority 705, against it 51.
+With us or against us, on the 130 recorded vote(s) with a verdict: with us 35, against us 95 (121 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -67,9 +67,9 @@ The latest 20:
 | 30 Apr 2026 | Ja | RL (at the vote) | [Adopter le postulat; on: Die Ost-West-Bahnverbindung über den Jurasüdfuss stärken, ohne andere Verbindungen zu verschlechtern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20243483) · bill's areas | assisted dying |
 | 29 Apr 2026 | Nein | RL (at the vote) | [Adopter la motion; on: Für den Schutz werdender Mütter und ihrer ungeborenen Kinder gegen Ende der Schwangerschaft](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244492) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
 
-482 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+760 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (8)
+## Bills and items on our ground they authored or introduced (11)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -81,6 +81,9 @@ The latest 20:
 | 18 Mar 2022 | [Die Kosten der ärztlichen Beratungen im Zusammenhang mit einer Patientenverfügung sollen von der Krankenversicherung übernommen werden](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20220420) | 22.420 | submitted by | assisted dying |
 | 17 Dec 2020 | [Ist der internationale Reiseverkehr 2021 nur mit Impfnachweis wieder möglich?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204597) | 20.4597 | submitted by | free speech and civil liberties |
 | 15 Jun 2020 | [Patientenverfügungen fördern zur Stärkung der Selbstbestimmung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20203615) | 20.3615 | submitted by | assisted dying |
+| 16 Mar 2018 | [Wie reguliert das Völkerrecht den Cyberraum?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20183335) | 18.3335 | submitted by | free speech and civil liberties, religious freedom |
+| 13 Dec 2017 | [E-ID als vollwertige Alternative zu Identitätskarte und Pass](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20174089) | 17.4089 | submitted by | free speech and civil liberties |
+| 15 Jun 2017 | [E-ID. Jetzt!](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20173548) | 17.3548 | submitted by | free speech and civil liberties |
 
 ## Committees and groups (19)
 
