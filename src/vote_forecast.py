@@ -41,6 +41,8 @@ Pure Python: a few features, so Newton's method needs no numpy.
 
 from __future__ import annotations
 
+import bisect
+import json
 import math
 import re
 
@@ -52,6 +54,19 @@ PRIOR = 20.0                      # whipped: a member's record weighs as much as
 SHRINK = 2.0                      # our ground: the same, per issue (few votes each)
 TURN_SHRINK = 2.0                 # turnout: a member's record weighs as much as this many divisions at the House's rate
 EPS = 1e-6
+# SPEECHES (Chris, 28 November 2026: "Build speeches and stances as features"). A member's
+# words on our ground (the stance table's readings of their speeches, questions and
+# motions) enter one place only: a FREE vote by a member with no vote on the issue or its
+# area, as their own term. Measured on the backtest (docs/vote-forecast-backtest.md):
+#   - with a record, they add nothing: free votes 94.9% with or without them;
+#   - on whipped votes they mislead (the party line decides; readings on area 7 run the
+#     other way to the children's social media votes), and fed into the shared record
+#     term they cut whipped accuracy from 93.9% to 82%: so free votes only, own term;
+#   - with no record (each free vote replayed as a new question) they lift Division
+#     2428 from 65% of members right to 75%, and help on five of seven free divisions.
+# Shrink 1, 3 and 8 scored within a point of each other.
+SPEECH_SHRINK = 3.0               # a member's readings weigh as much as this many neutral ones
+SPEECH_KINDS = ("debate", "pq", "edm", "edm-signed")   # mp_events kinds that are words, not votes
 
 
 # -- data ---------------------------------------------------------------------------
@@ -70,6 +85,49 @@ def load(conn):
         if s:
             votes[did][mid] = (s, party)
     return {"divisions": divs, "votes": votes, "present": present}
+
+
+def load_speeches(conn):
+    """Each member's words on our ground, as scored onto the 5CA gradient: the stance
+    table's readings (+2 ally .. -2 opponent) of their speeches, written questions and
+    early day motions in mp_events. Never their votes: a vote is the thing forecast.
+    A reading of 0 (procedural, no stance shown) is left out.
+
+    {member: Speeches}; {} when the store has no ledger (a bare test store)."""
+    try:
+        rows = conn.execute(
+            "SELECT e.member_id, e.date, e.areas, s.stance FROM mp_events e JOIN stance s ON s.ref = e.ref "
+            "WHERE e.kind IN ({0}) AND s.stance IS NOT NULL AND s.stance != 0 AND e.date IS NOT NULL "
+            "ORDER BY e.member_id, e.date".format(",".join("?" * len(SPEECH_KINDS))), SPEECH_KINDS).fetchall()
+    except Exception:                       # no mp_events or stance table
+        return {}
+    by = {}
+    for m, date, areas, st in rows:
+        try:
+            got = tuple(int(a) for a in json.loads(areas or "[]"))
+        except (ValueError, TypeError):
+            got = ()
+        by.setdefault(m, []).append((date[:10], got, max(-2, min(2, int(st)))))
+    return {m: Speeches(evs) for m, evs in by.items()}
+
+
+class Speeches:
+    """One member's stance readings in date order, summed per area and overall, so the
+    lean on any date is two binary searches."""
+
+    def __init__(self, events):
+        self.idx = {}
+        for date, areas, st in events:
+            for key in set(areas) | {"*"}:
+                dates, sums = self.idx.setdefault(key, ([], [0.0]))
+                dates.append(date)
+                sums.append(sums[-1] + st / 2.0)
+
+    def lean(self, key, before=None):
+        """(shrunk mean in -1..1, readings) of readings dated before `before` (all if None)."""
+        dates, sums = self.idx.get(key, ((), (0.0,)))
+        i = bisect.bisect_left(dates, before) if before else len(dates)
+        return sums[i] / (i + SPEECH_SHRINK), i
 
 
 def lines(rows):
@@ -280,9 +338,10 @@ class Forecaster:
     vote_tracker issues: area) when they have no vote on the issue itself, so a
     new bill on end of life starts from the assisted suicide votes."""
 
-    def __init__(self, free_titles=(), areas=None):
+    def __init__(self, free_titles=(), areas=None, speeches=None):
         self.free_titles = tuple(free_titles)
         self.areas = dict(areas or {})
+        self.speeches = speeches or {}
         self.record, self.party_record, self.turn, self.turn_all = {}, {}, {}, {}
         self.train = {name: ([], []) for name in MODELS}
         self.free_train = []              # (features by model, y) of free votes, for recalibration
@@ -300,22 +359,48 @@ class Forecaster:
         prior = (pw + 1) / (pn + 2)
         return 2 * (w + SHRINK * prior) / (n + SHRINK) - 1, 2 * prior - 1, n
 
-    def features(self, m, party, issue, line_with_us):
+    def speech(self, m, issue, before=None):
+        """(lean on the issue's area, lean on all our ground, readings on the area), each
+        lean in -1..1 from the member's words before `before`; zeros without any."""
+        sp = self.speeches.get(m)
+        if sp is None:
+            return 0.0, 0.0, 0
+        area = self.areas.get(issue, self.areas.get(cluster(issue)))
+        s_area, n_area = sp.lean(area, before) if area is not None else (0.0, 0)
+        s_all, _ = sp.lean("*", before)
+        return s_area, s_all, n_area
+
+    def features(self, m, party, issue, line_with_us, before=None, blind=False):
         """{model: x}. line_with_us: +1 the party's line is our side, -1 not, 0 none known,
-        None a free vote."""
+        None a free vote. before: the speeches' cut-off date (the division's day, so a
+        Second Reading speech made that day does not count; None takes them all).
+
+        The member's lean on the issue, first that exists: their votes on the issue,
+        their votes on its area, their WORDS on its area, their party's record. blind
+        (backtest only) hides the member's votes on the issue and its area, as for a
+        question new to the House."""
         iss, area = self.keys(issue)
         m_iss, p_iss, n = self._shrunk(m, party, iss)
         if not n and area:
             m_a, p_a, n_a = self._shrunk(m, party, area)
             if n_a:
-                m_iss, p_iss = m_a, p_a
+                m_iss, p_iss, n = m_a, p_a, n_a
+        if blind:
+            m_iss, n = p_iss, 0
+        words = 0.0
+        if not n and self.speeches and line_with_us is None:     # free votes only (see SPEECH_SHRINK)
+            words = self.speech(m, issue, before)[0]
         m_all, p_all, _ = self._shrunk(m, party, "*")
         # A free vote has no line (None): the model then learns the member's record
         # apart from the whipped votes' line term, which is what made it the best on
         # free votes (95.0%, tallies within about a dozen votes; 27 November 2026).
         line_with_us = line_with_us or 0.0
-        return {"party": (p_iss, p_all), "member": (m_iss, m_all, p_iss, p_all),
-                "member+line": (m_iss, m_all, p_iss, p_all, line_with_us), "line": (line_with_us,)}
+        return {"party": (p_iss, p_all), "member": (m_iss, m_all, p_iss, p_all, words),
+                "member+line": (m_iss, m_all, p_iss, p_all, line_with_us, words), "line": (line_with_us,)}
+
+    def voted_on(self, m, issue):
+        """How many earlier signed votes the member has on the issue (cold start: 0)."""
+        return self.record.get((m, cluster(issue)), (0, 0))[1]
 
     def turnout(self, m, issue, landmark=False):
         """The member's chance of voting at all: their turnout on the issue's divisions
@@ -360,11 +445,12 @@ class Forecaster:
             return 0.0
         return 1.0 if line[party] == our_side else -1.0
 
-    def forecast(self, issue, our_side, title, roll, line=None, model="member"):
+    def forecast(self, issue, our_side, title, roll, line=None, model="member", before=None):
         """{member: chance they vote our side} for every member on the roll {member: party}."""
         free = self.is_free(title)
         line = line or {}
-        return {m: self.chance(model, self.features(m, party, issue, self.line_with_us(line, party, our_side, free))[model], free)
+        return {m: self.chance(model, self.features(m, party, issue, self.line_with_us(line, party, our_side, free),
+                                                    before)[model], free)
                 for m, party in roll.items()}
 
     def add(self, d, rows, roll, line):
@@ -373,7 +459,7 @@ class Forecaster:
         free = self.is_free(d["title"])
         staged = []
         for m, (side, party) in rows.items():
-            f = self.features(m, party, d["issue"], self.line_with_us(line, party, d["our_side"], free))
+            f = self.features(m, party, d["issue"], self.line_with_us(line, party, d["our_side"], free), d["date"])
             t = int(side == d["our_side"])
             staged.append((m, party, f, t))
         return staged
@@ -415,9 +501,9 @@ def by_day(signed):
     return days
 
 
-def history(data, signed, free_titles=(), areas=None, before=None):
+def history(data, signed, free_titles=(), areas=None, before=None, speeches=None):
     """A Forecaster fed every signed division dated before `before` (all if None)."""
-    f = Forecaster(free_titles, areas)
+    f = Forecaster(free_titles, areas, speeches)
     for date, todays in by_day(signed):
         if before and date >= before:
             break
@@ -429,11 +515,11 @@ def history(data, signed, free_titles=(), areas=None, before=None):
     return f
 
 
-def backtest_our_ground(data, signed, free_titles=(), min_train_days=2, areas=None):
+def backtest_our_ground(data, signed, free_titles=(), min_train_days=2, areas=None, speeches=None):
     """[result per scored division]: walk the signed divisions by day and forecast each
     day's from the days before it. A day's votes join the record only after the day
     is forecast, so divisions on the same day never inform each other."""
-    f = Forecaster(free_titles, areas)
+    f = Forecaster(free_titles, areas, speeches)
     results = []
     for n_day, (date, todays) in enumerate(by_day(signed)):
         if n_day >= min_train_days:
@@ -442,6 +528,8 @@ def backtest_our_ground(data, signed, free_titles=(), min_train_days=2, areas=No
         for d in todays:
             rows, roll = data["votes"][d["id"]], data["present"][d["id"]]
             line = lines(rows)
+            cold = [f.voted_on(m, d["issue"]) == 0 for m in rows]     # before this day's votes join the record
+            words = [f.speech(m, d["issue"], d["date"])[2] > 0 for m in rows]
             st = f.add(d, rows, roll, line)
             staged.append((d, st))
             if n_day < min_train_days:
@@ -450,13 +538,13 @@ def backtest_our_ground(data, signed, free_titles=(), min_train_days=2, areas=No
             ayes = sum(1 for s_, _ in rows.values() if s_ == AYE)
             res = {"id": d["id"], "date": d["date"], "title": d["title"], "issue": d["issue"], "free": free,
                    "our_side": d["our_side"], "voters": len(st), "with_us": sum(t for _, _, _, t in st),
-                   "passed": ayes > len(rows) - ayes, "models": {}}
+                   "passed": ayes > len(rows) - ayes, "models": {}, "cold": cold, "words": words}
             for name in MODELS:
                 p = [f.chance(name, x[name], free) for _, _, x, _ in st]
                 ex = turnout = 0.0
                 for m, party in roll.items():
                     pv = f.turnout(m, d["issue"])
-                    x = f.features(m, party, d["issue"], f.line_with_us(line, party, d["our_side"], free))[name]
+                    x = f.features(m, party, d["issue"], f.line_with_us(line, party, d["our_side"], free), d["date"])[name]
                     ex += pv * f.chance(name, x, free)
                     turnout += pv
                 res["models"][name] = {"p": p, "y": [t for _, _, _, t in st], "tally": sum(p),
@@ -467,14 +555,49 @@ def backtest_our_ground(data, signed, free_titles=(), min_train_days=2, areas=No
     return results
 
 
-def summary(results, model, subset=None):
-    """Scores over the scored divisions (subset: a predicate on a result)."""
+def backtest_cold(data, signed, free_titles=(), areas=None, speeches=None):
+    """[per free division {id, date, title, n, with_words: [accuracy, log loss, members with
+    words], without: [accuracy, log loss]}]: each free division forecast as if the question
+    were new to the House, every member's votes on the issue and its area hidden (as the
+    RSE or worship VAT bills are), from the divisions before its day; once with each
+    member's speeches on the area and once without (Chris, 28 November 2026: "Build
+    speeches and stances as features")."""
+    out = []
+    for d in signed:
+        if not is_free(d["title"], free_titles):
+            continue
+        row = {"id": d["id"], "date": d["date"], "title": d["title"]}
+        for label, sp in (("with_words", speeches), ("without", None)):
+            f = history(data, signed, free_titles, areas, before=d["date"], speeches=sp)
+            if not f.weights:
+                break
+            p, y, spoke = [], [], 0
+            for m, (side, party) in data["votes"][d["id"]].items():
+                p.append(f.chance("member", f.features(m, party, d["issue"], None, d["date"], blind=True)["member"], True))
+                y.append(int(side == d["our_side"]))
+                spoke += f.speech(m, d["issue"], d["date"])[2] > 0
+            sc = scores(p, y)
+            row[label] = [sc["accuracy"], sc["log_loss"]] + ([spoke] if label == "with_words" else [])
+            row["n"] = sc["n"]
+        if "without" in row:
+            out.append(row)
+    return out
+
+
+def summary(results, model, subset=None, members=None):
+    """Scores over the scored divisions (subset: a predicate on a result; members: a
+    result's per-vote flag list to keep only some votes, "cold" or "words")."""
     p, y = [], []
     right = 0
     rs = [r for r in results if subset is None or subset(r)]
     for r in rs:
-        p += r["models"][model]["p"]
-        y += r["models"][model]["y"]
+        keep = r.get(members) if members else None
+        pairs = zip(r["models"][model]["p"], r["models"][model]["y"])
+        if keep is not None:
+            pairs = [pt for pt, k in zip(pairs, keep) if k]
+        for q, t in pairs:
+            p.append(q)
+            y.append(t)
         tally = r["models"][model]["tally"]
         right += (tally > r["voters"] - tally) == (r["with_us"] > r["voters"] - r["with_us"])
     return dict(scores(p, y), divisions=len(rs), outcomes_right=right)

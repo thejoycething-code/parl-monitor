@@ -246,7 +246,8 @@ def build(conn, today, ledger, cfg=None, tracker=None, free_titles=None, seat_pa
     for t in tg:
         if t.get("area") is not None:
             areas.setdefault(t["issue"], t["area"])
-    fc = vf.history(data, signed, free_titles, areas)
+    words = vf.load_speeches(conn)          # free votes: an MP with no record starts from their speeches
+    fc = vf.history(data, signed, free_titles, areas, speeches=words)
     members = roll(conn)
     try:
         pm, seats = supporters(seat_path)
@@ -257,7 +258,8 @@ def build(conn, today, ledger, cfg=None, tracker=None, free_titles=None, seat_pa
     seat_of = seats_of(conn)
     for t in tg:
         got = forecast(fc, t, members, seats, norm)
-        rebuild = (lambda e, d, t=t: reconstruct(e, data, d, free_titles, areas, signed, t["our_side"], t["issue"], t["title"]))
+        rebuild = (lambda e, d, t=t: reconstruct(e, data, d, free_titles, areas, signed, t["our_side"], t["issue"], t["title"],
+                                                      speeches=words))
         entry = update_ledger(ledger, t, got, today, data, rebuild)
         record_pushes(entry, t, seats, norm)
         sends = None
@@ -423,14 +425,14 @@ def seats_of(conn):
     return {r[0]: r[1] or "" for r in conn.execute("SELECT id, seat FROM members")}
 
 
-def reconstruct(entry, data, division, free_titles, areas, signed, our_side, issue, title):
+def reconstruct(entry, data, division, free_titles, areas, signed, our_side, issue, title, speeches=None):
     """A forecast for a vote already in the store, made from the divisions before its
     day only (as the backtest does), for a send recorded after the fact."""
-    fc = vf.history(data, signed, free_titles, areas, before=division["date"])
+    fc = vf.history(data, signed, free_titles, areas, before=division["date"], speeches=speeches)
     roll = data["present"][division["id"]]
     free = fc.is_free(title)
     model = "member+line" if free else "member"
-    entry["members"] = {str(m): [round(fc.chance(model, fc.features(m, party, issue, fc.line_with_us({}, party, our_side, free))[model], free), 4),
+    entry["members"] = {str(m): [round(fc.chance(model, fc.features(m, party, issue, fc.line_with_us({}, party, our_side, free), division["date"])[model], free), 4),
                                  round(fc.turnout(m, issue, True), 4)] for m, party in roll.items()}
     entry["reconstructed"] = True
     return entry
