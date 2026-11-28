@@ -4918,7 +4918,7 @@
       "sha256": "3fd54cba99ff7deabe8eb9d4c7009e977a7d05b099d4f718f507f9ba8bec4b07"
     },
     "2026-11-28": {
-      "bytes": 398356536,
+      "bytes": 398495676,
       "feeds": [
         "at-agenda",
         "at-chamber",
@@ -4971,13 +4971,16 @@
         "pt-dar",
         "social-posts",
         "sv-rollcalls",
+        "us-division-brief",
+        "us-record",
+        "us-senate-record",
         "whatson"
       ],
-      "files": 19554,
-      "parts": 15,
+      "files": 19560,
+      "parts": 16,
       "published_by": "local",
-      "published_utc": "2026-11-28T05:57:14Z",
-      "sha256": "d9a2459281eac5d76bde33e536d8761d16abf91de3541d3f7d5b4c3e416a221e"
+      "published_utc": "2026-11-28T06:22:37Z",
+      "sha256": "83a48ad53b480ab77d52d314833a049d29ebd64a48a6d92034815f5df25b3d9e"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
