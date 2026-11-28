@@ -597,12 +597,13 @@ def acta_id(url):
     return re.sub(r"[^\w-]", "", stem) or None
 
 
-def store_division(conn, doc, header, positions, today, tax, wl):
+def store_division(conn, doc, header, positions, today, tax, wl, key=None):
     """ar_divisions + ar_votes, the Senate's shape, chamber 'diputados'.
-    Returns the division key."""
+    Returns the division key ('dip-acta-<acta id>' unless `key` is given:
+    tools/ar_votaciones_ds.py keys by the votaciones site's own id)."""
     arr = _rollcalls()
     ident = acta_id(doc["url"])
-    key = "dip-acta-{0}".format(ident)
+    key = key or "dip-acta-{0}".format(ident)
     own, areas = arr.classify_division(tax, wl, header["title"] or "",
                                        arr._bill_areas(conn, header["exp_keys"]))  # noqa: SLF001
     counts = header["counts"]

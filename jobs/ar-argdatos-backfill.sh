@@ -23,6 +23,10 @@ r=0
 python3 tools/ar_argdatos.py || r=$?
 if [ "$r" -eq 3 ]; then echo "  [gap] ar-argdatos recorded gaps; what it read is saved"
 elif [ "$r" -ne 0 ]; then rc=$r; fi
+r=0
+python3 tools/ar_votaciones_ds.py || r=$?
+if [ "$r" -eq 3 ]; then echo "  [gap] ar-votaciones-ds recorded gaps; what it read is saved"
+elif [ "$r" -ne 0 ]; then rc=$r; fi
 # The archive before the store; both merge, never clobber.
 python3 tools/raw_state.py --push || rc=1
 python3 tools/db_state.py --push || rc=1

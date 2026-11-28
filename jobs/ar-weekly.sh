@@ -212,6 +212,10 @@ fi
 # year not yet finished, 5 s apart; never hcdn.gob.ar. A gap never costs the run.
 if [ "${GITHUB_ACTIONS:-}" != "true" ]; then
   python3 tools/ar_argdatos.py || echo "  [gap] ar-argdatos recorded gaps or failed; the next weekly reads again"
+  # 2010 to May 2019 from votaciones-ar-datasets (MIT, a 2019 copy of the
+  # Chamber's votaciones site, raw.githubusercontent.com; tools/ar_votaciones_ds.py,
+  # 28 November 2026): each year once, after ArgentinaDatos, never doubling it.
+  python3 tools/ar_votaciones_ds.py || echo "  [gap] ar-votaciones-ds recorded gaps or failed; the next weekly reads again"
 fi
 # CONGRESS IN THE NEWS (19 November 2026, Chris: "News watch", tools/ar_news.py):
 # Parlamentario.com's RSS back to the newest stored headline, at most twelve
