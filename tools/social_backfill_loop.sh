@@ -28,7 +28,12 @@ for ((pass = 1; pass <= max; pass++)); do
   # notice if it starts answering, and X takes the rest of the time.
   read -r accts unread < <(cd "$CLONE" && python3 tools/social_posts.py --left 2>/dev/null) || true
   if [ "${accts:-1}" = 0 ]; then
-    export SOCIAL_READ="${SOCIAL_READ_BIG:-3450}" SOCIAL_READ_FB="${SOCIAL_READ_BIG_FB:-50}" JOB_TIMEOUT=7200
+    # Longer, quicker reading passes (28 November 2026, Chris: "find a much
+    # quicker way of doing the backfill"): 4 reads in flight, and up to 10
+    # three-minute waits when X refuses, so a pass reads its 10,000 instead
+    # of ending after 600 to 800 and paying 8 minutes of set-up and save.
+    export SOCIAL_READ="${SOCIAL_READ_BIG:-10000}" SOCIAL_READ_FB="${SOCIAL_READ_BIG_FB:-50}" JOB_TIMEOUT=7200 \
+      SOCIAL_WORKERS="${SOCIAL_WORKERS:-4}" SOCIAL_PAUSES="${SOCIAL_PAUSES:-10}"
     kind="reading"
   else
     export SOCIAL_READ="${SOCIAL_FIND_READ:-375}" SOCIAL_READ_FB="${SOCIAL_FIND_READ_FB:-25}" JOB_TIMEOUT=7200

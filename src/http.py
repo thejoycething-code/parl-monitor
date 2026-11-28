@@ -1222,6 +1222,29 @@ class HttpClient:
             _share_closed(self._breaker_file, host, reason)
         self._tell_at_exit()
 
+    def reopen_host(self, url_or_host):
+        """Open a host the breaker closed, after the caller has waited (28
+        November 2026: the social backfill pauses on X's refusals and goes
+        on, rather than ending the run). Only ever called after a pause; the
+        breaker itself never reopens a host. The job's shared file forgets
+        the host too, so a later step is not told it is closed."""
+        host = breaker_key(url_or_host) if "://" in url_or_host else url_or_host
+        b = self._breaker(host)
+        b.closed, b.in_a_row = None, 0
+        shared = self.__dict__.get("_breaker_file")
+        if shared:
+            try:
+                with _file_lock(shared):
+                    got = _read_shared(shared)
+                    if host in got:
+                        del got[host]
+                        tmp = "{0}.{1}.tmp".format(shared, os.getpid())
+                        with open(tmp, "w", encoding="utf-8") as fh:
+                            json.dump(got, fh, indent=1, sort_keys=True)
+                        os.replace(tmp, shared)
+            except OSError:
+                pass
+
     def note_skipped(self, url):
         """Count a request to a closed host that a wrapper refused before it
         reached this client (src/robots_guard: a host whose robots.txt
