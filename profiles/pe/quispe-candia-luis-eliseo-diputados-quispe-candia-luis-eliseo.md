@@ -21,17 +21,18 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 - Recorded at votes in the store: PBG (first 5 August 2026, last 17 November 2026).
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 23 Nov 2026 | PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA CONVIVENCIA ESCOLAR Y REGULA MEDIDAS PARA PREVENIR Y ATENDER LA VIOLENCIA EN LAS INSTITUCIONES EDU… | 00911-2026-2031-CD | author | parental rights and education |
 | 9 Sep 2026 | PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL NUMERAL 6 DEL ARTÍCULO 230 DEL CÓDIGO PROCESAL PENAL, MODIFICADO POR LA LEY 32130, PARA ESTABLECER… | 00173-2026-2031-CD | author | free speech and civil liberties |
 
 ## Attendance
 
 - **Plenary votes** (derived): cast a vote in 30 of 31 recorded vote(s) (1 absent), 2026-08-05 to 2026-11-17.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-11-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-11-27. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 
