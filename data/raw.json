@@ -4918,7 +4918,7 @@
       "sha256": "3fd54cba99ff7deabe8eb9d4c7009e977a7d05b099d4f718f507f9ba8bec4b07"
     },
     "2026-11-28": {
-      "bytes": 397583620,
+      "bytes": 397909230,
       "feeds": [
         "at-agenda",
         "at-chamber",
@@ -4973,11 +4973,11 @@
         "sv-rollcalls",
         "whatson"
       ],
-      "files": 18018,
-      "parts": 13,
+      "files": 18663,
+      "parts": 14,
       "published_by": "local",
-      "published_utc": "2026-11-28T04:57:01Z",
-      "sha256": "e84e130984623a249814601ddd064c2a79f156f504bee4f255b5ac1002cb56c8"
+      "published_utc": "2026-11-28T05:13:18Z",
+      "sha256": "e7576259ea6e67c7ddcba6f10023ca6c58b928249e52aaa2b889f7de61dd63cb"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
