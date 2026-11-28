@@ -19,16 +19,16 @@ Party spells, as the source dates them: La France Insoumise (LFI) (16 July 2024 
 
 ## 5CA placement
 
-- Column: **-** (against us): from the roll calls on our ground a named person signed off.
-- The grid's comment: MIXED RECORD: with us on ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report; against us on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed on the most recent, Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
+- Column: **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off.
+- The grid's comment: AUTOMATIC (20 with, 46 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only; MIXED RECORD: with us on ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report; against us on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Split evenly, so 0: read the acts, not the column; SHIFTING? their most recent vote (2026-09-17) went against us, after 4 of 7 earlier votes with; the column still follows the whole record.
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
 
-## Votes on our ground (509)
+## Votes on our ground (725)
 
-Recorded positions (509): “against” 241, “favor” 219, “abstention” 49.
-By area (every vote): abortion: “favor” 88, “against” 38, “abstention” 4; sex-based rights: “against” 43, “favor” 40, “abstention” 18; parental rights and education: “favor” 4, “against” 3; free speech and civil liberties: “against” 199, “favor” 128, “abstention” 44; religious freedom: “against” 89, “favor” 59, “abstention” 19; marriage and family: “favor” 8, “against” 6; surrogacy and embryology: “against” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 460 vote(s): with their party's majority 451, against it 9.
-With us or against us, on the 49 recorded vote(s) with a verdict: with us 16, against us 33 (41 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (725): “favor” 347, “against” 323, “abstention” 55.
+By area (every vote): abortion: “favor” 119, “against” 60, “abstention” 4; conversion practices: “favor” 2; sex-based rights: “against” 44, “favor” 42, “abstention” 18; parental rights and education: “favor” 16, “against” 6, “abstention” 1; free speech and civil liberties: “against” 248, “favor” 204, “abstention” 50; religious freedom: “against” 97, “favor” 65, “abstention” 19; marriage and family: “favor” 8, “against” 6; surrogacy and embryology: “against” 1, “favor” 1; prostitution and trafficking: “against” 1, “favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 670 vote(s): with their party's majority 660, against it 10.
+With us or against us, on the 74 recorded vote(s) with a verdict: with us 24, against us 50 (66 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,7 +55,7 @@ The latest 20:
 | 7 Oct 2026 | abstention | The Left (on the day, dated spells) | [Recommendation on EU-China political relations - A10-0237/2026 - Hilde Vautmans - § 1, après le point aw - Am 22; on: Recommendation on EU-…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-07-RCV_EN.html) | free speech and civil liberties, religious freedom |
 | 7 Oct 2026 | against | The Left (on the day, dated spells) | [Recommendation on EU-China political relations - A10-0237/2026 - Hilde Vautmans - § 1, point au/3: "ainsi qu’en mettant en œuvre une réform…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-07-RCV_EN.html) | free speech and civil liberties, religious freedom |
 
-489 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+705 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 

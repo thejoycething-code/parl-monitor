@@ -20,15 +20,15 @@ Party spells, as the source dates them: Fidesz-Magyar Polgári Szövetség-Keres
 ## 5CA placement
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
-- The grid's comment: MIXED RECORD: with us on SDG resolution (2026 High-Level Political Forum), Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor; against us on ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)). Placed on the most recent, ePrivacy derogation: final rejection proposal (Rule 68(4)) (2026-07-09): read the acts, not the column.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
+- The grid's comment: MIXED RECORD: with us on SDG resolution (2026 High-Level Political Forum), Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor; against us on ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)). Placed by the majority of votes; latest on that side ePrivacy derogation: final rejection proposal (Rule 68(4)) (2026-07-09): read the acts, not the column.
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
 
-## Votes on our ground (267)
+## Votes on our ground (383)
 
-Recorded positions (267): “favor” 111, “against” 103, “abstention” 53.
-By area (every vote): abortion: “favor” 18, “against” 11, “abstention” 8; assisted dying: “against” 2, “favor” 1; sex-based rights: “favor” 39, “against” 29, “abstention” 11; parental rights and education: “favor” 2; free speech and civil liberties: “against” 86, “favor” 84, “abstention” 45; religious freedom: “favor” 20, “against” 18, “abstention” 5; marriage and family: “favor” 8, “abstention” 1, “against” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 214 vote(s): with their party's majority 180, against it 34.
-With us or against us, on the 10 recorded vote(s) with a verdict: with us 4, against us 6 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (383): “against” 165, “favor” 159, “abstention” 59.
+By area (every vote): abortion: “against” 26, “favor” 24, “abstention” 9; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 2; sex-based rights: “favor” 40, “against” 31, “abstention” 11; parental rights and education: “against” 11, “favor” 5; free speech and civil liberties: “against” 121, “favor” 121, “abstention” 50; religious freedom: “favor” 21, “against” 18, “abstention” 5; marriage and family: “favor” 8, “abstention” 1, “against” 1; prostitution and trafficking: “favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 324 vote(s): with their party's majority 282, against it 42.
+With us or against us, on the 20 recorded vote(s) with a verdict: with us 11, against us 9 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,7 +55,7 @@ The latest 20:
 | 9 Jul 2026 | abstention | PfE (on the day, dated spells) | [Temporary derogation from the ePrivacy directive ∗∗∗II ∗∗∗II - C10-0178/2026 - Article 3, § 1, point a - Am 14; on: Temporary derogation fr…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-07-09-RCV_EN.html) | free speech and civil liberties, tier 1 |
 | 9 Jul 2026 | abstention | PfE (on the day, dated spells) | [Temporary derogation from the ePrivacy directive ∗∗∗II ∗∗∗II - C10-0178/2026 - Article 3, § 1, point a - Am 26 CP1= 31 CP1= 4 CP1=; on: Tem…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-07-09-RCV_EN.html) | free speech and civil liberties, tier 1 |
 
-247 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+363 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

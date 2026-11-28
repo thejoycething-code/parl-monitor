@@ -20,15 +20,15 @@ Party spells, as the source dates them: Rassemblement national (RN) (16 July 202
 ## 5CA placement
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
-- The grid's comment: MIXED RECORD: with us on SDG resolution (2026 High-Level Political Forum), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report, Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3). Placed on the most recent, Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2026-10-08): read the acts, not the column; against us, defying their group, on ePrivacy scanning derogation: fast-track request.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
+- The grid's comment: MIXED RECORD: with us on SDG resolution (2026 High-Level Political Forum), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report, Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3). Placed by the majority of votes; latest on that side Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2026-10-08): read the acts, not the column; against us, defying their group, on ePrivacy scanning derogation: fast-track request.
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
 
-## Votes on our ground (702)
+## Votes on our ground (814)
 
-Recorded positions (702): “favor” 400, “against” 227, “abstention” 75.
-By area (every vote): abortion: “favor” 107, “against” 46, “abstention” 31; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 24, “abstention” 15, “against” 14; sex-based rights: “favor” 90, “against” 41, “abstention” 24; parental rights and education: “favor” 27, “abstention” 20, “against” 15; free speech and civil liberties: “favor” 304, “against” 191, “abstention” 54; religious freedom: “favor” 125, “against” 43, “abstention” 19; marriage and family: “favor” 5; surrogacy and embryology: “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 625 vote(s): with their party's majority 594, against it 31.
-With us or against us, on the 67 recorded vote(s) with a verdict: with us 51, against us 16 (56 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (814): “favor” 461, “against” 267, “abstention” 86.
+By area (every vote): abortion: “favor” 118, “against” 54, “abstention” 34; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 24, “abstention” 15, “against” 14; sex-based rights: “favor” 91, “against” 42, “abstention” 24; parental rights and education: “favor” 27, “abstention” 20, “against” 15; free speech and civil liberties: “favor” 341, “against” 220, “abstention” 61; religious freedom: “favor” 138, “against” 45, “abstention” 20; marriage and family: “favor” 5; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 726 vote(s): with their party's majority 684, against it 42.
+With us or against us, on the 80 recorded vote(s) with a verdict: with us 62, against us 18 (69 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,12 +55,11 @@ The latest 20:
 | 8 Oct 2026 | against | PfE (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Considérant…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 8 Oct 2026 | favor | PfE (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Considérant…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 
-682 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+794 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (3)
+## Committees and groups (1)
 
 - **Committees:** Environment, Climate and Food Safety (ENVI) (Member, since 20 January 2025).
-- **Cross-party groups:** **Intergroup on Christians in the Middle East (Member, since 20 February 2025)** (on our ground: the Intergroup on Christians in the Middle East); Intergroup on the Welfare and Conservation of Animals (Member, since 8 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

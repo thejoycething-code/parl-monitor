@@ -20,15 +20,15 @@ Party spells, as the source dates them: Partido Popular (PP) (16 July 2024 to no
 ## 5CA placement
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
-- The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution; against us on ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed on the most recent, Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
+- The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution; against us on ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed by the majority of votes; latest on that side Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column.
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
 
-## Votes on our ground (444)
+## Votes on our ground (505)
 
-Recorded positions (444): “against” 260, “favor” 167, “abstention” 17.
-By area (every vote): abortion: “favor” 34, “against” 29, “abstention” 10; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 22, “favor” 20, “abstention” 10; sex-based rights: “against” 79, “favor” 54, “abstention” 10; parental rights and education: “favor” 28, “against” 23, “abstention” 10; free speech and civil liberties: “against” 240, “favor” 134, “abstention” 13; religious freedom: “against” 45, “favor” 17, “abstention” 4; marriage and family: “against” 7, “favor” 7, “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 427 vote(s): with their party's majority 411, against it 16.
-With us or against us, on the 59 recorded vote(s) with a verdict: with us 22, against us 37 (48 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (505): “against” 283, “favor” 204, “abstention” 18.
+By area (every vote): abortion: “favor” 34, “against” 29, “abstention” 10; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 22, “favor” 20, “abstention” 10; sex-based rights: “against” 79, “favor” 54, “abstention” 10; parental rights and education: “favor” 28, “against” 23, “abstention” 10; free speech and civil liberties: “against” 260, “favor” 162, “abstention” 14; religious freedom: “against” 49, “favor” 27, “abstention” 4; marriage and family: “against” 7, “favor” 7, “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 487 vote(s): with their party's majority 459, against it 28.
+With us or against us, on the 67 recorded vote(s) with a verdict: with us 24, against us 43 (56 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,12 +55,11 @@ The latest 20:
 | 16 Sep 2026 | favor | PPE (on the day, dated spells) | [Gender inequalities in health, specifically as regards gender-specific conditions - A10-0200/2026 - Billy Kelleher - Recital J/1: the text…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-09-16-RCV_EN.html) | abortion, conversion practices, sex-based rights, parental rights and education, free speech and civil liberties |
 | 16 Sep 2026 | favor | PPE (on the day, dated spells) | [Gender inequalities in health, specifically as regards gender-specific conditions - A10-0200/2026 - Billy Kelleher - Recital D; on: Gender…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-09-16-RCV_EN.html) | abortion, conversion practices, sex-based rights, parental rights and education, free speech and civil liberties |
 
-424 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+485 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (8)
+## Committees and groups (3)
 
 - **Committees:** Civil Liberties, Justice and Home Affairs (LIBE) (Substitute, since 19 July 2024); Constitutional Affairs (AFCO) (Substitute, since 15 July 2025); Women's Rights and Gender Equality (FEMM) (Substitute, since 19 July 2024).
-- **Cross-party groups:** Intergroup on Cancer and Rare Diseases (Member, since 27 January 2025); Intergroup on Cohesion Policy and Outermost Regions (Member, since 19 March 2025); Intergroup on European Cultural Heritage, Ways of Saint James and other European Cultural Routes (Member, since 29 January 2025); Intergroup on Sustainable Livestock (Member, since 31 January 2025); Intergroup on the Social Economy and Services of General Interest (Member, since 30 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

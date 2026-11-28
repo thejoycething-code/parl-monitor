@@ -20,23 +20,43 @@ Party spells, as the source dates them: Les Républicains (8 October 2026 to now
 
 ## 5CA placement
 
-- Column: **0** (not placed).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
+- Column: **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off.
+- The grid's comment: AUTOMATIC (4 with, 0 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
 
-## Votes on our ground (4)
+## Votes on our ground (221)
 
-Recorded positions (4): “favor” 4.
-By area (every vote): free speech and civil liberties: “favor” 3; surrogacy and embryology: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
+Recorded positions (221): “favor” 125, “against” 83, “abstention” 13.
+By area (every vote): sex-based rights: “favor” 7, “against” 2, “abstention” 1; parental rights and education: “favor” 8, “against” 3; free speech and civil liberties: “favor” 100, “against” 62, “abstention” 12; religious freedom: “favor” 10, “against” 3; surrogacy and embryology: “favor” 2; prostitution and trafficking: “favor” 1; organ donation: “against” 16, “favor” 7.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 208 vote(s): with their party's majority 179, against it 29.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 22 Oct 2026 | favor | PPE (on the day, dated spells) | [Cohesion policy in the EU’s eastern border regions: strengthening territorial resilience and cross-border cooperation - A10-0264/2026 - Jac…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-22-RCV_EN.html) | surrogacy and embryology |
-| 20 Oct 2026 | favor | PPE (on the day, dated spells) | [Transport: enforcement of passenger rights in the Union ∗∗∗I - A10-0136/2025 - Matteo Ricci - Accord provisoire - Am 172; on: Transport: en…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-20-RCV_EN.html) | free speech and civil liberties |
-| 20 Oct 2026 | favor | PPE (on the day, dated spells) | [Public interface connected to the Internal Market Information System for the declaration of posting of workers ∗∗∗I - A10-0162/2025 - Johan…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-20-RCV_EN.html) | free speech and civil liberties |
-| 20 Oct 2026 | favor | PPE (on the day, dated spells) | [Protection of adults: jurisdiction, applicable law, recognition and enforcement of measures and cooperation ∗∗∗I - A10-0128/2025 - Jana Too…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-20-RCV_EN.html) | free speech and civil liberties |
+| 26 Nov 2026 | favor | PPE (on the day, dated spells) | [Case of Paata Burchuladze and political prisoners under the Georgian Dream Regime - B10-0516/2026 - Proposition de résolution (ensemble du…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-26-RCV_EN.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties |
+| 26 Nov 2026 | favor | PPE (on the day, dated spells) | [Case of Paata Burchuladze and political prisoners under the Georgian Dream Regime - B10-0516/2026 - § 6 - Am 2; on: Case of Paata Burchulad…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-26-RCV_EN.html) | free speech and civil liberties |
+| 26 Nov 2026 | favor | PPE (on the day, dated spells) | [Case of Paata Burchuladze and political prisoners under the Georgian Dream Regime - B10-0516/2026 - § 1 - Am 1; on: Case of Paata Burchulad…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-26-RCV_EN.html) | free speech and civil liberties |
+| 26 Nov 2026 | favor | PPE (on the day, dated spells) | [Condemnation of pro-democracy activist and former lawmaker Au Kam San in Macao - B10-0521/2026 - Proposition de résolution (ensemble du tex…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-26-RCV_EN.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties |
+| 26 Nov 2026 | against | PPE (on the day, dated spells) | [Condemnation of pro-democracy activist and former lawmaker Au Kam San in Macao - B10-0521/2026 - § 4 - Am 2; on: Condemnation of pro-democr…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-26-RCV_EN.html) | free speech and civil liberties |
+| 26 Nov 2026 | against | PPE (on the day, dated spells) | [Condemnation of pro-democracy activist and former lawmaker Au Kam San in Macao - B10-0521/2026 - § 3 - Am 1; on: Condemnation of pro-democr…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-26-RCV_EN.html) | free speech and civil liberties |
+| 25 Nov 2026 | favor | PPE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Proposition d…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
+| 25 Nov 2026 | against | PPE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Après le cons…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
+| 25 Nov 2026 | favor | PPE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Considérant 3…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
+| 25 Nov 2026 | favor | PPE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Considérant 3…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
+| 25 Nov 2026 | against | PPE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Après le cons…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
+| 25 Nov 2026 | against | PPE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Après le cons…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
+| 25 Nov 2026 | against | PPE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Après le cons…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
+| 25 Nov 2026 | favor | PPE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Annexe I - Am…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
+| 25 Nov 2026 | favor | PPE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Après l'artic…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
+| 25 Nov 2026 | against | PPE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
+| 25 Nov 2026 | against | PPE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
+| 25 Nov 2026 | against | PPE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
+| 25 Nov 2026 | against | PPE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
+| 25 Nov 2026 | against | PPE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
+
+201 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

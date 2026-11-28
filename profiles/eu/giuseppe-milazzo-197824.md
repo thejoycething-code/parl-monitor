@@ -19,15 +19,16 @@ Party spells, as the source dates them: FRATELLI D' ITALIA (FdL) (16 July 2024 t
 
 ## 5CA placement
 
-- Column: **++** (with us, strongly): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
+- Column: **+** (with us): from the roll calls on our ground a named person signed off.
+- The grid's comment: NOT A CHAMPION: ++ needs 3 speeches, questions or motions/bills of their own on our side; this member has 0, so +.
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
 
-## Votes on our ground (243)
+## Votes on our ground (332)
 
-Recorded positions (243): “favor” 134, “against” 60, “abstention” 49.
-By area (every vote): abortion: “favor” 10, “against” 6, “abstention” 4; assisted dying: “favor” 2, “abstention” 1; sex-based rights: “favor” 56, “against” 20, “abstention” 16; parental rights and education: “against” 1, “favor” 1; free speech and civil liberties: “favor” 115, “against” 53, “abstention” 40; religious freedom: “favor” 62, “against” 22, “abstention” 9.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 193 vote(s): with their party's majority 188, against it 5.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (332): “favor” 159, “against” 117, “abstention” 56.
+By area (every vote): abortion: “against” 20, “favor” 17, “abstention” 5; assisted dying: “favor” 2, “abstention” 1; conversion practices: “against” 2; sex-based rights: “favor” 62, “against” 26, “abstention” 16; parental rights and education: “against” 9, “favor” 4, “abstention” 3; free speech and civil liberties: “favor” 123, “against” 82, “abstention” 43; religious freedom: “favor” 62, “against” 22, “abstention” 9; prostitution and trafficking: “favor” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 275 vote(s): with their party's majority 268, against it 7.
+With us or against us, on the 16 recorded vote(s) with a verdict: with us 14, against us 2 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,7 +55,7 @@ The latest 20:
 | 7 Oct 2026 | against | ECR (on the day, dated spells) | [Recommendation on EU-China political relations - A10-0237/2026 - Hilde Vautmans - § 1, point au/3: "ainsi qu’en mettant en œuvre une réform…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-07-RCV_EN.html) | free speech and civil liberties, religious freedom |
 | 7 Oct 2026 | against | ECR (on the day, dated spells) | [Recommendation on EU-China political relations - A10-0237/2026 - Hilde Vautmans - § 1, point au/2: "et en achevant l’union européenne de la…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-07-RCV_EN.html) | free speech and civil liberties, religious freedom |
 
-223 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+312 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 

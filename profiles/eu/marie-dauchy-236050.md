@@ -20,15 +20,15 @@ Party spells, as the source dates them: Rassemblement national (RN) (16 July 202
 ## 5CA placement
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
-- The grid's comment: MIXED RECORD: with us on SDG resolution (2026 High-Level Political Forum), Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on ePrivacy scanning derogation: fast-track request. Placed on the most recent, Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2026-10-08): read the acts, not the column; against us, defying their group, on ePrivacy scanning derogation: fast-track request.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
+- The grid's comment: MIXED RECORD: with us on SDG resolution (2026 High-Level Political Forum), Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on ePrivacy scanning derogation: fast-track request. Placed by the majority of votes; latest on that side Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2026-10-08): read the acts, not the column; against us, defying their group, on ePrivacy scanning derogation: fast-track request.
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
 
-## Votes on our ground (570)
+## Votes on our ground (772)
 
-Recorded positions (570): “favor” 308, “against” 195, “abstention” 67.
-By area (every vote): abortion: “favor” 92, “against” 41, “abstention” 31; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 24, “abstention” 15, “against” 14; sex-based rights: “favor” 74, “against” 35, “abstention” 24; parental rights and education: “favor” 27, “abstention” 20, “against” 15; free speech and civil liberties: “favor” 239, “against” 164, “abstention” 48; religious freedom: “favor” 111, “against” 38, “abstention” 17; surrogacy and embryology: “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 501 vote(s): with their party's majority 472, against it 29.
-With us or against us, on the 50 recorded vote(s) with a verdict: with us 38, against us 12 (47 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (772): “favor” 407, “against” 274, “abstention” 91.
+By area (every vote): abortion: “favor” 106, “against” 52, “abstention” 37; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 25, “abstention” 15, “against” 15; sex-based rights: “favor” 82, “against” 40, “abstention” 24; parental rights and education: “favor” 38, “abstention” 21, “against” 19; free speech and civil liberties: “favor” 296, “against” 222, “abstention” 64; religious freedom: “favor” 121, “against” 39, “abstention” 18; surrogacy and embryology: “abstention” 1, “against” 1; prostitution and trafficking: “favor” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 679 vote(s): with their party's majority 638, against it 41.
+With us or against us, on the 70 recorded vote(s) with a verdict: with us 54, against us 16 (67 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,7 +55,7 @@ The latest 20:
 | 8 Oct 2026 | against | PfE (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Considérant…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 8 Oct 2026 | favor | PfE (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Considérant…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 
-550 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+752 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (5)
 

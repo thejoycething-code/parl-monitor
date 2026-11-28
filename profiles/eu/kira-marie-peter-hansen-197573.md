@@ -19,16 +19,16 @@ Party spells, as the source dates them: Socialistisk Folkeparti (F) (16 July 202
 
 ## 5CA placement
 
-- Column: **+** (with us): from the roll calls on our ground a named person signed off.
-- The grid's comment: MIXED RECORD: with us on ePrivacy scanning derogation: fast-track request, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)); against us on SDG resolution (2026 High-Level Political Forum), Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor. Placed on the most recent, ePrivacy derogation: final rejection proposal (Rule 68(4)) (2026-07-09): read the acts, not the column.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
+- Column: **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off.
+- The grid's comment: AUTOMATIC (13 with, 31 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only; MIXED RECORD: with us on ePrivacy scanning derogation: fast-track request, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)); against us on SDG resolution (2026 High-Level Political Forum), Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor. Split evenly, so 0: read the acts, not the column; SHIFTING? their most recent vote (2026-07-09) went with us, after 4 of 7 earlier votes against; the column still follows the whole record.
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
 
-## Votes on our ground (405)
+## Votes on our ground (620)
 
-Recorded positions (405): “favor” 211, “against” 178, “abstention” 16.
-By area (every vote): abortion: “favor” 88, “against” 36, “abstention” 4; assisted dying: “favor” 2, “against” 1; sex-based rights: “against” 48, “favor” 48, “abstention” 5; parental rights and education: “against” 2; free speech and civil liberties: “against” 128, “favor” 123, “abstention” 9; religious freedom: “against” 76, “favor” 54, “abstention” 9; marriage and family: “against” 7, “favor” 7, “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 389 vote(s): with their party's majority 386, against it 3.
-With us or against us, on the 25 recorded vote(s) with a verdict: with us 7, against us 18 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (620): “favor” 338, “against” 261, “abstention” 21.
+By area (every vote): abortion: “favor” 117, “against” 60, “abstention” 4; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 2; sex-based rights: “favor” 55, “against” 53, “abstention” 5; parental rights and education: “favor” 12, “against” 4, “abstention” 2; free speech and civil liberties: “favor” 194, “against” 174, “abstention” 11; religious freedom: “against” 85, “favor” 61, “abstention” 9; marriage and family: “against” 7, “favor” 7, “abstention” 1; prostitution and trafficking: “abstention” 1, “favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 599 vote(s): with their party's majority 594, against it 5.
+With us or against us, on the 52 recorded vote(s) with a verdict: with us 17, against us 35 (44 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,7 +55,7 @@ The latest 20:
 | 9 Jul 2026 | against | Verts/ALE (on the day, dated spells) | [Temporary derogation from the ePrivacy directive ∗∗∗II ∗∗∗II - C10-0178/2026 - Article 3, § 1, point a - Am 14; on: Temporary derogation fr…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-07-09-RCV_EN.html) | free speech and civil liberties, tier 1 |
 | 9 Jul 2026 | favor | Verts/ALE (on the day, dated spells) | [Temporary derogation from the ePrivacy directive ∗∗∗II ∗∗∗II - C10-0178/2026 - Article 3, § 1, point a - Am 26 CP1= 31 CP1= 4 CP1=; on: Tem…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-07-09-RCV_EN.html) | free speech and civil liberties, tier 1 |
 
-385 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+600 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (6)
 

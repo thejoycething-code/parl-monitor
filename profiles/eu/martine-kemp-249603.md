@@ -20,16 +20,16 @@ Party spells, as the source dates them: Parti chrétien social luxembourgeois (C
 
 ## 5CA placement
 
-- Column: **+** (with us): from the roll calls on our ground a named person signed off.
-- The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution, Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed on the most recent, Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2026-10-08): read the acts, not the column.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
+- Column: **-** (against us): from the roll calls on our ground a named person signed off.
+- The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution, Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed by the majority of votes; latest on that side Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column; SHIFTING? their most recent vote (2026-10-08) went with us, after 10 of 12 earlier votes against; the column still follows the whole record.
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
 
-## Votes on our ground (724)
+## Votes on our ground (909)
 
-Recorded positions (724): “against” 433, “favor” 278, “abstention” 13.
-By area (every vote): abortion: “favor” 104, “against” 68, “abstention” 9; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 43, “against” 7, “abstention” 3; sex-based rights: “favor” 77, “against” 73, “abstention” 3; parental rights and education: “favor” 51, “against” 8, “abstention” 3; free speech and civil liberties: “against” 357, “favor” 210, “abstention” 6; religious freedom: “against” 135, “favor” 50, “abstention” 1; marriage and family: “against” 8, “favor” 6, “abstention” 1; surrogacy and embryology: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 711 vote(s): with their party's majority 691, against it 20.
-With us or against us, on the 80 recorded vote(s) with a verdict: with us 18, against us 62 (67 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (909): “against” 515, “favor” 371, “abstention” 23.
+By area (every vote): abortion: “favor” 123, “against” 92, “abstention” 19; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 45, “against” 7, “abstention” 3; sex-based rights: “favor” 83, “against” 79, “abstention” 3; parental rights and education: “favor” 66, “against” 9, “abstention” 3; free speech and civil liberties: “against” 402, “favor” 257, “abstention” 6; religious freedom: “against” 142, “favor” 54, “abstention” 1; marriage and family: “against” 8, “favor” 6, “abstention” 1; surrogacy and embryology: “favor” 2; prostitution and trafficking: “favor” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 886 vote(s): with their party's majority 856, against it 30.
+With us or against us, on the 103 recorded vote(s) with a verdict: with us 23, against us 80 (90 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,7 +56,7 @@ The latest 20:
 | 8 Oct 2026 | against | PPE (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Considérant…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 8 Oct 2026 | favor | PPE (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Considérant…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 
-704 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+889 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (5)
 

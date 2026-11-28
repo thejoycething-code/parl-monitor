@@ -19,16 +19,16 @@ Party spells, as the source dates them: VOX (16 July 2024 to now).
 
 ## 5CA placement
 
-- Column: **++** (with us, strongly): from the roll calls on our ground a named person signed off.
-- The grid's comment: with us AGAINST their group on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2) (26 of 61 Patriots for Europe Group); with us AGAINST their group on Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3) (20 of 58 Patriots for Europe Group).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
+- Column: **+** (with us): from the roll calls on our ground a named person signed off.
+- The grid's comment: NOT A CHAMPION: ++ needs 3 speeches, questions or motions/bills of their own on our side; this member has 0, so +; with us AGAINST their group on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2) (26 of 61 Patriots for Europe Group); with us AGAINST their group on Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3) (20 of 58 Patriots for Europe Group).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
 
-## Votes on our ground (698)
+## Votes on our ground (788)
 
-Recorded positions (698): “favor” 343, “against” 300, “abstention” 55.
-By area (every vote): abortion: “against” 107, “favor” 53, “abstention” 22; conversion practices: “against” 42, “abstention” 6, “favor” 5; sex-based rights: “against” 68, “favor” 64, “abstention” 21; parental rights and education: “against” 47, “abstention” 8, “favor” 7; free speech and civil liberties: “favor” 290, “against” 233, “abstention” 38; religious freedom: “favor” 103, “against” 58, “abstention” 12; marriage and family: “favor” 10, “against” 4, “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 641 vote(s): with their party's majority 602, against it 39.
-With us or against us, on the 78 recorded vote(s) with a verdict: with us 71, against us 7 (66 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (788): “favor” 381, “against” 347, “abstention” 60.
+By area (every vote): abortion: “against” 107, “favor” 53, “abstention” 22; conversion practices: “against” 42, “abstention” 6, “favor” 5; sex-based rights: “against” 70, “favor” 65, “abstention” 21; parental rights and education: “against” 47, “abstention” 8, “favor” 7; free speech and civil liberties: “favor” 316, “against” 277, “abstention” 43; religious freedom: “favor” 114, “against” 61, “abstention” 12; marriage and family: “favor” 10, “against” 4, “abstention” 1; prostitution and trafficking: “favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 726 vote(s): with their party's majority 679, against it 47.
+With us or against us, on the 92 recorded vote(s) with a verdict: with us 82, against us 10 (80 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,7 +55,7 @@ The latest 20:
 | 8 Oct 2026 | favor | PfE (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Après le con…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 8 Oct 2026 | favor | PfE (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Considérant…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 
-678 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+768 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (4)
 

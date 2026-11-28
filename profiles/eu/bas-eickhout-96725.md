@@ -19,14 +19,16 @@ Party spells, as the source dates them: GroenLinks (16 July 2024 to 12 February 
 
 ## 5CA placement
 
-- Column: **0** (not placed).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
+- Column: **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off.
+- The grid's comment: AUTOMATIC (9 with, 15 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
 
-## Votes on our ground (79)
+## Votes on our ground (321)
 
-Recorded positions (79): “favor” 46, “against” 30, “abstention” 3.
-By area (every vote): abortion: “favor” 46, “against” 30, “abstention” 3; sex-based rights: “against” 7, “favor” 2; free speech and civil liberties: “against” 14, “favor” 12; religious freedom: “favor” 36, “against” 23, “abstention” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 76 vote(s): with their party's majority 76, against it 0.
+Recorded positions (321): “favor” 191, “against” 125, “abstention” 5.
+By area (every vote): abortion: “favor” 75, “against” 53, “abstention” 3; conversion practices: “favor” 2; sex-based rights: “against” 12, “favor” 10; parental rights and education: “favor” 11, “against” 4; free speech and civil liberties: “favor” 101, “against” 70, “abstention” 2; religious freedom: “favor” 43, “against” 32, “abstention” 3; surrogacy and embryology: “favor” 1; prostitution and trafficking: “against” 1, “favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 316 vote(s): with their party's majority 314, against it 2.
+With us or against us, on the 24 recorded vote(s) with a verdict: with us 9, against us 15 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -53,7 +55,7 @@ The latest 20:
 | 20 May 2026 | against | Verts/ALE (on the day, dated spells) | [Recommendation on the 81st session of the United Nations General Assembly - A10-0103/2026 - Andrey Kovatchev - § 1, point ap - Am 28; on: R…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-05-20-RCV_EN.html) | abortion, religious freedom |
 | 20 May 2026 | against | Verts/ALE (on the day, dated spells) | [Recommendation on the 81st session of the United Nations General Assembly - A10-0103/2026 - Andrey Kovatchev - § 1, point ag - Am 26; on: R…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-05-20-RCV_EN.html) | abortion, religious freedom |
 
-59 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+301 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

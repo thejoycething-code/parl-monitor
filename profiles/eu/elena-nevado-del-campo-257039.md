@@ -20,14 +20,14 @@ Party spells, as the source dates them: Partido Popular (PP) (16 July 2024 to no
 ## 5CA placement
 
 - Column: **--** (against us, strongly): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
 
-## Votes on our ground (437)
+## Votes on our ground (551)
 
-Recorded positions (437): “against” 247, “favor” 163, “abstention” 27.
-By area (every vote): abortion: “against” 77, “favor” 63, “abstention” 21; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 23, “favor” 17, “abstention” 11; sex-based rights: “against” 79, “favor” 41, “abstention” 11; parental rights and education: “favor” 25, “against” 24, “abstention” 11; free speech and civil liberties: “against” 192, “favor” 114, “abstention” 13; religious freedom: “against” 85, “favor” 31, “abstention” 4; marriage and family: “favor” 5, “against” 4, “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 410 vote(s): with their party's majority 395, against it 15.
-With us or against us, on the 44 recorded vote(s) with a verdict: with us 20, against us 24 (40 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (551): “against” 303, “favor” 207, “abstention” 41.
+By area (every vote): abortion: “against” 88, “favor” 66, “abstention” 29; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 23, “favor” 17, “abstention” 13; sex-based rights: “against” 79, “favor” 43, “abstention” 12; parental rights and education: “favor” 34, “against” 25, “abstention” 15; free speech and civil liberties: “against” 235, “favor” 142, “abstention” 14; religious freedom: “against” 86, “favor” 35, “abstention” 4; marriage and family: “favor” 5, “against” 4, “abstention” 1; prostitution and trafficking: “favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 510 vote(s): with their party's majority 488, against it 22.
+With us or against us, on the 59 recorded vote(s) with a verdict: with us 26, against us 33 (55 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,12 +54,11 @@ The latest 20:
 | 16 Sep 2026 | favor | PPE (on the day, dated spells) | [Gender inequalities in health, specifically as regards gender-specific conditions - A10-0200/2026 - Billy Kelleher - Recital J/1: the text…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-09-16-RCV_EN.html) | abortion, conversion practices, sex-based rights, parental rights and education, free speech and civil liberties |
 | 16 Sep 2026 | favor | PPE (on the day, dated spells) | [Gender inequalities in health, specifically as regards gender-specific conditions - A10-0200/2026 - Billy Kelleher - Recital B/2: ‘whereas…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-09-16-RCV_EN.html) | abortion, conversion practices, sex-based rights, parental rights and education, free speech and civil liberties |
 
-417 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+531 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (12)
+## Committees and groups (4)
 
 - **Committees:** Petitions (PETI) (Member, since 8 September 2025); Public Health (SANT) (Member, since 23 January 2025); Regional Development (REGI) (Member, since 19 July 2024); Women's Rights and Gender Equality (FEMM) (Substitute, since 19 July 2024).
-- **Cross-party groups:** **Intergroup on Demography (Member, since 27 January 2025)** (on our ground: the Intergroup on Demography (family and birth-rate policy)); Intergroup on Attracting Investment to Ensure a Competitive and Sustainable European Union (Member, since 31 January 2025); Intergroup on Biodiversity, Hunting and Countryside (Member, since 4 February 2025); Intergroup on Cancer and Rare Diseases (Member, since 27 January 2025); Intergroup on Cohesion Policy and Outermost Regions (Member, since 25 February 2025); Intergroup on European Cultural Heritage, Ways of Saint James and other European Cultural Routes (Member, since 29 January 2025); Intergroup on the Social Economy and Services of General Interest (Member, since 30 January 2025); Intergroup on Wine, Quality Foodstuffs and Spirits (Member, since 23 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

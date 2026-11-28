@@ -19,16 +19,16 @@ Party spells, as the source dates them: Forza Italia (FI) (16 July 2024 to now).
 
 ## 5CA placement
 
-- Column: **+** (with us): from the roll calls on our ground a named person signed off.
-- The grid's comment: MIXED RECORD: with us on Nigeria: persecution of Christians resolution, Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report. Placed on the most recent, Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2026-10-08): read the acts, not the column.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
+- Column: **-** (against us): from the roll calls on our ground a named person signed off.
+- The grid's comment: MIXED RECORD: with us on Nigeria: persecution of Christians resolution, Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report. Placed by the majority of votes; latest on that side European Democracy Shield: special committee report (2026-09-15): read the acts, not the column; SHIFTING? their most recent vote (2026-10-08) went with us, after 6 of 7 earlier votes against; the column still follows the whole record.
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
 
-## Votes on our ground (331)
+## Votes on our ground (453)
 
-Recorded positions (331): “against” 230, “favor” 100, “abstention” 1.
-By area (every vote): assisted dying: “against” 2, “favor” 1; parental rights and education: “favor” 1; free speech and civil liberties: “against” 211, “favor” 91; religious freedom: “against” 50, “favor” 26, “abstention” 1; marriage and family: “against” 3, “favor” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 330 vote(s): with their party's majority 321, against it 9.
-With us or against us, on the 50 recorded vote(s) with a verdict: with us 11, against us 39 (42 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (453): “against” 264, “favor” 168, “abstention” 21.
+By area (every vote): abortion: “abstention” 19, “against” 2, “favor” 1; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 2; sex-based rights: “favor” 1; parental rights and education: “favor” 15, “against” 1; free speech and civil liberties: “against” 237, “favor” 140, “abstention” 1; religious freedom: “against” 56, “favor” 32, “abstention” 1; marriage and family: “against” 3, “favor” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 432 vote(s): with their party's majority 419, against it 13.
+With us or against us, on the 58 recorded vote(s) with a verdict: with us 15, against us 43 (50 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,7 +55,7 @@ The latest 20:
 | 8 Oct 2026 | favor | PPE (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Considérant…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 8 Oct 2026 | favor | PPE (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Après le con…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 
-311 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+433 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Questions on our ground (1)
 
