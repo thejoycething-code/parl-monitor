@@ -35,13 +35,13 @@ Family & Education
 
 What: QUE MODIFICA EL ARTICULO 211 DEL CODIGO PENAL Y FORTALECE LA RESPONSABILIDAD DERIVADA DE LOS DEBERES INHERENTES A LA PATRIA POTESTAD. Who: [CAMPAIGNER: who brought it]. The decision lies with the Asamblea Nacional. Where it stands: Preliminar (last recorded event: 2026-07-21). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
 
 - What: QUE MODIFICA EL ARTICULO 211 DEL CODIGO PENAL Y FORTALECE LA RESPONSABILIDAD DERIVADA DE LOS DEBERES INHERENTES A LA PATRIA POTESTAD (Ficha 8466)
 - Who: [CAMPAIGNER: who brought it]; Asamblea Nacional
 - Stage: Preliminar (2026-07-21)
 - Next date: none published
-- 5CA summary: N/A: this parliament publishes no member votes, so there is no 5CA.
+- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Asamblea Nacional: Libre Postulación 20, Partido Realizando Metas 14, Partido Revolucionario Democrático 12, Partido Cambio Democrático 9, Partido Panameñista 8, Partido Movimiento Otro Camino 3, Partido Alianza 2, Partido Popular 2, Partido Molirena 1.
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -90,8 +90,9 @@ All members of the Asamblea Nacional (diputados).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
-2. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
+1. **Vote arithmetic:** seats in the Asamblea Nacional: Libre Postulación 20, Partido Realizando Metas 14, Partido Revolucionario Democrático 12, Partido Cambio Democrático 9, Partido Panameñista 8, Partido Movimiento Otro Camino 3, Partido Alianza 2, Partido Popular 2, Partido Molirena 1.
+2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
+3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
 ### 🔒 What is happening that we are responding to?
 
@@ -150,7 +151,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-N/A: this parliament publishes no member votes, so there is no 5CA.
+No recorded vote on this bill yet. the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -162,8 +163,8 @@ Left blank at build time (rulebook cell 35).
 - Subject: tier 1 `Ficha 8466`, https://sistemas.asamblea.gob.pa/segLegis/Documents/8466.pdf, areas 6 (parental rights and education).
 - Key dates: introduced 2026-07-21; last recorded event 2026-07-21; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-14; delivery 2026-11-04 (estimate). Working days skip weekends only; the country's public holidays are not checked.
-- SIGN-OFF: no bill direction on file for `Ficha 8466` (no stance file yet). Add a `bill_directions` line (direction with/against, why) to config/pa_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc pa --confirm-direction Ficha 8466 --by NAME`.
-- 5CA: none; the PA source publishes no member votes.
+- SIGN-OFF: no bill direction on file for `Ficha 8466`. Add a `bill_directions` line (direction with/against, why) to config/pa_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc pa --confirm-direction Ficha 8466 --by NAME`.
+- No watched or tier-1 vote on this bill in the store yet.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Spanish (Latin American, Panama).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Main Purposes; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Why is it urgent that we take action now?; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
@@ -171,3 +172,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-10 tools/country_briefs.py drafted every cell
+- 2026-11-28 tools/country_briefs.py refreshed by the builder
