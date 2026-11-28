@@ -4917,14 +4917,16 @@
       "sha256": "862ee2cfdf885fb5b9577e24c9dbec7ed85a4e150af1957e05371e84f7995143"
     },
     "2026-11-28": {
-      "bytes": 484,
+      "bytes": 1189150,
       "feeds": [
+        "social-posts",
         "whatson"
       ],
-      "files": 1,
+      "files": 2331,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-11-28T00:58:32Z",
-      "sha256": "71a218830987470c7cedd87652290112c1baf2d7ce355b08072a368ae494ad43"
+      "published_utc": "2026-11-28T01:03:00Z",
+      "sha256": "675630f051a359b7d0ea1b5b9871e41e1a50c23c13f6778b7795247df4ab22b2"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
