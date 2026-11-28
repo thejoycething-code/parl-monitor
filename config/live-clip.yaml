@@ -1,0 +1,25 @@
+# Live clips (src/livewatch.py, tools/live_clip.py, docs/live-clip.md).
+# Hand-edited; the tool reads it and never writes it.
+#
+# Chris, 28 November 2026: "Post within the terms now". UK Parliament's footage
+# terms (memory uk-footage-licence) allow a clip only as a fair and accurate
+# report of proceedings, with no editing beyond selecting excerpts (cl. 2.1).
+# So the UK starts TRIM-ONLY: one continuous span, the whole picture
+# (letterboxed for 9:16, never cropped), nothing burned in; captions go as an
+# .srt for the platform's own player. `edits: full` (crop, burned captions,
+# name plate, logo: the evening reels' house style) only by Chris's decision.
+uk:
+  edits: trim-only
+  credit: "Footage: UK Parliament (parliamentlive.tv)"
+  # Who may approve or drop a clip with a reaction (Slack user ids).
+  approvers: [U05LJP0BT61]
+  # Slack channel for the review messages. Empty: secrets.yaml's
+  # live_clip_channel_id, then slack_channel_id.
+  channel: ""
+  whisper_model: small.en
+  # Sitting hours to listen in, London time; the watcher stops at `until`.
+  until: "23:00"
+  # Stop when the stream has answered nothing for this many minutes.
+  idle_minutes: 12
+  # Fetched footage is deleted after this many days (finished clips are kept).
+  keep_days: 30
