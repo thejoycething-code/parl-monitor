@@ -89,6 +89,29 @@ class VotacionesDsTests(unittest.TestCase):
         self.assertEqual(AD.match_name("Nuñez, José Carlos", roster), "dip/HCDN2")
         self.assertIsNone(AD.match_name("Lopez, Maria", roster))
 
+    def test_initials_missing_first_names_and_terms(self):
+        rows = (("dip/HCDN6", "BALDASSI, HECTOR W.", "2021-12-10", "2025-12-09"),
+                ("dip/HCDN7", "TAILHADE, RODOLFO", "2023-12-10", "2027-12-09"),
+                ("dip/HCDN8", "ALONSO, LAURA", "2013-12-10", "2017-12-09"),
+                ("dip/HCDN9", "ALONSO, LAURA V.", "2017-12-10", "2021-12-09"))
+        for key, name, a, b in rows:
+            self.conn.execute("INSERT INTO ar_members (member_key, chamber, name, term_start, term_end) "
+                              "VALUES (?,?,?,?,?)", (key, "diputados", name, a, b))
+        roster, terms = A.roster_index(self.conn), AD.terms_index(self.conn)
+        self.assertEqual(AD.match_name("BALDASSI, Héctor Walter", roster), "dip/HCDN6")
+        self.assertEqual(AD.match_name("TAILHADE, Luis Rodolfo", roster), "dip/HCDN7")
+        self.assertIsNone(AD.match_name("ALONSO, Laura Valeria", roster))           # two fit, no date
+        self.assertEqual(AD.match_name("ALONSO, Laura Valeria", roster, "2016-05-04", terms), "dip/HCDN8")
+        self.assertEqual(AD.match_name("ALONSO, Laura Valeria", roster, "2018-05-04", terms), "dip/HCDN9")
+        self.assertIsNone(AD.match_name("ALONSO, Laura Valeria", roster, "2010-05-04", terms))
+        self.assertIsNone(AD.match_name("BALDASSI, Juan", roster))
+        self.assertIsNone(AD.match_name("LEGISLADOR, A DESIGNAR", roster))
+
+    def test_a_better_matcher_reads_every_year_again(self):
+        self.conn.execute("INSERT INTO ar_reads VALUES ('vds-year/2019','vds-year','{\"matcher\": 2}','x')")
+        self.assertEqual(VDS.years_to_read(self.conn, 2019), [2019])
+        self.assertEqual(VDS.MATCHER, AD.MATCHER)
+
     def test_the_weekly_runs_it_on_the_mini_only(self):
         job = open(os.path.join(ROOT, "jobs", "ar-weekly.sh"), encoding="utf-8").read()
         self.assertIn("python3 tools/ar_votaciones_ds.py", job)

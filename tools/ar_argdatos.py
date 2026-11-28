@@ -71,8 +71,9 @@ POSITIONS = {"afirmativo": "AFIRMATIVO", "negativo": "NEGATIVO", "abstencion": "
 COUNTED = {"AFIRMATIVO": "ayes", "NEGATIVO": "noes", "ABSTENCION": "abstentions", "AUSENTE": "absent"}
 # Bumped when matching improves, so every year is read once more and the votes
 # the older matcher dropped are stored (2: the source's own roster names and
-# given-name prefixes, 28 November 2026).
-MATCHER = 2
+# given-name prefixes, 28 November 2026; 3: initials, a missing first given name and a lost Ñ
+# with a shorter given name, 28 November 2026).
+MATCHER = 3
 EXPEDIENTE = re.compile(r"\b0*(\d{1,5})-([A-Z]{1,3})-(\d{2,4})\b")
 
 
@@ -151,38 +152,75 @@ def merge_index(*indexes):
     return out
 
 
-def match_name(name, roster):
-    """The one member_key a vote's printed name stands for, or None. The exact
-    key first; then, under the same surname, given names where one list starts
-    the other ('ESTEVEZ, GABRIELA' and 'ESTEVEZ, GABRIELA BEATRIZ'), only when
-    exactly one member fits."""
-    A = _actas_tool()
-    key = A._name_key(name)
+def _word_fits(a, b):
+    """One given name against another: equal, or one is the other's initial ('W' and 'WALTER')."""
+    return a == b or (len(a) == 1 and b.startswith(a)) or (len(b) == 1 and a.startswith(b))
+
+
+def _given_fits(words, w2):
+    """The shorter list of given names appears, in order, within the longer
+    ('GABRIELA' in 'GABRIELA BEATRIZ', 'RODOLFO' in 'LUIS RODOLFO', 'HECTOR W'
+    in 'HECTOR WALTER'); the first word of the shorter list must be a full
+    name or an initial of one of the longer's."""
+    short, long_ = (words, w2) if len(words) <= len(w2) else (w2, words)
+    if not short:
+        return False
+    i = 0
+    for w in long_:
+        if i < len(short) and _word_fits(short[i], w):
+            i += 1
+    return i == len(short)
+
+
+def _match_key(key, roster):
+    """Every member_key the key can stand for: the exact key's, else the
+    same surname's whose given names fit."""
     keys = roster.get(key, [])
-    if len(keys) == 1:
-        return keys[0]
-    if not keys:                                  # a stored name that lost its Ñ or Ü ('NUEZ')
-        lost = roster.get(A._name_key(re.sub(r"[ñÑüÜ]", "", name or "")), [])
-        if len(lost) == 1:
-            return lost[0]
     if keys or "," not in key:
-        return None
+        return set(keys)
     surname, given = [p.strip() for p in key.split(",", 1)]
     words = given.split()
     if not surname or not words:
-        return None
+        return set()
     hits = set()
     for other, ks in roster.items():
         if "," not in other:
             continue
         s2, g2 = [p.strip() for p in other.split(",", 1)]
-        w2 = g2.split()
-        if s2 == surname and w2 and (w2[:len(words)] == words or words[:len(w2)] == w2):
+        if s2 == surname and _given_fits(words, g2.split()):
             hits.update(ks)
-    return hits.pop() if len(hits) == 1 else None
+    return hits
 
 
-def positions_for(votos, roster):
+def terms_index(conn):
+    """{member_key: (term_start, term_end)} of the deputies ar_members holds."""
+    return {k: (a or "", b or "") for k, a, b in conn.execute(
+        "SELECT member_key, term_start, term_end FROM ar_members WHERE chamber='diputados'")}
+
+
+def match_name(name, roster, dated=None, terms=None):
+    """The one member_key a vote's printed name stands for, or None. The exact
+    key first; then, under the same surname, given names that fit
+    (_given_fits). A name that finds no one is tried once more without its Ñ
+    and Ü, which some stored names lost ('NUEZ, JOSE' for 'Nuñez, José
+    Carlos'). When several members fit, the one whose stored term covers the
+    vote's date (`dated`, `terms`) is taken if he or she is the only one;
+    otherwise the name is never guessed."""
+    A = _actas_tool()
+    hits = _match_key(A._name_key(name), roster)
+    if not hits:
+        hits = _match_key(A._name_key(re.sub(r"[ñÑüÜ]", "", name or "")), roster)
+    if len(hits) == 1:
+        return next(iter(hits))
+    if len(hits) > 1 and dated and terms:
+        sitting = [k for k in hits if k in terms and terms[k][0] and terms[k][0] <= dated
+                   and (not terms[k][1] or dated <= terms[k][1])]
+        if len(sitting) == 1:
+            return sitting[0]
+    return None
+
+
+def positions_for(votos, roster, dated=None, terms=None):
     """([{member_key, name, position, bloc, province}], dropped names)."""
     A = _actas_tool()
     out, dropped, seen = [], [], set()
@@ -190,7 +228,7 @@ def positions_for(votos, roster):
         name = (v.get("diputado") or "").strip()
         pos = POSITIONS.get(A._fold(v.get("tipoVoto") or "").lower().strip()) or \
             POSITIONS.get((v.get("tipoVoto") or "").lower().strip())
-        hit = match_name(name, roster) if name else None
+        hit = match_name(name, roster, dated, terms) if name else None
         keys = [hit] if hit else []
         if not name or not pos or len(keys) != 1 or keys[0] in seen:
             dropped.append(name or "?")
@@ -222,13 +260,14 @@ def acta_record(a):
 def store_year(conn, year, actas, roster, today, tax, wl):
     """Stores every acta of a year. Returns (stored, votes, dropped)."""
     A = _actas_tool()
+    terms = terms_index(conn)
     stored = votes = dropped = 0
     keys = []
     for a in actas or []:
         if not str(a.get("id") or "").isdigit():
             continue
         doc, header = acta_record(a)
-        pos, lost = positions_for(a.get("votos"), roster)
+        pos, lost = positions_for(a.get("votos"), roster, header["date"], terms)
         counts = {}
         for p in pos:
             word = COUNTED.get(p["position"])
