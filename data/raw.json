@@ -4918,7 +4918,7 @@
       "sha256": "3fd54cba99ff7deabe8eb9d4c7009e977a7d05b099d4f718f507f9ba8bec4b07"
     },
     "2026-11-28": {
-      "bytes": 23091200,
+      "bytes": 23524176,
       "feeds": [
         "hr-agenda",
         "hr-govdocs",
@@ -4944,11 +4944,11 @@
         "social-posts",
         "whatson"
       ],
-      "files": 6308,
-      "parts": 7,
+      "files": 7161,
+      "parts": 8,
       "published_by": "local",
-      "published_utc": "2026-11-28T02:01:12Z",
-      "sha256": "0e0432a993c1d723a580b2a346325d03b3f29aa67a164bcd62f424916da8728f"
+      "published_utc": "2026-11-28T02:52:27Z",
+      "sha256": "17874c8073712530b41c937f94900c7c43dce15bd779526eb11dc9932b40adc1"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
