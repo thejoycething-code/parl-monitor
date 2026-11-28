@@ -266,6 +266,24 @@ class PageTests(unittest.TestCase):
         self.assertIn("Hospice Funding Bill", text)
         self.assertIn("Staff only", text)
 
+    def test_a_soft_side_is_labelled_and_a_target_can_carry_its_own_area(self):
+        import make_vote_forecast as tool
+        b = BuildTests()
+        b.addCleanup = self.addCleanup
+        soft = dict(TARGET, key="soft", issue="not-in-the-tracker", area=2, our_side="aye", soft=True)
+        _, out, _ = b.build(target=soft)
+        self.assertTrue(out["targets"][0]["forecast"]["rows"])
+        self.assertIn("Aye (soft: not carried into the stance scores", tool.page(out))
+        _, plain, _ = b.build()
+        self.assertNotIn("(soft:", tool.page(plain))
+
+    def test_the_4_december_sides_are_as_signed(self):
+        got = {t["key"]: t for t in vfl.targets()}
+        self.assertEqual(got["rse-fe-second-reading"]["our_side"], vf.NO)
+        self.assertFalse(got["rse-fe-second-reading"].get("soft"))
+        vat = got["worship-vat-second-reading"]
+        self.assertEqual((vat["our_side"], vat["soft"], vat["area"]), (vf.AYE, True, 8))
+
     def test_the_sidebar_knows_the_page(self):
         from src import home_page
         self.assertEqual(home_page.active_for("vote-forecast.html"), "/vote-forecast.html")

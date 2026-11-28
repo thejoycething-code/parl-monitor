@@ -65,7 +65,8 @@ def target_card(t, has_seats, top=vfl.TOP):
         groups[vfl.lean(r["p"])] = groups.get(vfl.lean(r["p"]), 0) + 1
     out = ['<section class="vf-card"><h2>{0}</h2>'.format(e(t["title"])),
            '<p class="vf-note">Our side: {0}. {1}{2}</p>'.format(
-               "Aye" if t["our_side"] == "A" else "No", e(fc["note"]),
+               ("Aye" if t["our_side"] == "A" else "No") + (" (soft: not carried into the stance scores or a brief's RF4)" if t.get("soft") else ""),
+               e(fc["note"]),
                " Expected {0}.".format(e(t["expected"])) if t.get("expected") else " No date yet.")]
     sc = entry.get("scored")
     if sc and "with_us" in sc:

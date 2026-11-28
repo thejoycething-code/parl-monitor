@@ -11,6 +11,10 @@
 #   lines      whipped votes only, the parties' stated positions: {Labour: aye, Conservative: no}
 #   match      a title substring that finds the division on or after `expected` (for scoring)
 #   division   the Commons division id, once known (wins over match)
+#   area       the issue area, for an issue not in config/vote_tracker.yaml
+#   soft       true: a soft side (Chris, 28 November 2026). Forecast here and labelled
+#              soft on the page, but never carried into the tracker, the stance scores
+#              or a brief's RF4: don't copy it into config/vote_tracker.yaml after the vote.
 #   pushes     the sends that asked supporters to contact their MP before the vote:
 #                - date: 2026-12-01
 #                  seats: all              # or a list of seat names: [Lewisham East, Chichester]
@@ -30,3 +34,24 @@ targets:
     free: true
     expected: null
     match: "Terminally Ill Adults"
+
+  # Signed by Chris, 28 November 2026. Friday Private Members' Bills: no party
+  # lines are known, so `free` follows free_vote_titles and the model is member
+  # records alone. Many Friday Second Readings end without a division.
+  - key: rse-fe-second-reading
+    title: "Relationships and Sex Education (Further Education Sector) Bill: Second Reading"
+    issue: parental-rights
+    our_side: "no"                     # Chris, 28 November 2026
+    stage: landmark
+    expected: 2026-12-04
+    match: "Relationships and Sex Education (Further Education Sector)"
+
+  - key: worship-vat-second-reading
+    title: "Exemption from Value Added Tax (Listed Places of Worship) Bill: Second Reading"
+    issue: worship-vat
+    area: 8                            # freedom of religion or belief
+    our_side: "aye"                    # Chris, 28 November 2026: "A soft aye not affecting RF4 scores"
+    soft: true
+    stage: landmark
+    expected: 2026-12-04
+    match: "Listed Places of Worship"
