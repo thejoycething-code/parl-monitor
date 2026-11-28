@@ -768,13 +768,18 @@ def _seed_folder(seed, folder, sha, path, seed_cache, cache):
     folder whose content is exactly the published digest is used; its files
     are APFS clones (no extra disk) where the volume allows, and a local file
     is never overwritten, as with a downloaded tar. True when every published
-    file is now here as published."""
+    file is now here: as published, or as this copy already had it (28
+    November 2026: two files the deploy lane wrote itself differed from the
+    published bytes, so the seed gave up and the 570 MB folder came down from
+    GitHub, 20 minutes, only for the download to leave those two as they were
+    too)."""
     src = os.path.join(seed, folder)
     if not os.path.isdir(src):
         return False
     want = file_shas(src, seed_cache)
     if digest_of(want, src)[0] != sha:
         return False
+    before = set(_files(path)) if os.path.isdir(path) else set()
     os.makedirs(path, exist_ok=True)
     ok = subprocess.run(["cp", "-c", "-R", "-n", src + "/.", path + "/"],
                         stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL).returncode == 0
@@ -785,7 +790,8 @@ def _seed_folder(seed, folder, sha, path, seed_cache, cache):
                 os.makedirs(os.path.dirname(dst), exist_ok=True)
                 shutil.copy2(os.path.join(src, rel), dst)
     have = file_shas(path, cache)
-    return all(have.get(rel) == digest for rel, digest in want.items())
+    return all(have.get(rel) == digest or (rel in before and rel in have)
+               for rel, digest in want.items())
 
 
 def pull(log=print, since_days=None, today=None, include=None, feeds=None, seed=None):
