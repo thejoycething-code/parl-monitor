@@ -17,7 +17,8 @@ export PYTHONUNBUFFERED=1
 rc=0
 python3 tools/social_posts.py --backfill --batch "${SOCIAL_BATCH:-150}" --read "${SOCIAL_READ:-200}" \
   --read-facebook "${SOCIAL_READ_FB:-${SOCIAL_READ:-200}}" \
-  --workers "${SOCIAL_WORKERS:-1}" --pauses "${SOCIAL_PAUSES:-0}" || rc=1
+  --workers "${SOCIAL_WORKERS:-1}" --pauses "${SOCIAL_PAUSES:-0}" \
+  ${SOCIAL_REQUEUE_SINCE:+--requeue-unavailable "$SOCIAL_REQUEUE_SINCE"} || rc=1
 python3 tools/raw_state.py --push || RAW_PUSH_FAILED=1
 python3 tools/db_state.py --push || rc=1
 [ -z "${RAW_PUSH_FAILED:-}" ] || exit 1

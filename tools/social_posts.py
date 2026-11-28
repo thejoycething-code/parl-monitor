@@ -302,7 +302,10 @@ def read_queue(conn, client, tax, wl, today, caps=None, log=print, workers=1, pa
     the queue ("refused once"); refused a second time it is recorded as
     unavailable (a protected account, a capture that will not load). Three
     refusals in a row stop that platform's reads for the run: then it is the
-    host refusing us, not one post. With `pauses`, the run waits `pause_s`
+    host refusing us, not one post, so those three (the whole run of refusals)
+    are put back as they were: neither moved back nor recorded unavailable
+    (28 November 2026, Chris: "yes, fix it": a day of X refusing every first
+    request marked 144 readable posts unavailable). With `pauses`, the run waits `pause_s`
     and goes on instead, that many times; a host robots.txt refuses always
     stops. A read the client never sent (the host closed) leaves the link as
     it was. {platform: tally}"""
@@ -323,6 +326,7 @@ def read_queue(conn, client, tax, wl, today, caps=None, log=print, workers=1, pa
                 "WHERE platform = ? AND fetched_on IS NULL AND (? = 'X' OR capture IS NOT NULL) "
                 + NEWEST_FIRST + " LIMIT ?", (platform, platform, max(0, cap))).fetchall()
             refused, left_pauses, done = 0, max(0, int(pauses or 0)), 0
+            streak = []                                  # (url, outcome before, recorded unavailable)
             i = 0
             while i < len(rows):
                 chunk = rows[i:i + workers]
@@ -351,16 +355,20 @@ def read_queue(conn, client, tax, wl, today, caps=None, log=print, workers=1, pa
                             else:
                                 conn.execute("UPDATE social_seen SET outcome = ? WHERE url = ?",
                                              (REFUSED_ONCE, url))
+                            streak.append((url, before, before == REFUSED_ONCE))
                             if getattr(exc, "host_skipped", False) and not getattr(exc, "host_closed", False):
                                 stop = hard = True        # robots.txt refuses us: no pause helps
                             elif refused >= 3:
                                 stop = True
+                            if stop:
+                                _undo_streak(conn, streak, tally)
+                                streak = []
                             continue
                     else:
                         _ok, text, posted, author = res
                         outcome = "wrong author" if plat == "X" and author and author.lower() != handle.lower() \
                             else (None if plat == "X" or text else "no text")
-                    refused = 0
+                    refused, streak = 0, []
                     if outcome is None:
                         outcome = "kept" if text and keep(conn, (url, mid, plat, handle), text, posted, tax, wl,
                                                           today) else "not ours"
@@ -393,6 +401,25 @@ def read_queue(conn, client, tax, wl, today, caps=None, log=print, workers=1, pa
         if pool:
             pool.shutdown(wait=True)
     return out
+
+
+def _undo_streak(conn, streak, tally):
+    """The host refused us, not these posts: put each back as it was before
+    this run of refusals (still unread, its outcome as it stood)."""
+    for url, before, was_marked in streak:
+        if was_marked:
+            tally["unavailable"] -= 1
+        conn.execute("UPDATE social_seen SET fetched_on = NULL, outcome = ? WHERE url = ?", (before, url))
+
+
+def requeue_unavailable(conn, since, platform="X"):
+    """Links recorded unavailable on or after `since` go back in the queue as
+    refused once (28 November 2026: X refusing every first request marked
+    readable posts unavailable). The number put back."""
+    cur = conn.execute("UPDATE social_seen SET fetched_on = NULL, outcome = ? WHERE platform = ? "
+                       "AND outcome = 'unavailable' AND fetched_on >= ?", (REFUSED_ONCE, platform, since))
+    conn.commit()
+    return cur.rowcount
 
 
 def status(conn):
@@ -441,6 +468,8 @@ def main(argv=None):
     ap.add_argument("--pauses", type=int, default=0, metavar="N",
                     help="on three refusals in a row, wait and go on, up to N times (default 0: stop)")
     ap.add_argument("--status", action="store_true")
+    ap.add_argument("--requeue-unavailable", metavar="DAY",
+                    help="put X links recorded unavailable on or after DAY back in the queue, then run")
     ap.add_argument("--left", action="store_true", help="print: accounts not backfilled, links unread")
     args = ap.parse_args(argv)
     path = os.path.join(ROOT, "data", "parl-monitor.db")
@@ -454,6 +483,10 @@ def main(argv=None):
         for row in status(conn):
             print("{0:9} {1:13} {2}".format(*row))
         return 0
+    if args.requeue_unavailable:
+        datetime.date.fromisoformat(args.requeue_unavailable)
+        print("social posts: {0} X link(s) recorded unavailable since {1} put back in the queue".format(
+            requeue_unavailable(conn, args.requeue_unavailable), args.requeue_unavailable))
     tax = filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml"))
     wl = filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
     client = robots_guard.guard(HttpClient(raw_dir=os.path.join(ROOT, "data", "raw")), FEED)
