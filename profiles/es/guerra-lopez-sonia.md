@@ -24,14 +24,14 @@ Group spells, as the source dates them: Grupo Parlamentario Socialista (23 May 2
 
 ## Party history
 
-- Recorded at votes in the store: GS (first 19 September 2023, last 23 July 2024).
+- Recorded at votes in the store: GS (first 10 September 2019, last 23 July 2024).
 
-## Votes on our ground (26)
+## Votes on our ground (354)
 
-Recorded positions (26): “Abstención” 15, “Sí” 8, “No” 3.
-By area (every vote): sex-based rights: “No” 1, “Sí” 1; parental rights and education: “Abstención” 15; free speech and civil liberties: “Sí” 2; marriage and family: “Sí” 3; prostitution and trafficking: “No” 2, “Sí” 1; organ donation: “Sí” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 11 vote(s): with their party's majority 11, against it 0.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 2, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (354): “No” 256, “Sí” 81, “Abstención” 16, “No vota” 1.
+By area (every vote): abortion: “No” 41, “Sí” 15; assisted dying: “No” 12, “Sí” 9; sex-based rights: “No” 176, “Sí” 36, “Abstención” 1; parental rights and education: “Abstención” 15, “No” 1; free speech and civil liberties: “No” 13, “Sí” 9, “No vota” 1; religious freedom: “Sí” 1; marriage and family: “Sí” 5, “No” 1; prostitution and trafficking: “No” 38, “Sí” 8; organ donation: “Sí” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 337 vote(s): with their party's majority 337, against it 0.
+With us or against us, on the 24 recorded vote(s) with a verdict: with us 9, against us 15 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -58,7 +58,7 @@ The latest 20:
 | 13 Jun 2024 | Abstención | GS (at the vote) | [Votación separada por puntos. Punto 14. Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para la protección de los men…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=13/06/2024) | parental rights and education, tier 1 |
 | 13 Jun 2024 | Abstención | GS (at the vote) | [Votación separada por puntos. Punto 15. Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para la protección de los men…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=13/06/2024) | parental rights and education, tier 1 |
 
-6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+334 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

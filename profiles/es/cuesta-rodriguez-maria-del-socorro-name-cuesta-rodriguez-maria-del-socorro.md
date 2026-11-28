@@ -7,7 +7,7 @@ Spain. From the parliamentary monitor's store; positions are as the record gives
 
 ## Length of service
 
-- Not in the service source read (es-diputados, 12 October 2026: every seat in the Congreso since the Constituent legislature (1977)): nothing is said about this member's service.
+- Not in the service source read (es-diputados, 21 November 2026: every seat in the Congreso since the Constituent legislature (1977)): nothing is said about this member's service.
 
 ## 5CA placement
 

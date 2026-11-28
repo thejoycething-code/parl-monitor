@@ -26,14 +26,14 @@ Group spells, as the source dates them: Grupo Parlamentario Socialista (21 April
 
 ## Party history
 
-- Recorded at votes in the store: GS (first 19 September 2023, last 22 February 2024); GMx (first 27 February 2024, last 27 January 2026).
+- Recorded at votes in the store: GS (first 11 January 2012, last 22 February 2024); GMx (first 27 February 2024, last 27 January 2026).
 
-## Votes on our ground (65)
+## Votes on our ground (538)
 
-Recorded positions (65): “No” 23, “Abstención” 15, “Sí” 14, “No vota” 13.
-By area (every vote): abortion: “No vota” 2; assisted dying: “No vota” 1; conversion practices: “No vota” 1; sex-based rights: “No” 16, “No vota” 5, “Sí” 4; parental rights and education: “Abstención” 15, “No” 1; free speech and civil liberties: “No vota” 4, “No” 3, “Sí” 3; marriage and family: “Sí” 5, “No” 2, “No vota” 2; prostitution and trafficking: “No” 3, “No vota” 1, “Sí” 1; organ donation: “No vota” 1, “Sí” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
-With us or against us, on the 8 recorded vote(s) with a verdict: with us 4, against us 4 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (538): “No” 309, “Sí” 180, “Abstención” 30, “No vota” 19.
+By area (every vote): abortion: “No” 48, “Sí” 29, “Abstención” 2, “No vota” 2; assisted dying: “Sí” 13, “No” 12, “Abstención” 1, “No vota” 1; gender medicine and children: “No vota” 1; conversion practices: “No vota” 1; sex-based rights: “No” 195, “Sí” 85, “No vota” 10, “Abstención” 5; parental rights and education: “Abstención” 15, “No” 2, “No vota” 1, “Sí” 1; free speech and civil liberties: “No” 34, “Sí” 28, “Abstención” 7, “No vota” 4; religious freedom: “Sí” 4, “No” 1; marriage and family: “Sí” 12, “No” 6, “No vota” 2; prostitution and trafficking: “No” 39, “Sí” 10, “No vota” 1; organ donation: “Sí” 5, “No vota” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 455 vote(s): with their party's majority 455, against it 0.
+With us or against us, on the 30 recorded vote(s) with a verdict: with us 11, against us 19 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -60,7 +60,7 @@ The latest 20:
 | 8 May 2025 | No | GMx (at the vote) | [Proposición no de Ley del Grupo Parlamentario VOX, en defensa de la libertad de expresión.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=08/05/2025) · **against us** (confirmed reading) · their vote meant: voted against adopting the VOX group's motion in defence of freedom of expression (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 6 May 2025 | No | GMx (at the vote) | [Proposición de Ley del Grupo Parlamentario VOX, Orgánica de modificación de la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal,…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=06/05/2025) · **against us** (confirmed reading) · their vote meant: voted against taking up that VOX bill on tougher penalties for forced marriage (read by the free session judge) | marriage and family, prostitution and trafficking, tier 1 |
 
-45 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+518 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

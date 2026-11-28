@@ -18,7 +18,7 @@ Not placed on any 5CA sheet (data/5ca/es-5ca-*.csv).
 Recorded positions (346): “No” 260, “Sí” 82, “No vota” 3, “Abstención” 1.
 By area (every vote): abortion: “No” 41, “Sí” 16; assisted dying: “No” 13, “Sí” 6, “No vota” 1; sex-based rights: “No” 179, “Sí” 40, “No vota” 2, “Abstención” 1; parental rights and education: “No” 2; free speech and civil liberties: “No” 15, “Sí” 10, “No vota” 1; religious freedom: “Sí” 1; marriage and family: “Sí” 2; prostitution and trafficking: “No” 36, “Sí” 8, “No vota” 1; organ donation: “Sí” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 342 vote(s): with their party's majority 342, against it 0.
-With us or against us, on the 20 recorded vote(s) with a verdict: with us 8, against us 12 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 24 recorded vote(s) with a verdict: with us 11, against us 13 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

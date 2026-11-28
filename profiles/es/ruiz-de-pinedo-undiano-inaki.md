@@ -25,14 +25,14 @@ Group spells, as the source dates them: Grupo Parlamentario Mixto (30 May 2019 t
 
 ## Party history
 
-- Recorded at votes in the store: GEH Bildu (first 19 September 2023, last 12 February 2025).
+- Recorded at votes in the store: GMx (first 10 September 2019, last 17 September 2019); GEH Bildu (first 4 February 2020, last 12 February 2025).
 
-## Votes on our ground (37)
+## Votes on our ground (365)
 
-Recorded positions (37): “Sí” 14, “No” 13, “Abstención” 10.
-By area (every vote): abortion: “Sí” 1; assisted dying: “Sí” 1; sex-based rights: “Sí” 4, “No” 1; parental rights and education: “Abstención” 10, “No” 5; free speech and civil liberties: “Sí” 4, “No” 2; marriage and family: “Sí” 3, “No” 1; prostitution and trafficking: “No” 3, “Sí” 1; organ donation: “No” 1, “Sí” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 27 vote(s): with their party's majority 27, against it 0.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 1, against us 4 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (365): “Sí” 154, “No” 147, “Abstención” 62, “No vota” 2.
+By area (every vote): abortion: “Sí” 32, “No” 19, “Abstención” 5, “No vota” 1; assisted dying: “Sí” 11, “Abstención” 6, “No” 5; sex-based rights: “No” 95, “Sí” 90, “Abstención” 31; parental rights and education: “Abstención” 10, “No” 6; free speech and civil liberties: “Sí” 12, “No” 11, “Abstención” 4; religious freedom: “Sí” 1; marriage and family: “Sí” 5, “No” 2; prostitution and trafficking: “No” 21, “Sí” 17, “Abstención” 9; organ donation: “Sí” 2, “No” 1, “No vota” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 298 vote(s): with their party's majority 298, against it 0.
+With us or against us, on the 20 recorded vote(s) with a verdict: with us 4, against us 16 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -59,7 +59,7 @@ The latest 20:
 | 13 Jun 2024 | No | GEH Bildu (at the vote) | [Votación separada por puntos. Punto 3. Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para la protección de los meno…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=13/06/2024) · their vote meant: to reject point 3 of the People's Party non-binding motion on protecting minors in the digital environment (read by the free session judge) | parental rights and education, tier 1 |
 | 13 Jun 2024 | Abstención | GEH Bildu (at the vote) | [Votación separada por puntos. Punto 4. Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para la protección de los meno…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=13/06/2024) | parental rights and education, tier 1 |
 
-17 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+345 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -25,14 +25,14 @@ Group spells, as the source dates them: Grupo Parlamentario Socialista (23 May 2
 
 ## Party history
 
-- Recorded at votes in the store: GS (first 19 September 2023, last 12 June 2025).
+- Recorded at votes in the store: GS (first 10 September 2019, last 12 June 2025).
 
-## Votes on our ground (47)
+## Votes on our ground (375)
 
-Recorded positions (47): “No” 16, “Sí” 16, “Abstención” 15.
-By area (every vote): abortion: “Sí” 1; assisted dying: “Sí” 1; sex-based rights: “No” 7, “Sí” 5; parental rights and education: “Abstención” 15; free speech and civil liberties: “No” 4, “Sí” 4; marriage and family: “Sí” 3, “No” 2; prostitution and trafficking: “No” 3, “Sí” 2; organ donation: “No” 1, “Sí” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 32 vote(s): with their party's majority 32, against it 0.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 3, against us 3 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (375): “No” 269, “Sí” 89, “Abstención” 16, “No vota” 1.
+By area (every vote): abortion: “No” 41, “Sí” 16; assisted dying: “No” 12, “Sí” 10; sex-based rights: “No” 182, “Sí” 40, “Abstención” 1; parental rights and education: “Abstención” 15, “No” 1; free speech and civil liberties: “No” 17, “Sí” 12; religious freedom: “Sí” 1; marriage and family: “Sí” 5, “No” 3; prostitution and trafficking: “No” 39, “Sí” 8, “No vota” 1; organ donation: “Sí” 3, “No” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 358 vote(s): with their party's majority 358, against it 0.
+With us or against us, on the 26 recorded vote(s) with a verdict: with us 9, against us 17 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -59,7 +59,7 @@ The latest 20:
 | 16 Oct 2024 | Sí | GS (at the vote) | [Proposición no de Ley del Grupo Parlamentario Socialista, sobre lucha contra la violencia de género en el ámbito digital. Se vota en los té…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=16/10/2024) | sex-based rights, tier 2 |
 | 24 Sep 2024 | Sí | GS (at the vote) | [Proposición de Ley del Grupo Parlamentario Mixto, Orgánica para el impulso de la aplicación de la Ley Orgánica 10/2022, de 6 de septiembre,…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=24/09/2024) | sex-based rights, tier 2 |
 
-27 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+355 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

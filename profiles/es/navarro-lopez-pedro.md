@@ -25,21 +25,21 @@ Group spells, as the source dates them: Grupo Parlamentario Popular en el Congre
 - marriage and family (Congreso): **+** (with us): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Congreso): **+** (with us): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
-- religious freedom (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
 - sex-based rights (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Congreso): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-21; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/es-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: GP (first 19 September 2023, last 23 July 2026).
+- Recorded at votes in the store: GP (first 4 February 2020, last 23 July 2026).
 
-## Votes on our ground (89)
+## Votes on our ground (416)
 
-Recorded positions (89): “Sí” 46, “No” 25, “Abstención” 18.
-By area (every vote): abortion: “Sí” 2, “Abstención” 1, “No” 1; assisted dying: “No” 2; conversion practices: “Sí” 6, “Abstención” 2, “No” 2; sex-based rights: “Sí” 15, “No” 13, “Abstención” 7; parental rights and education: “Sí” 15, “No” 2, “Abstención” 1; free speech and civil liberties: “Abstención” 7, “No” 4, “Sí” 4; religious freedom: “Sí” 2, “No” 1; marriage and family: “Sí” 6, “Abstención” 5, “No” 1; surrogacy and embryology: “Sí” 1; prostitution and trafficking: “Sí” 3, “Abstención” 2, “No” 2; organ donation: “Sí” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 71 vote(s): with their party's majority 71, against it 0.
-With us or against us, on the 23 recorded vote(s) with a verdict: with us 19, against us 4 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (416): “No” 203, “Sí” 172, “Abstención” 41.
+By area (every vote): abortion: “No” 40, “Sí” 17, “Abstención” 3; assisted dying: “No” 16, “Sí” 6; conversion practices: “Sí” 6, “Abstención” 2, “No” 2; sex-based rights: “No” 130, “Sí” 94, “Abstención” 22; parental rights and education: “Sí” 16, “No” 2, “Abstención” 1; free speech and civil liberties: “Sí” 17, “Abstención” 11, “No” 8; religious freedom: “Sí” 3, “No” 1; marriage and family: “Sí” 9, “Abstención” 5, “No” 1; surrogacy and embryology: “Sí” 1; prostitution and trafficking: “No” 25, “Sí” 20, “Abstención” 5; organ donation: “Sí” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 375 vote(s): with their party's majority 375, against it 0.
+With us or against us, on the 44 recorded vote(s) with a verdict: with us 36, against us 8 (27 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -66,7 +66,7 @@ The latest 20:
 | 21 Apr 2026 | Sí | GP (at the vote) | [Proposición de Ley del Grupo Parlamentario Socialista, de modificación de la regulación sobre la crioconservación de ovocitos.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=21/04/2026) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “Proposición de Ley del Grupo Parlamentario Socialista, de modificación de la regulación…” as a whole (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 14 Apr 2026 | No | GP (at the vote) | [Proposición de Ley del Grupo Parlamentario Junts per Catalunya, Orgánica sobre la regulación del uso de velos integrales y la delegación en…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=14/04/2026) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 
-69 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+396 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

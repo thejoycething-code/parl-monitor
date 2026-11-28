@@ -20,10 +20,10 @@ Group spells, as the source dates them: Grupo Parlamentario Socialista (28 Augus
 - abortion (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- prostitution and trafficking (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Congreso): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-14; weak (automatic verdict, not signed off)).
 - sex-based rights (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Congreso): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-21; weak (automatic verdict, not signed off)).
@@ -38,7 +38,7 @@ Group spells, as the source dates them: Grupo Parlamentario Socialista (28 Augus
 Recorded positions (91): “No” 34, “Sí” 30, “Abstención” 18, “No vota” 9.
 By area (every vote): abortion: “Sí” 3, “No” 1; assisted dying: “Sí” 2; conversion practices: “No” 7, “Sí” 3; sex-based rights: “No” 17, “Sí” 9, “No vota” 8, “Abstención” 1; parental rights and education: “Abstención” 15, “Sí” 2, “No” 1; free speech and civil liberties: “No” 8, “Sí” 7; religious freedom: “No” 2, “Abstención” 1; marriage and family: “Sí” 9, “No” 4, “Abstención” 1; surrogacy and embryology: “Sí” 1; prostitution and trafficking: “No” 3, “Sí” 3, “No vota” 1; organ donation: “No” 1, “Sí” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 64 vote(s): with their party's majority 64, against it 0.
-With us or against us, on the 28 recorded vote(s) with a verdict: with us 8, against us 20 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 29 recorded vote(s) with a verdict: with us 9, against us 20 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

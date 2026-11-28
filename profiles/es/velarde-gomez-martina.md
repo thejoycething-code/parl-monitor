@@ -21,10 +21,10 @@ Group spells, as the source dates them: Grupo Parlamentario Confederal de Unidas
 - abortion (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- prostitution and trafficking (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Congreso): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-14; weak (automatic verdict, not signed off)).
 - sex-based rights (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Congreso): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-21; weak (automatic verdict, not signed off)).
@@ -32,13 +32,14 @@ Group spells, as the source dates them: Grupo Parlamentario Confederal de Unidas
 
 ## Party history
 
-- Recorded at votes in the store: GSUMAR (first 19 September 2023, last 28 November 2023); GMx (first 12 December 2023, last 30 September 2026).
+- Recorded at votes in the store: GCUP-EC-GC (first 10 September 2019, last 18 May 2023); GSUMAR (first 19 September 2023, last 28 November 2023); GMx (first 12 December 2023, last 30 September 2026).
 
-## Votes on our ground (91)
+## Votes on our ground (419)
 
-Recorded positions (91): “Sí” 50, “No” 34, “No vota” 4, “Abstención” 3.
-By area (every vote): abortion: “Sí” 3, “No” 1; assisted dying: “Sí” 2; conversion practices: “No” 5, “Sí” 4, “No vota” 1; sex-based rights: “No” 17, “Sí” 16, “No vota” 2; parental rights and education: “Sí” 16, “Abstención” 1, “No” 1; free speech and civil liberties: “Sí” 8, “No” 7; religious freedom: “No” 2, “Abstención” 1; marriage and family: “Sí” 8, “No” 4, “No vota” 2; surrogacy and embryology: “Sí” 1; prostitution and trafficking: “No” 3, “Sí” 2, “Abstención” 1, “No vota” 1; organ donation: “No” 1, “No vota” 1.
-With us or against us, on the 27 recorded vote(s) with a verdict: with us 6, against us 21 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (419): “No” 249, “Sí” 157, “Abstención” 9, “No vota” 4.
+By area (every vote): abortion: “No” 35, “Sí” 24, “Abstención” 1; assisted dying: “No” 12, “Sí” 11; conversion practices: “No” 5, “Sí” 4, “No vota” 1; sex-based rights: “No” 162, “Sí” 77, “Abstención” 5, “No vota” 2; parental rights and education: “Sí” 16, “No” 2, “Abstención” 1; free speech and civil liberties: “No” 19, “Sí” 17; religious freedom: “No” 2, “Abstención” 1, “Sí” 1; marriage and family: “Sí” 10, “No” 5, “No vota” 2; surrogacy and embryology: “Sí” 1; prostitution and trafficking: “No” 31, “Sí” 16, “Abstención” 2, “No vota” 1; organ donation: “Sí” 2, “No” 1, “No vota” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 322 vote(s): with their party's majority 322, against it 0.
+With us or against us, on the 49 recorded vote(s) with a verdict: with us 15, against us 34 (28 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -65,7 +66,7 @@ The latest 20:
 | 28 Apr 2026 | No | GMx (at the vote) | [Proposición de Ley del Grupo Parlamentario VOX, de modificación del Código Civil, para la protección de los menores tutelados en situación…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=28/04/2026) · bill's areas · their vote meant: against passing it (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 22 Apr 2026 | Sí | GMx (at the vote) | [Proposición no de Ley del Grupo Parlamentario Socialista, para impulsar la erradicación del matrimonio forzado a nivel global.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=22/04/2026) · **with us** (confirmed reading) · their vote meant: adopts the Socialist group's non-binding motion urging action to end forced marriage worldwide (read by the free session judge) | marriage and family, prostitution and trafficking, tier 1 |
 
-71 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+399 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

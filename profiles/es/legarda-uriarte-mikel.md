@@ -21,24 +21,24 @@ Group spells, as the source dates them: Grupo Parlamentario Vasco (EAJ-PNV) (20 
 - abortion (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- prostitution and trafficking (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - sex-based rights (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Congreso): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-21; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/es-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: GV (EAJ-PNV) (first 19 September 2023, last 30 September 2026).
+- Recorded at votes in the store: GV (EAJ-PNV) (first 15 March 2016, last 30 September 2026).
 
-## Votes on our ground (91)
+## Votes on our ground (492)
 
-Recorded positions (91): “No” 43, “Sí” 25, “Abstención” 21, “No vota” 2.
-By area (every vote): abortion: “No” 2, “Sí” 2; assisted dying: “No” 1, “Sí” 1; conversion practices: “No” 7, “Sí” 3; sex-based rights: “No” 22, “Sí” 8, “Abstención” 5; parental rights and education: “Abstención” 14, “No” 2, “No vota” 1, “Sí” 1; free speech and civil liberties: “No” 8, “Sí” 7; religious freedom: “Abstención” 2, “No” 1; marriage and family: “Sí” 8, “No” 5, “No vota” 1; surrogacy and embryology: “Sí” 1; prostitution and trafficking: “No” 5, “Sí” 2; organ donation: “No” 1, “Sí” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 68 vote(s): with their party's majority 67, against it 1.
-With us or against us, on the 26 recorded vote(s) with a verdict: with us 7, against us 19 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (492): “No” 218, “Sí” 169, “Abstención” 101, “No vota” 4.
+By area (every vote): abortion: “Sí” 26, “No” 22, “Abstención” 15; assisted dying: “Sí” 12, “No” 9, “Abstención” 6; gender medicine and children: “Sí” 1; conversion practices: “No” 7, “Sí” 3; sex-based rights: “No” 149, “Sí” 93, “Abstención” 49, “No vota” 1; parental rights and education: “Abstención” 14, “No” 5, “No vota” 1, “Sí” 1; free speech and civil liberties: “Sí” 23, “No” 22, “No vota” 1; religious freedom: “Abstención” 4, “No” 1, “Sí” 1; marriage and family: “Sí” 12, “No” 7, “Abstención” 2, “No vota” 1; surrogacy and embryology: “Sí” 1; prostitution and trafficking: “No” 26, “Abstención” 13, “Sí” 13; organ donation: “Sí” 3, “No” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 387 vote(s): with their party's majority 385, against it 2.
+With us or against us, on the 53 recorded vote(s) with a verdict: with us 20, against us 33 (32 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -65,7 +65,7 @@ The latest 20:
 | 28 Apr 2026 | No | GV (EAJ-PNV) (at the vote) | [Proposición de Ley del Grupo Parlamentario VOX, de modificación del Código Civil, para la protección de los menores tutelados en situación…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=28/04/2026) · bill's areas · their vote meant: against passing it (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 22 Apr 2026 | Sí | GV (EAJ-PNV) (at the vote) | [Proposición no de Ley del Grupo Parlamentario Socialista, para impulsar la erradicación del matrimonio forzado a nivel global.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=22/04/2026) · **with us** (confirmed reading) · their vote meant: adopts the Socialist group's non-binding motion urging action to end forced marriage worldwide (read by the free session judge) | marriage and family, prostitution and trafficking, tier 1 |
 
-71 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+472 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

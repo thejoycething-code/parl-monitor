@@ -21,7 +21,7 @@
  },
  "https://dadosabertos.almg.gov.br": {
   "first": "2026-11-21",
-  "last": "2026-11-28",
+  "last": "2026-11-22",
   "reason": "<urlopen error timed out>"
  },
  "https://data.niassembly.gov.uk": {
@@ -44,6 +44,11 @@
   "last": "2026-11-22",
   "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
  },
+ "https://legis-api-portal-prd.al.sp.gov.br": {
+  "first": "2026-11-22",
+  "last": "2026-11-22",
+  "reason": "500"
+ },
  "https://legislacion.congresoedomex.gob.mx": {
   "first": "2026-11-21",
   "last": "2026-11-21",
@@ -58,6 +63,11 @@
   "first": "2026-11-21",
   "last": "2026-11-21",
   "reason": "<urlopen error timed out>"
+ },
+ "https://sapl.al.to.leg.br": {
+  "first": "2026-11-21",
+  "last": "2026-11-22",
+  "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
  },
  "https://service.salzburg.gv.at": {
   "first": "2026-11-14",
@@ -91,7 +101,7 @@
  },
  "https://www.cortsvalencianes.es": {
   "first": "2026-11-21",
-  "last": "2026-11-21",
+  "last": "2026-11-28",
   "reason": "<urlopen error timed out>"
  },
  "https://www.ianlavery.co.uk": {
@@ -101,7 +111,12 @@
  },
  "https://www.juventudeinfancia.gob.es": {
   "first": "2026-11-21",
-  "last": "2026-11-21",
+  "last": "2026-11-28",
   "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate signature failure (_ssl.c:1082)>"
+ },
+ "https://www.mjusticia.gob.es": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "reason": "Remote end closed connection without response"
  }
 }

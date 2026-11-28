@@ -21,10 +21,10 @@ Group spells, as the source dates them: Grupo Parlamentario Plurinacional SUMAR 
 - abortion (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- prostitution and trafficking (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Congreso): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-14; weak (automatic verdict, not signed off)).
 - sex-based rights (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Congreso): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-21; weak (automatic verdict, not signed off)).
@@ -39,7 +39,7 @@ Group spells, as the source dates them: Grupo Parlamentario Plurinacional SUMAR 
 Recorded positions (26): “No” 12, “Sí” 12, “Abstención” 2.
 By area (every vote): abortion: “No” 1, “Sí” 1; assisted dying: “Sí” 1; conversion practices: “No” 5, “Sí” 4; sex-based rights: “No” 5, “Sí” 5; parental rights and education: “Sí” 2; free speech and civil liberties: “No” 3, “Sí” 2; religious freedom: “No” 2, “Abstención” 1; marriage and family: “Sí” 3, “Abstención” 1, “No” 1; surrogacy and embryology: “Sí” 1; prostitution and trafficking: “No” 1, “Sí” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 24 vote(s): with their party's majority 24, against it 0.
-With us or against us, on the 17 recorded vote(s) with a verdict: with us 2, against us 15 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 18 recorded vote(s) with a verdict: with us 3, against us 15 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

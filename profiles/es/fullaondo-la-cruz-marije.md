@@ -21,10 +21,10 @@ Group spells, as the source dates them: Grupo Parlamentario Euskal Herria Bildu 
 - abortion (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- prostitution and trafficking (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Congreso): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-14; weak (automatic verdict, not signed off)).
 - sex-based rights (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Congreso): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-21; weak (automatic verdict, not signed off)).
@@ -39,7 +39,7 @@ Group spells, as the source dates them: Grupo Parlamentario Euskal Herria Bildu 
 Recorded positions (91): “Sí” 40, “No” 39, “Abstención” 12.
 By area (every vote): abortion: “Sí” 3, “No” 1; assisted dying: “Sí” 2; conversion practices: “No” 5, “Sí” 5; sex-based rights: “Sí” 18, “No” 16, “Abstención” 1; parental rights and education: “Abstención” 10, “No” 6, “Sí” 2; free speech and civil liberties: “Sí” 8, “No” 7; religious freedom: “No” 2, “Abstención” 1; marriage and family: “Sí” 10, “No” 4; surrogacy and embryology: “Sí” 1; prostitution and trafficking: “No” 5, “Sí” 2; organ donation: “No” 1, “Sí” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 79 vote(s): with their party's majority 79, against it 0.
-With us or against us, on the 30 recorded vote(s) with a verdict: with us 4, against us 26 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 31 recorded vote(s) with a verdict: with us 5, against us 26 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

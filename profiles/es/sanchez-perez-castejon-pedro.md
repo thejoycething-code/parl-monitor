@@ -21,7 +21,7 @@ Group spells, as the source dates them: Grupo Parlamentario Socialista (15 Septe
 - abortion (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Congreso): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-14; weak (automatic verdict, not signed off)).
 - sex-based rights (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
@@ -29,14 +29,14 @@ Group spells, as the source dates them: Grupo Parlamentario Socialista (15 Septe
 
 ## Party history
 
-- Recorded at votes in the store: GS (first 19 September 2023, last 30 September 2026).
+- Recorded at votes in the store: GS (first 30 January 2013, last 30 September 2026).
 
-## Votes on our ground (91)
+## Votes on our ground (496)
 
-Recorded positions (91): “No vota” 51, “Sí” 20, “No” 18, “Abstención” 2.
-By area (every vote): abortion: “Sí” 3, “No vota” 1; assisted dying: “No vota” 1, “Sí” 1; conversion practices: “No” 7, “Sí” 3; sex-based rights: “No vota” 19, “No” 9, “Sí” 7; parental rights and education: “No vota” 16, “Sí” 2; free speech and civil liberties: “No” 5, “No vota” 5, “Sí” 5; religious freedom: “No” 2, “Abstención” 1; marriage and family: “No vota” 6, “Sí” 6, “Abstención” 1, “No” 1; surrogacy and embryology: “No vota” 1; prostitution and trafficking: “No vota” 4, “No” 2, “Sí” 1; organ donation: “No vota” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 38 vote(s): with their party's majority 38, against it 0.
-With us or against us, on the 18 recorded vote(s) with a verdict: with us 4, against us 14 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (496): “No vota” 257, “No” 136, “Sí” 93, “Abstención” 10.
+By area (every vote): abortion: “No” 41, “Sí” 22, “No vota” 19; assisted dying: “No” 11, “Sí” 8, “No vota” 5; conversion practices: “No” 7, “Sí” 3; sex-based rights: “No vota” 182, “No” 44, “Sí” 30, “Abstención” 1; parental rights and education: “No vota” 17, “Sí” 2; free speech and civil liberties: “No” 33, “Sí” 25, “Abstención” 7, “No vota” 7; religious freedom: “No” 2, “Abstención” 1, “No vota” 1; marriage and family: “No vota” 10, “Sí” 8, “No” 2, “Abstención” 1; surrogacy and embryology: “No vota” 1; prostitution and trafficking: “No vota” 47, “No” 4, “Sí” 1; organ donation: “No vota” 3, “Sí” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 229 vote(s): with their party's majority 228, against it 1.
+With us or against us, on the 34 recorded vote(s) with a verdict: with us 9, against us 25 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -63,7 +63,7 @@ The latest 20:
 | 28 Apr 2026 | No | GS (at the vote) | [Proposición de Ley del Grupo Parlamentario VOX, de modificación del Código Civil, para la protección de los menores tutelados en situación…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=28/04/2026) · bill's areas · their vote meant: against passing it (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 22 Apr 2026 | No vota | GS (at the vote) | [Proposición no de Ley del Grupo Parlamentario Socialista, para impulsar la erradicación del matrimonio forzado a nivel global.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=22/04/2026) | marriage and family, prostitution and trafficking, tier 1 |
 
-71 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+476 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

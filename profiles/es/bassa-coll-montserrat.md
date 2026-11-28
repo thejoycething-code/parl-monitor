@@ -25,14 +25,14 @@ Group spells, as the source dates them: Grupo Parlamentario Republicano (30 May 
 
 ## Party history
 
-- Recorded at votes in the store: GR (first 19 September 2023, last 18 September 2024).
+- Recorded at votes in the store: GR (first 10 September 2019, last 18 September 2024).
 
-## Votes on our ground (27)
+## Votes on our ground (355)
 
-Recorded positions (27): “Sí” 16, “No” 9, “Abstención” 2.
-By area (every vote): sex-based rights: “No” 1, “Sí” 1; parental rights and education: “Sí” 8, “No” 5, “Abstención” 2; free speech and civil liberties: “Sí” 3; marriage and family: “Sí” 3; prostitution and trafficking: “No” 3; organ donation: “Sí” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 25 vote(s): with their party's majority 25, against it 0.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 1, against us 4 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (355): “Sí” 196, “No” 140, “Abstención” 17, “No vota” 2.
+By area (every vote): abortion: “Sí” 36, “No” 18, “Abstención” 2; assisted dying: “Sí” 14, “No” 5, “Abstención” 1, “No vota” 1; sex-based rights: “Sí” 115, “No” 91, “Abstención” 6, “No vota” 1; parental rights and education: “Sí” 8, “No” 6, “Abstención” 2; free speech and civil liberties: “Sí” 11, “No” 9, “Abstención” 4; religious freedom: “Sí” 1; marriage and family: “Sí” 4, “Abstención” 1, “No” 1; prostitution and trafficking: “No” 22, “Sí” 22, “Abstención” 1, “No vota” 1; organ donation: “Sí” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 336 vote(s): with their party's majority 336, against it 0.
+With us or against us, on the 23 recorded vote(s) with a verdict: with us 4, against us 19 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -59,7 +59,7 @@ The latest 20:
 | 13 Jun 2024 | No | GR (at the vote) | [Votación separada por puntos. Punto 13. Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para la protección de los men…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=13/06/2024) · their vote meant: to reject point 13 of the People's Party non-binding motion on protecting minors in the digital environment (read by the free session judge) | parental rights and education, tier 1 |
 | 13 Jun 2024 | Sí | GR (at the vote) | [Votación separada por puntos. Punto 14. Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para la protección de los men…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=13/06/2024) · their vote meant: to adopt point 14 of the People's Party non-binding motion on protecting minors in the digital environment (read by the free session judge) | parental rights and education, tier 1 |
 
-7 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+335 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

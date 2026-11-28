@@ -23,14 +23,14 @@ Group spells, as the source dates them: Grupo Parlamentario Popular (30 May 2019
 
 ## Party history
 
-- Recorded at votes in the store: GP (first 19 September 2023, last 19 December 2023).
+- Recorded at votes in the store: GP (first 10 September 2019, last 19 December 2023).
 
-## Votes on our ground (2)
+## Votes on our ground (3)
 
-Recorded positions (2): “No” 2.
-By area (every vote): free speech and civil liberties: “No” 1; prostitution and trafficking: “No” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (3): “No” 3.
+By area (every vote): assisted dying: “No” 1; free speech and civil liberties: “No” 1; prostitution and trafficking: “No” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -38,6 +38,7 @@ Every vote:
 |---|---|---|---|---|
 | 19 Dec 2023 | No | GP (at the vote) | [Proposición de Ley del Grupo Parlamentario Plurinacional SUMAR, Orgánica de reforma de la Ley Orgánica 10/1995, de 23 de noviembre, del Cód…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=19/12/2023) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to reject taking into consideration the Sumar bill reforming the Criminal Code to protect freedom of expression (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 12 Dec 2023 | No | GP (at the vote) | [Proposición de Ley del Grupo Parlamentario VOX, Orgánica para la modificación de la Ley Orgánica 10/1995, de 23 de noviembre, del Código Pe…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=12/12/2023) | prostitution and trafficking, tier 2 |
+| 10 Sep 2019 | No | GP (at the vote) | [Proposición de Ley del Grupo Parlamentario Socialista, Orgánica de regulación de la eutanasia.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=13&targetDate=10/09/2019) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
 ## Notes
 

@@ -24,7 +24,7 @@ Group spells, as the source dates them: Grupo Parlamentario Popular en el Congre
 - marriage and family (Congreso): **+** (with us): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Congreso): **+** (with us): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
-- religious freedom (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
 - sex-based rights (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Congreso): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-21; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/es-5ca-*.csv).
@@ -38,7 +38,7 @@ Group spells, as the source dates them: Grupo Parlamentario Popular en el Congre
 Recorded positions (88): “Sí” 46, “No” 24, “Abstención” 18.
 By area (every vote): abortion: “Sí” 2, “Abstención” 1, “No” 1; assisted dying: “No” 2; conversion practices: “Sí” 6, “Abstención” 2, “No” 2; sex-based rights: “Sí” 15, “No” 13, “Abstención” 7; parental rights and education: “Sí” 15, “No” 2, “Abstención” 1; free speech and civil liberties: “Abstención” 7, “Sí” 4, “No” 3; religious freedom: “Sí” 2, “No” 1; marriage and family: “Sí” 6, “Abstención” 5, “No” 2; surrogacy and embryology: “Sí” 1; prostitution and trafficking: “Sí” 3, “Abstención” 2, “No” 1; organ donation: “Sí” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 70 vote(s): with their party's majority 70, against it 0.
-With us or against us, on the 22 recorded vote(s) with a verdict: with us 19, against us 3 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 23 recorded vote(s) with a verdict: with us 19, against us 4 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

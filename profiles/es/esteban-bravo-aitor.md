@@ -24,14 +24,14 @@ Group spells, as the source dates them: Grupo Parlamentario Vasco (EAJ-PNV) (13 
 
 ## Party history
 
-- Recorded at votes in the store: GV (EAJ-PNV) (first 19 September 2023, last 26 March 2025).
+- Recorded at votes in the store: GV (EAJ-PNV) (first 11 January 2012, last 26 March 2025).
 
-## Votes on our ground (44)
+## Votes on our ground (541)
 
-Recorded positions (44): “Abstención” 18, “No” 14, “Sí” 12.
-By area (every vote): abortion: “Sí” 1; assisted dying: “No” 1; sex-based rights: “No” 5, “Sí” 4, “Abstención” 3; parental rights and education: “Abstención” 15; free speech and civil liberties: “Sí” 4, “No” 2; marriage and family: “No” 2, “Sí” 2; prostitution and trafficking: “No” 3, “Sí” 1; organ donation: “No” 1, “Sí” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 26 vote(s): with their party's majority 26, against it 0.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (541): “No” 206, “Sí” 201, “Abstención” 109, “No vota” 25.
+By area (every vote): abortion: “Sí” 34, “No” 25, “Abstención” 18, “No vota” 4; assisted dying: “Sí” 12, “No” 9, “Abstención” 8; gender medicine and children: “Sí” 1; sex-based rights: “No” 134, “Sí” 94, “Abstención” 48, “No vota” 18; parental rights and education: “Abstención” 15, “No” 3, “No vota” 1; free speech and civil liberties: “Sí” 44, “No” 25, “Abstención” 4, “No vota” 1; religious freedom: “Sí” 3, “Abstención” 2; marriage and family: “Sí” 8, “No” 4, “Abstención” 3, “No vota” 1; prostitution and trafficking: “No” 25, “Abstención” 13, “Sí” 13; organ donation: “Sí” 4, “No” 1, “No vota” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 406 vote(s): with their party's majority 404, against it 2.
+With us or against us, on the 29 recorded vote(s) with a verdict: with us 13, against us 16 (27 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -58,7 +58,7 @@ The latest 20:
 | 23 Jul 2024 | No | GV (EAJ-PNV) (at the vote) | [Enmiendas presentadas por el Grupo Parlamentario Popular en el Congreso Enmiendas 76, 80, 81, 83 y 94. Proyecto de Ley básica de bomberos f…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=23/07/2024) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
 | 25 Jun 2024 | No | GV (EAJ-PNV) (at the vote) | [Proposición de Ley del Grupo Parlamentario Popular en el Congreso, Orgánica de modificación de la Ley Orgánica 6/1985, de 1 de julio, del P…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=25/06/2024) | prostitution and trafficking, tier 2 |
 
-24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+521 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

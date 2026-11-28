@@ -27,14 +27,14 @@ Group spells, as the source dates them: Grupo Parlamentario Socialista (4 Decemb
 
 ## Party history
 
-- Recorded at votes in the store: GS (first 19 September 2023, last 22 July 2025).
+- Recorded at votes in the store: GS (first 4 February 2020, last 22 July 2025).
 
-## Votes on our ground (50)
+## Votes on our ground (377)
 
-Recorded positions (50): “Sí” 19, “No” 16, “Abstención” 15.
-By area (every vote): abortion: “Sí” 2; assisted dying: “Sí” 1; conversion practices: “Sí” 1; sex-based rights: “No” 7, “Sí” 7; parental rights and education: “Abstención” 15; free speech and civil liberties: “No” 4, “Sí” 4; marriage and family: “Sí” 4, “No” 2; prostitution and trafficking: “No” 3, “Sí” 2; organ donation: “No” 1, “Sí” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 35 vote(s): with their party's majority 35, against it 0.
-With us or against us, on the 8 recorded vote(s) with a verdict: with us 3, against us 5 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (377): “No” 269, “Sí” 92, “Abstención” 16.
+By area (every vote): abortion: “No” 41, “Sí” 17; assisted dying: “No” 12, “Sí” 9; conversion practices: “Sí” 1; sex-based rights: “No” 182, “Sí” 42, “Abstención” 1; parental rights and education: “Abstención” 15, “No” 1; free speech and civil liberties: “No” 17, “Sí” 12; religious freedom: “Sí” 1; marriage and family: “Sí” 6, “No” 3; prostitution and trafficking: “No” 39, “Sí” 9; organ donation: “Sí” 3, “No” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 361 vote(s): with their party's majority 361, against it 0.
+With us or against us, on the 28 recorded vote(s) with a verdict: with us 10, against us 18 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -61,7 +61,7 @@ The latest 20:
 | 21 Nov 2024 | Sí | GS (at the vote) | [Proposición no de Ley del Grupo Parlamentario Socialista, sobre el compromiso con el derecho a la igualdad efectiva entre hombres y mujeres…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=21/11/2024) | abortion, tier 2 |
 | 12 Nov 2024 | Sí | GS (at the vote) | [Proposición de Ley del Parlamento de Cataluña, de modificación de la prescripción de los delitos contra la libertad sexual cometidos contra…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=12/11/2024) | sex-based rights, prostitution and trafficking, tier 2 |
 
-30 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+357 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

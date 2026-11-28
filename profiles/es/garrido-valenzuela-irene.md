@@ -32,14 +32,14 @@ Group spells, as the source dates them: Grupo Parlamentario Popular en el Congre
 
 ## Party history
 
-- Recorded at votes in the store: GP (first 19 September 2023, last 30 September 2026).
+- Recorded at votes in the store: GP (first 11 January 2012, last 30 September 2026).
 
-## Votes on our ground (91)
+## Votes on our ground (130)
 
-Recorded positions (91): “Sí” 45, “No” 27, “Abstención” 18, “No vota” 1.
-By area (every vote): abortion: “Sí” 2, “Abstención” 1, “No” 1; assisted dying: “No” 2; conversion practices: “Sí” 6, “Abstención” 2, “No” 2; sex-based rights: “Sí” 15, “No” 13, “Abstención” 7; parental rights and education: “Sí” 15, “No” 2, “Abstención” 1; free speech and civil liberties: “Abstención” 7, “No” 4, “Sí” 4; religious freedom: “No” 1, “No vota” 1, “Sí” 1; marriage and family: “Sí” 6, “Abstención” 5, “No” 3; surrogacy and embryology: “Sí” 1; prostitution and trafficking: “Sí” 3, “Abstención” 2, “No” 2; organ donation: “Sí” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 72 vote(s): with their party's majority 72, against it 0.
-With us or against us, on the 22 recorded vote(s) with a verdict: with us 18, against us 4 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (130): “Sí” 61, “No” 49, “Abstención” 19, “No vota” 1.
+By area (every vote): abortion: “No” 4, “Sí” 3, “Abstención” 2; assisted dying: “No” 3, “Sí” 1; conversion practices: “Sí” 6, “Abstención” 2, “No” 2; sex-based rights: “No” 27, “Sí” 24, “Abstención” 7; parental rights and education: “Sí” 16, “No” 2, “Abstención” 1; free speech and civil liberties: “Abstención” 7, “No” 7, “Sí” 5; religious freedom: “No” 2, “Sí” 2, “No vota” 1; marriage and family: “Sí” 7, “Abstención” 6, “No” 3; surrogacy and embryology: “Sí” 1; prostitution and trafficking: “Sí” 3, “Abstención” 2, “No” 2; organ donation: “Sí” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 110 vote(s): with their party's majority 110, against it 0.
+With us or against us, on the 23 recorded vote(s) with a verdict: with us 18, against us 5 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -66,7 +66,7 @@ The latest 20:
 | 28 Apr 2026 | Abstención | GP (at the vote) | [Proposición de Ley del Grupo Parlamentario VOX, de modificación del Código Civil, para la protección de los menores tutelados en situación…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=28/04/2026) · bill's areas | prostitution and trafficking, tier 1 |
 | 22 Apr 2026 | Abstención | GP (at the vote) | [Proposición no de Ley del Grupo Parlamentario Socialista, para impulsar la erradicación del matrimonio forzado a nivel global.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=22/04/2026) | marriage and family, prostitution and trafficking, tier 1 |
 
-71 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+110 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

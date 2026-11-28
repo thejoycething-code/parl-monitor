@@ -26,14 +26,14 @@ Group spells, as the source dates them: Grupo Parlamentario Socialista (23 May 2
 
 ## Party history
 
-- Recorded at votes in the store: GS (first 19 September 2023, last 28 May 2026).
+- Recorded at votes in the store: GS (first 10 September 2019, last 28 May 2026).
 
-## Votes on our ground (74)
+## Votes on our ground (402)
 
-Recorded positions (74): “No” 19, “No vota” 19, “Sí” 19, “Abstención” 17.
-By area (every vote): abortion: “Sí” 3, “No vota” 1; assisted dying: “Sí” 1; conversion practices: “No vota” 1; sex-based rights: “No vota” 10, “No” 8, “Sí” 6, “Abstención” 1; parental rights and education: “Abstención” 15, “No” 1, “Sí” 1; free speech and civil liberties: “Sí” 6, “No” 5; religious freedom: “Abstención” 1, “No” 1, “No vota” 1; marriage and family: “No vota” 6, “Sí” 3, “No” 1; surrogacy and embryology: “No vota” 1; prostitution and trafficking: “No” 3, “No vota” 2, “Sí” 2; organ donation: “No” 1, “No vota” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 38 vote(s): with their party's majority 38, against it 0.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 3, against us 4 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (402): “No” 271, “Sí” 81, “No vota” 32, “Abstención” 18.
+By area (every vote): abortion: “No” 40, “Sí” 13, “No vota” 7; assisted dying: “No” 12, “Sí” 10; conversion practices: “No vota” 1; sex-based rights: “No” 183, “Sí” 35, “No vota” 16, “Abstención” 2; parental rights and education: “Abstención” 15, “No” 2, “Sí” 1; free speech and civil liberties: “No” 18, “Sí” 14; religious freedom: “Abstención” 1, “No” 1, “No vota” 1, “Sí” 1; marriage and family: “No vota” 7, “Sí” 4, “No” 2; surrogacy and embryology: “No vota” 1; prostitution and trafficking: “No” 39, “Sí” 9, “No vota” 2; organ donation: “No vota” 2, “No” 1, “Sí” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 352 vote(s): with their party's majority 352, against it 0.
+With us or against us, on the 28 recorded vote(s) with a verdict: with us 10, against us 18 (23 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -45,7 +45,7 @@ The latest 20:
 | 21 Apr 2026 | No vota | GS (at the vote) | [Proposición de Ley del Grupo Parlamentario Socialista, de modificación de la regulación sobre la crioconservación de ovocitos.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=21/04/2026) · bill's areas | surrogacy and embryology, tier 1 |
 | 14 Apr 2026 | No vota | GS (at the vote) | [Proposición de Ley del Grupo Parlamentario Junts per Catalunya, Orgánica sobre la regulación del uso de velos integrales y la delegación en…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=14/04/2026) · bill's areas | religious freedom, tier 1 |
 | 18 Mar 2026 | Abstención | GS (at the vote) | [Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, relativa a la defensa de los cristianos perseguidos en el mundo y la…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=18/03/2026) | religious freedom, tier 1 |
-| 18 Mar 2026 | Sí | GS (at the vote) | [Proposición no de Ley del Grupo Parlamentario Socialista, para la defensa de la libertad de información y expresión. Se vota en los término…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=18/03/2026) | free speech and civil liberties, tier 2 |
+| 18 Mar 2026 | Sí | GS (at the vote) | [Proposición no de Ley del Grupo Parlamentario Socialista, para la defensa de la libertad de información y expresión. Se vota en los término…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=18/03/2026) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 | 26 Feb 2026 | Sí | GS (at the vote) | [Proposición no de Ley del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), para la garantía efectiva del derecho a la educación sexual int…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=26/02/2026) · **against us** (confirmed reading) · their vote meant: adopting the Mixed Group motion, in the agreed compromise wording, to guarantee the right to comprehensive sex education as required by the 2023 sexual and reproductive health law (read by the free session judge) | abortion, parental rights and education, tier 1 |
 | 17 Feb 2026 | No | GS (at the vote) | [Proposición de Ley del Grupo Parlamentario VOX, Orgánica para la protección de la dignidad de las mujeres y la seguridad ciudadana en el es…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=17/02/2026) | religious freedom, tier 2 |
 | 27 Nov 2025 | Sí | GS (at the vote) | [Proposición no de Ley del Grupo Parlamentario Socialista, para proteger a las víctimas contra los efectos del negacionismo de la violencia…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=27/11/2025) | sex-based rights, free speech and civil liberties, tier 2 |
@@ -60,7 +60,7 @@ The latest 20:
 | 22 Oct 2025 | Abstención | GS (at the vote) | [Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para instar al Gobierno a realizar una auditoría integral del sistema…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=22/10/2025) | sex-based rights, tier 2 |
 | 14 Oct 2025 | No vota | GS (at the vote) | [Proposición de Ley del Grupo Parlamentario Popular en el Congreso, de Conciliación y Corresponsabilidad Familiar.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=14/10/2025) | marriage and family, tier 2 |
 
-54 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+382 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

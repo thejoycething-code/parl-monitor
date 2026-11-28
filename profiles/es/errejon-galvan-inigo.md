@@ -24,14 +24,14 @@ Group spells, as the source dates them: Grupo Parlamentario Podemos-En Comú Pod
 
 ## Party history
 
-- Recorded at votes in the store: GSUMAR (first 19 September 2023, last 23 October 2024).
+- Recorded at votes in the store: GP-EC-EM (first 15 March 2016, last 28 April 2016); GCUP-EC-EM (first 27 September 2016, last 20 December 2018); GPlu (first 4 February 2020, last 18 May 2023); GSUMAR (first 19 September 2023, last 23 October 2024).
 
-## Votes on our ground (29)
+## Votes on our ground (424)
 
-Recorded positions (29): “Abstención” 15, “Sí” 10, “No” 4.
-By area (every vote): sex-based rights: “Sí” 3, “No” 1; parental rights and education: “Abstención” 15; free speech and civil liberties: “Sí” 3; marriage and family: “Sí” 3; prostitution and trafficking: “No” 3; organ donation: “Sí” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 14 vote(s): with their party's majority 14, against it 0.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (424): “Sí” 220, “No” 143, “Abstención” 48, “No vota” 13.
+By area (every vote): abortion: “Sí” 37, “No” 16, “Abstención” 6; assisted dying: “Sí” 11, “No” 10, “No vota” 3; gender medicine and children: “Sí” 1; sex-based rights: “Sí” 138, “No” 97, “Abstención” 23; parental rights and education: “Abstención” 15, “No” 2; free speech and civil liberties: “Sí” 21, “No” 10, “Abstención” 3; religious freedom: “Sí” 3; marriage and family: “Sí” 8, “No” 3; prostitution and trafficking: “No” 18, “Sí” 17, “No vota” 10, “Abstención” 2; organ donation: “Sí” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 333 vote(s): with their party's majority 306, against it 27.
+With us or against us, on the 27 recorded vote(s) with a verdict: with us 11, against us 16 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -58,7 +58,7 @@ The latest 20:
 | 13 Jun 2024 | Abstención | GSUMAR (at the vote) | [Votación separada por puntos. Punto 11. Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para la protección de los men…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=13/06/2024) | parental rights and education, tier 1 |
 | 13 Jun 2024 | Abstención | GSUMAR (at the vote) | [Votación separada por puntos. Punto 12. Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para la protección de los men…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=13/06/2024) | parental rights and education, tier 1 |
 
-9 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+404 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

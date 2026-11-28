@@ -25,21 +25,21 @@ Group spells, as the source dates them: Grupo Parlamentario Popular en el Congre
 - marriage and family (Congreso): **+** (with us): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Congreso): **+** (with us): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
-- religious freedom (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
 - sex-based rights (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Congreso): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-21; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/es-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: GP (first 10 January 2024, last 30 September 2026).
+- Recorded at votes in the store: GP (first 14 February 2017, last 30 September 2026).
 
-## Votes on our ground (89)
+## Votes on our ground (160)
 
-Recorded positions (89): “Sí” 45, “No” 25, “Abstención” 18, “No vota” 1.
-By area (every vote): abortion: “Sí” 2, “Abstención” 1, “No” 1; assisted dying: “No” 2; conversion practices: “Sí” 6, “Abstención” 2, “No” 2; sex-based rights: “Sí” 14, “No” 13, “Abstención” 7, “No vota” 1; parental rights and education: “Sí” 15, “No” 2, “Abstención” 1; free speech and civil liberties: “Abstención” 7, “Sí” 4, “No” 3; religious freedom: “Sí” 2, “No” 1; marriage and family: “Sí” 6, “Abstención” 5, “No” 3; surrogacy and embryology: “Sí” 1; prostitution and trafficking: “Abstención” 2, “Sí” 2, “No” 1, “No vota” 1; organ donation: “Sí” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 70 vote(s): with their party's majority 70, against it 0.
-With us or against us, on the 22 recorded vote(s) with a verdict: with us 19, against us 3 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (160): “Sí” 75, “No” 62, “Abstención” 22, “No vota” 1.
+By area (every vote): abortion: “Sí” 3, “No” 2, “Abstención” 1; assisted dying: “No” 5, “Sí” 1; gender medicine and children: “No” 1; conversion practices: “Sí” 6, “Abstención” 2, “No” 2; sex-based rights: “No” 36, “Sí” 33, “Abstención” 10, “No vota” 1; parental rights and education: “Sí” 16, “Abstención” 2, “No” 2; free speech and civil liberties: “No” 11, “Abstención” 7, “Sí” 6; religious freedom: “No” 3, “Sí” 2; marriage and family: “Sí” 10, “Abstención” 5, “No” 3; surrogacy and embryology: “Sí” 1; prostitution and trafficking: “Sí” 4, “Abstención” 2, “No” 1, “No vota” 1; organ donation: “Sí” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 137 vote(s): with their party's majority 137, against it 0.
+With us or against us, on the 32 recorded vote(s) with a verdict: with us 27, against us 5 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -66,7 +66,7 @@ The latest 20:
 | 28 Apr 2026 | Abstención | GP (at the vote) | [Proposición de Ley del Grupo Parlamentario VOX, de modificación del Código Civil, para la protección de los menores tutelados en situación…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=28/04/2026) · bill's areas | prostitution and trafficking, tier 1 |
 | 22 Apr 2026 | Abstención | GP (at the vote) | [Proposición no de Ley del Grupo Parlamentario Socialista, para impulsar la erradicación del matrimonio forzado a nivel global.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=22/04/2026) | marriage and family, prostitution and trafficking, tier 1 |
 
-69 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+140 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

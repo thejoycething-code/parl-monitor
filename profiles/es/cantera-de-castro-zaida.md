@@ -24,16 +24,16 @@ Group spells, as the source dates them: Grupo Parlamentario Socialista (20 Janua
 
 ## Party history
 
-- Recorded at votes in the store: GS (first 12 December 2023, last 30 May 2024).
+- Recorded at votes in the store: GS (first 15 March 2016, last 30 May 2024).
 
-## Votes on our ground (6)
+## Votes on our ground (407)
 
-Recorded positions (6): “Sí” 5, “No” 1.
-By area (every vote): sex-based rights: “Sí” 1; free speech and civil liberties: “Sí” 1; marriage and family: “Sí” 1; prostitution and trafficking: “No” 1, “Sí” 1; organ donation: “Sí” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 6 vote(s): with their party's majority 6, against it 0.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (407): “No” 271, “Sí” 126, “Abstención” 6, “No vota” 4.
+By area (every vote): abortion: “No” 41, “Sí” 18; assisted dying: “No” 13, “Sí” 11, “Abstención” 1; gender medicine and children: “Sí” 1; sex-based rights: “No” 183, “Sí” 68, “Abstención” 5, “No vota” 2; parental rights and education: “No” 2, “No vota” 1; free speech and civil liberties: “No” 18, “Sí” 14; religious freedom: “Sí” 3; marriage and family: “Sí” 6, “No” 3; prostitution and trafficking: “No” 37, “Sí” 9, “No vota” 1; organ donation: “Sí” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 397 vote(s): with their party's majority 397, against it 0.
+With us or against us, on the 31 recorded vote(s) with a verdict: with us 13, against us 18 (30 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -43,6 +43,22 @@ Every vote:
 | 10 Jan 2024 | Sí | GS (at the vote) | [Real Decreto-ley 7/2023, de 19 de diciembre, por el que se adoptan medidas urgentes, para completar la transposición de la Directiva (UE) 2…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=10/01/2024) | marriage and family, tier 2 |
 | 19 Dec 2023 | Sí | GS (at the vote) | [Proposición de Ley del Grupo Parlamentario Plurinacional SUMAR, Orgánica de reforma de la Ley Orgánica 10/1995, de 23 de noviembre, del Cód…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=19/12/2023) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to take into consideration the Sumar bill reforming the Criminal Code to protect freedom of expression, so that it proceeds to detailed examination (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 12 Dec 2023 | No | GS (at the vote) | [Proposición de Ley del Grupo Parlamentario VOX, Orgánica para la modificación de la Ley Orgánica 10/1995, de 23 de noviembre, del Código Pe…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=12/12/2023) | prostitution and trafficking, tier 2 |
+| 18 May 2023 | Sí | GS (at the vote) | [Proposición de Ley del Grupo Parlamentario Socialista, para la mejora de la protección de las personas donantes en vivo de órganos para su…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=18/05/2023) | organ donation, tier 2 |
+| 20 Apr 2023 | No | GS (at the vote) | [Enmiendas presentadas por el Grupo Parlamentario Ciudadanos. Enmienda 8. Proposición de Ley Orgánica para la modificación de la Ley Orgánic…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=20/04/2023) | sex-based rights, prostitution and trafficking, tier 2 |
+| 20 Apr 2023 | No | GS (at the vote) | [Enmiendas presentadas por el Grupo Parlamentario Ciudadanos. Enmienda in voce presentada en Comisión a la disposición final primera. Propos…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=20/04/2023) | sex-based rights, prostitution and trafficking, tier 2 |
+| 20 Apr 2023 | No | GS (at the vote) | [Enmiendas presentadas por el Grupo Parlamentario Plural (Sr. Rego Candamil). Enmienda 67. Proposición de Ley Orgánica para la modificación…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=20/04/2023) | sex-based rights, prostitution and trafficking, tier 2 |
+| 20 Apr 2023 | No | GS (at the vote) | [Enmiendas presentadas por el Grupo Parlamentario Plural (Sr. Rego Candamil). Enmienda 68. Proposición de Ley Orgánica para la modificación…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=20/04/2023) | sex-based rights, prostitution and trafficking, tier 2 |
+| 20 Apr 2023 | No | GS (at the vote) | [Enmiendas presentadas por el Grupo Parlamentario Plural (Sr. Rego Candamil). Enmienda 69. Proposición de Ley Orgánica para la modificación…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=20/04/2023) | sex-based rights, prostitution and trafficking, tier 2 |
+| 20 Apr 2023 | No | GS (at the vote) | [Enmiendas presentadas por el Grupo Parlamentario Plural (Sra. Calvo Gómez y Sr. Pagés i Massó). Enmiendas 37 y 38. Proposición de Ley Orgán…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=20/04/2023) | sex-based rights, prostitution and trafficking, tier 2 |
+| 20 Apr 2023 | No | GS (at the vote) | [Enmiendas presentadas por el Grupo Parlamentario Plural (Sra. Calvo Gómez y Sr. Pagés i Massó). Enmienda 39. Proposición de Ley Orgánica pa…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=20/04/2023) | sex-based rights, prostitution and trafficking, tier 2 |
+| 20 Apr 2023 | No | GS (at the vote) | [Enmiendas presentadas por el Grupo Parlamentario Plural (Sra. Calvo Gómez y Sr. Pagés i Massó). Enmiendas 40 y 41. Proposición de Ley Orgán…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=20/04/2023) | sex-based rights, prostitution and trafficking, tier 2 |
+| 20 Apr 2023 | No | GS (at the vote) | [Enmiendas presentadas por el Grupo Parlamentario Plural (Sra. Calvo Gómez y Sr. Pagés i Massó). Enmiendas 42 y 43. Proposición de Ley Orgán…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=20/04/2023) | sex-based rights, prostitution and trafficking, tier 2 |
+| 20 Apr 2023 | No | GS (at the vote) | [Enmiendas presentadas por el Grupo Parlamentario Plural (Sra. Calvo Gómez y Sr. Pagés i Massó). Resto de las enmiendas. Proposición de Ley…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=20/04/2023) | sex-based rights, prostitution and trafficking, tier 2 |
+| 20 Apr 2023 | No | GS (at the vote) | [Enmiendas presentadas por los Grupos Parlamentarios Republicano y Euskal Herria Bildu. Enmiendas 15 a 18. Proposición de Ley Orgánica para…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=20/04/2023) | sex-based rights, prostitution and trafficking, tier 2 |
+| 20 Apr 2023 | No | GS (at the vote) | [Enmiendas presentadas por los Grupos Parlamentarios Republicano y Euskal Herria Bildu. Enmienda 26. Proposición de Ley Orgánica para la mod…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=20/04/2023) | sex-based rights, prostitution and trafficking, tier 2 |
+| 20 Apr 2023 | No | GS (at the vote) | [Enmiendas presentadas por los Grupos Parlamentarios Republicano y Euskal Herria Bildu. Enmiendas 27 y 28. Proposición de Ley Orgánica para…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=20/04/2023) | sex-based rights, prostitution and trafficking, tier 2 |
+
+387 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

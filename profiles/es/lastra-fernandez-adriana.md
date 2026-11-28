@@ -24,14 +24,14 @@ Group spells, as the source dates them: Grupo Parlamentario Socialista (20 Janua
 
 ## Party history
 
-- Recorded at votes in the store: GS (first 19 September 2023, last 11 July 2024).
+- Recorded at votes in the store: GS (first 15 March 2016, last 11 July 2024).
 
-## Votes on our ground (25)
+## Votes on our ground (426)
 
-Recorded positions (25): “Abstención” 15, “Sí” 8, “No” 2.
-By area (every vote): sex-based rights: “Sí” 1; parental rights and education: “Abstención” 15; free speech and civil liberties: “Sí” 2; marriage and family: “Sí” 3; prostitution and trafficking: “No” 2, “Sí” 1; organ donation: “Sí” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 10 vote(s): with their party's majority 10, against it 0.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 2, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (426): “No” 273, “Sí” 132, “Abstención” 21.
+By area (every vote): abortion: “No” 41, “Sí” 18; assisted dying: “No” 13, “Sí” 11, “Abstención” 1; gender medicine and children: “Sí” 1; sex-based rights: “No” 183, “Sí” 70, “Abstención” 5; parental rights and education: “Abstención” 15, “No” 3; free speech and civil liberties: “No” 18, “Sí” 15; religious freedom: “Sí” 3; marriage and family: “Sí” 8, “No” 3; prostitution and trafficking: “No” 38, “Sí” 10; organ donation: “Sí” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 405 vote(s): with their party's majority 405, against it 0.
+With us or against us, on the 33 recorded vote(s) with a verdict: with us 14, against us 19 (31 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -58,7 +58,7 @@ The latest 20:
 | 13 Jun 2024 | Abstención | GS (at the vote) | [Votación separada por puntos. Punto 15. Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para la protección de los men…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=13/06/2024) | parental rights and education, tier 1 |
 | 28 May 2024 | Sí | GS (at the vote) | [Proposición de Ley del Grupo Parlamentario Socialista, para la mejora de la protección de las personas donantes en vivo de órganos para su…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=28/05/2024) · their vote meant: to pass the text “Proposición de Ley del Grupo Parlamentario Socialista, para la mejora de la protección de…” as a whole (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
 
-5 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+406 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 
