@@ -4918,7 +4918,7 @@
       "sha256": "3fd54cba99ff7deabe8eb9d4c7009e977a7d05b099d4f718f507f9ba8bec4b07"
     },
     "2026-11-28": {
-      "bytes": 417154515,
+      "bytes": 417253361,
       "feeds": [
         "ar-agenda",
         "ar-rollcalls",
@@ -4949,6 +4949,7 @@
         "bo-rollcalls",
         "br-agenda",
         "br-chamber",
+        "br-regional-agenda",
         "br-rollcalls",
         "ca-agenda",
         "ca-chamber",
@@ -5018,11 +5019,11 @@
         "uy-rollcalls",
         "whatson"
       ],
-      "files": 25182,
-      "parts": 4,
+      "files": 25199,
+      "parts": 5,
       "published_by": "local",
-      "published_utc": "2026-11-28T08:48:22Z",
-      "sha256": "f0e92219b3b001799f81cd814798fd298ac2c8d70f94f71cb2b3e4a1d9e746c5"
+      "published_utc": "2026-11-28T08:51:59Z",
+      "sha256": "445015596916829834a0cf30781b7e64ee3f195601a27ce9d010867cffe61eeb"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
