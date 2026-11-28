@@ -149,6 +149,61 @@ class BacktestTests(unittest.TestCase):
         self.assertNotEqual(before[-1]["with_us"], after[-1]["with_us"])
 
 
+def with_words(conn, n_members=60):
+    """Each member's words on area 2, before any division: +2 where their first free vote
+    was with us, -2 where not, plus a vote event and a neutral reading, both to be ignored."""
+    conn.execute("CREATE TABLE mp_events (member_id INTEGER, date TEXT, kind TEXT, ref TEXT, line TEXT, areas TEXT, excerpt TEXT)")
+    conn.execute("CREATE TABLE stance (ref TEXT PRIMARY KEY, stance INTEGER, why TEXT, model TEXT, scored_at TEXT)")
+    first = dict(conn.execute("SELECT member_id, side FROM cv_votes WHERE division_id = 1"))
+    for m in range(n_members):
+        conn.execute("INSERT INTO mp_events VALUES (?, '2024-12-01', 'debate', ?, '', '[2]', '')", (m, "hansard:{0}".format(m)))
+        conn.execute("INSERT INTO stance VALUES (?, ?, '', '', '')", ("hansard:{0}".format(m), 2 if first[m] == "N" else -2))
+        conn.execute("INSERT INTO mp_events VALUES (?, '2024-12-02', 'vote', ?, '', '[2]', '')", (m, "div:c1:no"))
+        conn.execute("INSERT INTO mp_events VALUES (?, '2024-12-03', 'pq', ?, '', '[2]', '')", (m, "pq:{0}".format(m)))
+        conn.execute("INSERT INTO stance VALUES (?, 0, '', '', '')", ("pq:{0}".format(m),))
+    conn.execute("INSERT INTO stance VALUES ('div:c1:no', -2, '', '', '')")
+    return conn
+
+
+FREE = ["Terminally Ill Adults (End of Life) Bill"]
+
+
+class SpeechTests(unittest.TestCase):
+    def test_a_lean_is_the_shrunk_mean_of_readings_before_the_day(self):
+        sp = vf.Speeches([("2025-01-01", (2,), 2), ("2025-03-01", (2, 7), -1)])
+        self.assertEqual(sp.lean(2, "2025-02-01"), (1.0 / (1 + vf.SPEECH_SHRINK), 1))
+        self.assertEqual(sp.lean(2, "2025-01-01"), (0.0, 0))           # a reading on the day itself does not count
+        self.assertAlmostEqual(sp.lean("*")[0], 0.5 / (2 + vf.SPEECH_SHRINK))
+        self.assertEqual(sp.lean(9), (0.0, 0))
+
+    def test_load_takes_words_not_votes_and_drops_neutral_readings(self):
+        conn, _ = commons()
+        got = vf.load_speeches(with_words(conn))
+        self.assertEqual(got[0].lean("*")[1], 1)                      # the debate only
+        self.assertEqual(vf.load_speeches(commons()[0]), {})          # no ledger: no words
+
+    def test_words_count_only_on_a_free_vote_by_a_member_with_no_record(self):
+        conn, signed = commons()
+        f = vf.Forecaster(FREE, {"assisted-suicide": 2}, vf.load_speeches(with_words(conn)))
+        words = lambda line: f.features(0, "Con", "assisted-suicide", line, "2025-01-01")["member"][-1]
+        self.assertNotEqual(words(None), 0.0)                          # free, no record
+        self.assertEqual(words(1.0), 0.0)                              # whipped
+        data = vf.load(conn)
+        d = signed[0]
+        f.commit(d, f.add(d, data["votes"][d["id"]], data["present"][d["id"]], {}), data["present"][d["id"]])
+        self.assertEqual(words(None), 0.0)                             # now has a record
+
+    def test_on_a_new_question_words_beat_the_party(self):
+        conn, signed = commons()
+        data = vf.load(conn)
+        rows = vf.backtest_cold(data, signed, FREE, {"assisted-suicide": 2}, vf.load_speeches(with_words(conn)))
+        self.assertTrue(rows)
+        for r in rows:
+            self.assertEqual(r["with_words"][2], 60)
+            self.assertGreaterEqual(r["with_words"][0], r["without"][0])
+            self.assertLess(r["with_words"][1], r["without"][1])       # surer, and right
+
+
 class ReportTests(unittest.TestCase):
     def test_the_report_has_no_em_dash_and_names_the_oracle(self):
         sys.path.insert(0, os.path.join(ROOT, "tools"))
