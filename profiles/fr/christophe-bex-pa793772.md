@@ -17,21 +17,22 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-02; weak (automatic verdict, not signed off)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 4 June 2024); LFI-NFP (first 8 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 4 June 2024); LFI-NFP (first 8 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (438)
 
 Recorded positions (438): “contre” 303, “pour” 121, “abstention” 14.
 By area (every vote): abortion: “pour” 4, “contre” 3; assisted dying: “contre” 291, “pour” 104, “abstention” 12; sex-based rights: “contre” 2, “pour” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 4, “pour” 4; marriage and family: “pour” 5, “contre” 3, “abstention” 1; surrogacy and embryology: “pour” 1; prostitution and trafficking: “abstention” 1, “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 424 vote(s): with their party's majority 424, against it 0.
-With us or against us, on the 308 recorded vote(s) with a verdict: with us 29, against us 279 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 343 recorded vote(s) with a verdict: with us 50, against us 293 (48 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -68,7 +69,7 @@ The latest 20:
 
 ## Committees and groups (13)
 
-- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 10 November 2026).
+- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 27 November 2026).
 - **Cross-party groups:** Chasse et pêche (Membre, since 10 February 2025); Filière brassicole (Membre, since 10 February 2025); Illettrisme et illectronisme (Membre, since 10 February 2025); Illettrisme et illectronisme (Vice-Président, since 19 February 2025); Prisons et conditions carcérales (Membre, since 10 February 2025); Prisons et conditions carcérales (Secrétaire, since 11 February 2025); Ruralité (Membre, since 20 December 2024); Ruralité (Secrétaire, since 26 March 2025); Simplification administrative (Membre, since 10 February 2025); Vie associative, éducation populaire et bénévolat (Membre, since 10 February 2025).
 - **Other bodies:** Comité local d'information et de suivi du laboratoire souterrain de Bure (Membre titulaire, since 6 November 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024).
 
@@ -87,11 +88,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 59 of 177 sitting(s) (48 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission de la défense nationale et des forces armées**: attended 61 of 180 sitting(s) (48 excused or with a reason given), 2024-07-20 to 2026-11-24.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 5 of 8 sitting(s), 2025-11-05 to 2026-10-05.
 - **Commission des affaires sociales**: attended 1 of 6 sitting(s), 2024-10-02 to 2025-04-11.
+- **Commission des affaires économiques**: attended 4 of 6 sitting(s), 2025-02-19 to 2026-11-25.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 5 sitting(s), 2025-02-05 to 2026-11-09.
-- **Commission des affaires économiques**: attended 3 of 4 sitting(s), 2025-02-19 to 2026-06-03.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 2 of 2 sitting(s), 2026-03-31 to 2026-03-31.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-10-02 to 2025-10-02.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 1 of 1 sitting(s), 2025-01-22 to 2025-01-22.

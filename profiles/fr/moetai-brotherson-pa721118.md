@@ -16,7 +16,8 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); GDR (
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-11-24; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -27,6 +28,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (15): “pour” 10, “contre” 3, “abstention” 2.
 By area (every vote): abortion: “contre” 1, “pour” 1; sex-based rights: “pour” 7; free speech and civil liberties: “abstention” 1, “pour” 1; religious freedom: “contre” 1; surrogacy and embryology: “abstention” 1, “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 13 vote(s): with their party's majority 13, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -38,7 +40,7 @@ Every vote:
 | 16 Jan 2023 | pour | GDR-NUPES (at the vote) | [l'amendement n° 66 (rect.) du Gouvernement et les amendements identiques suivants à l'article premier de la proposition de loi créant une a…](https://www.assemblee-nationale.fr/dyn/16/scrutins/834) | sex-based rights, tier 2 |
 | 16 Jan 2023 | pour | GDR-NUPES (at the vote) | [le sous-amendement n° 78 de M. Cinieri à l'amendement n° 66 (rect.) du Gouvernement et aux amendements identiques suivants à l'article prem…](https://www.assemblee-nationale.fr/dyn/16/scrutins/833) | sex-based rights, tier 2 |
 | 16 Jan 2023 | pour | GDR-NUPES (at the vote) | [le sous-amendement n° 75 de M. Delaporte et les sous-amendements identiques suivants à l'amendement n° 66 (rect.) du Gouvernement et aux am…](https://www.assemblee-nationale.fr/dyn/16/scrutins/832) | sex-based rights, tier 2 |
-| 24 Nov 2022 | pour | GDR-NUPES (at the vote) | [l'ensemble de la proposition de loi constitutionnelle visant à protéger et à garantir le droit fondamental à l'interruption volontaire de g…](https://www.assemblee-nationale.fr/dyn/16/scrutins/629) · their vote meant: to pass the text “Protéger et garantir le droit fondamental à l’interruption volontaire de grossesse et à…” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 24 Nov 2022 | pour | GDR-NUPES (at the vote) | [l'ensemble de la proposition de loi constitutionnelle visant à protéger et à garantir le droit fondamental à l'interruption volontaire de g…](https://www.assemblee-nationale.fr/dyn/16/scrutins/629) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “Protéger et garantir le droit fondamental à l’interruption volontaire de grossesse et à…” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 24 Nov 2022 | contre | GDR-NUPES (at the vote) | [l'amendement n° 48 de M. Marleix avant l'article unique de la proposition de loi constitutionnelle visant à protéger et à garantir le droit…](https://www.assemblee-nationale.fr/dyn/16/scrutins/625) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 2 Dec 2021 | pour | GDR (at the vote) | [la proposition de résolution visant à lutter contre la banalisation des discours de haine dans le débat public (article 34-1 de la Constitu…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4223) | free speech and civil liberties, tier 1 |
 | 29 Jun 2021 | pour | GDR (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) · their vote meant: to pass the text “l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).” as a whole (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |

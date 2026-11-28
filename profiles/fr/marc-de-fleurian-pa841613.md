@@ -16,22 +16,20 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
-- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 9 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
 ## Votes on our ground (536)
 
 Recorded positions (536): “pour” 378, “contre” 144, “abstention” 14.
 By area (every vote): abortion: “contre” 1; assisted dying: “pour” 365, “contre” 90, “abstention” 11; sex-based rights: “abstention” 2, “contre” 1; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 3, “contre” 2; religious freedom: “contre” 13, “pour” 2; marriage and family: “contre” 36, “pour” 8; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 522 vote(s): with their party's majority 518, against it 4.
-With us or against us, on the 423 recorded vote(s) with a verdict: with us 408, against us 15 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 442 recorded vote(s) with a verdict: with us 419, against us 23 (33 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -84,11 +82,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 56 of 175 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des affaires étrangères**: attended 59 of 180 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 49 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 16 sitting(s), 2024-10-18 to 2025-01-16.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 11 of 11 sitting(s), 2025-02-12 to 2026-11-09.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
+- **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2026-11-25 to 2026-11-25.
 - **Délégation aux outre-mer**: attended 1 of 1 sitting(s), 2024-10-02 to 2024-10-02.
 - **Groupe d'études à vocation internationale France-Syrie**: attended 0 of 1 sitting(s), 2025-03-18 to 2025-03-18.
 - **Groupe d’études à vocation internationale Corée du Nord**: attended 0 of 1 sitting(s), 2025-03-11 to 2025-03-11.

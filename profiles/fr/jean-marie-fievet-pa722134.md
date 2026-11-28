@@ -17,20 +17,22 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-11-29; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 9 February 2022); RE (first 12 July 2022, last 29 May 2024); EPR (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 9 February 2022); RE (first 12 July 2022, last 29 May 2024); EPR (first 9 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (263)
 
 Recorded positions (263): “contre” 195, “pour” 67, “abstention” 1.
 By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “contre” 152, “pour” 42; sex-based rights: “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 31, “pour” 8; religious freedom: “pour” 11, “contre” 8; surrogacy and embryology: “contre” 2, “pour” 2, “abstention” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 262 vote(s): with their party's majority 259, against it 3.
-With us or against us, on the 138 recorded vote(s) with a verdict: with us 20, against us 118 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 158 recorded vote(s) with a verdict: with us 22, against us 136 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -89,8 +91,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 86 of 137 sitting(s) (13 excused or with a reason given), 2024-09-24 to 2026-11-10.
-- **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 37 of 41 sitting(s) (4 excused or with a reason given), 2026-06-17 to 2026-10-14.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 89 of 140 sitting(s) (13 excused or with a reason given), 2024-09-24 to 2026-11-25.
+- **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 38 of 42 sitting(s) (4 excused or with a reason given), 2026-06-17 to 2026-11-18.
 - **Commission des affaires économiques**: attended 9 of 13 sitting(s), 2024-10-15 to 2026-04-15.
 - **Commission de la défense nationale et des forces armées**: attended 3 of 5 sitting(s), 2024-07-20 to 2026-06-24.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 5 sitting(s), 2026-05-13 to 2026-11-04.

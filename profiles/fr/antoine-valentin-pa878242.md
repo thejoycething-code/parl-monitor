@@ -16,20 +16,21 @@ Group spells, as the source dates them: UDR (2 February 2026 to now).
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- religious freedom (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), this week; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 3 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: UDR (first 3 February 2026, last 9 November 2026).
+- Recorded at votes in the store: UDR (first 3 February 2026, last 24 November 2026).
 
 ## Votes on our ground (82)
 
 Recorded positions (82): “pour” 69, “contre” 12, “abstention” 1.
 By area (every vote): assisted dying: “pour” 66, “contre” 12, “abstention” 1; free speech and civil liberties: “pour” 1; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 80 vote(s): with their party's majority 80, against it 0.
-With us or against us, on the 76 recorded vote(s) with a verdict: with us 74, against us 2 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 78 recorded vote(s) with a verdict: with us 75, against us 3 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -67,7 +68,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 14 of 68 sitting(s), 2026-02-04 to 2026-10-28.
+- **Commission de la défense nationale et des forces armées**: attended 15 of 73 sitting(s), 2026-02-04 to 2026-11-25.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 3 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 2 sitting(s), 2026-06-16 to 2026-07-07.
 

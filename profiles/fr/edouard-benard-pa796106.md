@@ -17,7 +17,8 @@ Group spells, as the source dates them: GDR - NUPES (11 January 2024 to 9 June 2
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-07; weak (automatic verdict, not signed off)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
@@ -25,14 +26,14 @@ Group spells, as the source dates them: GDR - NUPES (11 January 2024 to 9 June 2
 
 ## Party history
 
-- Recorded at votes in the store: GDR-NUPES (first 23 January 2024, last 6 June 2024); GDR (first 8 October 2024, last 12 November 2026).
+- Recorded at votes in the store: GDR-NUPES (first 23 January 2024, last 6 June 2024); GDR (first 8 October 2024, last 25 November 2026).
 
 ## Votes on our ground (173)
 
 Recorded positions (173): “contre” 93, “pour” 68, “abstention” 12.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 88, “pour” 43, “abstention” 11; sex-based rights: “pour” 2; free speech and civil liberties: “pour” 2, “abstention” 1; religious freedom: “pour” 13, “contre” 2; marriage and family: “pour” 7, “contre” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 110 vote(s): with their party's majority 109, against it 1.
-With us or against us, on the 96 recorded vote(s) with a verdict: with us 19, against us 77 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 107 recorded vote(s) with a verdict: with us 26, against us 81 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -69,7 +70,7 @@ The latest 20:
 
 ## Committees and groups (7)
 
-- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 17 October 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 27 November 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Cross-party groups:** Amiante (Membre, since 3 November 2025); Villes et banlieues (Membre, since 30 January 2025).
 - **Other bodies:** Comité de bassin Seine-Normandie (Membre titulaire, since 6 November 2024); Mission sur l’avenir des hélicoptères (Co-rapporteur, since 8 April 2026); Mission sur l’avenir des hélicoptères (Membre, since 8 April 2026).
 
@@ -94,12 +95,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 78 of 163 sitting(s), 2024-07-20 to 2026-10-28.
+- **Commission de la défense nationale et des forces armées**: attended 78 of 164 sitting(s), 2024-07-20 to 2026-11-24.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 0 of 52 sitting(s), 2025-06-24 to 2026-02-11.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 2 of 47 sitting(s), 2026-02-18 to 2026-07-08.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 7 of 27 sitting(s) (1 excused or with a reason given), 2024-10-31 to 2025-04-01.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 4 of 23 sitting(s), 2025-04-08 to 2026-10-14.
-- **Commission des affaires sociales**: attended 10 of 15 sitting(s), 2025-05-14 to 2026-10-16.
+- **Commission des affaires sociales**: attended 12 of 19 sitting(s), 2025-05-14 to 2026-11-25.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 8 of 11 sitting(s), 2024-10-02 to 2026-07-02.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 6 sitting(s), 2025-06-18 to 2026-02-04.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 3 sitting(s), 2026-01-21 to 2026-10-07.

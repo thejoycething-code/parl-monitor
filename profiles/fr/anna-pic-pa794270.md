@@ -17,21 +17,22 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); SOC (
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 12 July 2022, last 13 March 2024); SOC-A (first 20 October 2023, last 3 June 2024); SOC (first 8 October 2024, last 12 November 2026).
+- Recorded at votes in the store: SOC (first 12 July 2022, last 13 March 2024); SOC-A (first 20 October 2023, last 3 June 2024); SOC (first 8 October 2024, last 26 November 2026).
 
 ## Votes on our ground (293)
 
 Recorded positions (293): “contre” 235, “pour” 55, “abstention” 3.
 By area (every vote): abortion: “pour” 5, “contre” 3; assisted dying: “contre” 230, “pour” 49, “abstention” 2; parental rights and education: “contre” 1; free speech and civil liberties: “abstention” 1, “contre” 1; prostitution and trafficking: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 289 vote(s): with their party's majority 288, against it 1.
-With us or against us, on the 267 recorded vote(s) with a verdict: with us 17, against us 250 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 272 recorded vote(s) with a verdict: with us 19, against us 253 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -60,11 +61,11 @@ The latest 20:
 
 273 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (18)
+## Committees and groups (19)
 
 - **Committees:** Commission de la défense nationale et des forces armées (Membre, since 23 October 2026); Commission des affaires européennes (Membre, since 2 July 2026).
 - **Cross-party groups:** **Discriminations et LGBTQI-phobies (Membre, since 30 January 2025)** (on our ground: the study group on LGBTQI discrimination); **Discriminations et LGBTQI-phobies (Secrétaire, since 11 March 2025)** (on our ground: the study group on LGBTQI discrimination); Antisémitisme (Membre, since 30 January 2025); Énergies durables et hydrogène (Membre, since 23 December 2024); Gens du voyage (Membre, since 30 January 2025); Industries de défense (Membre, since 23 December 2024); Kurdes (Membre, since 20 December 2024); Ouïghours (Membre, since 23 December 2024); Ouïghours (Vice-Président, since 12 March 2025); VIH et Sida (Membre, since 20 December 2024); VIH et Sida (Secrétaire, since 11 February 2025).
-- **Delegations:** Délégation française à l'Assemblée parlementaire de l'Organisation pour la Sécurité et la Coopération en Europe (O.S.C.E.) (Membre, since 15 October 2024).
+- **Delegations:** Délégation française à l'Assemblée parlementaire de l'Organisation pour la Sécurité et la Coopération en Europe (O.S.C.E.) (Membre, since 15 October 2024); Délégation française à l'Assemblée parlementaire de l'OTAN (Membre suppléant, since 18 November 2026).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Conseil d'administration de l'Agence de l'environnement et de la maîtrise de l'énergie (Membre titulaire, since 6 November 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -93,8 +94,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 69 of 178 sitting(s) (46 excused or with a reason given), 2024-07-20 to 2026-10-28.
-- **Commission des affaires européennes**: attended 19 of 63 sitting(s), 2024-10-02 to 2026-11-10.
+- **Commission de la défense nationale et des forces armées**: attended 71 of 183 sitting(s) (47 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission des affaires européennes**: attended 19 of 65 sitting(s), 2024-10-02 to 2026-11-25.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 4 of 47 sitting(s), 2026-01-22 to 2026-06-09.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 1 of 19 sitting(s), 2025-10-07 to 2025-12-10.
 - **Commission des affaires économiques**: attended 5 of 9 sitting(s), 2024-10-09 to 2026-09-30.

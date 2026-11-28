@@ -17,22 +17,23 @@ Group spells, as the source dates them: Écolo (26 June 2012 to 19 May 2016); NI
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-02; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: ECOLO (first 10 October 2012, last 3 May 2016); NI (first 9 June 2016, last 22 November 2016); ECOLO (first 12 July 2022, last 7 June 2024); ECOS (first 8 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOLO (first 10 October 2012, last 3 May 2016); NI (first 9 June 2016, last 22 November 2016); ECOLO (first 12 July 2022, last 7 June 2024); ECOS (first 8 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (229)
 
 Recorded positions (229): “contre” 153, “pour” 71, “abstention” 5.
 By area (every vote): abortion: “pour” 5, “contre” 1; assisted dying: “contre” 148, “pour” 47, “abstention” 5; free speech and civil liberties: “pour” 4, “contre” 2; religious freedom: “pour” 11, “contre” 2; marriage and family: “pour” 1; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 2, “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 220 vote(s): with their party's majority 218, against it 2.
-With us or against us, on the 145 recorded vote(s) with a verdict: with us 11, against us 134 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 149 recorded vote(s) with a verdict: with us 11, against us 138 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -83,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 138 of 297 sitting(s) (70 excused or with a reason given), 2024-07-20 to 2026-11-12.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 141 of 301 sitting(s) (70 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 14 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Commission des affaires sociales**: attended 7 of 7 sitting(s), 2025-04-11 to 2026-11-10.
 - **Commission des affaires économiques**: attended 2 of 6 sitting(s) (3 excused or with a reason given), 2026-04-08 to 2026-10-28.

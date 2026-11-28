@@ -16,7 +16,10 @@ Group spells, as the source dates them: UMP (25 June 2002 to 19 June 2007); NI (
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-10-08; weak (automatic verdict, not signed off)).
+- conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -27,6 +30,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (26): “pour” 17, “contre” 7, “abstention” 2.
 By area (every vote): abortion: “pour” 1; assisted dying: “abstention” 1; conversion practices: “pour” 1; sex-based rights: “pour” 8; parental rights and education: “pour” 3; free speech and civil liberties: “pour” 2, “contre” 1; religious freedom: “contre” 4, “pour” 2; surrogacy and embryology: “contre” 2; prostitution and trafficking: “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 24 vote(s): with their party's majority 24, against it 0.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 2, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -38,7 +42,7 @@ The latest 20:
 | 16 Jan 2023 | pour | LR (at the vote) | [l'amendement n° 66 (rect.) du Gouvernement et les amendements identiques suivants à l'article premier de la proposition de loi créant une a…](https://www.assemblee-nationale.fr/dyn/16/scrutins/834) | sex-based rights, tier 2 |
 | 16 Jan 2023 | pour | LR (at the vote) | [le sous-amendement n° 78 de M. Cinieri à l'amendement n° 66 (rect.) du Gouvernement et aux amendements identiques suivants à l'article prem…](https://www.assemblee-nationale.fr/dyn/16/scrutins/833) | sex-based rights, tier 2 |
 | 16 Jan 2023 | pour | LR (at the vote) | [le sous-amendement n° 75 de M. Delaporte et les sous-amendements identiques suivants à l'amendement n° 66 (rect.) du Gouvernement et aux am…](https://www.assemblee-nationale.fr/dyn/16/scrutins/832) | sex-based rights, tier 2 |
-| 25 Jan 2022 | pour | LR (at the vote) | [l'ensemble de la proposition de loi interdisant les pratiques visant à modifier l'orientation sexuelle ou l'identité de genre d'une personn…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4346) | conversion practices, tier 2 |
+| 25 Jan 2022 | pour | LR (at the vote) | [l'ensemble de la proposition de loi interdisant les pratiques visant à modifier l'orientation sexuelle ou l'identité de genre d'une personn…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4346) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | conversion practices, tier 2 |
 | 18 Jan 2022 | pour | LR (at the vote) | [l'ensemble de la proposition de loi visant à encourager l'usage du contrôle parental sur certains équipements et services vendus en France…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4328) | parental rights and education, tier 2 |
 | 18 Jan 2022 | pour | LR (at the vote) | [l'amendement n° 10 (rect.) de Mme Ressiguier à l'article 3 de la proposition de loi visant à encourager l'usage du contrôle parental sur ce…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4327) | parental rights and education, tier 2 |
 | 18 Jan 2022 | pour | LR (at the vote) | [l'amendement n° 9 de Mme Ressiguier à l'article premier de la proposition de loi visant à encourager l'usage du contrôle parental sur certa…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4326) | parental rights and education, tier 2 |
@@ -49,8 +53,8 @@ The latest 20:
 | 8 Feb 2021 | contre | LR (at the vote) | [l'article 14 bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3375) · bill's areas | religious freedom |
 | 8 Feb 2021 | pour | LR (at the vote) | [l'article 14 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3374) · bill's areas | religious freedom |
 | 8 Feb 2021 | contre | LR (at the vote) | [l'article 13 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3373) · bill's areas | religious freedom |
-| 8 Oct 2020 | pour | LR (at the vote) | [l'amendement de suppression n° 1 de Mme Ménard et les amendements identiques suivants à l'article 1er de la proposition de loi visant à ren…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2947) · their vote meant: to adopt amendment 1 (to delete the provision) to the text “l'amendement de suppression n° 1 de Mme Ménard et les amendements identiques suivants à…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 13 May 2020 | contre | LR (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 8 Oct 2020 | pour | LR (at the vote) | [l'amendement de suppression n° 1 de Mme Ménard et les amendements identiques suivants à l'article 1er de la proposition de loi visant à ren…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2947) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 1 (to delete the provision) to the text “l'amendement de suppression n° 1 de Mme Ménard et les amendements identiques suivants à…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 13 May 2020 | contre | LR (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 28 Jan 2020 | pour | LR (at the vote) | [l'amendement n° 36 de Mme Auconie et l'amendement identique suivant à l'article 4 de la proposition de loi visant à protéger les victimes d…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2423) | sex-based rights, tier 2 |
 
 6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.

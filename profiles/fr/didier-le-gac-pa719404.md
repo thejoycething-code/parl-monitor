@@ -17,20 +17,22 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 3 February 2022); RE (first 12 July 2022, last 4 June 2024); EPR (first 15 October 2024, last 4 November 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 3 February 2022); RE (first 12 July 2022, last 4 June 2024); EPR (first 15 October 2024, last 24 November 2026).
 
 ## Votes on our ground (471)
 
 Recorded positions (471): “contre” 396, “pour” 73, “abstention” 2.
 By area (every vote): abortion: “pour” 2; assisted dying: “contre” 368, “pour” 57, “abstention” 2; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 23, “pour” 9; religious freedom: “contre” 3, “pour” 1; marriage and family: “pour” 1; surrogacy and embryology: “contre” 3, “pour” 2; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 469 vote(s): with their party's majority 464, against it 5.
-With us or against us, on the 381 recorded vote(s) with a verdict: with us 32, against us 349 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 405 recorded vote(s) with a verdict: with us 35, against us 370 (29 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -61,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (11)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 30 April 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
+- **Committees:** **Commission des affaires sociales (Membre, since 26 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
 - **Cross-party groups:** Amiante (Membre, since 17 September 2025); Amiante (Vice-Président, since 4 November 2025); Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Membre, since 4 February 2025); Chasse et pêche (Membre, since 23 December 2024); Industries de défense (Membre, since 23 December 2024); Langues et cultures régionales (Membre, since 23 December 2024); Littoral (Membre, since 23 December 2024); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 23 December 2024).
 - **Delegations:** Délégation aux collectivités territoriales et à la décentralisation (Membre, since 4 October 2024).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024).
@@ -81,15 +83,15 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 124 of 221 sitting(s) (23 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des affaires sociales**: attended 126 of 224 sitting(s) (23 excused or with a reason given), 2024-07-20 to 2026-11-24.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 0 of 54 sitting(s), 2025-06-18 to 2025-11-27.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 0 of 42 sitting(s), 2025-03-26 to 2025-07-09.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 32 of 33 sitting(s) (1 excused or with a reason given), 2025-01-14 to 2025-06-10.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 13 of 31 sitting(s) (14 excused or with a reason given), 2024-11-06 to 2026-10-13.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 13 sitting(s), 2025-05-28 to 2026-04-29.
+- **Commission de la défense nationale et des forces armées**: attended 6 of 9 sitting(s), 2024-12-11 to 2026-11-25.
 - **Commission des affaires économiques**: attended 6 of 9 sitting(s), 2025-05-14 to 2026-07-15.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 9 of 9 sitting(s), 2024-11-05 to 2026-10-21.
-- **Commission de la défense nationale et des forces armées**: attended 5 of 7 sitting(s), 2024-12-11 to 2026-02-25.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 2 sitting(s), 2025-11-26 to 2026-04-15.
 - **Commission des affaires européennes**: attended 2 of 2 sitting(s), 2024-11-27 to 2025-10-15.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 2 sitting(s), 2025-10-24 to 2026-04-01.

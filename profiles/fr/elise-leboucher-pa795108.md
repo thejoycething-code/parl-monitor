@@ -18,23 +18,24 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; thin (only 1 evidence item on record)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
+- parental rights and education (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 weeks ago; thin (only 1 evidence item on record)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 6 rest on speech readings.
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 7 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 7 June 2024); LFI-NFP (first 8 October 2024, last 12 November 2026).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 7 June 2024); LFI-NFP (first 8 October 2024, last 24 November 2026).
 
 ## Votes on our ground (1187)
 
 Recorded positions (1187): “contre” 871, “pour” 292, “abstention” 24.
 By area (every vote): abortion: “pour” 9, “contre” 3; assisted dying: “contre” 855, “pour” 246, “abstention” 22; sex-based rights: “contre” 2, “pour” 1; parental rights and education: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 15, “contre” 8, “abstention” 1; religious freedom: “pour” 13, “contre” 2; marriage and family: “pour” 2; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 3, “abstention” 1, “contre” 1; organ donation: “contre” 2, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1161 vote(s): with their party's majority 1156, against it 5.
-With us or against us, on the 862 recorded vote(s) with a verdict: with us 37, against us 825 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 899 recorded vote(s) with a verdict: with us 56, against us 843 (52 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -69,9 +70,9 @@ The latest 20:
 |---|---|---|---|---|
 | 3 Mar 2026 | [Renforcer les obligations de l’employeur en matière de prévention et de traitement des violences sexistes et sexuelles au travail et adapte…](https://www.assemblee-nationale.fr/dyn/17/dossiers/_renforcer_obligations_employeur_en_matiere_de_prevention_et_traitement_des_violences_sexistes_et_sexuelles_au_travail_et_adapter_monde_professionnel_a_realite_des_violences_conjugualtes_et_sexuelles_17e) | DLR5L17N53876 | first author (initiator of the dossier) | sex-based rights |
 
-## Committees and groups (14)
+## Committees and groups (15)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 11 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 July 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection).
+- **Committees:** **Commission des affaires sociales (Membre, since 27 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 July 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à mettre fin au devoir conjugal (Membre titulaire, since 24 November 2026).
 - **Cross-party groups:** Amiante (Membre, since 19 September 2025); Amiante (Vice-Président, since 4 November 2025); Autisme (Co-Président, since 28 January 2025); Autisme (Membre, since 20 January 2025); Déserts médicaux et accès aux soins (Membre, since 20 January 2025); Handicap et inclusion (Membre, since 20 January 2025); Santé mentale (Membre, since 20 January 2025).
 - **Delegations:** **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes (Membre, since 20 September 2024)** (on our ground: the women's rights delegation).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission des comptes de la sécurité sociale (Membre titulaire, since 6 November 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
@@ -92,7 +93,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 112 of 204 sitting(s) (22 excused or with a reason given), 2024-07-20 to 2026-10-27.
+- **Commission des affaires sociales**: attended 113 of 207 sitting(s) (22 excused or with a reason given), 2024-07-20 to 2026-11-24.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 12 of 44 sitting(s) (5 excused or with a reason given), 2025-07-09 to 2025-12-10.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 9 of 44 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-10-27.
 - **PO847238**: attended 8 of 33 sitting(s) (2 excused or with a reason given), 2024-10-09 to 2026-07-08.
@@ -102,9 +103,9 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 7 sitting(s), 2024-10-16 to 2026-11-04.
 - **Commission des affaires étrangères**: attended 0 of 6 sitting(s) (3 excused or with a reason given), 2025-11-05 to 2025-11-26.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 4 sitting(s) (2 excused or with a reason given), 2025-12-03 to 2026-11-10.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 4 sitting(s), 2026-10-28 to 2026-11-25.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 3 sitting(s) (1 excused or with a reason given), 2025-05-07 to 2026-02-03.
-- **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 1 sitting(s), 2025-07-10 to 2025-07-10.
-- 3 more body(ies) in the store.
+- 4 more body(ies) in the store.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

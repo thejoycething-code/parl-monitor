@@ -17,21 +17,22 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 15 February 2022); RE (first 11 July 2022, last 7 June 2024); EPR (first 22 October 2024, last 3 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 15 February 2022); RE (first 11 July 2022, last 7 June 2024); EPR (first 22 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (163)
 
 Recorded positions (163): “contre” 106, “pour” 57.
 By area (every vote): abortion: “pour” 6, “contre” 2; assisted dying: “contre” 97, “pour” 28; conversion practices: “pour” 1; sex-based rights: “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 4, “pour” 3; religious freedom: “pour” 8, “contre” 1; surrogacy and embryology: “pour” 9, “contre” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 162 vote(s): with their party's majority 150, against it 12.
-With us or against us, on the 78 recorded vote(s) with a verdict: with us 5, against us 73 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 93 recorded vote(s) with a verdict: with us 5, against us 88 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -62,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (12)
 
-- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission des affaires économiques (Membre, since 20 May 2026).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 28 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024).
 - **Cross-party groups:** Attractivité économique et export (Membre, since 6 January 2025); Gens du voyage (Membre, since 15 January 2025); Ruralité (Membre, since 6 January 2025); Vigne, vin et œnologie (Membre, since 7 January 2025); Vigne, vin et œnologie (Secrétaire, since 19 February 2025).
 - **Delegations:** Délégation française à l'Assemblée parlementaire du Conseil de l'Europe (Membre suppléant, since 4 June 2026).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024); Conseil national des villes (Membre titulaire, since 6 November 2024).
@@ -83,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 102 of 267 sitting(s) (31 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des affaires économiques**: attended 104 of 274 sitting(s) (34 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 9 of 60 sitting(s), 2025-11-12 to 2026-04-27.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 1 of 55 sitting(s), 2025-03-05 to 2025-06-13.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 2 of 18 sitting(s) (2 excused or with a reason given), 2024-10-03 to 2026-11-10.
@@ -91,7 +92,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 4 sitting(s), 2025-05-21 to 2025-09-24.
 - **Commission des affaires sociales**: attended 4 of 4 sitting(s), 2025-01-28 to 2025-03-05.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 2 of 4 sitting(s), 2025-03-24 to 2025-03-25.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 2 sitting(s), 2025-10-21 to 2026-07-07.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 3 sitting(s), 2025-10-21 to 2026-11-25.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 2 sitting(s), 2025-01-22 to 2025-06-04.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-11-12 to 2025-11-12.
 

@@ -14,14 +14,14 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 ## 5CA placement
 
 - abortion (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-03-20; weak (automatic verdict, not signed off)).
-- assisted dying (Sénat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Sénat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
-- religious freedom (Sénat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Sénat): **-** (against us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Sénat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-05-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: CRCE-K (first 5 November 2024, last 13 November 2026).
+- Recorded at votes in the store: CRCE-K (first 5 November 2024, last 27 November 2026).
 
 ## Votes on our ground (64)
 

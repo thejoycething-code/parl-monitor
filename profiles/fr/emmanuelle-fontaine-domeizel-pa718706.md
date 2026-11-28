@@ -16,7 +16,8 @@ Group spells, as the source dates them: NI (22 July 2017 to 22 July 2017); LaREM
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -27,6 +28,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (55): “pour” 36, “contre” 18, “abstention” 1.
 By area (every vote): sex-based rights: “contre” 4, “pour” 2; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 2; surrogacy and embryology: “pour” 31, “contre” 14, “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 53 vote(s): with their party's majority 28, against it 25.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -46,7 +48,7 @@ The latest 20:
 | 28 Jul 2020 | contre | LAREM (at the vote) | [l'amendement de suppression n° 27 de M. Breton et les amendements identiques suivants à l'article premier du projet de loi relatif à la bio…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2820) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 28 Jul 2020 | contre | LAREM (at the vote) | [l'amendement n° 339 de Mme Genevard et les amendements identiques suivants à l'article premier A du projet de loi relatif à la bioéthique (…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2819) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 28 Jul 2020 | contre | LAREM (at the vote) | [l'amendement n° 1398 de M. Le Fur à l'article premier A du projet de loi relatif à la bioéthique (deuxième lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2818) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
-| 13 May 2020 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · their vote meant: to pass the text “l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur…” as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 13 May 2020 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur…” as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 29 Jan 2020 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à protéger les victimes de violences conjugales (première lecture).; on: Protection des victimes…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2427) | sex-based rights, tier 2 |
 | 29 Jan 2020 | contre | LAREM (at the vote) | [l'amendement n° 207 de Mme Boyer après l'article 11 de la proposition de loi visant à protéger les victimes de violences conjugales (premiè…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2426) | sex-based rights, tier 2 |
 | 29 Jan 2020 | contre | LAREM (at the vote) | [l'amendement n° 24 de Mme Kuster après l'article 9 de la proposition de loi visant à protéger les victimes de violences conjugales (premièr…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2425) | sex-based rights, tier 2 |

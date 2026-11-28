@@ -1,4 +1,15 @@
 {
+ "fr-audition-du-ccne-sur-son-avis-prealable-a-une-fu-ruanr5l17s2027idc461758": {
+  "changelog": [
+   "2026-11-28 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "873fac42f8f4e012ce071b7232ad25ad58935275c163879e658d9a34dfa08e27",
+  "generated": "2026-11-28",
+  "key": "RUANR5L17S2027IDC461758",
+  "ready": false,
+  "sha": "ee4b5b818761c1ac0aebc9495b64439f480f5836cf5b56b3223cbdf8d540f07f",
+  "title": "Audition du CCNE sur son avis préalable à une future révision des lois de bioéthique"
+ },
  "fr-autoriser-le-diagnostic-preimplantatoire-des-ane-dlr5l17n55079": {
   "changelog": [
    "2026-10-17 tools/country_briefs.py drafted every cell",
@@ -15,13 +26,14 @@
  },
  "fr-discussion-de-la-proposition-de-loi-visant-a-aut-ruanr5l17s2027ids31104pt53673": {
   "changelog": [
-   "2026-11-21 tools/country_briefs.py drafted every cell"
+   "2026-11-21 tools/country_briefs.py drafted every cell",
+   "2026-11-28 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "ff208ecbdebd882c189e419e9aa54110c9b7e6720fd1c900597d56a9785106aa",
+  "content": "c78f44abd8893f719d793f75bd35c91a532e911b4e45e9294740ca596f9b30d6",
   "generated": "2026-11-21",
   "key": "RUANR5L17S2027IDS31104PT53673",
   "ready": false,
-  "sha": "efe0cb5127fd6750e34af0c95378b38af679decf49205e8e42ec282f021a55bf",
+  "sha": "27a22d1c5aaa85370f8329263135cf67d0d967c4d32d4e23cdbc402dd2d83e70",
   "title": "Discussion de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation"
  },
  "fr-examen-de-la-proposition-de-loi-visant-a-autoris-ruanr5l17s2027idc461671": {
@@ -59,6 +71,17 @@
   "ready": false,
   "sha": "a91360cab09c8642dd78b2808fe1d4932ffbe1aefbe26e339a5fe47ffeb81d30",
   "title": "Examen du texte"
+ },
+ "fr-faire-de-l-union-europeenne-le-cadre-d-une-inter-dlr5l17n55023": {
+  "changelog": [
+   "2026-11-28 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "42d8f5ef59d20a30ff076352d313a11d610f0392b54f231eea4c0a918a1ea407",
+  "generated": "2026-11-28",
+  "key": "DLR5L17N55023",
+  "ready": false,
+  "sha": "94c1bb840da76a4564f742f3828c228b942ee6c2ddd31bef31ccbcd476dc7367",
+  "title": "Faire de l’Union européenne le cadre d’une interdiction effective des mécanismes addictifs conçus et promus par les réseaux sociaux et plateformes numériques à l’égard des enfants et jeunes mineurs"
  },
  "fr-la-necessite-pour-l-union-europeenne-de-se-doter-dlr5l17n55124": {
   "changelog": [

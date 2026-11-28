@@ -16,7 +16,10 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-06-28; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -27,6 +30,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (164): “pour” 107, “contre” 47, “abstention” 10.
 By area (every vote): abortion: “pour” 7, “contre” 2; assisted dying: “pour” 9, “contre” 6, “abstention” 5; conversion practices: “pour” 3; sex-based rights: “pour” 7, “abstention” 1; parental rights and education: “pour” 4; free speech and civil liberties: “pour” 9, “contre” 1; religious freedom: “contre” 3, “abstention” 1, “pour” 1; marriage and family: “pour” 2; surrogacy and embryology: “pour” 65, “contre” 35, “abstention” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 149 vote(s): with their party's majority 55, against it 94.
+With us or against us, on the 16 recorded vote(s) with a verdict: with us 2, against us 14 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -49,9 +53,9 @@ The latest 20:
 | 27 May 2024 | pour | LR (at the vote) | [l'amendement n° 1796 de M. Clouet à l'article premier du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3965) | assisted dying, tier 2 |
 | 27 May 2024 | pour | LR (at the vote) | [l'amendement n° 1793 de M. Pilato et l'amendement identique suivant à l'article premier du projet de loi relatif à l'accompagnement des mal…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3964) | assisted dying, tier 2 |
 | 27 May 2024 | contre | LR (at the vote) | [l'amendement de suppression n° 120 de M. Hetzel et l'amendement identique suivant à l'article premier du projet de loi relatif à l'accompag…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3963) · **against their party's majority** (derived from the roll call) | assisted dying, tier 2 |
-| 30 Jan 2024 | pour | LR (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 24 Jan 2024 | contre | LR (at the vote) | [l'amendement de suppression n° 1 de M. Breton et les amendements identiques suivants à l'article unique du projet de loi constitutionnelle…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3248) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 7 Dec 2023 | pour | LR (at the vote) | [la proposition de résolution visant à rendre effectifs les soins palliatifs sur tout le territoire national (art. 34-1 de la Constitution).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3202) | assisted dying, tier 2 |
+| 30 Jan 2024 | pour | LR (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 24 Jan 2024 | contre | LR (at the vote) | [l'amendement de suppression n° 1 de M. Breton et les amendements identiques suivants à l'article unique du projet de loi constitutionnelle…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3248) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 7 Dec 2023 | pour | LR (at the vote) | [la proposition de résolution visant à rendre effectifs les soins palliatifs sur tout le territoire national (art. 34-1 de la Constitution).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3202) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 
 144 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

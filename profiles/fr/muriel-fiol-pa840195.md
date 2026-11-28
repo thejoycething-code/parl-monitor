@@ -16,12 +16,11 @@ Group spells, as the source dates them: RN (8 October 2026 to now).
 
 ## 5CA placement
 
-- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 8 October 2026, last 9 November 2026).
+- Recorded at votes in the store: RN (first 8 October 2026, last 26 November 2026).
 
 ## Committees and groups (5)
 
@@ -32,7 +31,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 18 of 20 sitting(s), 2026-10-12 to 2026-11-10.
+- **Commission des affaires sociales**: attended 23 of 25 sitting(s), 2026-10-12 to 2026-11-25.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 1 sitting(s), 2026-11-09 to 2026-11-09.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

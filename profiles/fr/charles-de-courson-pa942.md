@@ -17,20 +17,22 @@ Group spells, as the source dates them: UDF (25 June 2002 to 19 June 2007); NI (
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-02-23; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-05; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: UDI (first 19 February 2013, last 17 November 2016); LC (first 4 July 2017, last 28 November 2017); UDI-AGIR (first 4 December 2017, last 17 October 2018); LT (first 18 October 2018, last 23 February 2022); LIOT (first 11 July 2022, last 7 June 2024); LIOT (first 14 October 2024, last 4 November 2026).
+- Recorded at votes in the store: UDI (first 19 February 2013, last 17 November 2016); LC (first 4 July 2017, last 28 November 2017); UDI-AGIR (first 4 December 2017, last 17 October 2018); LT (first 18 October 2018, last 23 February 2022); LIOT (first 11 July 2022, last 7 June 2024); LIOT (first 14 October 2024, last 24 November 2026).
 
 ## Votes on our ground (201)
 
 Recorded positions (201): “contre” 111, “pour” 82, “abstention” 8.
 By area (every vote): abortion: “abstention” 1, “contre” 1; assisted dying: “contre” 86, “pour” 64, “abstention” 3; conversion practices: “pour” 1; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “pour” 12, “contre” 10, “abstention” 4; surrogacy and embryology: “contre” 7, “pour” 2; prostitution and trafficking: “pour” 1; organ donation: “contre” 6.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 115 vote(s): with their party's majority 78, against it 37.
-With us or against us, on the 73 recorded vote(s) with a verdict: with us 48, against us 25 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 91 recorded vote(s) with a verdict: with us 55, against us 36 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -94,7 +96,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 210 of 320 sitting(s) (27 excused or with a reason given), 2024-07-20 to 2026-11-12.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 214 of 324 sitting(s) (27 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 38 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Commission des affaires économiques**: attended 7 of 9 sitting(s), 2025-04-30 to 2026-09-22.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 2 of 7 sitting(s), 2024-11-05 to 2024-11-19.

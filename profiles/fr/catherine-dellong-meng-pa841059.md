@@ -16,14 +16,13 @@ Group spells, as the source dates them: NI (14 April 2026 to 14 April 2026); RN 
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
-- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 28 April 2026, last 12 November 2026).
+- Recorded at votes in the store: RN (first 28 April 2026, last 26 November 2026).
 
 ## Votes on our ground (123)
 
@@ -80,7 +79,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 72 of 94 sitting(s) (1 excused or with a reason given), 2026-05-12 to 2026-11-12.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 76 of 98 sitting(s) (1 excused or with a reason given), 2026-05-12 to 2026-11-25.
 - **Commission des affaires sociales**: attended 3 of 6 sitting(s), 2026-04-15 to 2026-05-06.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 2 sitting(s), 2026-06-16 to 2026-07-07.
 - **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-09-29 to 2026-09-29.

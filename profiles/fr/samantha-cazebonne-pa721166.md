@@ -27,6 +27,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (48): “pour” 29, “contre” 18, “abstention” 1.
 By area (every vote): sex-based rights: “contre” 3, “pour” 2; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 4, “pour” 3; religious freedom: “pour” 12, “contre” 6, “abstention” 1; surrogacy and embryology: “pour” 11, “contre” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 47 vote(s): with their party's majority 45, against it 2.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

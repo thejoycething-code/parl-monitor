@@ -16,7 +16,9 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -27,6 +29,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (53): “pour” 30, “contre” 18, “abstention” 5.
 By area (every vote): abortion: “contre” 2, “pour” 2, “abstention” 1; assisted dying: “pour” 3; sex-based rights: “pour” 4, “abstention” 1; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 2, “abstention” 1, “pour” 1; religious freedom: “pour” 8, “abstention” 2, “contre” 2; marriage and family: “contre” 1; surrogacy and embryology: “contre” 11, “pour” 11.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 46 vote(s): with their party's majority 45, against it 1.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 2, against us 4 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -35,10 +38,10 @@ The latest 20:
 | 4 Jun 2024 | pour | LR (at the vote) | [l'amendement n° 52 de M. Bazin à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lecture)…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4038) | assisted dying, tier 2 |
 | 4 Jun 2024 | pour | LR (at the vote) | [l'amendement n° 1330 de Mme Blin et l'amendement identique suivant à l'article 5 du projet de loi relatif à l'accompagnement des malades et…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4037) | assisted dying, tier 2 |
 | 4 Jun 2024 | pour | LR (at the vote) | [l'amendement n° 136 de M. Hetzel et l'amendement identique suivant à l'article 5 du projet de loi relatif à l'accompagnement des malades et…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4036) | assisted dying, tier 2 |
-| 30 Jan 2024 | pour | LR (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 24 Jan 2024 | contre | LR (at the vote) | [l'amendement de suppression n° 1 de M. Breton et les amendements identiques suivants à l'article unique du projet de loi constitutionnelle…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3248) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 12 Oct 2023 | contre | LR (at the vote) | [l'amendement de suppression n° 1 de M. Delaporte et les amendements identiques suivants à l'article premier de la proposition de loi visant…](https://www.assemblee-nationale.fr/dyn/16/scrutins/2755) | marriage and family, tier 2 |
-| 2 Mar 2023 | pour | LR (at the vote) | [l'ensemble de la proposition de loi visant à instaurer une majorité numérique et à lutter contre la haine en ligne (première lecture).; on:…](https://www.assemblee-nationale.fr/dyn/16/scrutins/1108) · their vote meant: to pass the text “Instaurer une majorité numérique et à lutter contre la haine en ligne” as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 30 Jan 2024 | pour | LR (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 24 Jan 2024 | contre | LR (at the vote) | [l'amendement de suppression n° 1 de M. Breton et les amendements identiques suivants à l'article unique du projet de loi constitutionnelle…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3248) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 12 Oct 2023 | contre | LR (at the vote) | [l'amendement de suppression n° 1 de M. Delaporte et les amendements identiques suivants à l'article premier de la proposition de loi visant…](https://www.assemblee-nationale.fr/dyn/16/scrutins/2755) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
+| 2 Mar 2023 | pour | LR (at the vote) | [l'ensemble de la proposition de loi visant à instaurer une majorité numérique et à lutter contre la haine en ligne (première lecture).; on:…](https://www.assemblee-nationale.fr/dyn/16/scrutins/1108) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “Instaurer une majorité numérique et à lutter contre la haine en ligne” as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 29 Jun 2021 | pour | LR (at the vote) | [l'amendement n° 407 de M. Ciotti et les amendements identiques suivants à l'article 2 ter du projet de loi confortant le respect des princi…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3859) · bill's areas | religious freedom |
 | 29 Jun 2021 | pour | LR (at the vote) | [l'amendement n° 572 de M. Ravier à l'article 2 ter du projet de loi confortant le respect des principes de la République (nouvelle lecture)…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3858) · bill's areas | religious freedom |
 | 29 Jun 2021 | contre | LR (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |

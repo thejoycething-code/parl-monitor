@@ -17,21 +17,21 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RE (first 11 July 2022, last 28 May 2024); EPR (first 23 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RE (first 11 July 2022, last 28 May 2024); EPR (first 23 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (239)
 
 Recorded positions (239): “contre” 197, “pour” 41, “abstention” 1.
 By area (every vote): abortion: “contre” 3, “pour” 2; assisted dying: “contre” 142, “pour” 28, “abstention” 1; sex-based rights: “contre” 3, “pour” 3; free speech and civil liberties: “contre” 30, “pour” 7; religious freedom: “contre” 3; marriage and family: “contre” 16, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 238 vote(s): with their party's majority 232, against it 6.
-With us or against us, on the 179 recorded vote(s) with a verdict: with us 26, against us 153 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 187 recorded vote(s) with a verdict: with us 28, against us 159 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (24)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 10 November 2026); Commission spéciale chargée de vérifier et d'apurer les comptes (Membre, since 9 October 2026).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 26 November 2026); Commission spéciale chargée de vérifier et d'apurer les comptes (Membre, since 9 October 2026).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 21 December 2024)** (on our ground: a study group on Christians in the East or the Holy See); **Enseignement privé (Membre, since 21 December 2024)** (on our ground: the study group on independent schools); Antisémitisme (Membre, since 27 January 2025); Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Membre, since 21 December 2024); Attractivité économique et export (Membre, since 21 December 2024); Chasse et pêche (Membre, since 21 December 2024); Chasse et pêche (Secrétaire, since 3 March 2025); Cheval (Membre, since 21 December 2024); Économie fluviale et maritime et filière halieutique (Membre, since 21 December 2024); Enjeux frontaliers et transfrontaliers (Membre, since 21 December 2024); Francophonie (Membre, since 21 December 2024); Groupe d'études à vocation internationale sur les Iles du Pacifique (Membre, since 23 January 2025); Groupe d'études à vocation internationale sur les Iles du Pacifique (Vice-Président, since 6 February 2025); Groupe d'études à vocation internationale Taïwan (Membre, since 23 January 2025); Impact des changements climatiques (Membre, since 21 December 2024); Littoral (Membre, since 21 December 2024); Ruralité (Membre, since 21 December 2024); Simplification administrative (Membre, since 21 December 2024); Tourisme et patrimoine (Membre, since 21 December 2024).
 - **Delegations:** Délégation aux outre-mer (Membre de droit, since 20 September 2024).
 - **Other bodies:** Mission d'information sur la situation de la Nouvelle Calédonie (Co-rapporteur, since 16 December 2024); Mission d'information sur la situation de la Nouvelle Calédonie (Membre, since 16 December 2024).
@@ -86,16 +86,16 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 43 of 239 sitting(s) (181 excused or with a reason given), 2024-07-20 to 2026-11-12.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 43 of 240 sitting(s) (182 excused or with a reason given), 2024-07-20 to 2026-11-18.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 0 of 54 sitting(s), 2025-06-18 to 2025-11-27.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 0 of 33 sitting(s), 2025-01-14 to 2025-06-10.
-- **Délégation aux outre-mer**: attended 8 of 23 sitting(s), 2024-10-02 to 2026-10-29.
+- **Délégation aux outre-mer**: attended 8 of 24 sitting(s), 2024-10-02 to 2026-11-19.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 10 of 20 sitting(s) (5 excused or with a reason given), 2024-10-30 to 2026-10-21.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 9 sitting(s) (2 excused or with a reason given), 2024-10-16 to 2026-01-08.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 8 sitting(s) (2 excused or with a reason given), 2025-02-19 to 2025-12-10.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.
+- **Commission des affaires économiques**: attended 0 of 6 sitting(s) (1 excused or with a reason given), 2025-03-19 to 2026-11-25.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 5 sitting(s) (2 excused or with a reason given), 2024-09-18 to 2026-06-17.
-- **Commission des affaires économiques**: attended 0 of 4 sitting(s) (1 excused or with a reason given), 2025-03-19 to 2026-06-03.
 - **Commission des affaires européennes**: attended 2 of 2 sitting(s), 2025-02-05 to 2025-02-12.
 - **Commission des affaires sociales**: attended 1 of 2 sitting(s) (1 excused or with a reason given), 2024-10-25 to 2025-11-05.
 - 1 more body(ies) in the store.

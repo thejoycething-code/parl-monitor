@@ -16,7 +16,8 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-11-29; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -27,6 +28,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (19): “pour” 15, “contre” 3, “abstention” 1.
 By area (every vote): sex-based rights: “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “abstention” 1, “pour” 1; religious freedom: “pour” 10, “contre” 3; surrogacy and embryology: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 18 vote(s): with their party's majority 18, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -50,7 +52,7 @@ Every vote:
 | 15 Oct 2019 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à agir contre les violences au sein de la famille (première lecture).; on: Violences au sein de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2147) · bill's areas | sex-based rights |
 | 15 Oct 2019 | pour | LAREM (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2146) · their vote meant: to pass the text “l'ensemble du projet de loi relatif à la bioéthique (première lecture).” as a whole (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 9 Jul 2019 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre la haine sur internet (première lecture).; on: Lutte contre la haine sur internet](https://www.assemblee-nationale.fr/dyn/15/scrutins/2039) · bill's areas | free speech and civil liberties |
-| 29 Nov 2018 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi relative à l'interdiction des violences éducatives ordinaires (première lecture).](https://www.assemblee-nationale.fr/dyn/15/scrutins/1516) · their vote meant: to pass the text “l'ensemble de la proposition de loi relative à l'interdiction des violences éducatives…” as a whole (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 29 Nov 2018 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi relative à l'interdiction des violences éducatives ordinaires (première lecture).](https://www.assemblee-nationale.fr/dyn/15/scrutins/1516) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “l'ensemble de la proposition de loi relative à l'interdiction des violences éducatives…” as a whole (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
 
 ## Notes
 

@@ -14,23 +14,24 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 ## 5CA placement
 
 - abortion (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-03-20; weak (automatic verdict, not signed off)).
-- assisted dying (Sénat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Sénat): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Sénat): **-** (against us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Sénat): **+** (with us): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
 - gender medicine and children (Sénat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
+- parental rights and education (Sénat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-14; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Sénat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
-- religious freedom (Sénat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Sénat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SER (first 10 October 2023, last 21 July 2026); GEST (first 13 October 2026, last 13 November 2026).
+- Recorded at votes in the store: SER (first 10 October 2023, last 21 July 2026); GEST (first 13 October 2026, last 27 November 2026).
 
 ## Votes on our ground (73)
 
 Recorded positions (73): “pour” 35, “contre” 29, “abstention” 7, “nonVotant” 2.
 By area (every vote): abortion: “contre” 3, “pour” 2; assisted dying: “pour” 17, “contre” 15, “abstention” 6, “nonVotant” 1; gender medicine and children: “pour” 3, “contre” 1; sex-based rights: “pour” 3, “contre” 1; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 4, “abstention” 1; religious freedom: “pour” 5, “contre” 2, “nonVotant” 1; marriage and family: “contre” 2, “pour” 2; prostitution and trafficking: “contre” 1; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 64 vote(s): with their party's majority 61, against it 3.
-With us or against us, on the 32 recorded vote(s) with a verdict: with us 8, against us 24 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 33 recorded vote(s) with a verdict: with us 9, against us 24 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

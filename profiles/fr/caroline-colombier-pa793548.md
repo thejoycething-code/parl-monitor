@@ -17,21 +17,21 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
-- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 5 June 2024); RN (first 9 October 2024, last 4 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 5 June 2024); RN (first 9 October 2024, last 26 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
 ## Votes on our ground (829)
 
 Recorded positions (829): “pour” 648, “contre” 158, “abstention” 23.
 By area (every vote): abortion: “contre” 4, “pour” 2, “abstention” 1; assisted dying: “pour” 630, “contre” 108, “abstention” 21; sex-based rights: “pour” 6; free speech and civil liberties: “pour” 1; religious freedom: “contre” 12, “pour” 2; marriage and family: “contre” 34, “pour” 3; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 4; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 806 vote(s): with their party's majority 801, against it 5.
-With us or against us, on the 615 recorded vote(s) with a verdict: with us 605, against us 10 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 650 recorded vote(s) with a verdict: with us 630, against us 20 (49 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -84,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 97 of 190 sitting(s) (40 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission de la défense nationale et des forces armées**: attended 97 of 195 sitting(s) (45 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 11 of 33 sitting(s), 2025-01-14 to 2025-06-10.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
 - **Commission des affaires économiques**: attended 2 of 2 sitting(s), 2025-02-18 to 2026-09-29.

@@ -17,19 +17,22 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-11-24; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-02; weak (automatic verdict, not signed off)).
+- marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 4 June 2024); RN (first 15 October 2024, last 12 November 2026).
+- Recorded at votes in the store: RN (first 11 July 2022, last 4 June 2024); RN (first 15 October 2024, last 26 November 2026).
 
 ## Votes on our ground (252)
 
 Recorded positions (252): “pour” 192, “contre” 39, “abstention” 21.
 By area (every vote): abortion: “abstention” 2, “contre” 2; assisted dying: “pour” 190, “contre” 34, “abstention” 18; parental rights and education: “pour” 1; religious freedom: “contre” 2, “pour” 1; marriage and family: “contre” 1; surrogacy and embryology: “abstention” 1; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 230 vote(s): with their party's majority 227, against it 3.
-With us or against us, on the 170 recorded vote(s) with a verdict: with us 168, against us 2 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 178 recorded vote(s) with a verdict: with us 174, against us 4 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -64,9 +67,9 @@ The latest 20:
 |---|---|---|---|---|
 | 11 Apr 2024 | [Protéger les mineurs contre certaines pratiques médicales et chirurgicales en matière de « transition de genre »](https://www.assemblee-nationale.fr/dyn/16/dossiers/proteger_mineurs_transition_genre) | DLR5L16N49777 | first author (initiator of the dossier) | gender medicine and children |
 
-## Committees and groups (14)
+## Committees and groups (15)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 6 May 2025)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); Commission spéciale chargée de vérifier et d'apurer les comptes (Membre, since 9 October 2026); Commission spéciale chargée de vérifier et d'apurer les comptes (Vice-Président, since 27 October 2026).
+- **Committees:** **Commission des affaires sociales (Membre, since 6 May 2025)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de financement de la sécurité sociale pour 2027 (Membre titulaire, since 25 November 2026); Commission spéciale chargée de vérifier et d'apurer les comptes (Membre, since 9 October 2026); Commission spéciale chargée de vérifier et d'apurer les comptes (Vice-Président, since 27 October 2026).
 - **Cross-party groups:** Filière brassicole (Membre, since 10 January 2025); Îles anglo-normandes (Membre, since 5 March 2025); Industries du luxe (Membre, since 10 January 2025); Littoral (Membre, since 10 January 2025); Maladies rares (Membre, since 10 January 2025); Thermalisme (Membre, since 10 January 2025); Thermalisme (Vice-Président, since 11 March 2025).
 - **Inquiries:** Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul (Membre, since 20 July 2026).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission des comptes de la sécurité sociale (Membre titulaire, since 6 November 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
@@ -89,10 +92,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 116 of 230 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des affaires sociales**: attended 117 of 235 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 32 of 33 sitting(s), 2026-01-06 to 2026-06-02.
 - **PO847238**: attended 9 of 33 sitting(s) (1 excused or with a reason given), 2024-10-09 to 2026-07-08.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 0 of 17 sitting(s), 2026-07-21 to 2026-11-10.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 2 of 22 sitting(s), 2026-07-21 to 2026-11-25.
 - **Commission des affaires économiques**: attended 0 of 3 sitting(s) (3 excused or with a reason given), 2025-04-29 to 2025-04-30.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-05-14 to 2025-05-14.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-09-22 to 2026-09-22.
@@ -100,6 +103,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à doter la France d’une stratégie nationale de lutte contre les maladies cardio-neuro-vasculaires**: attended 0 of 1 sitting(s), 2026-07-01 to 2026-07-01.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de financement de la sécurité sociale pour 2025**: attended 1 of 1 sitting(s), 2024-11-27 to 2024-11-27.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de financement de la sécurité sociale pour 2026**: attended 1 of 1 sitting(s), 2025-11-26 to 2025-11-26.
+- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de financement de la sécurité sociale pour 2027**: attended 1 of 1 sitting(s), 2026-11-26 to 2026-11-26.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

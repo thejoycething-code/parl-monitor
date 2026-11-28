@@ -16,7 +16,9 @@ Group spells, as the source dates them: NI (21 June 2017 to 7 January 2022).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-10-08; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -27,6 +29,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (9): “contre” 7, “abstention” 1, “pour” 1.
 By area (every vote): abortion: “contre” 1; sex-based rights: “abstention” 1; free speech and civil liberties: “contre” 2; religious freedom: “contre” 2, “pour” 1; surrogacy and embryology: “contre” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 7 vote(s): with their party's majority 7, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -36,8 +39,8 @@ Every vote:
 | 23 Jul 2021 | pour | NI (at the vote) | [la motion de rejet préalable, déposée par M. Jean-Luc Mélenchon, du projet de loi confortant le respect des principes de la République (lec…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3944) · bill's areas | religious freedom |
 | 29 Jun 2021 | contre | NI (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 16 Feb 2021 | contre | NI (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
-| 8 Oct 2020 | contre | NI (at the vote) | [l'article 1er de la proposition de loi visant à renforcer le droit à l'avortement (première lecture).; on: Renforcement du droit à l'avorte…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2948) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 13 May 2020 | contre | NI (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 8 Oct 2020 | contre | NI (at the vote) | [l'article 1er de la proposition de loi visant à renforcer le droit à l'avortement (première lecture).; on: Renforcement du droit à l'avorte…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2948) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 13 May 2020 | contre | NI (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 15 Oct 2019 | abstention | NI (at the vote) | [l'ensemble de la proposition de loi visant à agir contre les violences au sein de la famille (première lecture).; on: Violences au sein de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2147) · bill's areas | sex-based rights |
 | 15 Oct 2019 | contre | NI (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2146) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 9 Jul 2019 | contre | NI (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre la haine sur internet (première lecture).; on: Lutte contre la haine sur internet](https://www.assemblee-nationale.fr/dyn/15/scrutins/2039) · bill's areas | free speech and civil liberties |

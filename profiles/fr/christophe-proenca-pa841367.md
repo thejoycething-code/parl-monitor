@@ -17,22 +17,21 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-06; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (366)
 
 Recorded positions (366): “contre” 253, “pour” 99, “abstention” 14.
 By area (every vote): abortion: “pour” 4; assisted dying: “contre” 243, “pour” 77, “abstention” 11; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 2, “pour” 1; religious freedom: “pour” 9, “contre” 4, “abstention” 2; marriage and family: “contre” 5, “pour” 4, “abstention” 1; prostitution and trafficking: “pour” 3; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 352 vote(s): with their party's majority 351, against it 1.
-With us or against us, on the 263 recorded vote(s) with a verdict: with us 22, against us 241 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 276 recorded vote(s) with a verdict: with us 30, against us 246 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -99,8 +98,8 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires culturelles et de l'éducation**: attended 86 of 196 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-09-30.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 20 of 35 sitting(s), 2026-09-30 to 2026-11-12.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 1 of 14 sitting(s), 2026-06-09 to 2026-11-04.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 22 of 39 sitting(s), 2026-09-30 to 2026-11-25.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 1 of 20 sitting(s), 2026-06-09 to 2026-11-25.
 - **Commission des affaires économiques**: attended 1 of 2 sitting(s), 2025-03-12 to 2026-06-02.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relative à l'organisation des jeux Olympiques et Paralympiques de 2030**: attended 1 of 1 sitting(s), 2026-01-27 to 2026-01-27.
 

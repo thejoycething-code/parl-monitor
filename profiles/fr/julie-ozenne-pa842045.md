@@ -17,21 +17,21 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 10 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (198)
 
 Recorded positions (198): “pour” 103, “contre” 90, “abstention” 5.
 By area (every vote): abortion: “pour” 3; assisted dying: “contre” 75, “pour” 21, “abstention” 2; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 27, “contre” 8, “abstention” 2; religious freedom: “pour” 8, “contre” 2, “abstention” 1; marriage and family: “pour” 41, “contre” 4; prostitution and trafficking: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 193 vote(s): with their party's majority 191, against it 2.
-With us or against us, on the 109 recorded vote(s) with a verdict: with us 15, against us 94 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 114 recorded vote(s) with a verdict: with us 19, against us 95 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (27)
 
-- **Committees:** **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission chargée de l'application de l'article 26 de la Constitution (Membre titulaire, since 9 October 2026); Commission du développement durable et de l'aménagement du territoire (Membre, since 22 October 2026).
+- **Committees:** **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission chargée de l'application de l'article 26 de la Constitution (Membre titulaire, since 9 October 2026); Commission du développement durable et de l'aménagement du territoire (Membre, since 26 November 2026).
 - **Cross-party groups:** Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Membre, since 22 January 2025); Autisme (Membre, since 27 January 2025); Condition et bien-être des animaux (Membre, since 22 January 2025); Déserts médicaux et accès aux soins (Membre, since 22 January 2025); Eau et biodiversité (Membre, since 22 January 2025); Économie fluviale et maritime et filière halieutique (Membre, since 22 January 2025); Économie, sécurité et souveraineté numériques (Membre, since 22 January 2025); Gens du voyage (Membre, since 18 February 2025); Îles anglo-normandes (Membre, since 18 February 2025); Impact des changements climatiques (Membre, since 22 January 2025); Littoral (Membre, since 22 January 2025); Logement et écoconstruction (Membre, since 22 January 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 22 January 2025); Réseaux sociaux (Membre, since 22 January 2025); Ruralité (Membre, since 22 January 2025); Simplification administrative (Membre, since 22 January 2025); Tourisme et patrimoine (Membre, since 22 January 2025); Vie associative, éducation populaire et bénévolat (Membre, since 22 January 2025); Villes et banlieues (Membre, since 22 January 2025).
 - **Delegations:** **Délégation aux droits des enfants (Membre, since 20 September 2024)** (on our ground: the children's rights delegation).
 - **Other bodies:** Commission nationale de l'informatique et des libertés (CNIL) (Membre titulaire, since 6 November 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024); Mission d'information sur les mineurs de moins de treize ans auteurs de violences (Co-rapporteur, since 4 November 2026); Mission d'information sur les mineurs de moins de treize ans auteurs de violences (Membre, since 4 November 2026).
@@ -91,7 +91,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 97 of 138 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 99 of 140 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-11-24.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 24 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 0 of 44 sitting(s), 2025-07-09 to 2025-12-10.
 - **Délégation aux droits des enfants**: attended 19 of 38 sitting(s), 2024-10-02 to 2026-11-04.
@@ -101,7 +101,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 6 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 8 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission des affaires sociales**: attended 3 of 4 sitting(s), 2026-01-21 to 2026-10-21.
-- **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-04-29 to 2026-04-29.
+- **Commission des affaires étrangères**: attended 1 of 4 sitting(s) (3 excused or with a reason given), 2026-04-29 to 2026-11-25.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à relancer les investissements dans le secteur de l’hydroélectricité pour contribuer à la transition énergétique**: attended 0 of 1 sitting(s), 2026-06-02 to 2026-06-02.
 - 1 more body(ies) in the store.
 

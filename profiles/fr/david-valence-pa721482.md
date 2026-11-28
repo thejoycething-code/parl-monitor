@@ -16,7 +16,9 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-06-28; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -27,6 +29,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (93): “contre” 62, “pour” 27, “abstention” 4.
 By area (every vote): abortion: “pour” 4, “contre” 2; assisted dying: “contre” 57, “pour” 20, “abstention” 4; sex-based rights: “contre” 3, “pour” 2; free speech and civil liberties: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 89 vote(s): with their party's majority 77, against it 12.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 0, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

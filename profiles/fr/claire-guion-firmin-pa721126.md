@@ -16,7 +16,9 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-10-08; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -27,6 +29,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (27): “pour” 18, “contre” 7, “abstention” 2.
 By area (every vote): abortion: “contre” 1; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “pour” 3, “contre” 2, “abstention” 1; surrogacy and embryology: “pour” 13, “contre” 3, “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 25 vote(s): with their party's majority 24, against it 1.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -38,7 +41,7 @@ The latest 20:
 | 10 Feb 2021 | contre | LR (at the vote) | [l'article 18 bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3386) · bill's areas | religious freedom |
 | 10 Feb 2021 | abstention | LR (at the vote) | [l'article 18 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3385) · bill's areas | religious freedom |
 | 8 Feb 2021 | pour | LR (at the vote) | [l'article 14 bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3375) · bill's areas · **against their party's majority** (derived from the roll call) | religious freedom |
-| 8 Oct 2020 | contre | LR (at the vote) | [l'article 1er de la proposition de loi visant à renforcer le droit à l'avortement (première lecture).; on: Renforcement du droit à l'avorte…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2948) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 8 Oct 2020 | contre | LR (at the vote) | [l'article 1er de la proposition de loi visant à renforcer le droit à l'avortement (première lecture).; on: Renforcement du droit à l'avorte…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2948) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 31 Jul 2020 | pour | LR (at the vote) | [l'amendement de suppression n° 2169 du Gouvernement et les amendements identiques suivants à l'article 19 bis du projet de loi relatif à la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2852) · their vote meant: to adopt amendment 2169 (to delete the provision) to the text “l'amendement de suppression n° 2169 du Gouvernement et les amendements identiques…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 31 Jul 2020 | contre | LR (at the vote) | [l'article 19 bis A du projet de loi relatif à la bioéthique (deuxième lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2851) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 31 Jul 2020 | pour | LR (at the vote) | [l'amendement n° 110 de M. Breton et les amendements identiques suivants à l'article 19 bis A du projet de loi relatif à la bioéthique (deux…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2850) · their vote meant: to adopt amendment 110 to the text “l'amendement n° 110 de M. Breton et les amendements identiques suivants à l'article 19…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |

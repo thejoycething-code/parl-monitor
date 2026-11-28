@@ -17,21 +17,24 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
+- marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- religious freedom (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 8 months ago; consistent (2 items)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 3 June 2024); RN (first 15 October 2024, last 9 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 3 June 2024); RN (first 15 October 2024, last 26 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
 ## Votes on our ground (274)
 
 Recorded positions (274): “pour” 201, “contre” 68, “abstention” 5.
 By area (every vote): abortion: “contre” 4, “pour” 2; assisted dying: “pour” 188, “contre” 35, “abstention” 3; sex-based rights: “pour” 6, “abstention” 2; free speech and civil liberties: “contre” 1; religious freedom: “contre” 14, “pour” 2; marriage and family: “contre” 14, “pour” 2; prostitution and trafficking: “pour” 1; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 268 vote(s): with their party's majority 265, against it 3.
-With us or against us, on the 197 recorded vote(s) with a verdict: with us 188, against us 9 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 210 recorded vote(s) with a verdict: with us 195, against us 15 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -85,12 +88,12 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires étrangères**: attended 84 of 149 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-05-11.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 21 of 54 sitting(s) (1 excused or with a reason given), 2024-12-02 to 2026-11-10.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 24 of 64 sitting(s) (1 excused or with a reason given), 2024-12-02 to 2026-11-25.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 9 of 47 sitting(s), 2026-02-18 to 2026-07-08.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 9 of 43 sitting(s), 2024-12-19 to 2025-05-28.
-- **Commission des affaires européennes**: attended 16 of 38 sitting(s), 2025-07-02 to 2026-11-10.
+- **Commission des affaires européennes**: attended 17 of 40 sitting(s), 2025-07-02 to 2026-11-25.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 4 of 23 sitting(s), 2025-04-08 to 2026-10-14.
-- **Délégation aux outre-mer**: attended 6 of 22 sitting(s), 2024-10-31 to 2026-10-29.
+- **Délégation aux outre-mer**: attended 6 of 23 sitting(s), 2024-10-31 to 2026-11-19.
 - **Groupe d'études à vocation internationale France-Syrie**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-10-07.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 1 sitting(s), 2025-02-18 to 2025-02-18.

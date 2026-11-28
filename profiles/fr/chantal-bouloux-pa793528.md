@@ -17,17 +17,20 @@ Group spells, as the source dates them: RE (5 August 2022 to 9 June 2024); EPR (
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RE (first 3 October 2022, last 7 June 2024); EPR (first 1 October 2026, last 4 November 2026).
+- Recorded at votes in the store: RE (first 3 October 2022, last 7 June 2024); EPR (first 1 October 2026, last 24 November 2026).
 
 ## Votes on our ground (81)
 
 Recorded positions (81): “contre” 63, “pour” 18.
 By area (every vote): abortion: “pour” 3, “contre” 1; assisted dying: “contre” 62, “pour” 14; marriage and family: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 81 vote(s): with their party's majority 79, against it 2.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 1, against us 3 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -64,7 +67,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 8 of 27 sitting(s) (3 excused or with a reason given), 2026-09-08 to 2026-11-10.
+- **Commission des affaires sociales**: attended 8 of 32 sitting(s) (5 excused or with a reason given), 2026-09-08 to 2026-11-25.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 1 sitting(s), 2026-10-13 to 2026-10-13.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

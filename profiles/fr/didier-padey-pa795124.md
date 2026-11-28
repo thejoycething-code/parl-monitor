@@ -17,20 +17,20 @@ Group spells, as the source dates them: NI (9 March 2024 to 9 March 2024); Dem (
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 12 March 2024, last 5 June 2024); DEM (first 23 October 2024, last 4 November 2026).
+- Recorded at votes in the store: DEM (first 12 March 2024, last 5 June 2024); DEM (first 23 October 2024, last 26 November 2026).
 
 ## Votes on our ground (134)
 
 Recorded positions (134): “contre” 120, “pour” 9, “abstention” 5.
 By area (every vote): assisted dying: “contre” 107, “pour” 7, “abstention” 4; free speech and civil liberties: “pour” 1; religious freedom: “contre” 13, “abstention” 1, “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 128 vote(s): with their party's majority 123, against it 5.
-With us or against us, on the 97 recorded vote(s) with a verdict: with us 15, against us 82 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 100 recorded vote(s) with a verdict: with us 15, against us 85 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -61,7 +61,7 @@ The latest 20:
 
 ## Committees and groups (8)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 21 May 2026).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 19 November 2026).
 - **Cross-party groups:** Aéronautique et espace (Membre, since 26 November 2025); Énergies durables et hydrogène (Membre, since 26 November 2025); Logement et écoconstruction (Membre, since 26 November 2025); Montagne (Membre, since 26 November 2025); Thermalisme (Membre, since 26 November 2025); Vigne, vin et œnologie (Membre, since 26 November 2025).
 - **Delegations:** Délégation aux collectivités territoriales et à la décentralisation (Membre, since 19 November 2025).
 
@@ -83,9 +83,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 86 of 181 sitting(s), 2024-10-23 to 2026-11-12.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 90 of 185 sitting(s), 2024-10-23 to 2026-11-25.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 6 of 13 sitting(s), 2025-11-26 to 2026-10-13.
 - **Commission des affaires économiques**: attended 3 of 6 sitting(s), 2026-01-21 to 2026-05-20.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 0 of 3 sitting(s), 2026-11-18 to 2026-11-18.
 - **Commission des affaires étrangères**: attended 2 of 2 sitting(s), 2026-04-14 to 2026-09-29.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 1 sitting(s), 2026-04-29 to 2026-04-29.
 

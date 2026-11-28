@@ -16,7 +16,8 @@ Group spells, as the source dates them: LR (8 June 2021 to 21 June 2022); NI (22
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -27,6 +28,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (5): “pour” 4, “abstention” 1.
 By area (every vote): abortion: “pour” 1; assisted dying: “pour” 2; religious freedom: “pour” 1; surrogacy and embryology: “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -34,7 +36,7 @@ Every vote:
 |---|---|---|---|---|
 | 6 Jun 2024 | pour | LR (at the vote) | [l'amendement n° 76 de M. Bazin et les amendements identiques suivants de suppression de l'article 6 du projet de loi relatif à l'accompagne…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4069) | assisted dying, tier 2 |
 | 4 Jun 2024 | pour | LR (at the vote) | [l'amendement de suppression n° 50 de M. Bazin et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnem…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4034) | assisted dying, tier 2 |
-| 30 Jan 2024 | pour | LR (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 30 Jan 2024 | pour | LR (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 29 Jun 2021 | pour | LR (at the vote) | [l'amendement n° 265 de Mme Genevard et les amendements identiques suivants à l'article 1er bis AA du projet de loi confortant le respect de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3856) · bill's areas | religious freedom |
 | 29 Jun 2021 | abstention | LR (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) | surrogacy and embryology, tier 1 |
 

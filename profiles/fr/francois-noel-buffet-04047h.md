@@ -14,11 +14,11 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 ## 5CA placement
 
 - abortion (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-02-28; weak (automatic verdict, not signed off)).
-- assisted dying (Sénat): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Sénat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- gender medicine and children (Sénat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
-- prostitution and trafficking (Sénat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
-- religious freedom (Sénat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-07-07; weak (automatic verdict, not signed off)).
+- gender medicine and children (Sénat): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
+- parental rights and education (Sénat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-14; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Sénat): **+** (with us): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Sénat): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
@@ -30,7 +30,7 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 Recorded positions (61): “contre” 42, “pour” 17, “abstention” 2.
 By area (every vote): abortion: “pour” 2, “abstention” 1, “contre” 1; assisted dying: “contre” 31, “pour” 7, “abstention” 1; gender medicine and children: “contre” 3, “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 3, “pour” 2; religious freedom: “contre” 4, “pour” 1; prostitution and trafficking: “pour” 1; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 59 vote(s): with their party's majority 59, against it 0.
-With us or against us, on the 36 recorded vote(s) with a verdict: with us 25, against us 11 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 37 recorded vote(s) with a verdict: with us 26, against us 11 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

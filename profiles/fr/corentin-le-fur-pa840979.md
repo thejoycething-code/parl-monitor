@@ -16,22 +16,20 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); DR (19
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 9 October 2024, last 12 November 2026).
+- Recorded at votes in the store: DR (first 9 October 2024, last 26 November 2026).
 
 ## Votes on our ground (261)
 
 Recorded positions (261): “pour” 185, “contre” 71, “abstention” 5.
 By area (every vote): assisted dying: “pour” 180, “contre” 54, “abstention” 5; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “contre” 16, “pour” 1; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 255 vote(s): with their party's majority 252, against it 3.
-With us or against us, on the 165 recorded vote(s) with a verdict: with us 157, against us 8 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 181 recorded vote(s) with a verdict: with us 161, against us 20 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -62,7 +60,7 @@ The latest 20:
 
 ## Committees and groups (54)
 
-- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 27 September 2024); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 17 October 2026).
+- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 27 September 2024); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 27 November 2026).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 3 February 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Enseignement privé (Membre, since 3 February 2025)** (on our ground: the study group on independent schools); **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 3 February 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Racisme et discriminations raciales ou religieuses (Membre, since 3 February 2025)** (on our ground: the study group on racial and religious discrimination); Alzheimer et maladies neurodégénératives (Membre, since 3 February 2025); Attractivité économique et export (Membre, since 3 February 2025); Autisme (Membre, since 3 February 2025); Cancer (Membre, since 3 February 2025); Chasse et pêche (Membre, since 3 February 2025); Cheval (Membre, since 3 February 2025); Cinéma et production audiovisuelle (Membre, since 3 February 2025); Commerce, artisanat et métiers d'art (Membre, since 3 February 2025); Condition et bien-être des animaux (Membre, since 3 February 2025); Déserts médicaux et accès aux soins (Membre, since 3 February 2025); Déserts médicaux et accès aux soins (Secrétaire, since 10 June 2025); Économie fluviale et maritime et filière halieutique (Membre, since 3 February 2025); Économie sociale et solidaire et responsabilité sociétale des entreprises (Membre, since 3 February 2025); Économie, sécurité et souveraineté numériques (Membre, since 3 February 2025); Élevage et pastoralisme (Membre, since 3 February 2025); Forêt et filière bois (Membre, since 3 February 2025); Francophonie (Membre, since 3 February 2025); Gastronomie, métiers de bouche et arts de la table (Membre, since 3 February 2025); Gestion des déchets, économie circulaire et économie verte (Membre, since 3 February 2025); Grande distribution et grande consommation (Membre, since 3 February 2025); Groupe d'études à vocation internationale France-Syrie (Membre, since 3 February 2025); Groupe d'études à vocation internationale sur les Iles du Pacifique (Membre, since 3 February 2025); Groupe d'études à vocation internationale Taïwan (Membre, since 5 February 2025); Handicap et inclusion (Membre, since 3 February 2025); Îles anglo-normandes (Membre, since 3 February 2025); Illettrisme et illectronisme (Membre, since 3 February 2025); Industries de défense (Membre, since 3 February 2025); Langues et cultures régionales (Membre, since 3 February 2025); Langues et cultures régionales (Vice-Président, since 12 February 2025); Littoral (Membre, since 3 February 2025); Logement et écoconstruction (Membre, since 3 February 2025); Longévité et adaptation de la société au vieillissement (Membre, since 3 February 2025); Maladie de Lyme (Membre, since 3 February 2025); Maladies rares (Membre, since 3 February 2025); Polices municipales (Membre, since 3 February 2025); Réseaux sociaux (Membre, since 3 February 2025); Ruralité (Membre, since 3 February 2025); Santé mentale (Membre, since 3 February 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 3 February 2025); Sécurité privée (Membre, since 3 February 2025); Sécurité routière (Membre, since 3 February 2025); Simplification administrative (Membre, since 3 February 2025); Spectacle vivant (Membre, since 3 February 2025); Tourisme et patrimoine (Membre, since 3 February 2025); Vie associative, éducation populaire et bénévolat (Membre, since 3 February 2025).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024); Expertise France (Membre titulaire, since 27 November 2024).
 
@@ -82,7 +80,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 95 of 321 sitting(s) (30 excused or with a reason given), 2024-07-20 to 2026-11-12.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 96 of 325 sitting(s) (30 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 0 of 43 sitting(s), 2025-09-03 to 2025-12-10.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 0 of 18 sitting(s) (3 excused or with a reason given), 2024-10-03 to 2026-11-10.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.

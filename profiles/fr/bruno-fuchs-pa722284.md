@@ -17,20 +17,21 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MODEM (first 4 July 2017, last 31 July 2020); DEM (first 29 September 2020, last 23 February 2022); DEM (first 11 July 2022, last 7 June 2024); DEM (first 15 October 2024, last 3 November 2026).
+- Recorded at votes in the store: MODEM (first 4 July 2017, last 31 July 2020); DEM (first 29 September 2020, last 23 February 2022); DEM (first 11 July 2022, last 7 June 2024); DEM (first 15 October 2024, last 24 November 2026).
 
 ## Votes on our ground (160)
 
 Recorded positions (160): “contre” 80, “pour” 75, “abstention” 5.
 By area (every vote): abortion: “contre” 4, “pour” 3; assisted dying: “contre” 49, “pour” 28, “abstention” 1; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 4, “contre” 1; religious freedom: “contre” 11, “abstention” 3, “pour” 3; marriage and family: “abstention” 1; surrogacy and embryology: “pour” 29, “contre” 14; prostitution and trafficking: “pour” 1; organ donation: “pour” 6.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 149 vote(s): with their party's majority 129, against it 20.
-With us or against us, on the 39 recorded vote(s) with a verdict: with us 11, against us 28 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 53 recorded vote(s) with a verdict: with us 14, against us 39 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -98,10 +99,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 145 of 186 sitting(s) (30 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des affaires étrangères**: attended 147 of 191 sitting(s) (33 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission de la défense nationale et des forces armées**: attended 6 of 6 sitting(s), 2024-11-13 to 2026-09-30.
 - **Commission des affaires économiques**: attended 3 of 3 sitting(s), 2025-02-18 to 2026-09-30.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 2 sitting(s), 2025-04-01 to 2025-05-14.
+- **Commission des affaires européennes**: attended 2 of 2 sitting(s), 2026-11-10 to 2026-11-25.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-09-29 to 2026-09-29.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi autorisant la ratification de la résolution LP.3(4) portant amendement de l'article 6 du Protocole de Londres de 1996 à la Convention de 1972 sur la prévention de la pollution des mers résultant de l'immersion de déchets et autres matières**: attended 1 of 1 sitting(s), 2025-05-14 to 2025-05-14.
 

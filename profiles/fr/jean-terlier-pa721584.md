@@ -17,21 +17,22 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 5 June 2024); EPR (first 9 October 2024, last 9 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 5 June 2024); EPR (first 9 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (144)
 
 Recorded positions (144): “contre” 99, “pour” 45.
 By area (every vote): abortion: “contre” 5, “pour” 3; assisted dying: “contre” 43, “pour” 15; sex-based rights: “pour” 4, “contre” 1; parental rights and education: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 18, “pour” 7; religious freedom: “pour” 4, “contre” 2; marriage and family: “contre” 26, “pour” 3; surrogacy and embryology: “pour” 6, “contre” 3; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 144 vote(s): with their party's majority 143, against it 1.
-With us or against us, on the 38 recorded vote(s) with a verdict: with us 3, against us 35 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 59 recorded vote(s) with a verdict: with us 6, against us 53 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -51,10 +52,10 @@ The latest 20:
 | 18 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 5 de M. Hetzel et les amendements identiques suivants à l'article 2 de la proposition de loi relative au droit à l'aide à m…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5519) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 18 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 63 de M. Di Filippo et les amendements identiques suivants à l'article 2 de la proposition de loi relative au droit à l'aid…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5518) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 18 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 186 de Mme Dogor-Such à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5517) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 18 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 151 de M. Clouet et l'amendement identique suivant de rétablissement de l'article 20 sexies (supprimé) de la proposition de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5509) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
-| 18 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 162 (rect.) de M. Clouet à l'article 20 bis A de la proposition de loi visant à garantir l'égal accès de tous à l'accompagn…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5508) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
+| 18 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 151 de M. Clouet et l'amendement identique suivant de rétablissement de l'article 20 sexies (supprimé) de la proposition de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5509) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
+| 18 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 162 (rect.) de M. Clouet à l'article 20 bis A de la proposition de loi visant à garantir l'égal accès de tous à l'accompagn…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5508) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 18 Feb 2026 | pour | EPR (at the vote) | [l'article 19 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5507) · **watched** · their vote meant: to adopt article 19 of DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
-| 18 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 7 de Mme Dombre Coste et les amendements identiques suivants à l'article 19 de la proposition de loi visant à garantir l'ég…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5506) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 18 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 7 de Mme Dombre Coste et les amendements identiques suivants à l'article 19 de la proposition de loi visant à garantir l'ég…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5506) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jan 2026 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (premiè…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5192) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 83 de Mme Belluco après l'article 7 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5191) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
@@ -85,7 +86,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 125 of 191 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 130 of 201 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission des affaires sociales**: attended 11 of 13 sitting(s), 2024-10-09 to 2026-10-14.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 8 sitting(s), 2025-04-03 to 2026-04-08.
 - **Commission des affaires économiques**: attended 6 of 7 sitting(s), 2025-11-18 to 2026-05-06.

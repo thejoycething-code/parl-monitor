@@ -16,7 +16,11 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-02-01; weak (automatic verdict, not signed off)).
+- conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -27,15 +31,16 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (94): “pour” 52, “contre” 42.
 By area (every vote): abortion: “pour” 3; assisted dying: “contre” 1; conversion practices: “pour” 1; sex-based rights: “contre” 6, “pour” 4; free speech and civil liberties: “pour” 3, “contre” 1; religious freedom: “pour” 33, “contre” 26; surrogacy and embryology: “contre” 8, “pour” 8.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 94 vote(s): with their party's majority 93, against it 1.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 0, against us 6 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 30 Jan 2024 | pour | RE (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 24 Nov 2022 | pour | RE (at the vote) | [l'ensemble de la proposition de loi constitutionnelle visant à protéger et à garantir le droit fondamental à l'interruption volontaire de g…](https://www.assemblee-nationale.fr/dyn/16/scrutins/629) · their vote meant: to pass the text “Protéger et garantir le droit fondamental à l’interruption volontaire de grossesse et à…” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 23 Feb 2022 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (lecture définitive).; on: Renforcement du droit à l'avortem…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4414) · their vote meant: to pass the text “l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (lecture…” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 25 Jan 2022 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi interdisant les pratiques visant à modifier l'orientation sexuelle ou l'identité de genre d'une personn…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4346) | conversion practices, tier 2 |
+| 30 Jan 2024 | pour | RE (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 24 Nov 2022 | pour | RE (at the vote) | [l'ensemble de la proposition de loi constitutionnelle visant à protéger et à garantir le droit fondamental à l'interruption volontaire de g…](https://www.assemblee-nationale.fr/dyn/16/scrutins/629) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “Protéger et garantir le droit fondamental à l’interruption volontaire de grossesse et à…” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 23 Feb 2022 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (lecture définitive).; on: Renforcement du droit à l'avortem…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4414) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (lecture…” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 25 Jan 2022 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi interdisant les pratiques visant à modifier l'orientation sexuelle ou l'identité de genre d'une personn…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4346) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | conversion practices, tier 2 |
 | 30 Jun 2021 | contre | LAREM (at the vote) | [l'amendement de suppression n° 100 de M. Descoeur et les amendements identiques suivants à l'article 21 du projet de loi confortant le resp…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3865) · bill's areas | religious freedom |
 | 30 Jun 2021 | contre | LAREM (at the vote) | [l'amendement n° 275 de Mme Genevard et les amendements identiques suivants à l'article 15 bis du projet de loi confortant le respect des pr…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3864) · bill's areas | religious freedom |
 | 30 Jun 2021 | contre | LAREM (at the vote) | [l'amendement n° 411 de Mme Genevard et les amendements identiques suivants à l'article 8 du projet de loi confortant le respect des princip…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3863) · bill's areas | religious freedom |

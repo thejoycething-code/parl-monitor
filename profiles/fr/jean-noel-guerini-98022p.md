@@ -14,6 +14,7 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 ## 5CA placement
 
 - abortion (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-02-28; weak (automatic verdict, not signed off)).
+- parental rights and education (Sénat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-14; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
@@ -25,7 +26,7 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 Recorded positions (5): “contre” 3, “pour” 2.
 By area (every vote): abortion: “contre” 3, “pour” 1; parental rights and education: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -35,7 +36,7 @@ Every vote:
 | 28 Feb 2024 | contre | RDSE (at the vote) | [sur l'amendement n° 1 rectifié sexies, présenté par M. Alain Milon et plusieurs de ses collègues, à l'article unique constituant l'ensemble…](https://www.senat.fr/scrutin-public/2023/scr2023-135.html) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 28 Feb 2024 | contre | RDSE (at the vote) | [sur l'amendement n° 2 rectifié, présenté par M. Philippe Bas et plusieurs de ses collègues, à l'article unique constituant l'ensemble du pr…](https://www.senat.fr/scrutin-public/2023/scr2023-134.html) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 28 Feb 2024 | contre | RDSE (at the vote) | [sur la motion n° 4, présentée par M. Stéphane Ravier, tendant à opposer la question préalable au projet de loi constitutionnelle relatif à…](https://www.senat.fr/scrutin-public/2023/scr2023-133.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against the motion, so the debate goes on (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 14 Dec 2023 | pour | RDSE (at the vote) | [sur l'ensemble de la proposition de loi relative à l'entretien régulier de relations personnelles entre l'enfant et ses parents en cas de s…](https://www.senat.fr/scrutin-public/2023/scr2023-103.html) · bill's areas | parental rights and education |
+| 14 Dec 2023 | pour | RDSE (at the vote) | [sur l'ensemble de la proposition de loi relative à l'entretien régulier de relations personnelles entre l'enfant et ses parents en cas de s…](https://www.senat.fr/scrutin-public/2023/scr2023-103.html) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | parental rights and education |
 
 ## Notes
 

@@ -16,7 +16,9 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-10-08; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -27,6 +29,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (32): “contre” 19, “pour” 13.
 By area (every vote): abortion: “contre” 1, “pour” 1; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 3, “contre” 1; religious freedom: “contre” 10, “pour” 7; surrogacy and embryology: “contre” 6, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 31 vote(s): with their party's majority 26, against it 5.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 0, against us 3 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -50,8 +53,8 @@ The latest 20:
 | 4 Feb 2021 | contre | LAREM (at the vote) | [l'amendement n° 21 de Mme Genevard après l'article premier du projet de loi confortant le respect des principes de la République (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3354) · bill's areas | religious freedom |
 | 4 Feb 2021 | contre | LAREM (at the vote) | [l'amendement n° 55 de Mme Genevard après l'article premier du projet de loi confortant le respect des principes de la République (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3353) · bill's areas | religious freedom |
 | 3 Feb 2021 | pour | LAREM (at the vote) | [l'article premier du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de l…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3350) · bill's areas | religious freedom |
-| 8 Oct 2020 | pour | LAREM (at the vote) | [l'article 1er de la proposition de loi visant à renforcer le droit à l'avortement (première lecture).; on: Renforcement du droit à l'avorte…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2948) · their vote meant: to adopt article 1er of the text “l'article 1er de la proposition de loi visant à renforcer le droit à l'avortement…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 8 Oct 2020 | contre | LAREM (at the vote) | [l'amendement de suppression n° 1 de Mme Ménard et les amendements identiques suivants à l'article 1er de la proposition de loi visant à ren…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2947) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 8 Oct 2020 | pour | LAREM (at the vote) | [l'article 1er de la proposition de loi visant à renforcer le droit à l'avortement (première lecture).; on: Renforcement du droit à l'avorte…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2948) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt article 1er of the text “l'article 1er de la proposition de loi visant à renforcer le droit à l'avortement…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 8 Oct 2020 | contre | LAREM (at the vote) | [l'amendement de suppression n° 1 de Mme Ménard et les amendements identiques suivants à l'article 1er de la proposition de loi visant à ren…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2947) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 
 12 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

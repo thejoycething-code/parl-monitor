@@ -18,20 +18,21 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); HOR (
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 16 months ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 11 July 2022, last 28 May 2024); HOR (first 14 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: HOR (first 11 July 2022, last 28 May 2024); HOR (first 14 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (122)
 
 Recorded positions (122): “contre” 70, “pour” 42, “abstention” 10.
 By area (every vote): abortion: “pour” 4; assisted dying: “contre” 33, “pour” 32, “abstention” 10; free speech and civil liberties: “pour” 5, “contre” 4; marriage and family: “contre” 32, “pour” 1; surrogacy and embryology: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 111 vote(s): with their party's majority 104, against it 7.
-With us or against us, on the 60 recorded vote(s) with a verdict: with us 23, against us 37 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 68 recorded vote(s) with a verdict: with us 25, against us 43 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -88,7 +89,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 50 of 183 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission de la défense nationale et des forces armées**: attended 50 of 188 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 7 of 10 sitting(s), 2025-03-12 to 2026-03-30.
 - **Commission des affaires étrangères**: attended 1 of 2 sitting(s), 2024-10-09 to 2024-10-09.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 1 of 1 sitting(s), 2025-04-08 to 2025-04-08.

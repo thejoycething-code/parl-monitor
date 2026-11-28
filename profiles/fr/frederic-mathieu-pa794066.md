@@ -16,7 +16,8 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -27,6 +28,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (32): “pour” 18, “contre” 14.
 By area (every vote): abortion: “pour” 5, “contre” 3; assisted dying: “pour” 13, “contre” 11.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 32 vote(s): with their party's majority 31, against it 1.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 0, against us 5 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

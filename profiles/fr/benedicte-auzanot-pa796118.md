@@ -17,21 +17,22 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-06; weak (automatic verdict, not signed off)).
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 12 July 2022, last 6 June 2024); RN (first 15 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 12 July 2022, last 6 June 2024); RN (first 15 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
 ## Votes on our ground (259)
 
 Recorded positions (259): “pour” 199, “contre” 48, “abstention” 12.
 By area (every vote): abortion: “contre” 2, “abstention” 1, “pour” 1; assisted dying: “pour” 187, “contre” 44, “abstention” 11; sex-based rights: “pour” 6; free speech and civil liberties: “pour” 4; marriage and family: “contre” 1; prostitution and trafficking: “pour” 2, “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 247 vote(s): with their party's majority 242, against it 5.
-With us or against us, on the 187 recorded vote(s) with a verdict: with us 182, against us 5 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 196 recorded vote(s) with a verdict: with us 188, against us 8 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -84,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 73 of 215 sitting(s), 2024-07-20 to 2026-11-10.
+- **Commission des affaires culturelles et de l'éducation**: attended 75 of 218 sitting(s), 2024-07-20 to 2026-11-25.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 3 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 3 sitting(s), 2025-03-04 to 2025-03-05.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2025-03-12 to 2025-03-12.

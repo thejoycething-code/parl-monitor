@@ -17,21 +17,20 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LC (2
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-07; weak (automatic verdict, not signed off)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-11-24; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: UDI (first 23 January 2013, last 8 November 2016); LC (first 4 July 2017, last 28 November 2017); UDI-AGIR (first 7 December 2017, last 17 October 2018); LT (first 19 October 2018, last 29 July 2020); DEM (first 5 October 2020, last 8 February 2022); DEM (first 11 July 2022, last 7 June 2024); DEM (first 22 October 2024, last 3 November 2026).
+- Recorded at votes in the store: UDI (first 23 January 2013, last 8 November 2016); LC (first 4 July 2017, last 28 November 2017); UDI-AGIR (first 7 December 2017, last 17 October 2018); LT (first 19 October 2018, last 29 July 2020); DEM (first 5 October 2020, last 8 February 2022); DEM (first 11 July 2022, last 7 June 2024); DEM (first 22 October 2024, last 24 November 2026).
 
 ## Votes on our ground (918)
 
 Recorded positions (918): “contre” 769, “pour” 146, “abstention” 3.
 By area (every vote): abortion: “contre” 4, “pour” 2; assisted dying: “contre” 746, “pour” 103, “abstention” 1; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 5, “abstention” 1; religious freedom: “pour” 32, “contre” 8, “abstention” 1; marriage and family: “pour” 1; surrogacy and embryology: “contre” 7, “pour” 7; organ donation: “contre” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 877 vote(s): with their party's majority 853, against it 24.
-With us or against us, on the 705 recorded vote(s) with a verdict: with us 66, against us 639 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 723 recorded vote(s) with a verdict: with us 71, against us 652 (29 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -62,7 +61,7 @@ The latest 20:
 
 ## Committees and groups (5)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 8 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
+- **Committees:** **Commission des affaires sociales (Membre, since 19 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
 - **Delegations:** Délégation aux outre-mer (Membre, since 3 October 2024).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
 
@@ -89,14 +88,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 108 of 221 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-11-10.
-- **Délégation aux outre-mer**: attended 0 of 22 sitting(s) (3 excused or with a reason given), 2024-10-31 to 2026-10-29.
+- **Commission des affaires sociales**: attended 108 of 225 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Délégation aux outre-mer**: attended 0 of 23 sitting(s) (4 excused or with a reason given), 2024-10-31 to 2026-11-19.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 11 of 14 sitting(s), 2025-05-21 to 2026-03-25.
 - **Commission des affaires économiques**: attended 3 of 8 sitting(s), 2025-12-17 to 2026-10-07.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 7 sitting(s), 2025-03-19 to 2026-11-04.
+- **Commission des affaires culturelles et de l'éducation**: attended 1 of 2 sitting(s), 2025-05-14 to 2026-11-18.
 - **Commission des affaires étrangères**: attended 0 of 2 sitting(s), 2026-06-03 to 2026-06-03.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 2 sitting(s), 2025-10-22 to 2025-12-17.
-- **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-05-14 to 2025-05-14.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative à l'aide à mourir**: attended 1 of 1 sitting(s), 2026-06-02 to 2026-06-02.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de programmation pour la refondation de Mayotte**: attended 1 of 1 sitting(s), 2025-07-08 to 2025-07-08.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi organique relatif au Département-Région de Mayotte**: attended 1 of 1 sitting(s), 2025-07-08 to 2025-07-08.

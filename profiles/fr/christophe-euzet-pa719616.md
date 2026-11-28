@@ -16,7 +16,9 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -27,14 +29,15 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (68): “pour” 42, “contre” 22, “abstention” 4.
 By area (every vote): assisted dying: “pour” 1; conversion practices: “pour” 3; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 2, “contre” 1; religious freedom: “pour” 33, “contre” 15, “abstention” 3; surrogacy and embryology: “contre” 6, “pour” 2, “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 54 vote(s): with their party's majority 53, against it 1.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 0, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 25 Jan 2022 | pour | AGIR-E (at the vote) | [l'ensemble de la proposition de loi interdisant les pratiques visant à modifier l'orientation sexuelle ou l'identité de genre d'une personn…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4346) | conversion practices, tier 2 |
-| 5 Oct 2021 | pour | AGIR-E (at the vote) | [l'ensemble de la proposition de loi interdisant les pratiques visant à modifier l'orientation sexuelle ou l'identité de genre d'une personn…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3979) | conversion practices, tier 2 |
-| 5 Oct 2021 | pour | AGIR-E (at the vote) | [l'article premier de la proposition de loi interdisant les pratiques visant à modifier l'orientation sexuelle ou l'identité de genre d'une…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3978) | conversion practices, tier 2 |
+| 25 Jan 2022 | pour | AGIR-E (at the vote) | [l'ensemble de la proposition de loi interdisant les pratiques visant à modifier l'orientation sexuelle ou l'identité de genre d'une personn…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4346) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | conversion practices, tier 2 |
+| 5 Oct 2021 | pour | AGIR-E (at the vote) | [l'ensemble de la proposition de loi interdisant les pratiques visant à modifier l'orientation sexuelle ou l'identité de genre d'une personn…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3979) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | conversion practices, tier 2 |
+| 5 Oct 2021 | pour | AGIR-E (at the vote) | [l'article premier de la proposition de loi interdisant les pratiques visant à modifier l'orientation sexuelle ou l'identité de genre d'une…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3978) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | conversion practices, tier 2 |
 | 30 Jun 2021 | contre | AGIR-E (at the vote) | [l'amendement de suppression n° 100 de M. Descoeur et les amendements identiques suivants à l'article 21 du projet de loi confortant le resp…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3865) · bill's areas | religious freedom |
 | 30 Jun 2021 | contre | AGIR-E (at the vote) | [l'amendement n° 411 de Mme Genevard et les amendements identiques suivants à l'article 8 du projet de loi confortant le respect des princip…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3863) · bill's areas | religious freedom |
 | 30 Jun 2021 | contre | AGIR-E (at the vote) | [l'amendement de suppression n° 21 de M. Breton et les amendements identiques suivants à l'article 6 du projet de loi confortant le respect…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3862) · bill's areas | religious freedom |

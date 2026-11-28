@@ -18,19 +18,19 @@ Group spells, as the source dates them: NI (3 April 2023 to 8 May 2023); LIOT (9
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: NI (first 11 April 2023, last 4 May 2023); LIOT (first 10 May 2023, last 29 May 2024); LIOT (first 8 October 2024, last 8 September 2025); PO0 (first 2 December 2024, last 2 December 2024); SOC (first 23 October 2025, last 29 October 2026).
+- Recorded at votes in the store: NI (first 11 April 2023, last 4 May 2023); LIOT (first 10 May 2023, last 29 May 2024); LIOT (first 8 October 2024, last 8 September 2025); PO0 (first 2 December 2024, last 2 December 2024); SOC (first 23 October 2025, last 24 November 2026).
 
 ## Votes on our ground (249)
 
 Recorded positions (249): “contre” 211, “pour” 27, “abstention” 11.
 By area (every vote): abortion: “pour” 3; assisted dying: “contre” 211, “pour” 19, “abstention” 9; sex-based rights: “pour” 2, “abstention” 1; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 2; organ donation: “contre” 2, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 219 vote(s): with their party's majority 216, against it 3.
-With us or against us, on the 217 recorded vote(s) with a verdict: with us 7, against us 210 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 218 recorded vote(s) with a verdict: with us 7, against us 211 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -87,12 +87,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 69 of 126 sitting(s) (1 excused or with a reason given), 2024-12-04 to 2026-11-04.
+- **Commission des affaires sociales**: attended 74 of 131 sitting(s) (1 excused or with a reason given), 2024-12-04 to 2026-11-25.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 38 of 85 sitting(s), 2024-07-20 to 2025-09-24.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 5 of 44 sitting(s), 2024-10-02 to 2026-10-27.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 0 of 43 sitting(s), 2024-12-19 to 2025-05-28.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 0 of 43 sitting(s) (1 excused or with a reason given), 2025-03-20 to 2025-07-09.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 1 of 17 sitting(s) (1 excused or with a reason given), 2026-07-21 to 2026-11-10.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 1 of 22 sitting(s) (1 excused or with a reason given), 2026-07-21 to 2026-11-25.
 - **Commission des affaires culturelles et de l'éducation**: attended 3 of 11 sitting(s), 2025-05-06 to 2025-11-26.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 8 sitting(s), 2024-12-03 to 2026-10-20.
 - **Commission des affaires économiques**: attended 0 of 5 sitting(s), 2025-04-09 to 2025-04-09.

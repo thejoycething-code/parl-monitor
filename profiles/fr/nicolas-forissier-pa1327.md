@@ -16,7 +16,8 @@ Group spells, as the source dates them: NI (20 June 2007 to 26 June 2007); UMP (
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 17 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-02-23; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-27; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
@@ -28,7 +29,7 @@ Group spells, as the source dates them: NI (20 June 2007 to 26 June 2007); UMP (
 Recorded positions (65): “pour” 36, “contre” 23, “abstention” 4, “nonVotant” 2.
 By area (every vote): abortion: “contre” 8, “pour” 3, “abstention” 2, “nonVotant” 1; assisted dying: “pour” 26, “contre” 6, “abstention” 2; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 2, “pour” 1; religious freedom: “pour” 4, “contre” 1; surrogacy and embryology: “contre” 6, “nonVotant” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 58 vote(s): with their party's majority 56, against it 2.
-With us or against us, on the 31 recorded vote(s) with a verdict: with us 29, against us 2 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 42 recorded vote(s) with a verdict: with us 36, against us 6 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

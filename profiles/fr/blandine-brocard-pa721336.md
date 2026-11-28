@@ -18,20 +18,21 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 ## 5CA placement
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 15 September 2020); DEM (first 29 September 2020, last 24 February 2022); DEM (first 12 July 2022, last 4 June 2024); DEM (first 15 October 2024, last 3 November 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 15 September 2020); DEM (first 29 September 2020, last 24 February 2022); DEM (first 12 July 2022, last 4 June 2024); DEM (first 15 October 2024, last 24 November 2026).
 
 ## Votes on our ground (515)
 
 Recorded positions (515): “pour” 282, “contre” 121, “abstention” 112.
 By area (every vote): abortion: “contre” 3, “abstention” 1; assisted dying: “pour” 206, “abstention” 90, “contre” 67; conversion practices: “pour” 1; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “pour” 4; free speech and civil liberties: “pour” 6, “contre” 4, “abstention” 1; religious freedom: “pour” 43, “abstention” 8, “contre” 7; surrogacy and embryology: “contre” 39, “pour” 21, “abstention” 13.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 394 vote(s): with their party's majority 169, against it 225.
-With us or against us, on the 228 recorded vote(s) with a verdict: with us 218, against us 10 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 238 recorded vote(s) with a verdict: with us 223, against us 15 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -62,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (16)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 22 July 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Comité d'évaluation et de contrôle des politiques publiques (Secrétaire, since 3 October 2024); Commission chargée de l'application de l'article 26 de la Constitution (Membre, since 13 October 2026).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 26 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Comité d'évaluation et de contrôle des politiques publiques (Secrétaire, since 3 October 2024); Commission chargée de l'application de l'article 26 de la Constitution (Membre, since 13 October 2026).
 - **Cross-party groups:** **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 4 February 2025)** (on our ground: a study group on Christians in the East or the Holy See); Aéronautique et espace (Membre, since 4 February 2025); Économie, sécurité et souveraineté numériques (Membre, since 4 February 2025); Gastronomie, métiers de bouche et arts de la table (Membre, since 4 February 2025); Handicap et inclusion (Membre, since 4 February 2025); Industries du luxe (Membre, since 4 February 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 4 February 2025); Simplification administrative (Membre, since 4 February 2025).
 - **Delegations:** Délégation chargée de la communication et de la presse (Membre, since 20 January 2026); Délégation chargée de la recevabilité financière des propositions de loi (Membre, since 20 January 2026).
 - **Other bodies:** Comité de bassin Rhône-Méditerranée (Membre titulaire, since 6 November 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024).
@@ -82,10 +83,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 77 of 180 sitting(s) (47 excused or with a reason given), 2024-09-04 to 2026-11-10.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 78 of 188 sitting(s) (54 excused or with a reason given), 2024-09-04 to 2026-11-24.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 3 of 18 sitting(s), 2024-10-03 to 2026-11-10.
 - **Commission des affaires sociales**: attended 2 of 11 sitting(s), 2025-06-23 to 2026-03-25.
-- **Commission des affaires culturelles et de l'éducation**: attended 2 of 7 sitting(s), 2025-03-19 to 2026-02-25.
+- **Commission des affaires culturelles et de l'éducation**: attended 3 of 8 sitting(s), 2025-03-19 to 2026-11-25.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 3 sitting(s), 2024-07-20 to 2025-12-03.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 2 sitting(s) (1 excused or with a reason given), 2026-05-20 to 2026-05-20.

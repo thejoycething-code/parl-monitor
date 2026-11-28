@@ -17,22 +17,23 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-18; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RE (first 11 July 2022, last 7 June 2024); EPR (first 15 October 2024, last 10 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RE (first 11 July 2022, last 7 June 2024); EPR (first 15 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (1029)
 
 Recorded positions (1029): “contre” 867, “pour” 159, “abstention” 3.
 By area (every vote): abortion: “contre” 6, “pour” 6; assisted dying: “contre” 822, “pour” 137, “abstention” 3; sex-based rights: “pour” 3; parental rights and education: “contre” 2; free speech and civil liberties: “contre” 8, “pour” 6; religious freedom: “contre” 10, “pour” 1; marriage and family: “contre” 20, “pour” 1; surrogacy and embryology: “contre” 1, “pour” 1; prostitution and trafficking: “pour” 4, “contre” 1; organ donation: “contre” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1022 vote(s): with their party's majority 1002, against it 20.
-With us or against us, on the 821 recorded vote(s) with a verdict: with us 73, against us 748 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 860 recorded vote(s) with a verdict: with us 81, against us 779 (58 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -63,7 +64,7 @@ The latest 20:
 
 ## Committees and groups (14)
 
-- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 14 November 2026).
+- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 28 November 2026).
 - **Cross-party groups:** Déserts médicaux et accès aux soins (Membre, since 17 January 2025); Eau et biodiversité (Membre, since 17 January 2025); Forêt et filière bois (Membre, since 17 January 2025); Forêt et filière bois (Vice-Président, since 18 February 2025); Gestion des déchets, économie circulaire et économie verte (Membre, since 17 January 2025); Gestion des déchets, économie circulaire et économie verte (Secrétaire, since 19 February 2025); Logement et écoconstruction (Membre, since 17 January 2025); Logement et écoconstruction (Secrétaire, since 4 March 2025); Longévité et adaptation de la société au vieillissement (Membre, since 17 January 2025); Ruralité (Membre, since 17 January 2025); Vie associative, éducation populaire et bénévolat (Membre, since 17 January 2025); Vie associative, éducation populaire et bénévolat (Secrétaire, since 6 February 2025).
 - **Other bodies:** Conseil supérieur de la forêt et du bois (Membre titulaire, since 6 November 2024).
 
@@ -95,7 +96,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission du développement durable et de l'aménagement du territoire**: attended 24 of 90 sitting(s) (48 excused or with a reason given), 2024-07-20 to 2026-07-15.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 35 sitting(s) (3 excused or with a reason given), 2026-04-28 to 2026-11-10.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 42 sitting(s) (3 excused or with a reason given), 2026-04-28 to 2026-11-25.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 12 sitting(s) (2 excused or with a reason given), 2025-04-09 to 2026-10-21.
 - **Commission des affaires économiques**: attended 2 of 7 sitting(s), 2024-10-23 to 2026-11-09.
 - **PO853879**: attended 0 of 5 sitting(s) (3 excused or with a reason given), 2024-12-17 to 2025-06-24.

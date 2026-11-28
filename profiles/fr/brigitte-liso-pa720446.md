@@ -17,21 +17,24 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 11 July 2022, last 7 June 2024); EPR (first 9 October 2024, last 9 November 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 11 July 2022, last 7 June 2024); EPR (first 9 October 2024, last 26 November 2026).
 
 ## Votes on our ground (1187)
 
 Recorded positions (1187): “contre” 1021, “pour” 163, “abstention” 3.
 By area (every vote): abortion: “contre” 3, “pour” 2; assisted dying: “contre” 975, “pour” 135, “abstention” 3; conversion practices: “pour” 1; sex-based rights: “pour” 7, “contre” 4; parental rights and education: “pour” 3, “contre” 1; free speech and civil liberties: “pour” 4, “contre” 2; religious freedom: “contre” 3, “pour” 2; marriage and family: “pour” 2, “contre” 1; surrogacy and embryology: “contre” 34, “pour” 5; prostitution and trafficking: “pour” 2; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1181 vote(s): with their party's majority 1160, against it 21.
-With us or against us, on the 890 recorded vote(s) with a verdict: with us 99, against us 791 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 924 recorded vote(s) with a verdict: with us 102, against us 822 (49 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -84,7 +87,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 107 of 226 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des affaires sociales**: attended 108 of 231 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 9 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 6 of 8 sitting(s), 2025-02-19 to 2026-01-28.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 5 sitting(s), 2024-10-16 to 2026-04-15.

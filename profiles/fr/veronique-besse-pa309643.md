@@ -17,20 +17,21 @@ Group spells, as the source dates them: NI (24 January 2005 to 19 June 2012); NI
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: NI (first 20 November 2012, last 11 October 2016); NI (first 21 July 2022, last 3 June 2024); NI (first 14 October 2024, last 4 November 2026).
+- Recorded at votes in the store: NI (first 20 November 2012, last 11 October 2016); NI (first 21 July 2022, last 3 June 2024); NI (first 14 October 2024, last 24 November 2026).
 
 ## Votes on our ground (192)
 
 Recorded positions (192): “pour” 141, “contre” 46, “abstention” 5.
 By area (every vote): abortion: “contre” 1; assisted dying: “pour” 137, “contre” 29, “abstention” 4; sex-based rights: “pour” 1; free speech and civil liberties: “abstention” 1; religious freedom: “contre” 15, “pour” 2; marriage and family: “contre” 1; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 111 vote(s): with their party's majority 55, against it 56.
-With us or against us, on the 130 recorded vote(s) with a verdict: with us 121, against us 9 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 138 recorded vote(s) with a verdict: with us 126, against us 12 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -96,13 +97,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 68 of 186 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des affaires étrangères**: attended 70 of 191 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 4 of 64 sitting(s), 2025-11-12 to 2026-04-27.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 0 of 29 sitting(s), 2025-03-05 to 2025-07-02.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 2 of 10 sitting(s) (1 excused or with a reason given), 2026-06-23 to 2026-07-15.
 - **Groupe d'études à vocation internationale France-Syrie**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-10-07.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 1 sitting(s), 2024-11-13 to 2024-11-13.
+- **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2026-11-25 to 2026-11-25.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2025-10-15 to 2025-10-15.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

@@ -22,7 +22,7 @@ Group spells, as the source dates them: NI (20 July 2026 to 20 July 2026); EPR (
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 21 July 2026, last 9 November 2026).
+- Recorded at votes in the store: EPR (first 21 July 2026, last 24 November 2026).
 
 ## Votes on our ground (3)
 
@@ -47,8 +47,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 8 of 17 sitting(s), 2026-09-23 to 2026-11-10.
+- **Commission des affaires étrangères**: attended 11 of 22 sitting(s), 2026-09-23 to 2026-11-25.
 - **Commission des affaires sociales**: attended 2 of 4 sitting(s), 2026-07-21 to 2026-10-19.
+- **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2026-11-25 to 2026-11-25.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -16,7 +16,8 @@ Group spells, as the source dates them: NI (22 July 2012 to 23 July 2012); SRC (
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-02-23; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -27,14 +28,15 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (18): “pour” 8, “abstention” 6, “contre” 4.
 By area (every vote): abortion: “contre” 1, “pour” 1; sex-based rights: “pour” 1; free speech and civil liberties: “abstention” 1, “pour” 1; religious freedom: “abstention” 5, “contre” 3, “pour” 3; marriage and family: “pour” 1; surrogacy and embryology: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 24 Feb 2022 | pour | SOC (at the vote) | [l'ensemble de la proposition de loi relative au choix du nom issu de la filiation (lecture définitive).; on: Garantir l’égalité et la liber…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4419) · their vote meant: to pass the text “Garantir l’égalité et la liberté dans l’attribution et le choix du nom” as a whole (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
-| 23 Feb 2022 | pour | SOC (at the vote) | [l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (lecture définitive).; on: Renforcement du droit à l'avortem…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4414) · their vote meant: to pass the text “l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (lecture…” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 23 Feb 2022 | contre | SOC (at the vote) | [la motion de rejet préalable, déposée par Mme Emmanuelle Ménard, de la proposition de loi visant à renforcer le droit à l'avortement (lectu…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4413) · their vote meant: against rejecting it, so it goes on (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 23 Feb 2022 | pour | SOC (at the vote) | [l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (lecture définitive).; on: Renforcement du droit à l'avortem…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4414) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (lecture…” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 23 Feb 2022 | contre | SOC (at the vote) | [la motion de rejet préalable, déposée par Mme Emmanuelle Ménard, de la proposition de loi visant à renforcer le droit à l'avortement (lectu…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4413) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against rejecting it, so it goes on (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 16 Feb 2021 | abstention | SOC (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
 | 11 Feb 2021 | abstention | SOC (at the vote) | [l'amendement de suppression n° 1 de M. Cordier et les amendements identiques suivants à l'article 21 du projet de loi confortant le respect…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3395) · bill's areas | religious freedom |
 | 11 Feb 2021 | abstention | SOC (at the vote) | [l'article 20 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3392) · bill's areas | religious freedom |

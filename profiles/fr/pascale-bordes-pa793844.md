@@ -16,10 +16,9 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-07; weak (automatic verdict, not signed off)).
-- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-02-25; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-06; weak (automatic verdict, not signed off)).
+- marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
@@ -31,7 +30,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 Recorded positions (264): “pour” 166, “contre” 81, “abstention” 17.
 By area (every vote): abortion: “pour” 4, “abstention” 3, “contre” 2; assisted dying: “pour” 150, “contre” 40, “abstention” 13; sex-based rights: “abstention” 1, “pour” 1; free speech and civil liberties: “contre” 3, “pour” 3; marriage and family: “contre” 36, “pour” 8.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 245 vote(s): with their party's majority 242, against it 3.
-With us or against us, on the 141 recorded vote(s) with a verdict: with us 135, against us 6 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 157 recorded vote(s) with a verdict: with us 146, against us 11 (29 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

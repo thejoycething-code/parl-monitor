@@ -16,21 +16,21 @@ Group spells, as the source dates them: NI (1 July 2024 to 18 July 2024); RN (19
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-06; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 13 months ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 3 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 23 December 2025); PO0 (first 7 April 2025, last 7 April 2025); NI (first 3 February 2026, last 13 October 2026).
+- Recorded at votes in the store: RN (first 9 October 2024, last 23 December 2025); PO0 (first 7 April 2025, last 7 April 2025); NI (first 3 February 2026, last 17 November 2026).
 
 ## Votes on our ground (372)
 
 Recorded positions (372): “pour” 273, “contre” 65, “abstention” 34.
 By area (every vote): abortion: “contre” 1; assisted dying: “pour” 262, “contre” 60, “abstention” 33; free speech and civil liberties: “pour” 4, “contre” 1; marriage and family: “pour” 7, “contre” 3; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 334 vote(s): with their party's majority 334, against it 0.
-With us or against us, on the 250 recorded vote(s) with a verdict: with us 244, against us 6 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 269 recorded vote(s) with a verdict: with us 258, against us 11 (30 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -85,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires sociales**: attended 71 of 129 sitting(s), 2024-07-20 to 2025-12-17.
-- **Commission des affaires étrangères**: attended 38 of 79 sitting(s) (7 excused or with a reason given), 2025-04-09 to 2026-11-10.
+- **Commission des affaires étrangères**: attended 38 of 84 sitting(s) (7 excused or with a reason given), 2025-04-09 to 2026-11-25.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 4 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 3 of 44 sitting(s) (5 excused or with a reason given), 2025-07-09 to 2025-12-10.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 1 of 19 sitting(s), 2025-04-08 to 2025-09-10.

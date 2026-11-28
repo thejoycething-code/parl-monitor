@@ -18,22 +18,23 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); FI (2
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
+- parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-11-29; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: FI (first 4 July 2017, last 23 February 2022); LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: FI (first 4 July 2017, last 23 February 2022); LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (470)
 
 Recorded positions (470): “contre” 325, “pour” 135, “abstention” 10.
 By area (every vote): abortion: “pour” 19, “contre” 4; assisted dying: “contre” 296, “pour” 68, “abstention” 1; sex-based rights: “pour” 1; parental rights and education: “pour” 2; free speech and civil liberties: “contre” 8, “pour” 7; religious freedom: “pour” 27, “contre” 16, “abstention” 9; marriage and family: “pour” 1; surrogacy and embryology: “pour” 9; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 457 vote(s): with their party's majority 457, against it 0.
-With us or against us, on the 346 recorded vote(s) with a verdict: with us 17, against us 329 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 371 recorded vote(s) with a verdict: with us 25, against us 346 (34 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -94,7 +95,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 13 of 173 sitting(s) (156 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des affaires étrangères**: attended 13 of 178 sitting(s) (161 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission des affaires économiques**: attended 4 of 13 sitting(s), 2024-10-24 to 2026-10-28.
 - **Commission des affaires sociales**: attended 6 of 11 sitting(s) (4 excused or with a reason given), 2025-05-02 to 2026-05-27.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 7 sitting(s), 2024-10-19 to 2026-01-30.

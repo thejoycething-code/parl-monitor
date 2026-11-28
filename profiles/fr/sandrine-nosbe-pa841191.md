@@ -16,21 +16,21 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LFI-NF
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 9 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (442)
 
 Recorded positions (442): “contre” 269, “pour” 167, “abstention” 6.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 258, “pour” 95, “abstention” 6; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 17, “contre” 6; religious freedom: “pour” 13, “contre” 2; marriage and family: “pour” 34, “contre” 1; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 3; organ donation: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 436 vote(s): with their party's majority 433, against it 3.
-With us or against us, on the 302 recorded vote(s) with a verdict: with us 23, against us 279 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 321 recorded vote(s) with a verdict: with us 34, against us 287 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -61,7 +61,7 @@ The latest 20:
 
 ## Committees and groups (14)
 
-- **Committees:** Commission des affaires économiques (Membre, since 5 November 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 25 November 2026).
 - **Cross-party groups:** Condition et bien-être des animaux (Membre, since 29 January 2025); Conditions d’accueil des migrants et mineurs non accompagnés (Membre, since 29 January 2025); Eau et biodiversité (Membre, since 29 January 2025); Handicap et inclusion (Membre, since 29 January 2025); Logement et écoconstruction (Membre, since 29 January 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 29 January 2025); Ruralité (Membre, since 29 January 2025); Vie associative, éducation populaire et bénévolat (Membre, since 29 January 2025).
 - **Delegations:** Délégation aux outre-mer (Membre, since 20 September 2024); Délégation aux outre-mer (Secrétaire, since 2 October 2024).
 - **Other bodies:** Commission de la modernisation de la diffusion audiovisuelle (Membre titulaire, since 24 September 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Conseil d'administration du Fonds national des aides à la pierre (Membre titulaire, since 6 November 2024).
@@ -83,15 +83,15 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 138 of 259 sitting(s) (11 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des affaires économiques**: attended 141 of 265 sitting(s) (11 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 7 of 54 sitting(s), 2025-06-18 to 2025-11-27.
-- **Délégation aux outre-mer**: attended 8 of 23 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-10-29.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 14 of 20 sitting(s), 2024-09-25 to 2026-11-04.
+- **Délégation aux outre-mer**: attended 8 of 24 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-11-19.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 15 of 21 sitting(s), 2024-09-25 to 2026-11-25.
 - **Commission des affaires sociales**: attended 12 of 13 sitting(s), 2025-02-12 to 2026-06-09.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 10 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 9 of 9 sitting(s), 2024-10-30 to 2026-06-17.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 4 sitting(s), 2025-05-21 to 2026-09-30.
-- **Commission de la défense nationale et des forces armées**: attended 1 of 2 sitting(s), 2025-10-29 to 2025-10-29.
+- **Commission de la défense nationale et des forces armées**: attended 1 of 3 sitting(s), 2025-10-29 to 2026-11-24.
 - **Commission des affaires européennes**: attended 2 of 2 sitting(s), 2026-04-29 to 2026-06-24.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-05-14 to 2025-05-14.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 1 of 1 sitting(s), 2025-05-13 to 2025-05-13.

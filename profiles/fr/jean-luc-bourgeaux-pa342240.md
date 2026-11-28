@@ -17,21 +17,23 @@ Group spells, as the source dates them: NI (1 August 2020 to 1 August 2020); LR 
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LR (first 22 September 2020, last 22 February 2022); LR (first 12 July 2022, last 5 June 2024); DR (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LR (first 22 September 2020, last 22 February 2022); LR (first 12 July 2022, last 5 June 2024); DR (first 9 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (91)
 
 Recorded positions (91): “pour” 49, “contre” 39, “abstention” 3.
 By area (every vote): abortion: “pour” 2, “abstention” 1; assisted dying: “pour” 37, “contre” 19, “abstention” 2; conversion practices: “pour” 2; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 2, “pour” 2; religious freedom: “contre” 16, “pour” 4; surrogacy and embryology: “contre” 1; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 88 vote(s): with their party's majority 79, against it 9.
-With us or against us, on the 39 recorded vote(s) with a verdict: with us 27, against us 12 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 44 recorded vote(s) with a verdict: with us 27, against us 17 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -94,11 +96,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 120 of 274 sitting(s) (28 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des affaires économiques**: attended 123 of 281 sitting(s) (28 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 9 of 10 sitting(s), 2024-10-22 to 2026-09-30.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 5 sitting(s), 2024-11-13 to 2024-12-04.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 3 sitting(s), 2026-04-08 to 2026-11-25.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 2 sitting(s), 2024-12-18 to 2026-05-19.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 2 sitting(s), 2026-04-08 to 2026-11-04.
 - **Commission des affaires étrangères**: attended 0 of 1 sitting(s), 2026-09-23 to 2026-09-23.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

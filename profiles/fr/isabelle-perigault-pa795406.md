@@ -16,7 +16,9 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LR (2
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-07; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -27,6 +29,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (4): “abstention” 2, “pour” 2.
 By area (every vote): abortion: “pour” 1; assisted dying: “abstention” 2, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -34,8 +37,8 @@ Every vote:
 |---|---|---|---|---|
 | 4 Jun 2024 | abstention | LR (at the vote) | [l'amendement n° 925 de Mme Frédérique Meunier à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (pr…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4042) | assisted dying, tier 2 |
 | 27 May 2024 | abstention | LR (at the vote) | [l'amendement n° 1793 de M. Pilato et l'amendement identique suivant à l'article premier du projet de loi relatif à l'accompagnement des mal…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3964) | assisted dying, tier 2 |
-| 30 Jan 2024 | pour | LR (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 7 Dec 2023 | pour | LR (at the vote) | [la proposition de résolution visant à rendre effectifs les soins palliatifs sur tout le territoire national (art. 34-1 de la Constitution).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3202) | assisted dying, tier 2 |
+| 30 Jan 2024 | pour | LR (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 7 Dec 2023 | pour | LR (at the vote) | [la proposition de résolution visant à rendre effectifs les soins palliatifs sur tout le territoire national (art. 34-1 de la Constitution).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3202) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 
 ## Bills and items on our ground they authored or introduced (1)
 

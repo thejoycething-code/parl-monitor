@@ -18,20 +18,20 @@ Group spells, as the source dates them: NI (28 September 2020 to 28 September 20
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 5 October 2020, last 23 February 2022); SOC (first 12 July 2022, last 14 March 2024); SOC-A (first 20 October 2023, last 7 June 2024); SOC (first 8 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: SOC (first 5 October 2020, last 23 February 2022); SOC (first 12 July 2022, last 14 March 2024); SOC-A (first 20 October 2023, last 7 June 2024); SOC (first 8 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (766)
 
 Recorded positions (766): “contre” 573, “pour” 166, “abstention” 27.
 By area (every vote): abortion: “contre” 6, “pour” 6; assisted dying: “contre” 550, “pour” 131, “abstention” 10; sex-based rights: “pour” 2, “abstention” 1; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 3, “pour” 1; religious freedom: “abstention” 15, “contre” 15, “pour” 14; surrogacy and embryology: “pour” 10, “abstention” 1; prostitution and trafficking: “pour” 1; organ donation: “contre” 2, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 721 vote(s): with their party's majority 714, against it 7.
-With us or against us, on the 592 recorded vote(s) with a verdict: with us 39, against us 553 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 611 recorded vote(s) with a verdict: with us 48, against us 563 (27 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -88,9 +88,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 94 of 139 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-11-03.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 97 of 142 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 6 of 47 sitting(s), 2026-01-22 to 2026-06-09.
-- **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 41 of 41 sitting(s), 2026-06-17 to 2026-10-14.
+- **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 42 of 42 sitting(s), 2026-06-17 to 2026-11-18.
 - **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 21 of 36 sitting(s) (5 excused or with a reason given), 2024-10-03 to 2026-10-22.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 10 of 12 sitting(s), 2024-10-16 to 2026-04-29.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 10 of 11 sitting(s), 2024-11-07 to 2025-04-08.

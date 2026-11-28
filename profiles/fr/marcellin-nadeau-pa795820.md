@@ -17,21 +17,21 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); GDR -
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-11-24; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: GDR-NUPES (first 19 July 2022, last 3 June 2024); GDR (first 8 October 2024, last 12 November 2026).
+- Recorded at votes in the store: GDR-NUPES (first 19 July 2022, last 3 June 2024); GDR (first 8 October 2024, last 26 November 2026).
 
 ## Votes on our ground (29)
 
 Recorded positions (29): “contre” 14, “pour” 13, “abstention” 2.
 By area (every vote): abortion: “pour” 3, “contre” 1; assisted dying: “contre” 12, “pour” 4, “abstention” 2; free speech and civil liberties: “pour” 1; marriage and family: “pour” 4, “contre” 1; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 22 vote(s): with their party's majority 21, against it 1.
-With us or against us, on the 18 recorded vote(s) with a verdict: with us 5, against us 13 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 21 recorded vote(s) with a verdict: with us 6, against us 15 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (11)
 
-- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 4 July 2026); Commission du développement durable et de l'aménagement du territoire (Secrétaire, since 1 October 2026).
+- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 27 November 2026); Commission du développement durable et de l'aménagement du territoire (Secrétaire, since 27 November 2026).
 - **Cross-party groups:** Eau et biodiversité (Membre, since 15 January 2025); Gestion des déchets, économie circulaire et économie verte (Membre, since 12 February 2025); Gestion des déchets, économie circulaire et économie verte (Vice-Président, since 19 February 2025); Impact des changements climatiques (Membre, since 15 January 2025); Littoral (Membre, since 15 January 2025); Ruralité (Membre, since 7 February 2025).
 - **Delegations:** Délégation aux outre-mer (Membre de droit, since 20 September 2024).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
@@ -86,9 +86,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 26 of 133 sitting(s) (98 excused or with a reason given), 2024-07-20 to 2026-11-10.
-- **Délégation aux outre-mer**: attended 1 of 23 sitting(s), 2024-10-02 to 2026-10-29.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 7 sitting(s), 2025-02-05 to 2026-07-02.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 27 of 135 sitting(s) (99 excused or with a reason given), 2024-07-20 to 2026-11-24.
+- **Délégation aux outre-mer**: attended 1 of 24 sitting(s), 2024-10-02 to 2026-11-19.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 10 sitting(s), 2025-02-05 to 2026-11-25.
 - **PO853879**: attended 1 of 5 sitting(s), 2024-12-17 to 2025-06-24.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 4 sitting(s) (3 excused or with a reason given), 2025-10-22 to 2025-10-22.
 - **Commission des affaires économiques**: attended 1 of 4 sitting(s), 2024-10-15 to 2026-02-24.

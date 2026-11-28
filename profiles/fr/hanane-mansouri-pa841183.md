@@ -16,21 +16,21 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); AD (19
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: UDR (first 23 October 2024, last 9 July 2025); UDR (first 8 September 2025, last 29 October 2026).
+- Recorded at votes in the store: UDR (first 23 October 2024, last 9 July 2025); UDR (first 8 September 2025, last 17 November 2026).
 
 ## Votes on our ground (620)
 
 Recorded positions (620): “pour” 477, “contre” 129, “abstention” 14.
 By area (every vote): assisted dying: “pour” 471, “contre” 95, “abstention” 14; free speech and civil liberties: “contre” 1, “pour” 1; marriage and family: “contre” 33, “pour” 3; prostitution and trafficking: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 444 vote(s): with their party's majority 441, against it 3.
-With us or against us, on the 476 recorded vote(s) with a verdict: with us 463, against us 13 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 502 recorded vote(s) with a verdict: with us 480, against us 22 (39 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -96,7 +96,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires sociales**: attended 43 of 121 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-06-24.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 21 of 93 sitting(s) (1 excused or with a reason given), 2025-10-02 to 2026-11-10.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 22 of 103 sitting(s) (1 excused or with a reason given), 2025-10-02 to 2026-11-25.
 - **PO847238**: attended 0 of 33 sitting(s), 2024-10-09 to 2026-07-08.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 2 of 18 sitting(s), 2024-10-03 to 2026-11-10.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 2 of 7 sitting(s), 2024-11-05 to 2024-11-19.

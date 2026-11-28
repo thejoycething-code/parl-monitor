@@ -17,21 +17,22 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MODEM (first 4 July 2017, last 16 September 2020); DEM (first 28 September 2020, last 9 February 2022); DEM (first 11 July 2022, last 7 June 2024); DEM (first 15 October 2024, last 4 November 2026).
+- Recorded at votes in the store: MODEM (first 4 July 2017, last 16 September 2020); DEM (first 28 September 2020, last 9 February 2022); DEM (first 11 July 2022, last 7 June 2024); DEM (first 15 October 2024, last 24 November 2026).
 
 ## Votes on our ground (699)
 
 Recorded positions (699): “contre” 567, “pour” 130, “abstention” 2.
 By area (every vote): abortion: “contre” 3, “pour” 3; assisted dying: “contre” 521, “pour” 85, “abstention” 1; sex-based rights: “pour” 1; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 3, “contre” 1; religious freedom: “pour” 21, “contre” 12; marriage and family: “contre” 9, “pour” 1; surrogacy and embryology: “contre” 21, “pour” 16, “abstention” 1; organ donation: “contre” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 684 vote(s): with their party's majority 668, against it 16.
-With us or against us, on the 481 recorded vote(s) with a verdict: with us 60, against us 421 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 507 recorded vote(s) with a verdict: with us 68, against us 439 (34 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -62,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (7)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 5 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission des affaires sociales (Vice-président, since 5 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
+- **Committees:** **Commission des affaires sociales (Membre, since 19 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de financement de la sécurité sociale pour 2027 (Membre suppléant, since 25 November 2026).
 - **Cross-party groups:** Cancer (Membre, since 19 January 2025); Forêt et filière bois (Membre, since 19 January 2025); Maladies rares (Membre, since 19 January 2025).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
 
@@ -98,11 +99,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 162 of 227 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-10.
-- **Commission des affaires économiques**: attended 12 of 16 sitting(s), 2024-10-15 to 2026-11-04.
+- **Commission des affaires sociales**: attended 165 of 231 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission des affaires économiques**: attended 12 of 19 sitting(s), 2024-10-15 to 2026-11-18.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 5 of 7 sitting(s), 2025-02-05 to 2026-05-19.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 3 sitting(s), 2025-02-19 to 2026-11-04.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 1 sitting(s), 2025-10-22 to 2025-10-22.
+- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de financement de la sécurité sociale pour 2027**: attended 1 of 1 sitting(s), 2026-11-26 to 2026-11-26.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi portant transposition des accords nationaux interprofessionnels en faveur de l'emploi des salariés expérimentés et relatif à l'évolution du dialogue social**: attended 1 of 1 sitting(s), 2025-07-08 to 2025-07-08.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

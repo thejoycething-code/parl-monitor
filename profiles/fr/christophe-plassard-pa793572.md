@@ -27,7 +27,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (308): “contre” 241, “pour” 65, “abstention” 2.
 By area (every vote): abortion: “pour” 2, “contre” 1; assisted dying: “contre” 237, “pour” 55, “abstention” 2; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 2, “pour” 2; surrogacy and embryology: “pour” 3; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 300 vote(s): with their party's majority 295, against it 5.
-With us or against us, on the 152 recorded vote(s) with a verdict: with us 24, against us 128 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 169 recorded vote(s) with a verdict: with us 27, against us 142 (23 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

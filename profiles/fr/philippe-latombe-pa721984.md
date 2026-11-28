@@ -18,20 +18,20 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MODEM (first 4 July 2017, last 2 July 2020); DEM (first 5 October 2020, last 23 February 2022); DEM (first 11 July 2022, last 5 June 2024); DEM (first 15 October 2024, last 10 November 2026).
+- Recorded at votes in the store: MODEM (first 4 July 2017, last 2 July 2020); DEM (first 5 October 2020, last 23 February 2022); DEM (first 11 July 2022, last 5 June 2024); DEM (first 15 October 2024, last 24 November 2026).
 
 ## Votes on our ground (60)
 
 Recorded positions (60): “pour” 29, “contre” 22, “abstention” 9.
 By area (every vote): abortion: “pour” 6; assisted dying: “pour” 11, “contre” 7, “abstention” 2; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 7, “pour” 6, “abstention” 5; religious freedom: “contre” 6, “pour” 3, “abstention” 2; surrogacy and embryology: “pour” 2, “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 50 vote(s): with their party's majority 38, against it 12.
-With us or against us, on the 24 recorded vote(s) with a verdict: with us 6, against us 18 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 28 recorded vote(s) with a verdict: with us 7, against us 21 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -60,9 +60,9 @@ The latest 20:
 
 40 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (12)
+## Committees and groups (11)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 9 July 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Secrétaire, since 1 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Président, since 8 April 2025).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 19 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Président, since 8 April 2025).
 - **Cross-party groups:** Antisémitisme (Membre, since 20 December 2024); Économie, sécurité et souveraineté numériques (Membre, since 20 December 2024); Économie, sécurité et souveraineté numériques (Vice-Président, since 18 February 2025); Santé mentale (Membre, since 15 January 2025); Sécurité privée (Membre, since 31 March 2025); Vigne, vin et œnologie (Membre, since 15 January 2025).
 - **Other bodies:** Commission nationale de l'informatique et des libertés (CNIL) (Membre titulaire, since 6 November 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
 
@@ -88,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 72 of 176 sitting(s) (16 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 73 of 183 sitting(s) (16 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 36 of 47 sitting(s) (11 excused or with a reason given), 2026-02-18 to 2026-07-08.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 0 of 47 sitting(s), 2026-01-22 to 2026-06-09.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 1 of 33 sitting(s), 2025-01-14 to 2025-06-10.
@@ -96,7 +96,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 9 sitting(s), 2025-06-25 to 2026-06-03.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 6 sitting(s) (2 excused or with a reason given), 2025-04-02 to 2026-04-29.
 - **Commission des affaires économiques**: attended 2 of 6 sitting(s) (2 excused or with a reason given), 2025-04-09 to 2025-05-27.
-- **Commission de la défense nationale et des forces armées**: attended 0 of 2 sitting(s), 2026-05-04 to 2026-07-08.
+- **Commission de la défense nationale et des forces armées**: attended 1 of 4 sitting(s), 2026-05-04 to 2026-11-18.
 - **Commission des affaires sociales**: attended 0 of 2 sitting(s), 2025-05-21 to 2026-04-29.
 - **Commission des affaires étrangères**: attended 0 of 2 sitting(s), 2026-06-17 to 2026-06-17.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative au renforcement de la sûreté dans les transports**: attended 1 of 1 sitting(s), 2025-03-06 to 2025-03-06.

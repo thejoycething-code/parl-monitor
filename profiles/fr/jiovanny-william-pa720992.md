@@ -17,19 +17,21 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); GDR -
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-06; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: GDR-NUPES (first 11 July 2022, last 3 June 2024); SOC (first 8 October 2024, last 29 October 2026).
+- Recorded at votes in the store: GDR-NUPES (first 11 July 2022, last 3 June 2024); SOC (first 8 October 2024, last 24 November 2026).
 
 ## Votes on our ground (12)
 
 Recorded positions (12): “pour” 6, “contre” 4, “abstention” 2.
 By area (every vote): abortion: “pour” 1; assisted dying: “pour” 4, “contre” 2, “abstention” 1; free speech and civil liberties: “abstention” 1, “contre” 1; prostitution and trafficking: “contre” 1; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 10 vote(s): with their party's majority 10, against it 0.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 2, against us 3 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 2, against us 5 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -43,10 +45,10 @@ Every vote:
 | 28 Jan 2026 | pour | SOC (at the vote) | [l'ensemble de la proposition de loi visant à réparer les préjudices causés par la transplantation de mineurs de La Réunion en France hexago…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5244) · their vote meant: passing at first reading the whole bill to make amends for the harm done by moving children from Réunion to mainland France between 1962 and 1984 (read by the free session judge) | organ donation, tier 1 |
 | 27 May 2025 | pour | SOC (at the vote) | [l’ensemble de la proposition de loi relative au droit à l’aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/2107) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 May 2025 | pour | SOC (at the vote) | [l’ensemble de la proposition de loi visant à garantir l'égal accès de tous à l’accompagnement et aux soins palliatifs (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2106) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
-| 6 May 2025 | contre | SOC (at the vote) | [l'amendement n° 22 de M. Jacobelli à l'article unique de la proposition de résolution européenne appelant à la libération immédiate et inco…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1563) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 6 May 2025 | contre | SOC (at the vote) | [l'amendement n° 22 de M. Jacobelli à l'article unique de la proposition de résolution européenne appelant à la libération immédiate et inco…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1563) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 24 Mar 2025 | contre | SOC (at the vote) | [l'amendement n° 163 de M. Gouffier Valente après l'article 13 de la proposition de loi visant à sortir la France du piège du narcotrafic (p…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1156) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 29 May 2024 | pour | GDR-NUPES (at the vote) | [l'amendement n° 1806 de Mme Leboucher et l'amendement identique suivant à l'article premier du projet de loi relatif à l'accompagnement des…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3972) | assisted dying, tier 2 |
-| 30 Jan 2024 | pour | GDR-NUPES (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 30 Jan 2024 | pour | GDR-NUPES (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 
 ## Committees and groups (6)
 
@@ -73,10 +75,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 33 of 153 sitting(s) (100 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 36 of 163 sitting(s) (106 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 5 of 54 sitting(s) (7 excused or with a reason given), 2025-06-18 to 2025-11-27.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 1 of 29 sitting(s), 2025-03-05 to 2025-07-02.
-- **Délégation aux outre-mer**: attended 8 of 23 sitting(s), 2024-10-02 to 2026-10-29.
+- **Délégation aux outre-mer**: attended 9 of 24 sitting(s), 2024-10-02 to 2026-11-19.
 - **Commission des affaires sociales**: attended 1 of 22 sitting(s) (3 excused or with a reason given), 2025-12-09 to 2026-10-21.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 10 sitting(s), 2024-11-04 to 2026-07-22.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 8 sitting(s) (4 excused or with a reason given), 2025-11-19 to 2026-07-08.

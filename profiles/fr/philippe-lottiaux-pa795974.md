@@ -17,21 +17,25 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-24; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
+- marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
+- parental rights and education (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 22 months ago; consistent (2 items)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- religious freedom (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 10 months ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 7 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 9 October 2024, last 12 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 9 October 2024, last 24 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
 ## Votes on our ground (415)
 
 Recorded positions (415): “pour” 259, “contre” 116, “abstention” 40.
 By area (every vote): abortion: “abstention” 4, “contre” 2, “pour” 2; assisted dying: “pour” 239, “contre” 66, “abstention” 35; sex-based rights: “pour” 6, “contre” 1; parental rights and education: “abstention” 1; free speech and civil liberties: “pour” 5, “abstention” 1; religious freedom: “contre” 13, “pour” 2; marriage and family: “contre” 33, “pour” 3; prostitution and trafficking: “pour” 2, “contre” 1; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 375 vote(s): with their party's majority 359, against it 16.
-With us or against us, on the 246 recorded vote(s) with a verdict: with us 229, against us 17 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 258 recorded vote(s) with a verdict: with us 234, against us 24 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -83,7 +87,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 158 of 328 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-11-12.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 161 of 332 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 0 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 4 of 32 sitting(s) (1 excused or with a reason given), 2024-10-03 to 2026-10-13.
 - **Commission des affaires culturelles et de l'éducation**: attended 3 of 3 sitting(s), 2024-10-22 to 2025-10-08.

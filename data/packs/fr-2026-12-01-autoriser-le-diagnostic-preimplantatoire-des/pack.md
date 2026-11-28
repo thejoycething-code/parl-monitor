@@ -1,6 +1,6 @@
 # Dossier de débat: Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une déma...
 
-*Préparé le 2026-11-21 à partir de la base ; rien n'a été téléchargé.*
+*Préparé le 2026-11-28 à partir de la base ; rien n'a été téléchargé.*
 
 **Date du débat:** 2026-12-01  
 **France**
@@ -19,6 +19,9 @@
 - 2026-12-01 21:30, Séance publique: *Suite de la discussion de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médic...* (Confirmé) https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31105
 - 2026-12-02 14:00, Séance publique: *Suite de la discussion de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médic...* (Confirmé) https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31106
 - 2026-12-02 21:30, Séance publique: *Suite de la discussion de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médic...* (Confirmé) https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31107
+- 2026-12-04 09:00, Séance publique: *Suite de la discussion de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médic...* (Confirmé) https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31138
+- 2026-12-04 15:00, Séance publique: *Suite de la discussion de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médic...* (Confirmé) https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31139
+- 2026-12-04 21:30, Séance publique: *Suite de la discussion de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médic...* (Confirmé) https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31140
 
 ## Scrutins enregistrés sur ce texte
 
@@ -109,14 +112,14 @@ Tous les membres ayant une position enregistrée sur ce texte ou ce sujet. Les p
 | Jean-Hugues Ratenon | FI | - | Abstention 1 | en attente de validation | [profil](../../../profiles/fr/jean-hugues-ratenon-pa721062.md) |
 | Jean-Luc Mélenchon | FI | - | Pour 3 | en attente de validation | [profil](../../../profiles/fr/jean-luc-melenchon-pa2150.md) |
 | Loïc Prud'homme | FI | - | Pour 2 | en attente de validation | [profil](../../../profiles/fr/loic-prud-homme-pa719578.md) |
-| Mathilde Panot | FI | - | Pour 2 | en attente de validation | [profil](../../../profiles/fr/mathilde-panot-pa720892.md) |
+| Mathilde Panot | FI | - | Pour 2 | 10: -- | [profil](../../../profiles/fr/mathilde-panot-pa720892.md) |
 | Michel Larive | FI | - | Pour 2 | en attente de validation | [profil](../../../profiles/fr/michel-larive-pa718868.md) |
 | Muriel Ressiguier | FI | - | Pour 2 | en attente de validation | [profil](../../../profiles/fr/muriel-ressiguier-pa719676.md) |
 | Sabine Rubin | FI | - | Pour 2 | en attente de validation | [profil](../../../profiles/fr/sabine-rubin-pa721226.md) |
 | Ugo Bernalicis | FI | - | Pour 2 | en attente de validation | [profil](../../../profiles/fr/ugo-bernalicis-pa720430.md) |
 | Alain Bruneel | GDR | - | Abstention 2 | en attente de validation | [profil](../../../profiles/fr/alain-bruneel-pa720546.md) |
 | André Chassaigne | GDR | - | Pour 2 | en attente de validation | [profil](../../../profiles/fr/andre-chassaigne-pa267306.md) |
-| Elsa Faucillon | GDR | - | Pour 3, Contre 1 | en attente de validation | [profil](../../../profiles/fr/elsa-faucillon-pa721896.md) |
+| Elsa Faucillon | GDR | - | Pour 3, Contre 1 | 10: -- | [profil](../../../profiles/fr/elsa-faucillon-pa721896.md) |
 | Fabien Roussel | GDR | - | Pour 2 | en attente de validation | [profil](../../../profiles/fr/fabien-roussel-pa720692.md) |
 | François Asensi | GDR | - | Abstention 1 | en attente de validation | [profil](../../../profiles/fr/francois-asensi-pa295.md) |
 | Gabriel Serville | GDR | - | Pour 1 | en attente de validation | [profil](../../../profiles/fr/gabriel-serville-pa610667.md) |
@@ -134,7 +137,7 @@ Tous les membres ayant une position enregistrée sur ce texte ou ce sujet. Les p
 | Moetai Brotherson | GDR | - | Pour 1, Contre 1, Abstention 1 | en attente de validation | [profil](../../../profiles/fr/moetai-brotherson-pa721118.md) |
 | Pierre Dharréville | GDR | - | Pour 3, Contre 1 | en attente de validation | [profil](../../../profiles/fr/pierre-dharreville-pa718926.md) |
 | Sébastien Jumel | GDR | - | Pour 1 | en attente de validation | [profil](../../../profiles/fr/sebastien-jumel-pa722202.md) |
-| Stéphane Peu | GDR | - | Pour 2, Contre 1 | en attente de validation | [profil](../../../profiles/fr/stephane-peu-pa721270.md) |
+| Stéphane Peu | GDR | - | Pour 2, Contre 1 | 10: - | [profil](../../../profiles/fr/stephane-peu-pa721270.md) |
 | Adrien Morenas | LAREM | - | Pour 1, Contre 1 | en attente de validation | [profil](../../../profiles/fr/adrien-morenas-pa721876.md) |
 | Aina Kuric | LAREM | - | Pour 3, Contre 1 | en attente de validation | [profil](../../../profiles/fr/aina-kuric-pa720214.md) |
 | Alain Perea | LAREM | - | Pour 2 | en attente de validation | [profil](../../../profiles/fr/alain-perea-pa718802.md) |
@@ -162,7 +165,7 @@ Tous les membres ayant une position enregistrée sur ce texte ou ce sujet. Les p
 | Aude Bono-Vandorme | LAREM | - | Contre 4 | en attente de validation | [profil](../../../profiles/fr/aude-bono-vandorme-pa718756.md) |
 | Audrey Dufeu | LAREM | - | Pour 2 | en attente de validation | [profil](../../../profiles/fr/audrey-dufeu-pa720046.md) |
 | Aurélien Taché | LAREM | - | Pour 1 | en attente de validation | [profil](../../../profiles/fr/aurelien-tache-pa720952.md) |
-| Aurore Bergé | LAREM | - | Pour 4, Contre 1 | en attente de validation | [profil](../../../profiles/fr/aurore-berge-pa722046.md) |
+| Aurore Bergé | LAREM | - | Pour 4, Contre 1 | 10: - | [profil](../../../profiles/fr/aurore-berge-pa722046.md) |
 | Barbara Bessot Ballot | LAREM | - | Pour 2, Contre 1 | en attente de validation | [profil](../../../profiles/fr/barbara-bessot-ballot-pa722312.md) |
 | Barbara Pompili | LAREM | - | Pour 1 | en attente de validation | [profil](../../../profiles/fr/barbara-pompili-pa609520.md) |
 | Béatrice Piron | LAREM | - | Pour 3 | en attente de validation | [profil](../../../profiles/fr/beatrice-piron-pa721844.md) |
@@ -431,7 +434,7 @@ Tous les membres ayant une position enregistrée sur ce texte ou ce sujet. Les p
 | Valérie Petit | LAREM | - | Pour 2 | en attente de validation | [profil](../../../profiles/fr/valerie-petit-pa720500.md) |
 | Valérie Thomas | LAREM | - | Pour 3 | en attente de validation | [profil](../../../profiles/fr/valerie-thomas-pa720830.md) |
 | Véronique Hammerer | LAREM | - | Pour 3 | en attente de validation | [profil](../../../profiles/fr/veronique-hammerer-pa719652.md) |
-| Véronique Riotton | LAREM | - | Pour 2, Contre 1 | en attente de validation | [profil](../../../profiles/fr/veronique-riotton-pa721426.md) |
+| Véronique Riotton | LAREM | - | Pour 2, Contre 1 | 10: -- | [profil](../../../profiles/fr/veronique-riotton-pa721426.md) |
 | Vincent Thiébaut | LAREM | - | Pour 3, Contre 1 | en attente de validation | [profil](../../../profiles/fr/vincent-thiebaut-pa722336.md) |
 | Xavier Batut | LAREM | - | Pour 1 | en attente de validation | [profil](../../../profiles/fr/xavier-batut-pa721522.md) |
 | Xavier Paluszkiewicz | LAREM | - | Pour 3, Contre 1 | en attente de validation | [profil](../../../profiles/fr/xavier-paluszkiewicz-pa720402.md) |
@@ -475,7 +478,7 @@ Tous les membres ayant une position enregistrée sur ce texte ou ce sujet. Les p
 | Éric Pauget | LR | - | Contre 2, Abstention 1 | en attente de validation | [profil](../../../profiles/fr/eric-pauget-pa718784.md) |
 | Éric Straumann | LR | - | Contre 1 | en attente de validation | [profil](../../../profiles/fr/eric-straumann-pa334654.md) |
 | Éric Woerth | LR | - | Contre 2 | en attente de validation | [profil](../../../profiles/fr/eric-woerth-pa2960.md) |
-| Fabien Di Filippo | LR | - | Contre 2 | en attente de validation | [profil](../../../profiles/fr/fabien-di-filippo-pa720386.md) |
+| Fabien Di Filippo | LR | - | Contre 2 | 10: + | [profil](../../../profiles/fr/fabien-di-filippo-pa720386.md) |
 | Fabrice Brun | LR | - | Pour 1, Contre 1 | en attente de validation | [profil](../../../profiles/fr/fabrice-brun-pa718838.md) |
 | Franck Marlin | LR | - | Contre 1 | en attente de validation | [profil](../../../profiles/fr/franck-marlin-pa2086.md) |
 | François Cornut-Gentille | LR | - | Contre 3 | en attente de validation | [profil](../../../profiles/fr/francois-cornut-gentille-pa923.md) |
@@ -531,7 +534,7 @@ Tous les membres ayant une position enregistrée sur ce texte ou ce sujet. Les p
 | Olivier Dassault | LR | - | Pour 1 | en attente de validation | [profil](../../../profiles/fr/olivier-dassault-pa998.md) |
 | Olivier Marleix | LR | - | Contre 4 | en attente de validation | [profil](../../../profiles/fr/olivier-marleix-pa606098.md) |
 | Patrice Verchère | LR | - | Contre 1 | en attente de validation | [profil](../../../profiles/fr/patrice-verchere-pa334843.md) |
-| Patrick Hetzel | LR | - | Pour 1, Contre 4 | en attente de validation | [profil](../../../profiles/fr/patrick-hetzel-pa608416.md) |
+| Patrick Hetzel | LR | - | Pour 1, Contre 4 | 10: ++ | [profil](../../../profiles/fr/patrick-hetzel-pa608416.md) |
 | Philippe Benassaya | LR | - | Contre 2 | en attente de validation | [profil](../../../profiles/fr/philippe-benassaya-pa774952.md) |
 | Philippe Gosselin | LR | - | Contre 3 | en attente de validation | [profil](../../../profiles/fr/philippe-gosselin-pa266797.md) |
 | Philippe Meyer | LR | - | Contre 1 | en attente de validation | [profil](../../../profiles/fr/philippe-meyer-pa722280.md) |
@@ -557,7 +560,7 @@ Tous les membres ayant une position enregistrée sur ce texte ou ce sujet. Les p
 | Vincent Descoeur | LR | - | Abstention 2 | en attente de validation | [profil](../../../profiles/fr/vincent-descoeur-pa330909.md) |
 | Vincent Rolland | LR | - | Contre 2 | en attente de validation | [profil](../../../profiles/fr/vincent-rolland-pa266808.md) |
 | Virginie Duby-Muller | LR | - | Contre 1 | en attente de validation | [profil](../../../profiles/fr/virginie-duby-muller-pa608826.md) |
-| Xavier Breton | LR | - | Pour 1, Contre 4 | en attente de validation | [profil](../../../profiles/fr/xavier-breton-pa330008.md) |
+| Xavier Breton | LR | - | Pour 1, Contre 4 | 10: ++ | [profil](../../../profiles/fr/xavier-breton-pa330008.md) |
 | Yves Hemedinger | LR | - | Contre 1 | en attente de validation | [profil](../../../profiles/fr/yves-hemedinger-pa774956.md) |
 | Bertrand Pancher | LT | - | Contre 1 | en attente de validation | [profil](../../../profiles/fr/bertrand-pancher-pa333421.md) |
 | Charles de Courson | LT | - | Contre 2 | en attente de validation | [profil](../../../profiles/fr/charles-de-courson-pa942.md) |
@@ -623,7 +626,7 @@ Tous les membres ayant une position enregistrée sur ce texte ou ce sujet. Les p
 | Bruno Bilde | NI | - | Abstention 1 | en attente de validation | [profil](../../../profiles/fr/bruno-bilde-pa720822.md) |
 | Catherine Pujol | NI | - | Contre 1 | en attente de validation | [profil](../../../profiles/fr/catherine-pujol-pa720802.md) |
 | Émilie Cariou | NI | - | Pour 1 | en attente de validation | [profil](../../../profiles/fr/emilie-cariou-pa720298.md) |
-| Emmanuelle Ménard | NI | - | Pour 1, Contre 4 | en attente de validation | [profil](../../../profiles/fr/emmanuelle-menard-pa719608.md) |
+| Emmanuelle Ménard | NI | - | Pour 1, Contre 4 | 10: + | [profil](../../../profiles/fr/emmanuelle-menard-pa719608.md) |
 | Jean Lassalle | NI | - | Contre 1 | en attente de validation | [profil](../../../profiles/fr/jean-lassalle-pa1838.md) |
 | José Evrard | NI | - | Contre 2 | en attente de validation | [profil](../../../profiles/fr/jose-evrard-pa720664.md) |
 | Louis Aliot | NI | - | Contre 1 | en attente de validation | [profil](../../../profiles/fr/louis-aliot-pa720798.md) |
@@ -634,7 +637,7 @@ Tous les membres ayant une position enregistrée sur ce texte ou ce sujet. Les p
 | Myriane Houplain | NI | - | Contre 1 | en attente de validation | [profil](../../../profiles/fr/myriane-houplain-pa720610.md) |
 | Nicolas Dupont-Aignan | NI | - | Contre 2 | en attente de validation | [profil](../../../profiles/fr/nicolas-dupont-aignan-pa1206.md) |
 | Nicolas Meizonnet | NI | - | Contre 1 | en attente de validation | [profil](../../../profiles/fr/nicolas-meizonnet-pa719436.md) |
-| Sébastien Chenu | NI | - | Pour 1, Contre 2 | en attente de validation | [profil](../../../profiles/fr/sebastien-chenu-pa720468.md) |
+| Sébastien Chenu | NI | - | Pour 1, Contre 2 | 10: + | [profil](../../../profiles/fr/sebastien-chenu-pa720468.md) |
 | Sébastien Nadot | NI | - | Pour 2 | en attente de validation | [profil](../../../profiles/fr/sebastien-nadot-pa719464.md) |
 | Anne-Yvonne Le Dain | SER | - | Abstention 1 | en attente de validation | [profil](../../../profiles/fr/anne-yvonne-le-dain-pa606555.md) |
 | Annick Le Loch | SER | - | Abstention 1 | en attente de validation | [profil](../../../profiles/fr/annick-le-loch-pa331658.md) |
@@ -732,5 +735,8 @@ Tous les membres ayant une position enregistrée sur ce texte ou ce sujet. Les p
 - https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31105
 - https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31106
 - https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31107
+- https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31138
+- https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31139
+- https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31140
 - config/fr_stance.yaml
 - profiles/fr/

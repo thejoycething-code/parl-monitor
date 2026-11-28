@@ -18,21 +18,21 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
-- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 20 months ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 4 June 2024); RN (first 9 October 2024, last 4 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 4 June 2024); RN (first 9 October 2024, last 26 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
 ## Votes on our ground (294)
 
 Recorded positions (294): “pour” 193, “contre” 89, “abstention” 12.
 By area (every vote): abortion: “abstention” 3, “pour” 3, “contre” 2; assisted dying: “pour” 180, “contre” 39, “abstention” 9; free speech and civil liberties: “pour” 2; religious freedom: “contre” 14, “pour” 2; marriage and family: “contre” 34, “pour” 3; prostitution and trafficking: “pour” 3; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 282 vote(s): with their party's majority 280, against it 2.
-With us or against us, on the 204 recorded vote(s) with a verdict: with us 190, against us 14 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 214 recorded vote(s) with a verdict: with us 194, against us 20 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -84,8 +84,8 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires économiques**: attended 77 of 261 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-10-07.
+- **Commission des affaires sociales**: attended 19 of 33 sitting(s), 2026-06-22 to 2026-11-25.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 5 of 29 sitting(s), 2025-03-05 to 2025-07-02.
-- **Commission des affaires sociales**: attended 16 of 28 sitting(s), 2026-06-22 to 2026-11-10.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à relancer les investissements dans le secteur de l’hydroélectricité pour contribuer à la transition énergétique**: attended 1 of 1 sitting(s), 2026-06-02 to 2026-06-02.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

@@ -16,7 +16,9 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 17 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-10-08; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-06; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
@@ -28,7 +30,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 Recorded positions (154): “nonVotant” 83, “contre” 46, “pour” 24, “abstention” 1.
 By area (every vote): abortion: “pour” 3, “contre” 2, “nonVotant” 1; assisted dying: “nonVotant” 44, “contre” 18, “pour” 7; free speech and civil liberties: “pour” 2, “contre” 1, “nonVotant” 1; religious freedom: “contre” 9, “pour” 8; marriage and family: “nonVotant” 36; surrogacy and embryology: “contre” 16, “pour” 4, “abstention” 1, “nonVotant” 1; prostitution and trafficking: “nonVotant” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 70 vote(s): with their party's majority 69, against it 1.
-With us or against us, on the 16 recorded vote(s) with a verdict: with us 3, against us 13 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 25 recorded vote(s) with a verdict: with us 4, against us 21 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

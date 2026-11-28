@@ -16,7 +16,9 @@ Group spells, as the source dates them: NI (21 August 2023 to 21 August 2023); R
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -27,6 +29,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (22): “contre” 16, “pour” 6.
 By area (every vote): abortion: “pour” 2, “contre” 1; assisted dying: “contre” 15, “pour” 3; marriage and family: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 22 vote(s): with their party's majority 20, against it 2.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 1, against us 3 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -50,8 +53,8 @@ The latest 20:
 | 3 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 289 de Mme Genevard et les amendements identiques suivants de suppression de l'article 4 quater du projet de loi relatif à…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4031) | assisted dying, tier 2 |
 | 3 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 384 de Mme Genevard avant l'article 4 quater du projet de loi relatif à l'accompagnement des malades et de la fin de vie (p…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4030) | assisted dying, tier 2 |
 | 3 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 48 de M. Bazin avant l'article 4 quater du projet de loi relatif à l'accompagnement des malades et de la fin de vie (premiè…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4029) | assisted dying, tier 2 |
-| 30 Jan 2024 | pour | RE (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 24 Jan 2024 | pour | RE (at the vote) | [l'article unique du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lec…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3249) · their vote meant: to adopt the amendment or part put to the vote (“l'article unique du projet de loi constitutionnelle relatif à la…”) on the text “Liberté de recourir à l’interruption volontaire de grossesse” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 30 Jan 2024 | pour | RE (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 24 Jan 2024 | pour | RE (at the vote) | [l'article unique du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lec…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3249) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the amendment or part put to the vote (“l'article unique du projet de loi constitutionnelle relatif à la…”) on the text “Liberté de recourir à l’interruption volontaire de grossesse” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 
 2 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

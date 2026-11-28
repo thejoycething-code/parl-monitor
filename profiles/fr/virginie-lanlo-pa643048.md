@@ -16,7 +16,9 @@ Group spells, as the source dates them: NI (21 August 2023 to 21 August 2023); R
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -27,6 +29,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (16): “contre” 9, “pour” 4, “abstention” 3.
 By area (every vote): abortion: “pour” 2, “contre” 1; assisted dying: “contre” 8, “abstention” 3, “pour” 1; marriage and family: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 13 vote(s): with their party's majority 13, against it 0.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 1, against us 3 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -44,10 +47,10 @@ Every vote:
 | 3 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 985 de M. de Courson après l'article 4 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (premièr…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4024) | assisted dying, tier 2 |
 | 3 Jun 2024 | pour | RE (at the vote) | [l'amendement n° 544 de Mme Ménard et les amendements identiques suivants après l'article 4 du projet de loi relatif à l'accompagnement des…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4023) | assisted dying, tier 2 |
 | 31 May 2024 | contre | RE (at the vote) | [l'amendement n° 3003 de M. Didier Martin à l'article 2 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (premièr…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4008) | assisted dying, tier 2 |
-| 30 Jan 2024 | pour | RE (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 24 Jan 2024 | pour | RE (at the vote) | [l'article unique du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lec…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3249) · their vote meant: to adopt the amendment or part put to the vote (“l'article unique du projet de loi constitutionnelle relatif à la…”) on the text “Liberté de recourir à l’interruption volontaire de grossesse” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 24 Jan 2024 | contre | RE (at the vote) | [l'amendement de suppression n° 1 de M. Breton et les amendements identiques suivants à l'article unique du projet de loi constitutionnelle…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3248) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 12 Oct 2023 | pour | RE (at the vote) | [l'amendement de suppression n° 1 de M. Delaporte et les amendements identiques suivants à l'article premier de la proposition de loi visant…](https://www.assemblee-nationale.fr/dyn/16/scrutins/2755) | marriage and family, tier 2 |
+| 30 Jan 2024 | pour | RE (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 24 Jan 2024 | pour | RE (at the vote) | [l'article unique du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lec…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3249) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the amendment or part put to the vote (“l'article unique du projet de loi constitutionnelle relatif à la…”) on the text “Liberté de recourir à l’interruption volontaire de grossesse” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 24 Jan 2024 | contre | RE (at the vote) | [l'amendement de suppression n° 1 de M. Breton et les amendements identiques suivants à l'article unique du projet de loi constitutionnelle…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3248) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 12 Oct 2023 | pour | RE (at the vote) | [l'amendement de suppression n° 1 de M. Delaporte et les amendements identiques suivants à l'article premier de la proposition de loi visant…](https://www.assemblee-nationale.fr/dyn/16/scrutins/2755) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 
 ## Notes
 

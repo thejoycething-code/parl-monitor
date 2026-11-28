@@ -17,21 +17,21 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 3 November 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 26 November 2026).
 
 ## Votes on our ground (239)
 
 Recorded positions (239): “contre” 151, “pour” 75, “abstention” 13.
 By area (every vote): abortion: “pour” 4; assisted dying: “contre” 134, “pour” 45, “abstention” 9; free speech and civil liberties: “contre” 15, “pour” 13, “abstention” 3; religious freedom: “pour” 10, “contre” 2, “abstention” 1; marriage and family: “pour” 1; prostitution and trafficking: “pour” 2, “contre” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 226 vote(s): with their party's majority 226, against it 0.
-With us or against us, on the 170 recorded vote(s) with a verdict: with us 10, against us 160 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 178 recorded vote(s) with a verdict: with us 11, against us 167 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (5)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 10 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative à la raison impérative d'intérêt public majeur de la liaison autoroutière entre Castres et Toulouse (Membre titulaire, since 19 June 2025).
+- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 26 November 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative à la raison impérative d'intérêt public majeur de la liaison autoroutière entre Castres et Toulouse (Membre titulaire, since 19 June 2025).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 11 February 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Racisme et discriminations raciales ou religieuses (Membre, since 13 February 2025)** (on our ground: the study group on racial and religious discrimination); **Racisme et discriminations raciales ou religieuses (Secrétaire, since 13 February 2025)** (on our ground: the study group on racial and religious discrimination).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -89,12 +89,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 81 of 138 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-11-03.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 82 of 140 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-11-24.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 6 of 29 sitting(s), 2025-03-05 to 2025-07-02.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 13 of 19 sitting(s), 2024-10-30 to 2026-11-04.
 - **Commission des affaires économiques**: attended 3 of 7 sitting(s), 2026-04-14 to 2026-10-27.
+- **Commission des affaires sociales**: attended 4 of 5 sitting(s), 2025-05-02 to 2026-11-25.
 - **Commission des affaires européennes**: attended 3 of 4 sitting(s), 2025-03-18 to 2026-04-08.
-- **Commission des affaires sociales**: attended 2 of 3 sitting(s), 2025-05-02 to 2026-11-10.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 2 sitting(s), 2025-05-28 to 2025-05-28.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 2 sitting(s), 2026-10-14 to 2026-10-21.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 2 sitting(s), 2025-10-29 to 2026-11-09.

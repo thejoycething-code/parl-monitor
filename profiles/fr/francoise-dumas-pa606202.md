@@ -16,7 +16,8 @@ Group spells, as the source dates them: SRC (26 June 2012 to 24 May 2016); SER (
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -27,6 +28,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (40): “pour” 33, “contre” 5, “abstention” 2.
 By area (every vote): sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 2; religious freedom: “pour” 27, “contre” 4; marriage and family: “pour” 1; surrogacy and embryology: “abstention” 2, “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 38 vote(s): with their party's majority 38, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

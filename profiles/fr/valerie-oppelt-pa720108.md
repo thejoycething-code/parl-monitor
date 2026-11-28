@@ -16,7 +16,10 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- assisted dying (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-04-08; weak (automatic verdict, not signed off)).
+- conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -27,12 +30,13 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (73): “pour” 46, “contre” 26, “abstention” 1.
 By area (every vote): assisted dying: “contre” 2, “pour” 1; conversion practices: “pour” 1; sex-based rights: “pour” 1; parental rights and education: “pour” 3; free speech and civil liberties: “pour” 2, “contre” 1; religious freedom: “pour” 33, “contre” 12; surrogacy and embryology: “contre” 11, “pour” 5, “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 72 vote(s): with their party's majority 70, against it 2.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 0, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 25 Jan 2022 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi interdisant les pratiques visant à modifier l'orientation sexuelle ou l'identité de genre d'une personn…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4346) | conversion practices, tier 2 |
+| 25 Jan 2022 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi interdisant les pratiques visant à modifier l'orientation sexuelle ou l'identité de genre d'une personn…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4346) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | conversion practices, tier 2 |
 | 18 Jan 2022 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à encourager l'usage du contrôle parental sur certains équipements et services vendus en France…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4328) | parental rights and education, tier 2 |
 | 18 Jan 2022 | pour | LAREM (at the vote) | [l'amendement n° 10 (rect.) de Mme Ressiguier à l'article 3 de la proposition de loi visant à encourager l'usage du contrôle parental sur ce…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4327) | parental rights and education, tier 2 |
 | 18 Jan 2022 | pour | LAREM (at the vote) | [l'amendement n° 9 de Mme Ressiguier à l'article premier de la proposition de loi visant à encourager l'usage du contrôle parental sur certa…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4326) | parental rights and education, tier 2 |
@@ -43,7 +47,7 @@ The latest 20:
 | 29 Jun 2021 | contre | LAREM (at the vote) | [l'amendement n° 572 de M. Ravier à l'article 2 ter du projet de loi confortant le respect des principes de la République (nouvelle lecture)…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3858) · bill's areas | religious freedom |
 | 29 Jun 2021 | pour | LAREM (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) · their vote meant: to pass the text “l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).” as a whole (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 8 Apr 2021 | pour | LAREM (at the vote) | [l'amendement n° 2929 de M. Chiche à l'article premier de la proposition de loi donnant le droit à une fin de vie libre et choisie (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3571) | assisted dying, tier 2 |
-| 8 Apr 2021 | contre | LAREM (at the vote) | [l'amendement de suppression n° 2 de M. Bazin et les amendements identiques suivants à l'article premier de la proposition de loi donnant le…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3570) | assisted dying, tier 2 |
+| 8 Apr 2021 | contre | LAREM (at the vote) | [l'amendement de suppression n° 2 de M. Bazin et les amendements identiques suivants à l'article premier de la proposition de loi donnant le…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3570) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 | 16 Feb 2021 | pour | LAREM (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
 | 13 Feb 2021 | pour | LAREM (at the vote) | [l'article 44 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3419) · bill's areas | religious freedom |
 | 13 Feb 2021 | contre | LAREM (at the vote) | [l'amendement n° 831 de M. Diard et les amendements identiques suivants après article 39 du projet de loi confortant le respect des principe…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3418) · bill's areas | religious freedom |

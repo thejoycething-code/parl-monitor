@@ -18,23 +18,22 @@ Group spells, as the source dates them: SRC (26 June 2012 to 7 March 2016); NI (
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
-- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SRC (first 19 February 2013, last 15 July 2015); NI (first 3 May 2016, last 6 July 2016); ECOS (first 8 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: SRC (first 19 February 2013, last 15 July 2015); NI (first 3 May 2016, last 6 July 2016); ECOS (first 8 October 2024, last 19 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (576)
 
 Recorded positions (576): “contre” 421, “pour” 147, “abstention” 8.
 By area (every vote): abortion: “pour” 2; assisted dying: “contre” 413, “pour” 111, “abstention” 5; sex-based rights: “pour” 2; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 7, “abstention” 2, “contre” 2; religious freedom: “pour” 14, “contre” 2; marriage and family: “pour” 4, “contre” 3; surrogacy and embryology: “pour” 5; prostitution and trafficking: “contre” 2, “abstention” 1, “pour” 1; organ donation: “contre” 2, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 546 vote(s): with their party's majority 543, against it 3.
-With us or against us, on the 454 recorded vote(s) with a verdict: with us 32, against us 422 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 470 recorded vote(s) with a verdict: with us 42, against us 428 (32 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -85,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 107 of 187 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 116 of 197 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 17 of 49 sitting(s), 2024-10-22 to 2025-04-02.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 5 of 32 sitting(s), 2025-03-25 to 2025-09-04.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 1 of 23 sitting(s) (1 excused or with a reason given), 2025-04-08 to 2026-10-14.

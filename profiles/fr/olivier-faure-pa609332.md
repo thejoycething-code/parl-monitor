@@ -17,19 +17,20 @@ Group spells, as the source dates them: SRC (26 June 2012 to 24 May 2016); SER (
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SRC (first 16 July 2014, last 10 February 2016); SER (first 9 June 2016, last 9 June 2016); NG (first 4 July 2017, last 31 July 2018); SOC (first 14 September 2018, last 20 January 2022); SOC (first 19 July 2022, last 12 March 2024); SOC-A (first 20 October 2023, last 3 June 2024); SOC (first 8 October 2024, last 12 November 2026).
+- Recorded at votes in the store: SRC (first 16 July 2014, last 10 February 2016); SER (first 9 June 2016, last 9 June 2016); NG (first 4 July 2017, last 31 July 2018); SOC (first 14 September 2018, last 20 January 2022); SOC (first 19 July 2022, last 12 March 2024); SOC-A (first 20 October 2023, last 3 June 2024); SOC (first 8 October 2024, last 24 November 2026).
 
 ## Votes on our ground (47)
 
 Recorded positions (47): “pour” 31, “contre” 12, “abstention” 4.
 By area (every vote): abortion: “pour” 3, “contre” 1; assisted dying: “pour” 7, “contre” 4; sex-based rights: “pour” 1; free speech and civil liberties: “abstention” 2, “pour” 1; religious freedom: “contre” 7, “pour” 3, “abstention” 2; marriage and family: “pour” 8; surrogacy and embryology: “pour” 7; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 41 vote(s): with their party's majority 41, against it 0.
-With us or against us, on the 9 recorded vote(s) with a verdict: with us 2, against us 7 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 2, against us 11 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -66,7 +67,7 @@ The latest 20:
 
 ## Committees and groups (7)
 
-- **Committees:** Commission des affaires étrangères (Membre, since 10 November 2026).
+- **Committees:** Commission des affaires étrangères (Membre, since 24 November 2026).
 - **Cross-party groups:** Déserts médicaux et accès aux soins (Membre, since 7 January 2025); Groupe d'études à vocation internationale Taïwan (Membre, since 30 January 2025); Impact des changements climatiques (Membre, since 7 January 2025); Ouïghours (Membre, since 7 January 2025); Ouïghours (Président, since 28 January 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 7 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -84,10 +85,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 65 of 180 sitting(s) (109 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des affaires étrangères**: attended 65 of 183 sitting(s) (112 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission de la défense nationale et des forces armées**: attended 3 of 8 sitting(s) (5 excused or with a reason given), 2024-11-13 to 2025-06-04.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.
-- **Commission des affaires économiques**: attended 2 of 2 sitting(s), 2026-10-27 to 2026-11-09.
+- **Commission des affaires économiques**: attended 3 of 5 sitting(s), 2026-10-27 to 2026-11-18.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

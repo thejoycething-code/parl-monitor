@@ -17,7 +17,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 10 November 2026).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 26 November 2026).
 
 ## Votes on our ground (238)
 
 Recorded positions (238): “contre” 131, “pour” 105, “abstention” 2.
 By area (every vote): abortion: “pour” 3; assisted dying: “contre” 126, “pour” 56, “abstention” 2; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 2; marriage and family: “pour” 38, “contre” 4; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 236 vote(s): with their party's majority 234, against it 2.
-With us or against us, on the 141 recorded vote(s) with a verdict: with us 19, against us 122 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 156 recorded vote(s) with a verdict: with us 31, against us 125 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -63,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (23)
 
-- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission de la défense nationale et des forces armées (Membre, since 29 October 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Rapporteur thématique, since 8 April 2025).
+- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission de la défense nationale et des forces armées (Membre, since 19 November 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Rapporteur thématique, since 8 April 2025).
 - **Cross-party groups:** **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 18 February 2025)** (on our ground: a study group on Christians in the East or the Holy See); Aéronautique et espace (Membre, since 11 February 2025); Aéronautique et espace (Vice-Président, since 11 February 2025); Déserts médicaux et accès aux soins (Membre, since 14 February 2025); Eau et biodiversité (Membre, since 14 February 2025); Économie, sécurité et souveraineté numériques (Membre, since 11 February 2025); Économie, sécurité et souveraineté numériques (Vice-Président, since 18 February 2025); Impact des changements climatiques (Membre, since 11 February 2025); Industries de défense (Membre, since 10 February 2025); Industries de défense (Vice-Président, since 11 February 2025); Ruralité (Membre, since 14 February 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 14 February 2025).
 - **Delegations:** Délégation aux collectivités territoriales et à la décentralisation (Membre, since 20 September 2024); Délégation aux collectivités territoriales et à la décentralisation (Secrétaire, since 3 October 2024); Délégation française à l'Assemblée parlementaire de l'OTAN (Membre titulaire, since 15 October 2024).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024); Missions d'information sur les drones et la lutte anti-drone (Co-rapporteur, since 8 April 2026); Missions d'information sur les drones et la lutte anti-drone (Membre, since 8 April 2026).
@@ -88,17 +88,17 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 115 of 179 sitting(s) (48 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission de la défense nationale et des forces armées**: attended 116 of 182 sitting(s) (50 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 21 of 32 sitting(s) (3 excused or with a reason given), 2024-10-03 to 2026-10-13.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 13 of 23 sitting(s) (1 excused or with a reason given), 2025-04-08 to 2026-10-14.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 7 of 18 sitting(s) (2 excused or with a reason given), 2024-10-03 to 2026-11-10.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 7 sitting(s), 2024-10-29 to 2026-10-28.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 4 sitting(s), 2025-06-17 to 2025-06-18.
 - **Commission des affaires étrangères**: attended 3 of 3 sitting(s), 2025-05-07 to 2026-09-30.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 3 sitting(s), 2026-07-01 to 2026-11-18.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 2 sitting(s), 2024-11-20 to 2026-02-25.
 - **Commission des affaires sociales**: attended 2 of 2 sitting(s), 2025-11-26 to 2026-06-17.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 2 sitting(s), 2026-07-01 to 2026-09-30.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2025-05-07 to 2025-05-07.
 - 2 more body(ies) in the store.
 

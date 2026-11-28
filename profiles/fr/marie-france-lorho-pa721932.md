@@ -17,22 +17,25 @@ Group spells, as the source dates them: NI (22 August 2017 to 28 June 2022); RN 
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
-- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 8 months ago; consistent (2 items)).
+- parental rights and education (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 4 months ago; thin (only 1 evidence item on record)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- surrogacy and embryology (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 2 years ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 3 of these 7 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: NI (first 25 September 2017, last 23 February 2022); RN (first 11 July 2022, last 7 June 2024); RN (first 9 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: NI (first 25 September 2017, last 23 February 2022); RN (first 11 July 2022, last 7 June 2024); RN (first 9 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (817)
 
 Recorded positions (817): “pour” 570, “contre” 213, “abstention” 34.
 By area (every vote): abortion: “contre” 7, “pour” 4, “abstention” 2; assisted dying: “pour” 517, “contre” 127, “abstention” 25; conversion practices: “abstention” 2; sex-based rights: “pour” 3, “abstention” 1; parental rights and education: “pour” 2, “abstention” 1; free speech and civil liberties: “pour” 20, “contre” 16, “abstention” 1; religious freedom: “contre” 17, “pour” 8, “abstention” 1; marriage and family: “contre” 32, “pour” 3; surrogacy and embryology: “contre” 14, “pour” 10, “abstention” 2; prostitution and trafficking: “pour” 3; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 781 vote(s): with their party's majority 769, against it 12.
-With us or against us, on the 511 recorded vote(s) with a verdict: with us 492, against us 19 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 542 recorded vote(s) with a verdict: with us 516, against us 26 (43 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -99,13 +102,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 124 of 204 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 127 of 214 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 4 of 44 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-10-27.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 10 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission des affaires sociales**: attended 4 of 10 sitting(s), 2025-04-01 to 2025-04-11.
 - **Groupe d'études à vocation internationale France-Syrie**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-10-07.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 1 sitting(s), 2025-04-30 to 2025-04-30.
+- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire**: attended 0 of 1 sitting(s), 2026-11-17 to 2026-11-17.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

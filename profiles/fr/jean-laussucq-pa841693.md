@@ -16,7 +16,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EPR (1
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 17 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-27; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-07; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
@@ -29,7 +29,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EPR (1
 Recorded positions (10): “contre” 5, “pour” 5.
 By area (every vote): assisted dying: “contre” 2, “pour” 1; free speech and civil liberties: “contre” 3, “pour” 1; surrogacy and embryology: “pour” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 10 vote(s): with their party's majority 9, against it 1.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 3, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 3, against us 3 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -40,7 +40,7 @@ Every vote:
 | 19 May 2025 | contre | EPR (at the vote) | [l'amendement n° 1455 de Mme Colin-Oesterlé à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1837) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 7 May 2025 | contre | EPR (at the vote) | [le sous-amendement n° 74 de M. Boyard à l'amendement n° 46 de M. Henriet à l'article 3 (supprimé) de la proposition de loi relative à la lu…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1592) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 7 May 2025 | contre | EPR (at the vote) | [le sous-amendement n° 77 de M. Boyard à l'amendement n° 46 de M. Henriet à l'article 3 (supprimé) de la proposition de loi relative à la lu…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1591) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 6 May 2025 | contre | EPR (at the vote) | [l'amendement n° 22 de M. Jacobelli à l'article unique de la proposition de résolution européenne appelant à la libération immédiate et inco…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1563) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 6 May 2025 | contre | EPR (at the vote) | [l'amendement n° 22 de M. Jacobelli à l'article unique de la proposition de résolution européenne appelant à la libération immédiate et inco…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1563) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 6 May 2025 | pour | EPR (at the vote) | [l'amendement n° 16 de M. Bouyx à l'article unique de la proposition de résolution européenne appelant à la libération immédiate et incondit…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1556) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 16 to the text “l'amendement n° 16 de M. Bouyx à l'article unique de la proposition de résolution…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 5 May 2025 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi visant à protéger les personnes engagées dans un projet parental des discriminations au travail (premiè…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1553) | surrogacy and embryology, tier 2 |
 | 5 May 2025 | pour | EPR (at the vote) | [l'article 2 de la proposition de loi visant à protéger les personnes engagées dans un projet parental des discriminations au travail (premi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1552) | surrogacy and embryology, tier 2 |

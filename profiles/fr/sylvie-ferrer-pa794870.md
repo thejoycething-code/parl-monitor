@@ -18,21 +18,22 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- religious freedom (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 2 years ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 6 June 2024); LFI-NFP (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 6 June 2024); LFI-NFP (first 8 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (406)
 
 Recorded positions (406): “contre” 253, “pour” 142, “abstention” 11.
 By area (every vote): abortion: “pour” 7, “contre” 2; assisted dying: “contre” 234, “pour” 87, “abstention” 11; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 23, “contre” 10; religious freedom: “pour” 14, “contre” 2; marriage and family: “pour” 7, “contre” 3; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 395 vote(s): with their party's majority 394, against it 1.
-With us or against us, on the 283 recorded vote(s) with a verdict: with us 27, against us 256 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 309 recorded vote(s) with a verdict: with us 44, against us 265 (36 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -63,7 +64,7 @@ The latest 20:
 
 ## Committees and groups (13)
 
-- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 11 June 2026).
+- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 25 November 2026).
 - **Cross-party groups:** Chasse et pêche (Membre, since 22 December 2024); Déserts médicaux et accès aux soins (Membre, since 22 December 2024); Élevage et pastoralisme (Membre, since 22 December 2024); Élevage et pastoralisme (Vice-Président, since 4 March 2025); Impact des changements climatiques (Membre, since 22 December 2024); Logement et écoconstruction (Membre, since 22 December 2024); Montagne (Membre, since 6 January 2025); Montagne (Vice-Président, since 5 March 2025); Ruralité (Membre, since 6 January 2025); Thermalisme (Membre, since 3 January 2025).
 - **Other bodies:** mission d'information sur les éco-organismes et les éco-contributions (Membre, since 4 February 2026); mission d'information sur les éco-organismes et les éco-contributions (Vice-président, since 10 February 2026).
 
@@ -82,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 110 of 137 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 112 of 139 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 0 of 64 sitting(s), 2025-11-12 to 2026-04-27.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 6 of 44 sitting(s) (2 excused or with a reason given), 2025-07-09 to 2025-12-10.
 - **Commission des affaires économiques**: attended 5 of 8 sitting(s), 2024-10-23 to 2026-01-28.
@@ -90,7 +91,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires sociales**: attended 5 of 5 sitting(s), 2025-04-28 to 2026-06-10.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 4 sitting(s), 2026-02-04 to 2026-04-01.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 4 sitting(s), 2025-05-14 to 2026-09-30.
-- **Commission de la défense nationale et des forces armées**: attended 1 of 1 sitting(s), 2026-06-24 to 2026-06-24.
+- **Commission de la défense nationale et des forces armées**: attended 1 of 2 sitting(s), 2026-06-24 to 2026-11-24.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi pour une montagne vivante et souveraine**: attended 1 of 1 sitting(s), 2026-07-16 to 2026-07-16.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à relancer les investissements dans le secteur de l’hydroélectricité pour contribuer à la transition énergétique**: attended 1 of 1 sitting(s), 2026-06-02 to 2026-06-02.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi portant diverses dispositions d’adaptation au droit de l’Union européenne en matière économique, financière, environnementale, énergétique, de transport, de santé et de circulation des personnes**: attended 1 of 1 sitting(s), 2025-03-31 to 2025-03-31.

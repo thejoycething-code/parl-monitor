@@ -17,23 +17,24 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-24; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
+- marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 9 October 2024, last 9 November 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 9 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
 ## Votes on our ground (560)
 
 Recorded positions (560): “pour” 406, “contre” 138, “abstention” 16.
 By area (every vote): abortion: “pour” 5, “contre” 4; assisted dying: “pour” 374, “contre” 96, “abstention” 13; sex-based rights: “pour” 6; free speech and civil liberties: “contre” 18, “pour” 18, “abstention” 2; religious freedom: “contre” 14, “pour” 2; marriage and family: “contre” 6, “pour” 1; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 544 vote(s): with their party's majority 538, against it 6.
-With us or against us, on the 383 recorded vote(s) with a verdict: with us 356, against us 27 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 413 recorded vote(s) with a verdict: with us 375, against us 38 (40 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -64,7 +65,7 @@ The latest 20:
 
 ## Committees and groups (20)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 10 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 19 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Cross-party groups:** Chasse et pêche (Membre, since 23 December 2024); Déserts médicaux et accès aux soins (Membre, since 23 December 2024); Élevage et pastoralisme (Membre, since 16 January 2025); Forêt et filière bois (Membre, since 23 December 2024); Groupe d'études à vocation internationale sur les Iles du Pacifique (Membre, since 9 June 2025); Industries de défense (Membre, since 23 December 2024); Montagne (Membre, since 23 December 2024); Polices municipales (Membre, since 23 December 2024); Ruralité (Membre, since 23 December 2024); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 23 December 2024); Sapeurs-pompiers, sécurité civile et gestion des crises (Vice-Président, since 4 March 2025); Sécurité privée (Membre, since 23 December 2024); Sécurité privée (Président, since 28 January 2025); Thermalisme (Membre, since 23 December 2024); Vigne, vin et œnologie (Membre, since 23 December 2024).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Conseil national des sapeurs-pompiers volontaires (Membre titulaire, since 6 November 2024).
 
@@ -92,10 +93,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 90 of 202 sitting(s) (17 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 91 of 209 sitting(s) (17 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 2 of 33 sitting(s), 2025-01-14 to 2025-06-10.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 2 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission des affaires sociales**: attended 2 of 7 sitting(s), 2025-02-19 to 2026-09-30.
+- **Commission des affaires économiques**: attended 0 of 3 sitting(s), 2026-11-18 to 2026-11-18.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 2 sitting(s), 2024-10-31 to 2026-10-26.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

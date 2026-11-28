@@ -27,6 +27,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (81): “pour” 39, “contre” 35, “abstention” 7.
 By area (every vote): abortion: “pour” 3; assisted dying: “contre” 2, “pour” 1; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 2, “pour” 1; religious freedom: “contre” 31, “pour” 24, “abstention” 7; surrogacy and embryology: “pour” 9.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 49 vote(s): with their party's majority 49, against it 0.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 1, against us 4 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -51,7 +52,7 @@ The latest 20:
 | 9 Jun 2021 | pour | FI (at the vote) | [l'article 14 du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3804) · their vote meant: to adopt article 14 of the text “l'article 14 du projet de loi relatif à la bioéthique (nouvelle lecture).” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 9 Jun 2021 | pour | FI (at the vote) | [l'article 4 du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3803) · their vote meant: to adopt article 4 of the text “l'article 4 du projet de loi relatif à la bioéthique (nouvelle lecture).” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 8 Apr 2021 | pour | FI (at the vote) | [l'amendement n° 2929 de M. Chiche à l'article premier de la proposition de loi donnant le droit à une fin de vie libre et choisie (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3571) | assisted dying, tier 2 |
-| 8 Apr 2021 | contre | FI (at the vote) | [l'amendement de suppression n° 2 de M. Bazin et les amendements identiques suivants à l'article premier de la proposition de loi donnant le…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3570) | assisted dying, tier 2 |
+| 8 Apr 2021 | contre | FI (at the vote) | [l'amendement de suppression n° 2 de M. Bazin et les amendements identiques suivants à l'article premier de la proposition de loi donnant le…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3570) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 
 61 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

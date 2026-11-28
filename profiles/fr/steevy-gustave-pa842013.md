@@ -16,24 +16,24 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 16 months ago; thin (only 1 evidence item on record)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
-- religious freedom (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), last week; neutral (spoke, no stance)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 6 rest on speech readings.
+- religious freedom (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; neutral (spoke, no stance)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (588)
 
 Recorded positions (588): “contre” 424, “pour” 154, “abstention” 10.
 By area (every vote): abortion: “pour” 2; assisted dying: “contre” 413, “pour” 108, “abstention” 9; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 30, “contre” 8, “abstention” 1; marriage and family: “pour” 8, “contre” 3; surrogacy and embryology: “pour” 4; prostitution and trafficking: “pour” 2; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 576 vote(s): with their party's majority 568, against it 8.
-With us or against us, on the 458 recorded vote(s) with a verdict: with us 23, against us 435 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 482 recorded vote(s) with a verdict: with us 37, against us 445 (36 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -64,7 +64,7 @@ The latest 20:
 
 ## Committees and groups (19)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 14 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 26 November 2026).
 - **Cross-party groups:** **Racisme et discriminations raciales ou religieuses (Membre, since 3 February 2025)** (on our ground: the study group on racial and religious discrimination); Cinéma et production audiovisuelle (Membre, since 3 February 2025); Condition et bien-être des animaux (Membre, since 3 February 2025); Eau et biodiversité (Membre, since 3 February 2025); Handicap et inclusion (Membre, since 3 February 2025); Impact des changements climatiques (Membre, since 3 February 2025); Insertion professionnelle des jeunes (Membre, since 3 February 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 3 February 2025); Prisons et conditions carcérales (Membre, since 3 February 2025); Santé mentale (Membre, since 3 February 2025); Villes et banlieues (Membre, since 3 February 2025).
 - **Delegations:** Délégation aux outre-mer (Membre, since 20 September 2024); Délégation aux outre-mer (Vice-Président, since 2 October 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025).
 - **Other bodies:** Conseil national de l'enseignement supérieur et de la recherche artistiques et culturels (Membre suppléant, since 6 November 2024); Mission d'information sur la situation de l'audiovisuel dans les outre-mer (Co-rapporteur, since 2 April 2026); Mission d'information sur la situation de l'audiovisuel dans les outre-mer (Membre, since 2 April 2026); Mission flash sur l’impact des taxes et redevances qui s’appliquent au transport aérien desservant les outre-mer (Membre, since 12 February 2026).
@@ -92,11 +92,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 58 of 202 sitting(s) (21 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des affaires culturelles et de l'éducation**: attended 58 of 204 sitting(s) (22 excused or with a reason given), 2024-07-20 to 2026-11-24.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 0 of 54 sitting(s), 2025-06-18 to 2025-11-27.
-- **Délégation aux outre-mer**: attended 7 of 23 sitting(s), 2024-10-02 to 2026-10-29.
+- **Délégation aux outre-mer**: attended 7 of 24 sitting(s), 2024-10-02 to 2026-11-19.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 18 of 22 sitting(s), 2024-10-29 to 2026-10-26.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 9 sitting(s), 2025-02-19 to 2026-10-21.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 9 of 12 sitting(s), 2025-02-19 to 2026-11-25.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 5 sitting(s) (1 excused or with a reason given), 2026-02-04 to 2026-10-14.
 - **Commission des affaires économiques**: attended 4 of 4 sitting(s), 2024-12-04 to 2026-11-09.
 - **Commission des affaires sociales**: attended 3 of 3 sitting(s), 2026-05-27 to 2026-06-03.

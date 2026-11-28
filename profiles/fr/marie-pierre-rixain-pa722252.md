@@ -17,20 +17,21 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 12 July 2022, last 7 June 2024); EPR (first 9 October 2024, last 15 October 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 12 July 2022, last 7 June 2024); EPR (first 9 October 2024, last 24 November 2026).
 
 ## Votes on our ground (177)
 
 Recorded positions (177): “contre” 111, “pour” 66.
 By area (every vote): abortion: “pour” 13, “contre” 8; assisted dying: “contre” 85, “pour” 29; sex-based rights: “contre” 3, “pour” 2; free speech and civil liberties: “contre” 7, “pour” 5; religious freedom: “pour” 11, “contre” 4; marriage and family: “pour” 1; surrogacy and embryology: “pour” 5, “contre” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 177 vote(s): with their party's majority 169, against it 8.
-With us or against us, on the 85 recorded vote(s) with a verdict: with us 9, against us 76 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 105 recorded vote(s) with a verdict: with us 10, against us 95 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -67,7 +68,7 @@ The latest 20:
 
 ## Committees and groups (28)
 
-- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 24 April 2026).
+- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 26 November 2026).
 - **Cross-party groups:** **Prostitution (Membre, since 15 January 2025)** (on our ground: the study group on prostitution); **Racisme et discriminations raciales ou religieuses (Membre, since 15 January 2025)** (on our ground: the study group on racial and religious discrimination); Aéronautique et espace (Membre, since 15 January 2025); Alzheimer et maladies neurodégénératives (Membre, since 15 January 2025); Antisémitisme (Membre, since 15 January 2025); Autisme (Membre, since 15 January 2025); Cancer (Membre, since 15 January 2025); Économie sociale et solidaire et responsabilité sociétale des entreprises (Membre, since 15 January 2025); Économie, sécurité et souveraineté numériques (Membre, since 15 January 2025); Gens du voyage (Membre, since 15 January 2025); Gestion des déchets, économie circulaire et économie verte (Membre, since 15 January 2025); Handicap et inclusion (Membre, since 15 January 2025); Illettrisme et illectronisme (Membre, since 15 January 2025); Impact des changements climatiques (Membre, since 15 January 2025); Insertion professionnelle des jeunes (Membre, since 15 January 2025); Longévité et adaptation de la société au vieillissement (Membre, since 15 January 2025); Maladies rares (Membre, since 15 January 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 15 January 2025); Prisons et conditions carcérales (Membre, since 15 January 2025); Réseaux sociaux (Membre, since 15 January 2025); Santé mentale (Membre, since 15 January 2025); Sécurité routière (Membre, since 15 January 2025); Vie associative, éducation populaire et bénévolat (Membre, since 15 January 2025); VIH et Sida (Membre, since 15 January 2025); Villes et banlieues (Membre, since 15 January 2025).
 - **Delegations:** **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes (Membre, since 22 January 2025)** (on our ground: the women's rights delegation).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024).
@@ -86,11 +87,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 10 of 182 sitting(s) (93 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission de la défense nationale et des forces armées**: attended 10 of 185 sitting(s) (95 excused or with a reason given), 2024-07-20 to 2026-11-24.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 6 of 44 sitting(s), 2024-10-02 to 2026-10-27.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 1 of 14 sitting(s), 2025-04-08 to 2025-07-09.
+- **Commission des affaires étrangères**: attended 1 of 5 sitting(s), 2024-10-09 to 2026-11-25.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 3 sitting(s), 2025-10-20 to 2026-10-07.
-- **Commission des affaires étrangères**: attended 1 of 2 sitting(s), 2024-10-09 to 2024-10-09.
 - **Commission des affaires sociales**: attended 0 of 1 sitting(s), 2024-07-24 to 2024-07-24.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 1 sitting(s), 2026-10-19 to 2026-10-19.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 1 sitting(s), 2024-11-13 to 2024-11-13.

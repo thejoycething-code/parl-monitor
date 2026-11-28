@@ -17,20 +17,19 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LFI-NF
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (301)
 
 Recorded positions (301): “contre” 179, “pour” 111, “abstention” 11.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 175, “pour” 79, “abstention” 11; parental rights and education: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 2, “pour” 1; marriage and family: “pour” 25, “contre” 1; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 290 vote(s): with their party's majority 290, against it 0.
-With us or against us, on the 160 recorded vote(s) with a verdict: with us 7, against us 153 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 178 recorded vote(s) with a verdict: with us 15, against us 163 (27 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -85,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 96 of 201 sitting(s) (21 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires culturelles et de l'éducation**: attended 99 of 204 sitting(s) (21 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Délégation aux droits des enfants**: attended 3 of 38 sitting(s), 2024-10-02 to 2026-11-04.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 21 of 27 sitting(s), 2024-10-31 to 2025-04-01.
 - **Commission des affaires sociales**: attended 4 of 9 sitting(s) (1 excused or with a reason given), 2025-01-29 to 2026-10-19.

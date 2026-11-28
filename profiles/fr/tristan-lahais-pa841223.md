@@ -17,21 +17,20 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (358)
 
 Recorded positions (358): “contre” 260, “pour” 97, “abstention” 1.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 253, “pour” 59; free speech and civil liberties: “pour” 16, “contre” 5, “abstention” 1; marriage and family: “pour” 20, “contre” 1; prostitution and trafficking: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 356 vote(s): with their party's majority 356, against it 0.
-With us or against us, on the 292 recorded vote(s) with a verdict: with us 25, against us 267 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 306 recorded vote(s) with a verdict: with us 31, against us 275 (23 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -99,7 +98,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 128 of 302 sitting(s), 2024-07-20 to 2026-11-12.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 132 of 306 sitting(s), 2024-07-20 to 2026-11-25.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 3 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 15 of 32 sitting(s), 2024-10-03 to 2026-10-13.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 3 of 13 sitting(s), 2025-06-25 to 2026-10-14.

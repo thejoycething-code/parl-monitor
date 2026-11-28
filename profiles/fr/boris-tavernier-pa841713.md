@@ -17,21 +17,21 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-18; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-07; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-06; weak (automatic verdict, not signed off)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (204)
 
 Recorded positions (204): “contre” 139, “pour” 62, “abstention” 3.
 By area (every vote): abortion: “pour” 2; assisted dying: “contre” 133, “pour” 47, “abstention” 2; sex-based rights: “contre” 1; free speech and civil liberties: “pour” 3, “contre” 2, “abstention” 1; religious freedom: “pour” 4, “contre” 1; marriage and family: “contre” 2, “pour” 2; surrogacy and embryology: “pour” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 201 vote(s): with their party's majority 200, against it 1.
-With us or against us, on the 166 recorded vote(s) with a verdict: with us 19, against us 147 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 180 recorded vote(s) with a verdict: with us 29, against us 151 (23 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -84,8 +84,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 106 of 253 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-11-10.
-- **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 3 of 41 sitting(s), 2026-06-17 to 2026-10-14.
+- **Commission des affaires économiques**: attended 107 of 260 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 3 of 42 sitting(s), 2026-06-17 to 2026-11-18.
 - **Commission des affaires sociales**: attended 9 of 11 sitting(s), 2025-05-07 to 2026-10-07.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 9 of 10 sitting(s), 2024-11-04 to 2026-11-04.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 3 sitting(s), 2025-06-03 to 2025-06-04.

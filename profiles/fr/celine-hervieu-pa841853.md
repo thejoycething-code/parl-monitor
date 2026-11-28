@@ -16,20 +16,20 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 12 November 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 24 November 2026).
 
 ## Votes on our ground (225)
 
 Recorded positions (225): “contre” 163, “pour” 55, “abstention” 7.
 By area (every vote): assisted dying: “contre” 152, “pour” 38, “abstention” 7; free speech and civil liberties: “pour” 13, “contre” 11; religious freedom: “pour” 3; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 216 vote(s): with their party's majority 211, against it 5.
-With us or against us, on the 159 recorded vote(s) with a verdict: with us 9, against us 150 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 169 recorded vote(s) with a verdict: with us 13, against us 156 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -98,7 +98,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 86 of 188 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des affaires culturelles et de l'éducation**: attended 88 of 191 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 1 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Délégation aux droits des enfants**: attended 6 of 38 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-11-04.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 1 of 17 sitting(s), 2025-10-07 to 2025-12-02.

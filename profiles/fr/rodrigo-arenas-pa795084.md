@@ -18,21 +18,22 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- parental rights and education (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 17 months ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 12 November 2026).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 26 November 2026).
 
 ## Votes on our ground (279)
 
 Recorded positions (279): “contre” 174, “pour” 98, “abstention” 7.
 By area (every vote): abortion: “pour” 9, “contre” 2; assisted dying: “contre” 157, “pour” 23, “abstention” 4; sex-based rights: “pour” 3; parental rights and education: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 24, “contre” 10, “abstention” 3; marriage and family: “pour” 38, “contre” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 271 vote(s): with their party's majority 271, against it 0.
-With us or against us, on the 191 recorded vote(s) with a verdict: with us 10, against us 181 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 202 recorded vote(s) with a verdict: with us 14, against us 188 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -85,7 +86,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 90 of 206 sitting(s), 2024-07-20 to 2026-11-10.
+- **Commission des affaires culturelles et de l'éducation**: attended 91 of 209 sitting(s), 2024-07-20 to 2026-11-25.
 - **Délégation aux droits des enfants**: attended 3 of 37 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-11-04.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 0 of 32 sitting(s), 2025-03-25 to 2025-09-04.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 0 of 23 sitting(s), 2025-04-08 to 2026-10-14.

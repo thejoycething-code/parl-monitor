@@ -17,20 +17,21 @@ Group spells, as the source dates them: NI (22 October 2024 to 22 October 2024);
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-06; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 23 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 23 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (96)
 
 Recorded positions (96): “contre” 62, “pour” 26, “abstention” 8.
 By area (every vote): assisted dying: “contre” 58, “pour” 20, “abstention” 8; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 2; marriage and family: “contre” 2, “pour” 1; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 88 vote(s): with their party's majority 81, against it 7.
-With us or against us, on the 48 recorded vote(s) with a verdict: with us 15, against us 33 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 50 recorded vote(s) with a verdict: with us 15, against us 35 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -49,7 +50,7 @@ The latest 20:
 | 22 May 2025 | abstention | EPR (at the vote) | [l'amendement n° 2153 de Mme Erodi à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1947) · **watched** | assisted dying, tier 1 |
 | 22 May 2025 | pour | EPR (at the vote) | [l'amendement n° 259 de Mme Gruet à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1946) · **watched** · their vote meant: to adopt amendment 259 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 22 May 2025 | contre | EPR (at the vote) | [l'amendement n° 612 de Mme Dogor-Such à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1945) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 21 May 2025 | contre | EPR (at the vote) | [l'amendement n° 602 de Mme Thiébault-Martinez à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture)…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1930) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 21 May 2025 | contre | EPR (at the vote) | [l'amendement n° 602 de Mme Thiébault-Martinez à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture)…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1930) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 21 May 2025 | contre | EPR (at the vote) | [l'amendement n° 97 de M. Di Filippo et les amendements identiques suivants à l'article 5 de la proposition de loi relative au droit à l'aid…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1929) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 21 May 2025 | pour | EPR (at the vote) | [l'amendement n° 1627 de M. Bazin à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1928) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: to adopt amendment 1627 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 20 May 2025 | pour | EPR (at the vote) | [l'amendement n° 501 de Mme Gruet et l'amendement identique suivant à l'article 5 de la proposition de loi relative au droit à l'aide à mour…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1893) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: to adopt amendment 501 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -68,11 +69,11 @@ As the parliament records them; a group is flagged on our ground by its name onl
 ## Attendance
 
 - **Commission de la défense nationale et des forces armées**: attended 32 of 70 sitting(s) (8 excused or with a reason given), 2024-10-23 to 2025-11-05.
-- **Commission des affaires étrangères**: attended 16 of 22 sitting(s), 2024-11-13 to 2026-11-10.
+- **Commission des affaires étrangères**: attended 19 of 27 sitting(s), 2024-11-13 to 2026-11-25.
 - **Commission des affaires économiques**: attended 4 of 12 sitting(s), 2025-02-13 to 2025-09-24.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 12 sitting(s), 2025-03-12 to 2026-10-21.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 2 of 11 sitting(s), 2025-10-07 to 2025-11-05.
-- **Commission des affaires européennes**: attended 3 of 4 sitting(s), 2025-03-18 to 2025-07-02.
+- **Commission des affaires européennes**: attended 5 of 6 sitting(s), 2025-03-18 to 2026-11-25.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 3 sitting(s), 2025-02-19 to 2026-11-04.
 - **Commission des affaires sociales**: attended 1 of 3 sitting(s), 2025-01-22 to 2025-11-04.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 2 sitting(s), 2024-11-20 to 2024-11-20.

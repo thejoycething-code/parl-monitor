@@ -17,22 +17,22 @@ Group spells, as the source dates them: NI (13 November 2025 to 13 November 2025
 ## 5CA placement
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 13 November 2025, last 12 November 2026).
+- Recorded at votes in the store: EPR (first 13 November 2025, last 26 November 2026).
 
 ## Votes on our ground (141)
 
 Recorded positions (141): “contre” 86, “pour” 33, “abstention” 22.
 By area (every vote): abortion: “contre” 2; assisted dying: “contre” 63, “pour” 25, “abstention” 22; parental rights and education: “contre” 2, “pour” 1; free speech and civil liberties: “contre” 5, “pour” 3; religious freedom: “contre” 15, “pour” 1; prostitution and trafficking: “pour” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 119 vote(s): with their party's majority 101, against it 18.
-With us or against us, on the 91 recorded vote(s) with a verdict: with us 25, against us 66 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 96 recorded vote(s) with a verdict: with us 26, against us 70 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -63,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (4)
 
-- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 22 October 2026).
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 26 November 2026).
 - **Cross-party groups:** **Enseignement privé (Membre, since 28 January 2026)** (on our ground: the study group on independent schools); Cinéma et production audiovisuelle (Membre, since 28 January 2026); Polices municipales (Membre, since 28 January 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -83,11 +83,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 24 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 21 of 32 sitting(s), 2025-11-19 to 2026-05-13.
-- **Commission des affaires culturelles et de l'éducation**: attended 18 of 29 sitting(s), 2026-05-19 to 2026-11-10.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 13 of 15 sitting(s), 2026-04-01 to 2026-10-21.
-- **Commission des affaires sociales**: attended 3 of 4 sitting(s), 2026-02-04 to 2026-02-05.
+- **Commission des affaires culturelles et de l'éducation**: attended 18 of 31 sitting(s), 2026-05-19 to 2026-11-24.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 14 of 17 sitting(s), 2026-04-01 to 2026-11-23.
+- **Commission des affaires sociales**: attended 5 of 6 sitting(s), 2026-02-04 to 2026-11-25.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 4 sitting(s), 2026-01-09 to 2026-07-22.
-- **Commission des affaires européennes**: attended 2 of 2 sitting(s), 2026-01-28 to 2026-10-14.
+- **Commission des affaires européennes**: attended 3 of 3 sitting(s), 2026-01-28 to 2026-11-18.
 - **Commission des affaires économiques**: attended 1 of 2 sitting(s), 2026-01-21 to 2026-01-21.
 - **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.
 

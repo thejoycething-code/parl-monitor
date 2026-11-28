@@ -18,21 +18,21 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); SOC (
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 11 July 2022, last 14 March 2024); SOC-A (first 14 December 2022, last 6 June 2024); SOC (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: SOC (first 11 July 2022, last 14 March 2024); SOC-A (first 14 December 2022, last 6 June 2024); SOC (first 8 October 2024, last 24 November 2026).
 
 ## Votes on our ground (1113)
 
 Recorded positions (1113): “contre” 867, “pour” 235, “abstention” 11.
 By area (every vote): abortion: “pour” 3; assisted dying: “contre” 863, “pour” 220, “abstention” 7; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 4, “abstention” 3, “contre” 1; religious freedom: “pour” 8, “contre” 3, “abstention” 1; prostitution and trafficking: “contre” 1; organ donation: “contre” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1098 vote(s): with their party's majority 1093, against it 5.
-With us or against us, on the 883 recorded vote(s) with a verdict: with us 53, against us 830 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 912 recorded vote(s) with a verdict: with us 69, against us 843 (42 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -63,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (11)
 
-- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 13 October 2026).
+- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 24 November 2026).
 - **Cross-party groups:** Gestion des déchets, économie circulaire et économie verte (Membre, since 19 December 2024); Ruralité (Membre, since 19 December 2024); Ruralité (Vice-Président, since 26 March 2025).
 - **Delegations:** Délégation aux collectivités territoriales et à la décentralisation (Membre, since 20 September 2024); Délégation aux collectivités territoriales et à la décentralisation (Président, since 3 October 2024).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); mission d'information sur les éco-organismes et les éco-contributions (Co-rapporteur, since 10 February 2026); mission d'information sur les éco-organismes et les éco-contributions (Membre, since 4 February 2026).
@@ -99,14 +99,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 53 of 101 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 54 of 103 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission des affaires sociales**: attended 29 of 50 sitting(s) (1 excused or with a reason given), 2025-03-18 to 2026-10-14.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 31 of 32 sitting(s) (1 excused or with a reason given), 2024-10-03 to 2026-10-13.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 11 of 28 sitting(s) (1 excused or with a reason given), 2025-03-12 to 2026-01-08.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 19 of 21 sitting(s), 2024-10-02 to 2026-10-28.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 11 of 29 sitting(s) (1 excused or with a reason given), 2025-03-12 to 2026-11-17.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 20 of 22 sitting(s), 2024-10-02 to 2026-11-18.
 - **Commission des affaires économiques**: attended 9 of 18 sitting(s), 2024-09-18 to 2026-01-27.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 6 sitting(s), 2025-05-06 to 2026-10-06.
-- **Commission des affaires étrangères**: attended 0 of 4 sitting(s), 2026-09-30 to 2026-09-30.
+- **Commission des affaires étrangères**: attended 0 of 6 sitting(s), 2026-09-30 to 2026-11-18.
 - **Commission des affaires européennes**: attended 2 of 2 sitting(s), 2025-02-19 to 2025-11-26.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi portant diverses mesures visant à adapter le fonctionnement des instances de gouvernance des chambres d’agriculture et de la mutualité sociale agricole**: attended 0 of 1 sitting(s), 2025-02-10 to 2025-02-10.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative à l'aide à mourir**: attended 1 of 1 sitting(s), 2026-06-02 to 2026-06-02.

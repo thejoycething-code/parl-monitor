@@ -17,20 +17,20 @@ Group spells, as the source dates them: NI (13 November 2025 to 13 November 2025
 ## 5CA placement
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 17 November 2025, last 20 October 2026).
+- Recorded at votes in the store: EPR (first 17 November 2025, last 24 November 2026).
 
 ## Votes on our ground (52)
 
 Recorded positions (52): “contre” 35, “pour” 17.
 By area (every vote): abortion: “contre” 1; assisted dying: “pour” 10, “contre” 4; free speech and civil liberties: “contre” 30, “pour” 7.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 52 vote(s): with their party's majority 51, against it 1.
-With us or against us, on the 27 recorded vote(s) with a verdict: with us 7, against us 20 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 30 recorded vote(s) with a verdict: with us 8, against us 22 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -86,7 +86,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 10 of 62 sitting(s) (48 excused or with a reason given), 2025-11-19 to 2026-11-10.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 10 of 65 sitting(s) (51 excused or with a reason given), 2025-11-19 to 2026-11-25.
 - **Commission des affaires sociales**: attended 0 of 2 sitting(s), 2026-01-28 to 2026-04-28.
 - **Commission des affaires étrangères**: attended 0 of 1 sitting(s) (1 excused or with a reason given), 2025-11-26 to 2025-11-26.
 

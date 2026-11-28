@@ -16,7 +16,8 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LC (2
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-10-08; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -27,6 +28,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (31): “pour” 22, “abstention” 5, “contre” 4.
 By area (every vote): abortion: “abstention” 1, “contre” 1, “pour” 1; sex-based rights: “pour” 11, “abstention” 1; parental rights and education: “pour” 1; free speech and civil liberties: “abstention” 1, “pour” 1; religious freedom: “pour” 6, “abstention” 1, “contre” 1; surrogacy and embryology: “contre” 2, “pour” 2, “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 20 vote(s): with their party's majority 19, against it 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -40,7 +42,7 @@ The latest 20:
 | 12 Feb 2021 | pour | UDI\_I (at the vote) | [l'article 21 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3399) · bill's areas · **against their party's majority** (derived from the roll call) | religious freedom |
 | 11 Feb 2021 | pour | UDI\_I (at the vote) | [l'amendement n° 2461 (rect.) de M. Le Bohec à l'article 21 du projet de loi confortant le respect des principes de la République (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3396) · bill's areas | religious freedom |
 | 11 Feb 2021 | pour | UDI\_I (at the vote) | [l'amendement de suppression n° 1 de M. Cordier et les amendements identiques suivants à l'article 21 du projet de loi confortant le respect…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3395) · bill's areas | religious freedom |
-| 8 Oct 2020 | contre | UDI\_I (at the vote) | [l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (première lecture).; on: Renforcement du droit à l'avortement](https://www.assemblee-nationale.fr/dyn/15/scrutins/2952) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 8 Oct 2020 | contre | UDI\_I (at the vote) | [l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (première lecture).; on: Renforcement du droit à l'avortement](https://www.assemblee-nationale.fr/dyn/15/scrutins/2952) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 8 Oct 2020 | pour | UDI\_I (at the vote) | [l'amendement n° 98 de Mme Firmin Le Bodo après l'article 2 bis de la proposition de loi visant à renforcer le droit à l'avortement (premièr…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2951) · their vote meant: to adopt amendment 98 to the text “l'amendement n° 98 de Mme Firmin Le Bodo après l'article 2 bis de la proposition de loi…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 8 Oct 2020 | abstention | UDI\_I (at the vote) | [l'amendement de suppression n° 1 de Mme Ménard et les amendements identiques suivants à l'article 1er de la proposition de loi visant à ren…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2947) | abortion, tier 1 |
 | 13 May 2020 | abstention | UDI-A-I (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) | free speech and civil liberties, tier 1 |

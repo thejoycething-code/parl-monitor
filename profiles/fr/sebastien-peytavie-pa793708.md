@@ -18,7 +18,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
@@ -26,14 +26,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## Party history
 
-- Recorded at votes in the store: ECOLO (first 18 July 2022, last 7 June 2024); ECOS (first 8 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOLO (first 18 July 2022, last 7 June 2024); ECOS (first 8 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (642)
 
 Recorded positions (642): “contre” 441, “pour” 194, “abstention” 7.
 By area (every vote): abortion: “pour” 10, “contre” 3; assisted dying: “contre” 432, “pour” 137, “abstention” 6; sex-based rights: “pour” 7; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 4; religious freedom: “pour” 9, “abstention” 1, “contre” 1; marriage and family: “pour” 24, “contre” 4; surrogacy and embryology: “pour” 1; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 598 vote(s): with their party's majority 578, against it 20.
-With us or against us, on the 396 recorded vote(s) with a verdict: with us 50, against us 346 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 425 recorded vote(s) with a verdict: with us 65, against us 360 (42 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -64,7 +64,7 @@ The latest 20:
 
 ## Committees and groups (7)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 11 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection).
+- **Committees:** **Commission des affaires sociales (Membre, since 26 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection).
 - **Cross-party groups:** Cinéma et production audiovisuelle (Membre, since 15 May 2025).
 - **Delegations:** Délégation chargée du patrimoine artistique et culturel (Membre, since 10 December 2025).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
@@ -87,15 +87,15 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 108 of 209 sitting(s) (98 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires sociales**: attended 108 of 211 sitting(s) (100 excused or with a reason given), 2024-07-20 to 2026-11-24.
 - **PO847238**: attended 5 of 33 sitting(s), 2024-10-09 to 2026-07-08.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 7 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 8 sitting(s), 2025-02-19 to 2026-05-06.
 - **Commission des affaires économiques**: attended 3 of 6 sitting(s), 2025-02-12 to 2026-06-09.
+- **Commission des affaires étrangères**: attended 2 of 5 sitting(s) (3 excused or with a reason given), 2025-05-28 to 2026-11-25.
+- **Commission des affaires culturelles et de l'éducation**: attended 1 of 4 sitting(s) (3 excused or with a reason given), 2025-10-28 to 2026-11-18.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 4 sitting(s) (1 excused or with a reason given), 2024-10-09 to 2026-10-21.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 3 sitting(s) (1 excused or with a reason given), 2025-01-22 to 2025-10-02.
-- **Commission des affaires culturelles et de l'éducation**: attended 1 of 3 sitting(s) (2 excused or with a reason given), 2025-10-28 to 2025-11-26.
-- **Commission des affaires étrangères**: attended 2 of 2 sitting(s), 2025-05-28 to 2025-05-28.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 2 sitting(s), 2024-11-04 to 2024-11-05.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

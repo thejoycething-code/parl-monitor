@@ -17,20 +17,21 @@ Group spells, as the source dates them: LR (16 July 2018 to 21 June 2022); NI (2
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-11-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LR (first 17 July 2018, last 22 February 2022); LR (first 12 July 2022, last 5 June 2024); DR (first 8 October 2024, last 10 November 2026).
+- Recorded at votes in the store: LR (first 17 July 2018, last 22 February 2022); LR (first 12 July 2022, last 5 June 2024); DR (first 8 October 2024, last 24 November 2026).
 
 ## Votes on our ground (164)
 
 Recorded positions (164): “pour” 106, “contre” 51, “abstention” 7.
 By area (every vote): abortion: “pour” 2, “abstention” 1; assisted dying: “pour” 90, “contre” 20, “abstention” 1; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 5, “abstention” 2, “pour” 2; religious freedom: “contre” 14, “pour” 5, “abstention” 1; surrogacy and embryology: “contre” 12, “pour” 6, “abstention” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 154 vote(s): with their party's majority 153, against it 1.
-With us or against us, on the 106 recorded vote(s) with a verdict: with us 103, against us 3 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 110 recorded vote(s) with a verdict: with us 107, against us 3 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -99,7 +100,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 120 of 171 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission de la défense nationale et des forces armées**: attended 121 of 176 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission des affaires étrangères**: attended 5 of 5 sitting(s), 2025-02-18 to 2026-09-30.
 - **Commission des affaires économiques**: attended 2 of 2 sitting(s), 2025-02-18 to 2026-09-30.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2025-06-18 to 2025-06-18.

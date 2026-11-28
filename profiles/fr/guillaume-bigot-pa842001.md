@@ -17,21 +17,20 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-06; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 9 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
 ## Votes on our ground (97)
 
 Recorded positions (97): “contre” 47, “pour” 46, “abstention” 4.
 By area (every vote): abortion: “pour” 1; assisted dying: “pour” 40, “contre” 18, “abstention” 4; free speech and civil liberties: “pour” 3; religious freedom: “contre” 14, “pour” 2; marriage and family: “contre” 15.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 93 vote(s): with their party's majority 83, against it 10.
-With us or against us, on the 62 recorded vote(s) with a verdict: with us 50, against us 12 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 63 recorded vote(s) with a verdict: with us 51, against us 12 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -94,8 +93,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 86 of 184 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-11-10.
-- **Commission des affaires européennes**: attended 23 of 77 sitting(s), 2024-10-16 to 2026-11-10.
+- **Commission des affaires étrangères**: attended 86 of 189 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission des affaires européennes**: attended 23 of 79 sitting(s), 2024-10-16 to 2026-11-25.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 1 of 44 sitting(s), 2024-10-02 to 2026-10-27.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 4 sitting(s), 2025-11-07 to 2026-09-29.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 3 sitting(s), 2026-11-04 to 2026-11-04.

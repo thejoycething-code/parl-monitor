@@ -16,21 +16,21 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 17 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 30 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 26 November 2026).
 
 ## Votes on our ground (52)
 
 Recorded positions (52): “contre” 25, “pour” 23, “abstention” 4.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 24, “pour” 19, “abstention” 3; free speech and civil liberties: “abstention” 1; marriage and family: “pour” 1; prostitution and trafficking: “pour” 2, “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 48 vote(s): with their party's majority 48, against it 0.
-With us or against us, on the 8 recorded vote(s) with a verdict: with us 4, against us 4 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 14 recorded vote(s) with a verdict: with us 5, against us 9 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -51,17 +51,17 @@ The latest 20:
 | 14 May 2025 | contre | SOC (at the vote) | [l'amendement n° 208 de M. Hetzel à l'article 8 ter de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première l…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1674) | assisted dying, tier 2 |
 | 14 May 2025 | pour | SOC (at the vote) | [l'amendement de suppression n° 32 de M. Sitzenstuhl et les amendements identiques suivants à l'article 8 bis de la proposition de loi relat…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1673) | assisted dying, tier 2 |
 | 14 May 2025 | pour | SOC (at the vote) | [l'article 8 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première lecture).](https://www.assemblee-nationale.fr/dyn/17/scrutins/1672) | assisted dying, tier 2 |
-| 14 May 2025 | pour | SOC (at the vote) | [l'amendement n° 599 de Mme Colin-Oesterlé à l'article 8 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (premi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1671) | assisted dying, tier 2 |
-| 14 May 2025 | contre | SOC (at the vote) | [l'amendement n° 85 de M. Bazin à l'article 5 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première lecture…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1655) | assisted dying, tier 2 |
+| 14 May 2025 | pour | SOC (at the vote) | [l'amendement n° 599 de Mme Colin-Oesterlé à l'article 8 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (premi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1671) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
+| 14 May 2025 | contre | SOC (at the vote) | [l'amendement n° 85 de M. Bazin à l'article 5 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première lecture…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1655) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 | 14 May 2025 | contre | SOC (at the vote) | [l'amendement n° 395 de M. Bentz à l'article 5 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première lectur…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1654) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 14 May 2025 | contre | SOC (at the vote) | [l'amendement n° 394 de M. Bentz à l'article 5 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première lectur…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1653) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 14 May 2025 | contre | SOC (at the vote) | [l'amendement n° 682 de Mme Firmin Le Bodo après l'article 4 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (p…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1649) | assisted dying, tier 2 |
+| 14 May 2025 | contre | SOC (at the vote) | [l'amendement n° 682 de Mme Firmin Le Bodo après l'article 4 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (p…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1649) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 
 32 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (20)
+## Committees and groups (21)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 10 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
+- **Committees:** **Commission des affaires sociales (Membre, since 10 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de financement de la sécurité sociale pour 2027 (Membre suppléant, since 25 November 2026).
 - **Cross-party groups:** **Racisme et discriminations raciales ou religieuses (Membre, since 4 November 2025)** (on our ground: the study group on racial and religious discrimination); Attractivité économique et export (Membre, since 4 November 2025); Eau et biodiversité (Membre, since 4 November 2025); Grande distribution et grande consommation (Membre, since 4 November 2025); Impact des changements climatiques (Membre, since 4 November 2025); Industries du luxe (Membre, since 4 November 2025); Langues et cultures régionales (Membre, since 4 November 2025).
 - **Delegations:** Délégation aux outre-mer (Membre de droit, since 20 September 2024); Délégation aux outre-mer (Secrétaire, since 2 October 2024).
 - **Other bodies:** Comité national de l'initiative française pour les récifs coralliens (Membre titulaire, since 6 November 2024); Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Mission d'information sur la situation de l'audiovisuel dans les outre-mer (Co-rapporteur, since 2 April 2026); Mission d'information sur la situation de l'audiovisuel dans les outre-mer (Membre, since 2 April 2026); Mission d'information sur la stratégie de développement économique des outre-mer (Co-rapporteur, since 2 April 2026); Mission d'information sur la stratégie de développement économique des outre-mer (Membre, since 2 April 2026); Mission flash sur l’impact des taxes et redevances qui s’appliquent au transport aérien desservant les outre-mer (Co-rapporteur, since 12 February 2026); Mission flash sur l’impact des taxes et redevances qui s’appliquent au transport aérien desservant les outre-mer (Membre, since 12 February 2026).
@@ -81,9 +81,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 55 of 178 sitting(s) (119 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des affaires sociales**: attended 57 of 183 sitting(s) (122 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 0 of 33 sitting(s), 2025-01-14 to 2025-06-10.
-- **Délégation aux outre-mer**: attended 15 of 23 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-10-29.
+- **Délégation aux outre-mer**: attended 15 of 24 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-11-19.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 9 of 13 sitting(s), 2024-11-04 to 2026-10-26.
 - **Commission des affaires économiques**: attended 6 of 11 sitting(s) (3 excused or with a reason given), 2024-11-19 to 2026-11-09.
 - **Commission des affaires étrangères**: attended 2 of 11 sitting(s) (5 excused or with a reason given), 2025-12-17 to 2026-03-25.
@@ -93,6 +93,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 5 sitting(s), 2025-03-05 to 2026-06-10.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 4 sitting(s) (3 excused or with a reason given), 2025-06-18 to 2026-05-13.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 2 of 2 sitting(s), 2025-11-12 to 2025-11-12.
+- 1 more body(ies) in the store.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

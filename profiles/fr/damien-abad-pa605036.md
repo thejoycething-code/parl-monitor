@@ -16,7 +16,9 @@ Group spells, as the source dates them: UMP (26 June 2012 to 1 June 2015); Les R
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -27,19 +29,20 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (25): “pour” 14, “abstention” 9, “contre” 2.
 By area (every vote): abortion: “pour” 1; sex-based rights: “pour” 6, “abstention” 1; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “abstention” 2, “pour” 2, “contre” 1; marriage and family: “abstention” 2; surrogacy and embryology: “pour” 4, “abstention” 3; prostitution and trafficking: “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 16 vote(s): with their party's majority 16, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 30 Jan 2024 | pour | RE (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 30 Jan 2024 | pour | RE (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 29 Jun 2021 | pour | LR (at the vote) | [l'amendement n° 265 de Mme Genevard et les amendements identiques suivants à l'article 1er bis AA du projet de loi confortant le respect de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3856) · bill's areas | religious freedom |
 | 29 Jun 2021 | abstention | LR (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) | surrogacy and embryology, tier 1 |
 | 16 Feb 2021 | contre | LR (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
 | 10 Feb 2021 | abstention | LR (at the vote) | [l'article 17 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3383) · bill's areas | religious freedom |
 | 10 Feb 2021 | abstention | LR (at the vote) | [l'amendement n° 1261 de Mme Goulet à l'article 17 du projet de loi confortant le respect des principes de la République (première lecture).…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3382) · bill's areas | religious freedom |
 | 8 Feb 2021 | pour | LR (at the vote) | [l'article 12 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3372) · bill's areas | religious freedom |
-| 13 May 2020 | contre | LR (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 13 May 2020 | contre | LR (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 29 Jan 2020 | pour | LR (at the vote) | [l'ensemble de la proposition de loi visant à protéger les victimes de violences conjugales (première lecture).; on: Protection des victimes…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2427) | sex-based rights, tier 2 |
 | 11 Dec 2019 | pour | LR (at the vote) | [l'ensemble de la proposition de loi visant à agir contre les violences au sein de la famille (texte de la commission mixte paritaire).; on:…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2348) · bill's areas | sex-based rights |
 | 11 Dec 2019 | pour | LR (at the vote) | [l'amendement n° 1 de M. Pradié à l'article 2 quinquies de la proposition de loi visant à agir contre les violences au sein de la famille (t…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2347) · bill's areas | sex-based rights |

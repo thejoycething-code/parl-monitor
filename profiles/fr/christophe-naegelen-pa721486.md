@@ -17,21 +17,23 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LC (2
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- religious freedom (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 5 months ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LC (first 4 July 2017, last 28 November 2017); UDI-AGIR (first 4 December 2017, last 28 May 2019); UDI-I (first 18 June 2019, last 24 September 2019); UDI-A-I (first 2 October 2019, last 26 May 2020); UDI\_I (first 27 May 2020, last 23 February 2022); LIOT (first 12 July 2022, last 3 June 2024); LIOT (first 22 October 2024, last 4 November 2026).
+- Recorded at votes in the store: LC (first 4 July 2017, last 28 November 2017); UDI-AGIR (first 4 December 2017, last 28 May 2019); UDI-I (first 18 June 2019, last 24 September 2019); UDI-A-I (first 2 October 2019, last 26 May 2020); UDI\_I (first 27 May 2020, last 23 February 2022); LIOT (first 12 July 2022, last 3 June 2024); LIOT (first 22 October 2024, last 24 November 2026).
 
 ## Votes on our ground (71)
 
 Recorded positions (71): “pour” 34, “contre” 19, “abstention” 18.
 By area (every vote): abortion: “abstention” 1, “pour” 1; assisted dying: “pour” 24, “abstention” 15, “contre” 13; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 4, “contre” 1; religious freedom: “abstention” 2, “pour” 1; surrogacy and embryology: “contre” 4, “pour” 1; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 49 vote(s): with their party's majority 45, against it 4.
-With us or against us, on the 31 recorded vote(s) with a verdict: with us 17, against us 14 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 34 recorded vote(s) with a verdict: with us 18, against us 16 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -102,11 +104,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 - **Commission des affaires économiques**: attended 25 of 108 sitting(s) (2 excused or with a reason given), 2024-10-01 to 2026-06-24.
 - **Commission des affaires étrangères**: attended 24 of 75 sitting(s) (41 excused or with a reason given), 2025-10-02 to 2026-10-14.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 6 of 35 sitting(s) (21 excused or with a reason given), 2025-04-09 to 2026-11-25.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 26 of 29 sitting(s) (1 excused or with a reason given), 2025-03-05 to 2025-07-02.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 5 of 25 sitting(s) (12 excused or with a reason given), 2025-04-09 to 2026-11-10.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 22 of 22 sitting(s), 2026-07-21 to 2026-11-25.
 - **Commission des affaires sociales**: attended 17 of 21 sitting(s), 2025-01-22 to 2026-10-12.
 - **Commission des affaires culturelles et de l'éducation**: attended 13 of 19 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-06-24.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 17 of 17 sitting(s), 2026-07-21 to 2026-11-10.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 9 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 5 of 6 sitting(s), 2025-02-05 to 2026-10-21.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 4 sitting(s) (1 excused or with a reason given), 2025-05-13 to 2026-06-03.

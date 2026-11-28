@@ -27,12 +27,13 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (23): “pour” 12, “contre” 10, “abstention” 1.
 By area (every vote): sex-based rights: “pour” 8, “contre” 1; parental rights and education: “pour” 1; free speech and civil liberties: “abstention” 1, “contre” 1; surrogacy and embryology: “contre” 8, “pour” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 22 vote(s): with their party's majority 21, against it 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 13 May 2020 | contre | LR (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 13 May 2020 | contre | LR (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 29 Jan 2020 | pour | LR (at the vote) | [l'ensemble de la proposition de loi visant à protéger les victimes de violences conjugales (première lecture).; on: Protection des victimes…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2427) | sex-based rights, tier 2 |
 | 29 Jan 2020 | pour | LR (at the vote) | [l'amendement n° 207 de Mme Boyer après l'article 11 de la proposition de loi visant à protéger les victimes de violences conjugales (premiè…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2426) | sex-based rights, tier 2 |
 | 29 Jan 2020 | pour | LR (at the vote) | [l'amendement n° 24 de Mme Kuster après l'article 9 de la proposition de loi visant à protéger les victimes de violences conjugales (premièr…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2425) | sex-based rights, tier 2 |

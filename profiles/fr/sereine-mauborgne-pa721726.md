@@ -16,7 +16,11 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-02-23; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-04-08; weak (automatic verdict, not signed off)).
+- conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -27,16 +31,17 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (81): “pour” 44, “contre” 32, “abstention” 5.
 By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “contre” 1, “pour” 1; conversion practices: “pour” 1; sex-based rights: “contre” 3, “pour” 1; parental rights and education: “pour” 4; free speech and civil liberties: “pour” 2; religious freedom: “pour” 19, “contre” 7, “abstention” 3; marriage and family: “pour” 1; surrogacy and embryology: “contre” 20, “pour” 13, “abstention” 2; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 75 vote(s): with their party's majority 69, against it 6.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 1, against us 5 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 23 Feb 2022 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (lecture définitive).; on: Renforcement du droit à l'avortem…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4414) · their vote meant: to pass the text “l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (lecture…” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 23 Feb 2022 | contre | LAREM (at the vote) | [la motion de rejet préalable, déposée par Mme Emmanuelle Ménard, de la proposition de loi visant à renforcer le droit à l'avortement (lectu…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4413) · their vote meant: against rejecting it, so it goes on (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 27 Jan 2022 | pour | LAREM (at the vote) | [l'ensemble du projet de loi autorisant la ratification de la convention du Conseil de l'Europe contre le trafic d'organes humains (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4353) · their vote meant: to pass the text “Ratification de la convention du Conseil de l'Europe contre le trafic d'organes humains” as a whole (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
+| 23 Feb 2022 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (lecture définitive).; on: Renforcement du droit à l'avortem…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4414) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (lecture…” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 23 Feb 2022 | contre | LAREM (at the vote) | [la motion de rejet préalable, déposée par Mme Emmanuelle Ménard, de la proposition de loi visant à renforcer le droit à l'avortement (lectu…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4413) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against rejecting it, so it goes on (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 27 Jan 2022 | pour | LAREM (at the vote) | [l'ensemble du projet de loi autorisant la ratification de la convention du Conseil de l'Europe contre le trafic d'organes humains (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4353) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “Ratification de la convention du Conseil de l'Europe contre le trafic d'organes humains” as a whole (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
 | 26 Jan 2022 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi pour garantir l'égalité et la liberté dans l'attribution et le choix du nom (première lecture).; on: Ga…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4351) · bill's areas | marriage and family |
-| 25 Jan 2022 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi interdisant les pratiques visant à modifier l'orientation sexuelle ou l'identité de genre d'une personn…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4346) | conversion practices, tier 2 |
+| 25 Jan 2022 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi interdisant les pratiques visant à modifier l'orientation sexuelle ou l'identité de genre d'une personn…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4346) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | conversion practices, tier 2 |
 | 18 Jan 2022 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à encourager l'usage du contrôle parental sur certains équipements et services vendus en France…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4328) | parental rights and education, tier 2 |
 | 18 Jan 2022 | pour | LAREM (at the vote) | [l'amendement n° 10 (rect.) de Mme Ressiguier à l'article 3 de la proposition de loi visant à encourager l'usage du contrôle parental sur ce…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4327) | parental rights and education, tier 2 |
 | 18 Jan 2022 | pour | LAREM (at the vote) | [l'amendement n° 9 de Mme Ressiguier à l'article premier de la proposition de loi visant à encourager l'usage du contrôle parental sur certa…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4326) | parental rights and education, tier 2 |

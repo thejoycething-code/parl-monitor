@@ -18,21 +18,22 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- religious freedom (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 7 weeks ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 12 November 2026).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 26 November 2026).
 
 ## Votes on our ground (168)
 
 Recorded positions (168): “contre” 99, “pour” 68, “abstention” 1.
 By area (every vote): abortion: “pour” 2, “contre” 1; assisted dying: “contre” 91, “pour” 20, “abstention” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 3, “contre” 2; religious freedom: “pour” 11, “contre” 2; marriage and family: “pour” 31, “contre” 1; prostitution and trafficking: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 167 vote(s): with their party's majority 167, against it 0.
-With us or against us, on the 103 recorded vote(s) with a verdict: with us 6, against us 97 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 109 recorded vote(s) with a verdict: with us 9, against us 100 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -81,7 +82,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 96 of 229 sitting(s), 2024-09-09 to 2026-10-26.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 32 of 52 sitting(s), 2024-10-16 to 2026-11-10.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 36 of 62 sitting(s), 2024-10-16 to 2026-11-25.
 - **Commission des affaires sociales**: attended 5 of 7 sitting(s), 2024-07-20 to 2026-10-16.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 5 sitting(s), 2025-11-05 to 2026-04-09.
 - **Commission des affaires étrangères**: attended 2 of 3 sitting(s), 2026-04-14 to 2026-05-27.

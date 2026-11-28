@@ -16,8 +16,11 @@ Group spells, as the source dates them: UMP (14 December 2010 to 19 June 2012); 
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
+- conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-05; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
@@ -30,7 +33,7 @@ Group spells, as the source dates them: UMP (14 December 2010 to 19 June 2012); 
 Recorded positions (111): “contre” 89, “pour” 20, “abstention” 2.
 By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “contre” 34, “pour” 5, “abstention” 2; conversion practices: “pour” 1; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 32, “pour” 8; religious freedom: “contre” 16, “pour” 1; marriage and family: “pour” 1; surrogacy and embryology: “contre” 5, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 109 vote(s): with their party's majority 106, against it 3.
-With us or against us, on the 42 recorded vote(s) with a verdict: with us 12, against us 30 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 54 recorded vote(s) with a verdict: with us 15, against us 39 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,7 +57,7 @@ The latest 20:
 | 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 14 de M. Arenas et les amendements identiques suivants de rétablissement de l'article 3 (supprimé) de la proposition de loi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5178) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 80 de Mme Belluco de rétablissement de l'article 2 (supprimé) de la proposition de loi visant à protéger les mineurs des ri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5177) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | pour | EPR (at the vote) | [l'amendement n° 86 de M. Terlier après l'article premier de la proposition de loi visant à protéger les mineurs des risques auxquels les ex…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5176) · **watched** · their vote meant: to adopt amendment 86 to DLR5L17N53187 (the under-15 social media rule and age checks) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 67 de M. Gustave après l'article premier de la proposition de loi visant à protéger les mineurs des risques auxquels les ex…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5175) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 67 de M. Gustave après l'article premier de la proposition de loi visant à protéger les mineurs des risques auxquels les ex…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5175) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 69 de M. Gustave après l'article premier de la proposition de loi visant à protéger les mineurs des risques auxquels les ex…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5174) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
 91 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.

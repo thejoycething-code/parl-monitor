@@ -17,21 +17,22 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 26 January 2022); RE (first 11 July 2022, last 6 June 2024); EPR (first 9 October 2024, last 3 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 26 January 2022); RE (first 11 July 2022, last 6 June 2024); EPR (first 9 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (180)
 
 Recorded positions (180): “contre” 114, “pour” 58, “abstention” 8.
 By area (every vote): abortion: “contre” 3, “pour” 2; assisted dying: “contre” 70, “pour” 26, “abstention” 5; sex-based rights: “pour” 9, “contre” 5; free speech and civil liberties: “contre” 29, “pour” 10, “abstention” 2; religious freedom: “contre” 4, “pour” 3; surrogacy and embryology: “pour” 6, “contre” 3, “abstention” 1; prostitution and trafficking: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 172 vote(s): with their party's majority 165, against it 7.
-With us or against us, on the 92 recorded vote(s) with a verdict: with us 13, against us 79 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 101 recorded vote(s) with a verdict: with us 14, against us 87 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -85,8 +86,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 69 of 132 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-10.
-- **Délégation aux outre-mer**: attended 1 of 23 sitting(s), 2024-10-02 to 2026-10-29.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 70 of 135 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Délégation aux outre-mer**: attended 1 of 24 sitting(s), 2024-10-02 to 2026-11-19.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 8 sitting(s), 2024-10-17 to 2026-10-21.
 - **Commission des affaires économiques**: attended 1 of 6 sitting(s), 2024-09-18 to 2025-04-09.
 - **Commission des affaires sociales**: attended 2 of 3 sitting(s), 2025-02-05 to 2025-05-21.

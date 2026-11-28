@@ -17,21 +17,21 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 21 months ago; thin (only 1 evidence item on record)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 16 April 2026).
+- Recorded at votes in the store: RN (first 9 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 16 April 2026).
 
 ## Votes on our ground (478)
 
 Recorded positions (478): “pour” 351, “contre” 120, “abstention” 7.
 By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “pour” 338, “contre” 63, “abstention” 6; free speech and civil liberties: “contre” 11, “pour” 4; religious freedom: “contre” 12, “pour” 2; marriage and family: “contre” 33, “pour” 3; surrogacy and embryology: “pour” 3, “abstention” 1; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 471 vote(s): with their party's majority 470, against it 1.
-With us or against us, on the 356 recorded vote(s) with a verdict: with us 346, against us 10 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 375 recorded vote(s) with a verdict: with us 361, against us 14 (29 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -83,8 +83,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 107 of 215 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-11-10.
-- **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 1 of 41 sitting(s), 2026-06-17 to 2026-10-14.
+- **Commission des affaires culturelles et de l'éducation**: attended 109 of 218 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 1 of 42 sitting(s), 2026-06-17 to 2026-11-18.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 3 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Commission des affaires étrangères**: attended 2 of 2 sitting(s), 2026-04-28 to 2026-11-04.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux**: attended 1 of 1 sitting(s), 2026-07-20 to 2026-07-20.

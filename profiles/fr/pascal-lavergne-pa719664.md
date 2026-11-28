@@ -16,7 +16,10 @@ Group spells, as the source dates them: NI (17 November 2018 to 18 November 2018
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -27,17 +30,18 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (36): “pour” 23, “contre” 12, “abstention” 1.
 By area (every vote): abortion: “pour” 2; sex-based rights: “contre” 5, “pour” 5; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 2; marriage and family: “pour” 1; surrogacy and embryology: “pour” 12, “contre” 7, “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 34 vote(s): with their party's majority 25, against it 9.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 1, against us 3 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 30 Jan 2024 | pour | RE (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 12 Oct 2023 | pour | RE (at the vote) | [l'amendement de suppression n° 1 de M. Delaporte et les amendements identiques suivants à l'article premier de la proposition de loi visant…](https://www.assemblee-nationale.fr/dyn/16/scrutins/2755) | marriage and family, tier 2 |
+| 30 Jan 2024 | pour | RE (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 12 Oct 2023 | pour | RE (at the vote) | [l'amendement de suppression n° 1 de M. Delaporte et les amendements identiques suivants à l'article premier de la proposition de loi visant…](https://www.assemblee-nationale.fr/dyn/16/scrutins/2755) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 16 Jan 2023 | pour | RE (at the vote) | [l'ensemble de la proposition de loi créant une aide universelle d'urgence pour les victimes de violences conjugales (première lecture).; on…](https://www.assemblee-nationale.fr/dyn/16/scrutins/837) | sex-based rights, tier 2 |
 | 16 Jan 2023 | contre | RE (at the vote) | [l'amendement n° 13 de Mme Rousseau après l'article premier de la proposition de loi créant une aide universelle d'urgence pour les victimes…](https://www.assemblee-nationale.fr/dyn/16/scrutins/835) | sex-based rights, tier 2 |
-| 24 Nov 2022 | pour | RE (at the vote) | [l'ensemble de la proposition de loi constitutionnelle visant à protéger et à garantir le droit fondamental à l'interruption volontaire de g…](https://www.assemblee-nationale.fr/dyn/16/scrutins/629) · their vote meant: to pass the text “Protéger et garantir le droit fondamental à l’interruption volontaire de grossesse et à…” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 13 May 2020 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · their vote meant: to pass the text “l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur…” as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 24 Nov 2022 | pour | RE (at the vote) | [l'ensemble de la proposition de loi constitutionnelle visant à protéger et à garantir le droit fondamental à l'interruption volontaire de g…](https://www.assemblee-nationale.fr/dyn/16/scrutins/629) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “Protéger et garantir le droit fondamental à l’interruption volontaire de grossesse et à…” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 13 May 2020 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur…” as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 29 Jan 2020 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à protéger les victimes de violences conjugales (première lecture).; on: Protection des victimes…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2427) | sex-based rights, tier 2 |
 | 29 Jan 2020 | contre | LAREM (at the vote) | [l'amendement n° 207 de Mme Boyer après l'article 11 de la proposition de loi visant à protéger les victimes de violences conjugales (premiè…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2426) | sex-based rights, tier 2 |
 | 29 Jan 2020 | contre | LAREM (at the vote) | [l'amendement n° 24 de Mme Kuster après l'article 9 de la proposition de loi visant à protéger les victimes de violences conjugales (premièr…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2425) | sex-based rights, tier 2 |

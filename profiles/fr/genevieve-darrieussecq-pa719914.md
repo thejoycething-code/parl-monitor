@@ -17,20 +17,20 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MODEM (first 4 July 2017, last 4 July 2017); DEM (first 25 September 2023, last 7 June 2024); DEM (first 8 October 2024, last 10 November 2026).
+- Recorded at votes in the store: MODEM (first 4 July 2017, last 4 July 2017); DEM (first 25 September 2023, last 7 June 2024); DEM (first 8 October 2024, last 24 November 2026).
 
 ## Votes on our ground (608)
 
 Recorded positions (608): “contre” 501, “pour” 104, “abstention” 3.
 By area (every vote): abortion: “contre” 2, “pour” 1; assisted dying: “contre” 494, “pour” 95, “abstention” 3; sex-based rights: “contre” 2; free speech and civil liberties: “pour” 3, “contre” 1; marriage and family: “contre” 1; surrogacy and embryology: “pour” 3, “contre” 1; prostitution and trafficking: “pour” 1; organ donation: “contre” 2, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 596 vote(s): with their party's majority 576, against it 20.
-With us or against us, on the 428 recorded vote(s) with a verdict: with us 69, against us 359 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 452 recorded vote(s) with a verdict: with us 72, against us 380 (33 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -61,7 +61,7 @@ The latest 20:
 
 ## Committees and groups (2)
 
-- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 24 April 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 19 November 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -89,10 +89,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 102 of 159 sitting(s) (15 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission de la défense nationale et des forces armées**: attended 104 of 162 sitting(s) (15 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 2 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission des affaires étrangères**: attended 3 of 3 sitting(s), 2025-02-18 to 2026-09-30.
 - **Commission des affaires économiques**: attended 2 of 2 sitting(s), 2025-02-18 to 2026-09-30.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 1 sitting(s), 2026-11-18 to 2026-11-18.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

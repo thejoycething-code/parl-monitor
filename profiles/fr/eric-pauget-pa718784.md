@@ -17,21 +17,22 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 21 months ago; consistent (2 items)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LR (first 4 July 2017, last 9 February 2022); LR (first 18 July 2022, last 4 June 2024); DR (first 15 October 2024, last 4 November 2026).
+- Recorded at votes in the store: LR (first 4 July 2017, last 9 February 2022); LR (first 18 July 2022, last 4 June 2024); DR (first 15 October 2024, last 26 November 2026).
 
 ## Votes on our ground (95)
 
 Recorded positions (95): “pour” 58, “contre” 33, “abstention” 4.
 By area (every vote): abortion: “pour” 1; assisted dying: “pour” 24, “contre” 6; sex-based rights: “pour” 6, “contre” 1; parental rights and education: “pour” 4; free speech and civil liberties: “contre” 4, “pour” 2; religious freedom: “contre” 18, “pour” 18, “abstention” 2; surrogacy and embryology: “contre” 4, “pour” 3, “abstention” 1; prostitution and trafficking: “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 91 vote(s): with their party's majority 89, against it 2.
-With us or against us, on the 31 recorded vote(s) with a verdict: with us 28, against us 3 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 33 recorded vote(s) with a verdict: with us 29, against us 4 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -96,13 +97,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 93 of 193 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 96 of 203 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission des affaires étrangères**: attended 5 of 6 sitting(s), 2024-10-09 to 2026-01-22.
-- **Commission des affaires européennes**: attended 1 of 2 sitting(s), 2025-12-17 to 2026-01-07.
+- **Commission des affaires européennes**: attended 2 of 3 sitting(s), 2025-12-17 to 2026-11-18.
+- **Commission des affaires économiques**: attended 1 of 2 sitting(s), 2025-06-18 to 2026-11-24.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 2 sitting(s) (1 excused or with a reason given), 2026-06-02 to 2026-06-03.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 1 of 1 sitting(s), 2025-07-02 to 2025-07-02.
 - **Commission des affaires sociales**: attended 0 of 1 sitting(s), 2026-07-15 to 2026-07-15.
-- **Commission des affaires économiques**: attended 0 of 1 sitting(s), 2025-06-18 to 2025-06-18.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

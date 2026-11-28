@@ -18,21 +18,24 @@ Group spells, as the source dates them: NI (28 September 2020 to 28 September 20
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-06-28; weak (automatic verdict, not signed off)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- parental rights and education (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-02-22; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: GDR (first 6 October 2020, last 22 February 2022); GDR-NUPES (first 11 July 2022, last 7 June 2024); GDR (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: GDR (first 6 October 2020, last 22 February 2022); GDR-NUPES (first 11 July 2022, last 7 June 2024); GDR (first 8 October 2024, last 26 November 2026).
 
 ## Votes on our ground (310)
 
 Recorded positions (310): “contre” 213, “pour” 86, “abstention” 11.
 By area (every vote): abortion: “pour” 4, “contre” 2; assisted dying: “contre” 208, “pour” 63, “abstention” 8; conversion practices: “pour” 3; sex-based rights: “pour” 3; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 5, “abstention” 1; religious freedom: “contre” 1; marriage and family: “pour” 4, “contre” 2, “abstention” 1; surrogacy and embryology: “pour” 1; prostitution and trafficking: “abstention” 1, “pour” 1; organ donation: “contre” 2, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 132 vote(s): with their party's majority 131, against it 1.
-With us or against us, on the 206 recorded vote(s) with a verdict: with us 17, against us 189 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 225 recorded vote(s) with a verdict: with us 25, against us 200 (29 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -70,7 +73,7 @@ The latest 20:
 
 ## Committees and groups (22)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 10 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 July 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Secrétaire, since 7 September 2026)** (on our ground: a special committee on sexual violence or child protection).
+- **Committees:** **Commission des affaires sociales (Membre, since 27 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 July 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Secrétaire, since 7 September 2026)** (on our ground: a special committee on sexual violence or child protection).
 - **Cross-party groups:** Condition et bien-être des animaux (Membre, since 13 January 2025); Gestion des déchets, économie circulaire et économie verte (Membre, since 13 January 2025); Handicap et inclusion (Membre, since 13 January 2025); Impact des changements climatiques (Membre, since 13 January 2025); Langues et cultures régionales (Membre, since 13 January 2025); Logement et écoconstruction (Membre, since 13 January 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 13 January 2025); Santé mentale (Membre, since 13 January 2025).
 - **Delegations:** **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes (Membre, since 21 September 2024)** (on our ground: the women's rights delegation); **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes (Secrétaire, since 2 October 2024)** (on our ground: the women's rights delegation); Délégation aux outre-mer (Membre de droit, since 20 September 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025).
 - **Inquiries:** Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Membre, since 26 May 2026); Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Secrétaire, since 17 June 2026).
@@ -106,14 +109,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 36 of 201 sitting(s) (160 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des affaires sociales**: attended 36 of 202 sitting(s) (161 excused or with a reason given), 2024-07-20 to 2026-11-24.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 8 of 44 sitting(s), 2024-10-02 to 2026-10-27.
-- **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 3 of 41 sitting(s) (2 excused or with a reason given), 2026-06-17 to 2026-10-14.
-- **Délégation aux outre-mer**: attended 11 of 23 sitting(s), 2024-10-02 to 2026-10-29.
+- **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 3 of 42 sitting(s) (2 excused or with a reason given), 2026-06-17 to 2026-11-18.
+- **Délégation aux outre-mer**: attended 12 of 24 sitting(s), 2024-10-02 to 2026-11-19.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 13 of 20 sitting(s) (2 excused or with a reason given), 2026-09-07 to 2026-10-01.
-- **Commission des affaires économiques**: attended 8 of 10 sitting(s), 2024-10-30 to 2026-11-09.
+- **Commission des affaires économiques**: attended 8 of 12 sitting(s), 2024-10-30 to 2026-11-25.
+- **Commission de la défense nationale et des forces armées**: attended 0 of 10 sitting(s) (9 excused or with a reason given), 2025-01-29 to 2026-11-18.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 7 of 9 sitting(s) (1 excused or with a reason given), 2024-10-09 to 2026-10-21.
-- **Commission de la défense nationale et des forces armées**: attended 0 of 8 sitting(s) (7 excused or with a reason given), 2025-01-29 to 2026-10-15.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 5 sitting(s) (1 excused or with a reason given), 2025-03-26 to 2025-11-07.
 - **Commission des affaires étrangères**: attended 0 of 3 sitting(s) (1 excused or with a reason given), 2025-05-28 to 2026-05-20.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 2 of 2 sitting(s), 2026-06-23 to 2026-07-01.

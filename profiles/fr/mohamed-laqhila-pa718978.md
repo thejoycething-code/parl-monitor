@@ -16,7 +16,9 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -27,6 +29,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (37): “pour” 19, “contre” 17, “abstention” 1.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 3, “pour” 1; sex-based rights: “contre” 1; free speech and civil liberties: “pour” 2; religious freedom: “pour” 14, “contre” 7, “abstention” 1; surrogacy and embryology: “contre” 6, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 36 vote(s): with their party's majority 35, against it 1.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -36,7 +39,7 @@ The latest 20:
 | 29 May 2024 | pour | DEM (at the vote) | [l'article premier du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lecture).; on: Accompagnement des m…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3975) | assisted dying, tier 2 |
 | 27 May 2024 | contre | DEM (at the vote) | [l'amendement n° 1796 de M. Clouet à l'article premier du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3965) | assisted dying, tier 2 |
 | 27 May 2024 | contre | DEM (at the vote) | [l'amendement n° 1793 de M. Pilato et l'amendement identique suivant à l'article premier du projet de loi relatif à l'accompagnement des mal…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3964) | assisted dying, tier 2 |
-| 30 Jan 2024 | pour | DEM (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 30 Jan 2024 | pour | DEM (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 8 Jun 2021 | pour | DEM (at the vote) | [l'article 2 du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3801) · their vote meant: to adopt article 2 of the text “l'article 2 du projet de loi relatif à la bioéthique (nouvelle lecture).” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 16 Feb 2021 | pour | DEM (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
 | 11 Feb 2021 | pour | DEM (at the vote) | [l'amendement n° 2727 du Gouvernement à l'article 21 du projet de loi confortant le respect des principes de la République (première lecture…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3398) · bill's areas | religious freedom |

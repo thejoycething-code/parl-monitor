@@ -18,22 +18,22 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
-- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- sex-based rights (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 4 months ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: ECOLO (first 12 July 2022, last 7 June 2024); ECOS (first 8 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOLO (first 12 July 2022, last 7 June 2024); ECOS (first 8 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (953)
 
 Recorded positions (953): “contre” 656, “pour” 276, “abstention” 21.
 By area (every vote): abortion: “pour” 6, “contre” 1; assisted dying: “contre” 644, “pour” 208, “abstention” 19; sex-based rights: “pour” 6; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 5, “contre” 4, “abstention” 1; religious freedom: “pour” 12, “contre” 2, “abstention” 1; marriage and family: “pour” 36, “contre” 3; prostitution and trafficking: “pour” 3, “contre” 2; organ donation: “contre” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 900 vote(s): with their party's majority 892, against it 8.
-With us or against us, on the 673 recorded vote(s) with a verdict: with us 33, against us 640 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 698 recorded vote(s) with a verdict: with us 47, against us 651 (46 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -64,7 +64,7 @@ The latest 20:
 
 ## Committees and groups (11)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 10 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission des affaires sociales (Secrétaire, since 10 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 July 2026)** (on our ground: a special committee on sexual violence or child protection).
+- **Committees:** **Commission des affaires sociales (Membre, since 26 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission des affaires sociales (Secrétaire, since 26 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 July 2026)** (on our ground: a special committee on sexual violence or child protection).
 - **Cross-party groups:** Condition et bien-être des animaux (Membre, since 29 January 2025); Condition et bien-être des animaux (Vice-Président, since 4 March 2025); Santé mentale (Membre, since 18 February 2025); Santé mentale (Vice-Président, since 18 February 2025).
 - **Delegations:** **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes (Membre, since 20 September 2024)** (on our ground: the women's rights delegation).
 - **Other bodies:** Comité national de l'initiative française pour les récifs coralliens (Membre titulaire, since 6 November 2024); Mission d’information commune sur les suites à donner à l’affaire Le Scouarnec (Membre, since 8 April 2026); Mission d’information commune sur les suites à donner à l’affaire Le Scouarnec (Rapporteur, since 8 April 2026).
@@ -90,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 128 of 218 sitting(s), 2024-07-20 to 2026-11-10.
+- **Commission des affaires sociales**: attended 130 of 221 sitting(s), 2024-07-20 to 2026-11-24.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 6 of 52 sitting(s), 2025-06-24 to 2026-02-11.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 46 of 49 sitting(s) (1 excused or with a reason given), 2024-10-22 to 2025-04-02.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 8 of 44 sitting(s), 2024-10-02 to 2026-10-27.
@@ -99,8 +99,8 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires culturelles et de l'éducation**: attended 4 of 9 sitting(s), 2024-09-25 to 2026-06-03.
 - **Commission des affaires économiques**: attended 2 of 9 sitting(s), 2025-05-07 to 2026-10-21.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 9 of 9 sitting(s), 2025-02-19 to 2026-11-09.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 7 sitting(s), 2024-11-04 to 2026-11-25.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 4 of 4 sitting(s), 2026-02-26 to 2026-03-26.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 4 sitting(s), 2024-11-04 to 2026-10-26.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 3 sitting(s), 2025-01-22 to 2025-06-18.
 - 8 more body(ies) in the store.
 

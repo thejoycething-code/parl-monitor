@@ -18,20 +18,22 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 ## 5CA placement
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 11 July 2022, last 7 June 2024); EPR (first 9 October 2024, last 4 November 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 11 July 2022, last 7 June 2024); EPR (first 9 October 2024, last 24 November 2026).
 
 ## Votes on our ground (1128)
 
 Recorded positions (1128): “pour” 692, “contre” 401, “abstention” 35.
 By area (every vote): abortion: “contre” 7, “pour” 3, “abstention” 2; assisted dying: “pour” 638, “contre” 325, “abstention” 30; conversion practices: “pour” 1; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 32, “pour” 8; religious freedom: “pour” 31, “contre” 16; marriage and family: “pour” 1; surrogacy and embryology: “contre” 22, “pour” 8, “abstention” 3; prostitution and trafficking: “pour” 1; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1088 vote(s): with their party's majority 459, against it 629.
-With us or against us, on the 713 recorded vote(s) with a verdict: with us 602, against us 111 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 762 recorded vote(s) with a verdict: with us 619, against us 143 (63 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -66,9 +68,9 @@ The latest 20:
 |---|---|---|---|---|
 | 26 May 2026 | [Soins palliatifs et d’accompagnement](https://www.assemblee-nationale.fr/dyn/17/dossiers/soins_palliatifs_et_accompagnement_17e) | DLR5L17N51672 | first author (initiator of the dossier) | assisted dying, **watched** |
 
-## Committees and groups (14)
+## Committees and groups (15)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 12 May 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission des affaires sociales (Vice-président, since 1 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Comité d'évaluation et de contrôle des politiques publiques (Vice-Président, since 3 October 2024).
+- **Committees:** **Commission des affaires sociales (Membre, since 12 May 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission des affaires sociales (Vice-président, since 1 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Comité d'évaluation et de contrôle des politiques publiques (Vice-Président, since 3 October 2024); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de financement de la sécurité sociale pour 2027 (Membre titulaire, since 25 November 2026).
 - **Cross-party groups:** **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 30 January 2025)** (on our ground: a study group on Christians in the East or the Holy See); Déserts médicaux et accès aux soins (Membre, since 16 January 2025); Logement et écoconstruction (Membre, since 29 January 2025); Longévité et adaptation de la société au vieillissement (Membre, since 29 January 2025); Longévité et adaptation de la société au vieillissement (Vice-Président, since 18 February 2025).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024); Haut Conseil pour l'avenir de l'Assurance maladie (Membre titulaire, since 6 November 2024); Mission d’information commune sur les suites à donner à l’affaire Le Scouarnec (Membre, since 8 April 2026); Mission d’information commune sur les suites à donner à l’affaire Le Scouarnec (Rapporteur, since 8 April 2026).
 
@@ -86,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 191 of 235 sitting(s), 2024-07-20 to 2026-11-10.
+- **Commission des affaires sociales**: attended 196 of 240 sitting(s), 2024-07-20 to 2026-11-25.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 0 of 42 sitting(s), 2025-03-26 to 2025-07-09.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 32 of 33 sitting(s), 2026-01-06 to 2026-06-02.
 - **PO847238**: attended 4 of 33 sitting(s) (1 excused or with a reason given), 2024-10-09 to 2026-07-08.
@@ -95,6 +97,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 4 sitting(s), 2026-04-15 to 2026-05-11.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-11-26 to 2025-11-26.
+- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de financement de la sécurité sociale pour 2027**: attended 1 of 1 sitting(s), 2026-11-26 to 2026-11-26.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 1 of 1 sitting(s), 2026-07-01 to 2026-07-01.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 1 of 1 sitting(s), 2026-05-12 to 2026-05-12.
 

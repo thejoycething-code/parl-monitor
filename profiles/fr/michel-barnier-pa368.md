@@ -20,7 +20,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 22 October 2025, last 12 November 2026).
+- Recorded at votes in the store: DR (first 22 October 2025, last 26 November 2026).
 
 ## Votes on our ground (29)
 
@@ -58,7 +58,7 @@ The latest 20:
 
 ## Committees and groups (2)
 
-- **Committees:** Commission des affaires étrangères (Membre, since 1 October 2025); Commission des affaires européennes (Membre, since 2 October 2026).
+- **Committees:** Commission des affaires étrangères (Membre, since 1 October 2025); Commission des affaires européennes (Membre, since 20 November 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -86,8 +86,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 51 of 97 sitting(s), 2025-10-02 to 2026-11-10.
-- **Commission des affaires européennes**: attended 6 of 27 sitting(s), 2025-11-18 to 2026-11-10.
+- **Commission des affaires étrangères**: attended 52 of 102 sitting(s), 2025-10-02 to 2026-11-25.
+- **Commission des affaires européennes**: attended 6 of 28 sitting(s), 2025-11-18 to 2026-11-25.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2026-10-07 to 2026-10-07.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-09-29 to 2026-09-29.

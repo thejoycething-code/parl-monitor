@@ -16,21 +16,21 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 10 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (402)
 
 Recorded positions (402): “contre” 319, “pour” 76, “abstention” 7.
 By area (every vote): assisted dying: “contre” 318, “pour” 65, “abstention” 7; sex-based rights: “pour” 2; free speech and civil liberties: “pour” 3; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 3, “contre” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 394 vote(s): with their party's majority 392, against it 2.
-With us or against us, on the 331 recorded vote(s) with a verdict: with us 12, against us 319 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 338 recorded vote(s) with a verdict: with us 15, against us 323 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -61,7 +61,7 @@ The latest 20:
 
 ## Committees and groups (15)
 
-- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 13 November 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 20 November 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Cross-party groups:** Attractivité économique et export (Membre, since 26 March 2025); Autisme (Membre, since 23 January 2025); Autisme (Vice-Président, since 18 February 2025); Cheval (Membre, since 17 February 2025); Condition et bien-être des animaux (Membre, since 17 February 2025); Économie, sécurité et souveraineté numériques (Membre, since 19 December 2024); Handicap et inclusion (Membre, since 19 December 2024); Handicap et inclusion (Vice-Président, since 5 March 2025); Maladies rares (Membre, since 26 March 2025); Prisons et conditions carcérales (Membre, since 19 December 2024); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 19 December 2024); Simplification administrative (Membre, since 19 December 2024); Vigne, vin et œnologie (Membre, since 19 December 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -86,10 +86,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 100 of 184 sitting(s) (33 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission de la défense nationale et des forces armées**: attended 102 of 188 sitting(s) (33 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 44 of 44 sitting(s), 2025-07-09 to 2025-12-10.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 5 of 23 sitting(s), 2025-04-08 to 2026-10-14.
-- **Commission des affaires sociales**: attended 5 of 11 sitting(s), 2024-11-26 to 2026-11-10.
+- **Commission des affaires sociales**: attended 6 of 12 sitting(s), 2024-11-26 to 2026-11-18.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 3 sitting(s), 2026-10-21 to 2026-10-21.
 - **Commission des affaires européennes**: attended 1 of 2 sitting(s), 2024-11-27 to 2026-06-24.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 2 sitting(s), 2025-12-03 to 2025-12-03.

@@ -17,20 +17,21 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 6 June 2024); LFI-NFP (first 8 October 2024, last 12 November 2026).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 6 June 2024); LFI-NFP (first 8 October 2024, last 26 November 2026).
 
 ## Votes on our ground (88)
 
 Recorded positions (88): “contre” 58, “pour” 26, “abstention” 4.
 By area (every vote): abortion: “pour” 5, “contre” 2; assisted dying: “contre” 55, “pour” 15, “abstention” 4; sex-based rights: “pour” 5; free speech and civil liberties: “contre” 1; marriage and family: “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 84 vote(s): with their party's majority 84, against it 0.
-With us or against us, on the 60 recorded vote(s) with a verdict: with us 4, against us 56 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 65 recorded vote(s) with a verdict: with us 5, against us 60 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -61,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (5)
 
-- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 29 October 2026).
+- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 27 November 2026).
 - **Delegations:** Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 7 November 2024).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
 
@@ -91,13 +92,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 126 of 296 sitting(s) (4 excused or with a reason given), 2024-10-16 to 2026-11-12.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 127 of 297 sitting(s) (4 excused or with a reason given), 2024-10-16 to 2026-11-18.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 18 sitting(s), 2024-10-03 to 2026-11-10.
 - **Commission des affaires étrangères**: attended 4 of 12 sitting(s), 2024-07-20 to 2026-05-27.
 - **Commission des affaires culturelles et de l'éducation**: attended 6 of 8 sitting(s), 2024-10-09 to 2026-06-10.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 5 of 6 sitting(s), 2025-06-17 to 2026-11-25.
 - **Commission des affaires économiques**: attended 1 of 4 sitting(s), 2026-04-08 to 2026-10-28.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 4 sitting(s), 2025-06-17 to 2025-06-18.
-- **Commission des affaires européennes**: attended 1 of 2 sitting(s), 2025-04-09 to 2025-05-21.
+- **Commission des affaires européennes**: attended 1 of 3 sitting(s), 2025-04-09 to 2026-11-18.
 - **Commission des affaires sociales**: attended 1 of 2 sitting(s), 2026-10-16 to 2026-10-16.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 2 sitting(s), 2025-10-27 to 2025-11-19.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à interdire les dispositifs électroniques de vapotage à usage unique**: attended 1 of 1 sitting(s), 2025-01-23 to 2025-01-23.

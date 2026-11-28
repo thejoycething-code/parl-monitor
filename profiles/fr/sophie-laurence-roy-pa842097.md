@@ -16,22 +16,21 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 15 October 2024, last 9 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 15 October 2024, last 24 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
 ## Votes on our ground (494)
 
 Recorded positions (494): “pour” 405, “contre” 82, “abstention” 7.
 By area (every vote): assisted dying: “pour” 401, “contre” 74, “abstention” 6; free speech and civil liberties: “abstention” 1, “contre” 1; religious freedom: “contre” 6, “pour” 2; prostitution and trafficking: “pour” 2, “contre” 1; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 486 vote(s): with their party's majority 483, against it 3.
-With us or against us, on the 425 recorded vote(s) with a verdict: with us 411, against us 14 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 440 recorded vote(s) with a verdict: with us 419, against us 21 (23 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -84,13 +83,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 89 of 262 sitting(s) (39 excused or with a reason given), 2024-12-16 to 2026-11-12.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 91 of 266 sitting(s) (39 excused or with a reason given), 2024-12-16 to 2026-11-25.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 7 of 52 sitting(s) (25 excused or with a reason given), 2025-06-24 to 2026-02-11.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 8 of 47 sitting(s), 2026-02-18 to 2026-07-08.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 2 of 47 sitting(s), 2026-01-22 to 2026-06-09.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 12 of 43 sitting(s) (1 excused or with a reason given), 2025-03-20 to 2025-07-09.
 - **Commission des affaires culturelles et de l'éducation**: attended 13 of 26 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2025-05-21.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 0 of 17 sitting(s), 2026-07-21 to 2026-11-10.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 0 of 22 sitting(s), 2026-07-21 to 2026-11-25.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 7 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 2 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 2 sitting(s), 2025-02-19 to 2025-04-30.

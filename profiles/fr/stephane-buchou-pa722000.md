@@ -17,20 +17,23 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-02-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 6 June 2024); EPR (first 9 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 6 June 2024); EPR (first 9 October 2024, last 25 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (441)
 
 Recorded positions (441): “contre” 346, “pour” 92, “abstention” 3.
 By area (every vote): abortion: “pour” 6, “contre” 2; assisted dying: “contre” 224, “pour” 34, “abstention” 2; conversion practices: “pour” 3; sex-based rights: “pour” 4, “contre” 2; parental rights and education: “pour” 2; free speech and civil liberties: “contre” 29, “pour” 9; religious freedom: “pour” 10, “contre” 3, “abstention” 1; marriage and family: “contre” 28, “pour” 2; surrogacy and embryology: “contre” 58, “pour” 21; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 436 vote(s): with their party's majority 433, against it 3.
-With us or against us, on the 230 recorded vote(s) with a verdict: with us 18, against us 212 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 248 recorded vote(s) with a verdict: with us 20, against us 228 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -61,7 +64,7 @@ The latest 20:
 
 ## Committees and groups (14)
 
-- **Committees:** Commission des affaires économiques (Membre, since 4 November 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 25 November 2026).
 - **Cross-party groups:** Alzheimer et maladies neurodégénératives (Membre, since 6 January 2025); Alzheimer et maladies neurodégénératives (Secrétaire, since 4 March 2025); Économie fluviale et maritime et filière halieutique (Membre, since 6 January 2025); Économie fluviale et maritime et filière halieutique (Vice-Président, since 5 March 2025); Gens du voyage (Membre, since 6 January 2025); Littoral (Membre, since 6 January 2025); Littoral (Président, since 28 January 2025); Logement et écoconstruction (Membre, since 6 January 2025); Longévité et adaptation de la société au vieillissement (Membre, since 15 January 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 15 January 2025); Tourisme et patrimoine (Membre, since 6 January 2025); Vigne, vin et œnologie (Membre, since 6 January 2025).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024).
 
@@ -79,10 +82,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 133 of 269 sitting(s), 2024-07-20 to 2026-11-10.
+- **Commission des affaires économiques**: attended 136 of 275 sitting(s), 2024-07-20 to 2026-11-25.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 6 sitting(s), 2024-11-27 to 2026-11-04.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 2 sitting(s), 2025-05-21 to 2026-11-03.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 2 sitting(s), 2025-06-02 to 2025-07-09.
+- **Commission de la défense nationale et des forces armées**: attended 0 of 1 sitting(s), 2026-11-24 to 2026-11-24.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2026-02-25 to 2026-02-25.
 - **Commission des affaires sociales**: attended 0 of 1 sitting(s), 2026-02-24 to 2026-02-24.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 1 of 1 sitting(s), 2025-04-08 to 2025-04-08.

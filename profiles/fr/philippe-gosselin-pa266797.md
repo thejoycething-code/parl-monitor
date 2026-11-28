@@ -17,20 +17,22 @@ Group spells, as the source dates them: NI (20 June 2007 to 26 June 2007); UMP (
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-06; weak (automatic verdict, not signed off)).
+- parental rights and education (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-02-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: UMP (first 9 October 2012, last 24 June 2014); LES-REP (first 16 December 2015, last 11 October 2016); LR (first 4 July 2017, last 22 February 2022); LR (first 11 July 2022, last 30 May 2024); DR (first 15 October 2024, last 9 November 2026).
+- Recorded at votes in the store: UMP (first 9 October 2012, last 24 June 2014); LES-REP (first 16 December 2015, last 11 October 2016); LR (first 4 July 2017, last 22 February 2022); LR (first 11 July 2022, last 30 May 2024); DR (first 15 October 2024, last 24 November 2026).
 
 ## Votes on our ground (443)
 
 Recorded positions (443): “pour” 275, “contre” 127, “abstention” 41.
 By area (every vote): abortion: “contre” 10, “pour” 2, “abstention” 1; assisted dying: “pour” 248, “contre” 99, “abstention” 37; sex-based rights: “pour” 2; parental rights and education: “pour” 4, “abstention” 1, “contre” 1; free speech and civil liberties: “pour” 6, “contre” 1; religious freedom: “pour” 3, “contre” 2; marriage and family: “abstention” 2, “contre” 1; surrogacy and embryology: “contre” 14, “pour” 9, “abstention” 1; prostitution and trafficking: “pour” 1; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 400 vote(s): with their party's majority 395, against it 5.
-With us or against us, on the 226 recorded vote(s) with a verdict: with us 225, against us 1 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 265 recorded vote(s) with a verdict: with us 251, against us 14 (48 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -109,13 +111,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 99 of 198 sitting(s) (14 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 101 of 208 sitting(s) (15 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 0 of 55 sitting(s) (33 excused or with a reason given), 2026-01-27 to 2026-07-01.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 1 of 54 sitting(s) (17 excused or with a reason given), 2025-06-18 to 2025-11-27.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 1 of 47 sitting(s) (5 excused or with a reason given), 2026-02-18 to 2026-07-08.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 4 of 33 sitting(s) (12 excused or with a reason given), 2025-01-14 to 2025-06-10.
+- **Délégation aux outre-mer**: attended 12 of 24 sitting(s) (5 excused or with a reason given), 2024-10-02 to 2026-11-19.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 0 of 23 sitting(s) (2 excused or with a reason given), 2025-04-08 to 2026-10-14.
-- **Délégation aux outre-mer**: attended 12 of 23 sitting(s) (4 excused or with a reason given), 2024-10-02 to 2026-10-29.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 7 of 20 sitting(s) (1 excused or with a reason given), 2026-09-07 to 2026-10-01.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 0 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Commission des affaires économiques**: attended 3 of 4 sitting(s), 2025-01-13 to 2025-01-14.

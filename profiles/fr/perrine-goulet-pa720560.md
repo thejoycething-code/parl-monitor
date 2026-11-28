@@ -17,22 +17,24 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; thin (only 1 evidence item on record)).
-- prostitution and trafficking (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; neutral (spoke, no stance)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 4 rest on speech readings.
+- abortion (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 21 months ago; consistent (2 items)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
+- parental rights and education (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 weeks ago; thin (only 1 evidence item on record)).
+- prostitution and trafficking (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), this week; neutral (spoke, no stance)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 3 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 15 September 2020); MODEM (first 23 September 2020, last 23 September 2020); DEM (first 29 September 2020, last 23 February 2022); DEM (first 11 July 2022, last 7 June 2024); DEM (first 22 October 2024, last 4 November 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 15 September 2020); MODEM (first 23 September 2020, last 23 September 2020); DEM (first 29 September 2020, last 23 February 2022); DEM (first 11 July 2022, last 7 June 2024); DEM (first 22 October 2024, last 24 November 2026).
 
 ## Votes on our ground (376)
 
 Recorded positions (376): “contre” 273, “pour” 99, “abstention” 4.
 By area (every vote): abortion: “pour” 12, “contre” 7; assisted dying: “contre” 233, “pour” 26, “abstention” 3; sex-based rights: “contre” 6, “pour” 3; parental rights and education: “pour” 2; free speech and civil liberties: “contre” 4, “pour” 3; religious freedom: “pour” 48, “contre” 18, “abstention” 1; marriage and family: “pour” 1; surrogacy and embryology: “contre” 5, “pour” 2; prostitution and trafficking: “pour” 1; organ donation: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 367 vote(s): with their party's majority 352, against it 15.
-With us or against us, on the 219 recorded vote(s) with a verdict: with us 20, against us 199 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 238 recorded vote(s) with a verdict: with us 22, against us 216 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -67,9 +69,9 @@ The latest 20:
 |---|---|---|---|---|
 | 23 Aug 2022 | [Création d’une délégation parlementaire aux droits de l’enfant à l’Assemblée nationale](https://www.assemblee-nationale.fr/dyn/16/dossiers/delegation_droits_enfants_assemblee) | DLR5L16N46165 | first author (initiator of the dossier) | parental rights and education |
 
-## Committees and groups (12)
+## Committees and groups (13)
 
-- **Committees:** **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 September 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Président, since 23 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 13 October 2026).
+- **Committees:** **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relatif à la protection des enfants (Membre suppléant, since 26 November 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 September 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Président, since 23 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 13 October 2026).
 - **Cross-party groups:** Énergies durables et hydrogène (Membre, since 27 March 2025); Groupe d'études à vocation internationale France-Syrie (Membre, since 24 January 2025); Groupe d'études à vocation internationale France-Syrie (Vice-Président, since 11 February 2025); Réseaux sociaux (Membre, since 14 January 2025).
 - **Delegations:** **Délégation aux droits des enfants (Membre, since 20 September 2024)** (on our ground: the children's rights delegation); **Délégation aux droits des enfants (Président, since 2 October 2024)** (on our ground: the children's rights delegation).
 - **Other bodies:** Mission d'information sur l'imprescriptibilité des violences commises sur des mineurs (Co-rapporteur, since 8 October 2025); Mission d'information sur l'imprescriptibilité des violences commises sur des mineurs (Membre, since 8 October 2025).
@@ -93,7 +95,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 94 of 289 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-12.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 96 of 293 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 10 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Délégation aux droits des enfants**: attended 36 of 38 sitting(s), 2024-10-02 to 2026-11-04.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 0 of 15 sitting(s), 2026-09-07 to 2026-10-01.

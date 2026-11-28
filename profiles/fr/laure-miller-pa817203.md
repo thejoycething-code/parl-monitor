@@ -18,21 +18,22 @@ Group spells, as the source dates them: RE (30 January 2023 to 9 June 2024); NI 
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RE (first 31 January 2023, last 6 June 2024); EPR (first 9 October 2024, last 10 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RE (first 31 January 2023, last 6 June 2024); EPR (first 9 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (152)
 
 Recorded positions (152): “contre” 102, “pour” 35, “abstention” 15.
 By area (every vote): abortion: “pour” 4; assisted dying: “contre” 62, “pour” 18, “abstention” 14; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 32, “pour” 7, “abstention” 1; religious freedom: “contre” 6; marriage and family: “pour” 1; surrogacy and embryology: “pour” 2, “contre” 1; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 136 vote(s): with their party's majority 122, against it 14.
-With us or against us, on the 54 recorded vote(s) with a verdict: with us 21, against us 33 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 67 recorded vote(s) with a verdict: with us 24, against us 43 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -68,9 +69,9 @@ The latest 20:
 | 24 Aug 2026 | [Protéger les mineurs des risques auxquels les expose l’utilisation des réseaux sociaux](https://www.assemblee-nationale.fr/dyn/17/dossiers/proteger_mineurs_reseaux_sociaux_17e) | DLR5L17N53187 | first author (initiator of the dossier) | free speech and civil liberties, **watched** |
 | 11 Jul 2025 | [Instaurer un versement automatique des allocations de rentrée scolaire aux enfants placés à leur majorité et instituer un versement de la p…](https://www.assemblee-nationale.fr/dyn/17/dossiers/versement_allocations_rentree_scolaires_17e) | DLR5L17N52525 | first author (initiator of the dossier) | marriage and family |
 
-## Committees and groups (17)
+## Committees and groups (18)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 11 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 2 July 2026)** (on our ground: a special committee on sexual violence or child protection); Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 11 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relatif à la protection des enfants (Membre suppléant, since 26 November 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 2 July 2026)** (on our ground: a special committee on sexual violence or child protection); Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024).
 - **Cross-party groups:** Antisémitisme (Membre, since 7 January 2025); Handicap et inclusion (Membre, since 10 March 2025); Longévité et adaptation de la société au vieillissement (Membre, since 7 January 2025); Réseaux sociaux (Membre, since 7 January 2025); Santé mentale (Membre, since 7 January 2025); Vigne, vin et œnologie (Membre, since 7 January 2025).
 - **Delegations:** **Délégation aux droits des enfants (Membre, since 27 September 2024)** (on our ground: the children's rights delegation).
 - **Inquiries:** Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul (Membre, since 25 July 2026).
@@ -109,14 +110,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 96 of 173 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-09.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 100 of 183 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 3 of 47 sitting(s), 2026-02-18 to 2026-07-08.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 5 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Délégation aux droits des enfants**: attended 10 of 38 sitting(s) (10 excused or with a reason given), 2024-10-02 to 2026-11-04.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 31 of 32 sitting(s), 2025-03-25 to 2025-09-04.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 25 of 27 sitting(s) (2 excused or with a reason given), 2024-10-31 to 2025-04-01.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 1 of 21 sitting(s), 2026-09-22 to 2026-11-25.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 2 of 18 sitting(s) (3 excused or with a reason given), 2024-10-03 to 2026-11-10.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 1 of 16 sitting(s), 2026-09-22 to 2026-11-10.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 3 of 8 sitting(s), 2026-09-21 to 2026-09-23.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 3 of 7 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission des affaires sociales**: attended 5 of 6 sitting(s), 2024-10-09 to 2025-03-12.

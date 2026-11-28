@@ -16,7 +16,8 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-11-24; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -27,6 +28,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (4): “pour” 2, “abstention” 1, “contre” 1.
 By area (every vote): abortion: “pour” 2, “abstention” 1, “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -35,7 +37,7 @@ Every vote:
 | 24 Nov 2022 | abstention | RN (at the vote) | [l'ensemble de la proposition de loi constitutionnelle visant à protéger et à garantir le droit fondamental à l'interruption volontaire de g…](https://www.assemblee-nationale.fr/dyn/16/scrutins/629) | abortion, tier 1 |
 | 24 Nov 2022 | pour | RN (at the vote) | [l'amendement n° 231 de rédaction globale de M. Balanant et l'amendement identique suivant à l'article unique de la proposition de loi const…](https://www.assemblee-nationale.fr/dyn/16/scrutins/628) · their vote meant: to adopt amendment 231 to the text “l'amendement n° 231 de rédaction globale de M. Balanant et l'amendement identique suivant…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 24 Nov 2022 | contre | RN (at the vote) | [le sous-amendement n° 588 de Mme Battistel à l'amendement n° 231 de rédaction globale de M. Balanant et à l'amendement identique suivant à…](https://www.assemblee-nationale.fr/dyn/16/scrutins/627) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 24 Nov 2022 | pour | RN (at the vote) | [l'amendement de suppression n° 1 de Mme Ménard et les amendements identiques suivants à l'article unique de la proposition de loi constitut…](https://www.assemblee-nationale.fr/dyn/16/scrutins/626) · their vote meant: to adopt amendment 1 (to delete the provision) to the text “l'amendement de suppression n° 1 de Mme Ménard et les amendements identiques suivants à…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 24 Nov 2022 | pour | RN (at the vote) | [l'amendement de suppression n° 1 de Mme Ménard et les amendements identiques suivants à l'article unique de la proposition de loi constitut…](https://www.assemblee-nationale.fr/dyn/16/scrutins/626) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 1 (to delete the provision) to the text “l'amendement de suppression n° 1 de Mme Ménard et les amendements identiques suivants à…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 
 ## Notes
 

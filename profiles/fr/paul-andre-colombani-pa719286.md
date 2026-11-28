@@ -17,21 +17,21 @@ Group spells, as the source dates them: NI (21 June 2017 to 17 October 2018); LT
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: NI (first 4 July 2017, last 9 October 2018); LT (first 18 October 2018, last 15 February 2022); LIOT (first 12 July 2022, last 6 June 2024); LIOT (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: NI (first 4 July 2017, last 9 October 2018); LT (first 18 October 2018, last 15 February 2022); LIOT (first 12 July 2022, last 6 June 2024); LIOT (first 9 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (53)
 
 Recorded positions (53): “contre” 24, “pour” 22, “abstention” 7.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 15, “pour” 15, “abstention” 3; sex-based rights: “pour” 3; free speech and civil liberties: “abstention” 1, “contre” 1, “pour” 1; religious freedom: “contre” 2; surrogacy and embryology: “abstention” 3; prostitution and trafficking: “pour” 2; organ donation: “contre” 6.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 38 vote(s): with their party's majority 34, against it 4.
-With us or against us, on the 8 recorded vote(s) with a verdict: with us 6, against us 2 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 17 recorded vote(s) with a verdict: with us 13, against us 4 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -48,7 +48,7 @@ The latest 20:
 | 27 May 2025 | pour | LIOT (at the vote) | [l’ensemble de la proposition de loi visant à garantir l'égal accès de tous à l’accompagnement et aux soins palliatifs (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2106) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 15 May 2025 | pour | LIOT (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre la pédocriminalité (première lecture).; on: Lutter contre la pédocriminalité](https://www.assemblee-nationale.fr/dyn/17/scrutins/1725) · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: voted to pass, as a whole and at first reading, the bill to combat the sexual abuse of children (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 14 May 2025 | pour | LIOT (at the vote) | [l'article 8 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première lecture).](https://www.assemblee-nationale.fr/dyn/17/scrutins/1672) | assisted dying, tier 2 |
-| 14 May 2025 | pour | LIOT (at the vote) | [l'amendement n° 599 de Mme Colin-Oesterlé à l'article 8 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (premi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1671) | assisted dying, tier 2 |
+| 14 May 2025 | pour | LIOT (at the vote) | [l'amendement n° 599 de Mme Colin-Oesterlé à l'article 8 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (premi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1671) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 | 14 May 2025 | contre | LIOT (at the vote) | [l'amendement n° 316 de M. Le Fur et les amendements identiques suivants à l'article 8 de la proposition de loi relative à l'accompagnement…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1670) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 6 Jun 2024 | abstention | LIOT (at the vote) | [l'amendement n° 3308 de Mme Maillart-Méhaignerie de rédaction globale de l'article 5 bis du projet de loi relatif à l'accompagnement des ma…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4068) | assisted dying, tier 2 |
 | 6 Jun 2024 | contre | LIOT (at the vote) | [l'amendement n° 2467 de Mme Simonnet à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première le…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4066) | assisted dying, tier 2 |
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (12)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 10 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission des affaires sociales (Secrétaire, since 10 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
+- **Committees:** **Commission des affaires sociales (Membre, since 18 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission des affaires sociales (Secrétaire, since 18 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
 - **Cross-party groups:** Déserts médicaux et accès aux soins (Membre, since 21 January 2025); Économie, sécurité et souveraineté numériques (Membre, since 17 October 2025); Langues et cultures régionales (Membre, since 21 January 2025); Langues et cultures régionales (Vice-Président, since 12 February 2025); Littoral (Membre, since 21 January 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 21 January 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 21 January 2025); Simplification administrative (Membre, since 21 January 2025).
 - **Delegations:** Délégation aux outre-mer (Membre, since 20 September 2024).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
@@ -90,9 +90,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 58 of 223 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des affaires sociales**: attended 59 of 227 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **PO847238**: attended 1 of 33 sitting(s), 2024-10-09 to 2026-07-08.
-- **Délégation aux outre-mer**: attended 1 of 23 sitting(s), 2024-10-02 to 2026-10-29.
+- **Délégation aux outre-mer**: attended 1 of 24 sitting(s), 2024-10-02 to 2026-11-19.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 9 of 15 sitting(s), 2024-10-15 to 2026-06-03.
 - **Commission des affaires économiques**: attended 1 of 7 sitting(s), 2025-01-13 to 2026-10-07.
 - **Commission des affaires étrangères**: attended 0 of 2 sitting(s), 2026-05-06 to 2026-05-06.

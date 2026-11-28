@@ -16,22 +16,23 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-02; weak (automatic verdict, not signed off)).
+- marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 14 October 2024, last 12 November 2026).
+- Recorded at votes in the store: RN (first 14 October 2024, last 26 November 2026).
 
 ## Votes on our ground (376)
 
 Recorded positions (376): “pour” 280, “contre” 78, “abstention” 18.
 By area (every vote): assisted dying: “pour” 272, “contre” 47, “abstention” 16; sex-based rights: “abstention” 2, “contre” 1; free speech and civil liberties: “contre” 3, “pour” 3; religious freedom: “contre” 13, “pour” 1; marriage and family: “contre” 14, “pour” 2; prostitution and trafficking: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 357 vote(s): with their party's majority 355, against it 2.
-With us or against us, on the 273 recorded vote(s) with a verdict: with us 266, against us 7 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 293 recorded vote(s) with a verdict: with us 283, against us 10 (32 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -82,10 +83,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 172 of 323 sitting(s), 2024-07-20 to 2026-11-12.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 175 of 327 sitting(s), 2024-07-20 to 2026-11-25.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 1 of 55 sitting(s), 2026-01-27 to 2026-07-01.
+- **Délégation aux outre-mer**: attended 2 of 24 sitting(s), 2024-10-02 to 2026-11-19.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 2 of 23 sitting(s), 2025-04-08 to 2026-10-14.
-- **Délégation aux outre-mer**: attended 2 of 23 sitting(s), 2024-10-02 to 2026-10-29.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 18 sitting(s), 2024-10-03 to 2026-11-10.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 7 of 10 sitting(s), 2025-03-11 to 2025-04-08.
 - **Commission des affaires sociales**: attended 5 of 8 sitting(s), 2025-04-11 to 2026-02-11.

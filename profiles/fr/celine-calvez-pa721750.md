@@ -17,22 +17,23 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 7 June 2024); EPR (first 9 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 7 June 2024); EPR (first 9 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (582)
 
 Recorded positions (582): “contre” 450, “pour” 127, “abstention” 5.
 By area (every vote): abortion: “pour” 11, “contre” 7; assisted dying: “contre” 360, “pour” 57, “abstention” 2; conversion practices: “pour” 2; sex-based rights: “contre” 3, “pour” 2; parental rights and education: “pour” 6, “contre” 1; free speech and civil liberties: “contre” 15, “pour” 8; religious freedom: “contre” 30, “pour” 24; marriage and family: “contre” 1, “pour” 1; surrogacy and embryology: “contre” 32, “pour” 13, “abstention” 3; prostitution and trafficking: “pour” 3, “contre” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 577 vote(s): with their party's majority 570, against it 7.
-With us or against us, on the 341 recorded vote(s) with a verdict: with us 34, against us 307 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 370 recorded vote(s) with a verdict: with us 38, against us 332 (39 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -63,7 +64,7 @@ The latest 20:
 
 ## Committees and groups (13)
 
-- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission des affaires culturelles et de l'éducation (Membre, since 30 October 2026); Commission des affaires culturelles et de l'éducation (Vice-président, since 30 October 2026); Commission des affaires européennes (Membre, since 16 July 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer l’effectivité des droits voisins des éditeurs et des agences de presse (Membre titulaire, since 3 November 2026).
+- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission des affaires culturelles et de l'éducation (Membre, since 30 October 2026); Commission des affaires culturelles et de l'éducation (Vice-président, since 30 October 2026); Commission des affaires européennes (Membre, since 19 November 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer l’effectivité des droits voisins des éditeurs et des agences de presse (Membre titulaire, since 3 November 2026).
 - **Cross-party groups:** Antisémitisme (Membre, since 21 January 2025); Cinéma et production audiovisuelle (Membre, since 20 January 2025); Commerce, artisanat et métiers d'art (Membre, since 20 January 2025); Gastronomie, métiers de bouche et arts de la table (Membre, since 21 January 2025); Jeu vidéo (Membre, since 20 January 2025); Réseaux sociaux (Membre, since 20 January 2025); Spectacle vivant (Membre, since 20 January 2025); Vie associative, éducation populaire et bénévolat (Membre, since 20 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -82,8 +83,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 138 of 214 sitting(s) (34 excused or with a reason given), 2024-07-20 to 2026-11-10.
-- **Commission des affaires européennes**: attended 32 of 69 sitting(s), 2024-10-02 to 2026-11-10.
+- **Commission des affaires culturelles et de l'éducation**: attended 140 of 217 sitting(s) (34 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission des affaires européennes**: attended 32 of 70 sitting(s), 2024-10-02 to 2026-11-25.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 53 of 64 sitting(s), 2025-11-12 to 2026-04-27.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 18 sitting(s), 2024-10-03 to 2026-11-10.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 11 of 13 sitting(s), 2024-10-16 to 2026-11-04.

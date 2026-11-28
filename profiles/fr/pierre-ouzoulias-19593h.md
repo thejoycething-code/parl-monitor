@@ -14,21 +14,22 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 ## 5CA placement
 
 - abortion (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-02-28; weak (automatic verdict, not signed off)).
-- assisted dying (Sénat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-07-07; weak (automatic verdict, not signed off)).
 - gender medicine and children (Sénat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
-- religious freedom (Sénat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-14; weak (automatic verdict, not signed off)).
+- religious freedom (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-05-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: CRCE-K (first 10 October 2023, last 13 November 2026).
+- Recorded at votes in the store: CRCE-K (first 10 October 2023, last 27 November 2026).
 
 ## Votes on our ground (73)
 
 Recorded positions (73): “pour” 43, “contre” 23, “abstention” 4, “nonVotant” 3.
 By area (every vote): abortion: “contre” 3, “nonVotant” 1, “pour” 1; assisted dying: “pour” 26, “contre” 13; gender medicine and children: “pour” 3, “contre” 1; sex-based rights: “pour” 4; parental rights and education: “contre” 1; free speech and civil liberties: “abstention” 2, “contre” 2, “nonVotant” 1; religious freedom: “pour” 5, “abstention” 1, “contre” 1, “nonVotant” 1; marriage and family: “contre” 2, “pour” 2; prostitution and trafficking: “abstention” 1; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 66 vote(s): with their party's majority 66, against it 0.
-With us or against us, on the 36 recorded vote(s) with a verdict: with us 3, against us 33 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 37 recorded vote(s) with a verdict: with us 3, against us 34 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

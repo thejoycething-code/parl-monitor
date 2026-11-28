@@ -16,7 +16,8 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- assisted dying (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-02-01; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -27,6 +28,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (20): “contre” 15, “pour” 5.
 By area (every vote): assisted dying: “contre” 1; sex-based rights: “contre” 2, “pour” 1; free speech and civil liberties: “pour” 1; surrogacy and embryology: “contre” 12, “pour” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 19 vote(s): with their party's majority 19, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -51,7 +53,7 @@ Every vote:
 | 26 Sep 2019 | contre | LAREM (at the vote) | [l'amendement n° 2186 de M. Gérard et l'amendement identique suivant à l'article premier du projet de loi relatif à la bioéthique (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2084) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 26 Sep 2019 | contre | LAREM (at the vote) | [l'amendement n° 2277 de M. Coquerel à l'article premier du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2083) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 9 Jul 2019 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre la haine sur internet (première lecture).; on: Lutte contre la haine sur internet](https://www.assemblee-nationale.fr/dyn/15/scrutins/2039) · bill's areas | free speech and civil liberties |
-| 1 Feb 2018 | contre | LAREM (at the vote) | [la motion de rejet préalable, déposée par M. Sébastien Chenu, de la proposition de loi relative à l'euthanasie et au suicide assisté, pour…](https://www.assemblee-nationale.fr/dyn/15/scrutins/384) · their vote meant: against rejecting it, so it goes on (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 1 Feb 2018 | contre | LAREM (at the vote) | [la motion de rejet préalable, déposée par M. Sébastien Chenu, de la proposition de loi relative à l'euthanasie et au suicide assisté, pour…](https://www.assemblee-nationale.fr/dyn/15/scrutins/384) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against rejecting it, so it goes on (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
 ## Notes
 

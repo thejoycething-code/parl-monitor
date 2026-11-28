@@ -17,20 +17,22 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MODEM (first 4 July 2017, last 29 July 2020); DEM (first 6 October 2020, last 23 February 2022); DEM (first 11 July 2022, last 6 June 2024); DEM (first 15 October 2024, last 20 October 2026).
+- Recorded at votes in the store: MODEM (first 4 July 2017, last 29 July 2020); DEM (first 6 October 2020, last 23 February 2022); DEM (first 11 July 2022, last 6 June 2024); DEM (first 15 October 2024, last 24 November 2026).
 
 ## Votes on our ground (444)
 
 Recorded positions (444): “contre” 323, “pour” 111, “abstention” 10.
 By area (every vote): abortion: “pour” 10, “contre” 6; assisted dying: “contre” 301, “pour” 58, “abstention” 1; sex-based rights: “pour” 6, “contre” 4; free speech and civil liberties: “pour” 5, “contre” 3; religious freedom: “pour” 15, “abstention” 8, “contre” 5; marriage and family: “pour” 1; surrogacy and embryology: “pour” 15, “contre” 5, “abstention” 1; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 431 vote(s): with their party's majority 406, against it 25.
-With us or against us, on the 274 recorded vote(s) with a verdict: with us 28, against us 246 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 308 recorded vote(s) with a verdict: with us 33, against us 275 (41 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -61,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (6)
 
-- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 14 November 2024).
+- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 26 November 2026).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Mission sur l’avenir des hélicoptères (Co-rapporteur, since 8 April 2026); Mission sur l’avenir des hélicoptères (Membre, since 8 April 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -89,10 +91,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 115 of 188 sitting(s) (13 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission de la défense nationale et des forces armées**: attended 115 of 191 sitting(s) (15 excused or with a reason given), 2024-07-20 to 2026-11-24.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 2 of 49 sitting(s), 2024-10-22 to 2025-04-02.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 1 of 47 sitting(s), 2026-02-18 to 2026-07-08.
-- **Commission des affaires étrangères**: attended 3 of 3 sitting(s), 2026-02-24 to 2026-09-30.
+- **Commission des affaires étrangères**: attended 3 of 6 sitting(s), 2026-02-24 to 2026-11-25.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2026-09-30 to 2026-09-30.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 0 of 1 sitting(s), 2024-11-13 to 2024-11-13.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 1 of 1 sitting(s), 2025-01-22 to 2025-01-22.

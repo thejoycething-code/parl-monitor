@@ -16,13 +16,13 @@ Group spells, as the source dates them: NI (2 March 2026 to 22 March 2026); HOR 
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 1 April 2026, last 12 November 2026).
+- Recorded at votes in the store: HOR (first 1 April 2026, last 26 November 2026).
 
 ## Votes on our ground (45)
 
@@ -58,11 +58,11 @@ The latest 20:
 
 25 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (13)
+## Committees and groups (14)
 
 - **Committees:** **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des affaires culturelles et de l'éducation (Membre, since 24 March 2026).
 - **Cross-party groups:** **Enseignement privé (Membre, since 16 April 2026)** (on our ground: the study group on independent schools); Alzheimer et maladies neurodégénératives (Membre, since 16 April 2026); Autisme (Membre, since 16 April 2026); Déserts médicaux et accès aux soins (Membre, since 16 April 2026); Énergies durables et hydrogène (Membre, since 16 April 2026); Handicap et inclusion (Membre, since 16 April 2026); Longévité et adaptation de la société au vieillissement (Membre, since 16 April 2026); Santé mentale (Membre, since 16 April 2026); Vie associative, éducation populaire et bénévolat (Membre, since 16 April 2026).
-- **Other bodies:** Mission d'information sur le maillage scolaire à l'épreuve du défi démographique (Membre, since 26 May 2026); Mission d’information sur les mesures et dispositifs mis en œuvre par l’État pour renforcer la protection des personnels éducatifs à la suite de l’assassinat de Samuel Paty (Membre, since 15 July 2026).
+- **Other bodies:** Mission d'information sur le maillage scolaire à l'épreuve du défi démographique (Membre, since 26 May 2026); Mission d'information sur le maillage scolaire à l'épreuve du défi démographique (Rapporteur, since 6 October 2026); Mission d’information sur les mesures et dispositifs mis en œuvre par l’État pour renforcer la protection des personnels éducatifs à la suite de l’assassinat de Samuel Paty (Membre, since 15 July 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -80,8 +80,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 39 of 56 sitting(s), 2026-03-24 to 2026-11-10.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 7 of 14 sitting(s), 2026-06-09 to 2026-11-04.
+- **Commission des affaires culturelles et de l'éducation**: attended 41 of 59 sitting(s), 2026-03-24 to 2026-11-25.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 13 of 20 sitting(s), 2026-06-09 to 2026-11-25.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 8 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.
 

@@ -17,20 +17,21 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LR (2
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-02; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LR (first 11 July 2022, last 7 June 2024); DR (first 22 October 2024, last 12 November 2026).
+- Recorded at votes in the store: LR (first 11 July 2022, last 7 June 2024); DR (first 22 October 2024, last 26 November 2026).
 
 ## Votes on our ground (794)
 
 Recorded positions (794): “pour” 568, “contre” 191, “abstention” 35.
 By area (every vote): abortion: “pour” 2; assisted dying: “pour” 564, “contre” 191, “abstention” 35; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 2; religious freedom: “pour” 1; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 738 vote(s): with their party's majority 725, against it 13.
-With us or against us, on the 579 recorded vote(s) with a verdict: with us 553, against us 26 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 599 recorded vote(s) with a verdict: with us 560, against us 39 (29 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -66,9 +67,9 @@ The latest 20:
 | 16 Sep 2025 | [Garantir le droit à une fin de vie sans souffrance](https://www.assemblee-nationale.fr/dyn/17/dossiers/garantir_droit_fin_de_vie_sans_souffrance_XVIIe) | DLR5L17N52751 | first author (initiator of the dossier) | assisted dying |
 | 12 Apr 2024 | [Création dans le code de la santé publique des centres de soins d’accompagnement à domicile](https://www.assemblee-nationale.fr/dyn/16/dossiers/centres_de_soins_et_daccompagnement_a_domicile) | DLR5L16N49776 | first author (initiator of the dossier) | assisted dying |
 
-## Committees and groups (7)
+## Committees and groups (9)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 6 May 2025); Commission des finances, de l'économie générale et du contrôle budgétaire (Rapporteur général, since 1 October 2026).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 6 May 2025); Commission des finances, de l'économie générale et du contrôle budgétaire (Rapporteur général, since 1 October 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de finances de fin de gestion pour 2026 (Membre titulaire, since 19 November 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de finances de fin de gestion pour 2026 (Rapporteur, since 20 November 2026).
 - **Cross-party groups:** **Prostitution (Membre, since 14 January 2025)** (on our ground: the study group on prostitution); **Prostitution (Vice-Président, since 18 February 2025)** (on our ground: the study group on prostitution); Cancer (Membre, since 14 January 2025); Impact des changements climatiques (Membre, since 14 January 2025).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
 
@@ -106,7 +107,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 184 of 325 sitting(s) (55 excused or with a reason given), 2024-07-20 to 2026-11-12.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 188 of 329 sitting(s) (55 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission des affaires sociales**: attended 22 of 23 sitting(s), 2024-10-21 to 2025-05-02.
 - **Commission des affaires étrangères**: attended 3 of 3 sitting(s), 2025-10-15 to 2026-09-29.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 2 of 2 sitting(s), 2026-05-06 to 2026-05-06.
@@ -114,6 +115,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-10-08 to 2025-10-08.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2026-04-08 to 2026-04-08.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de finances de fin de gestion pour 2025**: attended 1 of 1 sitting(s), 2025-11-27 to 2025-11-27.
+- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de finances de fin de gestion pour 2026**: attended 1 of 1 sitting(s), 2026-11-20 to 2026-11-20.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de finances pour 2025**: attended 1 of 1 sitting(s), 2025-01-30 to 2025-01-30.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de finances pour 2026**: attended 1 of 1 sitting(s), 2025-12-19 to 2025-12-19.
 

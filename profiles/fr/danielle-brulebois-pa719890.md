@@ -17,20 +17,22 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 10 February 2022); RE (first 12 July 2022, last 6 June 2024); EPR (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 10 February 2022); RE (first 12 July 2022, last 6 June 2024); EPR (first 9 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (259)
 
 Recorded positions (259): “contre” 169, “pour” 84, “abstention” 6.
 By area (every vote): abortion: “contre” 2, “pour” 1; assisted dying: “contre” 113, “pour” 25, “abstention” 4; sex-based rights: “pour” 4, “contre” 2; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 32, “pour” 11; religious freedom: “pour” 32, “contre” 15; marriage and family: “pour” 1; surrogacy and embryology: “contre” 5, “abstention” 2, “pour” 2; prostitution and trafficking: “pour” 1; organ donation: “pour” 6.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 253 vote(s): with their party's majority 243, against it 10.
-With us or against us, on the 64 recorded vote(s) with a verdict: with us 16, against us 48 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 88 recorded vote(s) with a verdict: with us 19, against us 69 (33 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -81,10 +83,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 82 of 120 sitting(s), 2024-10-15 to 2026-11-10.
+- **Commission des affaires économiques**: attended 85 of 127 sitting(s), 2024-10-15 to 2026-11-25.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 76 of 86 sitting(s), 2024-07-20 to 2026-07-01.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 8 of 10 sitting(s), 2025-03-11 to 2025-04-08.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 6 sitting(s), 2024-11-05 to 2026-07-07.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 7 sitting(s), 2024-11-05 to 2026-11-25.
 - **Commission des affaires culturelles et de l'éducation**: attended 4 of 5 sitting(s), 2024-09-11 to 2025-11-12.
 - **Commission des affaires sociales**: attended 2 of 3 sitting(s), 2026-04-15 to 2026-04-15.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 3 sitting(s), 2024-11-20 to 2025-06-03.

@@ -17,20 +17,23 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); NG (2
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-05; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 3 months ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: NG (first 4 July 2017, last 1 August 2018); SOC (first 18 September 2018, last 23 February 2022); SOC (first 11 July 2022, last 12 March 2024); SOC-A (first 20 October 2023, last 5 June 2024); SOC (first 8 October 2024, last 3 November 2026).
+- Recorded at votes in the store: NG (first 4 July 2017, last 1 August 2018); SOC (first 18 September 2018, last 23 February 2022); SOC (first 11 July 2022, last 12 March 2024); SOC-A (first 20 October 2023, last 5 June 2024); SOC (first 8 October 2024, last 24 November 2026).
 
 ## Votes on our ground (101)
 
 Recorded positions (101): “pour” 52, “contre” 46, “abstention” 3.
 By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “contre” 35, “pour” 22; conversion practices: “pour” 2; sex-based rights: “pour” 7; free speech and civil liberties: “abstention” 2, “contre” 2, “pour” 2; religious freedom: “pour” 2, “abstention” 1, “contre” 1; surrogacy and embryology: “pour” 13, “contre” 6; prostitution and trafficking: “pour” 1; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 92 vote(s): with their party's majority 89, against it 3.
-With us or against us, on the 46 recorded vote(s) with a verdict: with us 5, against us 41 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 59 recorded vote(s) with a verdict: with us 8, against us 51 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -79,10 +82,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 149 of 186 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des affaires étrangères**: attended 153 of 191 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission de la défense nationale et des forces armées**: attended 3 of 3 sitting(s), 2025-02-18 to 2026-09-30.
 - **Commission des affaires économiques**: attended 3 of 3 sitting(s), 2024-10-23 to 2026-09-30.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.
+- **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2026-11-25 to 2026-11-25.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-09-29 to 2026-09-29.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

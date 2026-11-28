@@ -17,14 +17,14 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RDSE (first 10 October 2023, last 13 November 2026).
+- Recorded at votes in the store: RDSE (first 10 October 2023, last 27 November 2026).
 
 ## Votes on our ground (61)
 
 Recorded positions (61): “pour” 30, “contre” 27, “abstention” 4.
 By area (every vote): abortion: “contre” 3, “pour” 1; assisted dying: “pour” 22, “contre” 15, “abstention” 2; gender medicine and children: “contre” 2, “abstention” 1, “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 3, “abstention” 1, “pour” 1; religious freedom: “contre” 4, “pour” 1; prostitution and trafficking: “pour” 1; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 57 vote(s): with their party's majority 57, against it 0.
-With us or against us, on the 36 recorded vote(s) with a verdict: with us 6, against us 30 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 37 recorded vote(s) with a verdict: with us 7, against us 30 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

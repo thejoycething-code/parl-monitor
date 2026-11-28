@@ -16,7 +16,8 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
@@ -28,7 +29,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 Recorded positions (36): “contre” 18, “pour” 15, “nonVotant” 2, “abstention” 1.
 By area (every vote): abortion: “contre” 3, “pour” 2, “nonVotant” 1; assisted dying: “contre” 10, “pour” 8, “abstention” 1; sex-based rights: “contre” 3, “pour” 2; marriage and family: “contre” 2; surrogacy and embryology: “pour” 3, “nonVotant” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 33 vote(s): with their party's majority 28, against it 5.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 7, against us 4 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

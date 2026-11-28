@@ -17,20 +17,21 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: ECOLO (first 12 July 2022, last 3 June 2024); ECOS (first 8 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOLO (first 12 July 2022, last 3 June 2024); ECOS (first 8 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (147)
 
 Recorded positions (147): “contre” 100, “pour” 47.
 By area (every vote): abortion: “pour” 2; assisted dying: “contre” 97, “pour” 36; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 2, “pour” 2; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 147 vote(s): with their party's majority 147, against it 0.
-With us or against us, on the 109 recorded vote(s) with a verdict: with us 4, against us 105 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 115 recorded vote(s) with a verdict: with us 5, against us 110 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -61,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (9)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 11 November 2026); Commission des finances, de l'économie générale et du contrôle budgétaire (Secrétaire, since 11 November 2026).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 26 November 2026); Commission des finances, de l'économie générale et du contrôle budgétaire (Secrétaire, since 26 November 2026).
 - **Cross-party groups:** Aéronautique et espace (Co-Président, since 28 January 2025); Aéronautique et espace (Membre, since 15 January 2025); Groupe d'études à vocation internationale France-Syrie (Membre, since 23 January 2025).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024); Mission d'information sur les enjeux diplomatiques et de souveraineté pour le transport aérien français (Co-rapporteur, since 25 March 2026); Mission d'information sur les enjeux diplomatiques et de souveraineté pour le transport aérien français (Membre, since 25 March 2026).
 
@@ -82,8 +83,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 171 of 292 sitting(s), 2024-07-20 to 2026-11-12.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 8 of 10 sitting(s), 2024-11-20 to 2026-11-10.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 172 of 293 sitting(s), 2024-07-20 to 2026-11-18.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 9 of 11 sitting(s), 2024-11-20 to 2026-11-25.
 - **Commission des affaires culturelles et de l'éducation**: attended 3 of 6 sitting(s), 2024-12-04 to 2026-06-03.
 - **Commission des affaires étrangères**: attended 3 of 3 sitting(s), 2025-10-15 to 2026-03-25.
 - **Groupe d'études à vocation internationale France-Syrie**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-10-07.

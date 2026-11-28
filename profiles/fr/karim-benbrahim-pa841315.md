@@ -16,21 +16,21 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 25 November 2026).
 
 ## Votes on our ground (264)
 
 Recorded positions (264): “contre” 182, “pour” 65, “abstention” 17.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 179, “pour” 58, “abstention” 16; sex-based rights: “pour” 2, “abstention” 1; free speech and civil liberties: “contre” 2, “pour” 1; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 2, “contre” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 247 vote(s): with their party's majority 247, against it 0.
-With us or against us, on the 200 recorded vote(s) with a verdict: with us 16, against us 184 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 212 recorded vote(s) with a verdict: with us 25, against us 187 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -61,7 +61,7 @@ The latest 20:
 
 ## Committees and groups (13)
 
-- **Committees:** **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 July 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Rapporteur thématique, since 7 September 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des affaires économiques (Membre, since 13 November 2026); Commission des affaires européennes (Membre, since 18 June 2026).
+- **Committees:** **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 July 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Rapporteur thématique, since 7 September 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des affaires économiques (Membre, since 24 November 2026); Commission des affaires européennes (Membre, since 18 June 2026).
 - **Cross-party groups:** Attractivité économique et export (Membre, since 27 December 2024); Attractivité économique et export (Secrétaire, since 26 March 2025); Énergies durables et hydrogène (Membre, since 27 December 2024); Énergies durables et hydrogène (Vice-Président, since 5 March 2025); Gens du voyage (Membre, since 27 December 2024); Gestion des déchets, économie circulaire et économie verte (Membre, since 11 February 2025); Gestion des déchets, économie circulaire et économie verte (Secrétaire, since 19 February 2025); Impact des changements climatiques (Membre, since 27 December 2024); Villes et banlieues (Membre, since 27 December 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -80,12 +80,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 129 of 274 sitting(s) (13 excused or with a reason given), 2024-07-20 to 2026-11-04.
-- **Commission des affaires européennes**: attended 21 of 70 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-11-10.
+- **Commission des affaires économiques**: attended 130 of 278 sitting(s) (13 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission des affaires européennes**: attended 21 of 72 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-11-25.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 1 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 12 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 7 of 8 sitting(s), 2024-10-22 to 2026-11-10.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 3 sitting(s), 2025-11-12 to 2026-11-04.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 4 sitting(s), 2025-11-12 to 2026-11-18.
 - **Commission des affaires sociales**: attended 1 of 2 sitting(s), 2024-11-19 to 2026-11-04.
 - **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2024-09-25 to 2024-09-25.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à relancer les investissements dans le secteur de l’hydroélectricité pour contribuer à la transition énergétique**: attended 1 of 1 sitting(s), 2026-06-02 to 2026-06-02.

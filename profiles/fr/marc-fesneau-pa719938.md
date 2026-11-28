@@ -18,22 +18,21 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 ## 5CA placement
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MODEM (first 4 July 2017, last 11 October 2018); DEM (first 4 March 2024, last 4 March 2024); DEM (first 9 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: MODEM (first 4 July 2017, last 11 October 2018); DEM (first 4 March 2024, last 4 March 2024); DEM (first 9 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (109)
 
 Recorded positions (109): “contre” 75, “pour” 31, “abstention” 3.
 By area (every vote): abortion: “contre” 2; assisted dying: “contre” 63, “pour” 24, “abstention” 3; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “contre” 2; marriage and family: “contre” 6, “pour” 2; surrogacy and embryology: “pour” 3, “contre” 1; prostitution and trafficking: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 102 vote(s): with their party's majority 90, against it 12.
-With us or against us, on the 77 recorded vote(s) with a verdict: with us 29, against us 48 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 82 recorded vote(s) with a verdict: with us 32, against us 50 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -108,7 +107,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 2 of 147 sitting(s) (143 excused or with a reason given), 2025-01-29 to 2026-11-10.
+- **Commission des affaires étrangères**: attended 3 of 152 sitting(s) (146 excused or with a reason given), 2025-01-29 to 2026-11-25.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 26 sitting(s) (17 excused or with a reason given), 2024-07-20 to 2025-01-14.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 7 sitting(s) (4 excused or with a reason given), 2024-11-13 to 2026-04-22.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 0 of 4 sitting(s), 2025-05-07 to 2025-10-15.

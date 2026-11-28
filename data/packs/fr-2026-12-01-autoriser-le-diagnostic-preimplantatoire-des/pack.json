@@ -1,7 +1,7 @@
 {
  "cc": "fr",
  "date": "2026-12-01",
- "built": "2026-11-21",
+ "built": "2026-11-28",
  "sample": false,
  "subject": "DLR5L17N55079",
  "title": "Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation",
@@ -10,7 +10,10 @@
   "agenda:RUANR5L17S2027IDS31104PT53673",
   "agenda:RUANR5L17S2027IDS31105PT53679",
   "agenda:RUANR5L17S2027IDS31106PT53684",
-  "agenda:RUANR5L17S2027IDS31107PT53691"
+  "agenda:RUANR5L17S2027IDS31107PT53691",
+  "agenda:RUANR5L17S2027IDS31138PT53805",
+  "agenda:RUANR5L17S2027IDS31139PT53811",
+  "agenda:RUANR5L17S2027IDS31140PT53817"
  ],
  "areas": [
   10
@@ -31,7 +34,10 @@
   "RUANR5L17S2027IDS31104PT53673",
   "RUANR5L17S2027IDS31105PT53679",
   "RUANR5L17S2027IDS31106PT53684",
-  "RUANR5L17S2027IDS31107PT53691"
+  "RUANR5L17S2027IDS31107PT53691",
+  "RUANR5L17S2027IDS31138PT53805",
+  "RUANR5L17S2027IDS31139PT53811",
+  "RUANR5L17S2027IDS31140PT53817"
  ],
  "agenda_state": "collected",
  "confirmed_readings": 0,
@@ -92,8 +98,8 @@
  "speakers": [],
  "attendance": [],
  "auto": {
-  "reason": "plenary_unread",
-  "score": null,
+  "reason": "big",
+  "score": 3,
   "where": "ASSEMBLÉE NATIONALE",
   "matched_by": "DLR5L17N55079"
  }

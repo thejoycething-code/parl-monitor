@@ -21,7 +21,7 @@ Group spells, as the source dates them: RN (8 October 2026 to now).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 8 October 2026, last 9 November 2026).
+- Recorded at votes in the store: RN (first 8 October 2026, last 26 November 2026).
 
 ## Votes on our ground (1)
 
@@ -45,7 +45,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 8 of 14 sitting(s), 2026-10-08 to 2026-10-28.
+- **Commission de la défense nationale et des forces armées**: attended 13 of 19 sitting(s), 2026-10-08 to 2026-11-25.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

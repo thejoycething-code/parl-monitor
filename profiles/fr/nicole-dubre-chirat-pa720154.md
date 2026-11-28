@@ -17,22 +17,25 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-18; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-05; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
+- parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-11-29; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 11 July 2022, last 7 June 2024); EPR (first 9 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 11 July 2022, last 7 June 2024); EPR (first 9 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (1425)
 
 Recorded positions (1425): “contre” 1152, “pour” 264, “abstention” 9.
 By area (every vote): abortion: “contre” 9, “pour” 9; assisted dying: “contre” 1024, “pour” 171, “abstention” 6; conversion practices: “pour” 2; sex-based rights: “pour” 4, “contre” 3; parental rights and education: “pour” 4, “contre” 1; free speech and civil liberties: “contre” 42, “pour” 13, “abstention” 2; religious freedom: “pour” 41, “contre” 37; marriage and family: “pour” 2; surrogacy and embryology: “contre” 38, “pour” 16, “abstention” 1; organ donation: “contre” 2, “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1411 vote(s): with their party's majority 1377, against it 34.
-With us or against us, on the 949 recorded vote(s) with a verdict: with us 90, against us 859 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 1011 recorded vote(s) with a verdict: with us 104, against us 907 (81 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -83,12 +86,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 173 of 231 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des affaires sociales**: attended 177 of 236 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 41 of 44 sitting(s) (1 excused or with a reason given), 2025-07-09 to 2025-12-10.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 19 of 42 sitting(s), 2025-01-16 to 2025-05-28.
 - **Délégation aux droits des enfants**: attended 19 of 38 sitting(s) (4 excused or with a reason given), 2024-10-02 to 2026-11-04.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 0 of 33 sitting(s), 2026-01-06 to 2026-06-02.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 9 of 17 sitting(s), 2026-07-21 to 2026-11-10.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 10 of 22 sitting(s), 2026-07-21 to 2026-11-25.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 7 of 10 sitting(s), 2025-02-05 to 2026-11-04.
 - **Commission des affaires économiques**: attended 4 of 5 sitting(s), 2024-11-27 to 2025-05-16.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 4 sitting(s), 2024-10-23 to 2025-11-26.

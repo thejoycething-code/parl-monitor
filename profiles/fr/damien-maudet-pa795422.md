@@ -18,22 +18,22 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 5 June 2024); LFI-NFP (first 8 October 2024, last 12 November 2026).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 5 June 2024); LFI-NFP (first 8 October 2024, last 26 November 2026).
 
 ## Votes on our ground (241)
 
 Recorded positions (241): “contre” 179, “pour” 55, “abstention” 7.
 By area (every vote): abortion: “pour” 5, “contre” 3; assisted dying: “contre” 169, “pour” 33, “abstention” 7; sex-based rights: “contre” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 2, “pour” 2; religious freedom: “pour” 13, “contre” 2; surrogacy and embryology: “pour” 1; prostitution and trafficking: “contre” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 234 vote(s): with their party's majority 233, against it 1.
-With us or against us, on the 185 recorded vote(s) with a verdict: with us 8, against us 177 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 198 recorded vote(s) with a verdict: with us 14, against us 184 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -64,7 +64,7 @@ The latest 20:
 
 ## Committees and groups (3)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 4 November 2026).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 19 November 2026).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Conseil d'administration de l'Agence nationale de sécurité du médicament et des produits de santé (Membre titulaire, since 6 November 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -85,8 +85,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 71 of 253 sitting(s) (44 excused or with a reason given), 2024-07-20 to 2026-11-12.
-- **Commission des affaires sociales**: attended 50 of 58 sitting(s), 2024-10-16 to 2026-10-16.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 74 of 256 sitting(s) (44 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission des affaires sociales**: attended 51 of 59 sitting(s), 2024-10-16 to 2026-11-18.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 3 of 29 sitting(s), 2025-03-05 to 2025-07-02.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 5 sitting(s) (2 excused or with a reason given), 2024-10-29 to 2026-10-21.
 - **Commission des affaires économiques**: attended 3 of 5 sitting(s), 2024-10-24 to 2025-11-12.

@@ -16,20 +16,20 @@ Group spells, as the source dates them: NI (13 October 2025 to 13 October 2025);
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: UDR (first 16 October 2025, last 4 November 2026).
+- Recorded at votes in the store: UDR (first 16 October 2025, last 26 November 2026).
 
 ## Votes on our ground (242)
 
 Recorded positions (242): “pour” 172, “contre” 64, “abstention” 6.
 By area (every vote): assisted dying: “pour” 169, “contre” 39, “abstention” 5; free speech and civil liberties: “contre” 9, “abstention” 1, “pour” 1; religious freedom: “contre” 15, “pour” 2; surrogacy and embryology: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 235 vote(s): with their party's majority 235, against it 0.
-With us or against us, on the 190 recorded vote(s) with a verdict: with us 180, against us 10 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 200 recorded vote(s) with a verdict: with us 184, against us 16 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -86,7 +86,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 35 of 80 sitting(s) (1 excused or with a reason given), 2025-10-15 to 2026-11-10.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 36 of 83 sitting(s) (1 excused or with a reason given), 2025-10-15 to 2026-11-25.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

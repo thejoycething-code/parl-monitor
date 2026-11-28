@@ -16,22 +16,22 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LFI-NF
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 10 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (389)
 
 Recorded positions (389): “contre” 257, “pour” 127, “abstention” 5.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 250, “pour” 90, “abstention” 5; parental rights and education: “pour” 2; free speech and civil liberties: “contre” 3, “pour” 3; religious freedom: “pour” 13, “contre” 2; marriage and family: “pour” 18, “contre” 1; surrogacy and embryology: “pour” 1; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 384 vote(s): with their party's majority 383, against it 1.
-With us or against us, on the 290 recorded vote(s) with a verdict: with us 13, against us 277 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 299 recorded vote(s) with a verdict: with us 21, against us 278 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (10)
 
-- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission des affaires étrangères (Membre, since 22 October 2026).
+- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission des affaires étrangères (Membre, since 27 November 2026).
 - **Cross-party groups:** Amiante (Membre, since 19 September 2025); Amiante (Secrétaire, since 4 November 2025); Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Membre, since 2 April 2025); Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Vice-Président, since 2 April 2025).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024); Conseil national de la transition écologique (Membre titulaire, since 6 November 2024); Mission d'information sur la géopolitique de l’eau douce au XXIe siècle (Co-rapporteur, since 29 January 2025); Mission d'information sur la géopolitique de l’eau douce au XXIe siècle (Membre, since 29 January 2025).
 
@@ -87,14 +87,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 62 of 167 sitting(s) (61 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des affaires étrangères**: attended 63 of 169 sitting(s) (61 excused or with a reason given), 2024-07-20 to 2026-11-18.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 6 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 20 of 43 sitting(s), 2024-12-19 to 2025-05-28.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 18 sitting(s), 2024-10-03 to 2026-11-10.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 0 of 18 sitting(s), 2025-10-07 to 2025-12-10.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 13 of 16 sitting(s), 2024-10-31 to 2026-10-20.
 - **Commission des affaires sociales**: attended 13 of 14 sitting(s), 2024-11-20 to 2026-06-24.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 7 of 8 sitting(s), 2025-02-12 to 2026-10-21.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 10 sitting(s), 2025-02-12 to 2026-11-25.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 3 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Commission des affaires européennes**: attended 4 of 5 sitting(s), 2025-04-08 to 2026-05-20.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 4 sitting(s), 2024-11-13 to 2025-06-11.

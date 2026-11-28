@@ -18,22 +18,22 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
+- marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 9 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (385)
 
 Recorded positions (385): “pour” 258, “contre” 111, “abstention” 16.
 By area (every vote): abortion: “pour” 4, “abstention” 2, “contre” 2; assisted dying: “pour” 236, “contre” 56, “abstention” 13; free speech and civil liberties: “pour” 4, “contre” 3; religious freedom: “contre” 13, “pour” 2; marriage and family: “contre” 37, “pour” 10; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 369 vote(s): with their party's majority 369, against it 0.
-With us or against us, on the 232 recorded vote(s) with a verdict: with us 228, against us 4 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 248 recorded vote(s) with a verdict: with us 238, against us 10 (27 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -64,7 +64,7 @@ The latest 20:
 
 ## Committees and groups (13)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 20 July 2024)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
+- **Committees:** **Commission des affaires sociales (Membre, since 26 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
 - **Cross-party groups:** **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 28 March 2025)** (on our ground: a study group on Christians in the East or the Holy See); Gens du voyage (Membre, since 28 March 2025); Gestion des déchets, économie circulaire et économie verte (Membre, since 28 March 2025); Maladies rares (Membre, since 28 March 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 28 March 2025); Ruralité (Membre, since 28 March 2025); Santé mentale (Membre, since 22 January 2025); Santé mentale (Vice-Président, since 18 February 2025); Tourisme et patrimoine (Membre, since 22 January 2025); Vigne, vin et œnologie (Membre, since 22 January 2025).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
 
@@ -83,9 +83,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 139 of 239 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des affaires sociales**: attended 140 of 241 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-11-18.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 2 of 52 sitting(s), 2025-06-24 to 2026-02-11.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 5 of 44 sitting(s), 2025-07-09 to 2025-12-10.
+- **Commission de la défense nationale et des forces armées**: attended 1 of 3 sitting(s), 2026-11-24 to 2026-11-25.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 2 sitting(s), 2026-06-16 to 2026-07-07.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-11-26 to 2025-11-26.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à doter la France d’une stratégie nationale de lutte contre les maladies cardio-neuro-vasculaires**: attended 1 of 1 sitting(s), 2026-07-01 to 2026-07-01.

@@ -17,22 +17,22 @@ Group spells, as the source dates them: SRC (12 March 2016 to 24 May 2016); SER 
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 15 July 2020, last 23 February 2022); SOC (first 11 July 2022, last 12 March 2024); SOC-A (first 14 December 2022, last 3 June 2024); SOC (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: SOC (first 15 July 2020, last 23 February 2022); SOC (first 11 July 2022, last 12 March 2024); SOC-A (first 14 December 2022, last 3 June 2024); SOC (first 8 October 2024, last 24 November 2026).
 
 ## Votes on our ground (230)
 
 Recorded positions (230): “contre” 132, “pour” 94, “abstention” 4.
 By area (every vote): abortion: “pour” 9, “contre” 5, “abstention” 1; assisted dying: “contre” 121, “pour” 53; free speech and civil liberties: “abstention” 1, “contre” 1; religious freedom: “pour” 5, “contre” 3, “abstention” 2; marriage and family: “pour” 17; surrogacy and embryology: “pour” 6, “contre” 2; prostitution and trafficking: “pour” 3; organ donation: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 223 vote(s): with their party's majority 223, against it 0.
-With us or against us, on the 125 recorded vote(s) with a verdict: with us 5, against us 120 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 146 recorded vote(s) with a verdict: with us 9, against us 137 (30 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -83,9 +83,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 59 of 253 sitting(s) (71 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires économiques**: attended 60 of 260 sitting(s) (71 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 0 of 54 sitting(s), 2025-06-18 to 2025-11-27.
-- **Délégation aux outre-mer**: attended 4 of 23 sitting(s), 2024-10-02 to 2026-10-29.
+- **Délégation aux outre-mer**: attended 4 of 24 sitting(s), 2024-10-02 to 2026-11-19.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 8 sitting(s) (7 excused or with a reason given), 2024-11-27 to 2026-02-18.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 7 sitting(s), 2025-06-11 to 2026-05-20.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 5 of 6 sitting(s), 2024-11-04 to 2026-10-29.

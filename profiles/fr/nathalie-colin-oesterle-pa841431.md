@@ -16,21 +16,20 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); HOR (1
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 9 October 2024, last 4 November 2026).
+- Recorded at votes in the store: HOR (first 9 October 2024, last 26 November 2026).
 
 ## Votes on our ground (337)
 
 Recorded positions (337): “contre” 158, “pour” 138, “abstention” 41.
 By area (every vote): abortion: “abstention” 1, “contre” 1; assisted dying: “contre” 144, “pour” 132, “abstention” 40; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 3, “contre” 2; religious freedom: “contre” 10; marriage and family: “contre” 1, “pour” 1; prostitution and trafficking: “pour” 1; organ donation: “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 282 vote(s): with their party's majority 237, against it 45.
-With us or against us, on the 209 recorded vote(s) with a verdict: with us 141, against us 68 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 236 recorded vote(s) with a verdict: with us 147, against us 89 (39 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -59,9 +58,9 @@ The latest 20:
 
 317 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (8)
+## Committees and groups (9)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 20 July 2024)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Rapporteur, since 23 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des affaires européennes (Membre, since 20 September 2024).
+- **Committees:** **Commission des affaires sociales (Membre, since 20 July 2024)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relatif à la protection des enfants (Membre titulaire, since 26 November 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Rapporteur, since 23 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des affaires européennes (Membre, since 20 September 2024).
 - **Delegations:** **Délégation aux droits des enfants (Membre, since 4 October 2024)** (on our ground: the children's rights delegation).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Mission d'information sur la santé mentale des mineurs (Co-rapporteur, since 15 January 2025); Mission d'information sur la santé mentale des mineurs (Membre, since 15 January 2025).
 
@@ -83,8 +82,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 137 of 239 sitting(s), 2024-07-20 to 2026-11-10.
-- **Commission des affaires européennes**: attended 11 of 78 sitting(s) (7 excused or with a reason given), 2024-10-02 to 2026-11-10.
+- **Commission des affaires sociales**: attended 139 of 244 sitting(s), 2024-07-20 to 2026-11-25.
+- **Commission des affaires européennes**: attended 11 of 80 sitting(s) (7 excused or with a reason given), 2024-10-02 to 2026-11-25.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 3 of 49 sitting(s) (1 excused or with a reason given), 2024-10-22 to 2025-04-02.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 7 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Délégation aux droits des enfants**: attended 11 of 37 sitting(s) (8 excused or with a reason given), 2024-10-15 to 2026-11-04.

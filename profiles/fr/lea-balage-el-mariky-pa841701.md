@@ -16,22 +16,23 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-06; weak (automatic verdict, not signed off)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (343)
 
 Recorded positions (343): “contre” 241, “pour” 101, “abstention” 1.
 By area (every vote): assisted dying: “contre” 234, “pour” 52; free speech and civil liberties: “contre” 2, “abstention” 1, “pour” 1; religious freedom: “pour” 12, “contre” 2; marriage and family: “pour” 35, “contre” 3; prostitution and trafficking: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 331 vote(s): with their party's majority 330, against it 1.
-With us or against us, on the 266 recorded vote(s) with a verdict: with us 16, against us 250 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 274 recorded vote(s) with a verdict: with us 21, against us 253 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -62,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (10)
 
-- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 14 November 2026).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 26 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
 - **Cross-party groups:** **Discriminations et LGBTQI-phobies (Membre, since 20 January 2025)** (on our ground: the study group on LGBTQI discrimination); **Racisme et discriminations raciales ou religieuses (Membre, since 5 February 2025)** (on our ground: the study group on racial and religious discrimination); Antisémitisme (Membre, since 20 January 2025); Conditions d’accueil des migrants et mineurs non accompagnés (Membre, since 20 January 2025); Conditions d’accueil des migrants et mineurs non accompagnés (Vice-Président, since 18 February 2025); Groupe d’études à vocation internationale Corée du Nord (Membre, since 20 February 2025); Ouïghours (Membre, since 5 February 2025); Vie associative, éducation populaire et bénévolat (Membre, since 5 February 2025).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
 
@@ -90,19 +91,19 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 108 of 188 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 111 of 194 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-23.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 8 of 43 sitting(s), 2024-12-19 to 2025-05-28.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 5 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 2 of 20 sitting(s) (1 excused or with a reason given), 2025-07-02 to 2025-12-10.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 6 sitting(s), 2024-11-06 to 2026-10-26.
+- **Commission des affaires sociales**: attended 2 of 4 sitting(s) (1 excused or with a reason given), 2025-07-02 to 2026-11-25.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 3 sitting(s), 2025-06-18 to 2026-01-28.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 3 sitting(s) (1 excused or with a reason given), 2026-06-24 to 2026-07-08.
-- **Commission des affaires sociales**: attended 0 of 2 sitting(s) (1 excused or with a reason given), 2025-07-02 to 2026-05-06.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 1 sitting(s), 2025-11-03 to 2025-11-03.
+- **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2026-11-24 to 2026-11-24.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 1 of 1 sitting(s), 2025-06-10 to 2025-06-10.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer la sécurité, la rétention administrative et la prévention des risques d'attentat**: attended 1 of 1 sitting(s), 2026-06-04 to 2026-06-04.
-- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de programmation pour la refondation de Mayotte**: attended 1 of 1 sitting(s), 2025-07-08 to 2025-07-08.
-- 2 more body(ies) in the store.
+- 3 more body(ies) in the store.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -18,21 +18,21 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); SOC (
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 17 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-02-25; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 12 July 2022, last 12 March 2024); SOC-A (first 20 October 2023, last 6 June 2024); SOC (first 8 October 2024, last 21 July 2026); NI (first 8 October 2026, last 12 November 2026).
+- Recorded at votes in the store: SOC (first 12 July 2022, last 12 March 2024); SOC-A (first 20 October 2023, last 6 June 2024); SOC (first 8 October 2024, last 21 July 2026); NI (first 8 October 2026, last 26 November 2026).
 
 ## Votes on our ground (35)
 
 Recorded positions (35): “pour” 18, “contre” 14, “abstention” 3.
 By area (every vote): abortion: “pour” 3, “contre” 2; assisted dying: “pour” 9, “contre” 4, “abstention” 3; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 3, “pour” 1; marriage and family: “contre” 4, “pour” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 32 vote(s): with their party's majority 32, against it 0.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 3, against us 4 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 14 recorded vote(s) with a verdict: with us 6, against us 8 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -51,8 +51,8 @@ The latest 20:
 | 5 Jun 2025 | contre | SOC (at the vote) | [l'amendement n° 19 de M. Vermorel-Marques après l'article 1er bis de la proposition de loi visant à accorder le versement des allocations f…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2271) | marriage and family, tier 2 |
 | 5 Jun 2025 | pour | SOC (at the vote) | [l'article 1er bis de la proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant (première lectur…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2270) | marriage and family, tier 2 |
 | 5 Jun 2025 | contre | SOC (at the vote) | [l'amendement n° 46 de M. Michoux à l'article 1er bis de la proposition de loi visant à accorder le versement des allocations familiales dès…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2269) | marriage and family, tier 2 |
-| 5 Jun 2025 | contre | SOC (at the vote) | [l'amendement n° 44 de Mme Ranc à l'article premier de la proposition de loi visant à accorder le versement des allocations familiales dès l…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2265) | marriage and family, tier 2 |
-| 5 Jun 2025 | contre | SOC (at the vote) | [l'amendement n° 43 de Mme Ranc à l'article premier de la proposition de loi visant à accorder le versement des allocations familiales dès l…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2264) | marriage and family, tier 2 |
+| 5 Jun 2025 | contre | SOC (at the vote) | [l'amendement n° 44 de Mme Ranc à l'article premier de la proposition de loi visant à accorder le versement des allocations familiales dès l…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2265) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
+| 5 Jun 2025 | contre | SOC (at the vote) | [l'amendement n° 43 de Mme Ranc à l'article premier de la proposition de loi visant à accorder le versement des allocations familiales dès l…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2264) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 5 Jun 2025 | pour | SOC (at the vote) | [l'amendement n° 26 de M. Bénard à l'article premier de la proposition de loi visant à accorder le versement des allocations familiales dès…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2263) | marriage and family, tier 2 |
 | 27 May 2025 | pour | SOC (at the vote) | [l’ensemble de la proposition de loi relative au droit à l’aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/2107) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 May 2025 | pour | SOC (at the vote) | [l’ensemble de la proposition de loi visant à garantir l'égal accès de tous à l’accompagnement et aux soins palliatifs (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2106) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
@@ -91,7 +91,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 125 of 310 sitting(s), 2024-07-20 to 2026-11-12.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 127 of 314 sitting(s), 2024-07-20 to 2026-11-25.
 - **Commission des affaires économiques**: attended 5 of 8 sitting(s), 2024-11-19 to 2025-07-02.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 3 sitting(s), 2026-09-30 to 2026-09-30.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-07-02 to 2025-07-02.

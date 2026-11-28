@@ -17,21 +17,22 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 11 July 2022, last 5 June 2024); EPR (first 15 October 2024, last 21 July 2026); PO0 (first 2 December 2024, last 2 December 2024); HOR (first 6 October 2026, last 10 November 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 11 July 2022, last 5 June 2024); EPR (first 15 October 2024, last 21 July 2026); PO0 (first 2 December 2024, last 2 December 2024); HOR (first 6 October 2026, last 25 November 2026).
 
 ## Votes on our ground (496)
 
 Recorded positions (496): “contre” 393, “pour” 103.
 By area (every vote): abortion: “pour” 13, “contre” 9; assisted dying: “contre” 339, “pour” 59; conversion practices: “pour” 1; sex-based rights: “pour” 2; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 4, “pour” 4; religious freedom: “pour” 9, “contre” 3; marriage and family: “contre” 29, “pour” 1; surrogacy and embryology: “pour” 12, “contre” 10; prostitution and trafficking: “pour” 1; organ donation: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 495 vote(s): with their party's majority 488, against it 7.
-With us or against us, on the 351 recorded vote(s) with a verdict: with us 44, against us 307 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 377 recorded vote(s) with a verdict: with us 45, against us 332 (31 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -60,10 +61,10 @@ The latest 20:
 
 476 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (9)
+## Committees and groups (8)
 
 - **Committees:** **Commission des affaires sociales (Membre, since 1 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
-- **Cross-party groups:** Autisme (Membre, since 16 January 2025); Handicap et inclusion (Co-Président, since 28 January 2025); Handicap et inclusion (Membre, since 16 January 2025); Insertion professionnelle des jeunes (Membre, since 16 January 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 16 January 2025).
+- **Cross-party groups:** Autisme (Membre, since 16 January 2025); Handicap et inclusion (Membre, since 16 January 2025); Insertion professionnelle des jeunes (Membre, since 16 January 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 16 January 2025).
 - **Delegations:** **Délégation aux droits des enfants (Membre, since 20 September 2024)** (on our ground: the children's rights delegation).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024).
 
@@ -86,7 +87,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 116 of 214 sitting(s), 2024-07-20 to 2026-11-10.
+- **Commission des affaires sociales**: attended 119 of 219 sitting(s), 2024-07-20 to 2026-11-25.
 - **Délégation aux droits des enfants**: attended 9 of 38 sitting(s) (4 excused or with a reason given), 2024-10-02 to 2026-11-04.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 10 of 27 sitting(s), 2024-10-31 to 2025-04-01.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 2 of 10 sitting(s), 2026-06-17 to 2026-07-22.

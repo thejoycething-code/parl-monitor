@@ -17,19 +17,21 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MODEM (first 4 July 2017, last 18 June 2020); DEM (first 5 October 2020, last 3 February 2022); DEM (first 18 July 2022, last 17 May 2024); DEM (first 22 October 2024, last 12 November 2026).
+- Recorded at votes in the store: MODEM (first 4 July 2017, last 18 June 2020); DEM (first 5 October 2020, last 3 February 2022); DEM (first 18 July 2022, last 17 May 2024); DEM (first 22 October 2024, last 24 November 2026).
 
 ## Votes on our ground (30)
 
 Recorded positions (30): “pour” 16, “contre” 14.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 14, “pour” 9; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 2; religious freedom: “pour” 2; surrogacy and embryology: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 30 vote(s): with their party's majority 29, against it 1.
-With us or against us, on the 19 recorded vote(s) with a verdict: with us 4, against us 15 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 21 recorded vote(s) with a verdict: with us 4, against us 17 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -82,9 +84,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 49 of 253 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des affaires économiques**: attended 50 of 260 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission des affaires sociales**: attended 1 of 6 sitting(s), 2026-04-08 to 2026-11-04.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 4 sitting(s), 2025-07-09 to 2025-10-22.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 5 sitting(s), 2025-07-09 to 2026-11-25.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 3 of 4 sitting(s), 2024-12-11 to 2026-09-23.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 2 sitting(s), 2025-10-21 to 2025-10-21.
 - **Commission des affaires étrangères**: attended 2 of 2 sitting(s), 2026-05-06 to 2026-05-06.

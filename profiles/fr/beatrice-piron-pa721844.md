@@ -17,22 +17,26 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- parental rights and education (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-02-22; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 7 June 2024); HOR (first 15 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 7 June 2024); HOR (first 15 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (627)
 
 Recorded positions (627): “contre” 440, “pour” 167, “abstention” 20.
 By area (every vote): abortion: “contre” 5, “pour” 4, “abstention” 2; assisted dying: “contre” 333, “pour” 72, “abstention” 13; conversion practices: “pour” 3; sex-based rights: “contre” 7, “pour” 7; parental rights and education: “pour” 4, “contre” 1; free speech and civil liberties: “contre” 32, “pour” 12, “abstention” 1; religious freedom: “pour” 40, “contre” 27; marriage and family: “contre” 6, “pour” 6, “abstention” 2; surrogacy and embryology: “contre” 30, “pour” 16, “abstention” 2; prostitution and trafficking: “pour” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 579 vote(s): with their party's majority 542, against it 37.
-With us or against us, on the 328 recorded vote(s) with a verdict: with us 43, against us 285 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 360 recorded vote(s) with a verdict: with us 53, against us 307 (40 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -87,15 +91,15 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 109 of 215 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des affaires culturelles et de l'éducation**: attended 109 of 218 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 4 of 64 sitting(s), 2025-11-12 to 2026-04-27.
 - **Délégation aux droits des enfants**: attended 26 of 38 sitting(s) (10 excused or with a reason given), 2024-10-02 to 2026-11-04.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 2 of 27 sitting(s), 2024-10-31 to 2025-04-01.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 7 of 26 sitting(s), 2025-11-17 to 2026-02-11.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 3 of 12 sitting(s), 2026-10-06 to 2026-11-25.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 10 of 10 sitting(s), 2024-10-16 to 2025-11-07.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 6 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 3 of 6 sitting(s), 2026-10-06 to 2026-11-04.
 - **Commission des affaires sociales**: attended 5 of 5 sitting(s), 2025-10-29 to 2026-10-07.
 - **Commission des affaires économiques**: attended 3 of 3 sitting(s), 2025-03-12 to 2026-05-05.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.

@@ -17,20 +17,20 @@ Group spells, as the source dates them: NI (20 June 2007 to 26 June 2007); S.R.C
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SRC (first 22 November 2012, last 6 October 2015); SOC (first 8 October 2024, last 3 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: SRC (first 22 November 2012, last 6 October 2015); SOC (first 8 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (560)
 
 Recorded positions (560): “contre” 444, “pour” 104, “abstention” 12.
 By area (every vote): assisted dying: “contre” 444, “pour” 101, “abstention” 11; free speech and civil liberties: “pour” 1; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 2; organ donation: “contre” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 548 vote(s): with their party's majority 541, against it 7.
-With us or against us, on the 491 recorded vote(s) with a verdict: with us 26, against us 465 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 512 recorded vote(s) with a verdict: with us 41, against us 471 (30 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -106,12 +106,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 117 of 182 sitting(s) (24 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des affaires étrangères**: attended 121 of 187 sitting(s) (24 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 2 of 43 sitting(s) (3 excused or with a reason given), 2024-12-19 to 2025-05-28.
 - **Commission des affaires économiques**: attended 10 of 12 sitting(s), 2025-02-18 to 2026-09-30.
 - **Commission de la défense nationale et des forces armées**: attended 3 of 3 sitting(s), 2025-02-18 to 2026-09-30.
+- **Commission des affaires européennes**: attended 3 of 3 sitting(s), 2025-02-05 to 2026-11-25.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 3 sitting(s), 2026-05-12 to 2026-10-21.
-- **Commission des affaires européennes**: attended 2 of 2 sitting(s), 2025-02-05 to 2025-04-09.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2025-10-15 to 2025-10-15.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 1 sitting(s), 2026-04-28 to 2026-04-28.
 

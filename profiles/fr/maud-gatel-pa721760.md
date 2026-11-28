@@ -16,7 +16,11 @@ Group spells, as the source dates them: NI (13 January 2021 to 14 January 2021);
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-04-08; weak (automatic verdict, not signed off)).
+- conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-06-28; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -27,6 +31,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (108): “contre” 57, “pour” 38, “abstention” 13.
 By area (every vote): abortion: “pour” 4, “contre” 2; assisted dying: “contre” 53, “pour” 23, “abstention” 13; conversion practices: “pour” 1; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 2; religious freedom: “contre” 1, “pour” 1; surrogacy and embryology: “pour” 1; organ donation: “pour” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 93 vote(s): with their party's majority 80, against it 13.
+With us or against us, on the 12 recorded vote(s) with a verdict: with us 1, against us 11 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

@@ -16,7 +16,10 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -27,6 +30,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (119): “pour” 57, “contre” 52, “abstention” 10.
 By area (every vote): abortion: “pour” 3, “contre” 2, “abstention” 1; assisted dying: “pour” 24, “contre” 17, “abstention” 4; conversion practices: “pour” 1; sex-based rights: “pour” 3; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 2, “pour” 1; religious freedom: “contre” 9, “pour” 5, “abstention” 4; surrogacy and embryology: “pour” 19, “contre” 16, “abstention” 1; organ donation: “contre” 6.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 103 vote(s): with their party's majority 97, against it 6.
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 7, against us 4 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

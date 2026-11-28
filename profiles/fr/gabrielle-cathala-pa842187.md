@@ -17,24 +17,25 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LFI-NF
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
-- parental rights and education (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 weeks ago; thin (only 1 evidence item on record)).
-- prostitution and trafficking (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; consistent (2 items)).
+- parental rights and education (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 weeks ago; consistent (2 items)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 weeks ago; consistent (2 items)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 7 rest on speech readings.
+- sex-based rights (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 13 months ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 3 of these 8 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (405)
 
 Recorded positions (405): “contre” 261, “pour” 138, “abstention” 6.
 By area (every vote): abortion: “pour” 4; assisted dying: “contre” 239, “pour” 70, “abstention” 2; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 21, “contre” 16, “abstention” 3; religious freedom: “pour” 14, “contre” 2; marriage and family: “pour” 24, “contre” 3; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 3, “abstention” 1, “contre” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 399 vote(s): with their party's majority 397, against it 2.
-With us or against us, on the 276 recorded vote(s) with a verdict: with us 22, against us 254 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 285 recorded vote(s) with a verdict: with us 27, against us 258 (23 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -70,9 +71,9 @@ The latest 20:
 | 20 Nov 2025 | [Les défaillances de l’État dans la lutte contre les féminicides et les liens entre les féminicides et la domination patriarcale en vue d’en…](https://www.assemblee-nationale.fr/dyn/17/dossiers/defaillances_etat_dans_lutte_contre_feminicides_et_liens_entre_feminicides_et_domination_patriarcale_finir_avec_crimes_17e) | DLR5L17N53200 | first author (initiator of the dossier) | sex-based rights |
 | 19 Jun 2025 | [Les défaillances de l’Etat dans la lutte contre les féminicides et les liens entre les féminicides et la domination patriarcale en vue d’en…](https://www.assemblee-nationale.fr/dyn/17/dossiers/defaillances_etat_lutte_feminicides_liens_feminicides_domination_patriarcale) | DLR5L17N52349 | first author (initiator of the dossier) | sex-based rights |
 
-## Committees and groups (18)
+## Committees and groups (19)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 10 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 July 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 27 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relatif à la protection des enfants (Membre suppléant, since 26 November 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 July 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection).
 - **Cross-party groups:** **Discriminations et LGBTQI-phobies (Membre, since 23 January 2025)** (on our ground: the study group on LGBTQI discrimination); Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Membre, since 23 January 2025); Condition et bien-être des animaux (Membre, since 23 January 2025); Conditions d’accueil des migrants et mineurs non accompagnés (Membre, since 23 January 2025); Économie sociale et solidaire et responsabilité sociétale des entreprises (Membre, since 23 January 2025); Forêt et filière bois (Membre, since 23 January 2025); Prisons et conditions carcérales (Membre, since 23 January 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 23 January 2025); Thermalisme (Membre, since 16 April 2025).
 - **Delegations:** **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes (Membre, since 15 October 2024)** (on our ground: the women's rights delegation); Délégation française à l'Assemblée parlementaire du Conseil de l'Europe (Membre suppléant, since 15 October 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025).
 - **Other bodies:** Conseil d'orientation des retraites (Membre titulaire, since 6 November 2024); Mission d’information commune sur les suites à donner à l’affaire Le Scouarnec (Membre, since 8 April 2026); Mission d’information commune sur les suites à donner à l’affaire Le Scouarnec (Rapporteur, since 8 April 2026).
@@ -93,15 +94,15 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 110 of 188 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 114 of 195 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-24.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 10 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 4 of 52 sitting(s), 2025-06-24 to 2026-02-11.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 15 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 16 of 43 sitting(s), 2024-10-23 to 2026-10-27.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 19 of 26 sitting(s), 2024-10-17 to 2026-10-23.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 16 of 20 sitting(s), 2026-09-07 to 2026-10-01.
+- **Commission des affaires sociales**: attended 7 of 11 sitting(s), 2024-10-23 to 2026-11-25.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 6 of 10 sitting(s), 2026-06-23 to 2026-07-15.
-- **Commission des affaires sociales**: attended 5 of 9 sitting(s), 2024-10-23 to 2026-10-21.
 - **Commission des affaires économiques**: attended 4 of 6 sitting(s), 2025-04-09 to 2026-11-09.
 - **Commission des affaires étrangères**: attended 3 of 6 sitting(s), 2025-04-02 to 2025-11-05.
 - **Délégation aux droits des enfants**: attended 3 of 3 sitting(s), 2025-05-07 to 2026-06-23.

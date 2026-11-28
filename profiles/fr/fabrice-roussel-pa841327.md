@@ -17,20 +17,20 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-07; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 29 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 24 November 2026).
 
 ## Votes on our ground (345)
 
 Recorded positions (345): “contre” 260, “pour” 67, “abstention” 18.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 258, “pour” 63, “abstention” 17; sex-based rights: “pour” 2; free speech and civil liberties: “contre” 2, “abstention” 1; marriage and family: “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 327 vote(s): with their party's majority 325, against it 2.
-With us or against us, on the 282 recorded vote(s) with a verdict: with us 19, against us 263 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 299 recorded vote(s) with a verdict: with us 30, against us 269 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -110,7 +110,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 87 of 129 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 90 of 132 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission des affaires économiques**: attended 19 of 33 sitting(s), 2024-10-09 to 2026-11-09.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 16 of 17 sitting(s), 2024-10-31 to 2026-10-22.
 - **Commission des affaires sociales**: attended 4 of 5 sitting(s), 2024-11-20 to 2026-06-10.

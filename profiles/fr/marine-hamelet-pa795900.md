@@ -17,21 +17,24 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-24; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
+- marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- religious freedom (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 7 months ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 7 June 2024); RN (first 9 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 16 April 2026).
+- Recorded at votes in the store: RN (first 11 July 2022, last 7 June 2024); RN (first 9 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 16 April 2026).
 
 ## Votes on our ground (1225)
 
 Recorded positions (1225): “pour” 900, “contre” 282, “abstention” 43.
 By area (every vote): abortion: “pour” 3, “abstention” 2, “contre” 2; assisted dying: “pour” 870, “contre” 216, “abstention” 35; sex-based rights: “abstention” 2, “contre” 1; free speech and civil liberties: “contre” 19, “pour” 18, “abstention” 3; religious freedom: “contre” 14, “pour” 2; marriage and family: “contre” 29, “pour” 2; surrogacy and embryology: “pour” 3, “abstention” 1; prostitution and trafficking: “pour” 3, “contre” 1; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1182 vote(s): with their party's majority 1173, against it 9.
-With us or against us, on the 859 recorded vote(s) with a verdict: with us 832, against us 27 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 896 recorded vote(s) with a verdict: with us 856, against us 40 (54 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -66,9 +69,9 @@ The latest 20:
 |---|---|---|---|---|
 | 4 Feb 2026 | [Renforcer le droit des parents dans les procédures relatives à une mesure d’assistance éducative](https://www.assemblee-nationale.fr/dyn/17/dossiers/renforcer_droit_parents_procedures_mesure_assistance_educative_17e) | DLR5L17N53708 | first author (initiator of the dossier) | parental rights and education |
 
-## Committees and groups (21)
+## Committees and groups (22)
 
-- **Committees:** **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des affaires étrangères (Membre, since 13 February 2026).
+- **Committees:** **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relatif à la protection des enfants (Membre titulaire, since 26 November 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des affaires étrangères (Membre, since 13 February 2026).
 - **Cross-party groups:** Autisme (Membre, since 8 January 2025); Cancer (Membre, since 8 January 2025); Chasse et pêche (Membre, since 8 January 2025); Conditions d’accueil des migrants et mineurs non accompagnés (Membre, since 8 January 2025); Déserts médicaux et accès aux soins (Membre, since 8 January 2025); Francophonie (Membre, since 8 January 2025); Gens du voyage (Membre, since 8 January 2025); Handicap et inclusion (Membre, since 8 January 2025); Industries de défense (Membre, since 8 January 2025); Polices municipales (Membre, since 8 January 2025); Prisons et conditions carcérales (Membre, since 8 January 2025); Ruralité (Membre, since 21 January 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 8 January 2025); Sécurité privée (Membre, since 8 January 2025); Vigne, vin et œnologie (Membre, since 8 January 2025).
 - **Delegations:** **Délégation aux droits des enfants (Membre, since 6 May 2025)** (on our ground: the children's rights delegation); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 7 November 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre du Bureau, since 6 March 2025).
 - **Other bodies:** Conseil d'administration de l'Agence française de développement (Membre suppléant, since 6 November 2024).
@@ -95,7 +98,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 86 of 176 sitting(s) (46 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des affaires étrangères**: attended 87 of 181 sitting(s) (49 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 20 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Commission des affaires sociales**: attended 20 of 32 sitting(s) (1 excused or with a reason given), 2025-04-01 to 2026-04-02.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 14 of 27 sitting(s), 2024-10-31 to 2025-04-01.

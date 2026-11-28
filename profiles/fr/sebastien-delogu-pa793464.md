@@ -17,21 +17,22 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 14 May 2024); LFI-NFP (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 14 May 2024); LFI-NFP (first 8 October 2024, last 24 November 2026).
 
 ## Votes on our ground (191)
 
 Recorded positions (191): “contre” 146, “pour” 40, “abstention” 5.
 By area (every vote): abortion: “pour” 2, “contre” 1; assisted dying: “contre” 139, “pour” 26, “abstention” 4; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 2; religious freedom: “pour” 8, “contre” 2; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 2, “abstention” 1, “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 186 vote(s): with their party's majority 186, against it 0.
-With us or against us, on the 160 recorded vote(s) with a verdict: with us 4, against us 156 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 163 recorded vote(s) with a verdict: with us 4, against us 159 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -62,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (2)
 
-- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 22 October 2026).
+- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 27 November 2026).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -89,14 +90,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 34 of 136 sitting(s), 2024-07-20 to 2026-10-14.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 13 of 73 sitting(s) (6 excused or with a reason given), 2025-09-24 to 2026-11-10.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 34 of 137 sitting(s), 2024-07-20 to 2026-11-18.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 13 of 74 sitting(s) (6 excused or with a reason given), 2025-09-24 to 2026-11-24.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 9 sitting(s), 2024-11-20 to 2025-03-07.
 - **Commission des affaires économiques**: attended 1 of 5 sitting(s), 2025-01-29 to 2026-10-13.
 - **Commission des affaires sociales**: attended 3 of 4 sitting(s), 2024-09-18 to 2025-03-05.
+- **Commission des affaires étrangères**: attended 0 of 4 sitting(s), 2026-10-21 to 2026-11-25.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 2 sitting(s) (1 excused or with a reason given), 2024-09-25 to 2024-09-25.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 1 sitting(s), 2024-10-29 to 2024-10-29.
-- **Commission des affaires étrangères**: attended 0 of 1 sitting(s), 2026-10-21 to 2026-10-21.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 1 of 1 sitting(s), 2025-06-10 to 2025-06-10.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

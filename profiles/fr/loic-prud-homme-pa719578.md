@@ -17,19 +17,21 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); FI (2
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: FI (first 4 July 2017, last 3 February 2022); LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 13 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: FI (first 4 July 2017, last 3 February 2022); LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 17 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (224)
 
 Recorded positions (224): “contre” 154, “pour” 65, “abstention” 5.
 By area (every vote): abortion: “pour” 8, “contre” 4; assisted dying: “contre” 147, “pour” 49, “abstention” 2; sex-based rights: “abstention” 1, “pour” 1; parental rights and education: “abstention” 1; free speech and civil liberties: “contre” 3; religious freedom: “pour” 3, “contre” 1; surrogacy and embryology: “pour” 4, “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 218 vote(s): with their party's majority 217, against it 1.
-With us or against us, on the 171 recorded vote(s) with a verdict: with us 11, against us 160 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 189 recorded vote(s) with a verdict: with us 15, against us 174 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -60,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (4)
 
-- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 4 February 2026).
+- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 19 November 2026).
 - **Cross-party groups:** Condition et bien-être des animaux (Membre, since 28 January 2025); Grande distribution et grande consommation (Membre, since 28 January 2025).
 - **Other bodies:** Commission nationale de la déontologie et des alertes en matière de santé publique et d'environnement (Membre titulaire, since 6 November 2024).
 
@@ -80,8 +82,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 54 of 122 sitting(s) (20 excused or with a reason given), 2024-07-20 to 2026-11-10.
-- **Commission des affaires économiques**: attended 14 of 27 sitting(s) (1 excused or with a reason given), 2024-11-27 to 2025-11-26.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 54 of 124 sitting(s) (20 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission des affaires économiques**: attended 14 of 30 sitting(s) (1 excused or with a reason given), 2024-11-27 to 2026-11-18.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 8 sitting(s) (1 excused or with a reason given), 2024-11-27 to 2025-12-03.
 - **Commission des affaires sociales**: attended 1 of 1 sitting(s), 2026-02-03 to 2026-02-03.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-05-20 to 2026-05-20.

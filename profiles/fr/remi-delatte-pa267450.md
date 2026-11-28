@@ -16,7 +16,9 @@ Group spells, as the source dates them: NI (20 June 2007 to 26 June 2007); UMP (
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-11-30; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -27,12 +29,13 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (16): “pour” 9, “contre” 6, “abstention” 1.
 By area (every vote): abortion: “contre” 1; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “pour” 2, “contre” 1; surrogacy and embryology: “pour” 5, “contre” 3, “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 15 vote(s): with their party's majority 15, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 30 Nov 2021 | contre | LR (at the vote) | [l'article premier de la proposition de loi visant à renforcer le droit à l'avortement (deuxième lecture).; on: Renforcement du droit à l'av…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4199) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 30 Nov 2021 | contre | LR (at the vote) | [l'article premier de la proposition de loi visant à renforcer le droit à l'avortement (deuxième lecture).; on: Renforcement du droit à l'av…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4199) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 29 Jun 2021 | contre | LR (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 16 Feb 2021 | contre | LR (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
 | 10 Feb 2021 | pour | LR (at the vote) | [l'article 16 ter du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3381) · bill's areas | religious freedom |
@@ -42,7 +45,7 @@ Every vote:
 | 28 Jul 2020 | pour | LR (at the vote) | [l'amendement de suppression n° 27 de M. Breton et les amendements identiques suivants à l'article premier du projet de loi relatif à la bio…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2820) · their vote meant: to adopt amendment 27 (to delete the provision) to the text “l'amendement de suppression n° 27 de M. Breton et les amendements identiques suivants à…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 28 Jul 2020 | pour | LR (at the vote) | [l'amendement n° 339 de Mme Genevard et les amendements identiques suivants à l'article premier A du projet de loi relatif à la bioéthique (…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2819) · their vote meant: to adopt amendment 339 to the text “l'amendement n° 339 de Mme Genevard et les amendements identiques suivants à l'article…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 28 Jul 2020 | pour | LR (at the vote) | [l'amendement n° 1398 de M. Le Fur à l'article premier A du projet de loi relatif à la bioéthique (deuxième lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2818) · their vote meant: to adopt amendment 1398 to the text “l'amendement n° 1398 de M. Le Fur à l'article premier A du projet de loi relatif à la…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
-| 13 May 2020 | contre | LR (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 13 May 2020 | contre | LR (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 15 Oct 2019 | pour | LR (at the vote) | [l'ensemble de la proposition de loi visant à agir contre les violences au sein de la famille (première lecture).; on: Violences au sein de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2147) · bill's areas | sex-based rights |
 | 15 Oct 2019 | contre | LR (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2146) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 2 Oct 2019 | pour | LR (at the vote) | [l'amendement n° 2322 de M. Lachaud à l'article 3 du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2106) · their vote meant: to adopt amendment 2322 to the text “l'amendement n° 2322 de M. Lachaud à l'article 3 du projet de loi relatif à la bioéthique…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |

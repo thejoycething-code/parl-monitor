@@ -17,21 +17,21 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 7 January 2020); NI (first 19 March 2020, last 15 May 2020); EDS (first 26 May 2020, last 30 July 2020); DEM (first 5 October 2020, last 10 February 2022); DEM (first 11 July 2022, last 7 June 2024); DEM (first 9 October 2024, last 12 November 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 7 January 2020); NI (first 19 March 2020, last 15 May 2020); EDS (first 26 May 2020, last 30 July 2020); DEM (first 5 October 2020, last 10 February 2022); DEM (first 11 July 2022, last 7 June 2024); DEM (first 9 October 2024, last 26 November 2026).
 
 ## Votes on our ground (240)
 
 Recorded positions (240): “contre” 137, “pour” 82, “abstention” 21.
 By area (every vote): abortion: “pour” 4, “contre” 3; assisted dying: “contre” 118, “pour” 53, “abstention” 20; sex-based rights: “pour” 1; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 3, “abstention” 1; religious freedom: “pour” 17, “contre” 12; marriage and family: “contre” 1; surrogacy and embryology: “pour” 3, “contre” 2; prostitution and trafficking: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 213 vote(s): with their party's majority 200, against it 13.
-With us or against us, on the 105 recorded vote(s) with a verdict: with us 37, against us 68 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 127 recorded vote(s) with a verdict: with us 38, against us 89 (31 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -92,8 +92,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 101 of 180 sitting(s) (23 excused or with a reason given), 2024-07-20 to 2026-10-28.
-- **Commission des affaires européennes**: attended 20 of 76 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-11-10.
+- **Commission de la défense nationale et des forces armées**: attended 104 of 185 sitting(s) (23 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission des affaires européennes**: attended 20 of 78 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-11-25.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 12 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 5 of 6 sitting(s), 2025-04-02 to 2026-05-20.
 - **Commission des affaires étrangères**: attended 4 of 4 sitting(s), 2025-02-18 to 2026-09-30.

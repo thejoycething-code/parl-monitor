@@ -16,20 +16,22 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 2 years ago; thin (only 1 evidence item on record)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- parental rights and education (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 2 years ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 3 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (116)
 
 Recorded positions (116): “contre” 62, “pour” 54.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 60, “pour” 33; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 2, “contre” 1; marriage and family: “pour” 16; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 116 vote(s): with their party's majority 114, against it 2.
-With us or against us, on the 72 recorded vote(s) with a verdict: with us 12, against us 60 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 79 recorded vote(s) with a verdict: with us 17, against us 62 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -60,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (8)
 
-- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission de la défense nationale et des forces armées (Membre, since 11 November 2026); Commission spéciale chargée de vérifier et d'apurer les comptes (Membre, since 9 October 2026).
+- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission de la défense nationale et des forces armées (Membre, since 26 November 2026); Commission spéciale chargée de vérifier et d'apurer les comptes (Membre, since 9 October 2026).
 - **Cross-party groups:** Énergies durables et hydrogène (Membre, since 23 January 2025); Énergies durables et hydrogène (Président, since 28 January 2025); Langues et cultures régionales (Membre, since 29 January 2025).
 - **Delegations:** Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024).
@@ -88,10 +90,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 78 of 173 sitting(s) (37 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission de la défense nationale et des forces armées**: attended 78 of 176 sitting(s) (37 excused or with a reason given), 2024-07-20 to 2026-11-24.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 18 sitting(s) (5 excused or with a reason given), 2024-10-03 to 2026-11-10.
+- **Commission des affaires sociales**: attended 8 of 13 sitting(s), 2025-02-12 to 2026-11-25.
 - **Commission des affaires étrangères**: attended 5 of 12 sitting(s) (3 excused or with a reason given), 2025-02-18 to 2026-02-04.
-- **Commission des affaires sociales**: attended 6 of 11 sitting(s), 2025-02-12 to 2026-11-10.
 - **Commission des affaires économiques**: attended 9 of 11 sitting(s), 2024-11-12 to 2026-07-15.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 7 sitting(s), 2025-11-05 to 2026-10-22.
 - **Commission des affaires européennes**: attended 4 of 4 sitting(s), 2024-11-20 to 2026-02-25.

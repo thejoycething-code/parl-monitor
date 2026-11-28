@@ -16,7 +16,10 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-06-28; weak (automatic verdict, not signed off)).
+- marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -27,6 +30,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (21): “contre” 8, “pour” 7, “abstention” 6.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 7, “abstention” 5, “pour” 3; free speech and civil liberties: “pour” 3, “abstention” 1; marriage and family: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 15 vote(s): with their party's majority 15, against it 0.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 0, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -47,10 +51,10 @@ The latest 20:
 | 3 Jun 2024 | abstention | RN (at the vote) | [l'amendement n° 1333 de Mme Dogor-Such et les amendements identiques suivants avant l'article 4 quater du projet de loi relatif à l'accompa…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4026) | assisted dying, tier 2 |
 | 3 Jun 2024 | pour | RN (at the vote) | [l'amendement n° 133 de M. Hetzel et l'amendement identique suivant après l'article 4 du projet de loi relatif à l'accompagnement des malade…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4025) | assisted dying, tier 2 |
 | 3 Jun 2024 | abstention | RN (at the vote) | [l'amendement n° 985 de M. de Courson après l'article 4 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (premièr…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4024) | assisted dying, tier 2 |
-| 30 Jan 2024 | pour | RN (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 12 Oct 2023 | contre | RN (at the vote) | [l'amendement de suppression n° 1 de M. Delaporte et les amendements identiques suivants à l'article premier de la proposition de loi visant…](https://www.assemblee-nationale.fr/dyn/16/scrutins/2755) | marriage and family, tier 2 |
-| 28 Jun 2023 | pour | RN (at the vote) | [l’ensemble de la proposition de loi visant à instaurer une majorité numérique et à lutter contre la haine en ligne (texte de la commission…](https://www.assemblee-nationale.fr/dyn/16/scrutins/2075) · their vote meant: to pass the text “Instaurer une majorité numérique et à lutter contre la haine en ligne” as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 2 Mar 2023 | pour | RN (at the vote) | [l'ensemble de la proposition de loi visant à instaurer une majorité numérique et à lutter contre la haine en ligne (première lecture).; on:…](https://www.assemblee-nationale.fr/dyn/16/scrutins/1108) · their vote meant: to pass the text “Instaurer une majorité numérique et à lutter contre la haine en ligne” as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 30 Jan 2024 | pour | RN (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 12 Oct 2023 | contre | RN (at the vote) | [l'amendement de suppression n° 1 de M. Delaporte et les amendements identiques suivants à l'article premier de la proposition de loi visant…](https://www.assemblee-nationale.fr/dyn/16/scrutins/2755) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
+| 28 Jun 2023 | pour | RN (at the vote) | [l’ensemble de la proposition de loi visant à instaurer une majorité numérique et à lutter contre la haine en ligne (texte de la commission…](https://www.assemblee-nationale.fr/dyn/16/scrutins/2075) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “Instaurer une majorité numérique et à lutter contre la haine en ligne” as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 2 Mar 2023 | pour | RN (at the vote) | [l'ensemble de la proposition de loi visant à instaurer une majorité numérique et à lutter contre la haine en ligne (première lecture).; on:…](https://www.assemblee-nationale.fr/dyn/16/scrutins/1108) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “Instaurer une majorité numérique et à lutter contre la haine en ligne” as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 2 Mar 2023 | abstention | RN (at the vote) | [l'amendement n° 62 de M. Arenas à l'article 4 de la proposition de loi visant à instaurer une majorité numérique et à lutter contre la hain…](https://www.assemblee-nationale.fr/dyn/16/scrutins/1107) | free speech and civil liberties, tier 1 |
 
 1 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.

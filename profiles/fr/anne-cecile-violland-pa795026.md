@@ -17,20 +17,22 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); HOR (
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 5 months ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 11 July 2022, last 30 May 2024); HOR (first 15 October 2024, last 10 November 2026).
+- Recorded at votes in the store: HOR (first 11 July 2022, last 30 May 2024); HOR (first 15 October 2024, last 24 November 2026).
 
 ## Votes on our ground (183)
 
 Recorded positions (183): “contre” 112, “pour” 67, “abstention” 4.
 By area (every vote): abortion: “pour” 5, “contre” 3; assisted dying: “contre” 82, “pour” 50, “abstention” 2; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 26, “pour” 6, “abstention” 2; religious freedom: “contre” 1; marriage and family: “pour” 1; surrogacy and embryology: “pour” 3; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 169 vote(s): with their party's majority 148, against it 21.
-With us or against us, on the 87 recorded vote(s) with a verdict: with us 40, against us 47 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 103 recorded vote(s) with a verdict: with us 42, against us 61 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -59,10 +61,10 @@ The latest 20:
 
 163 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (17)
+## Committees and groups (18)
 
 - **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 20 July 2024).
-- **Cross-party groups:** Eau et biodiversité (Co-Président, since 28 January 2025); Eau et biodiversité (Membre, since 23 January 2025); Économie sociale et solidaire et responsabilité sociétale des entreprises (Membre, since 23 January 2025); Élevage et pastoralisme (Membre, since 23 January 2025); Élevage et pastoralisme (Secrétaire, since 4 March 2025); Enjeux frontaliers et transfrontaliers (Membre, since 23 January 2025); Impact des changements climatiques (Membre, since 23 January 2025); Santé mentale (Membre, since 23 January 2025); Santé mentale (Vice-Président, since 18 February 2025); Thermalisme (Membre, since 17 April 2025).
+- **Cross-party groups:** Eau et biodiversité (Co-Président, since 28 January 2025); Eau et biodiversité (Membre, since 23 January 2025); Économie sociale et solidaire et responsabilité sociétale des entreprises (Membre, since 23 January 2025); Élevage et pastoralisme (Membre, since 23 January 2025); Élevage et pastoralisme (Secrétaire, since 4 March 2025); Enjeux frontaliers et transfrontaliers (Membre, since 23 January 2025); Groupe d'études à vocation internationale Taïwan (Membre, since 23 November 2026); Impact des changements climatiques (Membre, since 23 January 2025); Santé mentale (Membre, since 23 January 2025); Santé mentale (Vice-Président, since 18 February 2025); Thermalisme (Membre, since 17 April 2025).
 - **Delegations:** **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes (Membre, since 20 September 2024)** (on our ground: the women's rights delegation); **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes (Vice-Président, since 2 October 2024)** (on our ground: the women's rights delegation).
 - **Other bodies:** Comité de suivi chargé de veiller au suivi de la mise en œuvre et à l'évaluation des mesures de soutien financier aux entreprises confrontées à l'épidémie de covid-19 et aux perturbations économiques engendrées par les conséquences de l'agression de la Russie contre l'Ukraine (Membre titulaire, since 27 November 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); mission d'information sur les éco-organismes et les éco-contributions (Co-rapporteur, since 10 February 2026); mission d'information sur les éco-organismes et les éco-contributions (Membre, since 4 February 2026).
 
@@ -95,7 +97,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 95 of 144 sitting(s) (18 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 96 of 147 sitting(s) (19 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 0 of 44 sitting(s) (16 excused or with a reason given), 2025-07-09 to 2025-12-10.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 16 of 44 sitting(s) (5 excused or with a reason given), 2024-10-02 to 2026-10-27.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 1 of 43 sitting(s) (4 excused or with a reason given), 2025-03-20 to 2025-07-09.

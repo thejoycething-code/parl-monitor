@@ -16,21 +16,21 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 17 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-07; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), this week; thin (only 1 evidence item on record)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 3 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 29 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 26 November 2026).
 
 ## Votes on our ground (84)
 
 Recorded positions (84): “pour” 54, “contre” 27, “abstention” 3.
 By area (every vote): assisted dying: “contre” 23, “pour” 16, “abstention” 2; sex-based rights: “pour” 2, “abstention” 1; free speech and civil liberties: “contre” 2; marriage and family: “pour” 33, “contre” 2; prostitution and trafficking: “pour” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 81 vote(s): with their party's majority 80, against it 1.
-With us or against us, on the 9 recorded vote(s) with a verdict: with us 4, against us 5 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 19 recorded vote(s) with a verdict: with us 9, against us 10 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -61,7 +61,7 @@ The latest 20:
 
 ## Committees and groups (14)
 
-- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 14 November 2026).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 17 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
 - **Cross-party groups:** **Racisme et discriminations raciales ou religieuses (Membre, since 20 December 2024)** (on our ground: the study group on racial and religious discrimination); Conditions d’accueil des migrants et mineurs non accompagnés (Membre, since 20 December 2024); Déserts médicaux et accès aux soins (Membre, since 20 December 2024); Polices municipales (Membre, since 20 December 2024); Polices municipales (Vice-Président, since 25 February 2025); Prisons et conditions carcérales (Membre, since 20 December 2024); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 20 December 2024); Sécurité privée (Membre, since 20 December 2024); Vigne, vin et œnologie (Membre, since 20 December 2024); Villes et banlieues (Membre, since 20 December 2024).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
 
@@ -87,7 +87,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 86 of 183 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 90 of 192 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 2 of 55 sitting(s) (2 excused or with a reason given), 2026-01-27 to 2026-07-01.
 - **Commission des affaires sociales**: attended 0 of 6 sitting(s), 2026-02-11 to 2026-02-25.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 0 of 5 sitting(s), 2025-03-26 to 2026-01-30.

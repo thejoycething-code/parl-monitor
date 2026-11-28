@@ -16,13 +16,13 @@ Group spells, as the source dates them: NI (27 April 2026 to 27 April 2026); EPR
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 28 April 2026, last 12 November 2026).
+- Recorded at votes in the store: EPR (first 28 April 2026, last 26 November 2026).
 
 ## Votes on our ground (105)
 
@@ -58,9 +58,9 @@ The latest 20:
 
 85 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (15)
+## Committees and groups (16)
 
-- **Committees:** **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des affaires économiques (Membre, since 11 November 2026).
+- **Committees:** **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relatif à la protection des enfants (Membre titulaire, since 26 November 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des affaires économiques (Membre, since 11 November 2026).
 - **Cross-party groups:** Alzheimer et maladies neurodégénératives (Membre, since 4 May 2026); Chasse et pêche (Membre, since 4 May 2026); Commerce, artisanat et métiers d'art (Membre, since 4 May 2026); Élevage et pastoralisme (Membre, since 4 May 2026); Énergies durables et hydrogène (Membre, since 4 May 2026); Gestion des déchets, économie circulaire et économie verte (Membre, since 4 May 2026); Montagne (Membre, since 4 May 2026); Ruralité (Membre, since 4 May 2026); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 4 May 2026).
 - **Delegations:** Délégation aux collectivités territoriales et à la décentralisation (Membre, since 27 May 2026).
 - **Other bodies:** mission d’information sur l’avenir, la gestion et la gouvernance du foncier agricole (Co-rapporteur, since 22 September 2026); mission d’information sur l’avenir, la gestion et la gouvernance du foncier agricole (Membre, since 22 September 2026); Mission d’information sur les réseaux de collecte, d’acheminement et de distribution d’eau (Membre, since 23 September 2026).
@@ -69,7 +69,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 29 of 34 sitting(s), 2026-05-04 to 2026-11-04.
+- **Commission des affaires économiques**: attended 31 of 41 sitting(s), 2026-05-04 to 2026-11-25.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 15 of 24 sitting(s), 2026-04-28 to 2026-09-30.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 9 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 4 sitting(s), 2026-06-17 to 2026-09-16.

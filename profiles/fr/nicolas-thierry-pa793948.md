@@ -18,20 +18,20 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: ECOLO (first 12 July 2022, last 29 May 2024); ECOS (first 8 October 2024, last 12 November 2026).
+- Recorded at votes in the store: ECOLO (first 12 July 2022, last 29 May 2024); ECOS (first 8 October 2024, last 24 November 2026).
 
 ## Votes on our ground (245)
 
 Recorded positions (245): “contre” 186, “pour” 59.
 By area (every vote): abortion: “pour” 6, “contre” 3; assisted dying: “contre” 183, “pour” 50; free speech and civil liberties: “pour” 1; prostitution and trafficking: “pour” 2; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 245 vote(s): with their party's majority 243, against it 2.
-With us or against us, on the 218 recorded vote(s) with a verdict: with us 7, against us 211 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 224 recorded vote(s) with a verdict: with us 8, against us 216 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (3)
 
-- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 4 November 2026).
+- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 19 November 2026).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -90,8 +90,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 63 of 133 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-10.
-- **Commission des affaires économiques**: attended 4 of 9 sitting(s), 2024-10-09 to 2026-11-03.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 65 of 135 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission des affaires économiques**: attended 4 of 12 sitting(s), 2024-10-09 to 2026-11-18.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 9 sitting(s), 2024-10-30 to 2026-10-08.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 3 sitting(s), 2026-10-21 to 2026-10-21.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 2 sitting(s), 2025-05-28 to 2025-05-28.

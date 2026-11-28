@@ -16,14 +16,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 29 October 2024, last 12 November 2026).
+- Recorded at votes in the store: RN (first 29 October 2024, last 24 November 2026).
 
 ## Votes on our ground (378)
 
@@ -82,11 +82,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 79 of 211 sitting(s) (130 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des affaires sociales**: attended 79 of 216 sitting(s) (135 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 2 of 43 sitting(s), 2025-03-20 to 2025-07-09.
-- **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 10 of 41 sitting(s), 2026-06-17 to 2026-10-14.
+- **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 10 of 42 sitting(s), 2026-06-17 to 2026-11-18.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 4 of 29 sitting(s), 2025-03-05 to 2025-07-02.
-- **Délégation aux outre-mer**: attended 6 of 23 sitting(s) (3 excused or with a reason given), 2024-10-02 to 2026-10-29.
+- **Délégation aux outre-mer**: attended 6 of 24 sitting(s) (3 excused or with a reason given), 2024-10-02 to 2026-11-19.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 2 of 18 sitting(s) (1 excused or with a reason given), 2024-10-03 to 2026-11-10.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 7 of 8 sitting(s) (1 excused or with a reason given), 2024-10-30 to 2025-12-10.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 7 sitting(s) (2 excused or with a reason given), 2025-04-09 to 2025-11-12.

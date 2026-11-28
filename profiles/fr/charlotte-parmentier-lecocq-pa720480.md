@@ -17,20 +17,22 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 11 July 2022, last 7 June 2024); HOR (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 11 July 2022, last 7 June 2024); HOR (first 8 October 2024, last 24 November 2026).
 
 ## Votes on our ground (146)
 
 Recorded positions (146): “contre” 87, “pour” 56, “abstention” 3.
 By area (every vote): abortion: “pour” 6, “contre” 3; assisted dying: “contre” 69, “pour” 8, “abstention” 2; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 7, “contre” 5; religious freedom: “pour” 19, “contre” 7, “abstention” 1; marriage and family: “pour” 1; surrogacy and embryology: “pour” 12, “contre” 3; prostitution and trafficking: “pour” 2; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 141 vote(s): with their party's majority 135, against it 6.
-With us or against us, on the 40 recorded vote(s) with a verdict: with us 1, against us 39.
+With us or against us, on the 50 recorded vote(s) with a verdict: with us 2, against us 48 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -88,11 +90,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 34 of 50 sitting(s), 2024-10-23 to 2026-11-10.
+- **Commission des affaires étrangères**: attended 35 of 55 sitting(s) (2 excused or with a reason given), 2024-10-23 to 2026-11-25.
 - **Commission des affaires sociales**: attended 2 of 11 sitting(s), 2024-07-20 to 2024-10-22.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 6 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 1 sitting(s), 2026-09-30 to 2026-09-30.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 1 sitting(s), 2024-10-09 to 2024-10-09.
+- **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2026-11-25 to 2026-11-25.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

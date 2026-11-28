@@ -16,7 +16,13 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-04-08; weak (automatic verdict, not signed off)).
+- conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-06-28; weak (automatic verdict, not signed off)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
+- parental rights and education (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-02-22; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -27,6 +33,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (197): “pour” 104, “contre” 91, “abstention” 2.
 By area (every vote): abortion: “pour” 6, “contre” 4; assisted dying: “contre” 51, “pour” 24, “abstention” 2; conversion practices: “pour” 3; sex-based rights: “pour” 1; parental rights and education: “pour” 2; free speech and civil liberties: “pour” 3, “contre” 2; religious freedom: “pour” 51, “contre” 24; marriage and family: “pour” 3; surrogacy and embryology: “pour” 11, “contre” 10.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 194 vote(s): with their party's majority 173, against it 21.
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 2, against us 13 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

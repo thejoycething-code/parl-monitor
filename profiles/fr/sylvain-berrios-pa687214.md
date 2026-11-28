@@ -17,20 +17,20 @@ Group spells, as the source dates them: UMP (17 December 2012 to 1 June 2015); L
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: UMP (first 3 February 2013, last 5 May 2015); LES-REP (first 26 January 2016, last 11 October 2016); HOR (first 14 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: UMP (first 3 February 2013, last 5 May 2015); LES-REP (first 26 January 2016, last 11 October 2016); HOR (first 14 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (233)
 
 Recorded positions (233): “contre” 99, “pour” 83, “abstention” 51.
 By area (every vote): assisted dying: “pour” 79, “contre” 63, “abstention” 50; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 2, “pour” 1; marriage and family: “contre” 34, “pour” 2, “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 159 vote(s): with their party's majority 127, against it 32.
-With us or against us, on the 132 recorded vote(s) with a verdict: with us 96, against us 36 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 139 recorded vote(s) with a verdict: with us 97, against us 42 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -99,7 +99,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission du développement durable et de l'aménagement du territoire**: attended 51 of 76 sitting(s), 2024-07-20 to 2025-11-12.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 30 of 61 sitting(s), 2026-03-30 to 2026-11-10.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 31 of 71 sitting(s), 2026-03-30 to 2026-11-25.
 - **Commission des affaires étrangères**: attended 22 of 33 sitting(s), 2025-11-19 to 2026-03-25.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 18 sitting(s), 2024-10-03 to 2026-11-10.
 - **Commission des affaires économiques**: attended 4 of 13 sitting(s), 2026-02-24 to 2026-06-16.

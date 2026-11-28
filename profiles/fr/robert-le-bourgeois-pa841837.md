@@ -16,20 +16,20 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 9 November 2026); PO0 (first 2 December 2024, last 16 April 2026).
+- Recorded at votes in the store: RN (first 9 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 16 April 2026).
 
 ## Votes on our ground (516)
 
 Recorded positions (516): “pour” 373, “contre” 132, “abstention” 11.
 By area (every vote): abortion: “contre” 1; assisted dying: “pour” 364, “contre” 85, “abstention” 8; sex-based rights: “abstention” 2, “contre” 1; parental rights and education: “pour” 2, “contre” 1; religious freedom: “contre” 13, “pour” 2; marriage and family: “contre” 32, “pour” 3; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 505 vote(s): with their party's majority 505, against it 0.
-With us or against us, on the 405 recorded vote(s) with a verdict: with us 397, against us 8 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 422 recorded vote(s) with a verdict: with us 405, against us 17 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -80,7 +80,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 152 of 289 sitting(s) (21 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des affaires économiques**: attended 155 of 296 sitting(s) (21 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 16 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 0 of 18 sitting(s) (1 excused or with a reason given), 2024-10-03 to 2026-11-10.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 9 of 12 sitting(s), 2024-10-28 to 2026-11-04.

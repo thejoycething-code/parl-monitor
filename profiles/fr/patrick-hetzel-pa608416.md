@@ -17,20 +17,20 @@ Group spells, as the source dates them: UMP (26 June 2012 to 27 November 2012); 
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: UMP (first 9 April 2013, last 19 February 2015); LES-REP (first 15 July 2015, last 6 April 2016); LR (first 4 July 2017, last 24 February 2022); LR (first 12 July 2022, last 7 June 2024); DR (first 8 October 2024, last 12 November 2026).
+- Recorded at votes in the store: UMP (first 9 April 2013, last 19 February 2015); LES-REP (first 15 July 2015, last 6 April 2016); LR (first 4 July 2017, last 24 February 2022); LR (first 12 July 2022, last 7 June 2024); DR (first 8 October 2024, last 26 November 2026).
 
 ## Votes on our ground (1389)
 
 Recorded positions (1389): “pour” 955, “contre” 375, “abstention” 59.
 By area (every vote): abortion: “contre” 13, “pour” 7, “abstention” 1; assisted dying: “pour” 888, “contre” 261, “abstention” 48; sex-based rights: “pour” 3; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 6, “contre” 2; religious freedom: “contre” 31, “pour” 15, “abstention” 7; marriage and family: “contre” 2; surrogacy and embryology: “contre” 66, “pour” 36, “abstention” 2; prostitution and trafficking: “abstention” 1, “pour” 1; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1295 vote(s): with their party's majority 1285, against it 10.
-With us or against us, on the 893 recorded vote(s) with a verdict: with us 872, against us 21 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 944 recorded vote(s) with a verdict: with us 906, against us 38 (65 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -71,9 +71,9 @@ The latest 20:
 | 12 Apr 2017 | [Permettre à des accompagnants des élèves en situation de handicap de suivre des élèves en situation de handicap dans des établissements hor…](https://www.assemblee-nationale.fr/dyn/14/dossiers/accompagnants_eleves_en_situation_handicap_etablissements_hors_contrat) | DLR5L14N35723 | first author (initiator of the dossier) | parental rights and education |
 | 25 Feb 2014 | [Protection des héritiers des personnes malades en fin de vie](https://www.assemblee-nationale.fr/dyn/14/dossiers/protection_heritiers_malades_fin_vie) | DLR5L14N32821 | first author (initiator of the dossier) | assisted dying |
 
-## Committees and groups (18)
+## Committees and groups (19)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 5 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi portant reconnaissance par la Nation et réparation des préjudices subis par les personnes condamnées pour homosexualité entre 1942 et 1982 (Membre titulaire, since 14 January 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire (Membre titulaire, since 13 November 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 5 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi portant reconnaissance par la Nation et réparation des préjudices subis par les personnes condamnées pour homosexualité entre 1942 et 1982 (Membre titulaire, since 14 January 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire (Membre titulaire, since 13 November 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à mettre fin au devoir conjugal (Membre titulaire, since 24 November 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 5 February 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Enseignement privé (Membre, since 5 February 2025)** (on our ground: the study group on independent schools); **Enseignement privé (Vice-Président, since 4 March 2025)** (on our ground: the study group on independent schools); Antisémitisme (Membre, since 5 February 2025); Antisémitisme (Vice-Président, since 11 February 2025); Attractivité économique et export (Membre, since 5 February 2025); Autisme (Membre, since 5 February 2025); Chasse et pêche (Membre, since 30 June 2025); Commerce, artisanat et métiers d'art (Membre, since 5 February 2025); Filière brassicole (Membre, since 5 February 2025); Filière brassicole (Vice-Président, since 18 February 2025); Handicap et inclusion (Membre, since 5 February 2025); Maladie de Lyme (Membre, since 5 February 2025); Ruralité (Membre, since 5 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -98,13 +98,15 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 67 of 154 sitting(s) (1 excused or with a reason given), 2024-09-04 to 2026-11-10.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 71 of 164 sitting(s) (1 excused or with a reason given), 2024-09-04 to 2026-11-25.
 - **Commission des affaires sociales**: attended 45 of 54 sitting(s), 2025-02-19 to 2026-06-10.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 0 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 3 sitting(s), 2024-07-20 to 2025-05-28.
 - **Commission des affaires étrangères**: attended 0 of 2 sitting(s), 2026-11-04 to 2026-11-04.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-11-26 to 2025-11-26.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi portant reconnaissance par la Nation et réparation des préjudices subis par les personnes condamnées pour homosexualité entre 1942 et 1982**: attended 1 of 1 sitting(s), 2026-01-15 to 2026-01-15.
+- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire**: attended 1 of 1 sitting(s), 2026-11-17 to 2026-11-17.
+- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à mettre fin au devoir conjugal**: attended 1 of 1 sitting(s), 2026-11-26 to 2026-11-26.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de programmation pour la refondation de Mayotte**: attended 1 of 1 sitting(s), 2025-07-08 to 2025-07-08.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi organique relatif au Département-Région de Mayotte**: attended 1 of 1 sitting(s), 2025-07-08 to 2025-07-08.
 

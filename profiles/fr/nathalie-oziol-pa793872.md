@@ -17,20 +17,22 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-02; weak (automatic verdict, not signed off)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (164)
 
 Recorded positions (164): “contre” 126, “pour” 35, “abstention” 3.
 By area (every vote): abortion: “pour” 4, “contre” 3; assisted dying: “contre” 119, “pour” 26, “abstention” 3; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 3; marriage and family: “pour” 1; surrogacy and embryology: “pour” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 161 vote(s): with their party's majority 161, against it 0.
-With us or against us, on the 123 recorded vote(s) with a verdict: with us 5, against us 118 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 131 recorded vote(s) with a verdict: with us 8, against us 123 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -67,7 +69,7 @@ The latest 20:
 
 ## Committees and groups (8)
 
-- **Committees:** Commission des affaires étrangères (Membre, since 7 May 2026); Commission des affaires européennes (Membre, since 1 October 2026); Commission des affaires européennes (Vice-Président, since 1 October 2026).
+- **Committees:** Commission des affaires étrangères (Membre, since 7 May 2026); Commission des affaires européennes (Membre, since 19 November 2026); Commission des affaires européennes (Vice-Président, since 19 November 2026).
 - **Cross-party groups:** Eau et biodiversité (Membre, since 3 February 2025); Impact des changements climatiques (Membre, since 3 February 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 3 February 2025).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
 
@@ -88,8 +90,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 43 of 174 sitting(s) (74 excused or with a reason given), 2024-07-20 to 2026-11-10.
-- **Commission des affaires européennes**: attended 14 of 68 sitting(s) (8 excused or with a reason given), 2024-10-02 to 2026-11-10.
+- **Commission des affaires étrangères**: attended 43 of 179 sitting(s) (79 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission des affaires européennes**: attended 14 of 69 sitting(s) (8 excused or with a reason given), 2024-10-02 to 2026-11-25.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 2 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des affaires économiques**: attended 0 of 5 sitting(s), 2025-01-27 to 2025-01-29.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 3 sitting(s), 2025-03-12 to 2025-04-02.

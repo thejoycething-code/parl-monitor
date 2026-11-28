@@ -17,21 +17,22 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LR (2
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LR (first 12 July 2022, last 28 May 2024); UDR (first 22 October 2024, last 9 July 2025); UDR (first 8 September 2025, last 4 November 2026).
+- Recorded at votes in the store: LR (first 12 July 2022, last 28 May 2024); UDR (first 22 October 2024, last 9 July 2025); UDR (first 8 September 2025, last 24 November 2026).
 
 ## Votes on our ground (273)
 
 Recorded positions (273): “pour” 188, “contre” 78, “abstention” 7.
 By area (every vote): abortion: “contre” 1; assisted dying: “pour” 168, “contre” 30, “abstention” 4; sex-based rights: “abstention” 1; free speech and civil liberties: “contre” 14, “pour” 14, “abstention” 2; marriage and family: “contre” 33, “pour” 3; prostitution and trafficking: “pour” 3; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 265 vote(s): with their party's majority 263, against it 2.
-With us or against us, on the 182 recorded vote(s) with a verdict: with us 176, against us 6 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 185 recorded vote(s) with a verdict: with us 179, against us 6 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -118,8 +119,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 42 of 186 sitting(s) (90 excused or with a reason given), 2024-07-20 to 2026-11-10.
-- **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 0 of 41 sitting(s) (1 excused or with a reason given), 2026-06-17 to 2026-10-14.
+- **Commission des affaires étrangères**: attended 42 of 191 sitting(s) (95 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 0 of 42 sitting(s) (1 excused or with a reason given), 2026-06-17 to 2026-11-18.
 - **Délégation aux droits des enfants**: attended 0 of 38 sitting(s) (6 excused or with a reason given), 2024-10-02 to 2026-11-04.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 3 of 32 sitting(s) (3 excused or with a reason given), 2025-03-25 to 2025-09-04.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 1 of 20 sitting(s), 2026-09-07 to 2026-10-01.

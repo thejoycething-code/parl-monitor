@@ -16,8 +16,9 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-02-25; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
@@ -29,7 +30,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 Recorded positions (67): “contre” 30, “pour” 30, “abstention” 7.
 By area (every vote): abortion: “contre” 4, “pour” 2, “abstention” 1; assisted dying: “contre” 19, “pour” 6, “abstention” 5; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 2, “contre” 1; religious freedom: “pour” 17, “contre” 4; marriage and family: “pour” 1; surrogacy and embryology: “contre” 2, “abstention” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 59 vote(s): with their party's majority 55, against it 4.
-With us or against us, on the 10 recorded vote(s) with a verdict: with us 7, against us 3 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 18 recorded vote(s) with a verdict: with us 9, against us 9 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -52,8 +53,8 @@ The latest 20:
 | 22 May 2025 | abstention | DEM (at the vote) | [l'amendement n° 52 de M. Hetzel et les amendements identiques suivants de suppression de l'article 7 de la proposition de loi relative au d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1992) · **watched** | assisted dying, tier 1 |
 | 12 May 2025 | contre | DEM (at the vote) | [l'amendement n° 580 de Mme Loir à l'article premier de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1622) | assisted dying, tier 2 |
 | 12 May 2025 | abstention | DEM (at the vote) | [l'amendement n° 48 de Mme Dombre Coste et les amendements identiques suivants à l'article premier de la proposition de loi relative à l'acc…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1621) | assisted dying, tier 2 |
-| 12 May 2025 | contre | DEM (at the vote) | [l'amendement n° 134 de M. Hetzel et l'amendement identique suivant à l'article premier de la proposition de loi relative à l'accompagnement…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1620) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 12 May 2025 | contre | DEM (at the vote) | [l'amendement n° 337 de M. Portier à l'article premier de la proposition de loi relative à l'accompagnement et aux soins palliatifs (premièr…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1619) | assisted dying, tier 2 |
+| 12 May 2025 | contre | DEM (at the vote) | [l'amendement n° 134 de M. Hetzel et l'amendement identique suivant à l'article premier de la proposition de loi relative à l'accompagnement…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1620) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 12 May 2025 | contre | DEM (at the vote) | [l'amendement n° 337 de M. Portier à l'article premier de la proposition de loi relative à l'accompagnement et aux soins palliatifs (premièr…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1619) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 | 6 Jun 2024 | contre | DEM (at the vote) | [l'amendement n° 1321 de M. Panifous et les amendements identiques suivants à l'article 6 du projet de loi relatif à l'accompagnement des ma…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4083) | assisted dying, tier 2 |
 
 47 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.

@@ -17,22 +17,21 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-07; weak (automatic verdict, not signed off)).
-- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
-- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-06; weak (automatic verdict, not signed off)).
+- marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 3 June 2024); RN (first 14 October 2024, last 9 November 2026); PO0 (first 2 December 2024, last 16 April 2026).
+- Recorded at votes in the store: RN (first 11 July 2022, last 3 June 2024); RN (first 14 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 16 April 2026).
 
 ## Votes on our ground (347)
 
 Recorded positions (347): “pour” 262, “contre” 70, “abstention” 15.
 By area (every vote): abortion: “abstention” 3, “pour” 3; assisted dying: “pour” 242, “contre” 51, “abstention” 11; sex-based rights: “pour” 6; parental rights and education: “abstention” 1; free speech and civil liberties: “contre” 2, “pour” 2, “abstention” 1; religious freedom: “contre” 13, “pour” 2; marriage and family: “pour” 5, “contre” 4; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 332 vote(s): with their party's majority 331, against it 1.
-With us or against us, on the 246 recorded vote(s) with a verdict: with us 237, against us 9 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 266 recorded vote(s) with a verdict: with us 247, against us 19 (31 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -81,7 +80,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 82 of 101 sitting(s) (1 excused or with a reason given), 2025-09-30 to 2026-10-28.
+- **Commission de la défense nationale et des forces armées**: attended 87 of 106 sitting(s) (1 excused or with a reason given), 2025-09-30 to 2026-11-25.
 - **Commission des affaires culturelles et de l'éducation**: attended 34 of 78 sitting(s), 2024-12-18 to 2025-09-24.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 23 of 59 sitting(s), 2024-07-20 to 2024-12-12.
 - **Commission des affaires économiques**: attended 2 of 2 sitting(s), 2025-03-12 to 2026-09-30.

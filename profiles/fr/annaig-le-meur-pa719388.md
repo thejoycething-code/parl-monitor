@@ -17,21 +17,24 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-05; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
+- parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-11-29; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 11 July 2022, last 5 June 2024); EPR (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 11 July 2022, last 5 June 2024); EPR (first 9 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (197)
 
 Recorded positions (197): “contre” 130, “pour” 66, “abstention” 1.
 By area (every vote): abortion: “pour” 3, “contre” 2; assisted dying: “contre” 47, “pour” 24; conversion practices: “pour” 2; sex-based rights: “pour” 4, “contre” 3; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 26, “pour” 8; religious freedom: “pour” 12, “contre” 9; marriage and family: “contre” 28, “pour” 2; surrogacy and embryology: “contre” 15, “pour” 10, “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 196 vote(s): with their party's majority 193, against it 3.
-With us or against us, on the 65 recorded vote(s) with a verdict: with us 11, against us 54 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 81 recorded vote(s) with a verdict: with us 13, against us 68 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -84,10 +87,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 115 of 275 sitting(s) (18 excused or with a reason given), 2024-07-20 to 2026-11-10.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 2 of 16 sitting(s), 2026-09-22 to 2026-11-10.
+- **Commission des affaires économiques**: attended 118 of 282 sitting(s) (18 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 2 of 21 sitting(s), 2026-09-22 to 2026-11-25.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 7 of 11 sitting(s), 2024-11-07 to 2025-04-08.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 5 of 7 sitting(s), 2024-11-13 to 2026-04-14.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 8 sitting(s), 2024-11-13 to 2026-11-25.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 4 sitting(s), 2024-12-18 to 2025-04-29.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 3 sitting(s), 2024-10-16 to 2025-10-20.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 3 of 3 sitting(s), 2025-01-22 to 2025-12-10.

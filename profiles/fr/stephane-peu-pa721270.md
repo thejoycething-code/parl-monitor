@@ -17,23 +17,22 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); GDR (
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; thin (only 1 evidence item on record)).
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-07; weak (automatic verdict, not signed off)).
+- abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 weeks ago; thin (only 1 evidence item on record)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 5 rest on speech readings.
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: GDR (first 4 July 2017, last 23 February 2022); GDR-NUPES (first 19 July 2022, last 4 June 2024); GDR (first 8 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: GDR (first 4 July 2017, last 23 February 2022); GDR-NUPES (first 19 July 2022, last 4 June 2024); GDR (first 8 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (213)
 
 Recorded positions (213): “pour” 117, “contre” 73, “abstention” 23.
 By area (every vote): abortion: “pour” 3; assisted dying: “pour” 58, “contre” 37, “abstention” 12; sex-based rights: “pour” 11, “contre” 1; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 8, “contre” 5, “abstention” 2; religious freedom: “pour” 26, “contre” 20, “abstention” 9; marriage and family: “pour” 8, “contre” 3; surrogacy and embryology: “contre” 2, “pour” 2; organ donation: “contre” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 104 vote(s): with their party's majority 93, against it 11.
-With us or against us, on the 81 recorded vote(s) with a verdict: with us 63, against us 18 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 96 recorded vote(s) with a verdict: with us 72, against us 24 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -64,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (9)
 
-- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission des affaires économiques (Membre, since 9 July 2026).
+- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission des affaires économiques (Membre, since 27 November 2026).
 - **Cross-party groups:** Amiante (Membre, since 15 July 2025); Amiante (Vice-Président, since 4 November 2025); Autisme (Membre, since 10 February 2025); Logement et écoconstruction (Membre, since 10 February 2025); Logement et écoconstruction (Vice-Président, since 4 March 2025); Villes et banlieues (Membre, since 10 February 2025).
 - **Delegations:** Délégation aux outre-mer (Membre, since 20 September 2024).
 
@@ -87,12 +86,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 51 of 270 sitting(s) (19 excused or with a reason given), 2024-07-20 to 2026-11-10.
-- **Délégation aux outre-mer**: attended 3 of 23 sitting(s), 2024-10-02 to 2026-10-29.
+- **Commission des affaires économiques**: attended 51 of 275 sitting(s) (19 excused or with a reason given), 2024-07-20 to 2026-11-24.
+- **Délégation aux outre-mer**: attended 3 of 24 sitting(s), 2024-10-02 to 2026-11-19.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 18 sitting(s) (2 excused or with a reason given), 2024-10-03 to 2026-11-10.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 7 of 11 sitting(s), 2024-10-02 to 2026-07-08.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 7 sitting(s), 2024-10-09 to 2026-06-03.
 - **Commission des affaires sociales**: attended 1 of 3 sitting(s), 2024-10-30 to 2025-06-04.
+- **Commission de la défense nationale et des forces armées**: attended 1 of 2 sitting(s), 2026-11-25 to 2026-11-25.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 1 sitting(s) (1 excused or with a reason given), 2025-05-28 to 2025-05-28.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à faciliter la transformation des bâtiments de destination autre qu’habitation en habitations**: attended 0 of 1 sitting(s), 2025-05-20 to 2025-05-20.
 

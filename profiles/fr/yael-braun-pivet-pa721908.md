@@ -17,19 +17,22 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
+- parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-11-29; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 11 October 2022, last 7 June 2024); EPR (first 8 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 11 October 2022, last 7 June 2024); EPR (first 8 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (1371)
 
 Recorded positions (1371): “nonVotant” 1300, “pour” 40, “contre” 31.
 By area (every vote): abortion: “nonVotant” 8, “pour” 2; assisted dying: “nonVotant” 1167, “contre” 11, “pour” 10; conversion practices: “pour” 1; sex-based rights: “contre” 6, “pour” 4, “nonVotant” 3; parental rights and education: “nonVotant” 4, “pour” 1; free speech and civil liberties: “nonVotant” 46, “pour” 6, “contre” 5; religious freedom: “nonVotant” 17, “pour” 12, “contre” 9; marriage and family: “nonVotant” 46, “pour” 2; surrogacy and embryology: “nonVotant” 5, “pour” 2; prostitution and trafficking: “nonVotant” 6; organ donation: “nonVotant” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 71 vote(s): with their party's majority 70, against it 1.
-With us or against us, on the 10 recorded vote(s) with a verdict: with us 4, against us 6 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 19 recorded vote(s) with a verdict: with us 5, against us 14 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -89,7 +92,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 0 of 95 sitting(s) (84 excused or with a reason given), 2025-11-17 to 2026-11-12.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 0 of 99 sitting(s) (88 excused or with a reason given), 2025-11-17 to 2026-11-25.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 50 sitting(s) (39 excused or with a reason given), 2024-07-20 to 2025-10-15.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 18 sitting(s) (17 excused or with a reason given), 2024-10-03 to 2026-11-10.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 13 sitting(s) (13 excused or with a reason given), 2024-10-16 to 2025-11-04.

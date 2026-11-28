@@ -17,20 +17,20 @@ Group spells, as the source dates them: NI (24 January 2025 to 24 January 2025);
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 6 February 2025, last 12 November 2026).
+- Recorded at votes in the store: DR (first 6 February 2025, last 26 November 2026).
 
 ## Votes on our ground (49)
 
 Recorded positions (49): “contre” 32, “pour” 16, “abstention” 1.
 By area (every vote): assisted dying: “contre” 30, “pour” 13, “abstention” 1; free speech and civil liberties: “pour” 2, “contre” 1; prostitution and trafficking: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 47 vote(s): with their party's majority 18, against it 29.
-With us or against us, on the 39 recorded vote(s) with a verdict: with us 6, against us 33 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 40 recorded vote(s) with a verdict: with us 6, against us 34 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -68,8 +68,8 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 68 of 190 sitting(s) (14 excused or with a reason given), 2025-01-28 to 2026-11-12.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 6 of 17 sitting(s), 2026-07-21 to 2026-11-10.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 70 of 194 sitting(s) (14 excused or with a reason given), 2025-01-28 to 2026-11-25.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 9 of 22 sitting(s), 2026-07-21 to 2026-11-25.
 - **Commission des affaires sociales**: attended 1 of 1 sitting(s), 2026-07-07 to 2026-07-07.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 1 sitting(s), 2026-05-20 to 2026-05-20.
 

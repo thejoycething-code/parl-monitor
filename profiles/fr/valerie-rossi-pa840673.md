@@ -17,21 +17,22 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- parental rights and education (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 16 months ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 9 November 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 24 November 2026).
 
 ## Votes on our ground (257)
 
 Recorded positions (257): “contre” 151, “pour” 74, “abstention” 32.
 By area (every vote): abortion: “pour” 4; assisted dying: “contre” 144, “pour” 51, “abstention” 26; sex-based rights: “pour” 2, “abstention” 1; free speech and civil liberties: “pour” 8, “abstention” 3, “contre” 2; marriage and family: “contre” 5, “pour” 4, “abstention” 1; surrogacy and embryology: “pour” 3, “abstention” 1; prostitution and trafficking: “pour” 1; organ donation: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 225 vote(s): with their party's majority 207, against it 18.
-With us or against us, on the 161 recorded vote(s) with a verdict: with us 38, against us 123 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 180 recorded vote(s) with a verdict: with us 48, against us 132 (32 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -62,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (28)
 
-- **Committees:** Commission des affaires économiques (Membre, since 10 November 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 21 November 2026).
 - **Cross-party groups:** **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 27 May 2025)** (on our ground: a study group on Christians in the East or the Holy See); Cinéma et production audiovisuelle (Membre, since 28 December 2024); Cinéma et production audiovisuelle (Vice-Président, since 10 February 2025); Commerce, artisanat et métiers d'art (Membre, since 28 December 2024); Commerce, artisanat et métiers d'art (Secrétaire, since 5 March 2025); Conditions d’accueil des migrants et mineurs non accompagnés (Membre, since 28 December 2024); Conditions d’accueil des migrants et mineurs non accompagnés (Secrétaire, since 18 February 2025); Économie sociale et solidaire et responsabilité sociétale des entreprises (Membre, since 28 December 2024); Élevage et pastoralisme (Membre, since 26 November 2025); Enjeux frontaliers et transfrontaliers (Membre, since 28 December 2024); Forêt et filière bois (Membre, since 28 December 2024); Forêt et filière bois (Secrétaire, since 18 February 2025); Francophonie (Membre, since 28 December 2024); Langues et cultures régionales (Membre, since 28 December 2024); Langues et cultures régionales (Secrétaire, since 12 February 2025); Logement et écoconstruction (Membre, since 28 December 2024); Logement et écoconstruction (Vice-Président, since 4 March 2025); Montagne (Membre, since 28 December 2024); Montagne (Secrétaire, since 13 February 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 28 December 2024); Sapeurs-pompiers, sécurité civile et gestion des crises (Secrétaire, since 4 March 2025); Spectacle vivant (Membre, since 28 December 2024); Spectacle vivant (Vice-Président, since 19 February 2025); Vigne, vin et œnologie (Membre, since 28 December 2024); Vigne, vin et œnologie (Secrétaire, since 19 February 2025).
 - **Delegations:** Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025).
 - **Other bodies:** Conseil national de l'économie sociale et solidaire (Membre titulaire, since 6 November 2024).
@@ -112,11 +113,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 109 of 244 sitting(s) (31 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des affaires économiques**: attended 111 of 249 sitting(s) (31 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 10 of 16 sitting(s), 2024-10-28 to 2026-11-04.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 5 of 11 sitting(s) (2 excused or with a reason given), 2024-11-27 to 2026-11-18.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 7 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 4 of 10 sitting(s) (2 excused or with a reason given), 2025-05-13 to 2026-06-03.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 8 sitting(s) (2 excused or with a reason given), 2024-11-27 to 2026-11-09.
 - **PO853879**: attended 1 of 5 sitting(s), 2024-12-17 to 2025-06-24.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 3 sitting(s), 2024-10-09 to 2025-03-19.
 - **Commission des affaires européennes**: attended 2 of 2 sitting(s), 2025-11-05 to 2026-10-07.

@@ -16,7 +16,8 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); GDR (
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -27,13 +28,14 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (19): “pour” 12, “abstention” 4, “contre” 3.
 By area (every vote): abortion: “pour” 2; assisted dying: “contre” 1; sex-based rights: “pour” 1; free speech and civil liberties: “abstention” 1, “pour” 1; religious freedom: “pour” 5, “abstention” 3, “contre” 2; surrogacy and embryology: “pour” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 13 vote(s): with their party's majority 13, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 4 Jun 2024 | contre | GDR-NUPES (at the vote) | [l'amendement de suppression n° 50 de M. Bazin et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnem…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4034) | assisted dying, tier 2 |
-| 30 Jan 2024 | pour | GDR-NUPES (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 30 Jan 2024 | pour | GDR-NUPES (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 2 Dec 2021 | pour | GDR (at the vote) | [la proposition de résolution visant à lutter contre la banalisation des discours de haine dans le débat public (article 34-1 de la Constitu…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4223) | free speech and civil liberties, tier 1 |
 | 30 Jun 2021 | pour | GDR (at the vote) | [l'amendement de suppression n° 100 de M. Descoeur et les amendements identiques suivants à l'article 21 du projet de loi confortant le resp…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3865) · bill's areas | religious freedom |
 | 30 Jun 2021 | contre | GDR (at the vote) | [l'amendement n° 411 de Mme Genevard et les amendements identiques suivants à l'article 8 du projet de loi confortant le respect des princip…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3863) · bill's areas | religious freedom |
@@ -46,7 +48,7 @@ Every vote:
 | 11 Feb 2021 | abstention | GDR (at the vote) | [l'amendement n° 2727 du Gouvernement à l'article 21 du projet de loi confortant le respect des principes de la République (première lecture…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3398) · bill's areas | religious freedom |
 | 11 Feb 2021 | pour | GDR (at the vote) | [l'amendement n° 1024 de M. Ravier à l'article 21 du projet de loi confortant le respect des principes de la République (première lecture).;…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3397) · bill's areas | religious freedom |
 | 11 Feb 2021 | pour | GDR (at the vote) | [l'amendement de suppression n° 1 de M. Cordier et les amendements identiques suivants à l'article 21 du projet de loi confortant le respect…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3395) · bill's areas | religious freedom |
-| 8 Oct 2020 | pour | GDR (at the vote) | [l'article 1er ter de la proposition de loi visant à renforcer le droit à l'avortement (première lecture).; on: Renforcement du droit à l'av…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2949) · their vote meant: to adopt article 1er of the text “l'article 1er ter de la proposition de loi visant à renforcer le droit à l'avortement…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 8 Oct 2020 | pour | GDR (at the vote) | [l'article 1er ter de la proposition de loi visant à renforcer le droit à l'avortement (première lecture).; on: Renforcement du droit à l'av…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2949) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt article 1er of the text “l'article 1er ter de la proposition de loi visant à renforcer le droit à l'avortement…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 15 Oct 2019 | pour | GDR (at the vote) | [l'ensemble de la proposition de loi visant à agir contre les violences au sein de la famille (première lecture).; on: Violences au sein de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2147) · bill's areas | sex-based rights |
 | 15 Oct 2019 | pour | GDR (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2146) · their vote meant: to pass the text “l'ensemble du projet de loi relatif à la bioéthique (première lecture).” as a whole (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 9 Oct 2019 | pour | GDR (at the vote) | [l'amendement de suppression n° 1 du Gouvernement à l'article 4 bis du projet de loi relatif à la bioéthique (seconde délibération) (premièr…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2139) · their vote meant: to adopt amendment 1 (to delete the provision) to the text “l'amendement de suppression n° 1 du Gouvernement à l'article 4 bis du projet de loi…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |

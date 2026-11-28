@@ -17,22 +17,25 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); GDR (
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-11-29; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: GDR (first 4 July 2017, last 24 February 2022); GDR-NUPES (first 11 July 2022, last 6 June 2024); GDR (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: GDR (first 4 July 2017, last 24 February 2022); GDR-NUPES (first 11 July 2022, last 6 June 2024); GDR (first 8 October 2024, last 26 November 2026).
 
 ## Votes on our ground (264)
 
 Recorded positions (264): “pour” 127, “contre” 123, “abstention” 14.
 By area (every vote): abortion: “pour” 19, “contre” 7, “abstention” 2; assisted dying: “contre” 76, “pour” 32, “abstention” 2; conversion practices: “pour” 1; sex-based rights: “pour” 2; parental rights and education: “pour” 6; free speech and civil liberties: “abstention” 1, “contre” 1, “pour” 1; religious freedom: “pour” 12, “contre” 10, “abstention” 3; marriage and family: “pour” 30, “contre” 4; surrogacy and embryology: “contre” 24, “pour” 23, “abstention” 6; prostitution and trafficking: “pour” 2, “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 116 vote(s): with their party's majority 110, against it 6.
-With us or against us, on the 55 recorded vote(s) with a verdict: with us 9, against us 46 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 84 recorded vote(s) with a verdict: with us 12, against us 72 (36 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -87,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 111 of 191 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 113 of 201 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 55 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 14 of 16 sitting(s), 2026-09-16 to 2026-10-01.
 - **Commission des affaires sociales**: attended 5 of 11 sitting(s), 2024-10-09 to 2026-06-04.

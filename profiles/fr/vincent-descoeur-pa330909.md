@@ -17,21 +17,20 @@ Group spells, as the source dates them: NI (20 June 2007 to 26 June 2007); UMP (
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
+- conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LR (first 4 July 2017, last 22 February 2022); LR (first 11 July 2022, last 4 June 2024); DR (first 22 October 2024, last 10 November 2026).
+- Recorded at votes in the store: LR (first 4 July 2017, last 22 February 2022); LR (first 11 July 2022, last 4 June 2024); DR (first 22 October 2024, last 26 November 2026).
 
 ## Votes on our ground (117)
 
 Recorded positions (117): “pour” 71, “abstention” 28, “contre” 18.
 By area (every vote): abortion: “pour” 8, “contre” 4, “abstention” 1; assisted dying: “pour” 50, “abstention” 23, “contre” 11; conversion practices: “pour” 1; sex-based rights: “pour” 5; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 2, “contre” 1; religious freedom: “pour” 3, “abstention” 2, “contre” 2; surrogacy and embryology: “abstention” 2, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 89 vote(s): with their party's majority 86, against it 3.
-With us or against us, on the 50 recorded vote(s) with a verdict: with us 43, against us 7 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 65 recorded vote(s) with a verdict: with us 51, against us 14 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -87,7 +86,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 102 of 140 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 105 of 143 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission des affaires économiques**: attended 3 of 10 sitting(s), 2024-11-13 to 2026-09-30.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 1 of 4 sitting(s), 2026-06-09 to 2026-10-13.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 2 sitting(s), 2026-10-21 to 2026-10-21.

@@ -17,20 +17,21 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RE (first 11 July 2022, last 4 June 2024); EPR (first 22 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RE (first 11 July 2022, last 4 June 2024); EPR (first 22 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (50)
 
 Recorded positions (50): “contre” 29, “pour” 13, “abstention” 8.
 By area (every vote): abortion: “pour” 2, “contre” 1; assisted dying: “contre” 24, “abstention” 8, “pour” 7; sex-based rights: “contre” 2, “pour” 2; free speech and civil liberties: “contre” 1, “pour” 1; marriage and family: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 42 vote(s): with their party's majority 32, against it 10.
-With us or against us, on the 26 recorded vote(s) with a verdict: with us 12, against us 14 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 31 recorded vote(s) with a verdict: with us 13, against us 18 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -50,7 +51,7 @@ The latest 20:
 | 23 May 2025 | abstention | EPR (at the vote) | [l'amendement n° 260 de Mme Corneloup et les amendements identiques suivants à l'article 9 de la proposition de loi relative au droit à l'ai…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2024) · **watched** | assisted dying, tier 1 |
 | 23 May 2025 | abstention | EPR (at the vote) | [l'amendement n° 1670 de M. Bazin à l'article 9 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2023) · **watched** | assisted dying, tier 1 |
 | 23 May 2025 | abstention | EPR (at the vote) | [l'amendement n° 1788 de M. Delautrette à l'article 9 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on:…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2022) · **watched** | assisted dying, tier 1 |
-| 23 May 2025 | contre | EPR (at the vote) | [l'amendement n° 2143 de M. Clouet à l'article 9 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2021) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 23 May 2025 | contre | EPR (at the vote) | [l'amendement n° 2143 de M. Clouet à l'article 9 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2021) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 May 2025 | abstention | EPR (at the vote) | [l'amendement n° 1846 de M. Allégret-Pilot à l'article 9 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; o…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2020) · **watched** | assisted dying, tier 1 |
 | 23 May 2025 | contre | EPR (at the vote) | [l'amendement n° 1669 de M. Bazin à l'article 9 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2017) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 May 2025 | contre | EPR (at the vote) | [l'amendement n° 556 de Mme Vidal à l'article 9 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2016) · **watched** · **against their party's majority** (derived from the roll call) · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -100,7 +101,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 61 of 187 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission de la défense nationale et des forces armées**: attended 61 of 192 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 2 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des affaires étrangères**: attended 2 of 3 sitting(s), 2024-10-09 to 2025-03-04.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 3 of 3 sitting(s), 2026-02-05 to 2026-03-31.

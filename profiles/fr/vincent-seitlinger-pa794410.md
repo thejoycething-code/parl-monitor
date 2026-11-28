@@ -16,7 +16,9 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LR (2
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-06-28; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -27,14 +29,15 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (6): “pour” 4, “contre” 2.
 By area (every vote): abortion: “contre” 1; assisted dying: “contre” 1; sex-based rights: “pour” 3; free speech and civil liberties: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 6 vote(s): with their party's majority 5, against it 1.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 29 May 2024 | contre | LR (at the vote) | [l'article premier du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lecture).; on: Accompagnement des m…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3975) | assisted dying, tier 2 |
-| 30 Jan 2024 | contre | LR (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · **against their party's majority** (derived from the roll call) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 28 Jun 2023 | pour | LR (at the vote) | [l’ensemble de la proposition de loi visant à instaurer une majorité numérique et à lutter contre la haine en ligne (texte de la commission…](https://www.assemblee-nationale.fr/dyn/16/scrutins/2075) · their vote meant: to pass the text “Instaurer une majorité numérique et à lutter contre la haine en ligne” as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 30 Jan 2024 | contre | LR (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · **against their party's majority** (derived from the roll call) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 28 Jun 2023 | pour | LR (at the vote) | [l’ensemble de la proposition de loi visant à instaurer une majorité numérique et à lutter contre la haine en ligne (texte de la commission…](https://www.assemblee-nationale.fr/dyn/16/scrutins/2075) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “Instaurer une majorité numérique et à lutter contre la haine en ligne” as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 16 Jan 2023 | pour | LR (at the vote) | [l'amendement n° 66 (rect.) du Gouvernement et les amendements identiques suivants à l'article premier de la proposition de loi créant une a…](https://www.assemblee-nationale.fr/dyn/16/scrutins/834) | sex-based rights, tier 2 |
 | 16 Jan 2023 | pour | LR (at the vote) | [le sous-amendement n° 78 de M. Cinieri à l'amendement n° 66 (rect.) du Gouvernement et aux amendements identiques suivants à l'article prem…](https://www.assemblee-nationale.fr/dyn/16/scrutins/833) | sex-based rights, tier 2 |
 | 16 Jan 2023 | pour | LR (at the vote) | [le sous-amendement n° 75 de M. Delaporte et les sous-amendements identiques suivants à l'amendement n° 66 (rect.) du Gouvernement et aux am…](https://www.assemblee-nationale.fr/dyn/16/scrutins/832) | sex-based rights, tier 2 |

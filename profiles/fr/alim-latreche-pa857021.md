@@ -16,14 +16,14 @@ Group spells, as the source dates them: NI (27 March 2026 to 27 March 2026); EPR
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 31 March 2026, last 9 November 2026).
+- Recorded at votes in the store: EPR (first 31 March 2026, last 24 November 2026).
 
 ## Votes on our ground (105)
 
@@ -59,9 +59,10 @@ The latest 20:
 
 85 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (1)
+## Committees and groups (3)
 
 - **Committees:** **Commission des affaires sociales (Membre, since 21 May 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
+- **Cross-party groups:** Handicap et inclusion (Co-Président, since 18 November 2026); Handicap et inclusion (Membre, since 18 November 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -81,7 +82,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 36 of 65 sitting(s), 2026-04-01 to 2026-11-10.
+- **Commission des affaires sociales**: attended 39 of 70 sitting(s), 2026-04-01 to 2026-11-25.
 - **Commission des affaires économiques**: attended 0 of 2 sitting(s), 2026-04-15 to 2026-04-15.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2026-05-20 to 2026-05-20.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-10-21 to 2026-10-21.

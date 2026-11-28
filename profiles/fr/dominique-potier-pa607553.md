@@ -17,22 +17,22 @@ Group spells, as the source dates them: SRC (26 June 2012 to 24 May 2016); SER (
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-02-23; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SRC (first 12 February 2013, last 2 July 2015); SER (first 21 June 2016, last 21 June 2016); NG (first 4 July 2017, last 31 July 2018); SOC (first 12 September 2018, last 23 February 2022); SOC (first 12 July 2022, last 14 March 2024); SOC-A (first 14 December 2022, last 7 June 2024); SOC (first 8 October 2024, last 9 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: SRC (first 12 February 2013, last 2 July 2015); SER (first 21 June 2016, last 21 June 2016); NG (first 4 July 2017, last 31 July 2018); SOC (first 12 September 2018, last 23 February 2022); SOC (first 12 July 2022, last 14 March 2024); SOC-A (first 14 December 2022, last 7 June 2024); SOC (first 8 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (688)
 
 Recorded positions (688): “pour” 457, “contre” 179, “abstention” 52.
 By area (every vote): abortion: “contre” 3, “pour” 3, “abstention” 1; assisted dying: “pour” 399, “contre” 149, “abstention” 39; sex-based rights: “pour” 2; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 9, “abstention” 4, “contre” 4; religious freedom: “pour” 8, “contre” 7, “abstention” 3; marriage and family: “pour” 32, “abstention” 2, “contre” 1; surrogacy and embryology: “contre” 14, “pour” 4, “abstention” 3; prostitution and trafficking: “contre” 1; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 628 vote(s): with their party's majority 139, against it 489.
-With us or against us, on the 450 recorded vote(s) with a verdict: with us 418, against us 32 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 465 recorded vote(s) with a verdict: with us 429, against us 36 (23 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -98,8 +98,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 133 of 280 sitting(s) (17 excused or with a reason given), 2024-07-20 to 2026-11-10.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 10 of 15 sitting(s), 2024-10-16 to 2026-10-28.
+- **Commission des affaires économiques**: attended 136 of 287 sitting(s) (17 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 11 of 16 sitting(s), 2024-10-16 to 2026-11-25.
 - **Commission des affaires européennes**: attended 4 of 6 sitting(s), 2024-10-16 to 2026-07-01.
 - **Commission des affaires sociales**: attended 4 of 6 sitting(s), 2024-10-30 to 2026-04-15.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 5 of 6 sitting(s), 2025-05-06 to 2026-06-03.

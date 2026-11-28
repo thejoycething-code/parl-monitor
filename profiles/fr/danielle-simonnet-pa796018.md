@@ -18,22 +18,22 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
-- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 12 months ago; thin (only 1 evidence item on record)).
+- surrogacy and embryology (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 12 months ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 7 June 2024); ECOS (first 8 October 2024, last 12 November 2026).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 7 June 2024); ECOS (first 8 October 2024, last 26 November 2026).
 
 ## Votes on our ground (912)
 
 Recorded positions (912): “contre” 670, “pour” 236, “abstention” 6.
 By area (every vote): abortion: “pour” 7, “contre” 2; assisted dying: “contre” 660, “pour” 215, “abstention” 5; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 2; religious freedom: “pour” 8, “contre” 2; marriage and family: “pour” 5, “contre” 3; prostitution and trafficking: “contre” 2, “abstention” 1, “pour” 1; organ donation: “contre” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 863 vote(s): with their party's majority 851, against it 12.
-With us or against us, on the 670 recorded vote(s) with a verdict: with us 32, against us 638 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 702 recorded vote(s) with a verdict: with us 51, against us 651 (49 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -84,8 +84,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
+- **Commission des affaires sociales**: attended 81 of 137 sitting(s), 2025-04-09 to 2026-11-25.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 46 of 134 sitting(s), 2024-07-20 to 2026-10-23.
-- **Commission des affaires sociales**: attended 78 of 132 sitting(s), 2025-04-09 to 2026-11-10.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 8 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Commission des affaires économiques**: attended 9 of 18 sitting(s), 2024-10-22 to 2026-11-04.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 9 sitting(s), 2024-10-29 to 2026-05-13.

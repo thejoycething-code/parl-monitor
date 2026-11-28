@@ -18,21 +18,21 @@ Group spells, as the source dates them: S.R.C. (27 June 2007 to 16 June 2012); S
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SRC (first 3 July 2012, last 10 February 2016); SER (first 21 June 2016, last 22 June 2016); NG (first 4 July 2017, last 22 April 2018); NI (first 15 May 2018, last 23 February 2022); EDS (first 26 May 2020, last 15 October 2020); ECOLO (first 21 July 2022, last 30 May 2024); ECOS (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: SRC (first 3 July 2012, last 10 February 2016); SER (first 21 June 2016, last 22 June 2016); NG (first 4 July 2017, last 22 April 2018); NI (first 15 May 2018, last 23 February 2022); EDS (first 26 May 2020, last 15 October 2020); ECOLO (first 21 July 2022, last 30 May 2024); ECOS (first 8 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (51)
 
 Recorded positions (51): “pour” 37, “contre” 11, “abstention” 3.
 By area (every vote): abortion: “pour” 15, “contre” 3; assisted dying: “pour” 11, “contre” 4, “abstention” 1; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 1; religious freedom: “abstention” 1, “contre” 1; marriage and family: “pour” 6, “contre” 3; surrogacy and embryology: “pour” 3, “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 47 vote(s): with their party's majority 45, against it 2.
-With us or against us, on the 18 recorded vote(s) with a verdict: with us 4, against us 14 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 32 recorded vote(s) with a verdict: with us 6, against us 26 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -81,7 +81,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 66 of 152 sitting(s) (32 excused or with a reason given), 2024-10-02 to 2026-10-28.
+- **Commission de la défense nationale et des forces armées**: attended 67 of 157 sitting(s) (36 excused or with a reason given), 2024-10-02 to 2026-11-25.
 - **Commission des affaires économiques**: attended 23 of 57 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-10-21.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 1 of 10 sitting(s), 2025-04-08 to 2025-06-10.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 5 of 5 sitting(s), 2025-03-25 to 2025-05-21.

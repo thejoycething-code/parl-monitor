@@ -18,20 +18,20 @@ Group spells, as the source dates them: SRC (26 June 2012 to 24 May 2016); SER (
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SRC (first 23 July 2014, last 9 February 2016); SOC (first 8 October 2024, last 28 October 2026).
+- Recorded at votes in the store: SRC (first 23 July 2014, last 9 February 2016); SOC (first 8 October 2024, last 24 November 2026).
 
 ## Votes on our ground (534)
 
 Recorded positions (534): “contre” 420, “pour” 101, “abstention” 13.
 By area (every vote): abortion: “pour” 2; assisted dying: “contre” 420, “pour” 93, “abstention” 12; sex-based rights: “pour” 1; free speech and civil liberties: “abstention” 1, “pour” 1; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 3; organ donation: “contre” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 521 vote(s): with their party's majority 520, against it 1.
-With us or against us, on the 469 recorded vote(s) with a verdict: with us 31, against us 438 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 484 recorded vote(s) with a verdict: with us 42, against us 442 (23 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (14)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 13 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
+- **Committees:** **Commission des affaires sociales (Membre, since 26 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
 - **Cross-party groups:** Antisémitisme (Membre, since 23 January 2025); Autisme (Membre, since 17 February 2025); Autisme (Secrétaire, since 18 February 2025); Chasse et pêche (Membre, since 29 September 2025); Économie sociale et solidaire et responsabilité sociétale des entreprises (Membre, since 20 October 2026); Handicap et inclusion (Membre, since 9 January 2025); Jeu vidéo (Membre, since 9 January 2025); Langues et cultures régionales (Membre, since 9 January 2025); Santé mentale (Membre, since 9 January 2025); Vigne, vin et œnologie (Membre, since 9 January 2025); Villes et banlieues (Membre, since 23 January 2025).
 - **Delegations:** Délégation aux collectivités territoriales et à la décentralisation (Membre, since 4 October 2024).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024).
@@ -94,14 +94,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 76 of 202 sitting(s) (11 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires sociales**: attended 77 of 205 sitting(s) (11 excused or with a reason given), 2024-07-20 to 2026-11-24.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 7 of 31 sitting(s) (4 excused or with a reason given), 2024-11-06 to 2026-10-13.
 - **Commission des affaires économiques**: attended 0 of 8 sitting(s), 2024-10-24 to 2025-05-07.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 5 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-02-04.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 4 sitting(s), 2025-12-10 to 2026-11-10.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 4 sitting(s), 2026-05-20 to 2026-05-20.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 2 sitting(s), 2025-03-26 to 2026-11-25.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 0 of 1 sitting(s), 2024-11-20 to 2024-11-20.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 1 sitting(s), 2025-03-26 to 2025-03-26.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à interdire les dispositifs électroniques de vapotage à usage unique**: attended 0 of 1 sitting(s), 2025-01-23 to 2025-01-23.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

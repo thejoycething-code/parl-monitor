@@ -29,7 +29,7 @@ Group spells, as the source dates them: NI (24 January 2025 to 24 January 2025);
 Recorded positions (61): “pour” 30, “contre” 25, “abstention” 6.
 By area (every vote): assisted dying: “pour” 28, “contre” 23, “abstention” 6; sex-based rights: “pour” 2; free speech and civil liberties: “contre” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 51 vote(s): with their party's majority 48, against it 3.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 12 recorded vote(s) with a verdict: with us 7, against us 5 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 16 May 2025 | abstention | DR (at the vote) | [le sous-amendement n° 805 de Mme Leboucher à l'amendement n° 65 de Mme Dombre Coste à l'article 10 de la proposition de loi relative à l'ac…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1735) | assisted dying, tier 2 |
 | 16 May 2025 | abstention | DR (at the vote) | [l'amendement n° 519 de Mme Pollet à l'article 10 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première lec…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1734) | assisted dying, tier 1 |
 | 16 May 2025 | contre | DR (at the vote) | [l'amendement n° 38 de Mme Dombre Coste à l'article 10 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (premièr…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1733) | assisted dying, tier 2 |
-| 16 May 2025 | pour | DR (at the vote) | [l'amendement n° 225 de Mme Corneloup et les amendements identiques suivants à l'article 10 de la proposition de loi relative à l'accompagne…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1732) · their vote meant: to adopt amendment 225 to the text “l'amendement n° 225 de Mme Corneloup et les amendements identiques suivants à l'article…” (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 16 May 2025 | pour | DR (at the vote) | [l'amendement n° 225 de Mme Corneloup et les amendements identiques suivants à l'article 10 de la proposition de loi relative à l'accompagne…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1732) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 225 to the text “l'amendement n° 225 de Mme Corneloup et les amendements identiques suivants à l'article…” (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 16 May 2025 | pour | DR (at the vote) | [l'amendement n° 398 de M. Lauzzana et l'amendement identique suivant à l'article 10 de la proposition de loi relative à l'accompagnement et…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1731) | assisted dying, tier 2 |
 | 16 May 2025 | pour | DR (at the vote) | [l'amendement n° 148 de M. Hetzel à l'article 10 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première lect…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1730) | assisted dying, tier 2 |
 | 16 May 2025 | contre | DR (at the vote) | [l'amendement n° 613 de Mme Firmin Le Bodo à l'article 10 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (prem…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1729) | assisted dying, tier 2 |

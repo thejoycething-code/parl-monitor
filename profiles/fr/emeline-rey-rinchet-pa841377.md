@@ -16,14 +16,14 @@ Group spells, as the source dates them: NI (21 April 2026 to 21 April 2026); DR 
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 5 May 2026, last 4 November 2026).
+- Recorded at votes in the store: DR (first 5 May 2026, last 26 November 2026).
 
 ## Votes on our ground (58)
 
@@ -61,19 +61,19 @@ The latest 20:
 
 ## Committees and groups (13)
 
-- **Committees:** Commission des affaires économiques (Membre, since 4 November 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 27 November 2026).
 - **Cross-party groups:** **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 26 May 2026)** (on our ground: a study group on Christians in the East or the Holy See); Autisme (Membre, since 26 May 2026); Chasse et pêche (Membre, since 26 May 2026); Déserts médicaux et accès aux soins (Membre, since 26 May 2026); Élevage et pastoralisme (Membre, since 26 May 2026); Gestion des déchets, économie circulaire et économie verte (Membre, since 26 May 2026); Impact des changements climatiques (Membre, since 26 May 2026); Polices municipales (Membre, since 26 May 2026); Ruralité (Membre, since 26 May 2026); Santé mentale (Membre, since 26 May 2026); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 26 May 2026); Vigne, vin et œnologie (Membre, since 26 May 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 35 of 67 sitting(s) (7 excused or with a reason given), 2026-04-28 to 2026-11-10.
+- **Commission des affaires économiques**: attended 36 of 69 sitting(s) (7 excused or with a reason given), 2026-04-28 to 2026-11-24.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 3 of 3 sitting(s), 2026-11-03 to 2026-11-25.
 - **Commission des affaires européennes**: attended 2 of 2 sitting(s), 2026-10-07 to 2026-11-04.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 2 sitting(s), 2026-06-16 to 2026-07-07.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2026-06-02 to 2026-06-02.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 1 sitting(s), 2026-11-03 to 2026-11-03.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

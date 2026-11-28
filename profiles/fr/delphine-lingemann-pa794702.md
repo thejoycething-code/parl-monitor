@@ -17,22 +17,22 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Dem (
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 4 months ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 11 July 2022, last 6 June 2024); DEM (first 15 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: DEM (first 11 July 2022, last 6 June 2024); DEM (first 15 October 2024, last 25 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (379)
 
 Recorded positions (379): “contre” 267, “pour” 102, “abstention” 10.
 By area (every vote): abortion: “pour” 4, “contre” 3; assisted dying: “contre” 237, “pour” 87, “abstention” 8; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 27, “pour” 8, “abstention” 2; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 364 vote(s): with their party's majority 349, against it 15.
-With us or against us, on the 242 recorded vote(s) with a verdict: with us 46, against us 196 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 257 recorded vote(s) with a verdict: with us 49, against us 208 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -68,9 +68,9 @@ The latest 20:
 | 29 Oct 2024 | [Instaurer une cérémonie de la laïcité dans les établissements scolaires](https://www.assemblee-nationale.fr/dyn/17/dossiers/ceremonie_laicite_etablissements_scolaires) | DLR5L17N50760 | first author (initiator of the dossier) | religious freedom |
 | 11 Apr 2024 | [Instaurer une cérémonie républicaine pour la laïcité dans les écoles, collèges et lycées](https://www.assemblee-nationale.fr/dyn/16/dossiers/ceremonie_laicite_ecole_colleges_lycees) | DLR5L16N49781 | first author (initiator of the dossier) | religious freedom |
 
-## Committees and groups (15)
+## Committees and groups (14)
 
-- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 11 November 2026); Commission des affaires culturelles et de l'éducation (Vice-président, since 11 November 2026).
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 19 November 2026).
 - **Cross-party groups:** **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 30 June 2026)** (on our ground: a study group on Christians in the East or the Holy See); Chasse et pêche (Membre, since 7 February 2025); Chasse et pêche (Secrétaire, since 3 March 2025); Économie, sécurité et souveraineté numériques (Membre, since 18 February 2025); Économie, sécurité et souveraineté numériques (Secrétaire, since 18 February 2025); Ruralité (Membre, since 14 January 2025); Ruralité (Vice-Président, since 26 March 2025); Vigne, vin et œnologie (Membre, since 14 January 2025).
 - **Delegations:** **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes (Membre, since 20 September 2024)** (on our ground: the women's rights delegation).
 - **Other bodies:** Comité de massif du Massif central (Membre titulaire, since 6 November 2024); Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Haut conseil de l'évaluation de la recherche et de l'enseignement supérieur (Membre titulaire, since 2 October 2024).
@@ -103,14 +103,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 78 of 199 sitting(s) (17 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires culturelles et de l'éducation**: attended 80 of 202 sitting(s) (17 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 0 of 52 sitting(s) (1 excused or with a reason given), 2025-06-24 to 2026-02-11.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 12 of 44 sitting(s) (6 excused or with a reason given), 2024-10-02 to 2026-10-27.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 8 of 11 sitting(s), 2025-06-18 to 2026-10-29.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 10 sitting(s), 2024-11-20 to 2025-06-18.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 1 of 10 sitting(s) (1 excused or with a reason given), 2025-03-11 to 2025-04-08.
+- **Commission des affaires sociales**: attended 4 of 4 sitting(s), 2025-11-26 to 2026-11-18.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 4 of 4 sitting(s), 2024-10-09 to 2026-06-29.
-- **Commission des affaires sociales**: attended 3 of 3 sitting(s), 2025-11-26 to 2026-04-28.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 3 of 3 sitting(s), 2026-06-23 to 2026-06-30.
 - **Commission des affaires économiques**: attended 2 of 2 sitting(s), 2024-09-18 to 2024-11-06.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 1 sitting(s), 2025-10-21 to 2025-10-21.

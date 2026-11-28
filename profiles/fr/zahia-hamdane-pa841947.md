@@ -17,22 +17,22 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LFI-NF
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-06; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 7 months ago; thin (only 1 evidence item on record)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (359)
 
 Recorded positions (359): “contre” 246, “pour” 103, “abstention” 10.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 238, “pour” 77, “abstention” 9; sex-based rights: “contre” 1; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “pour” 13, “contre” 3; marriage and family: “pour” 6, “contre” 3, “abstention” 1; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 1; organ donation: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 349 vote(s): with their party's majority 348, against it 1.
-With us or against us, on the 258 recorded vote(s) with a verdict: with us 21, against us 237 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 282 recorded vote(s) with a verdict: with us 37, against us 245 (37 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -63,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (9)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 7 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection).
+- **Committees:** **Commission des affaires sociales (Membre, since 27 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection).
 - **Cross-party groups:** Gens du voyage (Membre, since 6 February 2025); Handicap et inclusion (Membre, since 6 February 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 6 February 2025).
 - **Delegations:** **Délégation aux droits des enfants (Membre, since 3 October 2024)** (on our ground: the children's rights delegation).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
@@ -84,17 +84,17 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 148 of 219 sitting(s), 2024-07-20 to 2026-11-10.
+- **Commission des affaires sociales**: attended 150 of 222 sitting(s), 2024-07-20 to 2026-11-24.
 - **Délégation aux droits des enfants**: attended 14 of 37 sitting(s), 2024-10-15 to 2026-11-04.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 4 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission des affaires économiques**: attended 2 of 6 sitting(s), 2024-11-20 to 2025-12-03.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 4 sitting(s), 2024-11-06 to 2026-11-23.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 3 sitting(s), 2024-10-02 to 2026-10-01.
 - **Commission des affaires étrangères**: attended 0 of 3 sitting(s), 2025-02-19 to 2025-11-26.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 3 sitting(s), 2025-11-09 to 2026-06-04.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 3 sitting(s), 2024-11-06 to 2025-09-24.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 3 sitting(s), 2025-05-21 to 2026-11-25.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 2 sitting(s), 2025-05-14 to 2025-11-26.
 - **Commission des affaires européennes**: attended 2 of 2 sitting(s), 2025-10-29 to 2026-02-11.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 2 sitting(s), 2025-05-21 to 2025-05-21.
 - **PO847238**: attended 2 of 2 sitting(s), 2026-03-25 to 2026-05-06.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

@@ -17,21 +17,21 @@ Group spells, as the source dates them: NI (13 November 2025 to 13 November 2025
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 17 November 2025, last 4 November 2026).
+- Recorded at votes in the store: LIOT (first 17 November 2025, last 26 November 2026).
 
 ## Votes on our ground (630)
 
 Recorded positions (630): “contre” 547, “pour” 78, “abstention” 5.
 By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “contre” 545, “pour” 75, “abstention” 5; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 1; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “contre” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 142 vote(s): with their party's majority 134, against it 8.
-With us or against us, on the 595 recorded vote(s) with a verdict: with us 61, against us 534 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 602 recorded vote(s) with a verdict: with us 66, against us 536 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -60,9 +60,9 @@ The latest 20:
 
 610 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (5)
+## Committees and groups (6)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 13 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
+- **Committees:** **Commission des affaires sociales (Membre, since 13 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de financement de la sécurité sociale pour 2027 (Membre suppléant, since 25 November 2026).
 - **Cross-party groups:** Autisme (Membre, since 4 June 2026); Handicap et inclusion (Co-Président, since 12 December 2025); Handicap et inclusion (Membre, since 12 December 2025).
 - **Delegations:** Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 22 November 2025).
 
@@ -88,11 +88,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 44 of 100 sitting(s) (2 excused or with a reason given), 2025-11-13 to 2026-11-04.
+- **Commission des affaires sociales**: attended 46 of 105 sitting(s) (2 excused or with a reason given), 2025-11-13 to 2026-11-25.
 - **Commission des affaires étrangères**: attended 0 of 4 sitting(s), 2026-09-30 to 2026-09-30.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 4 sitting(s), 2026-05-20 to 2026-05-20.
 - **Commission des affaires économiques**: attended 0 of 3 sitting(s), 2026-05-06 to 2026-05-06.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 2 sitting(s), 2026-11-10 to 2026-11-10.
+- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de financement de la sécurité sociale pour 2027**: attended 1 of 1 sitting(s), 2026-11-26 to 2026-11-26.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

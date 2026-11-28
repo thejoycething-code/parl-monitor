@@ -17,20 +17,20 @@ Group spells, as the source dates them: UMP (26 June 2012 to 1 June 2015); Les R
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: UMP (first 9 April 2013, last 10 March 2015); LES-REP (first 26 January 2016, last 5 April 2016); HOR (first 11 July 2022, last 30 May 2024); HOR (first 14 October 2024, last 10 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: UMP (first 9 April 2013, last 10 March 2015); LES-REP (first 26 January 2016, last 5 April 2016); HOR (first 11 July 2022, last 30 May 2024); HOR (first 14 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (51)
 
 Recorded positions (51): “contre” 35, “pour” 15, “abstention” 1.
 By area (every vote): abortion: “pour” 4, “contre” 2; assisted dying: “contre” 4, “pour” 2; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 28, “pour” 8; prostitution and trafficking: “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 49 vote(s): with their party's majority 49, against it 0.
-With us or against us, on the 17 recorded vote(s) with a verdict: with us 6, against us 11 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 27 recorded vote(s) with a verdict: with us 8, against us 19 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -98,7 +98,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 25 of 80 sitting(s) (28 excused or with a reason given), 2024-10-02 to 2026-10-07.
-- **Commission de la défense nationale et des forces armées**: attended 1 of 22 sitting(s) (16 excused or with a reason given), 2026-04-08 to 2026-10-28.
+- **Commission de la défense nationale et des forces armées**: attended 1 of 27 sitting(s) (21 excused or with a reason given), 2026-04-08 to 2026-11-25.
 - **Commission des affaires étrangères**: attended 0 of 18 sitting(s) (18 excused or with a reason given), 2024-09-11 to 2024-12-18.
 - **Commission des affaires économiques**: attended 0 of 7 sitting(s), 2025-01-14 to 2025-01-22.
 - **Commission des affaires sociales**: attended 4 of 6 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-01-28.

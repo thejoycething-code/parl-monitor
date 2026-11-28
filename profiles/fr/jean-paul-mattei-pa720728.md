@@ -17,20 +17,20 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MODEM (first 4 July 2017, last 23 September 2020); DEM (first 6 October 2020, last 15 February 2022); DEM (first 11 July 2022, last 6 June 2024); DEM (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: MODEM (first 4 July 2017, last 23 September 2020); DEM (first 6 October 2020, last 15 February 2022); DEM (first 11 July 2022, last 6 June 2024); DEM (first 9 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (363)
 
 Recorded positions (363): “contre” 262, “pour” 97, “abstention” 4.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 239, “pour” 45, “abstention” 4; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 5, “contre” 4; religious freedom: “pour” 38, “contre” 18; surrogacy and embryology: “pour” 6; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 357 vote(s): with their party's majority 350, against it 7.
-With us or against us, on the 235 recorded vote(s) with a verdict: with us 40, against us 195 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 243 recorded vote(s) with a verdict: with us 43, against us 200 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -59,9 +59,9 @@ The latest 20:
 
 343 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (3)
+## Committees and groups (4)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 4 June 2026).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 4 June 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de finances de fin de gestion pour 2026 (Membre titulaire, since 19 November 2026).
 - **Other bodies:** Mission d'information relative au coût, à la légitimité et à l'efficacité des dispositifs d'aides publiques aux entreprises (Co-rapporteur, since 4 June 2025); Mission d'information relative au coût, à la légitimité et à l'efficacité des dispositifs d'aides publiques aux entreprises (Membre, since 4 June 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -89,7 +89,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 157 of 313 sitting(s) (35 excused or with a reason given), 2024-07-29 to 2026-11-12.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 158 of 317 sitting(s) (35 excused or with a reason given), 2024-07-29 to 2026-11-25.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 32 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 15 sitting(s), 2024-07-20 to 2026-06-03.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 3 sitting(s), 2025-02-12 to 2025-10-08.
@@ -97,6 +97,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2025-10-15 to 2025-10-15.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 1 of 1 sitting(s), 2026-02-19 to 2026-02-19.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à réformer le mode d'élection des membres du conseil de Paris et des conseils municipaux de Lyon et Marseille**: attended 1 of 1 sitting(s), 2025-06-24 to 2025-06-24.
+- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de finances de fin de gestion pour 2026**: attended 1 of 1 sitting(s), 2026-11-20 to 2026-11-20.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de finances pour 2025**: attended 1 of 1 sitting(s), 2025-01-30 to 2025-01-30.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de finances pour 2026**: attended 1 of 1 sitting(s), 2025-12-19 to 2025-12-19.
 

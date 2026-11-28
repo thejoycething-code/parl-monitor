@@ -17,21 +17,23 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-02; weak (automatic verdict, not signed off)).
+- marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 7 June 2024); RN (first 24 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 7 June 2024); RN (first 24 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
 ## Votes on our ground (317)
 
 Recorded positions (317): “pour” 215, “contre” 82, “abstention” 20.
 By area (every vote): abortion: “abstention” 2, “contre” 2; assisted dying: “pour” 210, “contre” 79, “abstention” 17; sex-based rights: “abstention” 1; parental rights and education: “abstention” 1; free speech and civil liberties: “pour” 2; marriage and family: “contre” 1; prostitution and trafficking: “pour” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 297 vote(s): with their party's majority 296, against it 1.
-With us or against us, on the 138 recorded vote(s) with a verdict: with us 137, against us 1 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 161 recorded vote(s) with a verdict: with us 153, against us 8 (32 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -86,8 +88,8 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 15 of 128 sitting(s) (51 excused or with a reason given), 2024-07-20 to 2025-09-30.
-- **Commission des affaires européennes**: attended 9 of 76 sitting(s) (8 excused or with a reason given), 2024-10-02 to 2026-11-10.
-- **Commission des affaires étrangères**: attended 10 of 46 sitting(s) (17 excused or with a reason given), 2026-04-08 to 2026-11-10.
+- **Commission des affaires européennes**: attended 10 of 78 sitting(s) (8 excused or with a reason given), 2024-10-02 to 2026-11-25.
+- **Commission des affaires étrangères**: attended 13 of 51 sitting(s) (17 excused or with a reason given), 2026-04-08 to 2026-11-25.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 0 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 12 of 37 sitting(s) (4 excused or with a reason given), 2025-10-02 to 2026-04-07.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 5 of 20 sitting(s), 2026-09-07 to 2026-10-01.

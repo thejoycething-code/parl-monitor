@@ -17,21 +17,22 @@ Group spells, as the source dates them: NI (20 June 2007 to 26 June 2007); UMP (
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-06; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: UMP (first 3 February 2013, last 29 January 2015); LES-REP (first 5 April 2016, last 5 April 2016); LR (first 4 July 2017, last 23 February 2022); LR (first 12 July 2022, last 7 June 2024); DR (first 14 October 2024, last 4 November 2026).
+- Recorded at votes in the store: UMP (first 3 February 2013, last 29 January 2015); LES-REP (first 5 April 2016, last 5 April 2016); LR (first 4 July 2017, last 23 February 2022); LR (first 12 July 2022, last 7 June 2024); DR (first 14 October 2024, last 26 November 2026).
 
 ## Votes on our ground (524)
 
 Recorded positions (524): “pour” 231, “contre” 184, “nonVotant” 81, “abstention” 28.
 By area (every vote): abortion: “contre” 9, “pour” 4; assisted dying: “pour” 193, “contre” 81, “nonVotant” 69, “abstention” 18; conversion practices: “abstention” 2; sex-based rights: “nonVotant” 1, “pour” 1; parental rights and education: “nonVotant” 1, “pour” 1; free speech and civil liberties: “pour” 5, “contre” 3; religious freedom: “contre” 43, “pour” 10, “abstention” 6; marriage and family: “nonVotant” 10, “abstention” 1, “contre” 1; surrogacy and embryology: “contre” 47, “pour” 17, “abstention” 1; prostitution and trafficking: “nonVotant” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 412 vote(s): with their party's majority 398, against it 14.
-With us or against us, on the 200 recorded vote(s) with a verdict: with us 197, against us 3 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 218 recorded vote(s) with a verdict: with us 213, against us 5 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -100,10 +101,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 66 of 204 sitting(s) (135 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des affaires culturelles et de l'éducation**: attended 67 of 207 sitting(s) (137 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 4 of 43 sitting(s) (16 excused or with a reason given), 2024-12-19 to 2025-05-28.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 13 of 20 sitting(s), 2026-06-09 to 2026-11-25.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 16 of 17 sitting(s), 2025-10-15 to 2025-12-10.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 11 of 14 sitting(s), 2026-06-09 to 2026-11-04.
 - **Commission des affaires sociales**: attended 4 of 9 sitting(s) (3 excused or with a reason given), 2025-03-26 to 2026-04-10.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 9 sitting(s), 2025-01-22 to 2026-10-29.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 3 sitting(s) (1 excused or with a reason given), 2025-05-21 to 2025-06-18.

@@ -17,21 +17,22 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
-- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 8 months ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 18 July 2022, last 7 June 2024); RN (first 9 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RN (first 18 July 2022, last 7 June 2024); RN (first 9 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (459)
 
 Recorded positions (459): “pour” 304, “contre” 99, “nonVotant” 42, “abstention” 14.
 By area (every vote): abortion: “abstention” 3, “pour” 3, “contre” 1; assisted dying: “pour” 290, “contre” 92, “nonVotant” 15, “abstention” 11; parental rights and education: “abstention” 1, “contre” 1; free speech and civil liberties: “nonVotant” 26, “pour” 10, “contre” 5; marriage and family: “contre” 1; surrogacy and embryology: “nonVotant” 1; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 403 vote(s): with their party's majority 399, against it 4.
-With us or against us, on the 294 recorded vote(s) with a verdict: with us 279, against us 15 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 304 recorded vote(s) with a verdict: with us 285, against us 19 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -87,8 +88,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 56 of 288 sitting(s) (35 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des affaires économiques**: attended 57 of 295 sitting(s) (35 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission des affaires européennes**: attended 1 of 40 sitting(s), 2024-10-02 to 2025-07-01.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-11-25 to 2026-11-25.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 1 sitting(s), 2026-11-18 to 2026-11-18.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 1 sitting(s), 2025-06-04 to 2025-06-04.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi portant diverses mesures visant à adapter le fonctionnement des instances de gouvernance des chambres d’agriculture et de la mutualité sociale agricole**: attended 0 of 1 sitting(s), 2025-02-10 to 2025-02-10.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à lever les contraintes à l'exercice du métier d'agriculteur**: attended 1 of 1 sitting(s), 2025-06-30 to 2025-06-30.

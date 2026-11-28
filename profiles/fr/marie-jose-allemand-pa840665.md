@@ -17,20 +17,20 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-07; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 3 November 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 24 November 2026).
 
 ## Votes on our ground (420)
 
 Recorded positions (420): “contre” 298, “pour” 111, “abstention” 11.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 291, “pour” 95, “abstention” 8; sex-based rights: “pour” 2; free speech and civil liberties: “contre” 4, “abstention” 1, “pour” 1; religious freedom: “pour” 10, “contre” 4, “abstention” 1; marriage and family: “pour” 1; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 409 vote(s): with their party's majority 407, against it 2.
-With us or against us, on the 313 recorded vote(s) with a verdict: with us 24, against us 289 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 337 recorded vote(s) with a verdict: with us 36, against us 301 (35 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -67,7 +67,7 @@ The latest 20:
 
 ## Committees and groups (11)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 10 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission chargée de l'application de l'article 26 de la Constitution (Membre suppléant, since 9 October 2026).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 24 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission chargée de l'application de l'article 26 de la Constitution (Membre suppléant, since 9 October 2026).
 - **Cross-party groups:** Déserts médicaux et accès aux soins (Membre, since 20 December 2024); Élevage et pastoralisme (Membre, since 20 December 2024); Groupe d'études à vocation internationale Taïwan (Membre, since 23 January 2025); Montagne (Membre, since 20 December 2024); Montagne (Vice-Président, since 13 February 2025); Ruralité (Membre, since 20 December 2024); Ruralité (Secrétaire, since 26 March 2025).
 - **Delegations:** Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025).
 - **Other bodies:** Commission d'accès aux documents administratifs (Membre titulaire, since 6 November 2024).
@@ -94,7 +94,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 85 of 170 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 87 of 178 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission des affaires sociales**: attended 3 of 11 sitting(s), 2024-10-22 to 2026-07-21.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 9 sitting(s), 2024-10-30 to 2026-06-04.
 - **Commission des affaires économiques**: attended 2 of 7 sitting(s) (1 excused or with a reason given), 2024-11-27 to 2026-05-20.

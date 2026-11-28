@@ -17,20 +17,23 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 3 February 2022); RE (first 11 July 2022, last 14 February 2024); HOR (first 5 March 2024, last 29 May 2024); HOR (first 15 October 2024, last 10 November 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 3 February 2022); RE (first 11 July 2022, last 14 February 2024); HOR (first 5 March 2024, last 29 May 2024); HOR (first 15 October 2024, last 26 November 2026).
 
 ## Votes on our ground (503)
 
 Recorded positions (503): “contre” 371, “pour” 127, “abstention” 5.
 By area (every vote): abortion: “contre” 3, “pour” 2, “abstention” 1; assisted dying: “contre” 277, “pour” 64, “abstention” 3; conversion practices: “pour” 3; sex-based rights: “pour” 7, “contre” 4; parental rights and education: “pour” 3, “contre” 1; free speech and civil liberties: “contre” 27, “pour” 14, “abstention” 1; religious freedom: “pour” 26, “contre” 18; marriage and family: “contre” 33, “pour” 2; surrogacy and embryology: “contre” 10, “pour” 5; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 474 vote(s): with their party's majority 460, against it 14.
-With us or against us, on the 270 recorded vote(s) with a verdict: with us 35, against us 235 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 299 recorded vote(s) with a verdict: with us 40, against us 259 (36 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -85,15 +88,15 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 99 of 184 sitting(s) (43 excused or with a reason given), 2024-07-20 to 2026-11-10.
-- **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 3 of 41 sitting(s) (3 excused or with a reason given), 2026-06-17 to 2026-10-14.
+- **Commission des affaires étrangères**: attended 102 of 189 sitting(s) (43 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 3 of 42 sitting(s) (3 excused or with a reason given), 2026-06-17 to 2026-11-18.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 8 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission des affaires économiques**: attended 7 of 7 sitting(s), 2025-02-18 to 2026-05-06.
 - **Commission de la défense nationale et des forces armées**: attended 3 of 3 sitting(s), 2025-02-18 to 2026-02-24.
+- **Commission des affaires européennes**: attended 3 of 3 sitting(s), 2025-06-18 to 2026-11-25.
 - **Groupe d'études à vocation internationale sur la Biélorussie**: attended 0 of 3 sitting(s), 2025-02-11 to 2025-06-03.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 2 sitting(s), 2025-02-19 to 2025-02-19.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.
-- **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2025-06-18 to 2025-06-18.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 1 sitting(s), 2025-05-13 to 2025-05-13.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

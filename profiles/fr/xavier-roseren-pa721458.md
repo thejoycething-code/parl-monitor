@@ -18,20 +18,20 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 4 June 2024); HOR (first 14 October 2024, last 4 November 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 4 June 2024); HOR (first 14 October 2024, last 24 November 2026).
 
 ## Votes on our ground (74)
 
 Recorded positions (74): “pour” 42, “contre” 31, “abstention” 1.
 By area (every vote): abortion: “pour” 4; assisted dying: “contre” 15, “pour” 15; sex-based rights: “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 5, “pour” 3; religious freedom: “pour” 12, “contre” 3; marriage and family: “pour” 1; surrogacy and embryology: “contre” 8, “pour” 5, “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 72 vote(s): with their party's majority 68, against it 4.
-With us or against us, on the 31 recorded vote(s) with a verdict: with us 8, against us 23 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 36 recorded vote(s) with a verdict: with us 8, against us 28 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -85,8 +85,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 100 of 142 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-11-10.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 7 of 17 sitting(s) (1 excused or with a reason given), 2026-07-21 to 2026-11-10.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 102 of 145 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 7 of 22 sitting(s) (1 excused or with a reason given), 2026-07-21 to 2026-11-25.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 9 of 10 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des affaires économiques**: attended 2 of 2 sitting(s), 2026-05-19 to 2026-09-22.
 - **Commission des affaires étrangères**: attended 1 of 2 sitting(s), 2026-03-31 to 2026-04-01.

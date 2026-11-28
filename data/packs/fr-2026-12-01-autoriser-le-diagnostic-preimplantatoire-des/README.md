@@ -1,6 +1,6 @@
 # Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une déma...
 
-Debate pack for France, debate date 2026-12-01, built 2026-11-21 by
+Debate pack for France, debate date 2026-12-01, built 2026-11-28 by
 tools/country_debate_pack.py from the store alone (no network, no AI call).
 
   pack.md       for campaigners, in French: the item and its bill, the

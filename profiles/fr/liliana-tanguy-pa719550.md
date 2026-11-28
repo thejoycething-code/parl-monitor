@@ -17,24 +17,25 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- parental rights and education (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-02-22; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 12 July 2022, last 4 June 2024); EPR (first 22 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 12 July 2022, last 4 June 2024); EPR (first 22 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (903)
 
 Recorded positions (903): “pour” 574, “contre” 292, “abstention” 37.
 By area (every vote): abortion: “contre” 5, “pour” 4; assisted dying: “pour” 522, “contre” 179, “abstention” 26; sex-based rights: “pour” 5, “contre” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 33, “pour” 9, “abstention” 1; religious freedom: “contre” 18, “pour” 11; marriage and family: “contre” 27, “pour” 3; surrogacy and embryology: “contre” 30, “pour” 17, “abstention” 10; prostitution and trafficking: “pour” 2; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 862 vote(s): with their party's majority 324, against it 538.
-With us or against us, on the 603 recorded vote(s) with a verdict: with us 519, against us 84 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 633 recorded vote(s) with a verdict: with us 532, against us 101 (42 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -65,7 +66,7 @@ The latest 20:
 
 ## Committees and groups (25)
 
-- **Committees:** Commission des affaires étrangères (Membre, since 17 September 2026); Commission des affaires européennes (Membre, since 9 July 2026); Commission des affaires européennes (Secrétaire, since 9 July 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Secrétaire, since 8 April 2025).
+- **Committees:** Commission des affaires étrangères (Membre, since 17 September 2026); Commission des affaires européennes (Membre, since 19 November 2026); Commission des affaires européennes (Secrétaire, since 19 November 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Secrétaire, since 8 April 2025).
 - **Cross-party groups:** Chasse et pêche (Membre, since 29 January 2025); Déserts médicaux et accès aux soins (Membre, since 29 January 2025); Économie fluviale et maritime et filière halieutique (Membre, since 29 January 2025); Économie fluviale et maritime et filière halieutique (Secrétaire, since 5 March 2025); Groupe d'études à vocation internationale sur la Biélorussie (Membre, since 29 January 2025); Groupe d'études à vocation internationale sur la Biélorussie (Vice-Président, since 31 January 2025); Handicap et inclusion (Membre, since 29 January 2025); Littoral (Membre, since 29 January 2025); Littoral (Vice-Président, since 5 March 2025); Ruralité (Membre, since 29 January 2025); Vie associative, éducation populaire et bénévolat (Membre, since 29 January 2025).
 - **Delegations:** Délégation aux outre-mer (Membre, since 29 September 2026); Délégation française à l'Assemblée parlementaire de l'Organisation pour la Sécurité et la Coopération en Europe (O.S.C.E.) (Membre, since 15 October 2024); Délégation française à l'Assemblée parlementaire de l'Organisation pour la Sécurité et la Coopération en Europe (O.S.C.E.) (Vice-Président, since 21 November 2024); Délégation française à l'Assemblée parlementaire du Conseil de l'Europe (Membre titulaire, since 15 October 2024); Délégation française à l'Assemblée parlementaire du Conseil de l'Europe (Vice-Président, since 23 November 2024); Groupe français de l'Union interparlementaire (U.I.P.) (Membre, since 15 October 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 4 June 2026).
 - **Other bodies:** Conseil d'administration de l'Institut français (Membre titulaire, since 18 September 2024); Conseil supérieur des gens de mer (Membre titulaire, since 6 November 2024).
@@ -85,18 +86,18 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 84 of 173 sitting(s) (77 excused or with a reason given), 2024-07-20 to 2026-11-10.
-- **Commission des affaires européennes**: attended 31 of 66 sitting(s) (22 excused or with a reason given), 2024-10-02 to 2026-11-10.
+- **Commission des affaires étrangères**: attended 86 of 178 sitting(s) (79 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission des affaires européennes**: attended 31 of 67 sitting(s) (22 excused or with a reason given), 2024-10-02 to 2026-11-25.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 2 of 27 sitting(s), 2024-10-31 to 2025-04-01.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 5 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission de la défense nationale et des forces armées**: attended 7 of 7 sitting(s), 2024-11-13 to 2026-09-30.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 4 sitting(s), 2025-02-12 to 2026-09-16.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 3 sitting(s), 2025-05-05 to 2026-11-04.
+- **Délégation aux outre-mer**: attended 0 of 3 sitting(s), 2026-10-01 to 2026-11-19.
 - **Groupe d'études à vocation internationale sur la Biélorussie**: attended 0 of 3 sitting(s), 2025-02-11 to 2025-06-03.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 2 of 2 sitting(s), 2026-10-13 to 2026-11-10.
 - **Commission des affaires économiques**: attended 2 of 2 sitting(s), 2025-02-18 to 2026-09-30.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 2 sitting(s), 2025-11-19 to 2025-11-26.
-- **Délégation aux outre-mer**: attended 0 of 2 sitting(s), 2026-10-01 to 2026-10-29.
 - 2 more body(ies) in the store.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

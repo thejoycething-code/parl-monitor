@@ -17,21 +17,24 @@ Group spells, as the source dates them: NI (17 November 2018 to 18 November 2018
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-05; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: UDI-AGIR (first 20 November 2018, last 4 June 2019); UDI-I (first 12 June 2019, last 24 September 2019); UDI-A-I (first 8 October 2019, last 26 May 2020); AGIR-E (first 27 May 2020, last 23 February 2022); NI (first 23 July 2022, last 23 July 2022); RE (first 25 July 2022, last 5 June 2024); EPR (first 28 April 2026, last 12 November 2026).
+- Recorded at votes in the store: UDI-AGIR (first 20 November 2018, last 4 June 2019); UDI-I (first 12 June 2019, last 24 September 2019); UDI-A-I (first 8 October 2019, last 26 May 2020); AGIR-E (first 27 May 2020, last 23 February 2022); NI (first 23 July 2022, last 23 July 2022); RE (first 25 July 2022, last 5 June 2024); EPR (first 28 April 2026, last 24 November 2026).
 
 ## Votes on our ground (135)
 
 Recorded positions (135): “contre” 88, “pour” 46, “abstention” 1.
 By area (every vote): abortion: “pour” 4, “contre” 2; assisted dying: “contre” 76, “pour” 11, “abstention” 1; conversion practices: “pour” 1; sex-based rights: “pour” 8; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 5, “contre” 2; religious freedom: “pour” 8, “contre” 5; marriage and family: “pour” 1; surrogacy and embryology: “pour” 5, “contre” 2; prostitution and trafficking: “pour” 2; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 134 vote(s): with their party's majority 128, against it 6.
-With us or against us, on the 54 recorded vote(s) with a verdict: with us 3, against us 51 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 64 recorded vote(s) with a verdict: with us 4, against us 60 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -62,16 +65,17 @@ The latest 20:
 
 ## Committees and groups (3)
 
-- **Committees:** **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Secrétaire, since 23 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission de la défense nationale et des forces armées (Membre, since 27 May 2026).
+- **Committees:** **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Secrétaire, since 23 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission de la défense nationale et des forces armées (Membre, since 24 November 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 19 of 36 sitting(s), 2026-04-22 to 2026-10-28.
+- **Commission de la défense nationale et des forces armées**: attended 22 of 41 sitting(s), 2026-04-22 to 2026-11-25.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 9 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 4 sitting(s), 2026-05-20 to 2026-05-20.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 2 sitting(s), 2026-05-26 to 2026-05-26.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 2 sitting(s), 2026-11-23 to 2026-11-23.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2026-05-06 to 2026-05-06.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

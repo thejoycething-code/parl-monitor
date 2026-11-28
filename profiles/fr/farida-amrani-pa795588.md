@@ -19,20 +19,20 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 5 June 2024); LFI-NFP (first 8 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 5 June 2024); LFI-NFP (first 8 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (109)
 
 Recorded positions (109): “pour” 52, “contre” 50, “abstention” 7.
 By area (every vote): abortion: “pour” 6, “contre” 3; assisted dying: “contre” 33, “pour” 6, “abstention” 3; sex-based rights: “pour” 5, “contre” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 19, “contre” 10, “abstention” 3; religious freedom: “pour” 11, “contre” 2; marriage and family: “pour” 1; surrogacy and embryology: “pour” 3; prostitution and trafficking: “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 102 vote(s): with their party's majority 102, against it 0.
-With us or against us, on the 44 recorded vote(s) with a verdict: with us 8, against us 36 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 52 recorded vote(s) with a verdict: with us 10, against us 42 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -67,11 +67,11 @@ The latest 20:
 |---|---|---|---|---|
 | 7 Sep 2023 | [Pratiques des caisses d’allocations familiales](https://www.assemblee-nationale.fr/dyn/16/dossiers/pratiquescaissesallocations) | DLR5L16N48589 | first author (initiator of the dossier) | marriage and family |
 
-## Committees and groups (7)
+## Committees and groups (8)
 
 - **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 10 November 2026).
 - **Cross-party groups:** Villes et banlieues (Membre, since 20 January 2025).
-- **Delegations:** Groupe français de l'Union interparlementaire (U.I.P.) (Membre, since 15 October 2024); Groupe français de l'Union interparlementaire (U.I.P.) (Secrétaire, since 15 October 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 6 March 2025); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre du Bureau, since 6 March 2025).
+- **Delegations:** Délégation française à l'Assemblée parlementaire de la Méditerranée (Membre, since 18 November 2026); Groupe français de l'Union interparlementaire (U.I.P.) (Membre, since 15 October 2024); Groupe français de l'Union interparlementaire (U.I.P.) (Secrétaire, since 15 October 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 6 March 2025); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre du Bureau, since 6 March 2025).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -91,7 +91,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 69 of 201 sitting(s) (70 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des affaires culturelles et de l'éducation**: attended 71 of 204 sitting(s) (70 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 6 of 42 sitting(s), 2025-01-16 to 2025-05-28.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 5 sitting(s), 2024-11-06 to 2026-10-21.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 5 sitting(s), 2025-05-28 to 2026-11-09.

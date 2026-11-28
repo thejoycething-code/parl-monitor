@@ -17,7 +17,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 3 November 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 26 November 2026).
 
 ## Votes on our ground (730)
 
 Recorded positions (730): “contre” 556, “pour” 145, “abstention” 29.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 553, “pour” 124, “abstention” 29; sex-based rights: “pour” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 2; religious freedom: “pour” 10, “contre” 2; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 3, “contre” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 700 vote(s): with their party's majority 699, against it 1.
-With us or against us, on the 579 recorded vote(s) with a verdict: with us 30, against us 549 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 596 recorded vote(s) with a verdict: with us 40, against us 556 (30 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -61,9 +61,9 @@ The latest 20:
 
 710 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (14)
+## Committees and groups (15)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 13 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
+- **Committees:** **Commission des affaires sociales (Membre, since 13 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de financement de la sécurité sociale pour 2027 (Membre titulaire, since 25 November 2026).
 - **Cross-party groups:** **Discriminations et LGBTQI-phobies (Membre, since 11 March 2025)** (on our ground: the study group on LGBTQI discrimination); **Discriminations et LGBTQI-phobies (Vice-Président, since 11 March 2025)** (on our ground: the study group on LGBTQI discrimination); Conditions d’accueil des migrants et mineurs non accompagnés (Membre, since 20 December 2024); Déserts médicaux et accès aux soins (Membre, since 20 December 2024); Handicap et inclusion (Membre, since 20 December 2024); Illettrisme et illectronisme (Membre, since 20 December 2024); Longévité et adaptation de la société au vieillissement (Membre, since 20 December 2024); Santé mentale (Membre, since 20 December 2024); Santé mentale (Vice-Président, since 18 February 2025).
 - **Inquiries:** Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul (Membre, since 20 July 2026).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024); Conseil de surveillance du Fonds de réserve pour les retraites (Membre titulaire, since 27 November 2024); Conseil national de l'adoption (Membre titulaire, since 6 November 2024).
@@ -89,15 +89,16 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 148 of 223 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires sociales**: attended 151 of 228 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 1 of 47 sitting(s), 2026-01-22 to 2026-06-09.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 2 of 17 sitting(s), 2026-07-21 to 2026-11-10.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 2 of 22 sitting(s), 2026-07-21 to 2026-11-25.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 12 of 17 sitting(s), 2024-10-31 to 2026-10-21.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 6 of 6 sitting(s), 2026-09-21 to 2026-09-22.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 3 sitting(s), 2026-02-25 to 2026-10-28.
 - **Commission des affaires économiques**: attended 0 of 3 sitting(s), 2025-01-22 to 2025-01-22.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 2 sitting(s), 2025-05-14 to 2025-11-26.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi sur la profession d'infirmier**: attended 0 of 1 sitting(s), 2025-06-03 to 2025-06-03.
+- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de financement de la sécurité sociale pour 2027**: attended 1 of 1 sitting(s), 2026-11-26 to 2026-11-26.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 1 of 1 sitting(s), 2026-06-23 to 2026-06-23.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

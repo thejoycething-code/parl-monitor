@@ -16,22 +16,22 @@ Group spells, as the source dates them: NI (10 February 2025 to 10 February 2025
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 12 February 2025, last 10 November 2026).
+- Recorded at votes in the store: DR (first 12 February 2025, last 26 November 2026).
 
 ## Votes on our ground (586)
 
 Recorded positions (586): “pour” 432, “contre” 147, “abstention” 7.
 By area (every vote): assisted dying: “pour” 413, “contre” 97, “abstention” 6; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 31, “pour” 11; religious freedom: “contre” 15, “pour” 1; marriage and family: “pour” 5, “contre” 3, “abstention” 1; prostitution and trafficking: “pour” 2, “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 571 vote(s): with their party's majority 555, against it 16.
-With us or against us, on the 438 recorded vote(s) with a verdict: with us 420, against us 18 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 467 recorded vote(s) with a verdict: with us 435, against us 32 (40 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -69,7 +69,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 49 of 108 sitting(s), 2025-10-02 to 2026-11-09.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 52 of 118 sitting(s), 2025-10-02 to 2026-11-25.
 - **Commission des affaires étrangères**: attended 24 of 52 sitting(s), 2025-02-12 to 2025-09-30.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 10 of 52 sitting(s), 2025-06-24 to 2026-02-11.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 3 of 23 sitting(s), 2025-04-08 to 2026-10-14.

@@ -16,13 +16,12 @@ Group spells, as the source dates them: EPR (27 February 2026 to now).
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 27 February 2026, last 12 November 2026).
+- Recorded at votes in the store: EPR (first 27 February 2026, last 26 November 2026).
 
 ## Votes on our ground (112)
 
@@ -79,7 +78,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 27 of 44 sitting(s) (1 excused or with a reason given), 2026-03-25 to 2026-11-10.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 28 of 47 sitting(s) (1 excused or with a reason given), 2026-03-25 to 2026-11-25.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 6 of 8 sitting(s), 2026-03-30 to 2026-07-21.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 2 of 8 sitting(s) (1 excused or with a reason given), 2026-04-07 to 2026-10-13.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 4 sitting(s), 2026-05-20 to 2026-05-20.

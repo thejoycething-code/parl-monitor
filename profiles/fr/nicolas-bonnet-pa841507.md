@@ -17,22 +17,21 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 10 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (353)
 
 Recorded positions (353): “contre” 220, “pour” 126, “abstention” 7.
 By area (every vote): abortion: “pour” 4; assisted dying: “contre” 213, “pour” 77, “abstention” 7; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 24, “contre” 2; religious freedom: “pour” 8, “contre” 2; marriage and family: “pour” 6, “contre” 3; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 346 vote(s): with their party's majority 345, against it 1.
-With us or against us, on the 218 recorded vote(s) with a verdict: with us 26, against us 192 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 246 recorded vote(s) with a verdict: with us 44, against us 202 (40 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -63,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (22)
 
-- **Committees:** Commission des affaires européennes (Membre, since 2 July 2026); Commission du développement durable et de l'aménagement du territoire (Membre, since 11 November 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative à la raison impérative d'intérêt public majeur de la liaison autoroutière entre Castres et Toulouse (Membre titulaire, since 20 June 2025); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative à la raison impérative d'intérêt public majeur de la liaison autoroutière entre Castres et Toulouse (Vice-Président, since 25 June 2025).
+- **Committees:** Commission des affaires européennes (Membre, since 2 July 2026); Commission du développement durable et de l'aménagement du territoire (Membre, since 19 November 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative à la raison impérative d'intérêt public majeur de la liaison autoroutière entre Castres et Toulouse (Membre titulaire, since 20 June 2025); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative à la raison impérative d'intérêt public majeur de la liaison autoroutière entre Castres et Toulouse (Vice-Président, since 25 June 2025).
 - **Cross-party groups:** Cheval (Membre, since 26 March 2025); Eau et biodiversité (Membre, since 29 January 2025); Économie sociale et solidaire et responsabilité sociétale des entreprises (Membre, since 29 January 2025); Élevage et pastoralisme (Membre, since 29 January 2025); Élevage et pastoralisme (Secrétaire, since 4 March 2025); Énergies durables et hydrogène (Membre, since 29 January 2025); Forêt et filière bois (Membre, since 29 January 2025); Forêt et filière bois (Vice-Président, since 18 February 2025); Gestion des déchets, économie circulaire et économie verte (Membre, since 29 January 2025); Impact des changements climatiques (Membre, since 29 January 2025); Montagne (Membre, since 29 January 2025); Montagne (Vice-Président, since 13 February 2025); Ruralité (Membre, since 29 January 2025); Thermalisme (Membre, since 29 January 2025); Thermalisme (Vice-Président, since 11 March 2025).
 - **Inquiries:** Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul (Membre, since 12 September 2026).
 - **Other bodies:** Comité de massif du Massif central (Membre titulaire, since 6 November 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
@@ -94,14 +93,15 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 100 of 132 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-11-03.
-- **Commission des affaires européennes**: attended 12 of 66 sitting(s) (2 excused or with a reason given), 2024-10-30 to 2026-11-10.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 102 of 134 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission des affaires européennes**: attended 12 of 68 sitting(s) (2 excused or with a reason given), 2024-10-30 to 2026-11-25.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 21 of 47 sitting(s), 2026-02-18 to 2026-07-08.
 - **Commission des affaires économiques**: attended 21 of 26 sitting(s), 2024-12-04 to 2026-11-10.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 3 of 16 sitting(s), 2026-09-22 to 2026-11-10.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 3 of 21 sitting(s), 2026-09-22 to 2026-11-25.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 11 of 12 sitting(s), 2024-11-04 to 2026-10-22.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 4 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des affaires sociales**: attended 2 of 3 sitting(s), 2024-10-09 to 2026-10-06.
+- **Commission de la défense nationale et des forces armées**: attended 1 of 2 sitting(s), 2026-11-18 to 2026-11-18.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative à la raison impérative d'intérêt public majeur de la liaison autoroutière entre Castres et Toulouse**: attended 1 of 1 sitting(s), 2025-06-25 to 2025-06-25.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à interdire les dispositifs électroniques de vapotage à usage unique**: attended 1 of 1 sitting(s), 2025-01-23 to 2025-01-23.
 

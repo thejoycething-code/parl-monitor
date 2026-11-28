@@ -16,7 +16,10 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -27,6 +30,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (40): “pour” 20, “contre” 16, “abstention” 4.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 9; conversion practices: “pour” 1; sex-based rights: “contre” 3, “pour” 2; free speech and civil liberties: “contre” 2, “pour” 1; religious freedom: “pour” 13, “abstention” 4, “contre” 2; surrogacy and embryology: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 36 vote(s): with their party's majority 31, against it 5.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -41,12 +45,12 @@ The latest 20:
 | 29 May 2024 | contre | RE (at the vote) | [l'amendement n° 2115 de Mme Rousseau après l'article 1er bis du projet de loi relatif à l'accompagnement des malades et de la fin de vie (p…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3989) | assisted dying, tier 2 |
 | 29 May 2024 | contre | RE (at the vote) | [l'amendement n° 2076 de M. Guedj après l'article 1er bis du projet de loi relatif à l'accompagnement des malades et de la fin de vie (premi…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3988) | assisted dying, tier 2 |
 | 29 May 2024 | contre | RE (at the vote) | [l'amendement n° 1659 de Mme Corneloup après l'article 1er bis du projet de loi relatif à l'accompagnement des malades et de la fin de vie (…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3987) | assisted dying, tier 2 |
-| 30 Jan 2024 | pour | RE (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 30 Jan 2024 | pour | RE (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 16 Jan 2023 | contre | RE (at the vote) | [l'amendement n° 13 de Mme Rousseau après l'article premier de la proposition de loi créant une aide universelle d'urgence pour les victimes…](https://www.assemblee-nationale.fr/dyn/16/scrutins/835) | sex-based rights, tier 2 |
 | 16 Jan 2023 | pour | RE (at the vote) | [l'amendement n° 66 (rect.) du Gouvernement et les amendements identiques suivants à l'article premier de la proposition de loi créant une a…](https://www.assemblee-nationale.fr/dyn/16/scrutins/834) | sex-based rights, tier 2 |
 | 16 Jan 2023 | contre | RE (at the vote) | [le sous-amendement n° 78 de M. Cinieri à l'amendement n° 66 (rect.) du Gouvernement et aux amendements identiques suivants à l'article prem…](https://www.assemblee-nationale.fr/dyn/16/scrutins/833) | sex-based rights, tier 2 |
 | 16 Jan 2023 | contre | RE (at the vote) | [le sous-amendement n° 75 de M. Delaporte et les sous-amendements identiques suivants à l'amendement n° 66 (rect.) du Gouvernement et aux am…](https://www.assemblee-nationale.fr/dyn/16/scrutins/832) | sex-based rights, tier 2 |
-| 25 Jan 2022 | pour | LR (at the vote) | [l'ensemble de la proposition de loi interdisant les pratiques visant à modifier l'orientation sexuelle ou l'identité de genre d'une personn…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4346) | conversion practices, tier 2 |
+| 25 Jan 2022 | pour | LR (at the vote) | [l'ensemble de la proposition de loi interdisant les pratiques visant à modifier l'orientation sexuelle ou l'identité de genre d'une personn…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4346) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | conversion practices, tier 2 |
 | 29 Jun 2021 | pour | LR (at the vote) | [l'amendement n° 266 de Mme Genevard et les amendements identiques suivants à l'article 1er bis AB du projet de loi confortant le respect de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3857) · bill's areas | religious freedom |
 | 29 Jun 2021 | pour | LR (at the vote) | [l'amendement n° 265 de Mme Genevard et les amendements identiques suivants à l'article 1er bis AA du projet de loi confortant le respect de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3856) · bill's areas | religious freedom |
 | 29 Jun 2021 | pour | LR (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) · **against their party's majority** (derived from the roll call) · their vote meant: to pass the text “l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).” as a whole (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |

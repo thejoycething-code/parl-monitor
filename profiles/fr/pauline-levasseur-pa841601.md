@@ -16,7 +16,7 @@ Group spells, as the source dates them: NI (22 October 2024 to 22 October 2024);
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 17 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-06; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
@@ -29,7 +29,7 @@ Group spells, as the source dates them: NI (22 October 2024 to 22 October 2024);
 Recorded positions (209): “contre” 178, “pour” 30, “abstention” 1.
 By area (every vote): assisted dying: “contre” 175, “pour” 26, “abstention” 1; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 3, “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 207 vote(s): with their party's majority 203, against it 4.
-With us or against us, on the 162 recorded vote(s) with a verdict: with us 26, against us 136 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 167 recorded vote(s) with a verdict: with us 26, against us 141 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

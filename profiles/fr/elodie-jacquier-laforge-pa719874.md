@@ -16,7 +16,12 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
+- parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-11-29; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -27,6 +32,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (76): “pour” 41, “contre” 32, “nonVotant” 3.
 By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “contre” 16, “pour” 3; conversion practices: “pour” 3; sex-based rights: “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “nonVotant” 3, “pour” 2; religious freedom: “pour” 26, “contre” 10; marriage and family: “pour” 2; surrogacy and embryology: “contre” 4, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 73 vote(s): with their party's majority 68, against it 5.
+With us or against us, on the 10 recorded vote(s) with a verdict: with us 1, against us 9 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -51,7 +57,7 @@ The latest 20:
 | 29 May 2024 | contre | DEM (at the vote) | [le sous-amendement n° 3445 de M. Didier Martin à l'amendement n° 3374 de M. Lauzzana à l'article 1er bis du projet de loi relatif à l'accom…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3978) · **against their party's majority** (derived from the roll call) | assisted dying, tier 2 |
 | 29 May 2024 | pour | DEM (at the vote) | [l'amendement de suppression n° 3399 de M. Turquois à l'article 1er bis du projet de loi relatif à l'accompagnement des malades et de la fin…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3977) | assisted dying, tier 2 |
 | 29 May 2024 | pour | DEM (at the vote) | [l'article premier du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lecture).; on: Accompagnement des m…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3975) | assisted dying, tier 2 |
-| 30 Jan 2024 | pour | DEM (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 30 Jan 2024 | pour | DEM (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 
 56 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

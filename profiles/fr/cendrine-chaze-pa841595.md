@@ -16,13 +16,13 @@ Group spells, as the source dates them: NI (15 April 2026 to 15 April 2026); DR 
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 15 April 2026, last 4 November 2026).
+- Recorded at votes in the store: DR (first 15 April 2026, last 26 November 2026).
 
 ## Votes on our ground (39)
 
@@ -67,7 +67,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 24 of 37 sitting(s) (7 excused or with a reason given), 2026-04-28 to 2026-11-10.
+- **Commission des affaires étrangères**: attended 27 of 42 sitting(s) (7 excused or with a reason given), 2026-04-28 to 2026-11-25.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 5 of 8 sitting(s), 2026-05-19 to 2026-11-04.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 4 sitting(s), 2026-04-15 to 2026-04-15.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 4 sitting(s), 2026-05-20 to 2026-05-20.

@@ -16,7 +16,10 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-04-08; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -27,6 +30,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (129): “contre” 96, “pour” 31, “abstention” 2.
 By area (every vote): abortion: “pour” 5, “contre” 2; assisted dying: “contre” 85, “pour” 15, “abstention” 2; sex-based rights: “pour” 3, “contre” 1; free speech and civil liberties: “pour” 2; religious freedom: “contre” 3, “pour” 2; surrogacy and embryology: “contre” 5, “pour” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 126 vote(s): with their party's majority 125, against it 1.
+With us or against us, on the 10 recorded vote(s) with a verdict: with us 0, against us 10 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

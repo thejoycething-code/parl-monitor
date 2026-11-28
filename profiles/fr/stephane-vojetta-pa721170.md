@@ -16,7 +16,9 @@ Group spells, as the source dates them: LaREM (6 October 2021 to 21 June 2022); 
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 17 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
@@ -28,7 +30,7 @@ Group spells, as the source dates them: LaREM (6 October 2021 to 21 June 2022); 
 Recorded positions (55): “contre” 45, “pour” 10.
 By area (every vote): abortion: “pour” 5, “contre” 1; assisted dying: “contre” 44, “pour” 2; sex-based rights: “pour” 2; marriage and family: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 55 vote(s): with their party's majority 55, against it 0.
-With us or against us, on the 45 recorded vote(s) with a verdict: with us 8, against us 37 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 51 recorded vote(s) with a verdict: with us 9, against us 42 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

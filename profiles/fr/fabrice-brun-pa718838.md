@@ -17,19 +17,21 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-11-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
+- conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LR (first 4 July 2017, last 22 February 2022); LR (first 11 July 2022, last 4 June 2024); DR (first 15 October 2024, last 13 October 2026).
+- Recorded at votes in the store: LR (first 4 July 2017, last 22 February 2022); LR (first 11 July 2022, last 4 June 2024); DR (first 15 October 2024, last 26 November 2026).
 
 ## Votes on our ground (55)
 
 Recorded positions (55): “pour” 31, “abstention” 14, “contre” 10.
 By area (every vote): abortion: “pour” 3, “abstention” 1, “contre” 1; assisted dying: “pour” 23, “abstention” 12, “contre” 5; conversion practices: “pour” 1; sex-based rights: “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 2, “abstention” 1, “pour” 1; religious freedom: “contre” 1; surrogacy and embryology: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 41 vote(s): with their party's majority 39, against it 2.
-With us or against us, on the 24 recorded vote(s) with a verdict: with us 22, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 31 recorded vote(s) with a verdict: with us 26, against us 5 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -66,7 +68,7 @@ The latest 20:
 
 ## Committees and groups (31)
 
-- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 15 January 2026).
+- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 19 November 2026).
 - **Cross-party groups:** **Enseignement privé (Membre, since 17 January 2025)** (on our ground: the study group on independent schools); Alzheimer et maladies neurodégénératives (Co-Président, since 28 January 2025); Alzheimer et maladies neurodégénératives (Membre, since 17 January 2025); Cancer (Membre, since 17 January 2025); Chasse et pêche (Membre, since 17 January 2025); Commerce, artisanat et métiers d'art (Membre, since 17 January 2025); Déserts médicaux et accès aux soins (Membre, since 17 January 2025); Eau et biodiversité (Membre, since 17 January 2025); Énergies durables et hydrogène (Membre, since 17 January 2025); Filière brassicole (Membre, since 17 January 2025); Forêt et filière bois (Membre, since 17 January 2025); Francophonie (Membre, since 17 January 2025); Gastronomie, métiers de bouche et arts de la table (Membre, since 17 January 2025); Handicap et inclusion (Membre, since 17 January 2025); Insertion professionnelle des jeunes (Membre, since 17 January 2025); Insertion professionnelle des jeunes (Vice-Président, since 19 February 2025); Langues et cultures régionales (Membre, since 17 January 2025); Logement et écoconstruction (Membre, since 17 January 2025); Maladie de Lyme (Membre, since 4 February 2025); Montagne (Membre, since 17 January 2025); Polices municipales (Membre, since 19 January 2026); Ruralité (Membre, since 17 January 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 17 January 2025); Simplification administrative (Membre, since 17 January 2025); Thermalisme (Membre, since 17 January 2025); Tourisme et patrimoine (Membre, since 17 January 2025); Vie associative, éducation populaire et bénévolat (Membre, since 17 January 2025); Vigne, vin et œnologie (Membre, since 17 January 2025).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
 
@@ -94,9 +96,9 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires culturelles et de l'éducation**: attended 36 of 112 sitting(s), 2024-07-20 to 2026-04-28.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 24 of 72 sitting(s) (6 excused or with a reason given), 2024-10-02 to 2026-11-10.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 26 of 75 sitting(s) (6 excused or with a reason given), 2024-10-02 to 2026-11-25.
+- **Commission des affaires économiques**: attended 4 of 7 sitting(s), 2025-03-12 to 2026-11-18.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 7 sitting(s), 2024-10-28 to 2025-11-12.
-- **Commission des affaires économiques**: attended 3 of 4 sitting(s), 2025-03-12 to 2026-01-14.
 - **Commission des affaires étrangères**: attended 1 of 4 sitting(s), 2025-04-02 to 2026-04-28.
 - **Commission des affaires sociales**: attended 2 of 3 sitting(s), 2025-03-26 to 2025-10-28.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 2 sitting(s), 2025-12-17 to 2025-12-17.

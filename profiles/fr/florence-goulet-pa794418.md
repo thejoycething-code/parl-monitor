@@ -18,21 +18,22 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-02; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 5 June 2024); RN (first 9 October 2024, last 12 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 5 June 2024); RN (first 9 October 2024, last 26 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
 ## Votes on our ground (396)
 
 Recorded positions (396): “pour” 262, “contre” 115, “abstention” 19.
 By area (every vote): abortion: “pour” 5, “contre” 2, “abstention” 1; assisted dying: “pour” 245, “contre” 67, “abstention” 16; sex-based rights: “pour” 6, “abstention” 2; religious freedom: “contre” 13, “pour” 2; marriage and family: “contre” 33, “pour” 3; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 377 vote(s): with their party's majority 376, against it 1.
-With us or against us, on the 224 recorded vote(s) with a verdict: with us 214, against us 10 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 241 recorded vote(s) with a verdict: with us 222, against us 19 (28 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -63,7 +64,7 @@ The latest 20:
 
 ## Committees and groups (11)
 
-- **Committees:** Commission des affaires économiques (Membre, since 30 April 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 26 November 2026).
 - **Cross-party groups:** Eau et biodiversité (Membre, since 17 February 2025); Forêt et filière bois (Membre, since 14 January 2025); Industries de défense (Membre, since 5 February 2025); Ruralité (Membre, since 14 January 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 14 January 2025); Tourisme et patrimoine (Membre, since 14 January 2025).
 - **Delegations:** Délégation aux outre-mer (Membre, since 20 September 2024).
 - **Other bodies:** Comité local d'information et de suivi du laboratoire souterrain de Bure (Membre titulaire, since 6 November 2024); Conseil d'administration du Centre national d'art et de culture Georges Pompidou (Membre titulaire, since 6 November 2024); Conseil d'administration du centre scientifique et technique du bâtiment (Membre titulaire, since 6 November 2024).
@@ -85,12 +86,13 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission de la défense nationale et des forces armées**: attended 87 of 156 sitting(s) (14 excused or with a reason given), 2024-07-20 to 2026-05-13.
-- **Commission des affaires économiques**: attended 28 of 73 sitting(s) (10 excused or with a reason given), 2024-10-23 to 2026-11-10.
+- **Commission des affaires économiques**: attended 28 of 78 sitting(s) (10 excused or with a reason given), 2024-10-23 to 2026-11-24.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 21 of 56 sitting(s), 2025-03-05 to 2025-07-10.
-- **Délégation aux outre-mer**: attended 2 of 23 sitting(s) (16 excused or with a reason given), 2024-10-02 to 2026-10-29.
+- **Délégation aux outre-mer**: attended 2 of 24 sitting(s) (17 excused or with a reason given), 2024-10-02 to 2026-11-19.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 3 sitting(s), 2024-10-22 to 2024-11-05.
 - **Commission des affaires étrangères**: attended 2 of 2 sitting(s), 2025-02-18 to 2026-02-24.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-05-14 to 2025-05-14.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 1 sitting(s), 2026-11-25 to 2026-11-25.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi organique visant à reporter le renouvellement général des membres du congrès et des assemblées de province de la Nouvelle-Calédonie afin de permettre la poursuite de la discussion sur l'accord du 12 juillet 2025 et sa mise en œuvre**: attended 1 of 1 sitting(s), 2025-10-27 to 2025-10-27.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

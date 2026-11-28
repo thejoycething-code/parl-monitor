@@ -17,21 +17,24 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
-- prostitution and trafficking (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; thin (only 1 evidence item on record)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 3 rest on speech readings.
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 weeks ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 1 February 2024); EPR (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 1 February 2024); EPR (first 8 October 2024, last 24 November 2026).
 
 ## Votes on our ground (200)
 
 Recorded positions (200): “contre” 139, “pour” 60, “abstention” 1.
 By area (every vote): abortion: “pour” 6; assisted dying: “contre” 53, “pour” 18; conversion practices: “pour” 1; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 38, “pour” 12; religious freedom: “pour” 8, “contre” 3; marriage and family: “contre” 15, “pour” 2; surrogacy and embryology: “contre” 29, “pour” 9, “abstention” 1; prostitution and trafficking: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 198 vote(s): with their party's majority 195, against it 3.
-With us or against us, on the 78 recorded vote(s) with a verdict: with us 9, against us 69 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 93 recorded vote(s) with a verdict: with us 11, against us 82 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -62,7 +65,7 @@ The latest 20:
 
 ## Committees and groups (16)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 5 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission chargée de l'application de l'article 26 de la Constitution (Membre titulaire, since 9 October 2026).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 24 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission chargée de l'application de l'article 26 de la Constitution (Membre titulaire, since 9 October 2026).
 - **Cross-party groups:** Aéronautique et espace (Membre, since 2 February 2025); Attractivité économique et export (Membre, since 2 February 2025); Chasse et pêche (Membre, since 2 February 2025); Déserts médicaux et accès aux soins (Membre, since 2 February 2025); Gastronomie, métiers de bouche et arts de la table (Membre, since 30 January 2025); Groupe d'études à vocation internationale Taïwan (Membre, since 2 February 2025); Groupe d'études à vocation internationale Taïwan (Secrétaire, since 19 February 2025); Industries de défense (Membre, since 2 February 2025); Industries du luxe (Membre, since 2 February 2025); Logement et écoconstruction (Membre, since 2 February 2025); Ruralité (Membre, since 2 February 2025); Simplification administrative (Membre, since 2 February 2025); Vigne, vin et œnologie (Membre, since 2 February 2025).
 - **Inquiries:** Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Membre, since 12 June 2026).
 
@@ -103,11 +106,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 42 of 94 sitting(s) (6 excused or with a reason given), 2025-02-19 to 2026-11-10.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 43 of 102 sitting(s) (6 excused or with a reason given), 2025-02-19 to 2026-11-25.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 52 of 76 sitting(s), 2024-07-20 to 2026-11-04.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 3 of 45 sitting(s), 2025-11-12 to 2026-02-25.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 2 of 43 sitting(s), 2025-03-20 to 2025-07-09.
-- **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 1 of 41 sitting(s), 2026-06-17 to 2026-10-14.
+- **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 1 of 42 sitting(s), 2026-06-17 to 2026-11-18.
 - **Commission de la défense nationale et des forces armées**: attended 10 of 38 sitting(s) (8 excused or with a reason given), 2024-09-25 to 2025-06-10.
 - **Commission des affaires économiques**: attended 5 of 13 sitting(s) (4 excused or with a reason given), 2025-02-18 to 2026-11-03.
 - **Commission des affaires sociales**: attended 8 of 10 sitting(s), 2025-02-12 to 2026-10-19.

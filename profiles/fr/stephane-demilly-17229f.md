@@ -17,14 +17,14 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: UCI (first 10 October 2023, last 13 November 2026).
+- Recorded at votes in the store: UCI (first 10 October 2023, last 27 November 2026).
 
 ## Votes on our ground (73)
 
 Recorded positions (73): “contre” 32, “pour” 26, “nonVotant” 14, “abstention” 1.
 By area (every vote): abortion: “contre” 3, “pour” 2; assisted dying: “nonVotant” 14, “contre” 13, “pour” 11, “abstention” 1; gender medicine and children: “contre” 3, “pour” 1; sex-based rights: “contre” 3, “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 3, “pour” 2; religious freedom: “contre” 5, “pour” 3; marriage and family: “contre” 2, “pour” 2; prostitution and trafficking: “pour” 1; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 57 vote(s): with their party's majority 50, against it 7.
-With us or against us, on the 27 recorded vote(s) with a verdict: with us 15, against us 12 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 28 recorded vote(s) with a verdict: with us 16, against us 12 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

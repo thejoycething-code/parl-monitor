@@ -16,7 +16,10 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- assisted dying (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-04-08; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
+- parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-11-29; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -27,16 +30,17 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (20): “pour” 14, “contre” 6.
 By area (every vote): assisted dying: “contre” 1; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “pour” 2; free speech and civil liberties: “pour” 6, “contre” 4; religious freedom: “pour” 2; surrogacy and embryology: “pour” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 20 vote(s): with their party's majority 20, against it 0.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 0, against us 3 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 29 Jun 2021 | pour | LAREM (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) · their vote meant: to pass the text “l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).” as a whole (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
-| 8 Apr 2021 | contre | LAREM (at the vote) | [l'amendement de suppression n° 2 de M. Bazin et les amendements identiques suivants à l'article premier de la proposition de loi donnant le…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3570) | assisted dying, tier 2 |
+| 8 Apr 2021 | contre | LAREM (at the vote) | [l'amendement de suppression n° 2 de M. Bazin et les amendements identiques suivants à l'article premier de la proposition de loi donnant le…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3570) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 | 16 Feb 2021 | pour | LAREM (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
 | 10 Feb 2021 | pour | LAREM (at the vote) | [l'article 16 ter du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3381) · bill's areas | religious freedom |
-| 13 May 2020 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · their vote meant: to pass the text “l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur…” as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 13 May 2020 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur…” as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 29 Jan 2020 | contre | LAREM (at the vote) | [l'amendement n° 24 de Mme Kuster après l'article 9 de la proposition de loi visant à protéger les victimes de violences conjugales (premièr…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2425) | sex-based rights, tier 2 |
 | 28 Jan 2020 | pour | LAREM (at the vote) | [la proposition de résolution relative à la prise en compte des droits de l'enfant dans les travaux de l'Assemblée nationale (art. 34-1 de l…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2422) | parental rights and education, tier 2 |
 | 21 Jan 2020 | contre | LAREM (at the vote) | [l'amendement n° 38 de M. Le Fur à l'article premier de la proposition de loi visant à lutter contre les contenus haineux sur internet (nouv…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2421) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
@@ -51,7 +55,7 @@ Every vote:
 | 4 Jul 2019 | contre | LAREM (at the vote) | [l'amendement n° 370 de Mme Frédérique Dumas à l'article 3 de la proposition de loi visant à lutter contre la haine sur internet (première l…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2033) · bill's areas | free speech and civil liberties |
 | 4 Jul 2019 | pour | LAREM (at the vote) | [l'amendement n° 315 de Mme Avia et l'amendement identique suivant à l'article 2 de la proposition de loi visant à lutter contre la haine su…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2032) · bill's areas | free speech and civil liberties |
 | 4 Jul 2019 | pour | LAREM (at the vote) | [l'amendement n° 113 de Mme Pau-Langevin et les amendements identiques suivants après l'article premier bis de la proposition de loi visant…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2031) · bill's areas | free speech and civil liberties |
-| 29 Nov 2018 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi relative à l'interdiction des violences éducatives ordinaires (première lecture).](https://www.assemblee-nationale.fr/dyn/15/scrutins/1516) · their vote meant: to pass the text “l'ensemble de la proposition de loi relative à l'interdiction des violences éducatives…” as a whole (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 29 Nov 2018 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi relative à l'interdiction des violences éducatives ordinaires (première lecture).](https://www.assemblee-nationale.fr/dyn/15/scrutins/1516) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “l'ensemble de la proposition de loi relative à l'interdiction des violences éducatives…” as a whole (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
 
 ## Notes
 

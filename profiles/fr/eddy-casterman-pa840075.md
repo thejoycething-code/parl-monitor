@@ -16,21 +16,20 @@ Group spells, as the source dates them: NI (1 July 2024 to 18 July 2024); RN (19
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 12 November 2026); PO0 (first 7 April 2025, last 16 April 2026).
+- Recorded at votes in the store: RN (first 9 October 2024, last 26 November 2026); PO0 (first 7 April 2025, last 16 April 2026).
 
 ## Votes on our ground (340)
 
 Recorded positions (340): “pour” 239, “contre” 97, “abstention” 4.
 By area (every vote): assisted dying: “pour” 229, “contre” 48, “abstention” 4; religious freedom: “contre” 14, “pour” 2; marriage and family: “contre” 34, “pour” 7; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 336 vote(s): with their party's majority 336, against it 0.
-With us or against us, on the 257 recorded vote(s) with a verdict: with us 250, against us 7 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 268 recorded vote(s) with a verdict: with us 253, against us 15 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -84,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 97 of 251 sitting(s), 2024-07-20 to 2026-11-04.
-- **Commission des affaires économiques**: attended 23 of 49 sitting(s), 2026-04-08 to 2026-11-10.
+- **Commission des affaires économiques**: attended 24 of 56 sitting(s), 2026-04-08 to 2026-11-25.
 - **Commission des affaires sociales**: attended 23 of 28 sitting(s), 2025-01-28 to 2026-06-10.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 1 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 4 of 20 sitting(s), 2025-07-02 to 2025-12-10.

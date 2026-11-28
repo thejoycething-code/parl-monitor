@@ -13,7 +13,8 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- parental rights and education (Sénat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-14; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -24,12 +25,13 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (1): “pour” 1.
 By area (every vote): parental rights and education: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 14 Dec 2023 | pour | Les Républicains (at the vote) | [sur l'ensemble de la proposition de loi relative à l'entretien régulier de relations personnelles entre l'enfant et ses parents en cas de s…](https://www.senat.fr/scrutin-public/2023/scr2023-103.html) · bill's areas | parental rights and education |
+| 14 Dec 2023 | pour | Les Républicains (at the vote) | [sur l'ensemble de la proposition de loi relative à l'entretien régulier de relations personnelles entre l'enfant et ses parents en cas de s…](https://www.senat.fr/scrutin-public/2023/scr2023-103.html) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | parental rights and education |
 
 ## Notes
 

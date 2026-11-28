@@ -27,7 +27,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (236): “pour” 138, “contre” 86, “abstention” 12.
 By area (every vote): abortion: “pour” 1; assisted dying: “pour” 116, “contre” 31, “abstention” 8; sex-based rights: “abstention” 2; free speech and civil liberties: “contre” 20, “pour” 18, “abstention” 2; marriage and family: “contre” 33, “pour” 3; surrogacy and embryology: “contre” 1; prostitution and trafficking: “contre” 1; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 224 vote(s): with their party's majority 222, against it 2.
-With us or against us, on the 137 recorded vote(s) with a verdict: with us 124, against us 13 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 140 recorded vote(s) with a verdict: with us 127, against us 13 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -63,7 +63,9 @@ The latest 20:
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 23 of 34 sitting(s), 2024-11-26 to 2026-06-17.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 2 sitting(s), 2024-11-13 to 2025-03-25.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2025-05-21 to 2025-05-21.
+- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire**: attended 1 of 1 sitting(s), 2026-11-17 to 2026-11-17.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à aménager le code de la justice pénale des mineurs et certains dispositifs relatifs à la responsabilité parentale**: attended 1 of 1 sitting(s), 2025-05-06 to 2025-05-06.
+- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à mettre fin au devoir conjugal**: attended 0 of 1 sitting(s), 2026-11-26 to 2026-11-26.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à modifier la définition pénale du viol et des agressions sexuelles**: attended 1 of 1 sitting(s), 2025-10-21 to 2025-10-21.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi organique relatif au renforcement des juridictions criminelles**: attended 1 of 1 sitting(s), 2026-07-08 to 2026-07-08.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi sur la justice criminelle et le respect des victimes**: attended 1 of 1 sitting(s), 2026-07-08 to 2026-07-08.

@@ -18,23 +18,25 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- gender medicine and children (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 2 months ago; consistent (3 items)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- sex-based rights (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 19 months ago; consistent (3 items)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 8 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 7 June 2024); LFI-NFP (first 8 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 7 June 2024); LFI-NFP (first 8 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (921)
 
 Recorded positions (921): “contre” 650, “pour” 257, “abstention” 14.
 By area (every vote): abortion: “pour” 8, “contre” 3; assisted dying: “contre” 629, “pour” 193, “abstention” 13; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 27, “contre” 11; religious freedom: “pour” 15, “contre” 2; marriage and family: “pour” 7, “contre” 3, “abstention” 1; surrogacy and embryology: “pour” 3; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 905 vote(s): with their party's majority 902, against it 3.
-With us or against us, on the 671 recorded vote(s) with a verdict: with us 38, against us 633 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 711 recorded vote(s) with a verdict: with us 61, against us 650 (56 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -65,7 +67,7 @@ The latest 20:
 
 ## Committees and groups (7)
 
-- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 11 November 2026).
+- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 25 November 2026).
 - **Cross-party groups:** Groupe d'études à vocation internationale France-Syrie (Membre, since 24 February 2025); Kurdes (Membre, since 15 January 2025).
 - **Delegations:** Délégation française à l'Assemblée parlementaire du Conseil de l'Europe (Membre titulaire, since 15 October 2024).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024); Mission d'information sur l'ouverture de la voie du Nord et les enjeux de défense (Co-rapporteur, since 8 April 2026); Mission d'information sur l'ouverture de la voie du Nord et les enjeux de défense (Membre, since 8 April 2026).
@@ -85,13 +87,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 44 of 153 sitting(s) (37 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission de la défense nationale et des forces armées**: attended 44 of 157 sitting(s) (41 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 15 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 14 of 21 sitting(s), 2024-10-18 to 2026-11-09.
 - **Commission des affaires sociales**: attended 16 of 18 sitting(s), 2025-02-12 to 2026-10-19.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 10 sitting(s), 2024-11-20 to 2026-03-30.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 6 of 7 sitting(s), 2024-10-23 to 2026-11-24.
 - **Commission des affaires étrangères**: attended 4 of 6 sitting(s), 2024-10-09 to 2026-05-27.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 5 of 6 sitting(s), 2024-10-23 to 2026-10-13.
 - **Commission des affaires économiques**: attended 3 of 4 sitting(s), 2025-11-19 to 2026-11-10.
 - **Groupe d'études à vocation internationale France-Syrie**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-10-07.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 1 of 1 sitting(s), 2025-05-28 to 2025-05-28.

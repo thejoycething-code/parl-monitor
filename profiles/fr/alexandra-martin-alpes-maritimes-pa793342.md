@@ -21,14 +21,14 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LR (first 12 July 2022, last 28 May 2024); DR (first 28 October 2024, last 13 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LR (first 12 July 2022, last 28 May 2024); DR (first 28 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (59)
 
 Recorded positions (59): “contre” 34, “pour” 21, “abstention” 4.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 18, “pour” 14, “abstention” 3; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “abstention” 1, “pour” 1; religious freedom: “contre” 14, “pour” 2; prostitution and trafficking: “pour” 2, “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 55 vote(s): with their party's majority 37, against it 18.
-With us or against us, on the 33 recorded vote(s) with a verdict: with us 15, against us 18 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 34 recorded vote(s) with a verdict: with us 15, against us 19 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -66,9 +66,9 @@ The latest 20:
 | 18 Feb 2025 | [Ne pas autoriser le mariage d'un étranger soumis à l'obligation de quitter le territoire français](https://www.assemblee-nationale.fr/dyn/17/dossiers/pas_autoriser_mariage_etranger_soumis_OQTF) | DLR5L17N51543 | first author (initiator of the dossier) | marriage and family |
 | 12 Sep 2023 | [Ne pas autoriser le mariage d’un étranger soumis à l’obligation de quitter le territoire français](https://www.assemblee-nationale.fr/dyn/16/dossiers/interdire_mariage_oqtf) | DLR5L16N48540 | first author (initiator of the dossier) | marriage and family |
 
-## Committees and groups (14)
+## Committees and groups (15)
 
-- **Committees:** **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 July 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Vice-Président, since 23 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission de la défense nationale et des forces armées (Membre, since 29 May 2025); Commission de la défense nationale et des forces armées (Secrétaire, since 1 October 2026).
+- **Committees:** **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relatif à la protection des enfants (Membre titulaire, since 26 November 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 July 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Vice-Président, since 23 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission de la défense nationale et des forces armées (Membre, since 29 May 2025); Commission de la défense nationale et des forces armées (Secrétaire, since 1 October 2026).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 14 January 2025)** (on our ground: a study group on Christians in the East or the Holy See); Aéronautique et espace (Membre, since 14 January 2025); Aéronautique et espace (Secrétaire, since 11 February 2025); Handicap et inclusion (Membre, since 14 January 2025); Tourisme et patrimoine (Membre, since 14 January 2025).
 - **Delegations:** **Délégation aux droits des enfants (Membre, since 20 September 2024)** (on our ground: the children's rights delegation).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Mission d'information sur l'imprescriptibilité des violences commises sur des mineurs (Co-rapporteur, since 8 October 2025); Mission d'information sur l'imprescriptibilité des violences commises sur des mineurs (Membre, since 8 October 2025).
@@ -93,7 +93,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 38 of 188 sitting(s) (83 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission de la défense nationale et des forces armées**: attended 38 of 193 sitting(s) (86 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 2 of 45 sitting(s) (1 excused or with a reason given), 2026-02-11 to 2026-07-01.
 - **Délégation aux droits des enfants**: attended 6 of 38 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-11-04.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 5 of 27 sitting(s) (1 excused or with a reason given), 2024-10-31 to 2025-04-01.

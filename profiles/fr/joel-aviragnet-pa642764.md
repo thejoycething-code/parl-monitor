@@ -18,20 +18,20 @@ Group spells, as the source dates them: SRC (4 July 2014 to 17 July 2015); NI (2
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-07; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: NG (first 4 July 2017, last 31 July 2018); SOC (first 26 September 2018, last 20 January 2022); SOC (first 18 July 2022, last 14 March 2024); SOC-A (first 25 October 2023, last 4 June 2024); SOC (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: NG (first 4 July 2017, last 31 July 2018); SOC (first 26 September 2018, last 20 January 2022); SOC (first 18 July 2022, last 14 March 2024); SOC-A (first 25 October 2023, last 4 June 2024); SOC (first 8 October 2024, last 19 November 2026).
 
 ## Votes on our ground (194)
 
 Recorded positions (194): “contre” 131, “pour” 58, “abstention” 5.
 By area (every vote): abortion: “pour” 3, “contre” 1; assisted dying: “contre” 124, “pour” 32, “abstention” 1; sex-based rights: “pour” 2; free speech and civil liberties: “abstention” 3, “contre” 2, “pour” 1; religious freedom: “abstention” 1; surrogacy and embryology: “pour” 20, “contre” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 181 vote(s): with their party's majority 176, against it 5.
-With us or against us, on the 143 recorded vote(s) with a verdict: with us 15, against us 128 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 155 recorded vote(s) with a verdict: with us 20, against us 135 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (8)
 
-- **Committees:** **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 23 September 2026)** (on our ground: a special committee on sexual violence or child protection); Commission du développement durable et de l'aménagement du territoire (Membre, since 10 November 2026).
+- **Committees:** **Commission des affaires sociales (Membre, since 20 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 23 September 2026)** (on our ground: a special committee on sexual violence or child protection).
 - **Cross-party groups:** Déserts médicaux et accès aux soins (Membre, since 23 January 2025); Élevage et pastoralisme (Membre, since 23 January 2025); Ruralité (Membre, since 23 January 2025); Santé mentale (Membre, since 23 January 2025); Thermalisme (Membre, since 23 January 2025).
 - **Delegations:** Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025).
 
@@ -85,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 86 of 216 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires sociales**: attended 88 of 221 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 7 sitting(s), 2026-05-20 to 2026-06-03.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 6 sitting(s), 2024-09-25 to 2026-02-05.
 - **Commission des affaires économiques**: attended 0 of 3 sitting(s), 2026-10-28 to 2026-10-28.

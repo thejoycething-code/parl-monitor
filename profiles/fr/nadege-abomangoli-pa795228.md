@@ -17,23 +17,24 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
-- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 4 months ago; thin (only 1 evidence item on record)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 4 June 2024); LFI-NFP (first 8 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 4 June 2024); LFI-NFP (first 8 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (411)
 
 Recorded positions (411): “contre” 268, “pour” 114, “nonVotant” 25, “abstention” 4.
 By area (every vote): abortion: “pour” 6, “contre” 3; assisted dying: “contre” 259, “pour” 61, “nonVotant” 25, “abstention” 4; sex-based rights: “pour” 6; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 4, “contre” 2; religious freedom: “pour” 13, “contre” 2; marriage and family: “pour” 21, “contre” 2; prostitution and trafficking: “pour” 2, “contre” 1; organ donation: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 382 vote(s): with their party's majority 381, against it 1.
-With us or against us, on the 290 recorded vote(s) with a verdict: with us 17, against us 273 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 297 recorded vote(s) with a verdict: with us 18, against us 279 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -64,7 +65,7 @@ The latest 20:
 
 ## Committees and groups (19)
 
-- **Committees:** Commission des affaires étrangères (Membre, since 22 October 2026).
+- **Committees:** Commission des affaires étrangères (Membre, since 27 November 2026).
 - **Cross-party groups:** **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 10 February 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Prostitution (Membre, since 17 January 2025)** (on our ground: the study group on prostitution); **Racisme et discriminations raciales ou religieuses (Membre, since 17 January 2025)** (on our ground: the study group on racial and religious discrimination); Économie sociale et solidaire et responsabilité sociétale des entreprises (Membre, since 14 February 2025); Groupe d’études à vocation internationale Corée du Nord (Membre, since 10 February 2025); Groupe d'études à vocation internationale France-Syrie (Membre, since 10 February 2025); Groupe d'études à vocation internationale sur la Biélorussie (Membre, since 10 February 2025); Groupe d'études à vocation internationale sur la Libye (Membre, since 10 February 2025); Groupe d'études à vocation internationale sur les Iles du Pacifique (Membre, since 10 February 2025); Groupe d'études à vocation internationale Taïwan (Membre, since 10 February 2025); Kurdes (Membre, since 17 January 2025); Sahara occidental (Membre, since 6 February 2025).
 - **Delegations:** **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes (Membre, since 4 October 2025)** (on our ground: the women's rights delegation); Délégation chargée de la communication et de la presse (Membre, since 6 January 2026); Délégation chargée des groupes d’amitié et des groupes d’études à vocation internationale (Membre, since 10 December 2025); Délégation chargée des groupes d’amitié et des groupes d’études à vocation internationale (Président, since 10 December 2025); Délégation chargée des groupes d’études (Membre, since 6 January 2026); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 7 November 2024).
 
@@ -123,13 +124,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 40 of 171 sitting(s) (128 excused or with a reason given), 2024-09-11 to 2026-11-10.
+- **Commission des affaires étrangères**: attended 40 of 173 sitting(s) (130 excused or with a reason given), 2024-09-11 to 2026-11-18.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 7 of 52 sitting(s), 2025-12-18 to 2026-04-27.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 1 of 33 sitting(s), 2025-01-14 to 2025-06-10.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 1 of 32 sitting(s), 2025-03-25 to 2025-09-04.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 2 of 20 sitting(s), 2025-10-07 to 2026-10-27.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 10 of 12 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission des affaires culturelles et de l'éducation**: attended 3 of 11 sitting(s) (6 excused or with a reason given), 2024-10-09 to 2026-10-21.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 9 of 10 sitting(s), 2024-07-20 to 2026-07-21.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 0 of 9 sitting(s), 2025-06-18 to 2025-07-03.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 2 of 7 sitting(s) (5 excused or with a reason given), 2024-11-05 to 2024-11-19.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.

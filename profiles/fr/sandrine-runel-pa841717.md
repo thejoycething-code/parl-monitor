@@ -17,20 +17,21 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- religious freedom (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 2 years ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (748)
 
 Recorded positions (748): “contre” 599, “pour” 138, “abstention” 11.
 By area (every vote): abortion: “pour” 2; assisted dying: “contre” 598, “pour” 132, “abstention” 10; free speech and civil liberties: “pour” 2, “contre” 1; religious freedom: “contre” 1, “pour” 1; surrogacy and embryology: “abstention” 1; organ donation: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 736 vote(s): with their party's majority 732, against it 4.
-With us or against us, on the 640 recorded vote(s) with a verdict: with us 30, against us 610 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 663 recorded vote(s) with a verdict: with us 44, against us 619 (33 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -61,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (16)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 13 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); Comité d'évaluation et de contrôle des politiques publiques (Membre, since 4 October 2024).
+- **Committees:** **Commission des affaires sociales (Membre, since 20 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); Comité d'évaluation et de contrôle des politiques publiques (Membre, since 4 October 2024).
 - **Cross-party groups:** **Prostitution (Membre, since 20 December 2024)** (on our ground: the study group on prostitution); Alzheimer et maladies neurodégénératives (Membre, since 20 December 2024); Alzheimer et maladies neurodégénératives (Vice-Président, since 4 March 2025); Longévité et adaptation de la société au vieillissement (Membre, since 20 December 2024); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 20 December 2024); Pauvreté, précarité, non-recours aux droits et sans-abri (Vice-Président, since 5 February 2025).
 - **Delegations:** Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025).
 - **Inquiries:** Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul (Membre, since 20 July 2026); Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul (Vice-Président, since 21 July 2026).
@@ -97,14 +98,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 111 of 212 sitting(s), 2024-07-20 to 2026-11-04.
+- **Commission des affaires sociales**: attended 111 of 216 sitting(s), 2024-07-20 to 2026-11-25.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 0 of 33 sitting(s), 2026-01-06 to 2026-06-02.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 1 of 22 sitting(s) (1 excused or with a reason given), 2026-07-21 to 2026-11-25.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 0 of 17 sitting(s), 2024-11-14 to 2026-11-10.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 1 of 17 sitting(s) (1 excused or with a reason given), 2026-07-21 to 2026-11-10.
+- **Commission de la défense nationale et des forces armées**: attended 0 of 7 sitting(s), 2024-11-27 to 2026-11-18.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 6 sitting(s), 2025-11-19 to 2026-10-21.
 - **Commission des affaires économiques**: attended 5 of 6 sitting(s), 2024-10-22 to 2026-11-03.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 6 sitting(s), 2025-03-12 to 2026-11-10.
-- **Commission de la défense nationale et des forces armées**: attended 0 of 5 sitting(s), 2024-11-27 to 2025-12-10.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 5 sitting(s), 2024-10-31 to 2025-02-19.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 3 sitting(s), 2026-02-03 to 2026-05-13.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2025-06-11 to 2025-06-11.

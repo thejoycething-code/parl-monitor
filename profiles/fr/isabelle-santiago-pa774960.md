@@ -18,21 +18,22 @@ Group spells, as the source dates them: NI (28 September 2020 to 28 September 20
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 30 September 2020, last 15 February 2022); SOC (first 12 July 2022, last 12 March 2024); SOC-A (first 30 October 2023, last 5 June 2024); SOC (first 8 October 2024, last 29 October 2026).
+- Recorded at votes in the store: SOC (first 30 September 2020, last 15 February 2022); SOC (first 12 July 2022, last 12 March 2024); SOC-A (first 30 October 2023, last 5 June 2024); SOC (first 8 October 2024, last 24 November 2026).
 
 ## Votes on our ground (610)
 
 Recorded positions (610): “contre” 457, “pour” 146, “abstention” 7.
 By area (every vote): abortion: “pour” 9, “contre” 1; assisted dying: “contre” 451, “pour” 92, “abstention” 4; conversion practices: “pour” 2; sex-based rights: “pour” 3; parental rights and education: “pour” 3, “contre” 1; free speech and civil liberties: “contre” 2, “abstention” 1, “pour” 1; religious freedom: “pour” 3, “abstention” 2, “contre” 2; marriage and family: “pour” 24, “contre” 1; surrogacy and embryology: “pour” 5; prostitution and trafficking: “pour” 3; organ donation: “contre” 2, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 600 vote(s): with their party's majority 587, against it 13.
-With us or against us, on the 478 recorded vote(s) with a verdict: with us 24, against us 454 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 496 recorded vote(s) with a verdict: with us 30, against us 466 (30 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -68,9 +69,9 @@ The latest 20:
 | 10 Jun 2025 | [Réformer le congé parental](https://www.assemblee-nationale.fr/dyn/17/dossiers/_reformer_conge_parental_17e) | DLR5L17N52292 | first author (initiator of the dossier) | marriage and family |
 | 4 Aug 2022 | [Création de délégations parlementaires aux droits de l'enfant](https://www.assemblee-nationale.fr/dyn/16/dossiers/creation_delegations_parlementaires_droits_enfants) | DLR5L16N46054 | first author (initiator of the dossier) | parental rights and education |
 
-## Committees and groups (30)
+## Committees and groups (31)
 
-- **Committees:** **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission de la défense nationale et des forces armées (Membre, since 22 January 2026).
+- **Committees:** **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relatif à la protection des enfants (Membre titulaire, since 26 November 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission de la défense nationale et des forces armées (Membre, since 22 January 2026).
 - **Cross-party groups:** **Prostitution (Membre, since 19 December 2024)** (on our ground: the study group on prostitution); Aéronautique et espace (Membre, since 19 December 2024); Antisémitisme (Membre, since 19 December 2024); Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Membre, since 19 December 2024); Autisme (Membre, since 19 December 2024); Cancer (Membre, since 19 December 2024); Condition et bien-être des animaux (Membre, since 19 December 2024); Conditions d’accueil des migrants et mineurs non accompagnés (Membre, since 19 December 2024); Déserts médicaux et accès aux soins (Membre, since 19 December 2024); Handicap et inclusion (Membre, since 19 December 2024); Industries de défense (Membre, since 28 January 2025); Insertion professionnelle des jeunes (Membre, since 19 December 2024); Logement et écoconstruction (Membre, since 19 December 2024); Longévité et adaptation de la société au vieillissement (Membre, since 19 December 2024); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 19 December 2024); Réseaux sociaux (Membre, since 19 December 2024); Santé mentale (Membre, since 19 December 2024); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 19 December 2024); Tourisme et patrimoine (Membre, since 19 December 2024); Vie associative, éducation populaire et bénévolat (Membre, since 19 December 2024); Villes et banlieues (Membre, since 19 December 2024).
 - **Delegations:** **Délégation aux droits des enfants (Membre, since 20 September 2024)** (on our ground: the children's rights delegation); **Délégation aux droits des enfants (Vice-Président, since 2 October 2024)** (on our ground: the children's rights delegation); Délégation française à l'Assemblée parlementaire de l'OTAN (Membre titulaire, since 15 October 2024).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024); Mission d'information sur la prise en charge de l'autisme (Co-rapporteur, since 4 June 2025); Mission d'information sur la prise en charge de l'autisme (Membre, since 4 June 2025).
@@ -94,7 +95,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 40 of 182 sitting(s) (107 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission de la défense nationale et des forces armées**: attended 40 of 187 sitting(s) (112 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Délégation aux droits des enfants**: attended 13 of 38 sitting(s) (13 excused or with a reason given), 2024-10-02 to 2026-11-04.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 26 of 27 sitting(s), 2024-10-31 to 2025-04-01.
 - **Commission des affaires sociales**: attended 12 of 12 sitting(s), 2024-10-02 to 2026-01-21.

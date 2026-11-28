@@ -17,21 +17,23 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
+- parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-11-29; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 8 February 2022); RE (first 19 July 2022, last 29 May 2024); EPR (first 9 October 2024, last 13 October 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 8 February 2022); RE (first 19 July 2022, last 29 May 2024); EPR (first 9 October 2024, last 24 November 2026).
 
 ## Votes on our ground (84)
 
 Recorded positions (84): “contre” 53, “pour” 31.
 By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “pour” 6, “contre” 4; sex-based rights: “pour” 2; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 18, “pour” 7; religious freedom: “pour” 8, “contre” 3; marriage and family: “contre” 25, “pour” 3; surrogacy and embryology: “pour” 2, “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 84 vote(s): with their party's majority 82, against it 2.
-With us or against us, on the 14 recorded vote(s) with a verdict: with us 3, against us 11 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 22 recorded vote(s) with a verdict: with us 4, against us 18 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -85,8 +87,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 122 of 144 sitting(s) (19 excused or with a reason given), 2024-07-20 to 2026-11-10.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 1 of 14 sitting(s), 2026-06-09 to 2026-11-04.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 125 of 147 sitting(s) (19 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 1 of 20 sitting(s), 2026-06-09 to 2026-11-25.
 - **Commission des affaires économiques**: attended 6 of 6 sitting(s), 2025-05-13 to 2025-05-26.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 5 of 5 sitting(s), 2025-10-21 to 2025-11-12.
 - **PO853879**: attended 5 of 5 sitting(s), 2024-12-17 to 2025-06-24.

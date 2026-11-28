@@ -16,7 +16,9 @@ Group spells, as the source dates them: UDI (10 June 2013 to 20 June 2017); NI (
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- assisted dying (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-07; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -27,6 +29,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (45): “pour” 28, “contre” 14, “abstention” 3.
 By area (every vote): abortion: “abstention” 1; assisted dying: “contre” 3, “pour” 2; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 6, “contre” 1; religious freedom: “pour” 18, “contre” 3, “abstention” 2; surrogacy and embryology: “contre” 7, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 30 vote(s): with their party's majority 30, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -36,7 +39,7 @@ The latest 20:
 | 7 Jun 2024 | contre | LR (at the vote) | [l'amendement n° 2212 de M. Delautrette et l'amendement identique suivant à l'article 6 du projet de loi relatif à l'accompagnement des mala…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4088) | assisted dying, tier 2 |
 | 7 Jun 2024 | pour | LR (at the vote) | [l'amendement n° 252 de M. Hetzel à l'article 6 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lectur…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4086) | assisted dying, tier 2 |
 | 30 Jan 2024 | abstention | LR (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) | abortion, tier 1 |
-| 7 Dec 2023 | pour | LR (at the vote) | [la proposition de résolution visant à rendre effectifs les soins palliatifs sur tout le territoire national (art. 34-1 de la Constitution).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3202) | assisted dying, tier 2 |
+| 7 Dec 2023 | pour | LR (at the vote) | [la proposition de résolution visant à rendre effectifs les soins palliatifs sur tout le territoire national (art. 34-1 de la Constitution).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3202) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 | 29 Jun 2021 | pour | UDI\_I (at the vote) | [l'amendement n° 265 de Mme Genevard et les amendements identiques suivants à l'article 1er bis AA du projet de loi confortant le respect de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3856) · bill's areas | religious freedom |
 | 29 Jun 2021 | contre | UDI\_I (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 28 Jun 2021 | contre | UDI\_I (at the vote) | [la motion de rejet préalable, déposée par Mme Valérie Rabault, du projet de loi confortant le respect des principes de la République (nouve…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3853) · bill's areas | religious freedom |

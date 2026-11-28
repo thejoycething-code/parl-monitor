@@ -17,23 +17,24 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); GDR -
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
-- sex-based rights (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 weeks ago; neutral (spoke, no stance)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 5 rest on speech readings.
+- sex-based rights (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 weeks ago; neutral (spoke, no stance)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: GDR-NUPES (first 12 July 2022, last 4 June 2024); GDR (first 8 October 2024, last 12 November 2026).
+- Recorded at votes in the store: GDR-NUPES (first 12 July 2022, last 4 June 2024); GDR (first 8 October 2024, last 25 November 2026).
 
 ## Votes on our ground (159)
 
 Recorded positions (159): “pour” 110, “contre” 30, “abstention” 19.
 By area (every vote): abortion: “pour” 6, “contre” 2; assisted dying: “pour” 41, “abstention” 15, “contre” 15; sex-based rights: “pour” 6; parental rights and education: “pour” 2; free speech and civil liberties: “pour” 26, “contre” 7, “abstention” 2; religious freedom: “pour” 10, “contre” 2; marriage and family: “pour” 18, “contre” 3, “abstention” 1; prostitution and trafficking: “pour” 2, “abstention” 1, “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 85 vote(s): with their party's majority 78, against it 7.
-With us or against us, on the 61 recorded vote(s) with a verdict: with us 50, against us 11 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 72 recorded vote(s) with a verdict: with us 55, against us 17 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -70,7 +71,7 @@ The latest 20:
 
 ## Committees and groups (11)
 
-- **Committees:** **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 25 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des affaires culturelles et de l'éducation (Membre, since 5 November 2026); Commission des affaires culturelles et de l'éducation (Secrétaire, since 5 November 2026).
+- **Committees:** **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 25 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des affaires culturelles et de l'éducation (Membre, since 20 November 2026); Commission des affaires culturelles et de l'éducation (Secrétaire, since 20 November 2026).
 - **Cross-party groups:** Cinéma et production audiovisuelle (Membre, since 11 February 2025); Vie associative, éducation populaire et bénévolat (Membre, since 11 February 2025).
 - **Delegations:** **Délégation aux droits des enfants (Membre, since 21 September 2024)** (on our ground: the children's rights delegation).
 - **Other bodies:** Commission de la modernisation de la diffusion audiovisuelle (Membre titulaire, since 2 October 2024); Mission d'information sur le maillage scolaire à l'épreuve du défi démographique (Membre, since 26 May 2026); Mission d’information sur les mesures et dispositifs mis en œuvre par l’État pour renforcer la protection des personnels éducatifs à la suite de l’assassinat de Samuel Paty (Membre, since 15 July 2026); Mission flash commune sur la mise en place d’une continuité de revenu pour les artistes-auteurs (Membre, since 4 June 2025); Mission flash commune sur la mise en place d’une continuité de revenu pour les artistes-auteurs (Rapporteur, since 4 June 2025).
@@ -90,12 +91,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 111 of 210 sitting(s) (19 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des affaires culturelles et de l'éducation**: attended 113 of 213 sitting(s) (19 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 3 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 2 of 49 sitting(s), 2024-10-22 to 2025-04-02.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 0 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Délégation aux droits des enfants**: attended 15 of 38 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-11-04.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 0 of 14 sitting(s), 2026-06-09 to 2026-11-04.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 0 of 20 sitting(s), 2026-06-09 to 2026-11-25.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 7 of 13 sitting(s), 2026-09-07 to 2026-09-23.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 11 sitting(s), 2024-10-29 to 2026-11-04.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 7 of 9 sitting(s), 2026-06-30 to 2026-07-15.

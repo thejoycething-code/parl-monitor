@@ -17,22 +17,21 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RE (first 11 July 2022, last 4 June 2024); EPR (first 9 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RE (first 11 July 2022, last 4 June 2024); EPR (first 9 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (170)
 
 Recorded positions (170): “contre” 140, “pour” 30.
 By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “contre” 99, “pour” 18; sex-based rights: “pour” 2; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 29, “pour” 7; marriage and family: “contre” 9, “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 170 vote(s): with their party's majority 169, against it 1.
-With us or against us, on the 124 recorded vote(s) with a verdict: with us 16, against us 108 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 133 recorded vote(s) with a verdict: with us 19, against us 114 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -61,9 +60,9 @@ The latest 20:
 
 150 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (13)
+## Committees and groups (14)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 18 June 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 18 June 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de finances de fin de gestion pour 2026 (Membre suppléant, since 19 November 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Cross-party groups:** Aéronautique et espace (Membre, since 1 February 2025); Attractivité économique et export (Membre, since 13 January 2025); Économie sociale et solidaire et responsabilité sociétale des entreprises (Membre, since 13 January 2025); Économie, sécurité et souveraineté numériques (Membre, since 13 January 2025); Économie, sécurité et souveraineté numériques (Vice-Président, since 18 February 2025); Illettrisme et illectronisme (Membre, since 13 January 2025); Jeu vidéo (Membre, since 13 January 2025); Réseaux sociaux (Membre, since 13 January 2025); Réseaux sociaux (Secrétaire, since 25 March 2025).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Conseil de l'intelligence artificielle et du numérique (Membre titulaire, since 6 November 2024).
 
@@ -102,7 +101,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 91 of 183 sitting(s), 2024-09-25 to 2026-11-12.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 91 of 187 sitting(s), 2024-09-25 to 2026-11-25.
 - **Commission des affaires économiques**: attended 36 of 123 sitting(s), 2024-07-20 to 2025-10-15.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 0 of 47 sitting(s), 2026-02-18 to 2026-07-08.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 0 of 38 sitting(s), 2026-02-25 to 2026-06-17.
@@ -112,6 +111,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires sociales**: attended 3 of 4 sitting(s), 2024-10-23 to 2025-05-21.
 - **Commission des affaires étrangères**: attended 0 of 2 sitting(s), 2026-06-17 to 2026-06-17.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 1 sitting(s), 2025-03-05 to 2025-03-05.
+- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de finances de fin de gestion pour 2026**: attended 0 of 1 sitting(s), 2026-11-20 to 2026-11-20.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de finances pour 2026**: attended 1 of 1 sitting(s), 2025-12-19 to 2025-12-19.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
