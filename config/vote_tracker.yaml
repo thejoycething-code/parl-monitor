@@ -468,6 +468,25 @@ issues:
     status: >-
       Given leave, 172 to 142, on 13 March 2017; it did not become law.
 
+  # --- abortion-pills (29 November 2026): Lords votes on taking abortion pills
+  # at home and on in-person consultation before they are prescribed. Added at
+  # Chris's instruction ("Add all of these"); drafted by Claude from the Lords
+  # Votes API motion notes, NOT signed off.
+  - id: abortion-pills
+    name: "Abortion pills at home and in-person consultation"
+    area: 1
+    bill: "Health and Care Bill (2022) - Amendment 183; Crime and Policing Bill (2026) - Amendments 425 and 426D"
+    note: >-
+      Whether early medical abortion pills may be taken at home after a remote
+      consultation. Baroness Sugg's 2022 amendment to the Health and Care Bill
+      made the pandemic's pills-by-post arrangement permanent in England. In
+      2026 peers voted on amendments to the Crime and Policing Bill to require
+      an in-person consultation before the pills are prescribed, for all women
+      or for girls under 18.
+    status: >-
+      The 2022 amendment was agreed by the Lords 75 to 35 on 16 March 2022. Both
+      2026 amendments were defeated on 18 March 2026.
+
 divisions:
   # -- Assisted suicide: carried over from the prototype, wording checked
   #    against Hansard in July 2026 but not yet signed off editorially.
@@ -1480,3 +1499,96 @@ divisions:
     context: "Diana Johnson's ten minute rule motion for a Bill to regulate the termination of pregnancies by medical practitioners and to repeal the criminal offences relating to them, which she said would end abortion being a criminal offence. Agreed 172 to 142."
     meaning_aye: "Supported bringing in a Bill to remove abortion from the criminal law."
     meaning_no: "Voted against bringing in a Bill to remove abortion from the criminal law."
+
+  # --- Lords votes found by the Lords backfill (tools/backfill_lords_divisions.py,
+  # 29 November 2026). Added at Chris's instruction, 29 November 2026 ("Add all of
+  # these"). The amendment text matched our issues but its stated purpose did not
+  # pass the ledger gate, or the Bills API could not serve the session, so they
+  # enter the ledger here. Drafted by Claude from the Lords Votes API motion
+  # notes and counts; signed_off: false, so no verdict renders and no stance is
+  # written from these until Chris signs them. our_side is a DRAFT for his check,
+  # except on the social media ban, where it follows his stated position (28
+  # October 2026: "we are not in favour of a social media ban").
+  - id: 2231
+    house: lords
+    issue: abortion-ni
+    stage: Report stage
+    stage_group: Report stage
+    landmark: false
+    signed_off: false
+    our_side: "no"
+    short: "Northern Ireland (Executive Formation) Bill - Lords Amendment 12 (2019)"
+    context: "17 July 2019. Baroness Barker moved amendment 12, requiring the Secretary of State to implement the CEDAW report's recommendations for Northern Ireland and repealing sections 58 and 59 of the Offences Against the Person Act 1861 there. Agreed 182 to 37."
+    meaning_aye: "Supported repealing Northern Ireland's abortion offences and implementing the CEDAW recommendations."
+    meaning_no: "Voted against repealing Northern Ireland's abortion offences."
+  - id: 2740
+    house: lords
+    issue: assisted-suicide
+    stage: Report stage
+    stage_group: Report stage
+    landmark: false
+    signed_off: false
+    our_side: "no"
+    short: "Health and Care Bill - assisted dying amendment (Lords, 2022)"
+    context: "16 March 2022. Lord Forsyth of Drumlean moved amendment 170, a new clause titled Assisted dying, after clause 164 of the Health and Care Bill. Defeated 145 to 179."
+    meaning_aye: "Supported Lord Forsyth's assisted dying new clause."
+    meaning_no: "Voted against Lord Forsyth's assisted dying new clause."
+  - id: 2743
+    house: lords
+    issue: abortion-pills
+    stage: Report stage
+    stage_group: Report stage
+    landmark: true
+    signed_off: false
+    our_side: "no"
+    short: "Health and Care Bill - Amendment 183: abortion pills at home (Lords, 2022)"
+    context: "16 March 2022. Baroness Sugg moved amendment 183, a new clause on permitted locations for abortion treatment, making permanent the taking of early medical abortion pills at home. Agreed 75 to 35."
+    meaning_aye: "Supported making abortion pills at home permanent."
+    meaning_no: "Voted against making abortion pills at home permanent."
+  - id: 3505
+    house: lords
+    issue: children-social-media
+    stage: Report stage
+    stage_group: Report stage
+    landmark: true
+    signed_off: false
+    our_side: "no"
+    short: "Children's Wellbeing and Schools Bill - Lord Nash's Amendment 94A: under-16 social media (Lords)"
+    context: "21 January 2026. Lord Nash moved amendment 94A, a new clause on action to promote the wellbeing of children in relation to social media, the Lords' under-16 social media ban. Agreed 261 to 150."
+    meaning_aye: "Supported Lord Nash's under-16 social media ban."
+    meaning_no: "Voted against Lord Nash's under-16 social media ban."
+  - id: 3504
+    house: lords
+    issue: children-social-media
+    stage: Report stage
+    stage_group: Report stage
+    landmark: false
+    signed_off: false
+    short: "Amendment 94B to Lord Nash's amendment: exemptions set by Ofcom and the Children's Commissioner (Lords)"
+    context: "21 January 2026. Lord Mohammed of Tinsley moved amendment 94B, an amendment to amendment 94A, so that any exemptions from the regulations could be specified only by Ofcom and the Children's Commissioner acting jointly and only to address or mitigate harms from children's social media use. Defeated 65 to 162."
+    meaning_aye: "Supported limiting exemptions from the social media regulations to ones set jointly by Ofcom and the Children's Commissioner."
+    meaning_no: "Voted against Lord Mohammed's exemptions amendment."
+  - id: 3581
+    house: lords
+    issue: abortion-pills
+    stage: Report stage
+    stage_group: Report stage
+    landmark: true
+    signed_off: false
+    our_side: aye
+    short: "Crime and Policing Bill - Amendment 425: in-person consultation before abortion pills (Lords)"
+    context: "18 March 2026. Baroness Stroud moved amendment 425, a new clause requiring an in-person consultation before a pregnant woman is prescribed medicine to terminate a pregnancy. Defeated 119 to 191."
+    meaning_aye: "Supported requiring an in-person consultation before abortion pills are prescribed."
+    meaning_no: "Voted against requiring an in-person consultation before abortion pills are prescribed."
+  - id: 3584
+    house: lords
+    issue: abortion-pills
+    stage: Report stage
+    stage_group: Report stage
+    landmark: false
+    signed_off: false
+    our_side: aye
+    short: "Crime and Policing Bill - Amendment 426D: in-person consultation for under-18s (Lords)"
+    context: "18 March 2026. The Lord Bishop of Leicester moved amendment 426D, a new clause requiring an in-person consultation before a pregnant woman or girl under 18 is prescribed abortion pills. Defeated 68 to 163."
+    meaning_aye: "Supported requiring an in-person consultation before abortion pills are prescribed to under-18s."
+    meaning_no: "Voted against requiring an in-person consultation for under-18s."
