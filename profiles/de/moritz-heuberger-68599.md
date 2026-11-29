@@ -33,15 +33,16 @@ Every vote:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (3)
+## Declared interests (4)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
+|  | Mitglied des Beirates der Plattform #Staatsmodernisierung, ehrenamtlich (ab 10.11.2026), Hertie School gemeinnützige GmbH |  |  |  |
 |  | Mitglied des Beirates „Kongress Digitaler Staat 2027“, ehrenamtlich (ab 24.07.2026), Pro-Press Verlagsgesellschaft mbH |  |  |  |
 |  | Mitglied des Rates, ehrenamtlich (ab 01.10.2025), Agora Digitale Transformation gemeinnützige GmbH |  |  |  |
 |  | Regierungsrat, Abteilung für Digitale Verwaltung, Rückkehrrecht (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Bundesministerium des Innern und für Heimat |  |  |  |
 
-Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 16 September 2026.
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 16 November 2026.
 
 The register's own words; nothing here is a judgement of the interest.
 

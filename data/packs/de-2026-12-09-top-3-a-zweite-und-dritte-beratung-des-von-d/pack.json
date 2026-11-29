@@ -1,0 +1,40 @@
+{
+ "cc": "de",
+ "date": "2026-12-09",
+ "built": "2026-11-29",
+ "sample": false,
+ "subject": "21/7570",
+ "title": "TOP 3 a: – Zweite und dritte Beratung des von den Abgeordneten Sabine Dittmar, Gitta Connemann, Dr. Armin Grau, Peter Aumer, Julia-Christina Stange, Jens Spahn, Dr. Matthias Miersch, Ricarda Lang, Alexander Hoffmann und weiteren Abgeordneten eingebrachten Entwurfs eines Vierten Gesetzes zur Änderung des Transplantationsgesetzes – Einführung einer Widerspruchsregelung",
+ "ids": [
+  "21/7570",
+  "21/9225",
+  "21/9226",
+  "agenda:plenary:21/114:TOP 3 a"
+ ],
+ "areas": [
+  13
+ ],
+ "chamber": null,
+ "bill_votes": [],
+ "decisive": [],
+ "topic_votes": [],
+ "own_votes": [],
+ "agenda": [
+  "plenary:21/114:TOP 3 a",
+  "plenary:21/114:TOP 3 b",
+  "plenary:21/114:TOP 3 c",
+  "plenary:21/114:TOP 3 d"
+ ],
+ "agenda_state": "collected",
+ "confirmed_readings": 0,
+ "members": 0,
+ "watch": [],
+ "speakers": [],
+ "attendance": [],
+ "auto": {
+  "reason": "plenary_unread",
+  "score": null,
+  "where": "BUNDESTAG",
+  "matched_by": "21/7570"
+ }
+}

@@ -49,10 +49,10 @@ As the parliament records them; a group is flagged on our ground by its name onl
 |  | Mitglied des Stifterrates, Leo Baeck Foundation |  |  |  |
 |  | Mitglied des Thüringer Landtages (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Thüringer Landtag |  |  |  |
 |  | Mitglied im Bundeskuratorium, ehrenamtlich (ab 24.10.2025), Internationaler Bund (IB) Freier Träger der Jugend-, Sozial- und Bildungsarbeit e.V. |  |  |  |
-|  | Publizistische Tätigkeit, Verlag C.H. Beck |  |  |  |
+|  | Publizistische Tätigkeit, Publizistische Tätigkeit |  |  |  |
 |  | Vorsitzender des Aufsichtsrates, Fair Train e.G. |  |  |  |
 
-Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 16 September 2026.
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 16 November 2026.
 
 The register's own words; nothing here is a judgement of the interest.
 

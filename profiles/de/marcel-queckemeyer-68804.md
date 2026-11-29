@@ -34,7 +34,7 @@ Every vote:
 
 ## Committees and groups (4)
 
-- **Committees:** Ausschuss für Tourismus (stellvertretendes Mitglied); Ausschuss für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit (Obmann; ordentliches Mitglied); Finanzen (stellvertretendes Mitglied).
+- **Committees:** Ausschuss für Tourismus (stellvertretendes Mitglied); Ausschuss für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit (Obmann; ordentliches Mitglied); Finanzen (ordentliches Mitglied).
 - **Cross-party groups:** Deutsch-Niederländische Parlamentariergruppe (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

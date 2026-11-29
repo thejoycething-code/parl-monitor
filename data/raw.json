@@ -5076,7 +5076,7 @@
       "sha256": "7062c0124c6384bc593d2455e89e918993419bc47772ab2f8faab46f48c3b81a"
     },
     "2026-11-29": {
-      "bytes": 422630444,
+      "bytes": 429240852,
       "feeds": [
         "bills",
         "bo-questions",
@@ -5085,6 +5085,9 @@
         "committee",
         "committees",
         "consultation",
+        "de-agenda",
+        "de-govdocs",
+        "de-ministers",
         "division",
         "do-agenda",
         "do-amendment-text",
@@ -5124,11 +5127,11 @@
         "whatson",
         "wms"
       ],
-      "files": 13444,
-      "parts": 8,
+      "files": 13600,
+      "parts": 9,
       "published_by": "local",
-      "published_utc": "2026-11-29T14:04:33Z",
-      "sha256": "d6c1bded2aa5de5b57ae45f258e90312684dfe81121b1e59afdad1aecd5d403c"
+      "published_utc": "2026-11-29T20:44:34Z",
+      "sha256": "55b781a393fcf73a245708bf14a1ba2514ddbcde5412a8b583ff224abf03d748"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

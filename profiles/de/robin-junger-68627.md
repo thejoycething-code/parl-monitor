@@ -39,9 +39,9 @@ Every vote:
 |---|---|---|---|---|
 | 15 Jan 2026 | [Lagebild Organisierte Kriminalität - Clankriminalität, Cybercrime und Menschenhandel](https://dip.bundestag.de/vorgang/-/330148) | 330148 | Kleine Anfrage: named on the cover with the Fraktion | prostitution and trafficking |
 
-## Committees and groups (3)
+## Committees and groups (4)
 
-- **Committees:** Ausschuss für Digitales und Staatsmodernisierung (Obmann; ordentliches Mitglied); Ausschuss für Forschung, Technologie, Raumfahrt und Technikfolgenabschätzung (stellvertretendes Mitglied).
+- **Committees:** Ausschuss für Digitales und Staatsmodernisierung (Obmann; ordentliches Mitglied); Ausschuss für Forschung, Technologie, Raumfahrt und Technikfolgenabschätzung (stellvertretendes Mitglied); Haushaltsausschuss (ordentliches Mitglied).
 - **Cross-party groups:** Parlamentariergruppe Malta-Zypern (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

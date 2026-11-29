@@ -39,14 +39,15 @@ Every vote:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (2)
+## Declared interests (3)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
 |  | Mitglied des Kuratoriums (bis 13.10.2025), Stiftung Fonds zur Finanzierung der kerntechnischen Entsorgung (KENFO) |  |  |  |
 |  | Referatsleiter, Rückkehrrecht (Tätigkeit vor Mitgliedschaft im Bundestag), Ministerium der Finanzen Baden-Württemberg, Stuttgart, |  |  |  |
+| Einkommen im Jahr 2026 | Übernahme Reisekosten, Ministry of Foreign Affairs (MOFA) |  | income level 3 |  |
 
-Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 17 June 2026.
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 16 November 2026.
 
 The register's own words; nothing here is a judgement of the interest.
 

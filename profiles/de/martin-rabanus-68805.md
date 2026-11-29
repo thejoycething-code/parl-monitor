@@ -48,12 +48,12 @@ As the parliament records them; a group is flagged on our ground by its name onl
 |  | Mitglied des Parlamentarischen Beirates für Bevölkerung und Entwicklung, ehrenamtlich (ab Mai 2025), Deutsche Stiftung Weltbevölkerung (DSW) |  |  |  |
 |  | Mitglied des Verwaltungsrates (ab September 2025), Filmförderungsanstalt (FFA) |  |  |  |
 |  | Mitglied des Verwaltungsrates, Deutsche Welle |  |  |  |
-|  | Mitglied des Vorstandes, ehrenamtlich, Volkshochschule Rheingau-Taunus e.V. |  |  |  |
+|  | Mitglied des Vorstandes, ehrenamtlich (bis 04.11.2026), Volkshochschule Rheingau-Taunus e.V. |  |  |  |
 |  | Mitglied des Vorstandes, Kulturforum der Sozialdemokratie |  |  |  |
 |  | Vorsitzender der Gesellschafterversammlung, ehrenamtlich, TELC gemeinnützige GmbH |  |  |  |
 |  | Vorsitzender des Vorstandes, ehrenamtlich, Deutscher Volkshochschul-Verband e.V. (DVV) |  |  |  |
 
-Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 27 April 2026.
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 16 November 2026.
 
 The register's own words; nothing here is a judgement of the interest.
 

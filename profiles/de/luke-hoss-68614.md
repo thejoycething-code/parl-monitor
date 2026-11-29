@@ -34,7 +34,7 @@ Every vote:
 
 ## Committees and groups (3)
 
-- **Committees:** **Ausschuss für Recht und Verbraucherschutz (Sprecher; ordentliches Mitglied)** (on our ground: the legal affairs committee (sex-based rights, free speech, family law, surrogacy)); Innenausschuss (stellvertretendes Mitglied); Wahlausschuss (stellvertretendes Mitglied).
+- **Committees:** **Ausschuss für Recht und Verbraucherschutz (Sprecher; ordentliches Mitglied)** (on our ground: the legal affairs committee (sex-based rights, free speech, family law, surrogacy)); Innenausschuss (ordentliches Mitglied); Wahlausschuss (stellvertretendes Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
