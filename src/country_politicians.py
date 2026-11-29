@@ -667,36 +667,107 @@ def write(site_dir, conn, today=None, only=None, moved=None):
     {"<cc>/<chamber>": pages}. A country that fails is left out (its edition
     keeps its Member profiles link), never the rest. moved, when given, gets
     {old member page: this profile} for each member who had one."""
-    from src import home_page, member_cards
     today = today or datetime.date.today()
     done, by_ed = {}, {}
     for cc in (only or countries()):
         by_ed.setdefault(edition_of(cc), []).append(cc)
+    db = _store_path(conn)
+    workers = max(1, int(os.environ.get("PM_BUILD_WORKERS") or 1))
+    if workers > 1 and db and len(by_ed) > 1:
+        return _write_side_by_side(site_dir, db, today, by_ed, workers, moved)
     for ed, ccs in by_ed.items():
-        chambers = []
-        for cc in ccs:
-            try:
-                chambers += gather(conn, cc, today, site_dir, prefix=ed != cc)
-            except Exception as exc:                        # noqa: BLE001
-                print("  [gap] {0} politicians not built ({1})".format(cc, exc))
-        if not chambers:
-            continue
-        for ch in chambers:
-            folder = os.path.join(site_dir, ed, "politicians", ch["slug"])
-            os.makedirs(folder, exist_ok=True)
-            vdb = {}                                        # the chamber's one vote list (src/politicians.py VOTES_JS)
-            for person in ch["people"]:
-                rel = "{0}/politicians/{1}/{2}.html".format(ed, ch["slug"], page_name(person["key"]))
-                if moved is not None and person.get("old"):
-                    moved.setdefault(person["old"], "/" + rel)
-                page = member_cards.inject(pol.profile_page(person, ch, vdb))
-                with open(os.path.join(site_dir, rel), "w", encoding="utf-8") as handle:
-                    handle.write(home_page.wrap(page, rel))
-            with open(os.path.join(folder, pol.VOTES_JS), "w", encoding="utf-8") as handle:
-                handle.write(pol.votes_script(vdb))
-            done["{0}/{1}".format(ch["code"], ch["slug"])] = len(ch["people"])
-        rel = "{0}/politicians.html".format(ed)
-        with open(os.path.join(site_dir, rel), "w", encoding="utf-8") as handle:
-            handle.write(home_page.wrap(pol.index_page([dict(ch, people=[p for p in ch["people"] if p["sitting"]]) for ch in chambers],
-                                                             site_dir, index_spec(ed, site_dir)), rel))
+        _write_edition(site_dir, conn, today, ed, ccs, done, moved)
     return done
+
+
+def _store_path(conn):
+    try:
+        rows = conn.execute("PRAGMA database_list").fetchall()
+    except Exception:                                       # noqa: BLE001
+        return None
+    return next((r[2] for r in rows if r[1] == "main"), None) or None
+
+
+def _edition_work(site_dir, db_path, today, ed, ccs, site_state):
+    import contextlib
+    import io
+    from src import country_site, db
+    if site_state is not None:
+        country_site.use_site(site_state)
+    buf = io.StringIO()
+    done, moved = {}, {}
+    with contextlib.redirect_stdout(buf), contextlib.redirect_stderr(buf):
+        conn = db.connect(db_path)
+        try:
+            _write_edition(site_dir, conn, today, ed, ccs, done, moved)
+        finally:
+            conn.close()
+    return done, moved, buf.getvalue()
+
+
+def _write_side_by_side(site_dir, db_path, today, by_ed, workers, moved):
+    """THE EDITIONS SIDE BY SIDE (29 November 2026, Chris: "Do all five" of
+    the deploy speed-ups): each edition's profiles in their own process
+    (PM_BUILD_WORKERS, set by the deploy), printed lines in the usual order,
+    `moved` filled in the same order."""
+    import concurrent.futures
+    import multiprocessing
+    import sys
+    import traceback
+    from src import country_site
+    done = {}
+    ctx = multiprocessing.get_context("spawn")
+    eds = list(by_ed.items())
+    with concurrent.futures.ProcessPoolExecutor(max_workers=workers, mp_context=ctx) as pool:
+        futures = [pool.submit(_edition_work, site_dir, db_path, today, ed, ccs,
+                               getattr(country_site, "SITE_DIR", None)) for ed, ccs in eds]
+        for (ed, ccs), fut in zip(eds, futures):
+            try:
+                got, got_moved, text = fut.result()
+            except Exception:                               # noqa: BLE001
+                traceback.print_exc()
+                print("  [gap] {0} politicians: their process failed; built here instead".format(ed))
+                from src import db
+                got, got_moved, text = {}, {}, ""
+                conn = db.connect(db_path)
+                try:
+                    _write_edition(site_dir, conn, today, ed, ccs, got, got_moved)
+                finally:
+                    conn.close()
+            sys.stdout.write(text)
+            sys.stdout.flush()
+            done.update(got)
+            if moved is not None:
+                for k, v in got_moved.items():
+                    moved.setdefault(k, v)
+    return done
+
+
+def _write_edition(site_dir, conn, today, ed, ccs, done, moved):
+    from src import home_page, member_cards
+    chambers = []
+    for cc in ccs:
+        try:
+            chambers += gather(conn, cc, today, site_dir, prefix=ed != cc)
+        except Exception as exc:                        # noqa: BLE001
+            print("  [gap] {0} politicians not built ({1})".format(cc, exc))
+    if not chambers:
+        return
+    for ch in chambers:
+        folder = os.path.join(site_dir, ed, "politicians", ch["slug"])
+        os.makedirs(folder, exist_ok=True)
+        vdb = {}                                        # the chamber's one vote list (src/politicians.py VOTES_JS)
+        for person in ch["people"]:
+            rel = "{0}/politicians/{1}/{2}.html".format(ed, ch["slug"], page_name(person["key"]))
+            if moved is not None and person.get("old"):
+                moved.setdefault(person["old"], "/" + rel)
+            page = member_cards.inject(pol.profile_page(person, ch, vdb))
+            with open(os.path.join(site_dir, rel), "w", encoding="utf-8") as handle:
+                handle.write(home_page.wrap(page, rel))
+        with open(os.path.join(folder, pol.VOTES_JS), "w", encoding="utf-8") as handle:
+            handle.write(pol.votes_script(vdb))
+        done["{0}/{1}".format(ch["code"], ch["slug"])] = len(ch["people"])
+    rel = "{0}/politicians.html".format(ed)
+    with open(os.path.join(site_dir, rel), "w", encoding="utf-8") as handle:
+        handle.write(home_page.wrap(pol.index_page([dict(ch, people=[p for p in ch["people"] if p["sitting"]]) for ch in chambers],
+                                                         site_dir, index_spec(ed, site_dir)), rel))

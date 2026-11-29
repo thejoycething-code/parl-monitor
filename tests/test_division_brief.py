@@ -237,7 +237,7 @@ class DeployTrackerTests(unittest.TestCase):
         the code-only test files start before the raw pull, the site and data
         files run after the build, and the deploy waits for both."""
         src = self._job()
-        early = src.index('python3 -m pytest -q -n "${EARLY_TEST_WORKERS:-8}"')
+        early = src.index('python3 -m pytest -q -n "${EARLY_TEST_WORKERS:-5}"')
         self.assertLess(early, src.index("tools/raw_state.py --pull"))
         self.assertIn("$CODE_TESTS", src[early:early + 200])
         self.assertLess(src.index("make_country_votes.py"), src.index('t wait "$EARLY_PID"'))

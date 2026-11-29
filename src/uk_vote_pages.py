@@ -397,7 +397,7 @@ def build(conn, code, today, config_dir=None, max_divisions=cv.MAX_DIVISIONS):
         "latest": divs[0].get("date") if divs else None,
         "chambers": sorted({d["c"] for d in divisions if d["c"]}),
         "readings": readings, "watchlist_size": 0,
-        "area_labels": {str(k): v for k, v in ce.AREA_LABELS.items()},
+        "area_labels": ce.page_area_labels("uk"),
         "attribution": ATTRIBUTION[code],
         # The devolved members' cards carry their photos (23 October 2026: Chris,
         # 'Find me profile images for MLAs, MSs and MSPs'): src/member_photos.py
@@ -412,6 +412,87 @@ def build(conn, code, today, config_dir=None, max_divisions=cv.MAX_DIVISIONS):
     }
 
 
+def _division_paths(raw_dir, patterns):
+    """{pattern: sorted paths of data/raw/<day>/<pattern>} from one listing of
+    each day folder (glob listed every folder again for each pattern)."""
+    import fnmatch
+    out = {p: [] for p in patterns}
+    try:
+        days = sorted(d for d in os.listdir(raw_dir) if not d.startswith("."))
+    except OSError:
+        return out
+    for day in days:
+        folder = os.path.join(raw_dir, day)
+        try:
+            names = os.listdir(folder)
+        except OSError:
+            continue
+        for name in names:
+            if name.startswith("."):
+                continue
+            for p in patterns:
+                if fnmatch.fnmatchcase(name, p):
+                    out[p].append(os.path.join(folder, name))
+    for p in patterns:
+        out[p].sort()
+    return out
+
+
+_TALLIES = ("division_cdetail-*.json.gz", "c", "DivisionId", "AyeCount", "NoCount"), \
+    ("division_ldetail-*.json.gz", "l", "divisionId", "authoritativeContentCount", "authoritativeNotContentCount"), \
+    ("hansard-division_hdetail-*.json.gz", "h", "Id", "AyesCount", "NoesCount")
+_TELLERS = {
+    "division_cdetail-*.json.gz": (("AyeTellers", "MemberId", "Aye"), ("NoTellers", "MemberId", "No")),
+    "division_ldetail-*.json.gz": (("contentTellers", "memberId", "Content"),
+                                   ("notContentTellers", "memberId", "Not content")),
+}
+# ONE READ OF THE DIVISION FILES PER PROCESS (29 November 2026, Chris: "Do all
+# five" of the deploy speed-ups): the tallies and the tellers each globbed
+# every day folder of the raw archive, five listings of about a million files,
+# and read the Commons and Lords files twice, 44 s of the profiles' build; the
+# four chamber pages asked again. Kept per archive folder while its division
+# files (names, sizes, times) are unchanged.
+_FACTS = {}
+
+
+def _division_facts(raw_dir):
+    import gzip
+    raw_dir = os.path.abspath(raw_dir)
+    paths = _division_paths(raw_dir, [t[0] for t in _TALLIES])
+    sig = []
+    for p in sorted(paths):
+        for path in paths[p]:
+            try:
+                st = os.stat(path)
+            except OSError:
+                continue
+            sig.append((path, st.st_size, st.st_mtime_ns))
+    sig = tuple(sig)
+    hit = _FACTS.get(raw_dir)
+    if hit and hit[0] == sig:
+        return hit[1], hit[2]
+    tallies, tellers = {}, {}
+    for pattern, prefix, id_key, aye_key, no_key in _TALLIES:
+        sides = _TELLERS.get(pattern)
+        for path in paths[pattern]:
+            try:
+                with gzip.open(path, "rb") as handle:
+                    got = json.loads(handle.read().decode("utf-8"))
+            except Exception:                               # noqa: BLE001
+                continue
+            if got.get(id_key) and got.get(aye_key) is not None and got.get(no_key) is not None:
+                tallies["{0}{1}".format(prefix, got[id_key])] = (int(got[aye_key]), int(got[no_key]))
+            if sides and got.get(id_key):
+                told = {}
+                for field, mid_key, word in sides:
+                    for m in got.get(field) or []:
+                        if m.get(mid_key):
+                            told[str(m[mid_key])] = word
+                tellers["{0}{1}".format(prefix, got[id_key])] = told
+    _FACTS[raw_dir] = (sig, tallies, tellers)
+    return tallies, tellers
+
+
 def uk_tallies(raw_dir=None):
     """{division key: (ayes, noes)} from the House's own counts in the raw
     archive (data/raw/<day>/): division_cdetail (Commons, "c<id>"),
@@ -420,23 +501,8 @@ def uk_tallies(raw_dir=None):
     ledger holds lobbies only, so without these the page could print only the
     recorded positions counted, tellers left out (24 October 2026: the old
     MP page's "270 to 286" had gone missing). Newest file per id wins."""
-    import glob
-    import gzip
     raw_dir = raw_dir or os.path.join(ROOT, "data", "raw")
-    out = {}
-    for pattern, prefix, id_key, aye_key, no_key in (
-            ("division_cdetail-*.json.gz", "c", "DivisionId", "AyeCount", "NoCount"),
-            ("division_ldetail-*.json.gz", "l", "divisionId", "authoritativeContentCount", "authoritativeNotContentCount"),
-            ("hansard-division_hdetail-*.json.gz", "h", "Id", "AyesCount", "NoesCount")):
-        for path in sorted(glob.glob(os.path.join(raw_dir, "*", pattern))):
-            try:
-                with gzip.open(path, "rb") as handle:
-                    got = json.loads(handle.read().decode("utf-8"))
-            except Exception:                               # noqa: BLE001
-                continue
-            if got.get(id_key) and got.get(aye_key) is not None and got.get(no_key) is not None:
-                out["{0}{1}".format(prefix, got[id_key])] = (int(got[aye_key]), int(got[no_key]))
-    return out
+    return dict(_division_facts(raw_dir)[0])
 
 
 def uk_tellers(raw_dir=None):
@@ -444,29 +510,8 @@ def uk_tellers(raw_dir=None):
     Commons and Lords division files. Tellers are counted in neither lobby and
     the ledger leaves them out, so a profile would otherwise show no vote for a
     member who told (the old MP page's teller marks, restored 24 October 2026)."""
-    import glob
-    import gzip
     raw_dir = raw_dir or os.path.join(ROOT, "data", "raw")
-    out = {}
-    for pattern, prefix, id_key, sides in (
-            ("division_cdetail-*.json.gz", "c", "DivisionId", (("AyeTellers", "MemberId", "Aye"), ("NoTellers", "MemberId", "No"))),
-            ("division_ldetail-*.json.gz", "l", "divisionId", (("contentTellers", "memberId", "Content"),
-                                                               ("notContentTellers", "memberId", "Not content")))):
-        for path in sorted(glob.glob(os.path.join(raw_dir, "*", pattern))):
-            try:
-                with gzip.open(path, "rb") as handle:
-                    got = json.loads(handle.read().decode("utf-8"))
-            except Exception:                               # noqa: BLE001
-                continue
-            if not got.get(id_key):
-                continue
-            told = {}
-            for field, mid_key, word in sides:
-                for m in got.get(field) or []:
-                    if m.get(mid_key):
-                        told[str(m[mid_key])] = word
-            out["{0}{1}".format(prefix, got[id_key])] = told
-    return out
+    return {k: dict(v) for k, v in _division_facts(raw_dir)[1].items()}
 
 
 def _devolved_cards(conn, code, by_key, ros, today):

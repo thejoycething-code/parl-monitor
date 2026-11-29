@@ -397,3 +397,49 @@ class OlderEditions(unittest.TestCase):
         # (23 October 2026: Chris, 'Move them onto the shared template'): the US page is the shared
         # builder's now (src/older_vote_pages.py); it was its own tool's.
         self.assertTrue(os.path.exists(os.path.join(site, "us-votes.html")))
+
+    def test_brazils_own_areas_are_on_brazils_page_only(self):
+        # 29 November 2026: importing src/editions/br.py added areas 14 and 15
+        # to every vote page built after Brazil in the same process.
+        from src import country_edition as ce
+        from src.editions import br  # noqa: F401  (adds its areas)
+        self.assertIn("14", ce.page_area_labels("br"))
+        self.assertIn("15", ce.page_area_labels("br"))
+        for cc in ("co", "uk", "pl"):
+            got = ce.page_area_labels(cc)
+            self.assertNotIn("14", got)
+            self.assertNotIn("15", got)
+            self.assertEqual(got["1"], "abortion")
+
+    def test_countries_built_side_by_side_match_one_after_another(self):
+        # 29 November 2026 (PM_BUILD_WORKERS, the deploy speed-ups): the same
+        # pages, byte for byte, and the same lines in the same order.
+        # Each run in its own process: a pool's workers never see a patch
+        # another test left in this one, so in-process runs could differ.
+        import subprocess
+        import sys
+        db = os.path.join(self.tmp, "store.db")
+        dst = sqlite3.connect(db)
+        self.conn.backup(dst)
+        dst.close()
+        from tools import make_country_votes as tool
+        root = os.path.dirname(os.path.dirname(os.path.abspath(tool.__file__)))
+        got = {}
+        for workers in ("1", "2"):
+            site = os.path.join(self.tmp, "site-" + workers)
+            run = subprocess.run(
+                [sys.executable, os.path.join(root, "tools", "make_country_votes.py"),
+                 "--db", db, "--out", site, "--country", "ar", "--country", "us",
+                 "--date", TODAY],
+                env=dict(os.environ, **{tool.WORKERS_ENV: workers}), capture_output=True,
+                text=True, cwd=root)
+            self.assertEqual(run.returncode, 0, run.stdout + run.stderr)
+            buf_text = run.stdout
+            pages = {}
+            for name in sorted(os.listdir(site)):
+                if name.endswith(".html"):
+                    with open(os.path.join(site, name), encoding="utf-8") as fh:
+                        pages[name] = fh.read()
+            got[workers] = (pages, buf_text.replace(site, "SITE"))
+        self.assertEqual(got["1"][0], got["2"][0])
+        self.assertEqual(got["1"][1], got["2"][1])

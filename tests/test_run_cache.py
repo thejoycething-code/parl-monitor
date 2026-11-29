@@ -154,8 +154,8 @@ class DeployLayoutTests(unittest.TestCase):
         self.assertEqual(out.split(), ["A", "B", "rc", "a=3", "b=0"])
 
     def test_the_test_tree_clones_all_but_links_the_raw_archive(self):
-        start = self.script.index("test_tree() {")
-        end = self.script.index("\n}\n", start) + 3
+        start = self.script.index("clone_entry() {")
+        end = self.script.index("\n}\n", self.script.index("test_tree() {")) + 3
         fn = self.script[start:end]
         top = tempfile.mkdtemp()
         self.addCleanup(shutil.rmtree, top, True)
@@ -171,6 +171,14 @@ class DeployLayoutTests(unittest.TestCase):
         for f in ("src/a.py", "data/briefs/b.md", "top.txt"):
             self.assertTrue(os.path.isfile(os.path.join(dest, f)), f)
         self.assertTrue(os.path.islink(os.path.join(dest, "data", "raw")))
+        # Whole-directory clones (29 November 2026): a copy, not a link, so a
+        # test writing in the tree never touches the build's.
+        self.assertFalse(os.path.islink(os.path.join(dest, "src")))
+        with open(os.path.join(dest, "src", "a.py"), "w") as fh:
+            fh.write("changed")
+        with open(os.path.join(repo, "src", "a.py")) as fh:
+            self.assertEqual(fh.read(), "x")
+
 
 
 if __name__ == "__main__":
