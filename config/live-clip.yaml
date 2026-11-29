@@ -8,20 +8,30 @@
 # (letterboxed for 9:16, never cropped), nothing burned in; captions go as an
 # .srt for the platform's own player. `edits: full` (crop, burned captions,
 # name plate, logo: the evening reels' house style) only by Chris's decision.
+#
+# Chris, 29 November 2026, card: "Full house style" for live social cuts:
+# captions, name plate and logo burned in, each shape a centre crop. He
+# accepted that this goes beyond cl. 2.1. The raw file stays as broadcast.
 uk:
-  edits: trim-only
+  edits: full
   credit: "Footage: UK Parliament (parliamentlive.tv)"
   # The text for X that each clip carries on the site (to copy, not posted).
   x:
     credit: "Footage: UK Parliament"
   whisper_model: small.en
+  # The sitting is recorded at this height as it is heard, byte for byte, and
+  # every clip is cut from that recording (about 2.3 GB a sitting hour).
+  record_height: 1080
+  # After the sitting ends, staff can still ask for their own clips this long.
+  requests_after_minutes: 120
   # Sitting hours to listen in, London time; the watcher stops at `until`.
   until: "23:00"
   # Stop when the stream has answered nothing for this many minutes.
   idle_minutes: 12
-  # Fetched footage is deleted after this many days (finished clips are kept).
+  # The recording and finished clips on the Mini are deleted after this many
+  # days (Chris, 29 November 2026: no permanent copy).
   keep_days: 30
   # Clips on the staff site (its Blob store) are deleted after this many days:
-  # five shapes of a 45-second clip are about 70 MB. The Mini keeps its copies
+  # all five shapes of a 45-second clip are about 150 MB. The Mini keeps its copies
   # for keep_days.
   site_days: 3

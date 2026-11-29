@@ -179,8 +179,11 @@ class SitePageTests(unittest.TestCase):
         src = open(os.path.join(ROOT, "partner_site", "api", "live.js")).read()
         rx = re.search(r"const FILE = /(.+)/;", src).group(1)
         cid = lw.clip_id("0d4a7a2e-1111", 1764590500.0, "Assisted suicide")
-        for key in lw.FORMAT_KEYS + ("srt",):
-            self.assertRegex(lw.site_path("2026-12-01", "0d4a7a2e", cid, key), rx)
+        for c in (cid, "full-" + cid, "own-2611292215ab"):
+            for key in lw.FORMAT_KEYS + ("srt",):
+                self.assertRegex(lw.site_path("2026-12-01", "0d4a7a2e", c, key), rx)
+        self.assertRegex("live/2026-12-01/0d4a7a2e/%s" % lw.proxy_name(42), rx)
+        self.assertRegex("live/2026-12-01/arc-0d4a7a2e/own-x1-raw.mp4", rx)
         self.assertNotRegex("live/2026-12-01/0d4a7a2e/../../packs/x.json", rx)
 
     def test_page_gets_the_stream_and_the_formats(self):
@@ -265,11 +268,100 @@ class SuggestTests(unittest.TestCase):
         self.assertIsNone(lw.post_next([mk("e", 1, "Hold")]))
 
 
+class FullSpeechTests(unittest.TestCase):
+    def setUp(self):
+        self.words = spoken("Order. I call Jim Shannon. " + CandidateTests.SPEECH + " Order. I call Danny Kruger. I rise.")
+        self.turns = lw.turns(self.words, lw.chair_calls(self.words, MEMBERS))
+        self.pats = [re.compile(r"assisted suicide", re.I)]
+
+    def test_whole_turn_without_the_chair(self):
+        got = lw.full_speech(self.words, self.turns[1], self.pats)
+        self.assertEqual(got["kind"], "full")
+        self.assertTrue(got["passage"].startswith("Thank you."))
+        self.assertTrue(got["passage"].endswith("vote against it."))
+        self.assertNotIn("Order", got["passage"])
+
+    def test_not_while_speaking_or_off_the_issue(self):
+        self.assertIsNone(lw.full_speech(self.words, self.turns[-1], self.pats))      # still open
+        other = [re.compile(r"fisheries", re.I)]
+        self.assertIsNone(lw.full_speech(self.words, self.turns[1], other))
+
+
+class CutTests(unittest.TestCase):
+    def test_house_style_fills_each_frame(self):
+        self.assertEqual(lw.frame_filter("landscape"), "scale=1920:1080:flags=lanczos,setsar=1")
+        self.assertIn("crop=608:1080:656:0,scale=1080:1920", lw.frame_filter("vertical"))
+        self.assertIn("crop=1080:1080:420:0,scale=1080:1080", lw.frame_filter("square"))
+        self.assertIn("crop=864:1080:528:0,scale=1080:1350", lw.frame_filter("portrait"))
+        self.assertEqual(set(lw.HOUSE), set(lw.FORMAT_KEYS) - {"raw"})
+
+    def test_hardware_encoder_when_there(self):
+        self.assertIn("h264_videotoolbox", lw.encoder(True, "square"))
+        self.assertIn("libx264", lw.encoder(False, "raw"))
+
+    def test_concat_plan_from_the_recording(self):
+        chunks = [[100.0, 130.0, "a.mp4"], [130.0, 160.0, "b.mp4"], [160.0, 190.0, "c.mp4"]]
+        parts, offset = lw.concat_plan(chunks, 125.0, 170.0)
+        self.assertEqual([p for p, _k in parts], ["a.mp4", "b.mp4", "c.mp4"])
+        self.assertAlmostEqual(offset, 25.0)
+        self.assertIsNone(lw.concat_plan(chunks, 150.0, 200.0))                    # not recorded yet
+        self.assertIsNone(lw.concat_plan([chunks[0], chunks[2]], 125.0, 170.0))   # a hole
+
+    def test_custom_limits(self):
+        self.assertEqual(lw.custom_problem(100, 160, 50, 500), "")
+        self.assertIn("before the end", lw.custom_problem(160, 100, 50, 500))
+        self.assertIn("20 minutes", lw.custom_problem(100, 100 + 21 * 60, 50, 5000))
+        self.assertIn("recorded", lw.custom_problem(400, 600, 50, 500))
+
+    def test_player_segment_follows_on(self):
+        cmd = lw.proxy_command("ffmpeg", "c.mp4", "p.ts", 60.0, False)
+        self.assertIn("scale=-2:360,format=yuv420p", cmd)
+        self.assertEqual(cmd[cmd.index("-output_ts_offset") + 1], "60.000")
+        self.assertEqual(cmd[-3:], ["-f", "mpegts", "p.ts"])
+
+
+class ArchiveTests(unittest.TestCase):
+    def test_parliament_tv_links(self):
+        g = "c8deb0ac-e6c8-4105-bfbc-92c97d5705f7"
+        self.assertEqual(lw.parse_link("https://parliamentlive.tv/Event/Index/%s?in=01:02:03" % g), (g, 3723))
+        self.assertEqual(lw.parse_link("https://parliamentlive.tv/Event/Index/%s" % g), (g, None))
+        self.assertEqual(lw.parse_link("https://example.com/%s" % g), (None, None))
+        self.assertEqual(lw.parse_in("62:03"), 3723)
+        self.assertIsNone(lw.parse_in("soon"))
+
+    def test_archive_limits(self):
+        self.assertEqual(lw.archive_problem("g", 60, 120), "")
+        self.assertIn("link", lw.archive_problem(None, 60, 120))
+        self.assertIn("start and an end", lw.archive_problem("g", None, 120))
+
+
+class XThreadTests(unittest.TestCase):
+    """Chris, 29 November 2026: "it should all fit within the X's character
+    allowance in one post as we'll thread many videos after one another"."""
+
+    def test_every_kind_fits_one_post(self):
+        link = "https://parliamentlive.tv/Event/Index/c8deb0ac-e6c8-4105-bfbc-92c97d5705f7?in=01:02:03"
+        long_speech = " ".join([CandidateTests.SPEECH] * 6)
+        for passage in (CandidateTests.SPEECH, long_speech, "Short.", ""):
+            q = lw.best_quote(passage, [re.compile(r"assisted suicide", re.I)])
+            text = lw.x_text("The Rt Hon. Member With A Very Long Name Indeed (Conservative, Somewhere-upon-Thames)",
+                             q or passage, link, tag=lw.hashtag("Assisted Dying"))
+            self.assertLessEqual(lw.weighted_length(text), lw.X_LIMIT, text)
+
+    def test_long_clips_are_flagged_for_x(self):
+        st = lw.site_state({"sitting": "s"}, [], [], [], {}, [
+            {"id": "a", "start": 1.0, "passage": "P", "seconds": 300.0, "site": {"raw": "x"}},
+            {"id": "b", "start": 2.0, "passage": "P", "seconds": 50.0, "site": {"raw": "x"}}], "live",
+            datetime.datetime(2026, 12, 1, 12, 0, tzinfo=UTC))
+        ok = {c["id"]: c["x_video_ok"] for c in st["clips"]}
+        self.assertEqual(ok, {"a": False, "b": True})
+
+
 class ConfigTests(unittest.TestCase):
-    def test_uk_starts_trim_only(self):
+    def test_uk_cuts_take_the_house_style(self):
         import yaml
         cfg = yaml.safe_load(open(os.path.join(ROOT, "config", "live-clip.yaml")))
-        self.assertEqual(cfg["uk"]["edits"], "trim-only")
+        self.assertEqual(cfg["uk"]["edits"], "full")          # Chris, 29 November 2026, card
 
 
 if __name__ == "__main__":

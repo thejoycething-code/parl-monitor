@@ -11,7 +11,10 @@
 //
 //   node live_publish.mjs put <local file> <live/... pathname> <content type>
 //   node live_publish.mjs purge <days>      delete live/<date>/ older than <days>
-import { put, list, del } from "@vercel/blob";
+//   node live_publish.mjs peek live/requests/latest.json   the page's request stamp
+//   node live_publish.mjs queue live/requests/             the clips asked for, as JSON
+//   node live_publish.mjs del live/requests/<id>.json      one answered request
+import { put, list, del, get } from "@vercel/blob";
 import { readFile } from "node:fs/promises";
 
 const PATH = /^live\/\d{4}-\d{2}-\d{2}\/[A-Za-z0-9._-]{1,120}(\/[A-Za-z0-9._-]{1,120})?$/;
@@ -33,7 +36,33 @@ if (cmd === "put") {
     cursor = page.hasMore ? page.cursor : undefined;
   } while (cursor);
   console.log("live clips: removed " + gone + " file(s) from before " + cutoff);
+} else if (cmd === "peek") {
+  // one cheap read: the stamp the page writes with every request
+  if (a !== "live/requests/latest.json") { console.error("bad path"); process.exit(2); }
+  try {
+    const got = await get(a, { access: "private", useCache: false });
+    console.log(got && got.stream ? await new Response(got.stream).text() : "");
+  } catch { console.log(""); }
+} else if (cmd === "queue") {
+  // the clips staff asked for, oldest first, as JSON
+  if (a !== "live/requests/") { console.error("bad prefix"); process.exit(2); }
+  const out = [];
+  const page = await list({ prefix: a, limit: 100 });
+  const asks = page.blobs.filter((x) => /^live\/requests\/[A-Za-z0-9]{8,40}\.json$/.test(x.pathname))
+    .sort((x, y) => (x.pathname < y.pathname ? -1 : 1));
+  for (const x of asks) {
+    try {
+      const got = await get(x.pathname, { access: "private", useCache: false });
+      const r = JSON.parse(await new Response(got.stream).text());
+      out.push({ ...r, id: x.pathname.slice(a.length, -5), pathname: x.pathname });
+    } catch { /* half-written: read next time */ }
+  }
+  console.log(JSON.stringify(out));
+} else if (cmd === "del") {
+  if (!/^live\/requests\/[A-Za-z0-9]{8,40}\.json$/.test(a || "")) { console.error("bad path"); process.exit(2); }
+  const page = await list({ prefix: a, limit: 1 });
+  if (page.blobs.length) await del(page.blobs.map((x) => x.url));
 } else {
-  console.error("usage: put <file> <pathname> <type> | purge <days>");
+  console.error("usage: put <file> <pathname> <type> | purge <days> | peek | queue | del <path>");
   process.exit(2);
 }

@@ -27,23 +27,8 @@ set -o pipefail
 cd "$(dirname "$0")/.."
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Live clips}"
 export PYTHONUNBUFFERED=1
-# The site's project, as jobs/deploy-tracker.sh names it (not secrets).
-VERCEL_CLI="${VERCEL_CLI:-vercel@65.8.0}"
-export VERCEL_ORG_ID="${VERCEL_ORG_ID:-team_rpnwoDBcJ5Wz1K5P8UCTGY2k}"
-export VERCEL_PROJECT_ID="${VERCEL_PROJECT_ID:-prj_S8GXaZdccVrPLzoXQdWaiq1MyZGr}"
-WORK=$(mktemp -d)
-trap 'rm -rf "$WORK"' EXIT
-if [ -n "${VERCEL_TOKEN:-}" ] && command -v npx >/dev/null 2>&1; then
-  npx --yes "$VERCEL_CLI" env pull "$WORK/site.env" --environment=production --yes \
-    --token "$VERCEL_TOKEN" >/dev/null 2>&1
-  BLOB_READ_WRITE_TOKEN=$(grep '^BLOB_READ_WRITE_TOKEN=' "$WORK/site.env" 2>/dev/null | cut -d= -f2- | tr -d '"')
-  rm -f "$WORK/site.env"
-  if [ -n "$BLOB_READ_WRITE_TOKEN" ]; then
-    export BLOB_READ_WRITE_TOKEN
-    mkdir -p "$WORK/blobjs" && npm i --prefix "$WORK/blobjs" --no-save --silent @vercel/blob@2.8.0 >/dev/null 2>&1 \
-      && cp tools/live_publish.mjs "$WORK/blobjs/" && export LIVE_PUBLISH="$WORK/blobjs/live_publish.mjs"
-  fi
-fi
+# The site's Blob key and helper (LIVE_PUBLISH), shared with jobs/clip-requests.sh.
+. tools/live_blob_env.sh
 [ -n "${LIVE_PUBLISH:-}" ] || echo "  [gap] no Blob key from the site's settings: clips stay in data/live/ on the Mini"
 rc=0
 python3 tools/live_clip.py watch --wait || rc=1

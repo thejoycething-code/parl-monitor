@@ -221,6 +221,28 @@ def candidate(words, turn, patterns, transcript_end, settle_s=SETTLE_S):
             "start": start, "end": end, "ready": bool(ready)}
 
 
+def full_speech(words, turn, patterns, min_tail=6):
+    """The whole of a closed turn on the issue, as a clip: from the member's
+    first word to the end of their last full sentence (the Chair's "Order."
+    before the next call is left out). None while the turn is open or off the
+    issue. Chris, 29 November 2026: "options for full speech vs a shorter
+    segment"."""
+    if not turn.get("closed"):
+        return None
+    body = words[turn["start_i"]:turn["end_i"]]
+    if not body or not mentions(text_of(body, 0, len(body)), patterns):
+        return None
+    last = len(body) - 1
+    # back off a short trailing sentence (the Chair between speeches)
+    ends = [i for i, w in enumerate(body) if w[0].rstrip().endswith((".", "!", "?"))]
+    if len(ends) >= 2 and ends[-1] - ends[-2] < min_tail:
+        last = ends[-2]
+    if last < 5:
+        return None
+    return {"passage": text_of(body, 0, last + 1), "first_i": turn["start_i"], "last_i": turn["start_i"] + last,
+            "start": body[0][1], "end": body[last][2], "ready": True, "kind": "full"}
+
+
 def clip_id(event, start, passage):
     """Stable across listens: the same passage of the same turn is one clip."""
     h = hashlib.sha1(("%s|%d|%s" % (event, int(start // 30), norm(passage)[:80])).encode()).hexdigest()
@@ -418,6 +440,139 @@ FORMATS = (
 FORMAT_KEYS = tuple(f[0] for f in FORMATS)
 
 
+# The house style on every social shape (Chris, 29 November 2026, card: "Full
+# house style": captions, name plate and logo burned in). Each frame is filled
+# by a centre crop of the 16:9 picture, as the evening reels are; the raw file
+# stays as broadcast. (frame, crop width of the 1080-tall source or None for
+# the whole picture, caption centre, caption size, chars and words a line,
+# plate x and y, logo width.)
+HOUSE = {
+    "landscape": ((1920, 1080), None, (960, 985), 46, 44, 10, (80, 840), 240),
+    "vertical": ((1080, 1920), 608, (540, 1600), 66, 30, 4, (60, 1290), 300),
+    "square": ((1080, 1080), 1080, (540, 950), 58, 32, 5, (50, 740), 240),
+    "portrait": ((1080, 1350), 864, (540, 1190), 62, 30, 4, (50, 960), 260),
+}
+LOGO_AT = (60, 70)
+X_VIDEO_MAX_S = 140        # X's longest video for an account without Premium (2m20s)
+CUSTOM_MIN_S, CUSTOM_MAX_S = 5.0, 20 * 60.0
+
+
+def frame_filter(key, anchor=0.5):
+    """ffmpeg filter for one house-style shape, from a 1920x1080 source."""
+    (w, h), crop = HOUSE[key][0], HOUSE[key][1]
+    if not crop:
+        return "scale=%d:%d:flags=lanczos,setsar=1" % (w, h)
+    x = int(max(0, min(1920 - crop, round(1920 * anchor - crop / 2.0))) // 2 * 2)
+    return "crop=%d:1080:%d:0,scale=%d:%d:flags=lanczos,setsar=1" % (crop, x, w, h)
+
+
+def encoder(has_videotoolbox, key):
+    """Video encoder arguments: the Mac's hardware encoder when ffmpeg has it
+    (several times faster than libx264 on the Mini's CPU), else libx264."""
+    rate = "8M" if key == "raw" else "5M"
+    if has_videotoolbox:
+        return ["-c:v", "h264_videotoolbox", "-b:v", rate, "-maxrate", rate, "-profile:v", "high"]
+    return ["-c:v", "libx264", "-crf", "18" if key == "raw" else "21", "-preset", "veryfast", "-maxrate", rate,
+            "-bufsize", "10M"]
+
+
+def concat_plan(chunks, start, end, slack=1.0):
+    """The recorded chunks that cover [start, end]: ([(path, seconds to keep)],
+    offset of `start` into the first), or None when any of it is missing.
+    `chunks` are [start, end, path], wall-clock seconds."""
+    have = sorted((c for c in chunks if c[1] > start - slack and c[0] < end + slack), key=lambda c: c[0])
+    if not have or have[0][0] > start + 0.5 or have[-1][1] < end - 0.5:
+        return None
+    for a, b in zip(have, have[1:]):
+        if b[0] - a[1] > 0.5:
+            return None                     # a gap: that half minute was never fetched
+    return [(c[2], c[1] - c[0]) for c in have], start - have[0][0]
+
+
+def custom_problem(start, end, first_heard, heard_to):
+    """Why a requested custom clip can't be cut, or "" when it can."""
+    if not (start and end) or end <= start:
+        return "Set a start before the end."
+    if end - start < CUSTOM_MIN_S:
+        return "A clip needs at least 5 seconds."
+    if end - start > CUSTOM_MAX_S:
+        return "A clip can be at most 20 minutes."
+    if first_heard is None or start < first_heard - 1 or end > (heard_to or 0) + 1:
+        return "That part of the sitting hasn't been recorded."
+    return ""
+
+
+# -- our own player (Chris, 29 November 2026: "The current embed isn't working")
+#
+# Parliament TV's embedded player can't be relied on, so the page plays our own
+# low-resolution copy of the sitting: each half minute the Mini records is also
+# made into a 360p HLS segment, put in the Blob store, and listed in the page's
+# state; /api/live?hls= serves the playlist (src: partner_site/api/live.js), with
+# each segment's wall-clock time, so the player can scrub back through the whole
+# sitting and Set start / Set end land on real times.
+
+PROXY_HEIGHT = 360
+
+
+def proxy_name(n):
+    return "p-%06d.ts" % n
+
+
+def proxy_command(ff, chunk, out, offset_s, has_videotoolbox):
+    """ffmpeg for one 360p segment of the page's player, timed to follow on
+    from the last (`offset_s` from the first segment's start)."""
+    enc = (["-c:v", "h264_videotoolbox", "-b:v", "600k"] if has_videotoolbox else
+           ["-c:v", "libx264", "-preset", "veryfast", "-b:v", "600k", "-maxrate", "700k", "-bufsize", "1400k"])
+    return ([ff, "-y", "-loglevel", "error", "-i", chunk, "-vf", "scale=-2:%d,format=yuv420p" % PROXY_HEIGHT]
+            + enc + ["-g", "50", "-c:a", "aac", "-b:a", "64k", "-ac", "2", "-ar", "48000",
+                     "-output_ts_offset", "%.3f" % offset_s, "-muxdelay", "0", "-f", "mpegts", out])
+
+
+# -- clips from Parliament TV's archive -----------------------------------------
+#
+# Chris, 29 November 2026: "Make it so people can cut speeches and video from
+# parliament tv after we've deleted local copies." Staff paste the Parliament
+# TV link at the start (Share, link at the current time: ...?in=01:02:03) and
+# give the end; the Mini fetches that span of the recording, byte for byte, and
+# cuts it in every format.
+
+_GUID = re.compile(r"([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})", re.I)
+
+
+def parse_in(text):
+    """'01:02:03', '1:02:03', '62:03' or '3723' -> seconds; None if not a time."""
+    t = (text or "").strip()
+    if re.fullmatch(r"\d+", t):
+        return int(t)
+    m = re.fullmatch(r"(?:(\d{1,2}):)?(\d{1,3}):(\d{2})", t)
+    if not m:
+        return None
+    return int(m.group(1) or 0) * 3600 + int(m.group(2)) * 60 + int(m.group(3))
+
+
+def parse_link(link):
+    """A parliamentlive.tv link -> (event guid, seconds in or None), or (None, None)."""
+    m = _GUID.search(link or "")
+    if not m or "parliamentlive.tv" not in (link or "").lower():
+        return None, None
+    got = re.search(r"[?&]in=([0-9:]+)", link)
+    return m.group(1).lower(), parse_in(got.group(1)) if got else None
+
+
+def archive_problem(guid, start_in, end_in):
+    if not guid:
+        return "Paste a Parliament TV link (parliamentlive.tv/Event/Index/...)."
+    if start_in is None or end_in is None:
+        return "Give a start and an end time."
+    if end_in <= start_in:
+        return "Set a start before the end."
+    if end_in - start_in < CUSTOM_MIN_S:
+        return "A clip needs at least 5 seconds."
+    if end_in - start_in > CUSTOM_MAX_S:
+        return "A clip can be at most 20 minutes."
+    return ""
+
+
 def letterbox(width, height):
     """ffmpeg filter: the whole 16:9 picture on a width x height frame, centred on black."""
     return ("scale=%d:%d:force_original_aspect_ratio=decrease:flags=lanczos,"
@@ -451,7 +606,7 @@ def site_state(meta, words, turn_list, patterns, scores, clips, status, now):
         speakers.append({
             "name": (m or {}).get("name") or "Not yet named",
             "party": (m or {}).get("party") or "", "seat": (m or {}).get("seat") or "",
-            "at": iso(body[0][1]), "speaking": not t.get("closed"),
+            "at": iso(body[0][1]), "until": iso(body[-1][2]), "speaking": not t.get("closed"),
             "placement": sc.get("placement") or "", "record": sc.get("record") or "",
             "mentions": mentions(text, patterns),
             "said": " ".join(text.split()[-SAID_WORDS:]),
@@ -460,7 +615,9 @@ def site_state(meta, words, turn_list, patterns, scores, clips, status, now):
     for c in sorted(clips, key=lambda c: -c["start"]):
         if not c.get("site"):
             continue
-        out_clips.append({"id": c["id"], "name": (c.get("member") or {}).get("name") or "Not yet named",
+        out_clips.append({"id": c["id"], "kind": c.get("kind") or "short",
+                          "x_video_ok": bool(c.get("seconds")) and c["seconds"] <= X_VIDEO_MAX_S,
+                          "name": (c.get("member") or {}).get("name") or "Not yet named",
                           "party": (c.get("member") or {}).get("party") or "",
                           "at": iso(c["start"]), "seconds": c.get("seconds"),
                           "passage": c["passage"], "link": c.get("link") or "",
@@ -472,6 +629,8 @@ def site_state(meta, words, turn_list, patterns, scores, clips, status, now):
             "stream": meta.get("stream") or "", "status": status, "updated": now.isoformat().replace("+00:00", "Z"),
             "heard_to": iso(words[-1][2]) if words else None,
             "speakers": speakers[::-1], "clips": out_clips, "next": post_next(clips),
+            "event_start": meta.get("event_start"), "first_heard": iso(words[0][1]) if words else None,
+            "proxy": [[iso(a), round(b - a, 3), name] for a, b, name in (meta.get("proxy") or [])],
             "formats": [{"key": k, "label": l, "for": f} for k, l, f, _w, _h, _q in FORMATS],
             "terms": "Footage: UK Parliament. A fair and accurate report only: no fundraising, "
                      "no edits beyond trimming, link to the source."}

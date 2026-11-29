@@ -2073,7 +2073,10 @@ TODAY_PAGE_JS = r"""
       .then(function(r){ return r.ok ? r.json() : null; }).then(function(d){
         if (!d) throw 0;
         var frame = box.querySelector('.dd-frame'), tv = box.querySelector('.dd-tv');
-        if (d.event && !frame.querySelector('iframe')) frame.innerHTML = '<iframe title="Parliament TV" allow="autoplay; fullscreen" src="https://videoplayback.parliamentlive.tv/Player/Index/' + esc(d.event) + '?audioOnly=False&statsEnabled=False&autoStart=False"></iframe>';
+        // Parliament TV's embedded player doesn't play here (Chris, 29 November
+        // 2026), so the card links to the sitting; when the Mini follows it, our
+        // own copy plays in Live clips above.
+        if (d.event) frame.innerHTML = '<a class="dd-wait dd-go" href="https://parliamentlive.tv/Event/Index/' + esc(d.event) + '" target="_blank" rel="noopener">&#9654; Watch this sitting on Parliament TV &#8599;</a>';
         else if (!d.event) frame.innerHTML = '<div class="dd-wait">The stream isn\'t listed yet. It appears when the sitting starts.</div>';
         tv.innerHTML = '<a href="https://parliamentlive.tv/' + (e.house === 'Lords' ? 'Lords' : 'Commons') + '" target="_blank" rel="noopener">Open Parliament TV &#8599;</a>';
         var list = box.querySelector('.dd-list');
@@ -2094,6 +2097,7 @@ TODAY_PAGE_CSS = """
 .dd-live::before { content:""; width:.55rem; height:.55rem; border-radius:50%; background:#B80000; }
 .dd-grid { display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr); gap:1rem; margin-top:.8rem; align-items:start; }
 .dd-wait { position:absolute; inset:0; display:grid; place-items:center; color:#ffffffb0; font-size:.86rem; padding:1rem; text-align:center; }
+.dd-go { color:#fff; font:700 1rem Roboto, sans-serif; text-decoration:none; } .dd-go:hover { background:#ffffff14; }
 .dd-check { max-height:34rem; overflow-y:auto; }
 .dd-sp { display:flex; justify-content:space-between; gap:.6rem; align-items:center; border-top:1px solid #EEF1F6; padding:.45rem 0; font-size:.86rem; }
 .dd-sp small { display:block; color:#8A9097; font-size:.74rem; }
@@ -2115,11 +2119,18 @@ LIVE_PAGE_JS = r"""
   var t; try { t = new Date().toLocaleDateString('en-CA', {timeZone: 'Europe/London'}); } catch (e) { t = new Date().toISOString().slice(0, 10); }
   var q = new URLSearchParams(location.search); if (/^\d{4}-\d{2}-\d{2}$/.test(q.get('date') || '')) t = q.get('date');
   function hm(iso){ try { return new Date(iso).toLocaleTimeString('en-GB', {hour: '2-digit', minute: '2-digit', timeZone: 'Europe/London'}); } catch (e) { return ''; } }
+  function clock(ms){ try { return new Date(ms).toLocaleTimeString('en-GB', {hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false, timeZone: 'Europe/London'}); } catch (e) { return ''; } }
+  function londonOffset(ms){ var d = new Date(ms); return new Date(d.toLocaleString('en-US', {timeZone: 'Europe/London'})) - new Date(d.toLocaleString('en-US', {timeZone: 'UTC'})); }
+  function epochOf(hms){ // a London clock time on the page's day -> epoch seconds
+    var m = /^(\d{1,2}):(\d{2})(?::(\d{2}))?$/.exec(hms || ''); if (!m) return null;
+    var guess = Date.parse(t + 'T' + ('0' + m[1]).slice(-2) + ':' + m[2] + ':' + (m[3] || '00') + 'Z');
+    return (guess - londonOffset(guess)) / 1000;
+  }
   function badge(p){ if (!p) return ''; var c = p.charAt(0) === '+' ? 'lv-w' : p.charAt(0) === '-' ? 'lv-a' : 'lv-n';
     return '<span class="lv-b ' + c + '" title="The monitor\'s 5CA score on this issue">' + esc(p) + '</span>'; }
   function file(f, dl){ return '/api/live?file=' + encodeURIComponent(f) + (dl ? '&dl=1' : ''); }
-  var open = {};
   var FORMATS = [];
+  var KIND = {short: 'Short cut', full: 'Full speech', custom: 'Your clip'};
   function advice(c, next){
     var g = c.suggest; if (!g) return '';
     var k = {'Post now': 'lv-go', 'Worth posting': 'lv-ok', 'Optional': 'lv-mb', 'Hold': 'lv-no'}[g.verdict] || 'lv-mb';
@@ -2133,73 +2144,138 @@ LIVE_PAGE_JS = r"""
     var dls = FORMATS.filter(function(x){ return f[x.key]; }).map(function(x, i){
       return '<a class="' + (i ? 'b2' : 'b1') + '" href="' + file(f[x.key], 1) + '" title="' + esc(x['for']) + '">' + esc(x.label) + '<small>' + esc(x['for']) + '</small></a>'; }).join('');
     return '<div class="lv-clip' + (next ? ' lv-next' : '') + '"><video controls preload="metadata" playsinline src="' + (main ? file(main) : '') + '"></video>' +
-      '<div class="lv-cb"><b>' + esc(c.name) + '</b><small>' + esc([c.party, hm(c.at), c.seconds ? Math.round(c.seconds) + 's' : ''].filter(Boolean).join(' · ')) + '</small>' +
+      '<div class="lv-cb"><span class="lv-k lv-k-' + esc(c.kind || 'short') + '">' + esc(KIND[c.kind] || KIND.short) + '</span><b>' + esc(c.name) + '</b><small>' + esc([c.party, hm(c.at), c.seconds ? Math.floor(c.seconds / 60) + ':' + ('0' + Math.round(c.seconds % 60)).slice(-2) : ''].filter(Boolean).join(' · ')) + '</small>' +
+      (c.seconds && !c.x_video_ok ? '<div class="lv-long">Longer than X allows (2m20s) unless the account has Premium: post the short cut on X.</div>' : '') +
       advice(c, next) +
-      '<p>&ldquo;' + esc(c.passage) + '&rdquo;</p>' +
+      (c.passage ? '<p>&ldquo;' + esc(c.passage) + '&rdquo;</p>' : '') +
       '<div class="lv-dl">' + dls + (f.srt ? '<a class="b2" href="' + file(f.srt, 1) + '">Captions<small>.srt for any platform</small></a>' : '') + '</div>' +
       '<div class="lv-bt"><button class="b2" data-copy="' + esc(c.x_text) + '">Copy post for X' + (c.quote ? ' (with the quote)' : '') + '</button>' +
       '<button class="b2" data-copy="' + esc(c.post_text) + '">Copy text for other posts</button>' +
       (c.link ? '<a class="b3" href="' + esc(c.link) + '" target="_blank" rel="noopener">The moment &#8599;</a>' : '') + '</div></div></div>';
   }
-  // The live picture. Parliament's own stream played here (hls.js, or the
-  // browser's own HLS on Safari); if the stream won't play in the page, Parliament
-  // TV's embedded player takes its place, which always can.
-  var players = {};
-  function embed(box, ev){ box.innerHTML = '<iframe title="Parliament TV" allow="autoplay; fullscreen" allowfullscreen src="https://videoplayback.parliamentlive.tv/Player/Index/' + esc(ev) + '?audioOnly=False&statsEnabled=False&autoStart=True"></iframe>'; }
+  // The picture. Our own copy of the sitting, made by the Mini as it listens
+  // (Parliament TV's embedded player can't be relied on): it plays a minute or
+  // so behind live and can be scrubbed back through the whole sitting.
+  var players = {}, hlsOf = {}, sits = {};
   function player(st){
     var box = document.getElementById('lvp-' + st.sitting);
-    if (!box || players[st.sitting] || st.status === 'ended') return;
+    if (!box || players[st.sitting] || !(st.proxy && st.proxy.length)) return;
     players[st.sitting] = true;
-    if (!st.stream) { if (st.event) embed(box, st.event); return; }
-    var v = document.createElement('video'); v.controls = true; v.muted = true; v.autoplay = true; v.playsInline = true;
+    var src = '/api/live?hls=' + t + '/' + encodeURIComponent(st.sitting);
+    var v = document.createElement('video'); v.controls = true; v.muted = true; v.autoplay = st.status === 'live'; v.playsInline = true;
     box.innerHTML = ''; box.appendChild(v);
-    var gave = false, fall = function(){ if (!gave) { gave = true; if (st.event) embed(box, st.event); } };
-    var timer = setTimeout(function(){ if (v.readyState < 2) fall(); }, 12000);
-    v.addEventListener('playing', function(){ clearTimeout(timer); });
-    v.addEventListener('error', fall);
-    if (v.canPlayType('application/vnd.apple.mpegurl')) { v.src = st.stream; v.play().catch(function(){}); return; }
+    if (v.canPlayType('application/vnd.apple.mpegurl')) { v.src = src; v.play().catch(function(){}); return; }
     var go = function(){
-      if (!window.Hls || !window.Hls.isSupported()) return fall();
-      var h = new window.Hls({ liveSyncDurationCount: 3 });
-      h.on(window.Hls.Events.ERROR, function(_e, d){ if (d && d.fatal) { h.destroy(); fall(); } });
-      h.loadSource(st.stream); h.attachMedia(v); v.play().catch(function(){});
+      if (!window.Hls || !window.Hls.isSupported()) { box.innerHTML = '<div class="dd-wait">This browser can\'t play the sitting here. Try Chrome, Edge, Firefox or Safari.</div>'; return; }
+      var h = new window.Hls({ liveSyncDurationCount: 1 }); hlsOf[st.sitting] = h;
+      h.loadSource(src); h.attachMedia(v); v.play().catch(function(){});
     };
-    if (window.Hls) go(); else { var sc = document.createElement('script'); sc.src = 'https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js'; sc.onload = go; sc.onerror = fall; document.head.appendChild(sc); }
+    if (window.Hls) go(); else { var sc = document.createElement('script'); sc.src = 'https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js'; sc.onload = go; sc.onerror = go; document.head.appendChild(sc); }
   }
-  function speaker(s){
+  function playingAt(s){ // the wall-clock time (ms) of the frame the player shows
+    var box = document.getElementById('lvp-' + s), v = box && box.querySelector('video'); if (!v) return null;
+    var h = hlsOf[s]; if (h && h.playingDate) return h.playingDate.getTime();
+    if (v.getStartDate) { var d = v.getStartDate().getTime(); if (!isNaN(d)) return d + v.currentTime * 1000; }
+    var st = sits[s]; return st && st.proxy && st.proxy.length ? Date.parse(st.proxy[0][0]) + v.currentTime * 1000 : null;
+  }
+  function own(st){
+    var s = esc(st.sitting);
+    return '<div class="pk-panel lv-own" data-keep id="lvo-' + s + '"><h3>Make your own clip</h3>' +
+      '<p class="pk-note">Play or scrub the sitting above, then set where the clip starts and ends (London time), or pick a speech on the right. The Mini cuts it in every format with the house style, usually within a couple of minutes.</p>' +
+      '<div class="lv-row"><label>Start<input type="time" step="1" data-f="start"></label><button class="b2" data-set="start" data-s="' + s + '">Set start here</button>' +
+      '<label>End<input type="time" step="1" data-f="end"></label><button class="b2" data-set="end" data-s="' + s + '">Set end here</button></div>' +
+      '<div class="lv-row"><label class="lv-wide">Speaker (optional)<input type="text" maxlength="80" data-f="name" placeholder="Worked out from the Chair\'s call if left empty"></label>' +
+      '<button class="b1" data-own="' + s + '">Make clip</button></div><div class="pk-note lv-said-st" data-f="status"></div></div>';
+  }
+  function archive(){
+    return '<section class="pk-panel lv-own" data-keep id="lvx"><h3>Cut a clip from Parliament TV</h3>' +
+      '<p class="pk-note">Any sitting, any day, even after the Mini\'s copy is gone. On parliamentlive.tv, pause where the clip should start and copy the link at that time (Share). Paste it here, with the end as hours:minutes:seconds into the recording.</p>' +
+      '<div class="lv-row"><label class="lv-wide">Parliament TV link<input type="url" data-f="link" placeholder="https://parliamentlive.tv/Event/Index/...?in=01:02:03"></label></div>' +
+      '<div class="lv-row"><label>Start (if not in the link)<input type="text" data-f="start_in" placeholder="01:02:03"></label><label>End<input type="text" data-f="end_in" placeholder="01:04:30"></label>' +
+      '<label class="lv-wide">Speaker (optional)<input type="text" maxlength="80" data-f="name"></label><button class="b1" data-arc="1">Make clip</button></div>' +
+      '<div class="pk-note lv-said-st" data-f="status"></div></section>';
+  }
+  function requests(rs){
+    if (!rs || !rs.length) return '';
+    return '<div class="pk-panel"><h3>Clips you asked for</h3>' + rs.slice().reverse().map(function(r){
+      return '<div class="lv-sp"><b>' + esc(r.status) + '</b><small> ' + esc(hm(r.at)) + ' · ' + esc(r.what || '') + '</small></div>'; }).join('') + '</div>';
+  }
+  function speaker(s, st){
     return '<div class="lv-sp' + (s.speaking ? ' lv-now' : '') + '"><div class="lv-sh"><span><b>' + esc(s.name) + '</b><small>' +
       esc([s.party, hm(s.at)].filter(Boolean).join(' · ')) + (s.speaking ? ' · <em>speaking now</em>' : '') + '</small></span>' + badge(s.placement) + '</div>' +
       (s.record || s.mentions ? '<div class="pk-note">' + esc(s.record || '') + (s.mentions ? ' On our issue: ' + s.mentions + ' mention' + (s.mentions === 1 ? '' : 's') + '.' : '') + '</div>' : '') +
-      (s.said ? '<div class="lv-said">&hellip;' + esc(s.said) + '</div>' : '') + '</div>';
+      (s.said ? '<div class="lv-said">&hellip;' + esc(s.said) + '</div>' : '') +
+      (s.until ? '<button class="b3 lv-pick" data-speech="' + esc(st.sitting) + '" data-from="' + esc(s.at) + '" data-to="' + esc(s.until) + '" data-name="' + esc(s.name === 'Not yet named' ? '' : s.name) + '">Clip this speech</button>' : '') + '</div>';
+  }
+  function section(st){
+    var live = st.status === 'live', arc = st.status === 'archive';
+    var clips = st.clips || [];
+    return '<section class="lv-ev"><header><div class="dd-live' + (live ? '' : ' lv-ended') + '">' + esc(st.venue) + ' &middot; ' + (live ? 'live' : arc ? 'cut from the recording' : 'ended') +
+      (st.heard_to ? ' &middot; heard to ' + hm(st.heard_to) : '') + '</div><h2>' + esc(st.title || 'Today\'s debate') + '</h2></header>' +
+      (arc ? '' : '<div class="lv-tv"><div class="pk-frame lv-frame" id="lvp-' + esc(st.sitting) + '"><div class="dd-wait">' + (st.proxy && st.proxy.length ? 'Loading the sitting&hellip;' : 'The picture starts about a minute after the Mini starts listening.') + '</div></div>' +
+        '<div class="pk-note">Our copy of the sitting, about a minute behind live, muted until you turn it up. Scrub back to any point. ' + (st.event ? '<a href="https://parliamentlive.tv/Event/Index/' + esc(st.event) + '" target="_blank" rel="noopener">Open on Parliament TV &#8599;</a>' : '') + '</div></div>' + own(st)) +
+      '<div class="lv-grid"><div><h3>Clips ready (' + clips.length + ')</h3>' + (clips.length ? clips.slice().sort(function(a, b){ return (b.id === st.next) - (a.id === st.next); }).map(function(c){ return clip(c, c.id === st.next); }).join('') : '<p class="pk-note">The first clip appears a minute or two after a speech on our issue ends: a short cut first, the full speech when the member sits down.</p>') +
+      '<p class="pk-note">' + esc(st.terms) + '</p></div>' +
+      (arc ? '' : '<div class="pk-panel lv-list"><h3>Who has spoken (live transcript)</h3>' + ((st.speakers || []).length ? st.speakers.map(function(s){ return speaker(s, st); }).join('') : '<p class="pk-note">Listening&hellip;</p>') +
+        '<p class="pk-note">Names come from the Chair\'s calls; scores are the monitor\'s current 5CA placements on this issue.</p></div>') + '</div></section>';
   }
   function draw(d){
     var ss = (d && d.sittings) || [];
-    if (!ss.length) { root.innerHTML = '<div class="pk-panel"><h3>Live clips</h3><p class="pk-note">Nothing being followed live today. On a flagged debate day the monitor listens to the stream and clips appear here a minute or two after each speech on our issues.</p></div>'; return; }
-    root.innerHTML = ss.map(function(st){
-      return '<section class="lv-ev"><header><div class="dd-live' + (st.status === 'ended' ? ' lv-ended' : '') + '">' + esc(st.venue) + ' &middot; ' + (st.status === 'ended' ? 'ended' : 'live') +
-        (st.heard_to ? ' &middot; heard to ' + hm(st.heard_to) : '') + '</div><h2>' + esc(st.title || 'Today\'s debate') + '</h2></header>' +
-        (st.status === 'ended' ? '' : '<div class="lv-tv"><div class="pk-frame lv-frame" id="lvp-' + esc(st.sitting) + '"><div class="dd-wait">Starting the live picture&hellip;</div></div>' +
-          '<div class="pk-note">Live from Parliament TV, muted until you turn it up. ' + (st.event ? '<a href="https://parliamentlive.tv/Event/Index/' + esc(st.event) + '" target="_blank" rel="noopener">Open on Parliament TV &#8599;</a>' : '') + '</div></div>') +
-        '<div class="lv-grid"><div><h3>Clips ready (' + st.clips.length + ')</h3>' + (st.clips.length ? st.clips.slice().sort(function(a, b){ return (b.id === st.next) - (a.id === st.next); }).map(function(c){ return clip(c, c.id === st.next); }).join('') : '<p class="pk-note">The first clip appears a minute or two after a speech on our issue ends.</p>') +
-        '<p class="pk-note">' + esc(st.terms) + '</p></div>' +
-        '<div class="pk-panel lv-list"><h3>Who has spoken (live transcript)</h3>' + (st.speakers.length ? st.speakers.map(speaker).join('') : '<p class="pk-note">Listening&hellip;</p>') +
-        '<p class="pk-note">Names come from the Chair\'s calls; scores are the monitor\'s current 5CA placements on this issue.</p></div></div></section>';
-    }).join('');
+    ss.forEach(function(st){ sits[st.sitting] = st; });
+    root.innerHTML = (ss.length ? ss.map(section).join('') :
+      '<div class="pk-panel"><h3>Live clips</h3><p class="pk-note">Nothing being followed live today. On a flagged debate day the monitor listens to the stream and clips appear here a minute or two after each speech on our issues.</p></div>') +
+      requests(d && d.requests) + archive();
+  }
+  function field(panel, f){ return panel.querySelector('[data-f="' + f + '"]'); }
+  function say(panel, text){ var s = field(panel, 'status'); if (s) s.textContent = text; }
+  function send(panel, body){
+    say(panel, 'Asking the Mini…');
+    fetch('/api/live', {method: 'POST', credentials: 'same-origin', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(body)})
+      .then(function(r){ return r.json().then(function(j){ return [r.ok, j]; }); })
+      .then(function(x){ say(panel, x[0] ? 'Asked. It appears under Clips ready when it is cut, usually within a couple of minutes.' : (x[1].error || 'That didn\'t work.')); },
+            function(){ say(panel, 'Couldn\'t reach the site. Try again in a moment.'); });
   }
   root.addEventListener('click', function(ev){
-    var b = ev.target.closest('[data-copy]'); if (!b) return;
-    var txt = b.getAttribute('data-copy'), was = b.textContent;
-    (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(function(){ b.textContent = 'Copied'; }, function(){ window.prompt('Copy the text:', txt); })
-      .then(function(){ setTimeout(function(){ b.textContent = was; }, 1500); });
+    var b = ev.target.closest('[data-copy],[data-set],[data-own],[data-speech],[data-arc]'); if (!b) return;
+    if (b.hasAttribute('data-copy')) {
+      var txt = b.getAttribute('data-copy'), was = b.textContent;
+      (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(function(){ b.textContent = 'Copied'; }, function(){ window.prompt('Copy the text:', txt); })
+        .then(function(){ setTimeout(function(){ b.textContent = was; }, 1500); });
+      return;
+    }
+    if (b.hasAttribute('data-set')) {
+      var s = b.getAttribute('data-s'), at = playingAt(s), p = document.getElementById('lvo-' + s);
+      if (!p) return;
+      if (at === null) { say(p, 'Play the sitting first.'); return; }
+      field(p, b.getAttribute('data-set')).value = clock(at); return;
+    }
+    if (b.hasAttribute('data-speech')) {
+      var ps = document.getElementById('lvo-' + b.getAttribute('data-speech')); if (!ps) return;
+      field(ps, 'start').value = clock(Date.parse(b.getAttribute('data-from')));
+      field(ps, 'end').value = clock(Date.parse(b.getAttribute('data-to')) + 500);
+      field(ps, 'name').value = b.getAttribute('data-name') || '';
+      say(ps, 'Set to that speech. Adjust the times if you like, then Make clip.');
+      ps.scrollIntoView({behavior: 'smooth', block: 'center'}); return;
+    }
+    if (b.hasAttribute('data-own')) {
+      var po = document.getElementById('lvo-' + b.getAttribute('data-own'));
+      var a = epochOf(field(po, 'start').value), z = epochOf(field(po, 'end').value);
+      if (a === null || z === null) { say(po, 'Set a start and an end.'); return; }
+      send(po, {kind: 'live', date: t, sitting: b.getAttribute('data-own'), start: a, end: z, name: field(po, 'name').value}); return;
+    }
+    var px = document.getElementById('lvx');
+    send(px, {kind: 'archive', link: field(px, 'link').value.trim(), start_in: field(px, 'start_in').value.trim(), end_in: field(px, 'end_in').value.trim(), name: field(px, 'name').value});
   });
   var last = '';
-  // A redraw must never restart the live picture: lift the players out and put them back.
-  function keepPlayers(paint){
+  // A redraw must never restart a player or lose what someone is typing: lift
+  // those parts out and put them back.
+  function keep(paint){
     var kept = {};
-    Object.keys(players).forEach(function(k){ var b = document.getElementById('lvp-' + k); if (b) kept[k] = b; });
-    Object.keys(kept).forEach(function(k){ kept[k].parentNode.removeChild(kept[k]); });
+    Object.keys(players).forEach(function(k){ var b = document.getElementById('lvp-' + k); if (b) kept['lvp-' + k] = b; });
+    [].forEach.call(root.querySelectorAll('[data-keep]'), function(el){ kept[el.id] = el; });
+    Object.keys(kept).forEach(function(id){ kept[id].parentNode.removeChild(kept[id]); });
     paint();
-    Object.keys(kept).forEach(function(k){ var b = document.getElementById('lvp-' + k); if (b) b.parentNode.replaceChild(kept[k], b); else delete players[k]; });
+    Object.keys(kept).forEach(function(id){ var b = document.getElementById(id); if (b) b.parentNode.replaceChild(kept[id], b); else if (id.indexOf('lvp-') === 0) delete players[id.slice(4)]; });
   }
   function load(){
     if ([].some.call(document.querySelectorAll('#lv .lv-clip video'), function(v){ return !v.paused; })) return; // never redraw under a playing clip
@@ -2207,7 +2283,7 @@ LIVE_PAGE_JS = r"""
       .then(function(d){
         if (!d) return;
         (d.sittings || []).forEach(function(st){ if (st.formats && st.formats.length) FORMATS = st.formats; });
-        var k = JSON.stringify(d); if (k !== last) { last = k; keepPlayers(function(){ draw(d); }); }
+        var k = JSON.stringify(d); if (k !== last) { last = k; keep(function(){ draw(d); }); }
         (d.sittings || []).forEach(player);
       })
       .catch(function(){});
@@ -2244,6 +2320,18 @@ LIVE_PAGE_CSS = """
 .lv-b { font:700 .78rem Roboto Mono, monospace; padding:.2rem .5rem; border-radius:999px; }
 .lv-w { background:#DFF3E5; color:#1E6B34; } .lv-a { background:#FBE3E2; color:#9B2A26; } .lv-n { background:#EEF1F6; color:#5F6670; }
 .lv-said { color:#5F6670; font-size:.8rem; margin-top:.25rem; }
+.lv-k { display:inline-block; font:700 .66rem Roboto, sans-serif; text-transform:uppercase; letter-spacing:.04em; color:#5F6670; background:#EEF1F6; border-radius:999px; padding:.1rem .45rem; margin-bottom:.2rem; }
+.lv-k-full { background:#E8F0FE; color:#1A56C4; } .lv-k-custom { background:#FFF3D6; color:#8A5A00; }
+.lv-long { font-size:.76rem; color:#8A5A00; background:#FFF8E1; border-radius:6px; padding:.25rem .45rem; margin:.3rem 0; }
+.lv-own { margin:.2rem 0 1rem; max-width:62rem; }
+.lv-row { display:flex; flex-wrap:wrap; gap:.5rem; align-items:flex-end; margin:.4rem 0; }
+.lv-row label { display:flex; flex-direction:column; font:700 .74rem Roboto, sans-serif; color:#3C4047; gap:.2rem; }
+.lv-row label.lv-wide { flex:1 1 16rem; }
+.lv-row input { font:400 .9rem Roboto, sans-serif; padding:.4rem .5rem; border:1px solid #CBD2DA; border-radius:6px; min-width:7.5rem; }
+.lv-row button, .lv-pick { font:700 .78rem Roboto, sans-serif; border-radius:999px; padding:.45rem .8rem; cursor:pointer; border:1.5px solid #4285f4; background:#fff; color:#4285f4; }
+.lv-row button.b1 { background:#4285f4; color:#fff; }
+.lv-pick { margin-top:.3rem; padding:.25rem .6rem; font-size:.72rem; }
+.lv-said-st { min-height:1.2em; }
 .lv-next { border:2px solid #4285f4; }
 .lv-sg { border-radius:8px; padding:.5rem .6rem; margin:.45rem 0; font-size:.82rem; background:#F6F8FB; border-left:4px solid #8A9097; }
 .lv-go { border-left-color:#1E6B34; background:#EEF8F1; } .lv-ok { border-left-color:#4285f4; } .lv-no { border-left-color:#9B2A26; background:#FDF1F0; }

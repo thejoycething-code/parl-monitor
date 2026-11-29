@@ -16,10 +16,13 @@ member finishes speaking, ready to download and post.
 
 ## How it works
 
-1. **Listen.** The Mini takes 30 seconds of the live stream at a time
-   (parliamentlive.tv; the live manifest honours `start`/`end`), 15 seconds
-   behind live, at the lowest rendition. Whisper (`small.en`) transcribes it on
-   the Mini's CPU, and the model loads once per run. No paid AI.
+1. **Listen and record.** The Mini takes 30 seconds of the live stream at a
+   time (parliamentlive.tv; the live manifest honours `start`/`end`), 15
+   seconds behind live, at 1080p (`record_height`). The segments are copied
+   byte for byte, with no re-encoding, so the Mini holds the whole sitting as
+   broadcast, at about 2.3 GB a sitting hour. Whisper (`small.en`) transcribes
+   each half minute on the Mini's CPU, and the model loads once per run. No
+   paid AI.
 2. **Who.** The Chair names every speaker ("I call Jim Shannon", "the hon.
    Member for Strangford"). The call is matched to the members table by name or
    seat. The match is strict: a near tie or a first name alone gives no name
@@ -32,14 +35,23 @@ member finishes speaking, ready to download and post.
    * the last words they said.
 
    There is no live AI reading of the speech. That would need the paid API.
-4. **Clip.** A turn on the issue gets a 30 to 60 second passage of whole
-   sentences, by the reel's rule (`socialcut.reel_passage`, with the guard
-   against passages that misrepresent the member).
-   * **When.** The passage is cut 10 seconds after its last word, or at once
-     when the Chair calls the next speaker.
-   * **How.** Its window is fetched again at 1080p (8 seconds either side, or 45
-     on a second try), transcribed, and cut on its first and last spoken words.
-     Cutting runs alongside the listener, so listening never stops for a cut.
+4. **Clip.** Chris, 29 November 2026: "options for full speech vs a shorter
+   segment as shorter segments allow us to catch up with the debate posting".
+   Every turn on the issue gets two clips:
+   * a **short cut**: a 30 to 60 second passage of whole sentences, by the
+     reel's rule (`socialcut.reel_passage`, with the guard against passages
+     that misrepresent the member), cut 10 seconds after its last word or at
+     once when the Chair calls the next speaker;
+   * the **full speech** (`livewatch.full_speech`), when the member sits down,
+     without the Chair's words before the next call.
+
+   **How.** Each clip is cut from the Mini's own recording, on the live
+   transcript's word times, so nothing is downloaded or transcribed again.
+   One ffmpeg pass makes every format, on the Mac's hardware encoder
+   (VideoToolbox, `livewatch.encoder`), with libx264 as the fallback. Short
+   cuts and full speeches have a worker each, so a long speech never holds up
+   the next short cut. Only a span the recording missed is fetched again from
+   Parliament.
 5. **On the site.** Each clip goes into the site's own private Blob store
    (`tools/live_publish.mjs`, beside the onside choices) as:
    * **Raw 1080p**: the cut exactly as broadcast, to edit or archive;
@@ -48,10 +60,14 @@ member finishes speaking, ready to download and post.
    * **1:1** 1080x1080, for the Instagram and Facebook feed;
    * **4:5** 1080x1350, for the Instagram feed;
    * an **.srt** of captions;
-   * the text for X (fitted to 280 characters) and for other posts.
+   * the text for X (one post, within 280 characters, so clips thread one
+     after another) and for other posts.
 
-   The social shapes letterbox the whole picture on black (never cropped), so
-   they stay inside the trim-only terms. `livewatch.FORMATS` lists them.
+   Chris chose the **full house style** for the social shapes on 29 November
+   2026 (card): burned-in captions, the name plate and the logo, each frame a
+   centre crop of the picture (`livewatch.HOUSE`). The raw file stays as
+   broadcast. A clip longer than 2m20s is marked on the page as too long for
+   X without Premium.
 
    The page state is refreshed every 30 seconds, and at once when a new clip is
    ready. `partner_site/api/live.js` serves both behind the site's password.
@@ -61,10 +77,15 @@ member finishes speaking, ready to download and post.
 
    The page checks every 20 seconds and never redraws under a playing clip.
    It shows:
-   * **The live picture.** It plays the Parliament stream in the page (the
-     browser's own HLS, or hls.js). If that fails, or nothing plays within 12
-     seconds, it falls back to Parliament TV's own player. Redraws never
-     restart it.
+   * **The picture.** Parliament TV's embedded player can't be relied on
+     (Chris, 29 November 2026: "The current embed isn't working"), so the page
+     plays our own copy: each half minute the Mini records is also made into
+     a 360p HLS segment (`livewatch.proxy_command`), and
+     `/api/live?hls=<date>/<sitting>` serves the playlist with each segment's
+     wall-clock time. It plays about a minute behind live and can be scrubbed
+     back through the whole sitting.
+   * **Make your own clip.** Set start / Set end from the player (London
+     time), or "Clip this speech" beside any speaker, then Make clip.
    * **Clips ready**, each with a player and buttons: one download per format
      (named by platform), Captions, Copy text for X, Copy text for other posts,
      and The moment (in Parliament's recording).
@@ -94,6 +115,31 @@ member finishes speaking, ready to download and post.
 Nothing is posted by the monitor. The person who downloads a clip and posts it
 is the approval.
 
+## Clips staff ask for
+
+Chris, 29 November 2026: "add the ability to play the full video ... to
+download custom clips and offer social media cuts for each", and "Make it so
+people can cut speeches and video from parliament tv after we've deleted
+local copies."
+
+* **From the page.** "Make your own clip" (a sitting the Mini followed) or
+  "Cut a clip from Parliament TV" (any recording: paste the parliamentlive.tv
+  link copied at the start, `?in=01:02:03`, and give the end). The page posts
+  to `/api/live`, which puts the request in `live/requests/` and stamps
+  `live/requests/latest.json`.
+* **On the Mini.** `jobs/clip-requests.sh` (`tools/live_clip.py serve`) runs
+  every day from 07:30 to 23:30 in its own lane. Every half minute it makes
+  one cheap read of the stamp, and lists the queue only when it changes.
+  * A clip of a sitting it recorded is cut from that recording.
+  * Anything else is fetched from Parliament TV's archive (that span only,
+    byte for byte) and heard by Whisper for the captions.
+  * Either way it is cut in every format with the house style.
+* **Where it appears.** Under Clips ready for its sitting, or in a section of
+  its own for an archive cut. "Clips you asked for" shows how each request
+  is getting on.
+* **Limits.** 5 seconds to 20 minutes. The speaker's name is optional: it is
+  worked out from the Chair's call when the Mini heard it.
+
 ## The footage terms
 
 Chris chose "Post within the terms now" on 28 November 2026. Parliament's terms
@@ -102,16 +148,13 @@ fair and accurate report of parliamentary proceedings". So:
 
 * **No money asks.** No donation or fundraising appeal with the clip (cl. 1.2).
   The texts the page offers never ask; `livewatch.post_problems` checks them.
-* **Trim only.** Clause 2.1 allows no editing "except to select and reproduce
-  excerpts". UK live clips are:
-  * one continuous span;
-  * the whole picture (the 9:16 is letterboxed, not cropped);
-  * nothing burned in.
-
-  Captions go as an .srt for the platform's own player, and the member's name
-  goes in the post text. `edits: full` in `config/live-clip.yaml` switches on the
-  evening reels' house style (crop, burned captions, name plate, logo). Only
-  Chris can make that switch.
+* **Edits.** Clause 2.1 allows no editing "except to select and reproduce
+  excerpts". UK live clips started trim-only. On 29 November 2026 Chris chose
+  the full house style for the social shapes (card): captions, name plate and
+  logo burned in, each frame a crop. He accepted that this goes beyond cl. 2.1.
+  `edits: full` in `config/live-clip.yaml` records it, and `edits: trim-only`
+  goes back to the whole picture letterboxed with nothing burned in. The raw
+  file is always as broadcast. Each clip is still one continuous span.
 * **Source and context.** Every text links to the moment in the
   parliamentlive.tv recording and credits UK Parliament. No satire, and nothing
   out of context.
@@ -132,15 +175,19 @@ On the Mini, `jobs/live-clip.sh` runs on weekdays at 09:15 London, in its own la
   has been silent for 12 minutes.
 
 What it keeps:
-* Clips on the site are deleted after 3 days (`site_days`; about 70 MB a clip
-  in all its formats).
-* Fetched footage on the Mini is deleted after 30 days (`keep_days`).
-* Finished 1080p clips are kept in `data/live/<date>-<sitting>/final/`.
+* Clips and the player copy on the site are deleted after 3 days (`site_days`).
+* The recording, the fetched spans and the finished clips on the Mini are
+  deleted after 30 days (`keep_days`). There is no permanent copy (Chris,
+  29 November 2026): after that, cut from Parliament TV's archive.
 
 By hand, on the Mini:
 
     python3 tools/live_clip.py watch --term "Assisted Dying" --area 2 --minutes 30
     python3 tools/live_clip.py watch --event <guid> --venue "Westminster Hall" --area 2
+    python3 tools/live_clip.py serve --once        # cut whatever staff have asked for
+
+`jobs/clip-requests.sh` runs `serve` every day from 07:30 London (its plist in
+ops/launchd/), in its own lane beside the listener.
 
 ## Not yet
 
@@ -150,4 +197,8 @@ By hand, on the Mini:
   joins with its own section in `config/live-clip.yaml` and its own stream reader.
 * **Not yet measured live.** This was built on 28 and 29 November 2026 (a weekend)
   from the archive's measured behaviour. The first flagged sitting is the first
-  live test.
+  live test. Things to check then:
+  * that each half minute's segments line up with its nominal window, which
+    the cut times and the player's clock assume;
+  * how long the home broadband takes to upload each clip's formats;
+  * the Blob store's operation counts.
