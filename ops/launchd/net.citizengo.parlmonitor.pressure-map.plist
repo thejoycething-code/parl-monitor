@@ -1,14 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<!-- The weekly pressure map on the Mac Mini (jobs/pressure-map.sh): Saturdays 07:40 London.
-     Exports the EN_GB dynamic list from Iterable in the job's own signed-in Chrome profile,
-     counts supporters per Westminster seat, deletes the export, commits data/seat-supporters.csv.
-     Mac Mini only: no GitHub workflow and no mini-check gate. Time limit 40 minutes.
-     Needs: Playwright (python3 -m pip install playwright; it drives the installed Chrome),
-     ITERABLE_LIST_ID in ~/runner/settings, and Chris signed in once with
-     python3 tools/iterable_export.py with its sign-in flag (at the Mini's screen;
-     the flag is not written out here: XML comments cannot hold two hyphens).
+<!-- The monthly pressure map on the Mac Mini (jobs/pressure-map.sh): a look every day at 08:10 London.
+     Counts supporters per Westminster seat from the two Iterable list exports Chris drops in
+     ~/Downloads each month (the monthly Asana task), deletes them, commits data/seat-supporters.csv.
+     With no exports there it does nothing. Mac Mini only: no GitHub workflow and no mini-check gate.
+     Time limit 10 minutes.
      Install: cp to ~/Library/LaunchAgents, then
+     launchctl bootout gui/$(id -u)/net.citizengo.parlmonitor.pressure-map (if loaded) and
      launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/net.citizengo.parlmonitor.pressure-map.plist -->
 <plist version="1.0">
 <dict>
@@ -23,10 +21,10 @@
   <key>EnvironmentVariables</key>
   <dict>
     <key>JOB_TIMEOUT</key>
-    <string>2400</string>
+    <string>600</string>
   </dict>
   <key>StartCalendarInterval</key>
-  <dict><key>Weekday</key><integer>6</integer><key>Hour</key><integer>7</integer><key>Minute</key><integer>40</integer></dict>
+  <dict><key>Hour</key><integer>8</integer><key>Minute</key><integer>10</integer></dict>
   <key>StandardOutPath</key>
   <string>/Users/christopherjoyce/runner/logs/pressure-map.log</string>
   <key>StandardErrorPath</key>

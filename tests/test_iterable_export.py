@@ -1,9 +1,9 @@
-"""The weekly Iterable export (tools/iterable_export.py): no browser here, the
-export and the postcode lookup are stood in for."""
-import json
+"""The monthly Iterable snapshot (tools/iterable_export.py): the exports Chris
+drops on the Mini are stood in for, and so is the postcode lookup."""
 import os
 import sys
 import tempfile
+import time
 import unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -12,37 +12,95 @@ sys.path.insert(0, os.path.join(ROOT, "tools"))
 import iterable_export as ie  # noqa: E402
 import pressure_map as pm  # noqa: E402
 
+COUNTS = {"Hull East": 150000, "Leeds Central": 180000}
 
-def _fake_export(rows="email,geolocations\na@x.org,{}\n", seen=None, asked=None):
-    def exporter(folder, list_id, headless, fields=ie.FIELDS, name="export.csv"):
-        if asked is not None:
-            asked.append((list_id, fields))
+
+def _counter(seen=None, marketable=None):
+    def counter(paths, col, log, mark_paths=None):
         if seen is not None:
-            seen.append(folder)
-        path = os.path.join(folder, name)
-        with open(path, "w") as fh:
-            fh.write(rows if name == "export.csv" else "email\na@x.org\n")
-        return path
-    return exporter
+            seen.append(([os.path.basename(p) for p in paths], [os.path.basename(m) for m in mark_paths or []]))
+        return COUNTS, 12, marketable
+    return counter
 
 
-class IterableExportTests(unittest.TestCase):
+class DropTests(unittest.TestCase):
     def setUp(self):
-        os.environ["ITERABLE_LIST_ID"] = "123"
+        self.drop = tempfile.mkdtemp()
         self.out = os.path.join(tempfile.mkdtemp(), "seats.csv")
         self.sent = []
 
-    def test_sign_in_pages_are_recognised(self):
-        self.assertFalse(ie.signed_out("https://app.eu.iterable.com/segmentation?emailListId=1"))
-        self.assertTrue(ie.signed_out("https://app.eu.iterable.com/login?next=%2Fsegmentation"))
-        self.assertTrue(ie.signed_out("https://accounts.google.com/o/oauth2"))
+    def put(self, name, text, age_days=0):
+        path = os.path.join(self.drop, name)
+        with open(path, "w", encoding="utf-8") as fh:
+            fh.write(text)
+        if age_days:
+            t = time.time() - age_days * 86400 - 60
+            os.utime(path, (t, t))
+        return path
 
-    def test_an_export_without_geolocations_is_refused(self):
-        path = os.path.join(tempfile.mkdtemp(), "e.csv")
-        with open(path, "w") as fh:
-            fh.write("userId,email\n,a@x.org\n")
-        with self.assertRaises(ValueError):
-            ie.check_header(path)
+    def run_it(self, **kw):
+        kw.setdefault("counter", _counter())
+        return ie.run("2026-12-05", send=self.sent.append, out=self.out, log=lambda *_: None, folder=self.drop, **kw)
+
+    def test_exports_are_told_apart_by_their_columns(self):
+        uk = self.put("list -- 12-05-26.csv", "email,geolocations\na@x.org,{}\n")
+        mk = self.put("list -- 12-05-26 (1).csv", "userId,email\n,a@x.org\n")
+        self.put("list -- 12-01-26.csv", "name,phone\nx,1\n")            # another list: left alone
+        self.put("supporters.csv", "email,geolocations\na@x.org,{}\n")   # not Iterable's name: left alone
+        self.assertEqual(ie.find_drop(self.drop), {"uk": uk, "marketable": mk})
+
+    def test_the_newest_of_each_is_used(self):
+        self.put("list -- 11-01-26.csv", "email,geolocations\n", age_days=30)
+        new = self.put("list -- 12-05-26.csv", "email,geolocations\n")
+        self.assertEqual(ie.find_drop(self.drop)["uk"], new)
+
+    def test_nothing_dropped_does_nothing(self):
+        self.assertEqual(self.run_it(), 0)
+        self.assertFalse(os.path.exists(self.out))
+        self.assertEqual(self.sent, [])
+
+    def test_a_good_run_writes_counts_dms_and_deletes_both_exports(self):
+        seen = []
+        self.put("list -- 12-05-26.csv", "email,geolocations\na@x.org,{}\n")
+        self.put("list -- 12-05-26 (1).csv", "email\na@x.org\n")
+        rc = self.run_it(counter=_counter(seen, {"Hull East": 100000, "Leeds Central": 120000}))
+        self.assertEqual(rc, 0)
+        self.assertEqual(seen, [(["list -- 12-05-26.csv"], ["list -- 12-05-26 (1).csv"])])
+        self.assertEqual(os.listdir(self.drop), [])
+        self.assertEqual(sum(pm.supporters(self.out).values()), 330000)
+        self.assertEqual(pm.split(self.out)[pm.norm_seat("Hull East")], (150000, 100000, 50000, False))
+        self.assertIn("330,000 supporters in 2 seats", self.sent[0])
+        self.assertIn("220,000 of them marketable", self.sent[0])
+
+    def test_one_export_alone_waits_and_nudges_once_on_the_second_day(self):
+        self.put("list -- 12-05-26.csv", "email,geolocations\na@x.org,{}\n")
+        self.assertEqual(self.run_it(), 0)
+        self.assertEqual(self.sent, [])
+        self.assertEqual(len(os.listdir(self.drop)), 1)                 # kept for the other one
+        self.assertEqual(self.run_it(now=time.time() + 2 * 86400), 0)
+        self.assertIn("UK marketable", self.sent[0])
+        self.assertEqual(self.run_it(now=time.time() + 3 * 86400), 0)
+        self.assertEqual(len(self.sent), 1)
+
+    def test_a_big_drop_keeps_the_last_snapshot_and_still_deletes_the_exports(self):
+        pm.store({"Hull East": 600000}, "old", "2026-11-28", self.out)
+        self.put("list -- 12-05-26.csv", "email,geolocations\na@x.org,{}\n")
+        self.put("list -- 12-05-26 (1).csv", "email\na@x.org\n")
+        self.assertEqual(self.run_it(), 1)
+        self.assertEqual(sum(pm.supporters(self.out).values()), 600000)
+        self.assertIn("not refreshed", self.sent[0])
+        self.assertEqual(os.listdir(self.drop), [])
+
+    def test_a_failed_count_still_deletes_the_exports(self):
+        self.put("list -- 12-05-26.csv", "email,geolocations\na@x.org,{}\n")
+        self.put("list -- 12-05-26 (1).csv", "email\na@x.org\n")
+
+        def broken(*a, **k):
+            raise RuntimeError("postcodes.io down")
+        with self.assertRaises(RuntimeError):
+            self.run_it(counter=broken)
+        self.assertEqual(os.listdir(self.drop), [])
+        self.assertFalse(os.path.exists(self.out))
 
     def test_the_guard(self):
         self.assertIsNone(ie.guard(300000, 0))
@@ -51,111 +109,18 @@ class IterableExportTests(unittest.TestCase):
         self.assertIsNone(ie.guard(200000, 300000, force=True))
         self.assertIn("incomplete", ie.guard(5000, 0, force=True))
 
-    def test_a_good_run_writes_counts_dms_and_deletes_the_export(self):
-        folders = []
-        rc = ie.run("2026-11-28", send=self.sent.append, exporter=_fake_export(seen=folders),
-                    counter=lambda paths, col, log, mark_paths=None: ({"Hull East": 150000, "Leeds Central": 180000}, 12),
-                    out=self.out, log=lambda *_: None)
-        self.assertEqual(rc, 0)
-        self.assertEqual(sum(pm.supporters(self.out).values()), 330000)
-        self.assertFalse(os.path.exists(folders[0]))
-        self.assertIn("330,000 supporters in 2 seats", self.sent[0])
-
-    def test_the_marketable_list_is_exported_as_emails_only_and_counted(self):
-        os.environ["ITERABLE_MARKETABLE_LIST_ID"] = "456"
-        asked, marks = [], []
-
-        def counter(paths, col, log, mark_paths=None):
-            marks.append([os.path.basename(m) for m in mark_paths])
-            return {"Hull East": 150000, "Leeds Central": 180000}, 0, {"Hull East": 100000, "Leeds Central": 120000}
-        try:
-            rc = ie.run("2026-11-28", send=self.sent.append, exporter=_fake_export(asked=asked), counter=counter,
-                        out=self.out, log=lambda *_: None)
-        finally:
-            del os.environ["ITERABLE_MARKETABLE_LIST_ID"]
-        self.assertEqual(rc, 0)
-        self.assertEqual(asked, [("123", ("email", "geolocations")), ("456", ("email",))])
-        self.assertEqual(marks, [["marketable.csv"]])
-        self.assertEqual(pm.split(self.out)[pm.norm_seat("Hull East")], (150000, 100000, 50000, False))
-        self.assertIn("220,000 of them marketable", self.sent[0])
-
-    def test_without_a_marketable_list_marketable_stays_unknown(self):
-        os.environ.pop("ITERABLE_MARKETABLE_LIST_ID", None)
-        asked = []
-        rc = ie.run("2026-11-28", send=self.sent.append, exporter=_fake_export(asked=asked),
-                    counter=lambda paths, col, log, mark_paths=None: ({"Hull East": 150000}, 0, None),
-                    out=self.out, log=lambda *_: None)
-        self.assertEqual(rc, 0)
-        self.assertEqual(len(asked), 1)
-        self.assertEqual(pm.split(self.out)[pm.norm_seat("Hull East")], (150000, None, None, False))
-
-    def test_a_big_drop_keeps_last_weeks_map(self):
-        pm.store({"Hull East": 330000}, "old", "2026-11-21", self.out)
-        rc = ie.run("2026-11-28", send=self.sent.append, exporter=_fake_export(),
-                    counter=lambda paths, col, log, mark_paths=None: ({"Hull East": 150000}, 0), out=self.out, log=lambda *_: None)
-        self.assertEqual(rc, 1)
-        self.assertEqual(sum(pm.supporters(self.out).values()), 330000)
-        self.assertIn("not refreshed", self.sent[0])
-
-    def test_signed_out_is_a_gap_that_changes_nothing(self):
-        folders = []
-
-        def exporter(folder, list_id, headless):
-            folders.append(folder)
-            raise ie.SignedOut("https://app.eu.iterable.com/login")
-        rc = ie.run("2026-11-28", send=self.sent.append, exporter=exporter, out=self.out, log=lambda *_: None)
-        self.assertEqual(rc, 3)
-        self.assertFalse(os.path.exists(self.out))
-        self.assertFalse(os.path.exists(folders[0]))
-        self.assertIn("--sign-in", self.sent[0])
-
-    def test_the_session_is_saved_owner_only_and_put_back(self):
-        path = os.path.join(tempfile.mkdtemp(), "session.json")
-
-        class Ctx:
-            added = []
-
-            def storage_state(self, path):
-                with open(path, "w") as fh:
-                    json.dump({"cookies": [{"name": "s", "value": "v", "domain": "app.eu.iterable.com",
-                                            "path": "/"}], "origins": []}, fh)
-
-            def add_cookies(self, cookies):
-                self.added += cookies
-        ie.save_state(Ctx(), path)
-        self.assertEqual(os.stat(path).st_mode & 0o777, 0o600)
-        ctx = Ctx()
-        self.assertTrue(ie.load_state(ctx, path))
-        self.assertEqual(ctx.added[0]["domain"], "app.eu.iterable.com")
-        self.assertFalse(ie.load_state(Ctx(), path + ".missing"))
-
-    def test_no_password_is_ever_handled(self):
+    def test_no_browser_and_no_password(self):
         src = open(os.path.join(ROOT, "tools", "iterable_export.py"), encoding="utf-8").read().lower()
-        for word in ("pass-cli", "password=", ".fill(", "keychain"):
+        for word in ("playwright", "pass-cli", "password=", ".fill(", "keychain", "session.json"):
             self.assertNotIn(word, src)
 
 
 class JobTests(unittest.TestCase):
-    def test_the_job_reads_the_list_ids_from_the_runner_env(self):
-        """mini_run sources ~/runner/env without exporting it and runs the job
-        as a child (the 23 November 2026 run failed: ITERABLE_LIST_ID not set)."""
-        import subprocess
-        d = tempfile.mkdtemp()
-        for sub in ("jobs", "tools", "runner"):
-            os.makedirs(os.path.join(d, sub))
-        with open(os.path.join(ROOT, "jobs", "pressure-map.sh")) as fh:
-            job = fh.read()
-        with open(os.path.join(d, "jobs", "pressure-map.sh"), "w") as fh:
-            fh.write(job)
-        with open(os.path.join(d, "tools", "iterable_export.py"), "w") as fh:
-            fh.write("import os\nprint(os.environ.get('ITERABLE_LIST_ID'), os.environ.get('ITERABLE_MARKETABLE_LIST_ID'))\n")
-        with open(os.path.join(d, "runner", "env"), "w") as fh:
-            fh.write("# comment\nITERABLE_LIST_ID=11\nITERABLE_MARKETABLE_LIST_ID=22\n")
-        env = {k: v for k, v in os.environ.items() if not k.startswith("ITERABLE_")}
-        env["RUNNER"] = os.path.join(d, "runner")
-        run = lambda e: subprocess.run(["bash", "jobs/pressure-map.sh"], cwd=d, env=e, capture_output=True, text=True).stdout.strip()
-        self.assertEqual(run(env), "11 22")
-        self.assertEqual(run(dict(env, ITERABLE_LIST_ID="9")), "9 22")         # a set value wins
+    def test_the_job_looks_every_day(self):
+        with open(os.path.join(ROOT, "ops", "launchd", "net.citizengo.parlmonitor.pressure-map.plist")) as fh:
+            plist = fh.read()
+        self.assertIn("<dict><key>Hour</key><integer>8</integer><key>Minute</key><integer>10</integer></dict>", plist)
+        self.assertNotIn("Weekday", plist)
 
 
 if __name__ == "__main__":

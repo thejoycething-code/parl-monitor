@@ -1821,44 +1821,38 @@ What the Mini held on 22 November 2026, mapped by key name only:
 - **`config/secrets.yaml`** gained `congress_api_key` and `openstates_api_key` (the same keys
   as in `~/runner/env`) so that `--check` can say identical.
 
-## The weekly pressure map from Iterable (22 November 2026, branch `feat/iterable-weekly-export`)
+## The monthly pressure map from Iterable (29 November 2026; weekly from 22 November)
 
 Supporters per Westminster seat (`data/seat-supporters.csv`, read by the target
-lists and member briefs) refresh every week from Iterable with no clicks from
-Chris. There is no Iterable API key, so the job drives Iterable's own CSV export
-in Chrome, with Chris's approval to automate the site.
+lists and member briefs) refresh once a month from two Iterable exports Chris
+makes by hand, from a monthly Asana task (Chris, 29 November 2026: "let's make
+it monthly and just do a monthly snapshot"). There is no Iterable API key. The
+first version drove the export in a Chrome profile of the job's own, but
+Iterable's sign-in never completed in a browser under automation (22 and 29
+November) and it signs out every week, so that route is gone.
 
 | Job | When | What | JOB_TIMEOUT | Heartbeat |
 |---|---|---|---|---|
-| `pressure-map` | Saturdays **07:40** | exports the saved UK dynamic list (email and geolocations only) and the UK marketable list (emails only), counts per seat, all and marketable, deletes the export, commits the seat file | 2400 | none (does not publish the store) |
+| `pressure-map` | daily **08:10** | looks in `~/Downloads` for the two exports; with both, counts per seat, all and marketable, deletes them, commits the seat file; with neither, nothing | 600 | none (does not publish the store) |
 
-**Sign-in.** The job has its own Chrome profile, `~/runner/iterable-profile`,
-used for nothing else. Chris signs in there himself, at the Mini's screen or
-over Screen Sharing:
+**Each month, at the Mini** (or over Screen Sharing), in Iterable: open the
+list 444090 "[INTERNAL] UK supporters, pressure map", Save as, CSV file, tick
+only email and geolocations, Export; then 444095 "[INTERNAL] UK marketable,
+pressure map", emails only. Chrome saves both to `~/Downloads` as
+"list -- MM-DD-YY.csv". The next morning's look tells them apart by their
+columns, counts them, deletes both and DMs the result. One without the other
+waits, with a DM on its second day. Nothing else in `~/Downloads` is touched:
+only files named "list -- ...csv" with those columns. `ITERABLE_DROP` in
+`~/runner/settings` points it elsewhere. A launchd job reads `~/Downloads` on
+the Mini without a privacy prompt (tested 29 November 2026).
 
-    cd ~/runner/parl-monitor && python3 tools/iterable_export.py --sign-in
-
-He types his password or lets Proton Pass fill it, does any second factor, and
-when Iterable shows, presses Enter in Terminal (leaving the window open): the
-tool saves the session to `~/runner/iterable-profile/session.json` (mode 600)
-and closes the window. Iterable's app session is a browser-session cookie that
-Chrome drops on close, so every run loads that file and saves it again after
-opening the list. No code here reads, stores or types a password. When
-Iterable signs the profile out, the job changes nothing and DMs him to run the
-same command again. `python3 tools/iterable_export.py --check` says whether the
-sign-in still holds.
-
-**Setup, once.** `~/runner/venv/bin/pip install playwright==1.65.2` (it drives
-the installed Chrome; no browser download). It must go in the runner's venv:
-mini_run puts `~/runner/venv/bin` first on PATH, so a Playwright installed only
-for the system Python is not seen (the 23 November 2026 run failed "No module
-named 'playwright'"). Then `ITERABLE_LIST_ID=444090` in `~/runner/settings`
-(the dynamic list "[INTERNAL] UK supporters, pressure map": geolocations.country
-is GB or one of its spellings, or Is eligible to receive message types equals
-EN_GB), the plist in `~/Library/LaunchAgents`, then the sign-in.
+**Retired:** `~/runner/iterable-profile` and the Playwright install in the
+runner's venv (`~/runner/venv/bin/pip uninstall playwright`), and
+`ITERABLE_LIST_ID` / `ITERABLE_MARKETABLE_LIST_ID` in `~/runner/settings`
+(the list IDs are in the Asana task).
 
 **Marketable (22 November 2026).** The UK list holds supporters whether or
-not we may still email them. A second export each week, emails only, of the
+not we may still email them. A second export, emails only, of the
 dynamic list 444095 "[INTERNAL] UK marketable, pressure map"
 (`ITERABLE_MARKETABLE_LIST_ID=444095` in `~/runner/settings`) marks who is
 marketable: eligible for EN_GB, in "Master AA" (284047: Active Members less
