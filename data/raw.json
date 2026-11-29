@@ -5076,7 +5076,7 @@
       "sha256": "7062c0124c6384bc593d2455e89e918993419bc47772ab2f8faab46f48c3b81a"
     },
     "2026-11-29": {
-      "bytes": 429343828,
+      "bytes": 429474392,
       "feeds": [
         "bills",
         "bo-questions",
@@ -5105,6 +5105,7 @@
         "hr-transcripts",
         "hu-wapi",
         "latam-ministers",
+        "legislation-gov-uk",
         "member-intel",
         "ministers",
         "nl-rollcalls",
@@ -5128,11 +5129,11 @@
         "whatson",
         "wms"
       ],
-      "files": 13601,
-      "parts": 10,
+      "files": 13604,
+      "parts": 11,
       "published_by": "local",
-      "published_utc": "2026-11-29T20:51:46Z",
-      "sha256": "8164e6c04e982df5d430693e847233e6bd9d5cc392b0440b118ec3591ac884a4"
+      "published_utc": "2026-11-29T21:39:36Z",
+      "sha256": "6441a20f07e72c44ee7adf098665a5e020d14f1123c7a1616fd09b4b03586a1a"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
