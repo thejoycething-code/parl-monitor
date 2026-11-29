@@ -463,3 +463,18 @@ class UkSidebarStructure(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_sheet_keys_see_a_sheet_written_after_the_first_ask(tmp_path, monkeypatch):
+    # 29 November 2026: the listing is kept until the folder changes.
+    from src import country_site
+    monkeypatch.setattr(country_site, "SITE_DIR", str(tmp_path))
+    (tmp_path / "pl").mkdir()
+    (tmp_path / "pl" / "5ca-sheets-pl-sejm.html").write_text("x")
+    assert country_site._sheet_keys("pl") == ["pl-sejm"]
+    import os
+    st = os.stat(tmp_path / "pl")
+    (tmp_path / "pl" / "5ca-sheets-pl-senat.html").write_text("x")
+    os.utime(tmp_path / "pl", ns=(st.st_atime_ns, st.st_mtime_ns + 1000))   # however coarse the clock
+    assert sorted(country_site._sheet_keys("pl")) == ["pl-sejm", "pl-senat"]
+    assert country_site._sheet_keys("xx") == []
