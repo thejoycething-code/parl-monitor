@@ -41,6 +41,14 @@ class TestRun(unittest.TestCase):
         self.assertEqual(out.returncode, 124)
         self.assertIn("[gap] slow: stopped at", out.stdout)
 
+    def test_keep_option_still_runs_the_command(self):
+        # 29 November 2026: --keep after the positionals was swallowed into the
+        # command and every cl-weekly step failed with "No such file: --keep".
+        out = run("kept", "20", "--keep", "5", "--", "sh", "-c", "echo hello")
+        self.assertEqual(out.returncode, 0, out.stdout + out.stderr)
+        self.assertIn("hello", out.stdout)
+        self.assertIn("[step] kept:", out.stdout)
+
     def test_skips_when_no_time_is_left(self):
         out = run("late", "300", "--keep", "100", "--", "true", JOB_T0="0", JOB_TIMEOUT="3600")
         self.assertEqual(out.returncode, 124)

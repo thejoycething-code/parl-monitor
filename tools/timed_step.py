@@ -69,14 +69,18 @@ def run(name, cap, keep, cmd):
 
 
 def main(argv=None):
+    argv = sys.argv[1:] if argv is None else list(argv)
+    if "--" not in argv:
+        print("usage: timed_step.py NAME CAP [--keep S] -- command ...", file=sys.stderr)
+        return 2
+    cut = argv.index("--")
+    head, cmd = argv[:cut], argv[cut + 1:]
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("name")
     ap.add_argument("cap", type=float)
     ap.add_argument("--keep", type=float, default=0.0,
                     help="seconds of the job's clock to leave for the steps after this one")
-    ap.add_argument("cmd", nargs=argparse.REMAINDER)
-    args = ap.parse_args(argv)
-    cmd = args.cmd[1:] if args.cmd and args.cmd[0] == "--" else args.cmd
+    args = ap.parse_args(head)
     if not cmd:
         ap.error("no command")
     return run(args.name, args.cap, args.keep, cmd)
