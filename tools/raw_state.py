@@ -184,8 +184,13 @@ def file_shas(path, cache=None):
     re-hashed all 30 kept days, gigabytes, to find the one that changed;
     since #627 an unchanged re-read leaves the file and its mtime alone)."""
     out = {}
+    # Keys are real paths (29 November 2026, Chris: "Do all five"): the deploy
+    # passed the writers' copy as ~/runner/parl-monitor, a link to the SSD, and
+    # that copy's cache is keyed /Volumes/...; every lookup missed, so each
+    # seeded day folder (80,000 files) was hashed again from scratch.
+    base = os.path.realpath(path)
     for rel in _files(path):
-        full = os.path.join(path, rel)
+        full = os.path.join(base, rel)
         st = os.stat(full)
         hit = cache.get(full) if cache is not None else None
         if hit and hit[0] == st.st_size and hit[1] == st.st_mtime_ns:
@@ -218,7 +223,21 @@ def load_stat_cache(path=None):
 def save_stat_cache(cache, path=None):
     """Keep only the entries for files still on disk, written atomically."""
     path = path or stat_cache_path()
-    live = {k: v for k, v in cache.items() if os.path.exists(k)}
+    # One listing per directory, not one stat per file (29 November 2026):
+    # checking each of the Mini's ~960,000 entries took 23 s warm, longer
+    # beside the deploy's tests.
+    by_dir = {}
+    for k in cache:
+        by_dir.setdefault(os.path.dirname(k), []).append(k)
+    live = {}
+    for d, keys in by_dir.items():
+        try:
+            here = set(os.listdir(d))
+        except OSError:
+            continue
+        for k in keys:
+            if os.path.basename(k) in here:
+                live[k] = cache[k]
     tmp = path + ".tmp"
     with open(tmp, "w", encoding="utf-8") as handle:
         json.dump(live, handle)
@@ -802,6 +821,7 @@ def _seed_folder(seed, folder, sha, path, seed_cache, cache):
             continue
         try:
             st, src_st = os.stat(dst), os.stat(os.path.join(src, rel))
+            dst = os.path.join(os.path.realpath(path), rel)   # the cache's key (file_shas)
         except OSError:
             return False
         if st.st_size != src_st.st_size:
@@ -843,10 +863,15 @@ def pull(log=print, since_days=None, today=None, include=None, feeds=None, seed=
     # trusted size and mtime (file_shas). Losing it costs one full hash.
     cache = load_stat_cache()
     seed = seed or os.environ.get("RAW_PULL_SEED") or None
-    if seed and os.path.realpath(seed) == os.path.realpath(RAW):
+    if seed:
+        seed = os.path.realpath(seed)
+    if seed and seed == os.path.realpath(RAW):
         seed = None
-    seed_cache = load_stat_cache(os.path.join(os.path.dirname(seed), os.path.basename(STAT_CACHE))) \
-        if seed else {}
+    # Loaded only when a folder needs the seed (29 November 2026): it is the
+    # writers' 1.2 million entries, read on every pull for one folder or none.
+    seed_cache = None
+    clock = {"seed": 0.0, "download": 0.0}
+    t_pull = time.time()
     seeded = 0
     held = _held()
     mismatched = []
@@ -874,13 +899,22 @@ def pull(log=print, since_days=None, today=None, include=None, feeds=None, seed=
                 _hold(folder, meta["sha256"])
                 partial.pop(folder, None)
                 continue
-            if seed and folder not in filtered and _seed_folder(
-                    seed, folder, meta["sha256"], path, seed_cache, cache):
+            if seed and folder not in filtered:
+                t0 = time.time()
+                if seed_cache is None:
+                    seed_cache = load_stat_cache(os.path.join(os.path.dirname(seed),
+                                                              os.path.basename(STAT_CACHE)))
+                ok = _seed_folder(seed, folder, meta["sha256"], path, seed_cache, cache)
+                clock["seed"] += time.time() - t0
+            else:
+                ok = False
+            if ok:
                 seeded += 1
                 fetched += 1
                 _hold(folder, meta["sha256"])
                 partial.pop(folder, None)
                 continue
+            t_dl = time.time()
             try:
                 dest = _fetch_verified(folder, meta, tmp, log)
             except ValueError as exc:
@@ -923,6 +957,7 @@ def pull(log=print, since_days=None, today=None, include=None, feeds=None, seed=
                 for part in dest:
                     if os.path.exists(part):
                         os.remove(part)
+                clock["download"] += time.time() - t_dl
             if folder not in filtered:
                 # Never for a folder held in part: a push trusts a held digest
                 # and would publish the part over the whole.
@@ -930,12 +965,20 @@ def pull(log=print, since_days=None, today=None, include=None, feeds=None, seed=
             fetched += 1
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
+        t_loop = time.time() - t_pull
+        t_save = time.time()
         if partial or os.path.exists(PARTIAL):
             save_partial(partial)
         try:
             save_stat_cache(cache)
         except OSError:
             pass
+        # Where a pull's time goes (29 November 2026: 379 s for one changed
+        # folder, which a hand timing of the parts could not account for).
+        log("  pull time: {0:.0f}s checking folders, {1:.0f}s copying from the local archive, "
+            "{2:.0f}s downloading, {3:.0f}s saving the file list".format(
+                t_loop - clock["seed"] - clock["download"], clock["seed"], clock["download"],
+                time.time() - t_save))
     if seed:
         log("  {0} folder(s) copied from the local archive at {1} instead of "
             "downloaded".format(seeded, seed))

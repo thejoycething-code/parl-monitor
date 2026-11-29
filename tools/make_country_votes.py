@@ -102,6 +102,100 @@ def _timelines(conn, cc, today, tls):
     return 0
 
 
+def _one(conn, cc, args):
+    """One country's page and bill timelines -> (rc, its data for the tracker
+    or None, its timelines)."""
+    from src import older_vote_pages as ovp
+    rc, tls = 0, []
+    path = os.path.join(args.out, cv.page_name(cc))
+    try:
+        # The older editions' pages from their data adapter (23 October 2026).
+        data = ovp.build(conn, cc, args.date) if cc in cv.ADAPTED else cv.build(conn, cc, args.date)
+    except Exception:  # one country's failure never costs the others
+        traceback.print_exc()
+        print("  [gap] country-votes {0}: failed; last week's page stands".format(cc))
+        rc = 1
+        if cc in cv.ADAPTED:    # their bills still join the timelines, as before
+            rc |= _timelines(conn, cc, args.date, tls)
+        return rc, None, tls
+    kept = None
+    if not data["divisions"] and cc in cv.KEEP_EMPTY:
+        data["empty"] = cv.empty_note(conn, cc, args.date)
+        size = _write(path, cv.render_page(data, sample=args.sample))
+        print("country-votes {0}: no vote on our ground; the page says so -> {1} ({2:,} "
+              "bytes): {3}".format(cc, os.path.relpath(path, ROOT) if path.startswith(ROOT)
+                                   else path, size, data["empty"]))
+    elif not data["divisions"] and cc not in cv.ADAPTED:
+        # An older edition's page always stands (it says how many votes it holds).
+        if os.path.exists(path):
+            os.remove(path)
+        print("country-votes {0}: no vote on our ground; no page".format(cc))
+    else:
+        try:   # portraits (OK licences only) and party colour chips; additive
+            pt.attach(data, args.out, cache_dir=args.portraits)
+        except Exception:
+            traceback.print_exc()
+            print("  [gap] portraits {0}: not attached; the page renders without".format(cc))
+        size = _write(path, cv.render_page(data, sample=args.sample))
+        kept = data
+        c = data["counts"]
+        print("country-votes {0}: {1} vote(s) on our ground, {2} listed, {3} member(s); "
+              "positions {4} recorded at the vote, {5} as listed (X6), {6} derived (X5); "
+              "readings {7} confirmed, {8} awaiting -> {9} ({10:,} bytes)".format(
+                  cc, data["total"], data["shown"], len(data["members"]), c["recorded"],
+                  c["as_listed"], c["derived"], c["confirmed"], c["awaiting"],
+                  os.path.relpath(path, ROOT) if path.startswith(ROOT) else path, size)
+              + ("; {0} portrait(s)".format(len(data["portraits"])) if data.get("portraits")
+                 else ""))
+    rc |= _timelines(conn, cc, args.date, tls)
+    return rc, kept, tls
+
+
+# THE COUNTRIES SIDE BY SIDE (29 November 2026, Chris: "Do all five" of the
+# next deploy speed-ups): the 30 countries are independent, and one after
+# another they took 382 s of the deploy. With PM_BUILD_WORKERS above 1 (the
+# deploy sets it) each is built in its own process, its printed lines held
+# and shown in the usual order; unset, one after another here, as before.
+WORKERS_ENV = "PM_BUILD_WORKERS"
+
+
+def _work(cc, args):
+    import contextlib
+    import io
+    buf = io.StringIO()
+    with contextlib.redirect_stdout(buf), contextlib.redirect_stderr(buf):
+        conn = sqlite3.connect("file:{0}?mode=ro".format(args.db), uri=True)
+        try:
+            got = _one(conn, cc, args)
+        finally:
+            conn.close()
+    return got, buf.getvalue()
+
+
+def _parallel(countries, args, workers):
+    import concurrent.futures
+    import multiprocessing
+    out = []
+    ctx = multiprocessing.get_context("spawn")
+    with concurrent.futures.ProcessPoolExecutor(max_workers=workers, mp_context=ctx) as pool:
+        futures = [pool.submit(_work, cc, args) for cc in countries]
+        for cc, fut in zip(countries, futures):
+            try:
+                got, text = fut.result()
+            except Exception:
+                traceback.print_exc()
+                print("  [gap] country-votes {0}: its process failed; built here instead".format(cc))
+                conn = sqlite3.connect("file:{0}?mode=ro".format(args.db), uri=True)
+                try:
+                    got, text = _one(conn, cc, args), ""
+                finally:
+                    conn.close()
+            sys.stdout.write(text)
+            sys.stdout.flush()
+            out.append(got)
+    return out
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--country", action="append", help="country code (repeatable); default "
@@ -128,48 +222,16 @@ def main(argv=None):
     os.makedirs(args.out, exist_ok=True)
     conn = sqlite3.connect("file:{0}?mode=ro".format(args.db), uri=True)
     rc, datas, tls = 0, [], []
-    from src import older_vote_pages as ovp
-    for cc in countries:
-        path = os.path.join(args.out, cv.page_name(cc))
-        try:
-            # The older editions' pages from their data adapter (23 October 2026).
-            data = ovp.build(conn, cc, args.date) if cc in cv.ADAPTED else cv.build(conn, cc, args.date)
-        except Exception:  # one country's failure never costs the others
-            traceback.print_exc()
-            print("  [gap] country-votes {0}: failed; last week's page stands".format(cc))
-            rc = 1
-            if cc in cv.ADAPTED:    # their bills still join the timelines, as before
-                rc |= _timelines(conn, cc, args.date, tls)
-            continue
-        if not data["divisions"] and cc in cv.KEEP_EMPTY:
-            data["empty"] = cv.empty_note(conn, cc, args.date)
-            size = _write(path, cv.render_page(data, sample=args.sample))
-            print("country-votes {0}: no vote on our ground; the page says so -> {1} ({2:,} "
-                  "bytes): {3}".format(cc, os.path.relpath(path, ROOT) if path.startswith(ROOT)
-                                       else path, size, data["empty"]))
-        elif not data["divisions"] and cc not in cv.ADAPTED:
-            # An older edition's page always stands (it says how many votes it holds).
-            if os.path.exists(path):
-                os.remove(path)
-            print("country-votes {0}: no vote on our ground; no page".format(cc))
-        else:
-            try:   # portraits (OK licences only) and party colour chips; additive
-                pt.attach(data, args.out, cache_dir=args.portraits)
-            except Exception:
-                traceback.print_exc()
-                print("  [gap] portraits {0}: not attached; the page renders without".format(cc))
-            size = _write(path, cv.render_page(data, sample=args.sample))
+    workers = max(1, int(os.environ.get(WORKERS_ENV) or 1))
+    if workers > 1 and len(countries) > 1:
+        results = _parallel(countries, args, workers)
+    else:
+        results = [_one(conn, cc, args) for cc in countries]
+    for got_rc, data, got_tls in results:
+        rc |= got_rc
+        if data is not None:
             datas.append(data)
-            c = data["counts"]
-            print("country-votes {0}: {1} vote(s) on our ground, {2} listed, {3} member(s); "
-                  "positions {4} recorded at the vote, {5} as listed (X6), {6} derived (X5); "
-                  "readings {7} confirmed, {8} awaiting -> {9} ({10:,} bytes)".format(
-                      cc, data["total"], data["shown"], len(data["members"]), c["recorded"],
-                      c["as_listed"], c["derived"], c["confirmed"], c["awaiting"],
-                      os.path.relpath(path, ROOT) if path.startswith(ROOT) else path, size)
-                  + ("; {0} portrait(s)".format(len(data["portraits"])) if data.get("portraits")
-                     else ""))
-        rc |= _timelines(conn, cc, args.date, tls)
+        tls.extend(got_tls)
     if uk_codes:   # Westminster and the devolved chambers (src/uk_vote_pages.py)
         got = uvp.build_all(conn, args.date, args.out, sample=args.sample, codes=tuple(uk_codes))
         rc |= int(any(v is None for v in got.values()))

@@ -426,8 +426,7 @@ def build(conn, cc, today, config_dir=None, max_divisions=MAX_DIVISIONS):
         "chambers": sorted({d["c"] for d in divisions if d["c"]}),
         "readings": {k: sum(1 for e in entries.values() if status_of(e) == k)
                      for k in ("confirmed", "draft", "unread", "unplaceable")},
-        "watchlist_size": len(wl), "area_labels": {str(k): v for k, v in
-                                                   ce.AREA_LABELS.items()},
+        "watchlist_size": len(wl), "area_labels": ce.page_area_labels(cc),
         "attribution": mp.attribution(conn, cc),
         # The member card's facts (src/member_cards.py, 22 October 2026), by
         # member index: interests, committees, 5CA chips, profile, photo.
