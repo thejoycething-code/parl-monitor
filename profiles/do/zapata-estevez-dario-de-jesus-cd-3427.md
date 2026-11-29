@@ -7,7 +7,7 @@ Dominican Republic. From the parliamentary monitor's store; positions are as the
 
 ## Length of service
 
-- Not in the service source read (do-roster, 22 November 2026: the current period on the SIL's member list only; earlier periods are not read): nothing is said about this member's service.
+- Not in the service source read (do-roster, 29 November 2026: the current period on the SIL's member list only; earlier periods are not read): nothing is said about this member's service.
 
 ## Party history
 
