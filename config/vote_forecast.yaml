@@ -42,6 +42,7 @@ targets:
     title: "Relationships and Sex Education (Further Education Sector) Bill: Second Reading"
     issue: parental-rights
     our_side: "no"                     # Chris, 28 November 2026
+    soft: true                         # Chris, 29 November 2026: "these are softer issues for us"
     stage: landmark
     expected: 2026-12-04
     match: "Relationships and Sex Education (Further Education Sector)"
