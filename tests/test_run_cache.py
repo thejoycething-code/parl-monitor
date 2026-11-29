@@ -153,6 +153,16 @@ class DeployLayoutTests(unittest.TestCase):
         out = subprocess.run(["bash", "-c", script], capture_output=True, text=True, timeout=30).stdout
         self.assertEqual(out.split(), ["A", "B", "rc", "a=3", "b=0"])
 
+    def test_the_work_folder_is_beside_the_clone_off_github(self):
+        # 29 November 2026: in the temp folder (another disk on the Mini) the
+        # test tree's clones fell back to full copies, 164 s.
+        start = self.script.index("WORK=\n")
+        block = self.script[start:self.script.index("restore() {", start)]
+        self.assertIn('mktemp -d "$(cd .. && pwd -P)/.deploy-work.XXXXXX"', block)
+        self.assertIn('[ -z "${GITHUB_ACTIONS:-}" ]', block)
+        self.assertIn('|| WORK="$(mktemp -d -t deploy-tracker.XXXXXX)"', block)
+        self.assertIn('export PM_BUILD_WORKERS="${PM_BUILD_WORKERS:-2}"', self.script)
+
     def test_the_test_tree_clones_all_but_links_the_raw_archive(self):
         start = self.script.index("clone_entry() {")
         end = self.script.index("\n}\n", self.script.index("test_tree() {")) + 3

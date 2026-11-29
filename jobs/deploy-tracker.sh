@@ -147,7 +147,19 @@ if [ -z "${GITHUB_ACTIONS:-}" ] && [ -f "$STORE" ]; then
   rm -f "$SNAP"
   cp -c -p "$STORE" "$SNAP" 2>/dev/null || cp -p "$STORE" "$SNAP" || SNAP=
 fi
-WORK="$(mktemp -d -t deploy-tracker.XXXXXX)"
+# THE WORK FOLDER ON THE CLONE'S OWN DISK (29 November 2026, Chris: "Yes, fix
+# and re-time"): the site tests' tree is cloned into it, and a clone works only
+# within one volume. In the temp folder (the internal disk) every clone fell
+# back to a full copy, 164 s of the deploy; beside the clone (the SSD on the
+# Mini, outside the repository) it takes about a second. The temp folder when
+# that is not writable, and on GitHub.
+WORK=
+if [ -z "${GITHUB_ACTIONS:-}" ]; then
+  # A run killed outright leaves its folder; one over a day old goes.
+  find "$(cd .. && pwd -P)" -maxdepth 1 -name '.deploy-work.*' -mtime +1 -exec rm -rf {} + 2>/dev/null
+  WORK="$(mktemp -d "$(cd .. && pwd -P)/.deploy-work.XXXXXX" 2>/dev/null)" || WORK=
+fi
+[ -n "$WORK" ] || WORK="$(mktemp -d -t deploy-tracker.XXXXXX)"
 restore() {
   # A job that stops between the wrap and the upload puts the committed pages
   # back as built, so nothing shared is ever committed.
@@ -233,7 +245,9 @@ export PM_RUN_CACHE="$WORK/run-cache"
 # The countries' vote pages and editions each built in this many processes
 # (29 November 2026, Chris: "Do all five"; PM_BUILD_WORKERS in
 # tools/make_country_votes.py and src/country_site.py). 1: one after another.
-export PM_BUILD_WORKERS="${PM_BUILD_WORKERS:-4}"
+# 2, not 4 (29 November 2026): beside the code tests and the other builds, 4
+# asked for more cores than the Mini has, and every step ran slower.
+export PM_BUILD_WORKERS="${PM_BUILD_WORKERS:-2}"
 
 # Build the tracker, the country pages (the what-changed snapshots stay with
 # the Monday publish: --no-snapshot) and the countries' vote pages, so the
@@ -359,7 +373,7 @@ clone_entry() {
   python3 -c 'import ctypes, sys
 libc = ctypes.CDLL(None, use_errno=True)
 sys.exit(1 if libc.clonefile(sys.argv[1].encode(), sys.argv[2].encode(), 0) else 0)' "$1" "$2" 2>/dev/null \
-    || { rm -rf "$2"; cp -c -R "$1" "$2"; }
+    || { echo "  test tree: $1 copied, not cloned (another volume?)"; rm -rf "$2"; cp -c -R "$1" "$2"; }
 }
 test_tree() {
   # An instant copy of this checkout for the tests: every entry cloned but
