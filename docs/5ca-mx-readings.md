@@ -6,7 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc mx --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/mx_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 1 proposed, 5 procedural (evidence only), 14 need reading, 0 confirmed (0 automatically). 43 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+Counts: 1 proposed, 5 procedural (evidence only), 14 need reading, 0 confirmed (0 automatically). 45 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Proposed readings
 
@@ -121,6 +121,8 @@ Counts: 1 proposed, 5 procedural (evidence only), 14 need reading, 0 confirmed (
 - `dip-62-112070` 2013-03-21 De la Comisión de Asuntos Migratorios, con proyecto de decreto que reforma y adiciona el artículo 112 de la Le
 - `dip-61-311116` 2011-10-25 De la Comisión de Población, Fronteras y Asuntos Migratorios, con proyecto de decreto que adiciona un segundo 
 - `dip-61-212106` 2011-04-28 De la Comisión de Salud, con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley Gener
+- `dip-61-211045` 2010-10-26 De la Comisión de Población, Fronteras y Asuntos Migratorios, con proyecto de decreto que expide la Ley sobre 
+- `dip-61-211044` 2010-10-26 De la Comisión de Población, Fronteras y Asuntos Migratorios, con proyecto de decreto que expide la Ley sobre 
 
 ## Bill directions on file (inputs to the drafts; they place nobody)
 

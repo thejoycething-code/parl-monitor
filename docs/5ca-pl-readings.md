@@ -6,7 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc pl --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/pl_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 0 proposed, 22 procedural (evidence only), 106 need reading, 206 confirmed (105 automatically). 27 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+Counts: 0 proposed, 23 procedural (evidence only), 107 need reading, 206 confirmed (105 automatically). 31 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Procedural (evidence only once confirmed)
 
@@ -140,6 +140,12 @@ Counts: 0 proposed, 22 procedural (evidence only), 106 need reading, 206 confirm
 
 - 2012-07-24; Procedural (głosowanie nad utrzymaniem w porządku dziennym punktu: Pierwsze czytanie poselskiego projektu ustawy o związkach partner): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
 - Meaning: **Za** = to change the order of business to take the text “19. posiedzenie Sejmu Rzeczypospolitej Polskiej w dniach 24, 25, 26 i 27 lipca 2012 r.”; **Przeciw** = against that change to the order of business. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `pl-6-55-1` głosowanie nad uzupełnieniem porządku dziennego o punkt w brzmieniu: Sprawozdanie Komisji Sprawiedliwości i Praw Człowieka o poselskim projekcie uchwały w spraw
+
+- 2009-12-02; Procedural (głosowanie nad uzupełnieniem porządku dziennego o punkt w brzmieniu: Sprawozdanie Komisji Sprawiedliwości i Praw Człowie): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
+- Meaning: **Za** = to change the order of business to take the text “55. posiedzenie Sejmu Rzeczypospolitej Polskiej w dniach 1, 2 i 3 grudnia 2009 roku”; **Przeciw** = against that change to the order of business. _(by rule, from the vote's wording and the bill)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ## Needs reading (no box: write the values first)
@@ -300,6 +306,7 @@ Counts: 0 proposed, 22 procedural (evidence only), 106 need reading, 206 confirm
 - `pl-6-77-97` 2010-10-29 głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o ochronie gen [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o ochronie genomu ludzki'): read the question put, then write yea/nay.
 - `pl-6-77-96` 2010-10-29 głosowanie nad przyjęciem wniosku o skierowanie poselskiego projektu ustawy o ochronie genomu ludzkiego i embr [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o skierowanie poselskiego projektu ustawy o ochronie genomu ludzkiego i embrionu ludzk'): read the question put, then write yea/nay.
 - `pl-6-77-95` 2010-10-29 głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o ochronie gen [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o ochronie genomu ludzki'): read the question put, then write yea/nay.
+- `pl-6-55-46` 2009-12-03 głosowanie nad przyjęciem w całości projektu uchwały w sprawie ochrony wolności wyznania i promocji wartości b [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem w całości projektu uchwały w sprawie ochrony wolności wyznania i promocji wartości będących ws'): read the question put, then write yea/nay.
 
 ## Confirmed
 
@@ -1362,6 +1369,10 @@ Counts: 0 proposed, 22 procedural (evidence only), 106 need reading, 206 confirm
 - `pl-7-63-36` 2014-03-14 głosowanie nad przyjęciem w całości projektu ustawy o ratyfikacji Umowy między Rzecząpospolitą Polską a Republ
 - `pl-7-10-7` 2012-03-16 głosowanie nad przyjęciem w całości projektu ustawy o ratyfikacji Umowy między Rządem Rzeczypospolitej Polskie
 - `pl-6-77-94` 2010-10-29 głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o zmianie usta
+- `pl-6-46-135` 2009-07-17 głosowanie nad odrzuceniem 3. poprawki Senatu
+- `pl-6-46-134` 2009-07-17 głosowanie nad odrzuceniem 2. poprawki Senatu
+- `pl-6-46-133` 2009-07-17 głosowanie nad odrzuceniem poprawek Senatu: 1., 4. i 5.
+- `pl-6-43-9` 2009-06-18 głosowanie nad przyjęciem w całości projektu ustawy o zmianie ustawy o pobieraniu, przechowywaniu i przeszczep
 
 ## Bill directions on file (inputs to the drafts; they place nobody)
 

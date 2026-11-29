@@ -6,7 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc sk --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/sk_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 0 proposed, 15 procedural (evidence only), 114 need reading, 43 confirmed (14 automatically). 15 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+Counts: 0 proposed, 15 procedural (evidence only), 115 need reading, 43 confirmed (14 automatically). 15 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Procedural (evidence only once confirmed)
 
@@ -102,6 +102,8 @@ Counts: 0 proposed, 15 procedural (evidence only), 114 need reading, 43 confirme
 
 ## Needs reading (no box: write the values first)
 
+- `58530` 2026-11-11 Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predp [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 9/1439: CitizenGO's position on 'Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskoršíc
+  - Meaning: **Za** = to pass 9/1439 (Government bill amending the Criminal Procedure Code (Trestný poriadok) and other acts, delivered 27 August…) as a whole; **Proti** = against passing it. _(by rule, from the vote's wording and the bill)_
 - `50560` 2023-06-15 Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona o životnom partnerstve a o zmene  [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 8/1663: CitizenGO's position on 'Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona o životnom partnerstve a o
   - Meaning: **Za** = to pass the text “Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona o životnom…” as a whole; **Proti** = against passing it. _(by rule, from the vote's wording and the bill)_
 - `50540` 2023-06-15 Nárh poslancov Národnej rady Slovenskej republiky Jany BITTÓ CIGÁNIKOVEJ, Jarmily HALGAŠOVEJ a Branislava GRÖH [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 8/1679: CitizenGO's position on 'Nárh poslancov Národnej rady Slovenskej republiky Jany BITTÓ CIGÁNIKOVEJ, Jarmily HALGAŠOVEJ a Branisla

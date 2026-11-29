@@ -10,16 +10,25 @@ Dominican Republic, Senador. From the parliamentary monitor's store; positions a
 - **Terms in the source:** 2020-2024 (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** the current period on the SIL's member list only; earlier periods are not read. Service outside it is not in it, and nothing here says whether this is a first term.
 
-## Votes on our ground (1)
+## Votes on our ground (4)
 
-Recorded positions (1): “Sí (deducido del acta)” 1.
-By area (every vote): prostitution and trafficking: “Sí (deducido del acta)” 1.
+Recorded positions (4): “Sí (deducido del acta)” 3, “No (según la prensa)” 1.
+By area (every vote): abortion: “Sí (deducido del acta)” 2, “No (según la prensa)” 1; prostitution and trafficking: “Sí (deducido del acta)” 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 31 Jul 2025 | No (según la prensa) | not known (as listed, not at the vote) | Sometida a votación la Iniciativa núm. 00437-2025, Título modificado: Ley Orgánica que Instituye el Código Penal de la República Dominicana… | abortion, tier 2 |
+| 21 Jul 2025 | Sí (deducido del acta) | not known (as listed, not at the vote) | Sometida a votación la propuesta de modificación senador Cristóbal Venerado Antonio Castillo Liriano, María Mercedes Ortiz Diloné y Milciad… | abortion, tier 2 |
+| 21 Jul 2025 | Sí (deducido del acta) | not known (as listed, not at the vote) | Sometida a votación la propuesta de modificación de los senadores Cristóbal Venerado Antonio Castillo Liriano, María Mercedes Ortiz Diloné… | abortion, tier 2 |
 | 22 Oct 2024 | Sí (deducido del acta) | not known (as listed, not at the vote) | Sometida a votación la Iniciativa núm. 00216-2024, Proyecto de ley que modifica el artículo 3 y agrega el artículo 3.1, a la Ley núm. 137-0… | prostitution and trafficking, tier 1 |
+
+## Attendance
+
+- **Plenary votes** (derived): cast a vote in 6 of 6 recorded vote(s), 2025-11-19 to 2026-04-15.
+
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Chamber's records list AU (absent for this vote) and SV (present, no vote)); the 365 days to 2026-11-19. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

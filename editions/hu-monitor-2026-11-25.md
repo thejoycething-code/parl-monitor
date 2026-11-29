@@ -17,7 +17,7 @@ _Országgyűlés (its W-API) and the Magyar Közlöny. Edition 10, covering 19 N
 
 | When | Where | What | Issue |
 |---|---|---|---|
-| Tue 1 Dec | GOVT | Szociális és Családügyi Minisztérium, [Társadalmi egyeztetés egyes szociális tárgyú kormányrendeletek módosításáról](https://kormany.hu/dokumentumtar/tarsadalmi-egyeztetes-egyes-szocialis-targyu-kormanyrendeletek-modositasarol), comment period closes | parental rights and education · marriage and family |
+| Tue 1 Dec | GOVT | Szociális és Családügyi Minisztérium, [Társadalmi egyeztetés egyes szociális tárgyú kormányrendeletek módosításáról](https://kormany.hu/dokumentumtar/tarsadalmi-egyeztetes-egyes-szocialis-targyu-kormanyrendeletek-modositasarol), comment period closes. *Public consultation on amendments to several social-policy government decrees, led by the Ministry of Social and Family Affairs, closes on 1 Dec.* | parental rights and education · marriage and family |
 | Wed 2 Dec | GOVT | Pénzügyminisztérium, [Társadalmi egyeztetés a hivatalos statisztikáról szóló 2016. évi CLV. törvény végrehajtásáról szóló 184/2017. (VII. 5.) Korm. rendelet módosításáról](https://kormany.hu/dokumentumtar/tarsadalmi-egyeztetes-a-hivatalos-statisztikarol-szolo-2016-evi-clv-torveny-vegrehajtasarol-szolo-184-2017-vii-5-korm-rendelet-modositasarol-1), comment period closes | free speech and civil liberties |
 
 ## Further afield · Mon 7 December to 31 January
@@ -30,9 +30,10 @@ _Országgyűlés (its W-API) and the Magyar Közlöny. Edition 10, covering 19 N
 
 | Date | Where | Question | Asked / why it matters |
 |---|---|---|---|
-| Wed 11 Nov | ORSZÁGGYŰLÉS | [I/1039](https://www.parlament.hu/irom43/01039/01039.pdf): *Számíthatnak-e a családok a GYES és a GYET megduplázására 2027-ben, vagy ezt az ígéretet későbbre halasztja a kormány?* | István Simicskó (KDNP) submitted interpellation I/1039 on 11 November 2026, asking whether families can expect the GYES and GYET childcare allowances to be doubled in 2027 or whether the government will postpone the pledge; the record shows it as submitted, with no answer recorded. It concerns state financial support for families. |
-| Wed 11 Nov | ORSZÁGGYŰLÉS | [K/1021](https://www.parlament.hu/irom43/01021/01021.pdf): *Mikor távolítják el az engedély nélkül kihelyezett gyűlöletkeltő táblát? 2* | Rétvári Bence (KDNP) asked when a hate-inciting billboard put up without permission will be removed, and the question was still awaiting a written answer on 18 November 2026. It is filed under free speech and civil liberties. |
-| Wed 11 Nov | ORSZÁGGYŰLÉS | [K/1044](https://www.parlament.hu/irom43/01044/01044.pdf): *Milyen beleszólást kapnak a szülők az iskolai szexuális nevelés tartalmába?* | Hortay Olivér (Fidesz) asked what influence parents have over the content of school sex education, and the question was still awaiting a written answer on 18 November 2026. It is filed under parental rights and education. |
+| Sun 22 Nov | ORSZÁGGYŰLÉS | [A/1140](https://www.parlament.hu/web/guest/iromanyok_mobil?iromany=%7B%22id%22%3A%222b8cdf09-9825-4fd4-8b9c-fcdd06f70aee%22%7D): *Hogyan segítik az egymásra épülő rendszerek a családokat?* | Ferenczi Gábor (TISZA) asked a state secretary at the Social and Family Affairs Ministry how interlinked support systems help families. The record lists the discussion as closed, and the question concerns family support, relevant to marriage and family policy. |
+| Wed 11 Nov | ORSZÁGGYŰLÉS | [I/1039](https://www.parlament.hu/irom43/01039/01039.pdf): *Számíthatnak-e a családok a GYES és a GYET megduplázására 2027-ben, vagy ezt az ígéretet későbbre halasztja a kormány?* | Dr István Simicskó (KDNP) put an interpellation to the Finance Minister on whether families can count on doubling the GYES and GYET payments in 2027. The record lists the interpellation as accepted, and the question concerns financial support for families. |
+| Wed 11 Nov | ORSZÁGGYŰLÉS | [K/1021](https://www.parlament.hu/irom43/01021/01021.pdf): *Mikor távolítják el az engedély nélkül kihelyezett gyűlöletkeltő táblát? 2* | Rétvári Bence (KDNP) asked a state secretary at the Social and Family Affairs Ministry when a hate-inciting sign placed without permission will be removed. The question awaits a written answer, and it bears on free speech and civil liberties. |
+| Wed 11 Nov | ORSZÁGGYŰLÉS | [K/1044](https://www.parlament.hu/irom43/01044/01044.pdf): *Milyen beleszólást kapnak a szülők az iskolai szexuális nevelés tartalmába?* | Hortay Olivér (Fidesz) asked the Minister for Education and Children's Affairs what influence parents have over the content of school sex education. The question awaits a written answer, and it bears on parental rights and education. |
 
 ## Government publications
 
@@ -65,7 +66,7 @@ _Országgyűlés (its W-API) and the Magyar Közlöny. Edition 10, covering 19 N
 
 *13 more entries, no change: [the full table on the site](https://parliamentary-monitor.vercel.app/hu/bills.html).*
 
-> **How to read this edition.** Items come from the Hungary store, classified by taxonomy-hu v0.2 (approved without a native read, X4) and config/watchlist-hu.yaml. The AI judge is off (X16): nothing has been read for relevance by a model, items are ordered by tier (watched and tier 1 first), and a tier-2 match can still be noise. Titles are the source's own Hungarian, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every member's position on every recorded vote, from the Országgyűlés's own record (its W-API, by name, joined to the members' list), the group as the record gives it at the vote. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-hu.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the Hungary store, classified by taxonomy-hu v0.2 (approved without a native read, X4) and config/watchlist-hu.yaml. 9 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Hungarian, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every member's position on every recorded vote, from the Országgyűlés's own record (its W-API, by name, joined to the members' list), the group as the record gives it at the vote. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-hu.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
@@ -76,17 +77,9 @@ Leading:
 
 ### Recorded votes
 
-- **Recorded vote** · I/1039 2026.11.23.13:54:42 · 23 Nov · marriage and family · tier 1
-  *Országgyűlés az interpellációs választ elfogadta*
-  On: *Számíthatnak-e a családok a GYES és a GYET megduplázására 2027-ben, vagy ezt az ígéretet későbbre halasztja a kormány?*
-  The vote on accepting the minister's answer to interpellation I/1039 (HU5: such a vote counts). I/1039 is an interpellation.
-  Matched (its paper's title): GYES, családok*.
-  Tally: 119 for, 52 against (needing a simple majority); result as recorded: “Elfogadva”
-  By group at the vote (for-against, then abstaining where any): TISZA 119-0, Fidesz 0-41, KDNP 0-6, Mi Hazánk 0-5
-  199 member positions stored.
-  [Source](https://www.parlament.hu/irom43/01039/01039.pdf)
 - **2 recorded votes on one item** · 24 Nov to 24 Nov · free speech and civil liberties
   *A Független Közmédia Testület tagjainak megválasztásáról*
+  _Judge 2/3: Parliament rejected the appointment of Independent Public Media Board members, 85 for, 77 against, 26 abstaining; two-thirds was needed. Public media governance remains a live free-speech question._
   - **Decisive vote** (24 Nov): *önálló indítvány elutasítva*
     The final vote on S/1152. S/1152 is an appointment
     Matched (its paper's title): közmédia*.
@@ -97,6 +90,7 @@ Leading:
   - 24 Nov: *önálló indítvány elutasítva*. 85 for, 77 against, 26 abstaining (needing two-thirds of those present); result as recorded: “Elutasítva”
 - **3 recorded votes on one item** · 24 Nov to 24 Nov · marriage and family
   *Egyes törvényeknek a családokat érintő kedvezmények átalakítását és az adójóváírás bevezetését érintő módosításáról*
+  _Judge 2/3: Fidesz, KDNP and Mi Hazánk backed an amendment on family benefits and the tax credit; TISZA's 135 votes defeated it 135 to 55. Track the family provisions of T/929._
   - **Decisive vote** (24 Nov): *önálló indítvány elfogadva*
     The final vote on T/929. T/929 is a bill
     Matched (its paper's title): családok*.
@@ -108,17 +102,29 @@ Leading:
     A vote on an amendment to T/929 its mover maintained (motion 929/3). T/929 is a bill.
   - 24 Nov: *összegző módosító javaslat elfogadva*. 135 for, 47 against, 7 abstaining (needing a simple majority); result as recorded: “Elfogadva”
     The vote on the summary amendment to T/929 (motion 929/8). T/929 is a bill.
+- **Recorded vote** · I/1039 2026.11.23.13:54:42 · 23 Nov · marriage and family · tier 1
+  *Országgyűlés az interpellációs választ elfogadta*
+  On: *Számíthatnak-e a családok a GYES és a GYET megduplázására 2027-ben, vagy ezt az ígéretet későbbre halasztja a kormány?*
+  The vote on accepting the minister's answer to interpellation I/1039 (HU5: such a vote counts). I/1039 is an interpellation.
+  _Judge 2/3: Recorded vote accepting the minister's answer to I/1039 on doubling GYES and GYET for families in 2027. Watch whether the promised doubling is delivered._
+  Matched (its paper's title): GYES, családok*.
+  Tally: 119 for, 52 against (needing a simple majority); result as recorded: “Elfogadva”
+  By group at the vote (for-against, then abstaining where any): TISZA 119-0, Fidesz 0-41, KDNP 0-6, Mi Hazánk 0-5
+  199 member positions stored.
+  [Source](https://www.parlament.hu/irom43/01039/01039.pdf)
 
 ### New on our ground
 
 - **New item** · T/1160 · 24 Nov · marriage and family · tier 2
   *Az anyakönyvi eljárásról szóló 2010. évi I. törvény, valamint a nemzetiségek jogairól szóló 2011. évi CLXXIX. törvény módosításáról*
   Bill T/1160, submitted 24 November 2026 by kormány (vidék- és településfejlesztési miniszter). Status on 25 November 2026, as recorded: “tárgysorozatban”.
+  _Judge 1/3: Bill amends civil registry procedure and minority rights law; the mothers match is incidental. Watch only if nationality or birth-registration rules shift._
   Matched: anyák*.
   [Source](https://www.parlament.hu/irom43/01160/01160.pdf)
 - **New item** · S/1152 · 23 Nov · free speech and civil liberties · tier 2
   *A Független Közmédia Testület tagjainak megválasztásáról*
   Appointment S/1152, submitted 23 November 2026 by Művelődési Bizottság. Status on 25 November 2026, as recorded: “elutasítva”.
+  _Judge 1/3: Rejected appointment to the Independent Public Media Board. Public broadcaster governance matters for free speech, but a rejected nomination creates no new rule._
   Matched: közmédia*.
   [Source](https://www.parlament.hu/irom43/01152/01152.pdf)
 
@@ -127,6 +133,7 @@ Leading:
 - **Question** · A/1140 · 22 Nov · marriage and family · tier 2
   *Hogyan segítik az egymásra épülő rendszerek a családokat?*
   Urgent question A/1140, submitted 22 November 2026 by Ferenczi Gábor (TISZA). Put to the Szociális és Családügyi Minisztérium államtitkára. Status on 25 November 2026, as recorded: “tárgyalása lezárva”.
+  _Judge 2/3: An urgent question on how family support systems work has closed without a recorded outcome. Monitor any written follow-up on family policy delivery._
   Matched: családok*.
   Answered on 23 Nov by Szociális és Családügyi Minisztérium államtitkára.
   [Source](https://www.parlament.hu/web/guest/iromanyok_mobil?iromany=%7B%22id%22%3A%222b8cdf09-9825-4fd4-8b9c-fcdd06f70aee%22%7D)
@@ -139,8 +146,8 @@ None of the 13 watched item(s) moved in this edition's period.
 
 - Countdown: the tables read the latest agenda run (country_agenda), 2 row(s) on our ground or watched to Sun 31 Jan; the collector reads 63 days ahead where the source publishes that far.
 - Secondary legislation: Draft decrees in social consultation (mirrored from gov docs): read 2026-11-25, 103 in the window, 103 on our ground; Magyar Közlöny decrees (mirrored from the gazette collector): read 2026-11-25, 371 in the window, 18 on our ground.
-- Big dates are rows the free session judge scored 3 (0 of 2 row(s) read so far); a row it has not read shows on its tier and is never a big date.
-- Store last read 25 November 2026.
+- Big dates are rows the free session judge scored 3 (2 of 2 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Store last read 29 November 2026.
 - The Magyar Közlöny is read in full, every issue; each contents entry is classified by its Hungarian title.
 - Presidential (KE) and Prime Minister's (ME) decisions, mostly appointments, and the Kúria's local-government rulings are stored but not shown unless watched.
 - The Hivatalos Értesítő and the Indokolások Tára (the explanatory memoranda) are not read.

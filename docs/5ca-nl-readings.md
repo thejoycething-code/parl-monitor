@@ -6,7 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc nl --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/nl_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 0 proposed, 9 procedural (evidence only), 503 need reading, 82 confirmed (63 automatically). 807 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+Counts: 0 proposed, 9 procedural (evidence only), 503 need reading, 82 confirmed (63 automatically). 810 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Procedural (evidence only once confirmed)
 
@@ -1490,6 +1490,9 @@ Counts: 0 proposed, 9 procedural (evidence only), 503 need reading, 82 confirmed
 
 ## Collated only (an area excluded from the 5CA; places nobody, needs no one)
 
+- `ed637b50-f6ff-4922-88bf-15140548b4a7` 2026-11-24 Motie: Motie van de leden Ceulemans en Boomsma over afzien van indeplaatsstelling in het kader van de Spreidin
+- `b50da2e1-c36c-4c60-81cb-94fe51bbc8ef` 2026-11-24 Motie: Motie van het lid Straatman c.s. over met werkgevers een plan ontwikkelen rondom een integrale oplossin
+- `512e9415-fa3a-403c-a80c-73f09183fe03` 2026-11-24 Motie: Motie van het lid Lammers over voor 100% uitvoering geven aan overdrachten van asielzoekers aan verantw
 - `5ed4c756-3a7e-4377-9d81-cf862c356d7c` 2026-11-19 Motie: Motie van de leden Prickaertz en Vondeling over vastleggen dat asielzoekers geen gebruik meer mogen mak
 - `fd4b1601-f708-4992-ac0d-a5452a9fab34` 2026-10-13 Motie: Motie van het lid Diederik van Dijk c.s. over een herziening van de eigen bijdrage voor werkende asielz
 - `b817c721-493f-4455-b487-581ce754d98a` 2026-10-13 Motie: Motie van het lid Straatman over criminele vreemdelingen en statushouders die zware strafbare feiten he

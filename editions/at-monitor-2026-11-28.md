@@ -9,7 +9,6 @@ _Nationalrat and Bundesrat. Edition 10, covering 22 November 2026 to 28 November
 | When | Where | What | Issue |
 |---|---|---|---|
 | Mon 30 Nov | NATIONALRAT | [Antrag der Abgeordneten David Stögmüller, Kolleginnen und Kollegen betreffend Kriminalisierung von LGBTIQ+-Personen in der Türkei stoppen und Einhaltung der Menschenrechte fordern (1079/A(E))](https://www.parlament.gv.at/dokument/XXVIII/A-AU/1/00918/TO_16945087.html), 8. Sitzung Außenpolitischer Ausschuss | sex-based rights |
-| Tue 1 Dec | NATIONALRAT | [Bericht des Rechnungshofes betreffend Umsetzbarkeit des Aufbauplans 2032+ - Reihe BUND 2026/34 (III-413 d.B.)](https://www.parlament.gv.at/dokument/XXVIII/A-RH/1/00933/TO_16816919.html), 16. Sitzung Rechnungshofausschuss | religious freedom |
 
 ## Further afield · Mon 7 December to 31 January
 
@@ -79,7 +78,8 @@ _Nationalrat and Bundesrat. Edition 10, covering 22 November 2026 to 28 November
 
 ### Coverage notes
 
-- Countdown: the tables read the latest agenda run (country_agenda), 2 row(s) on our ground or watched to Sun 31 Jan; the collector reads 63 days ahead where the source publishes that far.
+- Countdown: the tables read the latest agenda run (country_agenda), 1 row(s) on our ground or watched to Sun 31 Jan; the collector reads 63 days ahead where the source publishes that far.
 - Secondary legislation: Bundesgesetzblatt Teil II Verordnungen (RIS OGD, BgblAuth, with their texts): read 2026-11-28, 3 in the window, 0 on our ground; Verordnungen: drafts in Begutachtung and the BGBl (mirrored from gov docs): read 2026-11-28, 1 in the window, 1 on our ground.
-- Big dates are rows the free session judge scored 3 (0 of 2 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Left out of the tables: 1 item the judge scored 0.
+- Big dates are rows the free session judge scored 3 (1 of 1 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 

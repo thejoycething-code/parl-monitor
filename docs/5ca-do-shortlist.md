@@ -1,6 +1,6 @@
 # Dominican Republic 5CA: sign these first
 
-Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-11-22, by rules, no AI call. **This list confirms nothing.** It ranks the 117 readings waiting in `config/do_stance.yaml` (0 proposed, 61 procedural, 56 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-do-readings.md`), then run its command. The full rules are at the end.
+Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-11-29, by rules, no AI call. **This list confirms nothing.** It ranks the 155 readings waiting in `config/do_stance.yaml` (0 proposed, 64 procedural, 91 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-do-readings.md`), then run its command. The full rules are at the end.
 
 The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named in `config/stance_signers.yaml` (Chris signs for every country) and any reading that still needs reading.
 
@@ -252,15 +252,16 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 
 ## By area (rank in the whole list)
 
-- **abortion** (104 waiting): #1 `cd/19858` 2024-07-09, 74 pts; #2 `cd/21543` 2025-07-30, 43 pts; #3 `cd/22540` 2026-07-20, 42 pts
-- **sex-based rights** (5 waiting): #17 `cd/17206` 2021-12-16, 31 pts; #45 `cd/16481` 2021-06-30, 17 pts; #51 `cd/22506` 2026-07-18, 7 pts
-- **parental rights and education** (1 waiting): #63 `sen/156/004` 2023-02-08, 5 pts
-- **free speech and civil liberties** (7 waiting): #43 `cd/22505` 2026-07-18, 18 pts; #58 `sen/222/006` 2024-07-03, 5 pts; #64 `sen/120/008` 2022-07-12, 5 pts
-- **religious freedom** (4 waiting): #45 `cd/16481` 2021-06-30, 17 pts; #57 `sen/223/003` 2024-07-09, 5 pts; #63 `sen/156/004` 2023-02-08, 5 pts
-- **marriage and family** (40 waiting): #3 `cd/22540` 2026-07-20, 42 pts; #4 `cd/22507` 2026-07-18, 42 pts; #9 `cd/22538` 2026-07-20, 34 pts
+- **abortion** (123 waiting): #1 `cd/19858` 2024-07-09, 74 pts; #2 `cd/21543` 2025-07-30, 43 pts; #3 `cd/22540` 2026-07-20, 42 pts
+- **sex-based rights** (12 waiting): #17 `cd/17206` 2021-12-16, 31 pts; #45 `cd/16481` 2021-06-30, 17 pts; #49 `sen/2025-07-21/63/114` 2025-07-21, 10 pts
+- **parental rights and education** (5 waiting): #78 `sen/156/004` 2023-02-08, 5 pts; #79 `sen/2023-02-08/156/004` 2023-02-08, 5 pts; #105 `sen/2025-07-21/63/033` 2025-07-21, 3 pts
+- **free speech and civil liberties** (17 waiting): #43 `cd/22505` 2026-07-18, 18 pts; #49 `sen/2025-07-21/63/114` 2025-07-21, 10 pts; #50 `sen/2025-07-17/61/016` 2025-07-17, 10 pts
+- **religious freedom** (8 waiting): #45 `cd/16481` 2021-06-30, 17 pts; #49 `sen/2025-07-21/63/114` 2025-07-21, 10 pts; #66 `sen/2024-07-09/223/003` 2024-07-09, 5 pts
+- **marriage and family** (44 waiting): #3 `cd/22540` 2026-07-20, 42 pts; #4 `cd/22507` 2026-07-18, 42 pts; #9 `cd/22538` 2026-07-20, 34 pts
 - **surrogacy and embryology** (1 waiting): #44 `cd/16478` 2021-06-30, 17 pts
-- **migration** (13 waiting): #24 `cd/21552` 2025-07-30, 27 pts; #45 `cd/16481` 2021-06-30, 17 pts; #47 `cd/17219` 2021-12-16, 16 pts
-- **prostitution and trafficking** (7 waiting): #55 `sen/14/005` 2024-10-22, 5 pts; #56 `sen/14/006` 2024-10-22, 5 pts; #59 `sen/157/002` 2023-02-14, 5 pts
+- **migration** (31 waiting): #24 `cd/21552` 2025-07-30, 27 pts; #45 `cd/16481` 2021-06-30, 17 pts; #47 `cd/17219` 2021-12-16, 16 pts
+- **prostitution and trafficking** (24 waiting): #51 `sen/2025-05-13/46/015` 2025-05-13, 10 pts; #52 `sen/2025-05-06/45/016` 2025-05-06, 10 pts; #53 `sen/2025-05-02/44/004` 2025-05-02, 10 pts
+- **organ donation** (1 waiting): #109 `sen/2025-07-18/62/004` 2025-07-18, 3 pts
 
 ## How the points work
 

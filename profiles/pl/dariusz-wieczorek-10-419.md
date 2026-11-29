@@ -14,31 +14,26 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 ## 5CA placement
 
-- abortion (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, last week; strong (recorded vote, signed reading)).
-- conversion practices (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 20 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 weeks ago; strong (recorded vote, signed reading)).
-- parental rights and education (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
-- religious freedom (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
-- sex-based rights (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- surrogacy and embryology (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/pl-5ca-*.csv).
+Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Nowa\_Lewica (first 13 November 2023, last 13 November 2023); Lewica (first 14 November 2023, last 6 November 2026).
+- Recorded at votes in the store: Nowa\_Lewica (first 13 November 2023, last 13 November 2023); Lewica (first 14 November 2023, last 19 November 2026).
 
-## Votes on our ground (420)
+## Votes on our ground (423)
 
-Recorded positions (420): “YES” 228, “NO” 180, “ABSTAIN” 8, “ABSENT” 4.
-By area (every vote): abortion: “YES” 13, “NO” 12; conversion practices: “YES” 4, “NO” 2; sex-based rights: “YES” 10, “NO” 3; parental rights and education: “NO” 64, “YES” 64, “ABSTAIN” 8; free speech and civil liberties: “YES” 78, “NO” 55, “ABSENT” 2; religious freedom: “NO” 9, “YES” 6; marriage and family: “YES” 68, “NO” 57, “ABSENT” 2; surrogacy and embryology: “NO” 4, “YES” 2; organ donation: “YES” 1; watched only: “NO” 5, “YES” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 408 vote(s): with their party's majority 407, against it 1.
-With us or against us, on the 122 recorded vote(s) with a verdict: with us 28, against us 94 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (423): “YES” 230, “NO” 181, “ABSTAIN” 8, “ABSENT” 4.
+By area (every vote): abortion: “YES” 13, “NO” 12; assisted dying: “YES” 2; conversion practices: “YES” 4, “NO” 2; sex-based rights: “YES” 10, “NO” 3; parental rights and education: “NO” 64, “YES” 64, “ABSTAIN” 8; free speech and civil liberties: “YES” 78, “NO” 55, “ABSENT” 2; religious freedom: “NO” 9, “YES” 6; marriage and family: “YES” 68, “NO” 58, “ABSENT” 2; surrogacy and embryology: “NO” 4, “YES” 2; organ donation: “YES” 1; watched only: “NO” 5, “YES” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 411 vote(s): with their party's majority 410, against it 1.
+With us or against us, on the 127 recorded vote(s) with a verdict: with us 33, against us 94 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 19 Nov 2026 | NO | Lewica (at the vote) | [poprawki nr 2-3, 12-14, 19, 23-24 i 29; on: Pkt. 27 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy o świadczeniach…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=69&NrGlosowania=91) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 19 Nov 2026 | YES | Lewica (at the vote) | [głosowanie nad całością projektu.; on: Pkt. 1 Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy o prawach pacjenta i Rzecz…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=69&NrGlosowania=24) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
+| 19 Nov 2026 | YES | Lewica (at the vote) | [poprawka 1; on: Pkt. 1 Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy o prawach pacjenta i Rzeczniku Praw Pacjenta (dru…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=69&NrGlosowania=23) · bill's areas | assisted dying, tier 2 |
 | 6 Nov 2026 | YES | Lewica (at the vote) | [głosowanie nad całością projektu.; on: Pkt. 18 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy - Prawo o szkolnictwie wyż…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=68&NrGlosowania=69) · bill's areas | marriage and family, tier 2 |
 | 6 Nov 2026 | NO | Lewica (at the vote) | [poprawka 3; on: Pkt. 18 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy - Prawo o szkolnictwie wyższym i nauce oraz niekt…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=68&NrGlosowania=68) · bill's areas | marriage and family, tier 2 |
 | 6 Nov 2026 | NO | Lewica (at the vote) | [poprawka 2; on: Pkt. 18 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy - Prawo o szkolnictwie wyższym i nauce oraz niekt…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=68&NrGlosowania=67) · bill's areas | marriage and family, tier 2 |
@@ -56,11 +51,8 @@ The latest 20:
 | 22 Oct 2026 | NO | Lewica (at the vote) | [poprawka 1; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=236) | parental rights and education, tier 2 |
 | 22 Oct 2026 | YES | Lewica (at the vote) | [poprawka 15; on: Pkt. 4 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych z…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=136) · bill's areas · their vote meant: to adopt amendment 15 to the text “Pkt. 4 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o świadczeniach…” (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
 | 20 Oct 2026 | YES | Lewica (at the vote) | [poprawka 2; on: Pkt. 3 Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkiego i…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=9) · **watched** · their vote meant: to adopt amendment 2 to 10/223 (Amends the 1993 family planning act to reverse the Constitutional Tribunal's October 2020 ruling (eugenic…) (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 20 Oct 2026 | NO | Lewica (at the vote) | [wniosek mniejszości 2; on: Pkt. 3 Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu l…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=8) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 20 Oct 2026 | NO | Lewica (at the vote) | [wniosek mniejszości 1; on: Pkt. 3 Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu l…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=7) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 20 Oct 2026 | YES | Lewica (at the vote) | [poprawka 1; on: Pkt. 3 Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkiego i…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=6) · **watched** · their vote meant: to adopt amendment 1 to 10/223 (Amends the 1993 family planning act to reverse the Constitutional Tribunal's October 2020 ruling (eugenic…) (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 
-400 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+403 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 
@@ -70,9 +62,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 2521 of 2576 recorded vote(s) (19 absent, 36 present, not voting), 2025-11-06 to 2026-11-06.
+- **Plenary votes** (derived): cast a vote in 2545 of 2598 recorded vote(s) (17 absent, 36 present, not voting), 2025-11-19 to 2026-11-19.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Sejm's records list ABSENT and PRESENT (present, not voting)); the 365 days to 2026-11-06. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Sejm's records list ABSENT and PRESENT (present, not voting)); the 365 days to 2026-11-19. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

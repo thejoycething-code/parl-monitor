@@ -15,14 +15,7 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 ## 5CA placement
 
-- abortion (Sejm): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Sejm): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- marriage and family (Sejm): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- parental rights and education (Sejm): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- religious freedom (Sejm): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- sex-based rights (Sejm): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- surrogacy and embryology (Sejm): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/pl-5ca-*.csv).
+Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 
 ## Party history
 
@@ -33,7 +26,7 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 Recorded positions (47): “YES” 20, “NO” 13, “ABSENT” 7, “ABSTAIN” 7.
 By area (every vote): abortion: “YES” 4, “NO” 2; sex-based rights: “NO” 2; parental rights and education: “NO” 6, “YES” 2; free speech and civil liberties: “YES” 8, “ABSTAIN” 4, “NO” 2; religious freedom: “YES” 6, “ABSTAIN” 1, “NO” 1; marriage and family: “ABSENT” 7, “YES” 5, “ABSTAIN” 1, “NO” 1; surrogacy and embryology: “YES” 4, “ABSTAIN” 1, “NO” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 33 vote(s): with their party's majority 33, against it 0.
-With us or against us, on the 13 recorded vote(s) with a verdict: with us 12, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 14 recorded vote(s) with a verdict: with us 13, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

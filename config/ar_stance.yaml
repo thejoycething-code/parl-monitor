@@ -135,3 +135,307 @@ divisions:
     vote_kind: "final"
     reasoning: "Area 12 (prostitution and trafficking). Bill direction on file for sen-acta-2486 (CONFIRMED): passing it is WITH us -- Amends Argentina's Penal Code on the abduction and sale of minors, strengthening child protection and anti-trafficking law that CitizenGO supports. This vote is a vote on the whole text or the motion itself, so Afirmativo is with us."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
+
+  # --- drafted 2026-11-29 by tools/country_5ca.py (rules, no AI) ---
+  - key: "dip-vot-393"
+    status: needs_reading
+    title: ": Derecho a la Identidad de Género."
+    "on": "Derecho a la Identidad de Género."
+    dated: "2011-11-30"
+    chamber: "diputados"
+    areas: [5]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 166, Negativo 17, Abstain 5"
+    lobbies: "Afirmativo: Frente para la Victoria - PJ 49, Unión Cívica Radical 29, Coalición Cívica 18, Peronismo Federal 12, Partido Bloquista de San Juan 8, Partido Socialista 6, GEN 5, Unidad Popular 5, Unidos por una Nueva Argentina 4, Movimiento Popular Neuquino 3, Movimiento Proyecto Sur 3, Nucleo Unidad Peronista 2, De la Concertación 2, Peronista 2, Córdoba Federal 2, Partido Justicialista La Pampa 2, Partido de la Concertación - FORJA 1, Democracia Igualitaria y Participativa 1, Frente de Todos 1, Bloque Social Patagónico 1, Libres del Sur 1, Frente Cívico por Santiago 1, Peronismo Jujeño 1, Conse"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording (': Derecho a la Identidad de Género.'): read the question put, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "dip-vot-394"
+    status: needs_reading
+    title: ": Derecho a la Identidad de Género."
+    "on": "Derecho a la Identidad de Género."
+    dated: "2011-11-30"
+    chamber: "diputados"
+    areas: [5]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 116, Negativo 50, Abstain 9"
+    lobbies: "Afirmativo: Frente para la Victoria - PJ 35, Unión Cívica Radical 23, Coalición Cívica 12, Partido Socialista 6, GEN 5, Unidos por una Nueva Argentina 4, Unidad Popular 4, Movimiento Popular Neuquino 3, Peronismo Federal 3, Movimiento Proyecto Sur 3, Nucleo Unidad Peronista 2, De la Concertación 2, Peronista 2, Partido Justicialista La Pampa 2, Partido de la Concertación - FORJA 1, Democracia Igualitaria y Participativa 1, Frente de Todos 1, Bloque Social Patagónico 1, Libres del Sur 1, Frente Cívico por Santiago 1, Renovador de Salta 1, Frente Peronista Federal 1, Partido Bloquista de San Jua"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording (': Derecho a la Identidad de Género.'): read the question put, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "dip-vot-395"
+    status: needs_reading
+    title: ": Derecho a la Identidad de Género."
+    "on": "Derecho a la Identidad de Género."
+    dated: "2011-11-30"
+    chamber: "diputados"
+    areas: [5]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 119, Negativo 39, Abstain 8"
+    lobbies: "Afirmativo: Frente para la Victoria - PJ 42, Unión Cívica Radical 16, Coalición Cívica 12, Peronismo Federal 7, Partido Socialista 6, Unidad Popular 5, Unidos por una Nueva Argentina 4, Movimiento Popular Neuquino 3, GEN 3, Partido Bloquista de San Juan 3, Nucleo Unidad Peronista 2, De la Concertación 2, Peronista 2, Movimiento Proyecto Sur 2, Partido Justicialista La Pampa 2, Partido de la Concertación - FORJA 1, Democracia Igualitaria y Participativa 1, Frente de Todos 1, Bloque Social Patagónico 1, Libres del Sur 1, Frente Cívico por Santiago 1, Frente Peronista Federal 1, Del Bicentenario"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording (': Derecho a la Identidad de Género.'): read the question put, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "dip-vot-397"
+    status: needs_reading
+    title: ": Ley 26.529 - derechos del paciente en su relación con los profesionales e instituciones de la salud-. Incorporación de la muerte digna. Dictamen de Mayoría."
+    "on": "Ley 26.529 - derechos del paciente en su relación con los profesionales e instituciones de la salud-. Incorporación de la muerte digna. Dictamen de Mayoría."
+    dated: "2011-12-01"
+    chamber: "diputados"
+    areas: [2]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 141, Negativo 6, Abstain 4"
+    lobbies: "Afirmativo: Frente para la Victoria - PJ 47, Unión Cívica Radical 19, Coalición Cívica 14, Peronismo Federal 10, Partido Bloquista de San Juan 8, Partido Socialista 6, GEN 5, Unidos por una Nueva Argentina 4, Unidad Popular 4, Peronista 3, Movimiento Popular Neuquino 3, Frente Cívico - Córdoba 3, Córdoba Federal 2, Partido Justicialista La Pampa 2, Democracia Igualitaria y Participativa 1, Frente de Todos 1, Bloque Social Patagónico 1, Frente Cívico por Santiago 1, Peronismo Jujeño 1, Renovador de Salta 1, Frente Peronista Federal 1, Movimiento Proyecto Sur 1, Partido Federal Fueguino 1, Demóc"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording (': Ley 26.529 - derechos del paciente en su relación con los profesionales e instituciones de la salud-. Incorporación de'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "dip-vot-398"
+    status: needs_reading
+    title: ": Fertilización Asistida. Incorporar al programa médico obligatorio la infertilidad como enfermedad y su tratamiento."
+    "on": "Fertilización Asistida. Incorporar al programa médico obligatorio la infertilidad como enfermedad y su tratamiento."
+    dated: "2011-12-01"
+    chamber: "diputados"
+    areas: [10]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 149, Negativo 4, Abstain 4"
+    lobbies: "Afirmativo: Frente para la Victoria - PJ 45, Unión Cívica Radical 23, Coalición Cívica 16, Peronismo Federal 14, Partido Bloquista de San Juan 6, Unidad Popular 5, Partido Socialista 5, Unidos por una Nueva Argentina 4, GEN 4, Peronista 3, Movimiento Popular Neuquino 3, Frente Cívico - Córdoba 3, Frente Cívico por Santiago 2, Del Bicentenario 2, Movimiento Proyecto Sur 2, Córdoba Federal 2, Frente de Todos 1, De la Concertación 1, Peronismo Jujeño 1, Consenso Federal 1, Renovador de Salta 1, Frente Peronista Federal 1, Partido Federal Fueguino 1, Demócrata Progresista 1, Salta Somos Todos 1, P"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording (': Fertilización Asistida. Incorporar al programa médico obligatorio la infertilidad como enfermedad y su tratamiento.'): read the question put, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "dip-acta-353"
+    status: needs_reading
+    title: ": Reproducción Médicamente Asistida. Garantizar el acceso integral a los tratamientos médico asistenciales. Dictamen de Mayoría. Las Diputadas PERIE, Julia; SEGARRA, Adela y BRAWER, Mara expresan su voto por la AFIRMATIVA a viva voz."
+    "on": "Reproducción Médicamente Asistida. Garantizar el acceso integral a los tratamientos médico asistenciales. Dictamen de Mayoría. Las Diputadas PERIE, Julia; SEGARRA, Adela y BRAWER, Mara expresan su vot"
+    dated: "2012-06-27"
+    chamber: "diputados"
+    areas: [10]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 167, Abstain 7"
+    lobbies: "Afirmativo: ? 167. Abstain: ? 7"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording (': Reproducción Médicamente Asistida. Garantizar el acceso integral a los tratamientos médico asistenciales. Dictamen de '): read the question put, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "dip-acta-357"
+    status: needs_reading
+    title: ": Régimen de Contrato de Trabajo. Modificación sobre prohibición y libertad de expresión."
+    "on": "Régimen de Contrato de Trabajo. Modificación sobre prohibición y libertad de expresión."
+    dated: "2012-06-27"
+    chamber: "diputados"
+    areas: [7]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 143, Negativo 8, Abstain 2"
+    lobbies: "Afirmativo: ? 143. Negativo: ? 8. Abstain: ? 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording (': Régimen de Contrato de Trabajo. Modificación sobre prohibición y libertad de expresión.'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "dip-acta-319"
+    status: needs_reading
+    title: ": Medidas informativas y preventivas sobre la prohibición y las consecuencias de la explotación sexual de niños, niñas y adolescentes y la trata de personas en el territorio de la República Argentina."
+    "on": "Medidas informativas y preventivas sobre la prohibición y las consecuencias de la explotación sexual de niños, niñas y adolescentes y la trata de personas en el territorio de la República Argentina."
+    dated: "2012-11-14"
+    chamber: "diputados"
+    areas: [12]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 196, Abstain 3"
+    lobbies: "Afirmativo: ? 196. Abstain: ? 3"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording (': Medidas informativas y preventivas sobre la prohibición y las consecuencias de la explotación sexual de niños, niñas y'): read the question put, then write yea/nay."
+    reasoning: "Area 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "dip-acta-284"
+    status: needs_reading
+    title: ": Donación de órganos y material anatómico para trasplante: educación para su promoción."
+    "on": "Donación de órganos y material anatómico para trasplante: educación para su promoción."
+    dated: "2013-03-13"
+    chamber: "diputados"
+    areas: [13]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 169"
+    lobbies: "Afirmativo: ? 169"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording (': Donación de órganos y material anatómico para trasplante: educación para su promoción.'): read the question put, then write yea/nay."
+    reasoning: "Area 13 (organ donation). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "dip-acta-67"
+    status: needs_reading
+    title: ": Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asistida (TRHA) y la protección del Embrión no implantado."
+    "on": "Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asistida (TRHA) y la protección del Embrión no implantado."
+    dated: "2014-11-12"
+    chamber: "diputados"
+    areas: [10]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 204, Negativo 11, Abstain 6"
+    lobbies: "Afirmativo: ? 204. Negativo: ? 11. Abstain: ? 6"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording (': Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asistida (TRHA) '): read the question put, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "dip-acta-68"
+    status: needs_reading
+    title: ": Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asistida (TRHA) y la protección del Embrión no implantado."
+    "on": "Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asistida (TRHA) y la protección del Embrión no implantado."
+    dated: "2014-11-12"
+    chamber: "diputados"
+    areas: [10]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 183, Negativo 34, Abstain 8"
+    lobbies: "Afirmativo: ? 183. Negativo: ? 34. Abstain: ? 8"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording (': Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asistida (TRHA) '): read the question put, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "dip-acta-69"
+    status: needs_reading
+    title: ": Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asistida (TRHA) y la protección del Embrión no implantado."
+    "on": "Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asistida (TRHA) y la protección del Embrión no implantado."
+    dated: "2014-11-12"
+    chamber: "diputados"
+    areas: [10]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 149, Negativo 54, Abstain 19"
+    lobbies: "Afirmativo: ? 149. Negativo: ? 54. Abstain: ? 19"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording (': Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asistida (TRHA) '): read the question put, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "dip-acta-70"
+    status: needs_reading
+    title: ": Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asistida (TRHA) y la protección del Embrión no implantado."
+    "on": "Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asistida (TRHA) y la protección del Embrión no implantado."
+    dated: "2014-11-12"
+    chamber: "diputados"
+    areas: [10]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 176, Negativo 37, Abstain 8"
+    lobbies: "Afirmativo: ? 176. Negativo: ? 37. Abstain: ? 8"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording (': Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asistida (TRHA) '): read the question put, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "dip-acta-75"
+    status: needs_reading
+    title: ": Prohibición en cualquier medio de comunicación de todo aviso, publicación, publicidad y mensaje que fomente la oferta sexual y la trata de personas con fines de explotación sexual."
+    "on": "Prohibición en cualquier medio de comunicación de todo aviso, publicación, publicidad y mensaje que fomente la oferta sexual y la trata de personas con fines de explotación sexual."
+    dated: "2014-11-13"
+    chamber: "diputados"
+    areas: [12]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 122, Negativo 54, Abstain 21"
+    lobbies: "Afirmativo: ? 122. Negativo: ? 54. Abstain: ? 21"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording (': Prohibición en cualquier medio de comunicación de todo aviso, publicación, publicidad y mensaje que fomente la oferta '): read the question put, then write yea/nay."
+    reasoning: "Area 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "dip-acta-61"
+    status: needs_reading
+    title: ": Régimen de Contrato de Trabajo. Modificación sobre uso de lenguaje no sexista."
+    "on": "Régimen de Contrato de Trabajo. Modificación sobre uso de lenguaje no sexista."
+    dated: "2014-11-19"
+    chamber: "diputados"
+    areas: [5]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 186, Negativo 1"
+    lobbies: "Afirmativo: ? 186. Negativo: ? 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording (': Régimen de Contrato de Trabajo. Modificación sobre uso de lenguaje no sexista.'): read the question put, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "dip-vot-3308"
+    status: draft
+    title: ": Expediente 0149-S-2015 - Orden del Día 912. Votación en General. Código Civil y Comercial de la Nación. Modificación sobre privación de responsabilidad parental. Dictamen de Mayoría."
+    "on": "Expediente 0149-S-2015 - Orden del Día 912. Votación en General. Código Civil y Comercial de la Nación. Modificación sobre privación de responsabilidad parental. Dictamen de Mayoría."
+    dated: "2017-04-26"
+    chamber: "diputados"
+    areas: [6]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 203, Abstain 1"
+    lobbies: "Afirmativo: Frente para la Victoria - PJ 57, Unión PRO 33, Unión Cívica Radical 32, Federal Unidos por una Nueva Argentina 18, Justicialista 13, Peronismo para la Victoria 5, Unidos por una Nueva Argentina 5, Partido Socialista 4, Coalición Cívica 4, Compromiso Federal 3, Frente de la Concordia Misionero 3, Fte. Cívico y Social de Catamarca 2, Libres del Sur 2, Del Bicentenario 2, Juntos por Argentina 2, Trabajo y Dignidad 2, Fte. de Izquierda y de los Trabajadores 2, Avanzar San Luis 1, Partido Bloquista de San Juan 1, Unión por Entre Ríos 1, Proyecto Sur 1, Salta Somos Todos 1, Cultura, Educ"
+    vote_kind: "procedural"
+    placeable: false
+    reason: "Procedural (: Expediente 0149-S-2015 - Orden del Día 912. Votación en General. Código Civil y Comercial de la Nación. Modificación s): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground."
+    reasoning: "Area 6 (parental rights and education). The wording reads as procedure (the timetable or the handling)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "dip-vot-3678"
+    status: draft
+    title: ": Acuerdo entre la República Argentina y la República de Colombia para la prevención e investigación del delito de trata de personas y la asistencia y protección de sus víctimas, suscripto en la ciudad de Bogotá -República de Colombia- el 1"
+    "on": "Acuerdo entre la República Argentina y la República de Colombia para la prevención e investigación del delito de trata de personas y la asistencia y protección de sus víctimas, suscripto en la ciudad"
+    dated: "2017-11-08"
+    chamber: "diputados"
+    areas: [12]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 179, Negativo 1, Abstain 3"
+    lobbies: "Afirmativo: Unión Cívica Radical 34, Unión PRO 34, Frente para la Victoria - PJ 32, Federal Unidos por una Nueva Argentina 19, Justicialista 12, Unidos por una Nueva Argentina 6, Coalición Cívica 5, Frente Cívico por Santiago 4, Peronismo para la Victoria 4, Juntos por Argentina 3, Compromiso Federal 3, Libres del Sur 3, Partido Socialista 3, Fte. Cívico y Social de Catamarca 2, Del Bicentenario 2, Frente de la Concordia Misionero 2, BG Juan B. Bustos 2, GEN 1, Partido Bloquista de San Juan 1, Unión por Entre Ríos 1, Proyecto Sur 1, Salta Somos Todos 1, Libertad, Valores y Cambios 1, Frente No"
+    vote_kind: "procedural"
+    placeable: false
+    reason: "Procedural (: Acuerdo entre la República Argentina y la República de Colombia para la prevención e investigación del delito de trata): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground."
+    reasoning: "Area 12 (prostitution and trafficking). The wording reads as procedure (the timetable or the handling)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "dip-vot-3805"
+    status: draft
+    title: ": Interrupción voluntaria del embarazo. Régimen. Dictamen de Mayoría. Expediente 230-D-2018 y otros. Orden del Día 155."
+    "on": "Interrupción voluntaria del embarazo. Régimen. Dictamen de Mayoría. Expediente 230-D-2018 y otros. Orden del Día 155."
+    dated: "2018-06-14"
+    chamber: "diputados"
+    areas: [1]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 125, Negativo 120, Abstain 1"
+    lobbies: "Afirmativo: Frente para la Victoria - PJ 52, Unión Cívica Radical 24, PRO 16, Federal Unidos por una Nueva Argentina 8, Justicialista 7, Peronismo para la Victoria 4, Evolución Radical 3, PTS - Frente de Izquierda 2, Frente de la Concordia Misionero 2, Frente Cívico por Santiago 1, Libres del Sur 1, Primero Argentina 1, Fte. de Izquierda y de los Trabajadores 1, Coalición Cívica 1, Nuevo Espacio Santafesino 1, Justicialista por Tucumán 1. Negativo: PRO 35, Unión Cívica Radical 16, Federal Unidos por una Nueva Argentina 10, Coalición Cívica 9, Frente para la Victoria - PJ 9, Justicialista 9, Un"
+    vote_kind: "procedural"
+    placeable: false
+    reason: "Procedural (: Interrupción voluntaria del embarazo. Régimen. Dictamen de Mayoría. Expediente 230-D-2018 y otros. Orden del Día 155.): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground."
+    reasoning: "Area 1 (abortion). The wording reads as procedure (the timetable or the handling)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "dip-vot-3817"
+    status: needs_reading
+    title: ": Expediente 039-S-2018 - Votación en General y Particular. - Modificación de la ley 24193 - Trasplantes de órganos y materiales anatómicos -, respecto de la obtención y preservación de las células madre y las funciones del INCUCAI."
+    "on": "Expediente 039-S-2018 - Votación en General y Particular. - Modificación de la ley 24193 - Trasplantes de órganos y materiales anatómicos -, respecto de la obtención y preservación de las células madr"
+    dated: "2018-07-04"
+    chamber: "diputados"
+    areas: [10, 13]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 197"
+    lobbies: "Afirmativo: Frente para la Victoria - PJ 47, PRO 46, Unión Cívica Radical 36, Federal Unidos por una Nueva Argentina 15, Justicialista 13, Coalición Cívica 7, Frente de la Concordia Misionero 4, Unidad Justicialista 3, Córdoba Federal 3, Peronismo para la Victoria 2, Frente Cívico por Santiago 2, Evolución Radical 2, PTS - Frente de Izquierda 2, Justicialista por Tucumán 2, Elijo Catamarca 2, Libres del Sur 1, Somos Mendoza 1, Concertación FORJA 1, Somos San Juan 1, Todos Juntos por San Juan 1, Partido por la Justicia Social 1, Frente Progresista Cívico y Social 1, Fte. de Izquierda y de los T"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for dip/39-S-2018: CitizenGO's position on 'Expediente 039-S-2018 - Votación en General y Particular. - Modificación de la ley 24193 - Trasplantes de órganos y materiales anatómicos -,' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 10 (surrogacy and embryology), 13 (organ donation). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "dip-acta-4040"
+    status: needs_reading
+    title: ": Exp. 84-S-20. Programa Nacional de concientización del Grooming o ciberacoso contra niños, niñas y adolescentes."
+    "on": "Exp. 84-S-20. Programa Nacional de concientización del Grooming o ciberacoso contra niños, niñas y adolescentes."
+    dated: "2020-11-12"
+    chamber: "diputados"
+    areas: [6, 7, 12]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 222"
+    lobbies: "Afirmativo: ? 222"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording (': Exp. 84-S-20. Programa Nacional de concientización del Grooming o ciberacoso contra niños, niñas y adolescentes.'): read the question put, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 7 (free speech and civil liberties), 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"

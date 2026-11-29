@@ -158,10 +158,9 @@ def externalise(site_dir, dirs=SHARED_DIRS, at_least=SHARED_MIN, keep_inline=Non
     (git's tracked pages; None: share only the pages under dirs)."""
     pages = _pages(site_dir, dirs, keep_inline)
     seen = {}
-    for path in pages:
-        with open(path, encoding="utf-8") as handle:
-            for h in {_digest(m.group(2)) for m in _BLOCK.finditer(handle.read()) if len(m.group(2)) >= SHARED_BYTES}:
-                seen[h] = seen.get(h, 0) + 1
+    for path in pages:                  # the kept copy (_read): 29 November 2026, every page was read from disk again here
+        for h in {_digest(m.group(2)) for m in _BLOCK.finditer(_read(path)) if len(m.group(2)) >= SHARED_BYTES}:
+            seen[h] = seen.get(h, 0) + 1
     shared = {h for h, n in seen.items() if n >= at_least}
     if not shared:
         return 0, 0
@@ -228,8 +227,7 @@ def share_nav(site_dir, keep_inline, at_least=5):
     from src import home_page
     pages, seen = _pages(site_dir, keep_inline=keep_inline), {}
     for path in pages:
-        with open(path, encoding="utf-8") as handle:
-            m = home_page._NAV.search(handle.read())
+        m = home_page._NAV.search(_read(path))
         if m:
             seen[_digest(m.group(0))] = seen.get(_digest(m.group(0)), 0) + 1
     shared = {h for h, n in seen.items() if n >= at_least}

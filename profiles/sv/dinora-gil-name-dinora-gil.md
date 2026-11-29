@@ -5,11 +5,11 @@ El Salvador. From the parliamentary monitor's store; positions are as the record
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
 
-## Votes on our ground (8)
+## Votes on our ground (9)
 
-Recorded positions (8): “SI” 8.
-By area (every vote): assisted dying: “SI” 2; sex-based rights: “SI” 1; free speech and civil liberties: “SI” 4; religious freedom: “SI” 1; marriage and family: “SI” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
+Recorded positions (9): “SI” 9.
+By area (every vote): assisted dying: “SI” 2; sex-based rights: “SI” 2; free speech and civil liberties: “SI” 4; religious freedom: “SI” 1; marriage and family: “SI” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 9 vote(s): with their party's majority 9, against it 0.
 
 Every vote:
 
@@ -22,6 +22,7 @@ Every vote:
 | 26 Aug 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/B729159B-6CAE-4E42-B7F7-AED2853433FE.pdf) | free speech and civil liberties, tier 2 |
 | 10 Sep 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 2A FS: Solicitud de la diputada Marcela Villatoro, en el sentido se emita pronunciamiento público, por conmemorarse el 10 de septiemb…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/A00CEFB6-952E-4F43-87EE-7B8DF3DF9DA1.pdf) | assisted dying, tier 2 |
 | 10 Sep 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 2A DT: Solicitud de la diputada Marcela Villatoro, en el sentido se emita pronunciamiento público, por conmemorarse el 10 de septiemb…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/5DB318B3-FE47-470A-A6F9-75ECE44C9787.pdf) | assisted dying, tier 2 |
+| 23 Sep 2024 | SI | NUEVAS IDEAS (at the vote) | [COMISION DE LA NIÑEZ E INTEGRACION SOCIAL DICTAMEN #6 ACEPTANDO OBSERVACIONES: Aceptando Observaciones del presidente de la República al De…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/0A9EE925-2D24-402D-BA03-22610874D3D4.pdf) | sex-based rights, marriage and family, tier 2 |
 | 27 Aug 2024 | SI | NUEVAS IDEAS (at the vote) | [COMISION DE LA NIÑEZ E INTEGRACION SOCIAL DICTAMEN #1 FAVORABLE Ley del Registro del Estado Familiar: a la iniciativa del presidente de la…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/9F755376-1A4A-4BF3-BD3A-DDB40BF58924.pdf) | sex-based rights, marriage and family, tier 2 |
 
 ## Notes

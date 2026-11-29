@@ -22,378 +22,121 @@ th{color:#20242a;font-weight:500}
 .kind.agenda{background:#55B159} .kind.vote{background:#2f6fe0} .kind.end{background:#52575C}
 .kind.stage{background:#8a6d1f}
 small{color:#8a9097}
-</style><style>.side, .cgo-burger { --blue:#4285f4; --blue-d:#2F6FDB; --ink:#52575C; --head:#2B2F33; --bg:#F4F7FC; --card:#FFFFFF; --line:#EEF1F6;
-        --red:#DB544F; --green:#55B159; --green-d:#2E8B3A; --amber:#FFEBAD; --amber-d:#B07F00; --violet:#7B61C9; --side:#FFFFFF; }
-/* ---------- sidebar ---------- */
-.side { background:var(--side); border-right:1px solid #E3E8F0; position:sticky; top:0; height:100vh; overflow-y:auto; display:flex; flex-direction:column; }
-.logo { display:flex; align-items:center; gap:.55rem; padding:1.1rem 1.2rem .8rem; }
-a.logo { color:inherit; text-decoration:none; } a.logo:hover { text-decoration:none; opacity:.85; }
-.logo i { width:2rem; height:2rem; border-radius:9px; background:var(--blue); display:flex; align-items:center; justify-content:center; color:#fff; font-style:normal; font-weight:900; font-size:.95rem; }
-.logo b { font-weight:900; color:var(--head); font-size:1.02rem; line-height:1.1; } .logo small { display:block; font-weight:500; font-size:.72rem; color:var(--ink); opacity:.8; }
-.edition { margin:.2rem .9rem .8rem; position:relative; }
-.edition summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:.6rem; background:#EEF4FF; border:1px solid #D6E4FD; border-radius:12px; padding:.6rem .75rem; }
-.edition summary::-webkit-details-marker { display:none; }
-.edition summary .flag { font-size:1.35rem; line-height:1; }
-.edition summary b { display:block; color:var(--head); font-size:.92rem; } .edition summary small { font-size:.72rem; color:var(--green-d); font-weight:700; }
-.edition summary .car { margin-left:auto; color:var(--blue); font-size:.8rem; }
-.edition[open] summary { border-color:var(--blue); }
-.menu { position:absolute; left:0; right:0; top:calc(100% + .35rem); background:#fff; border:1px solid #E3E8F0; border-radius:12px; box-shadow:0 12px 30px #2B2F3326; z-index:30; padding:.5rem; max-height:26rem; overflow-y:auto; }
-.menu h6 { margin:.5rem .5rem .25rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
-.menu a { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:var(--head); font-size:.86rem; }
-.menu a:hover { background:#F4F7FC; text-decoration:none; }
-.menu a .st { margin-left:auto; font-size:.64rem; font-weight:700; border-radius:999px; padding:.05rem .45rem; }
-.st.live { background:#E6F4EA; color:var(--green-d); } .st.dev { background:#FFF6D6; color:var(--amber-d); } .st.plan { background:#EEF1F6; color:#8A9097; }
-.menu a.dim { color:#8A9097; }
-.menu a.cur { background:#EEF4FF; font-weight:700; } .menu a.cur::after { content:"\2713"; color:var(--blue); margin-left:.3rem; }
-.nav { padding:.2rem .7rem 1rem; }
-.nav h6 { margin:1rem .55rem .3rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
-.nav a { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; border-radius:10px; color:var(--head); font-size:.9rem; }
-.nav a:hover { background:#F4F7FC; text-decoration:none; }
-.nav a.on { background:var(--blue); color:#fff; font-weight:700; }
-.nav a .nic { width:1.4rem; text-align:center; font-size:.95rem; }
-.nav a .n { margin-left:auto; font-size:.7rem; font-weight:700; background:#EEF1F6; color:var(--ink); border-radius:999px; padding:0 .45rem; }
-.nav a.on .n { background:#ffffff33; color:#fff; }
-.nav a .soon { margin-left:auto; font-size:.6rem; font-weight:700; color:#8A9097; border:1px solid #E3E8F0; border-radius:999px; padding:0 .4rem; }
-.side .foot { margin-top:auto; padding:.8rem 1.2rem 1rem; font-size:.75rem; color:#8A9097; border-top:1px solid var(--line); }
-.side .foot a { display:inline !important; color:inherit !important; text-decoration:underline; text-underline-offset:2px; padding:0 !important; } .side .foot a:hover { color:#2F6FE0 !important; }
-
-
-.cgo-app { display:grid; grid-template-columns:17rem minmax(0,1fr); min-height:100vh; }
-/* A host page's own generic rules must not restyle the sidebar (the MP vote
-   page styles .logo as its old top-bar lockup). */
-.side { font:15px/1.5 Roboto, -apple-system, "Segoe UI", sans-serif; color:var(--ink); text-align:left; }
-.side .logo { font-size:15px; font-weight:400; letter-spacing:normal; text-transform:none; color:var(--head); }
-.side .logo b { text-transform:none; letter-spacing:normal; }
-.side a { text-decoration:none; }
-.cgo-main { min-width:0; }
-.cgo-burger { display:none; position:fixed; top:10px; left:10px; z-index:55; background:var(--blue); color:#fff;
-  border:0; border-radius:10px; width:40px; height:40px; font-size:1.2rem; cursor:pointer; box-shadow:0 4px 12px #0003; }
-.menu span.dim, .menu a.dim { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:#8A9097; font-size:.86rem; }
-.nav span.off { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; color:#8A9097; font-size:.9rem; }
-
-@media (max-width: 980px) {
-  .cgo-app { grid-template-columns:minmax(0,1fr) !important; }
-  .side { position:fixed; inset:0 auto 0 0; width:17rem; z-index:60; transform:translateX(-100%); transition:transform .2s; }
-  .side.open { transform:none; box-shadow:0 0 0 100vmax #0006; }
-  .cgo-burger { display:block !important; }
-  /* C1 phone pass (22 November 2026): the search bar (z-index 60) covered
-     the menu button and the open sidebar on every wrapped page. */
-  .side { z-index:80 !important; }
-  .cgo-burger { z-index:85 !important; box-shadow:none !important; }
-  .side.open ~ .cgo-burger { display:none !important; }
-}
-/* A page wrapped in the shell (tools/wrap_site.py): its own centred body
-   becomes a centred column beside the sidebar. */
-body[data-cgo] { max-width:none !important; margin:0 !important; padding:0 !important; }
-body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the sidebar carries the name now */
-.cgo-page { max-width:68rem; margin:0 auto; padding:1rem 1.5rem 3rem; }
-@media (max-width: 980px) { .cgo-page { padding:3.4rem 1rem 2rem; } }
-</style></head><body data-cgo><div class="cgo-app"><nav class="side" id="side" aria-label="Main">
-  <a class="logo" href="/" title="Home"><i>GO</i><span><b>Parliamentary Monitor</b><small>CitizenGO staff edition</small></span></a>
-  <details class="edition">
-    <summary><span class="flag">🇬🇧</span><span><b>United Kingdom</b><small>&#9679; Live edition</small></span><span class="car">&#9662;</span></summary>
-    <div class="menu"><h6>Full monitor</h6><a href="/" class="cur" aria-current="page">🇬🇧 United Kingdom <span class="st live">LIVE</span></a><a href="/eu/" class="">🇪🇺 European Union <span class="st live">LIVE</span></a><a href="/ie/" class="">🇮🇪 Ireland <span class="st live">LIVE</span></a><a href="/us/" class="">🇺🇸 United States <span class="st live">LIVE</span></a><a href="/au/" class="">🇦🇺 Australia <span class="st live">LIVE</span></a><a href="/ca/" class="">🇨🇦 Canada <span class="st live">LIVE</span></a><a href="/de/" class="">🇩🇪 Germany <span class="st live">LIVE</span></a><a href="/fr/" class="">🇫🇷 France <span class="st live">LIVE</span></a><a href="/es/" class="">🇪🇸 Spain <span class="st live">LIVE</span></a><a href="/it/" class="">🇮🇹 Italy <span class="st live">LIVE</span></a><a href="/pl/" class="">🇵🇱 Poland <span class="st live">LIVE</span></a><a href="/pt/" class="">🇵🇹 Portugal <span class="st live">LIVE</span></a><a href="/nl/" class="">🇳🇱 Netherlands <span class="st live">LIVE</span></a><a href="/be/" class="">🇧🇪 Belgium <span class="st live">LIVE</span></a><a href="/at/" class="">🇦🇹 Austria <span class="st live">LIVE</span></a><a href="/ch/" class="">🇨🇭 Switzerland <span class="st live">LIVE</span></a><a href="/hr/" class="">🇭🇷 Croatia <span class="st live">LIVE</span></a><a href="/hu/" class="">🇭🇺 Hungary <span class="st live">LIVE</span></a><a href="/sk/" class="">🇸🇰 Slovakia <span class="st live">LIVE</span></a><a href="/mx/" class="">🇲🇽 Mexico <span class="st live">LIVE</span></a><a href="/br/" class="">🇧🇷 Brazil <span class="st live">LIVE</span></a><a href="/ar/" class="">🇦🇷 Argentina <span class="st live">LIVE</span></a><a href="/latam/" class="">🌎 Rest of Latin America <span class="st live">LIVE</span></a><h6>Planned</h6><span class="dim">🇺🇳 United Nations <span class="st plan">PLANNED</span></span><span class="dim">🌍 Africa <span class="st plan">PLANNED</span></span></div>
-  </details>
-  <div class="nav">
-    <a href="/" class=""><span class="nic">◉</span>Home</a><a href="/today.html" class=""><span class="nic">☀</span>Today</a><a href="/tracker/#calendar" class=""><span class="nic">▦</span>Calendar</a>
-    <h6>Tools</h6><a href="/politicians.html" class=""><span class="nic">✓</span>Politician Profiles</a><a href="/constituencies.html" class=""><span class="nic">⌂</span>Constituencies &amp; Councils</a><a href="/elections.html" class=""><span class="nic">☑</span>Elections</a><a href="/5ca.html" class=""><span class="nic">◐</span>5CA</a><a href="/petitions.html" class=""><span class="nic">✎</span>Petitions</a><a href="/questions.html" class=""><span class="nic">?</span>Questions and answers</a><a href="/vote-briefs.html" class=""><span class="nic">⚑</span>Vote briefs</a><a href="/campaign-briefs.html" class=""><span class="nic">✪</span>Campaign briefs</a><a href="/debate-packs.html" class=""><span class="nic">✦</span>Debate packs</a><h6>Parliament &amp; Government</h6><a href="/bills.html" class=""><span class="nic">§</span>Bills</a><a href="/committees.html" class=""><span class="nic">▤</span>Committees</a><a href="/consultations.html" class=""><span class="nic">✉</span>Consultations</a><a href="/edms.html" class=""><span class="nic">✍</span>Early day motions</a><a href="/statements.html" class=""><span class="nic">❝</span>Statements &amp; publications</a><a href="/ministers.html" class=""><span class="nic">♔</span>Ministers &amp; departments</a><a href="/courts.html" class=""><span class="nic">⚖</span>Courts &amp; judgments</a><a href="/sittings.html" class=""><span class="nic">▥</span>Sitting calendar</a>
-  </div>
-  <script>
-(function(){
-  if (window.cgoCopy) return;
-  window.cgoCopy = function(text, btn){
-    function done(){ if (btn) { var t = btn.textContent; btn.textContent = 'Copied'; setTimeout(function(){ btn.textContent = t; }, 1400); } }
-    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback); else fallback();
-    function fallback(){ var a = document.createElement('textarea'); a.value = text; document.body.appendChild(a); a.select();
-      try { document.execCommand('copy'); done(); } catch (e) {} a.remove(); }
-  };
-  document.addEventListener('DOMContentLoaded', function(){
-    if (!/^\/(([a-z]{2})\/)?(bills|vote-briefs|campaign-briefs|debate-packs|politicians|constituencies|petitions)\/./.test(location.pathname)) return;
-    var h = document.querySelector('.cgo-main h1'); if (!h || h.querySelector('.cgo-copy')) return;
-    var b = document.createElement('button'); b.type = 'button'; b.className = 'cgo-copy'; b.textContent = 'Copy as a message';
-    b.style.cssText = 'margin-left:.6rem;vertical-align:middle;font:700 .74rem Roboto,sans-serif;border:1.5px solid #D6E4FD;background:#fff;color:#2F6FE0;border-radius:999px;padding:.3rem .7rem;cursor:pointer';
-    b.onclick = function(){ var t = h.cloneNode(true); var c = t.querySelector('.cgo-copy'); if (c) c.remove();
-      window.cgoCopy('*' + t.textContent.replace(/\s+/g, ' ').trim() + '*\n' + location.origin + location.pathname, b); };
-    h.appendChild(b);
-  });
-})();
-</script><div class="foot"><a href="/site-index.html">Index</a> · <a href="/coverage.html">Data health</a> · <a href="/jobs.html">Jobs</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div><script>window.PK_TODAY_CSS = "\n.pk-today { position:relative; z-index:21; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:1rem; align-items:center; background:#fff; border:2px solid #4285f4; border-radius:16px; padding:.9rem 1.1rem; margin:0 0 1rem; font-family:Roboto,-apple-system,sans-serif; box-shadow:0 1px 3px #2B2F3314; }\n.pk-today .k { display:flex; align-items:center; gap:.4rem; font:700 .7rem Roboto, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:#B80000; }\n.pk-today .k::before { content:\"\"; width:.5rem; height:.5rem; border-radius:50%; background:#B80000; }\n.pk-today b { display:block; font:900 1.15rem/1.25 Roboto, sans-serif; color:#20242a; margin:.2rem 0; }\n.pk-today small { color:#5F6670; font-size:.8rem; }\n.pk-today .pr { display:flex; flex-wrap:wrap; gap:.3rem; margin-top:.5rem; }\n.pk-today .pr span { font:700 .68rem/1 Roboto, sans-serif; padding:.32rem .5rem; border-radius:999px; background:#EEF1F6; color:#5F6670; }\n.pk-today .pr .ok { background:#DFF3E5; color:#1E6B34; } .pk-today .pr .to { background:#FFF3CD; color:#7A5B00; }\n.pk-today .bt { display:grid; gap:.4rem; }\n.pk-today .bt a { text-align:center; font:700 .82rem Roboto, sans-serif; border-radius:999px; padding:.6rem 1rem; text-decoration:none; white-space:nowrap; }\n.pk-today .b1 { background:#4285f4; color:#fff; } .pk-today .b2 { color:#4285f4; border:1.5px solid #4285f4; }\n@media (max-width: 640px) { .pk-today { grid-template-columns:1fr; } }\n";
-(function(){
-  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
-  function today(){ try { return new Date().toLocaleDateString('en-CA', {timeZone: 'Europe/London'}); } catch (e) { return new Date().toISOString().slice(0, 10); } }
-  window.pkToday = function(where, data){
-    function run(d){
-      if (!d) return;
-      var t = today(), ev = (d.events || []).filter(function(e){ return e.dates.indexOf(t) >= 0; }),
-          pk = (d.packs || []).filter(function(p){ return p.date === t; });
-      var n = pk.length || ev.length;
-      if (!n) return;
-      var link = document.querySelector('#side a[href="/debate-packs.html"]');
-      if (link && !link.querySelector('.tdy')) link.insertAdjacentHTML('beforeend', '<span class="tdy" style="margin-left:auto;font:700 .62rem/1 Roboto,sans-serif;background:#B80000;color:#fff;border-radius:999px;padding:.2rem .45rem">' + n + ' today</span>');
-      if (!where || document.getElementById('pk-today')) return;
-      var html;
-      if (pk.length) {
-        var p = pk[0];
-        html = '<div class="k">Key debate today &middot; ' + esc(p.place) + '</div><b>' + esc(p.title) + '</b><small>' + p.speakers + ' speakers &middot; pack ready</small>' +
-          '<div class="pr"><span class="ok">&#10003; Round-up</span><span class="ok">' + p.yes + ' onside</span>' +
-          (p.parts.indexOf('Quotes') >= 0 ? '<span class="ok">&#10003; Quotes</span>' : '<span>Quotes to come</span>') +
-          (p.parts.indexOf('Videos') >= 0 ? '<span class="ok">&#10003; Clips</span>' : '<span>Clips to come</span>') + '</div>';
-        html = '<div>' + html + '</div><div class="bt"><a class="b1" href="/debate-packs/' + esc(p.slug) + '.html">Open the pack</a><a class="b2" href="/debate-packs/' + esc(p.slug) + '.html#who">Who spoke</a></div>';
-      } else {
-        var e = ev[0];
-        html = '<div><div class="k">Key debate today &middot; ' + esc(e.where) + '</div><b>' + esc(e.title) + '</b><small>' + (e.lead ? 'Led by ' + esc(e.lead) + ' &middot; ' : '') + esc(e.areas.join(', ')) +
-          (ev.length > 1 ? ' &middot; +' + (ev.length - 1) + ' more today' : '') + '</small><div class="pr"><span>The pack is made the evening after the debate</span></div></div>' +
-          '<div class="bt"><a class="b1" href="/debate-packs/today.html">Follow it live</a><a class="b2" href="/debate-packs.html#coming">Prep sheet</a></div>';
-      }
-      if (!document.getElementById('pk-today-css')) { var st = document.createElement('style'); st.id = 'pk-today-css'; st.textContent = window.PK_TODAY_CSS || ''; document.head.appendChild(st); }
-      var box = document.createElement('div');
-      box.id = 'pk-today'; box.className = 'pk-today'; box.innerHTML = html;
-      // On This week the cards are pulled up over the blue header (.wrap has a
-      // negative top margin), so the box goes first inside .wrap, not after
-      // the header, or it lands on top of This week (21 October 2026).
-      if (where.classList && where.classList.contains('wrap')) where.insertBefore(box, where.firstChild);
-      else where.parentNode.insertBefore(box, where.nextSibling);
-    }
-    if (data) run(data); else fetch('/debate-today.json', {credentials: 'same-origin'}).then(function(r){ return r.ok ? r.json() : null; }).then(run).catch(function(){});
-  };
-})();
-(function(){ function go(){ pkToday(/^\/(index\.html|home\.html)?$/.test(location.pathname) ? document.querySelector('.hero ~ .wrap') : null); } if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go(); })();</script>
-</nav><button class="cgo-burger" aria-label="Menu" onclick="document.getElementById('side').classList.toggle('open')">&#9776;</button><div class="cgo-main"><!--gbar--><style>
-.gbar { position:relative; z-index:60; display:flex; align-items:center; gap:.8rem; padding:.55rem 2rem; background:#4285f4;
-  font-family:Roboto,-apple-system,"Segoe UI",sans-serif; }
-.gbar .gs { position:relative; flex:1; max-width:40rem; margin:0 auto; }
-.gbar .gs input { width:100%; border:0; border-radius:999px; padding:.5rem 1rem .5rem 2.2rem; font:inherit; font-size:.9rem; color:#2B2F33;
-  background:#fff; }
-.gbar .gs::before { content:"\2315"; position:absolute; left:.85rem; top:50%; transform:translateY(-52%); color:#8A9097; font-size:1rem; pointer-events:none; z-index:1; }
-.gbar .gs input:focus { outline:3px solid #ffffff80; }
-.gbar .home { flex:none; display:inline-flex; align-items:center; gap:.35rem; color:#fff; text-decoration:none; font-size:.84rem; font-weight:700;
-  border:1px solid #ffffff73; background:#ffffff1f; border-radius:999px; padding:.38rem .9rem; }
-.gbar .home:hover { background:#ffffff38; text-decoration:none; }
-.gres { position:absolute; left:0; right:0; top:calc(100% + .4rem); background:#fff; border-radius:14px; box-shadow:0 16px 40px #2B2F3340;
-  max-height:70vh; overflow:auto; padding:.4rem; color:#52575C; text-align:left; }
-.gres h6 { margin:.5rem .6rem .2rem; font-size:.62rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; }
-.gres a { display:block; padding:.45rem .6rem; border-radius:9px; color:#2B2F33; text-decoration:none; }
-.gres a:hover, .gres a.on { background:#EEF4FF; text-decoration:none; }
-.gres a b { font-weight:500; } .gres a mark { background:#FFE58F; color:inherit; border-radius:2px; }
-.gres a small { display:block; font-size:.74rem; color:#8A9097; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-.gres .none { padding:.7rem; font-size:.86rem; color:#8A9097; }
-.gres .chips { display:flex; flex-wrap:wrap; gap:.3rem; padding:.3rem .4rem .45rem; border-bottom:1px solid #EEF1F6; margin-bottom:.2rem; }
-.gres .chips button { font:600 .72rem Roboto, sans-serif; border:1px solid #D6E4FD; background:#fff; color:#52575C; border-radius:999px; padding:.22rem .6rem; cursor:pointer; }
-.gres .chips button.on { background:#4285f4; border-color:#4285f4; color:#fff; }
-.gres .chips i { width:1px; background:#E4E8EE; margin:0 .15rem; }
-.gres .all { display:block; text-align:center; font-size:.8rem; font-weight:700; color:#4285f4; border-top:1px solid #EEF1F6; margin-top:.3rem; }
-@media (max-width: 980px) { .gbar { padding:.5rem .8rem .5rem 3.6rem; } .gbar .home span { display:none; } }</style><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/search.json" data-codes="eu ie us au ca de fr es it pl pt nl be at ch hr hu sk mx br ar latam un africa" placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script>(function () {
-  const box = document.getElementById('gq'), res = document.getElementById('gres');
-  if (!box) return;
-  const INDEX = box.dataset.index;
-  let rows = null, sel = -1;
-  const ORDER = ["MP", "Seat", "Council", "Peer", "Bill", "Issue", "Question", "Petition", "Event", "Statement", "Amendment", "Vote", "SI", "Consultation", "Evidence call", "Report", "Judgment", "EDM"];
-  const fold = s => (s || "").normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
-  const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-  const mark = (s, ws) => { let o = esc(s); ws.forEach(w => { if (w.length > 1) o = o.replace(new RegExp("(" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig"), "<mark>$1</mark>"); }); return o; };
-  const load = () => rows ? Promise.resolve(rows) : fetch(INDEX).then(r => r.json()).then(d => { rows = d.map(x => Object.assign(x, {f: fold(x.t + " " + x.s + " " + x.k + " " + (x.x || ""))})); return rows; });
-  // A postcode (S1, 25 October 2026): the seat from postcodes.io (ONS data), then
-  // its MP and seat page from the index, and the Holyrood seat in Scotland.
-  const PC = /^[A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2}$/i;
-  // A postcode district on its own (BB1) or half-typed (BB1 7): the seats it covers.
-  const OUT = /^([A-Z]{1,2}\d[A-Z\d]?)(\s+\d[A-Z]?)?$/i;
-  let pcGo = false;
-  function district(q) {
-    Promise.all([load(), fetch('https://api.postcodes.io/outcodes/' + encodeURIComponent(q.match(OUT)[1])).then(r => r.json())]).then(([all, j]) => {
-      const r = j && j.result;
-      if (!r) { res.innerHTML = '<div class="none">No postcode district “' + esc(q.toUpperCase()) + '”.</div>'; res.hidden = false; return; }
-      let n = 0;
-      res.innerHTML = '<h6>Seats in ' + esc(r.outcode) + '</h6>' + (r.parliamentary_constituency || []).map(seat => {
-        const page = all.find(x => x.k === 'Seat' && fold(x.t) === fold(seat));
-        return page ? '<a href="' + esc(page.u) + '" data-n="' + (n++) + '"><b>' + esc(seat) + '</b><small>Constituency page</small></a>' : '';
-      }).join('');
-      res.hidden = false;
-    }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; });
-  }
-  function postcode(q) {
-    res.innerHTML = '<div class="none">Looking up ' + esc(q.toUpperCase()) + '…</div>'; res.hidden = false;
-    Promise.all([load(), fetch('https://api.postcodes.io/postcodes/' + encodeURIComponent(q)).then(r => r.json())]).then(([all, j]) => {
-      const r = j && j.result;
-      if (!r) { res.innerHTML = '<div class="none">No seat found for “' + esc(q) + '”.</div>'; res.hidden = false; pcGo = false; return; }
-      const seat = r.parliamentary_constituency_2024 || r.parliamentary_constituency || '';
-      const page = all.find(x => x.k === 'Seat' && fold(x.t) === fold(seat)), mp = all.find(x => x.k === 'MP' && fold(x.s).endsWith(fold(seat)));
-      let h = '<h6>' + esc(seat || 'Your seat') + '</h6>';
-      if (mp) h += '<a href="' + esc(mp.u) + '" data-n="0"><b>' + esc(mp.t) + '</b><small>MP · ' + esc(mp.s) + '</small></a>';
-      if (page) h += '<a href="' + esc(page.u) + '" data-n="1"><b>' + esc(page.t) + '</b><small>Constituency page</small></a>';
-      if (r.scottish_parliamentary_constituency) h += '<a href="/politicians.html#msps" data-n="2"><b>MSPs for ' + esc(r.scottish_parliamentary_constituency) + '</b><small>Holyrood constituency and region</small></a>';
-      if (r.country === 'Northern Ireland' && page) h += '<a href="' + esc(page.u) + '" data-n="3"><b>MLAs for ' + esc(seat) + '</b><small>NI Assembly, listed on the seat page</small></a>';
-      if (r.country === 'Wales') h += '<a href="/politicians.html#ms" data-n="4"><b>Senedd members</b><small>Senedd constituency for this area</small></a>';
-      res.innerHTML = h; res.hidden = false;
-      if (pcGo && page) location.href = page.u;      // Enter pressed before the lookup came back: go to the seat
-      pcGo = false;
-    }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; pcGo = false; });
-  }
-  // C3 (22 November 2026): chips for type, date and country over the grouped
-  // results. Type narrows to one group (and shows up to 30 of it); date reads
-  // a row's "d" (the item's own date, where the index has one); "All
-  // countries" adds every country edition's own index to this one.
-  let fType = '', fDate = '', fAll = false, others = null;
-  const CODES = (box.dataset.codes || '').split(' ').filter(Boolean);
-  const loadAll = () => others ? Promise.resolve(others) : Promise.all(CODES.map(c => fetch('/' + c + '/search.json').then(r => r.ok ? r.json() : []).then(d => d.map(x => Object.assign(x, {c: c, f: fold(x.t + " " + x.s + " " + x.k + " " + (x.x || "") + " " + c)}))).catch(() => []))).then(ls => (others = [].concat(...ls)));
-  const since = d => { const t = new Date(); t.setDate(t.getDate() - d); return t.toISOString().slice(0, 10); };
-  function chips(kinds) {
-    const b = (attr, v, label, on) => '<button type="button" data-' + attr + '="' + esc(v) + '" class="' + (on ? 'on' : '') + '">' + esc(label) + '</button>';
-    return '<div class="chips">' + b('type', '', 'All', !fType) + kinds.map(k => b('type', k, k + (k.endsWith('s') ? '' : 's'), fType === k)).join('') +
-      '<i></i>' + b('date', '', 'Any time', !fDate) + b('date', '31', 'Past month', fDate === '31') + b('date', '366', 'Past year', fDate === '366') +
-      (CODES.length ? '<i></i>' + b('all', '', 'This edition', !fAll) + b('all', '1', 'All countries', fAll) : '') + '</div>';
-  }
-  res.addEventListener('mousedown', e => { const c = e.target.closest('.chips button'); if (!c) return; e.preventDefault();
-    if ('type' in c.dataset) fType = c.dataset.type; else if ('date' in c.dataset) fDate = c.dataset.date; else fAll = !!c.dataset.all;
-    run(); box.focus(); });
-  function run() {
-    const q = box.value.trim(), ws = fold(q).split(/\s+/).filter(Boolean);
-    if (!ws.length) { res.hidden = true; return; }
-    if (PC.test(q)) { postcode(q); return; }
-    if (OUT.test(q) && /\d/.test(q) && !/^\d/.test(q)) { district(q); return; }
-    Promise.all([load(), fAll ? loadAll() : Promise.resolve([])]).then(([own, more]) => {
-      const all = own.concat(more);
-      const matched = all.filter(x => ws.every(w => x.f.includes(w)));
-      const kinds = ORDER.filter(k => matched.some(x => x.k === k)).concat([...new Set(matched.map(x => x.k))].filter(k => ORDER.indexOf(k) < 0));
-      const cut = fDate ? since(+fDate) : '';
-      const hits = matched.filter(x => (!fType || x.k === fType) && (!cut || (x.d && x.d >= cut)))
-        .sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(ws[0]) - fold(a.t).startsWith(ws[0])) || ((b.d || '') > (a.d || '') ? 1 : -1));
-      const g = {}; hits.slice(0, fType ? 60 : 40).forEach(x => (g[x.k] = g[x.k] || []).push(x));
-      let n = 0; sel = -1;
-      const tag = x => x.c ? '<small>' + esc(x.c.toUpperCase()) + ' edition</small>' : '';
-      res.innerHTML = (matched.length ? chips(kinds) : '') + (hits.length ? Object.entries(g).map(([k, xs]) => '<h6>' + esc(k) + (k.endsWith("s") ? "" : "s") + '</h6>' +
-          xs.slice(0, fType ? 30 : 6).map(x => '<a href="' + esc(x.u) + '" data-n="' + (n++) + '"><b>' + mark(x.t, ws) + '</b><small>' + mark(x.s, ws) + (x.d ? ' · ' + esc(x.d) : '') + '</small>' + tag(x) + '</a>').join("")).join("")
-        : '<div class="none">Nothing matches “' + esc(q) + '”' + (fType || fDate ? ' with these filters' : '') + '.</div>');
-      res.hidden = false;
-    }).catch(() => { res.innerHTML = '<div class="none">Search is unavailable right now.</div>'; res.hidden = false; });
-  }
-  box.addEventListener('input', run);
-  box.addEventListener('focus', () => { load(); if (box.value.trim()) run(); });
-  box.addEventListener('keydown', e => {
-    const ls = [...res.querySelectorAll('a[data-n]')];
-    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); sel = Math.max(0, Math.min(ls.length - 1, sel + (e.key === 'ArrowDown' ? 1 : -1)));
-      ls.forEach((a, i) => a.classList.toggle('on', i === sel)); if (ls[sel]) ls[sel].scrollIntoView({block: 'nearest'}); }
-    else if (e.key === 'Enter') { const a = ls[sel >= 0 ? sel : 0]; if (a && !/Looking up/.test(res.textContent)) location.href = a.href; else if (PC.test(box.value.trim())) pcGo = true; }
-    else if (e.key === 'Escape') { res.hidden = true; box.blur(); }
-  });
-  document.addEventListener('click', e => { if (!box.parentNode.contains(e.target)) res.hidden = true; });
-  document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement !== box && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); box.focus(); } });
-})();</script><!--/gbar--><div class="cgo-page">
+</style></head><body>
 <p><a href="/">Tracker</a> | <a href="/edition.html">Partner edition</a> | <a href="/votes-countries.html">Votes in other countries</a> | <a href="/bill-timelines.html">Bill timelines</a></p>
 
 <h1>Votes on our ground in other countries</h1>
-<p class="note">How parliamentarians in 27 countries voted on our issues, from the parliamentary monitor's store as read on 22 November 2026. Every position is the record's own word; titles are verbatim. <b>No page says which way a vote cut for CitizenGO</b>: each reading is a signed judgement, and until a named person confirms it the page says "awaiting sign-off". Party-group countries show member positions DERIVED from the group's vote (X5); where the record names no party, the party shown is as listed, not party at the vote (X6).</p>
+<p class="note">How parliamentarians in 27 countries voted on our issues, from the parliamentary monitor's store as read on 29 November 2026. Every position is the record's own word; titles are verbatim. <b>No page says which way a vote cut for CitizenGO</b>: each reading is a signed judgement, and until a named person confirms it the page says "awaiting sign-off". Party-group countries show member positions DERIVED from the group's vote (X5); where the record names no party, the party shown is as listed, not party at the vote (X6).</p>
 <table><tr><th>Country</th><th>Votes on our ground</th><th>Latest</th><th>Chambers</th><th>Members</th><th>Member positions</th><th>Readings</th></tr>
-<tr><td><a href="/ar-votes.html">Argentina</a></td><td>8</td><td>21 August 2025</td><td>Senado</td><td>100</td><td>recorded per member, party at the vote</td><td>2 confirmed, 0 awaiting sign-off</td></tr>
-<tr><td><a href="/au-votes.html">Australia</a></td><td>305</td><td>19 November 2026</td><td>House, Senate</td><td>538</td><td>recorded per member, party at the vote</td><td>9 confirmed, 0 awaiting sign-off</td></tr>
+<tr><td><a href="/ar-votes.html">Argentina</a></td><td>56</td><td>21 August 2025</td><td>Diputados, Senado</td><td>1089</td><td>recorded per member, party at the vote</td><td>2 confirmed, 20 awaiting sign-off</td></tr>
+<tr><td><a href="/au-votes.html">Australia</a></td><td>313</td><td>26 November 2026</td><td>House, Senate</td><td>538</td><td>recorded per member, party at the vote</td><td>9 confirmed, 0 awaiting sign-off</td></tr>
 <tr><td><a href="/at-votes.html">Austria</a></td><td>485 (300 latest listed), 8 watched</td><td>8 October 2026</td><td>Bundesrat, Nationalrat</td><td>242</td><td>group votes, member positions DERIVED (X5)</td><td>19 confirmed, 169 awaiting sign-off</td></tr>
-<tr><td><a href="/be-votes.html">Belgium</a></td><td>222, 4 watched</td><td>15 October 2026</td><td>Kamer</td><td>537</td><td>recorded per member, party as listed (X6)</td><td>3 confirmed, 1 awaiting sign-off</td></tr>
+<tr><td><a href="/be-votes.html">Belgium</a></td><td>223, 4 watched</td><td>19 November 2026</td><td>Kamer</td><td>537</td><td>recorded per member, party as listed (X6)</td><td>3 confirmed, 1 awaiting sign-off</td></tr>
 <tr><td><a href="/br-votes.html">Brazil</a></td><td>215, 34 watched</td><td>1 July 2026</td><td>Câmara, Senado</td><td>1840</td><td>recorded per member, party at the vote</td><td>6 confirmed, 38 awaiting sign-off</td></tr>
-<tr><td><a href="/ca-votes.html">Canada</a></td><td>159, 88 watched</td><td>16 November 2026</td><td>House of Commons, Senate</td><td>1185</td><td>recorded per member, party at the vote</td><td>89 confirmed, 0 awaiting sign-off</td></tr>
-<tr><td><a href="/cl-votes.html">Chile</a></td><td>368 (300 latest listed)</td><td>17 November 2026</td><td>Cámara, Senado</td><td>404</td><td>recorded per member, party at the vote</td><td>0 confirmed, 62 awaiting sign-off</td></tr>
+<tr><td><a href="/ca-votes.html">Canada</a></td><td>160, 88 watched</td><td>17 November 2026</td><td>House of Commons, Senate</td><td>1185</td><td>recorded per member, party at the vote</td><td>89 confirmed, 0 awaiting sign-off</td></tr>
+<tr><td><a href="/cl-votes.html">Chile</a></td><td>672 (300 latest listed), 48 watched</td><td>24 November 2026</td><td>Cámara, Senado</td><td>346</td><td>recorded per member, party at the vote</td><td>0 confirmed, 125 awaiting sign-off</td></tr>
 <tr><td><a href="/co-votes.html">Colombia</a></td><td>15, 3 watched</td><td>15 December 2025</td><td>Cámara, Senado</td><td>311</td><td>recorded per member, party as listed (X6)</td><td>0 confirmed, 5 awaiting sign-off</td></tr>
 <tr><td><a href="/hr-votes.html">Croatia</a></td><td>95, 4 watched</td><td>25 September 2026</td><td>Sabor</td><td>658</td><td>recorded per member, party as listed (X6)</td><td>2 confirmed, 29 awaiting sign-off</td></tr>
-<tr><td><a href="/do-votes.html">Dominican Republic</a></td><td>307 (300 latest listed), 100 watched</td><td>3 November 2026</td><td>Cámara de Diputados, Senado</td><td>330</td><td>recorded per member, party at the vote</td><td>6 confirmed, 129 awaiting sign-off</td></tr>
+<tr><td><a href="/do-votes.html">Dominican Republic</a></td><td>522 (300 latest listed), 100 watched</td><td>3 November 2026</td><td>Cámara de Diputados, Senado</td><td>223</td><td>recorded per member, party at the vote</td><td>6 confirmed, 182 awaiting sign-off</td></tr>
 <tr><td><a href="/ec-votes.html">Ecuador</a></td><td>65</td><td>20 October 2026</td><td>asamblea</td><td>744</td><td>recorded per member, party as listed (X6)</td><td>0 confirmed, 65 awaiting sign-off</td></tr>
 <tr><td><a href="/sv-votes.html">El Salvador</a></td><td>68</td><td>21 October 2026</td><td>al</td><td>121</td><td>recorded per member, party at the vote</td><td>0 confirmed, 12 awaiting sign-off</td></tr>
 <tr><td><a href="/fr-votes.html">France</a></td><td>1962 (300 latest listed), 1085 watched</td><td>13 October 2026</td><td>Assemblée nationale, Sénat</td><td>931</td><td>recorded per member, party at the vote</td><td>980 confirmed, 324 awaiting sign-off</td></tr>
 <tr><td><a href="/de-votes.html">Germany</a></td><td>31</td><td>8 October 2026</td><td>Bundestag</td><td>630</td><td>recorded per member, party at the vote</td><td>15 confirmed, 7 awaiting sign-off</td></tr>
 <tr><td><a href="/gt-votes.html">Guatemala</a></td><td>40, 6 watched</td><td>25 August 2026</td><td>congreso</td><td>164</td><td>recorded per member, party as listed (X6)</td><td>1 confirmed, 5 awaiting sign-off</td></tr>
-<tr><td><a href="/hu-votes.html">Hungary</a></td><td>1450 (300 latest listed), 129 watched</td><td>3 November 2026</td><td>Országgyűlés</td><td>426</td><td>recorded per member, party at the vote</td><td>9 confirmed, 522 awaiting sign-off</td></tr>
-<tr><td><a href="/ie-votes.html">Ireland</a></td><td>185</td><td>21 October 2026</td><td>Dáil, Dáil committee, Seanad</td><td>568</td><td>recorded per member, party at the vote</td><td>12 confirmed, 0 awaiting sign-off</td></tr>
-<tr><td><a href="/it-votes.html">Italy</a></td><td>675 (300 latest listed), 128 watched</td><td>17 November 2026</td><td>Camera, Senato</td><td>614</td><td>recorded per member, party at the vote</td><td>161 confirmed, 87 awaiting sign-off</td></tr>
-<tr><td><a href="/mx-votes.html">Mexico</a></td><td>131</td><td>20 October 2026</td><td>Cámara de Diputados</td><td>3060</td><td>recorded per member, party at the vote</td><td>0 confirmed, 63 awaiting sign-off</td></tr>
-<tr><td><a href="/nl-votes.html">Netherlands</a></td><td>1459 (300 latest listed), 61 watched</td><td>17 November 2026</td><td>Tweede Kamer</td><td>244</td><td>group votes, member positions DERIVED (X5)</td><td>72 confirmed, 1319 awaiting sign-off</td></tr>
-<tr><td><a href="/pl-votes.html">Poland</a></td><td>1527 (300 latest listed), 178 watched</td><td>19 November 2026</td><td>Sejm</td><td>465</td><td>recorded per member, party at the vote</td><td>112 confirmed, 155 awaiting sign-off</td></tr>
+<tr><td><a href="/hu-votes.html">Hungary</a></td><td>1569 (300 latest listed), 129 watched</td><td>24 November 2026</td><td>Országgyűlés</td><td>430</td><td>recorded per member, party at the vote</td><td>9 confirmed, 558 awaiting sign-off</td></tr>
+<tr><td><a href="/ie-votes.html">Ireland</a></td><td>188</td><td>21 October 2026</td><td>Dáil, Dáil committee, Seanad</td><td>568</td><td>recorded per member, party at the vote</td><td>12 confirmed, 0 awaiting sign-off</td></tr>
+<tr><td><a href="/it-votes.html">Italy</a></td><td>682 (300 latest listed), 128 watched</td><td>25 November 2026</td><td>Camera, Senato</td><td>615</td><td>recorded per member, party at the vote</td><td>161 confirmed, 94 awaiting sign-off</td></tr>
+<tr><td><a href="/mx-votes.html">Mexico</a></td><td>131</td><td>20 October 2026</td><td>Cámara de Diputados</td><td>3060</td><td>recorded per member, party at the vote</td><td>0 confirmed, 65 awaiting sign-off</td></tr>
+<tr><td><a href="/nl-votes.html">Netherlands</a></td><td>1460 (300 latest listed), 61 watched</td><td>24 November 2026</td><td>Tweede Kamer</td><td>245</td><td>group votes, member positions DERIVED (X5)</td><td>72 confirmed, 1322 awaiting sign-off</td></tr>
+<tr><td><a href="/pl-votes.html">Poland</a></td><td>1607 (300 latest listed), 178 watched</td><td>19 November 2026</td><td>Sejm</td><td>465</td><td>recorded per member, party at the vote</td><td>112 confirmed, 161 awaiting sign-off</td></tr>
 <tr><td><a href="/pt-votes.html">Portugal</a></td><td>791 (300 latest listed), 81 watched</td><td>16 October 2026</td><td>Assembleia da República</td><td>474</td><td>group votes, member positions DERIVED (X5)</td><td>44 confirmed, 96 awaiting sign-off</td></tr>
-<tr><td><a href="/sk-votes.html">Slovakia</a></td><td>1403 (300 latest listed), 12 watched</td><td>11 November 2026</td><td>Národná rada</td><td>161</td><td>recorded per member, party at the vote</td><td>16 confirmed, 144 awaiting sign-off</td></tr>
+<tr><td><a href="/sk-votes.html">Slovakia</a></td><td>1408 (300 latest listed), 13 watched</td><td>18 November 2026</td><td>Národná rada</td><td>161</td><td>recorded per member, party at the vote</td><td>16 confirmed, 145 awaiting sign-off</td></tr>
 <tr><td><a href="/es-votes.html">Spain</a></td><td>592 (300 latest listed), 1 watched</td><td>30 September 2026</td><td>Congreso</td><td>613</td><td>recorded per member, party at the vote</td><td>25 confirmed, 72 awaiting sign-off</td></tr>
 <tr><td><a href="/ch-votes.html">Switzerland</a></td><td>1255 (300 latest listed), 32 watched</td><td>1 October 2026</td><td>Nationalrat, Ständerat</td><td>266</td><td>recorded per member, party at the vote</td><td>21 confirmed, 147 awaiting sign-off</td></tr>
-<tr><td><a href="/us-votes.html">United States</a></td><td>216</td><td>15 September 2026</td><td>House, Senate</td><td>1193</td><td>recorded per member, party at the vote</td><td>44 confirmed, 0 awaiting sign-off</td></tr>
-<tr><td><a href="/eu-votes.html">the European Union</a></td><td>1153 (300 latest listed)</td><td>12 November 2026</td><td></td><td>715</td><td>recorded per member, party as listed (X6)</td><td>0 confirmed, 0 awaiting sign-off</td></tr>
+<tr><td><a href="/us-votes.html">United States</a></td><td>234</td><td>15 September 2026</td><td>House, Senate</td><td>1258</td><td>recorded per member, party at the vote</td><td>44 confirmed, 0 awaiting sign-off</td></tr>
+<tr><td><a href="/eu-votes.html">the European Union</a></td><td>1240 (300 latest listed)</td><td>26 November 2026</td><td></td><td>713</td><td>recorded per member, party as listed (X6)</td><td>0 confirmed, 0 awaiting sign-off</td></tr>
 </table>
 <h2>The latest votes, all countries (90 days)</h2>
 <table><tr><th>Date</th><th>Country</th><th>Vote</th><th>Tally</th><th>Result</th><th>Reading</th></tr>
-<tr><td>19 November 2026</td><td>Poland</td><td><a href="/pl-votes.html#v=pl-10-69-91"><i>poprawki nr 2-3, 12-14, 19, 23-24 i 29</i></a></td><td>Za 136, Przeciw 293, abstentions 2</td><td></td><td>awaiting sign-off</td></tr>
-<tr><td>19 November 2026</td><td>Poland</td><td><a href="/pl-votes.html#v=pl-10-69-24"><i>głosowanie nad całością projektu.</i></a></td><td>Za 408, Przeciw 0, abstentions 20</td><td></td><td>no reading drafted</td></tr>
-<tr><td>19 November 2026</td><td>Poland</td><td><a href="/pl-votes.html#v=pl-10-69-23"><i>poprawka 1</i></a></td><td>Za 411, Przeciw 18, abstentions 3</td><td></td><td>no reading drafted</td></tr>
-<tr><td>19 November 2026</td><td>Australia</td><td><a href="/au-votes.html#v=senate-2026-11-19-6"><i>Online Safety (Age-Restricted Social Media Platforms) Amendment Rules 2026; Order for the Production of Documents</i></a></td><td>Aye 33, No 21</td><td></td><td>no reading drafted</td></tr>
-<tr><td>17 November 2026</td><td>Netherlands</td><td><a href="/nl-votes.html#v=ek-20261117-36835-B"><i>Brief aan de Voorzitter van de Eerste Kamer met een concept-adviesaanvraag aan de Autoriteit Persoonsgegevens over wetsvoorstel Implementatiewet herziene Europ…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>17 November 2026</td><td>Netherlands</td><td><a href="/nl-votes.html#v=3ae429a9-be1f-46ee-bd3f-55d0070ed46d"><i>Motie van het lid Lammers over inzicht in hoeveel politiecapaciteit er wordt besteed aan de beoordeling en behandeling van aangiften wegens eenvoudige beledigi…</i></a></td><td>Voor 29, Tegen 121</td><td>Verworpen.</td><td>awaiting sign-off</td></tr>
-<tr><td>17 November 2026</td><td>Italy</td><td><a href="/it-votes.html#v=camera-vs19_747_051"><i>ODG 9/2830 E ABB/10 - Votazione Ordine del giorno 9/2830 E ABB/10</i></a></td><td>tally not in the store</td><td>Respinta</td><td>awaiting sign-off</td></tr>
-<tr><td>17 November 2026</td><td>Italy</td><td><a href="/it-votes.html#v=camera-vs19_747_046"><i>ODG 9/2830 E ABB/5 - Votazione Ordine del giorno 9/2830 E ABB/5</i></a></td><td>tally not in the store</td><td>Respinta</td><td>awaiting sign-off</td></tr>
-<tr><td>17 November 2026</td><td>Italy</td><td><a href="/it-votes.html#v=camera-vs19_747_019"><i>EM 1.1001 - Votazione</i></a></td><td>tally not in the store</td><td>Respinta</td><td>awaiting sign-off</td></tr>
-<tr><td>17 November 2026</td><td>Italy</td><td><a href="/it-votes.html#v=camera-vs19_747_003"><i>EM 1.2 - Votazione</i></a></td><td>tally not in the store</td><td>Respinta</td><td>awaiting sign-off</td></tr>
-<tr><td>17 November 2026</td><td>Italy</td><td><a href="/it-votes.html#v=camera-vs19_747_001"><i>PDL 2830 E ABB - EM 1.1002 - Votazione</i></a></td><td>tally not in the store</td><td>Respinta</td><td>awaiting sign-off</td></tr>
-<tr><td>17 November 2026</td><td>Chile</td><td><a href="/cl-votes.html#v=camara-91590"><i>Boletín N° 18623-07 Votación particular del numeral 4 del artículo único del proyecto, cuya votación separada ha sido solicitada por los diputados Marcos Ilaba…</i></a></td><td>Afirmativo 48, En contra 60, abstentions 33</td><td>Rechazado</td><td>no reading drafted</td></tr>
-<tr><td>17 November 2026</td><td>Chile</td><td><a href="/cl-votes.html#v=camara-91589"><i>Boletín N° 18623-07 Votación particular del numeral 2 del artículo único del proyecto, cuya votación separada ha sido solicitada por el diputado Marcos Barraza…</i></a></td><td>Afirmativo 95, En contra 46, abstentions 0</td><td>Aprobado</td><td>no reading drafted</td></tr>
-<tr><td>17 November 2026</td><td>Chile</td><td><a href="/cl-votes.html#v=camara-91588"><i>Boletín N° 18623-07 Votación particular de la letra a) del numeral 1 del artículo único del proyecto, cuya votación separada ha sido solicitada por el diputado…</i></a></td><td>Afirmativo 132, En contra 9, abstentions 0</td><td>Aprobado</td><td>no reading drafted</td></tr>
-<tr><td>17 November 2026</td><td>Chile</td><td><a href="/cl-votes.html#v=camara-91587"><i>Boletín N° 18623-07 Votación general</i></a></td><td>Afirmativo 113, En contra 27, abstentions 1</td><td>Aprobado</td><td>no reading drafted</td></tr>
-<tr><td>17 November 2026</td><td>Australia</td><td><a href="/au-votes.html#v=senate-2026-11-17-21"><i>Office of the eSafety Commissioner; Order for the Production of Documents</i></a></td><td>Aye 23, No 28</td><td></td><td>no reading drafted</td></tr>
-<tr><td>17 November 2026</td><td>Australia</td><td><a href="/au-votes.html#v=senate-2026-11-17-18"><i>Cybersafety; Order for the Production of Documents</i></a></td><td>Aye 24, No 28</td><td></td><td>no reading drafted</td></tr>
-<tr><td>17 November 2026</td><td>Australia</td><td><a href="/au-votes.html#v=senate-2026-11-17-12"><i>Construction Industry</i></a></td><td>Aye 23, No 28</td><td></td><td>no reading drafted</td></tr>
-<tr><td>16 November 2026</td><td>Canada</td><td><a href="/ca-votes.html#v=commons-45-1-191"><i>Time allocation for Bill C-41, An Act to amend the Criminal Code and An Act to amend the Criminal Code (medical assistance in dying) and to make related amendm…</i></a></td><td>Yea 163, Nay 149</td><td>Agreed To</td><td>no reading drafted</td></tr>
-<tr><td>13 November 2026</td><td>Chile</td><td><a href="/cl-votes.html#v=camara-91400"><i>Boletín N° 18702-05 de la diputada Schneider Emilia - Votación Separada Partida 27 MINISTERIO DE LA MUJER Y LA EQUIDAD DE GÉNERO Votación separada</i></a></td><td>Afirmativo 58, En contra 59, abstentions 0</td><td>Rechazado</td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200503"><i>Ukrainian children forcibly deported to Russia or living in Russian-occupied territories in Ukraine - RC-B10-0497/2026 - Proposition de résolution (ensemble du…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200502"><i>Ukrainian children forcibly deported to Russia or living in Russian-occupied territories in Ukraine - RC-B10-0497/2026 - Après le § 20 - Am 3</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200501"><i>Ukrainian children forcibly deported to Russia or living in Russian-occupied territories in Ukraine - RC-B10-0497/2026 - § 19/2: &quot;exprime sa plus vive préoccup…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200498"><i>Ukrainian children forcibly deported to Russia or living in Russian-occupied territories in Ukraine - RC-B10-0497/2026 - § 19 - Am 2</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200497"><i>Ukrainian children forcibly deported to Russia or living in Russian-occupied territories in Ukraine - RC-B10-0497/2026 - § 5</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200496"><i>Ukrainian children forcibly deported to Russia or living in Russian-occupied territories in Ukraine - RC-B10-0497/2026 - § 4</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200492"><i>Ukrainian children forcibly deported to Russia or living in Russian-occupied territories in Ukraine - RC-B10-0497/2026 - Après le § 2 - Am 1</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200491"><i>Ukrainian children forcibly deported to Russia or living in Russian-occupied territories in Ukraine - RC-B10-0497/2026 - § 2</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200490"><i>Ukrainian children forcibly deported to Russia or living in Russian-occupied territories in Ukraine - RC-B10-0497/2026 - § 1</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200477"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - Recital Z - Am 1D</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200475"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 113</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200474"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 107/2: the words ‘and foods associated with an increased risk of cancer’</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200473"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 107/1: the text without the words ‘and foods associated with an increased risk of can…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200471"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 36/3: ‘stresses that all food available on the EU market must fully comply with EU st…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200470"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 36/2: ‘further calls on the Commission to work on a clear, coherent and harmonised ap…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200469"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 36/1: ‘Welcomes the fact that the Safe Hearts Plan mentions an ongoing Commission stu…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200467"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 35/3: ‘to accelerate work on a mandatory and harmonised EU front of-pack nutritional…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200466"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 35/2: ‘on the Commission’</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200463"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 35 - Am 20</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200462"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 35 - Am 8D</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200461"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 34 - Am 19</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200460"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 32/2: ‘and to make use, in accordance with their national competences and already exi…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200459"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 32/1: ‘Underlines the fact that dietary behaviours are shaped, among others, by food…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200457"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 31/2: ‘calls for regulatory measures to avoid the advertising and sponsorship of alco…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200456"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 31/1: ‘Calls on the Commission to propose appropriate EU-level measures to reduce exp…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200454"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 30/2: the words ‘and to present a revised EU alcohol strategy, including a European z…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200451"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 30 - Am 7</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200450"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 29/4: ‘complemented’</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200449"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 29/3: ‘clearly visible’</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200448"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 29/2: ‘further calls on the Commission to present, without further delay, legislative…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200445"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 29 - Am 6</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200444"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 29 - Am 18</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200443"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 28/3: ‘but still regrets the limited progress made on the mandatory inclusion of the…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200442"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 28/2: ‘acknowledges the progress made on digital labelling by the alcoholic beverages…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200441"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 28/1: ‘Recalls the Commission’s intention, as set out in Europe’s Beating Cancer Plan…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200439"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 28 - Am 17</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200438"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 27/2: ‘stresses, too, that smoking cessation strategies and policies must be strictly…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200437"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 27/1: ‘Calls for all new tobacco and nicotine-based products to undergo pre-market he…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200435"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 27 - Am 5</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200434"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 26 - Am 16</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200433"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 25/2: ‘calls for revenues generated from tobacco and nicotine products to contribute,…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200432"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 25/1: ‘Reiterates its initial call for an increase and an upward convergence in minim…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200430"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 25 - Am 15</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200425"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 24/3: ‘and young people’</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200424"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 24/2: ‘and displayed at points of sale, leading to indirect marketing or increasing t…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200421"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 24 - Am 4</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200415"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 23/2: the words ‘underlines that such measures can include plain packaging requiremen…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200412"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 23 - Am 3</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200411"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 22/2: the words ‘and oral nicotine pouches,’</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200408"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 20/2: ‘stresses the need for clear, comprehensive and technology-neutral definitions…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200407"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 20/1: ‘Reaffirms the goal of creating a “Tobacco-Free Generation” by 2040; urges the…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200405"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 20 - Am 12</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200404"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 20 - Am 14</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200403"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 19 - Am 2</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200402"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 17/3: ‘stresses the need for targeted and evidence-based measures to close regulatory…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200401"><i>Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 17/2: ‘particularly’</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200369"><i>Union Civil Protection Mechanism and Union support for health emergency preparedness and response ***I - A10-0271/2026 - Leire Pajín, Aurelijus Veryga - Après…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200368"><i>Union Civil Protection Mechanism and Union support for health emergency preparedness and response ***I - A10-0271/2026 - Leire Pajín, Aurelijus Veryga - Après…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200367"><i>Union Civil Protection Mechanism and Union support for health emergency preparedness and response ***I - A10-0271/2026 - Leire Pajín, Aurelijus Veryga - Articl…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>12 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-12-DEC-200364"><i>Union Civil Protection Mechanism and Union support for health emergency preparedness and response ***I - A10-0271/2026 - Leire Pajín, Aurelijus Veryga - Articl…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>26 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-26-DEC-201496"><i>Case of Paata Burchuladze and political prisoners under the Georgian Dream Regime - B10-0516/2026 - Proposition de résolution (ensemble du texte)</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>26 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-26-DEC-201492"><i>Case of Paata Burchuladze and political prisoners under the Georgian Dream Regime - B10-0516/2026 - § 6 - Am 2</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>26 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-26-DEC-201491"><i>Case of Paata Burchuladze and political prisoners under the Georgian Dream Regime - B10-0516/2026 - § 1 - Am 1</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>26 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-26-DEC-201490"><i>Condemnation of pro-democracy activist and former lawmaker Au Kam San in Macao - B10-0521/2026 - Proposition de résolution (ensemble du texte)</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>26 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-26-DEC-201489"><i>Condemnation of pro-democracy activist and former lawmaker Au Kam San in Macao - B10-0521/2026 - § 4 - Am 2</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>26 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-26-DEC-201488"><i>Condemnation of pro-democracy activist and former lawmaker Au Kam San in Macao - B10-0521/2026 - § 3 - Am 1</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>26 November 2026</td><td>Australia</td><td><a href="/au-votes.html#v=senate-2026-11-26-4"><i>Environment and Communications References Committee; Reference</i></a></td><td>Aye 28, No 31</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201446"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201445"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Proposition de la Commission</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201444"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Après le considérant 37 - Am 120</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201436"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Considérant 34 - Am 82/2: the wor…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201435"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Considérant 34 - Am 82/1: the tex…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201432"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Après le considérant 7 - Am 131</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201431"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Après le considérant 3 - Am 119</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201430"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Après le considérant 2 - Am 118</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201424"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Annexe I - Am 80S= 102S= 113S=</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201423"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Après l&#x27;article 15a - Am 103</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201422"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Article 14, après le § 2 - Am 129</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201421"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Article 14, après le § 2 - Am 128</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201420"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Article 14, après le § 2 - Am 127</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201419"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Article 14, après le § 2 - Am 112</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201418"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Article 14, après le § 2 - Am 111</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201417"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Article 14, après le § 2 - Am 110</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201414"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Article 14, § 1, alinéa 2 - Am 75S</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201407"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Article 14 - Am 101S= 109S=</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201405"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Article 10, § 4 - Am 125</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201401"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Article 8, alinéa 1, point c - Am…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201400"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Article 8, alinéa 1, point b - Am…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201399"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Article 8, alinéa 1, point b - Am…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201397"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Article 8, alinéa 1, point a - Am…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201393"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Article 8, § 1 - Am 84/2: the wor…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201392"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Article 8, § 1 - Am 84/1: the tex…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201390"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Article 8, § 1 - Am 117</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201389"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Article 8 - Am 100S= 108S=</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201388"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Article 7, après le § 5 - Am 99</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201387"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Article 7, après le § 1 - Am 124</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201386"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Article 7, après le § 1 - Am 116</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201385"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Article 7, § 1, point d, après l&#x27;…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201383"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Article 6, après le § 1 - Am 40S</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201382"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Article 5, après le § 2 - Am 115</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201381"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Article 5, après le § 1 - Am 121</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201380"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Article 5, § 1 - Am 39</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201379"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Article 5, § 1 - Am 114</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201370"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Article 1, § 1/4: ‘and 92/43/EEC’</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201369"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Article 1, § 1/3: ‘2009/147/EC’</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201368"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Article 1, § 1/2: ‘2000/60/EC’</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201362"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Amendements de la commission comp…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201352"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Proposition de rejet - Am 90= 104=</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201163"><i>EU-Syria political relations - A10-0278/2026 - Nathalie Loiseau - Recital W - Am 8</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201162"><i>EU-Syria political relations - A10-0278/2026 - Nathalie Loiseau - Recital N - Am 16</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201160"><i>EU-Syria political relations - A10-0278/2026 - Nathalie Loiseau - After § 37 - Am 15</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201159"><i>EU-Syria political relations - A10-0278/2026 - Nathalie Loiseau - § 36 - Am 14</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201158"><i>EU-Syria political relations - A10-0278/2026 - Nathalie Loiseau - § 24 - Am 13</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201157"><i>EU-Syria political relations - A10-0278/2026 - Nathalie Loiseau - § 23 - Am 12</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201156"><i>EU-Syria political relations - A10-0278/2026 - Nathalie Loiseau - After § 22 - Am 11</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201155"><i>EU-Syria political relations - A10-0278/2026 - Nathalie Loiseau - § 22/2: the words ‘and voluntary’</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201152"><i>EU-Syria political relations - A10-0278/2026 - Nathalie Loiseau - § 10 - Am 10</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201151"><i>EU-Syria political relations - A10-0278/2026 - Nathalie Loiseau - After § 4 - Am 9</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201150"><i>EU-Syria political relations - A10-0278/2026 - Nathalie Loiseau - § 4 - Am 17</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201149"><i>EU-Syria political relations - A10-0278/2026 - Nathalie Loiseau - Alternative motion for a resolution - Am 1</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201142"><i>Towards an EU strategy to protect and strengthen the international justice system and its institutions, mechanisms and partners - A10-0281/2026 - Mounir Satour…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201141"><i>Placing on the market of genetically modified micro-organisms and the processing of organs ***I ***I - A10-0304/2026 - Marta Temido, Adam Jarubas - Après le co…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201140"><i>Placing on the market of genetically modified micro-organisms and the processing of organs ***I ***I - A10-0304/2026 - Marta Temido, Adam Jarubas - Après le co…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201139"><i>Placing on the market of genetically modified micro-organisms and the processing of organs ***I ***I - A10-0304/2026 - Marta Temido, Adam Jarubas - Après le co…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201138"><i>Placing on the market of genetically modified micro-organisms and the processing of organs ***I ***I - A10-0304/2026 - Marta Temido, Adam Jarubas - Article 1 -…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201137"><i>Placing on the market of genetically modified micro-organisms and the processing of organs ***I ***I - A10-0304/2026 - Marta Temido, Adam Jarubas - Article 1 -…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201136"><i>Placing on the market of genetically modified micro-organisms and the processing of organs ***I ***I - A10-0304/2026 - Marta Temido, Adam Jarubas - Article 1 -…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201135"><i>Placing on the market of genetically modified micro-organisms and the processing of organs ***I ***I - A10-0304/2026 - Marta Temido, Adam Jarubas - Article 1 -…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201134"><i>Placing on the market of genetically modified micro-organisms and the processing of organs ***I ***I - A10-0304/2026 - Marta Temido, Adam Jarubas - Article 1 -…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201133"><i>Placing on the market of genetically modified micro-organisms and the processing of organs ***I ***I - A10-0304/2026 - Marta Temido, Adam Jarubas - Article 1 -…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201132"><i>Placing on the market of genetically modified micro-organisms and the processing of organs ***I ***I - A10-0304/2026 - Marta Temido, Adam Jarubas - Article 1,…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201131"><i>Placing on the market of genetically modified micro-organisms and the processing of organs ***I ***I - A10-0304/2026 - Marta Temido, Adam Jarubas - Article 1 -…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201130"><i>Placing on the market of genetically modified micro-organisms and the processing of organs ***I ***I - A10-0304/2026 - Marta Temido, Adam Jarubas - Article 1 -…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201129"><i>Placing on the market of genetically modified micro-organisms and the processing of organs ***I ***I - A10-0304/2026 - Marta Temido, Adam Jarubas - Article 1 -…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201128"><i>Placing on the market of genetically modified micro-organisms and the processing of organs ***I ***I - A10-0304/2026 - Marta Temido, Adam Jarubas - Article 1 -…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201127"><i>Placing on the market of genetically modified micro-organisms and the processing of organs ***I ***I - A10-0304/2026 - Marta Temido, Adam Jarubas - Article 1 -…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201126"><i>Placing on the market of genetically modified micro-organisms and the processing of organs ***I ***I - A10-0304/2026 - Marta Temido, Adam Jarubas - Article 1 -…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201125"><i>Placing on the market of genetically modified micro-organisms and the processing of organs ***I ***I - A10-0304/2026 - Marta Temido, Adam Jarubas - Article 1 -…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201124"><i>Placing on the market of genetically modified micro-organisms and the processing of organs ***I ***I - A10-0304/2026 - Marta Temido, Adam Jarubas - Amendements…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201123"><i>Placing on the market of genetically modified micro-organisms and the processing of organs ***I ***I - A10-0304/2026 - Marta Temido, Adam Jarubas - Amendements…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
 </table>
-<p><small>Generated by tools/make_country_votes.py from the store each week; do not edit by hand.</small></p></div></div></div><script>
-document.addEventListener('click', e => { const d = document.querySelector('.edition'); if (d && d.open && !d.contains(e.target)) d.open = false; });
-</script></body></html>
+<p><small>Generated by tools/make_country_votes.py from the store each week; do not edit by hand.</small></p></body></html>

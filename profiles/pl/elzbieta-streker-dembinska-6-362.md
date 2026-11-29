@@ -1,0 +1,58 @@
+# Elżbieta Streker-Dembińska
+
+Poland, Sejm. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Poland members](index.md).
+
+- **Party:** SLD; latest seen in the member list
+- **Constituency or region:** Konin (37)
+- **Status:** not on the source's current list
+- **Source id:** `6/362`
+
+## Length of service
+
+- Not in the service source read (pl-sejm-terms, 15 November 2026: every Sejm term with a member list in the API (from term 3, 20 October 1997)): nothing is said about this member's service.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: LiD (first 5 November 2007, last 11 April 2008); Lewica (first 25 April 2008, last 24 September 2010); SLD (first 8 October 2010, last 16 September 2011).
+
+## Votes on our ground (338)
+
+Recorded positions (338): “YES” 136, “NO” 129, “ABSENT” 56, “ABSTAIN” 15, “VOTE\_VALID” 2.
+By area (every vote): abortion: “YES” 3; sex-based rights: “NO” 4, “YES” 4; parental rights and education: “YES” 83, “NO” 66, “ABSENT” 53, “ABSTAIN” 9, “VOTE\_VALID” 1; free speech and civil liberties: “NO” 42, “YES” 28, “ABSTAIN” 5, “ABSENT” 1, “VOTE\_VALID” 1; religious freedom: “NO” 4, “YES” 4, “ABSTAIN” 1; marriage and family: “YES” 7, “NO” 5; surrogacy and embryology: “YES” 3, “NO” 2; prostitution and trafficking: “YES” 3, “ABSENT” 2, “NO” 2; organ donation: “NO” 4, “YES” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 265 vote(s): with their party's majority 260, against it 5.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 16 Sep 2011 | YES | SLD (at the vote) | [głosowanie nad niezwłocznym przystąpieniem do drugiego czytania obywatelskiego projektu ustawy o zmianie ustawy o systemie oświaty i ustawy…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=100&NrGlosowania=5) | parental rights and education, tier 2 |
+| 31 Aug 2011 | YES | SLD (at the vote) | [głosowanie nad przyjęciem wniosku o odrzucenie w całości projektu ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkiego i…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=99&NrGlosowania=170) | abortion, tier 1 |
+| 31 Aug 2011 | NO | SLD (at the vote) | [głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o świadomym rodzicielstwie, zawartego w dru…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=99&NrGlosowania=169) | marriage and family, tier 2 |
+| 19 Aug 2011 | NO | SLD (at the vote) | [głosowanie nad odrzuceniem poprawek Senatu 10. i 13.; on: Pkt 50. porz. dzien. Sprawozdanie Komisji o stanowisku Senatu w sprawie ustawy o…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=98&NrGlosowania=264) | parental rights and education, tier 2 |
+| 19 Aug 2011 | NO | SLD (at the vote) | [głosowanie nad odrzuceniem poprawek 9. i 12.; on: Pkt 50. porz. dzien. Sprawozdanie Komisji o stanowisku Senatu w sprawie ustawy o zmianie…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=98&NrGlosowania=263) | parental rights and education, tier 2 |
+| 19 Aug 2011 | NO | SLD (at the vote) | [głosowanie nad odrzuceniem 6. poprawki Senatu; on: Pkt 50. porz. dzien. Sprawozdanie Komisji o stanowisku Senatu w sprawie ustawy o zmianie…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=98&NrGlosowania=262) | parental rights and education, tier 2 |
+| 19 Aug 2011 | NO | SLD (at the vote) | [głosowanie nad odrzuceniem 5. poprawki Senatu; on: Pkt 50. porz. dzien. Sprawozdanie Komisji o stanowisku Senatu w sprawie ustawy o zmianie…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=98&NrGlosowania=261) | parental rights and education, tier 2 |
+| 19 Aug 2011 | NO | SLD (at the vote) | [głosowanie nad odrzuceniem poprawek Senatu od 1. do 4., 7., 8. i 11.; on: Pkt 50. porz. dzien. Sprawozdanie Komisji o stanowisku Senatu w s…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=98&NrGlosowania=260) | parental rights and education, tier 2 |
+| 19 Aug 2011 | NO | SLD (at the vote) | [głosowanie nad odrzuceniem 2. poprawki; on: Pkt 45. porz. dzien. Sprawozdanie Komisji o stanowisku Senatu w sprawie ustawy o zmianie ustawy…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=98&NrGlosowania=251) | marriage and family, tier 2 |
+| 19 Aug 2011 | NO | SLD (at the vote) | [głosowanie nad odrzuceniem 1. poprawki; on: Pkt 45. porz. dzien. Sprawozdanie Komisji o stanowisku Senatu w sprawie ustawy o zmianie ustawy…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=98&NrGlosowania=250) | marriage and family, tier 2 |
+| 28 Jul 2011 | YES | SLD (at the vote) | [głosowanie nad przyjęciem w całości projektu ustawy o zmianie ustawy o systemie oświaty oraz o zmianie niektórych innych ustaw, w brzmieniu…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=97&NrGlosowania=78) | parental rights and education, tier 2 |
+| 28 Jul 2011 | YES | SLD (at the vote) | [głosowanie nad przyjęciem 4. poprawki; on: Pkt 24. porz. dzien. Sprawozdanie Komisji o projekcie ustawy o zmianie ustawy o systemie oświaty…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=97&NrGlosowania=77) | parental rights and education, tier 2 |
+| 28 Jul 2011 | YES | SLD (at the vote) | [głosowanie nad przyjęciem 3. poprawki wraz z konsekwencją; on: Pkt 24. porz. dzien. Sprawozdanie Komisji o projekcie ustawy o zmianie ustaw…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=97&NrGlosowania=76) | parental rights and education, tier 2 |
+| 28 Jul 2011 | YES | SLD (at the vote) | [głosowanie nad przyjęciem 2. poprawki; on: Pkt 24. porz. dzien. Sprawozdanie Komisji o projekcie ustawy o zmianie ustawy o systemie oświaty…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=97&NrGlosowania=75) | parental rights and education, tier 2 |
+| 28 Jul 2011 | YES | SLD (at the vote) | [głosowanie nad przyjęciem 1. poprawki; on: Pkt 24. porz. dzien. Sprawozdanie Komisji o projekcie ustawy o zmianie ustawy o systemie oświaty…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=97&NrGlosowania=74) | parental rights and education, tier 2 |
+| 28 Jul 2011 | YES | SLD (at the vote) | [głosowanie nad przyjęciem wniosku mniejszości wraz z konsekwencją; on: Pkt 24. porz. dzien. Sprawozdanie Komisji o projekcie ustawy o zmian…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=97&NrGlosowania=73) | parental rights and education, tier 2 |
+| 28 Jul 2011 | YES | SLD (at the vote) | [głosowanie nad przyjęciem w całości projektu ustawy o zmianie ustawy o świadczeniach rodzinnych oraz ustawy o pomocy osobom uprawnionym do…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=97&NrGlosowania=62) | marriage and family, tier 2 |
+| 28 Jul 2011 | YES | SLD (at the vote) | [głosowanie nad przyjęciem poprawki; on: Pkt 19. porz. dzien. Sprawozdanie Komisji o projekcie ustawy o zmianie ustawy o świadczeniach rodzi…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=97&NrGlosowania=61) | marriage and family, tier 2 |
+| 15 Jul 2011 | NO | SLD (at the vote) | [głosowanie nad odrzuceniem poprawki Senatu; on: Pkt 23. porz. dzien. Sprawozdanie Komisji o stanowisku Senatu w sprawie ustawy o zmianie us…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=96&NrGlosowania=55) | parental rights and education, tier 2 |
+| 1 Jul 2011 | YES | SLD (at the vote) | [głosowanie nad przyjęciem wniosku o skierowanie obywatelskiego projektu ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzki…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=95&NrGlosowania=128) | abortion, tier 1 |
+
+318 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Notes
+
+- Party: The club the Sejm's vote record names at each vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

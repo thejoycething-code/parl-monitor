@@ -22,267 +22,12 @@ th{color:#20242a;font-weight:500}
 .kind.agenda{background:#55B159} .kind.vote{background:#2f6fe0} .kind.end{background:#52575C}
 .kind.stage{background:#8a6d1f}
 small{color:#8a9097}
-</style><style>.side, .cgo-burger { --blue:#4285f4; --blue-d:#2F6FDB; --ink:#52575C; --head:#2B2F33; --bg:#F4F7FC; --card:#FFFFFF; --line:#EEF1F6;
-        --red:#DB544F; --green:#55B159; --green-d:#2E8B3A; --amber:#FFEBAD; --amber-d:#B07F00; --violet:#7B61C9; --side:#FFFFFF; }
-/* ---------- sidebar ---------- */
-.side { background:var(--side); border-right:1px solid #E3E8F0; position:sticky; top:0; height:100vh; overflow-y:auto; display:flex; flex-direction:column; }
-.logo { display:flex; align-items:center; gap:.55rem; padding:1.1rem 1.2rem .8rem; }
-a.logo { color:inherit; text-decoration:none; } a.logo:hover { text-decoration:none; opacity:.85; }
-.logo i { width:2rem; height:2rem; border-radius:9px; background:var(--blue); display:flex; align-items:center; justify-content:center; color:#fff; font-style:normal; font-weight:900; font-size:.95rem; }
-.logo b { font-weight:900; color:var(--head); font-size:1.02rem; line-height:1.1; } .logo small { display:block; font-weight:500; font-size:.72rem; color:var(--ink); opacity:.8; }
-.edition { margin:.2rem .9rem .8rem; position:relative; }
-.edition summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:.6rem; background:#EEF4FF; border:1px solid #D6E4FD; border-radius:12px; padding:.6rem .75rem; }
-.edition summary::-webkit-details-marker { display:none; }
-.edition summary .flag { font-size:1.35rem; line-height:1; }
-.edition summary b { display:block; color:var(--head); font-size:.92rem; } .edition summary small { font-size:.72rem; color:var(--green-d); font-weight:700; }
-.edition summary .car { margin-left:auto; color:var(--blue); font-size:.8rem; }
-.edition[open] summary { border-color:var(--blue); }
-.menu { position:absolute; left:0; right:0; top:calc(100% + .35rem); background:#fff; border:1px solid #E3E8F0; border-radius:12px; box-shadow:0 12px 30px #2B2F3326; z-index:30; padding:.5rem; max-height:26rem; overflow-y:auto; }
-.menu h6 { margin:.5rem .5rem .25rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
-.menu a { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:var(--head); font-size:.86rem; }
-.menu a:hover { background:#F4F7FC; text-decoration:none; }
-.menu a .st { margin-left:auto; font-size:.64rem; font-weight:700; border-radius:999px; padding:.05rem .45rem; }
-.st.live { background:#E6F4EA; color:var(--green-d); } .st.dev { background:#FFF6D6; color:var(--amber-d); } .st.plan { background:#EEF1F6; color:#8A9097; }
-.menu a.dim { color:#8A9097; }
-.menu a.cur { background:#EEF4FF; font-weight:700; } .menu a.cur::after { content:"\2713"; color:var(--blue); margin-left:.3rem; }
-.nav { padding:.2rem .7rem 1rem; }
-.nav h6 { margin:1rem .55rem .3rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
-.nav a { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; border-radius:10px; color:var(--head); font-size:.9rem; }
-.nav a:hover { background:#F4F7FC; text-decoration:none; }
-.nav a.on { background:var(--blue); color:#fff; font-weight:700; }
-.nav a .nic { width:1.4rem; text-align:center; font-size:.95rem; }
-.nav a .n { margin-left:auto; font-size:.7rem; font-weight:700; background:#EEF1F6; color:var(--ink); border-radius:999px; padding:0 .45rem; }
-.nav a.on .n { background:#ffffff33; color:#fff; }
-.nav a .soon { margin-left:auto; font-size:.6rem; font-weight:700; color:#8A9097; border:1px solid #E3E8F0; border-radius:999px; padding:0 .4rem; }
-.side .foot { margin-top:auto; padding:.8rem 1.2rem 1rem; font-size:.75rem; color:#8A9097; border-top:1px solid var(--line); }
-.side .foot a { display:inline !important; color:inherit !important; text-decoration:underline; text-underline-offset:2px; padding:0 !important; } .side .foot a:hover { color:#2F6FE0 !important; }
-
-
-.cgo-app { display:grid; grid-template-columns:17rem minmax(0,1fr); min-height:100vh; }
-/* A host page's own generic rules must not restyle the sidebar (the MP vote
-   page styles .logo as its old top-bar lockup). */
-.side { font:15px/1.5 Roboto, -apple-system, "Segoe UI", sans-serif; color:var(--ink); text-align:left; }
-.side .logo { font-size:15px; font-weight:400; letter-spacing:normal; text-transform:none; color:var(--head); }
-.side .logo b { text-transform:none; letter-spacing:normal; }
-.side a { text-decoration:none; }
-.cgo-main { min-width:0; }
-.cgo-burger { display:none; position:fixed; top:10px; left:10px; z-index:55; background:var(--blue); color:#fff;
-  border:0; border-radius:10px; width:40px; height:40px; font-size:1.2rem; cursor:pointer; box-shadow:0 4px 12px #0003; }
-.menu span.dim, .menu a.dim { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:#8A9097; font-size:.86rem; }
-.nav span.off { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; color:#8A9097; font-size:.9rem; }
-
-@media (max-width: 980px) {
-  .cgo-app { grid-template-columns:minmax(0,1fr) !important; }
-  .side { position:fixed; inset:0 auto 0 0; width:17rem; z-index:60; transform:translateX(-100%); transition:transform .2s; }
-  .side.open { transform:none; box-shadow:0 0 0 100vmax #0006; }
-  .cgo-burger { display:block !important; }
-  /* C1 phone pass (22 November 2026): the search bar (z-index 60) covered
-     the menu button and the open sidebar on every wrapped page. */
-  .side { z-index:80 !important; }
-  .cgo-burger { z-index:85 !important; box-shadow:none !important; }
-  .side.open ~ .cgo-burger { display:none !important; }
-}
-/* A page wrapped in the shell (tools/wrap_site.py): its own centred body
-   becomes a centred column beside the sidebar. */
-body[data-cgo] { max-width:none !important; margin:0 !important; padding:0 !important; }
-body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the sidebar carries the name now */
-.cgo-page { max-width:68rem; margin:0 auto; padding:1rem 1.5rem 3rem; }
-@media (max-width: 980px) { .cgo-page { padding:3.4rem 1rem 2rem; } }
-</style></head><body data-cgo><div class="cgo-app"><nav class="side" id="side" aria-label="Main">
-  <a class="logo" href="/" title="Home"><i>GO</i><span><b>Parliamentary Monitor</b><small>CitizenGO staff edition</small></span></a>
-  <details class="edition">
-    <summary><span class="flag">🇬🇧</span><span><b>United Kingdom</b><small>&#9679; Live edition</small></span><span class="car">&#9662;</span></summary>
-    <div class="menu"><h6>Full monitor</h6><a href="/" class="cur" aria-current="page">🇬🇧 United Kingdom <span class="st live">LIVE</span></a><a href="/eu/" class="">🇪🇺 European Union <span class="st live">LIVE</span></a><a href="/ie/" class="">🇮🇪 Ireland <span class="st live">LIVE</span></a><a href="/us/" class="">🇺🇸 United States <span class="st live">LIVE</span></a><a href="/au/" class="">🇦🇺 Australia <span class="st live">LIVE</span></a><a href="/ca/" class="">🇨🇦 Canada <span class="st live">LIVE</span></a><a href="/de/" class="">🇩🇪 Germany <span class="st live">LIVE</span></a><a href="/fr/" class="">🇫🇷 France <span class="st live">LIVE</span></a><a href="/es/" class="">🇪🇸 Spain <span class="st live">LIVE</span></a><a href="/it/" class="">🇮🇹 Italy <span class="st live">LIVE</span></a><a href="/pl/" class="">🇵🇱 Poland <span class="st live">LIVE</span></a><a href="/pt/" class="">🇵🇹 Portugal <span class="st live">LIVE</span></a><a href="/nl/" class="">🇳🇱 Netherlands <span class="st live">LIVE</span></a><a href="/be/" class="">🇧🇪 Belgium <span class="st live">LIVE</span></a><a href="/at/" class="">🇦🇹 Austria <span class="st live">LIVE</span></a><a href="/ch/" class="">🇨🇭 Switzerland <span class="st live">LIVE</span></a><a href="/hr/" class="">🇭🇷 Croatia <span class="st live">LIVE</span></a><a href="/hu/" class="">🇭🇺 Hungary <span class="st live">LIVE</span></a><a href="/sk/" class="">🇸🇰 Slovakia <span class="st live">LIVE</span></a><a href="/mx/" class="">🇲🇽 Mexico <span class="st live">LIVE</span></a><a href="/br/" class="">🇧🇷 Brazil <span class="st live">LIVE</span></a><a href="/ar/" class="">🇦🇷 Argentina <span class="st live">LIVE</span></a><a href="/latam/" class="">🌎 Rest of Latin America <span class="st live">LIVE</span></a><h6>Planned</h6><span class="dim">🇺🇳 United Nations <span class="st plan">PLANNED</span></span><span class="dim">🌍 Africa <span class="st plan">PLANNED</span></span></div>
-  </details>
-  <div class="nav">
-    <a href="/" class=""><span class="nic">◉</span>Home</a><a href="/today.html" class=""><span class="nic">☀</span>Today</a><a href="/tracker/#calendar" class=""><span class="nic">▦</span>Calendar</a>
-    <h6>Tools</h6><a href="/politicians.html" class=""><span class="nic">✓</span>Politician Profiles</a><a href="/constituencies.html" class=""><span class="nic">⌂</span>Constituencies &amp; Councils</a><a href="/elections.html" class=""><span class="nic">☑</span>Elections</a><a href="/5ca.html" class=""><span class="nic">◐</span>5CA</a><a href="/petitions.html" class=""><span class="nic">✎</span>Petitions</a><a href="/questions.html" class=""><span class="nic">?</span>Questions and answers</a><a href="/vote-briefs.html" class=""><span class="nic">⚑</span>Vote briefs</a><a href="/campaign-briefs.html" class=""><span class="nic">✪</span>Campaign briefs</a><a href="/debate-packs.html" class=""><span class="nic">✦</span>Debate packs</a><h6>Parliament &amp; Government</h6><a href="/bills.html" class=""><span class="nic">§</span>Bills</a><a href="/committees.html" class=""><span class="nic">▤</span>Committees</a><a href="/consultations.html" class=""><span class="nic">✉</span>Consultations</a><a href="/edms.html" class=""><span class="nic">✍</span>Early day motions</a><a href="/statements.html" class=""><span class="nic">❝</span>Statements &amp; publications</a><a href="/ministers.html" class=""><span class="nic">♔</span>Ministers &amp; departments</a><a href="/courts.html" class=""><span class="nic">⚖</span>Courts &amp; judgments</a><a href="/sittings.html" class=""><span class="nic">▥</span>Sitting calendar</a>
-  </div>
-  <script>
-(function(){
-  if (window.cgoCopy) return;
-  window.cgoCopy = function(text, btn){
-    function done(){ if (btn) { var t = btn.textContent; btn.textContent = 'Copied'; setTimeout(function(){ btn.textContent = t; }, 1400); } }
-    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback); else fallback();
-    function fallback(){ var a = document.createElement('textarea'); a.value = text; document.body.appendChild(a); a.select();
-      try { document.execCommand('copy'); done(); } catch (e) {} a.remove(); }
-  };
-  document.addEventListener('DOMContentLoaded', function(){
-    if (!/^\/(([a-z]{2})\/)?(bills|vote-briefs|campaign-briefs|debate-packs|politicians|constituencies|petitions)\/./.test(location.pathname)) return;
-    var h = document.querySelector('.cgo-main h1'); if (!h || h.querySelector('.cgo-copy')) return;
-    var b = document.createElement('button'); b.type = 'button'; b.className = 'cgo-copy'; b.textContent = 'Copy as a message';
-    b.style.cssText = 'margin-left:.6rem;vertical-align:middle;font:700 .74rem Roboto,sans-serif;border:1.5px solid #D6E4FD;background:#fff;color:#2F6FE0;border-radius:999px;padding:.3rem .7rem;cursor:pointer';
-    b.onclick = function(){ var t = h.cloneNode(true); var c = t.querySelector('.cgo-copy'); if (c) c.remove();
-      window.cgoCopy('*' + t.textContent.replace(/\s+/g, ' ').trim() + '*\n' + location.origin + location.pathname, b); };
-    h.appendChild(b);
-  });
-})();
-</script><div class="foot"><a href="/site-index.html">Index</a> · <a href="/coverage.html">Data health</a> · <a href="/jobs.html">Jobs</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div><script>window.PK_TODAY_CSS = "\n.pk-today { position:relative; z-index:21; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:1rem; align-items:center; background:#fff; border:2px solid #4285f4; border-radius:16px; padding:.9rem 1.1rem; margin:0 0 1rem; font-family:Roboto,-apple-system,sans-serif; box-shadow:0 1px 3px #2B2F3314; }\n.pk-today .k { display:flex; align-items:center; gap:.4rem; font:700 .7rem Roboto, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:#B80000; }\n.pk-today .k::before { content:\"\"; width:.5rem; height:.5rem; border-radius:50%; background:#B80000; }\n.pk-today b { display:block; font:900 1.15rem/1.25 Roboto, sans-serif; color:#20242a; margin:.2rem 0; }\n.pk-today small { color:#5F6670; font-size:.8rem; }\n.pk-today .pr { display:flex; flex-wrap:wrap; gap:.3rem; margin-top:.5rem; }\n.pk-today .pr span { font:700 .68rem/1 Roboto, sans-serif; padding:.32rem .5rem; border-radius:999px; background:#EEF1F6; color:#5F6670; }\n.pk-today .pr .ok { background:#DFF3E5; color:#1E6B34; } .pk-today .pr .to { background:#FFF3CD; color:#7A5B00; }\n.pk-today .bt { display:grid; gap:.4rem; }\n.pk-today .bt a { text-align:center; font:700 .82rem Roboto, sans-serif; border-radius:999px; padding:.6rem 1rem; text-decoration:none; white-space:nowrap; }\n.pk-today .b1 { background:#4285f4; color:#fff; } .pk-today .b2 { color:#4285f4; border:1.5px solid #4285f4; }\n@media (max-width: 640px) { .pk-today { grid-template-columns:1fr; } }\n";
-(function(){
-  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
-  function today(){ try { return new Date().toLocaleDateString('en-CA', {timeZone: 'Europe/London'}); } catch (e) { return new Date().toISOString().slice(0, 10); } }
-  window.pkToday = function(where, data){
-    function run(d){
-      if (!d) return;
-      var t = today(), ev = (d.events || []).filter(function(e){ return e.dates.indexOf(t) >= 0; }),
-          pk = (d.packs || []).filter(function(p){ return p.date === t; });
-      var n = pk.length || ev.length;
-      if (!n) return;
-      var link = document.querySelector('#side a[href="/debate-packs.html"]');
-      if (link && !link.querySelector('.tdy')) link.insertAdjacentHTML('beforeend', '<span class="tdy" style="margin-left:auto;font:700 .62rem/1 Roboto,sans-serif;background:#B80000;color:#fff;border-radius:999px;padding:.2rem .45rem">' + n + ' today</span>');
-      if (!where || document.getElementById('pk-today')) return;
-      var html;
-      if (pk.length) {
-        var p = pk[0];
-        html = '<div class="k">Key debate today &middot; ' + esc(p.place) + '</div><b>' + esc(p.title) + '</b><small>' + p.speakers + ' speakers &middot; pack ready</small>' +
-          '<div class="pr"><span class="ok">&#10003; Round-up</span><span class="ok">' + p.yes + ' onside</span>' +
-          (p.parts.indexOf('Quotes') >= 0 ? '<span class="ok">&#10003; Quotes</span>' : '<span>Quotes to come</span>') +
-          (p.parts.indexOf('Videos') >= 0 ? '<span class="ok">&#10003; Clips</span>' : '<span>Clips to come</span>') + '</div>';
-        html = '<div>' + html + '</div><div class="bt"><a class="b1" href="/debate-packs/' + esc(p.slug) + '.html">Open the pack</a><a class="b2" href="/debate-packs/' + esc(p.slug) + '.html#who">Who spoke</a></div>';
-      } else {
-        var e = ev[0];
-        html = '<div><div class="k">Key debate today &middot; ' + esc(e.where) + '</div><b>' + esc(e.title) + '</b><small>' + (e.lead ? 'Led by ' + esc(e.lead) + ' &middot; ' : '') + esc(e.areas.join(', ')) +
-          (ev.length > 1 ? ' &middot; +' + (ev.length - 1) + ' more today' : '') + '</small><div class="pr"><span>The pack is made the evening after the debate</span></div></div>' +
-          '<div class="bt"><a class="b1" href="/debate-packs/today.html">Follow it live</a><a class="b2" href="/debate-packs.html#coming">Prep sheet</a></div>';
-      }
-      if (!document.getElementById('pk-today-css')) { var st = document.createElement('style'); st.id = 'pk-today-css'; st.textContent = window.PK_TODAY_CSS || ''; document.head.appendChild(st); }
-      var box = document.createElement('div');
-      box.id = 'pk-today'; box.className = 'pk-today'; box.innerHTML = html;
-      // On This week the cards are pulled up over the blue header (.wrap has a
-      // negative top margin), so the box goes first inside .wrap, not after
-      // the header, or it lands on top of This week (21 October 2026).
-      if (where.classList && where.classList.contains('wrap')) where.insertBefore(box, where.firstChild);
-      else where.parentNode.insertBefore(box, where.nextSibling);
-    }
-    if (data) run(data); else fetch('/debate-today.json', {credentials: 'same-origin'}).then(function(r){ return r.ok ? r.json() : null; }).then(run).catch(function(){});
-  };
-})();
-(function(){ function go(){ pkToday(/^\/(index\.html|home\.html)?$/.test(location.pathname) ? document.querySelector('.hero ~ .wrap') : null); } if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go(); })();</script>
-</nav><button class="cgo-burger" aria-label="Menu" onclick="document.getElementById('side').classList.toggle('open')">&#9776;</button><div class="cgo-main"><!--gbar--><style>
-.gbar { position:relative; z-index:60; display:flex; align-items:center; gap:.8rem; padding:.55rem 2rem; background:#4285f4;
-  font-family:Roboto,-apple-system,"Segoe UI",sans-serif; }
-.gbar .gs { position:relative; flex:1; max-width:40rem; margin:0 auto; }
-.gbar .gs input { width:100%; border:0; border-radius:999px; padding:.5rem 1rem .5rem 2.2rem; font:inherit; font-size:.9rem; color:#2B2F33;
-  background:#fff; }
-.gbar .gs::before { content:"\2315"; position:absolute; left:.85rem; top:50%; transform:translateY(-52%); color:#8A9097; font-size:1rem; pointer-events:none; z-index:1; }
-.gbar .gs input:focus { outline:3px solid #ffffff80; }
-.gbar .home { flex:none; display:inline-flex; align-items:center; gap:.35rem; color:#fff; text-decoration:none; font-size:.84rem; font-weight:700;
-  border:1px solid #ffffff73; background:#ffffff1f; border-radius:999px; padding:.38rem .9rem; }
-.gbar .home:hover { background:#ffffff38; text-decoration:none; }
-.gres { position:absolute; left:0; right:0; top:calc(100% + .4rem); background:#fff; border-radius:14px; box-shadow:0 16px 40px #2B2F3340;
-  max-height:70vh; overflow:auto; padding:.4rem; color:#52575C; text-align:left; }
-.gres h6 { margin:.5rem .6rem .2rem; font-size:.62rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; }
-.gres a { display:block; padding:.45rem .6rem; border-radius:9px; color:#2B2F33; text-decoration:none; }
-.gres a:hover, .gres a.on { background:#EEF4FF; text-decoration:none; }
-.gres a b { font-weight:500; } .gres a mark { background:#FFE58F; color:inherit; border-radius:2px; }
-.gres a small { display:block; font-size:.74rem; color:#8A9097; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-.gres .none { padding:.7rem; font-size:.86rem; color:#8A9097; }
-.gres .chips { display:flex; flex-wrap:wrap; gap:.3rem; padding:.3rem .4rem .45rem; border-bottom:1px solid #EEF1F6; margin-bottom:.2rem; }
-.gres .chips button { font:600 .72rem Roboto, sans-serif; border:1px solid #D6E4FD; background:#fff; color:#52575C; border-radius:999px; padding:.22rem .6rem; cursor:pointer; }
-.gres .chips button.on { background:#4285f4; border-color:#4285f4; color:#fff; }
-.gres .chips i { width:1px; background:#E4E8EE; margin:0 .15rem; }
-.gres .all { display:block; text-align:center; font-size:.8rem; font-weight:700; color:#4285f4; border-top:1px solid #EEF1F6; margin-top:.3rem; }
-@media (max-width: 980px) { .gbar { padding:.5rem .8rem .5rem 3.6rem; } .gbar .home span { display:none; } }</style><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/search.json" data-codes="eu ie us au ca de fr es it pl pt nl be at ch hr hu sk mx br ar latam un africa" placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script>(function () {
-  const box = document.getElementById('gq'), res = document.getElementById('gres');
-  if (!box) return;
-  const INDEX = box.dataset.index;
-  let rows = null, sel = -1;
-  const ORDER = ["MP", "Seat", "Council", "Peer", "Bill", "Issue", "Question", "Petition", "Event", "Statement", "Amendment", "Vote", "SI", "Consultation", "Evidence call", "Report", "Judgment", "EDM"];
-  const fold = s => (s || "").normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
-  const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-  const mark = (s, ws) => { let o = esc(s); ws.forEach(w => { if (w.length > 1) o = o.replace(new RegExp("(" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig"), "<mark>$1</mark>"); }); return o; };
-  const load = () => rows ? Promise.resolve(rows) : fetch(INDEX).then(r => r.json()).then(d => { rows = d.map(x => Object.assign(x, {f: fold(x.t + " " + x.s + " " + x.k + " " + (x.x || ""))})); return rows; });
-  // A postcode (S1, 25 October 2026): the seat from postcodes.io (ONS data), then
-  // its MP and seat page from the index, and the Holyrood seat in Scotland.
-  const PC = /^[A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2}$/i;
-  // A postcode district on its own (BB1) or half-typed (BB1 7): the seats it covers.
-  const OUT = /^([A-Z]{1,2}\d[A-Z\d]?)(\s+\d[A-Z]?)?$/i;
-  let pcGo = false;
-  function district(q) {
-    Promise.all([load(), fetch('https://api.postcodes.io/outcodes/' + encodeURIComponent(q.match(OUT)[1])).then(r => r.json())]).then(([all, j]) => {
-      const r = j && j.result;
-      if (!r) { res.innerHTML = '<div class="none">No postcode district “' + esc(q.toUpperCase()) + '”.</div>'; res.hidden = false; return; }
-      let n = 0;
-      res.innerHTML = '<h6>Seats in ' + esc(r.outcode) + '</h6>' + (r.parliamentary_constituency || []).map(seat => {
-        const page = all.find(x => x.k === 'Seat' && fold(x.t) === fold(seat));
-        return page ? '<a href="' + esc(page.u) + '" data-n="' + (n++) + '"><b>' + esc(seat) + '</b><small>Constituency page</small></a>' : '';
-      }).join('');
-      res.hidden = false;
-    }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; });
-  }
-  function postcode(q) {
-    res.innerHTML = '<div class="none">Looking up ' + esc(q.toUpperCase()) + '…</div>'; res.hidden = false;
-    Promise.all([load(), fetch('https://api.postcodes.io/postcodes/' + encodeURIComponent(q)).then(r => r.json())]).then(([all, j]) => {
-      const r = j && j.result;
-      if (!r) { res.innerHTML = '<div class="none">No seat found for “' + esc(q) + '”.</div>'; res.hidden = false; pcGo = false; return; }
-      const seat = r.parliamentary_constituency_2024 || r.parliamentary_constituency || '';
-      const page = all.find(x => x.k === 'Seat' && fold(x.t) === fold(seat)), mp = all.find(x => x.k === 'MP' && fold(x.s).endsWith(fold(seat)));
-      let h = '<h6>' + esc(seat || 'Your seat') + '</h6>';
-      if (mp) h += '<a href="' + esc(mp.u) + '" data-n="0"><b>' + esc(mp.t) + '</b><small>MP · ' + esc(mp.s) + '</small></a>';
-      if (page) h += '<a href="' + esc(page.u) + '" data-n="1"><b>' + esc(page.t) + '</b><small>Constituency page</small></a>';
-      if (r.scottish_parliamentary_constituency) h += '<a href="/politicians.html#msps" data-n="2"><b>MSPs for ' + esc(r.scottish_parliamentary_constituency) + '</b><small>Holyrood constituency and region</small></a>';
-      if (r.country === 'Northern Ireland' && page) h += '<a href="' + esc(page.u) + '" data-n="3"><b>MLAs for ' + esc(seat) + '</b><small>NI Assembly, listed on the seat page</small></a>';
-      if (r.country === 'Wales') h += '<a href="/politicians.html#ms" data-n="4"><b>Senedd members</b><small>Senedd constituency for this area</small></a>';
-      res.innerHTML = h; res.hidden = false;
-      if (pcGo && page) location.href = page.u;      // Enter pressed before the lookup came back: go to the seat
-      pcGo = false;
-    }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; pcGo = false; });
-  }
-  // C3 (22 November 2026): chips for type, date and country over the grouped
-  // results. Type narrows to one group (and shows up to 30 of it); date reads
-  // a row's "d" (the item's own date, where the index has one); "All
-  // countries" adds every country edition's own index to this one.
-  let fType = '', fDate = '', fAll = false, others = null;
-  const CODES = (box.dataset.codes || '').split(' ').filter(Boolean);
-  const loadAll = () => others ? Promise.resolve(others) : Promise.all(CODES.map(c => fetch('/' + c + '/search.json').then(r => r.ok ? r.json() : []).then(d => d.map(x => Object.assign(x, {c: c, f: fold(x.t + " " + x.s + " " + x.k + " " + (x.x || "") + " " + c)}))).catch(() => []))).then(ls => (others = [].concat(...ls)));
-  const since = d => { const t = new Date(); t.setDate(t.getDate() - d); return t.toISOString().slice(0, 10); };
-  function chips(kinds) {
-    const b = (attr, v, label, on) => '<button type="button" data-' + attr + '="' + esc(v) + '" class="' + (on ? 'on' : '') + '">' + esc(label) + '</button>';
-    return '<div class="chips">' + b('type', '', 'All', !fType) + kinds.map(k => b('type', k, k + (k.endsWith('s') ? '' : 's'), fType === k)).join('') +
-      '<i></i>' + b('date', '', 'Any time', !fDate) + b('date', '31', 'Past month', fDate === '31') + b('date', '366', 'Past year', fDate === '366') +
-      (CODES.length ? '<i></i>' + b('all', '', 'This edition', !fAll) + b('all', '1', 'All countries', fAll) : '') + '</div>';
-  }
-  res.addEventListener('mousedown', e => { const c = e.target.closest('.chips button'); if (!c) return; e.preventDefault();
-    if ('type' in c.dataset) fType = c.dataset.type; else if ('date' in c.dataset) fDate = c.dataset.date; else fAll = !!c.dataset.all;
-    run(); box.focus(); });
-  function run() {
-    const q = box.value.trim(), ws = fold(q).split(/\s+/).filter(Boolean);
-    if (!ws.length) { res.hidden = true; return; }
-    if (PC.test(q)) { postcode(q); return; }
-    if (OUT.test(q) && /\d/.test(q) && !/^\d/.test(q)) { district(q); return; }
-    Promise.all([load(), fAll ? loadAll() : Promise.resolve([])]).then(([own, more]) => {
-      const all = own.concat(more);
-      const matched = all.filter(x => ws.every(w => x.f.includes(w)));
-      const kinds = ORDER.filter(k => matched.some(x => x.k === k)).concat([...new Set(matched.map(x => x.k))].filter(k => ORDER.indexOf(k) < 0));
-      const cut = fDate ? since(+fDate) : '';
-      const hits = matched.filter(x => (!fType || x.k === fType) && (!cut || (x.d && x.d >= cut)))
-        .sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(ws[0]) - fold(a.t).startsWith(ws[0])) || ((b.d || '') > (a.d || '') ? 1 : -1));
-      const g = {}; hits.slice(0, fType ? 60 : 40).forEach(x => (g[x.k] = g[x.k] || []).push(x));
-      let n = 0; sel = -1;
-      const tag = x => x.c ? '<small>' + esc(x.c.toUpperCase()) + ' edition</small>' : '';
-      res.innerHTML = (matched.length ? chips(kinds) : '') + (hits.length ? Object.entries(g).map(([k, xs]) => '<h6>' + esc(k) + (k.endsWith("s") ? "" : "s") + '</h6>' +
-          xs.slice(0, fType ? 30 : 6).map(x => '<a href="' + esc(x.u) + '" data-n="' + (n++) + '"><b>' + mark(x.t, ws) + '</b><small>' + mark(x.s, ws) + (x.d ? ' · ' + esc(x.d) : '') + '</small>' + tag(x) + '</a>').join("")).join("")
-        : '<div class="none">Nothing matches “' + esc(q) + '”' + (fType || fDate ? ' with these filters' : '') + '.</div>');
-      res.hidden = false;
-    }).catch(() => { res.innerHTML = '<div class="none">Search is unavailable right now.</div>'; res.hidden = false; });
-  }
-  box.addEventListener('input', run);
-  box.addEventListener('focus', () => { load(); if (box.value.trim()) run(); });
-  box.addEventListener('keydown', e => {
-    const ls = [...res.querySelectorAll('a[data-n]')];
-    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); sel = Math.max(0, Math.min(ls.length - 1, sel + (e.key === 'ArrowDown' ? 1 : -1)));
-      ls.forEach((a, i) => a.classList.toggle('on', i === sel)); if (ls[sel]) ls[sel].scrollIntoView({block: 'nearest'}); }
-    else if (e.key === 'Enter') { const a = ls[sel >= 0 ? sel : 0]; if (a && !/Looking up/.test(res.textContent)) location.href = a.href; else if (PC.test(box.value.trim())) pcGo = true; }
-    else if (e.key === 'Escape') { res.hidden = true; box.blur(); }
-  });
-  document.addEventListener('click', e => { if (!box.parentNode.contains(e.target)) res.hidden = true; });
-  document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement !== box && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); box.focus(); } });
-})();</script><!--/gbar--><div class="cgo-page">
+</style></head><body>
 <p><a href="/">Tracker</a> | <a href="/edition.html">Partner edition</a> | <a href="/votes-countries.html">Votes in other countries</a> | <a href="/bill-timelines.html">Bill timelines</a></p>
 
 <h1>Watched bills: timelines</h1>
-<p class="note">1298 watched bill(s) in 26 countries, from the store as read on 22 November 2026: when each was introduced, the stages the store keeps (most stores keep the latest stage only; Spain's keeps the Congreso's whole procedural history), every agenda slot collected for it, every recorded vote on it and its end where known. Titles and stages are the source's own words. Dates after today are upcoming slots on the published agenda, not predictions. For Germany, the US, Ireland, Australia and the EU, whose watchlists are short, the bills are also those on our ground in the current parliament's own bill table and those a vote on our ground was on. Slovakia's stages are Slov-Lex's record (the Ministry of Justice's legislative portal; for an MP's bill, the government's opinion on it), www.nrsr.sk having closed to automated reading on 20 October 2026, and its bills on our ground that Slov-Lex follows are listed too. A country with more than 120 lists its 120 most recently active here, and every one is on its tracker.</p>
-<p><a href="#ar">Argentina</a> (14) | <a href="#au">Australia</a> (59) | <a href="#at">Austria</a> (17) | <a href="#be">Belgium</a> (39) | <a href="#br">Brazil</a> (8) | <a href="#ca">Canada</a> (25) | <a href="#cl">Chile</a> (17) | <a href="#co">Colombia</a> (8) | <a href="#hr">Croatia</a> (4) | <a href="#do">Dominican Republic</a> (5) | <a href="#eu">the European Union</a> (3) | <a href="#fr">France</a> (7) | <a href="#de">Germany</a> (10) | <a href="#gt">Guatemala</a> (1) | <a href="#hu">Hungary</a> (13) | <a href="#ie">Ireland</a> (95) | <a href="#it">Italy</a> (17) | <a href="#mx">Mexico</a> (12) | <a href="#nl">Netherlands</a> (7) | <a href="#pe">Peru</a> (2) | <a href="#pl">Poland</a> (27) | <a href="#pt">Portugal</a> (45) | <a href="#sk">Slovakia</a> (5) | <a href="#es">Spain</a> (1) | <a href="#ch">Switzerland</a> (10) | <a href="#us">United States</a> (847)</p>
+<p class="note">1327 watched bill(s) in 26 countries, from the store as read on 29 November 2026: when each was introduced, the stages the store keeps (most stores keep the latest stage only; Spain's keeps the Congreso's whole procedural history), every agenda slot collected for it, every recorded vote on it and its end where known. Titles and stages are the source's own words. Dates after today are upcoming slots on the published agenda, not predictions. For Germany, the US, Ireland, Australia and the EU, whose watchlists are short, the bills are also those on our ground in the current parliament's own bill table and those a vote on our ground was on. Slovakia's stages are Slov-Lex's record (the Ministry of Justice's legislative portal; for an MP's bill, the government's opinion on it), www.nrsr.sk having closed to automated reading on 20 October 2026, and its bills on our ground that Slov-Lex follows are listed too. A country with more than 120 lists its 120 most recently active here, and every one is on its tracker.</p>
+<p><a href="#ar">Argentina</a> (14) | <a href="#au">Australia</a> (58) | <a href="#at">Austria</a> (17) | <a href="#be">Belgium</a> (39) | <a href="#br">Brazil</a> (8) | <a href="#ca">Canada</a> (25) | <a href="#cl">Chile</a> (17) | <a href="#co">Colombia</a> (8) | <a href="#hr">Croatia</a> (4) | <a href="#do">Dominican Republic</a> (5) | <a href="#eu">the European Union</a> (3) | <a href="#fr">France</a> (7) | <a href="#de">Germany</a> (11) | <a href="#gt">Guatemala</a> (1) | <a href="#hu">Hungary</a> (13) | <a href="#ie">Ireland</a> (96) | <a href="#it">Italy</a> (17) | <a href="#mx">Mexico</a> (12) | <a href="#nl">Netherlands</a> (7) | <a href="#pe">Peru</a> (2) | <a href="#pl">Poland</a> (27) | <a href="#pt">Portugal</a> (45) | <a href="#sk">Slovakia</a> (6) | <a href="#es">Spain</a> (1) | <a href="#ch">Switzerland</a> (10) | <a href="#us">United States</a> (874)</p>
 <h2 id="ar">Argentina</h2>
 <div class="bill" id="ar-dip-4948-D-2026"><h3><a href="https://www.hcdn.gob.ar/proyectos/proyectoTP.jsp?exp=4948-D-2026"><i>ESTABLECESE UN MARCO NORMATIVO NACIONAL QUE PROHIBA EN JURISDICCION FEDERAL LOS ESTABLECIMIENTOS DE EXPLOTACION SEXUAL EN TODAS SUS MODALIDADES.</i></a></h3><small>key dip/4948-D-2026 · prostitution and trafficking</small>
 <div class="ev"><span class="d">23 September 2026</span><span class="kind introduced">introduced</span>Introduced</div>
@@ -327,7 +72,7 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <div class="ev"><span class="d">8 June 2026</span><span class="kind introduced">introduced</span>Introduced</div>
 </div>
 <h2 id="au">Australia</h2>
-<div class="bill" id="au-r7553"><h3><a href="https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7553"><i>Online Safety Amendment (Digital Duty of Care) Bill 2026</i></a></h3><small>key r7553 · free speech and civil liberties · latest stage recorded: Second Reading (Senate) (16 November 2026)</small>
+<div class="bill" id="au-r7553"><h3><a href="https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7553"><i>Online Safety Amendment (Digital Duty of Care) Bill 2026</i></a></h3><small>key r7553 · parental rights and education, free speech and civil liberties · latest stage recorded: Consideration of Senate Message (House) (25 November 2026)</small>
 <div class="ev"><span class="d">13 October 2026</span><span class="kind introduced">introduced</span>Introduced</div>
 <div class="ev"><span class="d">28 October 2026</span><span class="kind vote">vote</span><a href="/au-votes.html">House division: Online Safety Amendment (Digital Duty of Care) Bill 2026; Consideration in Detail. 11 ayes, 72 noes</a></div>
 <div class="ev"><span class="d">28 October 2026</span><span class="kind vote">vote</span><a href="/au-votes.html">House division: Online Safety Amendment (Digital Duty of Care) Bill 2026; Consideration in Detail. 9 ayes, 73 noes</a></div>
@@ -337,8 +82,14 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <div class="ev"><span class="d">28 October 2026</span><span class="kind vote">vote</span><a href="/au-votes.html">House division: Online Safety Amendment (Digital Duty of Care) Bill 2026; Second Reading. 40 ayes, 96 noes</a></div>
 <div class="ev"><span class="d">28 October 2026</span><span class="kind vote">vote</span><a href="/au-votes.html">House division: Online Safety Amendment (Digital Duty of Care) Bill 2026; Second Reading. 96 ayes, 40 noes</a></div>
 <div class="ev"><span class="d">28 October 2026</span><span class="kind vote">vote</span><a href="/au-votes.html">House division: Online Safety Amendment (Digital Duty of Care) Bill 2026; Third Reading. 96 ayes, 38 noes</a></div>
-<div class="ev"><span class="d">16 November 2026</span><span class="kind stage">stage</span>Second Reading (Senate)</div>
 <div class="ev"><span class="d">20 November 2026</span><span class="kind agenda">agenda</span><a href="https://www.openaustralia.org.au/senate/?id=2026-10-15.26.3">Senate committee: Environment and Communications Legislation Committee: Report due: Online Safety Amendment (Digital Duty of Care) Bill 2026 (reporting date)</a></div>
+<div class="ev"><span class="d">24 November 2026</span><span class="kind vote">vote</span><a href="/au-votes.html">Senate division: Online Safety Amendment (Digital Duty of Care) Bill 2026; Second Reading. 19 ayes, 38 noes</a></div>
+<div class="ev"><span class="d">24 November 2026</span><span class="kind vote">vote</span><a href="/au-votes.html">Senate division: Online Safety Amendment (Digital Duty of Care) Bill 2026; Second Reading. 24 ayes, 33 noes</a></div>
+<div class="ev"><span class="d">24 November 2026</span><span class="kind vote">vote</span><a href="/au-votes.html">Senate division: Online Safety Amendment (Digital Duty of Care) Bill 2026; Second Reading. 32 ayes, 24 noes</a></div>
+<div class="ev"><span class="d">24 November 2026</span><span class="kind vote">vote</span><a href="/au-votes.html">Senate division: Online Safety Amendment (Digital Duty of Care) Bill 2026; Second Reading. 6 ayes, 37 noes</a></div>
+<div class="ev"><span class="d">25 November 2026</span><span class="kind stage">stage</span>Consideration of Senate Message (House)</div>
+<div class="ev"><span class="d">25 November 2026</span><span class="kind vote">vote</span><a href="/au-votes.html">House division: Online Safety Amendment (Digital Duty of Care) Bill 2026; Consideration of Senate Message. 96 ayes, 42 noes</a></div>
+<div class="ev"><span class="d">25 November 2026</span><span class="kind vote">vote</span><a href="/au-votes.html">House division: Online Safety Amendment (Digital Duty of Care) Bill 2026; Consideration of Senate Message. 97 ayes, 43 noes</a></div>
 </div>
 <div class="bill" id="au-r7517"><h3><a href="https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7517"><i>Aged Care Legislation Amendment (Aboriginal and Torres Strait Islander Aged Care Commissioner and Other Measures) Bill 2026</i></a></h3><small>key r7517 · assisted dying · latest stage recorded: Limitation of Debate (Senate) (15 October 2026)</small>
 <div class="ev"><span class="d">1 July 2026</span><span class="kind introduced">introduced</span>Introduced</div>
@@ -402,17 +153,6 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <div class="ev"><span class="d">25 May 2026</span><span class="kind introduced">introduced</span>Introduced</div>
 <div class="ev"><span class="d">25 May 2026</span><span class="kind stage">stage</span>Second Reading (House)</div>
 </div>
-<div class="bill" id="au-r7375"><h3><a href="https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7375"><i>Excise Tariff Amendment (Draught Beer) Bill 2025</i></a></h3><small>key r7375 · sex-based rights · latest stage recorded: Limitation of Debate (Senate) (1 April 2026)</small>
-<div class="ev"><span class="d">8 October 2025</span><span class="kind introduced">introduced</span>Introduced</div>
-<div class="ev"><span class="d">1 April 2026</span><span class="kind stage">stage</span>Limitation of Debate (Senate)</div>
-<div class="ev"><span class="d">1 April 2026</span><span class="kind vote">vote</span><a href="/au-votes.html">Senate division: Excise Tariff Amendment (Draught Beer) Bill 2025, Customs Tariff Amendment (Draught Beer) Bill 2025; Limitation of Debate. 12 ayes, 32 noes</a></div>
-<div class="ev"><span class="d">1 April 2026</span><span class="kind vote">vote</span><a href="/au-votes.html">Senate division: Excise Tariff Amendment (Draught Beer) Bill 2025, Customs Tariff Amendment (Draught Beer) Bill 2025; Limitation of Debate. 25 ayes, 32 noes</a></div>
-<div class="ev"><span class="d">1 April 2026</span><span class="kind vote">vote</span><a href="/au-votes.html">Senate division: Excise Tariff Amendment (Draught Beer) Bill 2025, Customs Tariff Amendment (Draught Beer) Bill 2025; Limitation of Debate. 34 ayes, 23 noes</a></div>
-<div class="ev"><span class="d">1 April 2026</span><span class="kind vote">vote</span><a href="/au-votes.html">Senate division: Excise Tariff Amendment (Draught Beer) Bill 2025, Customs Tariff Amendment (Draught Beer) Bill 2025; Limitation of Debate. 34 ayes, 24 noes</a></div>
-<div class="ev"><span class="d">1 April 2026</span><span class="kind vote">vote</span><a href="/au-votes.html">Senate division: Excise Tariff Amendment (Draught Beer) Bill 2025, Customs Tariff Amendment (Draught Beer) Bill 2025; Limitation of Debate. 5 ayes, 40 noes</a></div>
-<div class="ev"><span class="d">1 April 2026</span><span class="kind vote">vote</span><a href="/au-votes.html">Senate division: Excise Tariff Amendment (Draught Beer) Bill 2025, Customs Tariff Amendment (Draught Beer) Bill 2025; Limitation of Debate. 6 ayes, 38 noes</a></div>
-<div class="ev"><span class="d">8 April 2026</span><span class="kind end">end</span>Assent: Excise Tariff Amendment (Draught Beer) Act 2026</div>
-</div>
 <div class="bill" id="au-s1491"><h3><a href="https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=s1491"><i>Online Safety Amendment (Fix Our Feeds) Bill 2026</i></a></h3><small>key s1491 · free speech and civil liberties · latest stage recorded: Second Reading (Senate) (1 April 2026)</small>
 <div class="ev"><span class="d">1 April 2026</span><span class="kind introduced">introduced</span>Introduced</div>
 <div class="ev"><span class="d">1 April 2026</span><span class="kind stage">stage</span>Second Reading (Senate)</div>
@@ -445,6 +185,7 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <div class="ev"><span class="d">20 January 2026</span><span class="kind vote">vote</span><a href="/au-votes.html">Senate division: Combatting Antisemitism, Hate and Extremism (Criminal and Migration Laws) Bill 2026; Limitation of Debate. 9 ayes, 49 noes</a></div>
 <div class="ev"><span class="d">21 January 2026</span><span class="kind end">end</span>Assent: Combatting Antisemitism, Hate and Extremism (Criminal and Migration Laws) Act 2026</div>
 <div class="ev"><span class="d">4 March 2026</span><span class="kind vote">vote</span><a href="/au-votes.html">Senate division: Combatting Antisemitism, Hate and Extremism (Criminal and Migration Laws) Bill 2026, Australia Day, Department of the Treasury, Special Minister of State, New and Redeveloping Intern…. 23 ayes, 38 noes</a></div>
+<div class="ev"><span class="d">4 March 2026</span><span class="kind vote">vote</span><a href="/au-votes.html">Senate division: Combatting Antisemitism, Hate and Extremism (Criminal and Migration Laws) Bill 2026; Order for the Production of Documents. 37 ayes, 24 noes</a></div>
 </div>
 <div class="bill" id="au-s1487"><h3><a href="https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=s1487"><i>Online Safety Amendment (Broadening Adult Cyber Abuse Protections) Bill 2026</i></a></h3><small>key s1487 · free speech and civil liberties · latest stage recorded: Second Reading (Senate) (3 March 2026)</small>
 <div class="ev"><span class="d">3 March 2026</span><span class="kind introduced">introduced</span>Introduced</div>
@@ -456,7 +197,7 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 </div>
 <div class="bill" id="au-r7369"><h3><a href="https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7369"><i>Australian Centre for Disease Control Bill 2025</i></a></h3><small>key r7369 · free speech and civil liberties · latest stage recorded: Consideration of Senate Message (House) (6 November 2025)</small>
 <div class="ev"><span class="d">3 September 2025</span><span class="kind introduced">introduced</span>Introduced</div>
-<div class="ev"><span class="d">27 October 2025</span><span class="kind vote">vote</span><a href="/au-votes.html">House division: Australian Centre for Disease Control Bill 2025, Australian Centre for Disease Control (Consequential Amendments and Transitional Provisions) Bill 2025; Consideration in Detail. 12 ayes, 75 noes</a></div>
+<div class="ev"><span class="d">27 October 2025</span><span class="kind vote">vote</span><a href="/au-votes.html">House division: Australian Centre for Disease Control Bill 2025; Consideration in Detail. 12 ayes, 75 noes</a></div>
 <div class="ev"><span class="d">6 November 2025</span><span class="kind stage">stage</span>Consideration of Senate Message (House)</div>
 <div class="ev"><span class="d">10 November 2025</span><span class="kind end">end</span>Assent: Australian Centre for Disease Control Act 2025</div>
 </div>
@@ -1017,12 +758,6 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <div class="ev"><span class="d">19 May 2010</span><span class="kind vote">vote</span><a href="/br-votes.html#v=camara-345103-54">Aprovado o Parecer com Complementação de Voto contra os votos dos Deputados Dr. Rosinha, Henrique Fontana, Darcísio Perondi, Arlindo Chinaglia, Rita Camata, Jô Moraes e Pepe Vargas, apresentou voto e… Sim 0, Não 7, abstentions 0; approved</a></div>
 </div>
 <h2 id="ca">Canada</h2>
-<div class="bill" id="ca-45-1-C-34"><h3><a href="https://www.parl.ca/legisinfo/en/bill/45-1/c-34"><i>Safe Social Media Act</i></a></h3><small>key 45-1/C-34 · parental rights and education, free speech and civil liberties · latest stage recorded: Second reading in the House of Commons (29 October 2026)</small>
-<div class="ev"><span class="d">10 June 2026</span><span class="kind introduced">introduced</span>Introduced</div>
-<div class="ev"><span class="d">29 October 2026</span><span class="kind stage">stage</span>Second reading in the House of Commons</div>
-<div class="ev"><span class="d">17 November 2026</span><span class="kind agenda">agenda</span><a href="https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-53/notice">House committee: Canadian Heritage (CHPC): Bill C-34, Safe Social Media Act</a></div>
-<div class="ev"><span class="d">19 November 2026</span><span class="kind agenda">agenda</span><a href="https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-54/notice">House committee: Canadian Heritage (CHPC): Bill C-34, Safe Social Media Act</a></div>
-</div>
 <div class="bill" id="ca-45-1-S-240"><h3><a href="https://www.parl.ca/legisinfo/en/bill/45-1/s-240"><i>An Act to amend the Criminal Code (declaration of exception pursuant to subsection 33(1) of the Charter for mandatory minimum sentences for child sexual abuse and exploitation material offences)</i></a></h3><small>key 45-1/S-240 · parental rights and education · latest stage recorded: First reading in the Senate (4 November 2025)</small>
 <div class="ev"><span class="d">4 November 2025</span><span class="kind introduced">introduced</span>Introduced</div>
 <div class="ev"><span class="d">4 November 2025</span><span class="kind stage">stage</span>First reading in the Senate</div>
@@ -1032,6 +767,7 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <div class="ev"><span class="d">27 October 2026</span><span class="kind agenda">agenda</span><a href="https://sencanada.ca/en/content/sen/chamber/451/orderpaper/096op_2026-10-27-e">Senate (Order Paper): Second reading of Bill S-240, An Act to amend the Criminal Code (declaration of exception pursuant to subsection 33(1) of the Charter for mandatory minimum sentences for child sexual abuse and exploi… (On the Order Paper for the sitting; may be called, not scheduled)</a></div>
 <div class="ev"><span class="d">3 November 2026</span><span class="kind agenda">agenda</span><a href="https://sencanada.ca/en/content/sen/chamber/451/orderpaper/099op_2026-11-03-e">Senate (Order Paper): Second reading of Bill S-240, An Act to amend the Criminal Code (declaration of exception pursuant to subsection 33(1) of the Charter for mandatory minimum sentences for child sexual abuse and exploi… (On the Order Paper for the sitting; may be called, not scheduled)</a></div>
 <div class="ev"><span class="d">17 November 2026</span><span class="kind agenda">agenda</span><a href="https://sencanada.ca/en/content/sen/chamber/451/orderpaper/102op_2026-11-17-e">Senate (Order Paper): Second reading of Bill S-240, An Act to amend the Criminal Code (declaration of exception pursuant to subsection 33(1) of the Charter for mandatory minimum sentences for child sexual abuse and exploi… (On the Order Paper for the sitting; may be called, not scheduled)</a></div>
+<div class="ev"><span class="d">24 November 2026</span><span class="kind agenda">agenda</span><a href="https://sencanada.ca/en/content/sen/chamber/451/orderpaper/105op_2026-11-24-e">Senate (Order Paper): Second reading of Bill S-240, An Act to amend the Criminal Code (declaration of exception pursuant to subsection 33(1) of the Charter for mandatory minimum sentences for child sexual abuse and exploi… (On the Order Paper for the sitting; may be called, not scheduled)</a></div>
 </div>
 <div class="bill" id="ca-45-1-S-231"><h3><a href="https://www.parl.ca/legisinfo/en/bill/45-1/s-231"><i>An Act to amend the Criminal Code (medical assistance in dying)</i></a></h3><small>key 45-1/S-231 · assisted dying · latest stage recorded: First reading in the Senate (12 June 2025)</small>
 <div class="ev"><span class="d">12 June 2025</span><span class="kind introduced">introduced</span>Introduced</div>
@@ -1042,6 +778,19 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <div class="ev"><span class="d">27 October 2026</span><span class="kind agenda">agenda</span><a href="https://sencanada.ca/en/content/sen/chamber/451/orderpaper/096op_2026-10-27-e">Senate (Order Paper): Resuming debate on the motion of the Honourable Senator Wallin, seconded by the Honourable Senator Quinn, for the second reading of Bill S-231, An Act to amend the Criminal Code (medical assistance i… (On the Order Paper for the sitting; may be called, not scheduled)</a></div>
 <div class="ev"><span class="d">3 November 2026</span><span class="kind agenda">agenda</span><a href="https://sencanada.ca/en/content/sen/chamber/451/orderpaper/099op_2026-11-03-e">Senate (Order Paper): Resuming debate on the motion of the Honourable Senator Wallin, seconded by the Honourable Senator Quinn, for the second reading of Bill S-231, An Act to amend the Criminal Code (medical assistance i… (On the Order Paper for the sitting; may be called, not scheduled)</a></div>
 <div class="ev"><span class="d">17 November 2026</span><span class="kind agenda">agenda</span><a href="https://sencanada.ca/en/content/sen/chamber/451/orderpaper/102op_2026-11-17-e">Senate (Order Paper): Resuming debate on the motion of the Honourable Senator Wallin, seconded by the Honourable Senator Quinn, for the second reading of Bill S-231, An Act to amend the Criminal Code (medical assistance i… (On the Order Paper for the sitting; may be called, not scheduled)</a></div>
+<div class="ev"><span class="d">24 November 2026</span><span class="kind agenda">agenda</span><a href="https://sencanada.ca/en/content/sen/chamber/451/orderpaper/105op_2026-11-24-e">Senate (Order Paper): Resuming debate on the motion of the Honourable Senator Wallin, seconded by the Honourable Senator Quinn, for the second reading of Bill S-231, An Act to amend the Criminal Code (medical assistance i… (On the Order Paper for the sitting; may be called, not scheduled)</a></div>
+</div>
+<div class="bill" id="ca-45-1-C-34"><h3><a href="https://www.parl.ca/legisinfo/en/bill/45-1/c-34"><i>Safe Social Media Act</i></a></h3><small>key 45-1/C-34 · parental rights and education, free speech and civil liberties · latest stage recorded: Second reading in the House of Commons (29 October 2026)</small>
+<div class="ev"><span class="d">10 June 2026</span><span class="kind introduced">introduced</span>Introduced</div>
+<div class="ev"><span class="d">29 October 2026</span><span class="kind stage">stage</span>Second reading in the House of Commons</div>
+<div class="ev"><span class="d">17 November 2026</span><span class="kind agenda">agenda</span><a href="https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-53/notice">House committee: Canadian Heritage (CHPC): Bill C-34, Safe Social Media Act</a></div>
+<div class="ev"><span class="d">19 November 2026</span><span class="kind agenda">agenda</span><a href="https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-54/notice">House committee: Canadian Heritage (CHPC): Bill C-34, Safe Social Media Act</a></div>
+<div class="ev"><span class="d">24 November 2026</span><span class="kind agenda">agenda</span><a href="https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-55/notice">House committee: Canadian Heritage (CHPC): Bill C-34, Safe Social Media Act</a></div>
+</div>
+<div class="bill" id="ca-45-1-C-255"><h3><a href="https://www.parl.ca/legisinfo/en/bill/45-1/c-255"><i>An Act to amend the Criminal Code (mischief - religious property)</i></a></h3><small>key 45-1/C-255 · religious freedom · latest stage recorded: First reading in the House of Commons (6 November 2025)</small>
+<div class="ev"><span class="d">6 November 2025</span><span class="kind introduced">introduced</span>Introduced</div>
+<div class="ev"><span class="d">6 November 2025</span><span class="kind stage">stage</span>First reading in the House of Commons</div>
+<div class="ev"><span class="d">24 November 2026</span><span class="kind agenda">agenda</span><a href="https://www.ourcommons.ca/DocumentViewer/en/house/latest/projected-business">House of Commons: C-255, An Act to amend the Criminal Code (mischief - religious property): Second reading (resuming debate) (Projected Order of Business (subject to change))</a></div>
 </div>
 <div class="bill" id="ca-45-1-C-218"><h3><i>An Act to amend the Criminal Code (medical assistance in dying)</i></h3><small>key 45-1/C-218 · assisted dying · latest stage recorded: First reading in the House of Commons (20 June 2025)</small>
 <div class="ev"><span class="d">20 June 2025</span><span class="kind introduced">introduced</span>Introduced</div>
@@ -1070,10 +819,6 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <div class="bill" id="ca-45-1-C-260"><h3><a href="https://www.parl.ca/legisinfo/en/bill/45-1/c-260"><i>Preventing Coercion of Persons Not Seeking Medical Assistance in Dying Act</i></a></h3><small>key 45-1/C-260 · assisted dying · latest stage recorded: First reading in the House of Commons (5 February 2026)</small>
 <div class="ev"><span class="d">5 February 2026</span><span class="kind introduced">introduced</span>Introduced</div>
 <div class="ev"><span class="d">5 February 2026</span><span class="kind stage">stage</span>First reading in the House of Commons</div>
-</div>
-<div class="bill" id="ca-45-1-C-255"><h3><a href="https://www.parl.ca/legisinfo/en/bill/45-1/c-255"><i>An Act to amend the Criminal Code (mischief - religious property)</i></a></h3><small>key 45-1/C-255 · religious freedom · latest stage recorded: First reading in the House of Commons (6 November 2025)</small>
-<div class="ev"><span class="d">6 November 2025</span><span class="kind introduced">introduced</span>Introduced</div>
-<div class="ev"><span class="d">6 November 2025</span><span class="kind stage">stage</span>First reading in the House of Commons</div>
 </div>
 <div class="bill" id="ca-45-1-C-216"><h3><a href="https://www.parl.ca/legisinfo/en/bill/45-1/c-216"><i>Promotion of Safety in the Digital Age Act</i></a></h3><small>key 45-1/C-216 · parental rights and education, free speech and civil liberties · latest stage recorded: First reading in the House of Commons (19 June 2025)</small>
 <div class="ev"><span class="d">19 June 2025</span><span class="kind introduced">introduced</span>Introduced</div>
@@ -1147,8 +892,8 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <div class="ev"><span class="d">11 March 2021</span><span class="kind vote">vote</span><a href="/ca-votes.html#v=commons-43-2-70">Motion for closure. Yea 184, Nay 148; Agreed To</a></div>
 <div class="ev"><span class="d">11 March 2021</span><span class="kind vote">vote</span><a href="/ca-votes.html#v=commons-43-2-71">Motion respecting Senate amendments to Bill C-7, An Act to amend the Criminal Code (medical assistance in dying) (amendment). Yea 152, Nay 179; Negatived</a></div>
 <div class="ev"><span class="d">11 March 2021</span><span class="kind vote">vote</span><a href="/ca-votes.html#v=commons-43-2-72">Motion respecting Senate amendments to Bill C-7, An Act to amend the Criminal Code (medical assistance in dying). Yea 180, Nay 149; Agreed To</a></div>
-<div class="ev"><span class="d">17 March 2021</span><span class="kind end">end</span><a href="https://www.parl.ca/legisinfo/en/bill/43-2/c-7">Royal Assent</a></div>
 <div class="ev"><span class="d">17 March 2021</span><span class="kind end">end</span>Royal Assent</div>
+<div class="ev"><span class="d">17 March 2021</span><span class="kind end">end</span><a href="https://www.parl.ca/legisinfo/en/bill/43-2/c-7">Royal Assent</a></div>
 <div class="ev"><span class="d">17 March 2021</span><span class="kind vote">vote</span><a href="/ca-votes.html#v=senate-43-2-555864">An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Government Motion 37 - Motion for Non-Insistence Upon Senate Amendments and Concurrence in Commons Amendments. Yea 60, Nay 25, abstentions 5; Adopted</a></div>
 </div>
 <div class="bill" id="ca-42-1-C-16"><h3><a href="https://www.parl.ca/legisinfo/en/bill/42-1/c-16"><i>An Act to amend the Canadian Human Rights Act and the Criminal Code</i></a></h3><small>key 42-1/C-16 · sex-based rights</small>
@@ -1157,8 +902,8 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <div class="ev"><span class="d">13 June 2017</span><span class="kind vote">vote</span><a href="/ca-votes.html#v=senate-42-1-457917">An Act to amend the Canadian Human Rights Act and the Criminal Code - C-16 - Third Reading - Adjournment of Debate. Yea 76, Nay 3, abstentions 3; Adopted</a></div>
 <div class="ev"><span class="d">13 June 2017</span><span class="kind vote">vote</span><a href="/ca-votes.html#v=senate-42-1-457865">An Act to amend the Canadian Human Rights Act and the Criminal Code - C-16 - Third Reading - Amendment (Sen. Plett) - Adjournment of Debate. Yea 28, Nay 49, abstentions 4; Defeated</a></div>
 <div class="ev"><span class="d">15 June 2017</span><span class="kind vote">vote</span><a href="/ca-votes.html#v=senate-42-1-458503">An Act to amend the Canadian Human Rights Act and the Criminal Code - C-16 - Third Reading. Yea 67, Nay 11, abstentions 3; Adopted</a></div>
-<div class="ev"><span class="d">18 June 2017</span><span class="kind end">end</span>Royal Assent</div>
 <div class="ev"><span class="d">18 June 2017</span><span class="kind end">end</span><a href="https://www.parl.ca/legisinfo/en/bill/42-1/c-16">Royal Assent</a></div>
+<div class="ev"><span class="d">18 June 2017</span><span class="kind end">end</span>Royal Assent</div>
 </div>
 <div class="bill" id="ca-42-1-C-225"><h3><i>Protection of Pregnant Women and Their Preborn Children Act (Cassie and Molly&#x27;s Law)</i></h3><small>key 42-1/C-225 · abortion</small>
 <div class="ev"><span class="d">19 October 2016</span><span class="kind vote">vote</span><a href="/ca-votes.html#v=commons-42-1-131">2nd reading of Bill C-225, An Act to amend the Criminal Code (injuring or causing the death of a preborn child while committing an offence). Yea 76, Nay 209; Negatived</a></div>
@@ -1170,8 +915,8 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <div class="ev"><span class="d">29 September 2014</span><span class="kind vote">vote</span><a href="/ca-votes.html#v=commons-41-2-235">Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney General of Canada v. Bedford and to make consequential amendments to other Acts (report st… Yea 120, Nay 144; Negatived</a></div>
 <div class="ev"><span class="d">29 September 2014</span><span class="kind vote">vote</span><a href="/ca-votes.html#v=commons-41-2-236">Concurrence at report stage of Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney General of Canada v. Bedford and to make consequential amen… Yea 143, Nay 122; Agreed To</a></div>
 <div class="ev"><span class="d">6 October 2014</span><span class="kind vote">vote</span><a href="/ca-votes.html#v=commons-41-2-249">3rd reading and adoption of Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney General of Canada v. Bedford and to make consequential amendme… Yea 156, Nay 124; Agreed To</a></div>
-<div class="ev"><span class="d">5 November 2014</span><span class="kind end">end</span>Royal Assent</div>
 <div class="ev"><span class="d">5 November 2014</span><span class="kind end">end</span><a href="https://www.parl.ca/legisinfo/en/bill/41-2/c-36">Royal Assent</a></div>
+<div class="ev"><span class="d">5 November 2014</span><span class="kind end">end</span>Royal Assent</div>
 </div>
 <div class="bill" id="ca-41-1-C-304"><h3><a href="https://www.parl.ca/legisinfo/en/bill/41-1/c-304"><i>An Act to amend the Canadian Human Rights Act (protecting freedom)</i></a></h3><small>key 41-1/C-304 · free speech and civil liberties</small>
 <div class="ev"><span class="d">15 February 2012</span><span class="kind vote">vote</span><a href="/ca-votes.html#v=commons-41-1-133">2nd reading of Bill C-304, An Act to amend the Canadian Human Rights Act (protecting freedom). Yea 158, Nay 131; Agreed To</a></div>
@@ -1196,8 +941,8 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 </div>
 <div class="bill" id="ca-41-1-C-310"><h3><a href="https://www.parl.ca/legisinfo/en/bill/41-1/c-310"><i>An Act to amend the Criminal Code (trafficking in persons)</i></a></h3><small>key 41-1/C-310 · prostitution and trafficking</small>
 <div class="ev"><span class="d">4 April 2012</span><span class="kind vote">vote</span><a href="/ca-votes.html#v=commons-41-1-181">Concurrence at report stage of Bill C-310, An Act to amend the Criminal Code (trafficking in persons). Yea 283, Nay 0; Agreed To</a></div>
-<div class="ev"><span class="d">27 June 2012</span><span class="kind end">end</span><a href="https://www.parl.ca/legisinfo/en/bill/41-1/c-310">Royal Assent</a></div>
 <div class="ev"><span class="d">27 June 2012</span><span class="kind end">end</span>Royal Assent</div>
+<div class="ev"><span class="d">27 June 2012</span><span class="kind end">end</span><a href="https://www.parl.ca/legisinfo/en/bill/41-1/c-310">Royal Assent</a></div>
 </div>
 <div class="bill" id="ca-40-3-C-389"><h3><i>An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity and gender expression)</i></h3><small>key 40-3/C-389 · sex-based rights</small>
 <div class="ev"><span class="d">8 December 2010</span><span class="kind vote">vote</span><a href="/ca-votes.html#v=commons-40-3-141">Concurrence at report stage of Bill C-389, An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity and gender expression). Yea 143, Nay 131; Agreed To</a></div>
@@ -1243,6 +988,57 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <div class="bill" id="cl-camara-41286"><h3><i>3-Creacion Comision Investigadora</i></h3><small>key camara-41286 · gender medicine and children</small>
 <div class="ev"><span class="d">8 July 2024</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-41286">3-Creacion Comision Investigadora. Afirmativo 79, En contra 25, abstentions 8; Aprobado</a></div>
 </div>
+<div class="bill" id="cl-7736-11"><h3><i>Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable.</i></h3><small>key 7736-11 · assisted dying · latest stage recorded: Segundo trámite constitucional (Senado) (En tramitación)</small>
+<div class="ev"><span class="d">16 June 2011</span><span class="kind introduced">introduced</span>Introduced</div>
+<div class="ev"><span class="d">17 December 2020</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-21519">Boletín N° 7736-11. Afirmativo 74, En contra 61, abstentions 4; Rechazado</a></div>
+<div class="ev"><span class="d">17 December 2020</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-21518">Boletín N° 7736-11. Afirmativo 79, En contra 54, abstentions 5; Aprobado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22060">Boletín N° 7736-11 16. Se ha renovado una indicación (9 y 18) de los diputados señores Calisto, Sabag y Pedro Velásquez, para sustituir el artículo 16 C, por el siguiente: &amp;quot;Artículo 16 C.- Para… Afirmativo 60, En contra 79, abstentions 3; Rechazado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22063">Boletín N° 7736-11 Artículo 16 D, contenido en el numeral 4) del artículo primero del proyecto. Afirmativo 140, En contra 3, abstentions 0; Aprobado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22065">Boletín N° 7736-11 Artículo 16 E, contenido en el numeral 4) del artículo primero del proyecto, en los términos sugeridos por la Comisión de Salud en su segundo informe. Afirmativo 138, En contra 3, abstentions 2; Aprobado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22073">Boletín N° 7736-11 Artículo 16 H, contenido en el numeral 4) del artículo primero del proyecto, en los términos sugeridos por la Comisión de Salud en su segundo informe. Afirmativo 135, En contra 3, abstentions 1; Aprobado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22075">Boletín N° 7736-11 Artículo 16 I, contenido en el numeral 5) del artículo primero, en los términos sugeridos por la Comisión de Salud en su primer informe. Afirmativo 75, En contra 62, abstentions 2; Aprobado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22074">Boletín N° 7736-11 Artículo 16 I, contenido en el numeral 5) del artículo primero, en los términos sugeridos por la Comisión de Salud en su segundo informe. Afirmativo 19, En contra 118, abstentions 2; Rechazado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22076">Boletín N° 7736-11 Artículo 16 J, contenido en el numeral 5) del artículo primero, en los términos sugeridos por la Comisión de Salud en su segundo informe. Afirmativo 72, En contra 65, abstentions 2; Aprobado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22077">Boletín N° 7736-11 Artículo 16 K, contenido en el numeral 5) del artículo primero. Afirmativo 72, En contra 61, abstentions 5; Aprobado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22078">Boletín N° 7736-11 Artículo 16 L, nuevo, contenido en el numeral 5) del artículo primero, en los términos sugeridos por la Comisión de Salud en su segundo informe. Afirmativo 13, En contra 122, abstentions 5; Rechazado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22079">Boletín N° 7736-11 Artículo 16 M, nuevo, contenido en el numeral 5) del artículo primero, en los términos sugeridos por la Comisión de Salud en su segundo informe. Afirmativo 71, En contra 67, abstentions 2; Aprobado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22081">Boletín N° 7736-11 Artículo 20 A, contenido en el numeral 6) del artículo primero del proyecto, en los términos aprobados por la Comisión de Salud. Afirmativo 80, En contra 54, abstentions 6; Aprobado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22082">Boletín N° 7736-11 Artículo 20 B, contenido en el numeral 6) del artículo primero del proyecto, con la modificación introducida por la Comisión de Salud en su segundo informe. Afirmativo 134, En contra 5, abstentions 1; Aprobado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22083">Boletín N° 7736-11 Artículo 20 C, contenido en el numeral 6) del artículo primero del proyecto, con excepción del número 5 de su inciso segundo y el número 6 de su inciso cuarto. Afirmativo 134, En contra 3, abstentions 0; Aprobado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22086">Boletín N° 7736-11 Artículo 20 E, contenido en el numeral 6) del artículo primero del proyecto. Afirmativo 77, En contra 60, abstentions 3; Aprobado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22088">Boletín N° 7736-11 Artículo transitorio del proyecto, incorporado en el segundo informe de la Comisión de Salud. Afirmativo 79, En contra 59, abstentions 2; Aprobado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22061">Boletín N° 7736-11 En votación el artículo 16 C, contenido en el numeral 4) del artículo primero del proyecto, en los términos sugeridos por la Comisión de Salud, con la salvedad de su inciso final c… Afirmativo 135, En contra 5, abstentions 2; Aprobado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22087">Boletín N° 7736-11 En votación el artículo segundo del proyecto. Afirmativo 81, En contra 58, abstentions 1; Aprobado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22062">Boletín N° 7736-11 En votación particular el inciso final del artículo 16 C, contenido en el numeral 4) del artículo primero del proyecto, que consta en la página 13 del comparado. Afirmativo 77, En contra 63, abstentions 1; Aprobado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22069">Boletín N° 7736-11 Inciso cuarto del artículo 16 G, contenido en el numeral 4) del artículo primero del proyecto. Afirmativo 78, En contra 61, abstentions 2; Aprobado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22068">Boletín N° 7736-11 Inciso segundo del artículo 16 G, contenido en el numeral 4) del artículo primero del proyecto, según el texto sugerido por la Comisión de Salud en su segundo informe. Afirmativo 75, En contra 66, abstentions 1; Aprobado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22070">Boletín N° 7736-11 Inciso sexto, nuevo, del artículo 16 G, contenido en el numeral 4) del artículo primero del proyecto, según el texto sugerido por la Comisión de Salud en su segundo informe. Afirmativo 75, En contra 65, abstentions 0; Aprobado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22071">Boletín N° 7736-11 Inciso séptimo, nuevo, del artículo 16 G, contenido en el numeral 4) del artículo primero del proyecto, según el texto sugerido por la Comisión de Salud en su segundo informe. Afirmativo 76, En contra 63, abstentions 2; Aprobado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22050">Boletín N° 7736-11 Inciso tercero del artículo 16 A, contenido en el numeral 4) del artículo primero, en los términos sugeridos por la Comisión de Salud. Afirmativo 70, En contra 69, abstentions 2; Rechazado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22045">Boletín N° 7736-11 La letra a) del numeral 3) del artículo primero del proyecto, en los términos propuestos por la Comisión de Salud. Afirmativo 78, En contra 60, abstentions 2; Aprobado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22046">Boletín N° 7736-11 Letra b), nueva, del numeral 3) del artículo primero del proyecto, en los términos propuestos por la Comisión de Salud en su segundo informe. Afirmativo 135, En contra 4, abstentions 0; Aprobado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22047">Boletín N° 7736-11 Letra b), que pasa a ser c) del numeral 3) del artículo primero del proyecto, en los términos propuestos por la Comisión de Salud en su primer informe. Afirmativo 79, En contra 59, abstentions 1; Aprobado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22053">Boletín N° 7736-11 Literal b) del artículo 16 B, contenido en el numeral 4) del artículo primero, con la modificación propuesta por la Comisión de Salud en su segundo informe. Afirmativo 82, En contra 58, abstentions 1; Aprobado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22055">Boletín N° 7736-11 Literal c) del artículo 16 B, contenido en el numeral 4) del artículo primero, en los términos sugeridos por la Comisión de Salud. Afirmativo 78, En contra 59, abstentions 3; Aprobado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22048">Boletín N° 7736-11 Literal c) del inciso segundo del artículo 16 A, contenido en el numeral 4) del artículo primero, en los términos sugeridos por la Comisión de Salud. Afirmativo 79, En contra 60, abstentions 2; Aprobado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22056">Boletín N° 7736-11 Literal d) del artículo 16 B, contenido en el numeral 4) del artículo primero, con la modificación propuesta por la Comisión de Salud en su segundo informe. Afirmativo 80, En contra 60, abstentions 2; Aprobado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22057">Boletín N° 7736-11 Literal e) del artículo 16 B, contenido en el numeral 4) del artículo primero, con las modificaciones propuestas por la Comisión de Salud en su segundo informe. Afirmativo 75, En contra 67, abstentions 1; Aprobado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22043">Boletín N° 7736-11 Numeral 1) del artículo primero del proyecto, en los términos del segundo informe. Afirmativo 124, En contra 4, abstentions 4; Aprobado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22044">Boletín N° 7736-11 Numeral 2) del artículo primero del proyecto. Afirmativo 76, En contra 61, abstentions 2; Aprobado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22084">Boletín N° 7736-11 Número 5 del inciso segundo del artículo 20 C, contenido en el numeral 6) del artículo primero del proyecto. Afirmativo 80, En contra 57, abstentions 3; Aprobado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22085">Boletín N° 7736-11 Número 6 del inciso cuarto del artículo 20 C, contenido en el numeral 6) del artículo primero del proyecto. Afirmativo 75, En contra 58, abstentions 6; Aprobado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22052">Boletín N° 7736-11 Resto del artículo 16 A, con los cambios propuestos por la Comisión de Salud en su segundo informe. Afirmativo 83, En contra 57, abstentions 1; Aprobado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22059">Boletín N° 7736-11 Resto del artículo 16 B, contenido en el numeral 4) del artículo primero del proyecto, en los términos propuestos por la Comisión de salud en su segundo informe. Afirmativo 139, En contra 4, abstentions 0; Aprobado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22072">Boletín N° 7736-11 Resto del artículo 16G. Afirmativo 134, En contra 3, abstentions 1; Aprobado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22066">Boletín N° 7736-11 Se ha renovado una indicación (10 y 19) del diputado señor Jürgensen, para incorporar, en el artículo 16 G (que pasó a ser artículo 16 F), el siguiente inciso final: “Además, en to… Afirmativo 79, En contra 60, abstentions 2; Aprobado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22051">Boletín N° 7736-11 Se ha renovado una indicación (12) de los diputados señores Undurraga y Álvarez, para agregar en el inciso final del artículo 16 A, luego del punto final que pasa a ser punto segui… Afirmativo 72, En contra 66, abstentions 3; Aprobado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22058">Boletín N° 7736-11 Se ha renovado una indicación (4 y 13) de los diputados señores Gahona, Macaya y Sanhueza, para incorporar un nuevo literal f) en el artículo 16 B del siguiente tenor: “f) Haber re… Afirmativo 61, En contra 80, abstentions 2; Rechazado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22049">Boletín N° 7736-11 Se ha renovado una indicación (5 y 14) de los diputados señores Gahona, Macaya y Sanhueza, para eliminar en el inciso tercero del artículo 16 A, la oración “, también podrá ser de… Afirmativo 67, En contra 71, abstentions 2; Rechazado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22080">Boletín N° 7736-11 Se ha renovado una indicación (6 y 15) de los diputados y diputadas Ossandón, Andrés Celis y Eguiguren, para reemplazar el artículo 20 A por el siguiente: “Artículo 20 A.- El médic… Afirmativo 57, En contra 74, abstentions 6; Rechazado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22064">Boletín N° 7736-11 Se ha renovado una indicación (7 y 16) de los diputados señoras y señores Ossandón, José Miguel Castro, Andrés Celis y Eguiguren, para incorporar en el nuevo artículo 16 E la sigui… Afirmativo 63, En contra 74, abstentions 5; Rechazado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22054">Boletín N° 7736-11 Se ha renovado una indicación (8 y 17) de los diputados señores Gahona, Macaya y Sanhueza, para eliminar en el literal c) del artículo 16 B la siguiente oración: “En caso que el pa… Afirmativo 62, En contra 75, abstentions 5; Rechazado</a></div>
+<div class="ev"><span class="d">20 April 2021</span><span class="kind vote">vote</span><a href="/cl-votes.html#v=camara-22067">Boletín N° 7736-11 Se ha renovado una indicación de los diputados señores Calisto y Sabag, para sustituir el nuevo artículo 16 H (que pasó a ser 16 G), en el párrafo 6°, Título II, dentro del numeral… Afirmativo 68, En contra 70, abstentions 4; Rechazado</a></div>
+</div>
 <div class="bill" id="cl-11745-11"><h3><i>Establece el derecho a la eutanasia, regula las condiciones para su ejercicio, y modifica en conformidad a ello el Código Penal</i></h3><small>key 11745-11 · assisted dying · latest stage recorded: Segundo trámite constitucional (Senado) (En tramitación)</small>
 <div class="ev"><span class="d">16 May 2018</span><span class="kind introduced">introduced</span>Introduced</div>
 </div>
@@ -1251,9 +1047,6 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 </div>
 <div class="bill" id="cl-9644-11"><h3><i>Modifica diversos cuerpos legales con el objeto de permitir la eutanasia, haciendo efectiva la autonomía de las personas en caso de enfermedades terminales.</i></h3><small>key 9644-11 · assisted dying · latest stage recorded: Segundo trámite constitucional (Senado) (En tramitación)</small>
 <div class="ev"><span class="d">9 October 2014</span><span class="kind introduced">introduced</span>Introduced</div>
-</div>
-<div class="bill" id="cl-7736-11"><h3><i>Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable.</i></h3><small>key 7736-11 · assisted dying · latest stage recorded: Segundo trámite constitucional (Senado) (En tramitación)</small>
-<div class="ev"><span class="d">16 June 2011</span><span class="kind introduced">introduced</span>Introduced</div>
 </div>
 <h2 id="co">Colombia</h2>
 <div class="bill" id="co-camara-2026-361"><h3><a href="https://www.camara.gov.co/tarifa-especial-para-entidades-religiosas-2/"><i>TARIFA ESPECIAL PARA ENTIDADES RELIGIOSAS</i></a></h3><small>key camara/2026/361 · religious freedom · latest stage recorded: Trámite en Comisión</small>
@@ -2576,9 +2369,20 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <div class="ev"><span class="d">23 July 2024</span><span class="kind stage">stage</span>Renvoi en commission au fond</div>
 </div>
 <h2 id="de">Germany</h2>
-<div class="bill" id="de-338365"><h3><a href="https://dip.bundestag.de/vorgang/338365"><i>Gesetz zur Änderung des Gesetzes zur Errichtung einer Stiftung &quot;Mutter und Kind - Schutz des ungeborenen Lebens&quot; und zur Änderung weiterer Vorschriften</i></a></h3><small>key 338365 · abortion · latest stage recorded: Beschlussempfehlung liegt vor (13 November 2026)</small>
+<div class="bill" id="de-338365"><h3><a href="https://dip.bundestag.de/vorgang/338365"><i>Gesetz zur Änderung des Gesetzes zur Errichtung einer Stiftung &quot;Mutter und Kind - Schutz des ungeborenen Lebens&quot; und zur Änderung weiterer Vorschriften</i></a></h3><small>key 338365 · abortion · latest stage recorded: Verabschiedet (22 November 2026)</small>
 <div class="ev"><span class="d">14 August 2026</span><span class="kind introduced">introduced</span>Introduced</div>
-<div class="ev"><span class="d">13 November 2026</span><span class="kind stage">stage</span>Beschlussempfehlung liegt vor</div>
+<div class="ev"><span class="d">22 November 2026</span><span class="kind stage">stage</span>Verabschiedet</div>
+</div>
+<div class="bill" id="de-338284"><h3><a href="https://dip.bundestag.de/vorgang/338284"><i>Viertes Gesetz zur Änderung des Transplantationsgesetzes - Einführung einer Widerspruchsregelung</i></a></h3><small>key 338284 · organ donation · latest stage recorded: Beschlussempfehlung liegt vor (22 November 2026)</small>
+<div class="ev"><span class="d">24 September 2026</span><span class="kind introduced">introduced</span>Introduced</div>
+<div class="ev"><span class="d">22 November 2026</span><span class="kind stage">stage</span>Beschlussempfehlung liegt vor</div>
+</div>
+<div class="bill" id="de-325947"><h3><a href="https://dip.bundestag.de/vorgang/325947"><i>... Gesetz zur Änderung des Transplantationsgesetzes und Einführung der Widerspruchslösung</i></a></h3><small>key 325947 · organ donation · latest stage recorded: Beschlussempfehlung liegt vor (22 November 2026)</small>
+<div class="ev"><span class="d">24 September 2026</span><span class="kind introduced">introduced</span>Introduced</div>
+<div class="ev"><span class="d">22 November 2026</span><span class="kind stage">stage</span>Beschlussempfehlung liegt vor</div>
+</div>
+<div class="bill" id="de-341849"><h3><a href="https://dip.bundestag.de/vorgang/341849"><i>Gesetz zur Änderung des Bundeselterngeld- und Elternzeitgesetzes zur Weiterentwicklung und Vereinfachung des Elterngeldes sowie des Mutterschutzgesetzes</i></a></h3><small>key 341849 · marriage and family · latest stage recorded: Dem Bundesrat zugeleitet - Noch nicht beraten</small>
+<div class="ev"><span class="d">19 November 2026</span><span class="kind introduced">introduced</span>Introduced</div>
 </div>
 <div class="bill" id="de-340008"><h3><a href="https://dip.bundestag.de/vorgang/340008"><i>Gesetz zur Änderung des Achten Buches Sozialgesetzbuch - Rückbesinnung auf biologische Geschlechter in der Kinder- und Jugendhilfe</i></a></h3><small>key 340008 · gender medicine and children, sex-based rights · latest stage recorded: Überwiesen (20 October 2026)</small>
 <div class="ev"><span class="d">6 October 2026</span><span class="kind introduced">introduced</span>Introduced</div>
@@ -2594,12 +2398,6 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <div class="bill" id="de-335474"><h3><a href="https://dip.bundestag.de/vorgang/335474"><i>Gesetz zur Stärkung der strafrechtlichen Verfolgung des Menschenhandels und der sexuellen Ausbeutung sowie zur Umsetzung der Richtlinie (EU) 2024/1712</i></a></h3><small>key 335474 · prostitution and trafficking · latest stage recorded: Überwiesen (4 October 2026)</small>
 <div class="ev"><span class="d">12 August 2026</span><span class="kind introduced">introduced</span>Introduced</div>
 <div class="ev"><span class="d">4 October 2026</span><span class="kind stage">stage</span>Überwiesen</div>
-</div>
-<div class="bill" id="de-338284"><h3><a href="https://dip.bundestag.de/vorgang/338284"><i>Viertes Gesetz zur Änderung des Transplantationsgesetzes - Einführung einer Widerspruchsregelung</i></a></h3><small>key 338284 · organ donation · latest stage recorded: Überwiesen</small>
-<div class="ev"><span class="d">24 September 2026</span><span class="kind introduced">introduced</span>Introduced</div>
-</div>
-<div class="bill" id="de-325947"><h3><a href="https://dip.bundestag.de/vorgang/325947"><i>... Gesetz zur Änderung des Transplantationsgesetzes und Einführung der Widerspruchslösung</i></a></h3><small>key 325947 · organ donation · latest stage recorded: Überwiesen</small>
-<div class="ev"><span class="d">24 September 2026</span><span class="kind introduced">introduced</span>Introduced</div>
 </div>
 <div class="bill" id="de-335813"><h3><a href="https://dip.bundestag.de/vorgang/335813"><i>Gesetz zur Abschaffung des § 188 des Strafgesetzbuches (Meinungsfreiheits- und Demokratiestärkungsgesetz)</i></a></h3><small>key 335813 · free speech and civil liberties · latest stage recorded: Überwiesen</small>
 <div class="ev"><span class="d">11 June 2026</span><span class="kind introduced">introduced</span>Introduced</div>
@@ -2643,8 +2441,8 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <div class="ev"><span class="d">4 July 2026</span><span class="kind introduced">introduced</span>Introduced</div>
 <div class="ev"><span class="d">6 July 2026</span><span class="kind vote">vote</span><a href="/hu-votes.html#v=2026.07.06.14:22:31">sürgősségi javaslat elfogadva. Igen 137, Nem 52, abstentions 0; Elfogadva</a></div>
 <div class="ev"><span class="d">13 July 2026</span><span class="kind vote">vote</span><a href="/hu-votes.html#v=2026.07.13.18:16:02">módosító javaslat fenntartása elutasítva. Igen 6, Nem 139, abstentions 0; Elutasítva</a></div>
-<div class="ev"><span class="d">13 July 2026</span><span class="kind vote">vote</span><a href="/hu-votes.html#v=2026.07.13.18:17:32">módosító javaslat fenntartása elutasítva. Igen 6, Nem 139, abstentions 0; Elutasítva</a></div>
 <div class="ev"><span class="d">13 July 2026</span><span class="kind vote">vote</span><a href="/hu-votes.html#v=2026.07.13.18:16:48">módosító javaslat fenntartása elutasítva. Igen 6, Nem 139, abstentions 0; Elutasítva</a></div>
+<div class="ev"><span class="d">13 July 2026</span><span class="kind vote">vote</span><a href="/hu-votes.html#v=2026.07.13.18:17:32">módosító javaslat fenntartása elutasítva. Igen 6, Nem 139, abstentions 0; Elutasítva</a></div>
 <div class="ev"><span class="d">13 July 2026</span><span class="kind vote">vote</span><a href="/hu-votes.html#v=2026.07.13.18:19:08">önálló indítvány minősített többséget igénylő része elfogadva. Igen 139, Nem 6, abstentions 0; Elfogadva</a></div>
 <div class="ev"><span class="d">13 July 2026</span><span class="kind vote">vote</span><a href="/hu-votes.html#v=2026.07.13.18:18:22">összegző módosító javaslat minősített többséget igénylő része elfogadva. Igen 145, Nem 0, abstentions 0; Elfogadva</a></div>
 <div class="ev"><span class="d">18 July 2026</span><span class="kind end">end</span>Promulgated</div>
@@ -2733,9 +2531,9 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <div class="ev"><span class="d">15 June 2026</span><span class="kind vote">vote</span><a href="/hu-votes.html#v=2026.06.15.17:20:04">önálló indítvány minősített többséget igénylő része elfogadva. Igen 135, Nem 50, abstentions 6; Elfogadva</a></div>
 <div class="ev"><span class="d">15 June 2026</span><span class="kind vote">vote</span><a href="/hu-votes.html#v=2026.06.15.17:19:04">összegző módosító javaslat minősített többséget igénylő része elfogadva. Igen 134, Nem 50, abstentions 6; Elfogadva</a></div>
 <div class="ev"><span class="d">6 July 2026</span><span class="kind vote">vote</span><a href="/hu-votes.html#v=2026.07.06.14:22:31">sürgősségi javaslat elfogadva. Igen 137, Nem 52, abstentions 0; Elfogadva</a></div>
-<div class="ev"><span class="d">13 July 2026</span><span class="kind vote">vote</span><a href="/hu-votes.html#v=2026.07.13.18:17:32">módosító javaslat fenntartása elutasítva. Igen 6, Nem 139, abstentions 0; Elutasítva</a></div>
-<div class="ev"><span class="d">13 July 2026</span><span class="kind vote">vote</span><a href="/hu-votes.html#v=2026.07.13.18:16:02">módosító javaslat fenntartása elutasítva. Igen 6, Nem 139, abstentions 0; Elutasítva</a></div>
 <div class="ev"><span class="d">13 July 2026</span><span class="kind vote">vote</span><a href="/hu-votes.html#v=2026.07.13.18:16:48">módosító javaslat fenntartása elutasítva. Igen 6, Nem 139, abstentions 0; Elutasítva</a></div>
+<div class="ev"><span class="d">13 July 2026</span><span class="kind vote">vote</span><a href="/hu-votes.html#v=2026.07.13.18:16:02">módosító javaslat fenntartása elutasítva. Igen 6, Nem 139, abstentions 0; Elutasítva</a></div>
+<div class="ev"><span class="d">13 July 2026</span><span class="kind vote">vote</span><a href="/hu-votes.html#v=2026.07.13.18:17:32">módosító javaslat fenntartása elutasítva. Igen 6, Nem 139, abstentions 0; Elutasítva</a></div>
 <div class="ev"><span class="d">13 July 2026</span><span class="kind vote">vote</span><a href="/hu-votes.html#v=2026.07.13.18:19:08">önálló indítvány minősített többséget igénylő része elfogadva. Igen 139, Nem 6, abstentions 0; Elfogadva</a></div>
 <div class="ev"><span class="d">13 July 2026</span><span class="kind vote">vote</span><a href="/hu-votes.html#v=2026.07.13.18:18:22">összegző módosító javaslat minősített többséget igénylő része elfogadva. Igen 145, Nem 0, abstentions 0; Elfogadva</a></div>
 </div>
@@ -2790,8 +2588,8 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <div class="bill" id="hu-T-48"><h3><a href="https://www.parlament.hu/irom43/00048/00048.pdf"><i>A gyermekek digitális eszközök káros hatásai elleni további védelméről</i></a></h3><small>key T/48 · parental rights and education · latest stage recorded: Országgyűlés nem tárgyalja</small>
 <div class="ev"><span class="d">16 May 2022</span><span class="kind vote">vote</span><a href="/hu-votes.html#v=2022.05.16.12:44:28">sürgősségi javaslat elfogadva. Igen 154, Nem 14, abstentions 0; Elfogadva</a></div>
 <div class="ev"><span class="d">24 May 2022</span><span class="kind vote">vote</span><a href="/hu-votes.html#v=2022.05.24.13:09:14">egyéb szavazás. Igen 136, Nem 45, abstentions 0; Elfogadva</a></div>
-<div class="ev"><span class="d">24 May 2022</span><span class="kind vote">vote</span><a href="/hu-votes.html#v=2022.05.24.13:10:23">túlterjeszkedő módosító javaslat elfogadva. Igen 136, Nem 45, abstentions 0; Elfogadva</a></div>
 <div class="ev"><span class="d">24 May 2022</span><span class="kind vote">vote</span><a href="/hu-votes.html#v=2022.05.24.13:11:02">túlterjeszkedő módosító javaslat elfogadva. Igen 136, Nem 45, abstentions 0; Elfogadva</a></div>
+<div class="ev"><span class="d">24 May 2022</span><span class="kind vote">vote</span><a href="/hu-votes.html#v=2022.05.24.13:10:23">túlterjeszkedő módosító javaslat elfogadva. Igen 136, Nem 45, abstentions 0; Elfogadva</a></div>
 <div class="ev"><span class="d">24 May 2022</span><span class="kind vote">vote</span><a href="/hu-votes.html#v=2022.05.24.13:07:11">túlterjeszkedő módosító javaslat szabályszerű. Igen 136, Nem 44, abstentions 1; Elfogadva</a></div>
 <div class="ev"><span class="d">24 May 2022</span><span class="kind vote">vote</span><a href="/hu-votes.html#v=2022.05.24.13:14:41">önálló indítvány egyszerű többséget igénylő része elfogadva. Igen 135, Nem 45, abstentions 0; Elfogadva</a></div>
 <div class="ev"><span class="d">24 May 2022</span><span class="kind vote">vote</span><a href="/hu-votes.html#v=2022.05.24.13:14:07">önálló indítvány minősített többséget igénylő része elfogadva. Igen 136, Nem 45, abstentions 0; Elfogadva</a></div>
@@ -2800,7 +2598,7 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <div class="ev"><span class="d">19 May 2026</span><span class="kind introduced">introduced</span>Introduced</div>
 </div>
 <h2 id="ie">Ireland</h2>
-<div class="bill" id="ie-2026-54"><h3><a href="https://www.oireachtas.ie/en/bills/bill/2026/54/"><i>Broadcasting (Amendment) Bill 2026</i></a></h3><small>key 2026/54 · free speech and civil liberties · latest stage recorded: Committee Stage (Seanad) (10 November 2026)</small>
+<div class="bill" id="ie-2026-54"><h3><a href="https://www.oireachtas.ie/en/bills/bill/2026/54/"><i>Broadcasting (Amendment) Bill 2026</i></a></h3><small>key 2026/54 · free speech and civil liberties · latest stage recorded: Fifth Stage (Seanad) (25 November 2026)</small>
 <div class="ev"><span class="d">27 May 2026</span><span class="kind introduced">introduced</span>Introduced</div>
 <div class="ev"><span class="d">10 June 2026</span><span class="kind vote">vote</span><a href="/ie-votes.html">Dáil division: Question put: &quot;That the Bill be now read a Second Time.&quot;. 102 Tá, 44 Níl, 0 Staon; carried</a></div>
 <div class="ev"><span class="d">22 September 2026</span><span class="kind vote">vote</span><a href="/ie-votes.html">Committee division: Amendment put:. 4 Tá, 5 Níl, 0 Staon; lost</a></div>
@@ -2808,8 +2606,9 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <div class="ev"><span class="d">13 October 2026</span><span class="kind vote">vote</span><a href="/ie-votes.html">Dáil division: Amendment put:. 58 Tá, 79 Níl, 0 Staon; lost</a></div>
 <div class="ev"><span class="d">13 October 2026</span><span class="kind vote">vote</span><a href="/ie-votes.html">Dáil division: Question put: &quot;That Fourth Stage is hereby completed; and the Bill is hereby passed.&quot;. 133 Tá, 3 Níl, 0 Staon; carried</a></div>
 <div class="ev"><span class="d">3 November 2026</span><span class="kind agenda">agenda</span><a href="https://www.oireachtas.ie/en/bills/bill/2026/54/">Seanad Éireann: Government Business: Broadcasting (Amendment) Bill 2026 - Second Stage (Department of Culture, Communications and Sport)</a></div>
-<div class="ev"><span class="d">10 November 2026</span><span class="kind stage">stage</span>Committee Stage (Seanad)</div>
 <div class="ev"><span class="d">18 November 2026</span><span class="kind agenda">agenda</span><a href="https://www.oireachtas.ie/en/bills/bill/2026/54/">Seanad: 13:00 Government Business: Broadcasting (Amendment) Bill 2026 - Committee Stage</a></div>
+<div class="ev"><span class="d">25 November 2026</span><span class="kind agenda">agenda</span><a href="https://www.oireachtas.ie/en/bills/bill/2026/54/">Seanad: 15:15 Government Business: Broadcasting (Amendment) Bill 2026 - Report and Final Stages</a></div>
+<div class="ev"><span class="d">25 November 2026</span><span class="kind stage">stage</span>Fifth Stage (Seanad)</div>
 </div>
 <div class="bill" id="ie-2026-19"><h3><a href="https://www.oireachtas.ie/en/bills/bill/2026/19/"><i>Media Regulation Bill 2026</i></a></h3><small>key 2026/19 · free speech and civil liberties · latest stage recorded: Cream List (Dáil) (18 November 2026)</small>
 <div class="ev"><span class="d">26 February 2026</span><span class="kind introduced">introduced</span>Introduced</div>
@@ -2957,6 +2756,12 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <div class="ev"><span class="d">18 June 2024</span><span class="kind introduced">introduced</span>Introduced</div>
 <div class="ev"><span class="d">8 November 2024</span><span class="kind end">end</span>Lapsed</div>
 <div class="ev"><span class="d">1 May 2025</span><span class="kind stage">stage</span>Second Stage (Dáil)</div>
+</div>
+<div class="bill" id="ie-2023-52"><h3><a href="https://www.oireachtas.ie/en/bills/bill/2023/52/"><i>Children and Family Relationships (Amendment) Bill 2023</i></a></h3><small>key 2023/52 · surrogacy and embryology · latest stage recorded: Committee Stage (Dáil) (1 May 2025)</small>
+<div class="ev"><span class="d">17 April 2023</span><span class="kind introduced">introduced</span>Introduced</div>
+<div class="ev"><span class="d">31 January 2024</span><span class="kind vote">vote</span><a href="/ie-votes.html">Dáil division: Amendment put:. 75 Tá, 54 Níl, 0 Staon; carried</a></div>
+<div class="ev"><span class="d">8 November 2024</span><span class="kind end">end</span>Lapsed</div>
+<div class="ev"><span class="d">1 May 2025</span><span class="kind stage">stage</span>Committee Stage (Dáil)</div>
 </div>
 <div class="bill" id="ie-2021-38"><h3><a href="https://www.oireachtas.ie/en/bills/bill/2021/38/"><i>Organisation of Working Time (Reproductive Health Related Leave) Bill 2021</i></a></h3><small>key 2021/38 · abortion · latest stage recorded: Committee Stage (Dáil) (1 May 2025)</small>
 <div class="ev"><span class="d">16 March 2021</span><span class="kind introduced">introduced</span>Introduced</div>
@@ -3799,6 +3604,11 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <div class="ev"><span class="d">2 October 2026</span><span class="kind introduced">introduced</span>Introduced</div>
 </div>
 <h2 id="pl">Poland</h2>
+<div class="bill" id="pl-10-2697"><h3><a href="https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2697"><i>Rządowy projekt ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie</i></a></h3><small>key 10/2697 · parental rights and education, free speech and civil liberties · latest stage recorded: I czytanie w komisjach (1 July 2026) · <b>next on the agenda 2 December 2026</b></small>
+<div class="ev"><span class="d">9 June 2026</span><span class="kind introduced">introduced</span>Introduced</div>
+<div class="ev"><span class="d">1 July 2026</span><span class="kind stage">stage</span>I czytanie w komisjach</div>
+<div class="ev"><span class="d">2 December 2026</span><span class="kind agenda">agenda</span><a href="https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&amp;NrKadencji=10&amp;KodKom=CNT">Komisja Cyfryzacji, Innowacyjności i Nowoczesnych Technologii: Rozpatrzenie rządowego projektu ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druk nr 2697).</a> <small>(upcoming)</small></div>
+</div>
 <div class="bill" id="pl-10-611"><h3><i>Poselski projekt ustawy o zmianie ustawy - Kodeks karny</i></h3><small>key 10/611 · abortion · latest stage recorded: Ustawę przekazano Prezydentowi do podpisu (9 November 2026)</small>
 <div class="ev"><span class="d">26 July 2024</span><span class="kind introduced">introduced</span>Introduced</div>
 <div class="ev"><span class="d">8 November 2024</span><span class="kind vote">vote</span><a href="/pl-votes.html#v=pl-10-21-38">wniosek o odrzucenie projektu w pierwszym czytaniu. Za 216, Przeciw 232, abstentions 4</a></div>
@@ -3934,10 +3744,6 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <div class="ev"><span class="d">3 July 2026</span><span class="kind end">end</span>Closed</div>
 <div class="ev"><span class="d">3 July 2026</span><span class="kind stage">stage</span>I czytanie na posiedzeniu Sejmu</div>
 <div class="ev"><span class="d">3 July 2026</span><span class="kind vote">vote</span><a href="/pl-votes.html#v=pl-10-61-40">wniosek o odrzucenie projektu w pierwszym czytaniu. Za 237, Przeciw 195, abstentions 0</a></div>
-</div>
-<div class="bill" id="pl-10-2697"><h3><a href="https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2697"><i>Rządowy projekt ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie</i></a></h3><small>key 10/2697 · parental rights and education, free speech and civil liberties · latest stage recorded: I czytanie w komisjach (1 July 2026)</small>
-<div class="ev"><span class="d">9 June 2026</span><span class="kind introduced">introduced</span>Introduced</div>
-<div class="ev"><span class="d">1 July 2026</span><span class="kind stage">stage</span>I czytanie w komisjach</div>
 </div>
 <div class="bill" id="pl-10-2488"><h3><a href="https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2488"><i>Rządowy projekt ustawy o szczególnych środkach ochrony osób uczestniczących w debacie publicznej</i></a></h3><small>key 10/2488 · free speech and civil liberties · latest stage recorded: Prezydent podpisał ustawę (19 June 2026)</small>
 <div class="ev"><span class="d">29 April 2026</span><span class="kind introduced">introduced</span>Introduced</div>
@@ -4122,11 +3928,12 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <div class="ev"><span class="d">22 February 2024</span><span class="kind vote">vote</span><a href="/pl-votes.html#v=pl-10-6-15">wniosek o odrzucenie projektu w pierwszym czytaniu. Za 234, Przeciw 189, abstentions 0</a></div>
 </div>
 <h2 id="pt">Portugal</h2>
-<div class="bill" id="pt-XVII-J-623"><h3><a href="https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356786"><i>Aprova o estatuto do Conselho Nacional de Procriação Medicamente Assistida e procede à nona alteração à Lei n.º 32/2006, de 26 de julho</i></a></h3><small>key XVII/J/623 · surrogacy and embryology · latest stage recorded: Baixa comissão especialidade (16 October 2026)</small>
+<div class="bill" id="pt-XVII-J-623"><h3><a href="https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356786"><i>Aprova o estatuto do Conselho Nacional de Procriação Medicamente Assistida e procede à nona alteração à Lei n.º 32/2006, de 26 de julho</i></a></h3><small>key XVII/J/623 · surrogacy and embryology · latest stage recorded: Baixa comissão especialidade (16 October 2026) · <b>next on the agenda 2 December 2026</b></small>
 <div class="ev"><span class="d">22 May 2026</span><span class="kind introduced">introduced</span>Introduced</div>
 <div class="ev"><span class="d">16 October 2026</span><span class="kind stage">stage</span>Baixa comissão especialidade</div>
 <div class="ev"><span class="d">16 October 2026</span><span class="kind vote">vote</span><a href="/pt-votes.html#v=XVII/193131">Votação na generalidade:. tally not in the store; Aprovado</a></div>
 <div class="ev"><span class="d">21 October 2026</span><span class="kind agenda">agenda</span><a href="https://agenda.parlamento.pt/">Comissão de Saúde Reunião n.º 66: Definição da metodologia de apreciação, na especialidade, dos seguintes projetos de lei:</a></div>
+<div class="ev"><span class="d">2 December 2026</span><span class="kind agenda">agenda</span><a href="https://agenda.parlamento.pt/">Comissão de Saúde Reunião n.º 68: Audição do Conselho Nacional de Procriação Medicamente Assistida no âmbito da apreciação do Projeto de Lei n.º 623/XVII/1.ª (PSD) - «Aprova o estatuto do Conselho Nacional de Procriação Medicamente A…</a> <small>(upcoming)</small></div>
 </div>
 <div class="bill" id="pt-XVII-R-1144"><h3><a href="https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=357050"><i>Recomenda ao Governo que se oponha resolutamente à adopção do European Democracy Shield</i></a></h3><small>key XVII/R/1144 · free speech and civil liberties · latest stage recorded: Votação final (25 September 2026)</small>
 <div class="ev"><span class="d">9 July 2026</span><span class="kind introduced">introduced</span>Introduced</div>
@@ -4385,16 +4192,24 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <div class="ev"><span class="d">25 May 2023</span><span class="kind stage">stage</span>Lei (Publicação DR)</div>
 </div>
 <h2 id="sk">Slovakia</h2>
-<div class="bill" id="sk-9-1365"><h3><a href="https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&amp;ID=58479"><i>Návrh poslancov Národnej rady Slovenskej republiky Karola FARKAŠOVSKÉHO, Romanan MICHELKA a Andreja DANKA na vydanie zákona, ktorým sa mení zákon č. 385/2008 Z. z. o Tlačovej agentúre Slovenskej republiky a o zmene niek…</i></a></h3><small>key 9/1365 · free speech and civil liberties · latest stage recorded: The government&#x27;s opinion (§ 70(2)): Spracovanie predkladateľom, per Slov-Lex (10 November 2026)</small>
-<div class="ev"><span class="d">8 May 2026</span><span class="kind introduced">introduced</span>Introduced</div>
-<div class="ev"><span class="d">14 October 2026</span><span class="kind vote">vote</span><a href="/sk-votes.html#v=58479">Návrh poslancov Národnej rady Slovenskej republiky Karola FARKAŠOVSKÉHO, Romanan MICHELKA a Andreja DANKA na vydanie zákona, ktorým sa mení zákon č. 385/2008 Z. z. o Tlačovej agentúre Slovenskej repu… Za 77, Proti 11, abstentions 48; Návrh prešiel</a></div>
-<div class="ev"><span class="d">10 November 2026</span><span class="kind stage">stage</span>The government&#x27;s opinion (§ 70(2)): Spracovanie predkladateľom, per Slov-Lex</div>
-</div>
 <div class="bill" id="sk-9-1490"><h3><a href="https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&amp;ID=58353"><i>Návrh poslancov Národnej rady Slovenskej republiky Ľubice LAŠŠÁKOVEJ, Aleny NOVÁKOVEJ, Zdenky MAČICOVEJ a Jozefa CECHA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 595/2003 Z. z. o dani z príjmov v znení neskorší…</i></a></h3><small>key 9/1490 · marriage and family · latest stage recorded: The government&#x27;s opinion (§ 70(2)): Vyhodnotenie pripomienkového konania (the comments being evaluated), per Slov-Lex (15 October 2026)</small>
 <div class="ev"><span class="d">28 August 2026</span><span class="kind introduced">introduced</span>Introduced</div>
 <div class="ev"><span class="d">23 September 2026</span><span class="kind vote">vote</span><a href="/sk-votes.html#v=58354">Návrh poslancov Národnej rady Slovenskej republiky Ľubice LAŠŠÁKOVEJ, Aleny NOVÁKOVEJ, Zdenky MAČICOVEJ a Jozefa CECHA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 595/2003 Z. z. o dani z príj… Za 101, Proti 9, abstentions 30; Návrh prešiel</a></div>
 <div class="ev"><span class="d">23 September 2026</span><span class="kind vote">vote</span><a href="/sk-votes.html#v=58353">Návrh poslancov Národnej rady Slovenskej republiky Ľubice LAŠŠÁKOVEJ, Aleny NOVÁKOVEJ, Zdenky MAČICOVEJ a Jozefa CECHA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 595/2003 Z. z. o dani z príj… Za 39, Proti 77, abstentions 16; Návrh neprešiel</a></div>
 <div class="ev"><span class="d">15 October 2026</span><span class="kind stage">stage</span>The government&#x27;s opinion (§ 70(2)): Vyhodnotenie pripomienkového konania (the comments being evaluated), per Slov-Lex</div>
+<div class="ev"><span class="d">24 November 2026</span><span class="kind agenda">agenda</span><a href="https://www.nrsr.sk/web/Default.aspx?sid=schodze/program&amp;CisSchodze=66">Plenary, 66. schôdza: Návrh poslancov Národnej rady Slovenskej republiky Ľubice LAŠŠÁKOVEJ, Aleny NOVÁKOVEJ, Zdenky MAČICOVEJ a Jozefa CECHA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 595/2003 Z. z. o dani z príj…</a></div>
+</div>
+<div class="bill" id="sk-9-1439"><h3><a href="https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&amp;ID=58530"><i>Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony</i></a></h3><small>key 9/1439 · parental rights and education, marriage and family, surrogacy and embryology, prostitution and trafficking · latest stage recorded: Návrh zákona</small>
+<div class="ev"><span class="d">27 August 2026</span><span class="kind introduced">introduced</span>Introduced</div>
+<div class="ev"><span class="d">10 November 2026</span><span class="kind agenda">agenda</span><a href="https://www.nrsr.sk/web/Default.aspx?sid=schodze/program&amp;CisSchodze=61">Plenary, 61. schôdza (open since 2026-09-15): Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony (tlač 1439) - prvé čítanie. (Not yet voted; the sitting last sat on 2026-11-06 and may have closed)</a></div>
+<div class="ev"><span class="d">11 November 2026</span><span class="kind vote">vote</span><a href="/sk-votes.html#v=58530">Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony (tlač 1439) - prvé čítanie. Hlasovanie… Za 90, Proti 0, abstentions 60; Návrh prešiel</a></div>
+<div class="ev"><span class="d">24 November 2026</span><span class="kind agenda">agenda</span><a href="https://www.nrsr.sk/web/Default.aspx?sid=schodze/program&amp;CisSchodze=66">Plenary, 66. schôdza: Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony (tlač 1439) - druhé čítanie.</a></div>
+</div>
+<div class="bill" id="sk-9-1365"><h3><a href="https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&amp;ID=58479"><i>Návrh poslancov Národnej rady Slovenskej republiky Karola FARKAŠOVSKÉHO, Romanan MICHELKA a Andreja DANKA na vydanie zákona, ktorým sa mení zákon č. 385/2008 Z. z. o Tlačovej agentúre Slovenskej republiky a o zmene niek…</i></a></h3><small>key 9/1365 · free speech and civil liberties · latest stage recorded: The government&#x27;s opinion (§ 70(2)): Spracovanie predkladateľom, per Slov-Lex (10 November 2026)</small>
+<div class="ev"><span class="d">8 May 2026</span><span class="kind introduced">introduced</span>Introduced</div>
+<div class="ev"><span class="d">14 October 2026</span><span class="kind vote">vote</span><a href="/sk-votes.html#v=58479">Návrh poslancov Národnej rady Slovenskej republiky Karola FARKAŠOVSKÉHO, Romanan MICHELKA a Andreja DANKA na vydanie zákona, ktorým sa mení zákon č. 385/2008 Z. z. o Tlačovej agentúre Slovenskej repu… Za 77, Proti 11, abstentions 48; Návrh prešiel</a></div>
+<div class="ev"><span class="d">10 November 2026</span><span class="kind stage">stage</span>The government&#x27;s opinion (§ 70(2)): Spracovanie predkladateľom, per Slov-Lex</div>
+<div class="ev"><span class="d">24 November 2026</span><span class="kind agenda">agenda</span><a href="https://www.nrsr.sk/web/Default.aspx?sid=schodze/program&amp;CisSchodze=66">Plenary, 66. schôdza: Návrh poslancov Národnej rady Slovenskej republiky Karola FARKAŠOVSKÉHO, Romana MICHELKA a Andreja DANKA na vydanie zákona, ktorým sa mení zákon č. 385/2008 Z. z. o Tlačovej agentúre Slovenskej repub…</a></div>
 </div>
 <div class="bill" id="sk-9-1254"><h3><a href="https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&amp;ID=58270"><i>Návrh poslankyne Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o rodine a o zmene a doplnení niektorých zákonov v znení neskorších predpisov</i></a></h3><small>key 9/1254 · marriage and family · latest stage recorded: The government&#x27;s opinion (§ 70(2)): Proces ukončený (the opinion round is over), per Slov-Lex (5 October 2026)</small>
 <div class="ev"><span class="d">27 March 2026</span><span class="kind introduced">introduced</span>Introduced</div>
@@ -4425,8 +4240,8 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <div class="ev"><span class="d">17 June 2025</span><span class="kind vote">vote</span><a href="/sk-votes.html#v=56690">Vládny návrh ústavného zákona, ktorým sa mení a dopĺňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov (tlač 733) - druhé čítanie. Hlasovanie o pozmeňujúcich a doplňujúcich n… Za 24, Proti 71, abstentions 50; Návrh neprešiel</a></div>
 <div class="ev"><span class="d">17 June 2025</span><span class="kind vote">vote</span><a href="/sk-votes.html#v=56691">Vládny návrh ústavného zákona, ktorým sa mení a dopĺňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov (tlač 733) - druhé čítanie. Hlasovanie o pozmeňujúcich a doplňujúcich n… Za 25, Proti 59, abstentions 62; Návrh neprešiel</a></div>
 <div class="ev"><span class="d">17 June 2025</span><span class="kind vote">vote</span><a href="/sk-votes.html#v=56689">Vládny návrh ústavného zákona, ktorým sa mení a dopĺňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov (tlač 733) - druhé čítanie. Hlasovanie o pozmeňujúcich a doplňujúcich n… Za 90, Proti 44, abstentions 0; Návrh prešiel</a></div>
-<div class="ev"><span class="d">17 June 2025</span><span class="kind vote">vote</span><a href="/sk-votes.html#v=56687">Vládny návrh ústavného zákona, ktorým sa mení a dopĺňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov (tlač 733) - druhé čítanie. Hlasovanie o pozmeňujúcich a doplňujúcich n… Za 90, Proti 44, abstentions 0; Návrh prešiel</a></div>
 <div class="ev"><span class="d">17 June 2025</span><span class="kind vote">vote</span><a href="/sk-votes.html#v=56692">Vládny návrh ústavného zákona, ktorým sa mení a dopĺňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov (tlač 733) - druhé čítanie. Hlasovanie o pozmeňujúcich a doplňujúcich n… Za 90, Proti 44, abstentions 0; Návrh prešiel</a></div>
+<div class="ev"><span class="d">17 June 2025</span><span class="kind vote">vote</span><a href="/sk-votes.html#v=56687">Vládny návrh ústavného zákona, ktorým sa mení a dopĺňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov (tlač 733) - druhé čítanie. Hlasovanie o pozmeňujúcich a doplňujúcich n… Za 90, Proti 44, abstentions 0; Návrh prešiel</a></div>
 <div class="ev"><span class="d">17 June 2025</span><span class="kind vote">vote</span><a href="/sk-votes.html#v=56685">Vládny návrh ústavného zákona, ktorým sa mení a dopĺňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov (tlač 733) - druhé čítanie. Hlasovanie o skrátení lehoty k návrhom poda… Za 90, Proti 44, abstentions 0; Návrh prešiel</a></div>
 <div class="ev"><span class="d">26 September 2025</span><span class="kind vote">vote</span><a href="/sk-votes.html#v=56965">Vládny návrh ústavného zákona, ktorým sa mení a dopĺňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov (tlač 733) - tretie čítanie. Hlasovanie o ústavnom zákone ako o celku. Za 90, Proti 7, abstentions 0; Návrh prešiel</a></div>
 </div>
@@ -4498,8 +4313,8 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <div class="ev"><span class="d">3 June 2025</span><span class="kind vote">vote</span><a href="/ch-votes.html#v=sr-7403">Art. 33b DBG (ebenso Art. 35 Abs. 1 Bst. a und b, Abs. 4, Art. 36 Abs. 2bis DBG sowie Art. 9a StHG). Ja 22, Nein 23, abstentions 0; Nein</a></div>
 <div class="ev"><span class="d">3 June 2025</span><span class="kind vote">vote</span><a href="/ch-votes.html#v=sr-7404">Art. 36 Abs. 1 DBG (ebenso Art. 205g Abs. 3). Ja 23, Nein 22, abstentions 0; Ja</a></div>
 <div class="ev"><span class="d">20 June 2025</span><span class="kind stage">stage</span>Erledigt</div>
-<div class="ev"><span class="d">20 June 2025</span><span class="kind vote">vote</span><a href="/ch-votes.html#v=nr-34676">Schlussabstimmung. Ja 101, Nein 93, abstentions 0</a></div>
 <div class="ev"><span class="d">20 June 2025</span><span class="kind vote">vote</span><a href="/ch-votes.html#v=nr-34677">Schlussabstimmung. Ja 101, Nein 93, abstentions 0</a></div>
+<div class="ev"><span class="d">20 June 2025</span><span class="kind vote">vote</span><a href="/ch-votes.html#v=nr-34676">Schlussabstimmung. Ja 101, Nein 93, abstentions 0</a></div>
 <div class="ev"><span class="d">20 June 2025</span><span class="kind vote">vote</span><a href="/ch-votes.html#v=sr-7555">Schlussabstimmung. Ja 22, Nein 21, abstentions 0; Ja</a></div>
 <div class="ev"><span class="d">20 June 2025</span><span class="kind vote">vote</span><a href="/ch-votes.html#v=sr-7554">Schlussabstimmung. Ja 22, Nein 21, abstentions 0; Ja</a></div>
 </div>
@@ -4508,12 +4323,31 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <div class="ev"><span class="d">23 September 2024</span><span class="kind stage">stage</span>Erledigt</div>
 </div>
 <h2 id="us">United States</h2>
-<p><small>The 120 most recently active of 847 bills; the other 727 are on the country's tracker and in the store.</small></p>
-<div class="bill" id="us-119-s-5289"><h3><a href="https://www.congress.gov/bill/119th-congress/senate-bill/5289"><i>Right to Worship Act</i></a></h3><small>key 119/s/5289 · religious freedom · latest stage recorded: Read twice and referred to the Committee on the Judiciary. (6 August 2026) · <b>next on the agenda 24 November 2026</b></small>
+<p><small>The 120 most recently active of 874 bills; the other 754 are on the country's tracker and in the store.</small></p>
+<div class="bill" id="us-119-s-5289"><h3><a href="https://www.congress.gov/bill/119th-congress/senate-bill/5289"><i>Right to Worship Act</i></a></h3><small>key 119/s/5289 · religious freedom · latest stage recorded: Read twice and referred to the Committee on the Judiciary. (6 August 2026) · <b>next on the agenda 1 December 2026</b></small>
 <div class="ev"><span class="d">6 August 2026</span><span class="kind introduced">introduced</span>Introduced</div>
 <div class="ev"><span class="d">6 August 2026</span><span class="kind stage">stage</span>Read twice and referred to the Committee on the Judiciary.</div>
 <div class="ev"><span class="d">17 November 2026</span><span class="kind agenda">agenda</span><a href="https://www.senate.gov/committees/hearings_meetings.htm">Senate Judiciary: Business meeting to consider S.5289, to protect the right to the free exercise of religion, and the nominations of Lee Philip Rudofsky, of Arkansas, to be United States Circuit Judge for the Eighth C…</a></div>
-<div class="ev"><span class="d">24 November 2026</span><span class="kind agenda">agenda</span><a href="https://www.senate.gov/committees/hearings_meetings.htm">Senate Judiciary: Business meeting to consider S.5289, to protect the right to the free exercise of religion, and the nominations of Trevor Scott Pemberton, to be United States District Judge for the Northern District…</a> <small>(upcoming)</small></div>
+<div class="ev"><span class="d">24 November 2026</span><span class="kind agenda">agenda</span><a href="https://www.senate.gov/committees/hearings_meetings.htm">Senate Judiciary: Business meeting to consider S.5289, to protect the right to the free exercise of religion, and the nominations of Trevor Scott Pemberton, to be United States District Judge for the Northern District…</a></div>
+<div class="ev"><span class="d">1 December 2026</span><span class="kind agenda">agenda</span><a href="https://www.senate.gov/committees/hearings_meetings.htm">Senate markup: A bill to protect the right to the free exercise of religion.</a> <small>(upcoming)</small></div>
+</div>
+<div class="bill" id="us-119-hr-1520"><h3><a href="https://www.congress.gov/bill/119th-congress/house-bill/1520"><i>Charlotte Woodward Organ Transplant Discrimination Prevention Act</i></a></h3><small>key 119/hr/1520 · organ donation · latest stage recorded: Message on Senate action sent to the House. (20 November 2026) · <b>next on the agenda 30 November 2026</b></small>
+<div class="ev"><span class="d">24 February 2025</span><span class="kind introduced">introduced</span>Introduced</div>
+<div class="ev"><span class="d">20 November 2026</span><span class="kind stage">stage</span>Message on Senate action sent to the House.</div>
+<div class="ev"><span class="d">30 November 2026</span><span class="kind agenda">agenda</span><a href="http://docs.house.gov/billsthisweek/20261130/H.R.%201520,%20as%20amended%20in%20the%20Senate.pdf">House floor (week of 30 November 2026): Charlotte Woodward Organ Transplant Discrimination Prevention Act</a> <small>(upcoming)</small></div>
+</div>
+<div class="bill" id="us-119-hres-1674"><h3><a href="https://www.congress.gov/bill/119th-congress/house-resolution/1674"><i>Supporting the goals and principles of Transgender Day of Remembrance by recognizing the epidemic of violence toward transgender people and memorializing the lives lost this year.</i></a></h3><small>key 119/hres/1674 · sex-based rights · latest stage recorded: Referred to the House Committee on the Judiciary. (20 November 2026)</small>
+<div class="ev"><span class="d">20 November 2026</span><span class="kind introduced">introduced</span>Introduced</div>
+<div class="ev"><span class="d">20 November 2026</span><span class="kind stage">stage</span>Referred to the House Committee on the Judiciary.</div>
+</div>
+<div class="bill" id="us-119-hr-8469"><h3><a href="https://www.congress.gov/bill/119th-congress/house-bill/8469"><i>Making appropriations for military construction, the Department of Veterans Affairs, and related agencies for the fiscal year ending September 30, 2027, and for other purposes.</i></a></h3><small>key 119/hr/8469 · abortion · latest stage recorded: Motion to proceed to consideration of measure made in Senate. (consideration: CR S5847) (20 November 2026)</small>
+<div class="ev"><span class="d">23 April 2026</span><span class="kind introduced">introduced</span>Introduced</div>
+<div class="ev"><span class="d">15 May 2026</span><span class="kind vote">vote</span><a href="/us-votes.html">House vote: On Passage (H R 8469). 400 yea, 15 nay; passed</a></div>
+<div class="ev"><span class="d">20 November 2026</span><span class="kind stage">stage</span>Motion to proceed to consideration of measure made in Senate. (consideration: CR S5847)</div>
+</div>
+<div class="bill" id="us-119-sres-963"><h3><a href="https://www.congress.gov/bill/119th-congress/senate-resolution/963"><i>A resolution supporting the goals and principles of Transgender Day of Remembrance by recognizing the epidemic of violence toward transgender people and memorializing the lives lost this year.</i></a></h3><small>key 119/sres/963 · sex-based rights · latest stage recorded: Referred to the Committee on the Judiciary. (19 November 2026)</small>
+<div class="ev"><span class="d">19 November 2026</span><span class="kind introduced">introduced</span>Introduced</div>
+<div class="ev"><span class="d">19 November 2026</span><span class="kind stage">stage</span>Referred to the Committee on the Judiciary.</div>
 </div>
 <div class="bill" id="us-119-hr-8705"><h3><a href="https://www.congress.gov/bill/119th-congress/house-bill/8705"><i>CHARLIE Act</i></a></h3><small>key 119/hr/8705 · sex-based rights, parental rights and education · latest stage recorded: Placed on the Union Calendar, Calendar No. 780. (18 November 2026)</small>
 <div class="ev"><span class="d">7 May 2026</span><span class="kind introduced">introduced</span>Introduced</div>
@@ -4699,11 +4533,6 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <div class="bill" id="us-119-hr-9758"><h3><a href="https://www.congress.gov/bill/119th-congress/house-bill/9758"><i>Child Marriage Prevention Act of 2026</i></a></h3><small>key 119/hr/9758 · marriage and family · latest stage recorded: Referred to the Committee on Education and Workforce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. (16 July 2026)</small>
 <div class="ev"><span class="d">16 July 2026</span><span class="kind introduced">introduced</span>Introduced</div>
 <div class="ev"><span class="d">16 July 2026</span><span class="kind stage">stage</span>Referred to the Committee on Education and Workforce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.</div>
-</div>
-<div class="bill" id="us-119-hr-8469"><h3><a href="https://www.congress.gov/bill/119th-congress/house-bill/8469"><i>Making appropriations for military construction, the Department of Veterans Affairs, and related agencies for the fiscal year ending September 30, 2027, and for other purposes.</i></a></h3><small>key 119/hr/8469 · abortion · latest stage recorded: Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 455. (14 July 2026)</small>
-<div class="ev"><span class="d">23 April 2026</span><span class="kind introduced">introduced</span>Introduced</div>
-<div class="ev"><span class="d">15 May 2026</span><span class="kind vote">vote</span><a href="/us-votes.html">House vote: On Passage (H R 8469). 400 yea, 15 nay; passed</a></div>
-<div class="ev"><span class="d">14 July 2026</span><span class="kind stage">stage</span>Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 455.</div>
 </div>
 <div class="bill" id="us-119-hr-7757"><h3><a href="https://www.congress.gov/bill/119th-congress/house-bill/7757"><i>KIDS Act</i></a></h3><small>key 119/hr/7757 · parental rights and education, free speech and civil liberties · latest stage recorded: Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation. (13 July 2026)</small>
 <div class="ev"><span class="d">3 March 2026</span><span class="kind introduced">introduced</span>Introduced</div>
@@ -5037,18 +4866,4 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <div class="ev"><span class="d">30 January 2026</span><span class="kind introduced">introduced</span>Introduced</div>
 <div class="ev"><span class="d">30 January 2026</span><span class="kind stage">stage</span>Referred to the House Committee on the Judiciary.</div>
 </div>
-<div class="bill" id="us-119-hr-7293"><h3><a href="https://www.congress.gov/bill/119th-congress/house-bill/7293"><i>Protecting Children in Surrogacy Act</i></a></h3><small>key 119/hr/7293 · surrogacy and embryology · latest stage recorded: Referred to the House Committee on the Judiciary. (30 January 2026)</small>
-<div class="ev"><span class="d">30 January 2026</span><span class="kind introduced">introduced</span>Introduced</div>
-<div class="ev"><span class="d">30 January 2026</span><span class="kind stage">stage</span>Referred to the House Committee on the Judiciary.</div>
-</div>
-<div class="bill" id="us-119-hr-7286"><h3><a href="https://www.congress.gov/bill/119th-congress/house-bill/7286"><i>To amend the Internal Revenue Code of 1986 to revoke the tax-exempt status of organizations that provide, or provide funding for, abortion.</i></a></h3><small>key 119/hr/7286 · abortion · latest stage recorded: Referred to the House Committee on Ways and Means. (30 January 2026)</small>
-<div class="ev"><span class="d">30 January 2026</span><span class="kind introduced">introduced</span>Introduced</div>
-<div class="ev"><span class="d">30 January 2026</span><span class="kind stage">stage</span>Referred to the House Committee on Ways and Means.</div>
-</div>
-<div class="bill" id="us-119-s-3704"><h3><a href="https://www.congress.gov/bill/119th-congress/senate-bill/3704"><i>COP Act</i></a></h3><small>key 119/s/3704 · free speech and civil liberties · latest stage recorded: Read twice and referred to the Committee on the Judiciary. (27 January 2026)</small>
-<div class="ev"><span class="d">27 January 2026</span><span class="kind introduced">introduced</span>Introduced</div>
-<div class="ev"><span class="d">27 January 2026</span><span class="kind stage">stage</span>Read twice and referred to the Committee on the Judiciary.</div>
-</div>
-<p><small>Generated by tools/make_country_votes.py from the store each week; do not edit by hand.</small></p></div></div></div><script>
-document.addEventListener('click', e => { const d = document.querySelector('.edition'); if (d && d.open && !d.contains(e.target)) d.open = false; });
-</script></body></html>
+<p><small>Generated by tools/make_country_votes.py from the store each week; do not edit by hand.</small></p></body></html>

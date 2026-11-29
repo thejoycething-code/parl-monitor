@@ -1,0 +1,35 @@
+# Daniel Enrique de Jesús Rivera Reyes
+
+Dominican Republic, Senador. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Dominican Republic members](index.md).
+
+- **Party:** not given by the source
+- **Source id:** `sen/daniel-enrique-de-jesus-rivera-reyes`
+
+## Length of service
+
+- **Terms in the source:** 2024-2028 (the source says which terms the member sat in, not when they took or left the seat)
+- **What the source covers:** the current period on the SIL's member list only; earlier periods are not read. Service outside it is not in it, and nothing here says whether this is a first term.
+
+## Votes on our ground (3)
+
+Recorded positions (3): “Sí (deducido del acta)” 3.
+By area (every vote): abortion: “Sí (deducido del acta)” 2; sex-based rights: “Sí (deducido del acta)” 1.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 22 Jul 2025 | Sí (deducido del acta) | not known (as listed, not at the vote) | Sometida a votación la propuesta de modificación del senador Pedro Manuel Catrain Bonilla con respecto a la Iniciativa 00218-2024, que modi… | sex-based rights, tier 1 |
+| 21 Jul 2025 | Sí (deducido del acta) | not known (as listed, not at the vote) | Sometida a votación la propuesta de modificación senador Cristóbal Venerado Antonio Castillo Liriano, María Mercedes Ortiz Diloné y Milciad… | abortion, tier 2 |
+| 21 Jul 2025 | Sí (deducido del acta) | not known (as listed, not at the vote) | Sometida a votación la propuesta de modificación de los senadores Cristóbal Venerado Antonio Castillo Liriano, María Mercedes Ortiz Diloné… | abortion, tier 2 |
+
+## Attendance
+
+- **Plenary votes** (derived): cast a vote in 9 of 9 recorded vote(s), 2025-11-19 to 2026-05-18.
+
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Chamber's records list AU (absent for this vote) and SV (present, no vote)); the 365 days to 2026-11-19. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+
+## Notes
+
+- Party: The party (siglas) the SIL's vote record names at each vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

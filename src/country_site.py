@@ -100,6 +100,7 @@ import json
 import os
 import re
 import sqlite3
+import sys
 import traceback
 
 from src import brand
@@ -207,12 +208,35 @@ def _has(code, rel):
     return os.path.exists(os.path.join(SITE_DIR, code, rel))
 
 
+# ONE LISTING A FOLDER (29 November 2026, Chris: "Rebuild only the pages
+# whose data changed"). Every wrapped page asked for its country's 5CA
+# sheets, and each ask listed the country's folder: 24,872 listings, 46 of
+# the profile step's 280 seconds. The answer is kept until the folder itself
+# changes (its modification time moves whenever a file in it is added,
+# removed or renamed), so a sheet written mid-build is still seen.
+_SHEET_KEYS = {}
+
+
+def _sheet_keys(code):
+    """The <key>s of <site>/<code>/5ca-sheets-<key>.html, in listing order."""
+    folder = os.path.join(SITE_DIR, code)
+    try:
+        stamp = os.stat(folder).st_mtime_ns
+    except OSError:
+        return []
+    got = _SHEET_KEYS.get(folder)
+    if got is None or got[0] != stamp:
+        keys = [re.match(r"^5ca-sheets-(.+)\.html$", os.path.basename(p)).group(1)
+                for p in glob.glob(os.path.join(folder, "5ca-sheets-*.html"))]
+        got = _SHEET_KEYS[folder] = (stamp, keys)
+    return list(got[1])
+
+
 def fiveca_sheets_page(code):
     """The country's own 5CA sheets (src/country_pages.py), its lower
     chamber first, or None when it has none."""
     from src import country_pages
-    keys = [re.match(r"^5ca-sheets-(.+)\.html$", os.path.basename(p)).group(1)
-            for p in glob.glob(os.path.join(SITE_DIR, code, "5ca-sheets-*.html"))]
+    keys = _sheet_keys(code)
     if not keys:
         return None
     order = lambda k: (country_pages.CHAMBER_ORDER.index(k.split("-")[-1])         # noqa: E731
@@ -407,8 +431,7 @@ def fca_bar(page, path):
     from src import country_pages, home_page
     code, view, key = m.groups() if m is not issues else (issues.group(1), "issues", None)
     by_issue = os.path.exists(os.path.join(SITE_DIR, code, "5ca.html")) or view == "issues"
-    keys = sorted({re.match(r"^5ca-sheets-(.+)\.html$", os.path.basename(p)).group(1)
-                   for p in glob.glob(os.path.join(SITE_DIR, code, "5ca-sheets-*.html"))} | ({key} if key else set()),
+    keys = sorted(set(_sheet_keys(code)) | ({key} if key else set()),
                   key=lambda k: (country_pages.CHAMBER_ORDER.index(k.split("-")[-1])
                                  if k.split("-")[-1] in country_pages.CHAMBER_ORDER else 99, k))
     first = key or (keys[0] if keys else None)
@@ -1308,6 +1331,13 @@ def build_all(site_dir, conn, today, labels, snap_root=None, editions_dir=None, 
     use_site(site_dir)
     sidecar = {cc: (name, bills) for cc, name, bills in tracker_app.load_country_sidecar()}
     out = []
+    db = _store_path(conn)
+    workers = max(1, int(os.environ.get("PM_BUILD_WORKERS") or 1))
+    if workers > 1 and db and len(on) > 1:
+        out = _build_side_by_side(on, workers, site_dir, db, today, labels, sidecar,
+                                  snap_root, built, editions_dir)
+        refresh_switcher(site_dir)
+        return out
     for code in on:
         try:
             out.append(build_edition(site_dir, conn, code, today, labels, sidecar,
@@ -1317,6 +1347,65 @@ def build_all(site_dir, conn, today, labels, snap_root=None, editions_dir=None, 
             out.append({"code": code, "files": [], "items": 0, "changes": 0,
                         "gaps": ["{0}: build failed".format(code)]})
     refresh_switcher(site_dir)
+    return out
+
+
+def _store_path(conn):
+    if conn is None:
+        return None
+    try:
+        rows = conn.execute("PRAGMA database_list").fetchall()
+    except sqlite3.Error:
+        return None
+    return next((r[2] for r in rows if r[1] == "main"), None) or None
+
+
+def _edition_work(code, site_dir, db, today, labels, sidecar, snap, built, editions_dir):
+    import contextlib
+    import io
+    buf = io.StringIO()
+    with contextlib.redirect_stdout(buf), contextlib.redirect_stderr(buf):
+        use_site(site_dir)
+        conn = sqlite3.connect("file:{0}?mode=ro".format(db), uri=True)
+        conn.row_factory = sqlite3.Row
+        try:
+            got = build_edition(site_dir, conn, code, today, labels, sidecar, snap, built,
+                                editions_dir)
+        except Exception:                                   # noqa: BLE001
+            traceback.print_exc()
+            got = {"code": code, "files": [], "items": 0, "changes": 0,
+                   "gaps": ["{0}: build failed".format(code)]}
+        finally:
+            conn.close()
+    return got, buf.getvalue()
+
+
+def _build_side_by_side(on, workers, site_dir, db, today, labels, sidecar, snap_root,
+                        built, editions_dir):
+    """THE EDITIONS SIDE BY SIDE (29 November 2026, Chris: "Do all five" of
+    the deploy speed-ups): each edition in its own process (PM_BUILD_WORKERS,
+    set by the deploy), its printed lines shown in the usual order. One whose
+    process fails is built here instead."""
+    import concurrent.futures
+    import multiprocessing
+    out = []
+    ctx = multiprocessing.get_context("spawn")
+    with concurrent.futures.ProcessPoolExecutor(max_workers=workers, mp_context=ctx) as pool:
+        futures = [pool.submit(_edition_work, code, site_dir, db, today, labels, sidecar,
+                               os.path.join(snap_root or SNAP_DIR, code), built, editions_dir)
+                   for code in on]
+        for code, fut in zip(on, futures):
+            try:
+                got, text = fut.result()
+            except Exception:                               # noqa: BLE001
+                traceback.print_exc()
+                print("  [gap] country site {0}: its process failed; built here instead".format(code))
+                got, text = _edition_work(code, site_dir, db, today, labels, sidecar,
+                                          os.path.join(snap_root or SNAP_DIR, code), built,
+                                          editions_dir)
+            sys.stdout.write(text)
+            sys.stdout.flush()
+            out.append(got)
     return out
 
 

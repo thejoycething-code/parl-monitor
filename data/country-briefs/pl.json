@@ -12,13 +12,14 @@
  },
  "pl-poselski-projekt-ustawy-o-zmianie-niektorych-ust-10-3367": {
   "changelog": [
-   "2026-11-22 tools/country_briefs.py drafted every cell"
+   "2026-11-22 tools/country_briefs.py drafted every cell",
+   "2026-11-29 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "d3ce30931767ddfbd9ada89f7aae6c84318c9097876e7d2b1de77f07adb3416e",
+  "content": "1b0e1a23c6061b1d4598b17a38909b937d358312696ebee6b0e9577ee8893ef0",
   "generated": "2026-11-22",
   "key": "10/3367",
   "ready": false,
-  "sha": "f0c559391b0f26408cc6948a53abed1366620cf578868990f0c0f145c43eccdd",
+  "sha": "b9b3c9c5ba01612dcd387791e287965818ee75ac5efeb0c7e5dede9547826ce9",
   "title": "Poselski projekt ustawy o zmianie niektórych ustaw w celu likwidacji Funduszu Kościelnego"
  },
  "pl-poselski-projekt-ustawy-o-zmianie-ustawy-kodeks-10-611": {
@@ -45,6 +46,17 @@
   "sha": "00c46d01c664866fdf64cacdb9950fad76add0e08ebc9ac64b67bf0ad3178a60",
   "title": "Rozpatrzenie i zaopiniowanie dla Komisji Finansów Publicznych rządowego projektu ustawy budżetowej na rok 2027 (druk nr 31 50) w zakresie:"
  },
+ "pl-rozpatrzenie-petycji-w-sprawie-przeciwdzialania-kom-pet-161": {
+  "changelog": [
+   "2026-11-29 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "3d0f7355c934e32c5a298bb29f207efd9b72179e05eb358f882be898244bd4fc",
+  "generated": "2026-11-29",
+  "key": "kom-PET-161",
+  "ready": false,
+  "sha": "5c15fc91a92f3ba8bb0d44c5fdf88bfe4bb523f364fb4d0fe4f400945f9d63a6",
+  "title": "Rozpatrzenie petycji w sprawie przeciwdziałania mowie nienawiści (BKSP-153-X-1111/26)"
+ },
  "pl-rozpatrzenie-poselskiego-projektu-ustawy-o-zmian-kom-nkk01s-27": {
   "changelog": [
    "2026-11-01 tools/country_briefs.py drafted every cell"
@@ -55,6 +67,17 @@
   "ready": false,
   "sha": "fc816d55bf845c5f93fb70df43938b609bbffbdcb8880f6fd395d3a8865e311c",
   "title": "Rozpatrzenie poselskiego projektu ustawy o zmianie ustawy - Kodeks karny (druk nr 2210) - kontynuacja."
+ },
+ "pl-rozpatrzenie-rzadowego-projektu-ustawy-o-ochroni-kom-cnt-149": {
+  "changelog": [
+   "2026-11-29 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "c8cddc8a500011757986aa25d93b0b46c718afce2d1725c854f5863c13b7f761",
+  "generated": "2026-11-29",
+  "key": "kom-CNT-149",
+  "ready": false,
+  "sha": "f5dcd2e495760a40c537a2c1731a1179dfcf0e6cb7da995c14e173e591c8ed8c",
+  "title": "Rozpatrzenie rządowego projektu ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druk nr 2697)."
  },
  "pl-rzadowy-projekt-ustawy-o-statusie-osoby-najblizs-10-2110": {
   "changelog": [

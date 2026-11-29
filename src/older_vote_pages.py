@@ -992,7 +992,7 @@ def _page(cc, today, b, members, divisions, cards, extra):
         "total": len(divisions), "shown": len(divisions), "counts": b.counts, "watched_total": 0,
         "latest": max((d["d"] or "" for d in divisions), default="") or None,
         "chambers": sorted({d["c"] for d in divisions if d["c"]}),
-        "watchlist_size": 0, "area_labels": {str(k): v for k, v in ce.AREA_LABELS.items()},
+        "watchlist_size": 0, "area_labels": ce.page_area_labels(cc),
         "attribution": None, "cards": {k: v for k, v in cards.items() if v},
     }
     data.update(extra)

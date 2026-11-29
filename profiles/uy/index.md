@@ -1,6 +1,6 @@
 # Uruguay: member profiles
 
-Store read 8 November 2026. 350 member(s) listed (sitting, or with a record), 20 with a record on our ground (a profile each); 0 vote(s) on our ground in the store.
+Store read 29 November 2026. 355 member(s) listed (sitting, or with a record), 21 with a record on our ground (a profile each); 0 vote(s) on our ground in the store.
 1 author or questioner line(s) on our ground name no listed member (the government, a committee, the other chamber, or a name not matched to exactly one member); they are not attributed.
 
 | Member | Party | Chamber | Constituency or region | Votes | Authored | Questions |
@@ -91,6 +91,7 @@ Store read 8 November 2026. 350 member(s) listed (sitting, or with a record), 20
 | CUENCA PEREZ, IGNACIO GUSTAVO | Nacional | Cámara de Representantes | Montevideo |  |  |  |
 | CUNHA DE BRUN CARABAJAL, GUSTAVO GABRIEL | Nacional | Cámara de Representantes | Montevideo |  |  |  |
 | CURCHO CASTRO, GUILLERMO ANDRÉS | Nacional | Cámara de Representantes | Montevideo |  |  |  |
+| D'ALBORA RIVAS, GABRIEL ÁLVARO | Colorado | Cámara de Representantes | Maldonado |  |  |  |
 | DA SILVA BACELO, FRANCISCO MANUEL | Frente Amplio | Cámara de Representantes | Treinta y Tres |  |  |  |
 | [DASTUGUE DA ROSA, ÁLVARO](dastugue-da-rosa-alvaro.md) | Nacional | Cámara de Representantes | Canelones |  |  | 2 |
 | DAVEDERE , FEDERICO | Nacional | Cámara de Representantes | Montevideo |  |  |  |
@@ -115,11 +116,12 @@ Store read 8 November 2026. 350 member(s) listed (sitting, or with a record), 20
 | DURÁN MUÑOZ, SARA HELENA | Colorado | Cámara de Representantes | Montevideo |  |  |  |
 | DUTRA OSORIO, CARMEN ANDREA | Nacional | Cámara de Representantes | Flores |  |  |  |
 | ECHENIQUE CAETANO, GRACIELA SOFÍA | Nacional | Cámara de Representantes | Cerro Largo |  |  |  |
-| ECHEVERRIA CASANOVA, DIEGO EWARD | Nacional | Cámara de Representantes | Maldonado |  |  |  |
+| [ECHEVERRIA CASANOVA, DIEGO EWARD](echeverria-casanova-diego-eward.md) | Nacional | Cámara de Representantes | Maldonado |  |  | 1 |
 | EROSA REBOLEDO, JUAN ANDRÉS | Frente Amplio | Cámara de Representantes | Montevideo |  |  |  |
 | ESPASANDÍN PIÑA, MARÍA VICTORIA | Frente Amplio | Cámara de Representantes | Canelones |  |  |  |
 | ESPINA IBARGUREN, GRACIELA BEATRIZ | Nacional | Cámara de Representantes | Río Negro |  |  |  |
 | ESPINOSA MARMOL, GUSTAVO ADRIAN | Colorado | Cámara de Representantes | Canelones |  |  |  |
+| ETCHEVERRY MEDINA, SANDRA CLAUDIA | Nacional | Cámara de Representantes | Montevideo |  |  |  |
 | FAJARDO RIEIRO, MARÍA DE LOS ÁNGELES | Nacional | Cámara de Representantes | Soriano |  |  |  |
 | FALCO DE LEÓN, GERARDO GERMÁN | Frente Amplio | Cámara de Representantes | Montevideo |  |  |  |
 | FALCO IRIONDO, ALEJANDRO ANTONIO | Colorado | Cámara de Representantes | Montevideo |  |  |  |
@@ -127,6 +129,7 @@ Store read 8 November 2026. 350 member(s) listed (sitting, or with a record), 20
 | FARÍAS DE BARROS, MARÍA DEL CARMEN | Frente Amplio | Cámara de Representantes | Artigas |  |  |  |
 | [FARINHA TACAIN, CARLOS FERMÍN](farinha-tacain-carlos-fermin.md) | Nacional | Cámara de Representantes | Paysandú |  |  | 1 |
 | FERREIRA PINTO DE SOUZA, RODRIGO MARTÍN | Colorado | Cámara de Representantes | Salto |  |  |  |
+| FERREIRA PINTO, RODRIGO MARTÍN | Colorado | Cámara de Representantes | Salto |  |  |  |
 | FERREIRA RODRÍGUEZ, OLGA ZULIMAR | Frente Amplio | Cámara de Representantes | Tacuarembó |  |  |  |
 | FIERRO ALTEZ, CHRISTIAN FERNANDO | Frente Amplio | Cámara de Representantes | Montevideo |  |  |  |
 | FIGUEIRA LEIVA, ADRIANA NOEMÍ | Cabildo Abierto | Cámara de Representantes | Canelones |  |  |  |
@@ -176,6 +179,7 @@ Store read 8 November 2026. 350 member(s) listed (sitting, or with a record), 20
 | JULIANI ÁLVAREZ, CARLOS GUSTAVO | Nacional | Cámara de Representantes | Canelones |  |  |  |
 | JURI CAJIGA, ROBERTO ADRIÁN | Colorado | Cámara de Representantes | Montevideo |  |  |  |
 | KRONBERG VERGARA, JULIO ALBERTO | Frente Amplio | Cámara de Representantes | Montevideo |  |  |  |
+| LAMORTE RUSSOMANNO, ALDO JOSÉ | Nacional | Cámara de Representantes | Montevideo |  |  |  |
 | LANCASTER MONTANELLI, ELENA FELICIA | Nacional | Cámara de Representantes | Canelones |  |  |  |
 | LEMA RAZETTI, MARTA VERÓNICA | Independiente | Cámara de Representantes | Montevideo |  |  |  |
 | LIBSCHITZ SUAREZ, MARGARITA | Frente Amplio | Cámara de Representantes | Canelones |  |  |  |
@@ -199,6 +203,7 @@ Store read 8 November 2026. 350 member(s) listed (sitting, or with a record), 20
 | MARTÍNEZ ZAQUIREZ, WILLIAM NICOLÁS | Frente Amplio | Cámara de Representantes | Canelones |  |  |  |
 | MARTINICORENA SUÁREZ, JUAN CARLOS | Nacional | Cámara de Representantes | Artigas |  |  |  |
 | MATILLA PÉREZ, JULIA | Frente Amplio | Cámara de Representantes | Canelones |  |  |  |
+| MATTOS DE LOS SANTOS, WILSON ANTONIO | Nacional | Cámara de Representantes | Salto |  |  |  |
 | MAYER KUHLEMANN, GABRIEL | Identidad Soberana | Cámara de Representantes | Montevideo |  |  |  |
 | MAZZINI GARCÍA, AGUSTIN | Frente Amplio | Cámara de Representantes | Canelones |  |  |  |
 | MAZZUCHELLI DE LEÓN, FEDERICO | Colorado | Cámara de Representantes | Canelones |  |  |  |
@@ -298,7 +303,7 @@ Store read 8 November 2026. 350 member(s) listed (sitting, or with a record), 20
 | SAEZ PESSOULLE, JORGE CARLOS | Nacional | Cámara de Representantes | Soriano |  |  |  |
 | SAFFORES VARELA, SANDRA ROSEMARY | Frente Amplio | Cámara de Representantes | Canelones |  |  |  |
 | SALABERRY TOJA, ANA CLARA | Frente Amplio | Cámara de Representantes | Colonia |  |  |  |
-| [SALLE LORIER, GUSTAVO ALBERTO](salle-lorier-gustavo-alberto.md) | Identidad Soberana | Cámara de Representantes | Canelones |  |  | 12 |
+| [SALLE LORIER, GUSTAVO ALBERTO](salle-lorier-gustavo-alberto.md) | Identidad Soberana | Cámara de Representantes | Canelones |  |  | 13 |
 | [SALLE PEREIRA, NICOLLE](salle-pereira-nicolle.md) | Identidad Soberana | Cámara de Representantes | Montevideo |  |  | 20 |
 | SÁNCHEZ AMARO, SILVIA ADRIANA | Frente Amplio | Cámara de Representantes | Canelones |  |  |  |
 | SÁNCHEZ PEREIRA, GONZALO SEBASTIÁN | Frente Amplio | Cámara de Representantes | Montevideo |  |  |  |

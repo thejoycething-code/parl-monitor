@@ -15,8 +15,7 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 ## 5CA placement
 
-- surrogacy and embryology (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/pl-5ca-*.csv).
+Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 
 ## Party history
 
@@ -27,7 +26,7 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 Recorded positions (19): “YES” 9, “NO” 7, “ABSENT” 3.
 By area (every vote): sex-based rights: “ABSENT” 2; parental rights and education: “YES” 4, “NO” 1; free speech and civil liberties: “NO” 2, “ABSENT” 1, “YES” 1; religious freedom: “YES” 2; marriage and family: “ABSENT” 1; surrogacy and embryology: “NO” 4, “YES” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 16 vote(s): with their party's majority 16, against it 0.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 0, against us 5.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 1, against us 5 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -36,7 +35,7 @@ Every vote:
 | 22 Feb 2024 | ABSENT | KO (at the vote) | [wniosek o odrzucenie projektu w pierwszym czytaniu.; on: Pkt. 8 Pierwsze czytanie obywatelskiego projektu ustawy o zmianie ustawy z dnia 24…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=6&NrGlosowania=16) · **watched** · bill's areas | sex-based rights, tier 1 |
 | 22 Feb 2024 | ABSENT | KO (at the vote) | [wniosek o odrzucenie projektu w pierwszym czytaniu.; on: Pkt. 7 Pierwsze czytanie obywatelskiego projektu ustawy Tak dla rodziny, nie dla g…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=6&NrGlosowania=15) · **watched** | sex-based rights, marriage and family, tier 1 |
 | 26 Jan 2024 | ABSENT | KO (at the vote) | [głosowanie nad przyjęciem wniosku z druku.; on: Pkt. 8 Wybór składu osobowego Komisji Śledczej do zbadania legalności, prawidłowości oraz c…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=4&NrGlosowania=7) | free speech and civil liberties, tier 2 |
-| 17 Jan 2024 | YES | KO (at the vote) | [głosowanie nad całością projektu.; on: Pkt. 7 Sprawozdanie Komisji o poselskim projekcie uchwały w sprawie powołania Komisji Śledczej do zb…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=2&NrGlosowania=17) | free speech and civil liberties, tier 2 |
+| 17 Jan 2024 | YES | KO (at the vote) | [głosowanie nad całością projektu.; on: Pkt. 7 Sprawozdanie Komisji o poselskim projekcie uchwały w sprawie powołania Komisji Śledczej do zb…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=2&NrGlosowania=17) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 | 17 Jan 2024 | NO | KO (at the vote) | [poprawki nr 1-3; on: Pkt. 7 Sprawozdanie Komisji o poselskim projekcie uchwały w sprawie powołania Komisji Śledczej do zbadania legalności,…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=2&NrGlosowania=16) | free speech and civil liberties, tier 2 |
 | 17 Jan 2024 | NO | KO (at the vote) | [wnioski mniejszości nr 1-3; on: Pkt. 7 Sprawozdanie Komisji o poselskim projekcie uchwały w sprawie powołania Komisji Śledczej do zbadania…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=2&NrGlosowania=15) | free speech and civil liberties, tier 2 |
 | 7 Dec 2023 | YES | KO (at the vote) | [wybór Przewodniczącego Państwowej Komisji do spraw przeciwdziałania wykorzystaniu seksualnemu małoletnich poniżej lat 15; on: Pkt. 34 Wybór…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=1&NrGlosowania=98) | parental rights and education, tier 2 |

@@ -35,13 +35,13 @@ Freedom
 
 What: PROYECTO DE LEY TIENE POR OBJETO REGULAR LAS MODALIDADES DE SERVICIO MILITAR PARA LA OBTENCION DE LAS LIBRETAS DE SERVICIO MILITAR "OBJECION DE CONCIENCIA". Who: [CAMPAIGNER: who brought it]. The decision lies with the Asamblea Legislativa Plurinacional. Where it stands: Proyecto de Ley en Tratamiento (last recorded event: 2026-11-17). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
 
 - What: PROYECTO DE LEY TIENE POR OBJETO REGULAR LAS MODALIDADES DE SERVICIO MILITAR PARA LA OBTENCION DE LAS LIBRETAS DE SERVICIO MILITAR "OBJECION DE CONCIENCIA" (PL 306/2025-2026 CD)
 - Who: [CAMPAIGNER: who brought it]; Asamblea Legislativa Plurinacional
 - Stage: Proyecto de Ley en Tratamiento (2026-11-17)
 - Next date: none published
-- 5CA summary: N/A: this parliament publishes no member votes, so there is no 5CA.
+- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Cámara de Diputados: ? 255. seats in the Cámara de Senadores: PARTIDO DEMOCRATA CRISTIANO 31, ALIANZA LIBRE 25, ALIANZA UNIDAD 14, AUTONOMÍA PARA BOLIVIA SÚMATE 2.
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -90,8 +90,9 @@ All members of the Asamblea Legislativa Plurinacional (asambleístas).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
-2. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
+1. **Vote arithmetic:** seats in the Cámara de Diputados: ? 255. seats in the Cámara de Senadores: PARTIDO DEMOCRATA CRISTIANO 31, ALIANZA LIBRE 25, ALIANZA UNIDAD 14, AUTONOMÍA PARA BOLIVIA SÚMATE 2.
+2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
+3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
 ### 🔒 What is happening that we are responding to?
 
@@ -150,7 +151,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-N/A: this parliament publishes no member votes, so there is no 5CA.
+No recorded vote on this bill yet. the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -160,10 +161,11 @@ Left blank at build time (rulebook cell 35).
 
 - Tier: B (open parliamentary data, the BO store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `PL 306/2025-2026 CD`, https://diputados.gob.bo/leyes/pl-no-306-2025-2026/, areas 8 (religious freedom).
+- Session judge: Bill regulates how conscientious objectors obtain military service booklets. Check the text for protections against compulsion and track its progress for religious freedom.
 - Key dates: introduced 2026-11-17; last recorded event 2026-11-17; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-11-25; delivery 2026-12-16 (estimate). Working days skip weekends only; the country's public holidays are not checked.
-- SIGN-OFF: no bill direction on file for `PL 306/2025-2026 CD` (no stance file yet). Add a `bill_directions` line (direction with/against, why) to config/bo_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc bo --confirm-direction PL 306/2025-2026 CD --by NAME`.
-- 5CA: none; the BO source publishes no member votes.
+- SIGN-OFF: no bill direction on file for `PL 306/2025-2026 CD`. Add a `bill_directions` line (direction with/against, why) to config/bo_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc bo --confirm-direction PL 306/2025-2026 CD --by NAME`.
+- No watched or tier-1 vote on this bill in the store yet.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Spanish (Latin American, Bolivia).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Possible Survival: a free-speech or religious-freedom measure can reach CitizenGO itself; check before typing it Opportunity.
@@ -172,3 +174,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-11-22 tools/country_briefs.py drafted every cell
+- 2026-11-29 tools/country_briefs.py refreshed by the builder

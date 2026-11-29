@@ -9,12 +9,11 @@ _Câmara dos Deputados and Senado Federal. Edition 10, covering 22 November 2026
 | When | Where | What | Issue |
 |---|---|---|---|
 | Mon 30 Nov | ASSEMBLEIA PE | [Discussão Única do Requerimento nº 5630/2026: Voto de Aplausos à Escola Ruy Barbosa, localizada no município de Jaboatão dos Guararapes](https://www.alepe.pe.gov.br/detalhe-ordem-do-dia/?docid=916&data=30/11/2026), motion, Plenário | religious freedom |
-| Mon 30 Nov | ASSEMBLEIA PE | [Primeira Discussão do Substitutivo nº 01/2025 ao Projeto de Lei Ordinária nº 1299/2023: Altera a Lei nº 17.768, de 3 de maio de 2022, que institui a Política Estadual de Atendimento à Gestante no Estado de Pernambuco](https://www.alepe.pe.gov.br/detalhe-ordem-do-dia/?docid=916&data=30/11/2026), bill stage, Plenário | abortion |
+| Mon 30 Nov | ASSEMBLEIA PE | [Primeira Discussão do Substitutivo nº 01/2025 ao Projeto de Lei Ordinária nº 1299/2023: Altera a Lei nº 17.768, de 3 de maio de 2022, que institui a Política Estadual de Atendimento à Gestante no Estado de Pernambuco](https://www.alepe.pe.gov.br/detalhe-ordem-do-dia/?docid=916&data=30/11/2026), bill stage, Plenário. *The Pernambuco state assembly holds the first plenary discussion of a substitute to bill 1299/2023, which would add new topics to prenatal guidance under the state's pregnancy care policy.* | abortion |
 | Tue 1 Dec | CÂMARA | [Altera a Lei nº 14.597, de 14 de junho de 2023, Lei Geral do Esporte, para dispor sobre a prevenção e o enfrentamento ao abuso, ao assédio e à exploração sexual no esporte.](https://www.camara.leg.br/evento-legislativo/85538), Comissão do Esporte | prostitution and trafficking |
 | Wed 2 Dec | CÂMARA | [Dispõe sobre a criação do PROGRAMA PARADA SEGURA, assegurando aos usuários prioritários do transporte de plataformas de aplicativos de transporte, maior comodidade e segurança em sua viagem, dando outras providências.](https://www.camara.leg.br/evento-legislativo/85487), Comissão de Constituição e Justiça e de Cidadania | abortion |
-| Wed 2 Dec | CÂMARA | [Acrescenta o art. 27-A à Lei nº 15.211, de 17 de setembro de 2025, para dispor sobre o dever de comunicação, preservação e encaminhamento de denúncias de graves violações de direitos contra crianças e adolescentes em](https://www.camara.leg.br/evento-legislativo/85521), Comissão de Comunicação; also on the agenda: Institui diretrizes nacionais para a promoção da saúde mental de crianças e adolescentes | parental rights and education · free speech and civil liberties |
-| Wed 2 Dec | CÂMARA | [Altera a da Lei nº 13.756, de 12 de dezembro de 2018, para destinar percentual do produto da arrecadação dos operadores da loteria de apostas de quota fixa para o Fundo Nacional de Assistência Social - FNAS.](https://www.camara.leg.br/evento-legislativo/85517), Comissão de Previdência, Assistência Social, Infância, Adolescência e Família | gambling and betting |
-| Thu 3 Dec | ASSEMBLEIA CE | [Sessão solene em comemoração dos 25 anos da Associação de Travestis e Mulheres Transexuais do Ceará (Atrac)](https://www.al.ce.gov.br/agenda?datetimes=), chamber business, Plenário | sex-based rights |
+| Wed 2 Dec | CÂMARA | [Acrescenta o art. 27-A à Lei nº 15.211, de 17 de setembro de 2025, para dispor sobre o dever de comunicação, preservação e encaminhamento de denúncias de graves violações de direitos contra crianças e adolescentes em](https://www.camara.leg.br/evento-legislativo/85521), Comissão de Comunicação; also on the agenda: Institui diretrizes nacionais para a promoção da saúde mental de crianças e adolescentes. *The Communication Committee considers bill 4694/2025, which would add a duty to report and preserve complaints of serious rights violations against children in digital environments, and the rapporteur recommends rejection.* | parental rights and education · free speech and civil liberties |
+| Thu 3 Dec | ASSEMBLEIA CE | [Sessão solene em comemoração dos 25 anos da Associação de Travestis e Mulheres Transexuais do Ceará (Atrac)](https://www.al.ce.gov.br/agenda?datetimes=), chamber business, Plenário. *The Ceará Legislative Assembly holds a solemn plenary session marking 25 years of the Association of Travestis and Transgender Women of Ceará (Atrac), bearing on sex-based rights.* | sex-based rights |
 
 ## Further afield · Mon 7 December to 31 January
 
@@ -59,14 +58,13 @@ _Câmara dos Deputados and Senado Federal. Edition 10, covering 22 November 2026
 
 *13 more entries, no change: [the full table on the site](https://parliamentary-monitor.vercel.app/br/bills.html).*
 
-> **How to read this edition.** Items come from the Brazil store, classified by taxonomy-pt v0.2 (approved without a native read, X4) and config/watchlist-br.yaml. The AI judge is off (X16): nothing has been read for relevance by a model, items are ordered by tier (watched and tier 1 first), and a tier-2 match can still be noise. Titles are the source's own Portuguese, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Positions are stored for every nominal vote, with each member's party at the vote; most decisions in both houses are symbolic votes, which record no position and are not in the store. A Senate secret ballot records only who voted. A renumbered bill shows both numbers. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-br.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the Brazil store, classified by taxonomy-pt v0.2 (approved without a native read, X4) and config/watchlist-br.yaml. 3 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Portuguese, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Positions are stored for every nominal vote, with each member's party at the vote; most decisions in both houses are symbolic votes, which record no position and are not in the store. A Senate secret ballot records only who voted. A renumbered bill shows both numbers. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-br.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
 **5 item(s) on our ground**: 1 petition or consultation, 1 question, 3 debates; none watched.
 
 Leading:
-- Debate: *PL 4525/2023* (prostitution and trafficking)
 - Debate: *PL 1995/2020* (religious freedom)
 
 ### Petitions and consultations
@@ -92,20 +90,23 @@ Leading:
 - **Debate** · debate-71561918aac6 · 24 Nov · free speech and civil liberties, gambling and betting · tier 1
   *Breves Comunicações, sessão 187.2026*
   3 speeches on our ground (Câmara dos Deputados), each matched in its own words: Caroline de Toni, Marcel van Hattem, Pedro Uczai.
-  Caroline de Toni (PL): “Se o povo tem liberdade de expressão e ela serve para as opiniões críticas, um Deputado, um Parlamentar - e parlamentar vem do vocábulo parlare , que quer dizer falar, vocalizar as vontades do povo - tem uma proteção ainda mais especial para poder...”
-  Marcel van Hattem (NOVO): “...a mesma determinação de um Rui Costa Pimenta de verbalizar aquilo que é óbvio, aquilo que a Esquerda sempre defendeu. Lá atrás, apesar de o PT não ter assinado a Constituição, o PT também dizia ser contra a censura, que na Constituição é proibida.”
-  Pedro Uczai (PT): “Este ano, ainda temos como desafio votar aqui o fim das bets, a liberdade econômica das big techs, para que o Brasil possa produzir sua inteligência artificial, e o PLP 265, com a expansão da educação em tempo integral.”
+  _Judge 2/3: Three Deputies defend free expression against censorship and flag big-tech regulation as a coming fight; track any content-regulation bill that follows._
+  Caroline de Toni (PL): De Toni said parliamentary immunity under Article 53 of the Constitution protects members' opinions, words and votes, and warned it is dangerous when that article is ignored (“Se o povo tem liberdade de expressão e ela serve para as opiniões críticas, um Deputado, um Parlamentar - e parlamentar…”)
+  Marcel van Hattem (NOVO): Van Hattem argued that the left had defended parliamentary immunity and opposed censorship when out of power, and asked what had happened to the left's commitment (“...a mesma determinação de um Rui Costa Pimenta de verbalizar aquilo que é óbvio, aquilo que a Esquerda sempre defendeu…”)
+  Pedro Uczai (PT): Uczai said President Lula had been re-elected and cited full employment, real minimum wage rises and foreign investment as grounds for pride (“Este ano, ainda temos como desafio votar aqui o fim das bets, a liberdade econômica das big techs, para que o Brasil po…”)
   [Source](https://www.camara.leg.br/internet/sitaqweb/TextoHTML.asp?etapa=5&nuSessao=187.2026&nuQuarto=5605577&nuOrador=1&nuInsercao=1&sgFaseSessao=BC&Data=24/11/2026)
-- **Debate** · debate-81e0bf2414d6 · 24 Nov · prostitution and trafficking · tier 1
-  *PL 4525/2023*
-  1 speech on our ground (Câmara dos Deputados), each matched in its own words: Priscila Costa.
-  Priscila Costa (PL): “...placas de publicidade com anúncios de sites que convidavam o público para consumir prostituição, serviços de sexo e de acompanhantes. Estão objetificando a mulher e expondo um ambiente esportivo que deveria celebrar a festa, que deveria ser um...”
-  [Source](https://www.camara.leg.br/internet/sitaqweb/TextoHTML.asp?etapa=5&nuSessao=187.2026&nuQuarto=5605616&nuOrador=1&nuInsercao=1&sgFaseSessao=BC&Data=24/11/2026)
 - **Debate** · debate-a6dd7328632d · 24 Nov · religious freedom · tier 1
   *PL 1995/2020*
   1 speech on our ground (Câmara dos Deputados), each matched in its own words: Rosangela Gomes.
-  Rosangela Gomes (REPUBLICANOS): “As nossas igrejas, os nossos templos religiosos - igreja católica, igreja evangélica, templos de matrizes africanas - não podem fechar nesse período, nesse período de desastre, porque foi exatamente nesse momento que as pessoas entravam desesperadas,...”
+  _Judge 2/3: A speaker demands places of worship stay open during a disaster period; a religious freedom point to track as the bill moves through both houses._
+  Rosangela Gomes (REPUBLICANOS): Gomes said bill PL 1995/2020, approved in the Justice Committee, would make religious temples essential activities during conflicts, crises and public health calamities (“As nossas igrejas, os nossos templos religiosos - igreja católica, igreja evangélica, templos de matrizes africanas - n…”)
   [Source](https://www.camara.leg.br/internet/sitaqweb/TextoHTML.asp?etapa=5&nuSessao=187.2026&nuQuarto=5605293&nuOrador=1&nuInsercao=1&sgFaseSessao=BC&Data=24/11/2026)
+- **Debate** · debate-81e0bf2414d6 · 24 Nov · prostitution and trafficking · tier 1
+  *PL 4525/2023*
+  1 speech on our ground (Câmara dos Deputados), each matched in its own words: Priscila Costa.
+  _Judge 1/3: Deputy objects to stadium billboards advertising prostitution in a debate on PL 4525/2023; background only; check the bill's text for curbs on advertising sexual services._
+  Priscila Costa (PL): Costa said advertising for prostitution and escort sites on football stadium boards and club shirts objectifies women, and cited PL 4525/2023 as an attempt to stop it (“...placas de publicidade com anúncios de sites que convidavam o público para consumir prostituição, serviços de sexo e…”)
+  [Source](https://www.camara.leg.br/internet/sitaqweb/TextoHTML.asp?etapa=5&nuSessao=187.2026&nuQuarto=5605616&nuOrador=1&nuInsercao=1&sgFaseSessao=BC&Data=24/11/2026)
 
 ### State assemblies
 
@@ -144,17 +145,18 @@ None of the 13 watched item(s) moved in this edition's period.
 
 ### Coverage
 
-- Countdown: the tables read the latest agenda run (country_agenda), 7 row(s) on our ground or watched to Sun 31 Jan; the collector reads 63 days ahead where the source publishes that far.
+- Countdown: the tables read the latest agenda run (country_agenda), 6 row(s) on our ground or watched to Sun 31 Jan; the collector reads 63 days ahead where the source publishes that far.
 - Government publications (gov_docs): nothing on our ground in the window.
 - Secondary legislation: Federal decrees from the Senado's legislation open data (mirrored from gov docs): read 2026-11-28, 1 in the window, 1 on our ground.
-- Big dates are rows the free session judge scored 3 (0 of 7 row(s) read so far); a row it has not read shows on its tier and is never a big date.
-- Store last read 28 November 2026.
+- Left out of the tables: 1 item the judge scored 0.
+- Big dates are rows the free session judge scored 3 (4 of 6 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Store last read 29 November 2026.
 - Collected: every nominal vote of both houses with positions, the Câmara leaders' orientations, and the proposições those votes name (tools/br_rollcalls.py, phase 1).
 - Not yet collected: the bill register (phase 2), so a bill filed but never voted is not seen; tramitação steps (phase 3).
 - State assemblies: the readable Assembleias (São Paulo, Minas Gerais, Rio de Janeiro and the SAPL houses) in their own section below; the coverage line under it names the ones not read and why.
 - The week ahead is the Câmara's pauta (plenary and committees) and the Senado's plenary agenda, matched to bills by number.
 - Areas 14 (gambling and betting) and 15 (drug decriminalisation) are Brazil's own (BR3, BR4).
-- Said in the chamber: 4 report(s) read in the window, 362 speeches in them, 1 on our ground (each speech matched in its own words, never the whole sitting).
+- Said in the chamber: 4 report(s) read in the window, 362 speeches in them, 0 on our ground (each speech matched in its own words, never the whole sitting).
 - Questions: 1 batch(es) read in the window, 177 questions in them, 8 on our ground.
 - Petitions and consultations: e-Cidadania public vote on bills (Senate): read 28 November 2026, 300 listed, 17 on our ground (the 300 most-voted bills); e-Cidadania ideas (Senate): read 28 November 2026, 0 listed, 0 on our ground (the 0 best-supported open ideas).
 - Week ahead (the Câmara's eventos and pauta, the Senado's plenary agenda): read 28 November 2026, 282 point(s), 5 on our ground or watched; the agenda reaches 2 December 2026; next sitting 1 December 2026.

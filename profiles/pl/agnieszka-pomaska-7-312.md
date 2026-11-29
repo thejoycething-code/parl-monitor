@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PO (first 11 July 2014, last 9 October 2015).
+- Recorded at votes in the store: PO (first 8 November 2011, last 9 October 2015).
 
-## Votes on our ground (81)
+## Votes on our ground (221)
 
-Recorded positions (81): “YES” 42, “NO” 35, “ABSENT” 4.
-By area (every vote): abortion: “YES” 1; gender medicine and children: “YES” 4, “NO” 2; sex-based rights: “YES” 3, “NO” 2; parental rights and education: “YES” 17, “NO” 14, “ABSENT” 1; free speech and civil liberties: “YES” 2, “ABSENT” 1; religious freedom: “YES” 3, “NO” 2; marriage and family: “YES” 13, “ABSENT” 2, “NO” 1; surrogacy and embryology: “NO” 13, “YES” 2; organ donation: “NO” 13, “YES” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 77 vote(s): with their party's majority 76, against it 1.
+Recorded positions (221): “NO” 111, “YES” 105, “ABSENT” 5.
+By area (every vote): abortion: “YES” 5, “NO” 2; gender medicine and children: “NO” 6, “YES” 4; conversion practices: “NO” 3; sex-based rights: “NO” 9, “YES” 4; parental rights and education: “YES” 59, “NO” 57, “ABSENT” 1; free speech and civil liberties: “NO” 15, “YES” 7, “ABSENT” 2; religious freedom: “NO” 8, “YES” 8; marriage and family: “YES” 19, “NO” 7, “ABSENT” 2; surrogacy and embryology: “NO” 14, “YES” 2; organ donation: “NO” 13, “YES” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 216 vote(s): with their party's majority 207, against it 9.
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 10 Jul 2015 | YES | PO (at the vote) | [głosowanie nad przyjęciem wniosku komisji o odrzucenie projektu ustawy zawartego w druku nr 136; on: Pkt 50. porz. dzien. Sprawozdanie Komi…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=96&NrGlosowania=137) · bill's areas | marriage and family, tier 2 |
 | 10 Jul 2015 | YES | PO (at the vote) | [głosowanie nad przyjęciem w całości projektu ustawy w brzmieniu z druku nr 3500, wraz z przyjętą poprawką; on: Pkt 49. porz. dzien. Sprawoz…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=96&NrGlosowania=136) | parental rights and education, tier 2 |
 
-61 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+201 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

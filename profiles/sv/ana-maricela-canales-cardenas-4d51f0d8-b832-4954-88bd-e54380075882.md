@@ -9,7 +9,7 @@ El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; posit
 
 ## Party history
 
-- Recorded at votes in the store: NUEVAS IDEAS (first 26 August 2026, last 4 November 2026).
+- Recorded at votes in the store: NUEVAS IDEAS (first 26 August 2026, last 24 November 2026).
 
 ## Votes on our ground (2)
 

@@ -167,7 +167,7 @@ Left blank at build time (rulebook cell 35).
 - Launch window: earliest 2026-11-25; delivery 2026-12-16 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `10/3367`. Add a `bill_directions` line (direction with/against, why) to config/pl_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc pl --confirm-direction 10/3367 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
-- 5CA: sejm religious freedom, from CONFIRMED readings only. Readings for area 8: 8 signed, 1 unsigned; 1 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
+- 5CA: sejm religious freedom, from CONFIRMED readings only. Readings for area 8: 8 signed, 12 unsigned; 1 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Polish.
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Possible Survival: a free-speech or religious-freedom measure can reach CitizenGO itself; check before typing it Opportunity.
@@ -176,3 +176,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-11-22 tools/country_briefs.py drafted every cell
+- 2026-11-29 tools/country_briefs.py refreshed by the builder

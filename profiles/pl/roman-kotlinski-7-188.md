@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: TR (first 11 July 2014, last 26 September 2014); niez. (first 1 October 2014, last 9 October 2015); BiG (first 8 October 2014, last 13 January 2015).
+- Recorded at votes in the store: RP (first 8 November 2011, last 27 September 2013); TR (first 9 October 2013, last 26 September 2014); niez. (first 1 October 2014, last 9 October 2015); BiG (first 8 October 2014, last 13 January 2015).
 
-## Votes on our ground (81)
+## Votes on our ground (221)
 
-Recorded positions (81): “YES” 33, “NO” 28, “ABSENT” 19, “ABSTAIN” 1.
-By area (every vote): abortion: “YES” 1; gender medicine and children: “YES” 3, “NO” 2, “ABSENT” 1; sex-based rights: “NO” 2, “YES” 2, “ABSENT” 1; parental rights and education: “YES” 17, “ABSENT” 9, “NO” 6; free speech and civil liberties: “ABSENT” 1, “ABSTAIN” 1, “YES” 1; religious freedom: “YES” 3, “ABSENT” 1, “NO” 1; marriage and family: “ABSENT” 8, “YES” 5, “NO” 3; surrogacy and embryology: “NO” 13, “YES” 2; organ donation: “NO” 13, “YES” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
+Recorded positions (221): “YES” 82, “NO” 72, “ABSENT” 61, “ABSTAIN” 6.
+By area (every vote): abortion: “YES” 6, “ABSENT” 1; gender medicine and children: “NO” 5, “YES” 3, “ABSENT” 2; conversion practices: “NO” 2, “ABSENT” 1; sex-based rights: “NO” 7, “ABSENT” 3, “YES” 3; parental rights and education: “YES” 55, “ABSENT” 41, “NO” 17, “ABSTAIN” 4; free speech and civil liberties: “NO” 15, “YES” 5, “ABSENT” 2, “ABSTAIN” 2; religious freedom: “NO” 8, “YES” 5, “ABSENT” 3; marriage and family: “ABSENT” 13, “NO” 10, “YES” 5; surrogacy and embryology: “NO” 13, “YES” 2, “ABSENT” 1; organ donation: “NO” 13, “YES” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 97 vote(s): with their party's majority 96, against it 1.
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 10 Jul 2015 | NO | niez. (at the vote) | [głosowanie nad przyjęciem wniosku komisji o odrzucenie projektu ustawy zawartego w druku nr 136; on: Pkt 50. porz. dzien. Sprawozdanie Komi…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=96&NrGlosowania=137) · bill's areas | marriage and family, tier 2 |
 | 10 Jul 2015 | YES | niez. (at the vote) | [głosowanie nad przyjęciem w całości projektu ustawy w brzmieniu z druku nr 3500, wraz z przyjętą poprawką; on: Pkt 49. porz. dzien. Sprawoz…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=96&NrGlosowania=136) | parental rights and education, tier 2 |
 
-61 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+201 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

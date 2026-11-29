@@ -10,6 +10,7 @@ El Salvador. From the parliamentary monitor's store; positions are as the record
 Recorded positions (6): “SI” 6.
 By area (every vote): free speech and civil liberties: “SI” 4; religious freedom: “SI” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 6 vote(s): with their party's majority 6, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -19,8 +20,8 @@ Every vote:
 | 21 Oct 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/ECD91536-B8F3-4E36-BF1B-A41382C6DF49.pdf) | free speech and civil liberties, tier 2 |
 | 21 Oct 2026 | SI | NUEVAS IDEAS (at the vote) | [COMISION DE HACIENDA Y ESPECIAL DEL PRESUPUESTO DICTAMEN #274 FAVORABLE: a la iniciativa de diputados del Grupo Parlamentario de Nuevas Ide…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/5019FAA9-E916-4231-862C-BD54483FA14D.pdf) | religious freedom, tier 2 |
 | 1 Oct 2025 | SI | NUEVAS IDEAS (at the vote) | [COMISION DE HACIENDA DICTAMEN #139 FAVORABLE: a la iniciativa del diputado Saúl Mancía, en el sentido se exonere a Misión Iglesia Bautista…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/13209E12-8650-4FB2-B702-7BB1F2795C61.pdf) | religious freedom, tier 2 |
-| 31 Jul 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 3A DT REGIMEN DE EXCEPCION: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/F2DCBAF1-B8B8-45D1-81E8-66BF6BFB59B0.pdf) | free speech and civil liberties, tier 2 |
-| 31 Jul 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 3A FS REGIMEN DE EXCEPCION: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/02BB21CE-AFF1-452D-9E5A-D9C7D4527D7D.pdf) | free speech and civil liberties, tier 2 |
+| 31 Jul 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 3A DT REGIMEN DE EXCEPCION: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/F2DCBAF1-B8B8-45D1-81E8-66BF6BFB59B0.pdf) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
+| 31 Jul 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 3A FS REGIMEN DE EXCEPCION: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/02BB21CE-AFF1-452D-9E5A-D9C7D4527D7D.pdf) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 
 ## Notes
 

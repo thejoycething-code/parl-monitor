@@ -1,6 +1,6 @@
 # Poland 5CA: sign these first
 
-Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-11-22, by rules, no AI call. **This list confirms nothing.** It ranks the 128 readings waiting in `config/pl_stance.yaml` (0 proposed, 22 procedural, 106 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-pl-readings.md`), then run its command. The full rules are at the end.
+Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-11-29, by rules, no AI call. **This list confirms nothing.** It ranks the 130 readings waiting in `config/pl_stance.yaml` (0 proposed, 23 procedural, 107 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-pl-readings.md`), then run its command. The full rules are at the end.
 
 The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named in `config/stance_signers.yaml` (Chris signs for every country) and any reading that still needs reading.
 
@@ -102,7 +102,29 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projek))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-7-23-19` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-7-23-19 --by 'Christopher Joyce'`
 
-### 9. `pl-6-99-170` głosowanie nad przyjęciem wniosku o odrzucenie w całości projektu ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkiego i w
+### 9. `pl-6-77-95` głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o ochronie genomu ludzkiego i embrionu ludzk
+
+- **Why first (41 points):** tier 1; close-ish: 180-211; split PO, PiS, SLD, niez. (44 against their group).
+- **When / result:** 2010-10-29; Sejm; Za 180, Przeciw 211, Abstain 13
+- **On:** Pkt 44. porz. dzien. Głosowania nad wnioskami o odrzucenie w pierwszym czytaniu oraz w sprawie skierowania do komisji poselskiego projektu ustawy o ochronie genomu ludzkiego i embrionu ludzkiego oraz
+- **Area:** surrogacy and embryology
+- Meaning: none yet (no line from a person, the judge or the rules).
+- **Proposed:** nothing: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o ochronie genomu ludzki'): read the question put, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projek))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-6-77-95` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-6-77-95 --by 'Christopher Joyce'`
+
+### 10. `pl-6-77-99` głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o zakazie zapłodnienia pozaustrojowego i man
+
+- **Why first (41 points):** tier 1; close-ish: 201-175; split PO, PSL, PiS, niez. (33 against their group).
+- **When / result:** 2010-10-29; Sejm; Za 201, Przeciw 175, Abstain 17
+- **On:** Pkt 42. porz. dzien. Głosowania nad wnioskami o odrzucenie w pierwszym czytaniu oraz w sprawie skierowania do komisji poselskiego projektu ustawy o zakazie zapłodnienia pozaustrojowego i manipulacji l
+- **Area:** surrogacy and embryology
+- Meaning: none yet (no line from a person, the judge or the rules).
+- **Proposed:** nothing: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o zakazie zapłodnienia p'): read the question put, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projek))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-6-77-99` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-6-77-99 --by 'Christopher Joyce'`
+
+### 11. `pl-6-99-170` głosowanie nad przyjęciem wniosku o odrzucenie w całości projektu ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkiego i w
 
 - **Why first (39 points):** tier 1; close: 191-186; split PO, niez. (17 against their group).
 - **When / result:** 2011-08-31; Sejm; Za 191, Przeciw 186, Abstain 5
@@ -114,7 +136,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w całości projektu ustawy o zmianie ust))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-6-99-170` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-6-99-170 --by 'Christopher Joyce'`
 
-### 10. `pl-7-55-23` głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o uzgodnieniu płci, zawartego w druku nr 146
+### 12. `pl-7-55-23` głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o uzgodnieniu płci, zawartego w druku nr 146
 
 - **Why first (38 points):** tier 1; close-ish: 198-224; split PO, PiS, niez. (20 against their group).
 - **When / result:** 2013-12-06; Sejm; Za 198, Przeciw 224, Abstain 16
@@ -126,7 +148,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projek))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-7-55-23` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-7-55-23 --by 'Christopher Joyce'`
 
-### 11. `pl-7-32-49` głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o umowie związku partnerskiego, zawartego w 
+### 13. `pl-7-32-49` głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o umowie związku partnerskiego, zawartego w 
 
 - **Why first (38 points):** tier 1; close: 228-211; split PO (46 against their group).
 - **When / result:** 2013-01-25; Sejm; Za 228, Przeciw 211, Abstain 10
@@ -138,7 +160,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projek))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-7-32-49` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-7-32-49 --by 'Christopher Joyce'`
 
-### 12. `pl-7-99-98` głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy zawartego w druku nr 3806
+### 14. `pl-7-99-98` głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy zawartego w druku nr 3806
 
 - **Why first (37 points):** tier 1; close-ish: 206-178; split PO, PSL, niez. (18 against their group).
 - **When / result:** 2015-09-11; Sejm; Za 206, Przeciw 178, Abstain 10
@@ -150,7 +172,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy za))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-7-99-98` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-7-99-98 --by 'Christopher Joyce'`
 
-### 13. `pl-8-26-17` głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy zawartego w druku nr 830
+### 15. `pl-8-26-17` głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy zawartego w druku nr 830
 
 - **Why first (35 points):** tier 1; contested: 230-173; split Kukiz15, N, PO, PiS (63 against their group).
 - **When / result:** 2016-09-23; Sejm; Za 230, Przeciw 173, Abstain 15
@@ -162,7 +184,18 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy za))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-8-26-17` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-8-26-17 --by 'Christopher Joyce'`
 
-### 14. `pl-9-50-5` głosowanie nad całością projektu.
+### 16. `pl-6-77-98` głosowanie nad przyjęciem wniosku o skierowanie poselskiego projektu ustawy o ochronie genomu ludzkiego i embrionu ludzkiego, zawartego w dr
+
+- **Why first (35 points):** tier 1; contested: 162-236; split PO, PSL, PiS, niez. (23 against their group).
+- **When / result:** 2010-10-29; Sejm; Za 162, Przeciw 236, Abstain 5
+- **On:** Pkt 43. porz. dzien. Głosowania nad wnioskami o odrzucenie w pierwszym czytaniu oraz w sprawie skierowania do komisji poselskiego projektu ustawy o ochronie genomu ludzkiego i embrionu ludzkiego (druk
+- **Area:** surrogacy and embryology
+- Meaning: none yet (no line from a person, the judge or the rules).
+- **Proposed:** nothing: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o skierowanie poselskiego projektu ustawy o ochronie genomu ludzkiego i embrionu ludzk'): read the question put, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o skierowanie poselskiego projektu ustawy o ochronie))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-6-77-98` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-6-77-98 --by 'Christopher Joyce'`
+
+### 17. `pl-9-50-5` głosowanie nad całością projektu.
 
 - **Why first (33 points):** a vote on the whole text; the last such vote on its bill; tier 1; near-unanimous (444-9, lower); meaning line quotes the source.
 - **When / result:** 2022-03-09; Sejm; Za 444, Przeciw 9, Abstain 1
@@ -174,7 +207,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 9/1764: CitizenGO's position on 'Pkt. 1 Sprawozdanie Kom))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-9-50-5` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-9-50-5 --by 'Christopher Joyce'`
 
-### 15. `pl-8-26-18` głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy zawartego w druku nr 525
+### 18. `pl-8-26-18` głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy zawartego w druku nr 525
 
 - **Why first (32 points):** tier 1; contested: 170-252; split Kukiz15, PO, PSL (21 against their group).
 - **When / result:** 2016-09-23; Sejm; Za 170, Przeciw 252, Abstain 14
@@ -186,7 +219,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy za))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-8-26-18` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-8-26-18 --by 'Christopher Joyce'`
 
-### 16. `pl-7-95-17` głosowanie nad przyjęciem w całości projektu ustawy w brzmieniu z druku nr 3470
+### 19. `pl-7-95-17` głosowanie nad przyjęciem w całości projektu ustawy w brzmieniu z druku nr 3470
 
 - **Why first (32 points):** tier 1; contested: 261-176; split PO, PSL, niez. (32 against their group).
 - **When / result:** 2015-06-25; Sejm; Za 261, Przeciw 176, Abstain 6
@@ -198,7 +231,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('głosowanie nad przyjęciem w całości projektu ustawy w brzmieniu z druku nr 3470'): rea))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-7-95-17` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-7-95-17 --by 'Christopher Joyce'`
 
-### 17. `pl-7-95-7` głosowanie nad przyjęciem poprawek 2., 5., 8., od 10. do 12. oraz od 15. do 25.
+### 20. `pl-7-95-7` głosowanie nad przyjęciem poprawek 2., 5., 8., od 10. do 12. oraz od 15. do 25.
 
 - **Why first (32 points):** tier 1; contested: 181-257; split PO, PSL, niez. (37 against their group).
 - **When / result:** 2015-06-25; Sejm; Za 181, Przeciw 257, Abstain 7
@@ -210,55 +243,19 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('głosowanie nad przyjęciem poprawek 2., 5., 8., od 10. do 12. oraz od 15. do 25.'): rea))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-7-95-7` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-7-95-7 --by 'Christopher Joyce'`
 
-### 18. `pl-7-86-40` głosowanie nad przyjęciem w całości projektu ustawy o ratyfikacji Konwencji Rady Europy o zapobieganiu i zwalczaniu przemocy wobec kobiet i 
-
-- **Why first (32 points):** tier 1; contested: 254-175; split PO, PSL, niez. (22 against their group).
-- **When / result:** 2015-02-06; Sejm; Za 254, Przeciw 175, Abstain 8
-- **On:** Pkt 27. porz. dzien. Sprawozdanie Komisji o rządowym projekcie ustawy o ratyfikacji Konwencji Rady Europy o zapobieganiu i zwalczaniu przemocy wobec kobiet i przemocy domowej, sporządzonej w Stambule
-- **Area:** sex-based rights
-- **Lobbies:** Za: PO 187, SLD 32, TR 13, PSL 11, niez. 8, BiG 3. Przeciw: PiS 127, PSL 19, KPSP 15, niez. 11, PO 3. Abstain: PO 5, PSL 3
-- Meaning: none yet (no line from a person, the judge or the rules).
-- **Proposed:** nothing: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem w całości projektu ustawy o ratyfikacji Konwencji Rady Europy o zapobieganiu i zwalczaniu prze'): read the question put, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('głosowanie nad przyjęciem w całości projektu ustawy o ratyfikacji Konwencji Rady Europ))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-7-86-40` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-7-86-40 --by 'Christopher Joyce'`
-
-### 19. `pl-9-27-89` głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy zawartego w druku nr 915
-
-- **Why first (31 points):** tier 1; contested: 188-250; split KO, KP, PiS, niez. (12 against their group).
-- **When / result:** 2021-03-30; Sejm; Za 188, Przeciw 250, Abstain 10
-- **On:** Pkt 22. porz. dzien. Pierwsze czytanie obywatelskiego projektu ustawy Tak dla rodziny, nie dla gender
-- **Area:** sex-based rights
-- **Lobbies:** Za: KO 127, Lewica 46, KP 8, Polska2050 4, niez. 2, PiS 1. Przeciw: PiS 226, Konfederacja 11, KP 6, KO 3, niez. 2, Kukiz15 2. Abstain: KP 5, PiS 2, Kukiz15 2, KO 1
-- Meaning: none yet (no line from a person, the judge or the rules).
-- **Proposed:** nothing: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy zawartego w druku nr 915'): read the question put, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy za))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-9-27-89` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-9-27-89 --by 'Christopher Joyce'`
-
-### 20. `pl-8-26-16` głosowanie nad przyjęciem wniosku o skierowanie projektu ustawy zawartego w druku nr 784 do Komisji Polityki Społecznej i Rodziny, Komisji S
-
-- **Why first (30 points):** tier 1; split Kukiz15, N, PO, PSL and 2 more (32 against their group).
-- **When / result:** 2016-09-23; Sejm; Za 42, Przeciw 361, Abstain 30
-- **On:** Pkt 16. porz. dzien. Pierwsze czytanie obywatelskiego projektu ustawy o zmianie ustawy z dnia 7 stycznia 1993 r. o planowaniu rodziny, ochronie płodu ludzkiego i warunkach dopuszczalności przerywania
-- **Area:** abortion
-- **Lobbies:** Za: Kukiz15 13, PSL 11, PO 9, N 4, PiS 3, niez. 2. Przeciw: PiS 227, PO 106, Kukiz15 13, N 6, ED 4, niez. 2, WiS 2, PSL 1. Abstain: N 18, Kukiz15 5, PO 3, PSL 2, PiS 1, WiS 1
-- Meaning: none yet (no line from a person, the judge or the rules).
-- **Proposed:** nothing: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o skierowanie projektu ustawy zawartego w druku nr 784 do Komisji Polityki Społecznej '): read the question put, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o skierowanie projektu ustawy zawartego w druku nr 7))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-8-26-16` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-8-26-16 --by 'Christopher Joyce'`
-
 ## By area (rank in the whole list)
 
 - **abortion** (26 waiting): #4 `pl-9-73-6` 2023-03-07, 62 pts; #5 `pl-9-43-20` 2021-12-02, 62 pts; #6 `pl-9-57-39` 2022-06-23, 57 pts
-- **gender medicine and children** (11 waiting): #10 `pl-7-55-23` 2013-12-06, 38 pts; #24 `pl-7-99-52` 2015-09-10, 28 pts; #37 `pl-7-99-54` 2015-09-10, 23 pts
-- **conversion practices** (4 waiting): #45 `pl-7-69-52` 2014-06-10, 21 pts; #48 `pl-7-15-20` 2012-05-25, 20 pts; #56 `pl-7-15-19` 2012-05-25, 18 pts
-- **sex-based rights** (20 waiting): #1 `pl-9-40-16` 2021-10-29, 65 pts; #10 `pl-7-55-23` 2013-12-06, 38 pts; #18 `pl-7-86-40` 2015-02-06, 32 pts
-- **parental rights and education** (7 waiting): #12 `pl-7-99-98` 2015-09-11, 37 pts; #13 `pl-8-26-17` 2016-09-23, 35 pts; #47 `pl-7-66-44` 2014-04-24, 20 pts
-- **free speech and civil liberties** (2 waiting): #61 `pl-8-34-1` 2017-01-26, 16 pts; #74 `pl-8-57-12` 2018-01-26, 9 pts
-- **religious freedom** (12 waiting): #2 `pl-9-69-1` 2022-12-15, 64 pts; #48 `pl-7-15-20` 2012-05-25, 20 pts; #52 `pl-7-75-39` 2014-09-26, 18 pts
-- **marriage and family** (37 waiting): #3 `pl-9-38-172` 2021-10-01, 63 pts; #7 `pl-9-40-84` 2021-10-29, 45 pts; #11 `pl-7-32-49` 2013-01-25, 38 pts
-- **surrogacy and embryology** (28 waiting): #14 `pl-9-50-5` 2022-03-09, 33 pts; #15 `pl-8-26-18` 2016-09-23, 32 pts; #16 `pl-7-95-17` 2015-06-25, 32 pts
-- **migration** (3 waiting): #53 `pl-7-32-46` 2013-01-25, 18 pts; #94 `pl-7-98-1` 2015-08-04, -3 pts; #104 `pl-7-19-3` 2012-07-24, -9 pts
-- **organ donation** (13 waiting): #16 `pl-7-95-17` 2015-06-25, 32 pts; #17 `pl-7-95-7` 2015-06-25, 32 pts; #31 `pl-7-95-10` 2015-06-25, 25 pts
+- **gender medicine and children** (11 waiting): #12 `pl-7-55-23` 2013-12-06, 38 pts; #27 `pl-7-99-52` 2015-09-10, 28 pts; #44 `pl-7-99-54` 2015-09-10, 23 pts
+- **conversion practices** (4 waiting): #52 `pl-7-69-52` 2014-06-10, 21 pts; #55 `pl-7-15-20` 2012-05-25, 20 pts; #61 `pl-7-15-19` 2012-05-25, 18 pts
+- **sex-based rights** (20 waiting): #1 `pl-9-40-16` 2021-10-29, 65 pts; #12 `pl-7-55-23` 2013-12-06, 38 pts; #21 `pl-7-86-40` 2015-02-06, 32 pts
+- **parental rights and education** (7 waiting): #14 `pl-7-99-98` 2015-09-11, 37 pts; #15 `pl-8-26-17` 2016-09-23, 35 pts; #54 `pl-7-66-44` 2014-04-24, 20 pts
+- **free speech and civil liberties** (2 waiting): #67 `pl-8-34-1` 2017-01-26, 16 pts; #80 `pl-8-57-12` 2018-01-26, 9 pts
+- **religious freedom** (14 waiting): #2 `pl-9-69-1` 2022-12-15, 64 pts; #55 `pl-7-15-20` 2012-05-25, 20 pts; #57 `pl-7-75-39` 2014-09-26, 18 pts
+- **marriage and family** (37 waiting): #3 `pl-9-38-172` 2021-10-01, 63 pts; #7 `pl-9-40-84` 2021-10-29, 45 pts; #13 `pl-7-32-49` 2013-01-25, 38 pts
+- **surrogacy and embryology** (28 waiting): #9 `pl-6-77-95` 2010-10-29, 41 pts; #10 `pl-6-77-99` 2010-10-29, 41 pts; #16 `pl-6-77-98` 2010-10-29, 35 pts
+- **migration** (3 waiting): #58 `pl-7-32-46` 2013-01-25, 18 pts; #95 `pl-7-98-1` 2015-08-04, -3 pts; #105 `pl-7-19-3` 2012-07-24, -9 pts
+- **organ donation** (13 waiting): #19 `pl-7-95-17` 2015-06-25, 32 pts; #20 `pl-7-95-7` 2015-06-25, 32 pts; #36 `pl-7-95-10` 2015-06-25, 25 pts
 
 ## How the points work
 

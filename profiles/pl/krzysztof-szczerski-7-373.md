@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PiS (first 11 July 2014, last 5 August 2015).
+- Recorded at votes in the store: PiS (first 8 November 2011, last 5 August 2015).
 
-## Votes on our ground (71)
+## Votes on our ground (211)
 
-Recorded positions (71): “YES” 45, “NO” 19, “ABSTAIN” 5, “ABSENT” 2.
-By area (every vote): gender medicine and children: “NO” 1; sex-based rights: “NO” 3, “YES” 2; parental rights and education: “YES” 20, “NO” 7, “ABSENT” 1, “ABSTAIN” 1; free speech and civil liberties: “YES” 2, “NO” 1; religious freedom: “YES” 3, “NO” 1; marriage and family: “YES” 6, “NO” 5, “ABSTAIN” 3, “ABSENT” 1; surrogacy and embryology: “YES” 12, “NO” 2, “ABSTAIN” 1; organ donation: “YES” 12, “ABSTAIN” 1, “NO” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 64 vote(s): with their party's majority 64, against it 0.
+Recorded positions (211): “YES” 121, “NO” 53, “ABSENT” 19, “ABSTAIN” 18.
+By area (every vote): abortion: “NO” 6; gender medicine and children: “YES” 4, “NO” 1; conversion practices: “YES” 3; sex-based rights: “YES” 9, “NO” 4; parental rights and education: “YES” 61, “NO” 21, “ABSENT” 18, “ABSTAIN” 14; free speech and civil liberties: “YES” 18, “NO” 6; religious freedom: “YES” 10, “NO” 5; marriage and family: “YES” 12, “NO” 11, “ABSTAIN” 3, “ABSENT” 1; surrogacy and embryology: “YES” 12, “NO” 3, “ABSTAIN” 1; organ donation: “YES” 12, “ABSTAIN” 1, “NO” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 174 vote(s): with their party's majority 174, against it 0.
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 25 Jun 2015 | YES | PiS (at the vote) | [głosowanie nad przyjęciem 1. poprawki; on: Pkt 33. porz. dzien. Sprawozdanie Komisji o: - rządowym projekcie ustawy o leczeniu niepłodności…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=95&NrGlosowania=6) · their vote meant: to adopt the amendment or part put to the vote (“głosowanie nad przyjęciem 1. poprawki”) on the text “Pkt 33. porz. dzien. Sprawozdanie Komisji o: - rządowym projekcie ustawy o leczeniu…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, organ donation, tier 1 |
 | 25 Jun 2015 | YES | PiS (at the vote) | [głosowanie nad przyjęciem wniosku mniejszości; on: Pkt 33. porz. dzien. Sprawozdanie Komisji o: - rządowym projekcie ustawy o leczeniu niep…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=95&NrGlosowania=5) | surrogacy and embryology, organ donation, tier 1 |
 
-51 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+191 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

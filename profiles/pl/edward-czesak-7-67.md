@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PiS (first 11 July 2014, last 27 May 2015).
+- Recorded at votes in the store: PiS (first 8 November 2011, last 27 May 2015).
 
-## Votes on our ground (39)
+## Votes on our ground (179)
 
-Recorded positions (39): “YES” 24, “NO” 12, “ABSENT” 2, “ABSTAIN” 1.
-By area (every vote): sex-based rights: “NO” 2, “YES” 2; parental rights and education: “YES” 16, “NO” 6, “ABSENT” 2, “ABSTAIN” 1; religious freedom: “YES” 3, “NO” 1; marriage and family: “NO” 2, “YES” 2; surrogacy and embryology: “NO” 1, “YES” 1; organ donation: “YES” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 36 vote(s): with their party's majority 36, against it 0.
+Recorded positions (179): “YES” 107, “NO” 48, “ABSTAIN” 19, “ABSENT” 5.
+By area (every vote): abortion: “NO” 6; gender medicine and children: “YES” 4; conversion practices: “YES” 3; sex-based rights: “YES” 9, “NO” 3; parental rights and education: “YES” 66, “NO” 22, “ABSTAIN” 19, “ABSENT” 3; free speech and civil liberties: “YES” 16, “NO” 5; religious freedom: “YES” 8, “NO” 5, “ABSENT” 2; marriage and family: “NO” 8, “YES” 8; surrogacy and embryology: “NO” 2, “YES” 1; organ donation: “YES” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 155 vote(s): with their party's majority 155, against it 0.
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 15 Jan 2015 | YES | PiS (at the vote) | [głosowanie nad przyjęciem 13. poprawki; on: Pkt 14. porz. dzien. Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o system…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=84&NrGlosowania=121) | parental rights and education, tier 2 |
 | 15 Jan 2015 | YES | PiS (at the vote) | [głosowanie nad przyjęciem poprawek od 7. do 12. oraz 17.; on: Pkt 14. porz. dzien. Sprawozdanie Komisji o rządowym projekcie ustawy o zmian…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=84&NrGlosowania=120) | parental rights and education, tier 2 |
 
-19 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+159 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

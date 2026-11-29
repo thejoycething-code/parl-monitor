@@ -1066,3 +1066,955 @@ divisions:
     read_first: "The kind of vote could not be read from its wording ('Boletín N° 18702-05 del diputado Irarrázaval Juan Part 16 - Cap 10 - Prog 01 En la Partida 16, Capítulo 10 (Subsecretarí'): read the question put, then write yea/nay."
     reasoning: "Area 3 (gender medicine and children). Nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  # --- drafted 2026-11-29 by tools/country_5ca.py (rules, no AI) ---
+  - key: "camara-25809"
+    status: needs_reading
+    title: "Boletín N° 8970-06 indicación renovada de las diputadas y diputados Cicardini, Hernando, Parra, Catalina Pérez, Joanna Pérez, Saldívar y Pedro Velásquez, al artículo 33: para incorporar en el numeral 3 del artículo 33, antes del punto y com"
+    "on": "Ley de Migración y Extranjería."
+    dated: "2019-01-16"
+    chamber: "camara"
+    areas: [7, 11]
+    tier: 1
+    result: "Rechazado; Afirmativo 74, En contra 71, Abstain 4"
+    lobbies: "Afirmativo: ? 60, PS 4, RD 2, DC 2, PC 1, LIBERAL 1, PH 1, PPD 1, IND 1, PR 1. En contra: ? 57, RN 9, UDI 4, IND 1. Abstain: ? 3, FRVS 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 8970-06 indicación renovada de las diputadas y diputados Cicardini, Hernando, Parra, Catalina Pérez, Joanna P'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties), 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-25821"
+    status: needs_reading
+    title: "Boletín N° 8970-06 indicación renovada de las diputadas y diputados Cicardini, Hernando, Parra, Catalina Pérez, Joanna Pérez, Saldívar y Pedro Velásquez, para incorporar al inciso tercero del artículo 68 los siguientes numerales: “Numeral n"
+    "on": "Ley de Migración y Extranjería."
+    dated: "2019-01-16"
+    chamber: "camara"
+    areas: [7, 11, 12]
+    tier: 1
+    result: "Rechazado; Afirmativo 67, En contra 78, Abstain 4"
+    lobbies: "Afirmativo: ? 53, PS 4, RD 2, DC 2, PC 1, LIBERAL 1, PH 1, PPD 1, IND 1, PR 1. En contra: ? 64, RN 9, UDI 4, IND 1. Abstain: ? 3, FRVS 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 8970-06 indicación renovada de las diputadas y diputados Cicardini, Hernando, Parra, Catalina Pérez, Joanna P'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties), 11 (migration), 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22475"
+    status: needs_reading
+    title: "Boletín N° 11077-07 13, con la siguiente indicación renovada de la diputada Carolina Marzán: para incorporar en el artículo 13, el siguiente inciso tercero, nuevo: “También, llevará a cabo todas las medidas necesarias para dar efectivo cump"
+    "on": "Estatuye medidas para prevenir, sancionar y erradicar la violencia en contra de las mujeres, en razón de su género"
+    dated: "2019-01-17"
+    chamber: "camara"
+    areas: [1, 5]
+    tier: 1
+    result: "Aprobado; Afirmativo 66, En contra 51, Abstain 5"
+    lobbies: "Afirmativo: ? 54, RD 2, PS 2, IND 2, PC 1, LIBERAL 1, PH 1, PPD 1, DC 1, FRVS 1. En contra: ? 42, RN 7, UDI 2. Abstain: ? 3, UDI 1, DC 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 11077-07 13, con la siguiente indicación renovada de la diputada Carolina Marzán: para incorporar en el artíc'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion), 5 (sex-based rights)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-36038"
+    status: needs_reading
+    title: "Boletín N° 11768-07 numeral 1 del artículo único con la siguiente indicación: Para agregar a continuación de la palabra “derechos” y antes del punto aparte, la frase “siempre que tal conocimiento no haya sido tomado con ocasión de secreto d"
+    "on": "Modifica el Código Procesal Penal para imponer a las autoridades religiosas o eclesiásticas que indica, la obligación de denunciar hechos que revistieren caracteres de delito, contra menores de edad y"
+    dated: "2019-04-23"
+    chamber: "camara"
+    areas: [8, 12]
+    tier: 1
+    result: "Rechazado; Afirmativo 41, En contra 82, Abstain 5"
+    lobbies: "Afirmativo: ? 31, RN 6, UDI 2, DC 2. En contra: ? 69, IND 4, PS 3, RN 2, LIBERAL 1, RD 1, UDI 1, PR 1. Abstain: ? 4, PPD 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 11768-07 numeral 1 del artículo único con la siguiente indicación: Para agregar a continuación de la palabra '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 8 (religious freedom), 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-27818"
+    status: needs_reading
+    title: "Boletín N° 9119-18 Indicación del Ejecutivo renovada: para sustituir el artículo 55, que ha pasado a ser 56, por el siguiente: “Artículo 56.- De la postulación a adopción. La postulación a adopción deberá ser patrocinada por la autoridad co"
+    "on": "Reforma integral al sistema de adopción en Chile"
+    dated: "2019-05-08"
+    chamber: "camara"
+    areas: [9, 11]
+    tier: 1
+    result: "Aprobado; Afirmativo 84, En contra 57, Abstain 2"
+    lobbies: "Afirmativo: ? 70, RN 8, UDI 4, DC 1, IND 1. En contra: ? 45, PS 4, IND 2, PC 1, LIBERAL 1, RD 1, PPD 1, DC 1, FRVS 1. Abstain: ? 1, PR 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 9119-18 Indicación del Ejecutivo renovada: para sustituir el artículo 55, que ha pasado a ser 56, por el sigu'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family), 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-35856"
+    status: needs_reading
+    title: "Boletín N° 12507-11 Indicación renovada para incorporar en el artículo 4 el siguiente inciso segundo: “En ningún caso los tratamientos administrados en el contexto de los cuidados paliativos o el rechazo a dichos tratamientos podrán tener p"
+    "on": "Reconocimiento y protección de los derechos de las personas con enfermedades terminales, y el buen morir"
+    dated: "2019-07-18"
+    chamber: "camara"
+    areas: [2]
+    tier: 1
+    result: "Rechazado; Afirmativo 58, En contra 56, Abstain 8"
+    lobbies: "Afirmativo: ? 45, RN 8, UDI 3, DC 1, FRVS 1. En contra: ? 45, PS 3, IND 3, PC 1, LIBERAL 1, RD 1, DC 1, PR 1. Abstain: ? 7, IND 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 12507-11 Indicación renovada para incorporar en el artículo 4 el siguiente inciso segundo: “En ningún caso lo'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 2 (assisted dying)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-24619"
+    status: needs_reading
+    title: "Boletín N° 13492-06 texto propuesto por el Senado con la modificación incorporada por la Comisión de Gobierno Interior, Nacionalidad, Ciudadanía y Regionalización."
+    "on": "Proyecto de ley que prorroga el mandato de los consejeros de las comunidades indígenas regidas por la ley N° 19.253."
+    dated: "2020-06-24"
+    chamber: "camara"
+    areas: [11]
+    tier: 1
+    result: "Aprobado; Afirmativo 148, En contra 0, Abstain 2"
+    lobbies: "Afirmativo: ? 120, RN 9, UDI 4, PS 3, PC 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, DC 1, IND 1, FRVS 1, PR 1. Abstain: IND 1, ? 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 13492-06 texto propuesto por el Senado con la modificación incorporada por la Comisión de Gobierno Interior, '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-28362"
+    status: needs_reading
+    title: "Boletín N° 8970-06 Informe de la Comisión Mixta recaído en el proyecto de ley, iniciado en mensaje, sobre Ley de Migración y Extranjería, con la salvedad del acuerdo recaído en el artículo octavo transitorio."
+    "on": "Ley de Migración y Extranjería."
+    dated: "2020-12-02"
+    chamber: "camara"
+    areas: [11]
+    tier: 1
+    result: "Aprobado; Afirmativo 102, En contra 32, Abstain 11"
+    lobbies: "Afirmativo: ? 84, RN 9, UDI 3, LIBERAL 1, PPD 1, DC 1, IND 1, FRVS 1, PR 1. En contra: ? 26, PCS 2, RD 1, PH 1, PS 1, PC 1. Abstain: ? 8, PS 3"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 8970-06: CitizenGO's position on 'Ley de Migración y Extranjería.' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-21518"
+    status: needs_reading
+    title: "Boletín N° 7736-11"
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2020-12-17"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Aprobado; Afirmativo 79, En contra 54, Abstain 5"
+    lobbies: "Afirmativo: ? 65, PS 3, PCS 2, PC 1, LIBERAL 1, RD 1, RN 1, PH 1, PPD 1, IND 1, FRVS 1, PR 1. En contra: ? 42, RN 7, UDI 3, PS 1, DC 1. Abstain: ? 4, UDI 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 7736-11'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-21519"
+    status: needs_reading
+    title: "Boletín N° 7736-11"
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2020-12-17"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Rechazado; Afirmativo 74, En contra 61, Abstain 4"
+    lobbies: "Afirmativo: ? 61, PS 3, PCS 2, PC 1, LIBERAL 1, RD 1, PH 1, PPD 1, IND 1, FRVS 1, PR 1. En contra: ? 47, RN 8, UDI 4, PS 1, DC 1. Abstain: ? 4"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 7736-11'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22043"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Numeral 1) del artículo primero del proyecto, en los términos del segundo informe."
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Aprobado; Afirmativo 124, En contra 4, Abstain 4"
+    lobbies: "Afirmativo: ? 100, RN 6, UDI 4, PS 4, PC 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, IND 1, PR 1. En contra: ? 3, RN 1. Abstain: RN 2, ? 1, FRVS 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 7736-11 Numeral 1) del artículo primero del proyecto, en los términos del segundo informe.'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22044"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Numeral 2) del artículo primero del proyecto."
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Aprobado; Afirmativo 76, En contra 61, Abstain 2"
+    lobbies: "Afirmativo: ? 62, PS 4, PC 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, IND 1, PR 1. En contra: ? 46, RN 9, UDI 4, DC 1, FRVS 1. Abstain: ? 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 7736-11 Numeral 2) del artículo primero del proyecto.'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22045"
+    status: needs_reading
+    title: "Boletín N° 7736-11 La letra a) del numeral 3) del artículo primero del proyecto, en los términos propuestos por la Comisión de Salud."
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Aprobado; Afirmativo 78, En contra 60, Abstain 2"
+    lobbies: "Afirmativo: ? 64, PS 4, PC 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, IND 1, PR 1. En contra: ? 45, RN 9, UDI 4, DC 1, FRVS 1. Abstain: ? 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 7736-11 La letra a) del numeral 3) del artículo primero del proyecto, en los términos propuestos por la Comis'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22046"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Letra b), nueva, del numeral 3) del artículo primero del proyecto, en los términos propuestos por la Comisión de Salud en su segundo informe."
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Aprobado; Afirmativo 135, En contra 4"
+    lobbies: "Afirmativo: ? 108, RN 7, UDI 4, PS 4, PC 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, DC 1, IND 1, FRVS 1, PR 1. En contra: RN 2, ? 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 7736-11 Letra b), nueva, del numeral 3) del artículo primero del proyecto, en los términos propuestos por la '): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22047"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Letra b), que pasa a ser c) del numeral 3) del artículo primero del proyecto, en los términos propuestos por la Comisión de Salud en su primer informe."
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Aprobado; Afirmativo 79, En contra 59, Abstain 1"
+    lobbies: "Afirmativo: ? 65, PS 4, PC 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, IND 1, PR 1. En contra: ? 44, RN 9, UDI 4, DC 1, FRVS 1. Abstain: ? 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 7736-11 Letra b), que pasa a ser c) del numeral 3) del artículo primero del proyecto, en los términos propues'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22048"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Literal c) del inciso segundo del artículo 16 A, contenido en el numeral 4) del artículo primero, en los términos sugeridos por la Comisión de Salud."
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Aprobado; Afirmativo 79, En contra 60, Abstain 2"
+    lobbies: "Afirmativo: ? 65, PS 4, PC 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, IND 1, PR 1. En contra: ? 45, RN 9, UDI 4, DC 1, FRVS 1. Abstain: ? 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 7736-11 Literal c) del inciso segundo del artículo 16 A, contenido en el numeral 4) del artículo primero, en '): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22049"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Se ha renovado una indicación (5 y 14) de los diputados señores Gahona, Macaya y Sanhueza, para eliminar en el inciso tercero del artículo 16 A, la oración “, también podrá ser de naturaleza psíquica”. En votación el inci"
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Rechazado; Afirmativo 67, En contra 71, Abstain 2"
+    lobbies: "Afirmativo: ? 53, RN 8, UDI 4, DC 1, FRVS 1. En contra: ? 56, PS 4, PC 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, IND 1, RN 1, PR 1. Abstain: ? 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 7736-11 Se ha renovado una indicación (5 y 14) de los diputados señores Gahona, Macaya y Sanhueza, para elimi'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). The bill's direction (7736-11: against) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22050"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Inciso tercero del artículo 16 A, contenido en el numeral 4) del artículo primero, en los términos sugeridos por la Comisión de Salud."
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Rechazado; Afirmativo 70, En contra 69, Abstain 2"
+    lobbies: "Afirmativo: ? 55, PS 4, PC 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, IND 1, FRVS 1, PR 1. En contra: ? 55, RN 9, UDI 4, DC 1. Abstain: ? 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 7736-11 Inciso tercero del artículo 16 A, contenido en el numeral 4) del artículo primero, en los términos su'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22051"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Se ha renovado una indicación (12) de los diputados señores Undurraga y Álvarez, para agregar en el inciso final del artículo 16 A, luego del punto final que pasa a ser punto seguido, la siguiente oración: “Un reglamento"
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    tier: 2
+    watched: "7736-11"
+    result: "Aprobado; Afirmativo 72, En contra 66, Abstain 3"
+    lobbies: "Afirmativo: ? 59, RN 7, UDI 4, DC 1, FRVS 1. En contra: ? 52, PS 3, PC 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, IND 1, RN 1, PR 1. Abstain: PS 1, RN 1, ? 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 7736-11 Se ha renovado una indicación (12) de los diputados señores Undurraga y Álvarez, para agregar en el i'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). The bill's direction (7736-11: against) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22052"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Resto del artículo 16 A, con los cambios propuestos por la Comisión de Salud en su segundo informe."
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Aprobado; Afirmativo 83, En contra 57, Abstain 1"
+    lobbies: "Afirmativo: ? 68, PS 4, PC 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, IND 1, FRVS 1, PR 1. En contra: ? 43, RN 9, UDI 4, DC 1. Abstain: ? 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 7736-11 Resto del artículo 16 A, con los cambios propuestos por la Comisión de Salud en su segundo informe.'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22053"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Literal b) del artículo 16 B, contenido en el numeral 4) del artículo primero, con la modificación propuesta por la Comisión de Salud en su segundo informe."
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Aprobado; Afirmativo 82, En contra 58, Abstain 1"
+    lobbies: "Afirmativo: ? 64, RN 8, UDI 4, PS 3, LIBERAL 1, DC 1, FRVS 1. En contra: ? 47, PC 2, PCS 2, RD 1, PS 1, PH 1, PPD 1, IND 1, RN 1, PR 1. Abstain: ? 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 7736-11 Literal b) del artículo 16 B, contenido en el numeral 4) del artículo primero, con la modificación pr'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). The bill's direction (7736-11: against) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22054"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Se ha renovado una indicación (8 y 17) de los diputados señores Gahona, Macaya y Sanhueza, para eliminar en el literal c) del artículo 16 B la siguiente oración: “En caso que el paciente se encuentre inconsciente y dicho"
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    tier: 1
+    watched: "7736-11"
+    result: "Rechazado; Afirmativo 62, En contra 75, Abstain 5"
+    lobbies: "Afirmativo: ? 48, RN 8, UDI 4, DC 1, FRVS 1. En contra: ? 61, PS 3, PC 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, IND 1, RN 1, PR 1. Abstain: ? 4, PS 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 7736-11 Se ha renovado una indicación (8 y 17) de los diputados señores Gahona, Macaya y Sanhueza, para elimi'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). The bill's direction (7736-11: against) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22055"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Literal c) del artículo 16 B, contenido en el numeral 4) del artículo primero, en los términos sugeridos por la Comisión de Salud."
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Aprobado; Afirmativo 78, En contra 59, Abstain 3"
+    lobbies: "Afirmativo: ? 64, PS 4, PC 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, IND 1, PR 1. En contra: ? 45, RN 9, UDI 3, DC 1, FRVS 1. Abstain: ? 2, UDI 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 7736-11 Literal c) del artículo 16 B, contenido en el numeral 4) del artículo primero, en los términos sugeri'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22056"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Literal d) del artículo 16 B, contenido en el numeral 4) del artículo primero, con la modificación propuesta por la Comisión de Salud en su segundo informe."
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Aprobado; Afirmativo 80, En contra 60, Abstain 2"
+    lobbies: "Afirmativo: ? 63, RN 8, UDI 4, PS 3, DC 1, FRVS 1. En contra: ? 48, PC 2, PCS 2, LIBERAL 1, RD 1, PS 1, PH 1, PPD 1, IND 1, RN 1, PR 1. Abstain: ? 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 7736-11 Literal d) del artículo 16 B, contenido en el numeral 4) del artículo primero, con la modificación pr'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). The bill's direction (7736-11: against) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22057"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Literal e) del artículo 16 B, contenido en el numeral 4) del artículo primero, con las modificaciones propuestas por la Comisión de Salud en su segundo informe."
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Aprobado; Afirmativo 75, En contra 67, Abstain 1"
+    lobbies: "Afirmativo: ? 59, RN 8, UDI 4, PS 2, DC 1, FRVS 1. En contra: ? 54, PC 2, PS 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, IND 1, RN 1, PR 1. Abstain: ? 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 7736-11 Literal e) del artículo 16 B, contenido en el numeral 4) del artículo primero, con las modificaciones'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). The bill's direction (7736-11: against) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22058"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Se ha renovado una indicación (4 y 13) de los diputados señores Gahona, Macaya y Sanhueza, para incorporar un nuevo literal f) en el artículo 16 B del siguiente tenor: “f) Haber recibido los cuidados paliativos acordes a"
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    tier: 2
+    watched: "7736-11"
+    result: "Rechazado; Afirmativo 61, En contra 80, Abstain 2"
+    lobbies: "Afirmativo: ? 47, RN 8, UDI 4, DC 1, FRVS 1. En contra: ? 65, PS 4, PC 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, IND 1, RN 1, PR 1. Abstain: ? 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 7736-11 Se ha renovado una indicación (4 y 13) de los diputados señores Gahona, Macaya y Sanhueza, para incor'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). The bill's direction (7736-11: against) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22059"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Resto del artículo 16 B, contenido en el numeral 4) del artículo primero del proyecto, en los términos propuestos por la Comisión de salud en su segundo informe."
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Aprobado; Afirmativo 139, En contra 4"
+    lobbies: "Afirmativo: ? 111, RN 8, UDI 4, PS 4, PC 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, DC 1, IND 1, FRVS 1, PR 1. En contra: ? 3, RN 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 7736-11 Resto del artículo 16 B, contenido en el numeral 4) del artículo primero del proyecto, en los término'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22060"
+    status: needs_reading
+    title: "Boletín N° 7736-11 16. Se ha renovado una indicación (9 y 18) de los diputados señores Calisto, Sabag y Pedro Velásquez, para sustituir el artículo 16 C, por el siguiente: &quot;Artículo 16 C.- Para ejercer el derecho establecido en el artí"
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Rechazado; Afirmativo 60, En contra 79, Abstain 3"
+    lobbies: "Afirmativo: ? 46, RN 8, UDI 4, DC 1, FRVS 1. En contra: ? 64, PS 4, PC 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, IND 1, RN 1, PR 1. Abstain: ? 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 7736-11 16. Se ha renovado una indicación (9 y 18) de los diputados señores Calisto, Sabag y Pedro Velásquez,'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). The bill's direction (7736-11: against) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22061"
+    status: needs_reading
+    title: "Boletín N° 7736-11 En votación el artículo 16 C, contenido en el numeral 4) del artículo primero del proyecto, en los términos sugeridos por la Comisión de Salud, con la salvedad de su inciso final cuya votación separada ha sido solicitada."
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Aprobado; Afirmativo 135, En contra 5, Abstain 2"
+    lobbies: "Afirmativo: ? 108, RN 7, UDI 4, PS 4, PC 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, DC 1, IND 1, FRVS 1, PR 1. En contra: ? 4, RN 1. Abstain: RN 1, ? 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 7736-11 En votación el artículo 16 C, contenido en el numeral 4) del artículo primero del proyecto, en los té'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22062"
+    status: needs_reading
+    title: "Boletín N° 7736-11 En votación particular el inciso final del artículo 16 C, contenido en el numeral 4) del artículo primero del proyecto, que consta en la página 13 del comparado."
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Aprobado; Afirmativo 77, En contra 63, Abstain 1"
+    lobbies: "Afirmativo: ? 64, PS 4, PC 2, PCS 2, LIBERAL 1, PH 1, PPD 1, IND 1, PR 1. En contra: ? 48, RN 9, UDI 4, DC 1, FRVS 1. Abstain: ? 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 7736-11 En votación particular el inciso final del artículo 16 C, contenido en el numeral 4) del artículo pri'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22063"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Artículo 16 D, contenido en el numeral 4) del artículo primero del proyecto."
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Aprobado; Afirmativo 140, En contra 3"
+    lobbies: "Afirmativo: ? 112, RN 8, UDI 4, PS 4, PC 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, DC 1, IND 1, FRVS 1, PR 1. En contra: ? 2, RN 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 7736-11 Artículo 16 D, contenido en el numeral 4) del artículo primero del proyecto.'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22064"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Se ha renovado una indicación (7 y 16) de los diputados señoras y señores Ossandón, José Miguel Castro, Andrés Celis y Eguiguren, para incorporar en el nuevo artículo 16 E la siguiente letra j: “j. Asegurarse que la perso"
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    tier: 1
+    watched: "7736-11"
+    result: "Rechazado; Afirmativo 63, En contra 74, Abstain 5"
+    lobbies: "Afirmativo: ? 49, RN 8, UDI 4, DC 1, FRVS 1. En contra: ? 61, PS 3, PC 2, PCS 2, LIBERAL 1, PH 1, PPD 1, IND 1, RN 1, PR 1. Abstain: ? 4, PS 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 7736-11 Se ha renovado una indicación (7 y 16) de los diputados señoras y señores Ossandón, José Miguel Castr'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). The bill's direction (7736-11: against) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22065"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Artículo 16 E, contenido en el numeral 4) del artículo primero del proyecto, en los términos sugeridos por la Comisión de Salud en su segundo informe."
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Aprobado; Afirmativo 138, En contra 3, Abstain 2"
+    lobbies: "Afirmativo: ? 111, RN 7, UDI 4, PS 4, PC 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, DC 1, IND 1, FRVS 1, PR 1. En contra: ? 2, RN 1. Abstain: ? 1, RN 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 7736-11 Artículo 16 E, contenido en el numeral 4) del artículo primero del proyecto, en los términos sugerido'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22066"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Se ha renovado una indicación (10 y 19) del diputado señor Jürgensen, para incorporar, en el artículo 16 G (que pasó a ser artículo 16 F), el siguiente inciso final: “Además, en todo momento, incluso un instante siquiera"
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Aprobado; Afirmativo 79, En contra 60, Abstain 2"
+    lobbies: "Afirmativo: ? 63, RN 8, UDI 4, PS 2, DC 1, FRVS 1. En contra: ? 47, PC 2, PS 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, IND 1, RN 1, PR 1. Abstain: ? 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 7736-11 Se ha renovado una indicación (10 y 19) del diputado señor Jürgensen, para incorporar, en el artículo'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). The bill's direction (7736-11: against) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22067"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Se ha renovado una indicación de los diputados señores Calisto y Sabag, para sustituir el nuevo artículo 16 H (que pasó a ser 16 G), en el párrafo 6°, Título II, dentro del numeral 4) del artículo 1 del proyecto, que modi"
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [1, 2, 8]
+    tier: 1
+    watched: "7736-11"
+    result: "Rechazado; Afirmativo 68, En contra 70, Abstain 4"
+    lobbies: "Afirmativo: ? 53, RN 8, UDI 4, DC 1, PCS 1, FRVS 1. En contra: ? 56, PS 4, PC 2, LIBERAL 1, RD 1, PH 1, PPD 1, IND 1, PCS 1, RN 1, PR 1. Abstain: ? 4"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 7736-11 Se ha renovado una indicación de los diputados señores Calisto y Sabag, para sustituir el nuevo artíc'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion), 2 (assisted dying), 8 (religious freedom). The bill's direction (7736-11: against) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22068"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Inciso segundo del artículo 16 G, contenido en el numeral 4) del artículo primero del proyecto, según el texto sugerido por la Comisión de Salud en su segundo informe."
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Aprobado; Afirmativo 75, En contra 66, Abstain 1"
+    lobbies: "Afirmativo: ? 62, PS 3, PC 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, IND 1, PR 1. En contra: ? 50, RN 9, UDI 4, DC 1, PS 1, FRVS 1. Abstain: ? 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 7736-11 Inciso segundo del artículo 16 G, contenido en el numeral 4) del artículo primero del proyecto, según'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22069"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Inciso cuarto del artículo 16 G, contenido en el numeral 4) del artículo primero del proyecto."
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Aprobado; Afirmativo 78, En contra 61, Abstain 2"
+    lobbies: "Afirmativo: ? 64, PS 4, PC 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, IND 1, PR 1. En contra: ? 46, RN 9, UDI 4, DC 1, FRVS 1. Abstain: ? 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 7736-11 Inciso cuarto del artículo 16 G, contenido en el numeral 4) del artículo primero del proyecto.'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22070"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Inciso sexto, nuevo, del artículo 16 G, contenido en el numeral 4) del artículo primero del proyecto, según el texto sugerido por la Comisión de Salud en su segundo informe."
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Aprobado; Afirmativo 75, En contra 65"
+    lobbies: "Afirmativo: ? 61, PS 4, PC 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, IND 1, PR 1. En contra: ? 50, RN 9, UDI 4, DC 1, FRVS 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 7736-11 Inciso sexto, nuevo, del artículo 16 G, contenido en el numeral 4) del artículo primero del proyecto,'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22071"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Inciso séptimo, nuevo, del artículo 16 G, contenido en el numeral 4) del artículo primero del proyecto, según el texto sugerido por la Comisión de Salud en su segundo informe."
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Aprobado; Afirmativo 76, En contra 63, Abstain 2"
+    lobbies: "Afirmativo: ? 62, PS 4, PC 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, IND 1, PR 1. En contra: ? 48, RN 9, UDI 4, DC 1, FRVS 1. Abstain: ? 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 7736-11 Inciso séptimo, nuevo, del artículo 16 G, contenido en el numeral 4) del artículo primero del proyect'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22072"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Resto del artículo 16G."
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Aprobado; Afirmativo 134, En contra 3, Abstain 1"
+    lobbies: "Afirmativo: ? 107, RN 8, UDI 4, PS 4, PC 2, PCS 2, LIBERAL 1, PH 1, PPD 1, DC 1, IND 1, FRVS 1, PR 1. En contra: ? 2, RN 1. Abstain: ? 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 7736-11 Resto del artículo 16G.'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22073"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Artículo 16 H, contenido en el numeral 4) del artículo primero del proyecto, en los términos sugeridos por la Comisión de Salud en su segundo informe."
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Aprobado; Afirmativo 135, En contra 3, Abstain 1"
+    lobbies: "Afirmativo: ? 107, RN 8, UDI 4, PS 4, PC 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, DC 1, IND 1, FRVS 1, PR 1. En contra: ? 2, RN 1. Abstain: ? 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 7736-11 Artículo 16 H, contenido en el numeral 4) del artículo primero del proyecto, en los términos sugerido'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22074"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Artículo 16 I, contenido en el numeral 5) del artículo primero, en los términos sugeridos por la Comisión de Salud en su segundo informe."
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Rechazado; Afirmativo 19, En contra 118, Abstain 2"
+    lobbies: "Afirmativo: ? 17, PS 2. En contra: ? 91, RN 9, UDI 4, PC 2, PS 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, DC 1, IND 1, FRVS 1, PR 1. Abstain: ? 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 7736-11 Artículo 16 I, contenido en el numeral 5) del artículo primero, en los términos sugeridos por la Comi'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22075"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Artículo 16 I, contenido en el numeral 5) del artículo primero, en los términos sugeridos por la Comisión de Salud en su primer informe."
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Aprobado; Afirmativo 75, En contra 62, Abstain 2"
+    lobbies: "Afirmativo: ? 62, PS 4, PC 2, PCS 2, LIBERAL 1, PH 1, PPD 1, IND 1, PR 1. En contra: ? 47, RN 9, UDI 4, DC 1, FRVS 1. Abstain: ? 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 7736-11 Artículo 16 I, contenido en el numeral 5) del artículo primero, en los términos sugeridos por la Comi'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22076"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Artículo 16 J, contenido en el numeral 5) del artículo primero, en los términos sugeridos por la Comisión de Salud en su segundo informe."
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Aprobado; Afirmativo 72, En contra 65, Abstain 2"
+    lobbies: "Afirmativo: ? 58, PS 4, PC 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, IND 1, PR 1. En contra: ? 50, RN 9, UDI 4, DC 1, FRVS 1. Abstain: ? 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 7736-11 Artículo 16 J, contenido en el numeral 5) del artículo primero, en los términos sugeridos por la Comi'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22077"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Artículo 16 K, contenido en el numeral 5) del artículo primero."
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Aprobado; Afirmativo 72, En contra 61, Abstain 5"
+    lobbies: "Afirmativo: ? 58, PS 4, PC 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, IND 1, PR 1. En contra: ? 46, RN 9, UDI 4, DC 1, FRVS 1. Abstain: ? 5"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 7736-11 Artículo 16 K, contenido en el numeral 5) del artículo primero.'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22078"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Artículo 16 L, nuevo, contenido en el numeral 5) del artículo primero, en los términos sugeridos por la Comisión de Salud en su segundo informe."
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Rechazado; Afirmativo 13, En contra 122, Abstain 5"
+    lobbies: "Afirmativo: ? 12, PS 1. En contra: ? 96, RN 8, UDI 4, PC 2, PS 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, DC 1, IND 1, FRVS 1, PR 1. Abstain: ? 3, PS 1, RN 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 7736-11 Artículo 16 L, nuevo, contenido en el numeral 5) del artículo primero, en los términos sugeridos por '): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22079"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Artículo 16 M, nuevo, contenido en el numeral 5) del artículo primero, en los términos sugeridos por la Comisión de Salud en su segundo informe."
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Aprobado; Afirmativo 71, En contra 67, Abstain 2"
+    lobbies: "Afirmativo: ? 57, PS 4, PC 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, IND 1, PR 1. En contra: ? 52, RN 9, UDI 4, DC 1, FRVS 1. Abstain: ? 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 7736-11 Artículo 16 M, nuevo, contenido en el numeral 5) del artículo primero, en los términos sugeridos por '): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22080"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Se ha renovado una indicación (6 y 15) de los diputados y diputadas Ossandón, Andrés Celis y Eguiguren, para reemplazar el artículo 20 A por el siguiente: “Artículo 20 A.- El médico al cual le fue requerida la asistencia"
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    tier: 1
+    watched: "7736-11"
+    result: "Rechazado; Afirmativo 57, En contra 74, Abstain 6"
+    lobbies: "Afirmativo: ? 43, RN 8, UDI 4, DC 1, FRVS 1. En contra: ? 59, PS 4, PC 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, IND 1, RN 1, PR 1. Abstain: ? 6"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 7736-11 Se ha renovado una indicación (6 y 15) de los diputados y diputadas Ossandón, Andrés Celis y Eguigure'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). The bill's direction (7736-11: against) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22081"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Artículo 20 A, contenido en el numeral 6) del artículo primero del proyecto, en los términos aprobados por la Comisión de Salud."
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Aprobado; Afirmativo 80, En contra 54, Abstain 6"
+    lobbies: "Afirmativo: ? 64, PS 4, PC 2, PCS 2, LIBERAL 1, RD 1, RN 1, PH 1, PPD 1, IND 1, FRVS 1, PR 1. En contra: ? 41, RN 8, UDI 4, DC 1. Abstain: ? 6"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 7736-11 Artículo 20 A, contenido en el numeral 6) del artículo primero del proyecto, en los términos aprobado'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22082"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Artículo 20 B, contenido en el numeral 6) del artículo primero del proyecto, con la modificación introducida por la Comisión de Salud en su segundo informe."
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Aprobado; Afirmativo 134, En contra 5, Abstain 1"
+    lobbies: "Afirmativo: ? 107, RN 7, UDI 4, PS 4, PC 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, DC 1, IND 1, FRVS 1, PR 1. En contra: ? 4, RN 1. Abstain: RN 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 7736-11 Artículo 20 B, contenido en el numeral 6) del artículo primero del proyecto, con la modificación intr'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22083"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Artículo 20 C, contenido en el numeral 6) del artículo primero del proyecto, con excepción del número 5 de su inciso segundo y el número 6 de su inciso cuarto."
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Aprobado; Afirmativo 134, En contra 3"
+    lobbies: "Afirmativo: ? 107, RN 7, UDI 4, PS 4, PC 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, DC 1, IND 1, FRVS 1, PR 1. En contra: RN 2, ? 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 7736-11 Artículo 20 C, contenido en el numeral 6) del artículo primero del proyecto, con excepción del número'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22084"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Número 5 del inciso segundo del artículo 20 C, contenido en el numeral 6) del artículo primero del proyecto."
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Aprobado; Afirmativo 80, En contra 57, Abstain 3"
+    lobbies: "Afirmativo: ? 66, PS 4, PC 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, IND 1, PR 1. En contra: ? 42, RN 9, UDI 4, DC 1, FRVS 1. Abstain: ? 3"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 7736-11 Número 5 del inciso segundo del artículo 20 C, contenido en el numeral 6) del artículo primero del pr'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22085"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Número 6 del inciso cuarto del artículo 20 C, contenido en el numeral 6) del artículo primero del proyecto."
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Aprobado; Afirmativo 75, En contra 58, Abstain 6"
+    lobbies: "Afirmativo: ? 61, PS 4, PC 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, IND 1, PR 1. En contra: ? 43, RN 9, UDI 4, DC 1, FRVS 1. Abstain: ? 6"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 7736-11 Número 6 del inciso cuarto del artículo 20 C, contenido en el numeral 6) del artículo primero del pro'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22086"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Artículo 20 E, contenido en el numeral 6) del artículo primero del proyecto."
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Aprobado; Afirmativo 77, En contra 60, Abstain 3"
+    lobbies: "Afirmativo: ? 63, PS 4, PC 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, IND 1, PR 1. En contra: ? 45, RN 9, UDI 4, DC 1, FRVS 1. Abstain: ? 3"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 7736-11 Artículo 20 E, contenido en el numeral 6) del artículo primero del proyecto.'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22087"
+    status: needs_reading
+    title: "Boletín N° 7736-11 En votación el artículo segundo del proyecto."
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Aprobado; Afirmativo 81, En contra 58, Abstain 1"
+    lobbies: "Afirmativo: ? 66, PS 4, PC 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, IND 1, FRVS 1, PR 1. En contra: ? 44, RN 9, UDI 4, DC 1. Abstain: ? 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 7736-11 En votación el artículo segundo del proyecto.'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22088"
+    status: needs_reading
+    title: "Boletín N° 7736-11 Artículo transitorio del proyecto, incorporado en el segundo informe de la Comisión de Salud."
+    "on": "Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable."
+    dated: "2021-04-20"
+    chamber: "camara"
+    areas: [2]
+    watched: "7736-11"
+    result: "Aprobado; Afirmativo 79, En contra 59, Abstain 2"
+    lobbies: "Afirmativo: ? 64, PS 4, PC 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, IND 1, FRVS 1, PR 1. En contra: ? 45, RN 9, UDI 4, DC 1. Abstain: ? 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 7736-11 Artículo transitorio del proyecto, incorporado en el segundo informe de la Comisión de Salud.'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-40317"
+    status: needs_reading
+    title: "Boletín N° 13902-06 Texto sugerido por la Comisión de Gobierno Interior, Nacionalidad, Ciudadanía y Regionalización, en su segundo informe."
+    "on": "Declara feriado nacional el día 24 de junio de cada año, Día Nacional de los Pueblos Indígenas."
+    dated: "2021-05-26"
+    chamber: "camara"
+    areas: [11]
+    tier: 1
+    result: "Aprobado; Afirmativo 139, En contra 2, Abstain 6"
+    lobbies: "Afirmativo: ? 112, RN 7, PS 4, UDI 3, PC 2, IND 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, DC 1, FRVS 1, PR 1. En contra: ? 2. Abstain: ? 4, RN 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 13902-06 Texto sugerido por la Comisión de Gobierno Interior, Nacionalidad, Ciudadanía y Regionalización, en '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-36089"
+    status: needs_reading
+    title: "Boletín N° 12507-11 Modificaciones incorporadas por el Senado en el proyecto de ley, iniciado en mensaje, sobre “Reconocimiento y protección de los derechos de las personas con enfermedades terminales, y el buen morir.”"
+    "on": "Reconocimiento y protección de los derechos de las personas con enfermedades terminales, y el buen morir"
+    dated: "2021-09-09"
+    chamber: "camara"
+    areas: [2]
+    tier: 1
+    result: "Aprobado; Afirmativo 113, En contra 2, Abstain 1"
+    lobbies: "Afirmativo: ? 90, RN 6, PS 3, UDI 2, IND 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, DC 1, PC 1, FRVS 1, PR 1. En contra: RN 1, ? 1. Abstain: ? 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 12507-11: CitizenGO's position on 'Reconocimiento y protección de los derechos de las personas con enfermedades terminales, y el buen morir' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 2 (assisted dying). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-32562"
+    status: needs_reading
+    title: "Boletín N° 11422-07 Proposición de la Comisión Mixta recaída en el proyecto de ley, originado en mensaje, que “Modifica diversos cuerpos legales para regular, en igualdad de condiciones, el matrimonio de parejas del mismo sexo.”."
+    "on": "Modifica diversos cuerpos legales para regular, en igualdad de condiciones, el matrimonio de parejas del mismo sexo."
+    dated: "2021-12-07"
+    chamber: "camara"
+    areas: [9]
+    tier: 1
+    result: "Aprobado; Afirmativo 82, En contra 20, Abstain 2"
+    lobbies: "Afirmativo: ? 68, PS 4, PCS 2, UDI 1, PC 1, LIBERAL 1, RD 1, RN 1, PH 1, FRVS 1, PR 1. En contra: ? 16, RN 2, UDI 1, PREP 1. Abstain: ? 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 11422-07 Proposición de la Comisión Mixta recaída en el proyecto de ley, originado en mensaje, que “Modifica '): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-26221"
+    status: needs_reading
+    title: "Boletín N° 14723-06 Votación particular del artículo único propuesto por la Comisión de Gobierno Interior, Nacionalidad, Ciudadanía y Regionalización, tanto en su primer como en su segundo informe."
+    "on": "Modifica la ley N°18.603, Orgánica Constitucional de Partidos Políticos, para exigir su renuncia expresa al uso, propugnación o incitación a la violencia como método de acción política"
+    dated: "2022-07-06"
+    chamber: "camara"
+    areas: [11]
+    tier: 1
+    result: "Aprobado; Afirmativo 89, En contra 21, Abstain 28"
+    lobbies: "Afirmativo: ? 52, PREP 9, UDI 7, RN 7, IND 6, DC 2, LIBERAL 1, PH 1, PPD 1, PDG 1, PCC 1, EVOP 1. En contra: ? 11, PC 6, IND 3, PS 1. Abstain: ? 14, PS 5, PCS 4, RD 2, IND 2, FRVS 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 14723-06 Votación particular del artículo único propuesto por la Comisión de Gobierno Interior, Nacionalidad,'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-22843"
+    status: needs_reading
+    title: "Boletín N° 14440-07 Modificaciones incorporadas por el Senado en el proyecto de ley, originado en mensaje, que “Introduce un nuevo párrafo al Título VII del Libro II del Código Penal, relativo al proxenetismo, explotación sexual comercial y"
+    "on": "Introduce un nuevo Párrafo en el Título VII del Libro II del Código Penal, relativo a la explotación sexual comercial y material pornográfico de niños, niñas y adolescentes"
+    dated: "2022-09-13"
+    chamber: "camara"
+    areas: [7, 12]
+    tier: 1
+    result: "Aprobado; Afirmativo 144, En contra 0, Abstain 1"
+    lobbies: "Afirmativo: ? 81, IND 11, RN 8, UDI 7, PREP 7, PC 6, PS 6, RD 3, PCS 3, LIBERAL 2, DC 2, FRVS 2, PH 1, PPD 1, PDG 1, PCC 1, EVOP 1, COMUNES 1. Abstain: IND 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 14440-07 Modificaciones incorporadas por el Senado en el proyecto de ley, originado en mensaje, que “Introduc'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties), 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-28746"
+    status: needs_reading
+    title: "Boletín N° 14440-07 Observaciones de S.E. el Presidente de la República al proyecto de ley, originado en mensaje, que “Introduce un nuevo párrafo al Título VII del Libro II del Código Penal, relativo al proxenetismo, explotación sexual come"
+    "on": "Introduce un nuevo Párrafo en el Título VII del Libro II del Código Penal, relativo a la explotación sexual comercial y material pornográfico de niños, niñas y adolescentes"
+    dated: "2022-10-24"
+    chamber: "camara"
+    areas: [7, 12]
+    tier: 1
+    result: "Aprobado; Afirmativo 130, En contra 0"
+    lobbies: "Afirmativo: ? 69, IND 10, UDI 8, PREP 8, PC 7, RN 6, PS 6, PCS 4, LIBERAL 2, DC 2, RD 2, PH 1, PDG 1, FRVS 1, PCC 1, EVOP 1, COMUNES 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 14440-07 Observaciones de S.E. el Presidente de la República al proyecto de ley, originado en mensaje, que “I'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties), 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camara-24114"
+    status: needs_reading
+    title: "Boletín N° 15383-05 Indicación del diputado Von Mühlenbrock y del diputado señor Schalper Votación Separada Partida 05 MINISTERIO DEL INTERIOR Y SEGURIDAD PÚBLICA Capítulo 35 SERVICIO NACIONAL DE MIGRACIONES Programa 01 SERVICIO NACIONAL DE"
+    "on": "Ley de Presupuestos para el Sector Público correspondiente al año 2023"
+    dated: "2022-11-15"
+    chamber: "camara"
+    areas: [11]
+    tier: 1
+    result: "Rechazado; Afirmativo 61, En contra 75, Abstain 2"
+    lobbies: "Afirmativo: ? 33, PC 7, IND 6, PS 5, PCS 4, LIBERAL 2, RD 2, FRVS 1, COMUNES 1. En contra: ? 40, PREP 8, UDI 7, RN 7, IND 7, DC 2, PPD 1, PDG 1, PCC 1, EVOP 1. Abstain: ? 1, IND 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 15383-05 Indicación del diputado Von Mühlenbrock y del diputado señor Schalper Votación Separada Partida 05 M'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"

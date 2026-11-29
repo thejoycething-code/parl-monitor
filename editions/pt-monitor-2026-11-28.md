@@ -8,14 +8,14 @@ _Assembleia da República. Edition 10, covering 22 November 2026 to 28 November 
 
 | When | Where | What | Issue |
 |---|---|---|---|
-| Wed 2 Dec | ASSEMBLEIA DA REPÚBLICA | [Audição do Conselho Nacional de Procriação Medicamente Assistida no âmbito da apreciação do Projeto de Lei n.º 623/XVII/1.ª](https://agenda.parlamento.pt/), Comissão de Saúde Reunião n.º 68. *Watched: Statute of the national council for medically assisted procreation (CNPMA); amends Lei 32/2006.* | surrogacy and embryology |
-| Wed 2 Dec | ASSEMBLEIA DA REPÚBLICA | [Projeto de Lei n.º 176/XVII/1.ª (Cidadãos) - Alargamento da Licença Parental Inicial ;](https://agenda.parlamento.pt/), Comissão de Trabalho, Segurança Social e Inclusão Reunião n.º 78 | marriage and family |
+| Wed 2 Dec | ASSEMBLEIA DA REPÚBLICA | [Audição do Conselho Nacional de Procriação Medicamente Assistida no âmbito da apreciação do Projeto de Lei n.º 623/XVII/1.ª](https://agenda.parlamento.pt/), Comissão de Saúde Reunião n.º 68. *The Health Committee hears the National Council for Medically Assisted Procreation on Bill 623/XVII/1 (PSD), which approves the council's statute and amends Law 32/2006.* | surrogacy and embryology |
+| Wed 2 Dec | ASSEMBLEIA DA REPÚBLICA | [Projeto de Lei n.º 176/XVII/1.ª (Cidadãos) - Alargamento da Licença Parental Inicial ;](https://agenda.parlamento.pt/), Comissão de Trabalho, Segurança Social e Inclusão Reunião n.º 78. *The Labour, Social Security and Inclusion Committee considers Citizens' Bill 176/XVII/1, which proposes extending initial parental leave, a matter of family policy.* | marriage and family |
 
 ## Further afield · Mon 7 December to 31 January
 
 | When | Where | What | Issue |
 |---|---|---|---|
-| Wed 9 Dec | ASSEMBLEIA DA REPÚBLICA | [Projeto de Lei n.º 804/XVII/2.ª (PSD): Reforça a proteção dos advogados em matéria de parentalidade, doença grave e gravidez de risco](https://agenda.parlamento.pt/), Plenário Reunião n.º 26 | marriage and family |
+| Wed 9 Dec | ASSEMBLEIA DA REPÚBLICA | [Projeto de Lei n.º 804/XVII/2.ª (PSD): Reforça a proteção dos advogados em matéria de parentalidade, doença grave e gravidez de risco](https://agenda.parlamento.pt/), Plenário Reunião n.º 26. *The Assembleia da República's plenary debates Bill 804/XVII/2.ª from the PSD on Wednesday 9 December, which strengthens protection for lawyers in cases of parenthood, serious illness and high-risk pregnancy.* | marriage and family |
 
 ## Petitions
 
@@ -47,25 +47,23 @@ _Assembleia da República. Edition 10, covering 22 November 2026 to 28 November 
 
 *44 more entries, no change: [the full table on the site](https://parliamentary-monitor.vercel.app/pt/bills.html).*
 
-> **How to read this edition.** Items come from the Portugal store, classified by taxonomy-pt v0.2 (approved without a native read, X4) and config/watchlist-pt.yaml. The AI judge is off (X16): nothing has been read for relevance by a model, items are ordered by tier (watched and tier 1 first), and a tier-2 match can still be noise. Titles are the source's own Portuguese, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Portugal votes by group: the record names a deputy only when they broke from their group, so member positions shown are DERIVED from the group vote (X5), with the deputy's latest group, and labelled as derived. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-pt.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the Portugal store, classified by taxonomy-pt v0.2 (approved without a native read, X4) and config/watchlist-pt.yaml. 1 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Portuguese, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Portugal votes by group: the record names a deputy only when they broke from their group, so member positions shown are DERIVED from the group vote (X5), with the deputy's latest group, and labelled as derived. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-pt.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
 **3 item(s) on our ground**: 3 new items; none watched.
 
-Leading:
-- New item: *Alarga a proteção dos advogados em matéria de assistência a filho, luto e interrupção da gravidez* (abortion)
-
 ### New on our ground
 
-- **New item** · XVII/J/830 · 26 Nov · abortion · tier 1
-  *Alarga a proteção dos advogados em matéria de assistência a filho, luto e interrupção da gravidez*
-  Projeto de Lei 830/XVII; by L. Status: “Entrada”.
-  [Source](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377420)
 - **New item** · XVII/J/841 · 27 Nov · marriage and family · tier 2
   *Garante a advogados e solicitadores o direito a suspender prazos e a adiar atos processuais na parentalidade, na doença, nas complicações da gravidez e no luto*
   Projeto de Lei 841/XVII; by PAN. Status: “Entrada”.
   [Source](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377436)
+- **New item** · XVII/J/830 · 26 Nov · abortion · tier 1
+  *Alarga a proteção dos advogados em matéria de assistência a filho, luto e interrupção da gravidez*
+  Projeto de Lei 830/XVII; by L. Status: “Entrada”.
+  _Judge 1/3: Bill extending lawyers' protection for childcare, bereavement and pregnancy termination leave, newly entered. Background only unless its abortion provisions widen._
+  [Source](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377420)
 - **New item** · XVII/R/1352 · 26 Nov · prostitution and trafficking · tier 2
   *Recomenda medidas para proteger as pessoas contra deepfakes e conteúdos íntimos não consentidos gerados ou manipulados por inteligência artificial*
   Projeto de Resolução 1352/XVII; by L. Status: “Entrada”.
@@ -80,9 +78,9 @@ None of the 45 watched item(s) moved in this edition's period.
 - Countdown: the tables read the latest agenda run (country_agenda), 3 row(s) on our ground or watched to Sun 31 Jan; the collector reads 63 days ahead where the source publishes that far.
 - Government publications (gov_docs): nothing on our ground in the window.
 - Secondary legislation: Apreciação parlamentar requests on decree-laws (mirrored): read 2026-11-28, 17 in the window, 0 on our ground; Diário da República portarias and regulations; draft decrees on ConsultaLEX (mirrored from gov docs): read 2026-11-28, 3 in the window, 3 on our ground.
-- Big dates are rows the free session judge scored 3 (0 of 3 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Big dates are rows the free session judge scored 3 (2 of 3 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - Key questions: none on our ground scored 2 or 3 (or tier 1 while unread) in the last three weeks.
-- Store last read 28 November 2026.
+- Store last read 29 November 2026.
 - Initiatives, votes and deputies come from the Assembleia's open data (Iniciativas and InformacaoBase, XVII legislature).
 - Constitutional court: the Tribunal Constitucional's acórdãos of the Plenário and the Secções, read slowly (it rate-limits), on their opening and dispositivo.
 - A vote's areas are mostly its initiative's: the record describes amendments and requerimentos only. The record does not tell a deputy who voted with their group from one who was absent.

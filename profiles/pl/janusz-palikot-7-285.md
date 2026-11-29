@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: TR (first 11 July 2014, last 20 February 2015); niez. (first 5 March 2015, last 5 March 2015); RP (first 20 March 2015, last 11 September 2015).
+- Recorded at votes in the store: RP (first 8 November 2011, last 11 September 2015); TR (first 9 October 2013, last 20 February 2015); niez. (first 5 March 2015, last 5 March 2015).
 
-## Votes on our ground (80)
+## Votes on our ground (220)
 
-Recorded positions (80): “NO” 28, “YES” 28, “ABSENT” 21, “ABSTAIN” 3.
-By area (every vote): abortion: “ABSENT” 1; gender medicine and children: “ABSENT” 6; sex-based rights: “NO” 2, “YES” 2, “ABSENT” 1; parental rights and education: “YES” 16, “NO” 8, “ABSENT” 7, “ABSTAIN” 1; free speech and civil liberties: “YES” 2, “NO” 1; religious freedom: “YES” 2, “ABSTAIN” 1, “NO” 1; marriage and family: “ABSENT” 9, “YES” 4, “NO” 2, “ABSTAIN” 1; surrogacy and embryology: “NO” 13, “YES” 2; organ donation: “NO” 13, “YES” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 55 vote(s): with their party's majority 54, against it 1.
+Recorded positions (220): “YES” 94, “NO” 67, “ABSENT” 47, “ABSTAIN” 12.
+By area (every vote): abortion: “YES” 6, “ABSENT” 1; gender medicine and children: “ABSENT” 9, “NO” 1; conversion practices: “ABSENT” 3; sex-based rights: “ABSENT” 5, “NO” 5, “YES” 3; parental rights and education: “YES” 64, “NO” 24, “ABSENT” 20, “ABSTAIN” 9; free speech and civil liberties: “NO” 10, “ABSENT” 7, “YES” 6, “ABSTAIN” 1; religious freedom: “YES” 6, “NO” 5, “ABSENT” 3, “ABSTAIN” 1; marriage and family: “ABSENT” 9, “NO” 9, “YES” 9, “ABSTAIN” 1; surrogacy and embryology: “NO” 13, “YES” 3; organ donation: “NO” 13, “YES” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 160 vote(s): with their party's majority 159, against it 1.
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 10 Jul 2015 | ABSENT | RP (at the vote) | [głosowanie nad przyjęciem w całości projektu ustawy w brzmieniu z druku nr 3500, wraz z przyjętą poprawką; on: Pkt 49. porz. dzien. Sprawoz…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=96&NrGlosowania=136) | parental rights and education, tier 2 |
 | 10 Jul 2015 | ABSENT | RP (at the vote) | [głosowanie nad przyjęciem 2. poprawki; on: Pkt 49. porz. dzien. Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy o prokur…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=96&NrGlosowania=135) | parental rights and education, tier 2 |
 
-60 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+200 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

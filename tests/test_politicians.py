@@ -598,3 +598,39 @@ class SharedAssets(unittest.TestCase):
         self.assertIn("data-cgo-data", out)
         self.assertEqual(wrap_site.inline_data(site), 1)
         self.assertEqual(open(os.path.join(site, "us-votes.html"), encoding="utf-8").read(), page)
+
+    def test_no_committed_page_loads_its_data_from_assets(self):
+        # /assets/ is gitignored, so a committed page whose data moved there is
+        # empty in a fresh clone. The 23 November 2026 Monday publish committed
+        # 66 such pages (run_monday.py now puts the data back). The deploy's
+        # gate runs on a copy of the tree taken before its own wrap.
+        import subprocess
+        try:
+            got = subprocess.run(["git", "grep", "-l", "data-cgo-data", "--", "partner_site"],
+                                 cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
+        except OSError:
+            self.skipTest("no git")
+        if got.returncode not in (0, 1):
+            self.skipTest("not a git checkout")
+        self.assertEqual(got.stdout.decode("utf-8", "replace").split(), [])
+
+    def test_monday_publish_puts_the_data_back_after_the_wrap(self):
+        with open(os.path.join(ROOT, "run_monday.py"), encoding="utf-8") as h:
+            text = h.read()
+        wrap = text.index('"wrap_site.py"),\n')
+        self.assertIn('"--inline-data"', text[wrap:wrap + 2000])
+
+
+def test_vote_entry_is_built_once_and_matches_a_fresh_build():
+    # 29 November 2026: one entry per vote, keyed on the fields it reads.
+    from src import politicians as pol
+    v = {"d": "2026-11-03", "stage": "Second reading", "bill": "Bill A", "y": 300, "n": 200, "res": "Passed",
+         "whip": "Free vote", "u": "https://example.org/v", "ctx": "On the amendment", "status": "Law", "v": "good"}
+    first = pol.vote_entry(v)
+    assert first == pol._vote_entry(v)
+    assert pol.vote_entry(dict(v, v="bad", party="X")) is first          # the member's own fields are not part of it
+    assert pol.vote_entry(dict(v, y=300.0)) == pol._vote_entry(dict(v, y=300.0)) != first
+    assert pol.vote_entry(dict(v, stage="Third reading"))[0] != first[0]
+    no_whip = dict(v); del no_whip["whip"]
+    assert pol.vote_entry(no_whip) == pol._vote_entry(no_whip)
+    assert pol.vote_entry(dict(v, ctx=["a"])) == pol._vote_entry(dict(v, ctx=["a"]))   # unhashable: built as before

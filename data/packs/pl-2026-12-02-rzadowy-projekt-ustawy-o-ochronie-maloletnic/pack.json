@@ -1,0 +1,58 @@
+{
+ "cc": "pl",
+ "date": "2026-12-02",
+ "built": "2026-11-29",
+ "sample": false,
+ "subject": "10/2697",
+ "title": "Rządowy projekt ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie",
+ "ids": [
+  "10/2697",
+  "agenda:kom-CNT-149"
+ ],
+ "areas": [
+  6,
+  7
+ ],
+ "chamber": null,
+ "bill_votes": [],
+ "decisive": [],
+ "topic_votes": [
+  "pl-10-63-36",
+  "pl-10-57-91",
+  "pl-10-45-80",
+  "pl-10-45-47",
+  "pl-10-43-70",
+  "pl-10-41-30"
+ ],
+ "own_votes": [],
+ "agenda": [
+  "kom-CNT-149"
+ ],
+ "agenda_state": "collected",
+ "confirmed_readings": 39,
+ "members": 461,
+ "watch": [
+  "10/497",
+  "10/234",
+  "10/180",
+  "10/430",
+  "10/276",
+  "10/104",
+  "10/146",
+  "10/292",
+  "10/382",
+  "10/358",
+  "10/158",
+  "10/63",
+  "10/183",
+  "10/133"
+ ],
+ "speakers": [],
+ "attendance": [],
+ "auto": {
+  "reason": "watched_unread",
+  "score": null,
+  "where": "SEJM",
+  "matched_by": "10/2697"
+ }
+}

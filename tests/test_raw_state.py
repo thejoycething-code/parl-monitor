@@ -1192,13 +1192,40 @@ class RetentionTests(RawReleaseFixture):
 class StatCacheTests(unittest.TestCase):
     """13 November 2026: a push re-hashed every kept day; now only changed files."""
 
+    def test_a_linked_path_finds_the_real_paths_records(self):
+        # 29 November 2026: the deploy named the writers' copy through a link
+        # and missed every record in its cache, so each seeded folder was hashed.
+        real = os.path.realpath(tempfile.mkdtemp())
+        with open(os.path.join(real, "a.json.gz"), "wb") as h:
+            h.write(b"one")
+        link = os.path.join(tempfile.mkdtemp(), "linked")
+        os.symlink(real, link)
+        cache = {}
+        rs.file_shas(real, cache)
+        cache[os.path.join(real, "a.json.gz")][2] = "recorded"
+        self.assertEqual(rs.file_shas(link, cache)["a.json.gz"], "recorded")
+        self.assertEqual(len(cache), 1)
+
+    def test_saving_drops_only_files_no_longer_there(self):
+        d = os.path.realpath(tempfile.mkdtemp())
+        for name in ("a.json.gz", "b.json.gz"):
+            with open(os.path.join(d, name), "wb") as h:
+                h.write(name.encode())
+        cache = {}
+        rs.file_shas(d, cache)
+        os.remove(os.path.join(d, "b.json.gz"))
+        cache[os.path.join(d, "gone", "c.json.gz")] = [1, 1, "x"]     # a folder now deleted
+        out = os.path.join(tempfile.mkdtemp(), "stat.json")
+        rs.save_stat_cache(cache, out)
+        self.assertEqual(sorted(rs.load_stat_cache(out)), [os.path.join(d, "a.json.gz")])
+
     def test_unchanged_file_is_not_read_again(self):
         d = tempfile.mkdtemp()
         with open(os.path.join(d, "a.json.gz"), "wb") as h:
             h.write(b"one")
         cache = {}
         first = rs.file_shas(d, cache)
-        full = os.path.join(d, "a.json.gz")
+        full = os.path.join(os.path.realpath(d), "a.json.gz")    # keys are real paths
         self.assertIn(full, cache)
         cache[full][2] = "recorded"          # a hit returns the record, unread
         self.assertEqual(rs.file_shas(d, cache)["a.json.gz"], "recorded")

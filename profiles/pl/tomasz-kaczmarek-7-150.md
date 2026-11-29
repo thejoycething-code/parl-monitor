@@ -17,12 +17,13 @@ Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: niez. (first 11 July 2014, last 5 March 2015).
+- Recorded at votes in the store: PiS (first 8 November 2011, last 13 December 2013); niez. (first 10 January 2014, last 5 March 2015).
 
-## Votes on our ground (33)
+## Votes on our ground (173)
 
-Recorded positions (33): “ABSENT” 30, “YES” 2, “NO” 1.
-By area (every vote): sex-based rights: “ABSENT” 4; parental rights and education: “ABSENT” 21, “YES” 2, “NO” 1; religious freedom: “ABSENT” 4; marriage and family: “ABSENT” 1.
+Recorded positions (173): “YES” 79, “ABSENT” 43, “NO” 36, “ABSTAIN” 15.
+By area (every vote): abortion: “NO” 4, “ABSENT” 2; gender medicine and children: “YES” 4; conversion practices: “YES” 3; sex-based rights: “YES” 7, “ABSENT” 4, “NO” 1; parental rights and education: “YES” 46, “ABSENT” 28, “NO” 20, “ABSTAIN” 15; free speech and civil liberties: “YES” 16, “NO” 4, “ABSENT” 1; religious freedom: “ABSENT” 6, “YES” 6, “NO” 3; marriage and family: “NO” 5, “YES” 5, “ABSENT” 3; surrogacy and embryology: “ABSENT” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 94 vote(s): with their party's majority 92, against it 2.
 
 The latest 20:
 
@@ -49,7 +50,7 @@ The latest 20:
 | 15 Jan 2015 | ABSENT | niez. (at the vote) | [głosowanie nad przyjęciem wniosku mniejszości; on: Pkt 14. porz. dzien. Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=84&NrGlosowania=115) | parental rights and education, tier 2 |
 | 15 Jan 2015 | ABSENT | niez. (at the vote) | [głosowanie nad przyjęciem 1. poprawki; on: Pkt 14. porz. dzien. Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o systemi…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=84&NrGlosowania=114) | parental rights and education, tier 2 |
 
-13 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+153 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

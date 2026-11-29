@@ -2399,8 +2399,13 @@
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/nl-234e8225a16e6070: https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/",
    "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(01be9ad7-0444-483a-9983-5f66f1402f6a)/resource"
   },
+  "1de8bdc0-4c69-446c-a3e4-25a8e80ee251": {
+   "checked": "2026-11-29",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/nl-b8058f5dd5ca2b73: https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(1de8bdc0-4c69-446c-a3e4-25a8e80ee251)/resource"
+  },
   "306ecdd8-bc7c-4311-aaf0-ccc29222313f": {
-   "checked": "2026-10-24",
+   "checked": "2026-11-29",
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/nl-e8ecfab6358c0b04: https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/",
    "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(306ecdd8-bc7c-4311-aaf0-ccc29222313f)/resource"
   },

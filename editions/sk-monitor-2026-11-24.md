@@ -15,7 +15,7 @@ _Národná rada Slovenskej republiky. Edition 10, covering 18 November 2026 to 2
 | When | Where | What | Issue |
 |---|---|---|---|
 | Tue 24 Nov | NÁRODNÁ RADA | [Návrh poslancov Národnej rady Slovenskej republiky Beáty JURÍK, Zuzany ŠTEVULOVEJ, Lucie PLAVÁKOVEJ a Ondreja PROSTREDNÍKA na vydanie zákona](https://www.nrsr.sk/web/Default.aspx?sid=schodze/program&CisSchodze=61), Plenary, 61. schôdza (open since 2026-09-15); also on the agenda: Návrh poslankyne Národnej rady Slovenskej republiky Jany BITTÓ CIGÁNIKOVEJ na prijatie; Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej; Návrh poslancov Národnej rady Slovenskej republiky Andrey TURČANOVEJ, Mariána ČAUČÍKA and 7 more on our issues | sex-based rights · parental rights and education · free speech and civil liberties · religious freedom · marriage and family · prostitution and trafficking |
-| Tue 24 Nov | NÁRODNÁ RADA | [Návrh poslancov Národnej rady Slovenskej republiky Karola FARKAŠOVSKÉHO, Romana MICHELKA a Andreja DANKA na vydanie zákona](https://www.nrsr.sk/web/Default.aspx?sid=schodze/program&CisSchodze=66), Plenary, 66. schôdza; also on the agenda: Návrh poslancov Národnej rady Slovenskej republiky Ľubice LAŠŠÁKOVEJ, Aleny NOVÁKOVEJ; Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245/2008 Z. z. o výchove a; Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v and 2 more on our issues | parental rights and education · free speech and civil liberties · marriage and family · surrogacy and embryology · prostitution and trafficking |
+| Tue 24 Nov | NÁRODNÁ RADA | [Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony (tlač 1439) - druhé čítanie.](https://www.nrsr.sk/web/Default.aspx?sid=schodze/program&CisSchodze=66), Plenary, 66. schôdza; also on the agenda: Návrh poslancov Národnej rady Slovenskej republiky Karola FARKAŠOVSKÉHO; Návrh poslancov Národnej rady Slovenskej republiky Ľubice LAŠŠÁKOVEJ, Aleny NOVÁKOVEJ; Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245/2008 Z. z. o výchove a and 2 more on our issues. *Watched: Government bill amending the Criminal Procedure Code (Trestný poriadok) and other acts, delivered 27 August 2026; it transposes the EU anti-trafficking directive, which names exploitation of surrogacy.* | parental rights and education · free speech and civil liberties · marriage and family · surrogacy and embryology · prostitution and trafficking |
 
 ## Further afield · Mon 7 December to 31 January
 
@@ -41,9 +41,10 @@ _Národná rada Slovenskej republiky. Edition 10, covering 18 November 2026 to 2
 
 | Bill or item | Where | Next | Issue | Why we track it | Movement |
 |---|---|---|---|---|---|
+| 9/1439 | NÁRODNÁ RADA | Tue 24 Nov, Plenary, 66. schôdza; also on the agenda: Návrh poslancov Národnej rady Slovenskej republiky Karola FARKAŠOVSKÉHO; Návrh poslancov Národnej rady Slovenskej republiky Ľubice LAŠŠÁKOVEJ, Aleny NOVÁKOVEJ; Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245/2008 Z. z. o výchove a and 2 more on our issues | surrogacy and embryology | Government bill amending the Criminal Procedure Code (Trestný poriadok) and other acts, delivered 27 August 2026; it transposes the EU anti-trafficking directive, which names exploitation of surrogac… | no change |
 | 9/733 | - | none set | sex-based rights · parental rights and education · marriage and family · surrogacy and embryology | Government constitutional amendment, adopted 26 September 2025 (vote 56965: 90 for, 7 against). | no change |
 
-> **How to read this edition.** Items come from the Slovakia store, classified by taxonomy-sk v0.3 (approved without a native read, X4) and config/watchlist-sk.yaml. 1 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Slovak, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Tallies are counted from the member positions where they have been read (the open data's absent count is wrong on about 12% of votes and is never used); clubs are as the vote page grouped members on the day, so a member against their club's majority is named. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-sk.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the Slovakia store, classified by taxonomy-sk v0.3 (approved without a native read, X4) and config/watchlist-sk.yaml. 6 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Slovak, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Tallies are counted from the member positions where they have been read (the open data's absent count is wrong on about 12% of votes and is never used); clubs are as the vote page grouped members on the day, so a member against their club's majority is named. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-sk.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
@@ -54,34 +55,39 @@ Leading:
 
 ### Recorded votes
 
+- **Recorded vote** · 9/1424 · 18 Nov · parental rights and education · tier 2
+  *Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslankyne Národnej rady Slovenskej republiky Ingrid KOSOVEJ na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 245/2008 Z. z. o výchove a vzdelávaní (školský zákon) a o zmene a doplnení niektorých zákonov v znení neskorších predpisov (tlač 1424) - prvé čítanie.*
+  On: *Návrh poslankyne Národnej rady Slovenskej republiky Ingrid KOSOVEJ na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 245/2008 Z. z. o výchove a vzdelávaní (školský zákon) a o zmene a doplnení niektorých zákonov v znení neskorších predpisov*
+  First reading: whether the bill goes on to a second reading, first reading. The record says the motion did not pass.
+  _Judge 2/3: Kosová's school-law amendment failed the vote to advance to second reading, so it stalls. Education-law changes can return, so check the bill's content before the next round._
+  Tally: 46 for, 1 against, 97 abstaining (open-data totals, 0 not voting; absences left out until the member positions are read, the open data's absent count being wrong on about 12% of votes); result as recorded: “Návrh neprešiel”
+  [Source](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58550)
 - **Recorded vote** · 9/1349 · 18 Nov · free speech and civil liberties
   *Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Ireny BIHARIOVEJ, Lucie PLAVÁKOVEJ a Oskara DVOŘÁKA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 300/2005 Z. z. Trestný zákon v znení neskorších predpisov (tlač 1349) - prvé čítanie.*
   On: *Návrh poslancov Národnej rady Slovenskej republiky Ireny BIHARIOVEJ, Lucie PLAVÁKOVEJ a Oskara DVOŘÁKA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 300/2005 Z. z. Trestný zákon v znení neskorších predpisov*
   First reading: whether the bill goes on to a second reading, first reading. The record says the motion did not pass. Its areas come from the bill or dossier it belongs to, not its own words.
+  _Judge 1/3: Procedural only: the motion to send this Criminal Code amendment to second reading failed. Free speech matches the bill, not the vote, so no campaign action yet._
   Tally: 32 for, 44 against, 67 abstaining (open-data totals, 0 not voting; absences left out until the member positions are read, the open data's absent count being wrong on about 12% of votes); result as recorded: “Návrh neprešiel”
   [Source](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58544)
 - **Recorded vote** · 9/1354 · 18 Nov · sex-based rights, parental rights and education, free speech and civil liberties
   *Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Beáty JURÍK, Zuzany ŠTEVULOVEJ, Lucie PLAVÁKOVEJ a Ondreja PROSTREDNÍKA na vydanie zákona, ktorým sa menia a dopĺňajú niektoré zákony v súvislosti s poskytovaním pomoci osobám zažívajúcim násilie (tlač 1354) - prvé čítanie.*
   On: *Návrh poslancov Národnej rady Slovenskej republiky Beáty JURÍK, Zuzany ŠTEVULOVEJ, Lucie PLAVÁKOVEJ a Ondreja PROSTREDNÍKA na vydanie zákona, ktorým sa menia a dopĺňajú niektoré zákony v súvislosti s poskytovaním pomoci osobám zažívajúcim násilie*
   First reading: whether the bill goes on to a second reading, first reading. The record says the motion did not pass. Its areas come from the bill or dossier it belongs to, not its own words.
+  _Judge 1/3: Procedural first-reading motion on a bill aiding violence victims; it failed. Sex-based rights and parental matches come from the bill, not the vote, so no action yet._
   Tally: 55 for, 0 against, 88 abstaining (open-data totals, 0 not voting; absences left out until the member positions are read, the open data's absent count being wrong on about 12% of votes); result as recorded: “Návrh neprešiel”
   [Source](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58545)
 - **Recorded vote** · 9/1357 · 18 Nov · free speech and civil liberties
   *Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslankýň Národnej rady Slovenskej republiky Lucie PLAVÁKOVEJ, Zuzany ŠTEVULOVEJ, Zuzany MESTEROVEJ a Beáty JURÍK na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 350/1996 Z. z. o rokovacom poriadku Národnej rady Slovenskej republiky v znení neskorších predpisov (tlač 1357) - prvé čítanie.*
   On: *Návrh poslankýň Národnej rady Slovenskej republiky Lucie PLAVÁKOVEJ, Zuzany ŠTEVULOVEJ, Zuzany MESTEROVEJ a Beáty JURÍK na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 350/1996 Z. z. o rokovacom poriadku Národnej rady Slovenskej republiky v znení neskorších predpisov*
   First reading: whether the bill goes on to a second reading, first reading. The record says the motion did not pass. Its areas come from the bill or dossier it belongs to, not its own words.
+  _Judge 1/3: Procedural first-reading motion to amend parliament's rules of procedure; it failed. Free speech matches the bill, not the vote, so no campaign action yet._
   Tally: 67 for, 42 against, 35 abstaining (open-data totals, 0 not voting; absences left out until the member positions are read, the open data's absent count being wrong on about 12% of votes); result as recorded: “Návrh neprešiel”
   [Source](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58547)
-- **Recorded vote** · 9/1424 · 18 Nov · parental rights and education · tier 2
-  *Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslankyne Národnej rady Slovenskej republiky Ingrid KOSOVEJ na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 245/2008 Z. z. o výchove a vzdelávaní (školský zákon) a o zmene a doplnení niektorých zákonov v znení neskorších predpisov (tlač 1424) - prvé čítanie.*
-  On: *Návrh poslankyne Národnej rady Slovenskej republiky Ingrid KOSOVEJ na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 245/2008 Z. z. o výchove a vzdelávaní (školský zákon) a o zmene a doplnení niektorých zákonov v znení neskorších predpisov*
-  First reading: whether the bill goes on to a second reading, first reading. The record says the motion did not pass.
-  Tally: 46 for, 1 against, 97 abstaining (open-data totals, 0 not voting; absences left out until the member positions are read, the open data's absent count being wrong on about 12% of votes); result as recorded: “Návrh neprešiel”
-  [Source](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58550)
 - **Recorded vote** · 9/1430 · 18 Nov · parental rights and education
   *Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslankyne Národnej rady Slovenskej republiky Ingrid KOSOVEJ na vydanie zákona, ktorým sa menia a dopĺňajú niektoré zákony v súvislosti s integráciou lesných materských škôl do systému výchovy a vzdelávania a úpravou postavenia detských lesných klubov (tlač 1430) - prvé čítanie.*
   On: *Návrh poslankyne Národnej rady Slovenskej republiky Ingrid KOSOVEJ na vydanie zákona, ktorým sa menia a dopĺňajú niektoré zákony v súvislosti s integráciou lesných materských škôl do systému výchovy a vzdelávania a úpravou postavenia detských lesných klubov*
   First reading: whether the bill goes on to a second reading, first reading. The record says the motion did not pass. Its areas come from the bill or dossier it belongs to, not its own words.
+  _Judge 1/3: Procedural first-reading motion to fold forest kindergartens into the education system; it failed. Parental rights matches the bill, not the vote, so no action yet._
   Tally: 68 for, 0 against, 76 abstaining (open-data totals, 0 not voting; absences left out until the member positions are read, the open data's absent count being wrong on about 12% of votes); result as recorded: “Návrh neprešiel”
   [Source](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58553)
 
@@ -97,7 +103,7 @@ Leading:
 
 ### Watchlist
 
-None of the 1 watched item(s) moved in this edition's period.
+None of the 2 watched item(s) moved in this edition's period.
 
 ### Coverage
 
@@ -105,7 +111,7 @@ None of the 1 watched item(s) moved in this edition's period.
 - Secondary legislation: Government regulations and ministerial decrees through Slov-Lex (mirrored from gov docs): read 2026-11-24, 1 in the window, 1 on our ground.
 - Big dates are rows the free session judge scored 3 (0 of 2 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - Key questions: none on our ground scored 2 or 3 (or tier 1 while unread) in the last three weeks.
-- Store last read 24 November 2026.
+- Store last read 26 November 2026.
 - Member positions are read only for votes on our ground, newest first, within the weekly job's budget; a vote without them shows the open data's totals with absences left out.
 - Print titles name the act they amend, so the bill text and explanatory memorandum of amending bills are read too (SK6), passage by passage, tier-1 terms only; a print on our ground by its documents alone says so. The term's backlog of documents is read by hand on the Mini (jobs/sk-docs-backfill.sh); tlač 733 stays watched by key.
 - Since 20 October 2026 www.nrsr.sk refuses automated reading (a bot check and a robots.txt disallowing everything; never worked around), so votes, readings, interpellations and the agenda stop at that date. Bills' stages come from Slov-Lex, the Ministry of Justice's legislative portal (tools/sk_slovlex.py): each government bill at or past the Národná rada and each MP's bill the government gave its opinion on, with the stage in Slov-Lex's words, the Národná rada's result as the ministry records it and the Collection of Laws number. A stage move is Slov-Lex's record, not the Národná rada's.

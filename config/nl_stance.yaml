@@ -22208,3 +22208,49 @@ divisions:
     read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2026Z25530, 23645: CitizenGO's position on '[\"Openbaar vervoer\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
     reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  # --- drafted 2026-11-29 by tools/country_5ca.py (rules, no AI) ---
+  - key: "512e9415-fa3a-403c-a80c-73f09183fe03"
+    status: needs_reading
+    title: "Motie: Motie van het lid Lammers over voor 100% uitvoering geven aan overdrachten van asielzoekers aan verantwoordelijke EU-lidstaten"
+    "on": "[\"Vaststelling van de begrotingsstaten van Asiel en Migratie (XX) voor het jaar 2027\"]"
+    dated: "2026-11-24"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Aangenomen.; Voor 91, Tegen 59"
+    lobbies: "Voor: VVD 26, PVV 19, CDA 18, JA21 9, FVD 7, Groep Markuszower 7, BBB 3, SGP 3, 50PLUS 2, Keijzer 1. Tegen: D66 27, PRO 20, SP 4, ChristenUnie 3, DENK 3, PvdD 3, Volt 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2026Z25751, 37020-XX: CitizenGO's position on '[\"Vaststelling van de begrotingsstaten van Asiel en Migratie (XX) voor het jaar 2027\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "b50da2e1-c36c-4c60-81cb-94fe51bbc8ef"
+    status: needs_reading
+    title: "Motie: Motie van het lid Straatman c.s. over met werkgevers een plan ontwikkelen rondom een integrale oplossing voor werk en wonen voor statushouders"
+    "on": "[\"Vaststelling van de begrotingsstaten van Asiel en Migratie (XX) voor het jaar 2027\"]"
+    dated: "2026-11-24"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Aangenomen.; Voor 87, Tegen 63"
+    lobbies: "Voor: D66 27, VVD 26, CDA 18, JA21 9, BBB 3, ChristenUnie 3, SGP 3, 50PLUS 2, Keijzer 1. Tegen: PRO 20, PVV 19, FVD 7, Groep Markuszower 7, SP 4, DENK 3, PvdD 3, Volt 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2026Z25744, 37020-XX: CitizenGO's position on '[\"Vaststelling van de begrotingsstaten van Asiel en Migratie (XX) voor het jaar 2027\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "ed637b50-f6ff-4922-88bf-15140548b4a7"
+    status: needs_reading
+    title: "Motie: Motie van de leden Ceulemans en Boomsma over afzien van indeplaatsstelling in het kader van de Spreidingswet"
+    "on": "[\"Vaststelling van de begrotingsstaten van Asiel en Migratie (XX) voor het jaar 2027\"]"
+    dated: "2026-11-24"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Verworpen.; Voor 49, Tegen 101"
+    lobbies: "Voor: PVV 19, JA21 9, FVD 7, Groep Markuszower 7, BBB 3, SGP 3, Keijzer 1. Tegen: D66 27, VVD 26, PRO 20, CDA 18, SP 4, ChristenUnie 3, DENK 3, PvdD 3, 50PLUS 2, Volt 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2026Z25739, 37020-XX: CitizenGO's position on '[\"Vaststelling van de begrotingsstaten van Asiel en Migratie (XX) voor het jaar 2027\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"

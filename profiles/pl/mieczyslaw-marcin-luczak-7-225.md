@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSL (first 11 July 2014, last 22 January 2015).
+- Recorded at votes in the store: PSL (first 8 November 2011, last 22 January 2015).
 
-## Votes on our ground (23)
+## Votes on our ground (163)
 
-Recorded positions (23): “YES” 12, “NO” 10, “ABSENT” 1.
-By area (every vote): parental rights and education: “YES” 10, “NO” 9; religious freedom: “YES” 2, “NO” 1; marriage and family: “ABSENT” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 22 vote(s): with their party's majority 22, against it 0.
+Recorded positions (163): “NO” 73, “YES” 66, “ABSENT” 21, “ABSTAIN” 3.
+By area (every vote): abortion: “NO” 3, “ABSENT” 2, “ABSTAIN” 1; gender medicine and children: “YES” 2, “ABSTAIN” 1, “NO” 1; conversion practices: “ABSTAIN” 1, “NO” 1, “YES” 1; sex-based rights: “YES” 4, “NO” 3, “ABSTAIN” 1; parental rights and education: “NO” 51, “YES” 49, “ABSENT” 3, “ABSTAIN” 1; free speech and civil liberties: “ABSENT” 10, “NO” 8, “YES” 3; religious freedom: “YES” 6, “NO” 5, “ABSENT” 3; marriage and family: “NO” 5, “YES” 5, “ABSENT” 3; surrogacy and embryology: “NO” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 139 vote(s): with their party's majority 138, against it 1.
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 25 Jul 2014 | YES | PSL (at the vote) | [głosowanie nad przyjęciem 9. poprawki; on: Pkt 26. porz. dzien. Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy o wspier…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=72&NrGlosowania=47) | parental rights and education, tier 2 |
 | 25 Jul 2014 | YES | PSL (at the vote) | [głosowanie nad przyjęciem poprawek 6. i 10.; on: Pkt 26. porz. dzien. Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy o…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=72&NrGlosowania=46) | parental rights and education, tier 2 |
 
-3 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+143 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

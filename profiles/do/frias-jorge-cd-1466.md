@@ -7,51 +7,51 @@ Dominican Republic. From the parliamentary monitor's store; positions are as the
 
 ## Length of service
 
-- Not in the service source read (do-roster, 8 November 2026: the current period on the SIL's member list only; earlier periods are not read): nothing is said about this member's service.
+- Not in the service source read (do-roster, 29 November 2026: the current period on the SIL's member list only; earlier periods are not read): nothing is said about this member's service.
 
 ## Party history
 
-- Recorded at votes in the store: PRM (first 26 August 2024, last 23 July 2025).
+- Recorded at votes in the store: PRM (first 26 August 2024, last 21 October 2026).
 
-## Votes on our ground (28)
+## Votes on our ground (135)
 
-Recorded positions (28): “SI” 23, “Ausente para esta votación” 5.
-By area (every vote): abortion: “SI” 11, “Ausente para esta votación” 2; religious freedom: “Ausente para esta votación” 1, “SI” 1; marriage and family: “SI” 3; prostitution and trafficking: “SI” 10, “Ausente para esta votación” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 23 vote(s): with their party's majority 23, against it 0.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0.
+Recorded positions (135): “Ausente para esta votación” 65, “SI” 54, “NO” 14, “No Voto” 2.
+By area (every vote): abortion: “Ausente para esta votación” 54, “SI” 42, “NO” 14, “No Voto” 2; sex-based rights: “Ausente para esta votación” 2; parental rights and education: “Ausente para esta votación” 3; free speech and civil liberties: “Ausente para esta votación” 2, “SI” 1; religious freedom: “Ausente para esta votación” 4, “SI” 4, “NO” 1; marriage and family: “Ausente para esta votación” 40, “SI” 4; prostitution and trafficking: “SI” 11, “Ausente para esta votación” 6, “NO” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 68 vote(s): with their party's majority 65, against it 3.
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 7, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 23 Jul 2025 | SI | PRM (at the vote) | El diputado presidente propuso y sometió a votación que el conocimiento del proyecto de ley fuese declarado de urgencia. · **watched** · their vote meant: to speed up the handling of 04557-2024-2028-CD (the vehicle of the long three causales fight) (urgency or a shorter deadline) (by rule, from the vote's wording and the bill) | abortion |
-| 23 Jul 2025 | SI | PRM (at the vote) | El diputado presidente propuso y sometió a votación que el proyecto de ley fuese liberado de los trámites correspondientes. · **watched** · their vote meant: to agree the procedural motion (“El diputado presidente propuso y sometió a votación que el…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight): the handling, not the substance (by rule, from the vote's wording and the bill) | abortion |
-| 23 Jul 2025 | SI | PRM (at the vote) | El diputado presidente propuso y sometió a votación que el proyecto de ley y el informe fuesen liberados del trámite de la disponibilidad p… · **watched** · their vote meant: to agree the procedural motion (“El diputado presidente propuso y sometió a votación que el…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight): the handling, not the substance (by rule, from the vote's wording and the bill) | abortion |
-| 23 Jul 2025 | SI | PRM (at the vote) | El diputado presidente propuso y sometió una modificación al orden del día para que fuesen incorporadas las iniciativas números: 04557-2024… · **watched** · their vote meant: to change the order of business to take 04557-2024-2028-CD (the vehicle of the long three causales fight) (by rule, from the vote's wording and the bill) | abortion |
-| 23 Jul 2025 | SI | PRM (at the vote) | Sometido a votación el proyecto de ley (contentivo del informe presentado por la Comisión Bicameral, que fusiona esta iniciativa con las nú… · **watched** · **with us** (confirmed reading) · their vote meant: to pass 04557-2024-2028-CD (the vehicle of the long three causales fight) as a whole (by rule, from the vote's wording and the bill) | abortion |
-| 22 Jul 2025 | Ausente para esta votación | PRM (at the vote) | (Se continúa la numeración del archivo de votación iniciado en la sesión ordinaria No.52 de este día). El diputado presidente propuso y som… | religious freedom |
-| 22 Jul 2025 | SI | PRM (at the vote) | (Se continúa la numeración del archivo de votación iniciado en la sesión ordinaria No.52 de este día). El diputado presidente propuso y som… | marriage and family |
-| 16 Jul 2025 | SI | PRM (at the vote) | Sometido a votación el proyecto de ley, con su informe, en segunda discusión. | prostitution and trafficking |
-| 9 Jul 2025 | SI | PRM (at the vote) | Sometido a votación el proyecto de ley, en primera discusión. Nota de la Relatora-Taquígrafa Parlamentaria: En la curul del diputado Julio… | prostitution and trafficking |
-| 9 Jul 2025 | SI | PRM (at the vote) | Sometido a votación el informe presentado por la Comisión Permanente de Asuntos Migratorios. Nota de la Relatora-Taquígrafa Parlamentaria:… | prostitution and trafficking, tier 2 |
-| 9 Jul 2025 | SI | PRM (at the vote) | El diputado presidente propuso y sometió a votación que el proyecto de ley fuese liberado del trámite de debates. Nota de la Relatora-Taquí… | prostitution and trafficking |
-| 10 Jun 2025 | Ausente para esta votación | PRM (at the vote) | (Se continúa la numeración del archivo de votación iniciado en la sesión ordinaria No.29 de este día). Sometida a votación la solicitud del… | prostitution and trafficking |
-| 13 May 2025 | SI | PRM (at the vote) | Sometido a votación el procedimiento solicitado por la diputada Estamy Rafaela Colón Tatis para que el proyecto de ley fuese remitido a est… | prostitution and trafficking |
-| 23 Apr 2025 | Ausente para esta votación | PRM (at the vote) | La diputada vicepresidenta en funciones de presidenta propuso y sometió a votación, por segunda vez, que el proyecto de ley fuese remitido… | abortion, tier 2 |
-| 23 Apr 2025 | Ausente para esta votación | PRM (at the vote) | La diputada vicepresidenta en funciones de presidenta propuso y sometió a votación que el proyecto de ley fuese remitido a estudio de la Co… | abortion, tier 2 |
-| 1 Apr 2025 | SI | PRM (at the vote) | Sometido a votación el desapoderamiento de la Comisión Especial, para que fuese apoderada la Comisión Permanente de Relaciones Exteriores y… | abortion, marriage and family |
-| 19 Mar 2025 | SI | PRM (at the vote) | El diputado presidente propuso y sometió a votación la conformación de una Comisión Bicameral para el estudio del proyecto de Código Penal… | abortion, tier 2 |
-| 18 Mar 2025 | SI | PRM (at the vote) | El diputado presidente propuso y sometió a votación que el proyecto de ley fuese remitido a estudio de la Comisión Bicameral que estudia la… | abortion, tier 2 |
-| 13 Mar 2025 | SI | PRM (at the vote) | El diputado presidente propuso y sometió a votación que el proyecto de ley fuese remitido a estudio de la misma Comisión Bicameral a la que… | abortion |
-| 13 Mar 2025 | SI | PRM (at the vote) | El diputado presidente propuso y sometió a votación que el proyecto de ley fuese remitido a estudio de una Comisión Bicameral. Nota de la R… | abortion |
+| 29 Sep 2026 | Ausente para esta votación | PRM (at the vote) | El diputado presidente propuso y sometió a votación que el proyecto de ley fuese remitido a estudio de una Comisión Bicameral. | marriage and family |
+| 8 Sep 2026 | Ausente para esta votación | PRM (at the vote) | Sometido a votación el proyecto de ley con su informe (que lo fusiona con la Iniciativa Número: 05681-2024-2028-CD, contenida en el punto 1… | parental rights and education |
+| 1 Sep 2026 | Ausente para esta votación | PRM (at the vote) | Sometido a votación el proyecto de ley, con su informe que fusiona esta iniciativa con la número 05681-2024-2028-CD, contenida en el punto… | parental rights and education |
+| 1 Sep 2026 | Ausente para esta votación | PRM (at the vote) | Sometido a votación el informe presentado por la Comisión Permanente de Educación, que fusiona esta iniciativa con la número 05681-2024-202… | parental rights and education |
+| 20 Jul 2026 | Ausente para esta votación | PRM (at the vote) | Sometido a votación el proyecto de ley, orgánica, con su informe y sus modificaciones, en segunda discusión. · **watched** | abortion, marriage and family |
+| 20 Jul 2026 | Ausente para esta votación | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Nolberto Ortiz de la Cruz, al artículo 146, leída por el diputa… · **watched** | abortion, marriage and family |
+| 20 Jul 2026 | Ausente para esta votación | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Nolberto Ortiz de la Cruz, al artículo 145, leída por el diputa… · **watched** | abortion, marriage and family |
+| 20 Jul 2026 | Ausente para esta votación | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Julio Emil Durán Rodríguez, que dice: “Aplicar en las vistas la… · **watched** | abortion, marriage and family |
+| 20 Jul 2026 | Ausente para esta votación | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Nolberto Ortiz de la Cruz, al artículo 121, leída por el diputa… · **watched** | abortion, marriage and family |
+| 20 Jul 2026 | Ausente para esta votación | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Wandy Modesto Batista Gómez y Eugenio Cedeño Areche, que dice:… · **watched** | abortion, sex-based rights, religious freedom, marriage and family, tier 1 |
+| 20 Jul 2026 | Ausente para esta votación | PRM (at the vote) | Sometida a votación, por segunda vez, la propuesta de modificación presentada por el diputado Abelardo Antonio Rutinel Arzeno, al artículo… · **watched** | abortion, marriage and family |
+| 20 Jul 2026 | Ausente para esta votación | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Abelardo Antonio Rutinel Arzeno, al artículo 198, leída por el… · **watched** | abortion, marriage and family |
+| 20 Jul 2026 | Ausente para esta votación | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por la diputada Tayluma Monserrat Calderón Fortuna, al artículo 354, leída por… · **watched** | abortion, marriage and family |
+| 20 Jul 2026 | Ausente para esta votación | PRM (at the vote) | Sometida a votación, por segunda vez, la propuesta de modificación presentada por la diputada Estamy Rafaela Colón Tatis, al artículo 219,… · **watched** | abortion, marriage and family |
+| 20 Jul 2026 | Ausente para esta votación | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por la diputada Estamy Rafaela Colón Tatis, al artículo 219, leída por el diput… · **watched** | abortion, marriage and family |
+| 20 Jul 2026 | Ausente para esta votación | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por la diputada Tayluma Monserrat Calderón Fortuna, que dice: “Agregar un artíc… · **watched** | abortion, marriage and family, tier 2 |
+| 20 Jul 2026 | Ausente para esta votación | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Wandy Modesto Batista Gómez y Eugenio Cedeño Areche, que dice:… · **watched** | abortion, marriage and family, prostitution and trafficking, tier 2 |
+| 20 Jul 2026 | Ausente para esta votación | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Wandy Modesto Batista Gómez y Eugenio Cedeño Areche, que dice:… · **watched** | abortion, marriage and family, tier 2 |
+| 20 Jul 2026 | Ausente para esta votación | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por los diputados Wandy Modesto Batista Gómez y Eugenio Cedeño Areche, que dice… · **watched** | abortion, marriage and family, tier 2 |
+| 20 Jul 2026 | Ausente para esta votación | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por la diputada Elida Yalis Soto Mordán, al artículo 123, leída por el diputado… · **watched** | abortion, marriage and family |
 
-8 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+115 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 34 of 40 recorded vote(s) (6 absent), 2024-08-26 to 2025-07-23.
+- **Plenary votes** (derived): cast a vote in 12 of 81 recorded vote(s) (69 absent), 2026-03-04 to 2026-10-21.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Chamber's records list AU (absent for this vote) and SV (present, no vote)); the 365 days to 2025-07-23. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Chamber's records list AU (absent for this vote) and SV (present, no vote)); the 365 days to 2026-11-19. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

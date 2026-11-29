@@ -16,12 +16,12 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 ## 5CA placement
 
 - abortion (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
-- conversion practices (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 20 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Sejm): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
-- religious freedom (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
-- sex-based rights (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 20 months ago; strong (recorded vote, signed reading)).
+- conversion practices (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 21 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Sejm): **-** (against us): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Sejm): **-** (against us): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Sejm): **-** (against us): from votes or bills a named person signed off (a vote, 14 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 14 months ago; strong (recorded vote, signed reading)).
+- sex-based rights (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 21 months ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/pl-5ca-*.csv).
 
@@ -34,7 +34,7 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 Recorded positions (251): “YES” 117, “NO” 111, “ABSENT” 15, “ABSTAIN” 8.
 By area (every vote): abortion: “NO” 8, “YES” 6, “ABSENT” 3; conversion practices: “YES” 4, “NO” 2; sex-based rights: “YES” 6, “NO” 2; parental rights and education: “YES” 36, “NO” 33, “ABSTAIN” 8, “ABSENT” 4; free speech and civil liberties: “YES” 48, “NO” 40, “ABSENT” 6; religious freedom: “NO” 6, “YES” 6; marriage and family: “NO” 39, “YES” 26, “ABSENT” 4; surrogacy and embryology: “NO” 4, “YES” 2; watched only: “NO” 5, “YES” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 228 vote(s): with their party's majority 228, against it 0.
-With us or against us, on the 48 recorded vote(s) with a verdict: with us 7, against us 41 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 51 recorded vote(s) with a verdict: with us 10, against us 41 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -65,9 +65,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1012 of 1112 recorded vote(s) (89 absent, 11 present, not voting), 2025-11-06 to 2026-04-17.
+- **Plenary votes** (derived): cast a vote in 884 of 981 recorded vote(s) (87 absent, 10 present, not voting), 2025-11-19 to 2026-04-17.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Sejm's records list ABSENT and PRESENT (present, not voting)); the 365 days to 2026-11-06. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Sejm's records list ABSENT and PRESENT (present, not voting)); the 365 days to 2026-11-19. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

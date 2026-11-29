@@ -147,7 +147,21 @@ if [ -z "${GITHUB_ACTIONS:-}" ] && [ -f "$STORE" ]; then
   rm -f "$SNAP"
   cp -c -p "$STORE" "$SNAP" 2>/dev/null || cp -p "$STORE" "$SNAP" || SNAP=
 fi
-WORK="$(mktemp -d -t deploy-tracker.XXXXXX)"
+# THE WORK FOLDER ON THE CLONE'S OWN DISK (29 November 2026, Chris: "Yes, fix
+# and re-time"): the site tests' tree is cloned into it, and a clone works only
+# within one volume. In the temp folder (the internal disk) every clone fell
+# back to a full copy, 164 s of the deploy; beside the clone (the SSD on the
+# Mini, outside the repository) it takes about a second. The temp folder when
+# that is not writable, and on GitHub. cd -P: the lane is reached through
+# ~/runner/lane-deploy, a link, and a plain cd .. went back to ~/runner on the
+# internal disk (the first run with this, 112 s of copying).
+WORK=
+if [ -z "${GITHUB_ACTIONS:-}" ]; then
+  # A run killed outright leaves its folder; one over a day old goes.
+  find "$(cd -P .. && pwd -P)" -maxdepth 1 -name '.deploy-work.*' -mtime +1 -exec rm -rf {} + 2>/dev/null
+  WORK="$(mktemp -d "$(cd -P .. && pwd -P)/.deploy-work.XXXXXX" 2>/dev/null)" || WORK=
+fi
+[ -n "$WORK" ] || WORK="$(mktemp -d -t deploy-tracker.XXXXXX)"
 restore() {
   # A job that stops between the wrap and the upload puts the committed pages
   # back as built, so nothing shared is ever committed.
@@ -196,10 +210,10 @@ fi
 EARLY_PID=
 if [ "${SKIP_SUITE:-}" != "true" ] && [ "$SUITE_FULL" = 1 ] && [ "${EARLY_CODE_TESTS:-1}" != 0 ]; then
   # shellcheck disable=SC2086
-  ( python3 -m pytest -q -n "${EARLY_TEST_WORKERS:-8}" -p no:cacheprovider --tb=short $CODE_TESTS \
+  ( python3 -m pytest -q -n "${EARLY_TEST_WORKERS:-5}" -p no:cacheprovider --tb=short $CODE_TESTS \
       > "$WORK/suite-code.log" 2>&1; echo $? > "$WORK/suite-code.rc" ) &
   EARLY_PID=$!
-  echo "  code tests started alongside the pull: $(echo $CODE_TESTS | wc -w | tr -d ' ') files, ${EARLY_TEST_WORKERS:-8} workers"
+  echo "  code tests started alongside the pull: $(echo $CODE_TESTS | wc -w | tr -d ' ') files, ${EARLY_TEST_WORKERS:-5} workers"
 fi
 
 # THE WRITERS' COPY AS A SEED (Mini only; 27 November 2026, Chris: "Find
@@ -230,6 +244,12 @@ touch "$RAW_MARK"
 # steps of this run, keyed on the store's size and time, so a step that writes
 # the store between them is a miss, never a stale page.
 export PM_RUN_CACHE="$WORK/run-cache"
+# The countries' vote pages and editions each built in this many processes
+# (29 November 2026, Chris: "Do all five"; PM_BUILD_WORKERS in
+# tools/make_country_votes.py and src/country_site.py). 1: one after another.
+# 2, not 4 (29 November 2026): beside the code tests and the other builds, 4
+# asked for more cores than the Mini has, and every step ran slower.
+export PM_BUILD_WORKERS="${PM_BUILD_WORKERS:-2}"
 
 # Build the tracker, the country pages (the what-changed snapshots stay with
 # the Monday publish: --no-snapshot) and the countries' vote pages, so the
@@ -351,13 +371,23 @@ gate_finish() {
     exit $rc
   fi
 }
+clone_entry() {
+  python3 -c 'import ctypes, sys
+libc = ctypes.CDLL(None, use_errno=True)
+sys.exit(1 if libc.clonefile(sys.argv[1].encode(), sys.argv[2].encode(), 0) else 0)' "$1" "$2" 2>/dev/null \
+    || { echo "  test tree: $1 copied, not cloned (another volume?)"; rm -rf "$2"; cp -c -R "$1" "$2"; }
+}
 test_tree() {
   # An instant copy of this checkout for the tests: every entry cloned but
   # data/raw, which is linked.
+  # One clonefile(2) per top-level entry (29 November 2026, Chris: "Do all
+  # five"): a directory is cloned whole in one call, 0.5 s for the 68,000
+  # files that took 68 s cloned one by one with cp -c; an entry it refuses
+  # (another volume, an older macOS) is copied with cp -c -R as before.
   local dest=$1 e
   mkdir -p "$dest/data" || return 1
-  for e in $(ls -A | grep -vx data); do cp -c -R "$e" "$dest/" || return 1; done
-  for e in $(ls -A data | grep -vx raw); do cp -c -R "data/$e" "$dest/data/" || return 1; done
+  for e in $(ls -A | grep -vx data); do clone_entry "$e" "$dest/$e" || return 1; done
+  for e in $(ls -A data | grep -vx raw); do clone_entry "data/$e" "$dest/data/$e" || return 1; done
   [ -e data/raw ] && ln -s "$PWD/data/raw" "$dest/data/raw"
   return 0
 }

@@ -282,6 +282,20 @@ MAX_GROUP_VOTES = 6
 SAMPLE_MARK = "SAMPLE EDITION"
 HIDDEN_AREAS = latam.HIDDEN_AREAS
 AREA_LABELS = latam.AREA_LABELS
+# An edition's own areas, by the country they belong to (src/editions/br.py
+# adds Brazil's 14 and 15 to AREA_LABELS when it is imported). A vote page
+# lists them only for that country (29 November 2026): they had reached every
+# page built after Brazil in the same process, so a page's labels hung on the
+# build order, and on which process built Brazil once the countries were
+# built side by side.
+OWN_AREAS = {14: "br", 15: "br"}
+
+
+def page_area_labels(cc):
+    """{str(area): label} for a vote page of `cc`: the shared areas, and the
+    country's own."""
+    return {str(k): v for k, v in AREA_LABELS.items()
+            if OWN_AREAS.get(k) in (None, cc)}
 
 MONTHS = ("January", "February", "March", "April", "May", "June", "July", "August",
           "September", "October", "November", "December")

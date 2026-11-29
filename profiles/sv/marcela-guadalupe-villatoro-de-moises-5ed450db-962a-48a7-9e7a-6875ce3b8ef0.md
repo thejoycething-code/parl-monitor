@@ -9,12 +9,13 @@ El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; posit
 
 ## Party history
 
-- Recorded at votes in the store: ARENA (first 9 May 2024, last 22 January 2025); ARENA (first 23 July 2025, last 28 October 2026).
+- Recorded at votes in the store: ARENA (first 9 May 2024, last 22 January 2025); ARENA (first 23 July 2025, last 24 November 2026).
 
-## Votes on our ground (30)
+## Votes on our ground (38)
 
-Recorded positions (30): “No Votado” 14, “SI” 11, “ABST” 5.
-By area (every vote): abortion: “No Votado” 2; assisted dying: “SI” 4; sex-based rights: “No Votado” 3, “SI” 1; free speech and civil liberties: “No Votado” 8, “ABST” 5; religious freedom: “SI” 4; marriage and family: “No Votado” 2, “SI” 2.
+Recorded positions (38): “No Votado” 16, “SI” 13, “ABST” 6, “NO” 3.
+By area (every vote): abortion: “No Votado” 2; assisted dying: “SI” 4; sex-based rights: “NO” 3, “No Votado” 3, “SI” 1; free speech and civil liberties: “No Votado” 10, “ABST” 6; religious freedom: “SI” 6; marriage and family: “No Votado” 2, “SI” 2, “NO” 1.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -39,9 +40,9 @@ The latest 20:
 | 5 Jan 2025 | No Votado | ARENA (at the vote) | [PIEZA 1A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/E3F0E9D8-B2A7-499C-9694-56DD5804C0E5.pdf) | free speech and civil liberties, tier 2 |
 | 5 Jan 2025 | ABST | ARENA (at the vote) | [PIEZA 1A FS REGIMEN DE EXCEPCION: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/7C258E64-5243-4965-8645-F2A6120385BD.pdf) | free speech and civil liberties, tier 2 |
 | 5 Dec 2024 | ABST | ARENA (at the vote) | [PIEZA 1A FONDO DE LO SOLICITADO REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se pro…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/DF5897A6-12CB-44C0-B022-24A14C2347F8.pdf) | free speech and civil liberties, tier 2 |
-| 5 Dec 2024 | SI | ARENA (at the vote) | [PIEZA 5A DT: Solicitud de diputados del grupo parlamentario Nuevas Ideas, en el sentido se emita pronunciamiento público en el marco de cel…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/940FB044-DFF4-457B-B715-08833AAA9698.pdf) | religious freedom, tier 2 |
+| 5 Dec 2024 | SI | ARENA (at the vote) | [PIEZA 5A DT: Solicitud de diputados del grupo parlamentario Nuevas Ideas, en el sentido se emita pronunciamiento público en el marco de cel…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/940FB044-DFF4-457B-B715-08833AAA9698.pdf) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 2 |
 
-10 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+18 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

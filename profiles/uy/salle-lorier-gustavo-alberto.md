@@ -6,10 +6,11 @@ Uruguay, Cámara de Representantes. From the parliamentary monitor's store; posi
 - **Constituency or region:** Canelones
 - **Source id:** `SALLE LORIER, GUSTAVO ALBERTO`
 
-## Questions on our ground (12)
+## Questions on our ground (13)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 23 Nov 2026 | [ASUNTOS VINCULADOS AL DOCUMENTO OFICIAL DE ANEP "ORIENTACIONES PARA EL ABORDAJE. EDUCACIÓN EN SEXUALIDAD" (VERSIÓN 2024)](https://documentos.diputados.gub.uy/docs/L50/Oficio/08615.pdf) | L50/08615 | pedido de informes to MINISTERIO DE EDUCACIÓN Y CULTURA | parental rights and education |
 | 22 Oct 2026 | [PROGRAMA DE COOPERACIÓN EN SEGURIDAD PÚBLICA FINANCIADO POR EL DEPARTAMENTO DE ESTADO Y EL CONVENIO DE BUDAPEST SOBRE LA CIBERDELINCUENCIA](https://documentos.diputados.gub.uy/docs/L50/Oficio/08167.pdf) | L50/08167 | pedido de informes to MINISTERIO DE RELACIONES EXTERIORES | free speech and civil liberties |
 | 29 Apr 2026 | [PROCESO DE PÉRDIDA DE LA PATRIA POTESTAD OCURRIDO EN EL AÑO 2023, ESTATUS JURÍDICO ACTUAL DEL MENOR Y EXISTENCIA DE AUTORIZACIÓN PARA SALIR…](https://documentos.diputados.gub.uy/docs/L50/Oficio/05602.pdf) | L50/05602 | pedido de informes to MINISTERIO DE DESARROLLO SOCIAL | parental rights and education |
 | 14 Apr 2026 | [DELITOS INFORMÁTICOS E IMPACTO DE LA COOPERACIÓN INTERNACIONAL PARA SU INVESTIGACIÓN](https://documentos.diputados.gub.uy/docs/L50/Oficio/05269.pdf) | L50/05269 | pedido de informes to MINISTERIO DEL INTERIOR | free speech and civil liberties |
