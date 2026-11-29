@@ -14,10 +14,10 @@
 # accepted that this goes beyond cl. 2.1. The raw file stays as broadcast.
 uk:
   edits: full
-  credit: "Footage: UK Parliament (parliamentlive.tv)"
-  # The text for X that each clip carries on the site (to copy, not posted).
-  x:
-    credit: "Footage: UK Parliament"
+  # No footage credit on the clips or in the posts (Chris, 29 November 2026:
+  # "It doesn't need the footage parliament tv disclaimer"); every post keeps
+  # its link to the moment in Parliament's recording.
+  credit: ""
   whisper_model: small.en
   # The sitting is recorded at this height as it is heard, byte for byte, and
   # every clip is cut from that recording (about 2.3 GB a sitting hour).

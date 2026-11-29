@@ -327,6 +327,8 @@ def watch(args):
     meta = {"sitting": sitting, "event": guid, "stream": manifest, "house": house, "venue": venue, "area": target.get("area"),
             "title": target.get("note") or target.get("term") or "",
             "event_start": event_start.isoformat().replace("+00:00", "Z") if event_start else None}
+    meta["opener"] = lw.thread_opener(meta["title"], house, "https://parliamentlive.tv/Event/Index/" + guid,
+                                      lw.hashtag(meta["title"]))
     state.update(meta, date=day, manifest=manifest)
     lw.save_state(state_path, state)
     publish_index(day, sitting)
@@ -334,7 +336,6 @@ def watch(args):
     people = members(conn, house)
     pats = patterns_for([target.get("area")] if target.get("area") else [])
     model = cfg.get("whisper_model") or "small.en"
-    credit = cfg.get("credit") or lw.UK_CREDIT
     hh, mm = until.split(":")
     stop = now.replace(hour=int(hh), minute=int(mm), second=0, microsecond=0)
     if args.minutes:
@@ -392,14 +393,17 @@ def watch(args):
             path = lw.site_path(day, sitting, clip["id"], key)
             if files.get(key) and publish(files[key], path, "text/plain" if key == "srt" else "video/mp4"):
                 site[key] = path
-        quote = lw.best_quote(clip["passage"], pats)
         with LOCK:
-            clip.update(files=files, link=link, seconds=files["seconds"], quote=quote,
-                        suggest=lw.suggest(member, score(member), clip["passage"], pats, quote),
+            side = lw.side_of(score(member).get("placement"))
+        quote = lw.best_quote(clip["passage"], pats, side=side)
+        with LOCK:
+            advice = lw.suggest(member, score(member), clip["passage"], pats, quote)
+        with LOCK:
+            clip.update(files=files, link=link, seconds=files["seconds"], quote=quote, suggest=advice,
                         x_text=lw.x_text(lw.who_of(member), quote or clip["passage"], link,
-                                         credit=(cfg.get("x") or {}).get("credit") or "Footage: UK Parliament",
-                                         tag=lw.hashtag(meta["title"])),
-                        post_text=lw.post_text(member, house, meta["title"], clip["passage"], link, credit=credit),
+                                         tag=lw.hashtag(meta["title"]), side=side),
+                        post_text=lw.post_text(member, house, meta["title"], clip["passage"], link, side=side),
+                        counters=lw.counters(clip["passage"], side, quote=quote),
                         site=site or None, status="on the site" if site else "cut",
                         ready_at=datetime.datetime.now(datetime.timezone.utc).isoformat())
             lw.save_state(state_path, state)
@@ -540,7 +544,6 @@ def cut_request(req, cfg, yt, ff, conn, log=print):
     """One request -> (page path, clip) or raises with the reason staff see."""
     from src import debatepack as dp, alignclip
     today = datetime.datetime.now(london()).date().isoformat()
-    credit = cfg.get("credit") or lw.UK_CREDIT
     model = cfg.get("whisper_model") or "small.en"
     rid = req["id"]
     if req.get("kind") == "live":
@@ -550,6 +553,7 @@ def cut_request(req, cfg, yt, ff, conn, log=print):
         if not st.get("event"):
             raise ValueError("That sitting isn't on the Mini any more: cut it from its Parliament TV link.")
         guid, house, title = st["event"], st.get("house") or "Commons", st.get("title") or ""
+        area = st.get("area")
         manifest = st.get("manifest")
         event_start = datetime.datetime.fromisoformat(st["event_start"].replace("Z", "+00:00")) \
             if st.get("event_start") else None
@@ -586,7 +590,7 @@ def cut_request(req, cfg, yt, ff, conn, log=print):
         out_folder = os.path.join(LIVE, "%s-%s" % (page_day, slug))
         os.makedirs(out_folder, exist_ok=True)
         member = own_member(req.get("name"), members(conn, house))
-        chunks, words = [], []
+        chunks, words, area = [], [], None
     # Not recorded here (or a hole in it): fetch the span, byte for byte, and
     # hear it for the captions.
     if not lw.concat_plan(chunks, start, end):
@@ -615,11 +619,12 @@ def cut_request(req, cfg, yt, ff, conn, log=print):
             site[key] = path
     link = dp.offset_link(guid, datetime.datetime.fromtimestamp(start, tz=datetime.timezone.utc), event_start)
     pats = patterns_for([])
-    quote = lw.best_quote(clip["passage"], pats)
+    side = lw.side_of(score_of(conn, member, area).get("placement")) if member and member.get("id") else "open"
+    quote = lw.best_quote(clip["passage"], pats, side=side)
     clip.update(files=files, site=site or None, link=link, seconds=files["seconds"], quote=quote,
-                x_text=lw.x_text(lw.who_of(member), quote or clip["passage"], link,
-                                 credit=(cfg.get("x") or {}).get("credit") or "Footage: UK Parliament"),
-                post_text=lw.post_text(member, house, title, clip["passage"], link, credit=credit),
+                x_text=lw.x_text(lw.who_of(member), quote or clip["passage"], link, side=side),
+                post_text=lw.post_text(member, house, title, clip["passage"], link, side=side),
+                counters=lw.counters(clip["passage"], side, quote=quote),
                 status="on the site" if site else "cut", request=rid)
     own_path = os.path.join(out_folder, "own.json")
     own = json.load(open(own_path)) if os.path.exists(own_path) else {"clips": []}

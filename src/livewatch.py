@@ -42,7 +42,7 @@ burned in; captions travel as an .srt for the platform's own player, and the
 member's name goes in the post text. `config/live-clip.yaml` can switch a
 parliament to the house style (`edits: full`) only by a person's decision.
 The draft post is checked by `post_problems`: no donation or fundraising ask,
-the source link and credit present, no em dashes.
+the source link present, no em dashes.
 
 Pure functions here are tested (tests/test_livewatch.py); the loop that
 fetches, transcribes and posts is tools/live_clip.py.
@@ -255,9 +255,17 @@ FORBIDDEN = re.compile(r"\b(donat\w*|fundrais\w*|chip in|give now|support us fin
                        r"gift aid)\b|£\s*\d", re.I)
 
 
-def post_text(member, house, debate, passage, link, credit=UK_CREDIT, limit=230):
-    """The draft post: who, where, the words as spoken, the source. A factual
-    report of proceedings and nothing else (the footage terms, cl. 1.1)."""
+# How each side is introduced (Chris, 29 November 2026: "amend what they say
+# to not give their views validity or credence, for example claims rather than
+# states to cast doubt over what they say where appropriate"). The member's
+# words are always quoted exactly; only the line that introduces them changes.
+LEAD = {"opponent": "claims", "ally": "", "open": ""}
+
+
+def post_text(member, house, debate, passage, link, limit=230, side="open"):
+    """The draft post: who, where, the words as spoken, the source link. No
+    footage credit (Chris, 29 November 2026: "It doesn't need the footage
+    parliament tv disclaimer")."""
     who = (member or {}).get("name") or "A member"
     bits = [x for x in ((member or {}).get("party"), (member or {}).get("seat")) if x]
     who = "%s (%s)" % (who, ", ".join(bits)) if bits else who
@@ -266,8 +274,10 @@ def post_text(member, house, debate, passage, link, credit=UK_CREDIT, limit=230)
     if len(quote) > limit:
         cut = quote[:limit].rsplit(" ", 1)[0].rstrip(",;:")
         quote = cut + "..."
-    lines = ["%s in %s today, %s:" % (who, where, debate) if debate else "%s in %s today:" % (who, where),
-             "", "“%s”" % quote, "", "Watch the debate: %s" % link, credit]
+    verb = "claimed" if side == "opponent" else ""
+    head = "%s %s in %s today" % (who, verb, where) if verb else "%s in %s today" % (who, where)
+    lines = ["%s, %s:" % (head, debate) if debate else head + ":",
+             "", "“%s”" % quote, "", "Watch the debate: %s" % link]
     return "\n".join(lines).replace("—", ",").replace("–", "-")
 
 
@@ -282,16 +292,69 @@ def weighted_length(text):
     return n
 
 
-def x_text(who, passage, link, credit="Footage: UK Parliament", tag=""):
-    """The text for X, fitted to 280: who, the words as spoken (shortened on a
-    word), the link to the moment in the recording, the credit."""
-    head = "%s in Parliament today:" % who if who else "In Parliament today:"
-    tail = "\n\n%s\n%s%s" % (link, credit, " " + tag if tag else "")
-    quote = " ".join((passage or "").split())
+def x_text(who, passage, link, tag="", side="open"):
+    """The text for X, fitted to ONE post of 280 (Chris, 29 November 2026:
+    "it should all fit within the X's character allowance in one post as we'll
+    thread many videos after one another"): who, the words as spoken
+    (shortened on a word), the link to the moment in the recording."""
+    lead = LEAD.get(side) or ""
+    who = who or "A member"
+    head = "%s %s:" % (who, lead) if lead else "%s:" % who
+    tail = "\n\n%s%s" % (link, " " + tag if tag else "")
+    quote = re.sub(r"\s*[\u2014\u2013]\s*", ", ", " ".join((passage or "").split()))   # no dashes in our posts
     room = X_LIMIT - weighted_length(head + "\n\n\u201c\u201d" + tail)
     if len(quote) > room:
         quote = quote[:max(0, room - 3)].rsplit(" ", 1)[0].rstrip(",;:") + "..."
     return "%s\n\n\u201c%s\u201d%s" % (head, quote, tail)
+
+
+def thread_opener(title, house, link, tag=""):
+    """The post the thread hangs from, before the first clip."""
+    where = "peers" if house == "Lords" else "MPs"
+    text = "LIVE: %s are debating %s. We'll post the key moments here as they happen.\n\n%s%s" % (
+        where, title or "assisted suicide", link, "\n" + tag if tag else "")
+    return text
+
+
+# -- answering an opponent's claim --------------------------------------------------
+#
+# Chris, 29 November 2026: "when an opponent makes a claim we can add in
+# responses that counter it either from UK evidence or jurisdictions around the
+# world". No AI: config/rebuttals.yaml holds the answers, each a sourced fact
+# with the words that call for it. Every figure there was read from its source
+# and dated; add new ones the same way.
+
+_REBUTTALS = None
+
+
+def rebuttals(path=None):
+    global _REBUTTALS
+    if _REBUTTALS is None or path:
+        import os
+        import yaml
+        path = path or os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                                    "config", "rebuttals.yaml")
+        with open(path, encoding="utf-8") as fh:
+            got = yaml.safe_load(fh) or {}
+        _REBUTTALS = [dict(r, rx=re.compile("|".join(r["when"]), re.I)) for r in got.get("rebuttals") or []]
+    return _REBUTTALS
+
+
+def counters(passage, side, limit=2, quote=""):
+    """The sourced replies for an opponent's words: [{id, text, source, url}].
+    Only opponents are answered; each answer fits one post. Answers to the
+    quoted line come first, then to the rest of the passage."""
+    if side != "opponent" or not (passage or quote):
+        return []
+    out = []
+    ranked = sorted(rebuttals(), key=lambda r: 0 if quote and r["rx"].search(quote) else 1)
+    for r in ranked:
+        if r["rx"].search(quote or "") or r["rx"].search(passage or ""):
+            out.append({"id": r["id"], "text": "%s\n\n%s" % (r["reply"].strip(), r["url"]),
+                        "source": r["source"], "url": r["url"]})
+        if len(out) >= limit:
+            break
+    return out
 
 
 def who_of(member):
@@ -308,8 +371,6 @@ def post_problems(text, link):
         out.append("asks for money: the footage may not be used for financial gain (cl. 1.2)")
     if link and link not in (text or ""):
         out.append("no link to the source")
-    if "parliamentlive.tv" not in (text or "") and "Parliament" not in (text or ""):
-        out.append("no credit to Parliament")
     if "—" in (text or ""):
         out.append("em dash")
     return out
@@ -336,13 +397,22 @@ def record_line(last_vote):
 # into the public text, which stays a plain report of what was said.
 
 QUOTE_FLOOR = 50
-QUOTE_ROOM = 190          # what is left of 280 after the name, link and credit
+QUOTE_ROOM = 190          # what is left of 280 after the name and the link
 _ORDER = {"Post now": 3, "Worth posting": 2, "Optional": 1, "Hold": 0}
+# Lines about the speech rather than the argument read badly on their own:
+# "I want to talk about stigma in the brief time I have today", "I quote the
+# story of one of my constituents".
+_META = re.compile(r"^(?:as (?:a|an|someone)\b.*?,\s*)?i (?:want|wish|intend|am going|would like|will|shall)"
+                   r" to (?:talk|speak|say|turn|raise|focus|make|start|begin|conclude|end)\b|^i quote\b|"
+                   r"^i (?:thank|pay tribute|congratulate|welcome)\b|^(?:will|does|would|can|may) (?:the|my|he|she)\b",
+                   re.I)
 
 
-def best_quote(passage, patterns, room=QUOTE_ROOM, floor=QUOTE_FLOOR):
+def best_quote(passage, patterns, room=QUOTE_ROOM, floor=QUOTE_FLOOR, side="open"):
     """The line of the passage that best stands alone in a post: one or two
-    whole sentences, word for word, that fit X. "" when none does."""
+    whole sentences, word for word, that fit X. "" when none does. For an
+    opponent, the line making a claim we have an answer to (config/rebuttals.yaml)
+    is preferred, so the reply under the post answers what the post quotes."""
     from src import quotes
     sents = quotes.sentences(quotes.strip_openers(passage or ""))
     best = None
@@ -353,7 +423,11 @@ def best_quote(passage, patterns, room=QUOTE_ROOM, floor=QUOTE_FLOOR):
             q = " ".join(sents[i:j])
             if not (floor <= len(q) <= room) or not quotes.usable(q) or quotes._DEPENDENT.match(q):
                 continue
-            rank = (quotes.quotability(q) + 1.5 * quotes._matches(q, patterns) - abs(len(q) - 140) / 200.0, -i)
+            if q.count("\u201d") != q.count("\u201c") or q.count('"') % 2:
+                continue                    # cut inside someone else's words
+            rank = (quotes.quotability(q) + 1.5 * quotes._matches(q, patterns) - abs(len(q) - 140) / 200.0
+                    - (3.0 if _META.search(q) else 0.0)
+                    + (2.5 if side == "opponent" and any(r["rx"].search(q) for r in rebuttals()) else 0.0), -i)
             if best is None or rank > best[0]:
                 best = (rank, q)
     return best[1] if best else ""
@@ -616,6 +690,8 @@ def site_state(meta, words, turn_list, patterns, scores, clips, status, now):
         if not c.get("site"):
             continue
         out_clips.append({"id": c["id"], "kind": c.get("kind") or "short",
+                          "side": (c.get("suggest") or {}).get("side") or "",
+                          "counters": c.get("counters") or [],
                           "x_video_ok": bool(c.get("seconds")) and c["seconds"] <= X_VIDEO_MAX_S,
                           "name": (c.get("member") or {}).get("name") or "Not yet named",
                           "party": (c.get("member") or {}).get("party") or "",
@@ -632,8 +708,7 @@ def site_state(meta, words, turn_list, patterns, scores, clips, status, now):
             "event_start": meta.get("event_start"), "first_heard": iso(words[0][1]) if words else None,
             "proxy": [[iso(a), round(b - a, 3), name] for a, b, name in (meta.get("proxy") or [])],
             "formats": [{"key": k, "label": l, "for": f} for k, l, f, _w, _h, _q in FORMATS],
-            "terms": "Footage: UK Parliament. A fair and accurate report only: no fundraising, "
-                     "no edits beyond trimming, link to the source."}
+            "opener": meta.get("opener") or ""}
 
 
 # -- state ---------------------------------------------------------------------------

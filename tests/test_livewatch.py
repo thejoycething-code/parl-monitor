@@ -143,6 +143,49 @@ class XTextTests(unittest.TestCase):
     def test_short_passage_is_whole(self):
         self.assertIn("\u201cIt is wrong.\u201d", lw.x_text("Jim Shannon", "It is wrong.", self.LINK))
 
+    def test_no_footage_credit(self):
+        t = lw.x_text("Jim Shannon", "It is wrong.", self.LINK)
+        p = lw.post_text(MEMBERS[0], "Commons", "Assisted Dying", "It is wrong.", self.LINK)
+        for text in (t, p):
+            self.assertNotIn("Footage", text)
+            self.assertIn(self.LINK, text)
+
+    def test_an_opponent_claims_and_is_quoted_exactly(self):
+        t = lw.x_text("Kim Leadbeater (Labour)", "There are multiple checks for coercion.", self.LINK, side="opponent")
+        self.assertTrue(t.startswith("Kim Leadbeater (Labour) claims:"))
+        self.assertIn("\u201cThere are multiple checks for coercion.\u201d", t)
+        self.assertTrue(lw.x_text("Jim Shannon", "Words.", self.LINK, side="ally").startswith("Jim Shannon:"))
+        p = lw.post_text(MEMBERS[2], "Commons", "Assisted Dying", "Words.", self.LINK, side="opponent")
+        self.assertIn("Kim Leadbeater (Labour, Spen Valley) claimed in the House of Commons today", p)
+
+
+class CounterTests(unittest.TestCase):
+    """Chris, 29 November 2026: "when an opponent makes a claim we can add in
+    responses that counter it either from UK evidence or jurisdictions around
+    the world"."""
+
+    def test_every_answer_is_sourced_and_fits_one_post(self):
+        for r in lw.rebuttals():
+            text = "%s\n\n%s" % (r["reply"].strip(), r["url"])
+            self.assertLessEqual(lw.weighted_length(text), lw.X_LIMIT, r["id"])
+            self.assertTrue(r["url"].startswith("https://www.oregon.gov/") or r["url"].startswith("https://www.canada.ca/"))
+            self.assertEqual(lw.post_problems(text, r["url"]), [], r["id"])
+
+    def test_opponents_get_answers_and_no_one_else(self):
+        words = ("There are multiple checks for coercion throughout the process, and it is for people "
+                 "with six months or less to live.")
+        got = [c["id"] for c in lw.counters(words, "opponent")]
+        self.assertEqual(len(got), 2)
+        self.assertIn("burden", got)
+        self.assertEqual(lw.counters(words, "ally"), [])
+        self.assertEqual(lw.counters("Fisheries quotas.", "opponent"), [])
+
+    def test_thread_opener_fits(self):
+        t = lw.thread_opener("the Terminally Ill Adults (End of Life) Bill", "Commons",
+                             "https://parliamentlive.tv/Event/Index/x", "#AssistedDying")
+        self.assertLessEqual(lw.weighted_length(t), lw.X_LIMIT)
+        self.assertTrue(t.startswith("LIVE: MPs are debating"))
+
 
 class SitePageTests(unittest.TestCase):
     """What the Key debate today page is given (partner_site/api/live.js)."""
@@ -165,7 +208,6 @@ class SitePageTests(unittest.TestCase):
         self.assertEqual(jim["mentions"], 3)
         self.assertFalse(jim["speaking"])
         self.assertTrue(st["speakers"][0]["speaking"])
-        self.assertIn("fundraising", st["terms"])
 
     def test_only_clips_on_the_site_are_listed(self):
         clips = [{"id": "c1", "start": 1764590500.0, "passage": "P", "member": MEMBERS[0], "site": None},

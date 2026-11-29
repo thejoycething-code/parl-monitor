@@ -110,7 +110,28 @@ member finishes speaking, ready to download and post.
    lines that misrepresent the member), never by which side the words are on.
    The X text is built on it, with a hashtag when the debate title is short
    (#AssistedDying). The suggestion stays on the staff page; the public text
-   is only who spoke, their words, the link and the credit.
+   is only who spoke, their words and the link, with no footage credit
+   (Chris, 29 November 2026: "It doesn't need the footage parliament tv
+   disclaimer").
+
+   **Opponents' claims.** Chris, 29 November 2026: "amend what they say to not
+   give their views validity or credence, for example claims rather than
+   states". An opponent's post reads "Name (Party, Seat) claims:" and the
+   longer text "claimed in" (`livewatch.LEAD`). The quote itself is never
+   changed. Allies and unplaced members get no verb.
+
+   **Replies to opponents.** Under each opponent clip the page offers up to two
+   replies for the X thread (`livewatch.counters`), from the hand-edited
+   library `config/rebuttals.yaml`: regex triggers (`when`), a reply, and the
+   official source and link. Replies that match the quoted line come first.
+   Every figure was read from its official report on the date given in the
+   file, and each reply fits one post with its link. No AI writes them.
+
+   **Thread opener.** The page offers the thread's first post
+   (`livewatch.thread_opener`): "LIVE: MPs are debating ... We'll post the key
+   moments here as they happen.", the recording link and the hashtag.
+   An example thread from 11 September 2026:
+   https://claude.ai/artifact/CudzrvFR9PBPoMoNLyTzyp
 
 Nothing is posted by the monitor. The person who downloads a clip and posts it
 is the approval.
@@ -156,13 +177,14 @@ fair and accurate report of parliamentary proceedings". So:
   goes back to the whole picture letterboxed with nothing burned in. The raw
   file is always as broadcast. Each clip is still one continuous span.
 * **Source and context.** Every text links to the moment in the
-  parliamentlive.tv recording and credits UK Parliament. No satire, and nothing
-  out of context.
+  parliamentlive.tv recording. The UK Parliament credit was dropped on
+  29 November 2026 (Chris). No satire, and nothing out of context. "Claims"
+  for opponents sits close to the no-denigration line in cl. 1.2; the quote
+  stays exact so the report stays fair and accurate.
 * **Platforms.** Clause 3.2 asks for written confirmation that a platform we do not
   control will take the clip down on request. Chris accepted that risk on
   28 November 2026. If Parliament asks for a clip to come down, take it down at once.
 
-The terms line is repeated under the clips on the page.
 
 ## Running it
 

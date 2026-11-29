@@ -2151,7 +2151,15 @@ LIVE_PAGE_JS = r"""
       '<div class="lv-dl">' + dls + (f.srt ? '<a class="b2" href="' + file(f.srt, 1) + '">Captions<small>.srt for any platform</small></a>' : '') + '</div>' +
       '<div class="lv-bt"><button class="b2" data-copy="' + esc(c.x_text) + '">Copy post for X' + (c.quote ? ' (with the quote)' : '') + '</button>' +
       '<button class="b2" data-copy="' + esc(c.post_text) + '">Copy text for other posts</button>' +
-      (c.link ? '<a class="b3" href="' + esc(c.link) + '" target="_blank" rel="noopener">The moment &#8599;</a>' : '') + '</div></div></div>';
+      (c.link ? '<a class="b3" href="' + esc(c.link) + '" target="_blank" rel="noopener">The moment &#8599;</a>' : '') + '</div>' +
+      counters(c) + '</div></div>';
+  }
+  // Sourced answers to an opponent's claim, to post as replies under the clip.
+  function counters(c){
+    if (!c.counters || !c.counters.length) return '';
+    return '<div class="lv-ct"><small>Answer the claim: reply under this post</small>' + c.counters.map(function(r){
+      return '<div class="lv-cr"><p>' + esc(r.text.split('\n\n')[0]) + '</p><span>' + esc(r.source) + '</span>' +
+        '<button class="b2" data-copy="' + esc(r.text) + '">Copy reply for X</button></div>'; }).join('') + '</div>';
   }
   // The picture. Our own copy of the sitting, made by the Mini as it listens
   // (Parliament TV's embedded player can't be relied on): it plays a minute or
@@ -2211,11 +2219,12 @@ LIVE_PAGE_JS = r"""
     var live = st.status === 'live', arc = st.status === 'archive';
     var clips = st.clips || [];
     return '<section class="lv-ev"><header><div class="dd-live' + (live ? '' : ' lv-ended') + '">' + esc(st.venue) + ' &middot; ' + (live ? 'live' : arc ? 'cut from the recording' : 'ended') +
-      (st.heard_to ? ' &middot; heard to ' + hm(st.heard_to) : '') + '</div><h2>' + esc(st.title || 'Today\'s debate') + '</h2></header>' +
+      (st.heard_to ? ' &middot; heard to ' + hm(st.heard_to) : '') + '</div><h2>' + esc(st.title || 'Today\'s debate') + '</h2>' +
+      (st.opener ? '<div class="lv-bt"><button class="b1" data-copy="' + esc(st.opener) + '">Copy the thread\'s first post for X</button><span class="pk-note">then post each clip as a reply to the one before</span></div>' : '') + '</header>' +
       (arc ? '' : '<div class="lv-tv"><div class="pk-frame lv-frame" id="lvp-' + esc(st.sitting) + '"><div class="dd-wait">' + (st.proxy && st.proxy.length ? 'Loading the sitting&hellip;' : 'The picture starts about a minute after the Mini starts listening.') + '</div></div>' +
         '<div class="pk-note">Our copy of the sitting, about a minute behind live, muted until you turn it up. Scrub back to any point. ' + (st.event ? '<a href="https://parliamentlive.tv/Event/Index/' + esc(st.event) + '" target="_blank" rel="noopener">Open on Parliament TV &#8599;</a>' : '') + '</div></div>' + own(st)) +
       '<div class="lv-grid"><div><h3>Clips ready (' + clips.length + ')</h3>' + (clips.length ? clips.slice().sort(function(a, b){ return (b.id === st.next) - (a.id === st.next); }).map(function(c){ return clip(c, c.id === st.next); }).join('') : '<p class="pk-note">The first clip appears a minute or two after a speech on our issue ends: a short cut first, the full speech when the member sits down.</p>') +
-      '<p class="pk-note">' + esc(st.terms) + '</p></div>' +
+      '</div>' +
       (arc ? '' : '<div class="pk-panel lv-list"><h3>Who has spoken (live transcript)</h3>' + ((st.speakers || []).length ? st.speakers.map(function(s){ return speaker(s, st); }).join('') : '<p class="pk-note">Listening&hellip;</p>') +
         '<p class="pk-note">Names come from the Chair\'s calls; scores are the monitor\'s current 5CA placements on this issue.</p></div>') + '</div></section>';
   }
@@ -2332,6 +2341,11 @@ LIVE_PAGE_CSS = """
 .lv-row button.b1 { background:#4285f4; color:#fff; }
 .lv-pick { margin-top:.3rem; padding:.25rem .6rem; font-size:.72rem; }
 .lv-said-st { min-height:1.2em; }
+.lv-ct { margin-top:.6rem; border-top:1px dashed #CBD2DA; padding-top:.5rem; }
+.lv-ct > small { display:block; font:700 .7rem Roboto, sans-serif; text-transform:uppercase; letter-spacing:.03em; color:#9B2A26; margin-bottom:.3rem; }
+.lv-cr { background:#FDF1F0; border-radius:8px; padding:.45rem .6rem; margin-bottom:.4rem; font-size:.82rem; }
+.lv-cr p { margin:0 0 .25rem; } .lv-cr span { display:block; color:#5F6670; font-size:.72rem; margin-bottom:.3rem; }
+.lv-cr button { font:700 .74rem Roboto, sans-serif; border-radius:999px; padding:.3rem .7rem; cursor:pointer; border:1.5px solid #4285f4; background:#fff; color:#4285f4; }
 .lv-next { border:2px solid #4285f4; }
 .lv-sg { border-radius:8px; padding:.5rem .6rem; margin:.45rem 0; font-size:.82rem; background:#F6F8FB; border-left:4px solid #8A9097; }
 .lv-go { border-left-color:#1E6B34; background:#EEF8F1; } .lv-ok { border-left-color:#4285f4; } .lv-no { border-left-color:#9B2A26; background:#FDF1F0; }
