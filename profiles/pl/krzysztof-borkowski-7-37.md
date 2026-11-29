@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSL (first 11 July 2014, last 9 October 2015).
+- Recorded at votes in the store: PSL (first 8 November 2011, last 9 October 2015).
 
-## Votes on our ground (81)
+## Votes on our ground (221)
 
-Recorded positions (81): “NO” 34, “YES” 29, “ABSTAIN” 11, “ABSENT” 7.
-By area (every vote): abortion: “NO” 1; gender medicine and children: “NO” 5, “ABSTAIN” 1; sex-based rights: “YES” 2, “ABSENT” 1, “ABSTAIN” 1, “NO” 1; parental rights and education: “YES” 16, “NO” 13, “ABSTAIN” 2, “ABSENT” 1; free speech and civil liberties: “ABSENT” 2, “ABSTAIN” 1; religious freedom: “YES” 3, “NO” 2; marriage and family: “YES” 7, “NO” 6, “ABSENT” 2, “ABSTAIN” 1; surrogacy and embryology: “ABSTAIN” 6, “NO” 6, “YES” 2, “ABSENT” 1; organ donation: “ABSTAIN” 6, “NO” 6, “ABSENT” 1, “YES” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 62 vote(s): with their party's majority 56, against it 6.
+Recorded positions (221): “NO” 103, “YES” 82, “ABSENT” 20, “ABSTAIN” 16.
+By area (every vote): abortion: “NO” 4, “YES” 2, “ABSTAIN” 1; gender medicine and children: “NO” 7, “YES” 2, “ABSTAIN” 1; conversion practices: “NO” 2, “YES” 1; sex-based rights: “YES” 6, “NO” 5, “ABSENT” 1, “ABSTAIN” 1; parental rights and education: “NO” 54, “YES” 50, “ABSENT” 10, “ABSTAIN” 3; free speech and civil liberties: “NO” 15, “ABSTAIN” 4, “YES” 3, “ABSENT” 2; religious freedom: “YES” 7, “ABSENT” 5, “NO” 4; marriage and family: “YES” 14, “NO” 11, “ABSENT” 2, “ABSTAIN” 1; surrogacy and embryology: “NO” 7, “ABSTAIN” 6, “YES” 2, “ABSENT” 1; organ donation: “ABSTAIN” 6, “NO” 6, “ABSENT” 1, “YES” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 184 vote(s): with their party's majority 175, against it 9.
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 10 Jul 2015 | NO | PSL (at the vote) | [głosowanie nad przyjęciem wniosku komisji o odrzucenie projektu ustawy zawartego w druku nr 136; on: Pkt 50. porz. dzien. Sprawozdanie Komi…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=96&NrGlosowania=137) · bill's areas · **against their party's majority** (derived from the roll call) | marriage and family, tier 2 |
 | 10 Jul 2015 | YES | PSL (at the vote) | [głosowanie nad przyjęciem w całości projektu ustawy w brzmieniu z druku nr 3500, wraz z przyjętą poprawką; on: Pkt 49. porz. dzien. Sprawoz…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=96&NrGlosowania=136) | parental rights and education, tier 2 |
 
-61 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+201 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

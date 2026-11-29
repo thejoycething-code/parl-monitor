@@ -6,13 +6,8 @@
  },
  "https://bip.sejmik.kielce.pl": {
   "first": "2026-11-15",
-  "last": "2026-11-22",
+  "last": "2026-11-29",
   "reason": "<urlopen error timed out>"
- },
- "https://bip.warmia.mazury.pl": {
-  "first": "2026-11-15",
-  "last": "2026-11-22",
-  "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
  },
  "https://brasilparticipativo.presidencia.gov.br": {
   "first": "2026-11-21",
@@ -28,21 +23,6 @@
   "first": "2026-11-15",
   "last": "2026-11-29",
   "reason": "502"
- },
- "https://dziennik.lodzkie.eu": {
-  "first": "2026-11-15",
-  "last": "2026-11-22",
-  "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
- },
- "https://dzienniki.luw.pl": {
-  "first": "2026-11-15",
-  "last": "2026-11-22",
-  "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
- },
- "https://edziennik.malopolska.uw.gov.pl": {
-  "first": "2026-11-15",
-  "last": "2026-11-22",
-  "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
  },
  "https://legis-api-portal-prd.al.sp.gov.br": {
   "first": "2026-11-22",

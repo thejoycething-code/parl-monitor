@@ -15,13 +15,7 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 ## 5CA placement
 
-- abortion (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- marriage and family (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- parental rights and education (Sejm): **-** (against us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- religious freedom (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- surrogacy and embryology (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/pl-5ca-*.csv).
+Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 
 ## Party history
 
@@ -32,7 +26,7 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 Recorded positions (60): “YES” 22, “ABSENT” 21, “NO” 17.
 By area (every vote): abortion: “NO” 5, “YES” 3; sex-based rights: “ABSENT” 2; parental rights and education: “YES” 6, “ABSENT” 2, “NO” 2; free speech and civil liberties: “ABSENT” 8, “YES” 8, “NO” 6; religious freedom: “NO” 5, “ABSENT” 3, “YES” 1; marriage and family: “NO” 7, “YES” 5, “ABSENT” 2; surrogacy and embryology: “ABSENT” 5, “NO” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 39 vote(s): with their party's majority 39, against it 0.
-With us or against us, on the 11 recorded vote(s) with a verdict: with us 2, against us 9 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 12 recorded vote(s) with a verdict: with us 3, against us 9 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

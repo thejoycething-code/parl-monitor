@@ -15,14 +15,13 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 ## 5CA placement
 
-- abortion (Sejm): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 24 months ago; strong (recorded vote, signed reading)).
-- conversion practices (Sejm): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 20 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Sejm): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 20 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Sejm): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- abortion (Sejm): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
+- conversion practices (Sejm): **+** (with us): from votes or bills a named person signed off (a vote, 21 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Sejm): **+** (with us): from votes or bills a named person signed off (a vote, 21 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Sejm): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - parental rights and education (Sejm): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- religious freedom (Sejm): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- sex-based rights (Sejm): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 20 months ago; strong (recorded vote, signed reading)).
-- surrogacy and embryology (Sejm): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- religious freedom (Sejm): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- sex-based rights (Sejm): **+** (with us): from votes or bills a named person signed off (a vote, 21 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/pl-5ca-*.csv).
 
 ## Party history
@@ -34,7 +33,7 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 Recorded positions (128): “NO” 55, “YES” 46, “ABSTAIN” 15, “ABSENT” 12.
 By area (every vote): abortion: “NO” 5, “YES” 5, “ABSTAIN” 1; conversion practices: “NO” 4, “YES” 2; sex-based rights: “NO” 4, “ABSENT” 2, “YES” 2; parental rights and education: “NO” 20, “ABSTAIN” 12, “YES” 8, “ABSENT” 4; free speech and civil liberties: “NO” 19, “YES” 14, “ABSENT” 4; religious freedom: “YES” 7, “ABSTAIN” 1, “NO” 1; marriage and family: “YES” 12, “NO” 9, “ABSENT” 2, “ABSTAIN” 1; surrogacy and embryology: “ABSTAIN” 2, “NO” 2, “YES” 2; watched only: “YES” 5, “ABSENT” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 101 vote(s): with their party's majority 99, against it 2.
-With us or against us, on the 20 recorded vote(s) with a verdict: with us 18, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 22 recorded vote(s) with a verdict: with us 20, against us 2 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

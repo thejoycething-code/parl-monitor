@@ -15,15 +15,7 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 ## 5CA placement
 
-- abortion (Sejm): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 24 months ago; strong (recorded vote, signed reading)).
-- conversion practices (Sejm): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 20 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Sejm): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 20 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Sejm): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- parental rights and education (Sejm): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- religious freedom (Sejm): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- sex-based rights (Sejm): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 20 months ago; strong (recorded vote, signed reading)).
-- surrogacy and embryology (Sejm): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/pl-5ca-*.csv).
+Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 
 ## Party history
 
@@ -34,7 +26,7 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 Recorded positions (128): “NO” 58, “YES” 49, “ABSTAIN” 13, “ABSENT” 8.
 By area (every vote): abortion: “YES” 6, “NO” 5; conversion practices: “NO” 4, “YES” 2; sex-based rights: “NO” 6, “YES” 2; parental rights and education: “NO” 23, “ABSTAIN” 12, “YES” 8, “ABSENT” 1; free speech and civil liberties: “NO” 17, “YES” 14, “ABSENT” 6; religious freedom: “YES” 8, “NO” 1; marriage and family: “YES” 13, “NO” 10, “ABSTAIN” 1; surrogacy and embryology: “YES” 4, “NO” 2; watched only: “YES” 5, “ABSENT” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 107 vote(s): with their party's majority 107, against it 0.
-With us or against us, on the 24 recorded vote(s) with a verdict: with us 24, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 26 recorded vote(s) with a verdict: with us 26, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

@@ -17,15 +17,15 @@ Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PO (first 11 July 2014, last 28 November 2014).
+- Recorded at votes in the store: PO (first 25 January 2012, last 28 November 2014).
 
-## Votes on our ground (11)
+## Votes on our ground (150)
 
-Recorded positions (11): “YES” 10, “NO” 1.
-By area (every vote): parental rights and education: “YES” 8; religious freedom: “YES” 2, “NO” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 11 vote(s): with their party's majority 11, against it 0.
+Recorded positions (150): “NO” 77, “YES” 72, “ABSENT” 1.
+By area (every vote): abortion: “YES” 4, “NO” 2; gender medicine and children: “NO” 4; conversion practices: “NO” 3; sex-based rights: “NO” 7, “YES” 1; parental rights and education: “YES” 49, “NO” 42, “ABSENT” 1; free speech and civil liberties: “NO” 16, “YES” 5; religious freedom: “YES” 7, “NO” 6, “ABSENT” 1; marriage and family: “NO” 6, “YES” 6; surrogacy and embryology: “NO” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 149 vote(s): with their party's majority 149, against it 0.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -40,6 +40,17 @@ Every vote:
 | 25 Jul 2014 | YES | PO (at the vote) | [głosowanie nad przyjęciem poprawek: 4., 5., 8., 11. i 12.; on: Pkt 26. porz. dzien. Sprawozdanie Komisji o poselskim projekcie ustawy o zmi…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=72&NrGlosowania=45) | parental rights and education, tier 2 |
 | 25 Jul 2014 | YES | PO (at the vote) | [głosowanie nad przyjęciem 3. poprawki; on: Pkt 26. porz. dzien. Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy o wspier…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=72&NrGlosowania=44) | parental rights and education, tier 2 |
 | 25 Jul 2014 | YES | PO (at the vote) | [głosowanie nad przyjęciem poprawek 1., 2. i 7.; on: Pkt 26. porz. dzien. Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=72&NrGlosowania=43) | parental rights and education, tier 2 |
+| 11 Jul 2014 | YES | PO (at the vote) | [głosowanie nad przyjęciem wniosku komisji o odrzucenie projektu ustawy o zmianie ustawy o emeryturach i rentach z Funduszu Ubezpieczeń Społ…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=71&NrGlosowania=67) · bill's areas | marriage and family, tier 2 |
+| 11 Jul 2014 | YES | PO (at the vote) | [głosowanie nad przyjęciem w całości projektu uchwały w sprawie sprawozdania Krajowej Rady Radiofonii i Telewizji z działalności w 2013 roku…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=71&NrGlosowania=65) | free speech and civil liberties, tier 2 |
+| 11 Jul 2014 | NO | PO (at the vote) | [głosowanie nad przyjęciem poprawki; on: Pkt 7. porz. dzien. Sprawozdanie Krajowej Rady Radiofonii i Telewizji z działalności w 2013 roku wr…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=71&NrGlosowania=64) | free speech and civil liberties, tier 2 |
+| 10 Jun 2014 | NO | PO (at the vote) | [głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o zmianie ustawy Kodeks karny, zawartego w…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=69&NrGlosowania=52) · bill's areas | gender medicine and children, conversion practices, sex-based rights, tier 1 |
+| 5 Jun 2014 | NO | PO (at the vote) | [głosowanie nad przyjęciem wniosku o uzupełnienie porządku dziennego o punkt obejmujący informację prezesa Rady Ministrów na temat postępu p…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=69&NrGlosowania=3) · their vote meant: against that change to the order of business (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
+| 30 May 2014 | NO | PO (at the vote) | [głosowanie nad przyjęciem 1. i 2. wniosków mniejszości; on: Pkt 3. porz. dzien. Sprawozdanie Komisji o pilnym projekcie ustawy o zmianie us…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=68&NrGlosowania=9) | parental rights and education, tier 2 |
+| 30 May 2014 | NO | PO (at the vote) | [głosowanie nad przyjęciem poprawek od 2. do 22. oraz od 24. do 29.; on: Pkt 3. porz. dzien. Sprawozdanie Komisji o pilnym projekcie ustawy…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=68&NrGlosowania=8) | parental rights and education, tier 2 |
+| 30 May 2014 | YES | PO (at the vote) | [głosowanie nad przyjęciem poprawek 1. i 23.; on: Pkt 3. porz. dzien. Sprawozdanie Komisji o pilnym projekcie ustawy o zmianie ustawy o syst…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=68&NrGlosowania=7) | parental rights and education, tier 2 |
+| 30 May 2014 | YES | PO (at the vote) | [głosowanie nad przyjęciem w całości projektu ustawy o zmianie ustawy o systemie oświaty oraz niektórych innych ustaw, w brzmieniu proponowa…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=68&NrGlosowania=10) | parental rights and education, tier 2 |
+
+130 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

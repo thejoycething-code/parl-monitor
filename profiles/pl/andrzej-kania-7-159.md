@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PO (first 11 July 2014, last 11 September 2015); ZP (first 23 September 2015, last 9 October 2015).
+- Recorded at votes in the store: PO (first 8 November 2011, last 11 September 2015); ZP (first 23 September 2015, last 9 October 2015).
 
-## Votes on our ground (81)
+## Votes on our ground (221)
 
-Recorded positions (81): “NO” 39, “YES” 39, “ABSENT” 2, “ABSTAIN” 1.
-By area (every vote): abortion: “ABSTAIN” 1; gender medicine and children: “YES” 4, “NO” 2; sex-based rights: “YES” 3, “NO” 2; parental rights and education: “YES” 16, “NO” 15, “ABSTAIN” 1; free speech and civil liberties: “NO” 2, “YES” 1; religious freedom: “NO” 3, “YES” 2; marriage and family: “YES” 12, “NO” 4; surrogacy and embryology: “NO” 11, “ABSENT” 2, “YES” 2; organ donation: “NO” 10, “ABSENT” 2, “YES” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 78 vote(s): with their party's majority 75, against it 3.
+Recorded positions (221): “NO” 112, “YES” 101, “ABSENT” 6, “ABSTAIN” 2.
+By area (every vote): abortion: “ABSENT” 2, “NO” 2, “YES” 2, “ABSTAIN” 1; gender medicine and children: “NO” 5, “YES” 5; conversion practices: “NO” 3; sex-based rights: “NO” 8, “YES” 5; parental rights and education: “YES” 57, “NO” 56, “ABSENT” 2, “ABSTAIN” 2; free speech and civil liberties: “NO” 18, “YES” 6; religious freedom: “NO” 9, “YES” 7; marriage and family: “YES” 19, “NO” 9; surrogacy and embryology: “NO” 12, “ABSENT” 2, “YES” 2; organ donation: “NO” 10, “ABSENT” 2, “YES” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 213 vote(s): with their party's majority 208, against it 5.
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 10 Jul 2015 | YES | PO (at the vote) | [głosowanie nad przyjęciem wniosku komisji o odrzucenie projektu ustawy zawartego w druku nr 136; on: Pkt 50. porz. dzien. Sprawozdanie Komi…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=96&NrGlosowania=137) · bill's areas | marriage and family, tier 2 |
 | 10 Jul 2015 | YES | PO (at the vote) | [głosowanie nad przyjęciem w całości projektu ustawy w brzmieniu z druku nr 3500, wraz z przyjętą poprawką; on: Pkt 49. porz. dzien. Sprawoz…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=96&NrGlosowania=136) | parental rights and education, tier 2 |
 
-61 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+201 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

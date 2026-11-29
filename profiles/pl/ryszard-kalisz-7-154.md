@@ -17,12 +17,13 @@ Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: niez. (first 11 July 2014, last 9 October 2015).
+- Recorded at votes in the store: SLD (first 8 November 2011, last 5 April 2013); niez. (first 19 April 2013, last 9 October 2015).
 
-## Votes on our ground (81)
+## Votes on our ground (221)
 
-Recorded positions (81): “YES” 40, “NO” 34, “ABSENT” 7.
-By area (every vote): abortion: “YES” 1; gender medicine and children: “YES” 3, “ABSENT” 2, “NO” 1; sex-based rights: “NO” 2, “YES” 2, “ABSENT” 1; parental rights and education: “YES” 22, “NO” 9, “ABSENT” 1; free speech and civil liberties: “NO” 3; religious freedom: “YES” 4, “NO” 1; marriage and family: “YES” 8, “ABSENT” 4, “NO” 4; surrogacy and embryology: “NO” 13, “YES” 2; organ donation: “NO” 13, “YES” 1.
+Recorded positions (221): “YES” 93, “NO” 74, “ABSENT” 52, “ABSTAIN” 2.
+By area (every vote): abortion: “ABSENT” 4, “YES” 3; gender medicine and children: “NO” 5, “YES” 3, “ABSENT” 2; conversion practices: “NO” 3; sex-based rights: “NO” 7, “ABSENT” 3, “YES” 3; parental rights and education: “YES” 62, “ABSENT” 36, “NO” 19; free speech and civil liberties: “NO” 17, “YES” 4, “ABSENT” 2, “ABSTAIN” 1; religious freedom: “NO” 7, “YES” 7, “ABSENT” 1, “ABSTAIN” 1; marriage and family: “YES” 13, “NO” 10, “ABSENT” 5; surrogacy and embryology: “NO” 13, “YES” 3; organ donation: “NO” 13, “YES” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 47 vote(s): with their party's majority 46, against it 1.
 
 The latest 20:
 
@@ -49,7 +50,7 @@ The latest 20:
 | 10 Jul 2015 | NO | niez. (at the vote) | [głosowanie nad przyjęciem wniosku komisji o odrzucenie projektu ustawy zawartego w druku nr 136; on: Pkt 50. porz. dzien. Sprawozdanie Komi…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=96&NrGlosowania=137) · bill's areas | marriage and family, tier 2 |
 | 10 Jul 2015 | YES | niez. (at the vote) | [głosowanie nad przyjęciem w całości projektu ustawy w brzmieniu z druku nr 3500, wraz z przyjętą poprawką; on: Pkt 49. porz. dzien. Sprawoz…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=96&NrGlosowania=136) | parental rights and education, tier 2 |
 
-61 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+201 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 
