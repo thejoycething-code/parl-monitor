@@ -2120,16 +2120,24 @@ LIVE_PAGE_JS = r"""
   function file(f, dl){ return '/api/live?file=' + encodeURIComponent(f) + (dl ? '&dl=1' : ''); }
   var open = {};
   var FORMATS = [];
-  function clip(c){
+  function advice(c, next){
+    var g = c.suggest; if (!g) return '';
+    var k = {'Post now': 'lv-go', 'Worth posting': 'lv-ok', 'Optional': 'lv-mb', 'Hold': 'lv-no'}[g.verdict] || 'lv-mb';
+    return '<div class="lv-sg ' + k + '"><div class="lv-sgh"><span class="lv-v">' + esc(g.verdict) + '</span>' + (next ? '<span class="lv-nx">Post this next</span>' : '') + '</div>' +
+      '<div class="lv-why">' + esc(g.why) + '</div>' +
+      (c.quote ? '<div class="lv-q"><small>Quote for X</small>&ldquo;' + esc(c.quote) + '&rdquo;</div>' : '') + '</div>';
+  }
+  function clip(c, next){
     var f = c.files || {};
     var main = f.landscape || f.raw;
     var dls = FORMATS.filter(function(x){ return f[x.key]; }).map(function(x, i){
       return '<a class="' + (i ? 'b2' : 'b1') + '" href="' + file(f[x.key], 1) + '" title="' + esc(x['for']) + '">' + esc(x.label) + '<small>' + esc(x['for']) + '</small></a>'; }).join('');
-    return '<div class="lv-clip"><video controls preload="metadata" playsinline src="' + (main ? file(main) : '') + '"></video>' +
+    return '<div class="lv-clip' + (next ? ' lv-next' : '') + '"><video controls preload="metadata" playsinline src="' + (main ? file(main) : '') + '"></video>' +
       '<div class="lv-cb"><b>' + esc(c.name) + '</b><small>' + esc([c.party, hm(c.at), c.seconds ? Math.round(c.seconds) + 's' : ''].filter(Boolean).join(' · ')) + '</small>' +
+      advice(c, next) +
       '<p>&ldquo;' + esc(c.passage) + '&rdquo;</p>' +
       '<div class="lv-dl">' + dls + (f.srt ? '<a class="b2" href="' + file(f.srt, 1) + '">Captions<small>.srt for any platform</small></a>' : '') + '</div>' +
-      '<div class="lv-bt"><button class="b2" data-copy="' + esc(c.x_text) + '">Copy text for X</button>' +
+      '<div class="lv-bt"><button class="b2" data-copy="' + esc(c.x_text) + '">Copy post for X' + (c.quote ? ' (with the quote)' : '') + '</button>' +
       '<button class="b2" data-copy="' + esc(c.post_text) + '">Copy text for other posts</button>' +
       (c.link ? '<a class="b3" href="' + esc(c.link) + '" target="_blank" rel="noopener">The moment &#8599;</a>' : '') + '</div></div></div>';
   }
@@ -2172,7 +2180,7 @@ LIVE_PAGE_JS = r"""
         (st.heard_to ? ' &middot; heard to ' + hm(st.heard_to) : '') + '</div><h2>' + esc(st.title || 'Today\'s debate') + '</h2></header>' +
         (st.status === 'ended' ? '' : '<div class="lv-tv"><div class="pk-frame lv-frame" id="lvp-' + esc(st.sitting) + '"><div class="dd-wait">Starting the live picture&hellip;</div></div>' +
           '<div class="pk-note">Live from Parliament TV, muted until you turn it up. ' + (st.event ? '<a href="https://parliamentlive.tv/Event/Index/' + esc(st.event) + '" target="_blank" rel="noopener">Open on Parliament TV &#8599;</a>' : '') + '</div></div>') +
-        '<div class="lv-grid"><div><h3>Clips ready (' + st.clips.length + ')</h3>' + (st.clips.length ? st.clips.map(clip).join('') : '<p class="pk-note">The first clip appears a minute or two after a speech on our issue ends.</p>') +
+        '<div class="lv-grid"><div><h3>Clips ready (' + st.clips.length + ')</h3>' + (st.clips.length ? st.clips.slice().sort(function(a, b){ return (b.id === st.next) - (a.id === st.next); }).map(function(c){ return clip(c, c.id === st.next); }).join('') : '<p class="pk-note">The first clip appears a minute or two after a speech on our issue ends.</p>') +
         '<p class="pk-note">' + esc(st.terms) + '</p></div>' +
         '<div class="pk-panel lv-list"><h3>Who has spoken (live transcript)</h3>' + (st.speakers.length ? st.speakers.map(speaker).join('') : '<p class="pk-note">Listening&hellip;</p>') +
         '<p class="pk-note">Names come from the Chair\'s calls; scores are the monitor\'s current 5CA placements on this issue.</p></div></div></section>';
@@ -2236,6 +2244,14 @@ LIVE_PAGE_CSS = """
 .lv-b { font:700 .78rem Roboto Mono, monospace; padding:.2rem .5rem; border-radius:999px; }
 .lv-w { background:#DFF3E5; color:#1E6B34; } .lv-a { background:#FBE3E2; color:#9B2A26; } .lv-n { background:#EEF1F6; color:#5F6670; }
 .lv-said { color:#5F6670; font-size:.8rem; margin-top:.25rem; }
+.lv-next { border:2px solid #4285f4; }
+.lv-sg { border-radius:8px; padding:.5rem .6rem; margin:.45rem 0; font-size:.82rem; background:#F6F8FB; border-left:4px solid #8A9097; }
+.lv-go { border-left-color:#1E6B34; background:#EEF8F1; } .lv-ok { border-left-color:#4285f4; } .lv-no { border-left-color:#9B2A26; background:#FDF1F0; }
+.lv-sgh { display:flex; gap:.4rem; align-items:center; margin-bottom:.2rem; }
+.lv-v { font:700 .8rem Roboto, sans-serif; } .lv-go .lv-v { color:#1E6B34; } .lv-no .lv-v { color:#9B2A26; }
+.lv-nx { font:700 .7rem Roboto, sans-serif; background:#4285f4; color:#fff; border-radius:999px; padding:.12rem .5rem; }
+.lv-why { color:#3C4047; }
+.lv-q { margin-top:.35rem; font-weight:500; } .lv-q small { display:block; color:#5F6670; font-size:.7rem; font-weight:700; text-transform:uppercase; letter-spacing:.03em; }
 @media (max-width: 900px) { .lv-grid, .lv-clip { grid-template-columns:1fr; } }
 """
 

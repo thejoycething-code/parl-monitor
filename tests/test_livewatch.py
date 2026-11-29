@@ -209,6 +209,62 @@ class FormatTests(unittest.TestCase):
         self.assertEqual(lw.site_path("2026-12-01", "s1", "c1", "srt"), "live/2026-12-01/s1/c1.srt")
 
 
+class SuggestTests(unittest.TestCase):
+    """What to post, and the quote for X (Chris, 29 November 2026)."""
+
+    def setUp(self):
+        self.pats = [re.compile(r"assisted suicide", re.I)]
+        self.passage = CandidateTests.SPEECH
+
+    def test_quote_is_whole_sentences_word_for_word_and_fits_x(self):
+        q = lw.best_quote(self.passage, self.pats)
+        self.assertTrue(q)
+        self.assertIn(q, " ".join(self.passage.split()))
+        self.assertLessEqual(len(q), lw.QUOTE_ROOM)
+        self.assertTrue(q[0].isupper() and q.rstrip()[-1] in ".!")
+        self.assertRegex(q, r"(?i)assisted suicide")
+
+    def test_no_quote_when_nothing_stands_alone(self):
+        self.assertEqual(lw.best_quote("Will the Minister tell us when?", self.pats), "")
+
+    def test_x_post_built_on_the_quote_fits_280(self):
+        q = lw.best_quote(self.passage, self.pats)
+        text = lw.x_text("Jim Shannon (DUP, Strangford)", q, "https://parliamentlive.tv/Event/Index/x?in=12:00:00",
+                         tag=lw.hashtag("Assisted Dying"))
+        self.assertLessEqual(lw.weighted_length(text), lw.X_LIMIT)
+        self.assertIn("\u201c%s\u201d" % q, text)
+        self.assertTrue(text.endswith("#AssistedDying"))
+        self.assertEqual(lw.post_problems(text, "https://parliamentlive.tv/Event/Index/x?in=12:00:00"), [])
+
+    def test_hashtag_only_for_short_titles(self):
+        self.assertEqual(lw.hashtag("Assisted Dying"), "#AssistedDying")
+        self.assertEqual(lw.hashtag("Terminally Ill Adults (End of Life) Bill"), "")
+
+    def test_ally_on_the_issue_is_post_now(self):
+        g = lw.suggest(MEMBERS[0], {"placement": "++", "record": "Last vote on this issue: with us (2025-06-20)."},
+                       self.passage, self.pats, "A line.")
+        self.assertEqual(g["verdict"], "Post now")
+        self.assertIn("with us", g["why"])
+
+    def test_opponent_is_a_plain_report_only(self):
+        g = lw.suggest(MEMBERS[2], {"placement": "--"}, self.passage, self.pats, "A line.")
+        self.assertEqual(g["verdict"], "Worth posting")
+        self.assertIn("plain report", g["why"])
+
+    def test_unnamed_speaker_or_no_line_is_held(self):
+        self.assertEqual(lw.suggest(None, {}, self.passage, self.pats, "A line.")["verdict"], "Hold")
+        self.assertEqual(lw.suggest(MEMBERS[0], {"placement": "+"}, self.passage, self.pats, "")["verdict"], "Hold")
+
+    def test_post_next_is_the_best_clip_on_the_site(self):
+        mk = lambda cid, start, verdict, site=True: {
+            "id": cid, "start": start, "site": {"raw": "x"} if site else None,
+            "suggest": {"verdict": verdict, "rank": lw._ORDER[verdict] * 100}}
+        clips = [mk("a", 1, "Worth posting"), mk("b", 2, "Post now", site=False), mk("c", 3, "Post now"),
+                 mk("d", 4, "Optional")]
+        self.assertEqual(lw.post_next(clips), "c")
+        self.assertIsNone(lw.post_next([mk("e", 1, "Hold")]))
+
+
 class ConfigTests(unittest.TestCase):
     def test_uk_starts_trim_only(self):
         import yaml

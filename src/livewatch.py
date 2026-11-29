@@ -260,11 +260,11 @@ def weighted_length(text):
     return n
 
 
-def x_text(who, passage, link, credit="Footage: UK Parliament"):
+def x_text(who, passage, link, credit="Footage: UK Parliament", tag=""):
     """The text for X, fitted to 280: who, the words as spoken (shortened on a
     word), the link to the moment in the recording, the credit."""
     head = "%s in Parliament today:" % who if who else "In Parliament today:"
-    tail = "\n\n%s\n%s" % (link, credit)
+    tail = "\n\n%s\n%s%s" % (link, credit, " " + tag if tag else "")
     quote = " ".join((passage or "").split())
     room = X_LIMIT - weighted_length(head + "\n\n\u201c\u201d" + tail)
     if len(quote) > room:
@@ -300,6 +300,92 @@ def record_line(last_vote):
     date, ref, stance = last_vote
     side = "with us" if (stance or 0) > 0 else "against us" if (stance or 0) < 0 else "neither way"
     return "Last vote on this issue: %s (%s)." % (side, date)
+
+
+# -- what to post (Chris, 29 November 2026) -------------------------------------
+#
+# "In a live debate use context to suggest what should be posted along with a
+# quote for X." No paid AI, so the context is what the monitor already knows:
+# who is speaking and where the monitor places them on the issue, their last
+# vote, how hard the speech is on the issue, and whether any line of it stands
+# on its own. The quote is picked for readability only (quotes.quotability and
+# the quotes.usable guard against lines that misrepresent the member), never by
+# which side the words are on. The suggestion is for staff; nothing in it goes
+# into the public text, which stays a plain report of what was said.
+
+QUOTE_FLOOR = 50
+QUOTE_ROOM = 190          # what is left of 280 after the name, link and credit
+_ORDER = {"Post now": 3, "Worth posting": 2, "Optional": 1, "Hold": 0}
+
+
+def best_quote(passage, patterns, room=QUOTE_ROOM, floor=QUOTE_FLOOR):
+    """The line of the passage that best stands alone in a post: one or two
+    whole sentences, word for word, that fit X. "" when none does."""
+    from src import quotes
+    sents = quotes.sentences(quotes.strip_openers(passage or ""))
+    best = None
+    for i in range(len(sents)):
+        for j in (i + 1, i + 2):
+            if j > len(sents):
+                break
+            q = " ".join(sents[i:j])
+            if not (floor <= len(q) <= room) or not quotes.usable(q) or quotes._DEPENDENT.match(q):
+                continue
+            rank = (quotes.quotability(q) + 1.5 * quotes._matches(q, patterns) - abs(len(q) - 140) / 200.0, -i)
+            if best is None or rank > best[0]:
+                best = (rank, q)
+    return best[1] if best else ""
+
+
+def hashtag(title):
+    """#AssistedDying from a short debate title; "" for anything longer."""
+    words = re.findall(r"[A-Za-z0-9]+", title or "")
+    if not words or len(words) > 3 or not re.match(r"[A-Za-z]", words[0]):
+        return ""
+    return "#" + "".join(w[:1].upper() + w[1:] for w in words)
+
+
+def side_of(placement):
+    p = (placement or "").strip()
+    return "ally" if p in ("++", "+") else "opponent" if p in ("-", "--") else "open"
+
+
+def suggest(member, score, passage, patterns, quote):
+    """Should staff post this clip, and how? -> {verdict, why, rank}."""
+    score = score or {}
+    hits = mentions(passage, patterns)
+    side = side_of(score.get("placement"))
+    record = score.get("record") or ""
+    placed = " The monitor places them at %s." % score["placement"] if score.get("placement") else ""
+    if not member:
+        verdict, why = "Hold", "The speaker isn't named yet. Check who it is in the recording before posting."
+    elif not quote:
+        verdict, why = "Hold", ("No line of this stands on its own without changing its meaning. "
+                                "Post the clip with the full passage if at all.")
+    elif side == "ally":
+        verdict = "Post now" if hits else "Worth posting"
+        why = ("One of ours, speaking on the issue." + placed + " Share it in support while the debate is on, "
+               "and tag them.")
+    elif side == "opponent":
+        verdict = "Worth posting" if hits >= 2 else "Optional"
+        why = ("Speaking against us on this issue." + placed + " Post it only as a plain report of what "
+               "they said, so supporters can see it and write to them. No comment on them in the post.")
+    else:
+        verdict = "Worth posting" if hits >= 2 else "Optional"
+        why = ("Not yet placed on this issue in the monitor. Read the line first: if it leans our way, "
+               "share it with thanks; if not, a plain report.")
+    if record and member:
+        why += " " + record
+    return {"verdict": verdict, "why": why, "rank": _ORDER[verdict] * 100 + min(hits, 99), "side": side}
+
+
+def post_next(clips):
+    """The clip to post next: the best suggestion among those on the site."""
+    live = [c for c in clips if c.get("site") and c.get("suggest")]
+    if not live:
+        return None
+    top = max(live, key=lambda c: (c["suggest"]["rank"], c["start"]))
+    return top["id"] if top["suggest"]["verdict"] != "Hold" else None
 
 
 # -- the live page (Chris, 29 November 2026) -----------------------------------
@@ -379,12 +465,13 @@ def site_state(meta, words, turn_list, patterns, scores, clips, status, now):
                           "at": iso(c["start"]), "seconds": c.get("seconds"),
                           "passage": c["passage"], "link": c.get("link") or "",
                           "x_text": c.get("x_text") or "", "post_text": c.get("post_text") or "",
+                          "quote": c.get("quote") or "", "suggest": c.get("suggest") or None,
                           "files": c["site"]})
     return {"sitting": meta["sitting"], "title": meta.get("title") or "", "house": meta.get("house") or "",
             "venue": meta.get("venue") or "", "event": meta.get("event") or "", "area": meta.get("area"),
             "stream": meta.get("stream") or "", "status": status, "updated": now.isoformat().replace("+00:00", "Z"),
             "heard_to": iso(words[-1][2]) if words else None,
-            "speakers": speakers[::-1], "clips": out_clips,
+            "speakers": speakers[::-1], "clips": out_clips, "next": post_next(clips),
             "formats": [{"key": k, "label": l, "for": f} for k, l, f, _w, _h, _q in FORMATS],
             "terms": "Footage: UK Parliament. A fair and accurate report only: no fundraising, "
                      "no edits beyond trimming, link to the source."}

@@ -366,10 +366,13 @@ def watch(args):
             path = lw.site_path(day, sitting, clip["id"], key)
             if files.get(key) and publish(files[key], path, "text/plain" if key == "srt" else "video/mp4"):
                 site[key] = path
+        quote = lw.best_quote(clip["passage"], pats)
         with LOCK:
-            clip.update(files=files, link=link, seconds=files["seconds"],
-                        x_text=lw.x_text(lw.who_of(member), clip["passage"], link,
-                                         credit=(cfg.get("x") or {}).get("credit") or "Footage: UK Parliament"),
+            clip.update(files=files, link=link, seconds=files["seconds"], quote=quote,
+                        suggest=lw.suggest(member, score(member), clip["passage"], pats, quote),
+                        x_text=lw.x_text(lw.who_of(member), quote or clip["passage"], link,
+                                         credit=(cfg.get("x") or {}).get("credit") or "Footage: UK Parliament",
+                                         tag=lw.hashtag(meta["title"])),
                         post_text=lw.post_text(member, house, meta["title"], clip["passage"], link, credit=credit),
                         site=site or None, status="on the site" if site else "cut",
                         ready_at=datetime.datetime.now(datetime.timezone.utc).isoformat())

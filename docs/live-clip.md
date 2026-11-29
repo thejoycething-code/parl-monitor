@@ -70,6 +70,27 @@ member finishes speaking, ready to download and post.
      and The moment (in Parliament's recording).
    * **Who has spoken**, with each speaker's scores and last words.
 
+6. **What to post.** Chris, 29 November 2026: "In a live debate use context
+   to suggest what should be posted along with a quote for X." Each clip
+   carries a suggestion, worked out without AI (`livewatch.suggest`):
+   * **Post now**: one of ours (5CA ++ or +) speaking on the issue.
+   * **Worth posting**: a hard speech on the issue (two or more term hits)
+     from an opponent or an unplaced member. For an opponent it says to post
+     only a plain report of what they said.
+   * **Optional**: lighter on the issue.
+   * **Hold**: the speaker isn't named yet, or no line stands on its own.
+
+   The reason given names the member's placement and last vote. The best
+   suggestion on the page is marked **Post this next** and shown first.
+
+   The **quote for X** is one or two whole sentences of the passage, word for
+   word, that fit X (`livewatch.best_quote`). It is picked for how well it
+   stands alone (`quotes.quotability`, and the `quotes.usable` guard against
+   lines that misrepresent the member), never by which side the words are on.
+   The X text is built on it, with a hashtag when the debate title is short
+   (#AssistedDying). The suggestion stays on the staff page; the public text
+   is only who spoke, their words, the link and the credit.
+
 Nothing is posted by the monitor. The person who downloads a clip and posts it
 is the approval.
 
