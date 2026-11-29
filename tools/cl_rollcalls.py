@@ -489,7 +489,12 @@ MEMBER_UPSERT = (
     "INSERT INTO cl_members (member_key, chamber, source_id, name, party, sex, region, "
     "district, as_of, first_seen, last_seen) VALUES (?,?,?,?,?,?,?,?,?,?,?) "
     "ON CONFLICT(member_key) DO UPDATE SET "
-    "name=COALESCE(excluded.name, cl_members.name), "
+    # STABLE NAME (29 November 2026): the first non-empty name stays. A profile's
+    # filename is built from the name, and the senado.cl page and the BCN's open
+    # data spell the same senator differently ("Beatriz Sánchez Muñoz" /
+    # "Beatriz de Jesús Sánchez Muñoz"), so every fallback to the BCN renamed
+    # eight or more profiles and left duplicates behind.
+    "name=COALESCE(NULLIF(cl_members.name, ''), excluded.name), "
     "party=CASE WHEN COALESCE(excluded.as_of,'') >= COALESCE(cl_members.as_of,'') "
     "THEN COALESCE(excluded.party, cl_members.party) ELSE cl_members.party END, "
     "sex=COALESCE(excluded.sex, cl_members.sex), "

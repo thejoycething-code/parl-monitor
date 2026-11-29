@@ -1724,7 +1724,14 @@ def attribution(conn, cc):
 
 def has_record(m):
     """A member gets a profile for a record on our ground: a vote, a bill, a
-    question, or a membership or declared interest the config flags."""
+    question, or a membership or declared interest the config flags.
+
+    Never for a Chilean Senate name the roster could not resolve (key
+    'S-?<printed name>', tools/cl_rollcalls.py: a senator until March 2026, never
+    guessed onto a current one): those are stubs of former senators, and each
+    wrote a profile under the printed name (29 November 2026)."""
+    if str(m.key).startswith("S-?"):
+        return False
     return bool(m.votes or m.authored or m.questions or m.debates
                 or any(g.get("flag") for g in m.groups + m.interests))
 
