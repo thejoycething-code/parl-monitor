@@ -31,6 +31,16 @@ git commit -q -m "HUDOC relay: $(date -u +%Y-%m-%dT%H:%MZ)"
 for attempt in 1 2 3; do
   if git push -q origin HEAD:main; then echo "  pushed"; exit 0; fi
   sleep 20
-  git fetch -q --depth 1 origin main && git rebase -q origin/main || { echo "  rebase failed"; exit 1; }
+  # Not a rebase: the clone is shallow, so replaying our commit onto a newer main
+  # re-applied other jobs' commits and conflicted (7 of 53 runs, 29 Nov 2026).
+  # The relay owns data/hudoc-relay outright, so keep a copy, take the new main,
+  # put the copy back and commit again.
+  KEEP=$(mktemp -d) || { echo "  no temp dir"; exit 1; }
+  cp -R data/hudoc-relay "$KEEP/" || { echo "  could not keep relay data"; exit 1; }
+  git fetch -q --depth 1 origin main && git reset -q --hard origin/main || { echo "  fetch failed"; rm -rf "$KEEP"; exit 1; }
+  rm -rf data/hudoc-relay && cp -R "$KEEP/hudoc-relay" data/ && rm -rf "$KEEP"
+  git add data/hudoc-relay
+  if git diff --cached --quiet; then echo "  no change after refetch"; exit 0; fi
+  git commit -q -m "HUDOC relay: $(date -u +%Y-%m-%dT%H:%MZ)"
 done
 echo "  push failed three times"; exit 1

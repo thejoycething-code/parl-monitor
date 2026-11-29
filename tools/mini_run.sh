@@ -513,8 +513,12 @@ cleanup() {
 trap cleanup EXIT
 if [ "$REF" = main ] && [ "${JUDGE_PHASE:-}" != score ] && [ "${COLLECT_PHASE:-}" != collect ]; then
   STAGE="mark running"
-  gh variable set "MINI_RUN_$UPPER" --body "$STARTED" -R thejoycething-code/parl-monitor >/dev/null \
-    || fail "gh variable set MINI_RUN_$UPPER"
+  # Three tries, 20 s apart: a transient GitHub 5xx must not kill a whole run.
+  for _try in 1 2 3; do
+    gh variable set "MINI_RUN_$UPPER" --body "$STARTED" -R thejoycething-code/parl-monitor >/dev/null && break
+    [ "$_try" -eq 3 ] && fail "gh variable set MINI_RUN_$UPPER"
+    sleep 20
+  done
   marked=1
 fi
 
@@ -961,8 +965,11 @@ STAGE="jobs/$JOB.sh"
 # branch test must not tell production that the slot ran.
 STAGE="record slot"
 if [ "$REF" = main ]; then
-  gh variable set "MINI_LAST_$UPPER" --body "$STARTED" -R thejoycething-code/parl-monitor \
-    || fail "gh variable set MINI_LAST_$UPPER"
+  for _try in 1 2 3; do
+    gh variable set "MINI_LAST_$UPPER" --body "$STARTED" -R thejoycething-code/parl-monitor && break
+    [ "$_try" -eq 3 ] && fail "gh variable set MINI_LAST_$UPPER"
+    sleep 20
+  done
 fi
 
 # 5b. A job may need a step after its commit has landed: jobs/<job>.after.sh,
