@@ -418,6 +418,23 @@ def aggregate_passages(matches, max_excerpt=260):
     return sorted(areas), terms, excerpt
 
 
+def broad_only(result, watchlist):
+    """True when a match rests on nothing but broad omnibus entities.
+
+    A Lords division is titled with the bare Bill ("Crime and Policing Bill"),
+    whatever the amendment was about. The Act is watched as `broad` because
+    its name says nothing about our issues ("Omnibus Bills (Crime and
+    Policing) match on text only", config/watchlist.yaml), yet named in a
+    title it lends its areas, and every Lords vote on knife crime or protest
+    would be ledgered as an abortion vote. Such a title must be read through
+    its motion notes instead, as an unmatched one is.
+    """
+    if not result or not result.watchlist_hits or result.matched_terms:
+        return False
+    broad = {term for term, _p, _cs, _areas, is_broad in watchlist.entities if is_broad}
+    return all(term in broad for term in result.watchlist_hits)
+
+
 def filter_item(taxonomy, watchlist, *text_fields, **kwargs):
     """Match an item's text fields. Returns a FilterResult (matched() may be False).
 
