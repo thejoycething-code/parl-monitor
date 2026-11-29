@@ -4,21 +4,6 @@
     "reported": "2026-11-26",
     "reported_age": 12
   },
-  "feed:br_seat_events": {
-    "first": "2026-11-22",
-    "reported": "2026-11-22",
-    "reported_age": 15
-  },
-  "feed:eu_consultations": {
-    "first": "2026-11-18",
-    "reported": "2026-11-25",
-    "reported_age": 18
-  },
-  "feed:fr_rulings": {
-    "first": "2026-11-26",
-    "reported": "2026-11-26",
-    "reported_age": 19
-  },
   "feed:pl_rulings": {
     "first": "2026-11-26",
     "reported": "2026-11-26",
@@ -28,10 +13,5 @@
     "first": "2026-11-28",
     "reported": "2026-11-28",
     "reported_age": 14
-  },
-  "lost:EU weekly:eu_consultations": {
-    "first": "2026-11-22",
-    "reported": "2026-11-22",
-    "reported_age": 15
   }
 }
