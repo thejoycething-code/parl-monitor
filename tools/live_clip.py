@@ -1,17 +1,23 @@
-"""Clip speeches from the live stream and send them for one-tap review.
+"""Clip speeches from the live stream onto the staff site, as they happen.
 
     python3 tools/live_clip.py watch                  # today's flagged debate (config/debate_watch.yaml)
     python3 tools/live_clip.py watch --term "Assisted Dying" --area 2 --house Commons
     python3 tools/live_clip.py watch --event <parliamentlive guid> --area 2 --minutes 30
-    python3 tools/live_clip.py approvals              # ticks and crosses on the review messages
     python3 tools/live_clip.py purge                  # delete fetched footage past keep_days
 
 Chris, 28 November 2026: "live post parliamentary debates ... clip and post
-speeches as soon as they happen". How it works, and why the UK clips are
-trim-only: src/livewatch.py and docs/live-clip.md.
+speeches as soon as they happen"; 29 November: "a place where I can
+automatically grab or download the video and share from there ... in the
+debate packs section ... transcribe and score live as the debate is
+happening". So the listener (src/livewatch.py) puts the sitting's state and
+every clip on the staff site's Key debate today page (debate-packs/today.html,
+partner_site/api/live.js) through the site's own Blob store
+(tools/live_publish.mjs). No Slack, no new keys, nothing posted by the monitor.
 
 On the Mini, jobs/live-clip.sh runs `watch` every sitting day and exits at
-once when nothing is flagged for today. It never publishes the store.
+once when nothing is flagged for today. It never publishes the store. Without
+LIVE_PUBLISH (the Blob helper the job sets up) the page files are written to
+data/live/ only.
 """
 
 from __future__ import annotations
@@ -24,43 +30,28 @@ import os
 import shutil
 import subprocess
 import sys
+import threading
 import time
-import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import livewatch as lw, xpost  # noqa: E402
-import threading  # noqa: E402
-from concurrent.futures import ThreadPoolExecutor  # noqa: E402
-
-# One state per watched sitting, shared by the listener, the cutter and the
-# approvals poller: every change and save happens under this lock.
-LOCK = threading.RLock()
-APPROVAL_POLL_S = 10
-
-
-def x_on(cfg):
-    return bool((cfg.get("x") or {}).get("enabled"))
-
-
-def who_of(member):
-    if not member:
-        return ""
-    bits = [x for x in (member.get("party"), member.get("seat")) if x]
-    return "%s (%s)" % (member["name"], ", ".join(bits)) if bits else member.get("name") or ""
+from src import livewatch as lw  # noqa: E402
 
 LIVE = os.path.join(ROOT, "data", "live")
-LONDON = None
+LOCK = threading.RLock()        # the sitting's state: listener and cutter share it
+PUBLISH_EVERY_S = 30            # the page's state at most this often (and at once for a new clip)
+_LONDON = None
 
 
 def london():
-    global LONDON
-    if LONDON is None:
+    global _LONDON
+    if _LONDON is None:
         from zoneinfo import ZoneInfo
-        LONDON = ZoneInfo("Europe/London")
-    return LONDON
+        _LONDON = ZoneInfo("Europe/London")
+    return _LONDON
 
 
 def settings(cc="uk"):
@@ -89,7 +80,7 @@ def store():
     path = os.path.join(ROOT, "data", "parl-monitor.db")
     if not os.path.exists(path):
         return None
-    return sqlite3.connect("file:%s?mode=ro" % path, uri=True)
+    return sqlite3.connect("file:%s?mode=ro" % path, uri=True, check_same_thread=False)
 
 
 def members(conn, house):
@@ -99,29 +90,39 @@ def members(conn, house):
     return [{"id": r[0], "name": r[1], "party": r[2], "seat": r[3], "house": r[4]} for r in rows]
 
 
-# -- Slack -------------------------------------------------------------------------
-
-def _slack(secrets, method, payload=None, get=None):  # pragma: no cover - network
-    token = secrets.get("slack_bot_token")
-    if not token:
-        return {"ok": False, "error": "no slack_bot_token"}
-    url = "https://slack.com/api/" + method
-    if get is not None:
-        req = urllib.request.Request(url + "?" + urllib.parse.urlencode(get),
-                                     headers={"Authorization": "Bearer " + token})
-    else:
-        req = urllib.request.Request(url, data=json.dumps(payload or {}).encode(), method="POST",
-                                     headers={"Authorization": "Bearer " + token,
-                                              "Content-Type": "application/json; charset=utf-8"})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return json.loads(r.read().decode())
-
-
-def channel_for(cfg, secrets):
-    return cfg.get("channel") or secrets.get("live_clip_channel_id") or secrets.get("slack_channel_id")
+def score_of(conn, member, area):
+    """{placement, record}: the monitor's 5CA column on the area and the last vote."""
+    if conn is None or not member or not area:
+        return {}
+    from src import livedebate
+    out = {}
+    try:
+        row = conn.execute("SELECT placement FROM cgo_member_state WHERE member_id = ? AND area = ?",
+                           (member["id"], area)).fetchone()
+        out["placement"] = row[0] if row else ""
+    except Exception:                                       # noqa: BLE001
+        out["placement"] = ""
+    try:
+        out["record"] = lw.record_line(livedebate.last_vote_on_area(conn, member["id"], area))
+    except Exception:                                       # noqa: BLE001
+        out["record"] = ""
+    return out
 
 
-# -- fetching and cutting -------------------------------------------------------------
+# -- the site -------------------------------------------------------------------------
+
+def publish(local, pathname, ctype):
+    """Put one file into the site's Blob store. -> True when it went."""
+    helper = os.environ.get("LIVE_PUBLISH")
+    if not helper:
+        return False
+    out = subprocess.run(["node", helper, "put", local, pathname, ctype], capture_output=True, text=True,
+                         timeout=300, stdin=subprocess.DEVNULL)
+    if out.returncode:
+        print("  site: %s not sent: %s" % (pathname, (out.stderr or out.stdout).strip()[-200:]))
+        return False
+    return True
+
 
 def run(cmd, timeout=900):
     out = subprocess.run(cmd, capture_output=True, text=True, timeout=timeout, stdin=subprocess.DEVNULL)
@@ -221,6 +222,14 @@ def render(folder, clip, member, cfg, yt, ff, manifest, log=print):
         outs[kind] = out
     outs["srt"] = outs["vertical"][:-4] + ".srt"
     outs["seconds"] = round(dur, 1)
+    # The site's copies at 720p: a fifth of the bytes, enough for X and
+    # Instagram, and they keep the site's Blob store small (WEB_HEIGHT).
+    for kind, size in (("landscape", "1280:720"), ("vertical", "720:1280")):
+        web = outs[kind][:-4] + "-web.mp4"
+        run([ff, "-y", "-loglevel", "error", "-i", outs[kind], "-vf", "scale=%s:flags=lanczos,format=yuv420p" % size,
+             "-c:v", "libx264", "-crf", "24", "-preset", "veryfast", "-c:a", "aac", "-b:a", "128k",
+             "-movflags", "+faststart", web])
+        outs[kind + "_web"] = web
     return outs
 
 
@@ -248,42 +257,19 @@ def find_event(day, house, venue):
     return guid
 
 
-def send_review(secrets, cfg, folder, clip, member, record, house, debate, link):
-    post = lw.post_text(member, house, debate, clip["passage"], link, credit=cfg.get("credit") or lw.UK_CREDIT)
-    problems = lw.post_problems(post, link)
-    if x_on(cfg):
-        # The X post is the draft: it is what the tick sends.
-        post = xpost.tweet_text(who_of(member), clip["passage"], link,
-                                credit=(cfg.get("x") or {}).get("credit") or "Footage: UK Parliament")
-        problems = lw.post_problems(post, link)
-    text = lw.review_text(clip, member, record, post, problems, cfg.get("edits") or "trim-only")
-    if x_on(cfg):
-        text = text.replace("to approve it for posting", "to POST IT TO X NOW")
-    clip["post"] = post
-    clip["problems"] = problems
-    channel = channel_for(cfg, secrets)
-    if not channel or not secrets.get("slack_bot_token"):
-        print("  no Slack channel or token: review text written to %s" % os.path.join(folder, clip["id"] + ".md"))
-        with open(os.path.join(folder, clip["id"] + ".md"), "w", encoding="utf-8") as fh:
-            fh.write(text + "\n")
-        return
-    from src import publish
-    got = _slack(secrets, "chat.postMessage", {"channel": channel, "text": text, "unfurl_links": False})
-    if not got.get("ok"):
-        print("  Slack refused the review message: %s" % got.get("error"))
-        return
-    clip["slack"] = {"channel": got.get("channel") or channel, "ts": got["ts"]}
-    for kind in ("vertical", "landscape", "srt"):
-        path = (clip.get("files") or {}).get(kind)
-        if path and os.path.exists(path):
-            res = publish.slack_upload_file(secrets, path, os.path.basename(path), channel=clip["slack"]["channel"],
-                                            thread_ts=got["ts"])
-            if res.get("error"):
-                print("  upload %s: %s" % (kind, res["error"]))
+def publish_index(day, sitting):
+    """live/<date>/index.json: the sittings followed today, this one added."""
+    path = os.path.join(LIVE, "index-%s.json" % day)
+    have = json.load(open(path)) if os.path.exists(path) else {"sittings": []}
+    if sitting not in have["sittings"]:
+        have["sittings"].append(sitting)
+    with open(path, "w") as fh:
+        json.dump(have, fh)
+    publish(path, "live/%s/index.json" % day, "application/json")
 
 
 def watch(args):
-    from src import debatepack as dp, livedebate, alignclip, publish
+    from src import debatepack as dp, alignclip
     cfg = settings("uk")
     now = datetime.datetime.now(london())
     day = args.date or now.date().isoformat()
@@ -300,36 +286,32 @@ def watch(args):
     yt, ff = tools()
     if not (yt and ff):
         raise SystemExit("needs yt-dlp and ffmpeg (tools/macmini_setup.sh step 3)")
+    until = cfg.get("until") or "23:00"
     guid = args.event or find_event(day, house, venue)
-    while not guid and args.wait and datetime.datetime.now(london()).strftime("%H:%M") < (cfg.get("until") or "23:00"):
-        # The job starts before the House sits: look again every five minutes.
-        time.sleep(300)
+    while not guid and args.wait and datetime.datetime.now(london()).strftime("%H:%M") < until:
+        time.sleep(300)                                     # the job starts before the House sits
         guid = find_event(day, house, venue)
     if not guid:
         print("no %s sitting live on parliamentlive.tv yet for %s" % (venue, day))
         return 0
-    manifest, event_start = dp.manifest_for(dp.event_guid(guid) or guid, yt)
     guid = dp.event_guid(guid) or guid
-    folder = os.path.join(LIVE, "%s-%s" % (day, guid[:8]))
+    manifest, event_start = dp.manifest_for(guid, yt)
+    sitting = guid[:8]
+    folder = os.path.join(LIVE, "%s-%s" % (day, sitting))
     os.makedirs(os.path.join(folder, "chunks"), exist_ok=True)
     state_path = os.path.join(folder, "state.json")
     state = lw.load_state(state_path)
-    state.update({"event": guid, "house": house, "venue": venue, "date": day, "manifest": manifest,
-                  "term": target.get("term") or "", "area": target.get("area"),
-                  "debate": target.get("note") or target.get("term") or ""})
+    meta = {"sitting": sitting, "event": guid, "house": house, "venue": venue, "area": target.get("area"),
+            "title": target.get("note") or target.get("term") or ""}
+    state.update(meta, date=day, manifest=manifest)
     lw.save_state(state_path, state)
+    publish_index(day, sitting)
     conn = store()
     people = members(conn, house)
-    local = threading.local()
-
-    def conn_ro():
-        if not hasattr(local, "conn"):
-            local.conn = store()
-        return local.conn
     pats = patterns_for([target.get("area")] if target.get("area") else [])
-    secrets = publish.load_secrets()
     model = cfg.get("whisper_model") or "small.en"
-    hh, mm = (cfg.get("until") or "23:00").split(":")
+    credit = cfg.get("credit") or lw.UK_CREDIT
+    hh, mm = until.split(":")
     stop = now.replace(hour=int(hh), minute=int(mm), second=0, microsecond=0)
     if args.minutes:
         stop = min(stop, now + datetime.timedelta(minutes=args.minutes))
@@ -338,47 +320,67 @@ def watch(args):
     transcript = [tuple(w) for w in json.load(open(words_path))] if os.path.exists(words_path) else []
     last_end = datetime.datetime.fromtimestamp(state["listened_to"], tz=datetime.timezone.utc) \
         if state.get("listened_to") else None
-    idle_since = None
+    scores = {}
+    page = {"turns": [], "sent": 0.0, "status": "live"}
 
-    def cut_and_review(clip, member):
+    def score(member):
+        if member and member["id"] not in scores:
+            scores[member["id"]] = score_of(conn, member, target.get("area"))
+        return scores.get((member or {}).get("id")) or {}
+
+    def push_page(force=False):
+        """The page's state.json: every PUBLISH_EVERY_S, and at once for a new clip."""
+        if not force and time.time() - page["sent"] < PUBLISH_EVERY_S:
+            return
+        with LOCK:
+            for t in page["turns"]:
+                score(t.get("member"))
+            view = lw.site_state(meta, transcript, page["turns"], pats, scores, list(state["clips"].values()),
+                                 page["status"], datetime.datetime.now(datetime.timezone.utc))
+            path = os.path.join(folder, "site.json")
+            with open(path, "w", encoding="utf-8") as fh:
+                json.dump(view, fh, ensure_ascii=False)
+            page["sent"] = time.time()
+        publish(path, "live/%s/%s/state.json" % (day, sitting), "application/json")
+
+    def cut(clip, member):
         try:
             files = render(folder, clip, member, cfg, yt, ff, manifest)
         except Exception as exc:                            # noqa: BLE001
             files = None
             print("  clip %s: cut failed: %s" % (clip["id"], exc))
-        with LOCK:
-            clip["files"] = files
-            if not files:
+        if not files:
+            with LOCK:
                 clip["status"] = "not cut"
                 lw.save_state(state_path, state)
-                return
-        last = livedebate.last_vote_on_area(conn_ro(), member["id"], target["area"]) \
-            if (member and target.get("area") and conn_ro() is not None) else None
+            return
         link = dp.offset_link(guid, datetime.datetime.fromtimestamp(clip["start"], tz=datetime.timezone.utc),
                               event_start)
-        clip["link"] = link
-        send_review(secrets, cfg, folder, clip, member, lw.record_line(last), house, state["debate"], link)
+        site = {}
+        base = "live/%s/%s/%s" % (day, sitting, clip["id"])
+        for kind, suffix, ctype in (("landscape_web", "-landscape.mp4", "video/mp4"),
+                                    ("vertical_web", "-vertical.mp4", "video/mp4"),
+                                    ("srt", ".srt", "text/plain")):
+            if publish(files[kind], base + suffix, ctype):
+                site[kind.replace("_web", "")] = base + suffix
         with LOCK:
-            clip["status"] = "in review"
-            clip["in_review_at"] = datetime.datetime.now(datetime.timezone.utc).isoformat()
+            clip.update(files=files, link=link, seconds=files["seconds"],
+                        x_text=lw.x_text(lw.who_of(member), clip["passage"], link,
+                                         credit=(cfg.get("x") or {}).get("credit") or "Footage: UK Parliament"),
+                        post_text=lw.post_text(member, house, meta["title"], clip["passage"], link, credit=credit),
+                        site=site or None, status="on the site" if site else "cut",
+                        ready_at=datetime.datetime.now(datetime.timezone.utc).isoformat())
             lw.save_state(state_path, state)
-
-    def poll():
-        while not stop_polling.wait(APPROVAL_POLL_S):
-            try:
-                approvals_in(folder, cfg, secrets, state)
-            except Exception as exc:                        # noqa: BLE001
-                print("  approvals: %s" % exc)
+        print("  clip %s: %s (%.0fs)" % (clip["id"], clip["status"], files["seconds"]))
+        push_page(force=True)
 
     cutter = ThreadPoolExecutor(max_workers=1)
-    stop_polling = threading.Event()
-    poller = threading.Thread(target=poll, daemon=True)
-    poller.start()
+    idle_since = None
     print("listening to %s (%s), %d members known, until %s" % (venue, guid, len(people), stop.strftime("%H:%M")))
     while datetime.datetime.now(london()) < stop:
         span = lw.next_chunk(last_end, datetime.datetime.now(datetime.timezone.utc))
         if not span:
-            time.sleep(10)
+            time.sleep(5)
             continue
         a, b = span
         chunk = os.path.join(folder, "chunks", a.strftime("%H%M%S") + ".mp4")
@@ -393,16 +395,17 @@ def watch(args):
                 print("stream silent for %d minutes: the sitting has ended" % (idle_limit // 60))
                 break
             print("  %s: %s" % (a.strftime("%H:%M:%S"), exc))
-            time.sleep(30)
+            time.sleep(20)
             continue
-        transcript = lw.append_words(transcript, lw.absolute_words(rel, a))
-        last_end = b
-        state["listened_to"] = b.timestamp()
-        with open(words_path, "w") as fh:
-            json.dump(transcript, fh)
-        calls = lw.chair_calls(transcript, people)
+        with LOCK:
+            transcript = lw.append_words(transcript, lw.absolute_words(rel, a))
+            last_end = b
+            state["listened_to"] = b.timestamp()
+            with open(words_path, "w") as fh:
+                json.dump(transcript, fh)
+            page["turns"] = lw.turns(transcript, lw.chair_calls(transcript, people))
         tail = transcript[-1][2] if transcript else 0
-        for turn in lw.turns(transcript, calls):
+        for turn in page["turns"]:
             cand = lw.candidate(transcript, turn, pats, tail)
             if not cand or not cand["ready"]:
                 continue
@@ -416,99 +419,14 @@ def watch(args):
                 state["clips"][cid] = clip
                 lw.save_state(state_path, state)
             print("  clip %s: %s, %.0fs" % (cid, (member or {}).get("name") or "unnamed", cand["end"] - cand["start"]))
-            # Cut in the background, so listening never stops for a cut.
-            cutter.submit(cut_and_review, clip, member)
+            cutter.submit(cut, clip, member)            # beside the listener, never in its way
         with LOCK:
             lw.save_state(state_path, state)
+        push_page()
     cutter.shutdown(wait=True)
-    stop_polling.set()
-    poller.join(timeout=60)
-    approvals_in(folder, cfg, secrets, state)
-    print("done: %d clip(s) in review" % sum(1 for c in state["clips"].values() if c.get("status") == "in review"))
-    return 0
-
-
-# -- approvals ---------------------------------------------------------------------------
-
-def approvals_in(folder, cfg, secrets, state=None):
-    """Read the ticks and crosses. With `state` (the watcher's own), changes go
-    into it under LOCK; without, the folder's state file is read and saved."""
-    state_path = os.path.join(folder, "state.json")
-    if state is None:
-        state = lw.load_state(state_path)
-    with LOCK:
-        pending = [c for c in state.get("clips", {}).values() if c.get("status") == "in review" and c.get("slack")]
-    for clip in pending:
-        with LOCK:
-            changed = _approve_one(clip, state, cfg, secrets)
-            if changed:
-                lw.save_state(state_path, state)
-
-
-def _approve_one(clip, state, cfg, secrets):
-    changed = False
-    approvers = cfg.get("approvers") or []
-    if True:
-        sl = clip["slack"]
-        try:
-            got = _slack(secrets, "reactions.get", get={"channel": sl["channel"], "timestamp": sl["ts"], "full": "true"})
-        except Exception as exc:                            # noqa: BLE001
-            print("  reactions.get: %s" % exc)
-            return False
-        verdict = lw.decision(((got.get("message") or {}).get("reactions")), approvers)
-        if not clip.get("member"):
-            try:
-                rep = _slack(secrets, "conversations.replies", get={"channel": sl["channel"], "ts": sl["ts"]})
-                name = lw.named_in_replies(rep.get("messages"), approvers)
-            except Exception:                               # noqa: BLE001
-                name = None
-            if name and name != clip.get("named"):
-                clip["named"] = name
-                if x_on(cfg):
-                    clip["post"] = xpost.tweet_text(name, clip["passage"], clip.get("link") or "",
-                                                    credit=(cfg.get("x") or {}).get("credit") or "Footage: UK Parliament")
-                else:
-                    clip["post"] = lw.post_text({"name": name}, state.get("house"), state.get("debate"), clip["passage"],
-                                                clip.get("link") or "", credit=cfg.get("credit") or lw.UK_CREDIT)
-                changed = True
-        if verdict == "approved":
-            problems = lw.post_problems(clip.get("post") or "", clip.get("link") or "")
-            if problems:
-                if clip.get("refused") != problems:
-                    clip["refused"] = problems
-                    _slack(secrets, "chat.postMessage", {"channel": sl["channel"], "thread_ts": sl["ts"],
-                                                         "text": "Not posted: " + "; ".join(problems)})
-                    return True
-                return False
-            clip["status"] = "ready to post"
-            clip["approved_at"] = datetime.datetime.now(datetime.timezone.utc).isoformat()
-            say = "*Approved: ready to post.* Files are in this thread. Post text:\n```%s```" % clip["post"]
-            if x_on(cfg):
-                video = (clip.get("files") or {}).get((cfg.get("x") or {}).get("video") or "landscape")
-                try:
-                    url = xpost.post(clip["post"], video, secrets)
-                    clip["status"] = "posted"
-                    clip["x_url"] = url
-                    clip["posted_at"] = datetime.datetime.now(datetime.timezone.utc).isoformat()
-                    say = "*Posted to X:* %s" % url
-                except Exception as exc:                    # noqa: BLE001
-                    say = "*Approved, but X refused it:* %s\nPost it by hand from the files above:\n```%s```" % (
-                        exc, clip["post"])
-            print("  clip %s: %s" % (clip["id"], clip["status"]))
-            _slack(secrets, "chat.postMessage", {"channel": sl["channel"], "thread_ts": sl["ts"], "reply_broadcast": True,
-                                                 "text": say})
-            changed = True
-        elif verdict == "dropped":
-            clip["status"] = "dropped"
-            changed = True
-    return changed
-
-
-def approvals(_args):
-    from src import publish
-    cfg, secrets = settings("uk"), publish.load_secrets()
-    for st in sorted(glob.glob(os.path.join(LIVE, "*", "state.json"))):
-        approvals_in(os.path.dirname(st), cfg, secrets)
+    page["status"] = "ended"
+    push_page(force=True)
+    print("done: %d clip(s) on the site" % sum(1 for c in state["clips"].values() if c.get("site")))
     return 0
 
 
@@ -522,6 +440,10 @@ def purge(args):
                 os.remove(f)
                 gone += 1
     print("purged %d fetched file(s) older than %d days" % (gone, days))
+    helper = os.environ.get("LIVE_PUBLISH")
+    if helper:
+        subprocess.run(["node", helper, "purge", str(int(settings("uk").get("site_days") or 7))],
+                       timeout=600, stdin=subprocess.DEVNULL)
     return 0
 
 
@@ -538,11 +460,10 @@ def main(argv=None):
     w.add_argument("--note")
     w.add_argument("--minutes", type=int, help="stop after this many minutes (a trial run)")
     w.add_argument("--wait", action="store_true", help="keep looking for the sitting until it starts")
-    sub.add_parser("approvals")
     p = sub.add_parser("purge")
     p.add_argument("--days", type=int)
     args = ap.parse_args(argv)
-    return {"watch": watch, "approvals": approvals, "purge": purge}[args.cmd](args)
+    return {"watch": watch, "purge": purge}[args.cmd](args)
 
 
 if __name__ == "__main__":

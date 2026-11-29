@@ -25,9 +25,12 @@ instead:
      ended SETTLE_S ago), its window is fetched again at 1080p with a margin,
      transcribed, and cut on its first and last words (socialcut.cut_bounds),
      exactly as the evening tools cut.
-  5. REVIEW. The clip, the member's last vote on the area and a draft post go
-     to Slack. A tick from an approver marks it ready to post; a cross drops
-     it. Nothing is posted without a person's tick.
+  5. ON THE SITE. The clip (16:9 and 9:16, the .srt) and the text for X and
+     for other platforms go to the staff site's Key debate today page with
+     every speaker so far, their score on the issue and their last vote
+     (Chris, 29 November 2026: not Slack, no API keys). Nothing is posted by
+     the monitor: the person who downloads a clip and posts it is the
+     approval.
 
 THE TERMS (Chris, 28 November 2026, "Post within the terms now"; memory
 uk-footage-licence). Parliament's terms allow the footage only "to make a fair
@@ -56,7 +59,7 @@ import re
 
 # Chris, 29 November 2026: "We need to tweet almost immediately after it
 # happens." Shorter chunks and a shorter settle: from the member's last word to
-# the clip in Slack is about SETTLE_S + CHUNK_S + LAG_S + the cut (~30 s),
+# the clip on the site is about SETTLE_S + CHUNK_S + LAG_S + the cut (~30 s),
 # about a minute and a half, and a closed turn (the next call heard) does not
 # wait for the settle at all.
 SETTLE_S = 10.0          # a passage this far behind the transcript's end is over
@@ -246,6 +249,36 @@ def post_text(member, house, debate, passage, link, credit=UK_CREDIT, limit=230)
     return "\n".join(lines).replace("—", ",").replace("–", "-")
 
 
+X_LIMIT = 280
+URL_WEIGHT = 23          # X counts every link as 23 characters
+
+
+def weighted_length(text):
+    n = 0
+    for part in re.split(r"(https?://\S+)", text or ""):
+        n += URL_WEIGHT if part.startswith(("http://", "https://")) else len(part)
+    return n
+
+
+def x_text(who, passage, link, credit="Footage: UK Parliament"):
+    """The text for X, fitted to 280: who, the words as spoken (shortened on a
+    word), the link to the moment in the recording, the credit."""
+    head = "%s in Parliament today:" % who if who else "In Parliament today:"
+    tail = "\n\n%s\n%s" % (link, credit)
+    quote = " ".join((passage or "").split())
+    room = X_LIMIT - weighted_length(head + "\n\n\u201c\u201d" + tail)
+    if len(quote) > room:
+        quote = quote[:max(0, room - 3)].rsplit(" ", 1)[0].rstrip(",;:") + "..."
+    return "%s\n\n\u201c%s\u201d%s" % (head, quote, tail)
+
+
+def who_of(member):
+    if not member:
+        return ""
+    bits = [x for x in (member.get("party"), member.get("seat")) if x]
+    return "%s (%s)" % (member["name"], ", ".join(bits)) if bits else member.get("name") or ""
+
+
 def post_problems(text, link):
     """[] when the draft is fit to go to review, else what is wrong with it."""
     out = []
@@ -261,56 +294,73 @@ def post_problems(text, link):
 
 
 def record_line(last_vote):
-    """One line on the member's last scored vote on the area, for the reviewer."""
+    """One line on the member's last scored vote on the area."""
     if not last_vote:
         return "No scored vote on this issue in the monitor."
     date, ref, stance = last_vote
     side = "with us" if (stance or 0) > 0 else "against us" if (stance or 0) < 0 else "neither way"
-    return "Last vote on this issue: %s (%s, %s)." % (side, date, ref)
+    return "Last vote on this issue: %s (%s)." % (side, date)
 
 
-def review_text(clip, member, record, post, problems, edits):
-    who = (member or {}).get("name") or "UNNAMED (the Chair's call was not heard)"
-    lines = ["*Live clip ready for review:* %s, %.0fs" % (who, clip["end"] - clip["start"]),
-             record, "",
-             "React :white_check_mark: to approve it for posting, or :x: to drop it.",
-             ("Edits: trim only (one continuous span, whole picture, captions as .srt)."
-              if edits == "trim-only" else "Edits: house style (crop, captions, name plate)."), "",
-             "*Draft post*", "```", post, "```"]
-    if not member:
-        lines += ["", "Reply in this thread `name: <member>` before approving, or the post goes out without a name."]
-    if problems:
-        lines += ["", "*Fix before approving:* " + "; ".join(problems)]
-    return "\n".join(lines)
+# -- the live page (Chris, 29 November 2026) -----------------------------------
+#
+# "I'm not sure I want this to live in Slack nor do I want to setup API keys. I
+# want a place where I can automatically grab or download the video and share
+# from there ... in the debate packs section and have it somehow transcribe and
+# score live as the debate is happening." So the state below goes to the staff
+# site's Key debate today page (src/debate_packs.py, partner_site/api/live.js):
+# who has spoken so far by the live transcript, each with the monitor's score
+# on the issue and their last vote, what they said, and every clip ready to
+# download with its post text. The person who downloads and posts a clip is
+# the approval.
+
+SAID_WORDS = 60
 
 
-def decision(reactions, approvers):
-    """'approved', 'dropped' or None from a Slack reactions.get message. A cross
-    from any approver beats a tick: one person's doubt is enough to stop it."""
-    by = {}
-    for r in reactions or []:
-        by[r.get("name")] = set(r.get("users") or [])
-    allowed = set(approvers or [])
-    if by.get("x", set()) & allowed:
-        return "dropped"
-    for tick in ("white_check_mark", "heavy_check_mark", "ballot_box_with_check"):
-        if by.get(tick, set()) & allowed:
-            return "approved"
-    return None
+def iso(epoch):
+    return datetime.datetime.fromtimestamp(epoch, tz=datetime.timezone.utc).isoformat().replace("+00:00", "Z")
 
 
-_NAME_REPLY = re.compile(r"^\s*name\s*:\s*(.+?)\s*$", re.I | re.M)
+def mentions(text, patterns):
+    return sum(len(p.findall(text or "")) for p in patterns)
 
 
-def named_in_replies(messages, approvers):
-    """The member name an approver gave with `name: X` in the thread, latest wins."""
-    got = None
-    for m in messages or []:
-        if m.get("user") in set(approvers or []):
-            hit = _NAME_REPLY.search(m.get("text") or "")
-            if hit:
-                got = hit.group(1)
-    return got
+def site_state(meta, words, turn_list, patterns, scores, clips, status, now):
+    """The page's view of one sitting. `scores` maps a member id to
+    {placement, record}; `clips` are the cut clips (with their site paths)."""
+    speakers = []
+    for t in turn_list:
+        m = t.get("member")
+        body = words[t["start_i"]:t["end_i"]]
+        if not body or (m is None and len(body) < 25):
+            continue                           # the Chair's own words between calls
+        text = text_of(body, 0, len(body))
+        sc = scores.get((m or {}).get("id")) or {}
+        speakers.append({
+            "name": (m or {}).get("name") or "Not yet named",
+            "party": (m or {}).get("party") or "", "seat": (m or {}).get("seat") or "",
+            "at": iso(body[0][1]), "speaking": not t.get("closed"),
+            "placement": sc.get("placement") or "", "record": sc.get("record") or "",
+            "mentions": mentions(text, patterns),
+            "said": " ".join(text.split()[-SAID_WORDS:]),
+        })
+    out_clips = []
+    for c in sorted(clips, key=lambda c: -c["start"]):
+        if not c.get("site"):
+            continue
+        out_clips.append({"id": c["id"], "name": (c.get("member") or {}).get("name") or "Not yet named",
+                          "party": (c.get("member") or {}).get("party") or "",
+                          "at": iso(c["start"]), "seconds": c.get("seconds"),
+                          "passage": c["passage"], "link": c.get("link") or "",
+                          "x_text": c.get("x_text") or "", "post_text": c.get("post_text") or "",
+                          "files": c["site"]})
+    return {"sitting": meta["sitting"], "title": meta.get("title") or "", "house": meta.get("house") or "",
+            "venue": meta.get("venue") or "", "event": meta.get("event") or "", "area": meta.get("area"),
+            "status": status, "updated": now.isoformat().replace("+00:00", "Z"),
+            "heard_to": iso(words[-1][2]) if words else None,
+            "speakers": speakers[::-1], "clips": out_clips,
+            "terms": "Footage: UK Parliament. A fair and accurate report only: no fundraising, "
+                     "no edits beyond trimming, link to the source."}
 
 
 # -- state ---------------------------------------------------------------------------

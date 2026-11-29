@@ -2101,6 +2101,96 @@ TODAY_PAGE_CSS = """
 """
 
 
+# Live clips (Chris, 29 November 2026: "a place where I can automatically grab
+# or download the video and share from there ... in the debate packs section
+# ... transcribe and score live as the debate is happening"). The Mac Mini
+# listens to the stream (tools/live_clip.py) and puts each sitting's state and
+# clips in the site's Blob store; /api/live reads them. Every 20 seconds this
+# shows who has spoken by the live transcript, with the monitor's score on the
+# issue and their last vote, and every clip ready to download with its text.
+LIVE_PAGE_JS = r"""
+(function(){
+  var root = document.getElementById('lv'); if (!root) return;
+  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  var t; try { t = new Date().toLocaleDateString('en-CA', {timeZone: 'Europe/London'}); } catch (e) { t = new Date().toISOString().slice(0, 10); }
+  var q = new URLSearchParams(location.search); if (/^\d{4}-\d{2}-\d{2}$/.test(q.get('date') || '')) t = q.get('date');
+  function hm(iso){ try { return new Date(iso).toLocaleTimeString('en-GB', {hour: '2-digit', minute: '2-digit', timeZone: 'Europe/London'}); } catch (e) { return ''; } }
+  function badge(p){ if (!p) return ''; var c = p.charAt(0) === '+' ? 'lv-w' : p.charAt(0) === '-' ? 'lv-a' : 'lv-n';
+    return '<span class="lv-b ' + c + '" title="The monitor\'s 5CA score on this issue">' + esc(p) + '</span>'; }
+  function file(f, dl){ return '/api/live?file=' + encodeURIComponent(f) + (dl ? '&dl=1' : ''); }
+  var open = {};
+  function clip(c){
+    var f = c.files || {};
+    return '<div class="lv-clip"><video controls preload="metadata" playsinline src="' + (f.landscape ? file(f.landscape) : '') + '"></video>' +
+      '<div class="lv-cb"><b>' + esc(c.name) + '</b><small>' + esc([c.party, hm(c.at), c.seconds ? Math.round(c.seconds) + 's' : ''].filter(Boolean).join(' · ')) + '</small>' +
+      '<p>&ldquo;' + esc(c.passage) + '&rdquo;</p><div class="lv-bt">' +
+      (f.landscape ? '<a class="b1" href="' + file(f.landscape, 1) + '">Download 16:9</a>' : '') +
+      (f.vertical ? '<a class="b2" href="' + file(f.vertical, 1) + '">Download 9:16</a>' : '') +
+      (f.srt ? '<a class="b2" href="' + file(f.srt, 1) + '">Captions</a>' : '') +
+      '<button class="b2" data-copy="' + esc(c.x_text) + '">Copy text for X</button>' +
+      '<button class="b2" data-copy="' + esc(c.post_text) + '">Copy text for other posts</button>' +
+      (c.link ? '<a class="b3" href="' + esc(c.link) + '" target="_blank" rel="noopener">The moment &#8599;</a>' : '') + '</div></div></div>';
+  }
+  function speaker(s){
+    return '<div class="lv-sp' + (s.speaking ? ' lv-now' : '') + '"><div class="lv-sh"><span><b>' + esc(s.name) + '</b><small>' +
+      esc([s.party, hm(s.at)].filter(Boolean).join(' · ')) + (s.speaking ? ' · <em>speaking now</em>' : '') + '</small></span>' + badge(s.placement) + '</div>' +
+      (s.record || s.mentions ? '<div class="pk-note">' + esc(s.record || '') + (s.mentions ? ' On our issue: ' + s.mentions + ' mention' + (s.mentions === 1 ? '' : 's') + '.' : '') + '</div>' : '') +
+      (s.said ? '<div class="lv-said">&hellip;' + esc(s.said) + '</div>' : '') + '</div>';
+  }
+  function draw(d){
+    var ss = (d && d.sittings) || [];
+    if (!ss.length) { root.innerHTML = '<div class="pk-panel"><h3>Live clips</h3><p class="pk-note">Nothing being followed live today. On a flagged debate day the monitor listens to the stream and clips appear here a minute or two after each speech on our issues.</p></div>'; return; }
+    root.innerHTML = ss.map(function(st){
+      return '<section class="lv-ev"><header><div class="dd-live' + (st.status === 'ended' ? ' lv-ended' : '') + '">' + esc(st.venue) + ' &middot; ' + (st.status === 'ended' ? 'ended' : 'live') +
+        (st.heard_to ? ' &middot; heard to ' + hm(st.heard_to) : '') + '</div><h2>' + esc(st.title || 'Today\'s debate') + '</h2></header>' +
+        '<div class="lv-grid"><div><h3>Clips ready (' + st.clips.length + ')</h3>' + (st.clips.length ? st.clips.map(clip).join('') : '<p class="pk-note">The first clip appears a minute or two after a speech on our issue ends.</p>') +
+        '<p class="pk-note">' + esc(st.terms) + '</p></div>' +
+        '<div class="pk-panel lv-list"><h3>Who has spoken (live transcript)</h3>' + (st.speakers.length ? st.speakers.map(speaker).join('') : '<p class="pk-note">Listening&hellip;</p>') +
+        '<p class="pk-note">Names come from the Chair\'s calls; scores are the monitor\'s current 5CA placements on this issue.</p></div></div></section>';
+    }).join('');
+  }
+  root.addEventListener('click', function(ev){
+    var b = ev.target.closest('[data-copy]'); if (!b) return;
+    var txt = b.getAttribute('data-copy'), was = b.textContent;
+    (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(function(){ b.textContent = 'Copied'; }, function(){ window.prompt('Copy the text:', txt); })
+      .then(function(){ setTimeout(function(){ b.textContent = was; }, 1500); });
+  });
+  var last = '';
+  function load(){
+    if ([].some.call(document.querySelectorAll('#lv video'), function(v){ return !v.paused; })) return; // never redraw under a playing clip
+    fetch('/api/live?date=' + t, {credentials: 'same-origin'}).then(function(r){ return r.ok ? r.json() : null; })
+      .then(function(d){ var k = JSON.stringify(d); if (d && k !== last) { last = k; draw(d); } })
+      .catch(function(){});
+  }
+  load(); setInterval(load, 20000);
+})();
+"""
+
+LIVE_PAGE_CSS = """
+.lv-ev { margin:0 0 1.8rem; }
+.lv-ev h2 { font:900 1.5rem/1.15 Roboto, sans-serif; margin:.2rem 0 .3rem; color:#20242a; }
+.lv-ev h3, #lv .pk-panel h3 { font:700 1rem Roboto, sans-serif; margin:.2rem 0 .6rem; }
+.lv-ended { color:#5F6670; } .lv-ended::before { background:#8A9097; }
+.lv-grid { display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr); gap:1rem; margin-top:.8rem; align-items:start; }
+.lv-clip { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.1fr); gap:.8rem; border:1px solid #E4E6E9; border-radius:8px; padding:.7rem; margin-bottom:.8rem; background:#fff; }
+.lv-clip video { width:100%; border-radius:6px; background:#000; aspect-ratio:16/9; }
+.lv-cb b { display:block; font-size:.95rem; } .lv-cb small { color:#8A9097; font-size:.76rem; }
+.lv-cb p { font-size:.86rem; margin:.4rem 0; max-height:7.5em; overflow:auto; }
+.lv-bt { display:flex; flex-wrap:wrap; gap:.35rem; }
+.lv-bt a, .lv-bt button { font:700 .76rem Roboto, sans-serif; border-radius:999px; padding:.42rem .75rem; text-decoration:none; cursor:pointer; border:1.5px solid #4285f4; background:#fff; color:#4285f4; }
+.lv-bt .b1 { background:#4285f4; color:#fff; } .lv-bt .b3 { border-color:transparent; }
+.lv-list { max-height:44rem; overflow-y:auto; }
+.lv-sp { border-top:1px solid #EEF1F6; padding:.5rem 0; font-size:.86rem; }
+.lv-now { background:#FFF8E1; margin:0 -.6rem; padding:.5rem .6rem; }
+.lv-sh { display:flex; justify-content:space-between; gap:.6rem; align-items:center; }
+.lv-sh small { display:block; color:#8A9097; font-size:.74rem; } .lv-sh em { color:#B80000; font-style:normal; font-weight:700; }
+.lv-b { font:700 .78rem Roboto Mono, monospace; padding:.2rem .5rem; border-radius:999px; }
+.lv-w { background:#DFF3E5; color:#1E6B34; } .lv-a { background:#FBE3E2; color:#9B2A26; } .lv-n { background:#EEF1F6; color:#5F6670; }
+.lv-said { color:#5F6670; font-size:.8rem; margin-top:.25rem; }
+@media (max-width: 900px) { .lv-grid, .lv-clip { grid-template-columns:1fr; } }
+"""
+
+
 def today_page(site_dir, root=PACKS, today=None):
     data = today_data(site_dir, root, today)
     head = brand.header("Debate packs · debate day", "Key debate today")
@@ -2108,12 +2198,13 @@ def today_page(site_dir, root=PACKS, today=None):
             "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"
             "<title>Key debate today · Debate packs</title>"
             "<link href=\"https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&family=Roboto+Mono:wght@500&display=swap\" rel=\"stylesheet\">"
-            "<style>body{font-family:Roboto,-apple-system,'Segoe UI',sans-serif;color:#20242a;margin:0}/*__BRAND_CSS__*/" + PAGE_CSS + TODAY_PAGE_CSS + "</style></head><body>" + head +
+            "<style>body{font-family:Roboto,-apple-system,'Segoe UI',sans-serif;color:#20242a;margin:0}/*__BRAND_CSS__*/" + PAGE_CSS + TODAY_PAGE_CSS + LIVE_PAGE_CSS + "</style></head><body>" + head +
             '<div class="pk-meta"><a class="b" href="/debate-packs.html">← All packs</a></div>'
+            '<div id="lv"></div>'
             '<div id="dd"><p class="pk-note">Loading today\'s debate…</p></div>'
             '<p class="pk-note">Watch the debate as it happens and see who has spoken so far. The evening check makes the pack and scores every '
             'speaker onside. Footage is Parliament\'s; check its terms before using clips.</p>'
-            "<script>window.PK_TODAY = " + json.dumps(data, ensure_ascii=False) + ";" + TODAY_PAGE_JS + "</script></body></html>")
+            "<script>window.PK_TODAY = " + json.dumps(data, ensure_ascii=False) + ";" + TODAY_PAGE_JS + LIVE_PAGE_JS + "</script></body></html>")
 
 
 def write_today_page(site_dir, root=PACKS, today=None):

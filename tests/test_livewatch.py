@@ -131,21 +131,57 @@ class PostTests(unittest.TestCase):
         self.assertIn("word...", p)
 
 
-class ApprovalTests(unittest.TestCase):
-    def test_tick_from_an_approver(self):
-        self.assertEqual(lw.decision([{"name": "white_check_mark", "users": ["U1"]}], ["U1"]), "approved")
+class XTextTests(unittest.TestCase):
+    LINK = "https://parliamentlive.tv/Event/Index/0d4a7a2e-0000-0000-0000-000000000000?in=02:13:45"
 
-    def test_tick_from_anyone_else_does_nothing(self):
-        self.assertIsNone(lw.decision([{"name": "white_check_mark", "users": ["U9"]}], ["U1"]))
+    def test_fits_280_with_links_counted_as_23(self):
+        t = lw.x_text("Jim Shannon (DUP, Strangford)", "word " * 300, self.LINK)
+        self.assertLessEqual(lw.weighted_length(t), 280)
+        self.assertIn(self.LINK, t)
+        self.assertEqual(lw.post_problems(t, self.LINK), [])
 
-    def test_a_cross_beats_a_tick(self):
-        r = [{"name": "white_check_mark", "users": ["U1"]}, {"name": "x", "users": ["U2"]}]
-        self.assertEqual(lw.decision(r, ["U1", "U2"]), "dropped")
+    def test_short_passage_is_whole(self):
+        self.assertIn("\u201cIt is wrong.\u201d", lw.x_text("Jim Shannon", "It is wrong.", self.LINK))
 
-    def test_name_reply(self):
-        msgs = [{"user": "U1", "text": "Live clip ready"}, {"user": "U1", "text": "name: Jim Shannon"},
-                {"user": "U9", "text": "name: Somebody Else"}]
-        self.assertEqual(lw.named_in_replies(msgs, ["U1"]), "Jim Shannon")
+
+class SitePageTests(unittest.TestCase):
+    """What the Key debate today page is given (partner_site/api/live.js)."""
+
+    def setUp(self):
+        self.words = spoken("Order. I call Jim Shannon. " + CandidateTests.SPEECH + " I call Danny Kruger. I rise.",
+                            start=1764590400.0)
+        self.turns = lw.turns(self.words, lw.chair_calls(self.words, MEMBERS))
+        self.pats = [re.compile(r"assisted suicide", re.I)]
+        self.meta = {"sitting": "abcd1234", "title": "Assisted Dying", "house": "Commons", "venue": "House of Commons"}
+
+    def test_speakers_newest_first_with_scores(self):
+        st = lw.site_state(self.meta, self.words, self.turns, self.pats,
+                           {1: {"placement": "++", "record": "Last vote on this issue: with us (2025-06-20)."}},
+                           [], "live", datetime.datetime(2026, 12, 1, 12, 0, tzinfo=UTC))
+        names = [s["name"] for s in st["speakers"]]
+        self.assertEqual(names, ["Danny Kruger", "Jim Shannon"])
+        jim = st["speakers"][1]
+        self.assertEqual(jim["placement"], "++")
+        self.assertEqual(jim["mentions"], 3)
+        self.assertFalse(jim["speaking"])
+        self.assertTrue(st["speakers"][0]["speaking"])
+        self.assertIn("fundraising", st["terms"])
+
+    def test_only_clips_on_the_site_are_listed(self):
+        clips = [{"id": "c1", "start": 1764590500.0, "passage": "P", "member": MEMBERS[0], "site": None},
+                 {"id": "c2", "start": 1764590600.0, "passage": "Q", "member": MEMBERS[1],
+                  "site": {"landscape": "live/2026-12-01/abcd1234/c2-landscape.mp4"}}]
+        st = lw.site_state(self.meta, self.words, self.turns, self.pats, {}, clips, "live",
+                           datetime.datetime(2026, 12, 1, 12, 0, tzinfo=UTC))
+        self.assertEqual([c["id"] for c in st["clips"]], ["c2"])
+
+    def test_the_api_serves_every_path_the_mini_writes(self):
+        src = open(os.path.join(ROOT, "partner_site", "api", "live.js")).read()
+        rx = re.search(r"const FILE = /(.+)/;", src).group(1)
+        cid = lw.clip_id("0d4a7a2e-1111", 1764590500.0, "Assisted suicide")
+        for suffix in ("-landscape.mp4", "-vertical.mp4", ".srt"):
+            self.assertRegex("live/2026-12-01/0d4a7a2e/%s%s" % (cid, suffix), rx)
+        self.assertNotRegex("live/2026-12-01/0d4a7a2e/../../packs/x.json", rx)
 
 
 class ConfigTests(unittest.TestCase):
@@ -153,7 +189,6 @@ class ConfigTests(unittest.TestCase):
         import yaml
         cfg = yaml.safe_load(open(os.path.join(ROOT, "config", "live-clip.yaml")))
         self.assertEqual(cfg["uk"]["edits"], "trim-only")
-        self.assertTrue(cfg["uk"]["approvers"])
 
 
 if __name__ == "__main__":

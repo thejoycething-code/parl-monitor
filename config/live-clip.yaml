@@ -11,18 +11,8 @@
 uk:
   edits: trim-only
   credit: "Footage: UK Parliament (parliamentlive.tv)"
-  # Who may approve or drop a clip with a reaction (Slack user ids).
-  approvers: [U05LJP0BT61]
-  # Slack channel for the review messages. Empty: secrets.yaml's
-  # live_clip_channel_id, then slack_channel_id.
-  channel: ""
-  # Posting to X straight from the Slack tick (Chris, 29 November 2026: "We need
-  # to tweet almost immediately after it happens"). Needs the posting account's
-  # four keys in config/secrets.yaml (x_api_key, x_api_secret, x_access_token,
-  # x_access_secret). Without them the tick says so and leaves it to post by hand.
+  # The text for X that each clip carries on the site (to copy, not posted).
   x:
-    enabled: true
-    video: landscape       # the 16:9 original picture; X plays it in the timeline
     credit: "Footage: UK Parliament"
   whisper_model: small.en
   # Sitting hours to listen in, London time; the watcher stops at `until`.
@@ -31,3 +21,5 @@ uk:
   idle_minutes: 12
   # Fetched footage is deleted after this many days (finished clips are kept).
   keep_days: 30
+  # Clips on the staff site (its Blob store) are deleted after this many days.
+  site_days: 7
