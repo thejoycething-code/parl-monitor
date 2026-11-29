@@ -41,22 +41,34 @@ member finishes speaking, ready to download and post.
      on a second try), transcribed, and cut on its first and last spoken words.
      Cutting runs alongside the listener, so listening never stops for a cut.
 5. **On the site.** Each clip goes into the site's own private Blob store
-   (`tools/live_publish.mjs`, beside the onside choices) in four parts:
-   * a 720p 16:9 copy;
-   * a 720p 9:16 copy;
-   * an .srt;
+   (`tools/live_publish.mjs`, beside the onside choices) as:
+   * **Raw 1080p**: the cut exactly as broadcast, to edit or archive;
+   * **16:9** 1080p, for X, YouTube, LinkedIn and Facebook;
+   * **9:16** 1080x1920, for Reels, TikTok, Shorts and Stories;
+   * **1:1** 1080x1080, for the Instagram and Facebook feed;
+   * **4:5** 1080x1350, for the Instagram feed;
+   * an **.srt** of captions;
    * the text for X (fitted to 280 characters) and for other posts.
+
+   The social shapes letterbox the whole picture on black (never cropped), so
+   they stay inside the trim-only terms. `livewatch.FORMATS` lists them.
 
    The page state is refreshed every 30 seconds, and at once when a new clip is
    ready. `partner_site/api/live.js` serves both behind the site's password.
+   Clip files are too big for a function to answer with, so it sends the
+   browser straight to the Blob store on a signed link good for one hour and
+   for that one file.
+
    The page checks every 20 seconds and never redraws under a playing clip.
-   Each clip offers these buttons:
-   * Download 16:9
-   * Download 9:16
-   * Captions
-   * Copy text for X
-   * Copy text for other posts
-   * The moment (in Parliament's recording)
+   It shows:
+   * **The live picture.** It plays the Parliament stream in the page (the
+     browser's own HLS, or hls.js). If that fails, or nothing plays within 12
+     seconds, it falls back to Parliament TV's own player. Redraws never
+     restart it.
+   * **Clips ready**, each with a player and buttons: one download per format
+     (named by platform), Captions, Copy text for X, Copy text for other posts,
+     and The moment (in Parliament's recording).
+   * **Who has spoken**, with each speaker's scores and last words.
 
 Nothing is posted by the monitor. The person who downloads a clip and posts it
 is the approval.
@@ -99,7 +111,8 @@ On the Mini, `jobs/live-clip.sh` runs on weekdays at 09:15 London, in its own la
   has been silent for 12 minutes.
 
 What it keeps:
-* Clips on the site are deleted after 7 days (`site_days`).
+* Clips on the site are deleted after 3 days (`site_days`; about 70 MB a clip
+  in all its formats).
 * Fetched footage on the Mini is deleted after 30 days (`keep_days`).
 * Finished 1080p clips are kept in `data/live/<date>-<sitting>/final/`.
 

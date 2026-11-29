@@ -21,5 +21,7 @@ uk:
   idle_minutes: 12
   # Fetched footage is deleted after this many days (finished clips are kept).
   keep_days: 30
-  # Clips on the staff site (its Blob store) are deleted after this many days.
-  site_days: 7
+  # Clips on the staff site (its Blob store) are deleted after this many days:
+  # five shapes of a 45-second clip are about 70 MB. The Mini keeps its copies
+  # for keep_days.
+  site_days: 3

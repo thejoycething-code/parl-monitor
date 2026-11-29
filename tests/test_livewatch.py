@@ -179,9 +179,34 @@ class SitePageTests(unittest.TestCase):
         src = open(os.path.join(ROOT, "partner_site", "api", "live.js")).read()
         rx = re.search(r"const FILE = /(.+)/;", src).group(1)
         cid = lw.clip_id("0d4a7a2e-1111", 1764590500.0, "Assisted suicide")
-        for suffix in ("-landscape.mp4", "-vertical.mp4", ".srt"):
-            self.assertRegex("live/2026-12-01/0d4a7a2e/%s%s" % (cid, suffix), rx)
+        for key in lw.FORMAT_KEYS + ("srt",):
+            self.assertRegex(lw.site_path("2026-12-01", "0d4a7a2e", cid, key), rx)
         self.assertNotRegex("live/2026-12-01/0d4a7a2e/../../packs/x.json", rx)
+
+    def test_page_gets_the_stream_and_the_formats(self):
+        meta = dict(self.meta, stream="https://example.test/live.m3u8")
+        st = lw.site_state(meta, self.words, self.turns, self.pats, {}, [], "live",
+                           datetime.datetime(2026, 12, 1, 12, 0, tzinfo=UTC))
+        self.assertEqual(st["stream"], "https://example.test/live.m3u8")
+        self.assertEqual([f["key"] for f in st["formats"]], list(lw.FORMAT_KEYS))
+        self.assertTrue(all(f["label"] and f["for"] for f in st["formats"]))
+
+
+class FormatTests(unittest.TestCase):
+    def test_raw_and_every_social_shape(self):
+        sizes = {f[0]: (f[3], f[4]) for f in lw.FORMATS}
+        self.assertEqual(sizes, {"raw": (1920, 1080), "landscape": (1920, 1080), "vertical": (1080, 1920),
+                                 "square": (1080, 1080), "portrait": (1080, 1350)})
+
+    def test_letterbox_keeps_the_whole_picture(self):
+        vf = lw.letterbox(1080, 1920)
+        self.assertIn("scale=1080:1920:force_original_aspect_ratio=decrease", vf)
+        self.assertIn("pad=1080:1920", vf)
+        self.assertNotIn("crop", vf)
+
+    def test_site_paths(self):
+        self.assertEqual(lw.site_path("2026-12-01", "s1", "c1", "square"), "live/2026-12-01/s1/c1-square.mp4")
+        self.assertEqual(lw.site_path("2026-12-01", "s1", "c1", "srt"), "live/2026-12-01/s1/c1.srt")
 
 
 class ConfigTests(unittest.TestCase):

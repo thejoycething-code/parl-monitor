@@ -195,9 +195,7 @@ def render(folder, clip, member, cfg, yt, ff, manifest, log=print):
         out = "%s-%s.mp4" % (stem, kind)
         vf = cclips.vertical_filter(entry, "centre") if kind == "vertical" else "format=yuv420p"
         if trim:
-            # One continuous span, the whole picture, nothing added (cl. 2.1).
-            run([ff, "-y", "-loglevel", "error", "-i", part, "-vf", vf, "-c:v", "libx264", "-crf", "20",
-                 "-preset", "veryfast", "-c:a", "copy", "-movflags", "+faststart", out])
+            pass            # rendered with the other shapes below: one span, the whole picture (cl. 2.1)
         else:
             src_v = part
             if kind == "vertical":
@@ -222,14 +220,21 @@ def render(folder, clip, member, cfg, yt, ff, manifest, log=print):
         outs[kind] = out
     outs["srt"] = outs["vertical"][:-4] + ".srt"
     outs["seconds"] = round(dur, 1)
-    # The site's copies at 720p: a fifth of the bytes, enough for X and
-    # Instagram, and they keep the site's Blob store small (WEB_HEIGHT).
-    for kind, size in (("landscape", "1280:720"), ("vertical", "720:1280")):
-        web = outs[kind][:-4] + "-web.mp4"
-        run([ff, "-y", "-loglevel", "error", "-i", outs[kind], "-vf", "scale=%s:flags=lanczos,format=yuv420p" % size,
-             "-c:v", "libx264", "-crf", "24", "-preset", "veryfast", "-c:a", "aac", "-b:a", "128k",
-             "-movflags", "+faststart", web])
-        outs[kind + "_web"] = web
+    # Every social shape (livewatch.FORMATS), from the same cut. The raw file is
+    # the cut itself at full quality; the rest are letterboxed onto their frame
+    # in trim-only mode (one span, the whole picture, nothing added).
+    # (In house-style mode, 16:9 and 9:16 keep their captioned renders above.)
+    for key, _label, _for, w, h, crf in lw.FORMATS:
+        out = "%s-%s.mp4" % (stem, key)
+        if key == "raw":
+            shutil.copyfile(part, out)
+        elif key in ("landscape", "vertical") and not trim:
+            continue
+        else:
+            run([ff, "-y", "-loglevel", "error", "-i", part, "-vf", lw.letterbox(w, h),
+                 "-c:v", "libx264", "-crf", str(crf), "-preset", "veryfast", "-c:a", "aac", "-b:a", "160k",
+                 "-movflags", "+faststart", out])
+        outs[key] = out
     return outs
 
 
@@ -301,7 +306,7 @@ def watch(args):
     os.makedirs(os.path.join(folder, "chunks"), exist_ok=True)
     state_path = os.path.join(folder, "state.json")
     state = lw.load_state(state_path)
-    meta = {"sitting": sitting, "event": guid, "house": house, "venue": venue, "area": target.get("area"),
+    meta = {"sitting": sitting, "event": guid, "stream": manifest, "house": house, "venue": venue, "area": target.get("area"),
             "title": target.get("note") or target.get("term") or ""}
     state.update(meta, date=day, manifest=manifest)
     lw.save_state(state_path, state)
@@ -357,12 +362,10 @@ def watch(args):
         link = dp.offset_link(guid, datetime.datetime.fromtimestamp(clip["start"], tz=datetime.timezone.utc),
                               event_start)
         site = {}
-        base = "live/%s/%s/%s" % (day, sitting, clip["id"])
-        for kind, suffix, ctype in (("landscape_web", "-landscape.mp4", "video/mp4"),
-                                    ("vertical_web", "-vertical.mp4", "video/mp4"),
-                                    ("srt", ".srt", "text/plain")):
-            if publish(files[kind], base + suffix, ctype):
-                site[kind.replace("_web", "")] = base + suffix
+        for key in lw.FORMAT_KEYS + ("srt",):
+            path = lw.site_path(day, sitting, clip["id"], key)
+            if files.get(key) and publish(files[key], path, "text/plain" if key == "srt" else "video/mp4"):
+                site[key] = path
         with LOCK:
             clip.update(files=files, link=link, seconds=files["seconds"],
                         x_text=lw.x_text(lw.who_of(member), clip["passage"], link,

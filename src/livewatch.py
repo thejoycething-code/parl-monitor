@@ -316,6 +316,32 @@ def record_line(last_vote):
 
 SAID_WORDS = 60
 
+# Every clip in every shape the social platforms take (Chris, 29 November
+# 2026: "easy downloads of clipped speeches in raw and all other social media
+# formats"). (key, label on the button, where it goes, width, height, crf).
+# The raw cut is the speech as broadcast at full quality; the others are
+# letterboxed onto their frame for trim-only clips (nothing cut from the
+# picture, src/country_clips.vertical_filter), so every one is the same span.
+FORMATS = (
+    ("raw", "Raw 1080p", "the original, to edit or archive", 1920, 1080, 18),
+    ("landscape", "16:9", "X, YouTube, LinkedIn, Facebook", 1920, 1080, 23),
+    ("vertical", "9:16", "Reels, TikTok, Shorts, Stories", 1080, 1920, 23),
+    ("square", "1:1", "Instagram and Facebook feed", 1080, 1080, 23),
+    ("portrait", "4:5", "Instagram feed", 1080, 1350, 23),
+)
+FORMAT_KEYS = tuple(f[0] for f in FORMATS)
+
+
+def letterbox(width, height):
+    """ffmpeg filter: the whole 16:9 picture on a width x height frame, centred on black."""
+    return ("scale=%d:%d:force_original_aspect_ratio=decrease:flags=lanczos,"
+            "pad=%d:%d:(ow-iw)/2:(oh-ih)/2,setsar=1,format=yuv420p" % (width, height, width, height))
+
+
+def site_path(day, sitting, cid, key):
+    """Where a clip's file lives in the site's Blob store (partner_site/api/live.js FILE)."""
+    return "live/%s/%s/%s%s" % (day, sitting, cid, ".srt" if key == "srt" else "-%s.mp4" % key)
+
 
 def iso(epoch):
     return datetime.datetime.fromtimestamp(epoch, tz=datetime.timezone.utc).isoformat().replace("+00:00", "Z")
@@ -356,9 +382,10 @@ def site_state(meta, words, turn_list, patterns, scores, clips, status, now):
                           "files": c["site"]})
     return {"sitting": meta["sitting"], "title": meta.get("title") or "", "house": meta.get("house") or "",
             "venue": meta.get("venue") or "", "event": meta.get("event") or "", "area": meta.get("area"),
-            "status": status, "updated": now.isoformat().replace("+00:00", "Z"),
+            "stream": meta.get("stream") or "", "status": status, "updated": now.isoformat().replace("+00:00", "Z"),
             "heard_to": iso(words[-1][2]) if words else None,
             "speakers": speakers[::-1], "clips": out_clips,
+            "formats": [{"key": k, "label": l, "for": f} for k, l, f, _w, _h, _q in FORMATS],
             "terms": "Footage: UK Parliament. A fair and accurate report only: no fundraising, "
                      "no edits beyond trimming, link to the source."}
 

@@ -2119,17 +2119,44 @@ LIVE_PAGE_JS = r"""
     return '<span class="lv-b ' + c + '" title="The monitor\'s 5CA score on this issue">' + esc(p) + '</span>'; }
   function file(f, dl){ return '/api/live?file=' + encodeURIComponent(f) + (dl ? '&dl=1' : ''); }
   var open = {};
+  var FORMATS = [];
   function clip(c){
     var f = c.files || {};
-    return '<div class="lv-clip"><video controls preload="metadata" playsinline src="' + (f.landscape ? file(f.landscape) : '') + '"></video>' +
+    var main = f.landscape || f.raw;
+    var dls = FORMATS.filter(function(x){ return f[x.key]; }).map(function(x, i){
+      return '<a class="' + (i ? 'b2' : 'b1') + '" href="' + file(f[x.key], 1) + '" title="' + esc(x['for']) + '">' + esc(x.label) + '<small>' + esc(x['for']) + '</small></a>'; }).join('');
+    return '<div class="lv-clip"><video controls preload="metadata" playsinline src="' + (main ? file(main) : '') + '"></video>' +
       '<div class="lv-cb"><b>' + esc(c.name) + '</b><small>' + esc([c.party, hm(c.at), c.seconds ? Math.round(c.seconds) + 's' : ''].filter(Boolean).join(' · ')) + '</small>' +
-      '<p>&ldquo;' + esc(c.passage) + '&rdquo;</p><div class="lv-bt">' +
-      (f.landscape ? '<a class="b1" href="' + file(f.landscape, 1) + '">Download 16:9</a>' : '') +
-      (f.vertical ? '<a class="b2" href="' + file(f.vertical, 1) + '">Download 9:16</a>' : '') +
-      (f.srt ? '<a class="b2" href="' + file(f.srt, 1) + '">Captions</a>' : '') +
-      '<button class="b2" data-copy="' + esc(c.x_text) + '">Copy text for X</button>' +
+      '<p>&ldquo;' + esc(c.passage) + '&rdquo;</p>' +
+      '<div class="lv-dl">' + dls + (f.srt ? '<a class="b2" href="' + file(f.srt, 1) + '">Captions<small>.srt for any platform</small></a>' : '') + '</div>' +
+      '<div class="lv-bt"><button class="b2" data-copy="' + esc(c.x_text) + '">Copy text for X</button>' +
       '<button class="b2" data-copy="' + esc(c.post_text) + '">Copy text for other posts</button>' +
       (c.link ? '<a class="b3" href="' + esc(c.link) + '" target="_blank" rel="noopener">The moment &#8599;</a>' : '') + '</div></div></div>';
+  }
+  // The live picture. Parliament's own stream played here (hls.js, or the
+  // browser's own HLS on Safari); if the stream won't play in the page, Parliament
+  // TV's embedded player takes its place, which always can.
+  var players = {};
+  function embed(box, ev){ box.innerHTML = '<iframe title="Parliament TV" allow="autoplay; fullscreen" allowfullscreen src="https://videoplayback.parliamentlive.tv/Player/Index/' + esc(ev) + '?audioOnly=False&statsEnabled=False&autoStart=True"></iframe>'; }
+  function player(st){
+    var box = document.getElementById('lvp-' + st.sitting);
+    if (!box || players[st.sitting] || st.status === 'ended') return;
+    players[st.sitting] = true;
+    if (!st.stream) { if (st.event) embed(box, st.event); return; }
+    var v = document.createElement('video'); v.controls = true; v.muted = true; v.autoplay = true; v.playsInline = true;
+    box.innerHTML = ''; box.appendChild(v);
+    var gave = false, fall = function(){ if (!gave) { gave = true; if (st.event) embed(box, st.event); } };
+    var timer = setTimeout(function(){ if (v.readyState < 2) fall(); }, 12000);
+    v.addEventListener('playing', function(){ clearTimeout(timer); });
+    v.addEventListener('error', fall);
+    if (v.canPlayType('application/vnd.apple.mpegurl')) { v.src = st.stream; v.play().catch(function(){}); return; }
+    var go = function(){
+      if (!window.Hls || !window.Hls.isSupported()) return fall();
+      var h = new window.Hls({ liveSyncDurationCount: 3 });
+      h.on(window.Hls.Events.ERROR, function(_e, d){ if (d && d.fatal) { h.destroy(); fall(); } });
+      h.loadSource(st.stream); h.attachMedia(v); v.play().catch(function(){});
+    };
+    if (window.Hls) go(); else { var sc = document.createElement('script'); sc.src = 'https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js'; sc.onload = go; sc.onerror = fall; document.head.appendChild(sc); }
   }
   function speaker(s){
     return '<div class="lv-sp' + (s.speaking ? ' lv-now' : '') + '"><div class="lv-sh"><span><b>' + esc(s.name) + '</b><small>' +
@@ -2143,6 +2170,8 @@ LIVE_PAGE_JS = r"""
     root.innerHTML = ss.map(function(st){
       return '<section class="lv-ev"><header><div class="dd-live' + (st.status === 'ended' ? ' lv-ended' : '') + '">' + esc(st.venue) + ' &middot; ' + (st.status === 'ended' ? 'ended' : 'live') +
         (st.heard_to ? ' &middot; heard to ' + hm(st.heard_to) : '') + '</div><h2>' + esc(st.title || 'Today\'s debate') + '</h2></header>' +
+        (st.status === 'ended' ? '' : '<div class="lv-tv"><div class="pk-frame lv-frame" id="lvp-' + esc(st.sitting) + '"><div class="dd-wait">Starting the live picture&hellip;</div></div>' +
+          '<div class="pk-note">Live from Parliament TV, muted until you turn it up. ' + (st.event ? '<a href="https://parliamentlive.tv/Event/Index/' + esc(st.event) + '" target="_blank" rel="noopener">Open on Parliament TV &#8599;</a>' : '') + '</div></div>') +
         '<div class="lv-grid"><div><h3>Clips ready (' + st.clips.length + ')</h3>' + (st.clips.length ? st.clips.map(clip).join('') : '<p class="pk-note">The first clip appears a minute or two after a speech on our issue ends.</p>') +
         '<p class="pk-note">' + esc(st.terms) + '</p></div>' +
         '<div class="pk-panel lv-list"><h3>Who has spoken (live transcript)</h3>' + (st.speakers.length ? st.speakers.map(speaker).join('') : '<p class="pk-note">Listening&hellip;</p>') +
@@ -2156,10 +2185,23 @@ LIVE_PAGE_JS = r"""
       .then(function(){ setTimeout(function(){ b.textContent = was; }, 1500); });
   });
   var last = '';
+  // A redraw must never restart the live picture: lift the players out and put them back.
+  function keepPlayers(paint){
+    var kept = {};
+    Object.keys(players).forEach(function(k){ var b = document.getElementById('lvp-' + k); if (b) kept[k] = b; });
+    Object.keys(kept).forEach(function(k){ kept[k].parentNode.removeChild(kept[k]); });
+    paint();
+    Object.keys(kept).forEach(function(k){ var b = document.getElementById('lvp-' + k); if (b) b.parentNode.replaceChild(kept[k], b); else delete players[k]; });
+  }
   function load(){
-    if ([].some.call(document.querySelectorAll('#lv video'), function(v){ return !v.paused; })) return; // never redraw under a playing clip
+    if ([].some.call(document.querySelectorAll('#lv .lv-clip video'), function(v){ return !v.paused; })) return; // never redraw under a playing clip
     fetch('/api/live?date=' + t, {credentials: 'same-origin'}).then(function(r){ return r.ok ? r.json() : null; })
-      .then(function(d){ var k = JSON.stringify(d); if (d && k !== last) { last = k; draw(d); } })
+      .then(function(d){
+        if (!d) return;
+        (d.sittings || []).forEach(function(st){ if (st.formats && st.formats.length) FORMATS = st.formats; });
+        var k = JSON.stringify(d); if (k !== last) { last = k; keepPlayers(function(){ draw(d); }); }
+        (d.sittings || []).forEach(player);
+      })
       .catch(function(){});
   }
   load(); setInterval(load, 20000);
@@ -2176,6 +2218,13 @@ LIVE_PAGE_CSS = """
 .lv-clip video { width:100%; border-radius:6px; background:#000; aspect-ratio:16/9; }
 .lv-cb b { display:block; font-size:.95rem; } .lv-cb small { color:#8A9097; font-size:.76rem; }
 .lv-cb p { font-size:.86rem; margin:.4rem 0; max-height:7.5em; overflow:auto; }
+.lv-tv { margin:.8rem 0 1rem; max-width:62rem; }
+.lv-frame { position:relative; aspect-ratio:16/9; background:#000; border-radius:8px; overflow:hidden; }
+.lv-frame video, .lv-frame iframe { position:absolute; inset:0; width:100%; height:100%; border:0; background:#000; }
+.lv-dl { display:grid; grid-template-columns:repeat(auto-fill, minmax(8.5rem, 1fr)); gap:.35rem; margin:.5rem 0; }
+.lv-dl a { display:block; font:700 .8rem Roboto, sans-serif; border-radius:8px; padding:.42rem .6rem; text-decoration:none; border:1.5px solid #4285f4; background:#fff; color:#4285f4; }
+.lv-dl a small { display:block; font-weight:400; font-size:.68rem; color:#5F6670; margin-top:.1rem; }
+.lv-dl a.b1 { background:#4285f4; color:#fff; } .lv-dl a.b1 small { color:#ffffffcc; }
 .lv-bt { display:flex; flex-wrap:wrap; gap:.35rem; }
 .lv-bt a, .lv-bt button { font:700 .76rem Roboto, sans-serif; border-radius:999px; padding:.42rem .75rem; text-decoration:none; cursor:pointer; border:1.5px solid #4285f4; background:#fff; color:#4285f4; }
 .lv-bt .b1 { background:#4285f4; color:#fff; } .lv-bt .b3 { border-color:transparent; }
