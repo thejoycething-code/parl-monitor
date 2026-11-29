@@ -21,50 +21,48 @@ _Senado and Cámara de Diputados de la Nación. Edition 11, covering 25 November
 
 *19 more entries, no change: [the full table on the site](https://parliamentary-monitor.vercel.app/ar/bills.html).*
 
-> **How to read this edition.** Items come from the Argentina store, classified by taxonomy-es v0.6 (approved without a native read, X4) and config/watchlist-ar.yaml. The AI judge is off (X16): nothing has been read for relevance by a model, items are ordered by tier (watched and tier 1 first), and a tier-2 match can still be noise. Titles are the source's own Spanish, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Senate roll calls carry every senator's position and bloc at the vote; Diputados roll calls are not collected (votaciones.hcdn.gob.ar refuses our clients), so Diputados appears through its register of expedientes only. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-ar.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the Argentina store, classified by taxonomy-es v0.6 (approved without a native read, X4) and config/watchlist-ar.yaml. 5 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Spanish, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Senate roll calls carry every senator's position and bloc at the vote; Diputados roll calls are not collected (votaciones.hcdn.gob.ar refuses our clients), so Diputados appears through its register of expedientes only. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-ar.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
-**6 item(s) on our ground**: 6 debates; none watched.
+**5 item(s) on our ground**: 5 debates; none watched.
 
 Leading:
-- Debate: *Moción de preferencia* (abortion, prostitution and trafficking)
 - Debate: *Tipificación de la violencia digital o telemática contra las mujeres - Moción de tratamiento sobre tablas. (S. 70/26.)* (parental rights and education, free speech and civil liberties, prostitution and trafficking)
-- Debate: *Prevención de la ludopatía y regulación de juegos de azar y apuestas en línea* (religious freedom)
 - Debate: *Prevención de la ludopatía y r egulación de juegos de azar y apuestas en línea (Continuación)* (parental rights and education, free speech and civil liberties, prostitution and trafficking)
 
 ### Said in the chamber
 
-- **Debate** · debate-0cefbc6cd39d · 26 Nov · abortion, prostitution and trafficking · tier 1
-  *Moción de preferencia*
-  1 speech on our ground (Senado), each matched in its own words: FERNÁNDEZ SAGASTI, ANABEL.
-  FERNÁNDEZ SAGASTI, ANABEL (JUSTICIALISTA): “...Entonces, me parece que empezar con que quien se profuga en los delitos de abuso sexual infantil no tenga un premio, evadir la Justicia no sea un premio, sino que se interrumpa la prescripción de acción penal hasta que lo agarren, es lo que...”
-  [Source](https://www.senado.gob.ar/parlamentario/sesiones/26-11-2026/15/downloadTac)
-- **Debate** · debate-761dadfc1dc1 · 26 Nov · free speech and civil liberties, prostitution and trafficking · tier 1
-  *Reforma electoral integral*
-  1 speech on our ground (Senado), each matched in its own words: MAYANS, JOSÉ MIGUEL ÁNGEL.
-  MAYANS, JOSÉ MIGUEL ÁNGEL (JUSTICIALISTA): “...de bots, y les dijo: “A este hacelo reventar, y al otro hacele una película pornográfica …”. En ese nivel se manejan, como se maneja Trump. 26/27 de noviembre de 2026 Sesión ordinaria Pág. 75 ¿Así que financiamient o? ¿Les está preocupando el...”
-  [Source](https://www.senado.gob.ar/parlamentario/sesiones/26-11-2026/15/downloadTac)
 - **Debate** · debate-9756bba1e7db · 26 Nov · parental rights and education, free speech and civil liberties, prostitution and trafficking · tier 1
   *Tipificación de la violencia digital o telemática contra las mujeres - Moción de tratamiento sobre tablas. (S. 70/26.)*
   2 speeches on our ground (Senado), each matched in its own words: GUZMÁN CORAITA, GONZALO, FERNÁNDEZ SAGASTI, ANABEL.
-  GUZMÁN CORAITA, GONZALO (LA LIBERTAD AVANZA): “...de protección integral de los menores, de los niños, niñas y adolescentes en los entornos digitales. Es decir que está en la agenda y estamos trabajando. Hemos tenido reuniones con niños y adolescentes, con distintas organizaciones, empresas y...”
-  FERNÁNDEZ SAGASTI, ANABEL (JUSTICIALISTA): “...la imputación penal que nosotros estamos pidiendo para los delincuentes que hacen pornografía infantil con imágenes de niños. 26/27 de noviembre de 2026 Sesión ordinaria Pág. 14 Básicamente, eso es lo que estamos pidiendo: qu e se pene en el Código...”
-  [Source](https://www.senado.gob.ar/parlamentario/sesiones/26-11-2026/15/downloadTac)
-- **Debate** · debate-9dfc818d8830 · 26 Nov · prostitution and trafficking · tier 1
-  *Combate contra el juego ilegal - Tratamiento sobre tablas. (S. 2.044/26.)*
-  1 speech on our ground (Senado), each matched in its own words: BULLRICH, PATRICIA.
-  BULLRICH, PATRICIA (LA LIBERTAD AVANZA): “...deuda de juego es apretada. Hemos tenido casos de personas que han entrado en la trata de personas, justamente, como una manera de pagar una deuda, o que tienen que salir a vender drogas como una manera de pagar una deuda de juego. Es decir que...”
-  [Source](https://www.senado.gob.ar/parlamentario/sesiones/26-11-2026/15/downloadTac)
-- **Debate** · debate-a819b231ab0b · 26 Nov · religious freedom · tier 1
-  *Prevención de la ludopatía y regulación de juegos de azar y apuestas en línea*
-  1 speech on our ground (Senado), each matched in its own words: CAPITANICH, JORGE MILTON.
-  CAPITANICH, JORGE MILTON (JUSTICIALISTA): “...de una manera clave, la coincidencia de lo que el secretario general de la Conferencia Episcopal Argentina y la Santa Iglesia católica han venido pregonando con el obje to de generar un marco regulatorio que impida la proliferación de este...”
+  _Judge 2/3: Senate motion to criminalise digital violence against women must not reach online speech; check the definitions before it passes._
+  GUZMÁN CORAITA, GONZALO (LA LIBERTAD AVANZA): Gonzalo Guzmán Coraita said several bills, including one on protecting children in digital environments, are on the agenda and need careful analysis (“...de protección integral de los menores, de los niños, niñas y adolescentes en los entornos digitales. Es decir que es…”)
+  FERNÁNDEZ SAGASTI, ANABEL (JUSTICIALISTA): Fernández Sagasti argued the bill covers scams and other matters, not criminal liability for child pornography made from images of children, and wants a technological offence in the Penal Code (“...la imputación penal que nosotros estamos pidiendo para los delincuentes que hacen pornografía infantil con imágenes…”)
   [Source](https://www.senado.gob.ar/parlamentario/sesiones/26-11-2026/15/downloadTac)
 - **Debate** · debate-afc006498c7b · 26 Nov · parental rights and education, free speech and civil liberties, prostitution and trafficking · tier 1
   *Prevención de la ludopatía y r egulación de juegos de azar y apuestas en línea (Continuación)*
   1 speech on our ground (Senado), each matched in its own words: MÁRQUEZ, NADIA JUDITH.
-  MÁRQUEZ, NADIA JUDITH (LA LIBERTAD AVANZA): “No podemos controlar si hay grooming. No podemos controlar si algún adulto les escribe. No podemos controlar si miran pornografía. No podemos ver si están jugando juegos que son malos. No se puede. Hay pautas que tenemos que poner en la familia. La...”
+  _Judge 2/3: Gambling-regulation debate turns to grooming and pornography, with a senator saying families must set the rules; expect child online-safety provisions, which touch parental rights. Track them._
+  MÁRQUEZ, NADIA JUDITH (LA LIBERTAD AVANZA): Nadia Márquez argued that permitting gambling sends a contradictory message to children and adolescents, and that families must set clear guidelines (“No podemos controlar si hay grooming. No podemos controlar si algún adulto les escribe. No podemos controlar si miran p…”)
+  [Source](https://www.senado.gob.ar/parlamentario/sesiones/26-11-2026/15/downloadTac)
+- **Debate** · debate-0cefbc6cd39d · 26 Nov · abortion, prostitution and trafficking · tier 1
+  *Moción de preferencia*
+  1 speech on our ground (Senado), each matched in its own words: FERNÁNDEZ SAGASTI, ANABEL.
+  _Judge 1/3: Preference motion with one speech on child sexual abuse fugitives and limitation periods. Background only, though a limitation-period change could merit follow-up._
+  FERNÁNDEZ SAGASTI, ANABEL (JUSTICIALISTA): Anabel Fernández Sagasti argued that fugitives from child sexual abuse charges should not benefit from evasion, and that the limitation period should be interrupted until arrest (“...Entonces, me parece que empezar con que quien se profuga en los delitos de abuso sexual infantil no tenga un premio,…”)
+  [Source](https://www.senado.gob.ar/parlamentario/sesiones/26-11-2026/15/downloadTac)
+- **Debate** · debate-9dfc818d8830 · 26 Nov · prostitution and trafficking · tier 1
+  *Combate contra el juego ilegal - Tratamiento sobre tablas. (S. 2.044/26.)*
+  1 speech on our ground (Senado), each matched in its own words: BULLRICH, PATRICIA.
+  _Judge 1/3: Gambling bill debate where a senator links gambling debt to trafficking; background only, but record the link for any trafficking or gambling policy later._
+  BULLRICH, PATRICIA (LA LIBERTAD AVANZA): Patricia Bullrich argued that the bill gives the communications regulator ENACOM a rapid administrative power to close illegal casinos, with penalties for mirror sites (“...deuda de juego es apretada. Hemos tenido casos de personas que han entrado en la trata de personas, justamente, como…”)
+  [Source](https://www.senado.gob.ar/parlamentario/sesiones/26-11-2026/15/downloadTac)
+- **Debate** · debate-a819b231ab0b · 26 Nov · religious freedom · tier 1
+  *Prevención de la ludopatía y regulación de juegos de azar y apuestas en línea*
+  1 speech on our ground (Senado), each matched in its own words: CAPITANICH, JORGE MILTON.
+  _Judge 1/3: Gambling bill debate where a senator cites Church calls for a regulatory framework; background only, as the excerpt raises no religious-freedom issue._
+  CAPITANICH, JORGE MILTON (JUSTICIALISTA): Jorge Capitanich argued in support of the bill, which would regulate advertising of online gambling and prohibit minors from accessing gambling platforms (“...de una manera clave, la coincidencia de lo que el secretario general de la Conferencia Episcopal Argentina y la Sant…”)
   [Source](https://www.senado.gob.ar/parlamentario/sesiones/26-11-2026/15/downloadTac)
 
 ### Nearing lapse (Ley 13.640)
@@ -164,7 +162,7 @@ None of the 19 watched item(s) moved in this edition's period.
 - Countdown: the tables read the latest agenda run (country_agenda), 1 row(s) on our ground or watched to Sun 31 Jan; the collector reads 63 days ahead where the source publishes that far.
 - Government publications (gov_docs): nothing on our ground in the window.
 - Secondary legislation: Decrees under Ley 26.122: the Comisión Bicameral's dictámenes (HCDN open data) and the Houses' record: read 2026-11-28, 2 in the window, 1 on our ground (gap: HCDN dictámenes of the Comisión Bicameral unreadable: fetch failed after 1 attempt(s) for ar-secleg/hcdn-dictamenes-bicameral: https://datos.hcdn.gob.ar/api/3/action/datastore_search_sql?sql=SEL); Boletín Oficial decretos, decisiones administrativas and resoluciones (mirrored from gov docs): read 2026-11-28, 0 in the window, 0 on our ground (gov docs last read 2026-11-28: bo 146 listed, 0 on our ground; cp 3 listed, 0 on our ground).
-- Big dates are rows the free session judge scored 3 (0 of 1 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Big dates are rows the free session judge scored 3 (1 of 1 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - Key questions: none on our ground scored 2 or 3 (or tier 1 while unread) in the last three weeks.
 - Store last read 28 November 2026.
 - Collected: Senate roll calls with every position, the Senate expedientes they name, and the Diputados register of expedientes, read gently (one month a request, a few requests a run) because datos.hcdn.gob.ar turns clients away.
@@ -177,6 +175,6 @@ None of the 19 watched item(s) moved in this edition's period.
 - Questions: 2 batch(es) read in the window, 9 questions in them, 0 on our ground.
 - Petitions and consultations: national public consultations (consultapublica): read 28 November 2026, 1 listed, 0 on our ground (20 consultations on the site, 1 open or just closed).
 - Week ahead (the Senate's agenda of activities and the Diputados committee agenda): read 28 November 2026, 1 point(s), 0 on our ground or watched; the agenda reaches 1 December 2026.
-- **Left out by the noise filters** (config/edition-noise-ar.yaml, config/edition-mute-ar.yaml; never a watched item): nothing.
+- **Left out by the noise filters** (config/edition-noise-ar.yaml, config/edition-mute-ar.yaml; never a watched item): 1 item the judge scored 0.
 - Decisions: [docs/country-decisions-2026-10-10.md](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/country-decisions-2026-10-10.md).
 

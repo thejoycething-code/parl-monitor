@@ -37,18 +37,18 @@ _Cámara de Diputados. Edition 6, covering 8 November 2026 to 21 November 2026. 
 
 *12 more entries, no change: [the full table on the site](https://parliamentary-monitor.vercel.app/mx/bills.html).*
 
-> **How to read this edition.** Items come from the Mexico store, classified by taxonomy-es v0.6 (approved without a native read, X4) and config/watchlist-mx.yaml. 6 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Spanish, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every recorded vote carries each deputy's position and group at the vote. The Senate is not read (MX4, its robots.txt) and appears only where its minutas reach the Chamber. This edition is fortnightly (X9). Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-mx.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the Mexico store, classified by taxonomy-es v0.6 (approved without a native read, X4) and config/watchlist-mx.yaml. 22 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Spanish, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every recorded vote carries each deputy's position and group at the vote. The Senate is not read (MX4, its robots.txt) and appears only where its minutas reach the Chamber. This edition is fortnightly (X9). Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-mx.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
-**24 item(s) on our ground**: 14 new items, 1 stage move, 3 questions, 6 debates; none watched.
+**22 item(s) on our ground**: 13 new items, 1 stage move, 2 questions, 6 debates; none watched.
 
 Leading:
 - New item: *Que reforma y adiciona diversas disposiciones de la Ley de Asistencia Social, en materia de reconocimiento, protección…* (marriage and family)
+- New item: *Que adiciona tres párrafos al artículo 4o. y una fracción XXIX-AA al artículo 73, ambos de la Constitución Política de…* (assisted dying)
 - Debate: *Protesta como diputado del ciudadano Raúl Eduardo Bonifaz Moedano* (abortion, assisted dying, sex-based rights, religious freedom)
 - New item: *Que reforma y adiciona diversas disposiciones de la Ley General de los Derechos de Niñas, Niños y Adolescentes, en mate…* (parental rights and education)
 - New item: *Que adiciona los artículos 101 Bis 5 y 101 Bis 6 a la Ley General de los Derechos de Niñas, Niños y Adolescentes, en ma…* (parental rights and education)
-- Debate: *Del Grupo Parlamentario del PT* (sex-based rights, free speech and civil liberties)
 
 ### New on our ground
 
@@ -57,6 +57,11 @@ Leading:
   Iniciativa from a deputy or group (Morena). Provisional Gaceta entry; it takes its real number within weeks.
   _Judge 3/3: Morena initiative recasts social assistance law around 'family diversity', challenging the natural family. Prepare a response before it takes its official number._
   [Source](https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261119-II-1.html#Iniciativa2)
+- **New item** · 66/p/20261109-II-1.html#Iniciativa1 · 9 Nov · assisted dying · tier 1
+  *Que adiciona tres párrafos al artículo 4o. y una fracción XXIX-AA al artículo 73, ambos de la Constitución Política de los Estados Unidos Mexicanos, con el objeto de reconocer el derecho a la muerte digna mediante la prestación de ayuda médica para morir.*
+  Iniciativa from a deputy or group (Morena). Provisional Gaceta entry; it takes its real number within weeks.
+  _Judge 3/3: Morena initiative would enshrine a right to medical aid in dying in the Constitution, a direct challenge to our position; start opposition work now._
+  [Source](https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261109-II-1.html#Iniciativa1)
 - **New item** · 66/p/20261118-II-1-1.html#Iniciativa19 · 18 Nov · parental rights and education · tier 1
   *Que reforma y adiciona diversas disposiciones de la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de protección integral y seguridad en el entorno digital.*
   Iniciativa from a deputy or group (Morena). Now: sent to committee. Provisional Gaceta entry; it takes its real number within weeks. Status: “Turnada a la Comisión de Derechos de la Niñez y Adolescencia”.
@@ -67,49 +72,50 @@ Leading:
   Iniciativa from a deputy or group. Now: sent to committee. Provisional Gaceta entry; it takes its real number within weeks. Status: “Turnada a la Comisión de Derechos de la Niñez y Adolescencia”.
   _Judge 2/3: Initiative to protect children online by regulating platform design and profiling ads; check any age-verification or content-blocking clauses for online-safety overreach._
   [Source](https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261118-II-2.html#Iniciativa5)
-- **New item** · 66/8284 · 9 Nov · sex-based rights · tier 1
-  *Que reforma el artículo 9o. de la Ley General de Cultura y Derechos Culturales, en materia de orientación sexual, expresión de género e identidad de género.*
-  Iniciativa from a deputy or group (Movimiento Ciudadano). Now: sent to committee. Status: “Turnada a la Comisión de Cultura y Cinematografía”.
-  [Source](https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261109-II-6.html#Iniciativa2)
-- **New item** · 66/p/20261109-II-1.html#Iniciativa1 · 9 Nov · assisted dying · tier 1
-  *Que adiciona tres párrafos al artículo 4o. y una fracción XXIX-AA al artículo 73, ambos de la Constitución Política de los Estados Unidos Mexicanos, con el objeto de reconocer el derecho a la muerte digna mediante la prestación de ayuda médica para morir.*
-  Iniciativa from a deputy or group (Morena). Provisional Gaceta entry; it takes its real number within weeks.
-  [Source](https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261109-II-1.html#Iniciativa1)
-- **New item** · 66/p/20261118-II-1-2.html#Iniciativa1 · 18 Nov · sex-based rights · tier 2
-  *Que adiciona diversas disposiciones a la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de creación del padrón nacional de niñas, niños y adolescentes afectados por el homicidio, feminicidio o desaparición de personas responsables de su cuidado.*
-  Iniciativa from a deputy or group (Morena). Now: sent to committee. Provisional Gaceta entry; it takes its real number within weeks. Status: “Turnada a la Comisión de Derechos de la Niñez y Adolescencia”.
-  [Source](https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261118-II-1-2.html#Iniciativa1)
-- **New item** · 66/p/20261118-II-1-2.html#Iniciativa13 · 18 Nov · sex-based rights · tier 2
-  *Que reforma los artículos 15 y 17 de la Ley General para la Igualdad Sustantiva entre Mujeres y Hombres, en materia de movilidad segura y prevención de la violencia contra las mujeres en el transporte público.*
-  Iniciativa from a deputy or group (Morena). Provisional Gaceta entry; it takes its real number within weeks.
-  [Source](https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261118-II-1-2.html#Iniciativa13)
-- **New item** · 66/p/20261118-II-1-2.html#Iniciativa15 · 18 Nov · prostitution and trafficking · tier 2
-  *Que reforma diversas disposiciones de la Ley Federal del Trabajo, en materia de hostigamiento y acoso sexual.*
-  Iniciativa from a deputy or group (Morena). Provisional Gaceta entry; it takes its real number within weeks.
-  [Source](https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261118-II-1-2.html#Iniciativa15)
 - **New item** · 66/p/20261118-II-5-1.pdf#page=2 · 18 Nov · sex-based rights · tier 2
   *Que reforma diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de paridad de género, igualdad sustantiva y lenguaje inclusivo.*
   Iniciativa from a deputy or group (PRI). Provisional Gaceta entry; it takes its real number within weeks.
+  _Judge 2/3: This PRI initiative to amend the constitution on gender parity and inclusive language needs checking for any removal of sex-based terms._
   [Source](https://gaceta.diputados.gob.mx/PDF/66/2026/nov/20261118-II-5-1.pdf#page=2)
 - **New item** · 66/p/20261118-II-6.html#Iniciativa7 · 18 Nov · sex-based rights · tier 2
   *Que reforma los artículos 4o. y 181 de la Ley General de Salud, en materia de lenguaje inclusivo.*
   Iniciativa from a deputy or group (Movimiento Ciudadano). Now: sent to committee. Provisional Gaceta entry; it takes its real number within weeks. Status: “Turnada a la Comisión de Salud”.
+  _Judge 2/3: Movimiento Ciudadano's initiative would rewrite General Health Law terms to inclusive language and now sits with the Health Committee. Track its wording on sex and gender._
   [Source](https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261118-II-6.html#Iniciativa7)
+- **New item** · 66/8284 · 9 Nov · sex-based rights · tier 1
+  *Que reforma el artículo 9o. de la Ley General de Cultura y Derechos Culturales, en materia de orientación sexual, expresión de género e identidad de género.*
+  Iniciativa from a deputy or group (Movimiento Ciudadano). Now: sent to committee. Status: “Turnada a la Comisión de Cultura y Cinematografía”.
+  _Judge 2/3: MC initiative to add sexual orientation, gender expression and gender identity to the General Culture Law; now in committee. Monitor it and prepare a sex-based rights response._
+  [Source](https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261109-II-6.html#Iniciativa2)
+- **New item** · 66/p/20261118-II-1-2.html#Iniciativa1 · 18 Nov · sex-based rights · tier 2
+  *Que adiciona diversas disposiciones a la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de creación del padrón nacional de niñas, niños y adolescentes afectados por el homicidio, feminicidio o desaparición de personas responsables de su cuidado.*
+  Iniciativa from a deputy or group (Morena). Now: sent to committee. Provisional Gaceta entry; it takes its real number within weeks. Status: “Turnada a la Comisión de Derechos de la Niñez y Adolescencia”.
+  _Judge 1/3: A national register of children affected by homicide or feminicide of their carers. It is child protection rather than sex-based rights, so it is background only._
+  [Source](https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261118-II-1-2.html#Iniciativa1)
+- **New item** · 66/p/20261118-II-1-2.html#Iniciativa13 · 18 Nov · sex-based rights · tier 2
+  *Que reforma los artículos 15 y 17 de la Ley General para la Igualdad Sustantiva entre Mujeres y Hombres, en materia de movilidad segura y prevención de la violencia contra las mujeres en el transporte público.*
+  Iniciativa from a deputy or group (Morena). Provisional Gaceta entry; it takes its real number within weeks.
+  _Judge 1/3: Morena initiative would reform the General Equality Law on safe public transport for women. Background only; violence-prevention measures carry no sex-based rights stake._
+  [Source](https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261118-II-1-2.html#Iniciativa13)
 - **New item** · 66/8297 · 9 Nov · prostitution and trafficking · tier 2
   *Que reforma y adiciona diversas disposiciones de la Ley General de Turismo, en materia de prevención, atención y actuación frente al acoso sexual en los establecimientos y servicios turísticos.*
   Iniciativa from a deputy or group (Morena). Now: sent to committee. Status: “Turnada a la Comisión de Turismo”.
+  _Judge 1/3: A tourism workplace-harassment initiative, sent to committee. It is not about trafficking or prostitution. Background only._
   [Source](https://gaceta.diputados.gob.mx/PDF/66/2026/nov/20261109-II-1-1.pdf#page=131)
 - **New item** · 66/8299 · 9 Nov · prostitution and trafficking · tier 2
   *Que reforma la fracción X del artículo 30 de la Ley General de Educación, en materia de abuso sexual infantil.*
   Iniciativa from a deputy or group (Morena). Now: sent to committee. Status: “Turnada a la Comisión de Educación”.
+  _Judge 1/3: Child sexual abuse prevention in school law sits outside our campaign areas, so background only unless the text adds parental consent or curriculum content._
   [Source](https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261109-II-1.html#Iniciativa25)
 - **New item** · 66/8312 · 9 Nov · sex-based rights · tier 2
   *Que adiciona el artículo 6o. de la Ley General de Salud, en materia de prevención, atención integral y recuperación de la salud mental de las personas víctimas de violencia de género, mediante el fortalecimiento de los servicios de atención psicológica y la promoción del bienestar emocional.*
   Iniciativa from a deputy or group (PRI). Now: sent to committee. Status: “Turnada a la Comisión de Salud”.
+  _Judge 1/3: Mental health support for victims of gender-based violence does not alter sex-based rights, so background only._
   [Source](https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261109-II-5.html#Iniciativa2)
 - **New item** · 66/p/20261109-II-5-1.pdf#page=2 · 9 Nov · sex-based rights · tier 2
   *Que reforma y adiciona diversas disposiciones de la Ley Federal del Trabajo, en materia de prevención, sanción y erradicación del acoso, hostigamiento y violencia de género en el sector privado.*
   Iniciativa from a deputy or group (PRI). Provisional Gaceta entry; it takes its real number within weeks.
+  _Judge 1/3: A workplace harassment law for private employers is a labour measure, not a sex-based rights trigger, so background only._
   [Source](https://gaceta.diputados.gob.mx/PDF/66/2026/nov/20261109-II-5-1.pdf#page=2)
 
 ### Stage moves
@@ -117,6 +123,7 @@ Leading:
 - **Stage move** · 66/2444 · 13 Nov · marriage and family · tier 2
   *Que adiciona los artículos 2o.-A de la Ley del Impuesto al Valor Agregado y 151 de la Ley del Impuesto sobre la Renta, en materia de lactancia materna exclusiva.*
   Iniciativa from a deputy or group. New stage: published in the Diario Oficial (law). Committee: Comisión de Hacienda y Crédito Público. Status: “Publicado en el Diario Oficial de la Federación el viernes 13 de noviembre de 2026”.
+  _Judge 2/3: Tax relief for exclusive breastfeeding is now published in the Diario Oficial, so it is law. Note it for family-policy tracking, with the companion initiative 66/2658._
   1 more with the same title: 66/2658.
   [Source](https://gaceta.diputados.gob.mx/Gaceta/66/2025/sep/20250910-II-2.html#Iniciativa3)
 
@@ -125,15 +132,13 @@ Leading:
 - **Question** · 66/prop/20261118-III-3#4 · 18 Nov · parental rights and education · tier 2
   *Con punto de acuerdo, para exhortar a diversas dependencias a fortalecer las políticas públicas de educación inclusiva, capacitación docente y atención integral para niñas, niños y adolescentes con discapacidad, a cargo de la diputada María Graciela Gaitán Díaz, del Grupo Parlamentario del PVEM*
   Proposición con punto de acuerdo from María Graciela Gaitán Díaz (PVEM).
+  _Judge 1/3: A proposal on inclusive education and teacher training for disabled children is background to parental rights in schools._
   [Source](https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261118-III-3.html#Proposicion4)
 - **Question** · 66/prop/20261118-III-6#1 · 18 Nov · sex-based rights · tier 2
   *Con punto de acuerdo, para exhortar a la FGE Morelos a mantener activa y dar continuidad a la investigación relacionada con la denuncia presentada por Nidia Fabiola Blanco en contra del diputado federal Cuauhtémoc Blanco Bravo, a garantizar las medidas de protección en favor de la denunciante y a fortalecer la investigación de los delitos de violencia contra las mujeres, así como a la persona tit…*
   Proposición con punto de acuerdo from diversas diputadas del Grupo Parlamentario de Movimiento Ciudadano.
+  _Judge 1/3: Non-binding request on a Morelos gender-violence investigation involving a federal deputy. It creates no legal change and touches no CitizenGO area: background only._
   [Source](https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261118-III-6.html#Proposicion1)
-- **Question** · 66/prop/20261118-III-6#2 · 18 Nov · free speech and civil liberties · tier 2
-  *Con punto de acuerdo, para exhortar a diversas autoridades a garantizar la protección de los derechos políticos de Grecia Quiroz García, presidenta municipal de Uruapan, Michoacán, frente a actos de violencia política contra las mujeres en razón de género, así como a fortalecer los mecanismos de prevención, atención y protección de las mujeres que ejercen cargos públicos, suscrita por diversas di…*
-  Proposición con punto de acuerdo from diversas diputadas del Grupo Parlamentario de Movimiento Ciudadano.
-  [Source](https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261118-III-6.html#Proposicion2)
 
 ### Said in the chamber
 
@@ -157,24 +162,27 @@ Leading:
 - **Debate** · debate-5829d3c97a4f · 10 Nov · organ donation · tier 1
   *Del Grupo Parlamentario del PRI*
   1 speech on our ground (Cámara de Diputados), each matched in its own words: Israel Betanzos Cortes.
+  _Judge 2/3: PRI proposal for a national organ donation and transplant programme with 800 million pesos. Back the push, insisting on freely given consent and no opt-out._
   Israel Betanzos Cortes (PRI): “...tema de salud en el que proponemos crear un programa nacional para el fomento de donación y trasplante de órganos con 800 millones de pesos. Esta... señala en este 2026 al menos 19 mil personas estaban en la lista de espera para recibir el...”
   [Source](https://cronica.diputados.gob.mx/Ve10nov2026.html)
-- **Debate** · debate-fcd24ffca348 · 10 Nov · sex-based rights · tier 1
-  *Del Grupo Parlamentario del PMC*
-  1 speech on our ground (Cámara de Diputados), each matched in its own words: Laura Hernández García.
-  Laura Hernández García (MC): “Si bien reconozco la incorporación por primera vez del Anexo 33 transversal de diversidad sexual y género, que identifica más de 43 mil millones de pesos en intervenciones vinculadas con los derechos de las personas LGBT y que estas intervenciones son...”
-  [Source](https://cronica.diputados.gob.mx/Ve10nov2026.html)
-- **Debate** · debate-8f3eb2706102 · 9 Nov · assisted dying, organ donation · tier 1
-  *Tercera ronda de intervenciones*
-  1 speech on our ground (Cámara de Diputados), each matched in its own words: Verónica Martínez García.
-  Verónica Martínez García (PRI): “...garantizados?, ¿qué les vamos a decir a los pacientes que están en espera de un trasplante? A las y los niños con autismo u otras condiciones de neurodivergencia, que no cuentan con atención especializada ni políticas públicas suficientes para su...”
-  [Source](https://cronica.diputados.gob.mx/Ve09nov2026.html)
 - **Debate** · debate-2a227dde9d36 · 10 Nov · organ donation · tier 1
   *Del Grupo Parlamentario del PAN*
   1 speech on our ground (Cámara de Diputados), each matched in its own words: Verónica Pérez Herrera.
   _Judge 1/3: A PAN speech listing budget lines for the national transplant centre; funding detail only, so background for Mexico unless an opt-out or deemed consent proposal follows._
   Verónica Pérez Herrera (PAN): “...social y atención a la salud en el Seguro Social, para el Centro Nacional de Trasplantes, el Centro Nacional de Transfusión Sanguínea, el Instituto Nacional de Cancerología, los servicios estatales de salud y el Centro Nacional de Prevención y...”
   [Source](https://cronica.diputados.gob.mx/Ve10nov2026.html)
+- **Debate** · debate-fcd24ffca348 · 10 Nov · sex-based rights · tier 1
+  *Del Grupo Parlamentario del PMC*
+  1 speech on our ground (Cámara de Diputados), each matched in its own words: Laura Hernández García.
+  _Judge 1/3: Speech on the budget's sexual diversity annex, citing 43 billion pesos for LGBT interventions; background on sex-based rights spending, but track the annex in future budgets._
+  Laura Hernández García (MC): “Si bien reconozco la incorporación por primera vez del Anexo 33 transversal de diversidad sexual y género, que identifica más de 43 mil millones de pesos en intervenciones vinculadas con los derechos de las personas LGBT y que estas intervenciones son...”
+  [Source](https://cronica.diputados.gob.mx/Ve10nov2026.html)
+- **Debate** · debate-8f3eb2706102 · 9 Nov · assisted dying, organ donation · tier 1
+  *Tercera ronda de intervenciones*
+  1 speech on our ground (Cámara de Diputados), each matched in its own words: Verónica Martínez García.
+  _Judge 1/3: Transplant waiting lists come up only in passing in a wider health debate. Organ donation stays background unless the bill touches opt-out or deemed consent._
+  Verónica Martínez García (PRI): “...garantizados?, ¿qué les vamos a decir a los pacientes que están en espera de un trasplante? A las y los niños con autismo u otras condiciones de neurodivergencia, que no cuentan con atención especializada ni políticas públicas suficientes para su...”
+  [Source](https://cronica.diputados.gob.mx/Ve09nov2026.html)
 
 ### State congresses
 
@@ -274,7 +282,7 @@ None of the 12 watched item(s) moved in this edition's period.
 - Secondary legislation: Diario Oficial de la Federación acuerdos, reglamentos and NOMs, and draft NOMs out for comment (mirrored from gov docs): read 2026-11-21, 2 in the window, 2 on our ground.
 - Big dates are rows the free session judge scored 3 (0 of 2 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - Key questions: none on our ground scored 2 or 3 (or tier 1 while unread) in the last three weeks.
-- Store last read 21 November 2026.
+- Store last read 25 November 2026.
 - Collected on a GitHub runner every second week (X9; the Chamber refuses UK addresses): every iniciativa of the LXVI from the Gaceta Parlamentaria with its progress lines, and every SITL recorded vote with each deputy's position.
 - Committee deadline extensions ('Prórroga hasta ...') are stored but not shown as stage moves.
 - Since 23 October 2026 also the plenary's orden del día and the committees' convocatorias (the week ahead), the proposiciones con punto de acuerdo on our ground, and the seat changes the Gaceta's actas narrate.
@@ -282,6 +290,6 @@ None of the 12 watched item(s) moved in this edition's period.
 - Said in the chamber: 6 report(s) read in the window, 499 speeches in them, 12 on our ground (each speech matched in its own words, never the whole sitting).
 - Questions: 3 batch(es) read in the window, 31 questions in them, 5 on our ground.
 - Week ahead (the Gaceta Parlamentaria's orden del día and committee convocatorias (Cámara de Diputados)): read 21 November 2026, 860 point(s), 71 on our ground or watched; the agenda reaches 7 December 2026. 10 Gaceta issue(s) read from 2026-11-22 back 16 days.
-- **Left out by the noise filters** (config/edition-noise-mx.yaml, config/edition-mute-mx.yaml; never a watched item): 1 item the judge scored 0.
+- **Left out by the noise filters** (config/edition-noise-mx.yaml, config/edition-mute-mx.yaml; never a watched item): 3 items the judge scored 0.
 - Decisions: [docs/country-decisions-2026-10-10.md](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/country-decisions-2026-10-10.md).
 

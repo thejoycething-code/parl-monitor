@@ -6,7 +6,47 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc ar --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/ar_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 0 proposed, 0 procedural (evidence only), 0 need reading, 2 confirmed (0 automatically).
+Counts: 0 proposed, 3 procedural (evidence only), 16 need reading, 2 confirmed (0 automatically). 1 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+
+## Procedural (evidence only once confirmed)
+
+### [ ] `dip-vot-3805` : Interrupción voluntaria del embarazo. Régimen. Dictamen de Mayoría. Expediente 230-D-2018 y otros. Orden del Día 155.
+
+- 2018-06-14; Procedural (: Interrupción voluntaria del embarazo. Régimen. Dictamen de Mayoría. Expediente 230-D-2018 y otros. Orden del Día 155.): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
+- Meaning: **Afirmativo** = to change the order of business to take the text “Interrupción voluntaria del embarazo. Régimen. Dictamen de Mayoría. Expediente 230-D-2018…”; **Negativo** = against that change to the order of business. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `dip-vot-3678` : Acuerdo entre la República Argentina y la República de Colombia para la prevención e investigación del delito de trata de personas y la asistencia y protecció
+
+- 2017-11-08; Procedural (: Acuerdo entre la República Argentina y la República de Colombia para la prevención e investigación del delito de trata): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
+- Meaning: **Afirmativo** = to change the order of business to take the text “Acuerdo entre la República Argentina y la República de Colombia para la prevención e…”; **Negativo** = against that change to the order of business. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `dip-vot-3308` : Expediente 0149-S-2015 - Orden del Día 912. Votación en General. Código Civil y Comercial de la Nación. Modificación sobre privación de responsabilidad parent
+
+- 2017-04-26; Procedural (: Expediente 0149-S-2015 - Orden del Día 912. Votación en General. Código Civil y Comercial de la Nación. Modificación s): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
+- Meaning: **Afirmativo** = to change the order of business to take the text “Expediente 0149-S-2015 - Orden del Día 912. Votación en General. Código Civil y Comercial…”; **Negativo** = against that change to the order of business. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+## Needs reading (no box: write the values first)
+
+- `dip-acta-4040` 2020-11-12 : Exp. 84-S-20. Programa Nacional de concientización del Grooming o ciberacoso contra niños, niñas y adolescen [other]: The kind of vote could not be read from its wording (': Exp. 84-S-20. Programa Nacional de concientización del Grooming o ciberacoso contra niños, niñas y adolescentes.'): read the question put, then write yea/nay.
+- `dip-vot-3817` 2018-07-04 : Expediente 039-S-2018 - Votación en General y Particular. - Modificación de la ley 24193 - Trasplantes de ór [final]: A vote on the whole text or the motion itself, but no bill direction is on file for dip/39-S-2018: CitizenGO's position on 'Expediente 039-S-2018 - Votación en General y Particular. - Modificación de la ley 24193 - Trasp
+  - Meaning: **Afirmativo** = to approve the text “Expediente 039-S-2018 - Votación en General y Particular. - Modificación de la ley 24193…” in general (its broad terms, before the articles); **Negativo** = against approving it in general. _(by rule, from the vote's wording and the bill)_
+- `dip-acta-61` 2014-11-19 : Régimen de Contrato de Trabajo. Modificación sobre uso de lenguaje no sexista. [other]: The kind of vote could not be read from its wording (': Régimen de Contrato de Trabajo. Modificación sobre uso de lenguaje no sexista.'): read the question put, then write yea/nay.
+- `dip-acta-75` 2014-11-13 : Prohibición en cualquier medio de comunicación de todo aviso, publicación, publicidad y mensaje que fomente  [other]: The kind of vote could not be read from its wording (': Prohibición en cualquier medio de comunicación de todo aviso, publicación, publicidad y mensaje que fomente la oferta '): read the question put, then write yea/nay.
+- `dip-acta-70` 2014-11-12 : Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asisti [other]: The kind of vote could not be read from its wording (': Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asistida (TRHA) '): read the question put, then write yea/nay.
+- `dip-acta-69` 2014-11-12 : Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asisti [other]: The kind of vote could not be read from its wording (': Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asistida (TRHA) '): read the question put, then write yea/nay.
+- `dip-acta-68` 2014-11-12 : Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asisti [other]: The kind of vote could not be read from its wording (': Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asistida (TRHA) '): read the question put, then write yea/nay.
+- `dip-acta-67` 2014-11-12 : Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asisti [other]: The kind of vote could not be read from its wording (': Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asistida (TRHA) '): read the question put, then write yea/nay.
+- `dip-acta-319` 2012-11-14 : Medidas informativas y preventivas sobre la prohibición y las consecuencias de la explotación sexual de niño [other]: The kind of vote could not be read from its wording (': Medidas informativas y preventivas sobre la prohibición y las consecuencias de la explotación sexual de niños, niñas y'): read the question put, then write yea/nay.
+- `dip-acta-357` 2012-06-27 : Régimen de Contrato de Trabajo. Modificación sobre prohibición y libertad de expresión. [other]: The kind of vote could not be read from its wording (': Régimen de Contrato de Trabajo. Modificación sobre prohibición y libertad de expresión.'): read the question put, then write yea/nay.
+- `dip-acta-353` 2012-06-27 : Reproducción Médicamente Asistida. Garantizar el acceso integral a los tratamientos médico asistenciales. Di [other]: The kind of vote could not be read from its wording (': Reproducción Médicamente Asistida. Garantizar el acceso integral a los tratamientos médico asistenciales. Dictamen de '): read the question put, then write yea/nay.
+- `dip-vot-398` 2011-12-01 : Fertilización Asistida. Incorporar al programa médico obligatorio la infertilidad como enfermedad y su trata [other]: The kind of vote could not be read from its wording (': Fertilización Asistida. Incorporar al programa médico obligatorio la infertilidad como enfermedad y su tratamiento.'): read the question put, then write yea/nay.
+- `dip-vot-397` 2011-12-01 : Ley 26.529 - derechos del paciente en su relación con los profesionales e instituciones de la salud-. Incorp [other]: The kind of vote could not be read from its wording (': Ley 26.529 - derechos del paciente en su relación con los profesionales e instituciones de la salud-. Incorporación de'): read the question put, then write yea/nay.
+- `dip-vot-395` 2011-11-30 : Derecho a la Identidad de Género. [other]: The kind of vote could not be read from its wording (': Derecho a la Identidad de Género.'): read the question put, then write yea/nay.
+- `dip-vot-394` 2011-11-30 : Derecho a la Identidad de Género. [other]: The kind of vote could not be read from its wording (': Derecho a la Identidad de Género.'): read the question put, then write yea/nay.
+- `dip-vot-393` 2011-11-30 : Derecho a la Identidad de Género. [other]: The kind of vote could not be read from its wording (': Derecho a la Identidad de Género.'): read the question put, then write yea/nay.
 
 ## Confirmed
 
@@ -19,6 +59,10 @@ Counts: 0 proposed, 0 procedural (evidence only), 0 need reading, 2 confirmed (0
 
 - Afirmativo +2 / Negativo -2; confirmed by Christopher Joyce on 2026-10-28
 - Meaning: **Afirmativo** = to adopt the amendment or part put to the vote (“EN GENERAL: Modificación del art. 139 del Código Penal tipificando la…”) on the text “Modificación del art. 139 del Código Penal tipificando la sustracción y/o…”; **Negativo** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+## Collated only (an area excluded from the 5CA; places nobody, needs no one)
+
+- `dip-acta-284` 2013-03-13 : Donación de órganos y material anatómico para trasplante: educación para su promoción.
 
 ## Bill directions on file (inputs to the drafts; they place nobody)
 

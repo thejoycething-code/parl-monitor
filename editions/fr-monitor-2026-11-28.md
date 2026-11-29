@@ -23,15 +23,15 @@ _Assemblée nationale and Sénat. Edition 11, covering 22 November 2026 to 28 No
 | When | Where | What | Issue |
 |---|---|---|---|
 | **Tue 1 Dec · BIG DATE** | ASSEMBLÉE NATIONALE | **[Discussion de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation](https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31104)**, Séance publique, then Wed 2 Dec, Fri 4 Dec. *Public sitting of the French National Assembly to debate a bill allowing preimplantation diagnosis for chromosomal aneuploidies for couples and for women in medically assisted reproduction, bearing on embryo screening.* | surrogacy and embryology |
-| Wed 2 Dec | ASSEMBLÉE NATIONALE | [Table ronde, non ouverte à la presse, de la réponse de l'État réunissant :](https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461618), Committee meeting (PO888212). *A closed-press committee round table on 2 December hears police, regulators and ministry officials on the State's response to online hate, a matter bearing on free speech.* | free speech and civil liberties |
+| Wed 2 Dec | ASSEMBLÉE NATIONALE | [Table ronde, non ouverte à la presse, de la réponse de l'État réunissant :](https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461618), Committee meeting (PO888212). *Closed-door hearing on the state response to online hate with Arcom, Pharos and CNIL; the regime under review could reach lawful speech, so track it for overreach.* | free speech and civil liberties |
 | Standing note | GOVT | [Aide à mourir: decrees to watch](https://www.assemblee-nationale.fr/dyn/17/dossiers/fin_de_vie_17e), decrees to watch for in the Journal officiel: The decree in Conseil d'État on the procedure (art. 13, L.1111-12-11): information, the request and its confirmation, checking the conditions, access to the art. 427-1 register.; The Haute Autorité de santé's recommendations on the lethal substances and good practice (L.161-37 23° CSS): not a decree; its working group sat until 8 October 2026.; The decree in Conseil d'État on the commission de contrôle et d'évaluation (art. 15, L.1111-12-13 IV): its membership and independence.; The ministerial arrêtés designating the pharmacies à usage intérieur that prepare and dispense the substance (art. 6, L.1111-12-4 VIII; art. 16, L.5121-1).; The decree in Conseil d'État on the information system recording each step, after the CNIL's opinion (art. 15, L.1111-12-13 II).; The decree in Conseil d'État, after the CNIL's opinion, on the register of conscience-clause declarations (L.1111-12-13 I 3°).; The joint health and social security arrêté on prices and fees (art. 17 II), due by about 18 November 2026.; The decree setting when the art. 427-1 register check starts (art. 5 II), by 31 December 2028 at the latest.; The ordonnance extending the law overseas (art. 19), due within a year of promulgation.. *This standing note lists the decrees, arrêtés and recommendations still awaited to put France's aide à mourir (assisted dying) law into effect, covering the procedure, the oversight commission, pharmacies and prices.* | assisted dying |
 
 ## Further afield · Mon 7 December to 31 January
 
 | When | Where | What | Issue |
 |---|---|---|---|
-| Thu 10 Dec | ASSEMBLÉE NATIONALE | [Discussion de la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive](https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31117), Séance publique. *On 10 December the Assemblée nationale holds a public sitting on a constitutional bill to introduce a constructive motion of censure, a matter recorded under free speech and civil liberties.* | free speech and civil liberties |
 | Thu 10 Dec | ASSEMBLÉE NATIONALE | [Audition du CCNE sur son avis préalable à une future révision des lois de bioéthique](https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461758), Office parlementaire d'évaluation des choix scientifiques et technologiques. *On 10 December a parliamentary hearing of the CCNE, the national ethics committee, addresses its opinion ahead of a future bioethics law revision, a matter bearing on surrogacy and embryology.* | surrogacy and embryology |
+| Thu 10 Dec | ASSEMBLÉE NATIONALE | [Suite de la discussion de la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive](https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31119), Séance publique | free speech and civil liberties |
 
 ## Key questions
 
@@ -39,9 +39,9 @@ _Assemblée nationale and Sénat. Edition 11, covering 22 November 2026 to 28 No
 
 | Date | Where | Question | Asked / why it matters |
 |---|---|---|---|
-| Thu 26 Nov | ASSEMBLÉE NATIONALE | [SEQ26111392S](https://www.senat.fr/questions/base/2026/qSEQ26111392S.html), M. Alexis Robin (Les Républicains): *Recrudescence des actes antichrétiens et protection des lieux de culte* | to Intérieur |
-| Tue 24 Nov | ASSEMBLÉE NATIONALE | [QE 19856](https://questions.assemblee-nationale.fr/q17/17-19856QE.htm), Mme Virginie Duby-Muller (DR): *Évolution du régime juridique de l'instruction en famille* | to Ministère de l’éducation nationale |
-| Tue 24 Nov | ASSEMBLÉE NATIONALE | [QE 19938](https://questions.assemblee-nationale.fr/q17/17-19938QE.htm), M. Jean-Louis Thiériot (DR): *Progression des actes antichrétiens en France en 2025* | to Ministère de l'intérieur |
+| Thu 26 Nov | ASSEMBLÉE NATIONALE | [SEQ26111392S](https://www.senat.fr/questions/base/2026/qSEQ26111392S.html), M. Alexis Robin (Les Républicains): *Recrudescence des actes antichrétiens et protection des lieux de culte* | Alexis Robin (Les Républicains) asked the Interior Ministry about the rise in anti-Christian acts and the protection of places of worship. No answer is recorded yet; the question bears on religious freedom, as it concerns the safety of places of worship. |
+| Tue 24 Nov | ASSEMBLÉE NATIONALE | [QE 19856](https://questions.assemblee-nationale.fr/q17/17-19856QE.htm), Mme Virginie Duby-Muller (DR): *Évolution du régime juridique de l'instruction en famille* | Virginie Duby-Muller (DR) asked the Education Ministry about the evolution of the legal framework for home education. No answer is recorded yet; the question bears on parental rights and education, and on religious freedom. |
+| Tue 24 Nov | ASSEMBLÉE NATIONALE | [QE 19938](https://questions.assemblee-nationale.fr/q17/17-19938QE.htm), M. Jean-Louis Thiériot (DR): *Progression des actes antichrétiens en France en 2025* | Jean-Louis Thiériot (DR) asked the Interior Ministry about the increase in anti-Christian acts in France in 2025. No answer is recorded yet; the question bears on religious freedom, as it concerns these acts. |
 | Tue 17 Nov | ASSEMBLÉE NATIONALE | [QE 19685](https://questions.assemblee-nationale.fr/q17/17-19685QE.htm), Mme Gabrielle Cathala (LFI-NFP): *Perspectives d'évolution du cadre légal du DPI-A* | Gabrielle Cathala (LFI-NFP) asked the Ministry of Health, Families, Autonomy and Persons with Disabilities about prospects for changing the legal framework for preimplantation genetic diagnosis for aneuploidies (DPI-A); no answer is recorded yet. It concerns possible changes to the rules on testing embryos before implantation, which bears on embryology. |
 | Tue 17 Nov | ASSEMBLÉE NATIONALE | [QE 19750](https://questions.assemblee-nationale.fr/q17/17-19750QE.htm), M. Antoine Valentin (UDR): *Entrisme religieux au sein de l'École nationale de la magistrature* | Antoine Valentin (UDR) asked the Ministry of Justice about religious entryism within the École nationale de la magistrature, the national school that trains judges; no answer is recorded yet. It bears on religious freedom and the secular character of state institutions. |
 | Tue 17 Nov | ASSEMBLÉE NATIONALE | [QE 19766](https://questions.assemblee-nationale.fr/q17/17-19766QE.htm), Mme Alexandra Martin (Alpes-Maritimes) (DR): *Accompagnement élèves en situation de handicap / établissement hors contrat* | Alexandra Martin (DR, Alpes-Maritimes) asked the minister delegate for autonomy and persons with disabilities about support for pupils with disabilities in schools outside state contract; no answer is recorded yet. It concerns the schooling options of families whose children have disabilities, which bears on parental choice in education. |
@@ -86,18 +86,18 @@ _Assemblée nationale and Sénat. Edition 11, covering 22 November 2026 to 28 No
 
 *6 more entries, no change: [the full table on the site](https://parliamentary-monitor.vercel.app/fr/bills.html).*
 
-> **How to read this edition.** Items come from the France store, classified by taxonomy-fr v0.4 (approved without a native read, X4) and config/watchlist-fr.yaml. The AI judge is off (X16): nothing has been read for relevance by a model, items are ordered by tier (watched and tier 1 first), and a tier-2 match can still be noise. Titles are the source's own French, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every scrutin public names every deputy's or senator's position with the group at the vote; nothing is derived, and a mise au point is counted, never applied. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-fr.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the France store, classified by taxonomy-fr v0.4 (approved without a native read, X4) and config/watchlist-fr.yaml. 17 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own French, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every scrutin public names every deputy's or senator's position with the group at the vote; nothing is derived, and a mise au point is counted, never applied. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-fr.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
-**22 item(s) on our ground**: 1 new item, 1 stage move, 5 petitions and consultations, 6 questions, 9 debates; none watched.
+**19 item(s) on our ground**: 1 new item, 1 stage move, 5 petitions and consultations, 6 questions, 6 debates; none watched.
 
 Leading:
-- Petition or consultation: *Pour un contrôle parlementaire effectif de l’action de l’Arcom face aux manquements répétés des chaînes de télévision e…* (free speech and civil liberties)
+- Debate: *Questions au gouvernement: Soutien aux associations d’aide aux victimes de violences* (parental rights and education)
+- Debate: *Questions au gouvernement: Soins palliatifs* (assisted dying)
+- Debate: *Questions orales sans débat: Lutte contre les violences sexistes et sexuelles* (abortion, sex-based rights)
+- Debate: *Questions au gouvernement: Liberté d’expression* (free speech and civil liberties)
 - Question: *Recrudescence des actes antichrétiens et protection des lieux de culte* (religious freedom)
-- Stage move: *Faire de l’Union européenne le cadre d’une interdiction effective des mécanismes addictifs conçus et promus par les rés…* (parental rights and education, free speech and civil liberties)
-- Question: *Évolution du régime juridique de l'instruction en famille* (parental rights and education, religious freedom)
-- Question: *Progression des actes antichrétiens en France en 2025* (religious freedom)
 
 ### New on our ground
 
@@ -111,20 +111,23 @@ Leading:
 - **Stage move** · DLR5L17N55023 · 25 Nov · parental rights and education, free speech and civil liberties · tier 1
   *Faire de l’Union européenne le cadre d’une interdiction effective des mécanismes addictifs conçus et promus par les réseaux sociaux et plateformes numériques à l’égard des enfants et jeunes mineurs*
   Résolution; latest act on 25 November 2026. Status: “Réunion de commission”.
+  _Judge 2/3: Resolution for an EU ban on addictive social-media design for minors is now in committee; it bears on parental rights and online-safety overreach, so track its wording._
   [Source](https://www.assemblee-nationale.fr/dyn/17/dossiers/faire_UE_cadre_interdiction_mecanismes_addictifs_reseaux_sociaux_plateformes_)
 
 ### Petitions and consultations
 
-- **Petition or consultation** · an:i-8169 · 28 Nov · free speech and civil liberties · tier 1
-  *Pour un contrôle parlementaire effectif de l’action de l’Arcom face aux manquements répétés des chaînes de télévision en matière de rigueur de l’infor*
-  Petition: new in this edition. Status: “Enregistrée”.
-  Signatures: 39; 100,000 needed: online for the Conférence des présidents, which may decide a debate.
-  Dates: opened 16 November 2026, closes 19 June 2029.
-  In its own words: “La liberté de la presse et la liberté éditoriale sont des piliers fondamentaux de notre démocratie”
-  [Source](https://petitions.assemblee-nationale.fr/initiatives/i-8169)
+- **Petition or consultation** · an:i-8189 · 28 Nov · parental rights and education · tier 2
+  *Education , autorité parentale*
+  Petition (Commission des affaires culturelles et de l'éducation): new in this edition. Status: “Enregistrée”.
+  _Judge 2/3: Petition asking Parliament to restore parental authority in education is a direct parental-rights demand, so track signatures towards the 100,000 needed for a Conférence des présidents debate._
+  Signatures: 1; 100,000 needed: online for the Conférence des présidents, which may decide a debate.
+  Dates: opened 17 November 2026, closes 19 June 2029.
+  In its own words: “Bonsoir Monsieurs , Mesdames Serait-il possible de faire une nouvelle loi pour redonner l'autorit”
+  [Source](https://petitions.assemblee-nationale.fr/initiatives/i-8189)
 - **Petition or consultation** · senat:i-2514 · 24 Nov · abortion, free speech and civil liberties · tier 1
   *Pour une régulation stricte des fréquences publiques : commission d'enquête et renforcement des sanctions*
   Petition (Mission de contrôle): new in this edition. Status: “En cours”.
+  _Judge 2/3: The petition seeks stricter sanctions on broadcasters over hate speech and disinformation, a free speech and online safety overreach risk to monitor closely._
   Signatures: 0; 100,000 needed: within six months, the Conférence des présidents decides any follow-up.
   Dates: opened 24 November 2026, closes 24 May 2027.
   In its own words: “L'attribution d'une fréquence hertzienne de la Télévision Numérique Terrestre (TNT) constitue la con”
@@ -132,6 +135,7 @@ Leading:
 - **Petition or consultation** · senat:i-2487 · 23 Nov · free speech and civil liberties · tier 1
   *Halte à la censure et aux suppressions arbitraires de vidéos et de comptes sur les réseaux sociaux*
   Petition (Mission de contrôle): new in this edition. Status: “En cours”.
+  _Judge 2/3: A new petition against arbitrary removal of videos and accounts sits squarely in our free speech area. With only two signatures, it is one to watch._
   Signatures: 2; 100,000 needed: within six months, the Conférence des présidents decides any follow-up.
   Dates: opened 23 November 2026, closes 23 May 2027.
   In its own words: “Aujourd'hui, un cap inacceptable a été franchi sur les réseaux sociaux. Des millions de vidéos sont”
@@ -139,106 +143,102 @@ Leading:
 - **Petition or consultation** · an:i-8257 · 22 Nov · organ donation · tier 1
   *Ils attendent un rein, ils attendent de vivre : citoyens, mobilisons-nous pour le don d'organes*
   Petition (Commission des affaires sociales): new in this edition. Status: “Enregistrée”.
+  _Judge 2/3: Petition for organ donation has two signatures and no debate yet, so promote explicit registration and resist any opt-out push, since deemed consent undermines freely given donation._
   Signatures: 2; 100,000 needed: online for the Conférence des présidents, which may decide a debate.
   Dates: opened 22 November 2026, closes 19 June 2029.
   In its own words: “Je m'appelle Cédric, et mon père a besoin d'un rein. Depuis 2 ans, je vois l'homme qui m'a élevé”
   [Source](https://petitions.assemblee-nationale.fr/initiatives/i-8257)
-- **Petition or consultation** · an:i-8189 · 28 Nov · parental rights and education · tier 2
-  *Education , autorité parentale*
-  Petition (Commission des affaires culturelles et de l'éducation): new in this edition. Status: “Enregistrée”.
-  Signatures: 1; 100,000 needed: online for the Conférence des présidents, which may decide a debate.
-  Dates: opened 17 November 2026, closes 19 June 2029.
-  In its own words: “Bonsoir Monsieurs , Mesdames Serait-il possible de faire une nouvelle loi pour redonner l'autorit”
-  [Source](https://petitions.assemblee-nationale.fr/initiatives/i-8189)
+- **Petition or consultation** · an:i-8169 · 28 Nov · free speech and civil liberties · tier 1
+  *Pour un contrôle parlementaire effectif de l’action de l’Arcom face aux manquements répétés des chaînes de télévision en matière de rigueur de l’infor*
+  Petition: new in this edition. Status: “Enregistrée”.
+  _Judge 1/3: Petition for parliamentary oversight of Arcom has 39 signatures, far short of 100,000. Background only, though it signals scrutiny of broadcast regulation._
+  Signatures: 39; 100,000 needed: online for the Conférence des présidents, which may decide a debate.
+  Dates: opened 16 November 2026, closes 19 June 2029.
+  In its own words: “La liberté de la presse et la liberté éditoriale sont des piliers fondamentaux de notre démocratie”
+  [Source](https://petitions.assemblee-nationale.fr/initiatives/i-8169)
 
 ### Questions
 
 - **Question** · SEQ26111392S · 26 Nov · religious freedom · tier 1
   *Recrudescence des actes antichrétiens et protection des lieux de culte*
   Oral question (Sénat) from M. Alexis Robin (Les Républicains) to Intérieur; no answer recorded yet.
+  _Judge 2/3: Senate oral question on anti-Christian acts and protection of places of worship, with no answer yet. Track the minister's reply, which bears on freedom of worship and church security._
   No answer yet.
   [Source](https://www.senat.fr/questions/base/2026/qSEQ26111392S.html)
 - **Question** · QE 19856 · 24 Nov · parental rights and education, religious freedom · tier 1
   *Évolution du régime juridique de l'instruction en famille*
   Written question from Mme Virginie Duby-Muller (DR) to Ministère de l’éducation nationale; no answer recorded yet.
+  _Judge 2/3: Written question on the legal regime for home education, with no answer yet. Any tightening of parental choice will need a rapid CitizenGO response, so track the reply._
   No answer yet.
   [Source](https://questions.assemblee-nationale.fr/q17/17-19856QE.htm)
 - **Question** · QE 19938 · 24 Nov · religious freedom · tier 1
   *Progression des actes antichrétiens en France en 2025*
   Written question from M. Jean-Louis Thiériot (DR) to Ministère de l'intérieur; no answer recorded yet.
+  _Judge 2/3: Written question seeking 2025 data on anti-Christian acts in France, with no answer yet. The reply will give the figures we need on religious freedom._
   No answer yet.
   [Source](https://questions.assemblee-nationale.fr/q17/17-19938QE.htm)
-- **Question** · QE 16886 · 14 Jul · parental rights and education · tier 1
-  *Lutte contre la soumission chimique - EVARS*
-  Written question from Mme Sandrine Josso (DEM) to Ministère de l’éducation nationale; answered 24 Nov.
-  Answered on 24 Nov by Ministère de l’éducation nationale: “La mise en œuvre des séances d'éducation à la sexualité, dans le cadre du programme d'éducation à la vie affective et relationnelle (EVAR) à l'école et du programme d'éducation à la vie affective et relationnelle, et à la sexualité...”
-  [Source](https://questions.assemblee-nationale.fr/q17/17-16886QE.htm)
-- **Question** · QE 15946 · 16 Jun · prostitution and trafficking · tier 1
-  *Procédures de signalement sur des faits de pédopornographie en milieu scolaire*
-  Written question from M. Bruno Clavet (RN) to Ministère de l’éducation nationale; answered 24 Nov.
-  Answered on 24 Nov by Ministère de l’éducation nationale: “La lutte contre les violences sur mineurs est un impératif pour le ministère de l'éducation nationale.”
-  [Source](https://questions.assemblee-nationale.fr/q17/17-15946QE.htm)
 - **Question** · QE 19804 · 24 Nov · religious freedom · tier 2
   *Reconnaissance d'utilité publique de l'Autonome de solidarité laïque*
   Written question from M. Philippe Bonnecarrère (NI) to Ministère de l'intérieur; no answer recorded yet.
   No answer yet.
   [Source](https://questions.assemblee-nationale.fr/q17/17-19804QE.htm)
+- **Question** · QE 16886 · 14 Jul · parental rights and education · tier 1
+  *Lutte contre la soumission chimique - EVARS*
+  Written question from Mme Sandrine Josso (DEM) to Ministère de l’éducation nationale; answered 24 Nov.
+  _Judge 1/3: Answered on 24 November, this question on chemical submission cites EVARS, the sex-education programme, so check the answer for school delivery and parental opt-out details._
+  Answered on 24 Nov by Ministère de l’éducation nationale: “La mise en œuvre des séances d'éducation à la sexualité, dans le cadre du programme d'éducation à la vie affective et relationnelle (EVAR) à l'école et du programme d'éducation à la vie affective et relationnelle, et à la sexualité...”
+  [Source](https://questions.assemblee-nationale.fr/q17/17-16886QE.htm)
+- **Question** · QE 15946 · 16 Jun · prostitution and trafficking · tier 1
+  *Procédures de signalement sur des faits de pédopornographie en milieu scolaire*
+  Written question from M. Bruno Clavet (RN) to Ministère de l’éducation nationale; answered 24 Nov.
+  _Judge 1/3: Question on school reporting procedures for child sexual abuse material concerns safeguarding, not trafficking or parental rights, so keep it as background only._
+  Answered on 24 Nov by Ministère de l’éducation nationale: “La lutte contre les violences sur mineurs est un impératif pour le ministère de l'éducation nationale.”
+  [Source](https://questions.assemblee-nationale.fr/q17/17-15946QE.htm)
 
 ### Said in the chamber
 
-- **Debate** · debate-1591f4d06941 · 26 Nov · free speech and civil liberties, marriage and family · tier 1
-  *Suspension des prestations sociales pour les fraudeurs multirécidivistes*
-  3 speeches on our ground, each matched in its own words: Mme Émeline K/Bidi, M. Benjamin Lucas-Lundy, Mme Ayda Hadizadeh.
-  Mme Émeline K/Bidi (GDR): “...Lucas-Lundy applaudissent.) On connaissait les victimes par ricochet ; avec la Droite républicaine, on découvre les coupables par filiation.Au-delà de cette injustice, votre texte soulève de sérieuses interrogations quant à sa constitutionnalité.”
-  M. Benjamin Lucas-Lundy (ECOS): “...proposez sans cesse des textes comme celui-ci, si vous tenez continuellement des discours de haine à l’égard des plus précaires, c’est pour fracasser notre modèle de protection sociale et de solidarité (Applaudissements sur quelques bancs des...”
-  Mme Ayda Hadizadeh (SOC): “...loi de manière répétée - elle a dû payer 800 000 euros d’amendes et a fait l’objet de soixante-quatre rappels à l’ordre par l’Autorité de régulation de la communication audiovisuelle et numérique (Arcom) -, vous nous opposez la liberté d’expression.”
-  [Source](https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N078.xml)
-- **Debate** · debate-951356e2d3f5 · 26 Nov · gender medicine and children · tier 1
-  *Faire de l’égalité entre les territoires une priorité de l’ensemble des politiques publiques*
-  1 speech on our ground, each matched in its own words: M. Fabrice Brun.
-  M. Fabrice Brun (DR): “…aux bassins industriels fragilisés et aux outre-mer.C’est adapter la transition écologique aux capacités financières des ménages et aux réalités de chaque territoire. Quand le gazole dépasse les 2 euros à la pompe et que vous n’avez pas d’autre...”
-  [Source](https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N077.xml)
-- **Debate** · debate-e5402c30e4ea · 25 Nov · marriage and family, surrogacy and embryology · tier 1
-  *Questions au gouvernement: Droit aux origines*
-  2 speeches on our ground, each matched in its own words: Mme Géraldine Bannier, Mme Stéphanie Rist.
-  Mme Géraldine Bannier (DEM): “...illégale.Madame la ministre de la santé, pouvez-vous nous confirmer que le sujet de l’accès aux origines personnelles pour tous est bien au cœur des états généraux de la bioéthique et qu’il ne sera pas négligé, quelle que soit la majorité future ?”
-  Mme Stéphanie Rist, ministre de la santé, des familles, de l’autonomie et des personnes handicapées: “...longtemps et vous avez raison. Connaître ses origines ne remet en cause ni une filiation, ni l’amour d’une famille, mais permet de comprendre son histoire et parfois de mieux prendre soin de sa santé. Notre droit a progressé avec la loi de...”
-  [Source](https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N075.xml)
 - **Debate** · debate-f5b8ca75787f · 25 Nov · parental rights and education · tier 1
   *Questions au gouvernement: Soutien aux associations d’aide aux victimes de violences*
   1 speech on our ground, each matched in its own words: Mme Aurore Bergé.
-  Mme Aurore Bergé, ministre déléguée: “C’est donc un méfait que l’éducation nationale garantisse les cours d’éducation à la vie affective, relationnelle et à la sexualité - 91 % des séances ayant eu lieu dans le primaire. (Les exclamations se poursuivent sur les bancs du groupe LFI-NFP.)...”
+  _Judge 3/3: A minister defends compulsory affective and sexuality education in primary schools, so parental opt-out rights are back on the agenda; prepare a response._
+  Mme Aurore Bergé, ministre déléguée: Aurore Bergé called it wrongdoing for national education to guarantee sessions on emotional, relational and sexual education, and to guarantee a women's health centre in each department (“C’est donc un méfait que l’éducation nationale garantisse les cours d’éducation à la vie affective, relationnelle et à…”)
   [Source](https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N075.xml)
 - **Debate** · debate-161b25b70cd0 · 24 Nov · assisted dying · tier 1
   *Questions au gouvernement: Soins palliatifs*
   1 speech on our ground, each matched in its own words: Mme Annie Vidal.
-  Mme Annie Vidal (EPR): “...de loi visant à garantir l’égal accès de tous à l’accompagnement et aux soins palliatifs. Quand une personne vit ses derniers jours, quel que soit son lieu de résidence, elle doit pouvoir compter sur une équipe qui soulage sa douleur,...”
+  _Judge 3/3: A deputy frames equal palliative access as the answer to suffering, a line likely to shape the assisted dying bill debate. Prepare our response on palliative care._
+  Mme Annie Vidal (EPR): Vidal asked when decrees and a 2027 call for projects on palliative care would be published, and argued access should run in parallel with the assisted dying law (“...de loi visant à garantir l’égal accès de tous à l’accompagnement et aux soins palliatifs. Quand une personne vit ses…”)
   [Source](https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N073.xml)
-- **Debate** · debate-61b86b8f54c5 · 24 Nov · sex-based rights · tier 1
-  *Questions orales sans débat: Rénovation des lycées en Alsace*
-  1 speech on our ground, each matched in its own words: M. Édouard Geffray.
-  M. Édouard Geffray, ministre de l’éducation nationale: “...lequel travailler tous ensemble, notamment dans l’hémicycle.Pour ce qui est des toilettes et autres, la situation que vous décrivez est vraiment insupportable. Le problème du lycée Louis-Couffignal est connu de la région ; la vice-présidente du...”
-  [Source](https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N072.xml)
-- **Debate** · debate-78f9b713379c · 24 Nov · free speech and civil liberties · tier 1
-  *Questions orales sans débat: Lutte contre les discriminations*
-  2 speeches on our ground, each matched in its own words: Mme Nadège Abomangoli, Mme Aurore Bergé.
-  Mme Nadège Abomangoli (LFI-NFP): “...Elles mettent en danger les femmes : les femmes musulmanes, visées par l’islamophobie, sont désignées comme des femmes soumises et sans libre arbitre ; les femmes noires, visées par la misogynoir, sont rabaissées, sexualisées et...”
-  Mme Aurore Bergé, ministre déléguée chargée de l’égalité entre les femmes et les hommes et de la lutte contre les discriminations: “...envers les victimes.Notre réponse passe aussi par des actes : combattre les discours de haine, protéger toutes les victimes et sanctionner tous les auteurs. C’est le sens du projet de loi de cohésion républicaine que je défends et qui sera...”
-  [Source](https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N072.xml)
 - **Debate** · debate-d3b23a982fee · 24 Nov · abortion, sex-based rights · tier 1
   *Questions orales sans débat: Lutte contre les violences sexistes et sexuelles*
   1 speech on our ground, each matched in its own words: Mme Aurore Bergé.
-  Mme Aurore Bergé, ministre déléguée chargée de l’égalité entre les femmes et les hommes et de la lutte contre les discriminations: “Au moment où le Planning familial subit des attaques importantes - y compris de la part d’une candidate à l’élection présidentielle, qui annonce son intention de supprimer toutes ses subventions -, je rappelle l’engagement très clair du gouvernement :...”
+  _Judge 3/3: Planning familial faces a presidential candidate's pledge to cut all subsidies; the government reaffirms its support, so abortion funding is a lobbying trigger._
+  Mme Aurore Bergé, ministre déléguée chargée de l’égalité entre les femmes et les hommes et de la lutte contre les discriminations: Bergé said the state funds Planning familial, the family planning body, with 5 million euros a year and that spending on violence against women should keep rising (“Au moment où le Planning familial subit des attaques importantes - y compris de la part d’une candidate à l’élection pr…”)
   [Source](https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N072.xml)
 - **Debate** · debate-f2adeca52ad6 · 24 Nov · free speech and civil liberties · tier 1
   *Questions au gouvernement: Liberté d’expression*
   5 speeches on our ground, each matched in its own words: M. Philippe Ballard, Mme Catherine Pégard.
-  M. Philippe Ballard (RN): “...d’hébergeur, se comportent de plus en plus comme des médias traditionnels - et l’Arcom elle-même souligne que la frontière s’estompe entre les anciens médias et les nouveaux médias en ligne. Il est visiblement plus facile de s’attaquer aux petits...”
-  Mme Catherine Pégard, ministre de la culture: “...pays, mais tout n’est pas permis et le cadre légal fixe des limites. Le rôle de l’Arcom, qui est une autorité indépendante, est de faire respecter ce cadre légal. Elle s’est saisie du dossier que vous évoquez et elle le traitera avec cette...”
-  Mme Catherine Pégard, ministre: “...des réponses et des sanctions prévues par la loi. J’ajoute que tous les médias ont l’obligation de respecter la loi. Cet ensemble de règles est soumis, vous le savez, au juge et au contrôle de l’Arcom. (Exclamations sur les bancs du groupe RN.)”
-  Mme Catherine Pégard, ministre: “L’Arcom est donc une autorité indépendante qui dispose de pouvoirs de contrôle et de sanction qu’elle exerce aux termes de procédures clairement définies respectant le principe du contradictoire. (Exclamations sur les bancs du groupe RN.)”
-  Mme Catherine Pégard, ministre: “Je n’ai donc pas à commenter les décisions qu’elle a prises ou qu’elle prendra. Dans notre société traversée par de violentes tensions, il y va de notre responsabilité collective. Si la liberté d’expression autorise chacun à parler comme il l’entend, est-il...”
+  _Judge 3/3: Ministers defend Arcom sanctions against online outlets; the regulator's case will test free expression limits, so track it and prepare a response._
+  M. Philippe Ballard (RN): Ballard argues that the regulator Arcom's move to oversee content creators raises questions of feasibility and free expression, and asks why Meta, TikTok and Google are not targeted (“...d’hébergeur, se comportent de plus en plus comme des médias traditionnels - et l’Arcom elle-même souligne que la fro…”)
+  Mme Catherine Pégard, ministre de la culture: Pégard says freedom of expression is protected in France but has legal limits, and that Arcom, an independent authority, will handle the case it has taken up independently (“...pays, mais tout n’est pas permis et le cadre légal fixe des limites. Le rôle de l’Arcom, qui est une autorité indépe…”)
+  Mme Catherine Pégard, ministre: Pégard says speech amounting to defamation, insult or incitement to hatred faces penalties under the law, and that all media must obey the law, subject to the courts and Arcom (“...des réponses et des sanctions prévues par la loi. J’ajoute que tous les médias ont l’obligation de respecter la loi.…”)
+  Mme Catherine Pégard, ministre: Pégard says Arcom is an independent authority with control and sanction powers, exercised under defined procedures that respect the principle of both sides being heard (“L’Arcom est donc une autorité indépendante qui dispose de pouvoirs de contrôle et de sanction qu’elle exerce aux termes…”)
+  Mme Catherine Pégard, ministre: Pégard declines to comment on Arcom's decisions and asks whether it is appropriate to set no limits on free speech in a society marked by violent tensions (“Je n’ai donc pas à commenter les décisions qu’elle a prises ou qu’elle prendra. Dans notre société traversée par de vio…”)
   [Source](https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N073.xml)
+- **Debate** · debate-e5402c30e4ea · 25 Nov · marriage and family, surrogacy and embryology · tier 1
+  *Questions au gouvernement: Droit aux origines*
+  2 speeches on our ground, each matched in its own words: Mme Géraldine Bannier, Mme Stéphanie Rist.
+  _Judge 2/3: Minister defends access to origins for donor-conceived people, a bioethics states-general topic; this bears on donor anonymity and surrogacy law. Watch the states-general outcome._
+  Mme Géraldine Bannier (DEM): Géraldine Bannier argued that searching for personal origins is hard for adoptees and donor-conceived people, and asked the minister to keep it central to the États généraux de la bioéthique (“...illégale.Madame la ministre de la santé, pouvez-vous nous confirmer que le sujet de l’accès aux origines personnelle…”)
+  Mme Stéphanie Rist, ministre de la santé, des familles, de l’autonomie et des personnes handicapées: Stéphanie Rist argued that the search for origins needs simplifying through a single point of entry, and that genetic testing should be discussed in the next bioethics law (“...longtemps et vous avez raison. Connaître ses origines ne remet en cause ni une filiation, ni l’amour d’une famille,…”)
+  [Source](https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N075.xml)
+- **Debate** · debate-78f9b713379c · 24 Nov · free speech and civil liberties · tier 1
+  *Questions orales sans débat: Lutte contre les discriminations*
+  2 speeches on our ground, each matched in its own words: Mme Nadège Abomangoli, Mme Aurore Bergé.
+  _Judge 2/3: Bergé defends a republican cohesion bill against hate speech; its speech and online provisions must be checked for overreach on free expression and religious freedom._
+  Mme Nadège Abomangoli (LFI-NFP): Abomangoli said the far right is responsible for rising sexist, misogynistic and transmisogynistic acts and speech, and uses feminism to serve a racist project (“...Elles mettent en danger les femmes : les femmes musulmanes, visées par l’islamophobie, sont désignées comme des femm…”)
+  Mme Aurore Bergé, ministre déléguée chargée de l’égalité entre les femmes et les hommes et de la lutte contre les discriminations: Bergé said women's rights should not be a weapon in a cultural war and that violence against women should not be fought by fuelling racial hatred (“...envers les victimes.Notre réponse passe aussi par des actes : combattre les discours de haine, protéger toutes les v…”)
+  [Source](https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N072.xml)
 
 ### Watchlist
 
@@ -248,8 +248,9 @@ None of the 7 watched item(s) moved in this edition's period.
 
 - Countdown: the tables read the latest agenda run (country_agenda), 5 row(s) on our ground or watched to Sun 31 Jan; the collector reads 63 days ahead where the source publishes that far.
 - Secondary legislation: Journal officiel décrets and arrêtés; draft décrets and arrêtés out to the environment ministry's public consultation (mirrored from gov docs): read 2026-11-28, 2 in the window, 2 on our ground.
+- Left out of the tables: 2 items the judge scored 0.
 - Big dates are rows the free session judge scored 3 (3 of 5 row(s) read so far); a row it has not read shows on its tier and is never a big date.
-- Store last read 28 November 2026.
+- Store last read 29 November 2026.
 - Dossiers, scrutins and deputies come from the Assemblée nationale's open data (the weekly zips are archived, FR3).
 - The Sénat (FR5) comes from data.senat.fr's Dosleg dump, read at most weekly and only when it changed; it records no outcome word, so Senate votes show their counts and the majority required.
 - The store keeps a dossier's latest act only: an act in the week that a later scheduled act has overtaken shows under the week ahead instead.
@@ -258,6 +259,6 @@ None of the 7 watched item(s) moved in this edition's period.
 - Questions: 3 batch(es) read in the window, 27089 questions in them, 580 on our ground.
 - Petitions and consultations: Assemblée nationale e-petitions: read 28 November 2026, 2567 listed, 132 on our ground (26 listing page(s), open petitions; pages read only when the listed words match); Sénat e-petitions: read 28 November 2026, 118 listed, 3 on our ground (2 listing page(s), open petitions).
 - Week ahead (the Assemblée nationale's open data, Agenda.json.zip): read 28 November 2026, 284 point(s), 12 on our ground or watched; the agenda reaches 19 January 2027; next sitting 30 November 2026.
-- **Left out by the noise filters** (config/edition-noise-fr.yaml, config/edition-mute-fr.yaml; never a watched item): nothing.
+- **Left out by the noise filters** (config/edition-noise-fr.yaml, config/edition-mute-fr.yaml; never a watched item): 3 items the judge scored 0.
 - Decisions: [docs/country-decisions-2026-10-10.md](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/country-decisions-2026-10-10.md).
 

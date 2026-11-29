@@ -11,9 +11,9 @@ _Congreso de los Diputados. Edition 10, covering 22 November 2026 to 28 November
 | When | Where | What | Issue |
 |---|---|---|---|
 | Tue 1 Dec | PARLAMENTO AN | [1. Comparecencias del consejero de Turismo, Justicia, Desregulación y Administración Local en Comisión: comparecencia a fin de informar sobre el cumplimiento del Pacto de Estado contra la violencia de género en](https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/actividadparlamentaria/agendasemanal.do?id=207955&numsemana=207955), committee evidence, Comisión de Turismo, Justicia, Desregulación y Administración Local | sex-based rights |
-| Tue 1 Dec | PARLAMENTO AN | [2. Preguntas con ruego de respuesta oral en Comisión: relativa a atención especializada a las víctimas de la violencia de género](https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/actividadparlamentaria/agendasemanal.do?id=207955&numsemana=207955), questions, Comisión de Turismo, Justicia, Desregulación y Administración Local; also on the agenda: 2. Preguntas con ruego de respuesta oral en Comisión | sex-based rights |
-| Tue 1 Dec | PARLAMENTO AN | [3. Proposiciones no de Ley en Comisión: relativa a la defensa de los servicios públicos de atención a las mujeres víctimas de violencia de género y a las garantías necesarias para su protección y seguridad física](https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/actividadparlamentaria/agendasemanal.do?id=207955&numsemana=207955), bill stage, Comisión de Turismo, Justicia, Desregulación y Administración Local | sex-based rights |
-| Tue 1 Dec | PARLAMENTO AN | [relativa a la natalidad en Andalucía](https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/actividadparlamentaria/agendasemanal.do?id=207955&numsemana=207955), committee business, Comisión de Servicios Sociales, Familias e Igualdad; also on the agenda: Relativa a la recuperación de los recursos presupuestarios contra la violencia de género | sex-based rights · marriage and family |
+| Tue 1 Dec | PARLAMENTO AN | [2. Preguntas con ruego de respuesta oral en Comisión: relativa a atención especializada a las víctimas de la violencia de género](https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/actividadparlamentaria/agendasemanal.do?id=207955&numsemana=207955), questions, Comisión de Turismo, Justicia, Desregulación y Administración Local; also on the agenda: 2. Preguntas con ruego de respuesta oral en Comisión. *The Andalusian Parliament's Tourism, Justice, Deregulation and Local Administration committee takes oral questions on specialist care for victims of gender violence.* | sex-based rights |
+| Tue 1 Dec | PARLAMENTO AN | [3. Proposiciones no de Ley en Comisión: relativa a la defensa de los servicios públicos de atención a las mujeres víctimas de violencia de género y a las garantías necesarias para su protección y seguridad física](https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/actividadparlamentaria/agendasemanal.do?id=207955&numsemana=207955), bill stage, Comisión de Turismo, Justicia, Desregulación y Administración Local. *The Andalusian Parliament's Tourism, Justice, Deregulation and Local Administration committee considers a motion on defending public services for women who are victims of gender violence and guarantees for their safety.* | sex-based rights |
+| Tue 1 Dec | PARLAMENTO AN | [relativa a la natalidad en Andalucía](https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/actividadparlamentaria/agendasemanal.do?id=207955&numsemana=207955), committee business, Comisión de Servicios Sociales, Familias e Igualdad; also on the agenda: Relativa a la recuperación de los recursos presupuestarios contra la violencia de género. *The Social Services, Families and Equality committee of the Andalusian Parliament considers a matter on the birth rate in Andalusia, which bears on family policy.* | sex-based rights · marriage and family |
 
 ## Further afield · Mon 7 December to 31 January
 
@@ -51,7 +51,7 @@ _Congreso de los Diputados. Edition 10, covering 22 November 2026 to 28 November
 **A quiet week.** Nothing on our ground in the Congreso de los Diputados between 22 November 2026 and 28 November 2026.
 
 - Watchlist: 1 item(s), none moved.
-- Store last read 28 November 2026.
+- Store last read 29 November 2026.
 - Left out by the noise filters: nothing.
 - Week ahead (the Congreso's weekly agenda page): read 28 November 2026, 3 point(s), 0 on our ground or watched; the agenda reaches 4 December 2026. The Cortes are dissolved; the XVI legislature convenes on 23 December 2026.
 
@@ -59,7 +59,7 @@ _Congreso de los Diputados. Edition 10, covering 22 November 2026 to 28 November
 
 - Countdown: the tables read the latest agenda run (country_agenda), 4 row(s) on our ground or watched to Sun 31 Jan; the collector reads 63 days ahead where the source publishes that far.
 - Secondary legislation: BOE reales decretos and órdenes; draft reales decretos and órdenes in audiencia pública (mirrored from gov docs): read 2026-11-28, 6 in the window, 6 on our ground; Reales decretos-leyes: the Congreso's convalidation votes (mirrored): read 2026-11-28, 25 in the window, 0 on our ground.
-- Big dates are rows the free session judge scored 3 (0 of 4 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Big dates are rows the free session judge scored 3 (1 of 4 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - Key questions: none on our ground scored 2 or 3 (or tier 1 while unread) in the last three weeks.
 
 ### Regional parliaments

@@ -8358,3 +8358,544 @@ divisions:
     read_first: "The kind of vote could not be read from its wording ('Országgyűlés az interpellációs választ elfogadta'): read the question put, then write yea/nay."
     reasoning: "Area 9 (marriage and family). Nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  # --- drafted 2026-11-29 by tools/country_5ca.py (rules, no AI) ---
+  - key: "2007.06.25.18:40:16"
+    status: needs_reading
+    title: "önálló indítvány elfogadva"
+    "on": "A menedékjogról"
+    dated: "2007-06-25"
+    chamber: "ogy"
+    areas: [11]
+    tier: 1
+    result: "Elfogadva; Igen 345, Nem 0"
+    lobbies: "Igen: MSZP 177, Fidesz 126, KDNP 18, SZDSZ 15, MDF 9"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for T/2935: CitizenGO's position on 'A menedékjogról' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "2007.06.25.18:40:55"
+    status: needs_reading
+    title: "önálló indítvány elfogadva"
+    "on": "A menedékjogról"
+    dated: "2007-06-25"
+    chamber: "ogy"
+    areas: [11]
+    tier: 1
+    result: "Elfogadva; Igen 344, Nem 0"
+    lobbies: "Igen: MSZP 176, Fidesz 126, KDNP 18, SZDSZ 15, MDF 9"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for T/2935: CitizenGO's position on 'A menedékjogról' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "2007.06.25.18:41:27"
+    status: needs_reading
+    title: "Sürgős kihirdetés kérése"
+    "on": "A menedékjogról"
+    dated: "2007-06-25"
+    chamber: "ogy"
+    areas: [11]
+    tier: 1
+    result: "Elfogadva; Igen 341, Nem 0, Abstain 1"
+    lobbies: "Igen: MSZP 178, Fidesz 124, KDNP 16, SZDSZ 15, MDF 8. Abstain: KDNP 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Sürgős kihirdetés kérése'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "2007.09.17.19:02:00"
+    status: needs_reading
+    title: "önálló indítvány elfogadva"
+    "on": "A Belga Királyság, a Németországi Szövetségi Köztársaság, a Spanyol Királyság, a Francia Köztársaság, a Luxemburgi Nagyhercegség, a Holland Királyság és az Osztrák Köztársaság között a határon átnyúló"
+    dated: "2007-09-17"
+    chamber: "ogy"
+    areas: [11]
+    tier: 1
+    result: "Elfogadva; Igen 305, Nem 0"
+    lobbies: "Igen: MSZP 173, Fidesz 93, KDNP 16, SZDSZ 13, MDF 9, független 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for T/3606: CitizenGO's position on 'A Belga Királyság, a Németországi Szövetségi Köztársaság, a Spanyol Királyság, a Francia Köztársaság, a Luxemburgi Nagyhercegség, a Holland ' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "2007.12.03.17:23:25"
+    status: needs_reading
+    title: "Részletes vitára bocsátás"
+    "on": "A bejegyzett élettársi kapcsolatról"
+    dated: "2007-12-03"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 189, Nem 118"
+    lobbies: "Igen: MSZP 162, SZDSZ 19, MDF 6, független 1, Fidesz 1. Nem: Fidesz 96, KDNP 19, független 2, MSZP 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Részletes vitára bocsátás'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "2007.12.10.18:38:51"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "A bejegyzett élettársi kapcsolatról"
+    dated: "2007-12-10"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 194, Nem 151, Abstain 14"
+    lobbies: "Igen: MSZP 174, SZDSZ 17, Fidesz 3. Nem: Fidesz 129, KDNP 19, SZDSZ 1, független 1, MSZP 1. Abstain: MDF 10, MSZP 3, független 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "2007.12.10.18:39:26"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "A bejegyzett élettársi kapcsolatról"
+    dated: "2007-12-10"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elutasítva; Igen 145, Nem 205, Abstain 2"
+    lobbies: "Igen: Fidesz 121, KDNP 18, MSZP 4, MDF 1, független 1. Nem: MSZP 167, SZDSZ 18, MDF 9, Fidesz 9, független 1, KDNP 1. Abstain: MSZP 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "2007.12.10.18:40:23"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "A bejegyzett élettársi kapcsolatról"
+    dated: "2007-12-10"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 331, Nem 26, Abstain 3"
+    lobbies: "Igen: MSZP 172, Fidesz 130, KDNP 17, MDF 10, független 2. Nem: SZDSZ 18, MSZP 6, Fidesz 2. Abstain: MSZP 2, Fidesz 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "2007.12.10.18:41:20"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "A bejegyzett élettársi kapcsolatról"
+    dated: "2007-12-10"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elutasítva; Igen 9, Nem 352"
+    lobbies: "Igen: MSZP 7, Fidesz 2. Nem: MSZP 173, Fidesz 130, KDNP 19, SZDSZ 18, MDF 10, független 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "2007.12.10.18:41:51"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "A bejegyzett élettársi kapcsolatról"
+    dated: "2007-12-10"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elutasítva; Igen 159, Nem 198, Abstain 2"
+    lobbies: "Igen: Fidesz 129, KDNP 18, MDF 10, független 2. Nem: MSZP 175, SZDSZ 18, Fidesz 4, KDNP 1. Abstain: MSZP 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "2007.12.10.18:42:23"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "A bejegyzett élettársi kapcsolatról"
+    dated: "2007-12-10"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 278, Nem 2, Abstain 74"
+    lobbies: "Igen: MSZP 178, Fidesz 66, SZDSZ 17, MDF 8, KDNP 8, független 1. Nem: Fidesz 2. Abstain: Fidesz 59, KDNP 11, MDF 2, független 1, MSZP 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "2007.12.17.21:42:25"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "A bejegyzett élettársi kapcsolatról"
+    dated: "2007-12-17"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 190, Nem 142, Abstain 14"
+    lobbies: "Igen: MSZP 171, SZDSZ 18, Fidesz 1. Nem: Fidesz 125, KDNP 12, MDF 2, MSZP 2, független 1. Abstain: MDF 7, KDNP 6, független 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "2007.12.17.21:43:00"
+    status: needs_reading
+    title: "önálló indítvány elfogadva"
+    "on": "A bejegyzett élettársi kapcsolatról"
+    dated: "2007-12-17"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 185, Nem 154, Abstain 9"
+    lobbies: "Igen: MSZP 164, SZDSZ 18, MDF 3. Nem: Fidesz 128, KDNP 18, MSZP 4, MDF 3, független 1. Abstain: MSZP 5, MDF 3, független 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for T/4411: CitizenGO's position on 'A bejegyzett élettársi kapcsolatról' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 9 (marriage and family). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "2008.04.07.17:04:02"
+    status: needs_reading
+    title: "önálló indítvány elfogadva"
+    "on": "A Magyar Köztársaság Kormánya és az Egyesült Nemzetek Menekültügyi Főbiztosának Hivatala közötti Megállapodás kihirdetéséről"
+    dated: "2008-04-07"
+    chamber: "ogy"
+    areas: [11]
+    tier: 1
+    result: "Elfogadva; Igen 322, Nem 0"
+    lobbies: "Igen: MSZP 171, Fidesz 108, KDNP 18, SZDSZ 17, MDF 6, független 2"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for T/5301: CitizenGO's position on 'A Magyar Köztársaság Kormánya és az Egyesült Nemzetek Menekültügyi Főbiztosának Hivatala közötti Megállapodás kihirdetéséről' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "2008.11.03.15:52:16"
+    status: needs_reading
+    title: "Országgyűlés az interpellációs választ elfogadta"
+    "on": "Mikor veszik figyelembe végre a családvédelemmel foglalkozó szakemberek figyelmeztetését, hogy a gyermekek hetes ellátásának hiánya a gyermekek, családok helyzetének romlását eredményezi, és mikor áll"
+    dated: "2008-11-03"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 190, Nem 179, Abstain 2"
+    lobbies: "Igen: MSZP 187, SZDSZ 2, független 1. Nem: Fidesz 133, KDNP 23, SZDSZ 15, MDF 6, független 2. Abstain: MDF 1, független 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Országgyűlés az interpellációs választ elfogadta'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "2009.03.23.17:34:42"
+    status: needs_reading
+    title: "Részletes vitára bocsátás"
+    "on": "A bejegyzett élettársi kapcsolatról, az ezzel összefüggő, valamint az élettársi viszony igazolásának megkönnyítéséhez szükséges egyes törvények módosításáról"
+    dated: "2009-03-23"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 201, Nem 156, Abstain 1"
+    lobbies: "Igen: MSZP 181, SZDSZ 17, Fidesz 2, független 1. Nem: Fidesz 123, KDNP 22, független 11. Abstain: független 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Részletes vitára bocsátás'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "2009.03.30.17:00:56"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "A bejegyzett élettársi kapcsolatról, az ezzel összefüggő, valamint az élettársi viszony igazolásának megkönnyítéséhez szükséges egyes törvények módosításáról"
+    dated: "2009-03-30"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 202, Nem 154, Abstain 9"
+    lobbies: "Igen: MSZP 185, SZDSZ 15, Fidesz 1, független 1. Nem: Fidesz 128, KDNP 20, független 5, MSZP 1. Abstain: független 9"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "2009.03.30.17:01:37"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "A bejegyzett élettársi kapcsolatról, az ezzel összefüggő, valamint az élettársi viszony igazolásának megkönnyítéséhez szükséges egyes törvények módosításáról"
+    dated: "2009-03-30"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elutasítva; Igen 15, Nem 347, Abstain 1"
+    lobbies: "Igen: SZDSZ 14, MSZP 1. Nem: MSZP 183, Fidesz 129, KDNP 20, független 15. Abstain: MSZP 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "2009.03.30.17:02:05"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "A bejegyzett élettársi kapcsolatról, az ezzel összefüggő, valamint az élettársi viszony igazolásának megkönnyítéséhez szükséges egyes törvények módosításáról"
+    dated: "2009-03-30"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elutasítva; Igen 0, Nem 358, Abstain 7"
+    lobbies: "Nem: MSZP 187, Fidesz 129, KDNP 20, SZDSZ 14, független 8. Abstain: független 7"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "2009.03.30.17:02:39"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "A bejegyzett élettársi kapcsolatról, az ezzel összefüggő, valamint az élettársi viszony igazolásának megkönnyítéséhez szükséges egyes törvények módosításáról"
+    dated: "2009-03-30"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elutasítva; Igen 153, Nem 213"
+    lobbies: "Igen: Fidesz 130, KDNP 20, független 3. Nem: MSZP 186, SZDSZ 15, független 12"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "2009.03.30.17:03:10"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "A bejegyzett élettársi kapcsolatról, az ezzel összefüggő, valamint az élettársi viszony igazolásának megkönnyítéséhez szükséges egyes törvények módosításáról"
+    dated: "2009-03-30"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elutasítva; Igen 153, Nem 206, Abstain 7"
+    lobbies: "Igen: Fidesz 130, KDNP 20, független 3. Nem: MSZP 186, SZDSZ 15, független 5. Abstain: független 7"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "2009.03.30.17:03:39"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "A bejegyzett élettársi kapcsolatról, az ezzel összefüggő, valamint az élettársi viszony igazolásának megkönnyítéséhez szükséges egyes törvények módosításáról"
+    dated: "2009-03-30"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elutasítva; Igen 152, Nem 214"
+    lobbies: "Igen: Fidesz 130, KDNP 20, független 2. Nem: MSZP 187, SZDSZ 14, független 13"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "2009.04.20.18:20:16"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "A bejegyzett élettársi kapcsolatról, az ezzel összefüggő, valamint az élettársi viszony igazolásának megkönnyítéséhez szükséges egyes törvények módosításáról"
+    dated: "2009-04-20"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 204, Nem 165"
+    lobbies: "Igen: MSZP 182, SZDSZ 17, független 4, KDNP 1. Nem: Fidesz 132, KDNP 21, független 11, MSZP 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "2009.04.20.18:20:47"
+    status: needs_reading
+    title: "önálló indítvány elfogadva"
+    "on": "A bejegyzett élettársi kapcsolatról, az ezzel összefüggő, valamint az élettársi viszony igazolásának megkönnyítéséhez szükséges egyes törvények módosításáról"
+    dated: "2009-04-20"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 199, Nem 159, Abstain 8"
+    lobbies: "Igen: MSZP 183, SZDSZ 16. Nem: Fidesz 131, KDNP 22, független 6. Abstain: független 8"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for T/8847: CitizenGO's position on 'A bejegyzett élettársi kapcsolatról, az ezzel összefüggő, valamint az élettársi viszony igazolásának megkönnyítéséhez szükséges egyes törvén' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 9 (marriage and family). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "2009.09.14.19:20:47"
+    status: needs_reading
+    title: "önálló indítvány elfogadva"
+    "on": "A menekültek vízumkötelezettségének eltörléséről szóló, 1959. április 20-án, Strasbourgban aláírt Európai Megállapodás kihirdetéséről"
+    dated: "2009-09-14"
+    chamber: "ogy"
+    areas: [11]
+    tier: 1
+    result: "Elfogadva; Igen 347, Nem 0, Abstain 1"
+    lobbies: "Igen: MSZP 178, Fidesz 122, KDNP 23, SZDSZ 14, független 10. Abstain: Fidesz 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for T/10106: CitizenGO's position on 'A menekültek vízumkötelezettségének eltörléséről szóló, 1959. április 20-án, Strasbourgban aláírt Európai Megállapodás kihirdetéséről' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "2009.12.14.17:50:36"
+    status: needs_reading
+    title: "Részletes vitára bocsátás"
+    "on": "Az egyes rendészeti és migrációs tárgyú törvények módosításáról, valamint egyes törvényeknek a Vízuminformációs Rendszer bevezetésével összefüggő jogharmonizációs célú módosításáról"
+    dated: "2009-12-14"
+    chamber: "ogy"
+    areas: [11]
+    tier: 1
+    result: "Elfogadva; Igen 323, Nem 0"
+    lobbies: "Igen: MSZP 174, Fidesz 110, KDNP 17, SZDSZ 13, független 9"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Részletes vitára bocsátás'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "2009.12.14.18:11:37"
+    status: needs_reading
+    title: "önálló indítvány elfogadva"
+    "on": "A gyermekek eladásáról, a gyermekprostitúcióról és a gyermekpornográfiáról szóló, a Gyermek jogairól szóló egyezményhez fűzött Fakultatív Jegyzőkönyv megerősítéséről és kihirdetéséről"
+    dated: "2009-12-14"
+    chamber: "ogy"
+    areas: [12]
+    tier: 1
+    result: "Elfogadva; Igen 350, Nem 0"
+    lobbies: "Igen: MSZP 184, Fidesz 120, KDNP 23, SZDSZ 15, független 8"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for T/11373: CitizenGO's position on 'A gyermekek eladásáról, a gyermekprostitúcióról és a gyermekpornográfiáról szóló, a Gyermek jogairól szóló egyezményhez fűzött Fakultatív Je' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 12 (prostitution and trafficking). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "2010.02.15.17:52:54"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "Az egyes rendészeti és migrációs tárgyú törvények módosításáról, valamint egyes törvényeknek a Vízuminformációs Rendszer bevezetésével összefüggő jogharmonizációs célú módosításáról"
+    dated: "2010-02-15"
+    chamber: "ogy"
+    areas: [11]
+    tier: 1
+    result: "Elfogadva; Igen 187, Nem 163, Abstain 4"
+    lobbies: "Igen: MSZP 173, SZDSZ 11, Fidesz 2, független 1. Nem: Fidesz 127, KDNP 22, független 6, MSZP 6, SZDSZ 2. Abstain: független 3, SZDSZ 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "2010.02.15.17:53:36"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "Az egyes rendészeti és migrációs tárgyú törvények módosításáról, valamint egyes törvényeknek a Vízuminformációs Rendszer bevezetésével összefüggő jogharmonizációs célú módosításáról"
+    dated: "2010-02-15"
+    chamber: "ogy"
+    areas: [11]
+    tier: 1
+    result: "Elutasítva; Igen 15, Nem 338, Abstain 2"
+    lobbies: "Igen: SZDSZ 12, Fidesz 2, független 1. Nem: MSZP 178, Fidesz 128, KDNP 22, független 7, SZDSZ 3. Abstain: független 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "2010.02.15.17:54:19"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "Az egyes rendészeti és migrációs tárgyú törvények módosításáról, valamint egyes törvényeknek a Vízuminformációs Rendszer bevezetésével összefüggő jogharmonizációs célú módosításáról"
+    dated: "2010-02-15"
+    chamber: "ogy"
+    areas: [11]
+    tier: 1
+    result: "Elfogadva; Igen 353, Nem 0"
+    lobbies: "Igen: MSZP 180, Fidesz 129, KDNP 22, SZDSZ 14, független 8"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "2010.02.22.19:34:18"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "Az egyes rendészeti és migrációs tárgyú törvények módosításáról, valamint egyes törvényeknek a Vízuminformációs Rendszer bevezetésével összefüggő jogharmonizációs célú módosításáról"
+    dated: "2010-02-22"
+    chamber: "ogy"
+    areas: [11]
+    tier: 1
+    result: "Elfogadva; Igen 326, Nem 0, Abstain 1"
+    lobbies: "Igen: MSZP 171, Fidesz 112, SZDSZ 16, KDNP 15, független 12. Abstain: SZDSZ 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "2010.02.22.19:34:49"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "Az egyes rendészeti és migrációs tárgyú törvények módosításáról, valamint egyes törvényeknek a Vízuminformációs Rendszer bevezetésével összefüggő jogharmonizációs célú módosításáról"
+    dated: "2010-02-22"
+    chamber: "ogy"
+    areas: [11]
+    tier: 1
+    result: "Elfogadva; Igen 186, Nem 134, Abstain 5"
+    lobbies: "Igen: MSZP 169, SZDSZ 15, független 2. Nem: Fidesz 112, KDNP 15, független 6, MSZP 1. Abstain: független 4, SZDSZ 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "2010.02.22.19:35:59"
+    status: needs_reading
+    title: "önálló indítvány elfogadva"
+    "on": "Az egyes rendészeti és migrációs tárgyú törvények módosításáról, valamint egyes törvényeknek a Vízuminformációs Rendszer bevezetésével összefüggő jogharmonizációs célú módosításáról"
+    dated: "2010-02-22"
+    chamber: "ogy"
+    areas: [11]
+    tier: 1
+    result: "Elfogadva; Igen 325, Nem 0, Abstain 2"
+    lobbies: "Igen: MSZP 170, Fidesz 112, SZDSZ 16, KDNP 15, független 12. Abstain: Fidesz 1, SZDSZ 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for T/11209: CitizenGO's position on 'Az egyes rendészeti és migrációs tárgyú törvények módosításáról, valamint egyes törvényeknek a Vízuminformációs Rendszer bevezetésével össze' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "2010.02.22.19:36:29"
+    status: needs_reading
+    title: "önálló indítvány elfogadva"
+    "on": "Az egyes rendészeti és migrációs tárgyú törvények módosításáról, valamint egyes törvényeknek a Vízuminformációs Rendszer bevezetésével összefüggő jogharmonizációs célú módosításáról"
+    dated: "2010-02-22"
+    chamber: "ogy"
+    areas: [11]
+    tier: 1
+    result: "Elfogadva; Igen 195, Nem 125, Abstain 4"
+    lobbies: "Igen: MSZP 170, SZDSZ 15, Fidesz 4, független 3, KDNP 3. Nem: Fidesz 108, KDNP 11, független 6. Abstain: független 3, SZDSZ 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for T/11209: CitizenGO's position on 'Az egyes rendészeti és migrációs tárgyú törvények módosításáról, valamint egyes törvényeknek a Vízuminformációs Rendszer bevezetésével össze' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "2026.11.03.10:47:18"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "A közvagyon védelmét és a közbizalom helyreállítását szolgáló egyes intézkedésekről és az ezekhez szükséges törvények módosításáról"
+    dated: "2026-11-03"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 146, Nem 0, Abstain 47"
+    lobbies: "Igen: TISZA 139, Mi Hazánk 6, KDNP 1. Abstain: Fidesz 41, KDNP 6"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "2026.11.23.13:54:42"
+    status: needs_reading
+    title: "Országgyűlés az interpellációs választ elfogadta"
+    "on": "Számíthatnak-e a családok a GYES és a GYET megduplázására 2027-ben, vagy ezt az ígéretet későbbre halasztja a kormány?"
+    dated: "2026-11-23"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 119, Nem 52"
+    lobbies: "Igen: TISZA 119. Nem: Fidesz 41, KDNP 6, Mi Hazánk 5"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Országgyűlés az interpellációs választ elfogadta'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"

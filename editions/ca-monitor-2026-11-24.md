@@ -3,7 +3,7 @@
 
 > **How to read this edition.** Areas come from the shared taxonomy (v1.32), with Canadian names it cannot read added by key (config/watchlist-ca.yaml); its Canadian terms have not yet been reviewed by anyone who campaigns in Canada. Bills are matched on their long and short titles. A division can take its bill's areas, so every division says whether its **own** text matched or only its **bill** did. Results, tallies and party splits are the record; whether a vote helped or hurt is a human call and is never made here. Scores [0-3] and why-lines on petitions and Supreme Court judgments come from the judge (tools/ca_triage.py, Canadian frame); on divisions, bills, debates and written questions from the free session judge (tools/edition_judge.py). Testimony, committee reports and the Gazette are unscored.
 
-*Sitting this week:* House sitting (plenary Tue 24, Wed 25, Thu 26, Fri 27, Mon 30, Tue 1, Wed 2, Thu 3 and Fri 4 Dec) · Senate sitting (plenary Tue 24 Nov)
+*Sitting this week:* House sitting (plenary Tue 24, Wed 25, Thu 26, Fri 27, Mon 30, Tue 1, Wed 2, Thu 3 and Fri 4 Dec) · Senate sitting (plenary Tue 24 Nov) · Ontario Legislature: on its agenda Tue 24, Wed 25, Thu 26, Mon 30, Tue 1, Wed 2 and Thu 3 Dec
 
 ## This week · Tue 24 November to Sun 6 December
 
@@ -14,7 +14,7 @@
 | Tue 24 Nov | HOUSE | [C-255, An Act to amend the Criminal Code (mischief - religious property): Second reading (resuming debate)](https://www.ourcommons.ca/DocumentViewer/en/house/latest/projected-business), House of Commons. *Watched: Attacks on churches and other places of worship.* | religious freedom |
 | Tue 24 Nov | HOUSE | [Bill C-34, Safe Social Media Act](https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-55/notice), Canadian Heritage (CHPC). *Watched: Government online-harms bill, successor to C-63 (44th).* | parental rights and education · free speech and civil liberties |
 | Tue 24 Nov | SENATE | [Resuming debate on the motion of the Honourable Senator Wallin, seconded by the Honourable Senator Quinn, for the second reading of Bill S-231, An Act to amend the Criminal Code. -](https://sencanada.ca/en/content/sen/chamber/451/orderpaper/105op_2026-11-24-e), Senate (Order Paper); also on the agenda: Second reading of Bill S-240, An Act to amend the Criminal Code of the Charter; Second reading of Bill S-252, An Act to amend the Criminal Code. -. *Watched: Senate MAID bill.* | assisted dying · parental rights and education · free speech and civil liberties |
-| Sun 6 Dec | GOVT | Environment and Climate Change Canada, [Share your thoughts: Proposed amendments to the Migratory Birds Regulations, 2022 (MBR 2022)](https://gazette.gc.ca/rp-pr/p1/2026/2026-11-07/html/notice-avis-eng.html#ne3), consultation closes | assisted dying |
+| Wed 25 Nov | ONTARIO LEGISLATURE | [Second Reading: Bill 132, An Act to provide for the development of a provincial paediatric hospice palliative care strategy](https://www.ola.org/en/legislative-business/house-documents/parliament-44/session-1/2026-11-25/orders-notices), bill stage, Legislative Assembly; also on the agenda: Second Reading: Bill 137, An Act to create a committee respecting the online safety of; Second Reading: Bill 15, An Act to proclaim the month of October as Kids’ Online Safety | assisted dying · free speech and civil liberties |
 
 ## Further afield · Mon 7 December to 31 January
 
@@ -103,14 +103,26 @@
 
 ### Debate on our ground (10 speeches, 6 debates)
 
-*One line per debate and day, with a link to the day's record; never the text. A speech is activity, not a stance: who speaks on these issues, for or against. Scored by the free session judge where it has read the debate; one it scored 0 is held back and counted.*
+*One line per debate and day, with a link to the day's record; never the text. A speech is activity, not a stance: who speaks on these issues, for or against. Scored by the free session judge where it has read the debate; one it scored 0 is held back and counted. Under a debate, one line per member says what they argued, where the free session judge has read the speech.*
 
-- **House**, [2026-11-18](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-167/hansard): Health. 1 speech(es) by Matt Strauss (CPC 1). *Areas: Free speech, privacy and civil liberties.*
 - **House**, [2026-11-18](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-167/hansard): Committees of the House - Canadian Heritage. 1 speech(es) by Martin Champoux (BQ 1). *Areas: Free speech, privacy and civil liberties.*
+  - *Judge 2/3: A Canadian Heritage committee report urges media literacy and distinguishing forms of speech. Watch how its recommendations shape online speech rules.*
+  - Martin Champoux (BQ): Martin Champoux said the Bloc Québécois backs the report's findings on journalism but argued it must clearly distinguish journalism from opinion and activism.
 - **Senate**, [2026-11-19](https://sencanada.ca/en/content/sen/chamber/451/debates/104db_2026-11-19-e): 16 Days of Activism against Gender-Based Violence. 1 speech(es) by Hon. Wanda Thomas Bernard. *Areas: Prostitution, trafficking and sexual exploitation.*
+  - *Judge 1/3: A senator's speech marking a commemorative day on gender-based violence and trafficking is background only. No campaign action is needed.*
+  - Hon. Wanda Thomas Bernard: Thomas Bernard argued that human trafficking in Nova Scotia and Black boys going missing in the Greater Toronto Area are interconnected crises affecting Black communities.
 - **House**, [2026-11-20](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-169/hansard): Automotive Industry. 1 speech(es) by Vince Gasparro (Lib 1). *Areas: Free speech, privacy and civil liberties, Freedom of religion.*
+  - *Judge 1/3: Speech mentions Bill C-9 on hate only in passing within a public safety debate; watch its free speech clauses, but no trigger yet.*
+  - Vince Gasparro (Lib): Gasparro argued government public safety bills, including the bail and sentencing reform act, have the endorsement of national security bodies, and accused the Conservatives of obstructing them.
 - **House**, [2026-11-20](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-169/hansard): Justice. 1 speech(es) by Vince Gasparro (Lib 1). *Areas: Free speech, privacy and civil liberties, Freedom of religion.*
+  - *Judge 1/3: This Justice debate cites the Combatting Hate Act and immigration bills only in passing; background for free speech, with no trigger.*
+  - Vince Gasparro (Lib): Gasparro argued the government has passed tough-on-crime legislation with support from national police forces, and that the Conservatives are the only group not supporting it.
 - **House**, [2026-11-23](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-170/hansard): Instruction to Standing Committee on Justice and Human Rights. 5 speech(es) by Andrew Lawton, Blaine Calkins, Bob Zimmer (CPC 3). *Areas: Assisted dying.*
+  - *Judge 3/3: Commons motion instructs Justice committee on MAID bill C-41A; the Liberals refused a free vote. Mobilise supporters before committee amendments are tabled.*
+  - Andrew Lawton (CPC): Lawton argued Bill C-41 on medical assistance in dying should be split into two bills, one stopping the planned expansion for mental illness alone and one covering advance requests.
+  - Andrew Lawton: Lawton argued the Liberals did not let members vote freely, unlike the Conservatives, and cited a Liberal member saying the bill should be split in two.
+  - Blaine Calkins (CPC): Calkins argued the bill's first part, correcting the government's rushed MAID expansion, has broad support, while the new advance-request expansion was added without proper process or guardrails.
+- *1 debate(s) held back: scored 0 by the judge.*
 
 ### Committees: witnesses on our ground (none this week; last 30 days: 19 testimony)
 
@@ -173,10 +185,10 @@
 
 - Countdown: the tables read the shared agenda (country_agenda, src/agendas/ca.py: the House's committee notices, Projected Order of Business and sitting calendar; the Senate's committee schedule and Order Paper), 6 row(s) on our ground or watched to Sun 31 Jan; agenda read Tue 24 Nov (agenda run 2026-11-24), 113 point(s), 7 on our ground or watched.
 - The agenda's own state: House committees: 20 meeting(s) noticed to 2026-11-26; the House's Projected Order of Business covers sitting 171 (2026-11-24) only; the House sits on 14 day(s) to 2027-01-26; Senate committees: 27 meeting(s) scheduled; the Senate's Order Paper for 2026-11-24: 47 bill item(s) that may be called.
-- Left out of the tables: 1 item the judge scored 0.
+- Left out of the tables: 2 items the judge scored 0.
 - Big dates are rows the free session judge scored 3 (0 of 6 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - **Secondary legislation:** Canada Gazette Parts I and II (mirrored) and the Scrutiny of Regulations committee's minutes: read 2026-11-24, 535 in the window, 11 on our ground.
-- **Collected:** 4147 House and 560 Senate divisions (160 on our ground, members' votes with their caucus at the vote), 2910 bills (201 this session), 1824 House and 1184 Senate sittings read, 4064 committee meetings read, House and Senate (7554 witness testimonies on our ground; 99 committee reports), 6458 petitions (1694 judged), 1531 Gazette issues, 1021 Supreme Court judgments and 180 leave decisions. Last pull: 2026-11-17.
+- **Collected:** 4147 House and 560 Senate divisions (160 on our ground, members' votes with their caucus at the vote), 2910 bills (201 this session), 1824 House and 1184 Senate sittings read, 4064 committee meetings read, House and Senate (7554 witness testimonies on our ground; 99 committee reports), 6458 petitions (1694 judged), 1531 Gazette issues, 1021 Supreme Court judgments and 180 leave decisions. Last pull: 2026-11-24.
 - **Read with a lag:** the Debates (Hansard) are read when the House publishes them, so the last sitting or two of a week can arrive next week; the Supreme Court's pages stop at Lexum's bot check and resume next run.
 - **Not collected:** the full House Order Paper (only the next sitting's Projected Order of Business), bill texts (PDF), the text of written-question responses, provincial legislatures and courts (CanLII needs a key).
 - **Unscored:** testimony, committee reports and the Gazette. The judge scores petitions and Supreme Court judgments (tools/ca_triage.py) and, since 22 October 2026, divisions, bills, debates and written questions (tools/edition_judge.py).

@@ -3123,3 +3123,18 @@ divisions:
     read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 8/1663: CitizenGO's position on 'Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona o životnom partnerstve a o zmene a doplnení niektorých zákonov' needs a human reading. Add a `bill_directions` line or write yea/nay here."
     reasoning: "Area 9 (marriage and family). Direction unclear from the store: nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-11-01"
+
+  # --- drafted 2026-11-29 by tools/country_5ca.py (rules, no AI) ---
+  - key: "58530"
+    status: needs_reading
+    title: "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony (tlač 1439) - prvé čítanie. Hlasovanie o tom, aby bol návrh zákona prerokovaný v"
+    "on": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony"
+    dated: "2026-11-11"
+    chamber: "nrsr"
+    areas: [6, 9, 10, 11, 12]
+    watched: "9/1439"
+    result: "Návrh prešiel; Za 90, Proti 0, Abstain 60"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 9/1439: CitizenGO's position on 'Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺň' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 6 (parental rights and education), 9 (marriage and family), 10 (surrogacy and embryology), 11 (migration), 12 (prostitution and trafficking). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"

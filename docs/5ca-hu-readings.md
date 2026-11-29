@@ -6,7 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc hu --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/hu_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 0 proposed, 8 procedural (evidence only), 406 need reading, 20 confirmed (6 automatically). 108 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+Counts: 0 proposed, 8 procedural (evidence only), 428 need reading, 20 confirmed (6 automatically). 122 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Procedural (evidence only once confirmed)
 
@@ -60,6 +60,9 @@ Counts: 0 proposed, 8 procedural (evidence only), 406 need reading, 20 confirmed
 
 ## Needs reading (no box: write the values first)
 
+- `2026.11.23.13:54:42` 2026-11-23 Országgyűlés az interpellációs választ elfogadta [other]: The kind of vote could not be read from its wording ('Országgyűlés az interpellációs választ elfogadta'): read the question put, then write yea/nay.
+- `2026.11.03.10:47:18` 2026-11-03 összegző módosító javaslat elfogadva [amendment]: An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Igen** = to adopt the Legislative Committee's consolidated amendments to the text “A közvagyon védelmét és a közbizalom helyreállítását szolgáló egyes intézkedésekről és az…”; **Nem** = against adopting it. _(by rule, from the vote's wording and the bill)_
 - `2026.10.13.10:15:42` 2026-10-13 önálló indítvány elfogadva [final]: A vote on the whole text or the motion itself, but no bill direction is on file for H/638: CitizenGO's position on 'A Szuverenitásvédelmi Hivatal megszüntetéséhez kapcsolódó előirányzat-átcsoportosításról' needs a human 
   - Meaning: **Igen** = to pass the text “A Szuverenitásvédelmi Hivatal megszüntetéséhez kapcsolódó előirányzat-átcsoportosításról” as a whole; **Nem** = against passing it. _(by rule, from the vote's wording and the bill)_
 - `2026.10.13.10:15:07` 2026-10-13 összegző módosító javaslat elfogadva [amendment]: An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
@@ -769,6 +772,43 @@ Counts: 0 proposed, 8 procedural (evidence only), 406 need reading, 20 confirmed
 - `2010.05.20.10:36:49` 2010-05-20 Határozathozatal módosítókról [amendment]: An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
   - Meaning: **Igen** = to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on HU4 (every amendment to the Fundamental Law is triaged and read in full, whatever its words (Chris, 10 October…); **Nem** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `2010.05.17.18:21:20` 2010-05-17 Részletes vitára bocsátás [other]: The kind of vote could not be read from its wording ('Részletes vitára bocsátás'): read the question put, then write yea/nay.
+- `2009.12.14.18:11:37` 2009-12-14 önálló indítvány elfogadva [final]: A vote on the whole text or the motion itself, but no bill direction is on file for T/11373: CitizenGO's position on 'A gyermekek eladásáról, a gyermekprostitúcióról és a gyermekpornográfiáról szóló, a Gyermek jogairól s
+  - Meaning: **Igen** = to pass the text “A gyermekek eladásáról, a gyermekprostitúcióról és a gyermekpornográfiáról szóló, a…” as a whole; **Nem** = against passing it. _(by rule, from the vote's wording and the bill)_
+- `2009.04.20.18:20:47` 2009-04-20 önálló indítvány elfogadva [final]: A vote on the whole text or the motion itself, but no bill direction is on file for T/8847: CitizenGO's position on 'A bejegyzett élettársi kapcsolatról, az ezzel összefüggő, valamint az élettársi viszony igazolásának me
+  - Meaning: **Igen** = to pass the text “A bejegyzett élettársi kapcsolatról, az ezzel összefüggő, valamint az élettársi viszony…” as a whole; **Nem** = against passing it. _(by rule, from the vote's wording and the bill)_
+- `2009.04.20.18:20:16` 2009-04-20 Határozathozatal módosítókról [amendment]: An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Igen** = to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “A bejegyzett élettársi kapcsolatról, az ezzel összefüggő, valamint az élettársi viszony…”; **Nem** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `2009.03.30.17:03:39` 2009-03-30 Határozathozatal módosítókról [amendment]: An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Igen** = to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “A bejegyzett élettársi kapcsolatról, az ezzel összefüggő, valamint az élettársi viszony…”; **Nem** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `2009.03.30.17:03:10` 2009-03-30 Határozathozatal módosítókról [amendment]: An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Igen** = to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “A bejegyzett élettársi kapcsolatról, az ezzel összefüggő, valamint az élettársi viszony…”; **Nem** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `2009.03.30.17:02:39` 2009-03-30 Határozathozatal módosítókról [amendment]: An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Igen** = to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “A bejegyzett élettársi kapcsolatról, az ezzel összefüggő, valamint az élettársi viszony…”; **Nem** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `2009.03.30.17:02:05` 2009-03-30 Határozathozatal módosítókról [amendment]: An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Igen** = to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “A bejegyzett élettársi kapcsolatról, az ezzel összefüggő, valamint az élettársi viszony…”; **Nem** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `2009.03.30.17:01:37` 2009-03-30 Határozathozatal módosítókról [amendment]: An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Igen** = to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “A bejegyzett élettársi kapcsolatról, az ezzel összefüggő, valamint az élettársi viszony…”; **Nem** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `2009.03.30.17:00:56` 2009-03-30 Határozathozatal módosítókról [amendment]: An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Igen** = to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “A bejegyzett élettársi kapcsolatról, az ezzel összefüggő, valamint az élettársi viszony…”; **Nem** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `2009.03.23.17:34:42` 2009-03-23 Részletes vitára bocsátás [other]: The kind of vote could not be read from its wording ('Részletes vitára bocsátás'): read the question put, then write yea/nay.
+- `2008.11.03.15:52:16` 2008-11-03 Országgyűlés az interpellációs választ elfogadta [other]: The kind of vote could not be read from its wording ('Országgyűlés az interpellációs választ elfogadta'): read the question put, then write yea/nay.
+- `2007.12.17.21:43:00` 2007-12-17 önálló indítvány elfogadva [final]: A vote on the whole text or the motion itself, but no bill direction is on file for T/4411: CitizenGO's position on 'A bejegyzett élettársi kapcsolatról' needs a human reading. Add a `bill_directions` line or write yea/n
+  - Meaning: **Igen** = to pass the text “önálló indítvány elfogadva” as a whole; **Nem** = against passing it. _(by rule, from the vote's wording and the bill)_
+- `2007.12.17.21:42:25` 2007-12-17 Határozathozatal módosítókról [amendment]: An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Igen** = to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “Határozathozatal módosítókról”; **Nem** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `2007.12.10.18:42:23` 2007-12-10 Határozathozatal módosítókról [amendment]: An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Igen** = to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “Határozathozatal módosítókról”; **Nem** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `2007.12.10.18:41:51` 2007-12-10 Határozathozatal módosítókról [amendment]: An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Igen** = to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “Határozathozatal módosítókról”; **Nem** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `2007.12.10.18:41:20` 2007-12-10 Határozathozatal módosítókról [amendment]: An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Igen** = to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “Határozathozatal módosítókról”; **Nem** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `2007.12.10.18:40:23` 2007-12-10 Határozathozatal módosítókról [amendment]: An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Igen** = to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “Határozathozatal módosítókról”; **Nem** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `2007.12.10.18:39:26` 2007-12-10 Határozathozatal módosítókról [amendment]: An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Igen** = to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “Határozathozatal módosítókról”; **Nem** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `2007.12.10.18:38:51` 2007-12-10 Határozathozatal módosítókról [amendment]: An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Igen** = to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “Határozathozatal módosítókról”; **Nem** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `2007.12.03.17:23:25` 2007-12-03 Részletes vitára bocsátás [other]: The kind of vote could not be read from its wording ('Részletes vitára bocsátás'): read the question put, then write yea/nay.
 - `2006.11.27.18:11:26` 2006-11-27 önálló indítvány elfogadva [final]: A vote on the whole text or the motion itself, but no bill direction is on file for T/1313: CitizenGO's position on 'Az Egyesült Nemzetek keretében, Palermóban, 2000. december 14-én létrejött, a nemzetközi szervezett bűn
   - Meaning: **Igen** = to pass the text “Az Egyesült Nemzetek keretében, Palermóban, 2000. december 14-én létrejött, a nemzetközi…” as a whole; **Nem** = against passing it. _(by rule, from the vote's wording and the bill)_
 - `2006.07.17.18:34:05` 2006-07-17 Határozathozatal módosítókról [amendment]: An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
@@ -986,6 +1026,20 @@ Counts: 0 proposed, 8 procedural (evidence only), 406 need reading, 20 confirmed
 - `2010.05.31.14:20:57` 2010-05-31 Határozathozatal módosítókról
 - `2010.05.31.14:20:09` 2010-05-31 Határozathozatal módosítókról
 - `2010.05.31.14:19:10` 2010-05-31 Határozathozatal módosítókról
+- `2010.02.22.19:36:29` 2010-02-22 önálló indítvány elfogadva
+- `2010.02.22.19:35:59` 2010-02-22 önálló indítvány elfogadva
+- `2010.02.22.19:34:49` 2010-02-22 Határozathozatal módosítókról
+- `2010.02.22.19:34:18` 2010-02-22 Határozathozatal módosítókról
+- `2010.02.15.17:54:19` 2010-02-15 Határozathozatal módosítókról
+- `2010.02.15.17:53:36` 2010-02-15 Határozathozatal módosítókról
+- `2010.02.15.17:52:54` 2010-02-15 Határozathozatal módosítókról
+- `2009.12.14.17:50:36` 2009-12-14 Részletes vitára bocsátás
+- `2009.09.14.19:20:47` 2009-09-14 önálló indítvány elfogadva
+- `2008.04.07.17:04:02` 2008-04-07 önálló indítvány elfogadva
+- `2007.09.17.19:02:00` 2007-09-17 önálló indítvány elfogadva
+- `2007.06.25.18:41:27` 2007-06-25 Sürgős kihirdetés kérése
+- `2007.06.25.18:40:55` 2007-06-25 önálló indítvány elfogadva
+- `2007.06.25.18:40:16` 2007-06-25 önálló indítvány elfogadva
 - `2007.06.18.18:47:41` 2007-06-18 Határozathozatal módosítókról
 - `2007.06.11.18:30:55` 2007-06-11 Részletes vitára bocsátás
 - `2007.05.07.18:18:14` 2007-05-07 Sürgősség elutasítva

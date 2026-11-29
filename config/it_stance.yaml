@@ -11690,3 +11690,104 @@ divisions:
     read_first: "An amendment, an article or one point ('EM 1.10 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
     reasoning: "Area 2 (assisted dying)."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  # --- drafted 2026-11-29 by tools/country_5ca.py (rules, no AI) ---
+  - key: "camera-vs19_752_001"
+    status: needs_reading
+    title: "MOZ 1-611 NO CPV 1 DISP - Votazione"
+    dated: "2026-11-25"
+    chamber: "camera"
+    areas: [12]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 49, M5S 29, APERRE 9, AVS 7, IV-CR 6, M-MIN 4, M-ALT 2, M-+E-S 1. Contrario: FDI 77, LEGA 33, FI-PPE 28, M-FNVF 8, NM-M-C 3, M-SCN 2, M-ALT 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('MOZ 1-611 NO CPV 1 DISP - Votazione'): read the question put, then write yea/nay."
+    reasoning: "Area 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camera-vs19_752_002"
+    status: needs_reading
+    title: "MOZ 1-611 CPV 1 DISP - Votazione"
+    dated: "2026-11-25"
+    chamber: "camera"
+    areas: [6]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 46, M5S 29, APERRE 9, AVS 8, IV-CR 6, M-MIN 4, M-ALT 2, M-+E-S 1. Contrario: FDI 77, LEGA 32, FI-PPE 28, M-FNVF 8, NM-M-C 3, M-ALT 1, M-SCN 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('MOZ 1-611 CPV 1 DISP - Votazione'): read the question put, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camera-vs19_752_011"
+    status: needs_reading
+    title: "MOZ 1-619 CPV 7 DISP - Votazione"
+    dated: "2026-11-25"
+    chamber: "camera"
+    areas: [9]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: M-FNVF 8. Contrario: FDI 76, PD-IDP 49, LEGA 33, M5S 30, FI-PPE 30, APERRE 8, AVS 8, IV-CR 6, M-MIN 4, M-ALT 4, NM-M-C 3, M-SCN 2, M-+E-S 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('MOZ 1-619 CPV 7 DISP - Votazione'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camera-vs19_752_042"
+    status: needs_reading
+    title: "MOZ 1-619 CPV 38 DISP - Votazione"
+    dated: "2026-11-25"
+    chamber: "camera"
+    areas: [6]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: M-FNVF 9. Contrario: FDI 77, PD-IDP 48, LEGA 31, M5S 30, FI-PPE 30, APERRE 8, AVS 8, IV-CR 6, M-MIN 4, M-ALT 4, NM-M-C 3, M-SCN 2, M-+E-S 1. Abstain: LEGA 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('MOZ 1-619 CPV 38 DISP - Votazione'): read the question put, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camera-vs19_752_043"
+    status: needs_reading
+    title: "MOZ 1-619 CPV 39 DISP - Votazione"
+    dated: "2026-11-25"
+    chamber: "camera"
+    areas: [7]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: M-FNVF 9. Contrario: FDI 77, PD-IDP 49, LEGA 32, M5S 30, FI-PPE 30, APERRE 8, AVS 8, IV-CR 6, M-MIN 4, M-ALT 4, NM-M-C 3, M-SCN 2, M-+E-S 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('MOZ 1-619 CPV 39 DISP - Votazione'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camera-vs19_752_087"
+    status: needs_reading
+    title: "ODG 9/3189/88 - Votazione Ordine del giorno 9/3189/88"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n. 170, recante misure urgenti per garantire il regolare avvio dell'anno scolastico 2026/2027, per l'accompagnamento delle"
+    dated: "2026-11-25"
+    chamber: "camera"
+    areas: [6]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 47, M5S 32, AVS 6, APERRE 5, M-ALT 3, IV-CR 2, M-MIN 1. Contrario: FDI 73, LEGA 35, FI-PPE 32, M-FNVF 4, NM-M-C 2, M-ALT 2, M-SCN 1. Abstain: M-MIN 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/3189/88 - Votazione Ordine del giorno 9/3189/88'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "camera-vs19_752_110"
+    status: needs_reading
+    title: "ODG 9/3189/114 - Votazione Ordine del giorno 9/3189/114"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n. 170, recante misure urgenti per garantire il regolare avvio dell'anno scolastico 2026/2027, per l'accompagnamento delle"
+    dated: "2026-11-25"
+    chamber: "camera"
+    areas: [6]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 42, M5S 32, APERRE 6, AVS 5, IV-CR 2, M-ALT 2. Contrario: FDI 73, LEGA 35, FI-PPE 31, M-FNVF 5, M-ALT 2, NM-M-C 1, M-SCN 1. Abstain: M-MIN 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/3189/114 - Votazione Ordine del giorno 9/3189/114'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"

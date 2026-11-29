@@ -1021,3 +1021,32 @@ divisions:
     read_first: "An amendment, an article or one point ('DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE SALUD, EN MATERIA DE DONACIÓN Y T'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
     reasoning: "Area 13 (organ donation)."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  # --- drafted 2026-11-29 by tools/country_5ca.py (rules, no AI) ---
+  - key: "dip-61-211044"
+    status: needs_reading
+    title: "De la Comisión de Población, Fronteras y Asuntos Migratorios, con proyecto de decreto que expide la Ley sobre Refugiados y Protección Complementaria; y reforma, adiciona y deroga diversas disposiciones de la Ley General de Población (en lo"
+    dated: "2010-10-26"
+    chamber: "diputados"
+    areas: [11]
+    tier: 1
+    result: "A favor 287, En contra 0, Abstain 1"
+    lobbies: "A favor: PRI 125, PAN 93, PRD 37, PVEM 15, PT 11, CONV 3, PNA 2, SP 1. Abstain: PRI 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 61/1004: CitizenGO's position on 'De la Comisión de Población, Fronteras y Asuntos Migratorios, con proyecto de decreto que expide la Ley sobre Refugiados y Protección Comple' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  - key: "dip-61-211045"
+    status: needs_reading
+    title: "De la Comisión de Población, Fronteras y Asuntos Migratorios, con proyecto de decreto que expide la Ley sobre Refugiados y Protección Complementaria; y reforma, adiciona y deroga diversas disposiciones de la Ley General de Población (en lo"
+    dated: "2010-10-26"
+    chamber: "diputados"
+    areas: [11]
+    tier: 1
+    result: "A favor 261, En contra 23, Abstain 5"
+    lobbies: "A favor: PRI 147, PAN 78, PVEM 18, PRD 14, PNA 2, PT 1, SP 1. En contra: PRD 15, PT 8. Abstain: PRI 5"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('De la Comisión de Población, Fronteras y Asuntos Migratorios, con proyecto de decreto que expide la Ley sobre Refugiados'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"

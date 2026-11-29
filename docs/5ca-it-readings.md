@@ -6,7 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc it --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/it_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 2 proposed, 13 procedural (evidence only), 39 need reading, 547 confirmed (106 automatically). 33 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+Counts: 2 proposed, 13 procedural (evidence only), 46 need reading, 547 confirmed (106 automatically). 33 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Proposed readings
 
@@ -110,6 +110,15 @@ Counts: 2 proposed, 13 procedural (evidence only), 39 need reading, 547 confirme
 
 ## Needs reading (no box: write the values first)
 
+- `camera-vs19_752_110` 2026-11-25 ODG 9/3189/114 - Votazione Ordine del giorno 9/3189/114 [amendment]: An amendment, an article or one point ('ODG 9/3189/114 - Votazione Ordine del giorno 9/3189/114'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n. 170…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_752_087` 2026-11-25 ODG 9/3189/88 - Votazione Ordine del giorno 9/3189/88 [amendment]: An amendment, an article or one point ('ODG 9/3189/88 - Votazione Ordine del giorno 9/3189/88'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n. 170…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_752_043` 2026-11-25 MOZ 1-619 CPV 39 DISP - Votazione [other]: The kind of vote could not be read from its wording ('MOZ 1-619 CPV 39 DISP - Votazione'): read the question put, then write yea/nay.
+- `camera-vs19_752_042` 2026-11-25 MOZ 1-619 CPV 38 DISP - Votazione [other]: The kind of vote could not be read from its wording ('MOZ 1-619 CPV 38 DISP - Votazione'): read the question put, then write yea/nay.
+- `camera-vs19_752_011` 2026-11-25 MOZ 1-619 CPV 7 DISP - Votazione [other]: The kind of vote could not be read from its wording ('MOZ 1-619 CPV 7 DISP - Votazione'): read the question put, then write yea/nay.
+- `camera-vs19_752_002` 2026-11-25 MOZ 1-611 CPV 1 DISP - Votazione [other]: The kind of vote could not be read from its wording ('MOZ 1-611 CPV 1 DISP - Votazione'): read the question put, then write yea/nay.
+- `camera-vs19_752_001` 2026-11-25 MOZ 1-611 NO CPV 1 DISP - Votazione [other]: The kind of vote could not be read from its wording ('MOZ 1-611 NO CPV 1 DISP - Votazione'): read the question put, then write yea/nay.
 - `camera-vs19_748_004` 2026-11-18 EM 1.10 - Votazione [amendment]: An amendment, an article or one point ('EM 1.10 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
   - Meaning: **Favorevole** = to adopt amendment 1 to the text “Conversione in legge, con modificazioni, del decreto-legge 8 ottobre 2026, n. 177…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `camera-vs19_747_051` 2026-11-17 ODG 9/2830 E ABB/10 - Votazione Ordine del giorno 9/2830 E ABB/10 [amendment]: An amendment, an article or one point ('ODG 9/2830 E ABB/10 - Votazione Ordine del giorno 9/2830 E ABB/10'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
@@ -123,7 +132,7 @@ Counts: 2 proposed, 13 procedural (evidence only), 39 need reading, 547 confirme
 - `camera-vs19_747_001` 2026-11-17 PDL 2830 E ABB - EM 1.1002 - Votazione [amendment]: An amendment, an article or one point ('PDL 2830 E ABB - EM 1.1002 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
   - Meaning: **Favorevole** = to adopt amendment 1 to the text “Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `camera-vs19_743_064` 2026-11-11 ODG 9/3121-A/31 - Votazione Ordine del giorno 9/3121-A/31 [amendment]: An amendment, an article or one point ('ODG 9/3121-A/31 - Votazione Ordine del giorno 9/3121-A/31'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 29 settembre 2026, n. 168…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 29 settembre 2026, n. 168, recante misure urgenti…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
 - `camera-vs19_735_007` 2026-10-28 ODG 9/2700-A/34 - Votazione Ordine del giorno 9/2700-A/34 [amendment]: An amendment, an article or one point ('ODG 9/2700-A/34 - Votazione Ordine del giorno 9/2700-A/34'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
   - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Delega al Governo in materia di professioni sanitarie e disposizioni relative alla…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
 - `camera-vs19_734_058` 2026-10-27 EM 3.52 - Votazione [amendment]: An amendment, an article or one point ('EM 3.52 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
