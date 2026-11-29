@@ -7,13 +7,13 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 12 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 29 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
-## Votes on our ground (80)
+## Votes on our ground (419)
 
-Recorded positions (80): “Afirmativo” 62, “En Contra” 11, “No Vota” 7.
-By area (every vote): gender medicine and children: “En Contra” 3, “Afirmativo” 2, “No Vota” 1; sex-based rights: “Afirmativo” 5, “No Vota” 5, “En Contra” 3; parental rights and education: “Afirmativo” 52, “En Contra” 4; free speech and civil liberties: “Afirmativo” 1, “En Contra” 1; religious freedom: “Afirmativo” 1, “En Contra” 1; marriage and family: “No Vota” 3, “En Contra” 1; prostitution and trafficking: “Afirmativo” 1, “En Contra” 1.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 1, against us 3 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (419): “Afirmativo” 334, “En Contra” 77, “No Vota” 7, “Abstención” 1.
+By area (every vote): abortion: “Afirmativo” 22, “En Contra” 10; assisted dying: “Afirmativo” 40, “En Contra” 16; gender medicine and children: “En Contra” 3, “Afirmativo” 2, “No Vota” 1; sex-based rights: “Afirmativo” 111, “En Contra” 17, “No Vota” 5; parental rights and education: “Afirmativo” 72, “En Contra” 7; free speech and civil liberties: “Afirmativo” 37, “En Contra” 6; religious freedom: “Afirmativo” 5, “En Contra” 3; marriage and family: “Afirmativo” 28, “En Contra” 20, “No Vota” 3; prostitution and trafficking: “Afirmativo” 44, “En Contra” 8, “Abstención” 1; organ donation: “Afirmativo” 2.
+With us or against us, on the 39 recorded vote(s) with a verdict: with us 17, against us 22 (39 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -40,7 +40,17 @@ The latest 20:
 | 20 Jan 2026 | Afirmativo | not known (no militancia covers the day) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 6 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 | 20 Jan 2026 | Afirmativo | not known (no militancia covers the day) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 5 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 
-60 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+399 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Declared interests (1)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Actividades en que haya participado en los últimos 12 meses | Tipo de actividad: GREMIAL; Rubro o Área o Tipo de actividad: PARTIDO POLÍTICO; Objeto de la Entidad: PARTIDO POLÍTICO; Naturaleza del vínculo: PRESIDENTE |  |  |  |
+
+From the member's own Declaración de Intereses y Patrimonio of 8 April 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1780605).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 

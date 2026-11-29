@@ -8,7 +8,7 @@ Chile, Senado. From the parliamentary monitor's store; positions are as the reco
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 12 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 29 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
 ## Party history
 
@@ -30,18 +30,6 @@ Every vote:
 - **Committees:** Comisión de Economía (Integrante); Comisión de Intereses Marítimos, Pesca y Acuicultura (Presidente); Comisión de Recursos Hídricos, Desertificación y Sequía (Integrante); Comisión Especial de Zonas Extremas y Territorios Especiales (Integrante).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
-
-## Declared interests (3)
-
-| Category | Interest | Function | Paid | Period |
-|---|---|---|---|---|
-| Actividades en que haya participado en los últimos 12 meses | Tipo de actividad: GREMIAL; Rubro o Área o Tipo de actividad: MIEMBRO; Objeto de la Entidad: ENTIDAD GREMIAL; Naturaleza del vínculo: MIEMBRO |  |  |  |
-| Actividades que realiza o en que participa a la fecha de la declaración | Tipo de actividad: PROFESIONAL; Rubro o Área o Tipo de actividad: GANADERIA Y TURISMO; Fecha inicio: 02-01-2015; Clasificación: NO REMUNERADA; Nombre o Razón Social: FUNDO MONTE VERDE |  |  |  |
-| Comunidades, sociedades, empresas | Título (derecho o acción): ACCION; Nombre o Razón Social: COMUNIDAD KUSCHEL - SILVA; Cantidad / Porcentaje: 6; Giro registrado en SII: AGRICOLA; Fecha de adquisición: 01-01-1983; Valor Corriente en plazo o Valor Libro: 114.869.968; Gravámenes: BIEN FAMILIAR; Tiene Calidad de Controlador: false |  |  |  |
-
-From the member's own Declaración de Intereses y Patrimonio of 30 March 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1715732).
-
-The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

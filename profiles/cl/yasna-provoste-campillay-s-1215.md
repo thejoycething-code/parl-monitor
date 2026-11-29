@@ -8,7 +8,7 @@ Chile, Senado. From the parliamentary monitor's store; positions are as the reco
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 12 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 29 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
 ## Party history
 
@@ -27,9 +27,9 @@ Every vote:
 | 29 Jan 2025 | Si | Partido Demócrata Cristiano (on the day, BCN) | Proyecto de ley, iniciado en Moción de los Honorables Senadores señoras Núñez y Órdenes, y señores Castro González, Gahona y Macaya, en pri… · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: voted to pass at first stage the bill amending the fertility regulation law to promote information and education about infertility (read by the free session judge) | parental rights and education, surrogacy and embryology, tier 1 |
 | 29 Jan 2025 | Si | Partido Demócrata Cristiano (on the day, BCN) | Proyecto de ley, iniciado en Moción de los Honorables Senadores señoras Núñez y Órdenes, y señores Castro González, Gahona y Macaya, en pri… | surrogacy and embryology, tier 2 |
 
-## Committees and groups (7)
+## Committees and groups (8)
 
-- **Committees:** Comisión Bicameral de Seguridad Pública (Integrante); Comisión Bicameral del artículo 66 de la LOC Congreso Nacional (Integrante); Comisión Cuarta Subcomisión Mixta de Presupuestos (Presidente); Comisión de Educación (Integrante); Comisión de Minería y Energía (Presidente); Comisión de Régimen Interior (Integrante); Comisión Especial Mixta de Presupuestos (Integrante).
+- **Committees:** Comisión Bicameral de Seguridad Pública (Integrante); Comisión Bicameral del artículo 66 de la LOC Congreso Nacional (Integrante); Comisión Cuarta Subcomisión Mixta de Presupuestos (Presidente); Comisión de Educación (Integrante); Comisión de Minería y Energía (Presidente); Comisión de Régimen Interior (Integrante); Comisión Especial Mixta de Presupuestos (Integrante); Comisión Revisora de Cuentas (Integrante).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

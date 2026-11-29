@@ -7,22 +7,40 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 12 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 29 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
-## Votes on our ground (5)
+## Votes on our ground (54)
 
-Recorded positions (5): “Afirmativo” 3, “En Contra” 2.
-By area (every vote): parental rights and education: “En Contra” 1; free speech and civil liberties: “Afirmativo” 1, “En Contra” 1; religious freedom: “Afirmativo” 2; marriage and family: “Afirmativo” 2; prostitution and trafficking: “Afirmativo” 1, “En Contra” 1.
+Recorded positions (54): “Afirmativo” 48, “En Contra” 6.
+By area (every vote): abortion: “Afirmativo” 4, “En Contra” 3; sex-based rights: “Afirmativo” 1; parental rights and education: “Afirmativo” 14, “En Contra” 2; free speech and civil liberties: “Afirmativo” 2, “En Contra” 1; religious freedom: “Afirmativo” 2; marriage and family: “Afirmativo” 13; prostitution and trafficking: “Afirmativo” 16, “En Contra” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 1 Jun 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 5837-07 Modificaciones del Senado, con excepción de la recaída en la letra b) del artículo 3°. | free speech and civil liberties, prostitution and trafficking |
-| 1 Jun 2010 | En Contra | not known (no militancia covers the day) | Boletín N° 5837-07 Modificación del Senado a la letra b) del artículo 3°, que incide en el artículo 222 del Código Procesal Penal. | free speech and civil liberties, prostitution and trafficking |
-| 5 May 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 5756-07 | religious freedom, marriage and family |
-| 4 May 2010 | En Contra | not known (no militancia covers the day) | Boletín N° 5083-04 4°, con indicación de la Comisión de Hacienda para sustituirlo por el siguiente: "Artículo 4º.- Los estándares indicativ… | parental rights and education, tier 2 |
-| 20 Apr 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 3536-18 | religious freedom, marriage and family |
+| 4 Mar 2014 | Afirmativo | not known (no militancia covers the day) | Boletín N° 5579-03 | parental rights and education |
+| 9 Sep 2013 | En Contra | not known (no militancia covers the day) | Boletín N° 5579-03 Cierre del debate | parental rights and education |
+| 9 Sep 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 5579-03 Artículo único | parental rights and education |
+| 9 Sep 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 5579-03 Artículo segundo nuevo | parental rights and education |
+| 9 Sep 2013 | En Contra | not known (no militancia covers the day) | Boletín N° 7254-07 Inadmisibilidad indicación propuesta por Comisión de Derechos Humanos | abortion |
+| 9 Sep 2013 | En Contra | not known (no militancia covers the day) | Boletín N° 7254-07 Texto propuesto por el Senado | abortion |
+| 10 Jul 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8677-07 Artículo 2° | prostitution and trafficking |
+| 10 Jul 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8677-07 Artículo 3° | prostitution and trafficking |
+| 14 May 2013 | En Contra | not known (no militancia covers the day) | Boletín N° 7254-07 | abortion |
+| 5 Mar 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7567-07 | marriage and family |
+| 5 Mar 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7567-07 Texto de la Comisión de Familia con las modificaciones o enmiendas introducidas por la Comisión de Constitución, con la… | marriage and family |
+| 5 Mar 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7567-07 artículo 134 en la forma propuesta por la Comisión de Familia | marriage and family |
+| 5 Mar 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7567-07 artículo 1728 en la forma propuesta por la Comisión de Familia | marriage and family |
+| 5 Mar 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7567-07 eliminación del inciso final del artículo 1733 en la forma propuesta por la Comisión de Familia | marriage and family |
+| 5 Mar 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7567-07 otras modificaciones al artículo 1733 en la forma propuesta por la Comisión de Familia | marriage and family |
+| 12 Jul 2012 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8443-05 | marriage and family |
+| 29 Sep 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7526-13 | abortion |
+| 18 Aug 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7245-11 | abortion |
+| 17 Aug 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7617-15 | parental rights and education |
+| 11 May 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7123-04 indicación N°1, de los diputados Marcos Espinosa, Fernando Meza, Alberto Robles y Enrique Jaramillo, y de la diputada se… | parental rights and education |
+
+34 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

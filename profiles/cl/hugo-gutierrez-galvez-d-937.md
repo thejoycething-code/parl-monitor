@@ -7,20 +7,40 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 12 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 29 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
-## Votes on our ground (3)
+## Votes on our ground (297)
 
-Recorded positions (3): “Afirmativo” 2, “En Contra” 1.
-By area (every vote): parental rights and education: “En Contra” 1; religious freedom: “Afirmativo” 2; marriage and family: “Afirmativo” 2.
+Recorded positions (297): “Afirmativo” 225, “En Contra” 51, “Abstención” 21.
+By area (every vote): abortion: “Afirmativo” 42, “Abstención” 7, “En Contra” 7; assisted dying: “Afirmativo” 7, “En Contra” 1; sex-based rights: “Afirmativo” 76, “En Contra” 7, “Abstención” 2; parental rights and education: “Afirmativo” 20, “En Contra” 3, “Abstención” 2; free speech and civil liberties: “Afirmativo” 15, “En Contra” 8; religious freedom: “Afirmativo” 20, “En Contra” 7; marriage and family: “Afirmativo” 36, “En Contra” 24; prostitution and trafficking: “Afirmativo” 29, “Abstención” 10, “En Contra” 1; organ donation: “Afirmativo” 6.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 5 May 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 5756-07 | religious freedom, marriage and family |
-| 4 May 2010 | En Contra | not known (no militancia covers the day) | Boletín N° 5083-04 4°, con indicación de la Comisión de Hacienda para sustituirlo por el siguiente: "Artículo 4º.- Los estándares indicativ… | parental rights and education, tier 2 |
-| 20 Apr 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 3536-18 | religious freedom, marriage and family |
+| 29 Jan 2021 | En Contra | not known (no militancia covers the day) | Boletín N° 12192-25 11.- En votación el nuevo artículo cuarto transitorio, incorporado por la Comisión de Futuro, Ciencias, Tecnología, Con… | free speech and civil liberties |
+| 29 Jan 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 12192-25 10.- En votación el artículo primero transitorio, en los términos propuestos por la Comisión de Futuro, Ciencias, Tecno… | free speech and civil liberties |
+| 29 Jan 2021 | En Contra | not known (no militancia covers the day) | Boletín N° 12192-25 En votación el artículo 219 contenido en el numeral 2) del artículo 18, en los términos propuestos por el Senado, que r… | free speech and civil liberties |
+| 29 Jan 2021 | En Contra | not known (no militancia covers the day) | Boletín N° 12192-25 En votación el artículo 219 contenido en el numeral 2) del artículo 18, en los términos propuestos por la Comisión de S… | free speech and civil liberties |
+| 29 Jan 2021 | En Contra | not known (no militancia covers the day) | Boletín N° 12192-25 En votación el artículo 219 contenido en el numeral 2) del artículo 18, en los términos propuestos por la Comisión de F… | free speech and civil liberties |
+| 29 Jan 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 12192-25 9.- En votación el artículo 219 contenido en el numeral 2) del artículo 18, en los términos propuestos por la Comisión… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties |
+| 29 Jan 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 12192-25 En votación el artículo 218 bis contenido en el numeral 1) del artículo 18 en los términos propuestos por el Senado y q… | free speech and civil liberties |
+| 29 Jan 2021 | En Contra | not known (no militancia covers the day) | Boletín N° 12192-25 8.- En votación el artículo 218 bis contenido en el numeral 1) del artículo 18, en los términos propuestos por la Comis… | free speech and civil liberties |
+| 29 Jan 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 12192-25 7.- En votación el artículo 16, en los términos propuestos por la Comisión de Futuro, Ciencias, Tecnología, Conocimient… | free speech and civil liberties |
+| 29 Jan 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 12192-25 6.- En votación el artículo 15, en los términos propuestos por la Comisión de Seguridad Ciudadana, que consta en las pá… | free speech and civil liberties |
+| 29 Jan 2021 | En Contra | not known (no militancia covers the day) | Boletín N° 12192-25 5.- En votación el artículo 12, en los términos propuestos por la Comisión de Futuro, Ciencias, Tecnología, Conocimient… | free speech and civil liberties |
+| 29 Jan 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 12192-25 4.- En votación el artículo 7, con las modificaciones propuestas tanto por la Comisión de Seguridad Ciudadana como por… | free speech and civil liberties |
+| 29 Jan 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 12192-25 3.- En votación el artículo 6, en los términos propuestos por la Comisión de Futuro, Ciencias, Tecnología, Conocimiento… | free speech and civil liberties |
+| 29 Jan 2021 | En Contra | not known (no militancia covers the day) | Boletín N° 12192-25 2.- En votación el artículo 2, con las modificaciones propuestas tanto por la Comisión de Seguridad Ciudadana como por… | free speech and civil liberties |
+| 29 Jan 2021 | En Contra | not known (no militancia covers the day) | Boletín N° 12192-25 1.- En votación el artículo 1, con las modificaciones propuestas tanto por la Comisión de Seguridad Ciudadana como por… | free speech and civil liberties |
+| 29 Jan 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 12192-25 inciso tercero del artículo 9°; los artículos 12 y 14 y los artículos 218 bis y 219, contenidos en los numerales 1) y 2… | free speech and civil liberties |
+| 29 Jan 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 12192-25 con la salvedad del inciso tercero del artículo 9°; de los artículos 12 y 14, y de los artículos 218 bis y 219, conteni… | free speech and civil liberties |
+| 21 Jan 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 13787-04 · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | parental rights and education |
+| 21 Jan 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 13853-13 En votación las modificaciones incorporadas por el Senado respecto del proyecto de ley, iniciado en mensaje, que “Estab… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
+| 14 Jan 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 11750-04 En votación particular el artículo 7, que ha pasado a ser 9°, cuya votación separada ha sido solicitada, en los término… | sex-based rights, prostitution and trafficking, tier 2 |
+
+277 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

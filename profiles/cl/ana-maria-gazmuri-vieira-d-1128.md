@@ -1,4 +1,4 @@
-# Ana María Gazmuri Vieira
+# ANA MARÍA GAZMURI VIEIRA
 
 Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Chile members](index.md).
 
@@ -16,58 +16,42 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 - PAH (Partido Acción Humanista): 7 March 2023 to 10 March 2026 (the Cámara's militancias)
 - PAH (Partido Acción Humanista): 11 March 2026 to 10 March 2030 (the Cámara's militancias)
 
-## Votes on our ground (102)
+## Votes on our ground (230)
 
-Recorded positions (102): “Afirmativo” 88, “En Contra” 8, “No Vota” 5, “Abstención” 1.
-By area (every vote): gender medicine and children: “Afirmativo” 3, “En Contra” 3, “No Vota” 1; sex-based rights: “Afirmativo” 8, “En Contra” 5; parental rights and education: “Afirmativo” 57, “En Contra” 2, “No Vota” 1; free speech and civil liberties: “Afirmativo” 3, “En Contra” 1; religious freedom: “Afirmativo” 1, “No Vota” 1; marriage and family: “Afirmativo” 4, “En Contra” 2, “Abstención” 1, “No Vota” 1; surrogacy and embryology: “Afirmativo” 2; prostitution and trafficking: “Afirmativo” 11, “No Vota” 1.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 3, against us 2 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (230): “Afirmativo” 190, “En Contra” 34, “No Vota” 5, “Abstención” 1.
+By area (every vote): abortion: “Afirmativo” 9, “En Contra” 5; assisted dying: “Afirmativo” 1; gender medicine and children: “En Contra” 8, “Afirmativo” 3, “No Vota” 1; sex-based rights: “Afirmativo” 48, “En Contra” 15; parental rights and education: “Afirmativo” 75, “En Contra” 4, “No Vota” 1; free speech and civil liberties: “Afirmativo” 26, “En Contra” 4; religious freedom: “Afirmativo” 2, “No Vota” 1; marriage and family: “Afirmativo” 12, “En Contra” 2, “Abstención” 1, “No Vota” 1; surrogacy and embryology: “Afirmativo” 2; prostitution and trafficking: “Afirmativo” 30, “En Contra” 6, “No Vota” 1.
+With us or against us, on the 17 recorded vote(s) with a verdict: with us 12, against us 5 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 11 Nov 2026 | Afirmativo | PAH (on the day, militancias) | Boletín N° 18702-05 de la diputada Schneider Emilia Part 10 - Cap 06 - Prog 01 "Trimestralmente, dentro de los treinta días siguientes al t… | marriage and family, tier 1 |
+| 24 Nov 2026 | Afirmativo | PAH (on the day, militancias) | Boletín N° 18224-18 Inciso final del artículo 4 del proyecto, cuya votación separada ha sido solicitada por el diputado Felipe Ross, y que… | parental rights and education, free speech and civil liberties |
+| 24 Nov 2026 | Afirmativo | PAH (on the day, militancias) | Boletín N° 18224-18 | parental rights and education, free speech and civil liberties |
+| 23 Nov 2026 | En Contra | PAH (on the day, militancias) | Boletín N° 18702-05 Enmienda del Senado que reemplaza la Partida 27, Ministerio de la Mujer y la Equidad de Género, con las modificaciones… | sex-based rights, tier 2 |
+| 17 Nov 2026 | En Contra | PAH (on the day, militancias) | Boletín N° 18623-07 Votación particular del numeral 4 del artículo único del proyecto, cuya votación separada ha sido solicitada por los di… | free speech and civil liberties |
+| 17 Nov 2026 | En Contra | PAH (on the day, militancias) | Boletín N° 18623-07 Votación particular del numeral 2 del artículo único del proyecto, cuya votación separada ha sido solicitada por el dip… | free speech and civil liberties |
+| 17 Nov 2026 | Afirmativo | PAH (on the day, militancias) | Boletín N° 18623-07 Votación particular de la letra a) del numeral 1 del artículo único del proyecto, cuya votación separada ha sido solici… | free speech and civil liberties |
+| 17 Nov 2026 | En Contra | PAH (on the day, militancias) | Boletín N° 18623-07 Votación general | free speech and civil liberties |
+| 13 Nov 2026 | En Contra | PAH (on the day, militancias) | Boletín N° 18702-05 de la diputada Schneider Emilia - Votación Separada Partida 27 MINISTERIO DE LA MUJER Y LA EQUIDAD DE GÉNERO Votación s… | sex-based rights, tier 2 |
+| 12 Nov 2026 | En Contra | PAH (on the day, militancias) | Boletín N° 18702-05 del diputado Irarrázaval Juan Part 16 - Cap 10 - Prog 01 En la Partida 16, Capítulo 10 (Subsecretaría de Redes Asistenc… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No vote rejected that revision, keeping the original wording of the health services' reporting note (read by the free session judge) | gender medicine and children, tier 1 |
+| 12 Nov 2026 | Afirmativo | PAH (on the day, militancias) | Boletín N° 18702-05 del diputado Gatica Gustavo Part 16 - Cap 10 - Prog 01 - Sub 24 - Item 09 Agrega un nuevo inciso en el siguiente tenor:… | assisted dying, tier 2 |
+| 12 Nov 2026 | En Contra | PAH (on the day, militancias) | Boletín N° 18702-05 del diputado Olivares Javier Part 16 - Cap 02 - Prog 01 “El Ministerio de Salud, por intermedio del Fondo Nacional de S… · their vote meant: a No vote rejected that quarterly reporting requirement, so the Health Ministry was not required to report on this programme's funds in 2027 (read by the free session judge) | sex-based rights, tier 1 |
+| 12 Nov 2026 | En Contra | PAH (on the day, militancias) | Boletín N° 18702-05 del diputado Irarrázaval Juan Part 16 - Cap 02 - Prog 01 En la Partida 16, Capítulo 02, Programa 01, agrégase la siguie… · their vote meant: a No vote rejected the new note, so this reporting requirement on the programme's resources was not added to the budget (read by the free session judge) | gender medicine and children, tier 1 |
+| 12 Nov 2026 | En Contra | PAH (on the day, militancias) | Boletín N° 18702-05 del diputado Irarrázaval Juan Part 16 - Cap 00 En la Partida 16, Ministerio de Salud, para sustituir la glosa 33, por u… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No vote rejected the amendment, so its reporting requirement on these treatments for under-18s was not adopted (read by the free session judge) | gender medicine and children, tier 1 |
+| 12 Nov 2026 | En Contra | PAH (on the day, militancias) | Boletín N° 18702-05 de la diputada Urqueta Eileen Part 16 Glosa complementaria Desglose presupuestario nacional. Para agregar, entre las gl… | gender medicine and children, tier 2 |
+| 12 Nov 2026 | En Contra | PAH (on the day, militancias) | Boletín N° 18702-05 de la diputada Urqueta Eileen Part 16 Trazabilidad del gasto en tratamientos hormonales en menores de 18 años. Para agr… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | gender medicine and children, tier 2 |
+| 11 Nov 2026 | Afirmativo | PAH (on the day, militancias) | Boletín N° 18702-05 de la diputada Schneider Emilia Part 10 - Cap 06 - Prog 01 "Trimestralmente, dentro de los treinta días siguientes al t… · their vote meant: a Yes vote supported requiring the Human Rights Subsecretariat to report quarterly to Congress on fee-contracted staff paid from this budget item (read by the free session judge) | marriage and family, tier 1 |
 | 10 Nov 2026 | Afirmativo | PAH (on the day, militancias) | Boletín N° 18702-05 de la diputada Gazmuri Ana María Part 07 - Cap 02 - Prog 01 Indicación Para incorporar una glosa X nueva a la Partida 0… | sex-based rights, tier 2 |
 | 10 Nov 2026 | Afirmativo | PAH (on the day, militancias) | Boletín N° 18702-05 de la diputada Gazmuri Ana María Part 03 - Cap 01 - Prog 01 - Sub 21 Para incorporar una glosa X nueva a la Partida 03,… | sex-based rights, tier 2 |
 | 27 Oct 2026 | Afirmativo | PAH (on the day, militancias) | Boletín N° 18643-05 Votación de la indicación renovada de las diputadas Hassler y Serrano, para intercalar un nuevo numeral al artículo déc… | free speech and civil liberties, tier 2 |
 | 20 Oct 2026 | Afirmativo | PAH (on the day, militancias) | Boletín N° 17535-25 Artículo 46 quinquies contenido en el numeral 8 del artículo 2 del proyecto con la indicación parlamentaria que agrega… | marriage and family, tier 2 |
-| 6 Oct 2026 | No Vota | PAH (on the day, militancias) | Boletín N° 16948-07 Indicación renovada del diputado Marcos Barraza para agregar un inciso final nuevo al artículo 411 bis A del Código Pen… | prostitution and trafficking, tier 2 |
-| 23 Sep 2026 | Afirmativo | PAH (on the day, militancias) | Boletín N° 18584-25 Indicación renovada de la diputada Schneider y los diputados Salinas, Pinilla y Araya, Jaime, para agregar un inciso fi… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the amendment or part put to the vote (“Boletín N° 18584-25 Indicación renovada de la diputada Schneider y…”) on the text “Modifica el Código Penal para ampliar el ámbito de aplicación del delito de interrupción…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 8 Sep 2026 | Afirmativo | PAH (on the day, militancias) | Boletín N° 16709-11 | parental rights and education, surrogacy and embryology |
-| 7 Sep 2026 | Afirmativo | PAH (on the day, militancias) | Boletín N° 16708-11 | surrogacy and embryology |
-| 7 Jul 2026 | Afirmativo | PAH (on the day, militancias) | Boletín N° 16743-04 Indicación renovada, de la diputada Emilia Schneider, que agrega el siguiente número 4 nuevo al artículo primero del pr… · their vote meant: to adopt a renewed amendment by Emilia Schneider adding a new article on how potential demand must be estimated, to the bill that makes it easier to create new schools (read by the free session judge) | marriage and family, tier 1 |
-| 16 Jun 2026 | Afirmativo | PAH (on the day, militancias) | Boletín N° 16857-07 Indicación del diputado José Antonio Rivas para agregar un nuevo artículo transitorio al proyecto. | prostitution and trafficking |
-| 16 Jun 2026 | Afirmativo | PAH (on the day, militancias) | Boletín N° 16857-07 Indicación del diputado José Antonio Rivas para agregar un nuevo artículo 3° al proyecto. | prostitution and trafficking |
-| 16 Jun 2026 | Afirmativo | PAH (on the day, militancias) | Boletín N° 16857-07 Artículo 2 del proyecto, en los términos propuestos por la Comisión de Seguridad Ciudadana, que consta en la página 7 d… | prostitution and trafficking |
-| 16 Jun 2026 | Afirmativo | PAH (on the day, militancias) | Boletín N° 16857-07 Indicación sugerida por el diputado José Antonio Rivas para reemplazar el artículo 2 del proyecto. | prostitution and trafficking |
-| 16 Jun 2026 | Afirmativo | PAH (on the day, militancias) | Boletín N° 16857-07 Indicación del diputado José Antonio Rivas para agregar un nuevo inciso final en el artículo 369 ter, contenido en el a… | prostitution and trafficking |
-| 16 Jun 2026 | Afirmativo | PAH (on the day, militancias) | Boletín N° 16857-07 Artículo 1 del proyecto, en los términos propuestos por la Comisión de Seguridad Ciudadana, que consta en las páginas 1… | prostitution and trafficking |
-| 16 Jun 2026 | Afirmativo | PAH (on the day, militancias) | Boletín N° 16857-07 Artículo 1 del proyecto, en los términos propuestos por la Comisión de Seguridad Ciudadana, con la indicación sugerida… | prostitution and trafficking |
-| 16 Jun 2026 | Afirmativo | PAH (on the day, militancias) | Boletín N° 16857-07 Indicación de la diputada Urrutia y del diputado Salinas que reemplaza íntegramente los artículos 1 y 2 del proyecto. | prostitution and trafficking |
-| 16 Jun 2026 | Afirmativo | PAH (on the day, militancias) | Boletín N° 16857-07 | prostitution and trafficking |
-| 21 Apr 2026 | Afirmativo | PAH (on the day, militancias) | Boletín N° 18156-04 Artículo transitorio nuevo propuesto por la indicación renovada, del siguiente tenor: “Artículo transitorio.- Dentro de… | parental rights and education, tier 2 |
 
-82 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
-
-## Bills and items on our ground they authored or introduced (1)
-
-| Date | Title | Key | Role | Areas |
-|---|---|---|---|---|
-| 27 Apr 2026 | Establece un marco integral de protección de niñas, niños y adolescentes en el uso de redes sociales | 18224-18 | author | parental rights and education, free speech and civil liberties |
-
-## Declared interests (1)
-
-| Category | Interest | Function | Paid | Period |
-|---|---|---|---|---|
-| Otras Fuentes de conflicto de intereses | Otras fuentes: DERECHOS DE APROVECHAMIENTO DE AGUA; Observaciones: MEDIANTE LA PRESENTE DECLARO QUE TENGO DERECHOS DE APROVECHAMIENTO DE AGUA, EL CUAL NO ME FUE POSIBLE INSCRIBIR EN LA PLATAFORMA DEBIDO A QUE LO ADQUIRÍ POR MEDIO DE UNA COMPRAVENTA INSCRITA EN EL CBR DE PUENTE ALTO A FOJAS 169 N° 231 DEL 2021 |  |  |  |
-
-From the member's own Declaración de Intereses y Patrimonio of 27 March 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1712746).
-
-The register's own words; nothing here is a judgement of the interest.
+210 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary**: present at 98 of 112 sitting(s) (14 excused or with a reason given), 2026-01-05 to 2026-11-10.
+- **Plenary**: present at 105 of 119 sitting(s) (14 excused or with a reason given), 2026-01-05 to 2026-11-25.
 - **Salud**: attended 5 of 5 sitting(s), 2026-01-06 to 2026-03-03.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

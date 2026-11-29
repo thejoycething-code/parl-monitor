@@ -7,19 +7,39 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 12 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 29 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
-## Votes on our ground (2)
+## Votes on our ground (36)
 
-Recorded positions (2): “Afirmativo” 1, “En Contra” 1.
-By area (every vote): free speech and civil liberties: “Afirmativo” 1, “En Contra” 1; prostitution and trafficking: “Afirmativo” 1, “En Contra” 1.
+Recorded positions (36): “Afirmativo” 31, “En Contra” 5.
+By area (every vote): abortion: “Afirmativo” 4; parental rights and education: “Afirmativo” 12, “En Contra” 4; free speech and civil liberties: “Afirmativo” 2, “En Contra” 1; marriage and family: “Afirmativo” 1; prostitution and trafficking: “Afirmativo” 13, “En Contra” 1; organ donation: “Afirmativo” 1.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 1 Jun 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 5837-07 Modificaciones del Senado, con excepción de la recaída en la letra b) del artículo 3°. | free speech and civil liberties, prostitution and trafficking |
-| 1 Jun 2010 | En Contra | not known (no militancia covers the day) | Boletín N° 5837-07 Modificación del Senado a la letra b) del artículo 3°, que incide en el artículo 222 del Código Procesal Penal. | free speech and civil liberties, prostitution and trafficking |
+| 4 Mar 2014 | Afirmativo | not known (no militancia covers the day) | Boletín N° 5579-03 | parental rights and education |
+| 9 Sep 2013 | En Contra | not known (no militancia covers the day) | Boletín N° 5579-03 Cierre del debate | parental rights and education |
+| 9 Sep 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 5579-03 Artículo único | parental rights and education |
+| 9 Sep 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 5579-03 Artículo segundo nuevo | parental rights and education |
+| 9 Sep 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7254-07 Inadmisibilidad indicación propuesta por Comisión de Derechos Humanos | abortion |
+| 9 Sep 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7254-07 Texto propuesto por el Senado | abortion |
+| 14 May 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7254-07 | abortion |
+| 9 May 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7849-11 | organ donation |
+| 11 May 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7123-04 | parental rights and education |
+| 11 May 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7123-04 modificaciones propuestas por la Comisión de Educación, con excepción de los números 1 y 2, letra b), del artículo único… | parental rights and education |
+| 11 May 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7123-04 número 1 del artículo único, conjuntamente con la indicación de las diputadas María Antonieta Saa y Cristina Girardi, y… · their vote meant: to adopt the amendment or part put to the vote (“Boletín N° 7123-04 número 1 del artículo único, conjuntamente con la…”) on the text “Boletín N° 7123-04 número 1 del artículo único, conjuntamente con la indicación de las…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 11 May 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7123-04 número 1 del artículo único, en la forma propuesta por la Comisión. | parental rights and education |
+| 11 May 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7123-04 letra b) del número 2 del artículo único, mediante el cual se agrega un inciso tercero, nuevo, en el artículo 15 de la l… | parental rights and education, tier 2 |
+| 11 May 2011 | En Contra | not known (no militancia covers the day) | Boletín N° 7123-04 En votación la indicación N°2, de los diputados Marcos Espinosa, Fernando Meza, Alberto Robles y Enrique Jaramillo, y de… | parental rights and education, tier 2 |
+| 11 May 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7123-04 supresión del artículo 10 bis. | parental rights and education |
+| 11 May 2011 | En Contra | not known (no militancia covers the day) | Boletín N° 7123-04 indicación N°5, de los diputados Marcos Espinosa, Fernando Meza, Alberto Robles y Enrique Jaramillo, y de la diputada se… | parental rights and education |
+| 11 May 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7123-04 indicación N°6, de los diputados Marcos Espinosa, Fernando Meza, Alberto Robles y Enrique Jaramillo, y de la diputada se… | parental rights and education, tier 2 |
+| 11 May 2011 | En Contra | not known (no militancia covers the day) | Boletín N° 7123-04 indicación N°7, de los diputados Marcos Espinosa, Fernando Meza, Alberto Robles y Enrique Jaramillo, y de la diputada se… | parental rights and education |
+| 11 May 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7123-04 indicación de las diputadas María José Hoffmann, María Antonieta Saa y Cristina Girardi, y de los diputados Rodrigo Gonz… | parental rights and education, tier 2 |
+| 6 Apr 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 6190-19 artículo segundo transitorio -que ha pasado a ser tercero transitorio-, cuya votación separada se ha solicitado, conjunt… · their vote meant: to adopt the amendment or part put to the vote (“Boletín N° 6190-19 artículo segundo transitorio -que ha pasado a ser…”) on the text “Permite la introducción de la televisión digital terrestre.” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+
+16 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

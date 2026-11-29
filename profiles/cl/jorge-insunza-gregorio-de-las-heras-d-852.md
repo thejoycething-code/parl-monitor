@@ -7,26 +7,39 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 12 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 29 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
-## Votes on our ground (9)
+## Votes on our ground (23)
 
-Recorded positions (9): “Afirmativo” 6, “En Contra” 3.
-By area (every vote): sex-based rights: “En Contra” 3, “Afirmativo” 1; marriage and family: “Afirmativo” 5.
+Recorded positions (23): “Afirmativo” 19, “En Contra” 4.
+By area (every vote): abortion: “Afirmativo” 2; sex-based rights: “Afirmativo” 8, “En Contra” 3; parental rights and education: “En Contra” 1; free speech and civil liberties: “Afirmativo” 1; religious freedom: “Afirmativo” 3; marriage and family: “Afirmativo” 6.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 21 Apr 2015 | Afirmativo | not known (no militancia covers the day) | Boletín N° 10002-07 | free speech and civil liberties |
+| 28 Jan 2015 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9287-06 | sex-based rights |
+| 5 Nov 2014 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9603-13 | religious freedom |
+| 5 Nov 2014 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9603-13 Indicación de los diputados señores Saffirio, León, Arriagada, Torres y de la diputada señora Provoste para agregar en e… | religious freedom, tier 2 |
+| 5 Nov 2014 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9603-13 Indicación de las diputadas señoras Sepúlveda, Cicardini, Fernández y de los diputados señores Arriagada y Flores para i… | religious freedom |
+| 21 Oct 2014 | En Contra | not known (no militancia covers the day) | Boletín N° 9366-04 literal c) del numeral 4) del artículo 1° del proyecto, con la siguiente indicación renovada: Para reemplazar la letra c… | parental rights and education, tier 2 |
+| 8 Oct 2014 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9287-06 votación general, con la salvedad del inciso primero del artículo 8° del ARTÍCULO PRIMERO, por tratar materias propias d… | sex-based rights |
+| 8 Oct 2014 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9287-06 votación general del inciso primero del artículo 8° del ARTÍCULO PRIMERO del proyecto | sex-based rights |
+| 8 Oct 2014 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9287-06 votación del articulado, con la salvedad de los artículos 2° y 3° del ARTÍCULO PRIMERO, por haber sido objeto de indicac… | sex-based rights |
+| 8 Oct 2014 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9287-06 votación del artículo 2°del ARTÍCULO PRIMERO del proyecto, con la modificación propuesta por la Comisión de Familia | sex-based rights |
+| 8 Oct 2014 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9287-06 votación el artículo 3° del ARTÍCULO PRIMERO con las enmiendas introducidas en la Comisión de Familia y la indicación pr… | sex-based rights |
+| 8 Oct 2014 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9287-06 votación del inciso primero del artículo 8° del ARTÍCULO PRIMERO del proyecto que es materia propia de ley orgánica cons… | sex-based rights |
+| 8 Jul 2014 | Afirmativo | not known (no militancia covers the day) | Boletín N° 5907-13 | abortion, marriage and family |
+| 1 Jul 2014 | Afirmativo | not known (no militancia covers the day) | Boletín N° 4930-18 | abortion |
 | 6 Jan 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 6582-11 Enmienda que sustituye el inciso segundo del artículo 1°. | marriage and family |
 | 6 Jan 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 6582-11 Enmienda que agrega un inciso cuarto nuevo en el artículo 1°. | marriage and family |
 | 6 Jan 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 6582-11 Enmienda que agrega un inciso final nuevo en el artículo 2°. | marriage and family |
 | 6 Jan 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 6582-11 | marriage and family |
 | 6 Jan 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 6582-11 Enmeinda que añade un inciso final nuevo en el artículo 3°, que pasa a ser 4°. | marriage and family |
 | 6 Jan 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 4937-18 Enmiendas introducidas por el Senado, con excepción de las recaídas en el artículo 1° números 1, 6 nuevo y 7 que pasa a… | sex-based rights |
-| 6 Jan 2010 | En Contra | not known (no militancia covers the day) | Boletín N° 4937-18 Enmienda para suprimir el número 1 del artículo 1°. | sex-based rights |
-| 6 Jan 2010 | En Contra | not known (no militancia covers the day) | Boletín N° 4937-18 Enmienda del Senado al número 7, que pasa a ser 5, del artículo 1°. | sex-based rights |
-| 6 Jan 2010 | En Contra | not known (no militancia covers the day) | Boletín N° 4937-18 Modificación del Senado que consulta un número 6 nuevo del artículo 1°. | sex-based rights |
+
+3 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

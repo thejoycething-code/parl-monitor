@@ -7,13 +7,13 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 19 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 29 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
-## Votes on our ground (54)
+## Votes on our ground (99)
 
-Recorded positions (54): “Afirmativo” 51, “En Contra” 3.
-By area (every vote): abortion: “Afirmativo” 4, “En Contra” 1; sex-based rights: “Afirmativo” 24, “En Contra” 2; free speech and civil liberties: “Afirmativo” 16; religious freedom: “Afirmativo” 1; marriage and family: “Afirmativo” 6; prostitution and trafficking: “Afirmativo” 1.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (99): “Afirmativo” 90, “En Contra” 9.
+By area (every vote): abortion: “Afirmativo” 4, “En Contra” 1; sex-based rights: “Afirmativo” 31, “En Contra” 5; parental rights and education: “Afirmativo” 17, “En Contra” 1; free speech and civil liberties: “Afirmativo” 21; religious freedom: “Afirmativo” 1; marriage and family: “Afirmativo” 9; prostitution and trafficking: “Afirmativo” 17, “En Contra” 5.
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 10, against us 1 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -40,7 +40,7 @@ The latest 20:
 | 5 Sep 2023 | Afirmativo | not known (no militancia covers the day) | Boletín N° 15138-18 Numeral 4) del artículo 1 del proyecto, en los términos propuestos por la Comisión de Familia, tanto en su primer como… | marriage and family |
 | 5 Sep 2023 | Afirmativo | not known (no militancia covers the day) | Boletín N° 15138-18 Numeral 1), la letra a) del numeral 2), la letra a) del numeral 3 y el numeral 6 del artículo 1 del proyecto, en los té… | marriage and family |
 
-34 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+79 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

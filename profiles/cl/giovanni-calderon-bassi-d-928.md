@@ -7,22 +7,40 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 12 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 29 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
-## Votes on our ground (5)
+## Votes on our ground (65)
 
-Recorded positions (5): “Afirmativo” 4, “En Contra” 1.
-By area (every vote): parental rights and education: “Afirmativo” 1; free speech and civil liberties: “Afirmativo” 1, “En Contra” 1; religious freedom: “Afirmativo” 2; marriage and family: “Afirmativo” 2; prostitution and trafficking: “Afirmativo” 1, “En Contra” 1.
+Recorded positions (65): “Afirmativo” 51, “En Contra” 13, “Abstención” 1.
+By area (every vote): abortion: “Afirmativo” 16, “En Contra” 1; parental rights and education: “Afirmativo” 10, “En Contra” 8; free speech and civil liberties: “Abstención” 1, “Afirmativo” 1, “En Contra” 1; religious freedom: “Afirmativo” 2; marriage and family: “Afirmativo” 7, “En Contra” 2; prostitution and trafficking: “Afirmativo” 17, “En Contra” 2, “Abstención” 1; organ donation: “Afirmativo” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 1 Jun 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 5837-07 Modificaciones del Senado, con excepción de la recaída en la letra b) del artículo 3°. | free speech and civil liberties, prostitution and trafficking |
-| 1 Jun 2010 | En Contra | not known (no militancia covers the day) | Boletín N° 5837-07 Modificación del Senado a la letra b) del artículo 3°, que incide en el artículo 222 del Código Procesal Penal. | free speech and civil liberties, prostitution and trafficking |
-| 5 May 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 5756-07 | religious freedom, marriage and family |
-| 4 May 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 5083-04 4°, con indicación de la Comisión de Hacienda para sustituirlo por el siguiente: "Artículo 4º.- Los estándares indicativ… | parental rights and education, tier 2 |
-| 20 Apr 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 3536-18 | religious freedom, marriage and family |
+| 10 Jul 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8677-07 | prostitution and trafficking |
+| 10 Jul 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8677-07 Artículo 1° | prostitution and trafficking |
+| 10 Jul 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8677-07 Artículo 2° | prostitution and trafficking |
+| 10 Jul 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8677-07 Artículo 3° | prostitution and trafficking |
+| 5 Mar 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7567-07 | marriage and family |
+| 5 Mar 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7567-07 Texto de la Comisión de Familia con las modificaciones o enmiendas introducidas por la Comisión de Constitución, con la… | marriage and family |
+| 5 Mar 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7567-07 artículo 134 en la forma propuesta por la Comisión de Familia | marriage and family |
+| 5 Mar 2013 | En Contra | not known (no militancia covers the day) | Boletín N° 7567-07 artículo 1728 en la forma propuesta por la Comisión de Familia | marriage and family |
+| 5 Mar 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7567-07 eliminación del inciso final del artículo 1733 en la forma propuesta por la Comisión de Familia | marriage and family |
+| 5 Mar 2013 | En Contra | not known (no militancia covers the day) | Boletín N° 7567-07 otras modificaciones al artículo 1733 en la forma propuesta por la Comisión de Familia | marriage and family |
+| 17 May 2012 | Afirmativo | not known (no militancia covers the day) | Boletín N° 6952-07 Modificación referida al literal a) del numeral 2 del artículo 1°. | prostitution and trafficking |
+| 17 May 2012 | Afirmativo | not known (no militancia covers the day) | Boletín N° 6952-07 Modificación referida a los literales a) y b) del numeral 3 del artículo 1°. | prostitution and trafficking |
+| 17 May 2012 | Afirmativo | not known (no militancia covers the day) | Boletín N° 6952-07 Modificación referida al numeral 2 del artículo 2°, salvo la referida al inciso segundo del artículo 6° bis del decreto… | prostitution and trafficking |
+| 17 May 2012 | En Contra | not known (no militancia covers the day) | Boletín N° 6952-07 Modificación referida al inciso segundo del artículo 6° bis del decreto ley 645, de 1925, sobre Registro General de Cond… | prostitution and trafficking |
+| 3 Nov 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7849-11 | organ donation |
+| 29 Sep 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7526-13 | abortion |
+| 14 Sep 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7526-13 1° y 2°, salvo el numeral 3 del artículo 1° | abortion |
+| 14 Sep 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7526-13 Numeral 3 del artículo 1° | abortion |
+| 14 Sep 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7526-13 3° | abortion |
+| 14 Sep 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7526-13 4° | abortion |
+
+45 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

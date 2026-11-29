@@ -7,29 +7,39 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 12 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 29 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
-## Votes on our ground (12)
+## Votes on our ground (85)
 
-Recorded positions (12): “Afirmativo” 12.
-By area (every vote): sex-based rights: “Afirmativo” 4; parental rights and education: “Afirmativo” 1; religious freedom: “Afirmativo” 1; marriage and family: “Afirmativo” 7.
+Recorded positions (85): “Afirmativo” 72, “En Contra” 13.
+By area (every vote): abortion: “Afirmativo” 15; sex-based rights: “Afirmativo” 4; parental rights and education: “Afirmativo” 11, “En Contra” 8; free speech and civil liberties: “Afirmativo” 1; religious freedom: “Afirmativo” 7, “En Contra” 3; marriage and family: “Afirmativo” 21, “En Contra” 5; prostitution and trafficking: “Afirmativo” 20; organ donation: “Afirmativo” 1.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 5 May 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 5756-07 | religious freedom, marriage and family |
-| 4 May 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 5083-04 4°, con indicación de la Comisión de Hacienda para sustituirlo por el siguiente: "Artículo 4º.- Los estándares indicativ… | parental rights and education, tier 2 |
-| 6 Jan 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 6582-11 Enmienda que sustituye el inciso segundo del artículo 1°. | marriage and family |
-| 6 Jan 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 6582-11 Enmienda que agrega un inciso cuarto nuevo en el artículo 1°. | marriage and family |
-| 6 Jan 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 6582-11 Enmienda que agrega un inciso final nuevo en el artículo 2°. | marriage and family |
-| 6 Jan 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 6582-11 | marriage and family |
-| 6 Jan 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 6582-11 Enmeinda que añade un inciso final nuevo en el artículo 3°, que pasa a ser 4°. | marriage and family |
-| 6 Jan 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 6582-11 | marriage and family |
-| 6 Jan 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 4937-18 Enmiendas introducidas por el Senado, con excepción de las recaídas en el artículo 1° números 1, 6 nuevo y 7 que pasa a… | sex-based rights |
-| 6 Jan 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 4937-18 Enmienda para suprimir el número 1 del artículo 1°. | sex-based rights |
-| 6 Jan 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 4937-18 Enmienda del Senado al número 7, que pasa a ser 5, del artículo 1°. | sex-based rights |
-| 6 Jan 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 4937-18 Modificación del Senado que consulta un número 6 nuevo del artículo 1°. | sex-based rights |
+| 4 Mar 2014 | Afirmativo | not known (no militancia covers the day) | Boletín N° 5579-03 | parental rights and education |
+| 10 Jul 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8677-07 | prostitution and trafficking |
+| 10 Jul 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8677-07 Artículo 1° | prostitution and trafficking |
+| 10 Jul 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8677-07 Artículo 2° | prostitution and trafficking |
+| 10 Jul 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8677-07 Artículo 3° | prostitution and trafficking |
+| 14 May 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7254-07 | abortion |
+| 5 Mar 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7567-07 | marriage and family |
+| 5 Mar 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7567-07 Texto de la Comisión de Familia con las modificaciones o enmiendas introducidas por la Comisión de Constitución, con la… | marriage and family |
+| 5 Mar 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7567-07 artículo 134 en la forma propuesta por la Comisión de Familia | marriage and family |
+| 5 Mar 2013 | En Contra | not known (no militancia covers the day) | Boletín N° 7567-07 artículo 1728 en la forma propuesta por la Comisión de Familia | marriage and family |
+| 5 Mar 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7567-07 eliminación del inciso final del artículo 1733 en la forma propuesta por la Comisión de Familia | marriage and family |
+| 5 Mar 2013 | En Contra | not known (no militancia covers the day) | Boletín N° 7567-07 otras modificaciones al artículo 1733 en la forma propuesta por la Comisión de Familia | marriage and family |
+| 17 May 2012 | Afirmativo | not known (no militancia covers the day) | Boletín N° 6952-07 Modificación referida al literal a) del numeral 2 del artículo 1°. | prostitution and trafficking |
+| 17 May 2012 | Afirmativo | not known (no militancia covers the day) | Boletín N° 6952-07 Modificación referida a los literales a) y b) del numeral 3 del artículo 1°. | prostitution and trafficking |
+| 17 May 2012 | Afirmativo | not known (no militancia covers the day) | Boletín N° 6952-07 Modificación referida al numeral 2 del artículo 2°, salvo la referida al inciso segundo del artículo 6° bis del decreto… | prostitution and trafficking |
+| 17 May 2012 | Afirmativo | not known (no militancia covers the day) | Boletín N° 6952-07 Modificación referida al inciso segundo del artículo 6° bis del decreto ley 645, de 1925, sobre Registro General de Cond… | prostitution and trafficking |
+| 3 Nov 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7849-11 | organ donation |
+| 14 Sep 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7526-13 1° y 2°, salvo el numeral 3 del artículo 1° | abortion |
+| 14 Sep 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7526-13 Numeral 3 del artículo 1° | abortion |
+| 14 Sep 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7526-13 3° | abortion |
+
+65 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

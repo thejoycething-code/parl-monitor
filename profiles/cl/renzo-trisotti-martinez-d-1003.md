@@ -7,13 +7,13 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 12 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 29 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
-## Votes on our ground (84)
+## Votes on our ground (507)
 
-Recorded positions (84): “En Contra” 64, “Afirmativo” 13, “No Vota” 6, “Abstención” 1.
-By area (every vote): gender medicine and children: “Afirmativo” 4, “En Contra” 2, “No Vota” 1; sex-based rights: “No Vota” 6, “Afirmativo” 4, “En Contra” 4; parental rights and education: “En Contra” 54, “Afirmativo” 2; free speech and civil liberties: “Abstención” 1, “Afirmativo” 1, “En Contra” 1; religious freedom: “Afirmativo” 1, “En Contra” 1; marriage and family: “En Contra” 2, “No Vota” 2; prostitution and trafficking: “Afirmativo” 3.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 3, against us 1 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (507): “Afirmativo” 252, “En Contra” 224, “Abstención” 24, “No Vota” 6, “Dispensado” 1.
+By area (every vote): abortion: “En Contra” 37, “Afirmativo” 22, “Abstención” 2; assisted dying: “Afirmativo” 29, “En Contra” 26, “Abstención” 2; gender medicine and children: “Afirmativo” 4, “En Contra” 2, “No Vota” 1; sex-based rights: “Afirmativo” 75, “En Contra” 69, “Abstención” 13, “No Vota” 6; parental rights and education: “En Contra” 66, “Afirmativo” 8, “Abstención” 4, “Dispensado” 1; free speech and civil liberties: “Afirmativo” 28, “En Contra” 20, “Abstención” 1; religious freedom: “Afirmativo” 9, “En Contra” 2; marriage and family: “Afirmativo” 48, “En Contra” 8, “No Vota” 2; prostitution and trafficking: “Afirmativo” 49, “Abstención” 7, “En Contra” 6; organ donation: “Afirmativo” 4.
+With us or against us, on the 44 recorded vote(s) with a verdict: with us 37, against us 7 (44 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -40,7 +40,21 @@ The latest 20:
 | 20 Jan 2026 | En Contra | not known (no militancia covers the day) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 6 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 | 20 Jan 2026 | En Contra | not known (no militancia covers the day) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 5 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 
-64 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+487 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Declared interests (5)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Actividades en que haya participado en los últimos 12 meses | Tipo de actividad: BENEFICENCIA; Rubro o Área o Tipo de actividad: APORTE MENSUAL; Objeto de la Entidad: BENEFICENCIA; Naturaleza del vínculo: APORTANTE |  |  |  |
+| Actividades en que haya participado en los últimos 12 meses | Tipo de actividad: GREMIAL; Rubro o Área o Tipo de actividad: PARTIDO POLITICO; Objeto de la Entidad: PARTIDO POLITICO; Naturaleza del vínculo: COLABORADOR |  |  |  |
+| Actividades que realiza o en que participa a la fecha de la declaración | Tipo de actividad: BENEFICENCIA; Rubro o Área o Tipo de actividad: APORTANTE; Fecha inicio: 05-08-2019; Clasificación: NO REMUNERADA; Nombre o Razón Social: FUNDACION CHILE UNIDO; Objeto de la Entidad: PROTECCION NIÑO QUE ESTA POR NACER; Naturaleza del vínculo: APORTANTE |  |  |  |
+| Actividades que realiza o en que participa a la fecha de la declaración | Tipo de actividad: BENEFICENCIA; Rubro o Área o Tipo de actividad: OTRO; Fecha inicio: 01-02-2005; Clasificación: NO REMUNERADA; Nombre o Razón Social: MARIA AYUDA; Objeto de la Entidad: BENEFICENCIA; Naturaleza del vínculo: APORTANTE |  |  |  |
+| Comunidades, sociedades, empresas | Título (derecho o acción): DERECHO; Nombre o Razón Social: SANTA PRADELINA LIMITADA; Cantidad / Porcentaje: 43; Giro registrado en SII: COMERCIO; Fecha de adquisición: 19-08-2014; Valor Corriente en plazo o Valor Libro: 8.070.000; Gravámenes: HIPOTECA; Tiene Calidad de Controlador: false |  |  |  |
+
+From the member's own Declaración de Intereses y Patrimonio of 29 March 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1715884).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 

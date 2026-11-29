@@ -1,4 +1,4 @@
-# María José Gatica Bertin
+# María José Gatica Bertín
 
 Chile, Senado. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Chile members](index.md).
 
@@ -8,7 +8,7 @@ Chile, Senado. From the parliamentary monitor's store; positions are as the reco
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 12 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 29 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
 ## Party history
 
@@ -20,9 +20,9 @@ Chile, Senado. From the parliamentary monitor's store; positions are as the reco
 |---|---|---|---|---|
 | 23 Oct 2026 | Proyecto de ley que interpreta y modifica la ley N° 19.856, en materia de exclusión del beneficio de reducción de condena por delitos sexua… | 18779-07 | author | prostitution and trafficking |
 
-## Committees and groups (4)
+## Committees and groups (5)
 
-- **Committees:** Comisión de Hacienda (Integrante); Comisión de Obras Públicas (Presidente); Comisión Especial Mixta de Presupuestos (Integrante); Comisión Quinta Subcomisión Mixta de Presupuestos (Integrante).
+- **Committees:** Comisión de Hacienda (Integrante); Comisión de Obras Públicas (Presidente); Comisión Especial Mixta de Presupuestos (Integrante); Comisión Quinta Subcomisión Mixta de Presupuestos (Integrante); Comisión Revisora de Cuentas (Integrante).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

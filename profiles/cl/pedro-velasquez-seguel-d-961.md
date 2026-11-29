@@ -7,21 +7,40 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 12 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 29 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
-## Votes on our ground (4)
+## Votes on our ground (250)
 
-Recorded positions (4): “Afirmativo” 3, “En Contra” 1.
-By area (every vote): parental rights and education: “Afirmativo” 1; free speech and civil liberties: “Afirmativo” 1, “En Contra” 1; religious freedom: “Afirmativo” 1; marriage and family: “Afirmativo” 1; prostitution and trafficking: “Afirmativo” 1, “En Contra” 1.
+Recorded positions (250): “Afirmativo” 192, “En Contra” 52, “Abstención” 6.
+By area (every vote): abortion: “Afirmativo” 29, “Abstención” 3, “En Contra” 1; assisted dying: “Afirmativo” 20, “En Contra” 20; sex-based rights: “Afirmativo” 38, “En Contra” 6, “Abstención” 3; parental rights and education: “Afirmativo” 13, “En Contra” 9; free speech and civil liberties: “Afirmativo” 20, “En Contra” 4, “Abstención” 1; religious freedom: “Afirmativo” 18, “En Contra” 7; marriage and family: “Afirmativo” 43, “En Contra” 12; prostitution and trafficking: “Afirmativo” 34, “Abstención” 2, “En Contra” 2; organ donation: “Afirmativo” 2.
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 14, against us 1 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 1 Jun 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 5837-07 Modificaciones del Senado, con excepción de la recaída en la letra b) del artículo 3°. | free speech and civil liberties, prostitution and trafficking |
-| 1 Jun 2010 | En Contra | not known (no militancia covers the day) | Boletín N° 5837-07 Modificación del Senado a la letra b) del artículo 3°, que incide en el artículo 222 del Código Procesal Penal. | free speech and civil liberties, prostitution and trafficking |
-| 5 May 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 5756-07 | religious freedom, marriage and family |
-| 4 May 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 5083-04 4°, con indicación de la Comisión de Hacienda para sustituirlo por el siguiente: "Artículo 4º.- Los estándares indicativ… | parental rights and education, tier 2 |
+| 28 Sep 2021 | En Contra | not known (no militancia covers the day) | Boletín N° 12038-34 · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
+| 23 Sep 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 14132-07 Artículo único del proyecto en los términos propuestos por la Comisión de Mujeres y Equidad de Género, en su segundo in… | sex-based rights, tier 2 |
+| 23 Sep 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 11024-07 | assisted dying |
+| 22 Sep 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7341-15 Modificaciones del Senado al proyecto de ley, originado en mociones refundidas, que “Modifica la ley N° 18.290, de Tráns… | parental rights and education, tier 2 |
+| 1 Sep 2021 | Abstención | not known (no militancia covers the day) | Boletín N° 14074-34 | abortion |
+| 18 Aug 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 13679-07 En votación particular el texto propuesto por la Comisión de Mujeres y Equidad de Género, tanto en su primer como en su… | sex-based rights, prostitution and trafficking, tier 2 |
+| 28 Jul 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 14159-11 | abortion |
+| 28 Jul 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 14170-07 | marriage and family |
+| 28 Jul 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 14107-07 | sex-based rights, prostitution and trafficking |
+| 28 Jul 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 14159-11 Indicación de la diputada Mix y otros para reemplazar el numeral 1 del artículo primero. | abortion |
+| 6 Jul 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 13679-07 | prostitution and trafficking |
+| 16 Jun 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9858-03 | sex-based rights |
+| 1 Jun 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 12702-34 En votación las enmiendas introducidas en el numeral 1 que pasaría a ser 2, el nuevo numeral 5, ambos del artículo únic… | sex-based rights |
+| 1 Jun 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 12702-34 con la salvedad de las enmiendas introducidas en el numeral 1 que pasaría a ser 2, del nuevo numeral 5 incorporado por… | sex-based rights |
+| 20 Apr 2021 | En Contra | not known (no militancia covers the day) | Boletín N° 7736-11 Artículo transitorio del proyecto, incorporado en el segundo informe de la Comisión de Salud. · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
+| 20 Apr 2021 | En Contra | not known (no militancia covers the day) | Boletín N° 7736-11 En votación el artículo segundo del proyecto. · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
+| 20 Apr 2021 | En Contra | not known (no militancia covers the day) | Boletín N° 7736-11 Artículo 20 E, contenido en el numeral 6) del artículo primero del proyecto. · **watched** | assisted dying |
+| 20 Apr 2021 | En Contra | not known (no militancia covers the day) | Boletín N° 7736-11 Número 6 del inciso cuarto del artículo 20 C, contenido en el numeral 6) del artículo primero del proyecto. · **watched** | assisted dying |
+| 20 Apr 2021 | En Contra | not known (no militancia covers the day) | Boletín N° 7736-11 Número 5 del inciso segundo del artículo 20 C, contenido en el numeral 6) del artículo primero del proyecto. · **watched** | assisted dying |
+| 20 Apr 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7736-11 Artículo 20 C, contenido en el numeral 6) del artículo primero del proyecto, con excepción del número 5 de su inciso seg… · **watched** | assisted dying |
+
+230 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

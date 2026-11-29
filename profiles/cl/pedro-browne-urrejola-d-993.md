@@ -7,39 +7,40 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 19 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 29 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
-## Votes on our ground (67)
+## Votes on our ground (269)
 
-Recorded positions (67): “Afirmativo” 58, “En Contra” 6, “Abstención” 3.
-By area (every vote): abortion: “Afirmativo” 25, “En Contra” 3; sex-based rights: “Afirmativo” 23, “Abstención” 3, “En Contra” 2; parental rights and education: “En Contra” 1; free speech and civil liberties: “Afirmativo” 2; religious freedom: “Afirmativo” 2; marriage and family: “Afirmativo” 2; prostitution and trafficking: “Afirmativo” 3; organ donation: “Afirmativo” 2.
+Recorded positions (269): “Afirmativo” 215, “En Contra” 47, “Abstención” 7.
+By area (every vote): abortion: “Afirmativo” 42, “En Contra” 4, “Abstención” 2; assisted dying: “Afirmativo” 40, “En Contra” 17; sex-based rights: “Afirmativo” 84, “En Contra” 7, “Abstención” 4; parental rights and education: “Afirmativo” 5, “En Contra” 1; free speech and civil liberties: “Afirmativo” 8; religious freedom: “Afirmativo” 4, “En Contra” 2; marriage and family: “Afirmativo” 19, “En Contra” 18, “Abstención” 1; prostitution and trafficking: “Afirmativo” 22, “En Contra” 1; organ donation: “Afirmativo” 4.
+With us or against us, on the 24 recorded vote(s) with a verdict: with us 6, against us 18 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 23 Jan 2018 | En Contra | not known (no militancia covers the day) | Boletín N° 8924-07 Indicación renovada del diputado señor Jaime Bellolio para agregar en el inciso tercero del artículo 2 que pasaría a ser… | sex-based rights |
-| 23 Jan 2018 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8924-07 Indicación renovada del diputado señor Jaime Bellolio para suprimir en el inciso primero del artículo 2 que pasaría a se… · their vote meant: to adopt the amendment or part put to the vote (“Boletín N° 8924-07 Indicación renovada del diputado señor Jaime…”) on the text “Reconoce y da protección al derecho a la identidad de género.” (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
-| 23 Jan 2018 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8924-07 Indicación renovada del diputado señor Jaime Bellolio para agregar en el inciso primero del artículo 2 que pasaría a ser… · their vote meant: to adopt the amendment or part put to the vote (“Boletín N° 8924-07 Indicación renovada del diputado señor Jaime…”) on the text “Reconoce y da protección al derecho a la identidad de género.” (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
-| 23 Jan 2018 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8924-07 Expresión “ mayor de edad” que la Comisión de Derechos Humanos propone suprimir en el inciso primero del artículo 2 que… | sex-based rights |
-| 23 Jan 2018 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8924-07 resto del nuevo artículo 2 bis, incorporado por la Comisión de Derechos Humanos. | sex-based rights |
-| 23 Jan 2018 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8924-07 letra a) del nuevo artículo 2 bis, incorporado por la Comisión de Derechos Humanos. | sex-based rights |
-| 23 Jan 2018 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8924-07 resto del nuevo artículo 2, incorporado por la Comisión de Derechos Humanos. | sex-based rights |
-| 23 Jan 2018 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8924-07 Frase “Ninguna norma o procedimiento podrá limitar, restringir, excluir, suprimir o imponer otros requisitos que los con… | sex-based rights |
-| 23 Jan 2018 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8924-07 Frase “Se entenderá por expresión de género la manifestación externa de los rasgos culturales que permiten identificar a… | sex-based rights, tier 1 |
-| 23 Jan 2018 | Abstención | not known (no militancia covers the day) | Boletín N° 8924-07 Indicación renovada del diputado señor Juan Antonio Coloma, para agregar el siguiente inciso final en el artículo 2° nue… | sex-based rights |
-| 23 Jan 2018 | Abstención | not known (no militancia covers the day) | Boletín N° 8924-07 Indicación renovada del diputado señor Jaime Bellolio para intercalar el siguiente artículo 2°, pasando los demás a orde… | sex-based rights, tier 1 |
-| 23 Jan 2018 | En Contra | not known (no militancia covers the day) | Boletín N° 8924-07 Indicación renovada del diputado señor José Antonio Kast: para intercalar el siguiente inciso segundo al artículo 1°: “S… | sex-based rights |
-| 23 Jan 2018 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8924-07 artículo 1°, en los términos propuestos por la Comisión de Derechos Humanos. | sex-based rights |
-| 23 Jan 2018 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8924-07 inciso segundo del artículo 4 del proyecto, el artículo 6 que pasaría a ser 7 y los nuevos artículos 8 y 17 incorporados… | sex-based rights |
-| 23 Jan 2018 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8924-07 incisos tercero, sexto y séptimo del artículo 8 que pasaría a ser 10 y el artículo 11 que pasaría a ser 13. | sex-based rights |
-| 23 Jan 2018 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8924-07 con la salvedad de las normas que requieren quorum especial para su aprobación. | sex-based rights |
-| 23 Jan 2018 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8924-07 nuevo artículo 16, incorporado por la Comisión de Derechos Humanos. | sex-based rights |
-| 23 Jan 2018 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8924-07 Resto del artículo 10 que pasaría a ser 12 en los términos propuestos por la Comisión de Derechos Humanos. | sex-based rights |
-| 23 Jan 2018 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8924-07 inciso primero del artículo 10 que pasaría a ser 12 en los términos propuestos por la Comisión de Derechos Humanos. | sex-based rights |
-| 23 Jan 2018 | Abstención | not known (no militancia covers the day) | Boletín N° 8924-07 Indicación renovada del diputado Jaime Bellolio para suprimir en el inciso primero del artículo 3° la siguiente frase: “… | sex-based rights |
+| 19 Jan 2022 | Afirmativo | not known (no militancia covers the day) | Boletín N° 14665-34 Artículo único del proyecto, en los términos propuestos por la Comisión de Mujeres y Equidad de Género en su segundo in… | sex-based rights, tier 2 |
+| 13 Dec 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 14440-07 · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, prostitution and trafficking |
+| 7 Dec 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 11422-07 Proposición de la Comisión Mixta recaída en el proyecto de ley, originado en mensaje, que “Modifica diversos cuerpos le… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Yes approved the joint committee's final text of the bill allowing same-sex couples to marry on equal terms by changing several laws (read by the free session judge) | marriage and family, tier 1 |
+| 30 Nov 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 12038-34 Texto del proyecto en los términos propuestos por la Comisión de Mujeres y Equidad de Género en su primer informe. · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, sex-based rights, tier 2 |
+| 30 Nov 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 12038-34 Artículo único del proyecto, en los términos propuestos por la Comisión de Mujeres y Equidad de Género en su segundo in… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, sex-based rights, tier 2 |
+| 4 Nov 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 14609-05 Resto de la Partida 27, MINISTERIO DE LA MUJER Y LA EQUIDAD DE GÉNERO | sex-based rights, tier 2 |
+| 4 Nov 2021 | En Contra | not known (no militancia covers the day) | Boletín N° 14609-05 Indicación N° 4 Partida 27 del diputado Jackson Giorgio y otros - Votación Separada Partida 27 MINISTERIO DE LA MUJER Y… | sex-based rights, tier 2 |
+| 12 Oct 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 12148-11 · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
+| 5 Oct 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 14218-35 | sex-based rights |
+| 5 Oct 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 14077-18 Modificaciones incorporadas por el Senado en el proyecto de ley, originado en mensaje, que “Modifica la ley Nº14.908, S… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
+| 5 Oct 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 14077-18 Modificaciones incorporadas por el Senado en el artículo 36, contenido en el numeral 18 (que corresponde al número 11 d… | marriage and family |
+| 4 Oct 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 12245-18 | marriage and family |
+| 28 Sep 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 12038-34 · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
+| 23 Sep 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 14132-07 Artículo único del proyecto en los términos propuestos por la Comisión de Mujeres y Equidad de Género, en su segundo in… | sex-based rights, tier 2 |
+| 23 Sep 2021 | En Contra | not known (no militancia covers the day) | Boletín N° 11024-07 | assisted dying |
+| 22 Sep 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7341-15 Modificaciones del Senado al proyecto de ley, originado en mociones refundidas, que “Modifica la ley N° 18.290, de Tráns… | parental rights and education, tier 2 |
+| 1 Sep 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 14074-34 · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
+| 18 Aug 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 13679-07 En votación particular el texto propuesto por la Comisión de Mujeres y Equidad de Género, tanto en su primer como en su… | sex-based rights, prostitution and trafficking, tier 2 |
+| 28 Jul 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 14159-11 | abortion |
+| 28 Jul 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 14170-07 | marriage and family |
 
-47 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+249 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

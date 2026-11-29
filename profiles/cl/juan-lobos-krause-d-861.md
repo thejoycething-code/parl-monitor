@@ -7,30 +7,40 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 12 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 29 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
-## Votes on our ground (13)
+## Votes on our ground (42)
 
-Recorded positions (13): “Afirmativo” 13.
-By area (every vote): sex-based rights: “Afirmativo” 4; parental rights and education: “Afirmativo” 1; religious freedom: “Afirmativo” 2; marriage and family: “Afirmativo” 8.
+Recorded positions (42): “Afirmativo” 33, “En Contra” 7, “Abstención” 2.
+By area (every vote): abortion: “Afirmativo” 1; sex-based rights: “Afirmativo” 4; parental rights and education: “Afirmativo” 3; free speech and civil liberties: “Afirmativo” 1; religious freedom: “Afirmativo” 12, “En Contra” 7, “Abstención” 2; marriage and family: “Afirmativo” 22, “En Contra” 7, “Abstención” 2; prostitution and trafficking: “Afirmativo” 3.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 5 May 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 5756-07 | religious freedom, marriage and family |
-| 4 May 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 5083-04 4°, con indicación de la Comisión de Hacienda para sustituirlo por el siguiente: "Artículo 4º.- Los estándares indicativ… | parental rights and education, tier 2 |
-| 20 Apr 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 3536-18 | religious freedom, marriage and family |
-| 6 Jan 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 6582-11 Enmienda que sustituye el inciso segundo del artículo 1°. | marriage and family |
-| 6 Jan 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 6582-11 Enmienda que agrega un inciso cuarto nuevo en el artículo 1°. | marriage and family |
-| 6 Jan 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 6582-11 Enmienda que agrega un inciso final nuevo en el artículo 2°. | marriage and family |
-| 6 Jan 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 6582-11 | marriage and family |
-| 6 Jan 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 6582-11 Enmeinda que añade un inciso final nuevo en el artículo 3°, que pasa a ser 4°. | marriage and family |
-| 6 Jan 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 6582-11 | marriage and family |
-| 6 Jan 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 4937-18 Enmiendas introducidas por el Senado, con excepción de las recaídas en el artículo 1° números 1, 6 nuevo y 7 que pasa a… | sex-based rights |
-| 6 Jan 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 4937-18 Enmienda para suprimir el número 1 del artículo 1°. | sex-based rights |
-| 6 Jan 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 4937-18 Enmienda del Senado al número 7, que pasa a ser 5, del artículo 1°. | sex-based rights |
-| 6 Jan 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 4937-18 Modificación del Senado que consulta un número 6 nuevo del artículo 1°. | sex-based rights |
+| 6 Apr 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 6190-19 artículo segundo transitorio -que ha pasado a ser tercero transitorio-, cuya votación separada se ha solicitado, conjunt… · their vote meant: to adopt the amendment or part put to the vote (“Boletín N° 6190-19 artículo segundo transitorio -que ha pasado a ser…”) on the text “Permite la introducción de la televisión digital terrestre.” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 17 Mar 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7074-05 Modificaciones del Senado. | marriage and family |
+| 8 Mar 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 3778-18 modificaciones del Senado, con excepción del artículo 411 octies propuesto en el número 4 del artículo primero, y el art… | prostitution and trafficking |
+| 8 Mar 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 3778-18 artículo 411 octies propuesto en el número 4 del artículo primero, y el artículo 78 bis propuesto en el número 1 del art… | prostitution and trafficking |
+| 1 Mar 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7245-11 | abortion |
+| 18 Jan 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 5579-03 votación particular el texto del proyecto aprobado por la Comisión de Economía, conjuntamente con la indicación del Ejec… | parental rights and education |
+| 6 Dec 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 5837-07 Proposición de la Comisión Mixta. | free speech and civil liberties, prostitution and trafficking |
+| 6 Oct 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7074-05 | marriage and family |
+| 6 Oct 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7074-05 artículo 3° e inciso primero del artículo primero transitorio, conjuntamente con las indicaciones de la Comisión de Haci… | marriage and family |
+| 6 Oct 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7074-05 indicación de los señores Javier Macaya, Enrique Jaramillo y Pepe Auth, que tiene concordancia con las de la Comisión de… | marriage and family |
+| 29 Sep 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 3536-18 Artículo 1°, número nuevo. indicación de la Comisión de Constitución para intercalar un número 3, nuevo, mediante el cua… | religious freedom, marriage and family, tier 2 |
+| 29 Sep 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 3536-18 Artículo 1°, número nuevo. Indicación de la Comisión de Constitución para agregar un numeral 4, nuevo, que incide en el… | religious freedom, marriage and family, tier 2 |
+| 29 Sep 2010 | En Contra | not known (no militancia covers the day) | Boletín N° 3536-18 Artículo 1°, número 4, del texto de la Comisión de Familia, por el cual se sustituye la oración final del artículo 60 de… | religious freedom, marriage and family, tier 2 |
+| 29 Sep 2010 | En Contra | not known (no militancia covers the day) | Boletín N° 3536-18 Artículo 1°, número 10, letra c), del informe de la Comisión de Familia, por el cual se incorpora un nuevo inciso segund… | religious freedom, marriage and family, tier 2 |
+| 29 Sep 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 3536-18 Artículo 1°, número 1, con indicación de la Comisión de Constitución para sustituir el número 1 por el siguiente: “1.- M… · their vote meant: to adopt the amendment or part put to the vote (“Boletín N° 3536-18 Artículo 1°, número 1, con indicación de la…”) on the text “Modifica la ley de matrimonio civil, estableciendo que será el ministro de la Iglesia…” (by rule, from the vote's wording and the bill) | religious freedom, marriage and family, tier 1 |
+| 29 Sep 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 3536-18 Artículo 3°, N°1, del informe de la Comisión de Familia, mediante el cual se añade un inciso segundo en el artículo 103… | religious freedom, marriage and family, tier 2 |
+| 29 Sep 2010 | Abstención | not known (no militancia covers the day) | Boletín N° 3536-18 Indicación de la Comisión de Constitución para sustituir el N°2 del artículo 3° propuesto por la Comisión de Familia, co… | religious freedom, marriage and family |
+| 29 Sep 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 3536-18 Indicación de la Comisión de Constitución para agregar un artículo 5°, mediante el cual se incorpora un nuevo artículo 2… | religious freedom, marriage and family, tier 2 |
+| 29 Sep 2010 | Abstención | not known (no militancia covers the day) | Boletín N° 3536-18 Artículo 1°, N°6, letra a) del informe de la Comisión de Familia, mediante el cual se intercala en el artículo 61 de la… | religious freedom, marriage and family, tier 2 |
+| 29 Sep 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 3536-18 Artículo 1°, N°6, letra b), del informe de la Comisión de Familia, por el cual se agrega el siguiente inciso nuevo en el… | religious freedom, marriage and family, tier 2 |
+
+22 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

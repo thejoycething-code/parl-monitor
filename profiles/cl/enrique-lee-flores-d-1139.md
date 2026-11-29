@@ -7,13 +7,13 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 12 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 29 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
-## Votes on our ground (80)
+## Votes on our ground (195)
 
-Recorded positions (80): “Abstención” 33, “Afirmativo” 20, “En Contra” 20, “No Vota” 7.
-By area (every vote): gender medicine and children: “No Vota” 3, “Abstención” 2; sex-based rights: “Afirmativo” 5, “Abstención” 4, “No Vota” 4, “En Contra” 1; parental rights and education: “Abstención” 24, “En Contra” 19, “Afirmativo” 12, “No Vota” 1; free speech and civil liberties: “Abstención” 1, “Afirmativo” 1, “No Vota” 1; religious freedom: “Abstención” 1, “No Vota” 1; marriage and family: “Afirmativo” 3, “Abstención” 1; prostitution and trafficking: “Afirmativo” 1.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (195): “Afirmativo” 88, “Abstención” 59, “En Contra” 41, “No Vota” 7.
+By area (every vote): abortion: “Afirmativo” 7, “Abstención” 4, “En Contra” 3; gender medicine and children: “No Vota” 3, “Abstención” 2; sex-based rights: “Afirmativo” 35, “Abstención” 17, “En Contra” 4, “No Vota” 4; parental rights and education: “Abstención” 33, “En Contra” 23, “Afirmativo” 17, “No Vota” 1; free speech and civil liberties: “En Contra” 12, “Afirmativo” 8, “Abstención” 1, “No Vota” 1; religious freedom: “Abstención” 1, “Afirmativo” 1, “No Vota” 1; marriage and family: “Afirmativo” 12, “Abstención” 2; prostitution and trafficking: “Afirmativo” 25, “Abstención” 2.
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 10, against us 1 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -40,7 +40,31 @@ The latest 20:
 | 20 Jan 2026 | Abstención | not known (no militancia covers the day) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 6 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 | 20 Jan 2026 | Abstención | not known (no militancia covers the day) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 5 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 
-60 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+175 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 7 Jul 2026 | Modifica diversos cuerpos legales, con el objeto de agravar las sanciones en el caso de entrega o exhibición de material pornográfico e ina… | 18442-07 | author | free speech and civil liberties, prostitution and trafficking |
+
+## Declared interests (9)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Actividades en que haya participado en los últimos 12 meses | Tipo de actividad: ECONOMICA; Rubro o Área o Tipo de actividad: MEDICO |  |  |  |
+| Actividades en que haya participado en los últimos 12 meses | Tipo de actividad: LABORAL; Rubro o Área o Tipo de actividad: DIRECTOR |  |  |  |
+| Actividades en que haya participado en los últimos 12 meses | Tipo de actividad: LABORAL; Rubro o Área o Tipo de actividad: DOCENCIA EN UNIVERSIDAD PRIVADA |  |  |  |
+| Actividades en que haya participado en los últimos 12 meses | Tipo de actividad: ORGANIZACIÓN SIN FINÉS DE LUCRO; Rubro o Área o Tipo de actividad: MEDICO |  |  |  |
+| Actividades en que haya participado en los últimos 12 meses | Tipo de actividad: PROFESIONAL; Rubro o Área o Tipo de actividad: MEDICO |  |  |  |
+| Actividades que realiza o en que participa a la fecha de la declaración | Tipo de actividad: ECONOMICA; Rubro o Área o Tipo de actividad: MEDICO; Fecha inicio: 03-01-2011; Clasificación: REMUNERADA; Nombre o Razón Social: SERMED LIMITADA |  |  |  |
+| Actividades que realiza o en que participa a la fecha de la declaración | Tipo de actividad: PROFESIONAL; Rubro o Área o Tipo de actividad: MEDICO; Fecha inicio: 02-12-2013; Clasificación: REMUNERADA; Nombre o Razón Social: ARTEMED EIRL |  |  |  |
+| Actividades que realiza o en que participa a la fecha de la declaración | Tipo de actividad: PROFESIONAL; Rubro o Área o Tipo de actividad: MEDICO; Fecha inicio: 10-08-1994; Clasificación: REMUNERADA; Nombre o Razón Social: ENRIQUE LEE FLORES |  |  |  |
+| Comunidades, sociedades, empresas | Título (derecho o acción): ACCION; Nombre o Razón Social: SERMED LIMITADA; Cantidad / Porcentaje: 66; Giro registrado en SII: PRESTADORES DE SERVICIOS MEDICOS Y PARAMEDICOS; Fecha de adquisición: 17-05-2010; Valor Corriente en plazo o Valor Libro: 9.618.932; Gravámenes: NINGUNO; Tiene Calidad de Controlador: true |  |  |  |
+
+From the member's own Declaración de Intereses y Patrimonio of 8 June 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1798310).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 

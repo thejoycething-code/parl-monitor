@@ -7,13 +7,13 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 12 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 29 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
-## Votes on our ground (82)
+## Votes on our ground (479)
 
-Recorded positions (82): “Afirmativo” 69, “En Contra” 7, “No Vota” 6.
-By area (every vote): gender medicine and children: “No Vota” 3, “Afirmativo” 2, “En Contra” 2; sex-based rights: “Afirmativo” 8, “En Contra” 3, “No Vota” 3; parental rights and education: “Afirmativo” 54, “En Contra” 1, “No Vota” 1; free speech and civil liberties: “Afirmativo” 1, “No Vota” 1; religious freedom: “Afirmativo” 1; marriage and family: “En Contra” 2, “Afirmativo” 1, “No Vota” 1; prostitution and trafficking: “Afirmativo” 2, “En Contra” 1.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 2, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (479): “Afirmativo” 392, “En Contra” 75, “Abstención” 6, “No Vota” 6.
+By area (every vote): abortion: “Afirmativo” 48, “En Contra” 8, “Abstención” 3; assisted dying: “Afirmativo” 41, “En Contra” 17; gender medicine and children: “No Vota” 3, “Afirmativo” 2, “En Contra” 2; sex-based rights: “Afirmativo” 133, “En Contra” 19, “No Vota” 3, “Abstención” 2; parental rights and education: “Afirmativo” 73, “En Contra” 4, “No Vota” 1; free speech and civil liberties: “Afirmativo” 39, “En Contra” 7, “No Vota” 1; religious freedom: “Afirmativo” 5, “Abstención” 1, “En Contra” 1; marriage and family: “Afirmativo” 35, “En Contra” 20, “No Vota” 1; prostitution and trafficking: “Afirmativo” 40, “En Contra” 7; organ donation: “Afirmativo” 4.
+With us or against us, on the 41 recorded vote(s) with a verdict: with us 20, against us 21 (41 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -40,7 +40,25 @@ The latest 20:
 | 20 Jan 2026 | Afirmativo | not known (no militancia covers the day) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 6 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 | 20 Jan 2026 | Afirmativo | not known (no militancia covers the day) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 5 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 
-62 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+459 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (3)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 7 Oct 2026 | Modifica diversos cuerpos legales, con el objeto de asegurar la investigación oportuna de la violencia de género y otorgar protección a las… | 18717-07 | author | sex-based rights |
+| 17 Jan 2018 | Modifica la ley N° 20.584, que Regula los derechos y deberes que tienen las personas en relación con acciones vinculadas a su atención en s… | 11577-11 | author | assisted dying, **watched** |
+| 9 Oct 2014 | Modifica diversos cuerpos legales con el objeto de permitir la eutanasia, haciendo efectiva la autonomía de las personas en caso de enferme… | 9644-11 | author | assisted dying, **watched** |
+
+## Declared interests (1)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Actividades que realiza o en que participa a la fecha de la declaración | Tipo de actividad: ORGANIZACIÓN SIN FINÉS DE LUCRO; Rubro o Área o Tipo de actividad: POLITICA; Fecha inicio: 06-04-2003; Clasificación: NO REMUNERADA; Nombre o Razón Social: PARTIDO COMUNISTA DE CHILE |  |  |  |
+
+From the member's own Declaración de Intereses y Patrimonio of 31 March 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1762777).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 

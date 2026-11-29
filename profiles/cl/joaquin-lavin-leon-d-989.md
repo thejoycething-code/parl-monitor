@@ -7,13 +7,13 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 12 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 29 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
-## Votes on our ground (73)
+## Votes on our ground (384)
 
-Recorded positions (73): “En Contra” 53, “No Vota” 10, “Afirmativo” 9, “Abstención” 1.
-By area (every vote): gender medicine and children: “No Vota” 3, “Afirmativo” 1; sex-based rights: “No Vota” 7, “Afirmativo” 2; parental rights and education: “En Contra” 52, “Afirmativo” 2, “No Vota” 2; free speech and civil liberties: “Afirmativo” 2, “Abstención” 1; religious freedom: “No Vota” 1; marriage and family: “No Vota” 2, “Afirmativo” 1, “En Contra” 1; prostitution and trafficking: “Afirmativo” 1.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (384): “Afirmativo” 223, “En Contra” 131, “Abstención” 20, “No Vota” 10.
+By area (every vote): abortion: “En Contra” 31, “Afirmativo” 23, “Abstención” 2; assisted dying: “Afirmativo” 41, “En Contra” 9, “Abstención” 7; gender medicine and children: “No Vota” 3, “Afirmativo” 1; sex-based rights: “Afirmativo” 58, “En Contra” 35, “Abstención” 8, “No Vota” 7; parental rights and education: “En Contra” 53, “Afirmativo” 20, “Abstención” 3, “No Vota” 2; free speech and civil liberties: “Afirmativo” 10, “En Contra” 2, “Abstención” 1; religious freedom: “Afirmativo” 3, “Abstención” 1, “No Vota” 1; marriage and family: “Afirmativo” 43, “En Contra” 5, “No Vota” 2; prostitution and trafficking: “Afirmativo” 43, “Abstención” 3, “En Contra” 2; organ donation: “Afirmativo” 2.
+With us or against us, on the 24 recorded vote(s) with a verdict: with us 14, against us 10 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -40,7 +40,7 @@ The latest 20:
 | 20 Jan 2026 | En Contra | not known (no militancia covers the day) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 6 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 | 20 Jan 2026 | En Contra | not known (no militancia covers the day) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 5 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 
-53 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+364 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

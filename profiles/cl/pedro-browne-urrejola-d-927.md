@@ -7,22 +7,40 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 12 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 29 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
-## Votes on our ground (5)
+## Votes on our ground (137)
 
-Recorded positions (5): “Afirmativo” 4, “En Contra” 1.
-By area (every vote): parental rights and education: “Afirmativo” 1; free speech and civil liberties: “Afirmativo” 1, “En Contra” 1; religious freedom: “Afirmativo” 2; marriage and family: “Afirmativo” 2; prostitution and trafficking: “Afirmativo” 1, “En Contra” 1.
+Recorded positions (137): “Afirmativo” 108, “En Contra” 24, “Abstención” 5.
+By area (every vote): abortion: “Afirmativo” 36, “En Contra” 7, “Abstención” 2; sex-based rights: “Afirmativo” 8; parental rights and education: “Afirmativo” 12, “En Contra” 7, “Abstención” 3; free speech and civil liberties: “Afirmativo” 5, “En Contra” 1; religious freedom: “Afirmativo” 18, “En Contra” 7; marriage and family: “Afirmativo” 21, “En Contra” 9; prostitution and trafficking: “Afirmativo” 22, “En Contra” 1; organ donation: “Afirmativo” 3.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 1 Jun 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 5837-07 Modificaciones del Senado, con excepción de la recaída en la letra b) del artículo 3°. | free speech and civil liberties, prostitution and trafficking |
-| 1 Jun 2010 | En Contra | not known (no militancia covers the day) | Boletín N° 5837-07 Modificación del Senado a la letra b) del artículo 3°, que incide en el artículo 222 del Código Procesal Penal. | free speech and civil liberties, prostitution and trafficking |
-| 5 May 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 5756-07 | religious freedom, marriage and family |
-| 4 May 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 5083-04 4°, con indicación de la Comisión de Hacienda para sustituirlo por el siguiente: "Artículo 4º.- Los estándares indicativ… | parental rights and education, tier 2 |
-| 20 Apr 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 3536-18 | religious freedom, marriage and family |
+| 26 Oct 2017 | Afirmativo | not known (no militancia covers the day) | Boletín N° 11436-10 | free speech and civil liberties |
+| 26 Oct 2017 | Afirmativo | not known (no militancia covers the day) | Boletín N° 11435-10 | free speech and civil liberties |
+| 9 Aug 2017 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9245-07 4°, incisos séptimo, octavo y noveno; 7 inciso final; 8; 9; 10; 12 que pasaría a ser 13; 13 que pasaría a ser 14; 15, qu… | prostitution and trafficking |
+| 9 Aug 2017 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9245-07 22 que pasaría a ser 23 con la salvedad de su inciso cuarto. | prostitution and trafficking |
+| 9 Aug 2017 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9245-07 con la salvedad de las normas que requieren quorum especial para su aprobación. | prostitution and trafficking |
+| 2 Aug 2017 | En Contra | not known (no militancia covers the day) | Boletín N° 9895-11 | abortion |
+| 2 May 2017 | En Contra | not known (no militancia covers the day) | Boletín N° 10315-18 inciso segundo del artículo 8 que pasaría a ser 9, con la siguiente indicación renovada por el Ejecutivo: Para modifica… | abortion, tier 2 |
+| 3 Jan 2017 | Afirmativo | not known (no militancia covers the day) | Boletín N° 10009-11 | organ donation |
+| 11 Aug 2016 | Afirmativo | not known (no militancia covers the day) | Boletín N° 10682-10 | free speech and civil liberties |
+| 12 Apr 2016 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7606-07 Artículo único con indicación. | prostitution and trafficking |
+| 12 Apr 2016 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7606-07 Texto propuesto. | prostitution and trafficking |
+| 17 Mar 2016 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9895-11 nuevo artículo transitorio propuesto por la Comisión de Hacienda | abortion |
+| 17 Mar 2016 | En Contra | not known (no militancia covers the day) | Boletín N° 9895-11 numeral 2) del artículo 3° que pasaría a ser artículo 4°, en los términos propuestos por la Comisión de Salud | abortion |
+| 17 Mar 2016 | En Contra | not known (no militancia covers the day) | Boletín N° 9895-11 numeral 2) del artículo 3° que pasaría a ser artículo 4°, con las modificaciones propuestas por la Comisión de Constituc… | abortion |
+| 17 Mar 2016 | En Contra | not known (no militancia covers the day) | Boletín N° 9895-11 numeral 1) del artículo 3° que pasaría a ser artículo 4°, en los términos propuestos por la Comisión de Salud | abortion |
+| 17 Mar 2016 | En Contra | not known (no militancia covers the day) | Boletín N° 9895-11 numeral 1) del artículo 3° que pasaría a ser artículo 4°, con las modificaciones propuestas por la Comisión de Constituc… | abortion |
+| 17 Mar 2016 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9895-11 nuevo artículo 3°, en los términos propuestos por la Comisión de Constitución | abortion |
+| 17 Mar 2016 | En Contra | not known (no militancia covers the day) | Boletín N° 9895-11 numeral 3) del artículo 2° del proyecto, en los términos propuestos por la Comisión de Salud | abortion |
+| 17 Mar 2016 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9895-11 numerales 1) y 2) del artículo 2° | abortion |
+| 17 Mar 2016 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9895-11 indicación renovada del diputado señor Monckeberg, don Nicolás: para agregar al artículo 1° el siguiente numeral 4) nuev… · their vote meant: to adopt the amendment or part put to the vote (“Boletín N° 9895-11 indicación renovada del diputado señor Monckeberg…”) on the text “Regula la despenalización de la interrupción voluntaria del embarazo en tres causales.” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+
+117 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

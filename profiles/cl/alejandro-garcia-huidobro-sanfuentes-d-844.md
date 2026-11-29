@@ -7,31 +7,39 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 12 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 29 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
-## Votes on our ground (14)
+## Votes on our ground (62)
 
-Recorded positions (14): “Afirmativo” 9, “En Contra” 4, “Abstención” 1.
-By area (every vote): sex-based rights: “Afirmativo” 4; parental rights and education: “Afirmativo” 1; free speech and civil liberties: “Afirmativo” 1, “En Contra” 1; religious freedom: “Afirmativo” 1; marriage and family: “Afirmativo” 3, “En Contra” 3, “Abstención” 1; prostitution and trafficking: “Afirmativo” 1, “En Contra” 1.
+Recorded positions (62): “Afirmativo” 40, “En Contra” 20, “Abstención” 2.
+By area (every vote): abortion: “Afirmativo” 5, “Abstención” 1; sex-based rights: “Afirmativo” 4; parental rights and education: “Afirmativo” 9, “En Contra” 8; free speech and civil liberties: “Afirmativo” 2, “En Contra” 1; religious freedom: “Afirmativo” 13, “En Contra” 8; marriage and family: “Afirmativo” 18, “En Contra” 11, “Abstención” 1; prostitution and trafficking: “Afirmativo” 4, “En Contra” 1.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 1 Jun 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 5837-07 Modificaciones del Senado, con excepción de la recaída en la letra b) del artículo 3°. | free speech and civil liberties, prostitution and trafficking |
-| 1 Jun 2010 | En Contra | not known (no militancia covers the day) | Boletín N° 5837-07 Modificación del Senado a la letra b) del artículo 3°, que incide en el artículo 222 del Código Procesal Penal. | free speech and civil liberties, prostitution and trafficking |
-| 5 May 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 5756-07 | religious freedom, marriage and family |
-| 4 May 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 5083-04 4°, con indicación de la Comisión de Hacienda para sustituirlo por el siguiente: "Artículo 4º.- Los estándares indicativ… | parental rights and education, tier 2 |
-| 6 Jan 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 6582-11 Enmienda que sustituye el inciso segundo del artículo 1°. | marriage and family |
-| 6 Jan 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 6582-11 Enmienda que agrega un inciso cuarto nuevo en el artículo 1°. | marriage and family |
-| 6 Jan 2010 | En Contra | not known (no militancia covers the day) | Boletín N° 6582-11 Enmienda que agrega un inciso final nuevo en el artículo 2°. | marriage and family |
-| 6 Jan 2010 | En Contra | not known (no militancia covers the day) | Boletín N° 6582-11 | marriage and family |
-| 6 Jan 2010 | En Contra | not known (no militancia covers the day) | Boletín N° 6582-11 Enmeinda que añade un inciso final nuevo en el artículo 3°, que pasa a ser 4°. | marriage and family |
-| 6 Jan 2010 | Abstención | not known (no militancia covers the day) | Boletín N° 6582-11 | marriage and family |
-| 6 Jan 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 4937-18 Enmiendas introducidas por el Senado, con excepción de las recaídas en el artículo 1° números 1, 6 nuevo y 7 que pasa a… | sex-based rights |
-| 6 Jan 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 4937-18 Enmienda para suprimir el número 1 del artículo 1°. | sex-based rights |
-| 6 Jan 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 4937-18 Enmienda del Senado al número 7, que pasa a ser 5, del artículo 1°. | sex-based rights |
-| 6 Jan 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 4937-18 Modificación del Senado que consulta un número 6 nuevo del artículo 1°. | sex-based rights |
+| 11 May 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7123-04 | parental rights and education |
+| 11 May 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7123-04 modificaciones propuestas por la Comisión de Educación, con excepción de los números 1 y 2, letra b), del artículo único… | parental rights and education |
+| 11 May 2011 | En Contra | not known (no militancia covers the day) | Boletín N° 7123-04 número 1 del artículo único, conjuntamente con la indicación de las diputadas María Antonieta Saa y Cristina Girardi, y… · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 11 May 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7123-04 número 1 del artículo único, en la forma propuesta por la Comisión. | parental rights and education |
+| 11 May 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7123-04 letra b) del número 2 del artículo único, mediante el cual se agrega un inciso tercero, nuevo, en el artículo 15 de la l… | parental rights and education, tier 2 |
+| 11 May 2011 | En Contra | not known (no militancia covers the day) | Boletín N° 7123-04 indicación N°1, de los diputados Marcos Espinosa, Fernando Meza, Alberto Robles y Enrique Jaramillo, y de la diputada se… | parental rights and education |
+| 11 May 2011 | En Contra | not known (no militancia covers the day) | Boletín N° 7123-04 En votación la indicación N°2, de los diputados Marcos Espinosa, Fernando Meza, Alberto Robles y Enrique Jaramillo, y de… | parental rights and education, tier 2 |
+| 11 May 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7123-04 supresión del artículo 10 bis. | parental rights and education |
+| 11 May 2011 | En Contra | not known (no militancia covers the day) | Boletín N° 7123-04 indicación N°5, de los diputados Marcos Espinosa, Fernando Meza, Alberto Robles y Enrique Jaramillo, y de la diputada se… | parental rights and education |
+| 11 May 2011 | En Contra | not known (no militancia covers the day) | Boletín N° 7123-04 indicación N°6, de los diputados Marcos Espinosa, Fernando Meza, Alberto Robles y Enrique Jaramillo, y de la diputada se… | parental rights and education, tier 2 |
+| 11 May 2011 | En Contra | not known (no militancia covers the day) | Boletín N° 7123-04 indicación N°7, de los diputados Marcos Espinosa, Fernando Meza, Alberto Robles y Enrique Jaramillo, y de la diputada se… | parental rights and education |
+| 11 May 2011 | En Contra | not known (no militancia covers the day) | Boletín N° 7123-04 indicación N°8, de los diputados Marcos Espinosa, Fernando Meza, Alberto Robles y Enrique Jaramillo, y de la diputada se… | parental rights and education, tier 2 |
+| 11 May 2011 | En Contra | not known (no militancia covers the day) | Boletín N° 7123-04 indicación N°9, de los diputados Marcos Espinosa, Fernando Meza, Alberto Robles y Enrique Jaramillo, y de la diputada se… | parental rights and education |
+| 11 May 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7123-04 indicación de las diputadas María José Hoffmann, María Antonieta Saa y Cristina Girardi, y de los diputados Rodrigo Gonz… | parental rights and education, tier 2 |
+| 6 Apr 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 6190-19 artículo segundo transitorio -que ha pasado a ser tercero transitorio-, cuya votación separada se ha solicitado, conjunt… · their vote meant: to adopt the amendment or part put to the vote (“Boletín N° 6190-19 artículo segundo transitorio -que ha pasado a ser…”) on the text “Permite la introducción de la televisión digital terrestre.” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 8 Mar 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 3778-18 modificaciones del Senado, con excepción del artículo 411 octies propuesto en el número 4 del artículo primero, y el art… | prostitution and trafficking |
+| 8 Mar 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 3778-18 artículo 411 octies propuesto en el número 4 del artículo primero, y el artículo 78 bis propuesto en el número 1 del art… | prostitution and trafficking |
+| 1 Mar 2011 | Abstención | not known (no militancia covers the day) | Boletín N° 7245-11 | abortion |
+| 18 Jan 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 5579-03 votación particular el texto del proyecto aprobado por la Comisión de Economía, conjuntamente con la indicación del Ejec… | parental rights and education |
+| 6 Dec 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 5837-07 Proposición de la Comisión Mixta. | free speech and civil liberties, prostitution and trafficking |
+
+42 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 
