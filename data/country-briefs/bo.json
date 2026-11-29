@@ -1,48 +1,52 @@
 {
  "bo-proyecto-de-ley-de-ampliacion-extraordinaria-del-pl-871-2025-2026-cd": {
   "changelog": [
-   "2026-11-22 tools/country_briefs.py drafted every cell"
+   "2026-11-22 tools/country_briefs.py drafted every cell",
+   "2026-11-29 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "572ae9aa6004ce5961d353dcfd72b51a3cbd13daeb1dfbb4f2c1b403468f64e8",
+  "content": "49aa6dc7d2fefa4a53ac04e3add880adc620f5b9e65b9a6b92c49cf7811d28e5",
   "generated": "2026-11-22",
   "key": "PL 871/2025-2026 CD",
   "ready": false,
-  "sha": "729f86fed55085d39c82c4b7156cf44cca6d4bd4a4e62c457f68cf82a39ad2c0",
+  "sha": "7ed750acf99318de54b218248ca3c324ce374e3d2c384165c0930f052f13ff0a",
   "title": "PROYECTO DE \"LEY DE AMPLIACION EXTRAORDINARIA DEL PLAZO DE ADECUACION DE LAS PERSONALIDADES JURIDICAS DE LAS ORGANIZACIONES RELIGIOSAS Y ORGANIZACIONES DE CREENCIAS ESPIRITUALES\""
  },
  "bo-proyecto-de-ley-de-cuidados-paliativos-muerte-di-pl-691-2025-2026-cd": {
   "changelog": [
    "2026-10-11 tools/country_briefs.py drafted every cell",
-   "2026-11-22 tools/country_briefs.py refreshed by the builder"
+   "2026-11-22 tools/country_briefs.py refreshed by the builder",
+   "2026-11-29 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "2e2a0ee7b5827f4f9d26f54116c0ba498db71dcde8bfd48a5ed9e078c7338c65",
+  "content": "611419129a04f77f7cd01cd3b117781b3335ecd4ae0bc3719790523ec312b66c",
   "generated": "2026-10-11",
   "key": "PL 691/2025-2026 CD",
   "ready": false,
-  "sha": "dbae50d0ac50776e9352781de6df13dfb89065afd22b43e0158c0ea17a70c151",
+  "sha": "ed218c5ad365fbbaa2e32e0caf691a54bd62a2e3297b13da72d78a3c9ba6271a",
   "title": "PROYECTO DE \"LEY DE CUIDADOS PALIATIVOS, MUERTE DIGNA Y EUTANASIA\""
  },
  "bo-proyecto-de-ley-de-modificacion-a-la-ley-070-ley-pl-415-2025-2026-cd": {
   "changelog": [
-   "2026-11-22 tools/country_briefs.py drafted every cell"
+   "2026-11-22 tools/country_briefs.py drafted every cell",
+   "2026-11-29 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "5ce389f3b9d52692865c4c96743ac833c25561f6583ecc242c4a35c6507a9c06",
+  "content": "1b90bc427707786b9a3fd27d5d849f85d186fd02c092b564ff92179fb17ed660",
   "generated": "2026-11-22",
   "key": "PL 415/2025-2026 CD",
   "ready": false,
-  "sha": "ae024de5e1d18e6f2978a75608327b3bf99ab81361c0acc1ac7af7792f33454a",
+  "sha": "0878f621c18994e470cbceb5468698e8b8439ebbdd0a72b9933e26dad949a5ae",
   "title": "PROYECTO DE LEY \"DE MODIFICACION A LA LEY 070 \"LEY AVELINO SIÑANI ELIZARDO\" EN SUS ART. 55, 61 Y 63\""
  },
  "bo-proyecto-de-ley-de-reconciliacion-nacional-igual-pl-603-2025-2026-cd": {
   "changelog": [
    "2026-10-11 tools/country_briefs.py drafted every cell",
-   "2026-11-22 tools/country_briefs.py refreshed by the builder"
+   "2026-11-22 tools/country_briefs.py refreshed by the builder",
+   "2026-11-29 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "79a755ddd9ded939f1d443d628a79241f4a8ffe010a687cc59cf882d8cac995b",
+  "content": "17f498a7fe74f2516548363c987297174f5ec8fde0e1da94bffea92f4532ebe2",
   "generated": "2026-10-11",
   "key": "PL 603/2025-2026 CD",
   "ready": false,
-  "sha": "f401e27ca088b04ee746856068b7cc757a1416bd56073197a7095d3731859a80",
+  "sha": "2820d38282f56127172976a88f713c1b731512555a503152abd0088b66919e17",
   "title": "PROYECTO DE \"LEY DE RECONCILIACION NACIONAL, IGUALDAD REAL Y PROTECCION CONTRA LA DISCRIMINACION Y EL ACOSO EN REDES SOCIALES\""
  },
  "bo-proyecto-de-ley-incorporacion-ley-de-voto-constr-pl-625-2025-2026-cd": {
@@ -62,13 +66,14 @@
    "2026-10-11 tools/country_briefs.py drafted every cell",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
    "2026-11-15 tools/country_briefs.py refreshed by the builder",
-   "2026-11-22 tools/country_briefs.py refreshed by the builder"
+   "2026-11-22 tools/country_briefs.py refreshed by the builder",
+   "2026-11-29 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "44005c8aa02eaea43f3b231db0103c3dc087c29a2497f6f011a834be874da959",
+  "content": "8dda33ace816f8ef69dafee1e1af3972268d314c49beb22f8da4579cb7c22254",
   "generated": "2026-10-11",
   "key": "PL 797/2025-2026 CD",
   "ready": false,
-  "sha": "115b1517fae0b02e9f8b88c80ed09e44209edc9f3d46f18621f87eeea609396f",
+  "sha": "9907090098b525405fcecd5ddd4a690267ba0f7c0f63957c2289e5278089fbc1",
   "title": "PROYECTO DE \"LEY INTEGRAL DE PREVENCION, ATENCION Y PROTECCION SANITARIA DE LAS PERSONAS CON ENFEREMEDAD RENAL CRONICA, AGILIZACION DE DONACION Y TRASPLANTE DE ORGANOS, Y GARANTIA DE INMUNOSUPRESORES\""
  },
  "bo-proyecto-de-ley-modificacion-de-los-articulos-21-pl-788-2025-2026-cd": {
@@ -76,13 +81,14 @@
    "2026-10-11 tools/country_briefs.py drafted every cell",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
    "2026-11-15 tools/country_briefs.py refreshed by the builder",
-   "2026-11-22 tools/country_briefs.py refreshed by the builder"
+   "2026-11-22 tools/country_briefs.py refreshed by the builder",
+   "2026-11-29 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "491d5a74f3f9f3ab6e4d9fe3d5b71585e42697e6836089bbc84000cfedf7680c",
+  "content": "7620a3a8a13601df3daa29a1361178a3f4f6fb58377a55b83edc058a6b0cfb3e",
   "generated": "2026-10-11",
   "key": "PL 788/2025-2026 CD",
   "ready": false,
-  "sha": "4faaf34c5dd2fa8a3ce61ddd3d7d5eb3a33a5a269066d6cbb253cd2e52664c51",
+  "sha": "1f36c9b967a2378c583ed2d26b2e735d9e3288a47bfa237fed66b6615f67dda8",
   "title": "PROYECTO DE LEY \"MODIFICACION DE LOS ARTICULOS 210 (PROCEDIMIENTO) Y 440 (ACTOS DE LA AUDIENCIA inciso e.) DE LA LEY 603 CODIGO DE LAS FAMILIAS Y EL PROCESO FAMILIAR\""
  },
  "bo-proyecto-de-ley-para-el-fomento-regulacion-y-con-pl-790-2025-2026-cd": {
@@ -90,24 +96,26 @@
    "2026-10-11 tools/country_briefs.py drafted every cell",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
    "2026-11-15 tools/country_briefs.py refreshed by the builder",
-   "2026-11-22 tools/country_briefs.py refreshed by the builder"
+   "2026-11-22 tools/country_briefs.py refreshed by the builder",
+   "2026-11-29 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "cb80bfa1518a15efedee0dfb004083246cc2589914d486ebaa5281cf43045a2b",
+  "content": "07733b9495bf79a799106346af4e426a8aa4c3bedea1368ac0f8875c2a84d719",
   "generated": "2026-10-11",
   "key": "PL 790/2025-2026 CD",
   "ready": false,
-  "sha": "57c923093ad60f5885bba642b4d2041e340368a39123db52360c73dc2edbb0c0",
+  "sha": "d3babb0a20f4981b3f68a74feed8c1799a402235efe79bfb1b6e46f9c776646c",
   "title": "PROYECTO DE LEY \"PARA EL FOMENTO, REGULACIÓN Y CONTROL DE LA DONACIÓN Y TRASPLANTE DE ÓRGANOS, TEJIDOS Y CÉLULAS EN BOLIVIA”"
  },
  "bo-proyecto-de-ley-tiene-por-objeto-regular-las-mod-pl-306-2025-2026-cd": {
   "changelog": [
-   "2026-11-22 tools/country_briefs.py drafted every cell"
+   "2026-11-22 tools/country_briefs.py drafted every cell",
+   "2026-11-29 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "e2c73f39524171da54b375764debc7ef3a2953ac18ddaa80aa776ed79792efa5",
+  "content": "8028ae95d03b6ae8320414a7c996d7c73e8f52720e148812586238c47cf6b0ae",
   "generated": "2026-11-22",
   "key": "PL 306/2025-2026 CD",
   "ready": false,
-  "sha": "05090a56b22a27cec3625e0fd03e7d4a1616c65f908dc14fcc173f48747aab31",
+  "sha": "4c95c0cc1ba5d4dec0d049c05f025510443a0b16bdca0702a2ae7a8a2f527750",
   "title": "PROYECTO DE LEY TIENE POR OBJETO REGULAR LAS MODALIDADES DE SERVICIO MILITAR PARA LA OBTENCION DE LAS LIBRETAS DE SERVICIO MILITAR \"OBJECION DE CONCIENCIA\""
  }
 }

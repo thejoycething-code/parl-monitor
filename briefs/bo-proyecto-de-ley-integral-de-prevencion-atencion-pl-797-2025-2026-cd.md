@@ -35,13 +35,13 @@ Other
 
 What: PROYECTO DE "LEY INTEGRAL DE PREVENCION, ATENCION Y PROTECCION SANITARIA DE LAS PERSONAS CON ENFEREMEDAD RENAL CRONICA, AGILIZACION DE DONACION Y TRASPLANTE DE ORGANOS, Y GARANTIA DE INMUNOSUPRESORES". Who: [CAMPAIGNER: who brought it]. The decision lies with the Asamblea Legislativa Plurinacional. Where it stands: Proyecto de Ley en Tratamiento (last recorded event: 2026-11-17). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
 
 - What: PROYECTO DE "LEY INTEGRAL DE PREVENCION, ATENCION Y PROTECCION SANITARIA DE LAS PERSONAS CON ENFEREMEDAD RENAL CRONICA, AGILIZACION DE DONACION Y TRASPLANTE DE ORGANOS, Y GARANTIA DE INMUNOSUPRESORES" (PL 797/2025-2026 CD)
 - Who: [CAMPAIGNER: who brought it]; Asamblea Legislativa Plurinacional
 - Stage: Proyecto de Ley en Tratamiento (2026-11-17)
 - Next date: none published
-- 5CA summary: N/A: this parliament publishes no member votes, so there is no 5CA.
+- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Cámara de Diputados: ? 255. seats in the Cámara de Senadores: PARTIDO DEMOCRATA CRISTIANO 31, ALIANZA LIBRE 25, ALIANZA UNIDAD 14, AUTONOMÍA PARA BOLIVIA SÚMATE 2.
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -90,8 +90,9 @@ All members of the Asamblea Legislativa Plurinacional (asambleístas).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
-2. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
+1. **Vote arithmetic:** seats in the Cámara de Diputados: ? 255. seats in the Cámara de Senadores: PARTIDO DEMOCRATA CRISTIANO 31, ALIANZA LIBRE 25, ALIANZA UNIDAD 14, AUTONOMÍA PARA BOLIVIA SÚMATE 2.
+2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
+3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
 ### 🔒 What is happening that we are responding to?
 
@@ -150,7 +151,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-N/A: this parliament publishes no member votes, so there is no 5CA.
+No recorded vote on this bill yet. the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -163,8 +164,8 @@ Left blank at build time (rulebook cell 35).
 - Session judge: Bolivia's kidney disease bill promises to speed up organ donation and transplant. Check whether "agilizar" reaches consent rules, since that is where opt-out and deemed consent would enter.
 - Key dates: introduced 2026-11-17; last recorded event 2026-11-17; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-14; delivery 2026-11-04 (estimate). Working days skip weekends only; the country's public holidays are not checked.
-- SIGN-OFF: no bill direction on file for `PL 797/2025-2026 CD` (no stance file yet). Add a `bill_directions` line (direction with/against, why) to config/bo_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc bo --confirm-direction PL 797/2025-2026 CD --by NAME`.
-- 5CA: none; the BO source publishes no member votes.
+- SIGN-OFF: no bill direction on file for `PL 797/2025-2026 CD`. Add a `bill_directions` line (direction with/against, why) to config/bo_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc bo --confirm-direction PL 797/2025-2026 CD --by NAME`.
+- No watched or tier-1 vote on this bill in the store yet.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Spanish (Latin American, Bolivia).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Main Purposes; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Why is it urgent that we take action now?; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
@@ -175,3 +176,4 @@ Changelog:
 - 2026-10-21 tools/country_briefs.py refreshed by the builder
 - 2026-11-15 tools/country_briefs.py refreshed by the builder
 - 2026-11-22 tools/country_briefs.py refreshed by the builder
+- 2026-11-29 tools/country_briefs.py refreshed by the builder
