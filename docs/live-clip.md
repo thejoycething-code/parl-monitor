@@ -30,6 +30,33 @@ so a clip can be in Slack for a tick a few minutes after the member sits down.
    post** (the post text is repeated in the thread); an :x: drops it. An unnamed
    speaker is named with a thread reply `name: Jim Shannon`.
 
+## Speed (29 November 2026)
+
+Chris: "We need to tweet almost immediately after it happens." The listener takes
+30 seconds of stream at a time, 15 seconds behind live; a passage is cut 10 seconds
+after its last word, or at once when the Chair calls the next speaker. Cutting runs
+beside the listener, never in its way; the Whisper model loads once per run; a
+trim-only clip is cut from one transcription (its .srt rebased from the window).
+The ticks are read every 10 seconds. From the member's last word to the clip in
+Slack: about a minute and a half. From the tick to the post on X: the upload, about
+half a minute.
+
+## Posting to X
+
+With `x.enabled: true` in `config/live-clip.yaml` and the posting account's four
+keys in `config/secrets.yaml`, the review message's draft IS the X post (280
+characters, links counted as 23, the moment's parliamentlive.tv link and "Footage:
+UK Parliament"), and an approver's :white_check_mark: posts it with the 16:9 clip
+straight away (`src/xpost.py`, X API v2, OAuth 1.0a user context). The post's link
+comes back into the Slack thread. If X refuses, the thread says why and the files
+are there to post by hand. A draft that asks for money is never posted.
+
+The keys (Chris): in the X developer portal, an app on the CitizenGO account with
+**Read and write** permission; its API key and secret, and an access token and
+secret generated for that account. They go in Proton Pass and from there into
+`config/secrets.yaml` as `x_api_key`, `x_api_secret`, `x_access_token`,
+`x_access_secret`.
+
 ## The footage terms
 
 Chris chose "Post within the terms now" on 28 November 2026. Parliament's terms
@@ -68,8 +95,8 @@ By hand, on the Mini:
 
 ## Not yet
 
-* **Posting to the accounts.** "Ready to post" puts the files and the text in
-  Slack; posting them to CitizenGO's accounts is the next step.
+* **Other platforms.** X is wired; Facebook, Instagram and the rest still go by
+  hand from the files in the Slack thread.
 * **Other parliaments.** The listener needs a live stream that takes a time
   window and a Chair who names speakers aloud. `config/clip-sources.yaml` holds
   each parliament's reuse terms; a parliament joins with its own section in

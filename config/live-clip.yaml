@@ -16,6 +16,14 @@ uk:
   # Slack channel for the review messages. Empty: secrets.yaml's
   # live_clip_channel_id, then slack_channel_id.
   channel: ""
+  # Posting to X straight from the Slack tick (Chris, 29 November 2026: "We need
+  # to tweet almost immediately after it happens"). Needs the posting account's
+  # four keys in config/secrets.yaml (x_api_key, x_api_secret, x_access_token,
+  # x_access_secret). Without them the tick says so and leaves it to post by hand.
+  x:
+    enabled: true
+    video: landscape       # the 16:9 original picture; X plays it in the timeline
+    credit: "Footage: UK Parliament"
   whisper_model: small.en
   # Sitting hours to listen in, London time; the watcher stops at `until`.
   until: "23:00"

@@ -31,7 +31,25 @@ import urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import livewatch as lw  # noqa: E402
+from src import livewatch as lw, xpost  # noqa: E402
+import threading  # noqa: E402
+from concurrent.futures import ThreadPoolExecutor  # noqa: E402
+
+# One state per watched sitting, shared by the listener, the cutter and the
+# approvals poller: every change and save happens under this lock.
+LOCK = threading.RLock()
+APPROVAL_POLL_S = 10
+
+
+def x_on(cfg):
+    return bool((cfg.get("x") or {}).get("enabled"))
+
+
+def who_of(member):
+    if not member:
+        return ""
+    bits = [x for x in (member.get("party"), member.get("seat")) if x]
+    return "%s (%s)" % (member["name"], ", ".join(bits)) if bits else member.get("name") or ""
 
 LIVE = os.path.join(ROOT, "data", "live")
 LONDON = None
@@ -153,14 +171,20 @@ def render(folder, clip, member, cfg, yt, ff, manifest, log=print):
     part = os.path.join(wdir, cid + "-part.mp4")
     run([ff, "-y", "-loglevel", "error", "-ss", "%.3f" % start, "-i", window, "-t", "%.3f" % (end - start),
          "-vf", "scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2,fps=25,format=yuv420p",
-         "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2", part])
+         "-c:v", "libx264", "-crf", "18", "-preset", "veryfast", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2", part])
     dur = sc._dur(ff, part)
-    heard = alignclip.transcribe(part, part[:-4] + ".wav", ff, model_size=model,
-                                 words_json=part[:-4] + ".words.json", log=lambda *_x: None)
-    name = (member or {}).get("name") or ""
-    party = (member or {}).get("party") or ""
     entry = {"edits": cfg.get("edits") or "trim-only"}
     trim = entry["edits"] == "trim-only"
+    if trim:
+        # Nothing is burned in, so the .srt can be timed on the window's words
+        # rebased to the cut; a second transcription would cost the delay
+        # Chris wants gone (29 November 2026).
+        heard = [(w, x - start, y - start) for w, x, y in words if x >= start - 0.05 and y <= end + 0.6]
+    else:
+        heard = alignclip.transcribe(part, part[:-4] + ".wav", ff, model_size=model,
+                                     words_json=part[:-4] + ".words.json", log=lambda *_x: None)
+    name = (member or {}).get("name") or ""
+    party = (member or {}).get("party") or ""
     stem = os.path.join(final, cid)
     outs = {}
     litem = cclips.caption_item(name, party, dur, heard, clip["passage"],
@@ -172,13 +196,13 @@ def render(folder, clip, member, cfg, yt, ff, manifest, log=print):
         if trim:
             # One continuous span, the whole picture, nothing added (cl. 2.1).
             run([ff, "-y", "-loglevel", "error", "-i", part, "-vf", vf, "-c:v", "libx264", "-crf", "20",
-                 "-preset", "medium", "-c:a", "copy", "-movflags", "+faststart", out])
+                 "-preset", "veryfast", "-c:a", "copy", "-movflags", "+faststart", out])
         else:
             src_v = part
             if kind == "vertical":
                 src_v = os.path.join(wdir, cid + "-v.mp4")
                 run([ff, "-y", "-loglevel", "error", "-i", part, "-vf", vf, "-c:v", "libx264", "-crf", "18",
-                     "-preset", "medium", "-c:a", "copy", src_v])
+                     "-preset", "veryfast", "-c:a", "copy", src_v])
             ass = (sc.ass_document([item], sc.FONT, (sc.FRAME_W, sc.FRAME_H), sc.CAPTION_POS, sc.CAPTION_SIZE,
                                    sc.PLATE_Y, 60) if kind == "vertical" else speechcut.ass_landscape(item))
             ass_path = "%s-%s.ass" % (os.path.join(wdir, cid), kind)
@@ -191,7 +215,7 @@ def render(folder, clip, member, cfg, yt, ff, manifest, log=print):
                     if logo else "[0:v]") + "ass=%s:fontsdir=%s[v]" % (ass_path, fontsdir)
             run([ff, "-y", "-loglevel", "error", "-i", src_v] + (["-i", logo] if logo else []) +
                 ["-filter_complex", filt, "-map", "[v]", "-map", "0:a", "-c:v", "libx264", "-crf", "18",
-                 "-preset", "medium", "-c:a", "copy", "-movflags", "+faststart", out])
+                 "-preset", "veryfast", "-c:a", "copy", "-movflags", "+faststart", out])
         with open(out[:-4] + ".srt", "w", encoding="utf-8") as fh:
             fh.write(speechcut.srt(item))
         outs[kind] = out
@@ -227,7 +251,14 @@ def find_event(day, house, venue):
 def send_review(secrets, cfg, folder, clip, member, record, house, debate, link):
     post = lw.post_text(member, house, debate, clip["passage"], link, credit=cfg.get("credit") or lw.UK_CREDIT)
     problems = lw.post_problems(post, link)
+    if x_on(cfg):
+        # The X post is the draft: it is what the tick sends.
+        post = xpost.tweet_text(who_of(member), clip["passage"], link,
+                                credit=(cfg.get("x") or {}).get("credit") or "Footage: UK Parliament")
+        problems = lw.post_problems(post, link)
     text = lw.review_text(clip, member, record, post, problems, cfg.get("edits") or "trim-only")
+    if x_on(cfg):
+        text = text.replace("to approve it for posting", "to POST IT TO X NOW")
     clip["post"] = post
     clip["problems"] = problems
     channel = channel_for(cfg, secrets)
@@ -289,6 +320,12 @@ def watch(args):
     lw.save_state(state_path, state)
     conn = store()
     people = members(conn, house)
+    local = threading.local()
+
+    def conn_ro():
+        if not hasattr(local, "conn"):
+            local.conn = store()
+        return local.conn
     pats = patterns_for([target.get("area")] if target.get("area") else [])
     secrets = publish.load_secrets()
     model = cfg.get("whisper_model") or "small.en"
@@ -302,6 +339,41 @@ def watch(args):
     last_end = datetime.datetime.fromtimestamp(state["listened_to"], tz=datetime.timezone.utc) \
         if state.get("listened_to") else None
     idle_since = None
+
+    def cut_and_review(clip, member):
+        try:
+            files = render(folder, clip, member, cfg, yt, ff, manifest)
+        except Exception as exc:                            # noqa: BLE001
+            files = None
+            print("  clip %s: cut failed: %s" % (clip["id"], exc))
+        with LOCK:
+            clip["files"] = files
+            if not files:
+                clip["status"] = "not cut"
+                lw.save_state(state_path, state)
+                return
+        last = livedebate.last_vote_on_area(conn_ro(), member["id"], target["area"]) \
+            if (member and target.get("area") and conn_ro() is not None) else None
+        link = dp.offset_link(guid, datetime.datetime.fromtimestamp(clip["start"], tz=datetime.timezone.utc),
+                              event_start)
+        clip["link"] = link
+        send_review(secrets, cfg, folder, clip, member, lw.record_line(last), house, state["debate"], link)
+        with LOCK:
+            clip["status"] = "in review"
+            clip["in_review_at"] = datetime.datetime.now(datetime.timezone.utc).isoformat()
+            lw.save_state(state_path, state)
+
+    def poll():
+        while not stop_polling.wait(APPROVAL_POLL_S):
+            try:
+                approvals_in(folder, cfg, secrets, state)
+            except Exception as exc:                        # noqa: BLE001
+                print("  approvals: %s" % exc)
+
+    cutter = ThreadPoolExecutor(max_workers=1)
+    stop_polling = threading.Event()
+    poller = threading.Thread(target=poll, daemon=True)
+    poller.start()
     print("listening to %s (%s), %d members known, until %s" % (venue, guid, len(people), stop.strftime("%H:%M")))
     while datetime.datetime.now(london()) < stop:
         span = lw.next_chunk(last_end, datetime.datetime.now(datetime.timezone.utc))
@@ -340,48 +412,49 @@ def watch(args):
             member = turn["member"]
             clip = dict(cand, id=cid, member=member, status="cutting",
                         found_at=datetime.datetime.now(datetime.timezone.utc).isoformat())
-            state["clips"][cid] = clip
-            lw.save_state(state_path, state)
-            print("  clip %s: %s, %.0fs" % (cid, (member or {}).get("name") or "unnamed", cand["end"] - cand["start"]))
-            try:
-                clip["files"] = render(folder, clip, member, cfg, yt, ff, manifest)
-            except Exception as exc:                        # noqa: BLE001
-                clip["files"] = None
-                print("  clip %s: cut failed: %s" % (cid, exc))
-            if not clip["files"]:
-                clip["status"] = "not cut"
+            with LOCK:
+                state["clips"][cid] = clip
                 lw.save_state(state_path, state)
-                continue
-            last = livedebate.last_vote_on_area(conn, member["id"], target["area"]) \
-                if (conn is not None and member and target.get("area")) else None
-            link = dp.offset_link(guid, datetime.datetime.fromtimestamp(clip["start"], tz=datetime.timezone.utc),
-                                  event_start)
-            clip["link"] = link
-            send_review(secrets, cfg, folder, clip, member, lw.record_line(last), house, state["debate"], link)
-            clip["status"] = "in review"
+            print("  clip %s: %s, %.0fs" % (cid, (member or {}).get("name") or "unnamed", cand["end"] - cand["start"]))
+            # Cut in the background, so listening never stops for a cut.
+            cutter.submit(cut_and_review, clip, member)
+        with LOCK:
             lw.save_state(state_path, state)
-        lw.save_state(state_path, state)
-        approvals_in(folder, cfg, secrets)
-    print("done: %d clip(s) for review" % sum(1 for c in state["clips"].values() if c.get("status") == "in review"))
+    cutter.shutdown(wait=True)
+    stop_polling.set()
+    poller.join(timeout=60)
+    approvals_in(folder, cfg, secrets, state)
+    print("done: %d clip(s) in review" % sum(1 for c in state["clips"].values() if c.get("status") == "in review"))
     return 0
 
 
 # -- approvals ---------------------------------------------------------------------------
 
-def approvals_in(folder, cfg, secrets):
+def approvals_in(folder, cfg, secrets, state=None):
+    """Read the ticks and crosses. With `state` (the watcher's own), changes go
+    into it under LOCK; without, the folder's state file is read and saved."""
     state_path = os.path.join(folder, "state.json")
-    state = lw.load_state(state_path)
+    if state is None:
+        state = lw.load_state(state_path)
+    with LOCK:
+        pending = [c for c in state.get("clips", {}).values() if c.get("status") == "in review" and c.get("slack")]
+    for clip in pending:
+        with LOCK:
+            changed = _approve_one(clip, state, cfg, secrets)
+            if changed:
+                lw.save_state(state_path, state)
+
+
+def _approve_one(clip, state, cfg, secrets):
     changed = False
     approvers = cfg.get("approvers") or []
-    for clip in state.get("clips", {}).values():
-        sl = clip.get("slack")
-        if clip.get("status") != "in review" or not sl:
-            continue
+    if True:
+        sl = clip["slack"]
         try:
             got = _slack(secrets, "reactions.get", get={"channel": sl["channel"], "timestamp": sl["ts"], "full": "true"})
         except Exception as exc:                            # noqa: BLE001
             print("  reactions.get: %s" % exc)
-            continue
+            return False
         verdict = lw.decision(((got.get("message") or {}).get("reactions")), approvers)
         if not clip.get("member"):
             try:
@@ -391,26 +464,44 @@ def approvals_in(folder, cfg, secrets):
                 name = None
             if name and name != clip.get("named"):
                 clip["named"] = name
-                clip["post"] = lw.post_text({"name": name}, state.get("house"), state.get("debate"),
-                                            clip["passage"], clip.get("link") or "", credit=cfg.get("credit") or lw.UK_CREDIT)
+                if x_on(cfg):
+                    clip["post"] = xpost.tweet_text(name, clip["passage"], clip.get("link") or "",
+                                                    credit=(cfg.get("x") or {}).get("credit") or "Footage: UK Parliament")
+                else:
+                    clip["post"] = lw.post_text({"name": name}, state.get("house"), state.get("debate"), clip["passage"],
+                                                clip.get("link") or "", credit=cfg.get("credit") or lw.UK_CREDIT)
                 changed = True
         if verdict == "approved":
             problems = lw.post_problems(clip.get("post") or "", clip.get("link") or "")
             if problems:
-                _slack(secrets, "chat.postMessage", {"channel": sl["channel"], "thread_ts": sl["ts"],
-                                                     "text": "Not marked ready: " + "; ".join(problems)})
-                continue
+                if clip.get("refused") != problems:
+                    clip["refused"] = problems
+                    _slack(secrets, "chat.postMessage", {"channel": sl["channel"], "thread_ts": sl["ts"],
+                                                         "text": "Not posted: " + "; ".join(problems)})
+                    return True
+                return False
             clip["status"] = "ready to post"
             clip["approved_at"] = datetime.datetime.now(datetime.timezone.utc).isoformat()
+            say = "*Approved: ready to post.* Files are in this thread. Post text:\n```%s```" % clip["post"]
+            if x_on(cfg):
+                video = (clip.get("files") or {}).get((cfg.get("x") or {}).get("video") or "landscape")
+                try:
+                    url = xpost.post(clip["post"], video, secrets)
+                    clip["status"] = "posted"
+                    clip["x_url"] = url
+                    clip["posted_at"] = datetime.datetime.now(datetime.timezone.utc).isoformat()
+                    say = "*Posted to X:* %s" % url
+                except Exception as exc:                    # noqa: BLE001
+                    say = "*Approved, but X refused it:* %s\nPost it by hand from the files above:\n```%s```" % (
+                        exc, clip["post"])
+            print("  clip %s: %s" % (clip["id"], clip["status"]))
             _slack(secrets, "chat.postMessage", {"channel": sl["channel"], "thread_ts": sl["ts"], "reply_broadcast": True,
-                                                 "text": "*Approved: ready to post.* Files are in this thread. "
-                                                         "Post text:\n```%s```" % clip["post"]})
+                                                 "text": say})
             changed = True
         elif verdict == "dropped":
             clip["status"] = "dropped"
             changed = True
-    if changed:
-        lw.save_state(state_path, state)
+    return changed
 
 
 def approvals(_args):

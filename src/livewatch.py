@@ -54,9 +54,14 @@ import json
 import os
 import re
 
-SETTLE_S = 25.0          # a passage this far behind the transcript's end is over
-CHUNK_S = 60.0           # each listen fetches this much of the stream
-LAG_S = 20.0             # and stays this far behind live, so the segments exist
+# Chris, 29 November 2026: "We need to tweet almost immediately after it
+# happens." Shorter chunks and a shorter settle: from the member's last word to
+# the clip in Slack is about SETTLE_S + CHUNK_S + LAG_S + the cut (~30 s),
+# about a minute and a half, and a closed turn (the next call heard) does not
+# wait for the settle at all.
+SETTLE_S = 10.0          # a passage this far behind the transcript's end is over
+CHUNK_S = 30.0           # each listen fetches this much of the stream
+LAG_S = 15.0             # and stays this far behind live, so the segments exist
 CUT_MARGIN_S = 8.0       # window fetched either side of the passage to cut it
 WIDE_MARGIN_S = 45.0     # the second try when the passage was not heard
 
