@@ -9,12 +9,12 @@ El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; posit
 
 ## Party history
 
-- Recorded at votes in the store: ARENA (first 9 May 2024, last 22 January 2025); ARENA (first 31 July 2025, last 4 November 2026).
+- Recorded at votes in the store: ARENA (first 9 May 2024, last 22 January 2025); ARENA (first 31 July 2025, last 24 November 2026).
 
-## Votes on our ground (24)
+## Votes on our ground (33)
 
-Recorded positions (24): “No Votado” 14, “SI” 7, “ABST” 3.
-By area (every vote): abortion: “No Votado” 2; assisted dying: “SI” 4; sex-based rights: “No Votado” 3; free speech and civil liberties: “No Votado” 7, “ABST” 3; religious freedom: “SI” 1; marriage and family: “No Votado” 2, “SI” 2.
+Recorded positions (33): “No Votado” 17, “SI” 9, “ABST” 6, “NO” 1.
+By area (every vote): abortion: “No Votado” 2; assisted dying: “SI” 4; sex-based rights: “No Votado” 3, “NO” 1; free speech and civil liberties: “No Votado” 10, “ABST” 6; religious freedom: “SI” 3; marriage and family: “No Votado” 2, “SI” 2, “NO” 1.
 
 The latest 20:
 
@@ -41,7 +41,7 @@ The latest 20:
 | 5 Nov 2024 | ABST | ARENA (at the vote) | [PIEZA 2A FS: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/E1104BFA-7C46-424A-8984-1D05A29B1C4F.pdf) | free speech and civil liberties, tier 2 |
 | 5 Nov 2024 | No Votado | ARENA (at the vote) | [PIEZA 2A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/98097BA2-62BA-4D93-A7FD-10FEF461FD29.pdf) | free speech and civil liberties, tier 2 |
 
-4 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+13 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

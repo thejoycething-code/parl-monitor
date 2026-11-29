@@ -5076,7 +5076,7 @@
       "sha256": "7062c0124c6384bc593d2455e89e918993419bc47772ab2f8faab46f48c3b81a"
     },
     "2026-11-29": {
-      "bytes": 418013309,
+      "bytes": 421530945,
       "feeds": [
         "bills",
         "br-chamber",
@@ -5114,17 +5114,18 @@
         "pt-dar",
         "si",
         "stats",
+        "sv-rollcalls",
         "uk",
         "uy-rollcalls",
         "uy-secleg",
         "whatson",
         "wms"
       ],
-      "files": 13359,
-      "parts": 5,
+      "files": 13394,
+      "parts": 6,
       "published_by": "local",
-      "published_utc": "2026-11-29T09:35:26Z",
-      "sha256": "a5c977b4ab3d1e0e0ea82ba0b9d92bd8838a7578331c99b5ed594f36f80c833c"
+      "published_utc": "2026-11-29T10:06:58Z",
+      "sha256": "cce95afb12155b9b2b1ec29b93ab71c633bd54d86f6b07bda8a1d865756bddec"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

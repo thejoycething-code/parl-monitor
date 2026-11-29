@@ -5,19 +5,21 @@ El Salvador. From the parliamentary monitor's store; positions are as the record
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
 
-## Votes on our ground (3)
+## Votes on our ground (4)
 
-Recorded positions (3): “SI” 3.
-By area (every vote): free speech and civil liberties: “SI” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
+Recorded positions (4): “SI” 4.
+By area (every vote): sex-based rights: “SI” 1; free speech and civil liberties: “SI” 3; marriage and family: “SI” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 5 Jan 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/E3F0E9D8-B2A7-499C-9694-56DD5804C0E5.pdf) | free speech and civil liberties, tier 2 |
-| 5 Jan 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS REGIMEN DE EXCEPCION: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/7C258E64-5243-4965-8645-F2A6120385BD.pdf) | free speech and civil liberties, tier 2 |
-| 12 Nov 2024 | SI | NUEVAS IDEAS (at the vote) | [SEGURIDAD NACIONAL Y JUSTICIA DICTAMEN #11 FAVORABLE: a la iniciativa del presidente de la República, por medio del ministro de Justicia y…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/100290B2-4B7C-4122-846F-851AA447D869.pdf) | free speech and civil liberties, tier 2 |
+| 5 Jan 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/E3F0E9D8-B2A7-499C-9694-56DD5804C0E5.pdf) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
+| 5 Jan 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS REGIMEN DE EXCEPCION: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/7C258E64-5243-4965-8645-F2A6120385BD.pdf) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
+| 12 Nov 2024 | SI | NUEVAS IDEAS (at the vote) | [SEGURIDAD NACIONAL Y JUSTICIA DICTAMEN #11 FAVORABLE: a la iniciativa del presidente de la República, por medio del ministro de Justicia y…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/100290B2-4B7C-4122-846F-851AA447D869.pdf) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
+| 23 Sep 2024 | SI | NUEVAS IDEAS (at the vote) | [COMISION DE LA NIÑEZ E INTEGRACION SOCIAL DICTAMEN #6 ACEPTANDO OBSERVACIONES: Aceptando Observaciones del presidente de la República al De…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/0A9EE925-2D24-402D-BA03-22610874D3D4.pdf) | sex-based rights, marriage and family, tier 2 |
 
 ## Notes
 
