@@ -270,6 +270,56 @@ class WeeklyLedgerCaptureTests(unittest.TestCase):
             self.conn.execute("SELECT name FROM members WHERE id=14").fetchone()["name"],
             "Aye MP")
 
+    def _lords_week(self, dv, voters, lookup):
+        from src import clausetext
+        from src.ingest import divisions
+        with mock.patch.object(divisions, "fetch_commons_divisions", return_value=[]), \
+                mock.patch.object(divisions, "fetch_lords_divisions", return_value=[dv]), \
+                mock.patch.object(divisions, "fetch_lords_breakdown", return_value=(dv, voters)), \
+                mock.patch.object(clausetext.ClauseReader, "lookup", return_value=lookup), \
+                mock.patch.object(run_weekly, "load_settings", return_value={}):
+            run_weekly.ingest_all(DeadClient(), self.conn, TAX, WL, WEEK,
+                                  WEEK + datetime.timedelta(days=6))
+        return self.conn.execute(
+            "SELECT member_id, ref, areas FROM mp_events ORDER BY member_id").fetchall()
+
+    def test_lords_omnibus_bill_title_alone_is_not_an_abortion_vote(self):
+        # 29 November 2026: a Lords division is titled with the bare Bill. The
+        # Crime and Policing Act is watched as broad, yet named in a title it
+        # lent area 1, so a Lords vote on knife crime would have ledgered every
+        # peer as voting on abortion. It is read through its notes instead.
+        from src import clausetext
+        from src.ingest import divisions
+        dv = divisions.Division(id=3530, house="Lords", number=6, title="Crime and Policing Bill",
+                                date=WEEK - datetime.timedelta(days=4), aye_count=1, no_count=1,
+                                notes="Lord Hanson moved amendment 40, after clause 22, to insert "
+                                      "the new clause Possession of a bladed article.")
+        voters = [divisions.Voter(20, "Lord A", "Con", None, "aye"),
+                  divisions.Voter(21, "Lord B", "Lab", None, "no")]
+        knives = clausetext.Lookup("ok", bill="Crime and Policing Bill", clauses=[{
+            "label": "Amendment 40", "explanatory": "This new clause makes it an offence to "
+            "possess a bladed article in a further education setting.",
+            "text": "Possession of a bladed article ..."}])
+        self.assertEqual(self._lords_week(dv, voters, knives), [])
+        self.assertEqual(self.conn.execute(
+            "SELECT COUNT(*) FROM items WHERE source_feed='division'").fetchone()[0], 0)
+
+    def test_lords_omnibus_bill_amendment_on_our_ground_is_ledgered_on_its_purpose(self):
+        from src import clausetext
+        from src.ingest import divisions
+        dv = divisions.Division(id=3576, house="Lords", number=1, title="Crime and Policing Bill",
+                                date=WEEK - datetime.timedelta(days=4), aye_count=1, no_count=1,
+                                notes="Baroness Monckton moved amendment 455, leave out clause 191.")
+        voters = [divisions.Voter(20, "Lord A", "Con", None, "aye"),
+                  divisions.Voter(21, "Lord B", "Lab", None, "no")]
+        abortion = clausetext.Lookup("ok", bill="Crime and Policing Bill", clauses=[{
+            "label": "Amendment 455", "explanatory": "This amendment would remove the clause "
+            "removing women from the criminal law relating to abortion.",
+            "text": "After clause 190, insert: Abortion: offences by women ..."}])
+        rows = self._lords_week(dv, voters, abortion)
+        self.assertEqual([(r["member_id"], r["ref"], r["areas"]) for r in rows],
+                         [(20, "div:l3576:aye", "[1]"), (21, "div:l3576:no", "[1]")])
+
     def test_hansard_speech_ledgered_with_areas(self):
         from src.ingest import hansard
         speech = hansard.Contribution(

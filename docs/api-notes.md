@@ -1976,3 +1976,15 @@ read ("Anexo III is not proposiciones") when the anexo's title names neither
 proposiciones nor a punto de acuerdo, and keeps a gap only for a PDF whose
 title does. Recess proposiciones are presented to the Comisión Permanente
 and published in its own Gaceta, which this reader does not cover (unmeasured).
+
+## Lords Votes API: the division search pages at 25 (29 November 2026)
+
+`lordsvotes-api.parliament.uk/data/Divisions/search?StartDate=&EndDate=` with
+no `take` returns 25 divisions and nothing to say there are more: 1 to 31
+March 2026 held 76 and the unpaged call returned 25. The weekly asked for one
+week unpaged; its busiest weeks so far held 22 (4 April 2022) and 21
+(23 March 2026), so nothing was lost yet, but a report-stage or ping-pong week
+can pass 25. `fetch_lords_divisions` now pages with `skip`/`take=100`
+(`take=100` is honoured). The API holds Lords divisions back to at least
+2006 (division 981, 12 May 2006); 2010 to 29 November 2026 is 1,924
+divisions.

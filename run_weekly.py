@@ -961,7 +961,10 @@ def ingest_all(client, conn, tax, wl, week_start, week_end):
         for house, prefix, breakdown, dv in found:
             r = filt.filter_item(tax, wl, dv.title or "")
             extra = None
-            if not r.matched():
+            # A Lords title is the bare Bill: an omnibus one (broad on the
+            # watchlist) says nothing of the amendment, so it is read through
+            # the motion notes like an unmatched title (filter.broad_only).
+            if not r.matched() or (house == "Lords" and filt.broad_only(r, wl)):
                 lk = reader.lookup(dv.title, dv.date, house, getattr(dv, "notes", None), dv.id)
                 if lk.gap:
                     clause_gaps.setdefault((lk.bill, lk.reason), []).append(str(dv.id))

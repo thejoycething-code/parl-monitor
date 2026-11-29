@@ -82,10 +82,28 @@ def fetch_commons_divisions(client, date):
     return parse_commons_response(client.get_json(url, "division", "commons-{0}".format(date)))
 
 
-def fetch_lords_divisions(client, start, end):
-    url = "{0}/Divisions/search?StartDate={1}&EndDate={2}".format(LORDS_API, start, end)
-    payload = client.get_json(url, "division", "lords-{0}-{1}".format(start, end))
-    return [parse_lords_division(row) for row in (payload or [])]
+LORDS_PAGE = 100
+
+
+def fetch_lords_divisions(client, start, end, page_size=LORDS_PAGE):
+    """Every Lords division in [start, end], paged.
+
+    Unpaged, the Lords search returns its default page of 25 and says nothing
+    of the rest (measured 29 November 2026: March 2026 held 76 divisions and
+    the unpaged call returned 25). A report-stage or ping-pong week can pass
+    25 on its own: the weeks of 4 April 2022 and 23 March 2026 held 22 and 21.
+    """
+    out, skip = [], 0
+    while True:
+        url = ("{0}/Divisions/search?StartDate={1}&EndDate={2}"
+               "&skip={3}&take={4}").format(LORDS_API, start, end, skip, page_size)
+        slug = "lords-{0}-{1}".format(start, end) + ("-{0}".format(skip) if skip else "")
+        payload = client.get_json(url, "division", slug)
+        batch = [parse_lords_division(row) for row in (payload or [])]
+        out.extend(batch)
+        if len(batch) < page_size:
+            return out
+        skip += page_size
 
 
 @dataclass
