@@ -5076,29 +5076,37 @@
       "sha256": "7062c0124c6384bc593d2455e89e918993419bc47772ab2f8faab46f48c3b81a"
     },
     "2026-11-29": {
-      "bytes": 6016513,
+      "bytes": 412330558,
       "feeds": [
         "bills",
+        "br-chamber",
         "committee",
         "committees",
         "consultation",
         "division",
         "ec",
         "edm",
+        "fr-chamber",
         "govuk",
         "hansard",
+        "hr-transcripts",
+        "hu-wapi",
         "ministers",
+        "nl-rollcalls",
+        "pl-chamber",
         "pq",
+        "pt-dar",
         "si",
         "stats",
         "uk",
         "whatson",
         "wms"
       ],
-      "files": 1367,
+      "files": 12024,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-11-29T02:36:38Z",
-      "sha256": "90f6ffd8247adc14920c3440830ed5caf914dd51e75d1b5283c7e17deba6c124"
+      "published_utc": "2026-11-29T05:01:55Z",
+      "sha256": "5e6dc68ddb80a70a5ad0c7ae6c2aab59085ce91ecdb3e455713b64cd4c20055a"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
