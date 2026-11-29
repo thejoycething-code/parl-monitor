@@ -598,3 +598,24 @@ class SharedAssets(unittest.TestCase):
         self.assertIn("data-cgo-data", out)
         self.assertEqual(wrap_site.inline_data(site), 1)
         self.assertEqual(open(os.path.join(site, "us-votes.html"), encoding="utf-8").read(), page)
+
+    def test_no_committed_page_loads_its_data_from_assets(self):
+        # /assets/ is gitignored, so a committed page whose data moved there is
+        # empty in a fresh clone. The 23 November 2026 Monday publish committed
+        # 66 such pages (run_monday.py now puts the data back). The deploy's
+        # gate runs on a copy of the tree taken before its own wrap.
+        import subprocess
+        try:
+            got = subprocess.run(["git", "grep", "-l", "data-cgo-data", "--", "partner_site"],
+                                 cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
+        except OSError:
+            self.skipTest("no git")
+        if got.returncode not in (0, 1):
+            self.skipTest("not a git checkout")
+        self.assertEqual(got.stdout.decode("utf-8", "replace").split(), [])
+
+    def test_monday_publish_puts_the_data_back_after_the_wrap(self):
+        with open(os.path.join(ROOT, "run_monday.py"), encoding="utf-8") as h:
+            text = h.read()
+        wrap = text.index('"wrap_site.py"),\n')
+        self.assertIn('"--inline-data"', text[wrap:wrap + 2000])

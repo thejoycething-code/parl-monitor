@@ -475,6 +475,18 @@ def main():
         print((done.stdout or b"").decode("utf-8", "replace").strip())
     except Exception as exc:
         print("wrap-site: failed ({0}); pages keep their own layout".format(exc))
+    # The wrap moves every large inline data block to /assets/ (gitignored),
+    # for the deploy's copy. This run commits partner_site, so the data goes
+    # back into the pages first, as jobs/deploy-tracker.sh does after its
+    # upload. Without it the 23 November 2026 publish committed 66 pages
+    # (the tracker among them) that only work beside the Mini's assets.
+    try:
+        done = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "wrap_site.py"), "--inline-data",
+                               os.path.join(ROOT, "partner_site")],
+                              check=True, cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+        print((done.stdout or b"").decode("utf-8", "replace").strip())
+    except Exception as exc:
+        print("wrap-site --inline-data: failed ({0}); committed pages may need /assets/".format(exc))
 
     # The per-area CSVs are what a campaigner pastes into a Campaigns Brief, so
     # they are refreshed with the tracker rather than left at whatever date they
