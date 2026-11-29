@@ -28,6 +28,12 @@ cd "$(dirname "$0")/.."
 # workflow's name; on the Mini there is no GITHUB_WORKFLOW, so name it here or
 # the coverage watch would never see the Mini's runs.
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Chile weekly}"
+# THE JOB'S CLOCK (29 November 2026): tools/timed_step.py reads JOB_T0 and
+# JOB_TIMEOUT to give each later step a cap and to keep the time the steps
+# after it need, and prints "[step] name: N s" so a slow run names its cause.
+# On 26 November the run was killed at 3600 s with no timings to say where.
+export JOB_T0="$(date +%s)"
+STEP="python3 tools/timed_step.py"
 if [ "${CL_RECLASSIFY:-}" = "true" ]; then
   python3 tools/cl_rollcalls.py --reclassify
 fi
@@ -37,7 +43,7 @@ rc=0
 # budget plus the Mini's 15-minute store upload overran the hour (10 October).
 # The third argument keeps 300 s for the amendment-text step below and 180 s
 # for the resolutions step (23 October 2026).
-python3 tools/cl_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS" 480)" || rc=$?
+python3 tools/cl_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS" 1500)" || rc=$?
 # What a vote is ON, not just its title (20 October 2026, tools/amendment_text.py,
 # src/amendtext_cl.py): the Cámara's votes on "Proyecto de Resolución N° 72" and
 # "Proyecto de Acuerdo N° 20" carry no text in its open data, and www.camara.cl
@@ -75,7 +81,7 @@ fi
 # data/vote-briefs/cl.json (committed with data/). Before the alerts:
 # a vote briefed here is not alerted again. Never stops the run.
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
-  python3 tools/country_vote_briefs.py --country cl --send \
+  $STEP vote-briefs 120 --keep 900 -- python3 tools/country_vote_briefs.py --country cl --send \
     || echo "  [gap] vote briefs failed for cl; the next run retries"
 fi
 # Government consultations and publications (tools/gov_docs_step.sh,
@@ -83,24 +89,26 @@ fi
 # country's government consultations and publications on our ground into
 # gov_docs, before the edition, so the countdown's deadline rows are this
 # week's. Never fatal: a source that failed is a [gap] line and a gaps row.
-bash tools/gov_docs_step.sh cl
+$STEP govdocs 400 --keep 900 -- bash tools/gov_docs_step.sh cl \
+  || echo "  [gap] cl-govdocs did not finish in its time; last week's rows stand"
 # Secondary legislation (tools/secondary_leg_step.sh, src/secondary_leg.py,
 # 19 October 2026): regulations on our ground and their stages, after
 # gov docs (which it mirrors), so comment and disallowance deadlines are
 # this week's countdown rows. Never fatal.
-bash tools/secondary_leg_step.sh cl
+$STEP secleg 150 --keep 900 -- bash tools/secondary_leg_step.sh cl \
+  || echo "  [gap] cl-secleg did not finish in its time; last week's rows stand"
 # Instant Latam alerts (tools/latam_alerts.py): this country's watched and
 # tier-1 items, a short DM each to Chris alone, de-duplicated in
 # data/latam-alerts/cl.json (committed with data/). Never stops the run.
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
-  python3 tools/latam_alerts.py --country cl --send \
+  $STEP latam-alerts 120 --keep 800 -- python3 tools/latam_alerts.py --country cl --send \
     || echo "  [gap] latam-alerts failed for cl; the next run retries"
 fi
 # Attendance (tools/country_attendance.py, src/attendance.py): the Cámara's plenary attendance (one request per new session) and committee attendance (opendata.camara.cl),
 # into att_sittings / att_marks / att_referrals before the profiles read them. A failure is a
 # [gap] line; last week's rows stand and the store is still published.
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
-  python3 tools/country_attendance.py cl \
+  $STEP attendance 300 --keep 800 -- python3 tools/country_attendance.py cl \
     || echo "  [gap] attendance: cl not fully read; last week's rows kept"
 fi
 # Committee seats (tools/member_intel.py cl, src/member_intel.fetch_cl, 21
@@ -112,7 +120,7 @@ fi
 # within 15 minutes; the first run reads about 200 pages, later weeks only
 # new declarations. A failure is a [gap] line; last week's rows stand.
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
-  python3 tools/member_intel.py cl \
+  $STEP member-intel 600 --keep 700 -- python3 tools/member_intel.py cl \
     || echo "  [gap] member-intel: cl not fully read; last week's rows kept"
 fi
 # Length of service (tools/member_service.py, src/member_service.py): every period each
@@ -120,7 +128,7 @@ fi
 # (the tool skips a read that is not due), before the profiles and vote pages read it.
 # A failure is a [gap] line; last run's rows stand and the store is still published.
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
-  python3 tools/member_service.py cl \
+  $STEP member-service 60 --keep 600 -- python3 tools/member_service.py cl \
     || echo "  [gap] member-service: cl not fully read; last run's rows kept"
 fi
 # The sittings ahead (tools/country_agenda.py cl, src/agenda.py; 23 October 2026:
@@ -129,16 +137,16 @@ fi
 # week's store, for the Latam monitor's countdown. A failure is a [gap] line;
 # last week's points stand.
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
-  python3 tools/country_agenda.py cl || echo "  [gap] the week-ahead agenda step failed"
+  $STEP country-agenda 60 --keep 600 -- python3 tools/country_agenda.py cl || echo "  [gap] the week-ahead agenda step failed"
 fi
 # Member profiles (tools/member_profiles.py, src/member_profiles.py): profiles/cl/
 # rewritten from the store just collected and committed with it; never posted
 # or DMed. A failure is a [gap] line and never costs the store.
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   # X6: senators' party history from the BCN (tools/cl_senate_parties.py).
-  python3 tools/cl_senate_parties.py \
+  $STEP senate-parties 120 --keep 500 -- python3 tools/cl_senate_parties.py \
     || echo "  [gap] cl-senate-parties: the BCN query failed; Senate parties stay as listed"
-  python3 tools/member_profiles.py cl \
+  $STEP member-profiles 400 --keep 120 -- python3 tools/member_profiles.py cl \
     || echo "  [gap] member-profiles: the profiles failed to render; the store is still published"
 fi
 if [ "$rc" -ne 0 ] && [ "$rc" -ne 3 ]; then
@@ -151,7 +159,7 @@ fi
 # until its stances are confirmed in config/cl_stance.yaml; unedited briefs
 # are refreshed. Offline, from the store as it stands; sends nothing. A
 # failure is a [gap] line and never costs the store.
-python3 tools/country_briefs.py --cc cl \
+$STEP country-briefs 150 -- python3 tools/country_briefs.py --cc cl \
   || echo "  [gap] country-briefs failed for cl; last week's briefs stand"
 # The archive before the store: a store that cites payloads the archive
 # lacks is the worse of the two failures. Both merge, never clobber.

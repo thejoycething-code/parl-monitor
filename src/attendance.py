@@ -1464,20 +1464,51 @@ def fetch_cl(conn, client, today, log=print, years=None, **_):
                 "cl-asistencia-{0}".format(sid)))
             sala_s.append(s)
             sala_m += m
+    # THE COMMITTEE HALF FAILS ALONE (29 November 2026). A 500 from the
+    # committees list used to raise out of the whole fetch, throwing away the
+    # plenary rolls already read (26 November: "cl not fully read; last week's
+    # rows kept") and, because every plenary session was then asked again the
+    # next week, wasting the time twice. Now the plenary half is kept, the
+    # committee source is left out of the result (so its stored rows stand) and
+    # the gap is a line in the log; one committee that fails does not stop the
+    # rest, and three failures in a row stop the walk (the service is down).
+    from src.http import FetchError
     com_s, com_m = [], []
-    committees = parse_cl_committees(client.get_text(
-        "{0}WSComision.asmx/retornarComisionesVigentes".format(CL_WS), FEED, "cl-comisiones"))
+    committees, com_ok = [], True
+    try:
+        committees = parse_cl_committees(client.get_text(
+            "{0}WSComision.asmx/retornarComisionesVigentes".format(CL_WS), FEED, "cl-comisiones"))
+    except FetchError as exc:
+        com_ok = False
+        log("  [gap] attendance cl: the committee list failed ({0}); plenary rolls kept, "
+            "committee rows stand".format(str(exc)[:120]))
+    failed_in_a_row = 0
     for cid, _name in committees:
+        if failed_in_a_row >= 3:
+            com_ok = False
+            log("  [gap] attendance cl: committee service failed three times running; "
+                "committee rows stand")
+            break
         for y in years:
-            s, m = parse_cl_committee_sessions(client.get_text(
-                "{0}WSComision.asmx/retornarSesionesXComisionYAnno?prmComisionId={1}&prmAnno={2}"
-                .format(CL_WS, cid, y), FEED, "cl-comision-{0}-{1}".format(cid, y)), today)
+            try:
+                s, m = parse_cl_committee_sessions(client.get_text(
+                    "{0}WSComision.asmx/retornarSesionesXComisionYAnno?prmComisionId={1}&prmAnno={2}"
+                    .format(CL_WS, cid, y), FEED, "cl-comision-{0}-{1}".format(cid, y)), today)
+            except FetchError as exc:
+                com_ok = False
+                failed_in_a_row += 1
+                log("  [gap] attendance cl: committee {0} {1} failed ({2})".format(
+                    cid, y, str(exc)[:100]))
+                continue
+            failed_in_a_row = 0
             com_s += s
             com_m += m
     log("  cl: {0} new plenary session(s), {1} committee session(s) of {2} committee(s)".format(
         len(sala_s), len(com_s), len(committees)))
-    return {"cl-sala": (sala_s, sala_m, None, None),
-            "cl-comisiones": (com_s, com_m, None, "{0} committee(s)".format(len(committees)))}
+    out = {"cl-sala": (sala_s, sala_m, None, None)}
+    if com_ok:
+        out["cl-comisiones"] = (com_s, com_m, None, "{0} committee(s)".format(len(committees)))
+    return out
 
 
 def fetch_nl(conn, client, today, log=print, **_):

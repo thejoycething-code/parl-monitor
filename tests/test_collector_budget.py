@@ -16,7 +16,8 @@ HELPER = os.path.join(ROOT, "tools", "collector_budget.sh")
 
 
 def budget(*args, **env):
-    full = {k: v for k, v in os.environ.items() if k not in ("GITHUB_ACTIONS", "JOB_TIMEOUT")}
+    full = {k: v for k, v in os.environ.items()
+            if k not in ("GITHUB_ACTIONS", "JOB_TIMEOUT", "COLLECT_PHASE")}
     full.update(env)
     out = subprocess.run(["bash", HELPER] + [str(a) for a in args], env=full,
                          capture_output=True, text=True, check=True)
@@ -28,6 +29,13 @@ class TestCollectorBudget(unittest.TestCase):
         got = budget(2700, 5, JOB_TIMEOUT="3600")
         self.assertEqual(got, 3600 - 5 - 1500)
         self.assertLessEqual(5 + got + 1200, 3600)
+
+    def test_collect_phase_keeps_no_publish_reserve(self):
+        # The collect phase publishes nothing (the save phase does, under its
+        # own limit): 29 November 2026, cl-weekly lost 20 minutes to it.
+        self.assertEqual(budget(2700, 5, JOB_TIMEOUT="3600", COLLECT_PHASE="collect"), 2700)
+        self.assertEqual(budget(2700, 5, 1500, JOB_TIMEOUT="3600", COLLECT_PHASE="collect"), 1795)
+        self.assertEqual(budget(2700, 5, JOB_TIMEOUT="3600", COLLECT_PHASE="save"), 3600 - 5 - 1500)
 
     def test_default_limit_is_an_hour(self):
         self.assertEqual(budget(2700, 0), 2100)

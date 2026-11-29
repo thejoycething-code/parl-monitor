@@ -33,6 +33,13 @@ spent="${2:-0}"
 later="${3:-0}"
 PUBLISH_S=1200
 STEPS_S=300
+# THE COLLECT PHASE PUBLISHES NOTHING (29 November 2026). Since the
+# collect-outside-lock design (14 November) the raw archive's and the store's
+# publish happen in the SAVE phase, under its own limit; the collect phase's
+# raw_state/db_state --push are deferred no-ops. Reserving 20 minutes for a
+# publish that is not coming took a third of every collector's hour (cl-weekly
+# left 3,501 votes unread and still hit its limit on 26 November).
+[ "${COLLECT_PHASE:-}" = "collect" ] && PUBLISH_S=0
 if [ "${GITHUB_ACTIONS:-}" = "true" ]; then
   echo "$cap"
   exit 0

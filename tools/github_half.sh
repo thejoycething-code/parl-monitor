@@ -30,6 +30,27 @@
 # succeeds, as the Senate half did on 10 October 2026), and the store was
 # fetched again. Never call it on GitHub (GITHUB_ACTIONS) or from the laptop.
 
+# The half-stage artifact by curl, resuming a cut download. Needs the run's
+# artifact id (one API call) and the redirect to the blob store (one more);
+# the blob URL carries its own signature, so the token is sent only to GitHub's API.
+_half_curl_artifact() {
+  local run_id="$1" repo="$2" got="$3" id loc zip="$3.zip"
+  id=$(gh api "repos/$repo/actions/runs/$run_id/artifacts" \
+        --jq '[.artifacts[] | select(.name == "half-stage" and (.expired | not))][0].id // empty') || return 1
+  [ -n "$id" ] || { echo "no live half-stage artifact on run $run_id" >&2; return 1; }
+  loc=$(curl -s -o /dev/null -D - --max-redirs 0 --max-time 60 \
+          -H "Authorization: Bearer $(gh auth token)" -H "Accept: application/vnd.github+json" \
+          "https://api.github.com/repos/$repo/actions/artifacts/$id/zip" \
+        | awk 'tolower($1) == "location:" { sub(/\r$/, "", $2); print $2 }')
+  [ -n "$loc" ] || { echo "no download redirect for artifact $id" >&2; return 1; }
+  # --retry-all-errors and -C - : a reset resumes; --max-time bounds each pass.
+  curl -sS -L --retry 5 --retry-delay 5 --retry-all-errors -C - --max-time "${HALF_FETCH_S:-420}" \
+       -o "$zip" "$loc" || return 1
+  rm -rf "$got"; mkdir -p "$got"
+  unzip -q -o "$zip" -d "$got" || return 1
+  rm -f "$zip"
+}
+
 github_half() {
   local workflow="$1"; shift
   if [ -n "${GITHUB_ACTIONS:-}" ] || [ -z "${GH_TOKEN:-}" ] || ! command -v gh >/dev/null 2>&1; then
@@ -115,14 +136,29 @@ github_half() {
       local got="$COLLECT_STAGE/.half-$run_id" f
       rm -rf "$got"
       local fetched=
-      for tries in 1 2 3 4 5; do
-        rm -rf "$got"
-        gh run download "$run_id" -R "$repo" -n half-stage -D "$got" >/dev/null 2>"$got.err" \
-          && { fetched=1; rm -f "$got.err"; break; }
+      # THE ARTIFACT COMES BACK OR THE WEEK IS LOST (29 November 2026). On 26
+      # November the run succeeded and `gh run download` was reset five times
+      # mid-zip ("connection reset by peer", "operation timed out"), so a
+      # week's collection was thrown away; and nothing bounded a stalled
+      # download except the job's own clock (19 November: the whole 6000 s).
+      # Now: every attempt has a clock (HALF_FETCH_S, 420 s), the first three
+      # use gh, and the later ones fetch the same zip with curl, which RESUMES
+      # where a reset cut it (-C -) instead of starting the zip again. Eight
+      # attempts, waiting longer after each.
+      for tries in 1 2 3 4 5 6 7 8; do
+        if [ "$tries" -le 3 ]; then
+          rm -rf "$got"
+          perl -e 'alarm shift; exec @ARGV' "${HALF_FETCH_S:-420}" \
+            gh run download "$run_id" -R "$repo" -n half-stage -D "$got" >/dev/null 2>"$got.err" \
+            && { fetched=1; rm -f "$got.err"; break; }
+        else
+          _half_curl_artifact "$run_id" "$repo" "$got" 2>"$got.err" \
+            && { fetched=1; rm -f "$got.err"; break; }
+        fi
         echo "  github-half: artifact fetch $tries failed: $(head -c 200 "$got.err" 2>/dev/null | tr '\n' ' ')"
         rm -f "$got.err"
         [ "$pulled" = missing ] && break   # no pull job: nothing was staged
-        sleep "${GITHUB_HALF_POLL:-60}"
+        sleep $(( ${GITHUB_HALF_POLL:-60} * (tries < 4 ? tries : 4) ))
       done
       if [ -n "$fetched" ]; then
         # Data first, each stage's .json last: a stage without its .json is

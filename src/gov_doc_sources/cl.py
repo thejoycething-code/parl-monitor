@@ -44,7 +44,11 @@ TAXONOMIES = (("taxonomy-es.yaml", "cl"),)
 BASE = "https://www.diariooficial.interior.gob.cl/edicionelectronica/"
 TODAY_URL = BASE + "index.php"
 EDITION = BASE + "index.php?date={0}&edition={1}"
-DAYS = 14
+# Weekly run plus two days' slack (29 November 2026; was 14). Each edition was
+# read about twice a week, 30 pages and 339 s of cl-weekly's hour for 0 on our
+# ground. Editions older than this are still stored from earlier runs; a missed
+# week is read back through the catch-up window (G.CATCH_UP_DAYS), as below.
+DAYS = 9
 TRIES = 4           # dates tried for one edition number (Sunday + holiday + slack)
 MAX_PAGES = 30
 
@@ -124,7 +128,8 @@ def fetch(client, today, log=print):
         return G.fetched([], gaps=["Diario Oficial: today's edition number not found"])
     entries = parse_edition(page, date)
     editions, pages = 1, 1
-    stop = (datetime.date.fromisoformat(today) - datetime.timedelta(days=DAYS)).isoformat()
+    stop = (datetime.date.fromisoformat(today) - datetime.timedelta(
+        days=max(DAYS, G.CATCH_UP_DAYS or 0))).isoformat()
     d = datetime.date.fromisoformat(date)
     number -= 1
     while pages < MAX_PAGES:
