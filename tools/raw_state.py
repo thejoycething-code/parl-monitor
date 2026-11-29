@@ -602,8 +602,17 @@ def download_asset(folder, dest, part=1):
         # 2026 (HTTP 500 on raw-2026-09-29.tar): retry server errors, never
         # a missing asset.
         for attempt in range(3):
-            out = subprocess.run(["gh", "release", "download", TAG, "--repo", REPO, "--pattern", name,
-                                  "--output", dest, "--clobber"], capture_output=True, text=True)
+            try:
+                # 300 s a try: a stalled download once held sd-weekly for its whole
+                # 45-minute limit before the collector started (26 Nov 2026).
+                out = subprocess.run(["gh", "release", "download", TAG, "--repo", REPO, "--pattern", name,
+                                      "--output", dest, "--clobber"], capture_output=True, text=True,
+                                     timeout=300)
+            except subprocess.TimeoutExpired:
+                if attempt == 2:
+                    raise RuntimeError("gh download of {0} timed out three times (300 s each)".format(name))
+                time.sleep(10 * (attempt + 1))
+                continue
             if not out.returncode:
                 return True
             err = (out.stderr or "").lower()
