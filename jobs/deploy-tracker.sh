@@ -152,12 +152,14 @@ fi
 # within one volume. In the temp folder (the internal disk) every clone fell
 # back to a full copy, 164 s of the deploy; beside the clone (the SSD on the
 # Mini, outside the repository) it takes about a second. The temp folder when
-# that is not writable, and on GitHub.
+# that is not writable, and on GitHub. cd -P: the lane is reached through
+# ~/runner/lane-deploy, a link, and a plain cd .. went back to ~/runner on the
+# internal disk (the first run with this, 112 s of copying).
 WORK=
 if [ -z "${GITHUB_ACTIONS:-}" ]; then
   # A run killed outright leaves its folder; one over a day old goes.
-  find "$(cd .. && pwd -P)" -maxdepth 1 -name '.deploy-work.*' -mtime +1 -exec rm -rf {} + 2>/dev/null
-  WORK="$(mktemp -d "$(cd .. && pwd -P)/.deploy-work.XXXXXX" 2>/dev/null)" || WORK=
+  find "$(cd -P .. && pwd -P)" -maxdepth 1 -name '.deploy-work.*' -mtime +1 -exec rm -rf {} + 2>/dev/null
+  WORK="$(mktemp -d "$(cd -P .. && pwd -P)/.deploy-work.XXXXXX" 2>/dev/null)" || WORK=
 fi
 [ -n "$WORK" ] || WORK="$(mktemp -d -t deploy-tracker.XXXXXX)"
 restore() {

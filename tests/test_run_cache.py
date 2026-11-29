@@ -158,7 +158,7 @@ class DeployLayoutTests(unittest.TestCase):
         # test tree's clones fell back to full copies, 164 s.
         start = self.script.index("WORK=\n")
         block = self.script[start:self.script.index("restore() {", start)]
-        self.assertIn('mktemp -d "$(cd .. && pwd -P)/.deploy-work.XXXXXX"', block)
+        self.assertIn('mktemp -d "$(cd -P .. && pwd -P)/.deploy-work.XXXXXX"', block)
         self.assertIn('[ -z "${GITHUB_ACTIONS:-}" ]', block)
         self.assertIn('|| WORK="$(mktemp -d -t deploy-tracker.XXXXXX)"', block)
         self.assertIn('export PM_BUILD_WORKERS="${PM_BUILD_WORKERS:-2}"', self.script)
