@@ -31,6 +31,17 @@
   "sha": "80eb003d23d6134a1c6db8a4cb050b091cc9b818cc493df2c7784d47e5687f0c",
   "title": "Extiende el recurso de protección al derecho preferente y el deber de los padres de educar a sus hijos"
  },
+ "cl-fija-la-edad-de-educacion-sexual-a-los-catorce-a-18907-04": {
+  "changelog": [
+   "2026-11-29 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "dc9be614f67db4f318355e6031138760a7300e2655106461856e359d91ba41d6",
+  "generated": "2026-11-29",
+  "key": "18907-04",
+  "ready": false,
+  "sha": "24d5d0f7bac2d49b18dcac20db0ec4f7580329f113b745ddbbb81cf99e021640",
+  "title": "Fija la edad de educación sexual a los catorce años"
+ },
  "cl-fortalece-el-ejercicio-del-derecho-preferente-de-18733-04": {
   "changelog": [
    "2026-10-21 tools/country_briefs.py drafted every cell",
@@ -141,15 +152,27 @@
   "sha": "c26d68c1ae9a8ffba5728b4f4de3b34577e1ab4073de238d2b2b471a1b02471e",
   "title": "Modifica la ley N°19.638, sobre constitución jurídica de las iglesias y organizaciones religiosas, para simplificar la obtención de la personalidad jurídica de las entidades religiosas y garantizar su igualdad de trato ante los órganos del Estado."
  },
+ "cl-modifica-la-ley-n-20-418-para-establecer-el-cons-18905-04": {
+  "changelog": [
+   "2026-11-29 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "6ebe43a218049a4b9e5af8990e309022a0a41eaf15754343e05091337475d17f",
+  "generated": "2026-11-29",
+  "key": "18905-04",
+  "ready": false,
+  "sha": "30bcd00281a11914f2787844d54cda3fb01477dea4120007a98013d29048ef20",
+  "title": "Modifica la ley N° 20.418 para establecer el consentimiento informado de los padres en materia de educación sexual, actividades sobre género y controles de salud en los establecimientos educacionales"
+ },
  "cl-tipifica-como-delito-el-acceso-a-material-pornog-18875-07": {
   "changelog": [
-   "2026-11-19 tools/country_briefs.py drafted every cell"
+   "2026-11-19 tools/country_briefs.py drafted every cell",
+   "2026-11-29 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "2e3cb00243e0127b612c95728ca625f73bada1dd45c2a1c719ed204dc3988a83",
+  "content": "f17d58267f37d2920a9fd5d65eca8f95f12efd5234a27f88a3238a83e7f98a7a",
   "generated": "2026-11-19",
   "key": "18875-07",
   "ready": false,
-  "sha": "81f4c0274d45c68d8fe4c9978e1db4b138bf325415dc8dff1d66efa3506d66d5",
+  "sha": "b9cb74de4e6d9d77a0c68887c534663c5e03877d29bceb25154fc779f6097468",
   "title": "Tipifica como delito el acceso a material pornográfico infantil"
  }
 }
