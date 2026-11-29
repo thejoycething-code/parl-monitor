@@ -208,12 +208,35 @@ def _has(code, rel):
     return os.path.exists(os.path.join(SITE_DIR, code, rel))
 
 
+# ONE LISTING A FOLDER (29 November 2026, Chris: "Rebuild only the pages
+# whose data changed"). Every wrapped page asked for its country's 5CA
+# sheets, and each ask listed the country's folder: 24,872 listings, 46 of
+# the profile step's 280 seconds. The answer is kept until the folder itself
+# changes (its modification time moves whenever a file in it is added,
+# removed or renamed), so a sheet written mid-build is still seen.
+_SHEET_KEYS = {}
+
+
+def _sheet_keys(code):
+    """The <key>s of <site>/<code>/5ca-sheets-<key>.html, in listing order."""
+    folder = os.path.join(SITE_DIR, code)
+    try:
+        stamp = os.stat(folder).st_mtime_ns
+    except OSError:
+        return []
+    got = _SHEET_KEYS.get(folder)
+    if got is None or got[0] != stamp:
+        keys = [re.match(r"^5ca-sheets-(.+)\.html$", os.path.basename(p)).group(1)
+                for p in glob.glob(os.path.join(folder, "5ca-sheets-*.html"))]
+        got = _SHEET_KEYS[folder] = (stamp, keys)
+    return list(got[1])
+
+
 def fiveca_sheets_page(code):
     """The country's own 5CA sheets (src/country_pages.py), its lower
     chamber first, or None when it has none."""
     from src import country_pages
-    keys = [re.match(r"^5ca-sheets-(.+)\.html$", os.path.basename(p)).group(1)
-            for p in glob.glob(os.path.join(SITE_DIR, code, "5ca-sheets-*.html"))]
+    keys = _sheet_keys(code)
     if not keys:
         return None
     order = lambda k: (country_pages.CHAMBER_ORDER.index(k.split("-")[-1])         # noqa: E731
@@ -408,8 +431,7 @@ def fca_bar(page, path):
     from src import country_pages, home_page
     code, view, key = m.groups() if m is not issues else (issues.group(1), "issues", None)
     by_issue = os.path.exists(os.path.join(SITE_DIR, code, "5ca.html")) or view == "issues"
-    keys = sorted({re.match(r"^5ca-sheets-(.+)\.html$", os.path.basename(p)).group(1)
-                   for p in glob.glob(os.path.join(SITE_DIR, code, "5ca-sheets-*.html"))} | ({key} if key else set()),
+    keys = sorted(set(_sheet_keys(code)) | ({key} if key else set()),
                   key=lambda k: (country_pages.CHAMBER_ORDER.index(k.split("-")[-1])
                                  if k.split("-")[-1] in country_pages.CHAMBER_ORDER else 99, k))
     first = key or (keys[0] if keys else None)

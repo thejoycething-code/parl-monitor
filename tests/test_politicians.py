@@ -619,3 +619,18 @@ class SharedAssets(unittest.TestCase):
             text = h.read()
         wrap = text.index('"wrap_site.py"),\n')
         self.assertIn('"--inline-data"', text[wrap:wrap + 2000])
+
+
+def test_vote_entry_is_built_once_and_matches_a_fresh_build():
+    # 29 November 2026: one entry per vote, keyed on the fields it reads.
+    from src import politicians as pol
+    v = {"d": "2026-11-03", "stage": "Second reading", "bill": "Bill A", "y": 300, "n": 200, "res": "Passed",
+         "whip": "Free vote", "u": "https://example.org/v", "ctx": "On the amendment", "status": "Law", "v": "good"}
+    first = pol.vote_entry(v)
+    assert first == pol._vote_entry(v)
+    assert pol.vote_entry(dict(v, v="bad", party="X")) is first          # the member's own fields are not part of it
+    assert pol.vote_entry(dict(v, y=300.0)) == pol._vote_entry(dict(v, y=300.0)) != first
+    assert pol.vote_entry(dict(v, stage="Third reading"))[0] != first[0]
+    no_whip = dict(v); del no_whip["whip"]
+    assert pol.vote_entry(no_whip) == pol._vote_entry(no_whip)
+    assert pol.vote_entry(dict(v, ctx=["a"])) == pol._vote_entry(dict(v, ctx=["a"]))   # unhashable: built as before

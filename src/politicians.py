@@ -34,6 +34,7 @@ Read-only on the store. No fetch, no AI call.
 from __future__ import annotations
 
 import datetime
+import functools
 import hashlib
 import html
 import json
@@ -76,9 +77,15 @@ def e(text):
 
 def _day(iso):
     try:
-        return datetime.date.fromisoformat(str(iso)[:10]).strftime("%-d %b %Y")
+        return _day_text(str(iso)[:10])
     except ValueError:
         return iso or ""
+
+
+@functools.lru_cache(maxsize=None)
+def _day_text(day):
+    # 29 November 2026: 3 million calls a deploy over a few thousand dates.
+    return datetime.date.fromisoformat(day).strftime("%-d %b %Y")
 
 
 def _page_data(path):
@@ -1042,7 +1049,30 @@ def _month(iso):
         return "Undated"
 
 
+# ONE ENTRY A VOTE (29 November 2026, Chris: "Rebuild only the pages whose
+# data changed"). Every member who cast a vote built its shared entry again:
+# 1.27 million entries a deploy, 63 seconds, for some tens of thousands of
+# votes. An entry depends only on the fields below, so it is built once per
+# set of them and handed back (entries are only ever read). A vote whose
+# fields cannot be a key (an unhashable value) is built as before.
+_ENTRY_FIELDS = ("y", "n", "res", "whip", "d", "stage", "u", "ctx", "bill", "status")
+_ENTRIES = {}
+
+
 def vote_entry(v):
+    """(id, entry) of a vote: what every member of the chamber shares, with
+    slots for the member's own part (see _vote_entry)."""
+    try:
+        key = tuple((f in v, type(v.get(f)), v.get(f)) for f in _ENTRY_FIELDS)    # the type too: 1 and 1.0 print apart
+        got = _ENTRIES.get(key)
+    except TypeError:
+        return _vote_entry(v)
+    if got is None:
+        got = _ENTRIES[key] = _vote_entry(v)
+    return got
+
+
+def _vote_entry(v):
     """(id, entry) of a vote: what every member of the chamber shares, with
     slots for the member's own part. F: filter keys, P: "voted as" group,
     R: rebel mark, C: verdict class, B: badge, A: automatic mark, W: the
