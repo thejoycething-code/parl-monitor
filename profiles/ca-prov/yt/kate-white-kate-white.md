@@ -31,12 +31,13 @@ Recorded positions (1): “Yea” 1. Only divisions whose printed totals match t
 |---|---|---|---|---|
 | 2 November 2022 | Yea | not dated at the vote | [motion (agreed to, 17-0)](https://yukonassembly.ca/sites/default/files/2023-03/journals-35-1-2022-10-06-2022-11-24.pdf#No.89) | abortion |
 
-## Debates on our ground they spoke in (77)
+## Debates on our ground they spoke in (78)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
+| 23 November 2026 | [Bill No. 204 - Second Appropriation Act 2026-27 - continued](https://yukonassembly.ca/sites/default/files/hansard/36-1-63.pdf) | 1 | parental rights education | In‑home care funding must not be provided for the hours in which the Department of Education is able to provide an educational program in a classroom setting ap |
 | 17 November 2026 | [Committee Of The Whole](https://yukonassembly.ca/sites/default/files/hansard/36-1-60.pdf) | 1 | parental rights education | I appreciate that response from the minister. In the Disability Services policies, D.8: In -home care funding - and the reason why I’m bringing up this section |
 | 27 October 2026 | [Government Bills](https://yukonassembly.ca/sites/default/files/hansard/36-1-50.pdf) | 1 | sex based rights | I think about the folks that I know who have reached out to share that they are renters - that they are a renter who is on disability due to chronic illness, th |
 | 13 October 2026 | [Question - Organ donation](https://yukonassembly.ca/sites/default/files/hansard/36-1-42.pdf) | 3 | organ donation and transplant ethics | In April of 2022, the Yukon Party tabled a motion asking the Liberal government to improve the organ donation program for Yukoners. They offered several suggest |

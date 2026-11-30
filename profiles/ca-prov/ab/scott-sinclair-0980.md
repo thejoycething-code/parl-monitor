@@ -23,15 +23,16 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - Gender medicine children (Alberta): **+**: a vote, 24 months ago; strong (recorded vote, human-confirmed reading).
 - Sex based rights (Alberta): **+**: a vote, 24 months ago; strong (recorded vote, human-confirmed reading).
 - Parental rights education (Alberta): **+**: a vote, 24 months ago; strong (recorded vote, human-confirmed reading).
-- Free speech, privacy and civil liberties (Alberta): **+**: a vote, 24 months ago; strong (recorded vote, human-confirmed reading).
+- Free speech, privacy and civil liberties (Alberta): **+**: a vote, 2 years ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-ab-*.csv, tools/prov_5ca.py).
 
-## Votes on our ground (25)
+## Votes on our ground (26)
 
-Recorded positions (25): “Yea” 17, “Nay” 8. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
+Recorded positions (26): “Yea” 18, “Nay” 8. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 26 November 2026 | Yea | United Conservative (at the vote) | [Motion (the motion was carried on division, 43-0 (voice vote before the division: The question being put, the motion was agreed to), 43-0)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_2/20261126_1200_01_vp.pdf) | free speech, privacy and civil liberties, freedom of religion |
 | 19 November 2026 | Yea | United Conservative (at the vote) | [Bill 38 Advanced Education Statutes Amendment Act, 2026 Third Reading (the motion was carried on division, 44-16 (voice vote before the division: The question being put, the motion was agreed to), 44-16)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_2/20261119_1200_01_vp.pdf) | free speech, privacy and civil liberties |
 | 4 November 2026 | Yea | United Conservative (at the vote) | [Bill 33 Justice Statutes Amendment Act, 2026 (No. 2) Motion (the question was carried on division, 45-33 (voice vote before the division: the debate, which was agreed to), 45-33)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_2/20261104_1200_01_vp.pdf) | sex based rights |
 | 22 April 2026 | Yea | Independent (at the vote) | [Bill 18 Safeguards for Last Resort Termination of Life Act Third Reading (the motion was carried on division, 44-15 (voice vote before the division: The question being put, the motion was agreed to), 44-15)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_2/20260422_1200_01_vp.pdf) | assisted dying |

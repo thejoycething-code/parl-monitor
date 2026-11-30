@@ -31,12 +31,13 @@ Recorded positions (1): “Yea” 1. Only divisions whose printed totals match t
 |---|---|---|---|---|
 | 2 November 2022 | Yea | not dated at the vote | [motion (agreed to, 17-0)](https://yukonassembly.ca/sites/default/files/2023-03/journals-35-1-2022-10-06-2022-11-24.pdf#No.89) | abortion |
 
-## Debates on our ground they spoke in (13)
+## Debates on our ground they spoke in (14)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
+| 23 November 2026 | [Bill No. 204 - Second Appropriation Act 2026-27 - continued](https://yukonassembly.ca/sites/default/files/hansard/36-1-63.pdf) | 2 | parental rights education | Like the Department of Health and Social Services, we’re guided by what’s in the legislation, the ATIPP act as well as HIPMA. Those are the two acts that guide |
 | 4 May 2026 | [Bill No. 10, First Appropriation Act 2026-27 - continued](https://yukonassembly.ca/sites/default/files/hansard/36-1-33.pdf) | 1 | sex based rights, parental rights education | There are, as well, significant gaps in attendance by self-identification - 74 percent of Yukon First Nation students, 59 percent of other Indigenous students, |
 | 8 April 2026 | [Motion No. 93 - Whitehorse residential development](https://yukonassembly.ca/sites/default/files/hansard/36-1-19.pdf) | 1 | parental rights education, free speech, privacy and civil liberties | When we look at what is happening around the world today, we look at Australia, which is the forerunner in this ban. This is according to a CBC article from Mar |
 | 9 December 2025 | [Address In Reply To Speech From The Throne](https://yukonassembly.ca/sites/default/files/hansard/36-1-2.pdf) | 1 | parental rights education | As we mentioned at the time, the education landscape in the Yukon has changed significantly over the past several years. With the schools in rural Yukon, the Fi |

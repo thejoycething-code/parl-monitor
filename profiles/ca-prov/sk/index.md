@@ -6,7 +6,7 @@ Legislative Assembly of Saskatchewan. One profile per member with a record on ou
 |---|---|---|---|---|---|---|
 | [Chris Beaudry](chris-beaudry-chris-beaudry.md) | SP | Kelvington-Wadena | sitting | 0 | 0 | 3 |
 | [Carla Beck](carla-beck-carla-beck.md) | NDP | Regina Lakeview | sitting | 1 | 11 | 11 |
-| [Brent Blakley](brent-blakley-brent-blakley.md) | NDP | Regina Wascana Plains | sitting | 0 | 0 | 1 |
+| [Brent Blakley](brent-blakley-brent-blakley.md) | NDP | Regina Wascana Plains | sitting | 0 | 0 | 2 |
 | [Bhajan Brar](bhajan-brar-bhajan-brar.md) | NDP | Regina Pasqua | sitting | 0 | 0 | 2 |
 | [Kim Breckner](kim-breckner-kim-breckner.md) | NDP | Saskatoon Riversdale | sitting | 0 | 0 | 2 |
 | [Terri Bromm](terri-bromm-terri-bromm.md) | SP | Carrot River Valley | sitting | 0 | 0 | 2 |

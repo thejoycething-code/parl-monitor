@@ -12,7 +12,7 @@ Manitoba, Legislative Assembly of Manitoba. From the parliamentary monitor's sto
 
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
-- 43th Legislature: PC, Spruce Woods; 1 October 2025 to 23 November 2026 (hansard-cover)
+- 43th Legislature: PC, Spruce Woods; 1 October 2025 to 26 November 2026 (hansard-cover)
 
 ## Debates on our ground they spoke in (1)
 

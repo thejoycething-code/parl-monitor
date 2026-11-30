@@ -5,7 +5,7 @@ Legislative Assembly of Manitoba. One profile per member with a record on our gr
 | Member | Party | Constituency | Status | Placements | Votes | Debates |
 |---|---|---|---|---|---|---|
 | [Uzoma Asagwara](uzoma-asagwara-uzoma-asagwara.md) | NDP | Union Station | sitting | 3 | 8 | 31 |
-| [Wayne Balcaen](wayne-balcaen-wayne-balcaen.md) | PC | Brandon West | sitting | 2 | 6 | 12 |
+| [Wayne Balcaen](wayne-balcaen-wayne-balcaen.md) | PC | Brandon West | sitting | 2 | 6 | 13 |
 | [Jeff Bereza](jeff-bereza-jeff-bereza.md) | PC | Portage la Prairie | sitting | 3 | 5 | 0 |
 | [Tyler Blashko](tyler-blashko-tyler-blashko.md) | NDP | Lagimodière | sitting | 2 | 5 | 5 |
 | [Diljeet Brar](diljeet-brar-diljeet-brar.md) | NDP | Burrows | sitting | 3 | 8 | 11 |
@@ -13,7 +13,7 @@ Legislative Assembly of Manitoba. One profile per member with a record on our gr
 | [Jodie Byram](jodie-byram-jodie-byram.md) | PC | Agassiz | sitting | 2 | 5 | 4 |
 | [Renée Cable](renee-cable-renee-cable.md) | NDP | Southdale | sitting | 3 | 5 | 3 |
 | [Jennifer Chen](jennifer-chen-jennifer-chen.md) | NDP | Fort Richmond | sitting | 3 | 6 | 4 |
-| [Carla Compton](carla-compton-carla-compton.md) | NDP | Tuxedo | sitting | 1 | 3 | 2 |
+| [Carla Compton](carla-compton-carla-compton.md) | NDP | Tuxedo | sitting | 1 | 3 | 3 |
 | [Kathleen Cook](kathleen-cook-kathleen-cook.md) | PC | Roblin | sitting | 1 | 5 | 17 |
 | [Shannon Corbett](shannon-corbett-shannon-corbett.md) | NDP | Transcona | sitting | 1 | 1 | 1 |
 | [Billie Cross](billie-cross-billie-cross.md) | NDP | Seine River | sitting | 3 | 5 | 1 |
@@ -39,7 +39,7 @@ Legislative Assembly of Manitoba. One profile per member with a record on our gr
 | [Mike Moroz](mike-moroz-mike-moroz.md) | NDP | River Heights | sitting | 3 | 6 | 2 |
 | [Jamie Moses](jamie-moses-jamie-moses.md) | NDP | St. Vital | sitting | 2 | 6 | 2 |
 | [Mike Moyes](mike-moyes-mike-moyes.md) | NDP | Riel | sitting | 3 | 6 | 1 |
-| [Konrad Narth](konrad-narth-konrad-narth.md) | PC | La Vérendrye | sitting | 3 | 6 | 3 |
+| [Konrad Narth](konrad-narth-konrad-narth.md) | PC | La Vérendrye | sitting | 3 | 6 | 4 |
 | [Lisa Naylor](lisa-naylor-lisa-naylor.md) | NDP | Wolseley | sitting | 3 | 8 | 14 |
 | [Greg Nesbitt](greg-nesbitt-greg-nesbitt.md) | PC | Riding Mountain | sitting | 2 | 12 | 6 |
 | [Logan Oxenham](logan-oxenham-logan-oxenham.md) | NDP | Kirkfield Park | sitting | 3 | 6 | 2 |

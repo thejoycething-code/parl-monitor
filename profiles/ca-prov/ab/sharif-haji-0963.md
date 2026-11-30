@@ -54,11 +54,12 @@ Recorded positions (24): “Nay” 17, “Yea” 7. Only divisions whose printed
 | 30 October 2024 | Yea | Alberta New Democratic Party (at the vote) | [Bill 24 Alberta Bill of Rights Amendment Act, 2024 Committee of the Whole (the amendment was defeated on division, 17-46 (voice vote before the division: the right of the individual to access comprehensive reproductive healthcare; The question being put, the amendment was defeated), 17-46)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_1/20241030_1200_01_vp.pdf) | sex based rights, free speech, privacy and civil liberties |
 | 30 October 2024 | Yea | Alberta New Democratic Party (at the vote) | [Bill 24 Alberta Bill of Rights Amendment Act, 2024 Committee of the Whole (the amendment was defeated on division, 18-46 (voice vote before the division: The question being put, the amendment was defeated), 18-46)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_1/20241030_1200_01_vp.pdf) | sex based rights, free speech, privacy and civil liberties |
 
-## Debates on our ground they spoke in (2)
+## Debates on our ground they spoke in (3)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
+| 24 November 2026 | [Bill 35 - Education and Childcare - (Securing Parental Involvement) Statutes - Amendment Act, 2026](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20261124_1930_01_han.pdf) | 1 | parental rights education | On September 15 Sean was dropped off at a daycare. He was later transported to a preschool in a daycare-operated vehicle, along with two other children. The oth |
 | 7 May 2026 | [Mental Health Week](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20260507_1000_01_han.pdf) | 1 | free speech, privacy and civil liberties, freedom of religion, migration | Many victims of Islamophobia and racism never report these incidents. They fear retaliation, they doubt accountability, or they believe nothing will change. Tha |
 | 1 December 2025 | [Second Reading - Bill 13 - Regulated Professions Neutrality Act](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20251201_1930_01_han.pdf) | 1 | free speech, privacy and civil liberties | Government members will argue that this protects free speech, speech that is merely unpopular or undesirable. The fact is, Mr. Speaker, that there is no profoun |

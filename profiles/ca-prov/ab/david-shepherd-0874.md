@@ -88,12 +88,13 @@ Recorded positions (53): “Nay” 36, “Yea” 17. Only divisions whose printe
 | 1 June 2016 | Yea | Alberta New Democratic Party (at the vote) | [Bill 20 Climate Leadership Implementation Act ($) Motion (the motion was carried on division, 41-18, 41-18)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_29/session_2/20160601_1200_01_vp.pdf) | assisted dying |
 | 1 December 2015 | Yea | Alberta New Democratic Party (at the vote) | [Bill 7 Alberta Human Rights Amendment Act, 2015 Second Reading (the motion was carried on division, 66-0, 66-0)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_29/session_1/20151201_1200_01_vp.pdf) | sex based rights |
 
-## Debates on our ground they spoke in (39)
+## Debates on our ground they spoke in (40)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
+| 26 November 2026 | [Government Motions](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20261126_1000_01_han.pdf) | 1 | free speech, privacy and civil liberties, freedom of religion | Once again, for all who are watching this debate who may indeed fear due to these claims that have been put forward by others, this misinformation, this fearmon |
 | 4 November 2026 | [Debate Continued](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20261104_1330_01_han.pdf) | 1 | free speech, privacy and civil liberties | Now, they’ll try to wrap it up in nice language. They talk about, well, Alberta priorities and Alberta values, but let’s be very clear. What they mean is this P |
 | 28 October 2026 | [Second Reading - Bill 33 - Justice Statutes Amendment Act, 2026 (No. 2)](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20261028_1330_01_han.pdf) | 1 | free speech, privacy and civil liberties | What’s interesting, Madam Speaker, is that the minister stands here today and he says: well, I can’t believe that you’re objecting to this bill that we’re putti |
 | 12 May 2026 | [Bill 25 - An Act to Remove Politics and Ideology from Classrooms - and Amend the Education Act, 2026](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20260512_1330_01_han.pdf) | 1 | free speech, privacy and civil liberties | Thank you, Mr. Chair. Happy to speak to Bill 25. Now, this bill is titled An Act to Remove Politics and Ideology from Classrooms and Amend the Education Act, 20 |

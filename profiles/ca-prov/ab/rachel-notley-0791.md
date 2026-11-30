@@ -23,7 +23,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - Gender medicine children (Alberta): **--**: a vote, 24 months ago; strong (recorded vote, human-confirmed reading).
 - Sex based rights (Alberta): **--**: a vote, 24 months ago; strong (recorded vote, human-confirmed reading).
 - Parental rights education (Alberta): **--**: a vote, 24 months ago; strong (recorded vote, human-confirmed reading).
-- Free speech, privacy and civil liberties (Alberta): **-**: a vote, 24 months ago; strong (recorded vote, human-confirmed reading).
+- Free speech, privacy and civil liberties (Alberta): **-**: a vote, 2 years ago; strong (recorded vote, human-confirmed reading).
 - Freedom of religion (Alberta): **-**: a vote, 7 years ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-ab-*.csv, tools/prov_5ca.py).
 

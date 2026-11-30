@@ -17,7 +17,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 41th Legislature: NDP, Nickel Belt; 2 July 2014 to 8 May 2018 (hansard-cover)
 - 42th Legislature: NDP, Nickel Belt; 11 July 2018 to 28 April 2022 (hansard-cover)
 - 43th Legislature: NDP, Nickel Belt; 8 August 2022 to 12 December 2024 (hansard-cover)
-- 44th Legislature: NDP, Nickel Belt; 14 April 2025 to 24 November 2026 (hansard-cover)
+- 44th Legislature: NDP, Nickel Belt; 14 April 2025 to 26 November 2026 (hansard-cover)
 
 ## 5CA placement
 

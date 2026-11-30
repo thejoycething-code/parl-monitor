@@ -14,7 +14,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 - Legislature not recorded: party not recorded, St. John’s West; 1 January 2025 to 31 December 2025 (summary-2025)
 - 51th Legislature: Liberal, St. John's West (roster)
-- 51th Legislature: Liberal, seat not recorded; 14 October 2025 to 25 November 2026 (party-standings)
+- 51th Legislature: Liberal, seat not recorded; 14 October 2025 to 30 November 2026 (party-standings)
 
 ## Debates on our ground they spoke in (1)
 

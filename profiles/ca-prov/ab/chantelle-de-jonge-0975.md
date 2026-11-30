@@ -23,12 +23,13 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - Free speech, privacy and civil liberties (Alberta): **+**: a vote, 12 months ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-ab-*.csv, tools/prov_5ca.py).
 
-## Votes on our ground (32)
+## Votes on our ground (33)
 
-Recorded positions (32): “Yea” 23, “Nay” 9. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
+Recorded positions (33): “Yea” 24, “Nay” 9. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 26 November 2026 | Yea | United Conservative (at the vote) | [Motion (the motion was carried on division, 43-0 (voice vote before the division: The question being put, the motion was agreed to), 43-0)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_2/20261126_1200_01_vp.pdf) | free speech, privacy and civil liberties, freedom of religion |
 | 19 November 2026 | Yea | United Conservative (at the vote) | [Bill 38 Advanced Education Statutes Amendment Act, 2026 Third Reading (the motion was carried on division, 44-16 (voice vote before the division: The question being put, the motion was agreed to), 44-16)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_2/20261119_1200_01_vp.pdf) | free speech, privacy and civil liberties |
 | 4 November 2026 | Yea | United Conservative (at the vote) | [Bill 33 Justice Statutes Amendment Act, 2026 (No. 2) Motion (the question was carried on division, 45-33 (voice vote before the division: the debate, which was agreed to), 45-33)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_2/20261104_1200_01_vp.pdf) | sex based rights |
 | 9 December 2025 | Yea | United Conservative (at the vote) | [Bill 9 Protecting Alberta’s Children Statutes Amendment Act, 2025 Committee of the Whole (the clauses was carried on division, 43-33 (voice vote before the division: the question was immediately put on the clauses of Bill 9, Protecting Alberta’s Children Statutes Amendment Act, 2025, which was agreed to), 43-33)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_2/20251209_1200_01_vp.pdf) | gender medicine children, sex based rights, parental rights education |

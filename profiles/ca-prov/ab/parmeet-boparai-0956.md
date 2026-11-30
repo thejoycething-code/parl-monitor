@@ -56,11 +56,12 @@ Recorded positions (27): “Nay” 21, “Yea” 6. Only divisions whose printed
 | 19 November 2024 | Nay | Alberta New Democratic Party (at the vote) | [Bill 27 Education Amendment Act, 2024 Second Reading (the motion was carried on division, 48-30 (voice vote before the division: The question being put, the motion was agreed to), 48-30)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_1/20241119_1200_01_vp.pdf) | parental rights education |
 | 31 October 2024 | Nay | Alberta New Democratic Party (at the vote) | [Bill 26 Health Statutes Amendment Act, 2024 (No. 2) First Reading (the motion was carried on division, 45-34 (voice vote before the division: The question being put, the motion was defeated), 45-34)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_1/20241031_1200_01_vp.pdf) | gender medicine children |
 
-## Debates on our ground they spoke in (2)
+## Debates on our ground they spoke in (3)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
+| 26 November 2026 | [Government Priorities](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20261126_1000_01_han.pdf) | 1 | free speech, privacy and civil liberties | Given that this government is drowning and has tabled new legislation that makes it nearly impossible for Conservative voters unwilling to pledge allegiance to |
 | 1 December 2025 | [Second Reading - Bill 13 - Regulated Professions Neutrality Act](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20251201_1930_01_han.pdf) | 1 | free speech, privacy and civil liberties | Madam Speaker, when standards are weakened, the public pays the price. Consider health care. The University of Calgary study found that two- thirds of Alberta p |
 | 7 May 2025 | [Bill 48 - iGaming Alberta Act](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_1/20250507_1930_01_han.pdf) | 1 | free speech, privacy and civil liberties | Second is the impact on children, youth, and gambling addiction. One of the major concerns raised by experts is the impact this bill could have on children and |

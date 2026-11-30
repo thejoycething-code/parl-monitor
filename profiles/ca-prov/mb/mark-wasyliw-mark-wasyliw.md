@@ -14,13 +14,13 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 - 42th Legislature: NDP, Fort Garry; 30 September 2019 to 1 June 2023 (hansard-cover)
 - 43th Legislature: NDP, Fort Garry; 9 November 2023 to 3 June 2024 (hansard-cover)
-- 43th Legislature: Ind., Fort Garry; 2 October 2024 to 23 November 2026 (hansard-cover)
+- 43th Legislature: Ind., Fort Garry; 2 October 2024 to 26 November 2026 (hansard-cover)
 
 ## 5CA placement
 
 - Abortion (Manitoba): **--**: a vote, 2 years ago; strong (recorded vote, human-confirmed reading).
-- Gender medicine children (Manitoba): **-**: a vote, 2 years ago; strong (recorded vote, human-confirmed reading).
-- Sex based rights (Manitoba): **-**: a vote, 2 years ago; strong (recorded vote, human-confirmed reading).
+- Gender medicine children (Manitoba): **-**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
+- Sex based rights (Manitoba): **-**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-mb-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (6)

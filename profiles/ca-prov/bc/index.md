@@ -27,9 +27,11 @@ Legislative Assembly of British Columbia. One profile per member with a record o
 | [Kiel Giddens](kiel-giddens-391.md) | Conservative Party of British Columbia | Prince George-Mackenzie | sitting | 3 | 4 | 1 |
 | [Trevor Halford](trevor-halford-38.md) | Conservative Party of British Columbia | Surrey-White Rock | sitting | 3 | 5 | 11 |
 | [Sharon Hartwell](sharon-hartwell-359.md) | Conservative Party of British Columbia | Bulkley Valley-Stikine | sitting | 3 | 4 | 0 |
+| [Stephanie Higginson](stephanie-higginson-378.md) | British Columbia New Democratic Party | Ladysmith-Oceanside | sitting | 5 | 5 | 2 |
 | [Anna Kindy](anna-kindy-385.md) | Conservative Party of British Columbia | North Island | sitting | 3 | 4 | 7 |
 | [Steve Kooner](steve-kooner-395.md) | Conservative Party of British Columbia | Richmond-Queensborough | sitting | 3 | 4 | 3 |
 | [Nina Krieger](nina-krieger-409.md) | British Columbia New Democratic Party | Victoria-Swan Lake | sitting | 5 | 5 | 1 |
+| [Kristina Loewen](kristina-loewen-412.md) | Conservative Party of British Columbia | Kelowna Centre | sitting | 3 | 4 | 1 |
 | [Grace Lore](grace-lore-47.md) | British Columbia New Democratic Party | Victoria-Beacon Hill | sitting | 5 | 6 | 5 |
 | [Tony Luck](tony-luck-371.md) | Conservative Party of British Columbia | Fraser-Nicola | sitting | 3 | 4 | 0 |
 | [Bowinn Ma](bowinn-ma-48.md) | British Columbia New Democratic Party | North Vancouver-Lonsdale | sitting | 5 | 8 | 1 |
@@ -121,7 +123,6 @@ Legislative Assembly of British Columbia. One profile per member with a record o
 | [Dave S. Hayer](dave-s-hayer-198.md) | British Columbia Liberal Party | Surrey-Tynehead | former | 0 | 0 | 1 |
 | [Linda Hepner](linda-hepner-404.md) | Conservative Party of British Columbia | Surrey-Serpentine River | former | 3 | 4 | 0 |
 | [George Heyman](george-heyman-39.md) | British Columbia New Democratic Party | Vancouver-Fairview | former | 0 | 3 | 9 |
-| [Stephanie Higginson](stephanie-higginson-378.md) | British Columbia New Democratic Party | Ladysmith-Oceanside | former | 5 | 5 | 2 |
 | [Gordon Hogg](gordon-hogg-130.md) | British Columbia Liberal Party | Surrey-White Rock | former | 0 | 0 | 3 |
 | [Gary Holman](gary-holman-131.md) | British Columbia New Democratic Party | Saanich North and the Islands | former | 0 | 0 | 1 |
 | [John Horgan](john-horgan-90.md) | British Columbia New Democratic Party | Langford-Juan de Fuca | former | 0 | 2 | 3 |
@@ -146,7 +147,6 @@ Legislative Assembly of British Columbia. One profile per member with a record o
 | [Richard T. Lee](richard-t-lee-136.md) | British Columbia Liberal Party | Burnaby North | former | 0 | 0 | 5 |
 | [Ronna-Rae Leonard](ronna-rae-leonard-45.md) | British Columbia New Democratic Party | Courtenay-Comox | former | 0 | 3 | 5 |
 | [Norm Letnick](norm-letnick-46.md) | British Columbia United | Kelowna-Lake Country | former | 0 | 1 | 5 |
-| [Kristina Loewen](kristina-loewen-412.md) | Conservative Party of British Columbia | Kelowna Centre | former | 3 | 4 | 1 |
 | [Melanie Mark](melanie-mark-89.md) | British Columbia New Democratic Party | Vancouver-Mount Pleasant | former | 0 | 2 | 1 |
 | [John Martin](john-martin-106.md) | British Columbia Liberal Party | Chilliwack | former | 0 | 2 | 2 |
 | [Joan McIntyre](joan-mcintyre-224.md) | British Columbia Liberal Party | West Vancouver-Sea to Sky | former | 0 | 0 | 1 |

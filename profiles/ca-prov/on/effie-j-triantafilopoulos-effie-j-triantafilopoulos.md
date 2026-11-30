@@ -16,7 +16,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 42th Legislature: PC, OakvilleNorth - Burlington; 25 March 2019 to 25 March 2019 (hansard-cover)
 - 43th Legislature: PC, Oakville North - Burlington; 8 August 2022 to 12 December 2024 (hansard-cover)
 - 43th Legislature: PC, OakvilleNorth - Burlington; 1 September 2022 to 1 September 2022 (hansard-cover)
-- 44th Legislature: PC, Oakville North - Burlington; 14 April 2025 to 24 November 2026 (hansard-cover)
+- 44th Legislature: PC, Oakville North - Burlington; 14 April 2025 to 26 November 2026 (hansard-cover)
 
 ## Votes on our ground (6)
 

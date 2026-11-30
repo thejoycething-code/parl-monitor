@@ -12,12 +12,12 @@ Manitoba, Legislative Assembly of Manitoba. From the parliamentary monitor's sto
 
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
-- 43th Legislature: PC, Brandon West; 9 November 2023 to 23 November 2026 (hansard-cover)
+- 43th Legislature: PC, Brandon West; 9 November 2023 to 26 November 2026 (hansard-cover)
 
 ## 5CA placement
 
 - Abortion (Manitoba): **+**: a vote, 2 years ago; strong (recorded vote, human-confirmed reading).
-- Gender medicine children (Manitoba): **-**: a vote, 2 years ago; strong (recorded vote, human-confirmed reading).
+- Gender medicine children (Manitoba): **-**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-mb-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (6)
@@ -33,12 +33,13 @@ Recorded positions (6): “Nay” 4, “Yea” 2. Only divisions whose printed t
 | 30 May 2024 | Yea | PC (at the vote) | [Bill 208 The Two-Spirit and Transgender Day of Visibility Act (Commemoration of Third Reading (It was agreed to, on the following division, 40-4)](https://www.gov.mb.ca/legislature/business/43rd/1st/votes_065.pdf) | gender medicine children, sex based rights, free speech, privacy and civil liberties |
 | 27 May 2024 | Yea | PC (at the vote) | [Bill 37 The Budget Implementation and Tax Statutes Amendment Act, 2024 Second Reading (It was negatived, on the following division, 19-27)](https://www.gov.mb.ca/legislature/business/43rd/1st/votes_062.pdf) | surrogacy embryology |
 
-## Debates on our ground they spoke in (12)
+## Debates on our ground they spoke in (13)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
+| 26 November 2026 | [Bill 200-The Missing Persons Amendment Act (Indigo Alert) - Debate](https://www.gov.mb.ca/legislature/hansard/43rd_4th/vol_08a/h08a.html) | 1 | sex based rights | That was followed by-in 1987, by Howard Pawley, who also made amendments and changes to support The Human Rights Act. We move on to 2002-pardon me-2012, with fo |
 | 20 April 2026 | [Bill 8-The Long-Bladed Weapon Control Amendment Act - Debate](https://www.gov.mb.ca/legislature/hansard/43rd_3rd/vol_44/h44.html) | 1 | free speech, privacy and civil liberties | So, honourable Deputy Speaker, Bill 8 expands The Long-Bladed Weapon Control Act to include pepper spray and to address modern retail practices such as online m |
 | 6 November 2025 | [Bill 23-The Public Interest Expression Defence Act](https://www.gov.mb.ca/legislature/hansard/43rd_2nd/vol_83b/h83b.html) | 1 | free speech, privacy and civil liberties | When institutions are mismanaged, when oversight fails and when legitimate concerns are ignored, Manitobans are left with only one recourse: to speak up publicl |
 | 3 November 2025 | [Sentencing for Possession of Child Pornography Call to Use Notwithstanding Clause](https://www.gov.mb.ca/legislature/hansard/43rd_2nd/vol_80/h80.html) | 3 | free speech, privacy and civil liberties | Simple question for the Premier: Does he support using the notwithstanding clause to ensure children are protected from predators? |

@@ -9,7 +9,7 @@ The provincial and territorial legislatures the monitor collects, one profile pe
 | [Manitoba](mb/index.md) | 128 |
 | [New Brunswick](nb/index.md) | 97 |
 | [Newfoundland and Labrador](nl/index.md) | 65 |
-| [Northwest Territories](nt/index.md) | 41 |
+| [Northwest Territories](nt/index.md) | 43 |
 | [Nova Scotia](ns/index.md) | 97 |
 | [Nunavut](nu/index.md) | 26 |
 | [Ontario](on/index.md) | 271 |

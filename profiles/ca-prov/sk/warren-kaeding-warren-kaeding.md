@@ -14,7 +14,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 - 28th Legislature: SP, Melville-Saltcoats; 17 May 2016 to 3 July 2020 (hansard-cover)
 - 29th Legislature: SP, Melville-Saltcoats; 30 November 2020 to 16 May 2024 (hansard-cover)
-- 30th Legislature: SP, Melville-Saltcoats; 25 November 2024 to 24 November 2026 (hansard-cover)
+- 30th Legislature: SP, Melville-Saltcoats; 25 November 2024 to 26 November 2026 (hansard-cover)
 
 ## 5CA placement
 

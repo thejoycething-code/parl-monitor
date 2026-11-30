@@ -25,12 +25,13 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - Free speech, privacy and civil liberties (Alberta): **+**: a vote, 12 months ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-ab-*.csv, tools/prov_5ca.py).
 
-## Votes on our ground (37)
+## Votes on our ground (38)
 
-Recorded positions (37): “Yea” 26, “Nay” 11. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
+Recorded positions (38): “Yea” 27, “Nay” 11. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 26 November 2026 | Yea | United Conservative (at the vote) | [Motion (the motion was carried on division, 43-0 (voice vote before the division: The question being put, the motion was agreed to), 43-0)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_2/20261126_1200_01_vp.pdf) | free speech, privacy and civil liberties, freedom of religion |
 | 19 November 2026 | Yea | United Conservative (at the vote) | [Bill 38 Advanced Education Statutes Amendment Act, 2026 Third Reading (the motion was carried on division, 44-16 (voice vote before the division: The question being put, the motion was agreed to), 44-16)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_2/20261119_1200_01_vp.pdf) | free speech, privacy and civil liberties |
 | 4 November 2026 | Yea | United Conservative (at the vote) | [Bill 33 Justice Statutes Amendment Act, 2026 (No. 2) Motion (the question was carried on division, 45-33 (voice vote before the division: the debate, which was agreed to), 45-33)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_2/20261104_1200_01_vp.pdf) | sex based rights |
 | 22 April 2026 | Yea | United Conservative (at the vote) | [Bill 18 Safeguards for Last Resort Termination of Life Act Third Reading (the motion was carried on division, 44-15 (voice vote before the division: The question being put, the motion was agreed to), 44-15)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_2/20260422_1200_01_vp.pdf) | assisted dying |
@@ -69,12 +70,14 @@ Recorded positions (37): “Yea” 26, “Nay” 11. Only divisions whose printe
 | 17 June 2020 | Nay | United Conservative (at the vote) | [Bill 15 Choice in Education Act, 2020 Committee of the Whole (the amendment was defeated on division, 7-28, 7-28)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_30/session_2/20200617_1200_01_vp.pdf) | parental rights education |
 | 21 October 2019 | Nay | United Conservative (at the vote) | [Bill 202 Child, Youth and Family Enhancement (Protecting Alberta’s Children) Am Motion (the motion was defeated on division, 11-43, 11-43)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_30/session_1/20191021_1200_01_vp.pdf) | abortion |
 
-## Debates on our ground they spoke in (22)
+## Debates on our ground they spoke in (24)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
+| 26 November 2026 | [Government Motions](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20261126_1000_01_han.pdf) | 1 | free speech, privacy and civil liberties, freedom of religion | Thank you very much, Mr. Speaker, and thank you to members of the Assembly. We’re introducing this motion under the Alberta Sovereignty Within a United Canada A |
+| 25 November 2026 | [Alberta Sheriffs Police Service](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20261125_1330_01_han.pdf) | 1 | free speech, privacy and civil liberties, freedom of religion | Well, thank you very much, Mr. Speaker. Freedom of expression and freedom of religion are fundamental rights protected in the Charter. They’re also incredibly i |
 | 31 March 2026 | [Second Reading - Bill 18 - Safeguards for Last Resort Termination of Life Act](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20260331_1330_01_han.pdf) | 1 | assisted dying | Mr. Speaker, that information is sobering and it is saddening. It drives home just how important it is that we provide the necessary safeguards before things co |
 | 18 March 2026 | [Bill 18 - Safeguards for Last Resort Termination of Life Act](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20260318_1330_01_han.pdf) | 1 | assisted dying | Mr. Speaker, if passed, this legislation will ensure that medical assistance in dying is used only as an option of last resort. If passed, Bill 18 will bring in |
 | 9 December 2025 | [Cultural Competency Training for Professionals](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20251209_1330_01_han.pdf) | 1 | free speech, privacy and civil liberties | Well, thank you very much, Mr. Speaker. Again, what a shameful position to take by NDP members. This government stands proudly beside our Indigenous communities |
