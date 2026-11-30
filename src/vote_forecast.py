@@ -50,6 +50,11 @@ AYE, NO = "A", "N"
 SIDE = {"A": AYE, "TA": AYE, "N": NO, "TN": NO}        # tellers counted with their lobby
 MIN_GROUP = 3                     # a party with fewer Yes/No votes has no line (src/party_line.py, the #80 rule)
 NO_LINE = ("Independent", "Speaker", "", None)
+# THE LORDS (Chris, 29 November 2026: "the Lords forecast next"). Crossbenchers, bishops
+# and non-affiliated peers take no whip, so none of them has a line however they vote.
+LORDS_NO_LINE = NO_LINE + ("Crossbench", "Bishops", "Non-affiliated", "Lord Speaker",
+                           "Independent Labour", "Independent Ulster Unionist", "Conservative Independent",
+                           "Labour Independent", "Independent Social Democrat")
 PRIOR = 20.0                      # whipped: a member's record weighs as much as this many votes of the party's
 SHRINK = 2.0                      # our ground: the same, per issue (few votes each)
 TURN_SHRINK = 2.0                 # turnout: a member's record weighs as much as this many divisions at the House's rate
@@ -130,11 +135,11 @@ class Speeches:
         return sums[i] / (i + SPEECH_SHRINK), i
 
 
-def lines(rows):
+def lines(rows, no_line=NO_LINE):
     """{party: AYE | NO} for the parties with a line in one division's votes."""
     count = {}
     for side, party in rows.values():
-        if party in NO_LINE:
+        if party in no_line:
             continue
         a, n = count.get(party, (0, 0))
         count[party] = (a + (side == AYE), n + (side == NO))
@@ -144,6 +149,69 @@ def lines(rows):
 def is_free(title, free_titles):
     low = (title or "").lower()
     return any(t.lower() in low for t in free_titles)
+
+
+def division_free(d, free_titles):
+    """A division's own flag where it has one (the Lords votes API says whether each
+    division was whipped), else the Commons' free-vote titles."""
+    if d.get("free") is not None:
+        return bool(d["free"])
+    return is_free(d.get("title"), free_titles)
+
+
+def load_lords(conn, party_at=None, whipped=None):
+    """The Lords divisions on our ground, in vf.load's shape, from the member ledger:
+    mp_events refs div:l<id>:aye|no (the weekly sweep and the Lords backfill write
+    them; only divisions on our issue areas are there, never every Lords vote).
+
+    party_at {(division, member): party}: each peer's party on the day, from the
+    archived payloads (the backtest); without it, the party the members table holds
+    now, which is right for a vote to come and wrong for about one past vote in
+    thirty (peers who left a party, a Lord Speaker). whipped {division: bool}: the
+    Lords API's isWhipped where the store's division_whip has none.
+
+    The roll of a past division: every peer who had taken their seat by then and was
+    still sitting (a current peer, or one with a ledgered vote on or after the day).
+    Each division carries `free` (not whipped) and `house` lords."""
+    party_at = party_at or {}
+    whip = {}
+    try:
+        for ref, w in conn.execute("SELECT ref_base, whipped FROM division_whip WHERE ref_base LIKE 'div:l%'"):
+            whip[int(ref[5:])] = bool(w)
+    except Exception:                                   # no division_whip table
+        pass
+    for k, v in (whipped or {}).items():
+        whip.setdefault(int(k), bool(v))
+    peers = {r[0]: (r[1] or "", (r[2] or "")[:10], r[3]) for r in conn.execute(
+        "SELECT id, party, since, current_peer FROM members WHERE house = 'Lords'")}
+    divs, votes, last = {}, {}, {}
+    for m, date, ref, line in conn.execute(
+            "SELECT member_id, date, ref, line FROM mp_events WHERE kind = 'vote' AND ref LIKE 'div:l%'"):
+        parts = ref.split(":")
+        if len(parts) != 3 or not parts[1][1:].isdigit():
+            continue
+        did, side = int(parts[1][1:]), {"aye": AYE, "no": NO}.get(parts[2])
+        date = (date or "")[:10]
+        if did not in divs:
+            title = re.sub(r"^Voted (Aye|No|in both lobbies[^:]*): ", "", line or "")
+            divs[did] = {"id": did, "date": date, "title": title, "house": "lords", "free": None}
+        last[m] = max(last.get(m, ""), date)
+        if side:
+            votes.setdefault(did, {})[m] = (side, party_at.get((did, m)) or peers.get(m, ("",))[0])
+    out = sorted(divs.values(), key=lambda d: (d["date"], d["id"]))
+    present = {}
+    for d in out:
+        if d["id"] in whip:
+            d["free"] = not whip[d["id"]]
+        rows = votes.setdefault(d["id"], {})
+        roll = {m: party for m, (_, party) in rows.items()}
+        for m, (party, since, current) in peers.items():
+            if m in roll or (since and since > d["date"]):
+                continue
+            if current or last.get(m, "") >= d["date"]:
+                roll[m] = party
+        present[d["id"]] = roll
+    return {"divisions": out, "votes": votes, "present": present, "no_line": LORDS_NO_LINE}
 
 
 # -- logistic regression --------------------------------------------------------------
@@ -240,16 +308,20 @@ def auc(p, y):
 
 # -- whipped votes: who breaks from the line --------------------------------------------
 
-def backtest_whipped(data, split, free_titles=(), top=20):
+def backtest_whipped(data, split, free_titles=(), top=20, free=False):
     """Walk the divisions in order; each member's and each party's break rate so far
-    feeds the chance they break this time. Fit on divisions before split, score after."""
+    feeds the chance they break this time. Fit on divisions before split, score after.
+
+    free=True scores the free divisions instead: the "line" is then the party's
+    majority with no whip behind it (the Lords: who leaves their group's lobby)."""
     mem, par = {}, {}                     # key -> [breaks, votes]
     train_X, train_y, test = [], [], []   # test: (division id, party rate, member x, broke)
+    no_line = data.get("no_line", NO_LINE)
     for d in data["divisions"]:
-        if is_free(d["title"], free_titles):
+        if division_free(d, free_titles) != free:
             continue
         rows = data["votes"][d["id"]]
-        line = lines(rows)
+        line = lines(rows, no_line)
         here = []
         for m, (side, party) in rows.items():
             if party not in line:
@@ -291,8 +363,13 @@ def backtest_whipped(data, split, free_titles=(), top=20):
 
 # -- our ground: who votes with us --------------------------------------------------------
 
-def signed_divisions(tracker, data, since="2024-07-04"):
+def signed_divisions(tracker, data, since="2024-07-04", house="commons", signed_only=True):
     """[{id, date, title, issue, our_side (AYE|NO)}] for signed Commons divisions this Parliament.
+
+    house="lords" takes the tracker's Lords entries instead, against load_lords'
+    data (pass since=None: peers sit for life, so every year counts). signed_only=False
+    also takes drafted sides not yet signed off: the backtest's provisional table
+    only, never a live forecast.
 
     Only an entry with no `house` (or house commons) and no `source` is a Commons
     division id. A Lords division (house: lords) or an older vote read from Hansard
@@ -302,11 +379,11 @@ def signed_divisions(tracker, data, since="2024-07-04"):
     have = {d["id"]: d for d in data["divisions"]}
     out = []
     for item in (tracker or {}).get("divisions", []):
-        if item.get("house", "commons") != "commons" or item.get("source"):
+        if item.get("house", "commons") != house or item.get("source"):
             continue
         side = {"aye": AYE, "no": NO}.get(item.get("our_side"))
         d = have.get(item.get("id"))
-        if not side or not item.get("signed_off") or not d or d["date"] < since:
+        if not side or (signed_only and not item.get("signed_off")) or not d or (since and d["date"] < since):
             continue
         out.append(dict(d, issue=item["issue"], our_side=side, landmark=bool(item.get("landmark"))))
     return sorted(out, key=lambda x: (x["date"], x["id"]))
@@ -417,8 +494,11 @@ class Forecaster:
                 return (v + TURN_SHRINK * V / R) / (r + TURN_SHRINK)
         return 0.5
 
-    def is_free(self, title):
-        return is_free(title, self.free_titles)
+    def is_free(self, d):
+        """d: a division (its own `free` flag wins, as on a Lords vote) or a title."""
+        if isinstance(d, dict):
+            return division_free(d, self.free_titles)
+        return is_free(d, self.free_titles)
 
     def refit(self):
         self.weights = {name: fit(*self.train[name]) for name in MODELS if self.train[name][1]}
@@ -456,7 +536,7 @@ class Forecaster:
     def add(self, d, rows, roll, line):
         """One signed division's votes: the training examples (from the record BEFORE
         it), then the record itself."""
-        free = self.is_free(d["title"])
+        free = self.is_free(d)
         staged = []
         for m, (side, party) in rows.items():
             f = self.features(m, party, d["issue"], self.line_with_us(line, party, d["our_side"], free), d["date"])
@@ -465,7 +545,7 @@ class Forecaster:
         return staged
 
     def commit(self, d, staged, roll):
-        free = self.is_free(d["title"])
+        free = self.is_free(d)
         iss, area = self.keys(d["issue"])
         for m, party, f, t in staged:
             for name in MODELS:
@@ -504,10 +584,11 @@ def by_day(signed):
 def history(data, signed, free_titles=(), areas=None, before=None, speeches=None):
     """A Forecaster fed every signed division dated before `before` (all if None)."""
     f = Forecaster(free_titles, areas, speeches)
+    no_line = data.get("no_line", NO_LINE)
     for date, todays in by_day(signed):
         if before and date >= before:
             break
-        staged = [(d, f.add(d, data["votes"][d["id"]], data["present"][d["id"]], lines(data["votes"][d["id"]])))
+        staged = [(d, f.add(d, data["votes"][d["id"]], data["present"][d["id"]], lines(data["votes"][d["id"]], no_line)))
                   for d in todays]
         for d, st in staged:
             f.commit(d, st, data["present"][d["id"]])
@@ -520,6 +601,7 @@ def backtest_our_ground(data, signed, free_titles=(), min_train_days=2, areas=No
     day's from the days before it. A day's votes join the record only after the day
     is forecast, so divisions on the same day never inform each other."""
     f = Forecaster(free_titles, areas, speeches)
+    no_line = data.get("no_line", NO_LINE)
     results = []
     for n_day, (date, todays) in enumerate(by_day(signed)):
         if n_day >= min_train_days:
@@ -527,14 +609,14 @@ def backtest_our_ground(data, signed, free_titles=(), min_train_days=2, areas=No
         staged = []
         for d in todays:
             rows, roll = data["votes"][d["id"]], data["present"][d["id"]]
-            line = lines(rows)
+            line = lines(rows, no_line)
             cold = [f.voted_on(m, d["issue"]) == 0 for m in rows]     # before this day's votes join the record
             words = [f.speech(m, d["issue"], d["date"])[2] > 0 for m in rows]
             st = f.add(d, rows, roll, line)
             staged.append((d, st))
             if n_day < min_train_days:
                 continue
-            free = f.is_free(d["title"])
+            free = f.is_free(d)
             ayes = sum(1 for s_, _ in rows.values() if s_ == AYE)
             res = {"id": d["id"], "date": d["date"], "title": d["title"], "issue": d["issue"], "free": free,
                    "our_side": d["our_side"], "voters": len(st), "with_us": sum(t for _, _, _, t in st),
@@ -564,7 +646,7 @@ def backtest_cold(data, signed, free_titles=(), areas=None, speeches=None):
     speeches and stances as features")."""
     out = []
     for d in signed:
-        if not is_free(d["title"], free_titles):
+        if not division_free(d, free_titles):
             continue
         row = {"id": d["id"], "date": d["date"], "title": d["title"]}
         for label, sp in (("with_words", speeches), ("without", None)):

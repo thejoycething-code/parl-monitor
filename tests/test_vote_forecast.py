@@ -217,5 +217,94 @@ class ReportTests(unittest.TestCase):
         self.assertIn("## Headline", text)
 
 
+def lords_store():
+    """Four peers' votes on two Lords divisions in the member ledger, one peer who has
+    left the House, one introduced after the first division, and the whip table."""
+    conn = sqlite3.connect(":memory:")
+    conn.execute("CREATE TABLE mp_events (member_id INTEGER, date TEXT, kind TEXT, ref TEXT, line TEXT, areas TEXT, excerpt TEXT)")
+    conn.execute("CREATE TABLE members (id INTEGER PRIMARY KEY, name TEXT, party TEXT, seat TEXT, house TEXT, "
+                 "current_mp INTEGER, since TEXT, list_as TEXT, current_peer INTEGER)")
+    conn.execute("CREATE TABLE division_whip (ref_base TEXT PRIMARY KEY, whipped INTEGER)")
+    conn.executemany("INSERT INTO members (id, party, house, since, current_peer) VALUES (?, ?, 'Lords', ?, ?)", [
+        (1, "Conservative", "2000-01-01", 1), (2, "Crossbench", "2000-01-01", 1), (3, "Bishops", "2000-01-01", None),
+        (4, "Labour", "2025-06-01", 1), (5, "Labour", "2000-01-01", 1), (6, "Labour", "2000-01-01", None),
+        (7, "Conservative", "2000-01-01", 1)])
+    ev = [(1, "2025-01-10", "div:l10:aye", "Voted Aye: Assisted Dying Bill [HL]"),
+          (2, "2025-01-10", "div:l10:no", "Voted No: Assisted Dying Bill [HL]"),
+          (3, "2025-01-10", "div:l10:no", "Voted No: Assisted Dying Bill [HL]"),
+          (1, "2026-03-18", "div:l20:no", "Voted No: Crime and Policing Bill"),
+          (4, "2026-03-18", "div:l20:aye", "Voted Aye: Crime and Policing Bill"),
+          (5, "2026-03-18", "div:l20:aye", "Voted Aye: Crime and Policing Bill"),
+          (7, "2026-03-18", "div:l20:no", "Voted No: Crime and Policing Bill"),
+          (8, "2026-03-18", "div:c20:aye", "Voted Aye: a Commons division")]
+    conn.executemany("INSERT INTO mp_events VALUES (?, ?, 'vote', ?, ?, '[2]', '')", ev)
+    conn.execute("INSERT INTO division_whip VALUES ('div:l20', 1)")
+    return conn
+
+
+class LordsTests(unittest.TestCase):
+    def test_load_lords_reads_the_ledger_with_flags_rolls_and_party_on_the_day(self):
+        data = vf.load_lords(lords_store(), party_at={(10, 1): "Non-affiliated"}, whipped={10: False, 20: False})
+        self.assertEqual([d["id"] for d in data["divisions"]], [10, 20])          # never the Commons ref
+        first, second = data["divisions"]
+        self.assertEqual(first["title"], "Assisted Dying Bill [HL]")
+        self.assertTrue(first["free"])                                          # from the archived flag
+        self.assertFalse(second["free"])                                        # the store's division_whip wins
+        self.assertEqual(data["votes"][10][1], ("A", "Non-affiliated"))         # party on the day
+        self.assertEqual(data["votes"][20][1], ("N", "Conservative"))           # party now, without one
+        self.assertEqual(set(data["present"][10]), {1, 2, 3, 5, 7})             # 4 not yet introduced; 6 never seen after
+        self.assertEqual(set(data["present"][20]), {1, 2, 4, 5, 7})             # 3 has left the House
+        self.assertIs(data["no_line"], vf.LORDS_NO_LINE)
+
+    def test_crossbenchers_and_bishops_have_no_line(self):
+        rows = {m: ("A", "Crossbench") for m in range(5)}
+        rows.update({m: ("N", "Bishops") for m in range(5, 10)})
+        rows.update({m: ("A", "Labour") for m in range(10, 14)})
+        self.assertEqual(vf.lines(rows, vf.LORDS_NO_LINE), {"Labour": "A"})
+        self.assertEqual(vf.lines(rows), {"Crossbench": "A", "Bishops": "N", "Labour": "A"})   # the Commons rule unchanged
+
+    def test_lords_sides_come_from_lords_entries_and_drafts_only_when_asked(self):
+        data = vf.load_lords(lords_store(), whipped={10: False})
+        tracker = {"divisions": [
+            {"id": 10, "house": "lords", "issue": "assisted-suicide", "signed_off": True, "our_side": "no"},
+            {"id": 20, "house": "lords", "issue": "abortion-pills", "signed_off": False, "our_side": "aye"},
+            {"id": 20, "issue": "abortion-pills", "signed_off": True, "our_side": "aye"}]}       # a Commons entry
+        got = vf.signed_divisions(tracker, data, since=None, house="lords")
+        self.assertEqual([(d["id"], d["our_side"], d["free"]) for d in got], [(10, "N", True)])
+        drafts = vf.signed_divisions(tracker, data, since=None, house="lords", signed_only=False)
+        self.assertEqual([d["id"] for d in drafts], [10, 20])
+        self.assertEqual([d["id"] for d in vf.signed_divisions(tracker, data, since=None)], [20])   # Commons entries only
+
+    def test_a_division_flag_beats_the_title_rule(self):
+        f = vf.Forecaster(["Abortion"])
+        self.assertTrue(f.is_free({"title": "Crime and Policing Bill", "free": True}))
+        self.assertFalse(f.is_free({"title": "Abortion (Amendment) Bill", "free": False}))
+        self.assertTrue(f.is_free({"title": "Abortion (Amendment) Bill"}))
+        self.assertTrue(f.is_free("Abortion (Amendment) Bill"))
+
+    def test_free_divisions_can_be_scored_for_breaks(self):
+        conn, _ = commons()
+        data = vf.load(conn)
+        for d in data["divisions"]:
+            d["free"] = d["title"].startswith("Whipped")          # flags flipped: the whipped ones now count as free
+        got = vf.backtest_whipped(data, "2025-03-01", free=True)
+        self.assertEqual(got["divisions"], 20)
+        self.assertEqual(vf.backtest_whipped(data, "2025-03-01")["divisions"], 4)    # the six Bill votes, now whipped
+
+    def test_the_lords_section_reads_plainly(self):
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import vote_forecast_backtest as tool
+        conn, signed = commons()
+        data = vf.load(conn)
+        res = vf.backtest_our_ground(data, signed, BacktestTests.FREE)
+        whip = vf.backtest_whipped(data, "2025-03-01", BacktestTests.FREE)
+        text = tool.lords_section(data, signed[:2], res, res, whip, whip,
+                                  {"sitting": 60, "signed": 60, "sided": 60, "drafts": 4})
+        self.assertNotIn("\u2014", text)
+        self.assertIn("# The Lords", text)
+        self.assertIn("provisional", text)
+        self.assertIn("not staff's", text)
+
+
 if __name__ == "__main__":
     unittest.main()
