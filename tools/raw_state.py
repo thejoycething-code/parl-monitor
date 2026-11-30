@@ -594,6 +594,49 @@ def ensure_release():
     return False
 
 
+DOWNLOAD_STALL_S = 180      # no byte for this long: the connection is dead, try again
+DOWNLOAD_MAX_S = 3600       # and no single try runs longer than this
+
+
+def _gh_download_guarded(cmd, dest, stall_s=None, max_s=None, poll_s=5):
+    """Run a `gh release download` and kill it when the file stops growing.
+
+    A STALL, NOT A TOTAL (29 November 2026). A stalled download held sd-weekly
+    for its whole 45-minute limit on 26 November, so each try got a flat 300 s;
+    but the archive's tars run to 1.65 GB (raw-2026-10-23.tar), and on 30 November
+    three 300 s tries each killed a download that was still moving, failing
+    prov-weekly. gh writes the output as it receives it, so the file's size is
+    the progress: no growth for `stall_s` is a dead connection, and only then
+    is the try cut. Returns the CompletedProcess; raises TimeoutExpired."""
+    stall_s = DOWNLOAD_STALL_S if stall_s is None else stall_s
+    max_s = DOWNLOAD_MAX_S if max_s is None else max_s
+    started = time.monotonic()
+    proc = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+    last_size, last_move = -1, started
+    while True:
+        try:
+            stdout, stderr = proc.communicate(timeout=poll_s)
+            return subprocess.CompletedProcess(cmd, proc.returncode, stdout, stderr)
+        except subprocess.TimeoutExpired:
+            pass
+        now = time.monotonic()
+        try:
+            size = os.path.getsize(dest)
+        except OSError:
+            size = 0
+        if size != last_size:
+            last_size, last_move = size, now
+        why = None
+        if now - last_move > stall_s:
+            why = "no progress for {0} s at {1} MB".format(stall_s, size // 1000000)
+        elif now - started > max_s:
+            why = "over {0} s".format(max_s)
+        if why:
+            proc.kill()
+            proc.communicate()
+            raise subprocess.TimeoutExpired(cmd, now - started, output=why)
+
+
 def download_asset(folder, dest, part=1):
     """-> True if the tar landed at dest, False if there is no such asset."""
     name = asset_name(folder, part)
@@ -603,14 +646,12 @@ def download_asset(folder, dest, part=1):
         # a missing asset.
         for attempt in range(3):
             try:
-                # 300 s a try: a stalled download once held sd-weekly for its whole
-                # 45-minute limit before the collector started (26 Nov 2026).
-                out = subprocess.run(["gh", "release", "download", TAG, "--repo", REPO, "--pattern", name,
-                                      "--output", dest, "--clobber"], capture_output=True, text=True,
-                                     timeout=300)
-            except subprocess.TimeoutExpired:
+                out = _gh_download_guarded(["gh", "release", "download", TAG, "--repo", REPO,
+                                            "--pattern", name, "--output", dest, "--clobber"], dest)
+            except subprocess.TimeoutExpired as exc:
                 if attempt == 2:
-                    raise RuntimeError("gh download of {0} timed out three times (300 s each)".format(name))
+                    raise RuntimeError("gh download of {0} stalled or overran three times ({1})".format(
+                        name, exc.output or exc))
                 time.sleep(10 * (attempt + 1))
                 continue
             if not out.returncode:
