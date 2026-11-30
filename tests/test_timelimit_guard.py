@@ -43,7 +43,12 @@ class GuardTests(unittest.TestCase):
     def test_after_the_publish_an_overrunning_job_is_stopped(self):
         rc, took, _ = self.run_limit(1, job(self.guard, 2, after=30), self.guard)
         self.assertEqual(rc, 142)
-        self.assertLess(took, 20)
+        # By design this takes about 18 s: the 1 s limit, the publish (polled
+        # every 2 s), 10 s for the job to finish on its own, then TERM and
+        # KILL 5 s apart. Left alone the job would end at about 32 s, so
+        # under 28 s still proves it was stopped. The old bound of 20 failed
+        # the deploy-tracker gate at 20.07 s on a busy Mini (22 November 2026).
+        self.assertLess(took, 28)
 
     def test_no_guard_stops_at_the_limit(self):
         rc, took, _ = self.run_limit(1, [sys.executable, "-c", "import time; time.sleep(30)"], self.guard)
