@@ -5143,7 +5143,7 @@
       "sha256": "e5fc712b22e028cb44e0b6586586ad2b1a09f63abbca7a74793e97044045d2e3"
     },
     "2026-11-30": {
-      "bytes": 276704703,
+      "bytes": 276989405,
       "feeds": [
         "attendance",
         "bills",
@@ -5163,6 +5163,7 @@
         "igov",
         "member-intel",
         "members",
+        "niassembly",
         "pga",
         "pl-chamber",
         "prov-ab",
@@ -5180,11 +5181,11 @@
         "uncal",
         "whatson"
       ],
-      "files": 12388,
-      "parts": 3,
+      "files": 12394,
+      "parts": 4,
       "published_by": "local",
-      "published_utc": "2026-11-30T19:00:15Z",
-      "sha256": "89053a21bc6496c491e1d2d2b6899d7fd405d49600fd183459fe623b7e526b10"
+      "published_utc": "2026-11-30T20:30:58Z",
+      "sha256": "02241b3b1af860571768b6b2cac8a42259f0cf0636a7e3ab13929a7ab06945a3"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
