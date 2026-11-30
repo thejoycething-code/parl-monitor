@@ -1,0 +1,108 @@
+# Answers to opponents' claims in a live assisted suicide debate
+# (src/livewatch.counters; docs/live-clip.md, "What to post").
+# Hand-edited; the tool reads it and never writes it.
+#
+# Chris, 29 November 2026: "when an opponent makes a claim we can add in
+# responses that counter it either from UK evidence or jurisdictions around the
+# world". When an opponent's clip contains any `when` pattern, the page offers
+# `reply` with the source link as a reply in the X thread.
+#
+# Every figure here was read from its official source on the date given. Add
+# new answers the same way: the official report, its exact figure, its URL.
+# `reply` must fit one X post with its link (about 255 characters of text).
+# No money asks, ever (memory uk-footage-licence).
+#
+# `frame` is our line in front of the opponent's quote (Chris, 29 November
+# 2026: "interpret what they say more and spin it for our side"); {who} becomes
+# "Labour MP Dr Simon Opher (@handle)". The quote under it is always exact.
+# `allies` holds the frames for our side's clips. Frame, quote and link must
+# fit one post, so keep a frame under about 110 characters.
+#
+# Judged live (Chris, 30 November 2026: "Surely it needs to be judged live?"):
+# the page offers frames and replies, and the person who copies one and posts
+# it is the approval. Nothing here posts by itself.
+
+rebuttals:
+  - id: psychiatric
+    # read 29 Nov 2026: Oregon 2024 data summary, p. 10 ("Three patients were referred for
+    # psychological or psychiatric evaluation"; Table 1: 3 (0.8))
+    when: ['sound mind', 'capacity', 'two (doctors|clinicians)', 'panel', 'checks?\b', 'assess',
+           'stringent', 'safest', 'tightly drafted']
+    frame: "{who} claims the Bill's checks will keep people safe. Where it is law, almost no one is referred to a psychiatrist."
+    reply: >-
+      Checks on paper are not checks in practice. In Oregon in 2024, just 3 of
+      376 people who died by assisted suicide were referred for a psychiatric
+      or psychological evaluation.
+    source: Oregon Health Authority, Death with Dignity Act 2024 data summary
+    url: https://www.oregon.gov/oha/PH/PROVIDERPARTNERRESOURCES/EVALUATIONRESEARCH/DEATHWITHDIGNITYACT/Documents/year27.pdf
+
+  - id: burden
+    # read 29 Nov 2026: same report, Table 1
+    # ("Burden on family, friends/caregivers 158 (42.0)", N=376)
+    when: ['safeguard', 'coercion', 'coercive', 'pressure', 'choice', 'autonomy', 'freedom to choose',
+           'own choosing', 'decide for (him|her|them)sel']
+    frame: "{who} claims the Bill protects people from pressure. Where it is law, many fear being a burden."
+    reply: >-
+      In Oregon, 42% of the 376 people who died by assisted suicide in 2024 said
+      they feared being a burden on family, friends or carers. A law cannot
+      screen out that pressure.
+    source: Oregon Health Authority, Death with Dignity Act 2024 data summary
+    url: https://www.oregon.gov/oha/PH/PROVIDERPARTNERRESOURCES/EVALUATIONRESEARCH/DEATHWITHDIGNITYACT/Documents/year27.pdf
+
+  - id: unknown-outcomes
+    # read 29 Nov 2026: same report, Table 1, complications: "Unknown 255" of 376;
+    # prescribing physician present at death 59 (16%)
+    when: ['dignified', 'peaceful', 'painless', 'safe\b', 'safest', 'gentle']
+    frame: "{who} claims these deaths are peaceful. The official figures cannot show that."
+    reply: >-
+      No one knows how many of these deaths are peaceful. Oregon's own 2024
+      report says complications are unknown in 255 of 376 cases, and the
+      prescribing doctor was present at only 16% of deaths.
+    source: Oregon Health Authority, Death with Dignity Act 2024 data summary
+    url: https://www.oregon.gov/oha/PH/PROVIDERPARTNERRESOURCES/EVALUATIONRESEARCH/DEATHWITHDIGNITYACT/Documents/year27.pdf
+
+  - id: slope
+    # read 29 Nov 2026: Health Canada, Fifth Annual Report on MAID, 2023:
+    # "There were 15,343 people who received MAID"; "In 2023, 4.7% of
+    # Canadians who died received MAID"; "4.1% (n=622) were individuals whose
+    # death was not reasonably foreseeable (Track 2)". (Canada's 2016 law was
+    # for those whose death was reasonably foreseeable; Bill C-7 widened it in 2021.)
+    when: ['six months', 'terminal(ly)? ill', 'terminal diagnosis', 'narrow', 'tightly', 'limited to',
+           'only for', 'strict', 'stringent', 'criteria', 'canada', 'other countries', 'jurisdictions']
+    frame: "{who} claims the Bill's limits will hold. Canada's did not."
+    reply: >-
+      Canada's law began in 2016 for people whose death was near. By 2023,
+      15,343 people died this way, 4.7% of all deaths, and 622 of them were
+      not near death at all. Limits do not hold.
+    source: Health Canada, Fifth Annual Report on Medical Assistance in Dying, 2023
+    url: https://www.canada.ca/en/health-canada/services/publications/health-system-services/annual-report-medical-assistance-dying-2023.html
+
+  - id: money
+    # read 29 Nov 2026: Oregon 2024 data summary, Table 1 ("Financial
+    # implications of treatment 35 (9.3)")
+    when: ['15 grand', '£15,000', 'dignitas', 'only (the )?(rich|wealthy)', 'have the means',
+           'with means', 'afford']
+    frame: "{who} claims the law is unfair to those who cannot afford Dignitas. Changing it adds money pressure."
+    reply: >-
+      Assisted suicide does not lift the pressure of money, it adds to it. In
+      Oregon in 2024, 35 people who died this way named the cost of their
+      treatment as a reason.
+    source: Oregon Health Authority, Death with Dignity Act 2024 data summary
+    url: https://www.oregon.gov/oha/PH/PROVIDERPARTNERRESOURCES/EVALUATIONRESEARCH/DEATHWITHDIGNITYACT/Documents/year27.pdf
+
+allies:
+  - id: palliative
+    when: ['palliative', 'hospice', 'end of life care', 'care, not']
+    frame: "{who} calls for proper palliative care, not assisted suicide:"
+  - id: vulnerable
+    when: ['coerc', 'pressure', 'vulnerable', 'burden', 'abuse']
+    frame: "{who} warns the Bill puts vulnerable people at risk:"
+  - id: disability
+    when: ['disab']
+    frame: "{who} speaks up for disabled people:"
+  - id: doctors
+    when: ['royal college', 'psychiatrist', 'clinicians? (have|are)', 'doctors (have|are|say)', 'medical']
+    frame: "{who} sets out the medical warnings:"
+  - id: suicide
+    when: ['suicide prevention', 'self-harm', 'attempted suicide']
+    frame: "{who} on why this Bill cuts against suicide prevention:"

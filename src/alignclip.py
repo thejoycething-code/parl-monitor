@@ -26,6 +26,18 @@ def tokens(text):
     return _TOKEN.findall(CHROME.sub(" ", text or "").lower().replace("’", "'"))
 
 
+_MODELS = {}
+
+
+def _model(model_size):
+    """One loaded model per size per process. The live clipper transcribes a chunk
+    every half minute, and loading small.en each time cost seconds of the delay."""
+    if model_size not in _MODELS:
+        from faster_whisper import WhisperModel
+        _MODELS[model_size] = WhisperModel(model_size, device="cpu", compute_type="int8")
+    return _MODELS[model_size]
+
+
 def transcribe(media_path, wav_path, ffmpeg, model_size="small.en", words_json=None, log=print,
                language="en"):
     """-> [(word, start_s, end_s)] for the whole recording; cached as JSON.
@@ -38,8 +50,7 @@ def transcribe(media_path, wav_path, ffmpeg, model_size="small.en", words_json=N
     if words_json and os.path.exists(words_json):
         return [tuple(w) for w in json.load(open(words_json))]
     subprocess.run([ffmpeg, "-y", "-loglevel", "error", "-i", media_path, "-vn", "-ac", "1", "-ar", "16000", wav_path], check=True, stdin=subprocess.DEVNULL)
-    from faster_whisper import WhisperModel
-    model = WhisperModel(model_size, device="cpu", compute_type="int8")
+    model = _model(model_size)
     segments, _info = model.transcribe(wav_path, word_timestamps=True, language=language, beam_size=3)
     words = []
     for s in segments:

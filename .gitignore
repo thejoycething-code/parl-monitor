@@ -58,6 +58,8 @@ data/packs/*/clips/
 # rendered clips are licensed footage, local only; the pack's .md/.json stay tracked.
 data/clips/*/windows/
 data/clips/*/final/
+# Live clips (tools/live_clip.py): footage, transcripts and state stay on the Mini's SSD.
+data/live/
 .claude/worktrees/
 
 # The blind agreement-test sample (tools/review_sample.py): our columns live only in the review page's store

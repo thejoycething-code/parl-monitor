@@ -1,0 +1,235 @@
+# Live clips: clip a speech while the debate is still going
+
+Chris, 28 November 2026: "Can we make it so it's possible to live post
+parliamentary debates; for that we'll need the ability to clip and post
+speeches as soon as they happen." Then on 29 November: "I'm not sure I want
+this to live in Slack nor do I want to setup API keys. I want a place where I
+can automatically grab or download the video and share from there. Maybe in
+the existing monitor dashboard. We could place it in the debate packs section
+and have it somehow transcribe and score live as the debate is happening."
+
+The evening tools (docs/debate-pack-social.md) wait for Hansard, which runs about
+three hours behind the chamber. `tools/live_clip.py` reads the live stream
+instead and puts everything on the staff site's **Key debate today** page
+(`/debate-packs/today.html`): a clip appears there a minute or two after the
+member finishes speaking, ready to download and post.
+
+## How it works
+
+1. **Listen and record.** The Mini takes 30 seconds of the live stream at a
+   time (parliamentlive.tv; the live manifest honours `start`/`end`), 15
+   seconds behind live, at 1080p (`record_height`). The segments are copied
+   byte for byte, with no re-encoding, so the Mini holds the whole sitting as
+   broadcast, at about 2.3 GB a sitting hour. Whisper (`small.en`) transcribes
+   each half minute on the Mini's CPU, and the model loads once per run. No
+   paid AI.
+2. **Who.** The Chair names every speaker ("I call Jim Shannon", "the hon.
+   Member for Strangford"). The call is matched to the members table by name or
+   seat. The match is strict: a near tie or a first name alone gives no name
+   ("Not yet named"), never a guess. A turn runs from one call to the next.
+3. **Score.** Each speaker on the page carries:
+   * the monitor's current 5CA placement on the watch's issue
+     (`cgo_member_state`);
+   * their last scored vote on the issue;
+   * how many times their speech so far hits the issue's terms;
+   * the last words they said.
+
+   There is no live AI reading of the speech. That would need the paid API.
+4. **Clip.** Chris, 29 November 2026: "options for full speech vs a shorter
+   segment as shorter segments allow us to catch up with the debate posting".
+   Every turn on the issue gets two clips:
+   * a **short cut**: a 30 to 60 second passage of whole sentences, by the
+     reel's rule (`socialcut.reel_passage`, with the guard against passages
+     that misrepresent the member), cut 10 seconds after its last word or at
+     once when the Chair calls the next speaker;
+   * the **full speech** (`livewatch.full_speech`), when the member sits down,
+     without the Chair's words before the next call.
+
+   **How.** Each clip is cut from the Mini's own recording, on the live
+   transcript's word times, so nothing is downloaded or transcribed again.
+   One ffmpeg pass makes every format, on the Mac's hardware encoder
+   (VideoToolbox, `livewatch.encoder`), with libx264 as the fallback. Short
+   cuts and full speeches have a worker each, so a long speech never holds up
+   the next short cut. Only a span the recording missed is fetched again from
+   Parliament.
+5. **On the site.** Each clip goes into the site's own private Blob store
+   (`tools/live_publish.mjs`, beside the onside choices) as:
+   * **Raw 1080p**: the cut exactly as broadcast, to edit or archive;
+   * **16:9** 1080p, for X, YouTube, LinkedIn and Facebook;
+   * **9:16** 1080x1920, for Reels, TikTok, Shorts and Stories;
+   * **1:1** 1080x1080, for the Instagram and Facebook feed;
+   * **4:5** 1080x1350, for the Instagram feed;
+   * an **.srt** of captions;
+   * the text for X (one post, within 280 characters, so clips thread one
+     after another) and for other posts.
+
+   Chris chose the **full house style** for the social shapes on 29 November
+   2026 (card): burned-in captions, the name plate and the logo, each frame a
+   centre crop of the picture (`livewatch.HOUSE`). The raw file stays as
+   broadcast. A clip longer than 2m20s is marked on the page as too long for
+   X without Premium.
+
+   The page state is refreshed every 30 seconds, and at once when a new clip is
+   ready. `partner_site/api/live.js` serves both behind the site's password.
+   Clip files are too big for a function to answer with, so it sends the
+   browser straight to the Blob store on a signed link good for one hour and
+   for that one file.
+
+   The page checks every 20 seconds and never redraws under a playing clip.
+   It shows:
+   * **The picture.** Parliament TV's embedded player can't be relied on
+     (Chris, 29 November 2026: "The current embed isn't working"), so the page
+     plays our own copy: each half minute the Mini records is also made into
+     a 360p HLS segment (`livewatch.proxy_command`), and
+     `/api/live?hls=<date>/<sitting>` serves the playlist with each segment's
+     wall-clock time. It plays about a minute behind live and can be scrubbed
+     back through the whole sitting.
+   * **Make your own clip.** Set start / Set end from the player (London
+     time), or "Clip this speech" beside any speaker, then Make clip.
+   * **Clips ready**, each with a player and buttons: one download per format
+     (named by platform), Captions, Copy text for X, Copy text for other posts,
+     and The moment (in Parliament's recording).
+   * **Who has spoken**, with each speaker's scores and last words.
+
+6. **What to post.** Chris, 29 November 2026: "In a live debate use context
+   to suggest what should be posted along with a quote for X." Each clip
+   carries a suggestion, worked out without AI (`livewatch.suggest`):
+   * **Post now**: one of ours (5CA ++ or +) speaking on the issue.
+   * **Worth posting**: a hard speech on the issue (two or more term hits)
+     from an opponent or an unplaced member. For an opponent it says to post
+     only a plain report of what they said.
+   * **Optional**: lighter on the issue.
+   * **Hold**: the speaker isn't named yet, or no line stands on its own.
+
+   The reason given names the member's placement and last vote. The best
+   suggestion on the page is marked **Post this next** and shown first.
+
+   The **quote for X** is one or two whole sentences of the passage, word for
+   word, that fit X (`livewatch.best_quote`). It is picked for how well it
+   stands alone (`quotes.quotability`, and the `quotes.usable` guard against
+   lines that misrepresent the member), never by which side the words are on.
+   The X text is built on it. No hashtags (Chris, 29 November 2026: "they're
+   actively punished now"). Members are named by party and role with their X
+   handle where the Members API has one, and no constituency: "Labour MP Dr
+   Simon Opher", "DUP MP Jim Shannon (@jimshannonmp)" (`livewatch.who_of`).
+   The suggestion stays on the staff page; the public text is our framing
+   line, their words and the link, with no footage credit
+   (Chris, 29 November 2026: "It doesn't need the footage parliament tv
+   disclaimer").
+
+   **Framing.** Chris, 29 November 2026: "amend what they say to not give
+   their views validity or credence, for example claims rather than states",
+   and later "interpret what they say more and spin it for our side". Each
+   post opens with our line (`livewatch.frame`), picked without AI from
+   `config/rebuttals.yaml`: an opponent's answer carries a `frame` that casts
+   doubt on the claim ("Labour MP Dr Simon Opher claims the Bill's limits will
+   hold. Canada's did not."), and `allies` holds frames for our side ("calls
+   for proper palliative care, not assisted suicide:"). The topic of the quoted
+   line wins, and a thread does not repeat a frame while another fits
+   (state `frames_used`). With no fit, opponents get "claims:" and others just
+   their name. The quote itself is never changed.
+
+   **Replies to opponents.** Under each opponent clip the page offers up to two
+   replies for the X thread (`livewatch.counters`), from the hand-edited
+   library `config/rebuttals.yaml`: regex triggers (`when`), a reply, and the
+   official source and link. Replies that match the quoted line come first.
+   Every figure was read from its official report on the date given in the
+   file, and each reply fits one post with its link. No AI writes them.
+
+   **Thread opener.** The page offers the thread's first post
+   (`livewatch.thread_opener`): "LIVE: MPs are debating ... We'll post the key
+   moments here as they happen." and the recording link.
+   An example thread from 11 September 2026:
+   https://claude.ai/artifact/CudzrvFR9PBPoMoNLyTzyp
+
+Nothing is posted by the monitor. The person who downloads a clip and posts it
+is the approval.
+
+## Clips staff ask for
+
+Chris, 29 November 2026: "add the ability to play the full video ... to
+download custom clips and offer social media cuts for each", and "Make it so
+people can cut speeches and video from parliament tv after we've deleted
+local copies."
+
+* **From the page.** "Make your own clip" (a sitting the Mini followed) or
+  "Cut a clip from Parliament TV" (any recording: paste the parliamentlive.tv
+  link copied at the start, `?in=01:02:03`, and give the end). The page posts
+  to `/api/live`, which puts the request in `live/requests/` and stamps
+  `live/requests/latest.json`.
+* **On the Mini.** `jobs/clip-requests.sh` (`tools/live_clip.py serve`) runs
+  every day from 07:30 to 23:30 in its own lane. Every half minute it makes
+  one cheap read of the stamp, and lists the queue only when it changes.
+  * A clip of a sitting it recorded is cut from that recording.
+  * Anything else is fetched from Parliament TV's archive (that span only,
+    byte for byte) and heard by Whisper for the captions.
+  * Either way it is cut in every format with the house style.
+* **Where it appears.** Under Clips ready for its sitting, or in a section of
+  its own for an archive cut. "Clips you asked for" shows how each request
+  is getting on.
+* **Limits.** 5 seconds to 20 minutes. The speaker's name is optional: it is
+  worked out from the Chair's call when the Mini heard it.
+
+## The footage terms
+
+Chris chose "Post within the terms now" on 28 November 2026. Parliament's terms
+(downloading and sharing terms and conditions) allow the footage only to make "a
+fair and accurate report of parliamentary proceedings". So:
+
+* **No money asks.** No donation or fundraising appeal with the clip (cl. 1.2).
+  The texts the page offers never ask; `livewatch.post_problems` checks them.
+* **Edits.** Clause 2.1 allows no editing "except to select and reproduce
+  excerpts". UK live clips started trim-only. On 29 November 2026 Chris chose
+  the full house style for the social shapes (card): captions, name plate and
+  logo burned in, each frame a crop. He accepted that this goes beyond cl. 2.1.
+  `edits: full` in `config/live-clip.yaml` records it, and `edits: trim-only`
+  goes back to the whole picture letterboxed with nothing burned in. The raw
+  file is always as broadcast. Each clip is still one continuous span.
+* **Source and context.** Every text links to the moment in the
+  parliamentlive.tv recording. The UK Parliament credit was dropped on
+  29 November 2026 (Chris). No satire, and nothing out of context. "Claims"
+  for opponents sits close to the no-denigration line in cl. 1.2; the quote
+  stays exact so the report stays fair and accurate.
+* **Platforms.** Clause 3.2 asks for written confirmation that a platform we do not
+  control will take the clip down on request. Chris accepted that risk on
+  28 November 2026. If Parliament asks for a clip to come down, take it down at once.
+
+
+## Running it
+
+On the Mini, `jobs/live-clip.sh` runs on weekdays at 09:15 London, in its own lane.
+* It exits at once unless `config/debate_watch.yaml` flags today
+  (`tools/debate_watch.py add <date> "<title phrase>" --area N`).
+* It takes the site's Blob key from the site's settings, with the Vercel token the
+  deploy already uses (`~/runner/env`). No new key.
+* It waits for the sitting to appear, then listens until 23:00 or until the stream
+  has been silent for 12 minutes.
+
+What it keeps:
+* Clips and the player copy on the site are deleted after 3 days (`site_days`).
+* The recording, the fetched spans and the finished clips on the Mini are
+  deleted after 30 days (`keep_days`). There is no permanent copy (Chris,
+  29 November 2026): after that, cut from Parliament TV's archive.
+
+By hand, on the Mini:
+
+    python3 tools/live_clip.py watch --term "Assisted Dying" --area 2 --minutes 30
+    python3 tools/live_clip.py watch --event <guid> --venue "Westminster Hall" --area 2
+    python3 tools/live_clip.py serve --once        # cut whatever staff have asked for
+
+`jobs/clip-requests.sh` runs `serve` every day from 07:30 London (its plist in
+ops/launchd/), in its own lane beside the listener.
+
+## Not yet
+
+* **Other parliaments.** The listener needs two things: a live stream that takes
+  a time window, and a Chair who names speakers aloud.
+  `config/clip-sources.yaml` holds each parliament's reuse terms. A parliament
+  joins with its own section in `config/live-clip.yaml` and its own stream reader.
+* **Not yet measured live.** This was built on 28 and 29 November 2026 (a weekend)
+  from the archive's measured behaviour. The first flagged sitting is the first
+  live test. Things to check then:
+  * that each half minute's segments line up with its nominal window, which
+    the cut times and the player's clock assume;
+  * how long the home broadband takes to upload each clip's formats;
+  * the Blob store's operation counts.

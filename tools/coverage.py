@@ -1481,6 +1481,10 @@ EXEMPT = {
 # get no heartbeat expectation. They still stamp one when they run, which
 # is what makes the clobber check work for them too.
 ON_DEMAND = {
+    "Live clips": "Mac Mini only (jobs/live-clip.sh, weekdays 09:15, 28 November 2026): clips speeches "
+                  "from the live stream on days flagged in config/debate_watch.yaml; never publishes the store",
+    "Clip requests": "Mac Mini only (jobs/clip-requests.sh, daily 07:30 to 23:30, 29 November 2026): cuts "
+                     "the clips staff ask for on the Key debate today page; never publishes the store",
     "Argentina Diputados backfill": "Mac Mini only, by hand (jobs/ar-argdatos-backfill.sh, "
                                     "27 November 2026): the Diputados roll calls from "
                                     "ArgentinaDatos, the read the Argentina weekly also runs",
