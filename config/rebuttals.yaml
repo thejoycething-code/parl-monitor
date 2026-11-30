@@ -18,8 +18,9 @@
 # `allies` holds the frames for our side's clips. Frame, quote and link must
 # fit one post, so keep a frame under about 110 characters.
 #
-# `approved` is who signed the entry off and when. Unsigned entries still show
-# on the page, marked "Not signed off".
+# Judged live (Chris, 30 November 2026: "Surely it needs to be judged live?"):
+# the page offers frames and replies, and the person who copies one and posts
+# it is the approval. Nothing here posts by itself.
 
 rebuttals:
   - id: psychiatric

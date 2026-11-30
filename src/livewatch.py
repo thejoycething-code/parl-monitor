@@ -376,7 +376,7 @@ def counters(passage, side, limit=2, quote=""):
     for r in ranked:
         if r["rx"].search(quote or "") or r["rx"].search(passage or ""):
             out.append({"id": r["id"], "text": "%s\n\n%s" % (r["reply"].strip(), r["url"]),
-                        "source": r["source"], "url": r["url"], "approved": str(r.get("approved") or "")})
+                        "source": r["source"], "url": r["url"]})
         if len(out) >= limit:
             break
     return out
