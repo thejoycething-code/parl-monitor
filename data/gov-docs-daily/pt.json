@@ -1064,6 +1064,34 @@
    "title": "Despacho n.º 14531/2026: Designação do conselheiro de embaixada João Paulo Barbosa da Costa no cargo de diretor de serviços do Cerimonial, Dispensas e Privilégios do Protocolo do Estado da Secretaria-Geral do Ministério dos Negócios Estrangeiros.",
    "url": "https://diariodarepublica.pt/dr/detalhe/despacho/14531-2026-1200822910"
   },
+  "dr2c:despacho/14590-2026-1201327919": {
+   "body": "Presidência do Conselho de Ministros - Gabinete da Secretária-Geral do Sistema de Segurança Interna",
+   "closing_date": null,
+   "doc_id": "dr2c:despacho/14590-2026-1201327919",
+   "doc_type": "regulation",
+   "published": "2026-11-30",
+   "refs": [],
+   "seen": "2026-11-30",
+   "source": "dr2c",
+   "status": "Diário da República, Série II-C",
+   "summary": "Renova a comissão de serviço da inspetora da Polícia Judiciária Sandra Filomena dos Santos Velosa Ferreira Gonçalves no cargo de coordenadora-adjunta da Unidade de Coordenação de Fronteiras e Estrangeiros.",
+   "title": "Despacho n.º 14590/2026: Renova a comissão de serviço da inspetora da Polícia Judiciária Sandra Filomena dos Santos Velosa Ferreira Gonçalves no cargo de coordenadora-adjunta da Unidade de Coordenação de Fronteiras e Estrangeiros.",
+   "url": "https://diariodarepublica.pt/dr/detalhe/despacho/14590-2026-1201327919"
+  },
+  "dr2c:despacho/14620-2026-1201465082": {
+   "body": "Saúde - Direção Executiva do Serviço Nacional de Saúde, IP",
+   "closing_date": null,
+   "doc_id": "dr2c:despacho/14620-2026-1201465082",
+   "doc_type": "regulation",
+   "published": "2026-11-30",
+   "refs": [],
+   "seen": "2026-11-30",
+   "source": "dr2c",
+   "status": "Diário da República, Série II-C",
+   "summary": "Designa o presidente e os restantes membros da Comissão Nacional de Cuidados Paliativos.",
+   "title": "Despacho n.º 14620/2026: Designa o presidente e os restantes membros da Comissão Nacional de Cuidados Paliativos.",
+   "url": "https://diariodarepublica.pt/dr/detalhe/despacho/14620-2026-1201465082"
+  },
   "dr2c:portaria/442-2026-1188733015": {
    "body": "Negócios Estrangeiros",
    "closing_date": null,
@@ -1094,5 +1122,5 @@
   }
  },
  "keep_days": 35,
- "updated": "2026-11-28"
+ "updated": "2026-11-30"
 }
