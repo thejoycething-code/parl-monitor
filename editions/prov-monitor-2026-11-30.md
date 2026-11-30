@@ -95,7 +95,7 @@ _Yukon Legislative Assembly. 3 speaker-debates in Hansard. Latest division in th
 - **British Columbia:** store last read 30 November 2026; latest division 28 May 2026, latest Hansard day 28 May 2026.
 - **Manitoba:** store last read 30 November 2026; latest division 26 November 2026, latest Hansard day 26 November 2026.
 - **Ontario:** store last read 30 November 2026; latest division 26 November 2026, latest Hansard day 26 November 2026.
-- **Quebec:** store last read 25 November 2026; latest division 12 June 2026, latest Hansard day 12 June 2026.
+- **Quebec:** store last read 30 November 2026; latest division 12 June 2026, latest Hansard day 12 June 2026.
 - **New Brunswick:** store last read 30 November 2026; latest division 18 November 2026, latest Hansard day 30 October 2026.
 - **Newfoundland and Labrador:** store last read 30 November 2026; latest division 19 November 2026, latest Hansard day 26 November 2026.
 - **Nova Scotia:** store last read 30 November 2026; latest division 18 September 2026, latest Hansard day 18 September 2026.
