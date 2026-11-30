@@ -1,6 +1,6 @@
 # Chile: member profiles
 
-Store read 29 November 2026. 712 member(s) listed (sitting, or with a record), 483 with a record on our ground (a profile each); 672 vote(s) on our ground in the store.
+Store read 30 November 2026. 712 member(s) listed (sitting, or with a record), 477 with a record on our ground (a profile each); 672 vote(s) on our ground in the store.
 193 author or questioner line(s) on our ground name no listed member (the government, a committee, the other chamber, or a name not matched to exactly one member); they are not attributed.
 
 | Member | Party | Chamber | Constituency or region | Service | Votes | Authored | Questions |
@@ -114,7 +114,7 @@ Store read 29 November 2026. 712 member(s) listed (sitting, or with a record), 4
 | CAROLINA TELLO ROJAS |  | Cámara de Diputadas y Diputados |  |  |  |  |  |
 | Carter F., Rodolfo |  | Senado |  |  |  |  |  |
 | Carvajal A., Loreto |  | Senado |  |  |  |  |  |
-| [Castro P., Juan](castro-p-juan-s-castro-p-juan.md) |  | Senado |  |  | 2 |  |  |
+| Castro P., Juan |  | Senado |  |  | 2 |  |  |
 | [CATALINA DEL REAL MIHOVILOVIC](catalina-del-real-mihovilovic-d-1025.md) | PREP | Cámara de Diputadas y Diputados |  | serving since 11 March 2018 | 372 |  |  |
 | CATALINA DEL REAL MIHOVILOVIC |  | Cámara de Diputadas y Diputados |  |  |  |  |  |
 | [Catalina Pérez Salinas](catalina-perez-salinas-d-1063.md) |  | Cámara de Diputadas y Diputados |  |  | 421 |  |  |
@@ -122,7 +122,7 @@ Store read 29 November 2026. 712 member(s) listed (sitting, or with a record), 4
 | [Celso Morales Muñoz](celso-morales-munoz-d-945.md) |  | Cámara de Diputadas y Diputados |  |  | 348 |  |  |
 | [CÉSAR IGNACIO VALENZUELA MAASS](cesar-ignacio-valenzuela-maass-d-1260.md) | PS | Cámara de Diputadas y Diputados |  | serving since 11 March 2026 | 38 |  |  |
 | CÉSAR IGNACIO VALENZUELA MAASS |  | Cámara de Diputadas y Diputados |  |  |  |  |  |
-| [Chahuán C., Francisco](chahuan-c-francisco-s-chahuan-c-francisco.md) |  | Senado |  |  | 2 |  |  |
+| Chahuán C., Francisco |  | Senado |  |  | 2 |  |  |
 | [CHIARA BARCHIESI CHÁVEZ](chiara-barchiesi-chavez-d-1104.md) | PREP | Cámara de Diputadas y Diputados |  | serving since 11 March 2022 | 243 |  |  |
 | CHIARA BARCHIESI CHÁVEZ |  | Cámara de Diputadas y Diputados |  |  |  |  |  |
 | [Christian Matheson Villán](christian-matheson-villan-d-1144.md) |  | Cámara de Diputadas y Diputados |  |  | 206 | 1 |  |
@@ -199,7 +199,7 @@ Store read 29 November 2026. 712 member(s) listed (sitting, or with a record), 4
 | [DIEGO SCHALPER SEPÚLVEDA](diego-schalper-sepulveda-d-1075.md) | RN | Cámara de Diputadas y Diputados |  | serving since 11 March 2018 | 398 |  |  |
 | DIEGO SCHALPER SEPÚLVEDA |  | Cámara de Diputadas y Diputados |  |  |  |  |  |
 | Durana S., José Miguel |  | Senado |  |  |  |  |  |
-| [Ebensperger O., Luz Eliana](ebensperger-o-luz-eliana-s-ebensperger-o-luz-eliana.md) |  | Senado |  |  | 2 |  |  |
+| Ebensperger O., Luz Eliana |  | Senado |  |  | 2 |  |  |
 | [Edmundo Eluchans Urenda](edmundo-eluchans-urenda-d-831.md) |  | Cámara de Diputadas y Diputados |  |  | 85 |  |  |
 | [EDUARDO ANDRÉS CRETTON REBOLLEDO](eduardo-andres-cretton-rebolledo-d-1202.md) | UDI | Cámara de Diputadas y Diputados |  | serving since 11 March 2026 | 38 |  |  |
 | EDUARDO ANDRÉS CRETTON REBOLLEDO |  | Cámara de Diputadas y Diputados |  |  |  |  |  |
@@ -290,7 +290,7 @@ Store read 29 November 2026. 712 member(s) listed (sitting, or with a record), 4
 | [GAEL YEOMANS ARAYA](gael-yeomans-araya-d-1087.md) | FA | Cámara de Diputadas y Diputados |  | serving since 11 March 2018 | 468 |  |  |
 | GAEL YEOMANS ARAYA |  | Cámara de Diputadas y Diputados |  |  |  |  |  |
 | Galilea V., Rodrigo |  | Senado |  |  |  |  |  |
-| [García R., José](garcia-r-jose-s-garcia-r-jose.md) |  | Senado |  |  | 2 |  |  |
+| García R., José |  | Senado |  |  | 2 |  |  |
 | [Gaspar Rivas Sánchez](gaspar-rivas-sanchez-d-948.md) |  | Cámara de Diputadas y Diputados |  |  | 326 | 2 |  |
 | Gastón René Saavedra Chandía | P.S. | Senado | 10 (Región del Biobío) |  |  |  |  |
 | [Gastón Von Mühlenbrock Zamora](gaston-von-muhlenbrock-zamora-d-917.md) |  | Cámara de Diputadas y Diputados |  |  | 520 |  |  |
@@ -447,7 +447,7 @@ Store read 29 November 2026. 712 member(s) listed (sitting, or with a record), 4
 | [Karol Cariola Oliva](karol-cariola-oliva-d-973.md) |  | Cámara de Diputadas y Diputados |  |  | 479 | 3 |  |
 | Kast S., Felipe |  | Senado |  |  |  |  |  |
 | Lagos W., Ricardo |  | Senado |  |  |  |  |  |
-| [Latorre R., Juan Ignacio](latorre-r-juan-ignacio-s-latorre-r-juan-ignacio.md) |  | Senado |  |  | 2 |  |  |
+| Latorre R., Juan Ignacio |  | Senado |  |  | 2 |  |  |
 | [Laura Soto González](laura-soto-gonzalez-d-899.md) |  | Cámara de Diputadas y Diputados |  |  | 5 |  |  |
 | [Lautaro Carmona Soto](lautaro-carmona-soto-d-930.md) |  | Cámara de Diputadas y Diputados |  |  | 155 |  |  |
 | [Lautaro Carmona Soto](lautaro-carmona-soto-d-998.md) |  | Cámara de Diputadas y Diputados |  |  | 73 |  |  |
@@ -629,7 +629,7 @@ Store read 29 November 2026. 712 member(s) listed (sitting, or with a record), 4
 | [Ricardo Cifuentes Lillo](ricardo-cifuentes-lillo-d-1118.md) |  | Cámara de Diputadas y Diputados |  |  | 199 |  |  |
 | Ricardo Patricio Celis Araya | P.P.D. | Senado | 11 (Región de La Araucanía) |  |  |  |  |
 | [Ricardo Rincón González](ricardo-rincon-gonzalez-d-947.md) |  | Cámara de Diputadas y Diputados |  |  | 160 |  |  |
-| [Rincón G., Ximena](rincon-g-ximena-s-rincon-g-ximena.md) |  | Senado |  |  | 2 |  |  |
+| Rincón G., Ximena |  | Senado |  |  | 2 |  |  |
 | [ROBERTO ARROYO MUÑOZ](roberto-arroyo-munoz-d-1102.md) | IND | Cámara de Diputadas y Diputados |  | serving since 11 March 2022 | 235 |  |  |
 | ROBERTO ARROYO MUÑOZ |  | Cámara de Diputadas y Diputados |  |  |  |  |  |
 | [Roberto Celedón Fernández](roberto-celedon-fernandez-d-1184.md) | IND | Cámara de Diputadas y Diputados |  | serving since 8 January 2025 | 91 |  |  |
@@ -777,6 +777,6 @@ DERIVED from each roll call, as the UK's whip lists are read: a party's line is 
 - 'Their vote meant' (watched and tier-1 votes) says what the member's Yes or No did, in English, by rule from the vote's wording and the bill, by the free session judge, or as a person wrote it in config/vote-meanings-cl.yaml (which wins); it is what the vote did, never whose side it was on.
 - Party line: no whip line is published here, so it is DERIVED from each roll call (src/party_line.py): the side most of the party's members who voted Yes or No took, for parties of three or more on that vote, ties left out, members with no group line never counted; only where the party is the party at the vote. 'Against their party's majority' marks a recorded Yes or No the other way; a free vote or an allowed split looks the same.
 - Length of service: the parliament's own record of each member's periods (src/member_service.py; cl-militancias read 29 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
-- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; cl-infoprobidad read 2026-11-29 (308 row(s)); cl-senado-comisiones read 2026-11-29 (249 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml). 282 row(s) named no listed member and are not shown.
-- Attendance: sittings from the parliament's own open data (src/attendance.py; cl-comisiones read 2026-11-19 (41 committee(s)); cl-sala read 2026-11-29). Statuses are the record's own; excused absences are counted apart; nothing is inferred where a record lists no absences.
+- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; cl-infoprobidad read 2026-11-30 (308 row(s)); cl-senado-comisiones read 2026-11-30 (249 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml). 282 row(s) named no listed member and are not shown.
+- Attendance: sittings from the parliament's own open data (src/attendance.py; cl-comisiones read 2026-11-19 (41 committee(s)); cl-sala read 2026-11-30). Statuses are the record's own; excused absences are counted apart; nothing is inferred where a record lists no absences.
 - Generated by tools/member_profiles.py from the store each week; do not edit by hand.

@@ -5141,6 +5141,21 @@
       "published_utc": "2026-11-29T23:31:19Z",
       "sha256": "e5fc712b22e028cb44e0b6586586ad2b1a09f63abbca7a74793e97044045d2e3"
     },
+    "2026-11-30": {
+      "bytes": 152662,
+      "feeds": [
+        "attendance",
+        "cl-agenda",
+        "cl-bcn",
+        "cl-govdocs",
+        "cl-resolutions",
+        "member-intel"
+      ],
+      "files": 10,
+      "published_by": "local",
+      "published_utc": "2026-11-30T00:06:49Z",
+      "sha256": "9e05e7b9d1ae1cb248c62fe6ee7095f4e31decfd16798bde2d7c61fd839c02b1"
+    },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
       "feeds": [
