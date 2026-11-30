@@ -108,17 +108,26 @@ member finishes speaking, ready to download and post.
    word, that fit X (`livewatch.best_quote`). It is picked for how well it
    stands alone (`quotes.quotability`, and the `quotes.usable` guard against
    lines that misrepresent the member), never by which side the words are on.
-   The X text is built on it, with a hashtag when the debate title is short
-   (#AssistedDying). The suggestion stays on the staff page; the public text
-   is only who spoke, their words and the link, with no footage credit
+   The X text is built on it. No hashtags (Chris, 29 November 2026: "they're
+   actively punished now"). Members are named by party and role with their X
+   handle where the Members API has one, and no constituency: "Labour MP Dr
+   Simon Opher", "DUP MP Jim Shannon (@jimshannonmp)" (`livewatch.who_of`).
+   The suggestion stays on the staff page; the public text is our framing
+   line, their words and the link, with no footage credit
    (Chris, 29 November 2026: "It doesn't need the footage parliament tv
    disclaimer").
 
-   **Opponents' claims.** Chris, 29 November 2026: "amend what they say to not
-   give their views validity or credence, for example claims rather than
-   states". An opponent's post reads "Name (Party, Seat) claims:" and the
-   longer text "claimed in" (`livewatch.LEAD`). The quote itself is never
-   changed. Allies and unplaced members get no verb.
+   **Framing.** Chris, 29 November 2026: "amend what they say to not give
+   their views validity or credence, for example claims rather than states",
+   and later "interpret what they say more and spin it for our side". Each
+   post opens with our line (`livewatch.frame`), picked without AI from
+   `config/rebuttals.yaml`: an opponent's answer carries a `frame` that casts
+   doubt on the claim ("Labour MP Dr Simon Opher claims the Bill's limits will
+   hold. Canada's did not."), and `allies` holds frames for our side ("calls
+   for proper palliative care, not assisted suicide:"). The topic of the quoted
+   line wins, and a thread does not repeat a frame while another fits
+   (state `frames_used`). With no fit, opponents get "claims:" and others just
+   their name. The quote itself is never changed.
 
    **Replies to opponents.** Under each opponent clip the page offers up to two
    replies for the X thread (`livewatch.counters`), from the hand-edited
@@ -129,7 +138,7 @@ member finishes speaking, ready to download and post.
 
    **Thread opener.** The page offers the thread's first post
    (`livewatch.thread_opener`): "LIVE: MPs are debating ... We'll post the key
-   moments here as they happen.", the recording link and the hashtag.
+   moments here as they happen." and the recording link.
    An example thread from 11 September 2026:
    https://claude.ai/artifact/CudzrvFR9PBPoMoNLyTzyp
 

@@ -88,7 +88,12 @@ def members(conn, house):
     if conn is None:
         return []
     rows = conn.execute("SELECT id, name, party, seat, house FROM members WHERE house = ?", (house,)).fetchall()
-    return [{"id": r[0], "name": r[1], "party": r[2], "seat": r[3], "house": r[4]} for r in rows]
+    try:                                                   # X handles, where the Members API has one
+        x = dict(conn.execute("SELECT member_id, value FROM member_contact WHERE kind = 'x'").fetchall())
+    except Exception:                                       # noqa: BLE001
+        x = {}
+    return [{"id": r[0], "name": r[1], "party": r[2], "seat": r[3], "house": r[4], "x": x.get(r[0]) or ""}
+            for r in rows]
 
 
 def score_of(conn, member, area):
@@ -327,8 +332,7 @@ def watch(args):
     meta = {"sitting": sitting, "event": guid, "stream": manifest, "house": house, "venue": venue, "area": target.get("area"),
             "title": target.get("note") or target.get("term") or "",
             "event_start": event_start.isoformat().replace("+00:00", "Z") if event_start else None}
-    meta["opener"] = lw.thread_opener(meta["title"], house, "https://parliamentlive.tv/Event/Index/" + guid,
-                                      lw.hashtag(meta["title"]))
+    meta["opener"] = lw.thread_opener(meta["title"], house, "https://parliamentlive.tv/Event/Index/" + guid)
     state.update(meta, date=day, manifest=manifest)
     lw.save_state(state_path, state)
     publish_index(day, sitting)
@@ -399,9 +403,13 @@ def watch(args):
         with LOCK:
             advice = lw.suggest(member, score(member), clip["passage"], pats, quote)
         with LOCK:
+            used = set(state.get("frames_used") or [])     # no frame twice in one thread while others fit
+            head = lw.frame(member, clip["passage"], side, quote, used)
+            state["frames_used"] = sorted(used)
             clip.update(files=files, link=link, seconds=files["seconds"], quote=quote, suggest=advice,
-                        x_text=lw.x_text(lw.who_of(member), quote or clip["passage"], link,
-                                         tag=lw.hashtag(meta["title"]), side=side),
+                        frame=head,
+                        x_text=lw.x_text(lw.who_of(member), quote or clip["passage"], link, side=side,
+                                         head=head),
                         post_text=lw.post_text(member, house, meta["title"], clip["passage"], link, side=side),
                         counters=lw.counters(clip["passage"], side, quote=quote),
                         site=site or None, status="on the site" if site else "cut",
@@ -622,7 +630,9 @@ def cut_request(req, cfg, yt, ff, conn, log=print):
     side = lw.side_of(score_of(conn, member, area).get("placement")) if member and member.get("id") else "open"
     quote = lw.best_quote(clip["passage"], pats, side=side)
     clip.update(files=files, site=site or None, link=link, seconds=files["seconds"], quote=quote,
-                x_text=lw.x_text(lw.who_of(member), quote or clip["passage"], link, side=side),
+                frame=lw.frame(member, clip["passage"], side, quote),
+                x_text=lw.x_text(lw.who_of(member), quote or clip["passage"], link, side=side,
+                                 head=lw.frame(member, clip["passage"], side, quote)),
                 post_text=lw.post_text(member, house, title, clip["passage"], link, side=side),
                 counters=lw.counters(clip["passage"], side, quote=quote),
                 status="on the site" if site else "cut", request=rid)

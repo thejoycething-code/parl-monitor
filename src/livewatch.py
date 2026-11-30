@@ -263,12 +263,10 @@ LEAD = {"opponent": "claims", "ally": "", "open": ""}
 
 
 def post_text(member, house, debate, passage, link, limit=230, side="open"):
-    """The draft post: who, where, the words as spoken, the source link. No
-    footage credit (Chris, 29 November 2026: "It doesn't need the footage
+    """The longer draft post: who, where, the words as spoken, the source link.
+    No footage credit (Chris, 29 November 2026: "It doesn't need the footage
     parliament tv disclaimer")."""
-    who = (member or {}).get("name") or "A member"
-    bits = [x for x in ((member or {}).get("party"), (member or {}).get("seat")) if x]
-    who = "%s (%s)" % (who, ", ".join(bits)) if bits else who
+    who = who_of(member) or "A member"
     where = {"Lords": "the House of Lords"}.get(house, "the House of Commons")
     quote = " ".join((passage or "").split())
     if len(quote) > limit:
@@ -292,15 +290,17 @@ def weighted_length(text):
     return n
 
 
-def x_text(who, passage, link, tag="", side="open"):
+def x_text(who, passage, link, side="open", head=None):
     """The text for X, fitted to ONE post of 280 (Chris, 29 November 2026:
     "it should all fit within the X's character allowance in one post as we'll
-    thread many videos after one another"): who, the words as spoken
-    (shortened on a word), the link to the moment in the recording."""
-    lead = LEAD.get(side) or ""
+    thread many videos after one another"): our framing line, the words as
+    spoken (shortened on a word), the link to the moment in the recording.
+    No hashtags (Chris, 29 November 2026: "they're actively punished now")."""
     who = who or "A member"
-    head = "%s %s:" % (who, lead) if lead else "%s:" % who
-    tail = "\n\n%s%s" % (link, " " + tag if tag else "")
+    if not head:
+        lead = LEAD.get(side) or ""
+        head = "%s %s:" % (who, lead) if lead else "%s:" % who
+    tail = "\n\n%s" % link
     quote = re.sub(r"\s*[\u2014\u2013]\s*", ", ", " ".join((passage or "").split()))   # no dashes in our posts
     room = X_LIMIT - weighted_length(head + "\n\n\u201c\u201d" + tail)
     if len(quote) > room:
@@ -308,12 +308,11 @@ def x_text(who, passage, link, tag="", side="open"):
     return "%s\n\n\u201c%s\u201d%s" % (head, quote, tail)
 
 
-def thread_opener(title, house, link, tag=""):
+def thread_opener(title, house, link):
     """The post the thread hangs from, before the first clip."""
     where = "peers" if house == "Lords" else "MPs"
-    text = "LIVE: %s are debating %s. We'll post the key moments here as they happen.\n\n%s%s" % (
-        where, title or "assisted suicide", link, "\n" + tag if tag else "")
-    return text
+    return "LIVE: %s are debating %s. We'll post the key moments here as they happen.\n\n%s" % (
+        where, title or "assisted suicide", link)
 
 
 # -- answering an opponent's claim --------------------------------------------------
@@ -337,7 +336,33 @@ def rebuttals(path=None):
         with open(path, encoding="utf-8") as fh:
             got = yaml.safe_load(fh) or {}
         _REBUTTALS = [dict(r, rx=re.compile("|".join(r["when"]), re.I)) for r in got.get("rebuttals") or []]
+        _FRAMES["ally"] = [dict(r, rx=re.compile("|".join(r["when"]), re.I)) for r in got.get("allies") or []]
     return _REBUTTALS
+
+
+_FRAMES = {}
+
+
+def frame(member, passage, side, quote="", used=None):
+    """Our line in front of the quote (Chris, 29 November 2026: "interpret what
+    they say more and spin it for our side"). No AI: each answer in
+    config/rebuttals.yaml carries the `frame` that casts doubt on the claim it
+    answers, and `allies` holds frames for our side. The topic the quoted line
+    raises wins over the rest of the passage. `used` (a set the sitting keeps)
+    holds the frames already in the thread, so a frame repeats only when no
+    other fits; the one chosen is added to it. "" when nothing fits: the post
+    then opens "Who claims:" or "Who:"."""
+    who = who_of(member)
+    if not who or side not in ("opponent", "ally"):
+        return ""
+    pool = rebuttals() if side == "opponent" else (rebuttals() and _FRAMES.get("ally") or [])
+    fits = [r for text in (quote, passage) for r in pool if text and r.get("frame") and r["rx"].search(text)]
+    if not fits:
+        return ""
+    used = used if used is not None else set()
+    pick = next((r for r in fits if r["id"] not in used), fits[0])
+    used.add(pick["id"])
+    return pick["frame"].strip().replace("{who}", who)
 
 
 def counters(passage, side, limit=2, quote=""):
@@ -351,17 +376,44 @@ def counters(passage, side, limit=2, quote=""):
     for r in ranked:
         if r["rx"].search(quote or "") or r["rx"].search(passage or ""):
             out.append({"id": r["id"], "text": "%s\n\n%s" % (r["reply"].strip(), r["url"]),
-                        "source": r["source"], "url": r["url"]})
+                        "source": r["source"], "url": r["url"], "approved": str(r.get("approved") or "")})
         if len(out) >= limit:
             break
     return out
 
 
-def who_of(member):
-    if not member:
+# How a member is named on X (Chris, 29 November 2026: "include the MPs X
+# handle for where one exists. Where it doesn't we don't need to state their
+# constituency. Go with something like Labour MP Dr Simon Opher").
+PARTY_SHORT = {"Labour (Co-op)": "Labour", "Liberal Democrat": "Lib Dem", "Scottish National Party": "SNP",
+               "Democratic Unionist Party": "DUP", "Social Democratic & Labour Party": "SDLP",
+               "Ulster Unionist Party": "UUP", "Green Party": "Green", "Traditional Unionist Voice": "TUV",
+               "Independent Labour": "Independent", "Conservative Independent": "Independent"}
+NO_PARTY = ("", "Bishops", "Speaker", "Lord Speaker")
+
+
+def x_handle(value):
+    """'@jimshannonmp' from a twitter.com or x.com address (or a bare handle)."""
+    v = (value or "").strip().rstrip("/")
+    if "?" in v or "/intent/" in v or "/i/" in v:
         return ""
-    bits = [x for x in (member.get("party"), member.get("seat")) if x]
-    return "%s (%s)" % (member["name"], ", ".join(bits)) if bits else member.get("name") or ""
+    h = v.rsplit("/", 1)[-1].lstrip("@") if v else ""
+    return "@" + h if re.fullmatch(r"[A-Za-z0-9_]{1,15}", h) else ""
+
+
+def who_of(member):
+    """'Labour MP Dr Simon Opher', 'DUP MP Jim Shannon (@jimshannonmp)',
+    'Crossbench peer Baroness Finlay of Llandaff'. No constituency."""
+    if not member or not member.get("name"):
+        return ""
+    party = (member.get("party") or "").strip()
+    role = "peer" if member.get("house") == "Lords" else "MP"
+    if party in NO_PARTY:
+        who = member["name"]
+    else:
+        who = "%s %s %s" % (PARTY_SHORT.get(party, party), role, member["name"])
+    h = x_handle(member.get("x"))
+    return "%s (%s)" % (who, h) if h else who
 
 
 def post_problems(text, link):
@@ -433,14 +485,6 @@ def best_quote(passage, patterns, room=QUOTE_ROOM, floor=QUOTE_FLOOR, side="open
     return best[1] if best else ""
 
 
-def hashtag(title):
-    """#AssistedDying from a short debate title; "" for anything longer."""
-    words = re.findall(r"[A-Za-z0-9]+", title or "")
-    if not words or len(words) > 3 or not re.match(r"[A-Za-z]", words[0]):
-        return ""
-    return "#" + "".join(w[:1].upper() + w[1:] for w in words)
-
-
 def side_of(placement):
     p = (placement or "").strip()
     return "ally" if p in ("++", "+") else "opponent" if p in ("-", "--") else "open"
@@ -464,8 +508,8 @@ def suggest(member, score, passage, patterns, quote):
                "and tag them.")
     elif side == "opponent":
         verdict = "Worth posting" if hits >= 2 else "Optional"
-        why = ("Speaking against us on this issue." + placed + " Post it only as a plain report of what "
-               "they said, so supporters can see it and write to them. No comment on them in the post.")
+        why = ("Speaking against us on this issue." + placed + " The post casts their words as a claim, "
+               "and the replies below answer it with the evidence. Thread one straight after.")
     else:
         verdict = "Worth posting" if hits >= 2 else "Optional"
         why = ("Not yet placed on this issue in the monitor. Read the line first: if it leans our way, "

@@ -114,7 +114,8 @@ class PostTests(unittest.TestCase):
 
     def test_post_is_a_factual_report_with_source(self):
         p = lw.post_text(MEMBERS[0], "Commons", "Terminally Ill Adults Bill", "It is wrong.", self.LINK)
-        self.assertIn("Jim Shannon (DUP, Strangford)", p)
+        self.assertIn("DUP MP Jim Shannon in the House of Commons", p)
+        self.assertNotIn("Strangford", p)
         self.assertIn(self.LINK, p)
         self.assertIn("parliamentlive.tv", p)
         self.assertEqual(lw.post_problems(p, self.LINK), [])
@@ -156,7 +157,72 @@ class XTextTests(unittest.TestCase):
         self.assertIn("\u201cThere are multiple checks for coercion.\u201d", t)
         self.assertTrue(lw.x_text("Jim Shannon", "Words.", self.LINK, side="ally").startswith("Jim Shannon:"))
         p = lw.post_text(MEMBERS[2], "Commons", "Assisted Dying", "Words.", self.LINK, side="opponent")
-        self.assertIn("Kim Leadbeater (Labour, Spen Valley) claimed in the House of Commons today", p)
+        self.assertIn("Labour MP Kim Leadbeater claimed in the House of Commons today", p)
+
+    def test_no_hashtags(self):
+        """Chris, 29 November 2026: "No hash tags are necessary on X. In fact,
+        they're actively punished now"."""
+        self.assertFalse(hasattr(lw, "hashtag"))
+        t = lw.thread_opener("the Terminally Ill Adults (End of Life) Bill", "Commons", "https://x.example/a")
+        self.assertNotIn("#", t)
+
+
+class NamingTests(unittest.TestCase):
+    """Chris, 29 November 2026: "include the MPs X handle for where one exists.
+    Where it doesn't we don't need to state their constituency. Go with
+    something like Labour MP Dr Simon Opher"."""
+
+    def test_party_and_role_no_seat(self):
+        self.assertEqual(lw.who_of({"name": "Dr Simon Opher", "party": "Labour", "seat": "Stroud",
+                                    "house": "Commons"}), "Labour MP Dr Simon Opher")
+        self.assertEqual(lw.who_of({"name": "Baroness Finlay of Llandaff", "party": "Crossbench",
+                                    "house": "Lords"}), "Crossbench peer Baroness Finlay of Llandaff")
+        self.assertEqual(lw.who_of({"name": "Lord Bishop of Newcastle", "party": "Bishops", "house": "Lords"}),
+                         "Lord Bishop of Newcastle")
+
+    def test_handle_where_we_hold_one(self):
+        m = {"name": "Jim Shannon", "party": "Democratic Unionist Party", "house": "Commons",
+             "x": "https://twitter.com/jimshannonmp"}
+        self.assertEqual(lw.who_of(m), "DUP MP Jim Shannon (@jimshannonmp)")
+        self.assertEqual(lw.x_handle("https://x.com/Kim_Leadbeater/"), "@Kim_Leadbeater")
+        self.assertEqual(lw.x_handle("https://twitter.com/intent/user?id=1"), "")
+
+
+class FrameTests(unittest.TestCase):
+    """Chris, 29 November 2026: "interpret what they say more and spin it for
+    our side"."""
+    OPHER = {"name": "Dr Simon Opher", "party": "Labour", "house": "Commons"}
+
+    def test_every_frame_fits_with_a_long_name_and_names_who(self):
+        lw.rebuttals()
+        for r in lw.rebuttals() + lw._FRAMES["ally"]:
+            self.assertIn("{who}", r["frame"], r["id"])
+            self.assertLessEqual(len(r["frame"]), 115, r["id"])
+            self.assertNotIn("#", r["frame"])
+            self.assertIsNone(lw.FORBIDDEN.search(r["frame"]), r["id"])
+
+    def test_an_opponents_claim_is_framed_and_quoted_exactly(self):
+        q = "These are the most robust safeguards anywhere, with two doctors and a panel."
+        head = lw.frame(self.OPHER, q, "opponent", q)
+        self.assertTrue(head.startswith("Labour MP Dr Simon Opher claims "), head)
+        link = "https://parliamentlive.tv/Event/Index/x?in=00:14:42"
+        t = lw.x_text(lw.who_of(self.OPHER), q, link, side="opponent", head=head)
+        self.assertIn("\u201c%s\u201d" % q, t)
+        self.assertLessEqual(lw.weighted_length(t), lw.X_LIMIT)
+
+    def test_a_thread_does_not_repeat_a_frame_while_another_fits(self):
+        used = set()
+        a = lw.frame(self.OPHER, "Two doctors and a panel will check for coercion.", "opponent", used=used)
+        b = lw.frame(self.OPHER, "Two doctors and a panel will check for coercion.", "opponent", used=used)
+        self.assertNotEqual(a, b)
+        self.assertEqual(len(used), 2)
+
+    def test_an_ally_frame_and_plain_fallbacks(self):
+        m = {"name": "Jim Shannon", "party": "Democratic Unionist Party", "house": "Commons"}
+        self.assertIn("palliative care", lw.frame(m, "Fund palliative care.", "ally"))
+        self.assertEqual(lw.frame(m, "Fisheries quotas.", "ally"), "")
+        self.assertEqual(lw.frame(m, "Palliative care.", "open"), "")
+        self.assertEqual(lw.frame(None, "Palliative care.", "ally"), "")
 
 
 class CounterTests(unittest.TestCase):
@@ -182,7 +248,7 @@ class CounterTests(unittest.TestCase):
 
     def test_thread_opener_fits(self):
         t = lw.thread_opener("the Terminally Ill Adults (End of Life) Bill", "Commons",
-                             "https://parliamentlive.tv/Event/Index/x", "#AssistedDying")
+                             "https://parliamentlive.tv/Event/Index/x")
         self.assertLessEqual(lw.weighted_length(t), lw.X_LIMIT)
         self.assertTrue(t.startswith("LIVE: MPs are debating"))
 
@@ -274,16 +340,10 @@ class SuggestTests(unittest.TestCase):
 
     def test_x_post_built_on_the_quote_fits_280(self):
         q = lw.best_quote(self.passage, self.pats)
-        text = lw.x_text("Jim Shannon (DUP, Strangford)", q, "https://parliamentlive.tv/Event/Index/x?in=12:00:00",
-                         tag=lw.hashtag("Assisted Dying"))
+        text = lw.x_text("Jim Shannon (DUP, Strangford)", q, "https://parliamentlive.tv/Event/Index/x?in=12:00:00")
         self.assertLessEqual(lw.weighted_length(text), lw.X_LIMIT)
         self.assertIn("\u201c%s\u201d" % q, text)
-        self.assertTrue(text.endswith("#AssistedDying"))
         self.assertEqual(lw.post_problems(text, "https://parliamentlive.tv/Event/Index/x?in=12:00:00"), [])
-
-    def test_hashtag_only_for_short_titles(self):
-        self.assertEqual(lw.hashtag("Assisted Dying"), "#AssistedDying")
-        self.assertEqual(lw.hashtag("Terminally Ill Adults (End of Life) Bill"), "")
 
     def test_ally_on_the_issue_is_post_now(self):
         g = lw.suggest(MEMBERS[0], {"placement": "++", "record": "Last vote on this issue: with us (2025-06-20)."},
@@ -291,10 +351,10 @@ class SuggestTests(unittest.TestCase):
         self.assertEqual(g["verdict"], "Post now")
         self.assertIn("with us", g["why"])
 
-    def test_opponent_is_a_plain_report_only(self):
+    def test_opponent_is_cast_as_a_claim_and_answered(self):
         g = lw.suggest(MEMBERS[2], {"placement": "--"}, self.passage, self.pats, "A line.")
         self.assertEqual(g["verdict"], "Worth posting")
-        self.assertIn("plain report", g["why"])
+        self.assertIn("claim", g["why"])
 
     def test_unnamed_speaker_or_no_line_is_held(self):
         self.assertEqual(lw.suggest(None, {}, self.passage, self.pats, "A line.")["verdict"], "Hold")
@@ -387,7 +447,7 @@ class XThreadTests(unittest.TestCase):
         for passage in (CandidateTests.SPEECH, long_speech, "Short.", ""):
             q = lw.best_quote(passage, [re.compile(r"assisted suicide", re.I)])
             text = lw.x_text("The Rt Hon. Member With A Very Long Name Indeed (Conservative, Somewhere-upon-Thames)",
-                             q or passage, link, tag=lw.hashtag("Assisted Dying"))
+                             q or passage, link)
             self.assertLessEqual(lw.weighted_length(text), lw.X_LIMIT, text)
 
     def test_long_clips_are_flagged_for_x(self):

@@ -2158,7 +2158,7 @@ LIVE_PAGE_JS = r"""
   function counters(c){
     if (!c.counters || !c.counters.length) return '';
     return '<div class="lv-ct"><small>Answer the claim: reply under this post</small>' + c.counters.map(function(r){
-      return '<div class="lv-cr"><p>' + esc(r.text.split('\n\n')[0]) + '</p><span>' + esc(r.source) + '</span>' +
+      return '<div class="lv-cr"><p>' + esc(r.text.split('\n\n')[0]) + '</p><span>' + esc(r.source) + (r.approved ? '' : ' <b>Not signed off</b>') + '</span>' +
         '<button class="b2" data-copy="' + esc(r.text) + '">Copy reply for X</button></div>'; }).join('') + '</div>';
   }
   // The picture. Our own copy of the sitting, made by the Mini as it listens
