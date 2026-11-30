@@ -1749,7 +1749,8 @@ ON_DEMAND = {
                       "change, with the trust check against the old taxonomy.",
     "Whips backfill": "run by hand on the Mac Mini (jobs/whips-backfill.sh, "
                       "30 November 2026): Lords whip flags from the archived "
-                      "division payloads, offline; no cadence is expected.",
+                      "division payloads, fetching only ledgered divisions "
+                      "with none; no cadence is expected.",
     "Puberty blocker backfill": "run by hand on the Mac Mini, one backfill at "
                                 "a time (jobs/pb-backfill.sh, 13 October 2026): "
                                 "the earlier votes the puberty blocker vote audit "
