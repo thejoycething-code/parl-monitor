@@ -1515,7 +1515,7 @@ divisions:
     stage: Report stage
     stage_group: Report stage
     landmark: false
-    signed_off: false
+    signed_off: true          # Chris, 30 November 2026: "sign all six as drafted"
     our_side: "no"
     short: "Northern Ireland (Executive Formation) Bill - Lords Amendment 12 (2019)"
     context: "17 July 2019. Baroness Barker moved amendment 12, requiring the Secretary of State to implement the CEDAW report's recommendations for Northern Ireland and repealing sections 58 and 59 of the Offences Against the Person Act 1861 there. Agreed 182 to 37."
@@ -1527,7 +1527,7 @@ divisions:
     stage: Report stage
     stage_group: Report stage
     landmark: false
-    signed_off: false
+    signed_off: true          # Chris, 30 November 2026: "sign all six as drafted"
     our_side: "no"
     short: "Health and Care Bill - assisted dying amendment (Lords, 2022)"
     context: "16 March 2022. Lord Forsyth of Drumlean moved amendment 170, a new clause titled Assisted dying, after clause 164 of the Health and Care Bill. Defeated 145 to 179."
@@ -1539,7 +1539,7 @@ divisions:
     stage: Report stage
     stage_group: Report stage
     landmark: true
-    signed_off: false
+    signed_off: true          # Chris, 30 November 2026: "sign all six as drafted"
     our_side: "no"
     short: "Health and Care Bill - Amendment 183: abortion pills at home (Lords, 2022)"
     context: "16 March 2022. Baroness Sugg moved amendment 183, a new clause on permitted locations for abortion treatment, making permanent the taking of early medical abortion pills at home. Agreed 75 to 35."
@@ -1551,7 +1551,7 @@ divisions:
     stage: Report stage
     stage_group: Report stage
     landmark: true
-    signed_off: false
+    signed_off: true          # Chris, 30 November 2026: "sign all six as drafted"
     our_side: "no"
     short: "Children's Wellbeing and Schools Bill - Lord Nash's Amendment 94A: under-16 social media (Lords)"
     context: "21 January 2026. Lord Nash moved amendment 94A, a new clause on action to promote the wellbeing of children in relation to social media, the Lords' under-16 social media ban. Agreed 261 to 150."
@@ -1574,7 +1574,7 @@ divisions:
     stage: Report stage
     stage_group: Report stage
     landmark: true
-    signed_off: false
+    signed_off: true          # Chris, 30 November 2026: "sign all six as drafted"
     our_side: aye
     short: "Crime and Policing Bill - Amendment 425: in-person consultation before abortion pills (Lords)"
     context: "18 March 2026. Baroness Stroud moved amendment 425, a new clause requiring an in-person consultation before a pregnant woman is prescribed medicine to terminate a pregnancy. Defeated 119 to 191."
@@ -1586,7 +1586,7 @@ divisions:
     stage: Report stage
     stage_group: Report stage
     landmark: false
-    signed_off: false
+    signed_off: true          # Chris, 30 November 2026: "sign all six as drafted"
     our_side: aye
     short: "Crime and Policing Bill - Amendment 426D: in-person consultation for under-18s (Lords)"
     context: "18 March 2026. The Lord Bishop of Leicester moved amendment 426D, a new clause requiring an in-person consultation before a pregnant woman or girl under 18 is prescribed abortion pills. Defeated 68 to 163."
