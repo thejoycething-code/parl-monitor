@@ -19,7 +19,7 @@ import re
 import sys
 
 import run_weekly
-from src import digest, partner, publish
+from src import digest, edition_thread, partner, publish
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 
@@ -229,14 +229,11 @@ def main():
         mark_duplicate()
 
     secrets = publish.load_secrets()
-    # The post links the canvas, which only exists once it is created: the
-    # publisher fills {canvas_url} in (publish.slack_publish_edition).
+    # The countdown summary still carries the canvas slot; edition_thread drops that
+    # link and points to the thread instead.
     summary, acts, deadlines = summarise_edition(markdown, week, edition,
                                                  canvas_url=publish.CANVAS_URL_SLOT,
                                                  tracker_url=tracker_url())
-
-    # Canvas carries the edition body (strip the file's H1; canvas has a title).
-    canvas_md = re.sub(r"^# Parliamentary Monitor\n", "", markdown, count=1)
 
     if no_publish:
         slack = {"skipped": "dry run (--no-publish): nothing posted to Slack"}
@@ -244,14 +241,19 @@ def main():
         print("slack: {0}\nasana: {1}".format(slack["skipped"], asana["skipped"]))
         canvas_url = "(dry run)"
     else:
-        slack = publish.slack_publish_edition(secrets, week, number, canvas_md, summary)
+        # Since 30 November 2026 (Christopher): the edition goes out from James Bot as a
+        # summary with the full edition in its thread, not as a parl-monitor canvas.
+        slack = edition_thread.publish_edition(summary, markdown,
+                                               channel=secrets.get("slack_channel_id"))
+        if "skipped" in slack:     # a real run that could not post is a failure, not a quiet skip
+            slack = {"error": slack["skipped"]}
         print("slack: {0}".format(slack))
-        canvas_url = slack.get("canvas_url", "(not posted to Slack)")
+        canvas_url = slack.get("permalink", "(not posted to Slack)")
         # The Asana reading task is retired with the editorial loop:
         # Christopher creates his own tasks from the monitor and the briefs.
         asana = {}
         print("asana: {0}".format(asana))
-        if "error" not in slack:
+        if slack.get("message_ts"):
             conn.execute("INSERT OR REPLACE INTO publish_log "
                          "(week, message_ts, canvas_id, asana_gid, published_at) "
                          "VALUES (?, ?, ?, ?, ?)",
