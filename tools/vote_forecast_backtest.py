@@ -3,6 +3,7 @@
 
     python3 tools/vote_forecast_backtest.py                       # the store, docs/vote-forecast-backtest.md
     python3 tools/vote_forecast_backtest.py --db copy.db --out /tmp/report.md --split 2025-07-01
+    python3 tools/vote_forecast_backtest.py --raw /path/to/data/raw     # the archive the Lords party and whip flags come from
 
 Read-only on the store; no network; no AI call. Run it on the Mac Mini or on a
 copy of the store, never while a Mini job is writing the dev clone's store.
@@ -11,7 +12,11 @@ copy of the store, never while a Mini job is writing the dev clone's store.
 from __future__ import annotations
 
 import argparse
+import collections
 import datetime
+import glob
+import gzip
+import json
 import os
 import sqlite3
 import sys
@@ -116,8 +121,183 @@ def report(whip, results, today, cold=None):
             "* Speeches count only on free votes, and only for a member with no vote on the issue or its area. "
             "On whipped votes they mislead (the party line decides), and where a member has a record they add "
             "nothing to it. A new member who has not spoken on the area still takes their party's record.",
-            "* Commons only. Signed divisions are few (19 this Parliament), so the our-ground figures rest on a "
-            "handful of days, most of them on assisted suicide.", ""]
+            "* Signed Commons divisions are few (19 this Parliament), so the our-ground figures rest on a "
+            "handful of days, most of them on assisted suicide. The Lords are below.", ""]
+    return "\n".join(out)
+
+
+# -- the Lords (Chris, 29 November 2026: "the Lords forecast next") ----------------------
+
+LORDS_SPLIT = "2023-07-01"
+
+
+def lords_archive(raw):
+    """({(division, member): party on the day}, {division: whipped}) from the archived
+    Lords division payloads (division_ldetail-<id>.json.gz); the latest copy of each."""
+    latest = {}
+    for path in glob.glob(os.path.join(raw, "*", "division_ldetail-*.json.gz")):
+        did = os.path.basename(path)[len("division_ldetail-"):-len(".json.gz")]
+        if did.isdigit() and path > latest.get(int(did), ""):
+            latest[int(did)] = path
+    party_at, whipped = {}, {}
+    for did, path in latest.items():
+        with gzip.open(path, "rb") as fh:
+            p = json.loads(fh.read().decode("utf-8"))
+        if p.get("isWhipped") is not None:
+            whipped[did] = bool(p["isWhipped"])
+        for side in ("contents", "notContents", "contentTellers", "notContentTellers"):
+            for v in p.get(side) or []:
+                if v.get("memberId") and v.get("party"):
+                    party_at[(did, v["memberId"])] = v["party"]
+    return party_at, whipped
+
+
+def judge_read(conn, data, tracker_sides, areas):
+    """The Lords divisions with a side, as a MECHANICS CHECK only: the tracker's
+    entries (signed or drafted) and, for the rest, the side the stance table reads
+    (a voter's aye scored above 0: aye is our side). These readings are the scoring
+    pass's, not staff's: never a side for a live forecast, a tracker entry or RF4."""
+    read = {}
+    for ref, st in conn.execute("SELECT ref, stance FROM stance WHERE ref LIKE 'div:l%:aye' AND stance != 0"):
+        read[int(ref.split(":")[1][1:])] = vf.AYE if st > 0 else vf.NO
+    area_of = {}
+    for ref, got in conn.execute("SELECT DISTINCT ref, areas FROM mp_events WHERE kind = 'vote' AND ref LIKE 'div:l%'"):
+        a = json.loads(got or "[]")
+        if a:
+            area_of.setdefault(int(ref.split(":")[1][1:]), a[0])
+    have = {d["id"] for d in tracker_sides}
+    out = list(tracker_sides)
+    for d in data["divisions"]:
+        if d["id"] in have or d["id"] not in read or d["id"] not in area_of:
+            continue
+        issue = "lords-area-{0}".format(area_of[d["id"]])
+        areas.setdefault(issue, area_of[d["id"]])
+        out.append(dict(d, issue=issue, our_side=read[d["id"]], landmark=False))
+    return sorted(out, key=lambda x: (x["date"], x["id"]))
+
+
+GROUPS = (("Crossbench, bishops, non-affiliated", lambda p: p in vf.LORDS_NO_LINE),
+          ("Whipped parties", lambda p: p not in vf.LORDS_NO_LINE))
+ATTENDANCE = (("No earlier vote on our ground", 0, 0), ("1 to 9 earlier votes", 1, 9), ("10 or more", 10, 10 ** 9))
+
+
+def breakdown(data, sided, results, model="member"):
+    """{(free, label): [right, n]} by group and by how often the peer had voted on our
+    ground before the day (any Lords division in the ledger, sided or not)."""
+    seen, out = {}, collections.defaultdict(lambda: [0, 0])
+    by_id = {r["id"]: r for r in results}
+    days = {}
+    for d in data["divisions"]:
+        days.setdefault(d["date"], []).append(d["id"])
+    for date in sorted(days):
+        for did in days[date]:
+            r = by_id.get(did)
+            if r:
+                rows = data["votes"][did]
+                for (m, (_, party)), q, y in zip(rows.items(), r["models"][model]["p"], r["models"][model]["y"]):
+                    right = int((q >= 0.5) == bool(y))
+                    for label, test in GROUPS:
+                        if test(party):
+                            out[(r["free"], label)][0] += right
+                            out[(r["free"], label)][1] += 1
+                    k = seen.get(m, 0)
+                    for label, lo, hi in ATTENDANCE:
+                        if lo <= k <= hi:
+                            out[(r["free"], label)][0] += right
+                            out[(r["free"], label)][1] += 1
+        for did in days[date]:
+            for m in data["votes"][did]:
+                seen[m] = seen.get(m, 0) + 1
+    return out
+
+
+def lords_section(data, signed, drafts, wide, whip, whip_free, coverage):
+    def table(results):
+        rows = ["| Model | Free votes: accuracy | log loss | outcomes right | Whipped: accuracy | log loss | outcomes right |",
+                "|---|---|---|---|---|---|---|"]
+        for name in vf.MODELS:
+            f = vf.summary(results, name, lambda r: r["free"])
+            w = vf.summary(results, name, lambda r: not r["free"])
+            rows.append("| {0} | {1} ({2:,} votes) | {3} | {4}/{5} | {6} ({7:,} votes) | {8} | {9}/{10} |".format(
+                LABEL[name], _pct(f["accuracy"]), f["n"], _num(f["log_loss"]), f["outcomes_right"], f["divisions"],
+                _pct(w["accuracy"]), w["n"], _num(w["log_loss"]), w["outcomes_right"], w["divisions"]))
+        return rows
+
+    def turnout(results):
+        miss = [abs(r["models"]["member"]["turnout"] - r["voters"]) for r in results]
+        share = [r["models"]["member"]["turnout"] / r["voters"] for r in results if r["voters"]]
+        return (sum(miss) / len(miss) if miss else None,
+                sorted(share)[len(share) // 2] if share else None)
+
+    n_free = sum(1 for d in data["divisions"] if d.get("free"))
+    voters = [len(data["votes"][d["id"]]) for d in data["divisions"]]
+    rolls = [len(data["present"][d["id"]]) for d in data["divisions"]]
+    out = ["", "# The Lords", "",
+           "The same model on House of Lords divisions (`vf.load_lords`): the {0} Lords divisions on our issue areas "
+           "that the member ledger holds ({1} to {2}), {3} of them free votes by the Lords votes API's own flag "
+           "(isWhipped). Each peer's party is the one they voted under that day, from the archived payloads. "
+           "On average {4:.0f} peers voted, of a roll of {5:.0f} sitting peers. Crossbenchers, bishops and "
+           "non-affiliated peers take no whip, so they have no party line; their group's record is still their "
+           "prior.".format(len(data["divisions"]), data["divisions"][0]["date"][:4], data["divisions"][-1]["date"][:4],
+                           n_free, sum(voters) / len(voters), sum(rolls) / len(rolls)), "",
+           "## Lords: the sides staff have signed", "",
+           "{0} Lords divisions in `config/vote_tracker.yaml` are signed ({1}){2}. Each is forecast from the days "
+           "before it; the first two days only train. Of the {3} sitting peers, {4} voted in a signed Lords "
+           "division.".format(
+               len(signed), ", ".join("{0} ({1})".format(d["id"], d["date"][:4]) for d in signed),
+               "; {0} more carry a drafted side not yet signed off, scored below as if signed (provisional, "
+               "never used live)".format(coverage["drafts"]) if coverage["drafts"] else "",
+               coverage["sitting"], coverage["signed"] if not coverage["drafts"] else coverage["sided"]), ""]
+    out += table(drafts)
+    out += ["", "| Date | Division | Vote | Voters | With us | Forecast, turnout known | Forecast, turnout forecast |",
+            "|---|---|---|---|---|---|---|"]
+    for r in drafts:
+        mm = r["models"]["member"]
+        out.append("| {0} | {1} ({2}) | {3} | {4} | {5} ({6}) | {7:.0f} ({8}) | {9:.0f} of {10:.0f} |".format(
+            r["date"], r["title"][:60].replace("|", "/"), r["id"], "free" if r["free"] else "whipped", r["voters"],
+            r["with_us"], _pct(r["with_us"] / r["voters"] if r["voters"] else None), mm["tally"],
+            _pct(mm["tally"] / r["voters"] if r["voters"] else None), mm["tally_ex_ante"], mm["turnout"]))
+    miss, share = turnout(wide)
+    out += ["", "## Lords: a mechanics check on every division with a reading", "",
+            "To see whether a peer's own record forecasts their next vote at all, every Lords division the stance "
+            "table reads one way or the other is given the side it reads (the tracker's side where there is one). "
+            "Those readings are the scoring pass's, not staff's, so this measures the model, not our record. {0} "
+            "divisions; most are on migration Bills (area 11), whipped.".format(len(wide)), ""]
+    out += table(wide)
+    br = breakdown(data, None, wide)
+    out += ["", "Member record, by group and by how often the peer had voted on our ground before:", "",
+            "| Peers | Free votes: right | Whipped: right |", "|---|---|---|"]
+    for label in [g[0] for g in GROUPS] + [a[0] for a in ATTENDANCE]:
+        f, w = br.get((True, label), [0, 0]), br.get((False, label), [0, 0])
+        out.append("| {0} | {1} of {2:,} | {3} of {4:,} |".format(
+            label, _pct(f[0] / f[1] if f[1] else None), f[1], _pct(w[0] / w[1] if w[1] else None), w[1]))
+    out += ["", "Turnout is the hard part in the Lords: forecast from each peer's past turnout, the number voting "
+            "missed by {0:.0f} peers a division on average (median forecast {1} of the real number).".format(
+                miss or 0, _pct(share)), ""]
+    for label, w in (("whipped", whip), ("free", whip_free)):
+        b, mo = w["baseline"], w["model"]
+        out += ["## Lords, {0} votes: who leaves their party's lobby".format(label), "",
+                "Divisions scored from {0} ({1} divisions, {2:,} votes, {3:,} against the party's majority); "
+                "fitted on the {4:,} votes before. Parties with a whip only.".format(
+                    w["split"], w["divisions"], mo["n"], w["breaks"], w["train"]), "",
+                "| | Log loss | Brier | AUC (ranking rebels) |", "|---|---|---|---|",
+                "| Party's past break rate | {0} | {1} | {2} |".format(_num(b["log_loss"], 4), _num(b["brier"], 4), _num(b["auc"])),
+                "| Member's own record | {0} | {1} | {2} |".format(_num(mo["log_loss"], 4), _num(mo["brier"], 4), _num(mo["auc"])),
+                "", "The {0} peers ranked most likely to break in each division held {1} of the {2} breaks ({3}).".format(
+                    w["top"], w["top_caught"], w["top_of"], _pct(w["top_caught"] / w["top_of"] if w["top_of"] else None)), ""]
+    m_f = vf.summary(drafts, "member", lambda r: r["free"])
+    p_f = vf.summary(drafts, "party", lambda r: r["free"])
+    m_w = vf.summary(drafts, "member", lambda r: not r["free"])
+    o_w = vf.summary(drafts, "line", lambda r: not r["free"])
+    out += ["## Lords: verdict", "",
+            "The model works in the Lords where peers have a record: a peer's own votes beat their group's on free "
+            "votes, and rank whipped rebels well. On our {0} sides it forecasts {1} of free votes ({2} divisions) "
+            "against {3} for the party's record, and {4} of whipped votes ({5} divisions) against {6} for the "
+            "party's line in the division itself. Fewer signed Lords divisions, and so a thinner record per peer, "
+            "keep it well short of the Commons, and Lords turnout swings far more than the Commons'.".format(
+                "signed" if not coverage["drafts"] else "signed and drafted",
+                _pct(m_f["accuracy"]), m_f["divisions"], _pct(p_f["accuracy"]),
+                _pct(m_w["accuracy"]), m_w["divisions"], _pct(o_w["accuracy"])), ""]
     return "\n".join(out)
 
 
@@ -126,6 +306,8 @@ def main(argv=None):
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     ap.add_argument("--out", default=os.path.join(ROOT, "docs", "vote-forecast-backtest.md"))
     ap.add_argument("--split", default="2025-07-01")
+    ap.add_argument("--raw", default=os.path.join(ROOT, "data", "raw"))
+    ap.add_argument("--lords-split", default=LORDS_SPLIT)
     args = ap.parse_args(argv)
     conn = sqlite3.connect("file:{0}?mode=ro".format(args.db), uri=True)
     data = vf.load(conn)
@@ -140,6 +322,20 @@ def main(argv=None):
     results = vf.backtest_our_ground(data, signed, free, areas=areas, speeches=words)
     cold = vf.backtest_cold(data, signed, free, areas, words)
     text = report(whip, results, datetime.date.today().isoformat(), cold)
+    party_at, whipped = lords_archive(args.raw)
+    lords = vf.load_lords(conn, party_at, whipped)
+    if lords["divisions"]:
+        signed_l = vf.signed_divisions(tracker, lords, since=None, house="lords")
+        drafts_l = vf.signed_divisions(tracker, lords, since=None, house="lords", signed_only=False)
+        lareas = dict(areas)
+        sitting = {r[0] for r in conn.execute("SELECT id FROM members WHERE house = 'Lords' AND current_peer = 1")}
+        coverage = {"sitting": len(sitting), "drafts": len(drafts_l) - len(signed_l),
+                    "signed": len(sitting & {m for d in signed_l for m in lords["votes"][d["id"]]}),
+                    "sided": len(sitting & {m for d in drafts_l for m in lords["votes"][d["id"]]})}
+        text += lords_section(
+            lords, signed_l, vf.backtest_our_ground(lords, drafts_l, free, areas=lareas),
+            vf.backtest_our_ground(lords, judge_read(conn, lords, drafts_l, lareas), free, areas=lareas),
+            vf.backtest_whipped(lords, args.lords_split), vf.backtest_whipped(lords, "2015-01-01", free=True), coverage)
     with open(args.out, "w", encoding="utf-8") as fh:
         fh.write(text)
     print("vote forecast backtest: {0} whipped divisions, {1} on our ground -> {2}".format(
