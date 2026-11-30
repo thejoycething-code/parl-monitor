@@ -35,24 +35,31 @@ targets:
     expected: null
     match: "Terminally Ill Adults"
 
+  # OFF THE PAGE (Chris, 29 November 2026: "Take them off"). Neither model is
+  # credible for these Friday Private Members' Bills: with no party lines,
+  # member records alone gave RSE 100% and worship VAT 0.6%, and as free votes
+  # 100% and 89%; the members' records on these areas come from whipped votes
+  # that say little about a backbench bill. The signed sides stay here, and
+  # the keys stay reserved in the ledger: uncomment to bring one back.
+  #
   # Signed by Chris, 28 November 2026. Friday Private Members' Bills: no party
   # lines are known, so `free` follows free_vote_titles and the model is member
   # records alone. Many Friday Second Readings end without a division.
-  - key: rse-fe-second-reading
-    title: "Relationships and Sex Education (Further Education Sector) Bill: Second Reading"
-    issue: parental-rights
-    our_side: "no"                     # Chris, 28 November 2026
-    soft: true                         # Chris, 29 November 2026: "these are softer issues for us"
-    stage: landmark
-    expected: 2026-12-04
-    match: "Relationships and Sex Education (Further Education Sector)"
-
-  - key: worship-vat-second-reading
-    title: "Exemption from Value Added Tax (Listed Places of Worship) Bill: Second Reading"
-    issue: worship-vat
-    area: 8                            # freedom of religion or belief
-    our_side: "aye"                    # Chris, 28 November 2026: "A soft aye not affecting RF4 scores"
-    soft: true
-    stage: landmark
-    expected: 2026-12-04
-    match: "Listed Places of Worship"
+  # - key: rse-fe-second-reading
+  #   title: "Relationships and Sex Education (Further Education Sector) Bill: Second Reading"
+  #   issue: parental-rights
+  #   our_side: "no"                     # Chris, 28 November 2026
+  #   soft: true                         # Chris, 29 November 2026: "these are softer issues for us"
+  #   stage: landmark
+  #   expected: 2026-12-04
+  #   match: "Relationships and Sex Education (Further Education Sector)"
+  #
+  # - key: worship-vat-second-reading
+  #   title: "Exemption from Value Added Tax (Listed Places of Worship) Bill: Second Reading"
+  #   issue: worship-vat
+  #   area: 8                            # freedom of religion or belief
+  #   our_side: "aye"                    # Chris, 28 November 2026: "A soft aye not affecting RF4 scores"
+  #   soft: true
+  #   stage: landmark
+  #   expected: 2026-12-04
+  #   match: "Listed Places of Worship"

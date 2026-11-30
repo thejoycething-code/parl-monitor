@@ -277,12 +277,20 @@ class PageTests(unittest.TestCase):
         _, plain, _ = b.build()
         self.assertNotIn("(soft:", tool.page(plain))
 
-    def test_the_4_december_sides_are_as_signed(self):
-        got = {t["key"]: t for t in vfl.targets()}
-        self.assertEqual(got["rse-fe-second-reading"]["our_side"], vf.NO)
-        self.assertFalse(got["rse-fe-second-reading"].get("soft"))
-        vat = got["worship-vat-second-reading"]
-        self.assertEqual((vat["our_side"], vat["soft"], vat["area"]), (vf.AYE, True, 8))
+    def test_the_4_december_bills_are_off_the_page_with_their_sides_kept(self):
+        # Chris, 29 November 2026: "Take them off" (neither model was credible).
+        # The signed sides stay in the config, commented out, to come back.
+        got = {t["key"] for t in vfl.targets()}
+        self.assertNotIn("rse-fe-second-reading", got)
+        self.assertNotIn("worship-vat-second-reading", got)
+        with open(os.path.join(ROOT, "config", "vote_forecast.yaml"), encoding="utf-8") as fh:
+            text = fh.read()
+        rse = text[text.index("# - key: rse-fe-second-reading"):text.index("# - key: worship-vat-second-reading")]
+        vat = text[text.index("# - key: worship-vat-second-reading"):]
+        self.assertIn('our_side: "no"', rse)
+        self.assertIn("soft: true", rse)
+        self.assertIn('our_side: "aye"', vat)
+        self.assertIn("soft: true", vat)
 
     def test_the_sidebar_knows_the_page(self):
         from src import home_page
