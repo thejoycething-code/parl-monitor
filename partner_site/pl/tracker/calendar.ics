@@ -4,18 +4,28 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:pl-row-526c03d134-20261129@parl-monitor
-DTSTAMP:20261123T060000Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Closes: Poselski projekt ustawy o zmianie niektórych ustaw w celu likwidacji Funduszu Kościelnego
-CATEGORIES:Freedom of religion
-DESCRIPTION:Consultation closes on an MPs' bill to abolish the Church Fund and end its use to pay social insurance contributions for clergy\, which bears on public funding arrangements for religious ministers.
-URL:https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3367
+UID:pl-10-2697-20261202@parl-monitor
+DTSTAMP:20261130T060000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Komisja Cyfryzacji\, Innowacyjności i Nowoczesnych Technologi: Rządowy projekt ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie
+CATEGORIES:Parental rights education\,Free speech\, privacy and civil liberties
+DESCRIPTION:I czytanie w komisjach
+URL:https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2697
+END:VEVENT
+BEGIN:VEVENT
+UID:pl-row-d60deb710f-20261201@parl-monitor
+DTSTAMP:20261130T060000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Date: Rozpatrzenie petycji w sprawie zmiany ustawy z dnia 22 marca 2018 r. o komornikach sądowych oraz ustawy z dnia 17 listopada 1964 r. Kodeks postępowania cywilnego
+CATEGORIES:Marriage family
+DESCRIPTION:Routine Sejm petitions committee item on bailiff and civil procedure law touches nothing on marriage or family policy directly\, so it stays background only.
+URL:https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=PET
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-row-25bde64940-20261201@parl-monitor
-DTSTAMP:20261123T060000Z
+DTSTAMP:20261130T060000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Date: Sprawozdanie Komisji do Spraw Deregulacji oraz Komisji Polityki Społecznej i Rodziny o rządowym projekcie ustawy o zmianie ustawy o pomocy państwa w wychowywaniu dzieci (druki nr 3267 i 3378 )
@@ -24,11 +34,61 @@ DESCRIPTION:The Sejm plenary\, sitting 70 (to 3 December)\, considers a committe
 URL:https://www.sejm.gov.pl/sejm10.nsf/porzadek.xsp?posiedzenie=70
 END:VEVENT
 BEGIN:VEVENT
+UID:pl-row-c62a0efb93-20261202@parl-monitor
+DTSTAMP:20261130T060000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Date: „Przedstawienie przez Marszałka Sejmu RP\, Minister Kultury i Dziedzictwa Narodowego\, Przewodniczącą Krajowej Rady Radiofonii i Telewizji oraz Prezes Centrum Monitoringu Wolności Prasy SDP informacji na temat
+CATEGORIES:Free speech\, privacy and civil liberties
+DESCRIPTION:The Sejm Culture Committee hears from the Culture Minister\, the National Broadcasting Council chair and the SDP press freedom monitoring centre on escalating repression of journalists\, including Samuel Pereira and Danuta Holecka.
+URL:https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=KSP
+END:VEVENT
+BEGIN:VEVENT
+UID:pl-row-6860f99353-20261202@parl-monitor
+DTSTAMP:20261130T060000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Date: Informacja na temat sytuacji mężczyzn w Polsce w kontekście polityki społecznej\, ze szczególnym uwzględnieniem zdrowia\, aktywności zawodowej\, ojcostwa i bezpieczeństwa społecznego − kontynuacja
+CATEGORIES:Marriage family
+DESCRIPTION:The Social Policy and Family subcommittee continues its review of men's situation in Poland\, covering health\, employment\, fatherhood and social security\, with reports from several ministers and the Human Rights Commissioner.
+URL:https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=PSR
+END:VEVENT
+BEGIN:VEVENT
+UID:pl-row-1f08603d4a-20261202@parl-monitor
+DTSTAMP:20261130T060000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Date: Rozpatrzenie rządowego projektu ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druk nr 2697).
+CATEGORIES:Parental rights education\,Free speech\, privacy and civil liberties
+DESCRIPTION:The Digital Affairs committee considers the government bill on protecting minors from pornographic content online\, under which digital service providers verify age\, which concerns child protection online.
+URL:https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=CNT
+END:VEVENT
+BEGIN:VEVENT
+UID:pl-row-0488df6078-20261202@parl-monitor
+DTSTAMP:20261130T060000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Date: Rozpatrzenie projektu dezyderatu w sprawie wzmocnienia roli asystentów edukacji romskiej w systemie oświaty.
+CATEGORIES:Parental rights education
+DESCRIPTION:The National and Ethnic Minorities Committee considers a draft motion (desiderata) on strengthening the role of Romani education assistants in schools\, and information from the Education Minister on methodologists who teach minority languages.
+URL:https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=MNE
+END:VEVENT
+BEGIN:VEVENT
+UID:pl-row-eb06474c75-20261203@parl-monitor
+DTSTAMP:20261130T060000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Date: Rozpatrzenie petycji w sprawie przeciwdziałania mowie nienawiści (BKSP-153-X-1111/26)
+CATEGORIES:Free speech\, privacy and civil liberties
+DESCRIPTION:The Petitions Committee considers a petition on countering hate speech\, presented by MP Robert Warwas\, alongside several others\, bearing on free speech.
+URL:https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=PET
+END:VEVENT
+BEGIN:VEVENT
 UID:pl-row-81825454f4-20261204@parl-monitor
-DTSTAMP:20261123T060000Z
+DTSTAMP:20261130T060000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
-SUMMARY:Date: Pierwsze czytanie poselskiego projektu ustawy o zmianie ustawy - Kodeks rodzinny i opiekuńczy i niektórych innych ustaw (druk nr 3034 )
+SUMMARY:Big date: Pierwsze czytanie poselskiego projektu ustawy o zmianie ustawy - Kodeks rodzinny i opiekuńczy i niektórych innych ustaw (druk nr 3034 )
 CATEGORIES:Sex based rights\,Marriage family
 DESCRIPTION:On 4 December the Sejm holds the first reading of an MPs' bill\, presented by Przemysław Wipler\, amending the Family and Guardianship Code\, a text bearing on marriage\, family and sex-based rights.
 URL:https://www.sejm.gov.pl/sejm10.nsf/porzadek.xsp?posiedzenie=71

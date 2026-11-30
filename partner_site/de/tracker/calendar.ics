@@ -4,73 +4,93 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:de-row-3af1aee5e5-20261123@parl-monitor
-DTSTAMP:20261123T060000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Date: Dringlichkeitsantrag der Abgeordneten Katrin Ebner-Steiner\, Ulrich Singer\, Christoph Maier u.a. und Fraktion Anlasslose digitale Chatkontrolle verhindern
+UID:de-row-80f845641f-20261202@parl-monitor
+DTSTAMP:20261130T060000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Date: Antrag der Abgeordneten Rene Dierkes\, Dieter Arnold\, Martin Böhm u.a. und Fraktion (AfD) Berichtsantrag zur Anwendung des § 188 StGB in Bayern Drs. 19/13904
 CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:Chamber business\, plenum
-URL:https://www.bayern.landtag.de/webangebot3/views/tagesordnungdirektanzeige/tagesordnungdirektanzeige.xhtml?gremium=PL&sitzungsdatum=24.11.2026&sitzungsnr=93&nachtragsnr=0&typ=pdf&wp=19
+DESCRIPTION:Motion\, plenum
+URL:https://www.bayern.landtag.de/webangebot3/views/tagesordnungdirektanzeige/tagesordnungdirektanzeige.xhtml?gremium=PL&sitzungsdatum=02.12.2026&sitzungsnr=94&nachtragsnr=0&typ=pdf&wp=19
 END:VEVENT
 BEGIN:VEVENT
-UID:de-row-ed4baec978-20261125@parl-monitor
-DTSTAMP:20261123T060000Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:Date: Erteilung einer Verpflichtungsermächtigung zur Umsetzung der elektronischen Aufenthaltsüberwachung nach dem Gewaltschutzgesetz und dem Bremischen Polizeigesetz
-CATEGORIES:Sex based rights
-DESCRIPTION:Bill stage\, rechtsausschuss
-URL:https://sd.bremische-buergerschaft.de/tops/?__=UGhVM0hpd2NXNFdFcExjZUEkqGY00Pvyg8kPKhhqhIA
-END:VEVENT
-BEGIN:VEVENT
-UID:de-row-a651a10758-20261125@parl-monitor
-DTSTAMP:20261123T060000Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
+UID:de-row-28421bfdc0-20261203@parl-monitor
+DTSTAMP:20261130T060000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
 SUMMARY:Date: Änderungsantrag der Abgeordneten Ulrich Singer\, Ferdinand Mang\, Benjamin Nolte und Fraktion zum Gesetzentwurf der Staatsregierung zur Änderung des Bayerischen Rundfunkgesetzes hier
 CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:Bill stage\, ausschuss für wissenschaft und kunst
-URL:https://www.bayern.landtag.de/webangebot3/views/tagesordnungdirektanzeige/tagesordnungdirektanzeige.xhtml?gremium=WK&sitzungsdatum=25.11.2026&sitzungsnr=55&nachtragsnr=0&typ=pdf&wp=19
+DESCRIPTION:Bill stage\, ausschuss für staatshaushalt und finanzfragen
+URL:https://www.bayern.landtag.de/webangebot3/views/tagesordnungdirektanzeige/tagesordnungdirektanzeige.xhtml?gremium=HA&sitzungsdatum=03.12.2026&sitzungsnr=114&nachtragsnr=0&typ=pdf&wp=19
+END:VEVENT
+BEGIN:VEVENT
+UID:de-row-515607c8e8-20261207@parl-monitor
+DTSTAMP:20261130T060000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Date: Bildung\, Familie: 37. Sitzung am Montag\, dem 7. Dezember 2026\, 15:00 bis 16:45 Uhr - öffentlich
+CATEGORIES:Sex based rights\,Prostitution\, trafficking and sexual exploitation
+DESCRIPTION:Bildung\, familie
+URL:https://www.bundestag.de/resource/blob/1238152/a13-37-TO.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:de-row-610e7dd7b4-20261209@parl-monitor
+DTSTAMP:20261130T060000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Date: TOP 3 a: - Zweite und dritte Beratung des von den Abgeordneten Sabine Dittmar\, Gitta Connemann\, Dr. Armin Grau\, Peter Aumer\, Julia-Christina Stange\, Jens Spahn\, Dr. Matthias Miersch\, Ricarda Lang
+CATEGORIES:Organ donation and transplant ethics
+DESCRIPTION:Plenary\; also on the agenda: top 3 b: beratung der beschlussempfehlung und des berichts des ausschusses für gesundheit\; top 3 c: - zweite und dritte beratung des vom bundesrat eingebrachten entwurfs eines …\; top 3 d: beratung der beschlussempfehlung und des berichts des ausschusses für gesundheit
+URL:https://www.bundestag.de/resource/blob/473450/Tagesordnung-komplett-kommende-Woche.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:de-row-3f2d013b88-20261210@parl-monitor
+DTSTAMP:20261130T060000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Date: TOP 8 a: Beratung des Antrags der Fraktion der AfD Islamistische Netzwerke in Parteien erkennen und Mandatsträger schützen
+CATEGORIES:Freedom of religion
+DESCRIPTION:Plenary
+URL:https://www.bundestag.de/resource/blob/473450/Tagesordnung-komplett-kommende-Woche.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:de-row-206d5823f7-20261229@parl-monitor
-DTSTAMP:20261123T060000Z
+DTSTAMP:20261130T060000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Closes: Dauerhaft stärker finanzielle Entlastungen für Familien mit Kindern
 CATEGORIES:Marriage family
-DESCRIPTION:Petition closes (co-signature)
+DESCRIPTION:The petition for lasting\, stronger financial relief for families with children closes for co-signature on Tuesday 29 December and proposes an income-independent basic support for every child.
 URL:https://epetitionen.bundestag.de/petitionen/_2026/_09/_17/Petition_209356.nc.html
 END:VEVENT
 BEGIN:VEVENT
 UID:de-row-8fd5dc4efb-20261229@parl-monitor
-DTSTAMP:20261123T060000Z
+DTSTAMP:20261130T060000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Closes: Einführung einer verbindlichen Kinder- und Familienfolgenabschätzung
 CATEGORIES:Marriage family
-DESCRIPTION:Petition closes (co-signature)
+DESCRIPTION:The petition for a binding child and family impact assessment of political decisions closes for co-signature on Tuesday 29 December\, and seeks checks on effects for children and families.
 URL:https://epetitionen.bundestag.de/petitionen/_2026/_09/_11/Petition_208880.nc.html
 END:VEVENT
 BEGIN:VEVENT
 UID:de-row-06d5008918-20261229@parl-monitor
-DTSTAMP:20261123T060000Z
+DTSTAMP:20261130T060000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Closes: Änderung des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit
 CATEGORIES:Assisted dying
-DESCRIPTION:Petition closes (co-signature)
+DESCRIPTION:A petition on family court notice periods under the FamFG. The assisted dying match comes from a section number\, not the issue\; no campaign action.
 URL:https://epetitionen.bundestag.de/petitionen/_2026/_10/_07/Petition_210832.nc.html
 END:VEVENT
 BEGIN:VEVENT
 UID:de-row-de69f2badd-20270112@parl-monitor
-DTSTAMP:20261123T060000Z
+DTSTAMP:20261130T060000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Date: Drs. 23/4645 Bestellung der Beauftragten für jüdisches Leben und die Bekämpfung und Prävention von Antisemitismus (Antisemitismusbeauftragte) (Senatsmitteilung)
 CATEGORIES:Freedom of religion
-DESCRIPTION:Committee business\, ausschuss für gleichstellung und antidiskriminierung
+DESCRIPTION:A routine appointment of an antisemitism commissioner\, handled in committee. It touches religious-freedom debates only indirectly\, so it is background.
 URL:https://www.hamburgische-buergerschaft.de/resource/blob/1210032/664927f1638696c0d6cfcd542d9804c8/270112-dl-data.pdf
 END:VEVENT
 END:VCALENDAR

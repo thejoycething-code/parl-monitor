@@ -3,4 +3,44 @@ VERSION:2.0
 PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
+BEGIN:VEVENT
+UID:es-row-3011e70b23-20261201@parl-monitor
+DTSTAMP:20261130T060000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Date: 1. Comparecencias del consejero de Turismo\, Justicia\, Desregulación y Administración Local en Comisión: comparecencia a fin de informar sobre el cumplimiento del Pacto de Estado contra la violencia de género en
+CATEGORIES:Sex based rights
+DESCRIPTION:Andalusian counsellor's committee appearance on the gender-violence pact in justice is a report\, not a policy shift for our areas\, so keep it as background only.
+URL:https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/actividadparlamentaria/agendasemanal.do?id=207955&numsemana=207955
+END:VEVENT
+BEGIN:VEVENT
+UID:es-row-e4a688b9b4-20261201@parl-monitor
+DTSTAMP:20261130T060000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Date: 2. Preguntas con ruego de respuesta oral en Comisión: relativa a atención especializada a las víctimas de la violencia de género
+CATEGORIES:Sex based rights
+DESCRIPTION:The Andalusian Parliament's Tourism\, Justice\, Deregulation and Local Administration committee takes oral questions on specialist care for victims of gender violence.
+URL:https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/actividadparlamentaria/agendasemanal.do?id=207955&numsemana=207955
+END:VEVENT
+BEGIN:VEVENT
+UID:es-row-23c9f830b7-20261201@parl-monitor
+DTSTAMP:20261130T060000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Date: 3. Proposiciones no de Ley en Comisión: relativa a la defensa de los servicios públicos de atención a las mujeres víctimas de violencia de género y a las garantías necesarias para su protección y seguridad física
+CATEGORIES:Sex based rights
+DESCRIPTION:The Andalusian Parliament's Tourism\, Justice\, Deregulation and Local Administration committee considers a motion on defending public services for women who are victims of gender violence and guarantees for their safety.
+URL:https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/actividadparlamentaria/agendasemanal.do?id=207955&numsemana=207955
+END:VEVENT
+BEGIN:VEVENT
+UID:es-row-5578bfd270-20261201@parl-monitor
+DTSTAMP:20261130T060000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Date: relativa a la natalidad en Andalucía
+CATEGORIES:Sex based rights\,Marriage family
+DESCRIPTION:The Social Services\, Families and Equality committee of the Andalusian Parliament considers a matter on the birth rate in Andalusia\, which bears on family policy.
+URL:https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/actividadparlamentaria/agendasemanal.do?id=207955&numsemana=207955
+END:VEVENT
 END:VCALENDAR

@@ -4,33 +4,63 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:br-row-e7bfff32ae-20261123@parl-monitor
-DTSTAMP:20261123T060000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Date: Altera as Leis nos 8.212 e 8.213\, ambas de 24 de julho de 1991\, que dispõem sobre os Planos de Custeio e de Benefícios da Previdência Social
+UID:br-row-3132f93761-20261130@parl-monitor
+DTSTAMP:20261130T060000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Date: Discussão Única do Requerimento nº 5630/2026: Voto de Aplausos à Escola Ruy Barbosa\, localizada no município de Jaboatão dos Guararapes
 CATEGORIES:Freedom of religion
-DESCRIPTION:Urgency request in the Chamber of Deputies plenary for a bill to include ministers of religious confessions of African matrix as individually insured persons in social security law\, bearing on religious freedom.
-URL:https://www.camara.leg.br/evento-legislativo/83419
+DESCRIPTION:A tribute motion praising a Christian-values school in Pernambuco creates no legislation or rights change\, so it is background only.
+URL:https://www.alepe.pe.gov.br/detalhe-ordem-do-dia/?docid=916&data=30/11/2026
 END:VEVENT
 BEGIN:VEVENT
-UID:br-row-adae47e604-20261124@parl-monitor
-DTSTAMP:20261123T060000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Date: Requer a aprovação de Moção de Louvor aos policiais militares do 16º Batalhão da Polícia Militar do Rio Grande do Norte que prestaram auxílio a uma gestante durante o nascimento de sua filha\, no bairro Guarapes
+UID:br-row-70b8a5ec0b-20261130@parl-monitor
+DTSTAMP:20261130T060000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Date: Primeira Discussão do Substitutivo nº 01/2025 ao Projeto de Lei Ordinária nº 1299/2023: Altera a Lei nº 17.768\, de 3 de maio de 2022\, que institui a Política Estadual de Atendimento à Gestante no Estado de Pernambuco
 CATEGORIES:Abortion
-DESCRIPTION:Comissão de segurança pública e combate ao crime organizado
-URL:https://www.camara.leg.br/evento-legislativo/83425
+DESCRIPTION:The Pernambuco state assembly holds the first plenary discussion of a substitute to bill 1299/2023\, which would add new topics to prenatal guidance under the state's pregnancy care policy.
+URL:https://www.alepe.pe.gov.br/detalhe-ordem-do-dia/?docid=916&data=30/11/2026
 END:VEVENT
 BEGIN:VEVENT
-UID:br-row-6a56fe16e3-20261124@parl-monitor
-DTSTAMP:20261123T060000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Date: Estabelece as Igrejas\, os templos religiosos de qualquer culto e as Comunidades Missionárias como atividade essencial para efeito de políticas públicas no âmbito do Poder Executivo.
-CATEGORIES:Freedom of religion
-DESCRIPTION:The Chamber of Deputies' Constitution and Justice committee is considering a bill to classify churches\, religious temples and missionary communities as essential activities for executive public policy\, bearing on religious freedom.
-URL:https://www.camara.leg.br/evento-legislativo/83357
+UID:br-row-e58a28ab01-20261201@parl-monitor
+DTSTAMP:20261130T060000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Date: Altera a Lei nº 14.597\, de 14 de junho de 2023\, Lei Geral do Esporte\, para dispor sobre a prevenção e o enfrentamento ao abuso\, ao assédio e à exploração sexual no esporte.
+CATEGORIES:Prostitution\, trafficking and sexual exploitation
+DESCRIPTION:Bill on sexual abuse and exploitation in sport\, now at committee report. Background only\, unless its text reaches trafficking or sex work provisions.
+URL:https://www.camara.leg.br/evento-legislativo/85538
+END:VEVENT
+BEGIN:VEVENT
+UID:br-row-b97500d804-20261202@parl-monitor
+DTSTAMP:20261130T060000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Date: Dispõe sobre a criação do PROGRAMA PARADA SEGURA\, assegurando aos usuários prioritários do transporte de plataformas de aplicativos de transporte\, maior comodidade e segurança em sua viagem\, dando outras providências.
+CATEGORIES:Abortion
+DESCRIPTION:Comissão de constituição e justiça e de cidadania
+URL:https://www.camara.leg.br/evento-legislativo/85487
+END:VEVENT
+BEGIN:VEVENT
+UID:br-row-7ee899cf68-20261202@parl-monitor
+DTSTAMP:20261130T060000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Date: Acrescenta o art. 27-A à Lei nº 15.211\, de 17 de setembro de 2025\, para dispor sobre o dever de comunicação\, preservação e encaminhamento de denúncias de graves violações de direitos contra crianças e adolescentes em
+CATEGORIES:Parental rights education\,Free speech\, privacy and civil liberties
+DESCRIPTION:The Communication Committee considers bill 4694/2025\, which would add a duty to report and preserve complaints of serious rights violations against children in digital environments\, and the rapporteur recommends rejection.
+URL:https://www.camara.leg.br/evento-legislativo/85521
+END:VEVENT
+BEGIN:VEVENT
+UID:br-row-86a43e66ab-20261203@parl-monitor
+DTSTAMP:20261130T060000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Date: Sessão solene em comemoração dos 25 anos da Associação de Travestis e Mulheres Transexuais do Ceará (Atrac)
+CATEGORIES:Sex based rights
+DESCRIPTION:The Ceará Legislative Assembly holds a solemn plenary session marking 25 years of the Association of Travestis and Transgender Women of Ceará (Atrac)\, bearing on sex-based rights.
+URL:https://www.al.ce.gov.br/agenda?datetimes=
 END:VEVENT
 END:VCALENDAR

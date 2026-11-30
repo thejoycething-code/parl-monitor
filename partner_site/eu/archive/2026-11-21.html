@@ -5,8 +5,128 @@
 <title>European Union Monitor - 2026-11-21</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/581e0907d26c.css" data-cgo-ext><link rel="stylesheet" href="/assets/ecefe9df0215.css" data-cgo-ext>
-<link rel="stylesheet" href="/assets/6528aa1040f1.css" data-cgo-ext></head><body data-cgo><div class="cgo-app"><nav class="side" id="side" aria-label="Main">
+<style>
+/* CitizenGO brand: Roboto; principal palette #4285f4 / #FFFFFF / #EEEEEE / #52575C;
+   secondary palette (#DB544F, #55B159, #FFEBAD) reserved for UX elements (tags). */
+body { font: 16px/1.6 Roboto, -apple-system, "Segoe UI", sans-serif; color: #52575C;
+       background: #FFFFFF; max-width: 62rem; margin: 0 auto; padding: 0 1.5rem 2rem; }
+.masthead { display: flex; align-items: center; gap: .6rem; padding: 1.1rem 0;
+             border-bottom: 4px solid #4285f4; margin-bottom: 1.2rem; }
+.masthead .logo { height: 2.6rem; width: auto; }
+.masthead .product { font-size: 1.05rem; font-weight: 500; color: #52575C; }
+h1 { font-weight: 700; color: #52575C; font-size: 1.55rem; margin: .2rem 0 .4rem; }
+h2 { font-weight: 700; color: #4285f4; margin-top: 2rem; font-size: 1.2rem; }
+h3 { font-weight: 500; color: #52575C; }
+.banner { background: #EEEEEE; border-left: 4px solid #4285f4; padding: .7rem 1rem;
+           border-radius: 0 4px 4px 0; margin: 1rem 0; overflow-wrap: anywhere; }
+.banner p { margin: .35rem 0; }
+.key { font-style: italic; color: #52575C; opacity: .75; font-size: .88em; }
+.tag { display: inline-block; font-size: .72em; font-weight: 700; letter-spacing: .04em;
+        padding: .1em .55em; border-radius: 3px; vertical-align: .08em; }
+.tag.act { background: #DB544F; color: #FFFFFF; }
+.tag.watch { background: #FFEBAD; color: #52575C; }
+.tag.note { background: #EEEEEE; color: #52575C; }
+.kind { display: inline-block; font-size: .68em; font-weight: 700; letter-spacing: .05em;
+        border-radius: 3px; padding: .14em .5em; white-space: nowrap; }
+.kind.consult { background: #4285f4; color: #FFFFFF; }
+.kind.evidence { background: #FFFFFF; color: #4285f4; border: 1px solid #4285f4; }
+.due { display: inline-block; font-weight: 700; font-size: .85em; padding: .2em .65em;
+       border-radius: 4px; white-space: nowrap; }
+.due.far { background: #EEEEEE; color: #52575C; }
+.due.mid { background: #FFEBAD; color: #52575C; }
+.due.soon { background: #DB544F; color: #FFFFFF; }
+.kindchip { display: inline-block; font-size: .68em; font-weight: 700; letter-spacing: .04em;
+            border-radius: 999px; padding: .1em .6em; background: #4285f4; color: #FFFFFF;
+            white-space: nowrap; vertical-align: .09em; }
+.proc { display: inline-block; font-size: .78em; font-weight: 700; color: #4285f4;
+        border: 1px solid #4285f4; border-radius: 3px; padding: .08em .45em;
+        white-space: nowrap; cursor: help; border-bottom-style: dotted; }
+.tablewrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .92em; }
+th, td { border: 1px solid #EEEEEE; padding: .5rem .65rem; text-align: left;
+          vertical-align: top; }
+th { background: #4285f4; color: #FFFFFF; font-weight: 500; }
+tr:nth-child(even) { background: #EEEEEE44; }
+a { color: #4285f4; }
+hr { border: 0; border-top: 1px solid #EEEEEE; margin: 2rem 0; }
+nav { margin: .8rem 0 1.6rem; font-size: .9em; }
+ul { padding-left: 1.3rem; }
+li { margin: .45rem 0; }
+</style><style>
+/* src/brand.py: the shared 5CA page header (20 October 2026); scoped under .b-head so it wins over a page's own h1 rules */
+body.brand { background:#F4F7FC !important; }
+.b-head { margin:0 0 1rem; }
+.b-head .b-ey { font:700 12px/1.4 Roboto, -apple-system, "Segoe UI", sans-serif; letter-spacing:.14em; text-transform:uppercase; color:#4285f4; }
+.b-head .b-h1 { font:900 34px/1.1 Roboto, -apple-system, "Segoe UI", sans-serif; letter-spacing:-.01em; color:#20242a; margin:.3rem 0 .8rem; border:0; padding:0; }
+@media (max-width: 760px) { .b-head .b-h1 { font-size:26px; } }
+</style>
+<style>.side, .cgo-burger { --blue:#4285f4; --blue-d:#2F6FDB; --ink:#52575C; --head:#2B2F33; --bg:#F4F7FC; --card:#FFFFFF; --line:#EEF1F6;
+        --red:#DB544F; --green:#55B159; --green-d:#2E8B3A; --amber:#FFEBAD; --amber-d:#B07F00; --violet:#7B61C9; --side:#FFFFFF; }
+/* ---------- sidebar ---------- */
+.side { background:var(--side); border-right:1px solid #E3E8F0; position:sticky; top:0; height:100vh; overflow-y:auto; display:flex; flex-direction:column; }
+.logo { display:flex; align-items:center; gap:.55rem; padding:1.1rem 1.2rem .8rem; }
+a.logo { color:inherit; text-decoration:none; } a.logo:hover { text-decoration:none; opacity:.85; }
+.logo i { width:2rem; height:2rem; border-radius:9px; background:var(--blue); display:flex; align-items:center; justify-content:center; color:#fff; font-style:normal; font-weight:900; font-size:.95rem; }
+.logo b { font-weight:900; color:var(--head); font-size:1.02rem; line-height:1.1; } .logo small { display:block; font-weight:500; font-size:.72rem; color:var(--ink); opacity:.8; }
+.edition { margin:.2rem .9rem .8rem; position:relative; }
+.edition summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:.6rem; background:#EEF4FF; border:1px solid #D6E4FD; border-radius:12px; padding:.6rem .75rem; }
+.edition summary::-webkit-details-marker { display:none; }
+.edition summary .flag { font-size:1.35rem; line-height:1; }
+.edition summary b { display:block; color:var(--head); font-size:.92rem; } .edition summary small { font-size:.72rem; color:var(--green-d); font-weight:700; }
+.edition summary .car { margin-left:auto; color:var(--blue); font-size:.8rem; }
+.edition[open] summary { border-color:var(--blue); }
+.menu { position:absolute; left:0; right:0; top:calc(100% + .35rem); background:#fff; border:1px solid #E3E8F0; border-radius:12px; box-shadow:0 12px 30px #2B2F3326; z-index:30; padding:.5rem; max-height:26rem; overflow-y:auto; }
+.menu h6 { margin:.5rem .5rem .25rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
+.menu a { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:var(--head); font-size:.86rem; }
+.menu a:hover { background:#F4F7FC; text-decoration:none; }
+.menu a .st { margin-left:auto; font-size:.64rem; font-weight:700; border-radius:999px; padding:.05rem .45rem; }
+.st.live { background:#E6F4EA; color:var(--green-d); } .st.dev { background:#FFF6D6; color:var(--amber-d); } .st.plan { background:#EEF1F6; color:#8A9097; }
+.menu a.dim { color:#8A9097; }
+.menu a.cur { background:#EEF4FF; font-weight:700; } .menu a.cur::after { content:"\2713"; color:var(--blue); margin-left:.3rem; }
+.nav { padding:.2rem .7rem 1rem; }
+.nav h6 { margin:1rem .55rem .3rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
+.nav a { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; border-radius:10px; color:var(--head); font-size:.9rem; }
+.nav a:hover { background:#F4F7FC; text-decoration:none; }
+.nav a.on { background:var(--blue); color:#fff; font-weight:700; }
+.nav a .nic { width:1.4rem; text-align:center; font-size:.95rem; }
+.nav a .n { margin-left:auto; font-size:.7rem; font-weight:700; background:#EEF1F6; color:var(--ink); border-radius:999px; padding:0 .45rem; }
+.nav a.on .n { background:#ffffff33; color:#fff; }
+.nav a .soon { margin-left:auto; font-size:.6rem; font-weight:700; color:#8A9097; border:1px solid #E3E8F0; border-radius:999px; padding:0 .4rem; }
+.side .foot { margin-top:auto; padding:.8rem 1.2rem 1rem; font-size:.75rem; color:#8A9097; border-top:1px solid var(--line); }
+.side .foot a { display:inline !important; color:inherit !important; text-decoration:underline; text-underline-offset:2px; padding:0 !important; } .side .foot a:hover { color:#2F6FE0 !important; }
+
+
+.cgo-app { display:grid; grid-template-columns:17rem minmax(0,1fr); min-height:100vh; }
+/* A host page's own generic rules must not restyle the sidebar (the MP vote
+   page styles .logo as its old top-bar lockup). */
+.side { font:15px/1.5 Roboto, -apple-system, "Segoe UI", sans-serif; color:var(--ink); text-align:left; }
+.side .logo { font-size:15px; font-weight:400; letter-spacing:normal; text-transform:none; color:var(--head); }
+.side .logo b { text-transform:none; letter-spacing:normal; }
+.side a { text-decoration:none; }
+.cgo-main { min-width:0; }
+.cgo-burger { display:none; position:fixed; top:10px; left:10px; z-index:55; background:var(--blue); color:#fff;
+  border:0; border-radius:10px; width:40px; height:40px; font-size:1.2rem; cursor:pointer; box-shadow:0 4px 12px #0003; }
+.menu span.dim, .menu a.dim { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:#8A9097; font-size:.86rem; }
+.nav span.off { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; color:#8A9097; font-size:.9rem; }
+
+@media (max-width: 980px) {
+  .cgo-app { grid-template-columns:minmax(0,1fr) !important; }
+  .side { position:fixed; inset:0 auto 0 0; width:17rem; z-index:60; transform:translateX(-100%); transition:transform .2s; }
+  .side.open { transform:none; box-shadow:0 0 0 100vmax #0006; }
+  .cgo-burger { display:block !important; }
+  /* C1 phone pass (22 November 2026): the search bar (z-index 60) covered
+     the menu button and the open sidebar on every wrapped page. */
+  .side { z-index:80 !important; }
+  .cgo-burger { z-index:85 !important; box-shadow:none !important; }
+  .side.open ~ .cgo-burger { display:none !important; }
+}
+/* A page wrapped in the shell (tools/wrap_site.py): its own centred body
+   becomes a centred column beside the sidebar. */
+body[data-cgo] { max-width:none !important; margin:0 !important; padding:0 !important; }
+body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the sidebar carries the name now */
+.cgo-page { max-width:68rem; margin:0 auto; padding:1rem 1.5rem 3rem; }
+@media (max-width: 980px) { .cgo-page { padding:3.4rem 1rem 2rem; } }
+</style></head><body data-cgo><div class="cgo-app"><nav class="side" id="side" aria-label="Main">
   <a class="logo" href="/eu/" title="Home"><i>GO</i><span><b>Parliamentary Monitor</b><small>CitizenGO staff edition</small></span></a>
   <details class="edition">
     <summary><span class="flag">🇪🇺</span><span><b>European Union</b><small>&#9679; Live edition</small></span><span class="car">&#9662;</span></summary>
@@ -16,8 +136,146 @@
     <a href="/eu/" class=""><span class="nic">◉</span>Home</a><a href="/eu/tracker/#calendar" class=""><span class="nic">▦</span>Calendar</a>
     <h6>Tools</h6><a href="/eu-votes.html" class=""><span class="nic">✓</span>How did they vote?</a><a href="/eu/politicians.html" class=""><span class="nic">☺</span>Politician Profiles</a><a href="/eu/elections.html" class=""><span class="nic">☑</span>Elections</a><a href="/eu/5ca-sheets-ep.html" class=""><span class="nic">◐</span>5CA sheets and matrix</a><a href="/eu/petitions.html" class=""><span class="nic">✎</span>Petitions</a><a href="/eu/questions.html" class=""><span class="nic">?</span>Questions and answers</a><a href="/eu/vote-briefs.html" class=""><span class="nic">⚑</span>Vote briefs</a><a href="/eu/debate-packs.html" class=""><span class="nic">✦</span>Debate packs</a><a href="/eu/edition.html" class="on"><span class="nic">▤</span>This week&#x27;s edition</a><a href="/votes-countries.html" class=""><span class="nic">≣</span>Votes in every country</a><h6>Parliament &amp; Government</h6><a href="/eu/bills.html" class=""><span class="nic">§</span>Bills</a><a href="/bill-timelines.html#eu" class=""><span class="nic">⇢</span>Bill timelines</a><a href="/eu/committees.html" class=""><span class="nic">▤</span>Committees</a><a href="/eu/consultations.html" class=""><span class="nic">✉</span>Consultations</a><a href="/eu/ministers.html" class=""><span class="nic">♔</span>Ministers &amp; departments</a><a href="/eu/courts.html" class=""><span class="nic">⚖</span>Courts &amp; judgments</a><a href="/eu/sittings.html" class=""><span class="nic">▥</span>Sitting calendar</a>
   </div>
-  <script src="/assets/d2c67206fbbb.js" data-cgo-ext></script><div class="foot"><a href="/site-index.html">Index</a> · <a href="/eu/coverage.html">Data health</a> · <a href="/jobs.html">Jobs</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>
-</nav><button class="cgo-burger" aria-label="Menu" onclick="document.getElementById('side').classList.toggle('open')">&#9776;</button><div class="cgo-main"><!--gbar--><link rel="stylesheet" href="/assets/2c6c99203c81.css" data-cgo-ext><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/eu/search.json" data-codes="eu ie us au ca de fr es it pl pt nl be at ch hr hu sk mx br ar latam un africa" placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script src="/assets/9e67570da68e.js" data-cgo-ext></script><!--/gbar--><div class="cgo-page">
+  <script>
+(function(){
+  if (window.cgoCopy) return;
+  window.cgoCopy = function(text, btn){
+    function done(){ if (btn) { var t = btn.textContent; btn.textContent = 'Copied'; setTimeout(function(){ btn.textContent = t; }, 1400); } }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback); else fallback();
+    function fallback(){ var a = document.createElement('textarea'); a.value = text; document.body.appendChild(a); a.select();
+      try { document.execCommand('copy'); done(); } catch (e) {} a.remove(); }
+  };
+  document.addEventListener('DOMContentLoaded', function(){
+    if (!/^\/(([a-z]{2})\/)?(bills|vote-briefs|campaign-briefs|debate-packs|politicians|constituencies|petitions)\/./.test(location.pathname)) return;
+    var h = document.querySelector('.cgo-main h1'); if (!h || h.querySelector('.cgo-copy')) return;
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'cgo-copy'; b.textContent = 'Copy as a message';
+    b.style.cssText = 'margin-left:.6rem;vertical-align:middle;font:700 .74rem Roboto,sans-serif;border:1.5px solid #D6E4FD;background:#fff;color:#2F6FE0;border-radius:999px;padding:.3rem .7rem;cursor:pointer';
+    b.onclick = function(){ var t = h.cloneNode(true); var c = t.querySelector('.cgo-copy'); if (c) c.remove();
+      window.cgoCopy('*' + t.textContent.replace(/\s+/g, ' ').trim() + '*\n' + location.origin + location.pathname, b); };
+    h.appendChild(b);
+  });
+})();
+</script><div class="foot"><a href="/site-index.html">Index</a> · <a href="/eu/coverage.html">Data health</a> · <a href="/jobs.html">Jobs</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>
+</nav><button class="cgo-burger" aria-label="Menu" onclick="document.getElementById('side').classList.toggle('open')">&#9776;</button><div class="cgo-main"><!--gbar--><style>
+.gbar { position:relative; z-index:60; display:flex; align-items:center; gap:.8rem; padding:.55rem 2rem; background:#4285f4;
+  font-family:Roboto,-apple-system,"Segoe UI",sans-serif; }
+.gbar .gs { position:relative; flex:1; max-width:40rem; margin:0 auto; }
+.gbar .gs input { width:100%; border:0; border-radius:999px; padding:.5rem 1rem .5rem 2.2rem; font:inherit; font-size:.9rem; color:#2B2F33;
+  background:#fff; }
+.gbar .gs::before { content:"\2315"; position:absolute; left:.85rem; top:50%; transform:translateY(-52%); color:#8A9097; font-size:1rem; pointer-events:none; z-index:1; }
+.gbar .gs input:focus { outline:3px solid #ffffff80; }
+.gbar .home { flex:none; display:inline-flex; align-items:center; gap:.35rem; color:#fff; text-decoration:none; font-size:.84rem; font-weight:700;
+  border:1px solid #ffffff73; background:#ffffff1f; border-radius:999px; padding:.38rem .9rem; }
+.gbar .home:hover { background:#ffffff38; text-decoration:none; }
+.gres { position:absolute; left:0; right:0; top:calc(100% + .4rem); background:#fff; border-radius:14px; box-shadow:0 16px 40px #2B2F3340;
+  max-height:70vh; overflow:auto; padding:.4rem; color:#52575C; text-align:left; }
+.gres h6 { margin:.5rem .6rem .2rem; font-size:.62rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; }
+.gres a { display:block; padding:.45rem .6rem; border-radius:9px; color:#2B2F33; text-decoration:none; }
+.gres a:hover, .gres a.on { background:#EEF4FF; text-decoration:none; }
+.gres a b { font-weight:500; } .gres a mark { background:#FFE58F; color:inherit; border-radius:2px; }
+.gres a small { display:block; font-size:.74rem; color:#8A9097; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.gres .none { padding:.7rem; font-size:.86rem; color:#8A9097; }
+.gres .chips { display:flex; flex-wrap:wrap; gap:.3rem; padding:.3rem .4rem .45rem; border-bottom:1px solid #EEF1F6; margin-bottom:.2rem; }
+.gres .chips button { font:600 .72rem Roboto, sans-serif; border:1px solid #D6E4FD; background:#fff; color:#52575C; border-radius:999px; padding:.22rem .6rem; cursor:pointer; }
+.gres .chips button.on { background:#4285f4; border-color:#4285f4; color:#fff; }
+.gres .chips i { width:1px; background:#E4E8EE; margin:0 .15rem; }
+.gres .all { display:block; text-align:center; font-size:.8rem; font-weight:700; color:#4285f4; border-top:1px solid #EEF1F6; margin-top:.3rem; }
+@media (max-width: 980px) { .gbar { padding:.5rem .8rem .5rem 3.6rem; } .gbar .home span { display:none; } }</style><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/eu/search.json" data-codes="eu ie us au ca de fr es it pl pt nl be at ch hr hu sk mx br ar latam un africa" placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script>(function () {
+  const box = document.getElementById('gq'), res = document.getElementById('gres');
+  if (!box) return;
+  const INDEX = box.dataset.index;
+  let rows = null, sel = -1;
+  const ORDER = ["MP", "Seat", "Council", "Peer", "Bill", "Issue", "Question", "Petition", "Event", "Statement", "Amendment", "Vote", "SI", "Consultation", "Evidence call", "Report", "Judgment", "EDM"];
+  const fold = s => (s || "").normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const mark = (s, ws) => { let o = esc(s); ws.forEach(w => { if (w.length > 1) o = o.replace(new RegExp("(" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig"), "<mark>$1</mark>"); }); return o; };
+  const load = () => rows ? Promise.resolve(rows) : fetch(INDEX).then(r => r.json()).then(d => { rows = d.map(x => Object.assign(x, {f: fold(x.t + " " + x.s + " " + x.k + " " + (x.x || ""))})); return rows; });
+  // A postcode (S1, 25 October 2026): the seat from postcodes.io (ONS data), then
+  // its MP and seat page from the index, and the Holyrood seat in Scotland.
+  const PC = /^[A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2}$/i;
+  // A postcode district on its own (BB1) or half-typed (BB1 7): the seats it covers.
+  const OUT = /^([A-Z]{1,2}\d[A-Z\d]?)(\s+\d[A-Z]?)?$/i;
+  let pcGo = false;
+  function district(q) {
+    Promise.all([load(), fetch('https://api.postcodes.io/outcodes/' + encodeURIComponent(q.match(OUT)[1])).then(r => r.json())]).then(([all, j]) => {
+      const r = j && j.result;
+      if (!r) { res.innerHTML = '<div class="none">No postcode district “' + esc(q.toUpperCase()) + '”.</div>'; res.hidden = false; return; }
+      let n = 0;
+      res.innerHTML = '<h6>Seats in ' + esc(r.outcode) + '</h6>' + (r.parliamentary_constituency || []).map(seat => {
+        const page = all.find(x => x.k === 'Seat' && fold(x.t) === fold(seat));
+        return page ? '<a href="' + esc(page.u) + '" data-n="' + (n++) + '"><b>' + esc(seat) + '</b><small>Constituency page</small></a>' : '';
+      }).join('');
+      res.hidden = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; });
+  }
+  function postcode(q) {
+    res.innerHTML = '<div class="none">Looking up ' + esc(q.toUpperCase()) + '…</div>'; res.hidden = false;
+    Promise.all([load(), fetch('https://api.postcodes.io/postcodes/' + encodeURIComponent(q)).then(r => r.json())]).then(([all, j]) => {
+      const r = j && j.result;
+      if (!r) { res.innerHTML = '<div class="none">No seat found for “' + esc(q) + '”.</div>'; res.hidden = false; pcGo = false; return; }
+      const seat = r.parliamentary_constituency_2024 || r.parliamentary_constituency || '';
+      const page = all.find(x => x.k === 'Seat' && fold(x.t) === fold(seat)), mp = all.find(x => x.k === 'MP' && fold(x.s).endsWith(fold(seat)));
+      let h = '<h6>' + esc(seat || 'Your seat') + '</h6>';
+      if (mp) h += '<a href="' + esc(mp.u) + '" data-n="0"><b>' + esc(mp.t) + '</b><small>MP · ' + esc(mp.s) + '</small></a>';
+      if (page) h += '<a href="' + esc(page.u) + '" data-n="1"><b>' + esc(page.t) + '</b><small>Constituency page</small></a>';
+      if (r.scottish_parliamentary_constituency) h += '<a href="/politicians.html#msps" data-n="2"><b>MSPs for ' + esc(r.scottish_parliamentary_constituency) + '</b><small>Holyrood constituency and region</small></a>';
+      if (r.country === 'Northern Ireland' && page) h += '<a href="' + esc(page.u) + '" data-n="3"><b>MLAs for ' + esc(seat) + '</b><small>NI Assembly, listed on the seat page</small></a>';
+      if (r.country === 'Wales') h += '<a href="/politicians.html#ms" data-n="4"><b>Senedd members</b><small>Senedd constituency for this area</small></a>';
+      res.innerHTML = h; res.hidden = false;
+      if (pcGo && page) location.href = page.u;      // Enter pressed before the lookup came back: go to the seat
+      pcGo = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; pcGo = false; });
+  }
+  // C3 (22 November 2026): chips for type, date and country over the grouped
+  // results. Type narrows to one group (and shows up to 30 of it); date reads
+  // a row's "d" (the item's own date, where the index has one); "All
+  // countries" adds every country edition's own index to this one.
+  let fType = '', fDate = '', fAll = false, others = null;
+  const CODES = (box.dataset.codes || '').split(' ').filter(Boolean);
+  const loadAll = () => others ? Promise.resolve(others) : Promise.all(CODES.map(c => fetch('/' + c + '/search.json').then(r => r.ok ? r.json() : []).then(d => d.map(x => Object.assign(x, {c: c, f: fold(x.t + " " + x.s + " " + x.k + " " + (x.x || "") + " " + c)}))).catch(() => []))).then(ls => (others = [].concat(...ls)));
+  const since = d => { const t = new Date(); t.setDate(t.getDate() - d); return t.toISOString().slice(0, 10); };
+  function chips(kinds) {
+    const b = (attr, v, label, on) => '<button type="button" data-' + attr + '="' + esc(v) + '" class="' + (on ? 'on' : '') + '">' + esc(label) + '</button>';
+    return '<div class="chips">' + b('type', '', 'All', !fType) + kinds.map(k => b('type', k, k + (k.endsWith('s') ? '' : 's'), fType === k)).join('') +
+      '<i></i>' + b('date', '', 'Any time', !fDate) + b('date', '31', 'Past month', fDate === '31') + b('date', '366', 'Past year', fDate === '366') +
+      (CODES.length ? '<i></i>' + b('all', '', 'This edition', !fAll) + b('all', '1', 'All countries', fAll) : '') + '</div>';
+  }
+  res.addEventListener('mousedown', e => { const c = e.target.closest('.chips button'); if (!c) return; e.preventDefault();
+    if ('type' in c.dataset) fType = c.dataset.type; else if ('date' in c.dataset) fDate = c.dataset.date; else fAll = !!c.dataset.all;
+    run(); box.focus(); });
+  function run() {
+    const q = box.value.trim(), ws = fold(q).split(/\s+/).filter(Boolean);
+    if (!ws.length) { res.hidden = true; return; }
+    if (PC.test(q)) { postcode(q); return; }
+    if (OUT.test(q) && /\d/.test(q) && !/^\d/.test(q)) { district(q); return; }
+    Promise.all([load(), fAll ? loadAll() : Promise.resolve([])]).then(([own, more]) => {
+      const all = own.concat(more);
+      const matched = all.filter(x => ws.every(w => x.f.includes(w)));
+      const kinds = ORDER.filter(k => matched.some(x => x.k === k)).concat([...new Set(matched.map(x => x.k))].filter(k => ORDER.indexOf(k) < 0));
+      const cut = fDate ? since(+fDate) : '';
+      const hits = matched.filter(x => (!fType || x.k === fType) && (!cut || (x.d && x.d >= cut)))
+        .sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(ws[0]) - fold(a.t).startsWith(ws[0])) || ((b.d || '') > (a.d || '') ? 1 : -1));
+      const g = {}; hits.slice(0, fType ? 60 : 40).forEach(x => (g[x.k] = g[x.k] || []).push(x));
+      let n = 0; sel = -1;
+      const tag = x => x.c ? '<small>' + esc(x.c.toUpperCase()) + ' edition</small>' : '';
+      res.innerHTML = (matched.length ? chips(kinds) : '') + (hits.length ? Object.entries(g).map(([k, xs]) => '<h6>' + esc(k) + (k.endsWith("s") ? "" : "s") + '</h6>' +
+          xs.slice(0, fType ? 30 : 6).map(x => '<a href="' + esc(x.u) + '" data-n="' + (n++) + '"><b>' + mark(x.t, ws) + '</b><small>' + mark(x.s, ws) + (x.d ? ' · ' + esc(x.d) : '') + '</small>' + tag(x) + '</a>').join("")).join("")
+        : '<div class="none">Nothing matches “' + esc(q) + '”' + (fType || fDate ? ' with these filters' : '') + '.</div>');
+      res.hidden = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Search is unavailable right now.</div>'; res.hidden = false; });
+  }
+  box.addEventListener('input', run);
+  box.addEventListener('focus', () => { load(); if (box.value.trim()) run(); });
+  box.addEventListener('keydown', e => {
+    const ls = [...res.querySelectorAll('a[data-n]')];
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); sel = Math.max(0, Math.min(ls.length - 1, sel + (e.key === 'ArrowDown' ? 1 : -1)));
+      ls.forEach((a, i) => a.classList.toggle('on', i === sel)); if (ls[sel]) ls[sel].scrollIntoView({block: 'nearest'}); }
+    else if (e.key === 'Enter') { const a = ls[sel >= 0 ? sel : 0]; if (a && !/Looking up/.test(res.textContent)) location.href = a.href; else if (PC.test(box.value.trim())) pcGo = true; }
+    else if (e.key === 'Escape') { res.hidden = true; box.blur(); }
+  });
+  document.addEventListener('click', e => { if (!box.parentNode.contains(e.target)) res.hidden = true; });
+  document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement !== box && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); box.focus(); } });
+})();</script><!--/gbar--><div class="cgo-page">
 <div class="masthead"><img class="logo" src="/brand/citizengo-logo.png" width="600" height="198" alt="CitizenGO"><span class="product">Parliamentary Monitor</span></div>
 <header class="b-head"><div class="b-ey">Edition archive · European Union</div><h1 class="b-h1">EU Monitor - week commencing 2026-11-21</h1></header>
 <blockquote class="banner"><p><strong>CitizenGO staff edition</strong>, prepared from Parliament's open data feeds. Priority tags reflect CitizenGO's own campaign assessment. Please do not circulate. Commission initiatives open for public feedback on the Better Regulation portal, classified with taxonomy v1.5. Generated by tools/eu_monitor.py; feedback windows are open to anyone, so every item here is actionable by definition. An on-our-ground consultation generates a Campaigns Brief draft through the normal generator, gated by its Asana approval task; good ones are passed to team members by hand.</p></blockquote>
@@ -615,68 +873,46 @@
 <li><strong>2025-11-25</strong> - 2024 budget: assessing the implementation of the gender mainstreaming methodology in the EU budget — § 29 - 272-363-8 (totals only, no roll call) - Sex based rights</li>
 <li><strong>2025-11-25</strong> - 2024 budget: assessing the implementation of the gender mainstreaming methodology in the EU budget — § 31 - 289-325-27 (totals only, no roll call) - Sex based rights</li>
 <li><strong>2025-11-25</strong> - Enhancing police cooperation in relation to the prevention, detection and investigation of migrant smuggling and trafficking in human beings; enhancing Europol’s support to preventing and combating such crimes ***I — A10-0109/2025 – Jeroen Lenaers – Provisional agreement – Am 56 - 556-74-7 (637 recorded positions) - Prostitution, trafficking and sexual exploitation</li>
-<li><strong>2025-09-11</strong> - Case of Victoire Ingabire in Rwanda — RC-B10-0392/2025 - Après le considérant D - Am 2 - 166-398-30 (594 recorded positions) - Migration</li>
-<li><strong>2025-09-11</strong> - Case of Victoire Ingabire in Rwanda — RC-B10-0392/2025 - § 6 - Am 3 - 160-407-27 (594 recorded positions) - Migration</li>
+<li><strong>2025-09-11</strong> - Case of Victoire Ingabire in Rwanda — RC-B10-0392/2025 - Après le considérant D - Am 2 - 166-398-30 (594 recorded positions) - Migration - <strong>Why it matters:</strong> Imprisoned opposition leader Victoire Ingabire raises free speech and political prisoner concerns; a weekly edition item, not yet a campaign trigger. (score 2)</li>
 <li><strong>2025-09-11</strong> - Case of Victoire Ingabire in Rwanda — RC-B10-0392/2025 - Après le § 4 - Am 4 - 175-393-23 (591 recorded positions) - Migration</li>
 <li><strong>2025-09-11</strong> - Case of Victoire Ingabire in Rwanda — RC-B10-0392/2025 - Proposition de résolution (ensemble du texte) - 549-2-41 (592 recorded positions) - Migration</li>
-<li><strong>2025-07-10</strong> - Urgent need to protect religious minorities in Syria following the recent terrorist attack on Mar Elias Church in Damascus — RC-B10-0335/2025 – After § 5 – Am 4 - 212-363-71 (646 recorded positions) - Freedom of religion</li>
-<li><strong>2025-07-10</strong> - Urgent need to protect religious minorities in Syria following the recent terrorist attack on Mar Elias Church in Damascus — RC-B10-0335/2025 – Motion for a resolution (as a whole) - 625-7-10 (642 recorded positions) - Freedom of religion</li>
-<li><strong>2025-07-10</strong> - Urgent need to protect religious minorities in Syria following the recent terrorist attack on Mar Elias Church in Damascus — RC-B10-0335/2025 – After § 4 – Am 12 - 364-261-14 (639 recorded positions) - Freedom of religion</li>
-<li><strong>2025-07-10</strong> - Urgent need to protect religious minorities in Syria following the recent terrorist attack on Mar Elias Church in Damascus — § 5 - 505-111-18 (totals only, no roll call) - Freedom of religion</li>
-<li><strong>2025-07-10</strong> - Urgent need to protect religious minorities in Syria following the recent terrorist attack on Mar Elias Church in Damascus — After recital D - 360-271-11 (totals only, no roll call) - Freedom of religion</li>
-<li><strong>2025-07-10</strong> - Urgent need to protect religious minorities in Syria following the recent terrorist attack on Mar Elias Church in Damascus — RC-B10-0335/2025 – After recital A – Am 8 - 232-407-6 (645 recorded positions) - Freedom of religion</li>
-<li><strong>2025-07-10</strong> - Urgent need to protect religious minorities in Syria following the recent terrorist attack on Mar Elias Church in Damascus — RC-B10-0335/2025 – Recital B – Am 9 - 351-260-12 (623 recorded positions) - Freedom of religion</li>
-<li><strong>2025-07-10</strong> - Urgent need to protect religious minorities in Syria following the recent terrorist attack on Mar Elias Church in Damascus — RC-B10-0335/2025 – After § 5 – Am 1 - 581-16-34 (631 recorded positions) - Freedom of religion</li>
-<li><strong>2025-07-10</strong> - Urgent need to protect religious minorities in Syria following the recent terrorist attack on Mar Elias Church in Damascus — RC-B10-0335/2025 – § 7 – Am 2/1: the text without the words ‘warns against the serious international security risk that a sudden disengagement of the United States in the region would cause in… - 615-5-21 (641 recorded positions) - Freedom of religion</li>
-<li><strong>2025-07-10</strong> - Urgent need to protect religious minorities in Syria following the recent terrorist attack on Mar Elias Church in Damascus — RC-B10-0335/2025 – After § 3 – Am 11 - 235-357-36 (628 recorded positions) - Freedom of religion</li>
-<li><strong>2025-07-10</strong> - Urgent need to protect religious minorities in Syria following the recent terrorist attack on Mar Elias Church in Damascus — RC-B10-0335/2025 – After recital D – Am 10 - 237-372-23 (632 recorded positions) - Freedom of religion</li>
-<li><strong>2025-07-10</strong> - Urgent need to protect religious minorities in Syria following the recent terrorist attack on Mar Elias Church in Damascus — RC-B10-0335/2025 – § 7 – Am 2/2: the words ‘warns against the serious international security risk that a sudden disengagement of the United States in the region would cause in this uncertain c… - 256-249-135 (640 recorded positions) - Freedom of religion</li>
-<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – Citation 16 - 423-194-53 (670 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 22/2: the words ‘and legal abortions’ - 454-169-40 (663 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 37/3: ‘and sexual consent’ - 562-75-36 (673 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 56/2: ‘calls for the EU to constructively engage with and work towards the adoption of the UN Treaty on Business and Human Rights;’ - 321-317-41 (679 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 42/5: the second ‘R’ in the acronym ‘SRHR’ (2nd and 3rd occurrence) - 378-179-32 (589 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 42/6: ‘free, safe and legal abortion’ - 414-193-52 (659 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – Motion for a resolution (as a whole) - 422-219-31 (672 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 37/5: ‘sexual and reproductive rights’ (2nd occurrence) - 435-190-39 (664 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 37/7: ‘and enshrine the right to legal and safe abortion in the EU Charter of Fundamental Rights;’ - 367-272-22 (661 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 37/1: the text without the words ‘sexual and reproductive rights’ (1st occurrence), ‘and sexual consent’, ‘recalls the EU’s commitment to the promotion, protection a… - 560-101-18 (679 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 24/3: ‘and upholding women’s and girls’ bodily autonomy’ - 529-105-45 (679 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 42/3: ‘and SRHR human right defenders’ without the second ‘R’ in the acronym ‘SRHR’ - 468-180-21 (669 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 23/2: ‘calls for the EU to ensure, as a priority, access to safe and effective contraception methods and to legal abortion services across Member States and to contr… - 525-104-52 (681 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 56/1: ‘Emphasises that initiatives aimed at stimulating economic growth should go hand in hand with social justice, gender equality, labour rights and environmental… - 488-87-112 (687 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 22/1: the text without the words ‘and legal abortions’ - 613-39-29 (681 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 48 - 465-118-73 (656 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 24/2: ‘and rights’ and the second ‘R’ in the acronym ‘SRHR’ (2 occurrences) - 439-190-41 (670 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 42/2: ‘LGBTIQ+ people’ - 452-172-42 (666 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – Citation 15 - 370-279-22 (671 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 23/4: ‘reiterates its call for the right to safe and legal abortion to be included in the EU Charter of Fundamental Rights;’ - 361-280-27 (668 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 37/4: ‘recalls the EU’s commitment to the promotion, protection and fulfilment of the right of every individual to have full control over and decide freely and respo… - 538-123-16 (677 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 23/1: ‘Highlights that improvements in reducing adolescent birth rates and in access to modern contraceptive methods do not benefit all women and girls equally; poin… - 593-40-48 (681 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 42/1: the text without the words ‘LGBTIQ+ people’, and the second ‘R’ in the acronym ‘SRHR’ (2 occurrences) and ‘and SRHR human right defenders’ and ‘free, safe and… - 461-186-21 (668 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 47 - 449-191-28 (668 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 24/1: the text without the words ‘and rights’, and the second ‘R’ in the acronym ‘SRHR’ (2 occurrences) and ‘and upholding women’s and girls’ bodily autonomy’ - 577-57-51 (685 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 37/6: ‘sexual and’, ‘and reproductive rights’ - 431-195-41 (667 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – After § 92 – Am 1 - 465-176-44 (685 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 37/2: ‘sexual and reproductive rights’ (1st occurrence) - 436-187-44 (667 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 42/4: the second ‘R’ in the acronym ‘SRHR’ - 423-200-38 (661 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 23/3: those words - 452-155-59 (666 recorded positions) - Free speech, privacy and civil liberties</li>
+<li><strong>2025-07-10</strong> - Urgent need to protect religious minorities in Syria following the recent terrorist attack on Mar Elias Church in Damascus — RC-B10-0335/2025 – After § 5 – Am 4 - 212-363-71 (646 recorded positions) - Freedom of religion - <strong>Why it matters:</strong> An amendment on protecting religious minorities in Syria after the Mar Elias Church attack. Include in the weekly digest and monitor the final text. (score 2)</li>
+<li><strong>2025-07-10</strong> - Urgent need to protect religious minorities in Syria following the recent terrorist attack on Mar Elias Church in Damascus — RC-B10-0335/2025 – Motion for a resolution (as a whole) - 625-7-10 (642 recorded positions) - Freedom of religion - <strong>Why it matters:</strong> The whole resolution on protecting religious minorities after a church attack is a freedom of religion trigger. Brief MEPs and prepare a campaign statement. (score 3)</li>
+<li><strong>2025-07-10</strong> - Urgent need to protect religious minorities in Syria following the recent terrorist attack on Mar Elias Church in Damascus — RC-B10-0335/2025 – After § 4 – Am 12 - 364-261-14 (639 recorded positions) - Freedom of religion - <strong>Why it matters:</strong> An amendment on protecting religious minorities in Syria after the Damascus church attack. Include in the weekly digest and monitor the final vote. (score 2)</li>
+<li><strong>2025-07-10</strong> - Urgent need to protect religious minorities in Syria following the recent terrorist attack on Mar Elias Church in Damascus — § 5 - 505-111-18 (totals only, no roll call) - Freedom of religion - <strong>Why it matters:</strong> Paragraph 5 on protecting religious minorities in Syria after the Damascus church attack. Include in the weekly digest for monitoring. (score 2)</li>
+<li><strong>2025-07-10</strong> - Urgent need to protect religious minorities in Syria following the recent terrorist attack on Mar Elias Church in Damascus — After recital D - 360-271-11 (totals only, no roll call) - Freedom of religion - <strong>Why it matters:</strong> Attack on Mar Elias Church puts religious minority protection in Syria on the agenda. Freedom of religion or belief is at stake, so track the final text and vote. (score 2)</li>
+<li><strong>2025-07-10</strong> - Urgent need to protect religious minorities in Syria following the recent terrorist attack on Mar Elias Church in Damascus — RC-B10-0335/2025 – After recital A – Am 8 - 232-407-6 (645 recorded positions) - Freedom of religion - <strong>Why it matters:</strong> Amendment to the opening recitals of the Syria resolution; wording on religious minorities shapes the mandate, so check which version passed. (score 2)</li>
+<li><strong>2025-07-10</strong> - Urgent need to protect religious minorities in Syria following the recent terrorist attack on Mar Elias Church in Damascus — RC-B10-0335/2025 – Recital B – Am 9 - 351-260-12 (623 recorded positions) - Freedom of religion - <strong>Why it matters:</strong> Amendment to recital B of the Syria resolution; any change to how religious minorities are described alters the protection the text commits the EU to. (score 2)</li>
+<li><strong>2025-07-10</strong> - Urgent need to protect religious minorities in Syria following the recent terrorist attack on Mar Elias Church in Damascus — RC-B10-0335/2025 – After § 5 – Am 1 - 581-16-34 (631 recorded positions) - Freedom of religion - <strong>Why it matters:</strong> Amendment to paragraph 5 of the Syria resolution; check whether it weakens or strengthens the call to protect religious minorities. (score 2)</li>
+<li><strong>2025-07-10</strong> - Urgent need to protect religious minorities in Syria following the recent terrorist attack on Mar Elias Church in Damascus — RC-B10-0335/2025 – After § 3 – Am 11 - 235-357-36 (628 recorded positions) - Freedom of religion - <strong>Why it matters:</strong> Amendment after paragraph 3 of the Syria resolution; additions on religious minorities here decide how firmly the text protects Christians. (score 2)</li>
+<li><strong>2025-07-10</strong> - Urgent need to protect religious minorities in Syria following the recent terrorist attack on Mar Elias Church in Damascus — RC-B10-0335/2025 – After recital D – Am 10 - 237-372-23 (632 recorded positions) - Freedom of religion - <strong>Why it matters:</strong> Amendment after recital D of the Syria resolution; the wording on religious minorities determines what the Parliament formally asks of the Commission. (score 2)</li>
+<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 22/2: the words ‘and legal abortions’ - 454-169-40 (663 recorded positions) - Free speech, privacy and civil liberties - <strong>Why it matters:</strong> This vote on the words 'and legal abortions' in an EU-endorsed text is a direct abortion trigger, so mobilise pro-life MEPs and supporters before the vote. (score 3)</li>
+<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 37/3: ‘and sexual consent’ - 562-75-36 (673 recorded positions) - Free speech, privacy and civil liberties - <strong>Why it matters:</strong> Wording on sexual consent in an SDG text may later feed comprehensive sexuality education aimed at children, so check how it is used before the weekly edition. (score 2)</li>
+<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 42/5: the second ‘R’ in the acronym ‘SRHR’ (2nd and 3rd occurrence) - 378-179-32 (589 recorded positions) - Free speech, privacy and civil liberties - <strong>Why it matters:</strong> The SRHR acronym is the vehicle for abortion access language across EU texts, so this vote on the framing matters for the weekly brief. (score 2)</li>
+<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 42/6: ‘free, safe and legal abortion’ - 414-193-52 (659 recorded positions) - Free speech, privacy and civil liberties - <strong>Why it matters:</strong> This vote on 'free, safe and legal abortion' as an EU development target is a direct abortion trigger, so mobilise pro-life MEPs and supporters before the vote. (score 3)</li>
+<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – Motion for a resolution (as a whole) - 422-219-31 (672 recorded positions) - Free speech, privacy and civil liberties - <strong>Why it matters:</strong> The final vote on the whole SDG resolution adopts abortion and SRHR language as EU policy, so this is a campaign trigger for a pro-life lobbying push to MEPs. (score 3)</li>
+<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 37/5: ‘sexual and reproductive rights’ (2nd occurrence) - 435-190-39 (664 recorded positions) - Free speech, privacy and civil liberties - <strong>Why it matters:</strong> The phrase 'sexual and reproductive rights' is the framing used to advance abortion access in EU texts, so track its repeat use in the weekly brief. (score 2)</li>
+<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 37/7: ‘and enshrine the right to legal and safe abortion in the EU Charter of Fundamental Rights;’ - 367-272-22 (661 recorded positions) - Free speech, privacy and civil liberties - <strong>Why it matters:</strong> A call to enshrine abortion in the EU Charter is a direct, high-stakes trigger, so brief pro-life MEPs and mobilise supporters before this vote. (score 3)</li>
+<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 37/1: the text without the words ‘sexual and reproductive rights’ (1st occurrence), ‘and sexual consent’, ‘recalls the EU’s commitment to the promotion, protection a… - 560-101-18 (679 recorded positions) - Free speech, privacy and civil liberties - <strong>Why it matters:</strong> Removes SRHR and sexual consent wording from an EU SDG report, a live abortion-adjacent fight. Brief MEPs before the vote and prepare a public statement on the outcome. (score 3)</li>
+<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 24/3: ‘and upholding women’s and girls’ bodily autonomy’ - 529-105-45 (679 recorded positions) - Free speech, privacy and civil liberties - <strong>Why it matters:</strong> Keeps 'bodily autonomy' wording in the SDG report, a phrase abortion campaigners use to justify access. Brief MEPs and prepare a response before the plenary vote. (score 3)</li>
+<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 42/3: ‘and SRHR human right defenders’ without the second ‘R’ in the acronym ‘SRHR’ - 468-180-21 (669 recorded positions) - Free speech, privacy and civil liberties - <strong>Why it matters:</strong> Changes only the SRHR acronym wording in paragraph 42, with no policy shift. Log for the weekly digest; no campaign action needed. (score 2)</li>
+<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 23/2: ‘calls for the EU to ensure, as a priority, access to safe and effective contraception methods and to legal abortion services across Member States and to contr… - 525-104-52 (681 recorded positions) - Free speech, privacy and civil liberties - <strong>Why it matters:</strong> Makes legal abortion access an EU priority across Member States. Brief MEPs and prepare a response before the plenary vote; this is a direct campaign trigger. (score 3)</li>
+<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 22/1: the text without the words ‘and legal abortions’ - 613-39-29 (681 recorded positions) - Free speech, privacy and civil liberties - <strong>Why it matters:</strong> Deletes explicit reference to legal abortions from the SDG report. Brief MEPs and prepare a public response before the vote; this is a direct campaign trigger. (score 3)</li>
+<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 24/2: ‘and rights’ and the second ‘R’ in the acronym ‘SRHR’ (2 occurrences) - 439-190-41 (670 recorded positions) - Free speech, privacy and civil liberties - <strong>Why it matters:</strong> Touches SRHR wording in paragraph 24 in a drafting change with reproductive implications. Include in the weekly digest for monitoring. (score 2)</li>
+<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 23/4: ‘reiterates its call for the right to safe and legal abortion to be included in the EU Charter of Fundamental Rights;’ - 361-280-27 (668 recorded positions) - Free speech, privacy and civil liberties - <strong>Why it matters:</strong> Renews the call to write a right to abortion into the EU Charter of Fundamental Rights. Brief MEPs and prepare a response; this is a direct campaign trigger. (score 3)</li>
+<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 37/4: ‘recalls the EU’s commitment to the promotion, protection and fulfilment of the right of every individual to have full control over and decide freely and respo… - 538-123-16 (677 recorded positions) - Free speech, privacy and civil liberties - <strong>Why it matters:</strong> Frames abortion as an individual right to decide reproductive matters, a direct abortion-rights position. Brief MEPs before the vote and prepare a response. (score 3)</li>
+<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 23/1: ‘Highlights that improvements in reducing adolescent birth rates and in access to modern contraceptive methods do not benefit all women and girls equally; poin… - 593-40-48 (681 recorded positions) - Free speech, privacy and civil liberties - <strong>Why it matters:</strong> Addresses adolescent birth rates and contraception access, the reproductive policy framing we track. Include in the weekly digest for monitoring. (score 2)</li>
+<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 42/1: the text without the words ‘LGBTIQ+ people’, and the second ‘R’ in the acronym ‘SRHR’ (2 occurrences) and ‘and SRHR human right defenders’ and ‘free, safe and… - 461-186-21 (668 recorded positions) - Free speech, privacy and civil liberties - <strong>Why it matters:</strong> Strips SRHR, LGBTIQ+ and free, safe wording from paragraph 42 in one vote. Brief MEPs and prepare a public response before the plenary. (score 3)</li>
+<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 24/1: the text without the words ‘and rights’, and the second ‘R’ in the acronym ‘SRHR’ (2 occurrences) and ‘and upholding women’s and girls’ bodily autonomy’ - 577-57-51 (685 recorded positions) - Free speech, privacy and civil liberties - <strong>Why it matters:</strong> Deletes bodily autonomy and SRHR wording from paragraph 24 in one amendment. Brief MEPs and prepare a response before the plenary vote. (score 3)</li>
+<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 37/6: ‘sexual and’, ‘and reproductive rights’ - 431-195-41 (667 recorded positions) - Free speech, privacy and civil liberties - <strong>Why it matters:</strong> Targets the phrase 'sexual and reproductive rights' for deletion, a core abortion-adjacent fight. Brief MEPs before the vote and prepare a public statement. (score 3)</li>
+<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 37/2: ‘sexual and reproductive rights’ (1st occurrence) - 436-187-44 (667 recorded positions) - Free speech, privacy and civil liberties - <strong>Why it matters:</strong> Keeps 'sexual and reproductive rights' in the SDG report under amendment, a core abortion-adjacent fight. Brief MEPs and prepare a response before the vote. (score 3)</li>
+<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 42/4: the second ‘R’ in the acronym ‘SRHR’ - 423-200-38 (661 recorded positions) - Free speech, privacy and civil liberties - <strong>Why it matters:</strong> Changes only the SRHR acronym in paragraph 42, with no policy shift. Log for the weekly digest; no campaign action needed. (score 2)</li>
+<li><strong>2025-07-09</strong> - Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum — A10-0125/2025 – Robert Biedroń, Nikolas Farantouris – § 23/3: those words - 452-155-59 (666 recorded positions) - Free speech, privacy and civil liberties - <strong>Why it matters:</strong> Deletes words from paragraph 23 on reproductive health, though the record does not say which. Check the full amendment and log it for the digest. (score 2)</li>
 <li><strong>2025-06-18</strong> - The Commission’s 2024 Rule of Law report — A10-0100/2025 – Ana Catarina Mendes – § 36/2: ‘recommends the creation of a dedicated EU media freedom fund supporting independent journalism and local media outlets;’ - 431-213-14 (658 recorded positions) - Free speech, privacy and civil liberties - <strong>Why it matters:</strong> Paragraph 36/2 backs a dedicated EU media freedom fund for independent and local outlets; public media funding shapes free speech, so track whether this fund carries content or online safety conditions. (score 2)</li>
 <li><strong>2025-06-18</strong> - The Commission’s 2024 Rule of Law report — A10-0100/2025 – Ana Catarina Mendes – § 53/2: ‘calls on the Council to extend the current list of ‘EU crimes’ in Article 83(1) TFEU to include hate crimes and hate speech and calls on the Commission to put… - 429-218-5 (652 recorded positions) - Free speech, privacy and civil liberties - <strong>Why it matters:</strong> Paragraph 53/2 calls on the Council to extend EU crimes to hate crimes and hate speech, a direct free speech and online safety overreach risk, so brief MEPs against it now. (score 3)</li>
 <li><strong>2025-06-18</strong> - The Commission’s 2024 Rule of Law report — A10-0100/2025 – Ana Catarina Mendes – § 47/4: ‘urges the Commission to systematically monitor the situation of these organisations in its rule of law reports and to expand dedicated EU funding for civil so… - 430-201-17 (648 recorded positions) - Free speech, privacy and civil liberties - <strong>Why it matters:</strong> Asks the Commission to monitor civil society organisations and expand EU funding for them, which shapes the operating space and funding landscape for advocacy groups like ours. (score 2)</li>
-<li><strong>2025-06-18</strong> - The Commission’s 2024 Rule of Law report — A10-0100/2025 – Ana Catarina Mendes – After § 89 – Am 17 - 224-412-11 (647 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-06-18</strong> - The Commission’s 2024 Rule of Law report — A10-0100/2025 – Ana Catarina Mendes – § 88/2: the words ‘and robust fact-checking mechanisms’ and ‘calls on the Commission and the Member States to monitor this and to apply the DSA and the Digital Markets… - 447-199-9 (655 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-06-18</strong> - The Commission’s 2024 Rule of Law report — A10-0100/2025 – Ana Catarina Mendes – § 47/2: ‘condemns, in particular, the growing repression of climate activism in several Member States, including the misuse of anti-terrorism and organised crime laws… - 435-207-14 (656 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-06-18</strong> - The Commission’s 2024 Rule of Law report — A10-0100/2025 – Ana Catarina Mendes – After § 47 – Am 9 - 200-431-14 (645 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-06-18</strong> - The Commission’s 2024 Rule of Law report — A10-0100/2025 – Ana Catarina Mendes – After § 47 – Am 10 - 194-437-16 (647 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-06-18</strong> - The Commission’s 2024 Rule of Law report — A10-0100/2025 – Ana Catarina Mendes – After § 1 – Am 6 - 199-438-7 (644 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-06-18</strong> - The Commission’s 2024 Rule of Law report — A10-0100/2025 – Ana Catarina Mendes – § 79 – Am 16 - 191-453-8 (652 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-06-18</strong> - The Commission’s 2024 Rule of Law report — A10-0100/2025 – Ana Catarina Mendes – § 5 – Am 3 - 353-169-131 (653 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-06-18</strong> - The Commission’s 2024 Rule of Law report — A10-0100/2025 – Ana Catarina Mendes – § 85/2: ‘urges the Member States to take decisive action to counter their influence through robust legal frameworks, education promoting democratic values, and support… - 453-178-22 (653 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-06-18</strong> - The Commission’s 2024 Rule of Law report — A10-0100/2025 – Ana Catarina Mendes – § 47/3: ‘calls on the Member States to refrain from disproportionate legal action against such activists;’ - 444-195-8 (647 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-06-18</strong> - The Commission’s 2024 Rule of Law report — A10-0100/2025 – Ana Catarina Mendes – After recital A – Am 4 - 217-428-4 (649 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-06-18</strong> - The Commission’s 2024 Rule of Law report — A10-0100/2025 – Ana Catarina Mendes – After § 47 – Am 11 - 205-433-8 (646 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2025-06-18</strong> - The Commission’s 2024 Rule of Law report — § 55 - 324-279-38 (totals only, no roll call) - Free speech, privacy and civil liberties</li>
+<li><strong>2025-06-18</strong> - The Commission’s 2024 Rule of Law report — A10-0100/2025 – Ana Catarina Mendes – § 88/2: the words ‘and robust fact-checking mechanisms’ and ‘calls on the Commission and the Member States to monitor this and to apply the DSA and the Digital Markets… - 447-199-9 (655 recorded positions) - Free speech, privacy and civil liberties - <strong>Why it matters:</strong> This vote on fact-checking mechanisms and DSA enforcement shapes how platforms police speech, so note it for the free speech and online safety brief. (score 2)</li>
+<li><strong>2025-06-18</strong> - The Commission’s 2024 Rule of Law report — A10-0100/2025 – Ana Catarina Mendes – § 85/2: ‘urges the Member States to take decisive action to counter their influence through robust legal frameworks, education promoting democratic values, and support… - 453-178-22 (653 recorded positions) - Free speech, privacy and civil liberties - <strong>Why it matters:</strong> Calls for legal frameworks against foreign influence and state-directed education could reach parental rights in schools and religious or civil society groups, so flag for the weekly edition. (score 2)</li>
 <li><strong>2025-06-17</strong> - Combating the sexual abuse and sexual exploitation of children and child sexual abuse material and replacing Council Framework Decision 2004/68/JHA (recast) *<strong>I — A10-0097/2025 – Jeroen Lenaers – Amendments by the committee responsible – separate vote – Am 1/2: the words ‘LGBTIQ+ children face even higher risks’ - 484-127-42 (653 recorded positions) - Parental rights education - </strong>Why it matters:** A separate vote on the words 'LGBTIQ+ children face even higher risks' in the child sexual abuse directive ties child safeguarding to LGBTIQ+ identity, so track whether this language stays. (score 3)</li>
 <li><strong>2025-06-17</strong> - Combating the sexual abuse and sexual exploitation of children and child sexual abuse material and replacing Council Framework Decision 2004/68/JHA (recast) *<strong>I — A10-0097/2025 – Jeroen Lenaers – Amendments by the committee responsible – separate vote – Am 136/2: ‘including sexual and reproductive healthcare’ - 531-84-42 (657 recorded positions) - Parental rights education - </strong>Why it matters:** Vote on Amendment 136/2 covering 'including sexual and reproductive healthcare' in the child abuse directive, a route for abortion access into a child protection text, so check the outcome and alert pro-life supporters. (score 3)</li>
 <li><strong>2025-06-17</strong> - Combating the sexual abuse and sexual exploitation of children and child sexual abuse material and replacing Council Framework Decision 2004/68/JHA (recast) *<strong>I — A10-0097/2025 – Jeroen Lenaers – Amendments by the committee responsible – separate vote – Am 29/5: ‘gender identity and expression or sex characteristics’ - 420-187-42 (649 recorded positions) - Parental rights education - </strong>Why it matters:** Separate vote on Amendment 29/5 covering 'gender identity and expression or sex characteristics' in the child sexual abuse directive; check the outcome, as it decides whether gender identity enters child protection law. (score 3)</li>
@@ -859,8 +1095,8 @@
 <li><strong>2024-01-17</strong> - Implementation of the Treaty provisions on EU citizenship — A9-0436/2023 – Maite Pagazaurtundúa – § 15 - 455-160-21 (636 recorded positions) - Migration</li>
 <li><strong>2024-01-16</strong> - Implementation of territorial development (CPR, Title III, Chapter II) and its application in the European Territorial agenda 2030 — Mise en œuvre du développement territorial (RDC, titre III, chapitre II) et son application dans l’agenda territorial européen 2030 - Implementation of territorial development (CPR, Title III, Chapter II) and its application in the European Territorial agenda 2030 - Umsetzung der territorialen Entwicklung (Dachverordnung, Titel III, Kapitel II) und deren Anwendung in der Territorialen Agenda der Europäischen Union 2030 - A9-0420/2023 - Marcos Ros Sempere - Proposition de résolution - 549-26-37 (612 recorded positions) - Free speech, privacy and civil liberties</li>
 </ul>
-<p>Tallies are favor-against-abstention. 775 of 1305 stored divisions shown (signed, or judge score 2+ or not yet scored).</p>
-<p><strong>762 division(s) await a verdict.</strong> Until a meaning is signed off they render on the MEP page without judgement, so the 5CA cannot use them: The need for an EU strateg: B10-0424/2026 - Après le § 6 - Am 95; The need for an EU strateg: B10-0424/2026 - § 6 - Am 10; The need for an EU strateg: B10-0424/2026 - § 3 - Am 128; The need for an EU strateg: B10-0424/2026 - Considérant H; The need for an EU strateg: B10-0424/2026 - § 2 - Am 127; The need for an EU strateg: B10-0424/2026 - Visa 3 - Am 113</p>
+<p>Tallies are favor-against-abstention. 753 of 1305 stored divisions shown (signed, or judge score 2+ or not yet scored).</p>
+<p><strong>740 division(s) await a verdict.</strong> Until a meaning is signed off they render on the MEP page without judgement, so the 5CA cannot use them: The need for an EU strateg: B10-0424/2026 - Après le § 6 - Am 95; The need for an EU strateg: B10-0424/2026 - § 6 - Am 10; The need for an EU strateg: B10-0424/2026 - § 3 - Am 128; The need for an EU strateg: B10-0424/2026 - Considérant H; The need for an EU strateg: B10-0424/2026 - § 2 - Am 127; The need for an EU strateg: B10-0424/2026 - Visa 3 - Am 113</p>
 <h3>Adopted by the Parliament (last 60 days)</h3>
 <ul>
 <li><strong>2026-10-21</strong> - Amendments to the draft general budget of the European Union for the financial year 2027 (TA-10-2026-10-21-ANN01) - Free speech, privacy and civil liberties - <strong>Why it matters:</strong> A 2027 budget amendment frames user-controlled moderation as the answer to free speech tensions. Worth tracking as EU money could shape online moderation rules. (score 2)</li>

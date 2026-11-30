@@ -3,24 +3,4 @@ VERSION:2.0
 PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
-BEGIN:VEVENT
-UID:mx-row-d8a98c5a36-20261124@parl-monitor
-DTSTAMP:20261123T060000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Date: De la Comisión de Seguridad Ciudadana\, a la decimoquinta reunión de junta directiva\, que se verificara de manera presencial el martes 24 de noviembre\, a las 10:00 horas
-CATEGORIES:Sex based rights
-DESCRIPTION:Comisión de seguridad ciudadana
-URL:https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261119.html#Convocatoria8
-END:VEVENT
-BEGIN:VEVENT
-UID:mx-row-6f4a7e6833-20261124@parl-monitor
-DTSTAMP:20261123T060000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Date: De la Comisión de Seguridad Ciudadana\, a la duodécima reunión ordinaria\, que se llevará a cabo de manera presencial el martes 24 de noviembre\, a las 10:30 horas
-CATEGORIES:Sex based rights
-DESCRIPTION:Comisión de seguridad ciudadana
-URL:https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261120.html#Convocatoria5
-END:VEVENT
 END:VCALENDAR

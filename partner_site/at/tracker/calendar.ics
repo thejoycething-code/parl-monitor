@@ -4,23 +4,13 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:at-row-0879f33e9f-20261124@parl-monitor
-DTSTAMP:20261123T060000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Date: Dringliche Anfrage: Bildungsschlusslicht und Budgetkürzung: Wie will die Landesregierung den Rückstand bei der Kinderbetreuung aufholen?
-CATEGORIES:Marriage family
-DESCRIPTION:Urgent question in the Styrian Landtag asks the state government how it will close its childcare backlog\, its title citing a last-place education ranking and a budget cut\, which bears on family policy.
-URL:https://pallast2.stmk.gv.at/pallast-p/pub/document?ref=ea36f0ee-d162-4e56-bf7a-f8af607daa52
-END:VEVENT
-BEGIN:VEVENT
-UID:at-row-ed06f5e678-20261124@parl-monitor
-DTSTAMP:20261123T060000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Date: Treffsichere Sozialpolitik statt sozialromantischem Gießkannenprinzip
-CATEGORIES:Marriage family
-DESCRIPTION:Chamber business\, landtag
-URL:https://pallast2.stmk.gv.at/pallast-p/pub/document?ref=9c1630f5-d3f7-433b-9fc9-0bd0dc05ede2
+UID:at-row-25e32b5ae3-20261130@parl-monitor
+DTSTAMP:20261130T060000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Date: Antrag der Abgeordneten David Stögmüller\, Kolleginnen und Kollegen betreffend Kriminalisierung von LGBTIQ+-Personen in der Türkei stoppen und Einhaltung der Menschenrechte fordern (1079/A(E))
+CATEGORIES:Sex based rights
+DESCRIPTION:A foreign-affairs motion on criminalising LGBTIQ+ people in Turkey does not touch sex definitions or single-sex spaces\, so it is background only.
+URL:https://www.parlament.gv.at/dokument/XXVIII/A-AU/1/00918/TO_16945087.html
 END:VEVENT
 END:VCALENDAR

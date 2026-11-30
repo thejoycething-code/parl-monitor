@@ -271,9 +271,27 @@ watches:
   area: 2
   note: 'auto: Private Members'' Bills; hospice; Hospice Funding Bill'
   source: auto
+- date: '2026-11-30'
+  house: Joint
+  term: Draft Conversion Practices Bill (Joint Committee)
+  area: 4
+  note: 'auto: Oral evidence; conversion practices; Conversion Practices Bill'
+  source: auto
 - date: '2026-12-01'
   house: Lords
   term: Courts and Tribunals Bill – report stage
+  area: 6
+  note: 'auto: Legislation; Courts and Tribunals Bill'
+  source: auto
+- date: '2026-12-04'
+  house: Commons
+  term: Relationships and Sex Education (Further Education Sector) B
+  area: 6
+  note: 'auto: Private Members'' Bills; relationships and sex education; sex education'
+  source: auto
+- date: '2026-12-07'
+  house: Lords
+  term: Courts and Tribunals Bill - third reading
   area: 6
   note: 'auto: Legislation; Courts and Tribunals Bill'
   source: auto

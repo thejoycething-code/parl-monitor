@@ -3,4 +3,14 @@ VERSION:2.0
 PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
+BEGIN:VEVENT
+UID:ar-row-7496504287-20261130@parl-monitor
+DTSTAMP:20261130T060000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Date: Proyecto de Resolución Nº 48484/R/26 \, iniciado por el Legislador Sala\, solicitando al Poder Ejecutivo informe sobre aspectos referidos a los Acuerdos de Convivencia Escolar
+CATEGORIES:Parental rights education
+DESCRIPTION:Córdoba resolution seeks executive reports on school coexistence agreements and school councils\, a governance request with no rule change yet\, so track the reply for changes to family participation.
+URL:https://legislaturacba.gob.ar/eventos/comision-de-educacion-32/
+END:VEVENT
 END:VCALENDAR

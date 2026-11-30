@@ -3,4 +3,24 @@ VERSION:2.0
 PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
+BEGIN:VEVENT
+UID:hr-row-93f6217886-20261201@parl-monitor
+DTSTAMP:20261130T060000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Date: PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNI ZAKONA O RODILJNIM I RODITELJSKIM POTPORAMA\, S KONAČNIM PRIJEDLOGOM ZAKONA ZA HITNI POSTUPAK\, prvo čitanje\, P.Z. br. 375 - predlagateljica: Vlada Republike Hrvatske
+CATEGORIES:Marriage family
+DESCRIPTION:The Committee on Family\, Youth and Sport holds the first reading of a government bill amending the Act on Maternity and Parental Benefits\, under urgent procedure\, on family support payments.
+URL:https://www.sabor.hr/hr/press/41-sjednica-odbora-za-obitelj-mlade-i-sport-0
+END:VEVENT
+BEGIN:VEVENT
+UID:hr-row-7bb84b04c5-20261201@parl-monitor
+DTSTAMP:20261130T060000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Date: INTERPELACIJA O RADU VLADE REPUBLIKE HRVATSKE NA PODRUČJU REPRODUKTIVNIH PRAVA ŽENA - podnositelji: 16 zastupnika u Hrvatskome saboru
+CATEGORIES:Abortion
+DESCRIPTION:The Health and Social Policy committee considers an interpellation by 16 MPs on the Government's work on women's reproductive rights\, which bears on abortion.
+URL:https://www.sabor.hr/hr/press/46-sjednica-odbora-za-zdravstvo-i-socijalnu-politiku-0
+END:VEVENT
 END:VCALENDAR

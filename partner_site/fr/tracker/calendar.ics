@@ -4,38 +4,8 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:fr-row-dc3fec5c2b-20261123@parl-monitor
-DTSTAMP:20261123T060000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Date: table ronde de représentants des rectorats :
-CATEGORIES:Freedom of religion
-DESCRIPTION:Round table on protecting education staff after Samuel Paty's murder\, with laïcité in view. Background only\, though it may shape how schools handle religious expression.
-URL:https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461771
-END:VEVENT
-BEGIN:VEVENT
-UID:fr-row-89215d5200-20261125@parl-monitor
-DTSTAMP:20261123T060000Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:Date: Examen de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples\, et des femmes engagées dans une démarche d’assistance médicale à la procréation \;
-CATEGORIES:Surrogacy embryology
-DESCRIPTION:Committee review on 25 November of a bill widening embryo aneuploidy screening to couples and women in assisted reproduction. It expands embryo selection: track the amendments closely.
-URL:https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461671
-END:VEVENT
-BEGIN:VEVENT
-UID:fr-row-cc206f34bc-20261125@parl-monitor
-DTSTAMP:20261123T060000Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:Date: Examen du texte
-CATEGORIES:Parental rights education\,Free speech\, privacy and civil liberties
-DESCRIPTION:A possible European affairs committee review of an unnamed text. Nothing identifies the subject or any effect on our areas\, so it is background until the text is known.
-URL:https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461514
-END:VEVENT
-BEGIN:VEVENT
 UID:fr-row-179214fd6c-20261201@parl-monitor
-DTSTAMP:20261123T060000Z
+DTSTAMP:20261130T060000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Big date: Discussion de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples\, et des femmes engagées dans une démarche d’assistance médicale à la procréation
@@ -44,33 +14,33 @@ DESCRIPTION:Public sitting of the French National Assembly to debate a bill allo
 URL:https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31104
 END:VEVENT
 BEGIN:VEVENT
-UID:fr-row-f882cca830-20261202@parl-monitor
-DTSTAMP:20261123T060000Z
+UID:fr-row-900c4d08d4-20261202@parl-monitor
+DTSTAMP:20261130T060000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-SUMMARY:Date: Table ronde\, non ouverte à la presse\, de la réponse de l'État avec les organismes SDFE\, OFAC / PHAROS\, le Pôle national de lutte contre la haine en ligne\, la DILCRAH\, le ministère de l'Éducation nationale\, l'Arcom
+SUMMARY:Date: Table ronde\, non ouverte à la presse\, de la réponse de l'État réunissant :
 CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:A closed-press committee round table on 2 December hears police\, regulators and ministry officials on the State's response to online hate\, a matter bearing on free speech.
+DESCRIPTION:Closed-door hearing on the state response to online hate with Arcom\, Pharos and CNIL\; the regime under review could reach lawful speech\, so track it for overreach.
 URL:https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461618
 END:VEVENT
 BEGIN:VEVENT
-UID:fr-row-41bd060e00-20261210@parl-monitor
-DTSTAMP:20261123T060000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Date: Discussion de la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive
-CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:On 10 December the Assemblée nationale holds a public sitting on a constitutional bill to introduce a constructive motion of censure\, a matter recorded under free speech and civil liberties.
-URL:https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31117
-END:VEVENT
-BEGIN:VEVENT
 UID:fr-row-d914ff0087-20261210@parl-monitor
-DTSTAMP:20261123T060000Z
+DTSTAMP:20261130T060000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Date: Audition du CCNE sur son avis préalable à une future révision des lois de bioéthique
 CATEGORIES:Surrogacy embryology
 DESCRIPTION:On 10 December a parliamentary hearing of the CCNE\, the national ethics committee\, addresses its opinion ahead of a future bioethics law revision\, a matter bearing on surrogacy and embryology.
 URL:https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461758
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-row-6bd6203c91-20261210@parl-monitor
+DTSTAMP:20261130T060000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Date: Suite de la discussion de la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive
+CATEGORIES:Free speech\, privacy and civil liberties
+DESCRIPTION:Séance publique
+URL:https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31119
 END:VEVENT
 END:VCALENDAR

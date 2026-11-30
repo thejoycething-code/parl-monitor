@@ -4,38 +4,18 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:it-row-13b503b885-20261124@parl-monitor
-DTSTAMP:20261123T060000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Date: Modifiche alla legge 11 febbraio 1992\, n. 157\, recante norme per la protezione della fauna selvatica omeoterma e per il prelievo venatorio
-CATEGORIES:Freedom of religion
-DESCRIPTION:Xiii commissione (agricoltura)
-URL:https://www.camera.it/leg19/1099?submit1=invia&slAnnoMese=202611&slGiorno=24&shadow_organo_parlamentare=3513
-END:VEVENT
-BEGIN:VEVENT
-UID:it-row-1e7827f97b-20261124@parl-monitor
-DTSTAMP:20261123T060000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Date: Proposta di Legge n.89/13^ di iniziativa del Consigliere R. MADEO recante: "Disposizioni per il coordinamento della rete regionale di contrasto alla tratta di esseri umani
-CATEGORIES:Prostitution\, trafficking and sexual exploitation
-DESCRIPTION:The regional council's Third Committee considers a bill by councillor R. Madeo to coordinate a regional network against human trafficking and support victims' social and work inclusion\, bearing on trafficking policy.
-URL:https://www.consiglioregionale.calabria.it/portale/Istituzione/Commissioni/VisualizzaOdG?Comm=Terza&IdPunti=4531&leg=13&NumSeduta=0&DataSeduta=24/11/2026&OraSeduta=11:00
-END:VEVENT
-BEGIN:VEVENT
-UID:it-row-86697fef57-20261125@parl-monitor
-DTSTAMP:20261123T060000Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:Big date: Modifiche al codice penale e altre disposizioni in materia di contrasto del fondamentalismo religioso (seguito esame C. 2562 Kelany\, C. 1385 Iezzi e C. 2702 Bordonali - Rel. Kelany) (Sono previste votazioni)
-CATEGORIES:Freedom of religion
-DESCRIPTION:The Chamber of Deputies' Constitutional Affairs Committee resumes examining bills to amend the penal code to counter religious fundamentalism\, with votes scheduled\, bearing on religious freedom.
-URL:https://www.camera.it/leg19/1099?submit1=invia&slAnnoMese=202611&slGiorno=25&shadow_organo_parlamentare=3501
+UID:it-row-9f77137988-20261203@parl-monitor
+DTSTAMP:20261130T060000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Date: Presentazione progetto Concittadini e progetto di legge su natalità in Commissione Giovani
+CATEGORIES:Marriage family
+DESCRIPTION:The Youth Commission hears a presentation of the Concittadini project and a bill on the birth rate\, a question bearing on family policy.
+URL:https://www.assemblea.emr.it/agenda/dicembre-2026/presentazione-progetto-concittadini-e-progetto-di-legge-su-natalita-in-commissione-giovani
 END:VEVENT
 BEGIN:VEVENT
 UID:it-row-8180b8217c-20261207@parl-monitor
-DTSTAMP:20261123T060000Z
+DTSTAMP:20261130T060000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Closes: Schema di decreto del Presidente del Consiglio dei ministri di ripartizione della quota dell'otto per mille dell'IRPEF devoluta alla diretta gestione statale per il 2025 concernente gli interventi relativi alla
@@ -45,7 +25,7 @@ URL:https://documenti.camera.it/apps/commonServices/getDocumento.ashx?idLegislat
 END:VEVENT
 BEGIN:VEVENT
 UID:it-row-0d48cfcb61-20261212@parl-monitor
-DTSTAMP:20261123T060000Z
+DTSTAMP:20261130T060000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Closes: Disposizioni per l’introduzione del congedo paritario obbligatorio tra madre e padre: Per il superamento delle disuguaglianze di genere\, la redistribuzione del lavoro di cura
@@ -55,7 +35,7 @@ URL:https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/6900002
 END:VEVENT
 BEGIN:VEVENT
 UID:it-row-ddd8f20888-20270118@parl-monitor
-DTSTAMP:20261123T060000Z
+DTSTAMP:20261130T060000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Closes: Norme per la tutela universale delle vittime di violenza e per il riconoscimento degli uomini vittime di violenza
@@ -65,7 +45,7 @@ URL:https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/7300006
 END:VEVENT
 BEGIN:VEVENT
 UID:it-row-09f4339bdf-20270119@parl-monitor
-DTSTAMP:20261123T060000Z
+DTSTAMP:20261130T060000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Closes: ABROGAZIONE della LEGGE 2 dicembre 2025 \, n. 181 (Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto alla violenza nei confronti delle donne e per la tutela delle vittime. )
@@ -75,7 +55,7 @@ URL:https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/7300010
 END:VEVENT
 BEGIN:VEVENT
 UID:it-row-71e15e0ec4-20270119@parl-monitor
-DTSTAMP:20261123T060000Z
+DTSTAMP:20261130T060000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Closes: IL CONTANTE È LIBERTÀ. SUBITO IN COSTITUZIONE. Ogni limitazione di sovranità deve rispettare la Costituzione. L’euro digitale è innovazione ma dà potere di controllo. Il contante è libertà
@@ -85,7 +65,7 @@ URL:https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/7300020
 END:VEVENT
 BEGIN:VEVENT
 UID:it-row-f768e15422-20270120@parl-monitor
-DTSTAMP:20261123T060000Z
+DTSTAMP:20261130T060000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Closes: Norme in materia di tutela della bigenitorialità e diritto di famiglia

@@ -4,73 +4,73 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:be-row-fbd356b66f-20261123@parl-monitor
-DTSTAMP:20261123T060000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Date: Question orale de Mme Armelle Gysen : Contenu LGBTQIA+ dans la formation initiale et continue des professionnels de soin de santé
-CATEGORIES:Sex based rights\,Parental rights education
-DESCRIPTION:Oral question by Armelle Gysen to the budget\, higher education and school buildings committee on LGBTQIA+ content in initial and continuing training for healthcare professionals\, bearing on sex-based rights and education.
-URL:https://www.pfwb.be/agendas/commissions-permanentes-2026-11-23-001868156
-END:VEVENT
-BEGIN:VEVENT
-UID:be-row-e2393047db-20261123@parl-monitor
-DTSTAMP:20261123T060000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Date: Question orale de Mme Rachida Aït Alouha : Journée internationale des droits de l'enfant\, absentéisme scolaire
+UID:be-row-d63b6f204f-20261130@parl-monitor
+DTSTAMP:20261130T060000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Date: Rapport d'activités de la Commission nationale pour les droits de l'enfant pour l'année
 CATEGORIES:Parental rights education
-DESCRIPTION:Oral question by Rachida Aït Alouha to the Brussels education committee on the International Day of the Rights of the Child and school absenteeism\, bearing on parental rights and education.
-URL:https://www.pfwb.be/agendas/commissions-permanentes-2026-11-23-001868157
+DESCRIPTION:Annual report from Belgium's children's rights commission is routine accountability with no proposal attached\, so read it for recommendations on parental rights or school policy.
+URL:https://nautilus.parlement-wallon.be/Archives/2026_2027/ODJC/odjc60.pdf
 END:VEVENT
 BEGIN:VEVENT
-UID:be-row-b3f1ed8ff4-20261124@parl-monitor
-DTSTAMP:20261123T060000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Date: Vraag van Anne Pirson (Les Engagés) over "De eerste balans van de moederschapsrust van 15 weken en de invoering van het ouderschapsverlof" (56020942C)
+UID:be-row-0c417d24a8-20261201@parl-monitor
+DTSTAMP:20261130T060000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Big date: Vraag van Irina De Knop (Anders.) over "Het voorontwerp van wet inzake euthanasie bij verworven wilsonbekwaamheid" (56019750C)
+CATEGORIES:Assisted dying\,Sex based rights\,Surrogacy embryology
+DESCRIPTION:The health committee takes a question by Irina De Knop (Anders.) on the draft law on euthanasia for people who have become unable to express their will\, which bears on assisted dying.
+URL:https://www.lachambre.be/emeeting/?organ=comm_K224&status=final&number=3&date=2026-12-01
+END:VEVENT
+BEGIN:VEVENT
+UID:be-row-f9763fbee7-20261201@parl-monitor
+DTSTAMP:20261130T060000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Date: Contrat de gestion 2026-2030 de la Caisse publique wallonne d'allocations familiales (FAMIWAL)
+CATEGORIES:Sex based rights\,Marriage family
+DESCRIPTION:The Health\, Environment and Social Action Committee considers the 2026-2030 management contract of FAMIWAL\, the Walloon public family allowance fund\, which bears on family policy.
+URL:https://nautilus.parlement-wallon.be/Archives/2026_2027/ODJC/odjc64.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:be-row-56ac43130c-20261201@parl-monitor
+DTSTAMP:20261130T060000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Date: Proposition de décret relatif aux cultes modifiant le Code de la démocratie locale et de la décentralisation et abrogeant des dispositions diverses\, déposée par M. Collignon\, Mme Dejardin\, M. Devin\, Mme De Rodder\,
+CATEGORIES:Freedom of religion
+DESCRIPTION:The Committee on Spatial Planning\, Mobility and Local Powers considers a proposed decree on religious worship\, which would amend the Local Democracy and Decentralisation Code and repeal various provisions.
+URL:https://nautilus.parlement-wallon.be/Archives/2026_2027/ODJC/odjc62.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:be-row-b9d0a87d06-20261202@parl-monitor
+DTSTAMP:20261130T060000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Date: Vraag van Ellen Samyn (VB) over "Het echtscheidingspensioen voor ambtenaren" (56020671C)
 CATEGORIES:Marriage family
-DESCRIPTION:Question by Anne Pirson of Les Engagés to the Social Affairs\, Work and Pensions committee on the first assessment of the 15-week maternity leave and the introduction of parental leave\, bearing on family policy.
-URL:https://www.lachambre.be/emeeting/?organ=comm_K219&status=final&number=1&date=2026-11-24
+DESCRIPTION:The Social Affairs\, Work and Pensions committee takes a question by Ellen Samyn (VB) on the divorced spouse's pension for civil servants\, which bears on marriage and family.
+URL:https://www.lachambre.be/emeeting/?organ=comm_K219&status=final&number=1&date=2026-12-02
 END:VEVENT
 BEGIN:VEVENT
-UID:be-row-8ddff2879b-20261124@parl-monitor
-DTSTAMP:20261123T060000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Date: Wetsvoorstel tot wijziging van de wet van 4 augustus 1996 betreffende het welzijn van de werknemers bij de uitvoering van hun werk\, teneinde seksisme op het werk als beroepsrisico te erkennen\, nr. 1768/1.
-CATEGORIES:Sex based rights
-DESCRIPTION:The Belgian Chamber's Social Affairs\, Work and Pensions committee is considering a bill to recognise sexism at work as an occupational risk under the 1996 law on workers' well-being\, bearing on sex-based rights.
-URL:https://www.lachambre.be/emeeting/?organ=comm_K219&status=final&number=2&date=2026-11-24
+UID:be-row-4a797b3735-20261202@parl-monitor
+DTSTAMP:20261130T060000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Date: Vraag van Sam Van Rooy (VB) over "De omzeiling van het boerkaverbod" (56021320C)
+CATEGORIES:Freedom of religion
+DESCRIPTION:The Justice committee takes a question by Sam Van Rooy (VB) on how the burqa ban is circumvented\, which bears on religious freedom.
+URL:https://www.lachambre.be/emeeting/?organ=comm_K009&status=final&number=1&date=2026-12-02
 END:VEVENT
 BEGIN:VEVENT
-UID:be-row-8084874680-20261124@parl-monitor
-DTSTAMP:20261123T060000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Date: Question orale de M. Hajib El Hajjaji : Stratégie et état d'avancement du plan d'action interfédéral LGBTQIA+
-CATEGORIES:Sex based rights
-DESCRIPTION:Oral question by Hajib El Hajjaji to the committee on childhood\, youth\, health and women's rights and equal opportunities on the strategy and progress of the interfederal LGBTQIA+ action plan\, bearing on sex-based rights.
-URL:https://www.pfwb.be/agendas/commissions-permanentes-2026-11-24-001868159
-END:VEVENT
-BEGIN:VEVENT
-UID:be-row-1626d3b768-20261125@parl-monitor
-DTSTAMP:20261123T060000Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:Date: Vraag van Dieter Keuten (VB) over "De DSA en de privacy" (56013341C)
-CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:Keuten's question on the DSA and privacy goes to the Justice committee. Routine so far\, but it signals the online-speech debate\; note any ministerial answer on platform rules.
-URL:https://www.lachambre.be/emeeting/?organ=comm_K009&status=final&number=1&date=2026-11-25
-END:VEVENT
-BEGIN:VEVENT
-UID:be-row-a5a657587a-20261125@parl-monitor
-DTSTAMP:20261123T060000Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:Date: Vraag van Claire Hugon Lecharlier (Ecolo-Groen) over "De UPR van België en de rechten van het kind op het vlak van migratie" (56021151C)
-CATEGORIES:Parental rights education
-DESCRIPTION:A question by Claire Hugon Lecharlier (Ecolo-Groen) on Belgium's Universal Periodic Review and children's rights in migration is on the committee's agenda\, which matters for how migrant children are treated.
-URL:https://www.lachambre.be/emeeting/?organ=comm_K221&status=final&number=3&date=2026-11-25
+UID:be-row-fbc6660133-20261203@parl-monitor
+DTSTAMP:20261130T060000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Date: Wetsvoorstel (Nahima Lanjri) tot wijziging van de wet op de arbeidsovereenkomsten wat betreft het recht op geboorteverlof in geval van de geboorte van een meerling\, nr. 1749/1.
+CATEGORIES:Marriage family
+DESCRIPTION:The Chamber plenary has on its agenda Nahima Lanjri's bill amending the Employment Contracts Act on birth leave for multiple births\, document 1749/1\, a matter of family policy.
+URL:https://www.lachambre.be/emeeting/?organ=plen&status=final&number=1&date=2026-12-03
 END:VEVENT
 END:VCALENDAR

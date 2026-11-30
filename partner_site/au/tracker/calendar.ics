@@ -4,33 +4,23 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:au-row-e072687a61-20261125@parl-monitor
-DTSTAMP:20261123T060000Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
+UID:au-row-6d104fbfda-20261202@parl-monitor
+DTSTAMP:20261130T060000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
 SUMMARY:Date: Adjourned debate on motion of the Hon. M. Selwood - That this Council - I. Notes that: Hazaras have continued to experience persecution\, systemic discrimination\, religious oppression\, targeted violence
 CATEGORIES:Gender medicine children\,Freedom of religion
-DESCRIPTION:The South Australian Legislative Council resumes debate on a motion by the Hon. M. Selwood on persecution\, religious oppression and targeted violence against Hazaras in Afghanistan\, which bears on religious freedom.
+DESCRIPTION:South Australia's Legislative Council resumes the adjourned debate on a motion by the Hon. M. Selwood on the persecution of Hazaras in Afghanistan\, including religious oppression\, which bears on religious freedom.
 URL:https://www.parliament.sa.gov.au/
 END:VEVENT
 BEGIN:VEVENT
-UID:au-row-f58efae428-20261125@parl-monitor
-DTSTAMP:20261123T060000Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:Date: Correctional Services (Transgender Prisoners - Female Prisons) Amendment Bill (No. 41): adjourned debate on second reading
-CATEGORIES:Sex based rights
-DESCRIPTION:The South Australian Legislative Council resumes the adjourned debate on second reading of the Correctional Services Amendment Bill (No. 41)\, which concerns the placement of transgender prisoners in female prisons.
-URL:https://www.parliament.sa.gov.au/
-END:VEVENT
-BEGIN:VEVENT
-UID:au-row-91147cf930-20261125@parl-monitor
-DTSTAMP:20261123T060000Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:Date: Foster and Kinship Carer Week Adjourned debate on the motion of the Minister for Child Protection - That this House - acknowledges Foster and Kinship Carer Week\; values the commitment and dedication of foster
-CATEGORIES:Parental rights education
-DESCRIPTION:The South Australian House of Assembly resumes debate on a Minister for Child Protection motion recognising Foster and Kinship Carer Week\, which concerns the care given to children outside their parents' home.
+UID:au-row-4463454e12-20261202@parl-monitor
+DTSTAMP:20261130T060000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Big date: Correctional Services (Transgender Prisoners - Female Prisons) Amendment Bill (No. 41): adjourned debate on second reading
+CATEGORIES:Sex based rights\,Free speech\, privacy and civil liberties
+DESCRIPTION:South Australia's Legislative Council resumes the adjourned second reading debate on the Correctional Services (Transgender Prisoners - Female Prisons) Amendment Bill (No. 41)\, which concerns the placement of transgender prisoners.
 URL:https://www.parliament.sa.gov.au/
 END:VEVENT
 END:VCALENDAR

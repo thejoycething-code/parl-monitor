@@ -5,8 +5,128 @@
 <title>Mexico Monitor - 2026-11-21</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/581e0907d26c.css" data-cgo-ext><link rel="stylesheet" href="/assets/ecefe9df0215.css" data-cgo-ext>
-<link rel="stylesheet" href="/assets/6528aa1040f1.css" data-cgo-ext></head><body data-cgo><div class="cgo-app"><nav class="side" id="side" aria-label="Main">
+<style>
+/* CitizenGO brand: Roboto; principal palette #4285f4 / #FFFFFF / #EEEEEE / #52575C;
+   secondary palette (#DB544F, #55B159, #FFEBAD) reserved for UX elements (tags). */
+body { font: 16px/1.6 Roboto, -apple-system, "Segoe UI", sans-serif; color: #52575C;
+       background: #FFFFFF; max-width: 62rem; margin: 0 auto; padding: 0 1.5rem 2rem; }
+.masthead { display: flex; align-items: center; gap: .6rem; padding: 1.1rem 0;
+             border-bottom: 4px solid #4285f4; margin-bottom: 1.2rem; }
+.masthead .logo { height: 2.6rem; width: auto; }
+.masthead .product { font-size: 1.05rem; font-weight: 500; color: #52575C; }
+h1 { font-weight: 700; color: #52575C; font-size: 1.55rem; margin: .2rem 0 .4rem; }
+h2 { font-weight: 700; color: #4285f4; margin-top: 2rem; font-size: 1.2rem; }
+h3 { font-weight: 500; color: #52575C; }
+.banner { background: #EEEEEE; border-left: 4px solid #4285f4; padding: .7rem 1rem;
+           border-radius: 0 4px 4px 0; margin: 1rem 0; overflow-wrap: anywhere; }
+.banner p { margin: .35rem 0; }
+.key { font-style: italic; color: #52575C; opacity: .75; font-size: .88em; }
+.tag { display: inline-block; font-size: .72em; font-weight: 700; letter-spacing: .04em;
+        padding: .1em .55em; border-radius: 3px; vertical-align: .08em; }
+.tag.act { background: #DB544F; color: #FFFFFF; }
+.tag.watch { background: #FFEBAD; color: #52575C; }
+.tag.note { background: #EEEEEE; color: #52575C; }
+.kind { display: inline-block; font-size: .68em; font-weight: 700; letter-spacing: .05em;
+        border-radius: 3px; padding: .14em .5em; white-space: nowrap; }
+.kind.consult { background: #4285f4; color: #FFFFFF; }
+.kind.evidence { background: #FFFFFF; color: #4285f4; border: 1px solid #4285f4; }
+.due { display: inline-block; font-weight: 700; font-size: .85em; padding: .2em .65em;
+       border-radius: 4px; white-space: nowrap; }
+.due.far { background: #EEEEEE; color: #52575C; }
+.due.mid { background: #FFEBAD; color: #52575C; }
+.due.soon { background: #DB544F; color: #FFFFFF; }
+.kindchip { display: inline-block; font-size: .68em; font-weight: 700; letter-spacing: .04em;
+            border-radius: 999px; padding: .1em .6em; background: #4285f4; color: #FFFFFF;
+            white-space: nowrap; vertical-align: .09em; }
+.proc { display: inline-block; font-size: .78em; font-weight: 700; color: #4285f4;
+        border: 1px solid #4285f4; border-radius: 3px; padding: .08em .45em;
+        white-space: nowrap; cursor: help; border-bottom-style: dotted; }
+.tablewrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .92em; }
+th, td { border: 1px solid #EEEEEE; padding: .5rem .65rem; text-align: left;
+          vertical-align: top; }
+th { background: #4285f4; color: #FFFFFF; font-weight: 500; }
+tr:nth-child(even) { background: #EEEEEE44; }
+a { color: #4285f4; }
+hr { border: 0; border-top: 1px solid #EEEEEE; margin: 2rem 0; }
+nav { margin: .8rem 0 1.6rem; font-size: .9em; }
+ul { padding-left: 1.3rem; }
+li { margin: .45rem 0; }
+</style><style>
+/* src/brand.py: the shared 5CA page header (20 October 2026); scoped under .b-head so it wins over a page's own h1 rules */
+body.brand { background:#F4F7FC !important; }
+.b-head { margin:0 0 1rem; }
+.b-head .b-ey { font:700 12px/1.4 Roboto, -apple-system, "Segoe UI", sans-serif; letter-spacing:.14em; text-transform:uppercase; color:#4285f4; }
+.b-head .b-h1 { font:900 34px/1.1 Roboto, -apple-system, "Segoe UI", sans-serif; letter-spacing:-.01em; color:#20242a; margin:.3rem 0 .8rem; border:0; padding:0; }
+@media (max-width: 760px) { .b-head .b-h1 { font-size:26px; } }
+</style>
+<style>.side, .cgo-burger { --blue:#4285f4; --blue-d:#2F6FDB; --ink:#52575C; --head:#2B2F33; --bg:#F4F7FC; --card:#FFFFFF; --line:#EEF1F6;
+        --red:#DB544F; --green:#55B159; --green-d:#2E8B3A; --amber:#FFEBAD; --amber-d:#B07F00; --violet:#7B61C9; --side:#FFFFFF; }
+/* ---------- sidebar ---------- */
+.side { background:var(--side); border-right:1px solid #E3E8F0; position:sticky; top:0; height:100vh; overflow-y:auto; display:flex; flex-direction:column; }
+.logo { display:flex; align-items:center; gap:.55rem; padding:1.1rem 1.2rem .8rem; }
+a.logo { color:inherit; text-decoration:none; } a.logo:hover { text-decoration:none; opacity:.85; }
+.logo i { width:2rem; height:2rem; border-radius:9px; background:var(--blue); display:flex; align-items:center; justify-content:center; color:#fff; font-style:normal; font-weight:900; font-size:.95rem; }
+.logo b { font-weight:900; color:var(--head); font-size:1.02rem; line-height:1.1; } .logo small { display:block; font-weight:500; font-size:.72rem; color:var(--ink); opacity:.8; }
+.edition { margin:.2rem .9rem .8rem; position:relative; }
+.edition summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:.6rem; background:#EEF4FF; border:1px solid #D6E4FD; border-radius:12px; padding:.6rem .75rem; }
+.edition summary::-webkit-details-marker { display:none; }
+.edition summary .flag { font-size:1.35rem; line-height:1; }
+.edition summary b { display:block; color:var(--head); font-size:.92rem; } .edition summary small { font-size:.72rem; color:var(--green-d); font-weight:700; }
+.edition summary .car { margin-left:auto; color:var(--blue); font-size:.8rem; }
+.edition[open] summary { border-color:var(--blue); }
+.menu { position:absolute; left:0; right:0; top:calc(100% + .35rem); background:#fff; border:1px solid #E3E8F0; border-radius:12px; box-shadow:0 12px 30px #2B2F3326; z-index:30; padding:.5rem; max-height:26rem; overflow-y:auto; }
+.menu h6 { margin:.5rem .5rem .25rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
+.menu a { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:var(--head); font-size:.86rem; }
+.menu a:hover { background:#F4F7FC; text-decoration:none; }
+.menu a .st { margin-left:auto; font-size:.64rem; font-weight:700; border-radius:999px; padding:.05rem .45rem; }
+.st.live { background:#E6F4EA; color:var(--green-d); } .st.dev { background:#FFF6D6; color:var(--amber-d); } .st.plan { background:#EEF1F6; color:#8A9097; }
+.menu a.dim { color:#8A9097; }
+.menu a.cur { background:#EEF4FF; font-weight:700; } .menu a.cur::after { content:"\2713"; color:var(--blue); margin-left:.3rem; }
+.nav { padding:.2rem .7rem 1rem; }
+.nav h6 { margin:1rem .55rem .3rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
+.nav a { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; border-radius:10px; color:var(--head); font-size:.9rem; }
+.nav a:hover { background:#F4F7FC; text-decoration:none; }
+.nav a.on { background:var(--blue); color:#fff; font-weight:700; }
+.nav a .nic { width:1.4rem; text-align:center; font-size:.95rem; }
+.nav a .n { margin-left:auto; font-size:.7rem; font-weight:700; background:#EEF1F6; color:var(--ink); border-radius:999px; padding:0 .45rem; }
+.nav a.on .n { background:#ffffff33; color:#fff; }
+.nav a .soon { margin-left:auto; font-size:.6rem; font-weight:700; color:#8A9097; border:1px solid #E3E8F0; border-radius:999px; padding:0 .4rem; }
+.side .foot { margin-top:auto; padding:.8rem 1.2rem 1rem; font-size:.75rem; color:#8A9097; border-top:1px solid var(--line); }
+.side .foot a { display:inline !important; color:inherit !important; text-decoration:underline; text-underline-offset:2px; padding:0 !important; } .side .foot a:hover { color:#2F6FE0 !important; }
+
+
+.cgo-app { display:grid; grid-template-columns:17rem minmax(0,1fr); min-height:100vh; }
+/* A host page's own generic rules must not restyle the sidebar (the MP vote
+   page styles .logo as its old top-bar lockup). */
+.side { font:15px/1.5 Roboto, -apple-system, "Segoe UI", sans-serif; color:var(--ink); text-align:left; }
+.side .logo { font-size:15px; font-weight:400; letter-spacing:normal; text-transform:none; color:var(--head); }
+.side .logo b { text-transform:none; letter-spacing:normal; }
+.side a { text-decoration:none; }
+.cgo-main { min-width:0; }
+.cgo-burger { display:none; position:fixed; top:10px; left:10px; z-index:55; background:var(--blue); color:#fff;
+  border:0; border-radius:10px; width:40px; height:40px; font-size:1.2rem; cursor:pointer; box-shadow:0 4px 12px #0003; }
+.menu span.dim, .menu a.dim { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:#8A9097; font-size:.86rem; }
+.nav span.off { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; color:#8A9097; font-size:.9rem; }
+
+@media (max-width: 980px) {
+  .cgo-app { grid-template-columns:minmax(0,1fr) !important; }
+  .side { position:fixed; inset:0 auto 0 0; width:17rem; z-index:60; transform:translateX(-100%); transition:transform .2s; }
+  .side.open { transform:none; box-shadow:0 0 0 100vmax #0006; }
+  .cgo-burger { display:block !important; }
+  /* C1 phone pass (22 November 2026): the search bar (z-index 60) covered
+     the menu button and the open sidebar on every wrapped page. */
+  .side { z-index:80 !important; }
+  .cgo-burger { z-index:85 !important; box-shadow:none !important; }
+  .side.open ~ .cgo-burger { display:none !important; }
+}
+/* A page wrapped in the shell (tools/wrap_site.py): its own centred body
+   becomes a centred column beside the sidebar. */
+body[data-cgo] { max-width:none !important; margin:0 !important; padding:0 !important; }
+body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the sidebar carries the name now */
+.cgo-page { max-width:68rem; margin:0 auto; padding:1rem 1.5rem 3rem; }
+@media (max-width: 980px) { .cgo-page { padding:3.4rem 1rem 2rem; } }
+</style></head><body data-cgo><div class="cgo-app"><nav class="side" id="side" aria-label="Main">
   <a class="logo" href="/mx/" title="Home"><i>GO</i><span><b>Parliamentary Monitor</b><small>CitizenGO staff edition</small></span></a>
   <details class="edition">
     <summary><span class="flag">🇲🇽</span><span><b>Mexico</b><small>&#9679; Live edition</small></span><span class="car">&#9662;</span></summary>
@@ -16,8 +136,146 @@
     <a href="/mx/" class=""><span class="nic">◉</span>Home</a><a href="/mx/tracker/#calendar" class=""><span class="nic">▦</span>Calendar</a>
     <h6>Tools</h6><a href="/mx-votes.html" class=""><span class="nic">✓</span>How did they vote?</a><a href="/mx/politicians.html" class=""><span class="nic">☺</span>Politician Profiles</a><a href="/5ca-countries.html" class=""><span class="nic">◐</span>5CA tracker</a><a href="/mx/questions.html" class=""><span class="nic">?</span>Questions and answers</a><a href="/mx/vote-briefs.html" class=""><span class="nic">⚑</span>Vote briefs</a><a href="/mx/debate-packs.html" class=""><span class="nic">✦</span>Debate packs</a><a href="/mx/edition.html" class="on"><span class="nic">▤</span>This week&#x27;s edition</a><a href="/votes-countries.html" class=""><span class="nic">≣</span>Votes in every country</a><h6>Parliament &amp; Government</h6><a href="/mx/bills.html" class=""><span class="nic">§</span>Bills</a><a href="/bill-timelines.html#mx" class=""><span class="nic">⇢</span>Bill timelines</a><a href="/mx/committees.html" class=""><span class="nic">▤</span>Committees</a><a href="/mx/statements.html" class=""><span class="nic">❝</span>Statements &amp; publications</a><a href="/mx/courts.html" class=""><span class="nic">⚖</span>Courts &amp; judgments</a><a href="/mx/sittings.html" class=""><span class="nic">▥</span>Sitting calendar</a>
   </div>
-  <script src="/assets/d2c67206fbbb.js" data-cgo-ext></script><div class="foot"><a href="/site-index.html">Index</a> · <a href="/mx/coverage.html">Data health</a> · <a href="/jobs.html">Jobs</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>
-</nav><button class="cgo-burger" aria-label="Menu" onclick="document.getElementById('side').classList.toggle('open')">&#9776;</button><div class="cgo-main"><!--gbar--><link rel="stylesheet" href="/assets/2c6c99203c81.css" data-cgo-ext><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/mx/search.json" data-codes="eu ie us au ca de fr es it pl pt nl be at ch hr hu sk mx br ar latam un africa" placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script src="/assets/9e67570da68e.js" data-cgo-ext></script><!--/gbar--><div class="cgo-page">
+  <script>
+(function(){
+  if (window.cgoCopy) return;
+  window.cgoCopy = function(text, btn){
+    function done(){ if (btn) { var t = btn.textContent; btn.textContent = 'Copied'; setTimeout(function(){ btn.textContent = t; }, 1400); } }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback); else fallback();
+    function fallback(){ var a = document.createElement('textarea'); a.value = text; document.body.appendChild(a); a.select();
+      try { document.execCommand('copy'); done(); } catch (e) {} a.remove(); }
+  };
+  document.addEventListener('DOMContentLoaded', function(){
+    if (!/^\/(([a-z]{2})\/)?(bills|vote-briefs|campaign-briefs|debate-packs|politicians|constituencies|petitions)\/./.test(location.pathname)) return;
+    var h = document.querySelector('.cgo-main h1'); if (!h || h.querySelector('.cgo-copy')) return;
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'cgo-copy'; b.textContent = 'Copy as a message';
+    b.style.cssText = 'margin-left:.6rem;vertical-align:middle;font:700 .74rem Roboto,sans-serif;border:1.5px solid #D6E4FD;background:#fff;color:#2F6FE0;border-radius:999px;padding:.3rem .7rem;cursor:pointer';
+    b.onclick = function(){ var t = h.cloneNode(true); var c = t.querySelector('.cgo-copy'); if (c) c.remove();
+      window.cgoCopy('*' + t.textContent.replace(/\s+/g, ' ').trim() + '*\n' + location.origin + location.pathname, b); };
+    h.appendChild(b);
+  });
+})();
+</script><div class="foot"><a href="/site-index.html">Index</a> · <a href="/mx/coverage.html">Data health</a> · <a href="/jobs.html">Jobs</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>
+</nav><button class="cgo-burger" aria-label="Menu" onclick="document.getElementById('side').classList.toggle('open')">&#9776;</button><div class="cgo-main"><!--gbar--><style>
+.gbar { position:relative; z-index:60; display:flex; align-items:center; gap:.8rem; padding:.55rem 2rem; background:#4285f4;
+  font-family:Roboto,-apple-system,"Segoe UI",sans-serif; }
+.gbar .gs { position:relative; flex:1; max-width:40rem; margin:0 auto; }
+.gbar .gs input { width:100%; border:0; border-radius:999px; padding:.5rem 1rem .5rem 2.2rem; font:inherit; font-size:.9rem; color:#2B2F33;
+  background:#fff; }
+.gbar .gs::before { content:"\2315"; position:absolute; left:.85rem; top:50%; transform:translateY(-52%); color:#8A9097; font-size:1rem; pointer-events:none; z-index:1; }
+.gbar .gs input:focus { outline:3px solid #ffffff80; }
+.gbar .home { flex:none; display:inline-flex; align-items:center; gap:.35rem; color:#fff; text-decoration:none; font-size:.84rem; font-weight:700;
+  border:1px solid #ffffff73; background:#ffffff1f; border-radius:999px; padding:.38rem .9rem; }
+.gbar .home:hover { background:#ffffff38; text-decoration:none; }
+.gres { position:absolute; left:0; right:0; top:calc(100% + .4rem); background:#fff; border-radius:14px; box-shadow:0 16px 40px #2B2F3340;
+  max-height:70vh; overflow:auto; padding:.4rem; color:#52575C; text-align:left; }
+.gres h6 { margin:.5rem .6rem .2rem; font-size:.62rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; }
+.gres a { display:block; padding:.45rem .6rem; border-radius:9px; color:#2B2F33; text-decoration:none; }
+.gres a:hover, .gres a.on { background:#EEF4FF; text-decoration:none; }
+.gres a b { font-weight:500; } .gres a mark { background:#FFE58F; color:inherit; border-radius:2px; }
+.gres a small { display:block; font-size:.74rem; color:#8A9097; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.gres .none { padding:.7rem; font-size:.86rem; color:#8A9097; }
+.gres .chips { display:flex; flex-wrap:wrap; gap:.3rem; padding:.3rem .4rem .45rem; border-bottom:1px solid #EEF1F6; margin-bottom:.2rem; }
+.gres .chips button { font:600 .72rem Roboto, sans-serif; border:1px solid #D6E4FD; background:#fff; color:#52575C; border-radius:999px; padding:.22rem .6rem; cursor:pointer; }
+.gres .chips button.on { background:#4285f4; border-color:#4285f4; color:#fff; }
+.gres .chips i { width:1px; background:#E4E8EE; margin:0 .15rem; }
+.gres .all { display:block; text-align:center; font-size:.8rem; font-weight:700; color:#4285f4; border-top:1px solid #EEF1F6; margin-top:.3rem; }
+@media (max-width: 980px) { .gbar { padding:.5rem .8rem .5rem 3.6rem; } .gbar .home span { display:none; } }</style><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/mx/search.json" data-codes="eu ie us au ca de fr es it pl pt nl be at ch hr hu sk mx br ar latam un africa" placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script>(function () {
+  const box = document.getElementById('gq'), res = document.getElementById('gres');
+  if (!box) return;
+  const INDEX = box.dataset.index;
+  let rows = null, sel = -1;
+  const ORDER = ["MP", "Seat", "Council", "Peer", "Bill", "Issue", "Question", "Petition", "Event", "Statement", "Amendment", "Vote", "SI", "Consultation", "Evidence call", "Report", "Judgment", "EDM"];
+  const fold = s => (s || "").normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const mark = (s, ws) => { let o = esc(s); ws.forEach(w => { if (w.length > 1) o = o.replace(new RegExp("(" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig"), "<mark>$1</mark>"); }); return o; };
+  const load = () => rows ? Promise.resolve(rows) : fetch(INDEX).then(r => r.json()).then(d => { rows = d.map(x => Object.assign(x, {f: fold(x.t + " " + x.s + " " + x.k + " " + (x.x || ""))})); return rows; });
+  // A postcode (S1, 25 October 2026): the seat from postcodes.io (ONS data), then
+  // its MP and seat page from the index, and the Holyrood seat in Scotland.
+  const PC = /^[A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2}$/i;
+  // A postcode district on its own (BB1) or half-typed (BB1 7): the seats it covers.
+  const OUT = /^([A-Z]{1,2}\d[A-Z\d]?)(\s+\d[A-Z]?)?$/i;
+  let pcGo = false;
+  function district(q) {
+    Promise.all([load(), fetch('https://api.postcodes.io/outcodes/' + encodeURIComponent(q.match(OUT)[1])).then(r => r.json())]).then(([all, j]) => {
+      const r = j && j.result;
+      if (!r) { res.innerHTML = '<div class="none">No postcode district “' + esc(q.toUpperCase()) + '”.</div>'; res.hidden = false; return; }
+      let n = 0;
+      res.innerHTML = '<h6>Seats in ' + esc(r.outcode) + '</h6>' + (r.parliamentary_constituency || []).map(seat => {
+        const page = all.find(x => x.k === 'Seat' && fold(x.t) === fold(seat));
+        return page ? '<a href="' + esc(page.u) + '" data-n="' + (n++) + '"><b>' + esc(seat) + '</b><small>Constituency page</small></a>' : '';
+      }).join('');
+      res.hidden = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; });
+  }
+  function postcode(q) {
+    res.innerHTML = '<div class="none">Looking up ' + esc(q.toUpperCase()) + '…</div>'; res.hidden = false;
+    Promise.all([load(), fetch('https://api.postcodes.io/postcodes/' + encodeURIComponent(q)).then(r => r.json())]).then(([all, j]) => {
+      const r = j && j.result;
+      if (!r) { res.innerHTML = '<div class="none">No seat found for “' + esc(q) + '”.</div>'; res.hidden = false; pcGo = false; return; }
+      const seat = r.parliamentary_constituency_2024 || r.parliamentary_constituency || '';
+      const page = all.find(x => x.k === 'Seat' && fold(x.t) === fold(seat)), mp = all.find(x => x.k === 'MP' && fold(x.s).endsWith(fold(seat)));
+      let h = '<h6>' + esc(seat || 'Your seat') + '</h6>';
+      if (mp) h += '<a href="' + esc(mp.u) + '" data-n="0"><b>' + esc(mp.t) + '</b><small>MP · ' + esc(mp.s) + '</small></a>';
+      if (page) h += '<a href="' + esc(page.u) + '" data-n="1"><b>' + esc(page.t) + '</b><small>Constituency page</small></a>';
+      if (r.scottish_parliamentary_constituency) h += '<a href="/politicians.html#msps" data-n="2"><b>MSPs for ' + esc(r.scottish_parliamentary_constituency) + '</b><small>Holyrood constituency and region</small></a>';
+      if (r.country === 'Northern Ireland' && page) h += '<a href="' + esc(page.u) + '" data-n="3"><b>MLAs for ' + esc(seat) + '</b><small>NI Assembly, listed on the seat page</small></a>';
+      if (r.country === 'Wales') h += '<a href="/politicians.html#ms" data-n="4"><b>Senedd members</b><small>Senedd constituency for this area</small></a>';
+      res.innerHTML = h; res.hidden = false;
+      if (pcGo && page) location.href = page.u;      // Enter pressed before the lookup came back: go to the seat
+      pcGo = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; pcGo = false; });
+  }
+  // C3 (22 November 2026): chips for type, date and country over the grouped
+  // results. Type narrows to one group (and shows up to 30 of it); date reads
+  // a row's "d" (the item's own date, where the index has one); "All
+  // countries" adds every country edition's own index to this one.
+  let fType = '', fDate = '', fAll = false, others = null;
+  const CODES = (box.dataset.codes || '').split(' ').filter(Boolean);
+  const loadAll = () => others ? Promise.resolve(others) : Promise.all(CODES.map(c => fetch('/' + c + '/search.json').then(r => r.ok ? r.json() : []).then(d => d.map(x => Object.assign(x, {c: c, f: fold(x.t + " " + x.s + " " + x.k + " " + (x.x || "") + " " + c)}))).catch(() => []))).then(ls => (others = [].concat(...ls)));
+  const since = d => { const t = new Date(); t.setDate(t.getDate() - d); return t.toISOString().slice(0, 10); };
+  function chips(kinds) {
+    const b = (attr, v, label, on) => '<button type="button" data-' + attr + '="' + esc(v) + '" class="' + (on ? 'on' : '') + '">' + esc(label) + '</button>';
+    return '<div class="chips">' + b('type', '', 'All', !fType) + kinds.map(k => b('type', k, k + (k.endsWith('s') ? '' : 's'), fType === k)).join('') +
+      '<i></i>' + b('date', '', 'Any time', !fDate) + b('date', '31', 'Past month', fDate === '31') + b('date', '366', 'Past year', fDate === '366') +
+      (CODES.length ? '<i></i>' + b('all', '', 'This edition', !fAll) + b('all', '1', 'All countries', fAll) : '') + '</div>';
+  }
+  res.addEventListener('mousedown', e => { const c = e.target.closest('.chips button'); if (!c) return; e.preventDefault();
+    if ('type' in c.dataset) fType = c.dataset.type; else if ('date' in c.dataset) fDate = c.dataset.date; else fAll = !!c.dataset.all;
+    run(); box.focus(); });
+  function run() {
+    const q = box.value.trim(), ws = fold(q).split(/\s+/).filter(Boolean);
+    if (!ws.length) { res.hidden = true; return; }
+    if (PC.test(q)) { postcode(q); return; }
+    if (OUT.test(q) && /\d/.test(q) && !/^\d/.test(q)) { district(q); return; }
+    Promise.all([load(), fAll ? loadAll() : Promise.resolve([])]).then(([own, more]) => {
+      const all = own.concat(more);
+      const matched = all.filter(x => ws.every(w => x.f.includes(w)));
+      const kinds = ORDER.filter(k => matched.some(x => x.k === k)).concat([...new Set(matched.map(x => x.k))].filter(k => ORDER.indexOf(k) < 0));
+      const cut = fDate ? since(+fDate) : '';
+      const hits = matched.filter(x => (!fType || x.k === fType) && (!cut || (x.d && x.d >= cut)))
+        .sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(ws[0]) - fold(a.t).startsWith(ws[0])) || ((b.d || '') > (a.d || '') ? 1 : -1));
+      const g = {}; hits.slice(0, fType ? 60 : 40).forEach(x => (g[x.k] = g[x.k] || []).push(x));
+      let n = 0; sel = -1;
+      const tag = x => x.c ? '<small>' + esc(x.c.toUpperCase()) + ' edition</small>' : '';
+      res.innerHTML = (matched.length ? chips(kinds) : '') + (hits.length ? Object.entries(g).map(([k, xs]) => '<h6>' + esc(k) + (k.endsWith("s") ? "" : "s") + '</h6>' +
+          xs.slice(0, fType ? 30 : 6).map(x => '<a href="' + esc(x.u) + '" data-n="' + (n++) + '"><b>' + mark(x.t, ws) + '</b><small>' + mark(x.s, ws) + (x.d ? ' · ' + esc(x.d) : '') + '</small>' + tag(x) + '</a>').join("")).join("")
+        : '<div class="none">Nothing matches “' + esc(q) + '”' + (fType || fDate ? ' with these filters' : '') + '.</div>');
+      res.hidden = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Search is unavailable right now.</div>'; res.hidden = false; });
+  }
+  box.addEventListener('input', run);
+  box.addEventListener('focus', () => { load(); if (box.value.trim()) run(); });
+  box.addEventListener('keydown', e => {
+    const ls = [...res.querySelectorAll('a[data-n]')];
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); sel = Math.max(0, Math.min(ls.length - 1, sel + (e.key === 'ArrowDown' ? 1 : -1)));
+      ls.forEach((a, i) => a.classList.toggle('on', i === sel)); if (ls[sel]) ls[sel].scrollIntoView({block: 'nearest'}); }
+    else if (e.key === 'Enter') { const a = ls[sel >= 0 ? sel : 0]; if (a && !/Looking up/.test(res.textContent)) location.href = a.href; else if (PC.test(box.value.trim())) pcGo = true; }
+    else if (e.key === 'Escape') { res.hidden = true; box.blur(); }
+  });
+  document.addEventListener('click', e => { if (!box.parentNode.contains(e.target)) res.hidden = true; });
+  document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement !== box && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); box.focus(); } });
+})();</script><!--/gbar--><div class="cgo-page">
 <div class="masthead"><img class="logo" src="/brand/citizengo-logo.png" width="600" height="198" alt="CitizenGO"><span class="product">Parliamentary Monitor</span></div>
 <header class="b-head"><div class="b-ey">Edition archive · Mexico</div><h1 class="b-h1">Mexico Monitor - 8 November 2026 to 21 November 2026</h1></header>
 <blockquote class="banner"><p><strong>CitizenGO staff edition</strong>, prepared from Parliament's open data feeds. Priority tags reflect CitizenGO's own campaign assessment. Please do not circulate.</p></blockquote>
@@ -46,16 +304,16 @@
 <h2>Reference</h2>
 <h3>Bills we track</h3>
 <p class="key">12 more entries, no change: <a href="https://parliamentary-monitor.vercel.app/mx/bills.html">the full table on the site</a>.</p>
-<blockquote class="banner"><p><strong>How to read this edition.</strong> Items come from the Mexico store, classified by taxonomy-es v0.6 (approved without a native read, X4) and config/watchlist-mx.yaml. 6 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Spanish, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every recorded vote carries each deputy's position and group at the vote. The Senate is not read (MX4, its robots.txt) and appears only where its minutas reach the Chamber. This edition is fortnightly (X9). Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-mx.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.</p></blockquote>
+<blockquote class="banner"><p><strong>How to read this edition.</strong> Items come from the Mexico store, classified by taxonomy-es v0.6 (approved without a native read, X4) and config/watchlist-mx.yaml. 22 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Spanish, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every recorded vote carries each deputy's position and group at the vote. The Senate is not read (MX4, its robots.txt) and appears only where its minutas reach the Chamber. This edition is fortnightly (X9). Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-mx.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.</p></blockquote>
 <h3>In brief</h3>
-<p><strong>24 item(s) on our ground</strong>: 14 new items, 1 stage move, 3 questions, 6 debates; none watched.</p>
+<p><strong>22 item(s) on our ground</strong>: 13 new items, 1 stage move, 2 questions, 6 debates; none watched.</p>
 <p>Leading:</p>
 <ul>
 <li>New item: <em>Que reforma y adiciona diversas disposiciones de la Ley de Asistencia Social, en materia de reconocimiento, protección…</em> (marriage and family)</li>
+<li>New item: <em>Que adiciona tres párrafos al artículo 4o. y una fracción XXIX-AA al artículo 73, ambos de la Constitución Política de…</em> (assisted dying)</li>
 <li>Debate: <em>Protesta como diputado del ciudadano Raúl Eduardo Bonifaz Moedano</em> (abortion, assisted dying, sex-based rights, religious freedom)</li>
 <li>New item: <em>Que reforma y adiciona diversas disposiciones de la Ley General de los Derechos de Niñas, Niños y Adolescentes, en mate…</em> (parental rights and education)</li>
 <li>New item: <em>Que adiciona los artículos 101 Bis 5 y 101 Bis 6 a la Ley General de los Derechos de Niñas, Niños y Adolescentes, en ma…</em> (parental rights and education)</li>
-<li>Debate: <em>Del Grupo Parlamentario del PT</em> (sex-based rights, free speech and civil liberties)</li>
 </ul>
 <h3>New on our ground</h3>
 <ul>
@@ -65,6 +323,13 @@
 <p>Iniciativa from a deputy or group (Morena). Provisional Gaceta entry; it takes its real number within weeks.</p>
 <p>_Judge 3/3: Morena initiative recasts social assistance law around 'family diversity', challenging the natural family. Prepare a response before it takes its official number._</p>
 <p><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261119-II-1.html#Iniciativa2">Source</a></p>
+<ul>
+<li><strong>New item</strong> · 66/p/20261109-II-1.html#Iniciativa1 · 9 Nov · assisted dying · tier 1</li>
+</ul>
+<p class="key">Que adiciona tres párrafos al artículo 4o. y una fracción XXIX-AA al artículo 73, ambos de la Constitución Política de los Estados Unidos Mexicanos, con el objeto de reconocer el derecho a la muerte digna mediante la prestación de ayuda médica para morir.</p>
+<p>Iniciativa from a deputy or group (Morena). Provisional Gaceta entry; it takes its real number within weeks.</p>
+<p>_Judge 3/3: Morena initiative would enshrine a right to medical aid in dying in the Constitution, a direct challenge to our position; start opposition work now._</p>
+<p><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261109-II-1.html#Iniciativa1">Source</a></p>
 <ul>
 <li><strong>New item</strong> · 66/p/20261118-II-1-1.html#Iniciativa19 · 18 Nov · parental rights and education · tier 1</li>
 </ul>
@@ -80,70 +345,67 @@
 <p>_Judge 2/3: Initiative to protect children online by regulating platform design and profiling ads; check any age-verification or content-blocking clauses for online-safety overreach._</p>
 <p><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261118-II-2.html#Iniciativa5">Source</a></p>
 <ul>
-<li><strong>New item</strong> · 66/8284 · 9 Nov · sex-based rights · tier 1</li>
-</ul>
-<p class="key">Que reforma el artículo 9o. de la Ley General de Cultura y Derechos Culturales, en materia de orientación sexual, expresión de género e identidad de género.</p>
-<p>Iniciativa from a deputy or group (Movimiento Ciudadano). Now: sent to committee. Status: “Turnada a la Comisión de Cultura y Cinematografía”.</p>
-<p><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261109-II-6.html#Iniciativa2">Source</a></p>
-<ul>
-<li><strong>New item</strong> · 66/p/20261109-II-1.html#Iniciativa1 · 9 Nov · assisted dying · tier 1</li>
-</ul>
-<p class="key">Que adiciona tres párrafos al artículo 4o. y una fracción XXIX-AA al artículo 73, ambos de la Constitución Política de los Estados Unidos Mexicanos, con el objeto de reconocer el derecho a la muerte digna mediante la prestación de ayuda médica para morir.</p>
-<p>Iniciativa from a deputy or group (Morena). Provisional Gaceta entry; it takes its real number within weeks.</p>
-<p><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261109-II-1.html#Iniciativa1">Source</a></p>
-<ul>
-<li><strong>New item</strong> · 66/p/20261118-II-1-2.html#Iniciativa1 · 18 Nov · sex-based rights · tier 2</li>
-</ul>
-<p class="key">Que adiciona diversas disposiciones a la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de creación del padrón nacional de niñas, niños y adolescentes afectados por el homicidio, feminicidio o desaparición de personas responsables de su cuidado.</p>
-<p>Iniciativa from a deputy or group (Morena). Now: sent to committee. Provisional Gaceta entry; it takes its real number within weeks. Status: “Turnada a la Comisión de Derechos de la Niñez y Adolescencia”.</p>
-<p><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261118-II-1-2.html#Iniciativa1">Source</a></p>
-<ul>
-<li><strong>New item</strong> · 66/p/20261118-II-1-2.html#Iniciativa13 · 18 Nov · sex-based rights · tier 2</li>
-</ul>
-<p class="key">Que reforma los artículos 15 y 17 de la Ley General para la Igualdad Sustantiva entre Mujeres y Hombres, en materia de movilidad segura y prevención de la violencia contra las mujeres en el transporte público.</p>
-<p>Iniciativa from a deputy or group (Morena). Provisional Gaceta entry; it takes its real number within weeks.</p>
-<p><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261118-II-1-2.html#Iniciativa13">Source</a></p>
-<ul>
-<li><strong>New item</strong> · 66/p/20261118-II-1-2.html#Iniciativa15 · 18 Nov · prostitution and trafficking · tier 2</li>
-</ul>
-<p class="key">Que reforma diversas disposiciones de la Ley Federal del Trabajo, en materia de hostigamiento y acoso sexual.</p>
-<p>Iniciativa from a deputy or group (Morena). Provisional Gaceta entry; it takes its real number within weeks.</p>
-<p><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261118-II-1-2.html#Iniciativa15">Source</a></p>
-<ul>
 <li><strong>New item</strong> · 66/p/20261118-II-5-1.pdf#page=2 · 18 Nov · sex-based rights · tier 2</li>
 </ul>
 <p class="key">Que reforma diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de paridad de género, igualdad sustantiva y lenguaje inclusivo.</p>
 <p>Iniciativa from a deputy or group (PRI). Provisional Gaceta entry; it takes its real number within weeks.</p>
+<p>_Judge 2/3: This PRI initiative to amend the constitution on gender parity and inclusive language needs checking for any removal of sex-based terms._</p>
 <p><a href="https://gaceta.diputados.gob.mx/PDF/66/2026/nov/20261118-II-5-1.pdf#page=2">Source</a></p>
 <ul>
 <li><strong>New item</strong> · 66/p/20261118-II-6.html#Iniciativa7 · 18 Nov · sex-based rights · tier 2</li>
 </ul>
 <p class="key">Que reforma los artículos 4o. y 181 de la Ley General de Salud, en materia de lenguaje inclusivo.</p>
 <p>Iniciativa from a deputy or group (Movimiento Ciudadano). Now: sent to committee. Provisional Gaceta entry; it takes its real number within weeks. Status: “Turnada a la Comisión de Salud”.</p>
+<p>_Judge 2/3: Movimiento Ciudadano's initiative would rewrite General Health Law terms to inclusive language and now sits with the Health Committee. Track its wording on sex and gender._</p>
 <p><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261118-II-6.html#Iniciativa7">Source</a></p>
+<ul>
+<li><strong>New item</strong> · 66/8284 · 9 Nov · sex-based rights · tier 1</li>
+</ul>
+<p class="key">Que reforma el artículo 9o. de la Ley General de Cultura y Derechos Culturales, en materia de orientación sexual, expresión de género e identidad de género.</p>
+<p>Iniciativa from a deputy or group (Movimiento Ciudadano). Now: sent to committee. Status: “Turnada a la Comisión de Cultura y Cinematografía”.</p>
+<p>_Judge 2/3: MC initiative to add sexual orientation, gender expression and gender identity to the General Culture Law; now in committee. Monitor it and prepare a sex-based rights response._</p>
+<p><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261109-II-6.html#Iniciativa2">Source</a></p>
+<ul>
+<li><strong>New item</strong> · 66/p/20261118-II-1-2.html#Iniciativa1 · 18 Nov · sex-based rights · tier 2</li>
+</ul>
+<p class="key">Que adiciona diversas disposiciones a la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de creación del padrón nacional de niñas, niños y adolescentes afectados por el homicidio, feminicidio o desaparición de personas responsables de su cuidado.</p>
+<p>Iniciativa from a deputy or group (Morena). Now: sent to committee. Provisional Gaceta entry; it takes its real number within weeks. Status: “Turnada a la Comisión de Derechos de la Niñez y Adolescencia”.</p>
+<p>_Judge 1/3: A national register of children affected by homicide or feminicide of their carers. It is child protection rather than sex-based rights, so it is background only._</p>
+<p><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261118-II-1-2.html#Iniciativa1">Source</a></p>
+<ul>
+<li><strong>New item</strong> · 66/p/20261118-II-1-2.html#Iniciativa13 · 18 Nov · sex-based rights · tier 2</li>
+</ul>
+<p class="key">Que reforma los artículos 15 y 17 de la Ley General para la Igualdad Sustantiva entre Mujeres y Hombres, en materia de movilidad segura y prevención de la violencia contra las mujeres en el transporte público.</p>
+<p>Iniciativa from a deputy or group (Morena). Provisional Gaceta entry; it takes its real number within weeks.</p>
+<p>_Judge 1/3: Morena initiative would reform the General Equality Law on safe public transport for women. Background only; violence-prevention measures carry no sex-based rights stake._</p>
+<p><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261118-II-1-2.html#Iniciativa13">Source</a></p>
 <ul>
 <li><strong>New item</strong> · 66/8297 · 9 Nov · prostitution and trafficking · tier 2</li>
 </ul>
 <p class="key">Que reforma y adiciona diversas disposiciones de la Ley General de Turismo, en materia de prevención, atención y actuación frente al acoso sexual en los establecimientos y servicios turísticos.</p>
 <p>Iniciativa from a deputy or group (Morena). Now: sent to committee. Status: “Turnada a la Comisión de Turismo”.</p>
+<p>_Judge 1/3: A tourism workplace-harassment initiative, sent to committee. It is not about trafficking or prostitution. Background only._</p>
 <p><a href="https://gaceta.diputados.gob.mx/PDF/66/2026/nov/20261109-II-1-1.pdf#page=131">Source</a></p>
 <ul>
 <li><strong>New item</strong> · 66/8299 · 9 Nov · prostitution and trafficking · tier 2</li>
 </ul>
 <p class="key">Que reforma la fracción X del artículo 30 de la Ley General de Educación, en materia de abuso sexual infantil.</p>
 <p>Iniciativa from a deputy or group (Morena). Now: sent to committee. Status: “Turnada a la Comisión de Educación”.</p>
+<p>_Judge 1/3: Child sexual abuse prevention in school law sits outside our campaign areas, so background only unless the text adds parental consent or curriculum content._</p>
 <p><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261109-II-1.html#Iniciativa25">Source</a></p>
 <ul>
 <li><strong>New item</strong> · 66/8312 · 9 Nov · sex-based rights · tier 2</li>
 </ul>
 <p class="key">Que adiciona el artículo 6o. de la Ley General de Salud, en materia de prevención, atención integral y recuperación de la salud mental de las personas víctimas de violencia de género, mediante el fortalecimiento de los servicios de atención psicológica y la promoción del bienestar emocional.</p>
 <p>Iniciativa from a deputy or group (PRI). Now: sent to committee. Status: “Turnada a la Comisión de Salud”.</p>
+<p>_Judge 1/3: Mental health support for victims of gender-based violence does not alter sex-based rights, so background only._</p>
 <p><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261109-II-5.html#Iniciativa2">Source</a></p>
 <ul>
 <li><strong>New item</strong> · 66/p/20261109-II-5-1.pdf#page=2 · 9 Nov · sex-based rights · tier 2</li>
 </ul>
 <p class="key">Que reforma y adiciona diversas disposiciones de la Ley Federal del Trabajo, en materia de prevención, sanción y erradicación del acoso, hostigamiento y violencia de género en el sector privado.</p>
 <p>Iniciativa from a deputy or group (PRI). Provisional Gaceta entry; it takes its real number within weeks.</p>
+<p>_Judge 1/3: A workplace harassment law for private employers is a labour measure, not a sex-based rights trigger, so background only._</p>
 <p><a href="https://gaceta.diputados.gob.mx/PDF/66/2026/nov/20261109-II-5-1.pdf#page=2">Source</a></p>
 <h3>Stage moves</h3>
 <ul>
@@ -151,6 +413,7 @@
 </ul>
 <p class="key">Que adiciona los artículos 2o.-A de la Ley del Impuesto al Valor Agregado y 151 de la Ley del Impuesto sobre la Renta, en materia de lactancia materna exclusiva.</p>
 <p>Iniciativa from a deputy or group. New stage: published in the Diario Oficial (law). Committee: Comisión de Hacienda y Crédito Público. Status: “Publicado en el Diario Oficial de la Federación el viernes 13 de noviembre de 2026”.</p>
+<p>_Judge 2/3: Tax relief for exclusive breastfeeding is now published in the Diario Oficial, so it is law. Note it for family-policy tracking, with the companion initiative 66/2658._</p>
 <p>1 more with the same title: 66/2658.</p>
 <p><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2025/sep/20250910-II-2.html#Iniciativa3">Source</a></p>
 <h3>Questions</h3>
@@ -159,19 +422,15 @@
 </ul>
 <p class="key">Con punto de acuerdo, para exhortar a diversas dependencias a fortalecer las políticas públicas de educación inclusiva, capacitación docente y atención integral para niñas, niños y adolescentes con discapacidad, a cargo de la diputada María Graciela Gaitán Díaz, del Grupo Parlamentario del PVEM</p>
 <p>Proposición con punto de acuerdo from María Graciela Gaitán Díaz (PVEM).</p>
+<p>_Judge 1/3: A proposal on inclusive education and teacher training for disabled children is background to parental rights in schools._</p>
 <p><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261118-III-3.html#Proposicion4">Source</a></p>
 <ul>
 <li><strong>Question</strong> · 66/prop/20261118-III-6#1 · 18 Nov · sex-based rights · tier 2</li>
 </ul>
 <p class="key">Con punto de acuerdo, para exhortar a la FGE Morelos a mantener activa y dar continuidad a la investigación relacionada con la denuncia presentada por Nidia Fabiola Blanco en contra del diputado federal Cuauhtémoc Blanco Bravo, a garantizar las medidas de protección en favor de la denunciante y a fortalecer la investigación de los delitos de violencia contra las mujeres, así como a la persona tit…</p>
 <p>Proposición con punto de acuerdo from diversas diputadas del Grupo Parlamentario de Movimiento Ciudadano.</p>
+<p>_Judge 1/3: Non-binding request on a Morelos gender-violence investigation involving a federal deputy. It creates no legal change and touches no CitizenGO area: background only._</p>
 <p><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261118-III-6.html#Proposicion1">Source</a></p>
-<ul>
-<li><strong>Question</strong> · 66/prop/20261118-III-6#2 · 18 Nov · free speech and civil liberties · tier 2</li>
-</ul>
-<p class="key">Con punto de acuerdo, para exhortar a diversas autoridades a garantizar la protección de los derechos políticos de Grecia Quiroz García, presidenta municipal de Uruapan, Michoacán, frente a actos de violencia política contra las mujeres en razón de género, así como a fortalecer los mecanismos de prevención, atención y protección de las mujeres que ejercen cargos públicos, suscrita por diversas di…</p>
-<p>Proposición con punto de acuerdo from diversas diputadas del Grupo Parlamentario de Movimiento Ciudadano.</p>
-<p><a href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261118-III-6.html#Proposicion2">Source</a></p>
 <h3>Said in the chamber</h3>
 <ul>
 <li><strong>Debate</strong> · debate-829e13c97303 · 19 Nov · abortion, assisted dying, sex-based rights, religious freedom · tier 1</li>
@@ -199,22 +458,9 @@
 </ul>
 <p class="key">Del Grupo Parlamentario del PRI</p>
 <p>1 speech on our ground (Cámara de Diputados), each matched in its own words: Israel Betanzos Cortes.</p>
+<p>_Judge 2/3: PRI proposal for a national organ donation and transplant programme with 800 million pesos. Back the push, insisting on freely given consent and no opt-out._</p>
 <p>Israel Betanzos Cortes (PRI): “...tema de salud en el que proponemos crear un programa nacional para el fomento de donación y trasplante de órganos con 800 millones de pesos. Esta... señala en este 2026 al menos 19 mil personas estaban en la lista de espera para recibir el...”</p>
 <p><a href="https://cronica.diputados.gob.mx/Ve10nov2026.html">Source</a></p>
-<ul>
-<li><strong>Debate</strong> · debate-fcd24ffca348 · 10 Nov · sex-based rights · tier 1</li>
-</ul>
-<p class="key">Del Grupo Parlamentario del PMC</p>
-<p>1 speech on our ground (Cámara de Diputados), each matched in its own words: Laura Hernández García.</p>
-<p>Laura Hernández García (MC): “Si bien reconozco la incorporación por primera vez del Anexo 33 transversal de diversidad sexual y género, que identifica más de 43 mil millones de pesos en intervenciones vinculadas con los derechos de las personas LGBT y que estas intervenciones son...”</p>
-<p><a href="https://cronica.diputados.gob.mx/Ve10nov2026.html">Source</a></p>
-<ul>
-<li><strong>Debate</strong> · debate-8f3eb2706102 · 9 Nov · assisted dying, organ donation · tier 1</li>
-</ul>
-<p class="key">Tercera ronda de intervenciones</p>
-<p>1 speech on our ground (Cámara de Diputados), each matched in its own words: Verónica Martínez García.</p>
-<p>Verónica Martínez García (PRI): “...garantizados?, ¿qué les vamos a decir a los pacientes que están en espera de un trasplante? A las y los niños con autismo u otras condiciones de neurodivergencia, que no cuentan con atención especializada ni políticas públicas suficientes para su...”</p>
-<p><a href="https://cronica.diputados.gob.mx/Ve09nov2026.html">Source</a></p>
 <ul>
 <li><strong>Debate</strong> · debate-2a227dde9d36 · 10 Nov · organ donation · tier 1</li>
 </ul>
@@ -223,6 +469,22 @@
 <p>_Judge 1/3: A PAN speech listing budget lines for the national transplant centre; funding detail only, so background for Mexico unless an opt-out or deemed consent proposal follows._</p>
 <p>Verónica Pérez Herrera (PAN): “...social y atención a la salud en el Seguro Social, para el Centro Nacional de Trasplantes, el Centro Nacional de Transfusión Sanguínea, el Instituto Nacional de Cancerología, los servicios estatales de salud y el Centro Nacional de Prevención y...”</p>
 <p><a href="https://cronica.diputados.gob.mx/Ve10nov2026.html">Source</a></p>
+<ul>
+<li><strong>Debate</strong> · debate-fcd24ffca348 · 10 Nov · sex-based rights · tier 1</li>
+</ul>
+<p class="key">Del Grupo Parlamentario del PMC</p>
+<p>1 speech on our ground (Cámara de Diputados), each matched in its own words: Laura Hernández García.</p>
+<p>_Judge 1/3: Speech on the budget's sexual diversity annex, citing 43 billion pesos for LGBT interventions; background on sex-based rights spending, but track the annex in future budgets._</p>
+<p>Laura Hernández García (MC): “Si bien reconozco la incorporación por primera vez del Anexo 33 transversal de diversidad sexual y género, que identifica más de 43 mil millones de pesos en intervenciones vinculadas con los derechos de las personas LGBT y que estas intervenciones son...”</p>
+<p><a href="https://cronica.diputados.gob.mx/Ve10nov2026.html">Source</a></p>
+<ul>
+<li><strong>Debate</strong> · debate-8f3eb2706102 · 9 Nov · assisted dying, organ donation · tier 1</li>
+</ul>
+<p class="key">Tercera ronda de intervenciones</p>
+<p>1 speech on our ground (Cámara de Diputados), each matched in its own words: Verónica Martínez García.</p>
+<p>_Judge 1/3: Transplant waiting lists come up only in passing in a wider health debate. Organ donation stays background unless the bill touches opt-out or deemed consent._</p>
+<p>Verónica Martínez García (PRI): “...garantizados?, ¿qué les vamos a decir a los pacientes que están en espera de un trasplante? A las y los niños con autismo u otras condiciones de neurodivergencia, que no cuentan con atención especializada ni políticas públicas suficientes para su...”</p>
+<p><a href="https://cronica.diputados.gob.mx/Ve09nov2026.html">Source</a></p>
 <h3>State congresses</h3>
 <p><strong>22 item(s) on our ground</strong> in 10 state congress(es): 12 new items, 2 stage moves, 8 laws.</p>
 <ul>
@@ -357,7 +619,7 @@
 <li>Secondary legislation: Diario Oficial de la Federación acuerdos, reglamentos and NOMs, and draft NOMs out for comment (mirrored from gov docs): read 2026-11-21, 2 in the window, 2 on our ground.</li>
 <li>Big dates are rows the free session judge scored 3 (0 of 2 row(s) read so far); a row it has not read shows on its tier and is never a big date.</li>
 <li>Key questions: none on our ground scored 2 or 3 (or tier 1 while unread) in the last three weeks.</li>
-<li>Store last read 21 November 2026.</li>
+<li>Store last read 25 November 2026.</li>
 <li>Collected on a GitHub runner every second week (X9; the Chamber refuses UK addresses): every iniciativa of the LXVI from the Gaceta Parlamentaria with its progress lines, and every SITL recorded vote with each deputy's position.</li>
 <li>Committee deadline extensions ('Prórroga hasta ...') are stored but not shown as stage moves.</li>
 <li>Since 23 October 2026 also the plenary's orden del día and the committees' convocatorias (the week ahead), the proposiciones con punto de acuerdo on our ground, and the seat changes the Gaceta's actas narrate.</li>
@@ -365,7 +627,7 @@
 <li>Said in the chamber: 6 report(s) read in the window, 499 speeches in them, 12 on our ground (each speech matched in its own words, never the whole sitting).</li>
 <li>Questions: 3 batch(es) read in the window, 31 questions in them, 5 on our ground.</li>
 <li>Week ahead (the Gaceta Parlamentaria's orden del día and committee convocatorias (Cámara de Diputados)): read 21 November 2026, 860 point(s), 71 on our ground or watched; the agenda reaches 7 December 2026. 10 Gaceta issue(s) read from 2026-11-22 back 16 days.</li>
-<li><strong>Left out by the noise filters</strong> (config/edition-noise-mx.yaml, config/edition-mute-mx.yaml; never a watched item): 1 item the judge scored 0.</li>
+<li><strong>Left out by the noise filters</strong> (config/edition-noise-mx.yaml, config/edition-mute-mx.yaml; never a watched item): 3 items the judge scored 0.</li>
 <li>Decisions: <a href="https://github.com/thejoycething-code/parl-monitor/blob/main/docs/country-decisions-2026-10-10.md">docs/country-decisions-2026-10-10.md</a>.</li>
 </ul>
 </div></div></div><script>

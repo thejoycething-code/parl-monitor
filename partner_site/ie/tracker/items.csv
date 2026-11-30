@@ -1,5 +1,5 @@
 type,country,title,areas,where,stage,next_date,next,why,url
-bill,Ireland,Broadcasting (Amendment) Bill 2026,"Free speech, privacy and civil liberties",Ireland,Committee Stage (Seanad),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2026/54/
+bill,Ireland,Broadcasting (Amendment) Bill 2026,"Free speech, privacy and civil liberties",Ireland,Fifth Stage (Seanad),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2026/54/
 bill,Ireland,Media Regulation Bill 2026,"Free speech, privacy and civil liberties",Ireland,Cream List (Dáil),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2026/19/
 bill,Ireland,Strategic Lawsuits against Public Participation Bill 2026,"Free speech, privacy and civil liberties",Ireland,Committee Stage (Seanad),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2026/76/
 bill,Ireland,Criminal Justice (Unborn Victims of Crime) Bill 2026,Abortion,Ireland,Second Stage (Dáil),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2026/108/
@@ -23,6 +23,7 @@ bill,Ireland,Child Trafficking and Child Sexual Exploitation Material (Amendment
 bill,Ireland,Domestic Violence (Free Travel Scheme) Bill 2025,Sex based rights,Ireland,Second Stage (Seanad),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2025/59/
 bill,Ireland,Pregnancy Loss (Miscellaneous Provisions) Bill 2025,Abortion,Ireland,Committee Stage (Seanad),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2025/23/
 bill,Ireland,Voluntary Assisted Dying Bill 2024,Assisted dying,Ireland,Second Stage (Dáil),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2024/50/
+bill,Ireland,Children and Family Relationships (Amendment) Bill 2023,Surrogacy embryology,Ireland,Committee Stage (Dáil),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2023/52/
 bill,Ireland,Organisation of Working Time (Reproductive Health Related Leave) Bill 2021,Abortion,Ireland,Committee Stage (Dáil),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2021/38/
 bill,Ireland,Provision of Objective Sex Education Bill 2018,Parental rights education,Ireland,Committee Stage (Dáil),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2018/34/
 bill,Ireland,Prohibition of Advertising or Importuning Sex for Rent Bill 2025,"Prostitution, trafficking and sexual exploitation",Ireland,Committee Stage (Seanad),,Last activity,,https://www.oireachtas.ie/en/bills/bill/2025/12/
@@ -106,6 +107,8 @@ statement,Ireland,Letter to Minister for Justice re Concerns of the Independent 
 statement,Ireland,HIQA to undertake overview of school health services in selected countries,Parental rights education,Health Information and Quality Authority,Press release,,Published,,https://www.hiqa.ie/hiqa-news-updates/hiqa-undertake-overview-school-health-services-selected-countries
 statement,Ireland,General Scheme of the Pregnancy Loss Leave Bill 2026,Abortion,"Joint Committee on Enterprise, Tourism and Employment",Bill draft,,Published,,https://www.oireachtas.ie/en/debates/debate/joint_committee_on_enterprise_tourism_and_employment/2026-11-11/4/
 statement,Ireland,HSE advises Antibiotic Awareness Key to Preventing Antimicrobial Resistance,Organ donation and transplant ethics,Health Service Executive,Press release,,Published,,https://about.hse.ie/news/hse-advises-antibiotic-awareness-key-to-preventing-antimicrobial-resistance/
+statement,Ireland,Question from Deputy Carol Nolan - PQ 69420-26,Abortion,Health Service Executive,Publication,,Published,,https://about.hse.ie/publications/question-from-deputy-carol-nolan-pq-69420-26/
+statement,Ireland,Question from Deputy Carol Nolan - PQ 69418-26,Abortion,Health Service Executive,Publication,,Published,,https://about.hse.ie/publications/question-from-deputy-carol-nolan-pq-69418-26/
 judgment,Ireland,Accused’s appeal against surrender to UK dismissed,"Free speech, privacy and civil liberties",Ireland,Court ruling,,Dated,"Ruling of the Supreme Court and Court of Appeal of Ireland, case [2026] IESC 47, Supreme Court.",https://www.irishlegal.com/articles/supreme-court-accuseds-appeal-against-surrender-to-uk-dismissed
 vote,Ireland,Dáil division: Question put:,Sex based rights,Ireland,"Tally: 63 Tá, 87 Níl, 0 Staon; lost",,Voted,,https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-21/debate/main
 vote,Ireland,"Dáil division: Question put: ""That Fourth Stage is hereby completed; and the Bill is hereby passed.""","Free speech, privacy and civil liberties",Ireland,4 vote(s) on our ground,,Voted,,https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-13/debate/main
