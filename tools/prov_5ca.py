@@ -419,7 +419,11 @@ def main(argv=None):
     args = ap.parse_args(argv)
     if args.prov in CONSENSUS:
         print("{0} is a consensus legislature: evidence lists only, no 5CA".format(args.prov))
-        return 1
+        # --all is the weekly job's call, made for every province: nothing to build
+        # is not a failure. Exit 1 there made prov-weekly report FAILED after it had
+        # published (nt and nu, every week; found 30 November 2026). A single --area
+        # asked for by hand is still refused with 1.
+        return 0 if args.all else 1
     if not args.all and args.area is None:
         ap.error("--area N or --all")
     import yaml

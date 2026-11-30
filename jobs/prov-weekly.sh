@@ -38,7 +38,15 @@ rc=0
 # under their feed and the coverage watch shows them), so it is not the run's
 # failure. Any other non-zero still is. (29 November 2026: weekly runs on 18 and
 # 25 November were reported FAILED after publishing, only for gap exit 3.)
-step() { "$@"; local s=$?; [ "$s" -eq 0 ] || [ "$s" -eq 3 ] || rc=1; return 0; }
+step() {
+  "$@"; local s=$?
+  if [ "$s" -ne 0 ] && [ "$s" -ne 3 ]; then
+    # Name the step: on 30 November the run was FAILED by a step nobody could find in the log.
+    echo "  [step-failed] $*: exit $s"
+    rc=1
+  fi
+  return 0
+}
 step python3 tools/prov_collect.py --prov ab --resume --budget-seconds 900
 step python3 tools/prov_collect.py --prov sk --resume --budget-seconds 600
 step python3 tools/prov_collect.py --prov bc --resume --budget-seconds 600

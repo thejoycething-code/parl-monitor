@@ -275,3 +275,8 @@ class SheetTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+    def test_consensus_legislature_in_the_weekly_all_call_is_not_a_failure(self):
+        # prov-weekly runs --all for nt and nu: exit 1 reported the whole run FAILED.
+        self.assertEqual(p5.main(["--prov", "nt", "--all"]), 0)
+        self.assertEqual(p5.main(["--prov", "nu", "--all"]), 0)
