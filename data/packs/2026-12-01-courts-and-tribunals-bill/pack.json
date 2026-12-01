@@ -1,0 +1,404 @@
+{
+ "event_start": "2026-12-01T14:34:38+00:00",
+ "title": "Courts and Tribunals Bill",
+ "house": "Lords",
+ "date": "2026-12-01",
+ "ext_id": "8757A760-51ED-4BFD-80D8-7EB49715BF7B",
+ "event": "fa159ec4-5a49-4a70-ad2a-759f7f3b1a63",
+ "divisions": [
+  {
+   "number": "1",
+   "time": "16:28",
+   "ayes": 257,
+   "noes": 191,
+   "result": "",
+   "question": "",
+   "date": "2026-12-01"
+  }
+ ],
+ "location": "Lords Chamber",
+ "manifest": "https://d29v48pe1zgac5.cloudfront.net/ukp/clr-premium/47c64edb/index.m3u8",
+ "directions": {
+  "4206": {
+   "stance": 2,
+   "why": "Defends the right to elect jury trial as a constitutional right and backs leaving out Clause 1.",
+   "words": 1891,
+   "by": "session"
+  },
+  "4579": {
+   "stance": 1,
+   "why": "Grave reservations about removing election of jury trial; backs a modest amendment to Clause 1.",
+   "words": 1076,
+   "by": "session"
+  },
+  "5370": {
+   "stance": -2,
+   "why": "Defends Clause 1 removing the defendant's right to elect Crown Court trial.",
+   "words": 1004,
+   "by": "session"
+  },
+  "4538": {
+   "stance": 2,
+   "why": "Calls Clause 1 an assault on an ancient right and moves that it not stand part.",
+   "words": 941,
+   "by": "session"
+  },
+  "4691": {
+   "stance": -2,
+   "why": "Opposes amendments and supports leaving mode of trial decisions to magistrates.",
+   "words": 793,
+   "by": "session"
+  },
+  "567": {
+   "stance": 1,
+   "why": "Remains worried about Clause 1 and backs an amendment protecting jury trial access.",
+   "words": 698,
+   "by": "session"
+  },
+  "4309": {
+   "stance": 0,
+   "why": "Speaks to legal aid eligibility and fees; no clear direction on the jury trial right.",
+   "words": 688,
+   "by": "session"
+  },
+  "3575": {
+   "stance": 1,
+   "why": "Insists jury trials be preserved and backs an amendment on weighing consequences of conviction.",
+   "words": 464,
+   "by": "session"
+  },
+  "4297": {
+   "stance": 2,
+   "why": "Signs Amendment 2, will vote for all amendments and calls Clause 1 a serious problem.",
+   "words": 426,
+   "by": "session"
+  },
+  "5382": {
+   "stance": -2,
+   "why": "Government minister resisting the legal aid amendment and defending the Bill's approach.",
+   "words": 358,
+   "by": "session"
+  },
+  "1846": {
+   "stance": 2,
+   "why": "Argues Clause 1 should not stand and cites injustice from removing the right to elect jury trial.",
+   "words": 285,
+   "by": "session"
+  },
+  "366": {
+   "stance": 1,
+   "why": "Supports the amendment, stressing devastating consequences of conviction for those who would have chosen a jury.",
+   "words": 253,
+   "by": "session"
+  },
+  "4887": {
+   "stance": 2,
+   "why": "Backs Amendment 2 and calls removing the right to elect jury trial unnecessary and dangerous.",
+   "words": 248,
+   "by": "session"
+  },
+  "3870": {
+   "stance": 1,
+   "why": "Supports an amendment making the defendant's interests relevant to mode of trial under Clause 1.",
+   "words": 222,
+   "by": "session"
+  },
+  "349": {
+   "stance": 1,
+   "why": "Supports the amendment and would back removing Clause 1 if moved.",
+   "words": 218,
+   "by": "session"
+  },
+  "2652": {
+   "stance": 0,
+   "why": "Asks a question about magistrates' court disclosure procedures; no clear direction.",
+   "words": 200,
+   "by": "session"
+  },
+  "14": {
+   "stance": 1,
+   "why": "Welcomes retreat on jury trial attack and supports amendments protecting it.",
+   "words": 124,
+   "by": "session"
+  }
+ },
+ "areas": [
+  6,
+  9
+ ],
+ "speakers": [
+  {
+   "key": "4206",
+   "name": "Lord Marks of Henley-on-Thames",
+   "party": "LD",
+   "seat": null,
+   "spans": [
+    [
+     "2026-12-01T15:51:43+00:00",
+     "2026-12-01T15:56:09+00:00"
+    ],
+    [
+     "2026-12-01T16:15:00+00:00",
+     "2026-12-01T16:15:53+00:00"
+    ],
+    [
+     "2026-12-01T16:45:34+00:00",
+     "2026-12-01T16:53:08+00:00"
+    ]
+   ],
+   "first": "2026-12-01T15:51:43+00:00"
+  },
+  {
+   "key": "4579",
+   "name": "Baroness Chakrabarti",
+   "party": "Lab",
+   "seat": null,
+   "spans": [
+    [
+     "2026-12-01T15:22:00+00:00",
+     "2026-12-01T15:27:35+00:00"
+    ],
+    [
+     "2026-12-01T16:17:38+00:00",
+     "2026-12-01T16:18:15+00:00"
+    ],
+    [
+     "2026-12-01T16:18:47+00:00",
+     "2026-12-01T16:18:58+00:00"
+    ],
+    [
+     "2026-12-01T16:21:06+00:00",
+     "2026-12-01T16:22:16+00:00"
+    ]
+   ],
+   "first": "2026-12-01T15:22:00+00:00"
+  },
+  {
+   "key": "5370",
+   "name": "The Advocate-General for Scotland",
+   "party": "Lab",
+   "seat": "Baroness Smith of Cluny",
+   "spans": [
+    [
+     "2026-12-01T16:10:09+00:00",
+     "2026-12-01T16:13:12+00:00"
+    ],
+    [
+     "2026-12-01T16:15:53+00:00",
+     "2026-12-01T16:17:38+00:00"
+    ],
+    [
+     "2026-12-01T16:18:15+00:00",
+     "2026-12-01T16:18:47+00:00"
+    ],
+    [
+     "2026-12-01T16:18:58+00:00",
+     "2026-12-01T16:19:52+00:00"
+    ],
+    [
+     "2026-12-01T16:20:10+00:00",
+     "2026-12-01T16:21:06+00:00"
+    ]
+   ],
+   "first": "2026-12-01T16:10:09+00:00"
+  },
+  {
+   "key": "4538",
+   "name": "Lord Keen of Elie",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-12-01T16:00:00+00:00",
+     "2026-12-01T16:03:20+00:00"
+    ],
+    [
+     "2026-12-01T16:22:16+00:00",
+     "2026-12-01T16:24:01+00:00"
+    ],
+    [
+     "2026-12-01T16:53:08+00:00",
+     "2026-12-01T16:54:36+00:00"
+    ]
+   ],
+   "first": "2026-12-01T16:00:00+00:00"
+  },
+  {
+   "key": "4691",
+   "name": "Lord Burnett of Maldon",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-12-01T16:03:20+00:00",
+     "2026-12-01T16:08:43+00:00"
+    ]
+   ],
+   "first": "2026-12-01T16:03:20+00:00"
+  },
+  {
+   "key": "567",
+   "name": "Lord Hain",
+   "party": "Lab",
+   "seat": null,
+   "spans": [
+    [
+     "2026-12-01T15:34:44+00:00",
+     "2026-12-01T15:39:29+00:00"
+    ]
+   ],
+   "first": "2026-12-01T15:34:44+00:00"
+  },
+  {
+   "key": "4309",
+   "name": "Lord Thomas of Cwmgiedd",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-12-01T16:39:00+00:00",
+     "2026-12-01T16:43:41+00:00"
+    ]
+   ],
+   "first": "2026-12-01T16:39:00+00:00"
+  },
+  {
+   "key": "3575",
+   "name": "Baroness Goudie",
+   "party": "Lab",
+   "seat": null,
+   "spans": [
+    [
+     "2026-12-01T15:31:33+00:00",
+     "2026-12-01T15:34:44+00:00"
+    ]
+   ],
+   "first": "2026-12-01T15:31:33+00:00"
+  },
+  {
+   "key": "4297",
+   "name": "Baroness Jones of Moulsecoomb",
+   "party": "GP",
+   "seat": null,
+   "spans": [
+    [
+     "2026-12-01T15:48:47+00:00",
+     "2026-12-01T15:51:43+00:00"
+    ]
+   ],
+   "first": "2026-12-01T15:48:47+00:00"
+  },
+  {
+   "key": "5382",
+   "name": "The Parliamentary Under-Secretary of State, Ministry of Justice",
+   "party": "Lab",
+   "seat": "Lord Lemos",
+   "spans": [
+    [
+     "2026-12-01T16:54:36+00:00",
+     "2026-12-01T16:57:05+00:00"
+    ]
+   ],
+   "first": "2026-12-01T16:54:36+00:00"
+  },
+  {
+   "key": "1846",
+   "name": "Baroness Mallalieu",
+   "party": "Lab",
+   "seat": null,
+   "spans": [
+    [
+     "2026-12-01T15:46:47+00:00",
+     "2026-12-01T15:48:47+00:00"
+    ]
+   ],
+   "first": "2026-12-01T15:46:47+00:00"
+  },
+  {
+   "key": "366",
+   "name": "Lord Clarke of Nottingham",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-12-01T15:45:00+00:00",
+     "2026-12-01T15:46:47+00:00"
+    ]
+   ],
+   "first": "2026-12-01T15:45:00+00:00"
+  },
+  {
+   "key": "4887",
+   "name": "Baroness Fox of Buckley",
+   "party": "Non-Afl",
+   "seat": null,
+   "spans": [
+    [
+     "2026-12-01T15:41:18+00:00",
+     "2026-12-01T15:43:03+00:00"
+    ]
+   ],
+   "first": "2026-12-01T15:41:18+00:00"
+  },
+  {
+   "key": "3870",
+   "name": "Lord Pannick",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-12-01T15:39:29+00:00",
+     "2026-12-01T15:40:23+00:00"
+    ],
+    [
+     "2026-12-01T16:19:52+00:00",
+     "2026-12-01T16:20:10+00:00"
+    ],
+    [
+     "2026-12-01T16:45:00+00:00",
+     "2026-12-01T16:45:34+00:00"
+    ]
+   ],
+   "first": "2026-12-01T15:39:29+00:00"
+  },
+  {
+   "key": "349",
+   "name": "Viscount Hailsham",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-12-01T15:30:00+00:00",
+     "2026-12-01T15:31:33+00:00"
+    ]
+   ],
+   "first": "2026-12-01T15:30:00+00:00"
+  },
+  {
+   "key": "2652",
+   "name": "Baroness Hamwee",
+   "party": "LD",
+   "seat": null,
+   "spans": [
+    [
+     "2026-12-01T16:08:43+00:00",
+     "2026-12-01T16:10:09+00:00"
+    ]
+   ],
+   "first": "2026-12-01T16:08:43+00:00"
+  },
+  {
+   "key": "14",
+   "name": "Lord Redwood",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-12-01T15:40:23+00:00",
+     "2026-12-01T15:41:18+00:00"
+    ]
+   ],
+   "first": "2026-12-01T15:40:23+00:00"
+  }
+ ]
+}
