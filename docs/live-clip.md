@@ -285,6 +285,36 @@ the day pages are read (never the paginated listing or `?video=` downloads).
 video.oireachtas.ie answers 403 (no rules), and the live hosts answer the
 stream itself (no rules). Every request asks `src/robots_guard` first.
 
+## Asking in Slack: tag James Bot
+
+Chris, 1 December 2026: "Can you make videos by request if someone tags James
+Bot with the necessary speech", then "build it". In #campaigns-en-gb, write a
+new message (not a thread reply) that tags James Bot with the speech:
+
+    @James Bot https://parliamentlive.tv/Event/Index/<guid> 1:02:10 to 1:04:30 Danny Kruger
+    @James Bot https://parliamentlive.tv/Event/Index/<guid>?in=1:02:10 until 1:04:30
+    @James Bot https://www.oireachtas.ie/en/oireachtas-tv/video-on-demand/dail/2026-11-26/ 12:03 to 12:05:30
+
+Parliament TV times are times into the recording, as the page's form takes
+them (`2:10` is two minutes ten); Oireachtas TV times are Irish clock times,
+as its day page lists them. A name is optional and only labels the clip.
+James Bot answers in the thread that it is cutting, then with the clip's
+length, the page to download every shape from, the source link and the text
+for X. A message it can't read gets an answer saying what to send.
+
+How: `serve` (the clip-requests lane on the Mini, 07:30 to 23:30) reads the
+channels in config/live-clip.yaml `slack` once a minute with the Monitor's own
+Slack app, keeps messages tagging `mention_ids` (James Bot, U0CLE85KQEQ), and
+cuts each one exactly as a request from the page (src/slack_clips.py). It
+answers as James Bot through the CoS's sender (slack_bot.py, as the Monday
+edition does), or as the Monitor's app where that sender is not installed. The
+first look at a channel only marks where it starts, so old tags are never cut.
+
+**Needs:** the Monitor's Slack app must have the `channels:history` scope
+(reinstall the app after adding it) and be in each channel. Without it the
+log says `missing_scope` and nothing is cut. Nothing is posted beyond the
+thread answers: clips stay on the staff site, under the same footage terms.
+
 ## Not yet
 
 * **Other parliaments.** The listener needs two things: a live stream that takes
