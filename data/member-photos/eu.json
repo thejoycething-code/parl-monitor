@@ -5123,17 +5123,17 @@
   "256833": {
    "name": "Lena SCHILLING",
    "route": "european-parliament-wikimedia-commons",
-   "file": "84f28b030fd68d08.jpg",
-   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Lena_Schilling_-_Buchmesse_Wien_2022_%28b%29.JPG/250px-Lena_Schilling_-_Buchmesse_Wien_2022_%28b%29.JPG",
-   "page_url": "https://commons.wikimedia.org/wiki/File:Lena_Schilling_-_Buchmesse_Wien_2022_(b).JPG",
-   "fetched": "2026-10-23",
-   "bytes": 7678,
+   "file": "e2e2a0d2bd8758bc.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Lena_Schilling_MEP_%282024%29.jpg/250px-Lena_Schilling_MEP_%282024%29.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Lena_Schilling_MEP_(2024).jpg",
+   "fetched": "2026-12-01",
+   "bytes": 4536,
    "sitting": true,
-   "credit": "C.Stadler/Bwag, CC BY-SA 4.0, via Wikimedia Commons",
-   "licence": "CC BY-SA 4.0",
-   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "author": "C.Stadler/Bwag",
-   "source_file": "Lena Schilling - Buchmesse Wien 2022 (b).JPG",
+   "credit": "European Union 2024 - Source : EP, European Parliament, via Wikimedia Commons",
+   "licence": "European Parliament",
+   "licence_url": "https://www.europarl.europa.eu/legal-notice/",
+   "author": "European Union 2024 - Source : EP",
+   "source_file": "Lena Schilling MEP (2024).jpg",
    "wikidata": "Q109468729"
   },
   "256834": {
@@ -10627,17 +10627,17 @@
   "91636": {
    "name": "Marit MAIJ",
    "route": "european-parliament-wikimedia-commons",
-   "file": "6a3355f239156a03.jpg",
-   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/24._Marit_Maij_%2831763201256%29.jpg/250px-24._Marit_Maij_%2831763201256%29.jpg",
-   "page_url": "https://commons.wikimedia.org/wiki/File:24._Marit_Maij_(31763201256).jpg",
-   "fetched": "2026-11-03",
-   "bytes": 4704,
+   "file": "9719b88e8dda757d.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Maritmaij_melaniesamat-7982.jpg/250px-Maritmaij_melaniesamat-7982.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Maritmaij_melaniesamat-7982.jpg",
+   "fetched": "2026-12-01",
+   "bytes": 4821,
    "sitting": true,
-   "credit": "Partij van de Arbeid from Amsterdam, Nederland, CC BY 2.0, via Wikimedia Commons",
-   "licence": "CC BY 2.0",
-   "licence_url": "https://creativecommons.org/licenses/by/2.0",
-   "author": "Partij van de Arbeid from Amsterdam, Nederland",
-   "source_file": "24. Marit Maij (31763201256).jpg",
+   "credit": "Timvl84, CC BY 4.0, via Wikimedia Commons",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Timvl84",
+   "source_file": "Maritmaij melaniesamat-7982.jpg",
    "wikidata": "Q617451"
   },
   "94649": {
@@ -11227,6 +11227,11 @@
    "why": "robots.txt disallows",
    "image_url": "https://www.europarl.europa.eu/mepphoto/110673.jpg"
   },
+  "112744": {
+   "checked": "2026-12-01",
+   "image_url": "https://www.europarl.europa.eu/mepphoto/112744.jpg",
+   "why": "fetch failed: mpt(s) for member-photos/eu-ce44013efc9f: https://www.europarl.europa.eu/mepphoto/112744.jpg (HTTP Error 403: Forbidden)"
+  },
   "112747": {
    "checked": "2026-11-24",
    "why": "robots.txt disallows",
@@ -11557,6 +11562,11 @@
    "checked": "2026-11-24",
    "why": "robots.txt disallows",
    "image_url": "https://www.europarl.europa.eu/mepphoto/197430.jpg"
+  },
+  "197432": {
+   "checked": "2026-12-01",
+   "image_url": "https://www.europarl.europa.eu/mepphoto/197432.jpg",
+   "why": "fetch failed: www.europarl.europa.eu not asked: refused 3 request(s) in a row (HTTP 403)"
   },
   "197435": {
    "checked": "2026-11-24",
@@ -11987,7 +11997,7 @@
    "why": "robots.txt disallows",
    "image_url": "https://www.europarl.europa.eu/mepphoto/202352.jpg",
    "checked_by": {
-    "european-parliament-wikimedia-commons": "2026-10-27"
+    "european-parliament-wikimedia-commons": "2026-12-01"
    }
   },
   "204129": {
@@ -12054,6 +12064,11 @@
    "checked": "2026-11-24",
    "why": "robots.txt disallows",
    "image_url": "https://www.europarl.europa.eu/mepphoto/220840.jpg"
+  },
+  "220871": {
+   "checked": "2026-12-01",
+   "image_url": "https://www.europarl.europa.eu/mepphoto/220871.jpg",
+   "why": "fetch failed: mpt(s) for member-photos/eu-60efab25eac1: https://www.europarl.europa.eu/mepphoto/220871.jpg (HTTP Error 403: Forbidden)"
   },
   "220896": {
    "checked": "2026-11-24",
@@ -12208,11 +12223,6 @@
    "checked": "2026-11-24",
    "why": "robots.txt disallows",
    "image_url": "https://www.europarl.europa.eu/mepphoto/256831.jpg"
-  },
-  "256833": {
-   "checked": "2026-11-24",
-   "why": "robots.txt disallows",
-   "image_url": "https://www.europarl.europa.eu/mepphoto/256833.jpg"
   },
   "256834": {
    "checked": "2026-11-24",
@@ -12923,6 +12933,11 @@
    "why": "robots.txt disallows",
    "image_url": "https://www.europarl.europa.eu/mepphoto/257103.jpg"
   },
+  "257104": {
+   "checked": "2026-12-01",
+   "image_url": "https://www.europarl.europa.eu/mepphoto/257104.jpg",
+   "why": "fetch failed: mpt(s) for member-photos/eu-d3bb15701222: https://www.europarl.europa.eu/mepphoto/257104.jpg (HTTP Error 403: Forbidden)"
+  },
   "257106": {
    "checked": "2026-11-24",
    "why": "robots.txt disallows",
@@ -13287,6 +13302,11 @@
    "checked": "2026-11-24",
    "why": "robots.txt disallows",
    "image_url": "https://www.europarl.europa.eu/mepphoto/4267.jpg"
+  },
+  "4395": {
+   "checked": "2026-12-01",
+   "image_url": "https://www.europarl.europa.eu/mepphoto/4395.jpg",
+   "why": "fetch failed: www.europarl.europa.eu not asked: refused 3 request(s) in a row (HTTP 403)"
   },
   "4746": {
    "checked": "2026-11-24",

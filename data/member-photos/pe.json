@@ -1450,6 +1450,16 @@
    "bytes": 4743,
    "sitting": true
   },
+  "senado/del-aguila-cardenas-juan-carlos": {
+   "name": "Del Águila Cárdenas, Juan Carlos",
+   "route": "congreso-de-la-republica",
+   "file": "f03640dc192187ee.jpg",
+   "image_url": "https://senado.congreso.gob.pe/wp-content/uploads/2026/07/Del-Aguila-Cardenas-Juan-1.png",
+   "page_url": "https://senado.congreso.gob.pe/senador/del-aguila-cardenas-juan-carlos/",
+   "fetched": "2026-12-01",
+   "bytes": 5565,
+   "sitting": true
+  },
   "senado/delgado-zegarra-jaime-ricardo": {
    "name": "Delgado Zegarra, Jaime Ricardo",
    "route": "congreso-de-la-republica",

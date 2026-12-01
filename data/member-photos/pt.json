@@ -2088,7 +2088,7 @@
    "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=9110",
    "fetched": "2026-10-22",
    "bytes": 4623,
-   "sitting": false
+   "sitting": true
   },
   "9112": {
    "name": "Ana Catarina Peixoto",
@@ -2098,7 +2098,7 @@
    "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=9112",
    "fetched": "2026-11-03",
    "bytes": 2847,
-   "sitting": true
+   "sitting": false
   },
   "9149": {
    "name": "Joana Seabra",

@@ -4378,7 +4378,7 @@
    "page_url": "https://www.camara.leg.br/deputados/225846",
    "fetched": "2026-10-22",
    "bytes": 4623,
-   "sitting": false
+   "sitting": true
   },
   "camara-226075": {
    "name": "Priscila Costa",
@@ -4898,7 +4898,7 @@
    "page_url": "https://www.camara.leg.br/deputados/74383",
    "fetched": "2026-11-24",
    "bytes": 4591,
-   "sitting": true
+   "sitting": false
   },
   "camara-74398": {
    "name": "Maria do Rosário",
@@ -5388,7 +5388,7 @@
    "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5016",
    "fetched": "2026-11-24",
    "bytes": 6160,
-   "sitting": true
+   "sitting": false
   },
   "senado-5070": {
    "name": "Wilder Morais",
@@ -5948,7 +5948,7 @@
    "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/6369",
    "fetched": "2026-10-22",
    "bytes": 6006,
-   "sitting": false
+   "sitting": true
   },
   "senado-70": {
    "name": "Renan Calheiros",

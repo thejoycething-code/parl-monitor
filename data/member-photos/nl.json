@@ -270,6 +270,16 @@
    "bytes": 9219,
    "sitting": true
   },
+  "0fa85a58-19e2-4a9e-8d13-0c2bf8ec38da": {
+   "name": "Lidewij de Vos",
+   "route": "tweede-kamer",
+   "file": "7b41a42a6a2d4636.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(0fa85a58-19e2-4a9e-8d13-0c2bf8ec38da)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(0fa85a58-19e2-4a9e-8d13-0c2bf8ec38da)",
+   "fetched": "2026-12-01",
+   "bytes": 8179,
+   "sitting": true
+  },
   "0feb84fd-bd50-4da4-aa46-1e22f3c6550b": {
    "name": "Sharpe, J.E.J.W.",
    "route": "tweede-kamer",
@@ -1788,7 +1798,7 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(7564c685-2691-4796-9159-ebd5df4fdc8d)",
    "fetched": "2026-10-22",
    "bytes": 3705,
-   "sitting": true
+   "sitting": false
   },
   "75a44c3a-5914-4c8e-9ca4-d987853f5844": {
    "name": "Tom van der Lee",
@@ -3996,6 +4006,11 @@
    "checked": "2026-11-24",
    "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(01be9ad7-0444-483a-9983-5f66f1402f6a)/resource",
    "why": "fetch failed: smagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(01be9ad7-0444-483a-9983-5f66f1402f6a)/resource (HTTP Error 404: Not Found)"
+  },
+  "1de8bdc0-4c69-446c-a3e4-25a8e80ee251": {
+   "checked": "2026-12-01",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(1de8bdc0-4c69-446c-a3e4-25a8e80ee251)/resource",
+   "why": "fetch failed: smagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(1de8bdc0-4c69-446c-a3e4-25a8e80ee251)/resource (HTTP Error 404: Not Found)"
   },
   "a657d1aa-76a0-4077-a057-baf55ab950d5": {
    "checked": "2026-11-17",
