@@ -5225,7 +5225,7 @@
       "sha256": "98c0fb9e640347cdf4193c80de9f90c58c6be84b46371d34c0b9796be174687b"
     },
     "2026-12-01": {
-      "bytes": 303001019,
+      "bytes": 303001194,
       "feeds": [
         "ch-pq-answers",
         "fr-chamber",
@@ -5245,10 +5245,10 @@
         "us-senate-record"
       ],
       "files": 12879,
-      "parts": 3,
+      "parts": 4,
       "published_by": "local",
-      "published_utc": "2026-12-01T04:43:08Z",
-      "sha256": "a4027a37037e96cf879915992c7b1820c86a59dc25fe9aa0086d4bd9c1c63aa6"
+      "published_utc": "2026-12-01T06:18:40Z",
+      "sha256": "73fc29d32ae1b893b01d169160884c76570e583f42b0994d79d4bc9dcde0a93f"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
