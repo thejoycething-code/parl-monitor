@@ -315,6 +315,30 @@ first look at a channel only marks where it starts, so old tags are never cut.
 log says `missing_scope` and nothing is cut. Nothing is posted beyond the
 thread answers: clips stay on the staff site, under the same footage terms.
 
+## The content engine: key-debate video, cut on request
+
+Chris, 1 December 2026: "Is it possible to have it automatically suggest video
+from key debates in the content engine but rather than spend tokens generating
+the videos work in a way of requesting it?"
+
+* **Suggested.** Every short clip the live watcher cut from a key debate (today
+  and yesterday) is offered to the engine once, through the engine's
+  `collector/clip-queue.js suggest` (citizengo-meta-reports). The morning run
+  reads them as `key_clips` in engine_sources and puts them on the post about
+  that speech as footage; it never cuts or renders video itself.
+* **Requested.** On the desk, Cut it (or Tools > Clip a video with a Parliament
+  TV or Oireachtas TV link) files a video request. `serve` reads the queue
+  every 90 seconds (`clip-queue.js list`), cuts the span exactly as a page
+  request, and either attaches the 9:16 cut to the post (`attach`: the post's
+  video and publishVideo, the request "Cut and attached") or stores the Reel,
+  Facebook (4:5) and X (16:9) versions for a Tools clip (`clip-upload.js`). A
+  clip that can't be cut is marked failed with the reason the desk shows.
+
+On when the engine's checkout (`~/runner/meta-reports`, or `META_REPORTS`) has
+`collector/clip-queue.js`, with its `.env` (SUPABASE_SERVICE_KEY). Settings:
+config/live-clip.yaml `engine`. No Claude run, no paid AI: the cut is ffmpeg
+and Whisper on the Mini, the same as every other clip.
+
 ## Not yet
 
 * **Other parliaments.** The listener needs two things: a live stream that takes
