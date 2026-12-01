@@ -92,3 +92,16 @@ slack:
   mention_ids:
     - U0CLE85KQEQ        # James Bot
   every_seconds: 60
+
+# The content engine's video requests (citizengo-meta-reports
+# collector/clip-queue.js; docs/live-clip.md "The content engine"). Chris,
+# 1 December 2026: "automatically suggest video from key debates in the content
+# engine but rather than spend tokens generating the videos work in a way of
+# requesting it". `serve` cuts the desk's Cut it requests here, for free, and
+# offers every short clip from a key debate to the morning run. On when the
+# engine's checkout (~/runner/meta-reports, or META_REPORTS) has clip-queue.js.
+engine:
+  every_seconds: 90
+  # our parliament -> the engine's team (Ireland has no team there yet)
+  teams:
+    uk: uk
