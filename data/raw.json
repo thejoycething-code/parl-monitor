@@ -5225,8 +5225,14 @@
       "sha256": "98c0fb9e640347cdf4193c80de9f90c58c6be84b46371d34c0b9796be174687b"
     },
     "2026-12-01": {
-      "bytes": 1714785,
+      "bytes": 303001019,
       "feeds": [
+        "ch-pq-answers",
+        "fr-chamber",
+        "hr-transcripts",
+        "hu-wapi",
+        "pl-chamber",
+        "pt-dar",
         "sk-agenda",
         "sk-govdocs",
         "sk-parlamentsr-export",
@@ -5238,11 +5244,11 @@
         "us-record",
         "us-senate-record"
       ],
-      "files": 200,
-      "parts": 2,
+      "files": 12879,
+      "parts": 3,
       "published_by": "local",
-      "published_utc": "2026-12-01T02:09:24Z",
-      "sha256": "be2eb918d22f128cb087c7342860d3cd75c85c71d39d1e063d5f4f94cc74c8d0"
+      "published_utc": "2026-12-01T04:43:08Z",
+      "sha256": "a4027a37037e96cf879915992c7b1820c86a59dc25fe9aa0086d4bd9c1c63aa6"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
