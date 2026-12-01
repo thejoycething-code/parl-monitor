@@ -220,10 +220,75 @@ By hand, on the Mini:
 `jobs/clip-requests.sh` runs `serve` every day from 07:30 London (its plist in
 ops/launchd/), in its own lane beside the listener.
 
+## Ireland: the Dáil and Seanad on Oireachtas TV
+
+Chris, 1 December 2026: "Can the parliamentary monitor source and cut video
+from the Dail in the same way it can for Westminster? Can you build it in if
+not?" It could not: Ireland had the same-day debate record but no video. Now
+`src/oireachtas_tv.py` is Ireland's video source and the same three tools cut
+from it.
+
+**What Oireachtas TV serves** (measured 1 December 2026):
+
+* **Live, with a time window.** `https://dail.oireachtas.ie/hls.m3u8` (and
+  `seanad.`) honours `?start=...&end=...` exactly as parliamentlive.tv's live
+  stream does, back about a week. 720p at best, audio muxed in.
+* **The archive, item by item**, from September 2025: the video-on-demand day
+  page (`/en/oireachtas-tv/video-on-demand/dail/<date>/`) lists each item
+  (Leaders' Questions, a Bill's Second Stage ...) with its HLS on
+  video.oireachtas.ie, and every segment carries its clock time.
+* **The debate record** gives each speech a recorded time to the minute (often
+  repeated through a section), which finds the speech's window; its words
+  then find the passage.
+
+**The three ways in:**
+
+* **Live.** `tools/live_clip.py watch --parliament ie --house dail --area 1`
+  by hand, or a day in `config/live-clip.yaml` `ie.watches`
+  (`{date, house: dail|seanad, area, note}`), which `jobs/live-clip.sh` follows
+  beside Westminster's. It waits for the House's "now on" feed to say it is
+  sitting and stops when it has been off air for `idle_minutes`. Speakers are
+  named from the Ceann Comhairle's call ("I call Deputy McDonald"): by full
+  name, or by surname when no other sitting member shares it, never a guess.
+  Irish members have no 5CA placements yet, so suggestions rest on the
+  issue's terms alone.
+* **Cut a clip from Oireachtas TV.** On the page's archive form, paste the
+  day's Oireachtas TV page and give the start and end as Irish clock times
+  (12:03:10). The Mini takes the item that holds that time, copies just its
+  segments by their clock and cuts every format.
+* **A speech from the record.**
+  `python3 tools/country_clips.py pick ie --date 2026-11-26 --live`, then
+  `cut --pack data/clips/ie-...`, as for the other countries
+  (docs/debate-pack-social.md).
+
+**The terms: different from Westminster's.** The Oireachtas (Broadcast
+Proceedings) PSI Licence allows commercial and non-commercial re-use, but asks
+for the source, the Houses' copyright and "reproduced under Licence", a
+watermark on the video where practical, accurate and never misleading use,
+**political balance**, and no advertising or publicity, satire, party political
+use or anything that brings the proceedings into disrepute. So for Ireland,
+until Chris decides otherwise (`config/live-clip.yaml` `ie`):
+
+* the credit "Oireachtas TV. © Houses of the Oireachtas, reproduced under
+  licence" is burned into every social shape and ends every longer post;
+* posts are **plain reports** (`posts: plain`): no "claims", no framing line,
+  no counter-replies;
+* captions, name plate and logo stay (the licence does not bar them).
+
+The licence text has no application step, but the Oireachtas's copyright page
+says re-users of broadcast proceedings "must apply to us for permission"
+(communications@oireachtas.ie). Whether to write before the first public post
+is Chris's call.
+
+**robots.txt.** www.oireachtas.ie refuses any URL with a query string, so only
+the day pages are read (never the paginated listing or `?video=` downloads).
+video.oireachtas.ie answers 403 (no rules), and the live hosts answer the
+stream itself (no rules). Every request asks `src/robots_guard` first.
+
 ## Not yet
 
 * **Other parliaments.** The listener needs two things: a live stream that takes
-  a time window, and a Chair who names speakers aloud.
+  a time window, and a Chair who names speakers aloud. Ireland has both (above).
   `config/clip-sources.yaml` holds each parliament's reuse terms. A parliament
   joins with its own section in `config/live-clip.yaml` and its own stream reader.
 * **Not yet measured live.** This was built on 28 and 29 November 2026 (a weekend)

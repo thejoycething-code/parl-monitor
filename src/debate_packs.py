@@ -2196,9 +2196,10 @@ LIVE_PAGE_JS = r"""
       '<button class="b1" data-own="' + s + '">Make clip</button></div><div class="pk-note lv-said-st" data-f="status"></div></div>';
   }
   function archive(){
-    return '<section class="pk-panel lv-own" data-keep id="lvx"><h3>Cut a clip from Parliament TV</h3>' +
+    return '<section class="pk-panel lv-own" data-keep id="lvx"><h3>Cut a clip from Parliament TV or Oireachtas TV</h3>' +
       '<p class="pk-note">Any sitting, any day, even after the Mini\'s copy is gone. On parliamentlive.tv, pause where the clip should start and copy the link at that time (Share). Paste it here, with the end as hours:minutes:seconds into the recording.</p>' +
-      '<div class="lv-row"><label class="lv-wide">Parliament TV link<input type="url" data-f="link" placeholder="https://parliamentlive.tv/Event/Index/...?in=01:02:03"></label></div>' +
+      '<p class="pk-note">Dáil or Seanad: paste the day\'s Oireachtas TV page (oireachtas.ie/en/oireachtas-tv/video-on-demand/dail/2026-11-26/) and give the start and end as Irish clock times, like 12:03:10. The page lists each item by the time it began.</p>' +
+      '<div class="lv-row"><label class="lv-wide">Parliament TV or Oireachtas TV link<input type="url" data-f="link" placeholder="https://parliamentlive.tv/Event/Index/...?in=01:02:03"></label></div>' +
       '<div class="lv-row"><label>Start (if not in the link)<input type="text" data-f="start_in" placeholder="01:02:03"></label><label>End<input type="text" data-f="end_in" placeholder="01:04:30"></label>' +
       '<label class="lv-wide">Speaker (optional)<input type="text" maxlength="80" data-f="name"></label><button class="b1" data-arc="1">Make clip</button></div>' +
       '<div class="pk-note lv-said-st" data-f="status"></div></section>';
@@ -2222,7 +2223,7 @@ LIVE_PAGE_JS = r"""
       (st.heard_to ? ' &middot; heard to ' + hm(st.heard_to) : '') + '</div><h2>' + esc(st.title || 'Today\'s debate') + '</h2>' +
       (st.opener ? '<div class="lv-bt"><button class="b1" data-copy="' + esc(st.opener) + '">Copy the thread\'s first post for X</button><span class="pk-note">then post each clip as a reply to the one before</span></div>' : '') + '</header>' +
       (arc ? '' : '<div class="lv-tv"><div class="pk-frame lv-frame" id="lvp-' + esc(st.sitting) + '"><div class="dd-wait">' + (st.proxy && st.proxy.length ? 'Loading the sitting&hellip;' : 'The picture starts about a minute after the Mini starts listening.') + '</div></div>' +
-        '<div class="pk-note">Our copy of the sitting, about a minute behind live, muted until you turn it up. Scrub back to any point. ' + (st.event ? '<a href="https://parliamentlive.tv/Event/Index/' + esc(st.event) + '" target="_blank" rel="noopener">Open on Parliament TV &#8599;</a>' : '') + '</div></div>' + own(st)) +
+        '<div class="pk-note">Our copy of the sitting, about a minute behind live, muted until you turn it up. Scrub back to any point. ' + (st.watch_link ? '<a href="' + esc(st.watch_link) + '" target="_blank" rel="noopener">Open on ' + (st.parliament === 'ie' ? 'Oireachtas TV' : 'Parliament TV') + ' &#8599;</a>' : st.event ? '<a href="https://parliamentlive.tv/Event/Index/' + esc(st.event) + '" target="_blank" rel="noopener">Open on Parliament TV &#8599;</a>' : '') + '</div></div>' + own(st)) +
       '<div class="lv-grid"><div><h3>Clips ready (' + clips.length + ')</h3>' + (clips.length ? clips.slice().sort(function(a, b){ return (b.id === st.next) - (a.id === st.next); }).map(function(c){ return clip(c, c.id === st.next); }).join('') : '<p class="pk-note">The first clip appears a minute or two after a speech on our issue ends: a short cut first, the full speech when the member sits down.</p>') +
       '</div>' +
       (arc ? '' : '<div class="pk-panel lv-list"><h3>Who has spoken (live transcript)</h3>' + ((st.speakers || []).length ? st.speakers.map(function(s){ return speaker(s, st); }).join('') : '<p class="pk-note">Listening&hellip;</p>') +
