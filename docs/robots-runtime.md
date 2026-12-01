@@ -675,6 +675,7 @@ documented open-data APIs (BOE, Rechtspraak, RIS). Probed 20 and 21 October
 | ie_debates, ie_questions | api.oireachtas.ie | API | no | |
 | ie_division_brief | api.oireachtas.ie, data.oireachtas.ie | API | no | |
 | ie_schedule | www.oireachtas.ie | scraper | yes | allowed |
+| oireachtas_tv (live_clip, country_clips ie; 1 December 2026) | www.oireachtas.ie (video-on-demand day pages only, never a query string), video.oireachtas.ie, dail./seanad.oireachtas.ie, api.oireachtas.ie (/api/schedule) | scraper | yes | allowed: www Disallow /*? honoured; video. 403 (no rules); dail./seanad. answer the stream (no rules); api. allows all. Read 1 December 2026 |
 | member_intel | (see src/member_intel) | API | no | |
 | member_service | www.congreso.es, www.parlament.gv.at/person/ | scraper | yes | intermittent (congreso.es); AT also read robots.txt itself |
 | member_service | the national APIs | API | API | |
