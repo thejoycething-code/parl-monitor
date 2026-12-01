@@ -830,7 +830,7 @@ def serve(args):
     until = args.until or cfg.get("serve_until") or "23:30"
     seen = None
     slack = slack_setup()
-    engine = engine_setup()
+    engine, engine_tried = engine_setup(), time.time()
     print("taking clip requests until %s%s%s" % (until, " (and Slack tags)" if slack else "",
                                                 " (and the content engine's)" if engine else ""))
     while datetime.datetime.now(london()).strftime("%H:%M") < until:
@@ -854,6 +854,11 @@ def serve(args):
                 helper("del", req["pathname"], timeout=60)
         if slack_due(slack):
             slack_requests(slack, cfg, yt, ff, conn)
+        if engine is None and time.time() - engine_tried > 600:
+            # the engine's checkout may be updated later in the day (its hourly pull)
+            engine, engine_tried = engine_setup(), time.time()
+            if engine:
+                print("  the content engine's requests are on")
         if slack_due(engine):
             engine_requests(engine, cfg, yt, ff, conn)
             engine_suggest(engine)
