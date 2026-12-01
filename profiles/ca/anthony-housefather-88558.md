@@ -17,7 +17,7 @@ Party spells, as the source dates them: Liberal (19 October 2015 to now).
 ## 5CA placement
 
 - Abortion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
-- Assisted dying (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 weeks ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 7 weeks ago; strong (recorded vote, human-confirmed reading)).
 - Conversion practices (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 5 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, human-confirmed reading)).
@@ -25,7 +25,7 @@ Party spells, as the source dates them: Liberal (19 October 2015 to now).
 - Parental rights education (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
 - Prostitution, trafficking and sexual exploitation (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, human-confirmed reading)).
 - Sex based rights (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
-- Surrogacy embryology (House of Commons): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 8 years ago; consistent (2 items)).
+- Surrogacy embryology (House of Commons): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 9 years ago; consistent (2 items)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 2 of these 10 rest on speech readings.
 
 ## Party history

@@ -15,7 +15,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 - Assisted dying (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
-- Sex based rights (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 9 months ago; neutral (spoke, no stance)).
+- Sex based rights (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 10 months ago; neutral (spoke, no stance)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 3 rest on speech readings.
 
 ## Party history
@@ -97,8 +97,8 @@ The register's own words; nothing here is a judgment of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 70 of 88 sitting(s) (18 excused or with a reason given), 2025-05-26 to 2026-09-29.
-- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 23 of 26 sitting(s), 2025-10-20 to 2026-11-02.
+- **Plenary**: present at 79 of 98 sitting(s) (19 excused or with a reason given), 2025-05-26 to 2026-10-29.
+- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 24 of 28 sitting(s), 2025-10-20 to 2026-11-18.
 - **The Standing Senate Committee on Human Rights**: attended 1 sitting(s) as a member (absences not recorded), 2026-02-02 to 2026-02-02.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.

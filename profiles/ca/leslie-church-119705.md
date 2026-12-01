@@ -17,7 +17,7 @@ Party spells, as the source dates them: Liberal (28 April 2025 to now).
 ## 5CA placement
 
 - Abortion (House of Commons): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 12 months ago; thin (only 1 evidence item on record)).
-- Assisted dying (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 weeks ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 7 weeks ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 4 rest on speech readings.
@@ -54,12 +54,13 @@ Every vote:
 | 10 Mar 2026 | Yea | Liberal (at the vote) | [Government Business No. 6 (Proceedings on Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious…](https://www.ourcommons.ca/Members/en/votes/45/1/84) | free speech and civil liberties, religious freedom, tier 2 |
 | 24 Sep 2025 | Nay | Liberal (at the vote) | [Opposition Motion (Constitutional powers of Quebec and the provinces)](https://www.ourcommons.ca/Members/en/votes/45/1/38) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 
-## Debates on our ground they spoke in (5)
+## Debates on our ground they spoke in (6)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 30 Nov 2026 | [Protecting Privacy and Consumer Data Act (Bill C-36)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-175/hansard) | House of Commons | 1 | parental rights and education, free speech and civil liberties |
 | 7 May 2026 | [Main Estimates 2026-27](https://www.ourcommons.ca/DocumentViewer/en/45-1/ETHI/meeting-41/evidence) | House of Commons committee ETHI | 2 | free speech and civil liberties |
 | 10 Mar 2026 | [Government Business No. 6 - Proceedings on Bill C-9 - Motion That Debate Be Not Further Adjourned (Bill C-9)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-93/hansard) | House of Commons | 2 | free speech and civil liberties, religious freedom |
 | 2 Feb 2026 | [Challenges Posed by Artificial Intelligence and its Regulation](https://www.ourcommons.ca/DocumentViewer/en/45-1/ETHI/meeting-25/evidence) | House of Commons committee ETHI | 1 | free speech and civil liberties |

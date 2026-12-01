@@ -13,9 +13,9 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
-- Abortion (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 23 months ago; neutral (spoke, no stance)).
+- Abortion (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 24 months ago; neutral (spoke, no stance)).
 - Assisted dying (Senate): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 7 months ago; consistent (19 items)).
-- Conversion practices (Senate): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 7 months ago; thin (only 1 evidence item on record)).
+- Conversion practices (Senate): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 8 months ago; thin (only 1 evidence item on record)).
 - Free speech, privacy and civil liberties (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
 - Marriage family (Senate): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 12 months ago; consistent (2 items)).
@@ -44,12 +44,13 @@ Every vote:
 | 4 Jun 2026 | Nay | Progressive Senate Group (at the vote) | [Combatting Hate Act - C-9 - Third Reading - Amendment (Sen. Martin); on: An Act to amend the Criminal Code (hate propaganda, hate crime and…](https://sencanada.ca/en/in-the-chamber/votes/details/700344/45-1) · **watched** · **against us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
 | 3 Jun 2026 | Nay | Progressive Senate Group (at the vote) | [Combatting Hate Act - C-9 - RIDR No. 3 - Report on bill with amendments and observations - Adoption of Committee Report; on: An Act to amen…](https://sencanada.ca/en/in-the-chamber/votes/details/699935/45-1) · **watched** · their vote meant: against adopting the report (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
 
-## Debates on our ground they spoke in (29)
+## Debates on our ground they spoke in (30)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 16 Nov 2026 | [Bill S-235, An Act respecting the National Strategy to Combat Human Trafficking; Examine and report on the health, safety, and wellbeing of…](https://sencanada.ca/en/content/sen/committee/451/ridr/30ev-57957-e) | Senate committee RIDR | 1 | sex-based rights, prostitution and trafficking |
 | 26 Oct 2026 | [Bill S-235, An Act respecting the National Strategy to Combat Human Trafficking; Examine and report on the impact of artificial intelligenc…](https://sencanada.ca/en/content/sen/committee/451/ridr/28ev-57903-e) | Senate committee RIDR | 1 | sex-based rights |
 | 4 Jun 2026 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-9)](https://sencanada.ca/en/content/sen/chamber/451/debates/079db_2026-06-04-e) | Senate | 6 | free speech and civil liberties, religious freedom |
 | 1 Jun 2026 | [Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural places)](https://sencanada.ca/en/content/sen/committee/451/ridr/22ev-57737-e) | Senate committee RIDR | 27 | free speech and civil liberties, religious freedom |
@@ -69,9 +70,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 5 Feb 2026 | [Canadian Heritage - Advisory Council on Rights, Equality and Inclusion](https://sencanada.ca/en/content/sen/chamber/451/debates/048db_2026-02-05-e) | Senate | 1 | free speech and civil liberties |
 | 25 Nov 2025 | [Constitution Act, 1982 - Bill to Amend - Second Reading - Debate Continued (Bill S-218)](https://sencanada.ca/en/content/sen/chamber/451/debates/037db_2025-11-25-e) | Senate | 1 | marriage and family |
 | 25 Nov 2025 | [National Revenue - Medical Expense Tax Credit](https://sencanada.ca/en/content/sen/chamber/451/debates/037db_2025-11-25-e) | Senate | 2 | surrogacy and embryology |
-| 24 Nov 2025 | [Examine and report on antisemitism in Canada](https://sencanada.ca/en/content/sen/committee/451/ridr/06ev-57372-e) | Senate committee RIDR | 1 | parental rights and education |
 
-9 earlier debate(s) are in the store.
+10 earlier debate(s) are in the store.
 
 ## Committees and groups (3)
 
@@ -105,7 +105,7 @@ The register's own words; nothing here is a judgment of the interest.
 ## Attendance
 
 - **Plenary**: present at 84 of 88 sitting(s) (2 excused or with a reason given), 2025-05-26 to 2026-09-29.
-- **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 55 of 60 sitting(s), 2025-09-24 to 2026-11-05.
+- **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 59 of 64 sitting(s), 2025-09-24 to 2026-11-26.
 - **The Standing Senate Committee on Human Rights**: attended 24 of 26 sitting(s), 2025-10-20 to 2026-11-16.
 - **Special Joint Committee on Medical Assistance in Dying (AMAD)**: attended 7 sitting(s) as a member (absences not recorded), 2026-03-10 to 2026-05-05.
 - **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 1 sitting(s) as a member (absences not recorded), 2026-02-12 to 2026-02-12.

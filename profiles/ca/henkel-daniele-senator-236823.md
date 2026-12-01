@@ -13,7 +13,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
-- Free speech, privacy and civil liberties (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 4 weeks ago; neutral (spoke, no stance)).
+- Free speech, privacy and civil liberties (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 5 weeks ago; neutral (spoke, no stance)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 1 rest on speech readings.
 
 ## Party history
@@ -52,7 +52,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 75 of 88 sitting(s) (7 excused or with a reason given), 2025-05-26 to 2026-09-29.
+- **Plenary**: present at 85 of 98 sitting(s) (7 excused or with a reason given), 2025-05-26 to 2026-10-29.
 - **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 1 sitting(s) as a member (absences not recorded), 2026-06-08 to 2026-06-08.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.

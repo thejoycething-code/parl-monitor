@@ -1,7 +1,7 @@
 {
  "https://N": {
   "first": "2026-11-17",
-  "last": "2026-11-24",
+  "last": "2026-12-01",
   "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
  },
  "https://bip.sejmik.kielce.pl": {
@@ -36,7 +36,7 @@
  },
  "https://otc-cta.gc.ca": {
   "first": "2026-11-24",
-  "last": "2026-11-24",
+  "last": "2026-12-01",
   "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
  },
  "https://sapl.al.ma.leg.br": {

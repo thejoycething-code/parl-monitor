@@ -16,7 +16,7 @@ Party spells, as the source dates them: Conservative (28 April 2025 to now).
 
 ## 5CA placement
 
-- Assisted dying (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 weeks ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 7 weeks ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv).
@@ -83,6 +83,12 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | Sponsored travel | Stuttgart and Berlin, Germany: Konrad-Adenauer-Stiftung Canada (KAS) ([statement](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=6edfad4d-7527-f111-81a6-001dd8b72449), made public 2 April 2026) | Promoting transatlantic cooperation between the Conservative Party and the Christian Democratic Union. |  | 2026-02-18 to 2026-02-25 |
 
 The register's own words; nothing here is a judgment of the interest.
+
+## Attendance
+
+- **Standing Committee on Access to Information, Privacy and Ethics (ETHI)**: attended 1 sitting(s) (not a member), 2026-11-30 to 2026-11-30.
+
+Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 
 ## Notes
 

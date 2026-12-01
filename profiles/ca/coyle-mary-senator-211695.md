@@ -115,7 +115,7 @@ The register's own words; nothing here is a judgment of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 80 of 88 sitting(s) (5 excused or with a reason given), 2025-05-26 to 2026-09-29.
+- **Plenary**: present at 89 of 98 sitting(s) (6 excused or with a reason given), 2025-05-26 to 2026-10-29.
 - **The Standing Senate Committee on Human Rights**: attended 6 sitting(s) as a member (absences not recorded), 2025-10-20 to 2025-12-08.
 - **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 2 sitting(s) as a member (absences not recorded), 2025-11-17 to 2025-11-18.
 

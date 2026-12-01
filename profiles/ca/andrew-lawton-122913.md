@@ -17,12 +17,12 @@ Party spells, as the source dates them: Conservative (28 April 2025 to now).
 ## 5CA placement
 
 - Abortion (House of Commons): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 7 months ago; neutral (spoke, no stance)).
-- Assisted dying (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 weeks ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 7 weeks ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, human-confirmed reading)).
 - Gender medicine children (House of Commons): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 7 months ago; thin (only 1 evidence item on record)).
 - Parental rights education (House of Commons): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 6 months ago; consistent (5 items)).
-- Sex based rights (House of Commons): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 7 weeks ago; thin (only 1 evidence item on record)).
+- Sex based rights (House of Commons): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 8 weeks ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 4 of these 7 rest on speech readings.
 
 ## Party history
@@ -57,7 +57,7 @@ Every vote:
 | 10 Mar 2026 | Nay | Conservative (at the vote) | [Government Business No. 6 (Proceedings on Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious…](https://www.ourcommons.ca/Members/en/votes/45/1/84) | free speech and civil liberties, religious freedom, tier 2 |
 | 24 Sep 2025 | Yea | Conservative (at the vote) | [Opposition Motion (Constitutional powers of Quebec and the provinces)](https://www.ourcommons.ca/Members/en/votes/45/1/38) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the opposition day motion (Constitutional powers of Quebec and the provinces) (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 
-## Debates on our ground they spoke in (55)
+## Debates on our ground they spoke in (56)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
@@ -65,6 +65,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 |---|---|---|---|---|
 | 23 Nov 2026 | [Instruction to Standing Committee on Justice and Human Rights](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-170/hansard) | House of Commons | 3 | assisted dying |
 | 17 Nov 2026 | [Medical Assistance in Dying Safeguards Act (Bill C-41)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-166/hansard) | House of Commons | 1 | assisted dying |
+| 17 Nov 2026 | [Bill C-34, Safe Social Media Act](https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-53/evidence) | House of Commons committee CHPC | 1 | free speech and civil liberties |
 | 16 Nov 2026 | [Medical Assistance in Dying Safeguards Act - Bill C-41 - Time Allocation Motion](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-165/hansard) | House of Commons | 3 | assisted dying |
 | 5 Nov 2026 | [Financial Crimes Agency Act](https://www.ourcommons.ca/DocumentViewer/en/45-1/JUST/meeting-44/evidence) | House of Commons committee JUST | 1 | assisted dying |
 | 4 Nov 2026 | [Medical Assistance in Dying Safeguards Act (Bill C-41)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-162/hansard) | House of Commons | 8 | assisted dying, organ donation |
@@ -82,9 +83,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 28 Apr 2026 | [Eligibility of Persons Whose Sole Underlying Medical Condition is a Mental Illness](https://www.parl.ca/DocumentViewer/en/45-1/AMAD/meeting-6/evidence) | House of Commons committee AMAD | 2 | assisted dying |
 | 27 Apr 2026 | [Eligibility of Persons Whose Sole Underlying Medical Condition is a Mental Illness](https://www.parl.ca/DocumentViewer/en/45-1/AMAD/meeting-5/evidence) | House of Commons committee AMAD | 5 | abortion, assisted dying |
 | 21 Apr 2026 | [Eligibility of Persons Whose Sole Underlying Medical Condition is a Mental Illness](https://www.parl.ca/DocumentViewer/en/45-1/AMAD/meeting-4/evidence) | House of Commons committee AMAD | 4 | assisted dying |
-| 14 Apr 2026 | [Committee Business; Eligibility of Persons Whose Sole Underlying Medical Condition is a Mental Illness](https://www.parl.ca/DocumentViewer/en/45-1/AMAD/meeting-3/evidence) | House of Commons committee AMAD | 6 | assisted dying |
 
-35 earlier debate(s) are in the store.
+36 earlier debate(s) are in the store.
 
 ## Committees and groups (10)
 

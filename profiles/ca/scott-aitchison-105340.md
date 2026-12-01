@@ -4,12 +4,12 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 - **Party:** Conservative; latest seen in the member list
 - **Constituency (province):** Parry Sound - Muskoka (Ontario)
-- **Status:** sitting, on the source's current list
+- **Status:** not on the source's current list
 - **Source id:** `105340`
 
 ## Length of service
 
-- **Serving since:** 21 October 2019 (House of Commons; term 43, 44, 45; Conservative; the current unbroken run of periods, as the source dates them)
+- **Periods:** 21 October 2019 to ? (House of Commons; term 43, 44, 45; Conservative)
 - **What the source covers:** every House of Commons seat the House's own member profiles list for each sitting MP (roles), with the caucus; the Senate and Parlinfo are not read; DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
 
 Party spells, as the source dates them: Conservative (21 October 2019 to now).
@@ -21,8 +21,7 @@ Party spells, as the source dates them: Conservative (21 October 2019 to now).
 - Freedom of religion (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, human-confirmed reading)).
 - Parental rights education (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
 - Prostitution, trafficking and sexual exploitation (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, human-confirmed reading)).
-- Surrogacy embryology (House of Commons): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 3 years ago; neutral (spoke, no stance)).
-- From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 6 rest on speech readings.
+- From the sheets (data/5ca/ca-5ca-*.csv).
 
 ## Party history
 

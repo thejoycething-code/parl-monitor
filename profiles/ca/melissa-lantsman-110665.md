@@ -17,7 +17,7 @@ Party spells, as the source dates them: Conservative (20 September 2021 to now).
 ## 5CA placement
 
 - Abortion (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
-- Assisted dying (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 weeks ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 7 weeks ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, human-confirmed reading)).
 - Parental rights education (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
@@ -62,12 +62,13 @@ The latest 20:
 
 23 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (20)
+## Debates on our ground they spoke in (21)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 26 Nov 2026 | [Criminal Code (Bill C-255)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-173/hansard) | House of Commons | 1 | religious freedom |
 | 28 Oct 2026 | [Safe Social Media Act (Bill C-34)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-157/hansard) | House of Commons | 1 | free speech and civil liberties |
 | 16 Apr 2026 | [Petitions - Freedom of Speech](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-104/hansard) | House of Commons | 1 | free speech and civil liberties |
 | 10 Mar 2026 | [Government Business No. 6 - Proceedings on Bill C-9 - Motion That Debate Be Not Further Adjourned (Bill C-9)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-93/hansard) | House of Commons | 1 | free speech and civil liberties |
@@ -87,7 +88,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 27 Apr 2022 | [Criminal Code](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-59/hansard) | House of Commons | 1 | free speech and civil liberties |
 | 3 Mar 2022 | [Business of Supply - Opposition Motion - Natural Gas Pipelines and the Invasion of Ukraine](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-40/hansard) | House of Commons | 1 | free speech and civil liberties, religious freedom |
 | 16 Dec 2021 | [Petitions - Human Organ Trafficking](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-19/hansard) | House of Commons | 1 | organ donation |
-| 9 Dec 2021 | [Toronto District School Board](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-14/hansard) | House of Commons | 1 | free speech and civil liberties |
+
+1 earlier debate(s) are in the store.
 
 ## Committees and groups (4)
 

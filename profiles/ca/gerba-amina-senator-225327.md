@@ -93,7 +93,7 @@ The register's own words; nothing here is a judgment of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 87 of 88 sitting(s), 2025-05-26 to 2026-09-29.
+- **Plenary**: present at 97 of 98 sitting(s), 2025-05-26 to 2026-10-29.
 - **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 2 sitting(s) (not a member), 2025-10-01 to 2026-03-26.
 - **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 1 sitting(s) as a member (absences not recorded), 2026-02-05 to 2026-02-05.
 

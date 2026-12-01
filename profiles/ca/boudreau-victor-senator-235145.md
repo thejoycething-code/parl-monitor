@@ -13,7 +13,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
-- Assisted dying (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 17 months ago; neutral (spoke, no stance)).
+- Assisted dying (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 18 months ago; neutral (spoke, no stance)).
 - Free speech, privacy and civil liberties (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 3 rest on speech readings.
@@ -57,7 +57,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 81 of 88 sitting(s) (6 excused or with a reason given), 2025-05-26 to 2026-09-29.
+- **Plenary**: present at 90 of 98 sitting(s) (7 excused or with a reason given), 2025-05-26 to 2026-10-29.
 - **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 38 sitting(s) as a member (absences not recorded), 2025-10-09 to 2026-10-28.
 - **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 1 sitting(s) as a member (absences not recorded), 2026-10-26 to 2026-10-26.
 

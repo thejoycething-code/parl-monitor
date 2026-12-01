@@ -100,8 +100,8 @@ The register's own words; nothing here is a judgment of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 64 of 88 sitting(s) (21 excused or with a reason given), 2025-05-26 to 2026-09-29.
-- **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 1 sitting(s) as a member (absences not recorded), 2025-10-23 to 2025-10-23.
+- **Plenary**: present at 70 of 98 sitting(s) (25 excused or with a reason given), 2025-05-26 to 2026-10-29.
+- **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 3 sitting(s) as a member (absences not recorded), 2025-10-23 to 2026-11-26.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 

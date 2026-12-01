@@ -16,7 +16,7 @@ Party spells, as the source dates them: Liberal (28 April 2025 to now).
 
 ## 5CA placement
 
-- Assisted dying (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 weeks ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 7 weeks ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, human-confirmed reading)).
 - Sex based rights (House of Commons): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 6 months ago; neutral (spoke, no stance)).
@@ -64,6 +64,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 
 ## Attendance
 
+- **Standing Committee on Access to Information, Privacy and Ethics (ETHI)**: attended 1 sitting(s) as a member (absences not recorded), 2026-11-30 to 2026-11-30.
 - **Standing Committee on Human Resources, Skills and Social Development and the Status of Persons with Disabilities (HUMA)**: attended 1 sitting(s) as a member (absences not recorded), 2026-11-05 to 2026-11-05.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.

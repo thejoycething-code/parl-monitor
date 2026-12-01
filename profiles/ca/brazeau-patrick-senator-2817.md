@@ -13,7 +13,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
-- Abortion (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 9 months ago; neutral (spoke, no stance)).
+- Abortion (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 10 months ago; neutral (spoke, no stance)).
 - Assisted dying (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (Senate): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 17 years ago; thin (only 1 evidence item on record)).
 - Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
@@ -70,7 +70,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 
 ## Attendance
 
-- **Plenary**: present at 58 of 88 sitting(s) (14 excused or with a reason given), 2025-05-26 to 2026-09-29.
+- **Plenary**: present at 62 of 98 sitting(s) (17 excused or with a reason given), 2025-05-26 to 2026-10-29.
 - **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 4 sitting(s) as a member (absences not recorded), 2025-10-09 to 2025-10-29.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.

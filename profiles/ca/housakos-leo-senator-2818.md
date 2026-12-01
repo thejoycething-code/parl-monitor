@@ -59,12 +59,13 @@ The latest 20:
 
 28 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (47)
+## Debates on our ground they spoke in (48)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 25 Nov 2026 | [Global Affairs - Human Rights in Türkiye](https://sencanada.ca/en/content/sen/chamber/451/debates/106db_2026-11-25-e) | Senate | 2 | religious freedom |
 | 28 Oct 2026 | [International Trade - Trade Diversification](https://sencanada.ca/en/content/sen/chamber/451/debates/097db_2026-10-28-e) | Senate | 1 | religious freedom |
 | 4 Jun 2026 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-9)](https://sencanada.ca/en/content/sen/chamber/451/debates/079db_2026-06-04-e) | Senate | 3 | free speech and civil liberties, religious freedom |
 | 26 Mar 2026 | [Criminal Code - Bill to Amend - Second Reading - Debate Continued (Bill S-231)](https://sencanada.ca/en/content/sen/chamber/451/debates/061db_2026-03-26-e) | Senate | 1 | assisted dying |
@@ -84,9 +85,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 26 Apr 2023 | [Online Streaming Bill - Bill to Amend - Message from Commons - Motion for Concurrence in Commons Amendments and Non-Insistence Upon Senate…](https://sencanada.ca/en/content/sen/chamber/441/debates/116db_2023-04-26-e) | Senate | 3 | free speech and civil liberties |
 | 25 Apr 2023 | [Online Streaming Bill - Time Allocation - Motion Adopted (Bill C-11)](https://sencanada.ca/en/content/sen/chamber/441/debates/115db_2023-04-25-e) | Senate | 1 | free speech and civil liberties |
 | 8 Feb 2023 | [Canadian Heritage - Legislation on Online Streaming Services](https://sencanada.ca/en/content/sen/chamber/441/debates/098db_2023-02-08-e) | Senate | 1 | free speech and civil liberties |
-| 7 Feb 2023 | [Canadian Heritage - Legislation on Online Streaming Services](https://sencanada.ca/en/content/sen/chamber/441/debates/097db_2023-02-07-e) | Senate | 1 | free speech and civil liberties |
 
-27 earlier debate(s) are in the store.
+28 earlier debate(s) are in the store.
 
 ## Committees and groups (13)
 
@@ -110,7 +110,7 @@ The register's own words; nothing here is a judgment of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 88 of 88 sitting(s), 2025-05-26 to 2026-09-29.
+- **Plenary**: present at 98 of 98 sitting(s), 2025-05-26 to 2026-10-29.
 - **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 5 sitting(s) as a member (absences not recorded), 2025-09-24 to 2026-06-17.
 - **The Standing Senate Committee on Human Rights**: attended 4 sitting(s) as a member (absences not recorded), 2025-10-27 to 2025-12-08.
 - **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 2 sitting(s) as a member (absences not recorded), 2026-06-01 to 2026-06-10.

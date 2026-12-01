@@ -59,7 +59,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 86 of 86 sitting(s), 2025-05-28 to 2026-09-29.
+- **Plenary**: present at 96 of 96 sitting(s), 2025-05-28 to 2026-10-29.
 - **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 50 of 51 sitting(s), 2025-10-01 to 2026-11-19.
 - **The Standing Senate Committee on Human Rights**: attended 22 of 26 sitting(s), 2025-10-20 to 2026-11-16.
 

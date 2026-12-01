@@ -17,7 +17,7 @@ Party spells, as the source dates them: Bloc Québécois (19 October 2015 to 27 
 ## 5CA placement
 
 - Abortion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
-- Assisted dying (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 weeks ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 7 weeks ago; strong (recorded vote, human-confirmed reading)).
 - Conversion practices (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 5 years ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, human-confirmed reading)).
 - Parental rights education (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
@@ -113,7 +113,7 @@ The register's own words; nothing here is a judgment of the interest.
 ## Attendance
 
 - **Special Joint Committee on Medical Assistance in Dying (AMAD)**: attended 4 sitting(s) as a member (absences not recorded), 2026-03-10 to 2026-04-21.
-- **Standing Committee on Access to Information, Privacy and Ethics (ETHI)**: attended 3 sitting(s) as a member (absences not recorded), 2026-11-04 to 2026-11-23.
+- **Standing Committee on Access to Information, Privacy and Ethics (ETHI)**: attended 4 sitting(s) as a member (absences not recorded), 2026-11-04 to 2026-11-30.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 

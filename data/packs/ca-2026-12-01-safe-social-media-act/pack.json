@@ -1,0 +1,40 @@
+{
+ "cc": "ca",
+ "date": "2026-12-01",
+ "built": "2026-12-01",
+ "sample": false,
+ "subject": "45-1/C-34",
+ "title": "Safe Social Media Act",
+ "ids": [
+  "45-1/C-34",
+  "agenda:hoc-mtg-13689533",
+  "agenda:hoc-mtg-13689555",
+  "agenda:hoc-mtg-13689566"
+ ],
+ "areas": [
+  6,
+  7
+ ],
+ "chamber": null,
+ "bill_votes": [],
+ "decisive": [],
+ "topic_votes": [],
+ "own_votes": [],
+ "agenda": [
+  "hoc-mtg-13689533",
+  "hoc-mtg-13689555",
+  "hoc-mtg-13689566"
+ ],
+ "agenda_state": "collected",
+ "confirmed_readings": 0,
+ "members": 0,
+ "watch": [],
+ "speakers": [],
+ "attendance": [],
+ "auto": {
+  "reason": "watched_unread",
+  "score": null,
+  "where": "HOUSE",
+  "matched_by": "45-1/C-34"
+ }
+}

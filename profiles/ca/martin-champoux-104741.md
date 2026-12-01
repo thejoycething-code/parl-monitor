@@ -17,7 +17,7 @@ Party spells, as the source dates them: Bloc Québécois (21 October 2019 to now
 ## 5CA placement
 
 - Abortion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
-- Assisted dying (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 weeks ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 7 weeks ago; strong (recorded vote, human-confirmed reading)).
 - Conversion practices (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 5 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, human-confirmed reading)).
@@ -63,13 +63,14 @@ The latest 20:
 
 38 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (87)
+## Debates on our ground they spoke in (88)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
 | 18 Nov 2026 | [Committees of the House - Canadian Heritage](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-167/hansard) | House of Commons | 1 | free speech and civil liberties |
+| 17 Nov 2026 | [Bill C-34, Safe Social Media Act](https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-53/evidence) | House of Commons committee CHPC | 4 | parental rights and education, free speech and civil liberties |
 | 16 Nov 2026 | [Medical Assistance in Dying Safeguards Act - Bill C-41 - Time Allocation Motion](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-165/hansard) | House of Commons | 2 | assisted dying |
 | 16 Nov 2026 | [Aline Desjardins](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-165/hansard) | House of Commons | 1 | abortion |
 | 22 Oct 2026 | [Canadian Identity and Culture](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-153/hansard) | House of Commons | 1 | free speech and civil liberties |
@@ -88,9 +89,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 27 Oct 2025 | [Canadian Multiculturalism Act](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-44/hansard) | House of Commons | 1 | abortion, free speech and civil liberties |
 | 1 Oct 2025 | [Briefing on the Implementation of the Online Streaming Act; Committee Business](https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-4/evidence) | House of Commons committee CHPC | 17 | free speech and civil liberties |
 | 23 Sep 2025 | [Business of Supply - Opposition Motion - Constitutional Powers of Quebec and the Provinces](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-27/hansard) | House of Commons | 1 | abortion |
-| 18 Sep 2025 | [Business of Supply - Opposition Motion - Violent Crime and Repeat Offenders](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-24/hansard) | House of Commons | 1 | free speech and civil liberties |
 
-67 earlier debate(s) are in the store.
+68 earlier debate(s) are in the store.
 
 ## Committees and groups (20)
 

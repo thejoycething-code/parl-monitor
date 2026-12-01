@@ -16,7 +16,7 @@ Party spells, as the source dates them: Conservative (28 April 2025 to now).
 
 ## 5CA placement
 
-- Assisted dying (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 6 weeks ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 7 weeks ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv).
@@ -52,13 +52,12 @@ Every vote:
 | 10 Mar 2026 | Nay | Conservative (at the vote) | [Government Business No. 6 (Proceedings on Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious…](https://www.ourcommons.ca/Members/en/votes/45/1/84) | free speech and civil liberties, religious freedom, tier 2 |
 | 24 Sep 2025 | Yea | Conservative (at the vote) | [Opposition Motion (Constitutional powers of Quebec and the provinces)](https://www.ourcommons.ca/Members/en/votes/45/1/38) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the opposition day motion (Constitutional powers of Quebec and the provinces) (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 
-## Debates on our ground they spoke in (6)
+## Debates on our ground they spoke in (5)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
-| 18 Nov 2026 | [Health](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-167/hansard) | House of Commons | 1 | free speech and civil liberties |
 | 20 Oct 2026 | [Privilege - Freedom of Speech in Members' Parliamentary Work](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-151/hansard) | House of Commons | 1 | assisted dying, free speech and civil liberties |
 | 24 Feb 2026 | [Business of Supply - Opposition Motion - Interim Federal Health Program](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-88/hansard) | House of Commons | 1 | religious freedom |
 | 27 Jan 2026 | [Bill C-8; Committee Business](https://www.ourcommons.ca/DocumentViewer/en/45-1/SECU/meeting-20/evidence) | House of Commons committee SECU | 1 | free speech and civil liberties |

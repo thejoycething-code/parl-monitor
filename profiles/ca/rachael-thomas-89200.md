@@ -17,7 +17,7 @@ Party spells, as the source dates them: Conservative (19 October 2015 to now).
 ## 5CA placement
 
 - Abortion (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
-- Assisted dying (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 weeks ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 7 weeks ago; strong (recorded vote, human-confirmed reading)).
 - Conversion practices (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 5 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, human-confirmed reading)).
@@ -63,12 +63,13 @@ The latest 20:
 
 60 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (74)
+## Debates on our ground they spoke in (75)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 17 Nov 2026 | [Bill C-34, Safe Social Media Act](https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-53/evidence) | House of Commons committee CHPC | 4 | free speech and civil liberties |
 | 16 Nov 2026 | [Medical Assistance in Dying Safeguards Act - Second Reading (Bill C-41)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-165/hansard) | House of Commons | 4 | assisted dying |
 | 29 Oct 2026 | [Bill S-211, An Act respecting a national framework on sports betting advertising](https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-50/evidence) | Senate committee CHPC | 2 | free speech and civil liberties, religious freedom |
 | 21 Oct 2026 | [Safe Social Media Act (Bill C-34)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-152/hansard) | House of Commons | 1 | free speech and civil liberties |
@@ -88,9 +89,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 9 Apr 2024 | [Privilege - Government Responses to Order Paper Questions](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-296/hansard) | House of Commons | 1 | free speech and civil liberties |
 | 13 Feb 2024 | [Government Business No. 34 - Proceedings on Bill C-62 - Motion That Debate Be Not Further Adjourned (Bill C-62)](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-281/hansard) | House of Commons | 2 | assisted dying |
 | 14 Dec 2023 | [Tech Giants’ Use of Intimidation Tactics](https://www.ourcommons.ca/DocumentViewer/en/44-1/CHPC/meeting-105/evidence) | House of Commons committee CHPC | 1 | free speech and civil liberties |
-| 2 Nov 2023 | [Order in Council Appointment of Catherine Tait](https://www.ourcommons.ca/DocumentViewer/en/44-1/CHPC/meeting-96/evidence) | House of Commons committee CHPC | 1 | free speech and civil liberties |
 
-54 earlier debate(s) are in the store.
+55 earlier debate(s) are in the store.
 
 ## Committees and groups (2)
 
