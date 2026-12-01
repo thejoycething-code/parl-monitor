@@ -1,5 +1,6 @@
 """Clip requests from Slack (src/slack_clips.py, tools/live_clip.py serve), 1 December 2026."""
 
+import datetime
 import importlib.util
 import json
 import os
@@ -150,3 +151,60 @@ class Serve(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Engine(unittest.TestCase):
+    """The content engine's Cut it requests, cut on the Mini (1 December 2026)."""
+
+    def test_requests_are_cut_attached_or_uploaded_and_failures_marked(self):
+        lc = live_clip()
+        queue = [
+            {"id": "d9-vf0", "kind": "post", "team": "uk", "url": UK, "start": "1:02:10", "end": "1:03:00",
+             "speaker": "Danny Kruger"},
+            {"id": "clip-uk-x1", "kind": "clip", "team": "uk", "url": UK, "start": "5:00", "end": "6:00",
+             "versions": ["reel", "x"]},
+            {"id": "d8-vf0", "kind": "post", "team": "uk", "url": UK, "start": "9:00", "end": "9:30"},
+        ]
+        calls = []
+
+        def node(*a):
+            calls.append(a)
+            return queue if a[0] == "list" else {"ok": True}
+
+        def cut(req, cfg, yt, ff, conn):
+            if req["start_in"] == "9:00":
+                raise ValueError("Parliament TV gave no start time for that recording.")
+            return {"files": {"vertical": "/v.mp4", "landscape": "/l.mp4", "portrait": "/p.mp4"}}
+
+        done = lc.engine_requests({}, {}, None, None, None, node=node, cut=cut, log=lambda *a: None)
+        self.assertEqual(done, [("d9-vf0", "ready"), ("clip-uk-x1", "ready"), ("d8-vf0", "failed")])
+        self.assertIn(("attach", "d9-vf0", "/v.mp4", "/v.mp4"), calls)
+        self.assertIn(("upload", "clip-uk-x1", "uk", "reel", "/v.mp4"), calls)
+        self.assertIn(("upload", "clip-uk-x1", "uk", "x", "/l.mp4", "--last"), calls)
+        self.assertEqual(calls[-1][:3], ("mark", "d8-vf0", "failed"))
+
+    def test_key_debate_clips_are_offered_once_with_offsets_into_the_recording(self):
+        lc = live_clip()
+        with tempfile.TemporaryDirectory() as tmp:
+            lc.LIVE = tmp
+            lc.ENGINE_SENT = os.path.join(tmp, "engine-suggested.json")
+            os.makedirs(os.path.join(tmp, "2026-12-01-lords"))
+            state = {"event": "abcd-1234", "event_start": "2026-12-01T14:00:00+00:00", "house": "Lords",
+                     "title": "Courts and Tribunals Bill", "clips": {
+                         "c1": {"kind": "short", "start": 1796137265.0, "end": 1796137310.0, "files": {"vertical": "x"},
+                                "member": {"name": "Baroness Finlay", "party": "Crossbench"}, "passage": "Words."},
+                         "full-c1": {"kind": "full", "start": 1796137265.0, "end": 1796137500.0, "files": {"v": "x"}},
+                         "c2": {"kind": "short", "start": 1796137400.0, "end": 1796137450.0, "status": "cutting"}}}
+            # 2026-12-01 14:00 UTC is 1796133600
+            with open(os.path.join(tmp, "2026-12-01-lords", "state.json"), "w") as fh:
+                json.dump(state, fh)
+            got = lc.engine_clips(["2026-12-01"], live=tmp)
+            self.assertEqual(len(got), 1)
+            self.assertEqual((got[0]["start"], got[0]["end"], got[0]["team"], got[0]["who"]),
+                             ("1:01:05", "1:01:50", "uk", "Baroness Finlay"))
+            self.assertEqual(got[0]["url"], "https://parliamentlive.tv/Event/Index/abcd-1234?in=1:01:05")
+            sent = []
+            n = lc.engine_suggest({}, node=lambda *a: sent.append(json.load(open(a[1]))),
+                                  today=datetime.date(2026, 12, 1))
+            self.assertEqual((n, len(sent[0])), (1, 1))
+            self.assertEqual(lc.engine_suggest({}, node=lambda *a: sent.append(a), today=datetime.date(2026, 12, 1)), 0)

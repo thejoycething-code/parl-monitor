@@ -830,7 +830,9 @@ def serve(args):
     until = args.until or cfg.get("serve_until") or "23:30"
     seen = None
     slack = slack_setup()
-    print("taking clip requests until %s%s" % (until, " (and Slack tags)" if slack else ""))
+    engine = engine_setup()
+    print("taking clip requests until %s%s%s" % (until, " (and Slack tags)" if slack else "",
+                                                " (and the content engine's)" if engine else ""))
     while datetime.datetime.now(london()).strftime("%H:%M") < until:
         stamp = helper("peek", "live/requests/latest.json", timeout=60)
         if stamp and stamp != seen:
@@ -852,6 +854,9 @@ def serve(args):
                 helper("del", req["pathname"], timeout=60)
         if slack_due(slack):
             slack_requests(slack, cfg, yt, ff, conn)
+        if slack_due(engine):
+            engine_requests(engine, cfg, yt, ff, conn)
+            engine_suggest(engine)
         if args.once:
             break
         time.sleep(30)
@@ -936,6 +941,157 @@ def slack_requests(slack, cfg, yt, ff, conn, get=None, send=None, cut=None, log=
             send(tag["channel"], tag["ts"], "I couldn't cut that: %s" % str(exc)[:300])
             done.append((tag["ts"], "failed"))
     return done
+
+
+# -- the content engine's video requests (citizengo-meta-reports collector/clip-queue.js) --
+#
+# Chris, 1 December 2026: "Is it possible to have it automatically suggest video
+# from key debates in the content engine but rather than spend tokens generating
+# the videos work in a way of requesting it?" So the engine's Cut it (and Tools ›
+# Clip a video for Parliament TV and Oireachtas TV links) is cut here, for free,
+# beside the page's queue; and every short clip the live watcher cut from a key
+# debate is offered to the engine's morning run as footage (engine_sources key_clips).
+
+ENGINE_SENT = os.path.join(LIVE, "engine-suggested.json")
+# Tools › Clip a video's versions -> our shapes.
+ENGINE_VERSIONS = {"reel": "vertical", "facebook": "portrait", "x": "landscape"}
+
+
+def engine_setup():
+    ec = settings("engine")
+    if ec.get("enabled") is False:
+        return None
+    base = os.path.expanduser(os.environ.get("META_REPORTS") or ec.get("dir") or "~/runner/meta-reports")
+    script = os.path.join(base, "collector", "clip-queue.js")
+    if not os.path.exists(script):
+        return None
+    return dict(ec, dir=base, script=script, every_seconds=ec.get("every_seconds") or 90, last=0.0)
+
+
+def engine_node(engine, *args, timeout=600, runner=subprocess.run):
+    """Run one of the engine's collector scripts; -> its last stdout line parsed, or raises."""
+    script = engine["script"] if args[0] != "upload" else os.path.join(engine["dir"], "collector", "clip-upload.js")
+    rest = list(args[1:]) if args[0] == "upload" else list(args)
+    out = runner(["node", script] + rest, capture_output=True, text=True, timeout=timeout, cwd=engine["dir"],
+                 stdin=subprocess.DEVNULL)
+    if out.returncode:
+        raise RuntimeError((out.stderr or out.stdout or "failed").strip()[-300:])
+    last = (out.stdout or "").strip().splitlines()[-1:] or [""]
+    try:
+        return json.loads(last[0])
+    except ValueError:
+        return last[0]
+
+
+def engine_requests(engine, cfg, yt, ff, conn, node=None, cut=None, log=print):
+    node = node or (lambda *a: engine_node(engine, *a))
+    cut = cut or cut_request
+    try:
+        queue = node("list") or []
+    except Exception as exc:                                # noqa: BLE001
+        log("  engine: %s" % exc)
+        return []
+    done = []
+    for r in queue if isinstance(queue, list) else []:
+        rid = r["id"]
+        try:
+            node("mark", rid, "cutting")
+        except Exception as exc:                            # noqa: BLE001
+            log("  engine %s: %s" % (rid, exc))
+            continue
+        req = {"id": "eng-" + re.sub(r"[^a-z0-9]", "", rid.lower())[-24:], "kind": "archive", "link": r["url"],
+               "start_in": r.get("start") or "", "end_in": r.get("end") or "", "name": r.get("speaker") or "",
+               "from": "engine"}
+        try:
+            clip = cut(req, cfg, yt, ff, conn)
+            files = clip.get("files") or {}
+            if r.get("kind") == "clip":
+                want = [v for v in (r.get("versions") or list(ENGINE_VERSIONS)) if v in ENGINE_VERSIONS]
+                have = [(v, files.get(ENGINE_VERSIONS[v])) for v in want if files.get(ENGINE_VERSIONS[v])]
+                if not have:
+                    raise ValueError("The cut made none of the versions asked for.")
+                for i, (v, path) in enumerate(have):
+                    node("upload", rid, r.get("team") or "uk", v, path, *(["--last"] if i == len(have) - 1 else []))
+            else:
+                path = files.get("vertical") or files.get("landscape")
+                if not path:
+                    raise ValueError("The cut failed.")
+                node("attach", rid, path, path)
+            done.append((rid, "ready"))
+        except Exception as exc:                            # noqa: BLE001
+            log("  engine %s: %s" % (rid, exc))
+            try:
+                node("mark", rid, "failed", str(exc)[:200])
+            except Exception:                               # noqa: BLE001
+                pass
+            done.append((rid, "failed"))
+    return done
+
+
+def _hms(secs):
+    secs = max(0, int(round(secs)))
+    return "%d:%02d:%02d" % (secs // 3600, secs % 3600 // 60, secs % 60)
+
+
+def engine_clips(days=(), live=None):
+    """Short clips the live watcher cut from key debates, as the engine's footage."""
+    from src import oireachtas_tv as otv
+    live = live or LIVE
+    teams = settings("engine").get("teams") or {"uk": "uk"}
+    out = []
+    for day in days:
+        for path in sorted(glob.glob(os.path.join(live, "%s-*" % day, "state.json"))):
+            st = lw.load_state(path)
+            team = teams.get(st.get("parliament") or "uk")
+            if not team or not st.get("event"):
+                continue
+            ev0 = None
+            if st.get("event_start"):
+                ev0 = datetime.datetime.fromisoformat(st["event_start"].replace("Z", "+00:00")).timestamp()
+            for cid, c in sorted((st.get("clips") or {}).items()):
+                if c.get("kind") != "short" or not (c.get("files") or c.get("site")) or c.get("start") is None:
+                    continue
+                m = c.get("member") or {}
+                if st.get("parliament") == "ie":
+                    tz = otv.dublin()
+                    a = datetime.datetime.fromtimestamp(c["start"], tz=tz).strftime("%H:%M:%S")
+                    b = datetime.datetime.fromtimestamp(c["end"], tz=tz).strftime("%H:%M:%S")
+                    url, place = otv.post_link(st.get("house") or "dail", c["start"]), "Oireachtas"
+                elif ev0 is not None:
+                    a, b = _hms(c["start"] - ev0), _hms(c["end"] - ev0)
+                    url = "https://parliamentlive.tv/Event/Index/%s?in=%s" % (st["event"], a)
+                    place = "Westminster"
+                else:
+                    continue
+                out.append({"id": "live-" + re.sub(r"[^a-z0-9-]", "-", cid.lower())[:100], "team": team, "url": url,
+                            "start": a, "end": b, "who": m.get("name") or "", "party": m.get("party") or "",
+                            "title": st.get("title") or "", "quote": (c.get("passage") or "")[:600],
+                            "dated": day, "place": place})
+    return out
+
+
+def engine_suggest(engine, node=None, today=None, log=print):
+    """Offer today's and yesterday's key-debate clips to the engine, each once."""
+    node = node or (lambda *a: engine_node(engine, *a))
+    today = today or datetime.datetime.now(london()).date()
+    days = [(today - datetime.timedelta(days=n)).isoformat() for n in (1, 0)]
+    sent = set(json.load(open(ENGINE_SENT))) if os.path.exists(ENGINE_SENT) else set()
+    new = [c for c in engine_clips(days) if c["id"] not in sent]
+    if not new:
+        return 0
+    tmp = os.path.join(LIVE, "engine-suggest.json")
+    os.makedirs(LIVE, exist_ok=True)
+    with open(tmp, "w") as fh:
+        json.dump(new, fh, ensure_ascii=False)
+    try:
+        node("suggest", tmp)
+    except Exception as exc:                                # noqa: BLE001
+        log("  engine suggest: %s" % exc)
+        return 0
+    sent.update(c["id"] for c in new)
+    with open(ENGINE_SENT, "w") as fh:
+        json.dump(sorted(sent)[-2000:], fh)
+    return len(new)
 
 
 def purge(args):
