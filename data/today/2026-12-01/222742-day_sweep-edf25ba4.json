@@ -1,0 +1,6 @@
+{
+ "at": "2026-12-01T22:27:42+00:00",
+ "source": "day_sweep",
+ "text": "*Debate radar — 2026-11-30*\n\n*Representation of the People Bill* (Lords) — 6 members, 7 contributions, strong\nhttps://hansard.parliament.uk/Lords/2026-11-30/debates/F9A6FA03-58F7-4A2D-8E77-7DB8B8DF4CB3/\n*Children with SEND: Legal Right to Support* (Commons) — 3 members, 3 contributions, watch\nhttps://hansard.parliament.uk/Commons/2026-11-30/debates/D3DFF75E-E99D-48E4-BF59-1E0638F34F5A/\n\n11 ledger row(s) written.\n\nTo build a pack:\n```python3 tools/debate_pack.py --date 2026-11-30 --find \"<term>\"```",
+ "job": "evening-chain"
+}

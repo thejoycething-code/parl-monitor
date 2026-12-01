@@ -5224,7 +5224,7 @@
       "sha256": "98c0fb9e640347cdf4193c80de9f90c58c6be84b46371d34c0b9796be174687b"
     },
     "2026-12-01": {
-      "bytes": 341510328,
+      "bytes": 341847253,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -5266,6 +5266,7 @@
         "hr-rollcalls",
         "hr-transcripts",
         "hu-wapi",
+        "ie-rollcalls",
         "igov",
         "it-agenda",
         "it-rollcalls",
@@ -5304,11 +5305,11 @@
         "ve-news",
         "whatson"
       ],
-      "files": 17412,
-      "parts": 10,
+      "files": 17451,
+      "parts": 11,
       "published_by": "local",
-      "published_utc": "2026-12-01T22:16:33Z",
-      "sha256": "4354b434afcb9c2cebcf6b8f23c67ab38fda4ef0e846814d34f95a32a5930024"
+      "published_utc": "2026-12-01T22:35:32Z",
+      "sha256": "fe027059e6627c0c252ad8373205392dd3cda2bc69f12f02e78ab64cce8aa203"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
