@@ -201,6 +201,46 @@ fr:
   retention_days: 30
   language: fr
 
+ie:
+  status: open
+  source: "Oireachtas TV (www.oireachtas.ie/en/oireachtas-tv/video-on-demand, video.oireachtas.ie; live: dail.oireachtas.ie, seanad.oireachtas.ie)"
+  how: >-
+    src/oireachtas_tv.py, measured 1 December 2026. Each speech in the day's
+    Akoma Ntoso record carries a recordedTime (to the minute, often repeated
+    within a section). The video-on-demand day page lists the day's items
+    (Leaders' Questions, a Bill's Second Stage ...) with each item's HLS on
+    video.oireachtas.ie, whose segments carry EXT-X-PROGRAM-DATE-TIME, so a
+    clock time finds its segment exactly. Each of the member's turns is
+    fetched from a minute before its recorded time to two minutes after the
+    next recorded time, and the passage found in it by its words. Within the
+    last week the live stream (which honours start/end) is the fallback.
+    robots.txt: www.oireachtas.ie disallows any URL with a query string
+    (honoured: only the day pages are read); video.oireachtas.ie answers 403
+    (no rules); dail. and seanad.oireachtas.ie answer the stream, no rules.
+  terms: >-
+    The Oireachtas (Broadcast Proceedings) PSI Licence (read 1 December 2026):
+    commercial and non-commercial re-use; identify the source, the Houses'
+    copyright and that it is "reproduced under Licence", with the date where
+    practicable, and watermark video where technically optimal (4.1(1)-(4));
+    reproduce accurately, never misleadingly; political balance in how the
+    material is re-used (4.1(6)); no advertising or publicity, light
+    entertainment or political satire, nothing bringing the proceedings into
+    disrepute, no implied endorsement (4.1(5)); no party political
+    broadcasts, party conferences or promotional matter, nothing to influence
+    an election or referendum (4.2); onward embedding on the same terms
+    (4.1(9)-(10)). The licence text has no application step, but the
+    copyright and re-use page says re-users of broadcast proceedings "must
+    apply to us for permission" (communications@oireachtas.ie): Chris to
+    decide whether to write before the first public post. Clips stay files
+    for a person; nothing is posted by the tool.
+  terms_url: "https://www.oireachtas.ie/en/copyright-and-reuse/"
+  licence_url: "https://www.oireachtas.ie/assets/Uploads/PDFs/2016-03-27-oireachtas-psi-licence-broadcast-proceedings-en.pdf"
+  credit: "Oireachtas TV. © Houses of the Oireachtas, reproduced under licence"
+  post_credit: "Video: Oireachtas TV, © Houses of the Oireachtas, reproduced under the Oireachtas (Broadcast Proceedings) PSI Licence"
+  logo: true
+  retention_days: 30
+  language: null        # English or Irish per speech: detected
+
 be:
   status: needs-agreement
   agreement: null
