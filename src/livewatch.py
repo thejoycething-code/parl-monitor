@@ -56,6 +56,7 @@ import hashlib
 import json
 import os
 import re
+import unicodedata
 
 # Chris, 29 November 2026: "We need to tweet almost immediately after it
 # happens." Shorter chunks and a shorter settle: from the member's last word to
@@ -74,7 +75,9 @@ _WORD = re.compile(r"[a-z0-9']+")
 
 
 def norm(word):
-    m = _WORD.findall((word or "").lower().replace("’", "'"))
+    """Lower case, accents folded ('Ó Ríordáin' -> 'o riordain'), words only."""
+    text = unicodedata.normalize("NFKD", (word or "").lower().replace("’", "'"))
+    m = _WORD.findall("".join(c for c in text if not unicodedata.combining(c)))
     return " ".join(m)
 
 
@@ -112,12 +115,26 @@ def append_words(transcript, new):
 _CALL = re.compile(r"\bi call\b")
 _LEADS = ("the", "right", "honourable", "hon", "and", "learned", "gallant", "lady", "gentleman",
           "member", "members", "friend", "my", "dr", "mr", "mrs", "ms", "miss", "sir", "dame", "lord",
-          "baroness", "minister", "shadow")
+          "baroness", "minister", "shadow",
+          # the Dáil and Seanad (1 December 2026): "I call Deputy ...",
+          # "I call the Minister of State, Deputy ...", "I call Senator ..."
+          "deputy", "senator", "teachta", "of", "state")
 
 
 def _member_keys(members):
-    """[(tokens, member, kind)]: each member by name and, for MPs, by seat."""
+    """[(tokens, member, kind)]: each member by name and, for MPs, by seat.
+    A member who carries a `last` name (the Oireachtas's: the Ceann Comhairle
+    calls "Deputy McDonald") is also keyed by it, but only when no other
+    member shares it."""
     out = []
+    lasts = {}
+    for m in members:
+        last = norm(m.get("last") or "")
+        if last:
+            lasts.setdefault(last, []).append(m)
+    for last, ms in lasts.items():
+        if len(ms) == 1:
+            out.append((last.split(), ms[0], "last"))
     for m in members:
         name = norm(re.sub(r"\b(MP|KC|QC)\b", "", m.get("name") or ""))
         if name:
@@ -262,12 +279,16 @@ FORBIDDEN = re.compile(r"\b(donat\w*|fundrais\w*|chip in|give now|support us fin
 LEAD = {"opponent": "claims", "ally": "", "open": ""}
 
 
-def post_text(member, house, debate, passage, link, limit=230, side="open"):
+HOUSE_NAMES = {"Lords": "the House of Lords", "dail": "the Dáil", "seanad": "the Seanad"}
+
+
+def post_text(member, house, debate, passage, link, limit=230, side="open", credit=""):
     """The longer draft post: who, where, the words as spoken, the source link.
-    No footage credit (Chris, 29 November 2026: "It doesn't need the footage
-    parliament tv disclaimer")."""
+    No footage credit for Westminster (Chris, 29 November 2026: "It doesn't
+    need the footage parliament tv disclaimer"); the Oireachtas licence asks
+    for one, so Irish posts pass `credit` and it ends the post."""
     who = who_of(member) or "A member"
-    where = {"Lords": "the House of Lords"}.get(house, "the House of Commons")
+    where = HOUSE_NAMES.get(house, "the House of Commons")
     quote = " ".join((passage or "").split())
     if len(quote) > limit:
         cut = quote[:limit].rsplit(" ", 1)[0].rstrip(",;:")
@@ -275,7 +296,7 @@ def post_text(member, house, debate, passage, link, limit=230, side="open"):
     verb = "claimed" if side == "opponent" else ""
     head = "%s %s in %s today" % (who, verb, where) if verb else "%s in %s today" % (who, where)
     lines = ["%s, %s:" % (head, debate) if debate else head + ":",
-             "", "“%s”" % quote, "", "Watch the debate: %s" % link]
+             "", "“%s”" % quote, "", "Watch the debate: %s" % link] + (["", credit] if credit else [])
     return "\n".join(lines).replace("—", ",").replace("–", "-")
 
 
@@ -407,7 +428,7 @@ def who_of(member):
     if not member or not member.get("name"):
         return ""
     party = (member.get("party") or "").strip()
-    role = "peer" if member.get("house") == "Lords" else "MP"
+    role = {"Lords": "peer", "dail": "TD", "seanad": "Senator"}.get(member.get("house"), "MP")
     if party in NO_PARTY:
         who = member["name"]
     else:
@@ -752,7 +773,10 @@ def site_state(meta, words, turn_list, patterns, scores, clips, status, now):
             "event_start": meta.get("event_start"), "first_heard": iso(words[0][1]) if words else None,
             "proxy": [[iso(a), round(b - a, 3), name] for a, b, name in (meta.get("proxy") or [])],
             "formats": [{"key": k, "label": l, "for": f} for k, l, f, _w, _h, _q in FORMATS],
-            "opener": meta.get("opener") or ""}
+            "opener": meta.get("opener") or "",
+            # where the page's "Open on ..." link goes: Oireachtas TV's own
+            # page for Irish sittings (an Irish event is no parliamentlive guid)
+            "parliament": meta.get("parliament") or "uk", "watch_link": meta.get("watch_link") or ""}
 
 
 # -- state ---------------------------------------------------------------------------

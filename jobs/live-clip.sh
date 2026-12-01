@@ -31,6 +31,12 @@ export PYTHONUNBUFFERED=1
 . tools/live_blob_env.sh
 [ -n "${LIVE_PUBLISH:-}" ] || echo "  [gap] no Blob key from the site's settings: clips stay in data/live/ on the Mini"
 rc=0
-python3 tools/live_clip.py watch --wait || rc=1
+# Westminster and the Oireachtas side by side (1 December 2026): each exits at
+# once when nothing is flagged for it today (config/debate_watch.yaml for
+# Westminster, config/live-clip.yaml ie.watches for the Dail and Seanad).
+python3 tools/live_clip.py watch --wait & uk=$!
+python3 tools/live_clip.py watch --parliament ie --wait & ie=$!
+wait $uk || rc=1
+wait $ie || rc=1
 python3 tools/live_clip.py purge || true
 exit $rc

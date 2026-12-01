@@ -3,6 +3,8 @@
     python3 tools/live_clip.py watch                  # today's flagged debate (config/debate_watch.yaml)
     python3 tools/live_clip.py watch --term "Assisted Dying" --area 2 --house Commons
     python3 tools/live_clip.py watch --event <parliamentlive guid> --area 2 --minutes 30
+    python3 tools/live_clip.py watch --parliament ie --house dail --area 1 --note "..."   # the Dail live
+    python3 tools/live_clip.py watch --parliament ie --wait   # today's Irish flags (config/live-clip.yaml ie.watches)
     python3 tools/live_clip.py serve                  # cut the clips staff ask for on the page
     python3 tools/live_clip.py purge                  # delete fetched footage past keep_days
 
@@ -28,6 +30,7 @@ import datetime
 import glob
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -96,10 +99,38 @@ def members(conn, house):
             for r in rows]
 
 
+def ie_members(conn, house):
+    """The sitting TDs or Senators (ie_members), shaped like members(): the
+    Oireachtas member code as the id, the constituency or panel as the seat,
+    and the surname, which the Ceann Comhairle calls on its own ("Deputy
+    McDonald"; src/livewatch.match_member keys it when no one shares it)."""
+    if conn is None:
+        return []
+    try:
+        rows = conn.execute("SELECT member_code, name, party, represents, last_name FROM ie_members "
+                            "WHERE house = ? AND end_date IS NULL", (house,)).fetchall()
+    except Exception:                                       # noqa: BLE001 - a store without the table
+        return []
+    return [{"id": r[0], "name": r[1], "party": r[2] or "", "seat": "", "constituency": r[3] or "",
+             "house": house, "last": r[4] or "", "x": ""} for r in rows]
+
+
+def people_for(conn, house):
+    return ie_members(conn, house) if house in ("dail", "seanad") else members(conn, house)
+
+
+def ie_watches(day, cfg):
+    """Today's Irish flags: config/live-clip.yaml ie.watches, [{date, house,
+    area, note}]. The UK's config/debate_watch.yaml feeds the Hansard tasks,
+    which know nothing of the Oireachtas, so Irish flags live here."""
+    return [dict(w, house=(w.get("house") or "dail").lower()) for w in cfg.get("watches") or []
+            if str(w.get("date")) == day]
+
+
 def score_of(conn, member, area):
     """{placement, record}: the monitor's 5CA column on the area and the last vote."""
-    if conn is None or not member or not area:
-        return {}
+    if conn is None or not member or not area or member.get("house") in ("dail", "seanad"):
+        return {}                                           # no Irish 5CA placements yet (src/ie_5ca: none signed)
     from src import livedebate
     out = {}
     try:
@@ -261,6 +292,13 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
     return outs
 
 
+def _duration(ff, path):
+    """Seconds of a media file (ffmpeg's own report; no ffprobe needed)."""
+    out = subprocess.run([ff, "-i", path], capture_output=True, text=True, stdin=subprocess.DEVNULL).stderr
+    m = re.search(r"Duration: (\d+):(\d+):([\d.]+)", out or "")
+    return int(m.group(1)) * 3600 + int(m.group(2)) * 60 + float(m.group(3)) if m else 0.0
+
+
 # -- watch -------------------------------------------------------------------------------
 
 def todays_watches(day):
@@ -298,46 +336,83 @@ def publish_index(day, sitting):
 
 def watch(args):
     from src import debatepack as dp, alignclip
-    cfg = settings("uk")
+    from src import oireachtas_tv as otv
+    ie = (getattr(args, "parliament", None) or "uk") == "ie"
+    cfg = settings("ie" if ie else "uk")
     now = datetime.datetime.now(london())
     day = args.date or now.date().isoformat()
-    if args.term or args.event:
-        targets = [{"term": args.term or "", "house": args.house, "area": args.area, "note": args.note or args.term or ""}]
+    house_arg = (args.house or "").lower() if ie else args.house
+    if args.term or args.event or (ie and house_arg in otv.HOUSES):
+        targets = [{"term": args.term or "", "house": house_arg if ie else args.house, "area": args.area,
+                    "note": args.note or args.term or ""}]
     else:
-        targets = todays_watches(day)
+        targets = ie_watches(day, cfg) if ie else todays_watches(day)
     if not targets:
-        print("no live watch for %s: nothing flagged in config/debate_watch.yaml" % day)
+        print("no live watch for %s: nothing flagged in %s" % (
+            day, "config/live-clip.yaml ie.watches" if ie else "config/debate_watch.yaml"))
         return 0
     target = targets[0]
-    house = target.get("house") or "Commons"
-    venue = args.venue or ("House of Lords" if house == "Lords" else "House of Commons")
     yt, ff = tools()
     if not (yt and ff):
         raise SystemExit("needs yt-dlp and ffmpeg (tools/macmini_setup.sh step 3)")
     until = cfg.get("until") or "23:00"
-    guid = args.event or find_event(day, house, venue)
-    while not guid and args.wait and datetime.datetime.now(london()).strftime("%H:%M") < until:
-        time.sleep(300)                                     # the job starts before the House sits
-        guid = find_event(day, house, venue)
-    if not guid:
-        print("no %s sitting live on parliamentlive.tv yet for %s" % (venue, day))
-        return 0
-    guid = dp.event_guid(guid) or guid
-    manifest, event_start = dp.manifest_for(guid, yt)
-    sitting = guid[:8]
+    plain = (cfg.get("posts") or "") == "plain"            # Ireland: a plain report (the licence's balance)
+    credit_line = " ".join((cfg.get("post_credit") or "").split())
+    if ie:
+        # The Dáil or Seanad on Oireachtas TV (src/oireachtas_tv.py). The live
+        # stream is always up; its "now on" feed says when the House sits.
+        house = target.get("house") if target.get("house") in otv.HOUSES else "dail"
+        venue = otv.HOUSES[house]
+        while args.wait and otv.on_air(house) is False and datetime.datetime.now(london()).strftime("%H:%M") < until:
+            time.sleep(300)
+        if args.wait and otv.on_air(house) is False:
+            print("%s did not sit on Oireachtas TV before %s (%s)" % (venue, until, day))
+            return 0
+        manifest, event_start = otv.live_manifest(house), None
+        from src import robots_guard
+        why = robots_guard.probe_refusal(manifest, otv.FEED)
+        if why:
+            raise SystemExit("Oireachtas TV refused: %s" % why)
+        guid = "ie-%s-%s" % (house, day)
+        sitting = "ie-" + house
+
+        def link_at(epoch):
+            return otv.post_link(house, epoch)
+        opener_link = otv.LIVE_PAGE.format(house)
+    else:
+        if args.house not in (None, "Commons", "Lords"):
+            raise SystemExit("--house is Commons or Lords (dail or seanad with --parliament ie)")
+        house = target.get("house") or "Commons"
+        venue = args.venue or ("House of Lords" if house == "Lords" else "House of Commons")
+        guid = args.event or find_event(day, house, venue)
+        while not guid and args.wait and datetime.datetime.now(london()).strftime("%H:%M") < until:
+            time.sleep(300)                                 # the job starts before the House sits
+            guid = find_event(day, house, venue)
+        if not guid:
+            print("no %s sitting live on parliamentlive.tv yet for %s" % (venue, day))
+            return 0
+        guid = dp.event_guid(guid) or guid
+        manifest, event_start = dp.manifest_for(guid, yt)
+        sitting = guid[:8]
+
+        def link_at(epoch):
+            return dp.offset_link(guid, datetime.datetime.fromtimestamp(epoch, tz=datetime.timezone.utc),
+                                  event_start)
+        opener_link = "https://parliamentlive.tv/Event/Index/" + guid
     folder = os.path.join(LIVE, "%s-%s" % (day, sitting))
     os.makedirs(os.path.join(folder, "chunks"), exist_ok=True)
     state_path = os.path.join(folder, "state.json")
     state = lw.load_state(state_path)
     meta = {"sitting": sitting, "event": guid, "stream": manifest, "house": house, "venue": venue, "area": target.get("area"),
+            "parliament": "ie" if ie else "uk", "watch_link": opener_link if ie else "",
             "title": target.get("note") or target.get("term") or "",
             "event_start": event_start.isoformat().replace("+00:00", "Z") if event_start else None}
-    meta["opener"] = lw.thread_opener(meta["title"], house, "https://parliamentlive.tv/Event/Index/" + guid)
+    meta["opener"] = lw.thread_opener(meta["title"], house, opener_link)
     state.update(meta, date=day, manifest=manifest)
     lw.save_state(state_path, state)
     publish_index(day, sitting)
     conn = store()
-    people = members(conn, house)
+    people = people_for(conn, house)
     pats = patterns_for([target.get("area")] if target.get("area") else [])
     model = cfg.get("whisper_model") or "small.en"
     hh, mm = until.split(":")
@@ -390,28 +465,28 @@ def watch(args):
                 lw.save_state(state_path, state)
             push_page(force=True)
             return
-        link = dp.offset_link(guid, datetime.datetime.fromtimestamp(clip["start"], tz=datetime.timezone.utc),
-                              event_start)
+        link = link_at(clip["start"])
         site = {}
         for key in lw.FORMAT_KEYS + ("srt",):
             path = lw.site_path(day, sitting, clip["id"], key)
             if files.get(key) and publish(files[key], path, "text/plain" if key == "srt" else "video/mp4"):
                 site[key] = path
         with LOCK:
-            side = lw.side_of(score(member).get("placement"))
+            side = "open" if plain else lw.side_of(score(member).get("placement"))
         quote = lw.best_quote(clip["passage"], pats, side=side)
         with LOCK:
             advice = lw.suggest(member, score(member), clip["passage"], pats, quote)
         with LOCK:
             used = set(state.get("frames_used") or [])     # no frame twice in one thread while others fit
-            head = lw.frame(member, clip["passage"], side, quote, used)
+            head = "" if plain else lw.frame(member, clip["passage"], side, quote, used)
             state["frames_used"] = sorted(used)
             clip.update(files=files, link=link, seconds=files["seconds"], quote=quote, suggest=advice,
                         frame=head,
                         x_text=lw.x_text(lw.who_of(member), quote or clip["passage"], link, side=side,
                                          head=head),
-                        post_text=lw.post_text(member, house, meta["title"], clip["passage"], link, side=side),
-                        counters=lw.counters(clip["passage"], side, quote=quote),
+                        post_text=lw.post_text(member, house, meta["title"], clip["passage"], link, side=side,
+                                               credit=credit_line),
+                        counters=[] if plain else lw.counters(clip["passage"], side, quote=quote),
                         site=site or None, status="on the site" if site else "cut",
                         ready_at=datetime.datetime.now(datetime.timezone.utc).isoformat())
             lw.save_state(state_path, state)
@@ -442,8 +517,24 @@ def watch(args):
     transcript_box = [transcript]
     record_height = int(cfg.get("record_height") or 1080)
     idle_since = None
+    off_air = {"since": None, "checked": 0.0}
+
+    def ended_off_air():
+        """Ireland: the stream never falls silent (a slate runs between
+        sittings), so the House's "now on" feed says when it has risen."""
+        if not ie or time.time() - off_air["checked"] < 120:
+            return False
+        off_air["checked"] = time.time()
+        if otv.on_air(house) is False:
+            off_air["since"] = off_air["since"] or time.time()
+            return time.time() - off_air["since"] > idle_limit
+        off_air["since"] = None
+        return False
     print("listening to %s (%s), %d members known, until %s" % (venue, guid, len(people), stop.strftime("%H:%M")))
     while datetime.datetime.now(london()) < stop:
+        if ended_off_air():
+            print("%s off air for %d minutes: the sitting has ended" % (venue, idle_limit // 60))
+            break
         span = lw.next_chunk(last_end, datetime.datetime.now(datetime.timezone.utc))
         if not span:
             time.sleep(5)
@@ -551,9 +642,21 @@ def sitting_index(day, slug):
 def cut_request(req, cfg, yt, ff, conn, log=print):
     """One request -> (page path, clip) or raises with the reason staff see."""
     from src import debatepack as dp, alignclip
+    from src import oireachtas_tv as otv
     today = datetime.datetime.now(london()).date().isoformat()
-    model = cfg.get("whisper_model") or "small.en"
     rid = req["id"]
+    ie_src, ie_house = None, None
+    if req.get("kind") == "live":
+        st0 = lw.load_state(os.path.join(LIVE, "%s-%s" % (req.get("date"), req.get("sitting")), "state.json"))
+        if st0.get("parliament") == "ie":
+            ie_house = st0.get("house")
+    elif otv.is_link(req.get("link")):
+        ie_house = otv.parse_link(req.get("link"))[0]
+    if ie_house:
+        cfg = settings("ie")                                # Ireland's credit, style and plain posts
+    model = cfg.get("whisper_model") or "small.en"
+    plain = (cfg.get("posts") or "") == "plain"
+    credit_line = " ".join((cfg.get("post_credit") or "").split())
     if req.get("kind") == "live":
         day, sitting = req["date"], req["sitting"]
         folder = os.path.join(LIVE, "%s-%s" % (day, sitting))
@@ -572,7 +675,7 @@ def cut_request(req, cfg, yt, ff, conn, log=print):
         chunks = [tuple(c) for c in st.get("chunks") or []]
         if problem and not lw.concat_plan(chunks, start, end):
             raise ValueError(problem)
-        people = members(conn, house)
+        people = people_for(conn, house)
         member = own_member(req.get("name"), people)
         if not member:
             for t in lw.turns(words, lw.chair_calls(words, people)):
@@ -580,6 +683,27 @@ def cut_request(req, cfg, yt, ff, conn, log=print):
                         t["end_i"] >= len(words) or words[t["end_i"] - 1][2] >= start):
                     member = t["member"]
         page_day, slug, out_folder = day, sitting, folder
+    elif ie_house:
+        # An Oireachtas TV day page and two Irish clock times (the page lists
+        # each item by its clock start: "12:02 Leaders' Questions").
+        house, date = otv.parse_link(req.get("link"))
+        start = otv.clock(date, str(req.get("start_in") or ""))
+        end = otv.clock(date, str(req.get("end_in") or ""))
+        if start is None or end is None:
+            raise ValueError("For Oireachtas TV give the start and end as Irish clock times, like 12:03:10.")
+        problem = lw.archive_problem("oireachtas", 0, end - start)
+        if problem:
+            raise ValueError(problem)
+        ie_src = otv.source_for(house, date, start, end)
+        if not ie_src:
+            raise ValueError("Oireachtas TV has no video for that time yet.")
+        guid, event_start, manifest = "ie-%s-%s" % (house, date), None, None
+        title = "From Oireachtas TV, %s" % datetime.date.fromisoformat(date).strftime("%-d %B %Y")
+        page_day, slug = today, "arc-ie-%s-%s" % (house, date.replace("-", ""))
+        out_folder = os.path.join(LIVE, "%s-%s" % (page_day, slug))
+        os.makedirs(out_folder, exist_ok=True)
+        member = own_member(req.get("name"), people_for(conn, house))
+        chunks, words, area = [], [], None
     else:
         guid, start_in = lw.parse_link(req.get("link"))
         end_in = lw.parse_in(str(req.get("end_in") or ""))
@@ -607,12 +731,24 @@ def cut_request(req, cfg, yt, ff, conn, log=print):
         window = os.path.join(wdir, "req-%s.mp4" % rid)
         wa = datetime.datetime.fromtimestamp(start - lw.CUT_MARGIN_S, tz=datetime.timezone.utc)
         wb = datetime.datetime.fromtimestamp(end + lw.CUT_MARGIN_S, tz=datetime.timezone.utc)
-        log("  request %s: fetching %.0fs from Parliament TV" % (rid, end - start))
-        fetch_span(yt, ff, manifest, wa, wb, window, 1080)
+        if ie_house:
+            if ie_src is None:                              # a hole in the Mini's own recording
+                ie_src = otv.source_for(house, datetime.datetime.fromtimestamp(start, tz=otv.dublin()).date()
+                                        .isoformat(), start, end)
+            if not ie_src:
+                raise ValueError("Oireachtas TV has no video for that time.")
+            log("  request %s: fetching %.0fs from Oireachtas TV" % (rid, end - start))
+            first = otv.fetch_clock_window(ie_src, start, end, window, ff, margin=lw.CUT_MARGIN_S, log=log)
+            wa = datetime.datetime.fromtimestamp(first, tz=datetime.timezone.utc)
+            wb = datetime.datetime.fromtimestamp(end + lw.CUT_MARGIN_S, tz=datetime.timezone.utc)
+        else:
+            log("  request %s: fetching %.0fs from Parliament TV" % (rid, end - start))
+            fetch_span(yt, ff, manifest, wa, wb, window, 1080)
         rel = alignclip.transcribe(window, window[:-4] + ".wav", ff, model_size=model,
                                    words_json=window[:-4] + ".words.json", log=lambda *_x: None)
         words = lw.absolute_words(rel, wa)
-        chunks = [(wa.timestamp(), wb.timestamp(), window)]
+        chunks = [(wa.timestamp(), wb.timestamp() if not ie_house else wa.timestamp() + _duration(ff, window),
+                   window)]
     said = [w for w in words if w[1] >= start - 0.05 and w[2] <= end + 0.3]
     cid = "own-" + rid[-10:]
     clip = {"id": cid, "kind": "custom", "start": start, "end": end, "member": member,
@@ -625,16 +761,20 @@ def cut_request(req, cfg, yt, ff, conn, log=print):
         path = lw.site_path(page_day, slug, cid, key)
         if files.get(key) and publish(files[key], path, "text/plain" if key == "srt" else "video/mp4"):
             site[key] = path
-    link = dp.offset_link(guid, datetime.datetime.fromtimestamp(start, tz=datetime.timezone.utc), event_start)
+    if ie_house:
+        link = otv.post_link(ie_house, start)
+    else:
+        link = dp.offset_link(guid, datetime.datetime.fromtimestamp(start, tz=datetime.timezone.utc), event_start)
     pats = patterns_for([])
     side = lw.side_of(score_of(conn, member, area).get("placement")) if member and member.get("id") else "open"
+    side = "open" if plain else side
     quote = lw.best_quote(clip["passage"], pats, side=side)
+    head = "" if plain else lw.frame(member, clip["passage"], side, quote)
     clip.update(files=files, site=site or None, link=link, seconds=files["seconds"], quote=quote,
-                frame=lw.frame(member, clip["passage"], side, quote),
-                x_text=lw.x_text(lw.who_of(member), quote or clip["passage"], link, side=side,
-                                 head=lw.frame(member, clip["passage"], side, quote)),
-                post_text=lw.post_text(member, house, title, clip["passage"], link, side=side),
-                counters=lw.counters(clip["passage"], side, quote=quote),
+                frame=head,
+                x_text=lw.x_text(lw.who_of(member), quote or clip["passage"], link, side=side, head=head),
+                post_text=lw.post_text(member, house, title, clip["passage"], link, side=side, credit=credit_line),
+                counters=[] if plain else lw.counters(clip["passage"], side, quote=quote),
                 status="on the site" if site else "cut", request=rid)
     own_path = os.path.join(out_folder, "own.json")
     own = json.load(open(own_path)) if os.path.exists(own_path) else {"clips": []}
@@ -644,7 +784,10 @@ def cut_request(req, cfg, yt, ff, conn, log=print):
     if slug.startswith("arc-"):
         # an archive cut gets a page section of its own
         view = lw.site_state({"sitting": slug, "event": guid, "house": house, "title": title,
-                              "venue": "Parliament TV", "event_start": event_start.isoformat()},
+                              "venue": "Oireachtas TV" if ie_house else "Parliament TV",
+                              "parliament": "ie" if ie_house else "uk",
+                              "watch_link": req.get("link") if ie_house else "",
+                              "event_start": event_start.isoformat() if event_start else None},
                              [], [], pats, {}, own["clips"], "archive", datetime.datetime.now(datetime.timezone.utc))
         vpath = os.path.join(out_folder, "site.json")
         with open(vpath, "w") as fh:
@@ -735,7 +878,9 @@ def main(argv=None):
     w.add_argument("--date")
     w.add_argument("--term")
     w.add_argument("--area", type=int)
-    w.add_argument("--house", default="Commons", choices=("Commons", "Lords"))
+    w.add_argument("--parliament", default="uk", choices=("uk", "ie"),
+                   help="ie: the Dáil or Seanad on Oireachtas TV (src/oireachtas_tv.py)")
+    w.add_argument("--house", help="Commons or Lords (default Commons); with --parliament ie: dail or seanad")
     w.add_argument("--venue", help="e.g. 'Westminster Hall' (default the chamber)")
     w.add_argument("--event", help="a parliamentlive.tv event guid or URL")
     w.add_argument("--note")
