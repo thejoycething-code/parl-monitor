@@ -35,3 +35,60 @@ uk:
   # all five shapes of a 45-second clip are about 150 MB. The Mini keeps its copies
   # for keep_days.
   site_days: 3
+
+# Ireland: the Dáil and Seanad on Oireachtas TV (src/oireachtas_tv.py;
+# docs/live-clip.md "Ireland"). Chris, 1 December 2026: "Can the parliamentary
+# monitor source and cut video from the Dail in the same way it can for
+# Westminster? Can you build it in if not?"
+#
+# The Oireachtas (Broadcast Proceedings) PSI Licence (read 1 December 2026)
+# asks re-users to acknowledge the source and the Houses' copyright, say it is
+# reproduced under licence and watermark the footage where practical (4.1(1)-
+# (4)); to reproduce accurately and never misleadingly; to keep political
+# balance (4.1(6)); and bars advertising or publicity, satire, party political
+# use and anything bringing the proceedings into disrepute (4.1(5), 4.2). So,
+# until Chris decides otherwise:
+#   * the credit is burned into every social shape (the watermark) and ends
+#     every longer post;
+#   * posts are plain reports (`posts: plain`): the member's words and the
+#     link, no "claims", no framing line from config/rebuttals.yaml, no
+#     counter-replies. The UK's spin (Chris, 29 November 2026) is not carried
+#     over: the Irish licence's balance clause is stricter than Westminster's.
+#   * captions, name plate and logo as the UK's house style (`edits: full`):
+#     the licence does not bar them, the captions are the words as spoken.
+ie:
+  edits: full
+  posts: plain
+  credit: "Oireachtas TV. © Houses of the Oireachtas, reproduced under licence"
+  post_credit: "Video: Oireachtas TV, © Houses of the Oireachtas, reproduced under the Oireachtas (Broadcast Proceedings) PSI Licence."
+  # Almost all Dáil business is in English; Irish-language passages are
+  # transcribed poorly by the English model and are better clipped by hand.
+  whisper_model: small.en
+  # The live stream's best rendition is 720p; the recording keeps it as broadcast.
+  record_height: 1080
+  requests_after_minutes: 120
+  until: "23:00"
+  # The House's "now on" feed off air this long: the sitting has risen.
+  idle_minutes: 12
+  keep_days: 30
+  site_days: 3
+  # Days to follow live, [{date, house: dail|seanad, area, note}]. Read by
+  # jobs/live-clip.sh (`watch --parliament ie --wait`). Hand-edited, like
+  # config/debate_watch.yaml for Westminster (which the Hansard tasks read,
+  # so Irish days are kept out of it).
+  watches: []
+
+# Clip requests from Slack (src/slack_clips.py; docs/live-clip.md "Asking in
+# Slack"). Chris, 1 December 2026: "Can you make videos by request if someone
+# tags James Bot with the necessary speech", then "build it". `serve` reads
+# these channels once a minute with the Monitor's own Slack app (its token needs
+# channels:history; groups:history for a private channel, and the app must be
+# in the channel) and cuts what a message tagging James Bot asks for. Answers go
+# in the message's thread, as James Bot where his sender is on the machine.
+# Empty `channels` or `mention_ids` turns it off.
+slack:
+  channels:
+    - C9RH217PZ          # #campaigns-en-gb
+  mention_ids:
+    - U0CLE85KQEQ        # James Bot
+  every_seconds: 60

@@ -1988,3 +1988,34 @@ can pass 25. `fetch_lords_divisions` now pages with `skip`/`take=100`
 (`take=100` is honoured). The API holds Lords divisions back to at least
 2006 (division 981, 12 May 2006); 2010 to 29 November 2026 is 1,924
 divisions.
+
+## Oireachtas TV video (1 December 2026)
+
+Measured from the laptop for `src/oireachtas_tv.py` (Dáil and Seanad clips).
+
+- The old video archive's modal endpoint (`/en/video/<id>/`, used by the
+  "Play Video" buttons on `/en/oireachtas-tv/video-archive/dail-videos/`)
+  answered 200 with an EMPTY body, so the archive player no longer loads from
+  it. Since September 2025 the video lives on the video-on-demand day pages
+  (`/en/oireachtas-tv/video-on-demand/<dail|seanad>/<date>/`), whose items
+  carry `data-hls` and `data-mp4` on video.oireachtas.ie.
+- Each item's media playlist carries `EXT-X-PROGRAM-DATE-TIME` on every
+  segment (10 s, 720p/480p/360p, audio muxed in). Leaders' Questions on
+  26 November 2026 began at 12:02:51.381Z, segment 107437.
+- The live origin (`https://dail.oireachtas.ie/hls.m3u8`) honours
+  `start`/`end` (ISO, "Z" or "+00:00") for about a week: 26 November answered
+  on 1 December, 21 October came back as the bare master. Its media sequence
+  numbers are the archive's (start=12:02:00Z gave 107431, which the archive
+  dates 12:01:51.381Z), but its windowed playlists carry no PROGRAM-DATE-TIME,
+  so a live window is taken to start at `start` (up to 10 s late).
+- Rendition names differ by House (the Dáil's 720p is `hls_1.m3u8`, the
+  Seanad's `hls_3.m3u8`): always read the master.
+- `dail.oireachtas.ie/robots.txt` answers the master playlist (no rules);
+  `video.oireachtas.ie/robots.txt` 403 AccessDenied (S3: no rules);
+  `www.oireachtas.ie` `Disallow: /*?`; `api.oireachtas.ie` allows all.
+- The "now on" feed behind the live pages: `api.oireachtas.ie/api/schedule?type=dailNow`
+  (the Dáil) and `?type=seanad` (the Seanad; `seanadNow` answers 500 "The ID
+  must be set."), `{title, time, isLive}`.
+- The Akoma Ntoso record's `recordedTime` is to the minute and repeats
+  through a section (the 26 November Oral Questions sections carry 08:47 on
+  speech after speech), so it locates a window, not a cut point.

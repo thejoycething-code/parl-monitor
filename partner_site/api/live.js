@@ -40,6 +40,11 @@ const SEGMENT = /\/p-\d{6}\.ts$/;
 const SITTING = /^[A-Za-z0-9_-]{1,40}$/;
 const LINK = /^https:\/\/(www\.)?parliamentlive\.tv\/Event\/Index\/[0-9a-fA-F-]{36}(\?[A-Za-z0-9=&:%._-]{0,200})?$/;
 const TIME = /^\d{1,2}:\d{2}(:\d{2})?$|^\d{1,6}$/;
+// Oireachtas TV (1 December 2026): a day page, with the clip's start and end
+// as Irish clock times (the page lists each item by its clock start). No
+// query string: www.oireachtas.ie's robots.txt disallows them.
+const IE_LINK = /^https:\/\/(www\.)?oireachtas\.ie\/(en|ga)\/oireachtas-tv\/video-on-demand\/(dail|seanad)\/\d{4}-\d{2}-\d{2}\/?$/;
+const CLOCK = /^\d{1,2}:\d{2}(:\d{2})?$/;
 
 async function readJson(pathname) {
   try {
@@ -92,12 +97,16 @@ async function ask(req, res) {
   } else if (b.kind === "archive") {
     const link = String(b.link || "").trim();
     const startIn = String(b.start_in || "").trim(), endIn = String(b.end_in || "").trim();
-    if (!LINK.test(link)) return res.status(400).json({ error: "Paste a Parliament TV link (parliamentlive.tv/Event/Index/...)." });
+    if (IE_LINK.test(link)) {
+      if (!CLOCK.test(startIn) || !CLOCK.test(endIn))
+        return res.status(400).json({ error: "For Oireachtas TV give the start and end as Irish clock times, like 12:03:10." });
+      rec = { kind: "archive", link, start_in: startIn, end_in: endIn, name };
+    } else if (!LINK.test(link)) return res.status(400).json({ error: "Paste a Parliament TV link (parliamentlive.tv/Event/Index/...) or an Oireachtas TV day page (oireachtas.ie/en/oireachtas-tv/video-on-demand/dail/<date>/)." });
     if ((startIn && !TIME.test(startIn)) || !TIME.test(endIn))
       return res.status(400).json({ error: "Times look like 01:02:03." });
-    if (!startIn && !/[?&]in=/.test(link))
+    if (!rec && !startIn && !/[?&]in=/.test(link))
       return res.status(400).json({ error: "Give a start time, or a link copied at the start." });
-    rec = { kind: "archive", link, start_in: startIn, end_in: endIn, name };
+    rec = rec || { kind: "archive", link, start_in: startIn, end_in: endIn, name };
   } else {
     return res.status(400).json({ error: "Nothing to cut." });
   }

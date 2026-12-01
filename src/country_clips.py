@@ -314,6 +314,9 @@ def store_rows(conn, cc, date=None, since=None, until=None):
     """Speeches on our ground from `<cc>_speeches` in a window (or on one day).
     Canada reads its own ca_speeches through src/ca_country_source.speech_rows,
     which stores every speech, so only those with areas are kept."""
+    if cc == "ie":
+        raise ValueError("Ireland stores no speech text (ie_speeches keeps an excerpt): "
+                         "pick from the record with --live --date")
     if cc == "ca":
         from src import ca_country_source as cas
         conn.row_factory = sqlite3.Row
@@ -338,7 +341,11 @@ def store_rows(conn, cc, date=None, since=None, until=None):
 def live_rows(cc, date, client, log=print, budget=600.0):
     """The day's speeches on our ground read by the country's own collector into
     memory (src/country_live's Capture), so a pack can be picked before the
-    weekly has stored them. Nothing is written to the store."""
+    weekly has stored them. Nothing is written to the store. Ireland reads
+    the day's record with its recorded times (src/oireachtas_tv.day_rows)."""
+    if cc == "ie":
+        from src import oireachtas_tv
+        return oireachtas_tv.day_rows(date, client, log=log)
     from src import chamber_store as cs, country_live as cl, drain
     conn = cl.scratch_conn(cc)
     mod = cl.collector(cc)
@@ -699,7 +706,43 @@ def locate_nl(row, client, video=None):
     return [Span(media=os.path.abspath(video), start=0.0, end=None, note="downloaded from Debat Direct")]
 
 
-LOCATORS = {"ch": locate_ch, "at": locate_at, "fr": locate_fr, "be": locate_be}
+def locate_ie(row, client, now=None):
+    """Ireland (1 December 2026): a speech from the Dáil or Seanad record,
+    found on Oireachtas TV by the record's recorded times (src/oireachtas_tv.py).
+    The times are to the minute and often repeat, so each of the member's
+    turns gets a window from a minute before it to two minutes after the next
+    recorded time, and the passage is then found in it by its words. The
+    archive item that holds the window is preferred (its segments carry their
+    own clock); within the live stream's week its window is the fallback."""
+    from src import oireachtas_tv as otv
+    house = row.get("house") or (row.get("speech_id") or "").split("/", 1)[0]
+    times = [tuple(t) for t in row.get("time") or [] if t and t[0]]
+    if house not in otv.HOUSES or not times:
+        raise LookupError("no recorded time for this speech in the record")
+    fetch = (lambda u: client.get_text(u, otv.FEED, "ie-tv-" + re.sub(r"[^a-z0-9]+", "-", u.lower())[-60:],
+                                       archive=False))
+    day = otv.Day(house, row["date"], fetch=fetch)
+    spans = []
+    for a, b in otv.turn_windows(times):
+        src = otv.source_for(house, row["date"], a, b, day=day, fetch=fetch, now=now)
+        if not src:
+            continue
+        if src["kind"] == "vod":
+            first = src["item"]["_span"][0]
+            spans.append(Span(media=src["playlist"], start=max(0.0, a - first), end=b - first,
+                              note="Oireachtas TV, %s (%s), from %s" % (
+                                  src["item"].get("title") or "item", src["item"].get("time") or "",
+                                  otv.moment_text(a))))
+        else:
+            spans.append(Span(media=src["url"], start=0.0, end=None,
+                              note="Oireachtas TV live stream, from %s" % otv.moment_text(a)))
+    if not spans:
+        raise LookupError("Oireachtas TV has no video for {0} on {1} yet (archive items appear after the "
+                          "sitting; the live stream reaches back about a week)".format(house, row["date"]))
+    return spans
+
+
+LOCATORS = {"ch": locate_ch, "at": locate_at, "fr": locate_fr, "be": locate_be, "ie": locate_ie}
 
 
 def locate(cc, row, client, video=None):

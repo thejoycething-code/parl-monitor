@@ -5,6 +5,7 @@
     python3 tools/country_clips.py pick at --date 2026-09-23 --find "Abtreibung" --top 6
     python3 tools/country_clips.py pick ch --since 2026-09-08 --until 2026-09-26 --find "Suizid"
     python3 tools/country_clips.py pick fr --date 2026-10-09 --live      # read the day from the source
+    python3 tools/country_clips.py pick ie --date 2026-11-26 --live      # the Dail/Seanad record, Oireachtas TV
     python3 tools/country_clips.py cut --pack data/clips/<folder> --locate-only    # spans only, no footage
     python3 tools/country_clips.py cut --pack data/clips/<folder>                  # fetch, align, cut, caption
     python3 tools/country_clips.py cut --pack data/clips/<folder> --only "Name" --video speech.mp4   # NL
@@ -87,6 +88,8 @@ def main(argv=None):
             conn = sqlite3.connect("file:{0}?mode=ro".format(args.store), uri=True)
             try:
                 rows = cc.store_rows(conn, code, date=args.date, since=args.since, until=args.until)
+            except ValueError as exc:
+                raise SystemExit(str(exc))
             except sqlite3.OperationalError as exc:
                 raise SystemExit("{0}: {1} (has the {2} chamber step run?)".format(args.store, exc, code.upper()))
             conn.close()
