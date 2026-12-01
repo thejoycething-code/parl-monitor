@@ -5224,7 +5224,7 @@
       "sha256": "98c0fb9e640347cdf4193c80de9f90c58c6be84b46371d34c0b9796be174687b"
     },
     "2026-12-01": {
-      "bytes": 327344396,
+      "bytes": 341131566,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -5273,6 +5273,7 @@
         "nl-chamber",
         "nl-rollcalls",
         "nl-sweep",
+        "opposition",
         "pa-rollcalls",
         "pe-rollcalls",
         "pga",
@@ -5290,6 +5291,7 @@
         "sk-pq-answers",
         "sk-rollcalls",
         "sk-slovlex",
+        "social-posts",
         "uncal",
         "us-division-brief",
         "us-record",
@@ -5299,11 +5301,11 @@
         "ve-news",
         "whatson"
       ],
-      "files": 13676,
-      "parts": 5,
+      "files": 17052,
+      "parts": 6,
       "published_by": "local",
-      "published_utc": "2026-12-01T13:22:46Z",
-      "sha256": "a6bddad27f51872520351bb9f0b81c34e62da89de70c4f1c07dc677f0073e21f"
+      "published_utc": "2026-12-01T17:06:17Z",
+      "sha256": "9a310b8daff7eab15eba40e808c72bc7c047f38032da63bfffff4f83f3d7ffa9"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
