@@ -1,0 +1,6 @@
+{
+ "at": "2026-12-01T01:37:00+00:00",
+ "source": "us_division_brief",
+ "text": ":ballot_box_with_ballot: *US House, roll call 329, 2026-11-30: H R 3100: CHILD Act of 2026*\nQuestion: On Motion to Suspend the Rules and Pass, as Amended\nResult: Passed. Yea 390, Nay 1, Present 0, Not Voting 42.\nBy party (Yea–Nay): Republican 196–0; Democrat 193–1; Independent 1–0.\nMatched: bill only (Parental rights education).\n5CA: no 5CA reading for this vote yet (config/us_stance.yaml has no entry).\nBrief: https://github.com/thejoycething-code/parl-monitor/blob/main/data/briefs/us-division-house-119-2-329.md\nRecord: https://clerk.house.gov/Votes/2026329",
+ "job": "overnight-watch"
+}
