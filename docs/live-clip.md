@@ -277,8 +277,8 @@ until Chris decides otherwise (`config/live-clip.yaml` `ie`):
 
 The licence text has no application step, but the Oireachtas's copyright page
 says re-users of broadcast proceedings "must apply to us for permission"
-(communications@oireachtas.ie). Whether to write before the first public post
-is Chris's call.
+(communications@oireachtas.ie). Chris decided on 1 December 2026 to rely on the
+published licence and not to write.
 
 **robots.txt.** www.oireachtas.ie refuses any URL with a query string, so only
 the day pages are read (never the paginated listing or `?video=` downloads).
