@@ -266,20 +266,6 @@
    "title": "Despacho (extrato) n.º 14124/2026: Presidência do Conselho de Ministros - Agência para a Integração, Migrações e Asilo, IP Conclusão do período experimental na carreira e categoria de técnico superior.",
    "url": "https://diariodarepublica.pt/dr/detalhe/despacho-extrato/14124-2026-1196086999"
   },
-  "dr2c:despacho/12996-2026-1185223384": {
-   "body": "Negócios Estrangeiros",
-   "closing_date": null,
-   "doc_id": "dr2c:despacho/12996-2026-1185223384",
-   "doc_type": "regulation",
-   "published": "2026-10-26",
-   "refs": [],
-   "seen": "2026-10-26",
-   "source": "dr2c",
-   "status": "Diário da República, Série II-C",
-   "summary": "Negócios Estrangeiros - Gabinete do Ministro de Estado e dos Negócios Estrangeiros Nomeio Juan Esteban Sanchez cônsul honorário de Portugal na Cidade da Guatemala.",
-   "title": "Despacho n.º 12996/2026: Negócios Estrangeiros - Gabinete do Ministro de Estado e dos Negócios Estrangeiros Nomeio Juan Esteban Sanchez cônsul honorário de Portugal na Cidade da Guatemala.",
-   "url": "https://diariodarepublica.pt/dr/detalhe/despacho/12996-2026-1185223384"
-  },
   "dr2c:despacho/13076-2026-1186462414": {
    "body": "Negócios Estrangeiros",
    "closing_date": null,
@@ -1122,5 +1108,5 @@
   }
  },
  "keep_days": 35,
- "updated": "2026-11-30"
+ "updated": "2026-12-01"
 }
