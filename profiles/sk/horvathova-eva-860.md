@@ -16,7 +16,7 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 - abortion (Národná rada): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 years ago; neutral (spoke, no stance)).
 - marriage and family (Národná rada): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 years ago; neutral (spoke, no stance)).
-- religious freedom (Národná rada): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 11 years ago; thin (only 1 evidence item on record)).
+- religious freedom (Národná rada): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 years ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/sk-5ca-*.csv): 3 of these 3 rest on speech readings.
 
 ## Party history

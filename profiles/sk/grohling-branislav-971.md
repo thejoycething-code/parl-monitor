@@ -18,7 +18,7 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 - free speech and civil liberties (Národná rada): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (2 items)).
 - marriage and family (Národná rada): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-04; weak (automatic verdict, not signed off)).
 - parental rights and education (Národná rada): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 14 months ago; strong (recorded vote, signed reading)).
-- religious freedom (Národná rada): **-** (against us): from votes or bills a named person signed off (a vote, 24 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Národná rada): **-** (against us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - sex-based rights (Národná rada): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 14 months ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Národná rada): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 14 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/sk-5ca-*.csv): 1 of these 7 rest on speech readings.

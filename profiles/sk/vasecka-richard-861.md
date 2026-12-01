@@ -20,7 +20,7 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 - marriage and family (Národná rada): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-05-06; weak (automatic verdict, not signed off)).
 - parental rights and education (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 14 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Národná rada): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-09-29; weak (automatic verdict, not signed off)).
-- religious freedom (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 24 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - sex-based rights (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 14 months ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 14 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/sk-5ca-*.csv): 2 of these 9 rest on speech readings.

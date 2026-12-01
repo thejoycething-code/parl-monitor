@@ -31,8 +31,8 @@ Every vote:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 16 Jun 2022 | P (proti) | SaS (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Martina BELUSKÉHO, S…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=48129) | parental rights and education, tier 2 |
-| 6 May 2022 | P (proti) | SaS (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslanca Národnej rady Slovenskej republiky Martina ČEPČEKA na vy…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=47930) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 6 May 2022 | P (proti) | SaS (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Rastislava SCHLOSÁRA…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=47928) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 6 May 2022 | P (proti) | SaS (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslanca Národnej rady Slovenskej republiky Martina ČEPČEKA na vy…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=47930) · their vote meant: voting no meant refusing to send Martin Čepček's bill amending the abortion act and other laws on to second reading (read by the free session judge) | abortion, tier 1 |
+| 6 May 2022 | P (proti) | SaS (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Rastislava SCHLOSÁRA…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=47928) · their vote meant: voting no meant refusing to send the MPs' bill amending the abortion act on to second reading (read by the free session judge) | abortion, tier 1 |
 
 ## Notes
 

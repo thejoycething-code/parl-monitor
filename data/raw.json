@@ -5225,16 +5225,24 @@
       "sha256": "98c0fb9e640347cdf4193c80de9f90c58c6be84b46371d34c0b9796be174687b"
     },
     "2026-12-01": {
-      "bytes": 158018,
+      "bytes": 1714785,
       "feeds": [
+        "sk-agenda",
+        "sk-govdocs",
+        "sk-parlamentsr-export",
+        "sk-petitions",
+        "sk-pq-answers",
+        "sk-rollcalls",
+        "sk-slovlex",
         "us-division-brief",
         "us-record",
         "us-senate-record"
       ],
-      "files": 10,
+      "files": 200,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-12-01T01:38:21Z",
-      "sha256": "f06ce2e2cc85e7976eb8dc97d0a36fbc7900ea8437ff5f35d924093a66b0999a"
+      "published_utc": "2026-12-01T02:09:24Z",
+      "sha256": "be2eb918d22f128cb087c7342860d3cd75c85c71d39d1e063d5f4f94cc74c8d0"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

@@ -96,5 +96,27 @@
   "ready": false,
   "sha": "8a14472d3911925074e4f49061543f69a8c52424b8b663ece9827697616bc6bf",
   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k politickým útokom a nenávistným prejavom proti verejnému ochrancovi práv (tlač 1397)."
+ },
+ "sk-vladny-navrh-zakona-ktorym-sa-meni-a-doplna-zako-66-21355": {
+  "changelog": [
+   "2026-12-01 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "a7c292237f06f82042d7f81a4a1a311efd81391734573f60c311982fa0a56dac",
+  "generated": "2026-12-01",
+  "key": "66-21355",
+  "ready": false,
+  "sha": "7bad69391203ad1d5593c93105411a8d6854f09742ff5f2cc5bffe992e2f9622",
+  "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony (tlač 1439) - druhé čítanie."
+ },
+ "sk-vladny-navrh-zakona-ktorym-sa-meni-a-doplna-zako-9-1439": {
+  "changelog": [
+   "2026-12-01 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "3b8a0c01f705b90dde2cbff310f76c2c0caad3e799d31c90a607883019fa9c65",
+  "generated": "2026-12-01",
+  "key": "9/1439",
+  "ready": false,
+  "sha": "1efb751695e52f93cd7e5b30bdd86c4b97f358f19b89df4f654fbd534f56339c",
+  "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony"
  }
 }
