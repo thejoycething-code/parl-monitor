@@ -77,3 +77,18 @@ ie:
   # config/debate_watch.yaml for Westminster (which the Hansard tasks read,
   # so Irish days are kept out of it).
   watches: []
+
+# Clip requests from Slack (src/slack_clips.py; docs/live-clip.md "Asking in
+# Slack"). Chris, 1 December 2026: "Can you make videos by request if someone
+# tags James Bot with the necessary speech", then "build it". `serve` reads
+# these channels once a minute with the Monitor's own Slack app (its token needs
+# channels:history; groups:history for a private channel, and the app must be
+# in the channel) and cuts what a message tagging James Bot asks for. Answers go
+# in the message's thread, as James Bot where his sender is on the machine.
+# Empty `channels` or `mention_ids` turns it off.
+slack:
+  channels:
+    - C9RH217PZ          # #campaigns-en-gb
+  mention_ids:
+    - U0CLE85KQEQ        # James Bot
+  every_seconds: 60

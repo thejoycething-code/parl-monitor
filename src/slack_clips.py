@@ -1,0 +1,169 @@
+"""Clip requests from Slack: tag James Bot with the speech, get the clip back.
+
+Chris, 1 December 2026: "Can you make videos by request if someone tags James
+Bot with the necessary speech", then "build it".
+
+Someone writes, in a channel the Monitor's Slack app reads:
+
+    @James Bot https://parliamentlive.tv/Event/Index/<guid>?in=14:05:10 to 14:07:40 Danny Kruger
+    @James Bot https://www.oireachtas.ie/en/oireachtas-tv/video-on-demand/dail/2026-11-26/ 12:03:10-12:05:00
+
+`tools/live_clip.py serve` (the Mini's clip-requests lane, 07:30-23:30) looks
+for new mentions every minute, answers in the thread that it is cutting,
+turns the message into the same request the Key debate today page sends
+(partner_site/api/live.js), cuts it with cut_request, and answers in the
+thread with the clip and the page. A message it cannot read gets a short
+answer saying what to send.
+
+Reading: the Monitor's own Slack app (slack_bot_token, which needs the
+channels:history scope, and groups:history for a private channel) reads the
+channels in config/live-clip.yaml `slack.channels`, and keeps only messages
+that mention one of `slack.mention_ids` (James Bot's Slack user id). A tag
+inside a thread reply is not seen: tag James Bot in a new message.
+
+Answering: as James Bot, through the CoS's own sender (slack_bot.py; the
+Monitor holds no James Bot token, src/edition_thread.py), falling back to the
+Monitor's app when the sender is not on this machine.
+
+Nothing is posted anywhere else: the clips stay on the staff site.
+"""
+
+import json
+import os
+import re
+import subprocess
+import urllib.parse
+import urllib.request
+
+from src import livewatch as lw
+from src import oireachtas_tv as otv
+
+SENDER = os.environ.get("JAMES_BOT_SENDER") or os.path.expanduser(
+    "~/Claude/os/automation/cos-agent/slack-app/slack_bot.py")
+
+HELP = ("Send a Parliament TV or Oireachtas TV link, the start and end times, and, if you like, "
+        "who is speaking. For example: `https://parliamentlive.tv/Event/Index/... 1:02:10 to 1:04:30 "
+        "Danny Kruger` (times into the recording, or put the start in the link's ?in=), or "
+        "`https://www.oireachtas.ie/en/oireachtas-tv/video-on-demand/dail/2026-11-26/ 12:03:10 to "
+        "12:05:00` (Irish clock times, as the Oireachtas TV page lists them).")
+
+_URL = re.compile(r"<(https?://[^>|\s]+)(?:\|[^>]*)?>|(https?://\S+)")
+_TIME = re.compile(r"(?<![\d:])(\d{1,2}:\d{2}(?::\d{2})?)(?![\d:])")
+_MENTION = re.compile(r"<[@#!][^>]*>")
+_FILLER = {"from", "to", "until", "till", "and", "clip", "please", "pls", "speech", "by", "of", "the",
+           "a", "cut", "can", "you", "me", "this", "that", "for", "at", "between", "in", "on"}
+
+
+def _hms(t):
+    """An Irish clock time: '14:05' -> '14:05:00'; '14:05:10' stays. (A UK time
+    is an offset into the recording and keeps its own shape: '2:10' is two
+    minutes ten, as the page's form reads it.)"""
+    return t if t.count(":") == 2 else t + ":00"
+
+
+def parse(text):
+    """A Slack message -> (request dict, None) or (None, the reason)."""
+    text = text or ""
+    link = None
+    for m in _URL.finditer(text):
+        u = (m.group(1) or m.group(2) or "").rstrip(".,;)")
+        if lw.parse_link(u)[0] or otv.is_link(u):
+            link = u
+            break
+    if not link:
+        return None, "I couldn't find a Parliament TV or Oireachtas TV link."
+    rest = _URL.sub(" ", _MENTION.sub(" ", text))
+    times = _TIME.findall(rest)
+    words = [w for w in re.split(r"[\s,;:\-\u2013]+", _TIME.sub(" ", rest)) if w]
+    name = " ".join(w for w in words if w.lower() not in _FILLER and re.match(r"[A-Z\u00c0-\u00de]", w))[:80]
+    if otv.is_link(link):
+        if len(times) < 2:
+            return None, "For Oireachtas TV I need a start and an end, as Irish clock times."
+        start_in, end_in = _hms(times[0]), _hms(times[1])
+    else:
+        _guid, in_link = lw.parse_link(link)
+        if len(times) >= 2:
+            start_in, end_in = times[0], times[1]
+        elif len(times) == 1 and in_link is not None:
+            start_in, end_in = "", times[0]
+        else:
+            return None, "I need a start and an end time."
+    return {"kind": "archive", "link": link, "start_in": start_in, "end_in": end_in, "name": name}, None
+
+
+# -- Slack ---------------------------------------------------------------------
+
+def _get(method, params, token, opener=None):  # pragma: no cover - network
+    url = "https://slack.com/api/%s?%s" % (method, urllib.parse.urlencode(params))
+    req = urllib.request.Request(url, headers={"Authorization": "Bearer " + token})
+    with (opener or urllib.request.urlopen)(req, timeout=30) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+
+def _post(method, payload, token):  # pragma: no cover - network
+    req = urllib.request.Request("https://slack.com/api/" + method, data=json.dumps(payload).encode("utf-8"),
+                                 headers={"Authorization": "Bearer " + token,
+                                          "Content-Type": "application/json; charset=utf-8"})
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+
+def mentions(token, channels, mention_ids, state, get=_get, log=print):
+    """New messages tagging James Bot, oldest first: [{channel, ts, text, user}].
+
+    `state` {channel: last ts seen} is updated in place. The first look at a
+    channel only marks where it starts, so old tags are never cut."""
+    tags = ["<@%s>" % i for i in mention_ids or []]
+    out = []
+    for ch in channels or []:
+        since = state.get(ch)
+        got = get("conversations.history", {"channel": ch, "limit": 50, **({"oldest": since} if since else {})},
+                  token)
+        if not got.get("ok"):
+            log("  slack: %s: %s" % (ch, got.get("error")))
+            continue
+        msgs = got.get("messages") or []
+        if msgs:
+            state[ch] = max(m.get("ts", "0") for m in msgs + [{"ts": since or "0"}])
+        if since is None:
+            continue
+        for m in sorted(msgs, key=lambda m: float(m.get("ts", 0))):
+            if m.get("bot_id") or m.get("subtype"):
+                continue
+            if any(t in (m.get("text") or "") for t in tags):
+                out.append({"channel": ch, "ts": m["ts"], "text": m.get("text") or "", "user": m.get("user")})
+    return out
+
+
+def reply(channel, thread_ts, text, token=None, runner=subprocess.run, sender=None):
+    """Answer in the thread as James Bot; else as the Monitor's app. -> True when sent."""
+    sender = sender or SENDER
+    if sender and os.path.isfile(sender):
+        try:
+            proc = runner([os.environ.get("PYTHON", "python3"), sender, "post", channel, "--thread", thread_ts,
+                           "--no-joke"], input=text, capture_output=True, text=True, timeout=120)
+            last = (proc.stdout or "").strip().splitlines()[-1:] or ["{}"]
+            if proc.returncode == 0 and json.loads(last[0]).get("ok"):
+                return True
+        except Exception:  # noqa: BLE001  fall back to the Monitor's own app
+            pass
+    if token:
+        try:
+            return bool(_post("chat.postMessage", {"channel": channel, "thread_ts": thread_ts, "text": text,
+                                                   "unfurl_links": False}, token).get("ok"))
+        except Exception:  # noqa: BLE001
+            return False
+    return False
+
+
+def answer(clip, page_url):
+    """The thread's answer once the clip is cut."""
+    who = lw.who_of(clip.get("member")) if clip.get("member") and clip["member"].get("name") else ""
+    secs = int(round(clip.get("seconds") or (clip.get("end", 0) - clip.get("start", 0))))
+    head = "Your clip is ready%s (%d:%02d)." % (": " + who if who else "", secs // 60, secs % 60)
+    lines = [head, "Download every shape (16:9, 9:16, square, 4:5, captions) from the page: " + page_url]
+    if clip.get("link"):
+        lines.append("Source: " + clip["link"])
+    if clip.get("x_text"):
+        lines.append("Text for X:\n> " + clip["x_text"].replace("\n", "\n> "))
+    return "\n".join(lines)

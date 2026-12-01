@@ -5,7 +5,7 @@
     python3 tools/live_clip.py watch --event <parliamentlive guid> --area 2 --minutes 30
     python3 tools/live_clip.py watch --parliament ie --house dail --area 1 --note "..."   # the Dail live
     python3 tools/live_clip.py watch --parliament ie --wait   # today's Irish flags (config/live-clip.yaml ie.watches)
-    python3 tools/live_clip.py serve                  # cut the clips staff ask for on the page
+    python3 tools/live_clip.py serve                  # cut the clips staff ask for on the page or in Slack
     python3 tools/live_clip.py purge                  # delete fetched footage past keep_days
 
 Chris, 28 November 2026: "live post parliamentary debates ... clip and post
@@ -15,7 +15,9 @@ debate packs section ... transcribe and score live as the debate is
 happening". So the listener (src/livewatch.py) puts the sitting's state and
 every clip on the staff site's Key debate today page (debate-packs/today.html,
 partner_site/api/live.js) through the site's own Blob store
-(tools/live_publish.mjs). No Slack, no new keys, nothing posted by the monitor.
+(tools/live_publish.mjs). No new keys, nothing posted by the monitor. The one
+Slack piece (1 December 2026): `serve` also cuts clips asked for by tagging
+James Bot in #campaigns-en-gb and answers in that thread (src/slack_clips.py).
 
 On the Mini, jobs/live-clip.sh runs `watch` every sitting day and exits at
 once when nothing is flagged for today. It never publishes the store. Without
@@ -827,7 +829,8 @@ def serve(args):
     conn = store()
     until = args.until or cfg.get("serve_until") or "23:30"
     seen = None
-    print("taking clip requests until %s" % until)
+    slack = slack_setup()
+    print("taking clip requests until %s%s" % (until, " (and Slack tags)" if slack else ""))
     while datetime.datetime.now(london()).strftime("%H:%M") < until:
         stamp = helper("peek", "live/requests/latest.json", timeout=60)
         if stamp and stamp != seen:
@@ -847,10 +850,92 @@ def serve(args):
                     print("  request %s: %s" % (req.get("id"), exc))
                     report(req, "couldn't be cut: %s" % str(exc)[:160], day)
                 helper("del", req["pathname"], timeout=60)
+        if slack_due(slack):
+            slack_requests(slack, cfg, yt, ff, conn)
         if args.once:
             break
         time.sleep(30)
     return 0
+
+
+# -- requests from Slack (src/slack_clips.py) ------------------------------------------
+#
+# Chris, 1 December 2026: "Can you make videos by request if someone tags James
+# Bot with the necessary speech", then "build it". `serve` looks for new tags
+# once a minute beside the page's queue and answers in the Slack thread.
+
+SLACK_STATE = os.path.join(LIVE, "slack-requests.json")
+
+
+def slack_setup():
+    """-> the settings with the Monitor's Slack token, or None when Slack requests are off."""
+    sc = settings("slack")
+    if not sc.get("channels") or not sc.get("mention_ids"):
+        return None
+    from src.publish import load_secrets
+    try:
+        token = (load_secrets() or {}).get("slack_bot_token")
+    except Exception:                                       # noqa: BLE001
+        token = None
+    if not token:
+        print("  [gap] no slack_bot_token: Slack clip requests are off")
+        return None
+    return dict(sc, token=token, last=0.0)
+
+
+def slack_due(slack):
+    if not slack:
+        return False
+    if time.time() - slack["last"] < float(slack.get("every_seconds") or 60):
+        return False
+    slack["last"] = time.time()
+    return True
+
+
+def slack_page():
+    import yaml
+    with open(os.path.join(ROOT, "config", "settings.yaml"), encoding="utf-8") as fh:
+        base = (yaml.safe_load(fh) or {}).get("partner_site_url") or ""
+    return base.rstrip("/") + "/debate-packs/today.html"
+
+
+def slack_requests(slack, cfg, yt, ff, conn, get=None, send=None, cut=None, log=print):
+    from src import slack_clips as sc
+    state = json.load(open(SLACK_STATE)) if os.path.exists(SLACK_STATE) else {}
+    kw = {"get": get} if get else {}
+    try:
+        tags = sc.mentions(slack["token"], slack["channels"], slack["mention_ids"], state, log=log, **kw)
+    except Exception as exc:                                # noqa: BLE001
+        log("  slack: %s" % exc)
+        return []
+    os.makedirs(LIVE, exist_ok=True)
+    with open(SLACK_STATE, "w") as fh:
+        json.dump(state, fh)
+    send = send or (lambda ch, ts, text: sc.reply(ch, ts, text, token=slack["token"]))
+    cut = cut or cut_request
+    done = []
+    for tag in tags:
+        req, problem = sc.parse(tag["text"])
+        if problem:
+            send(tag["channel"], tag["ts"], problem + " " + sc.HELP)
+            done.append((tag["ts"], "help"))
+            continue
+        req["id"] = "slack-" + tag["ts"].replace(".", "")
+        req["from"] = "slack"
+        send(tag["channel"], tag["ts"], "Cutting it now. It takes a few minutes.")
+        day = datetime.datetime.now(london()).date().isoformat()
+        report(req, "cutting", day)
+        try:
+            clip = cut(req, cfg, yt, ff, conn)
+            report(req, "ready", day)
+            send(tag["channel"], tag["ts"], sc.answer(clip, slack_page()))
+            done.append((tag["ts"], "ready"))
+        except Exception as exc:                            # noqa: BLE001
+            log("  slack request %s: %s" % (req["id"], exc))
+            report(req, "couldn't be cut: %s" % str(exc)[:160], day)
+            send(tag["channel"], tag["ts"], "I couldn't cut that: %s" % str(exc)[:300])
+            done.append((tag["ts"], "failed"))
+    return done
 
 
 def purge(args):
