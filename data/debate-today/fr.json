@@ -4,26 +4,25 @@
    "areas": [
     10
    ],
-   "body": "Commission des affaires sociales",
-   "time": "09:30",
-   "title": "examen de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation (n° 3314) (Mme Constance de Pélichy, rapporteure) ;",
-   "url": "https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461671",
+   "body": "Séance publique",
+   "time": "15:00",
+   "title": "Discussion de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31104",
    "watched": false
   },
   {
    "areas": [
-    6,
-    7
+    10
    ],
-   "body": "Commission des affaires européennes",
-   "time": "15:00",
-   "title": "Examen du texte",
-   "url": "https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461514",
+   "body": "Séance publique",
+   "time": "21:30",
+   "title": "Suite de la discussion de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31105",
    "watched": false
   }
  ],
  "cc": "fr",
- "date": "2026-11-25",
+ "date": "2026-12-01",
  "debates": [],
  "documents": 0,
  "gaps": [],
@@ -31,6 +30,6 @@
  "key_speakers": 5,
  "live": false,
  "published": false,
- "read_at": "2026-11-25T16:55",
+ "read_at": "2026-12-01T16:55",
  "source": "compte rendu (Assemblée nationale open data)"
 }
