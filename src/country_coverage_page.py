@@ -94,8 +94,10 @@ def collect(conn, code, today=None):
         newest = _rows(conn, "SELECT MAX({0}) FROM {1}{2}".format(newest_col, t, where), args)[0][0] if newest_col else None
         tables.append({"t": t, "w": what, "n": n[0][0], "d": str(newest)[:10] if newest else None})
     tables.sort(key=lambda x: (x["w"].startswith(tuple(w for _s, w in WHAT)) is False, x["t"]))
-    return {"runs": runs, "gaps": sorted(gaps.values(), key=lambda g: (-g["n"], g["f"])), "tables": tables,
-            "gap_days": cv.GAP_DAYS, "built": today.isoformat()}
+    from src import access_requests as ar
+    asks = ar.for_cc(ar.load(), set(ccs))
+    return {"runs": runs, "gaps": ar.tag(sorted(gaps.values(), key=lambda g: (-g["n"], g["f"])), asks), "tables": tables,
+            "access": asks, "gap_days": cv.GAP_DAYS, "built": today.isoformat()}
 
 
 def write(site_dir, code, name, conn, today):

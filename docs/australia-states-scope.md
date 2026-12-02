@@ -394,4 +394,38 @@ when it names no bill, e.g. "Motion: Dissent from Speaker's Ruling").
 
 **First live run (16 October 2026, scratch database, 38 seconds, 56 days):** 3 of 8 read, 156 items, 8 on our ground, 31 to be announced. South Australia 92 (horizon 25 November; on our ground: child protection orders and motions, area 6, and a Select Committee motion), Tasmania 64 (horizon 10 December, 31 to be announced; on our ground: the **Conversion Practices Prohibition Bill 2026 (No. 45)**, second reading, on the House of Assembly's Notice Paper for 27 October), Victoria 0 (no sitting before the election).
 
+**Tasmania from the Wayback Machine (2 December 2026, Chris: "Do 1 through 5").**
+Since November search.parliament.tas.gov.au's robots.txt disallows everything
+and www.parliament.tas.gov.au answers a bot check, so the `tas-votes` reader
+reads nothing new (an access request is with the Parliament's ICT, 17
+November). `tools/au_tas_wayback.py` (`jobs/au-tas-wayback-backfill.sh`, the
+Mini, by hand) reads the Internet Archive's copies instead, from
+web.archive.org only (robots.txt 404; 5 s between requests): the CDX index for
+each House's Votes and Proceedings PDFs and the search engine's daily Hansard
+Word files, then each file's latest capture in raw (id_) form, once. A scoping
+probe from the Air (12 requests) counted, Hansard/Votes: Assembly 2018 38/37,
+2019 48/46, 2020 42/39, 2021 38/37, 2022 48/47; Council 2018 42/40, 2019
+48/49, 2020 44/42, 2021 40/37, 2022 51/51; about 300 newer Votes PDFs
+(2022 to 2026) under /__data/assets/; Word Hansard mostly 2014 to 2018
+(313 days, patchy). 2010 to 2013 are hardly archived. A day the `tas-votes`
+reader already holds keeps its record. Trove (nla.gov.au) answers a bot
+check; its API needs a key (Chris's account), not used.
+
+**Routes for the blocked six, researched 2 December 2026 (Chris: "Do 1 through 5"; research only, no request to any blocked host):**
+
+| Parliament | Route looked for | Found |
+|---|---|---|
+| New South Wales | data.nsw.gov.au (Parliament of NSW, tag API); the public API docs (parliament-api-docs.readthedocs.io) | one dataset, the Hansard API (past debates). The docs list `api.parliament.nsw.gov.au/api/sittingdate`, but src/daysweep.py found no sitting-dates endpoint (404, 9 September 2026). No notice or business paper route |
+| Western Australia | the Parliament's chamber-documents email subscription (`subscriptions.nsf/ChamberDocsSubscription`) | the form is on www.parliament.wa.gov.au, behind the WAF; could not be read |
+| ACT | "In the chamber" page | notice paper and daily program are web-published only; no feed or subscription listed |
+| Northern Territory | the notice papers' "Subscribe" page | the page lists no options (last updated 6 December 2024) |
+| Tasmania | "Following Parliament" (House of Assembly) | no feed or subscription; the Notice Paper "is made available through Chamber Proceedings"; contact assembly@parliament.tas.gov.au |
+| Victoria | "Subscribe" (government staff only) | tabling, questions on notice, sitting-day changes; no notice paper |
+
+No blocked parliament publishes forward business on an open host. The one
+legitimate route left is to ask each Clerk's office to add the monitor's
+mailbox to its notice paper and daily program email distribution, then read
+those emails (a mail reader, not built). Victoria needs nothing until its
+2027 calendar is published; its calendar API is already read.
+
 **What was tried and not used:** Victoria's notice papers (no listing route found on www.parliament.vic.gov.au; the house-papers listing the votes reader uses carries the records, not the notice papers; with no sitting before the election there is nothing to read until 2027). The Tasmanian Legislative Council's notice paper is not in the search engine's Notice Papers database (every result there is the Assembly's), so its sittings are to be announced. NSW, Queensland, Western Australia, the ACT and the Northern Territory: each parliament's own host re-asked on 16 October (one request each): 403 bot walls, never bypassed; the alternatives in "Divisions: the alternative routes" above were reviewed and none carries forward business.

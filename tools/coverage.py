@@ -1488,6 +1488,9 @@ ON_DEMAND = {
     "Argentina Diputados backfill": "Mac Mini only, by hand (jobs/ar-argdatos-backfill.sh, "
                                     "27 November 2026): the Diputados roll calls from "
                                     "ArgentinaDatos, the read the Argentina weekly also runs",
+    "Tasmania Wayback backfill": "Mac Mini only, by hand (jobs/au-tas-wayback-backfill.sh, "
+                                 "2 December 2026): Tasmanian divisions from the Wayback Machine's copies "
+                                 "of the Parliament's Votes and Proceedings and Hansard",
     "Social posts backfill": "Mac Mini only, by hand (jobs/social-backfill.sh through "
                              "tools/social_backfill_loop.sh, 22 November 2026): the X and Facebook backlog in "
                              "batches that each save",
