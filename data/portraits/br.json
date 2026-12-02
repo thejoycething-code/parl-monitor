@@ -480,6 +480,14 @@
    "sha256": "59b0590c042abb697817470184719334f4cc3d0ec510801bcb8be2970dbdcc0c",
    "bytes": 3373
   },
+  "camara-141344": {
+   "file": "d8b06d5a0cb65d67.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141344.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/141344",
+   "fetched": "2026-12-02",
+   "sha256": "a011477760ed87e396cb8bd882ed8b935ecd695ef0fc0b4764078ab2c1780a07",
+   "bytes": 2897
+  },
   "camara-141371": {
    "file": "f57a3358d1d26843.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141371.jpg",
@@ -503,6 +511,14 @@
    "fetched": "2026-12-02",
    "sha256": "675e04e4737e79ce1be297da7ae8ce5eaf4a1543aa9fc2a15ed8d12caf4a4157",
    "bytes": 3000
+  },
+  "camara-141374": {
+   "file": "bff45846de7b9ec5.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141374.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/141374",
+   "fetched": "2026-12-02",
+   "sha256": "7bb511de5baf46c18b5f06ece11033fa4e86b99cf8722b65ea14c49715189339",
+   "bytes": 3161
   },
   "camara-141375": {
    "file": "6f1b776f196e82f4.jpg",
@@ -640,6 +656,14 @@
    "sha256": "c99adf9f413209e6ea8194fa1db889b4a33d8294866d75da75881bb0473b3275",
    "bytes": 3610
   },
+  "camara-141392": {
+   "file": "3c60be778ee246d1.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141392.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/141392",
+   "fetched": "2026-12-02",
+   "sha256": "8e8139ab39f9e65914762e452ed67f4574f49f75e8fd142da1cfb62648e97d86",
+   "bytes": 3134
+  },
   "camara-141393": {
    "file": "01f5f997d01c9052.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141393.jpg",
@@ -671,6 +695,14 @@
    "fetched": "2026-12-02",
    "sha256": "3b68c61e667edeb793fc0c81055ca15d55bc12635fee8c81678b47340d260cc6",
    "bytes": 3679
+  },
+  "camara-141397": {
+   "file": "4a5a38964d163c31.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141397.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/141397",
+   "fetched": "2026-12-02",
+   "sha256": "04801d3798d49113aeedd0c3e9a1d3e3eba07384c2edfc24e1e13a605fc8a116",
+   "bytes": 3230
   },
   "camara-141398": {
    "file": "36a3f96b1cbb1b6a.jpg",
@@ -776,6 +808,14 @@
    "sha256": "09a548f45f8afc55b54b279eb1cc4fe25261385b73a0d68d2fbb8ff082c29b89",
    "bytes": 3226
   },
+  "camara-141416": {
+   "file": "14ef0a2ff7058acf.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141416.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/141416",
+   "fetched": "2026-12-02",
+   "sha256": "0343ded1521f3148e79dc53f77b558015304874bd5bd622786e9f309bde7d51b",
+   "bytes": 3313
+  },
   "camara-141417": {
    "file": "5accdc270e1f5bf6.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141417.jpg",
@@ -799,6 +839,14 @@
    "fetched": "2026-12-02",
    "sha256": "4e5f8e268a397e72ae2bba1ca6797442923145bfb44a0104aef575cd4fecd2a1",
    "bytes": 3087
+  },
+  "camara-141420": {
+   "file": "0e7d22615addbf42.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141420.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/141420",
+   "fetched": "2026-12-02",
+   "sha256": "cb5bde7e2909bcfc920259a3651fdb7e21b2e1f92ff9292b329ce5dff96a7b0d",
+   "bytes": 2992
   },
   "camara-141421": {
    "file": "127aa0cae041e64f.jpg",
@@ -968,6 +1016,14 @@
    "sha256": "2d4b1601741c08b39690994203e44853000a9ebf105c31d77cfc79def4dfd91a",
    "bytes": 3131
   },
+  "camara-141443": {
+   "file": "2caaa672ea120a48.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141443.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/141443",
+   "fetched": "2026-12-02",
+   "sha256": "e1e8bd5ace9265d62cdd3dacac4a21eb7ba9514576d28331e356773913fd97e7",
+   "bytes": 3124
+  },
   "camara-141445": {
    "file": "e60c294a8f7f76b3.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141445.jpg",
@@ -975,6 +1031,14 @@
    "fetched": "2026-11-29",
    "sha256": "3c70df4929fe1ddcfa9cb9174170732ef842906bbb257acff1f3940ba086ca90",
    "bytes": 3009
+  },
+  "camara-141446": {
+   "file": "747e701b8dd01576.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141446.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/141446",
+   "fetched": "2026-12-02",
+   "sha256": "6c95e4bc0ae6b776b77d329020d5b46984d0ad86a6244b60c756e088464aab96",
+   "bytes": 3276
   },
   "camara-141447": {
    "file": "3b21146587930153.jpg",
@@ -999,6 +1063,22 @@
    "fetched": "2026-10-18",
    "sha256": "eca1ac758a080c29f6fac6363bc23a062eaee65394061537ce1af2a6b5c8df9a",
    "bytes": 3291
+  },
+  "camara-141451": {
+   "file": "b50f83f308cc9cf7.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141451.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/141451",
+   "fetched": "2026-12-02",
+   "sha256": "c27c36e1a41c593b8d9313475242cd4b8683c02fda743b9c83f99c6952d3c722",
+   "bytes": 3098
+  },
+  "camara-141452": {
+   "file": "001fbcefe6ffa5f2.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141452.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/141452",
+   "fetched": "2026-12-02",
+   "sha256": "46e92a68ebe201ab18fd5875854fc76bb51af4fe2cccb3f9a25866e58ce3b2ea",
+   "bytes": 3011
   },
   "camara-141453": {
    "file": "709c9cbf5665612c.jpg",
@@ -1056,6 +1136,14 @@
    "sha256": "928645e02a9fdd31ce4ca26db9c9a571817a1d6bd3200cd58b7763641c55b169",
    "bytes": 3403
   },
+  "camara-141460": {
+   "file": "bb947dff0b9d4366.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141460.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/141460",
+   "fetched": "2026-12-02",
+   "sha256": "89733c9ef925760fa9403b1e67738da0471d0da3d6e7d42e864520c6be27307a",
+   "bytes": 3314
+  },
   "camara-141461": {
    "file": "10c1fff7de599eda.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141461.jpg",
@@ -1088,6 +1176,14 @@
    "sha256": "df4e75bbb470e22a226ae329627cfb6d7b6bd5e1a2385ec1a8ebd34385c5d5b1",
    "bytes": 3693
   },
+  "camara-141465": {
+   "file": "2c709f728ae1db03.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141465.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/141465",
+   "fetched": "2026-12-02",
+   "sha256": "9f70b2de48a95fd63114976f7e9d26f75f52a90f986f34d4834f789bdc862efa",
+   "bytes": 3171
+  },
   "camara-141467": {
    "file": "329cde98de8f2051.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141467.jpg",
@@ -1095,6 +1191,22 @@
    "fetched": "2026-12-02",
    "sha256": "e20e484e3a97bf91b1fdb2e902c7b2a8afd47e0c07498f987d194bf268719962",
    "bytes": 3215
+  },
+  "camara-141468": {
+   "file": "7660a3a26782b3e4.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141468.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/141468",
+   "fetched": "2026-12-02",
+   "sha256": "9bab195c206574189f1d3c81f5ff718e738e9f678423e70b655706baf1538a9c",
+   "bytes": 3217
+  },
+  "camara-141469": {
+   "file": "d7b079939e398a93.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141469.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/141469",
+   "fetched": "2026-12-02",
+   "sha256": "4545ef189816109915a6246bc24e8eb345088c8da5eeaec6f4db95d371388989",
+   "bytes": 3450
   },
   "camara-141470": {
    "file": "4847d073c113d818.jpg",
@@ -1119,6 +1231,22 @@
    "fetched": "2026-12-02",
    "sha256": "3f87ec52bc53ea161effdf6f1195a923535e1bfd045a5281247afed7a6bfd62f",
    "bytes": 3428
+  },
+  "camara-141474": {
+   "file": "acda55ee76dde750.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141474.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/141474",
+   "fetched": "2026-12-02",
+   "sha256": "9ac9cdda4889295cc4d5aaa3bf81164985a1383418d39dacd1ad4d43c8a4e6ea",
+   "bytes": 3100
+  },
+  "camara-141475": {
+   "file": "6ed1e89b471f64f2.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141475.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/141475",
+   "fetched": "2026-12-02",
+   "sha256": "3df2428eb0568e66e6f80f141dd1d53e2ab6569fd87bc37c045b2c5757d9505c",
+   "bytes": 3322
   },
   "camara-141478": {
    "file": "e7aba995c6eda780.jpg",
@@ -1200,6 +1328,14 @@
    "sha256": "9ae8b382576d929a2274be79e5c4c2c960ebcb3b872d62f9ae48845e31d9e33f",
    "bytes": 3278
   },
+  "camara-141489": {
+   "file": "8ce2a9d4cbbc5992.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141489.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/141489",
+   "fetched": "2026-12-02",
+   "sha256": "a970ff1e14c8ff40f62e2146290701b5e4cb1e30d6bae921cec994fb810ae126",
+   "bytes": 3473
+  },
   "camara-141490": {
    "file": "adb3d276468ec661.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141490.jpg",
@@ -1208,6 +1344,14 @@
    "sha256": "730322ab9a964f4bab4a153342fce0160eea1283ccac829d9a4dc9daa1c45422",
    "bytes": 3552
   },
+  "camara-141491": {
+   "file": "be23632dfb9cdc55.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141491.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/141491",
+   "fetched": "2026-12-02",
+   "sha256": "7ba5a2f8d097ba3b10eaa400b1833ff0dcc160d988475e4825dda6a1dfcc3105",
+   "bytes": 3612
+  },
   "camara-141492": {
    "file": "e22bd27d0d7969ab.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141492.jpg",
@@ -1215,6 +1359,38 @@
    "fetched": "2026-12-02",
    "sha256": "72d2af258b60b7eae9b03e775a550f3e78d259844cd205af1cb18d853dfd2b33",
    "bytes": 3615
+  },
+  "camara-141493": {
+   "file": "65f7d5d1ee49a39e.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141493.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/141493",
+   "fetched": "2026-12-02",
+   "sha256": "54d8d68cb7937efacba7558b14724e6500629c48876654824f92eaaa0975d920",
+   "bytes": 3383
+  },
+  "camara-141494": {
+   "file": "174f853be94af340.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141494.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/141494",
+   "fetched": "2026-12-02",
+   "sha256": "742c47384125a8ca95d3e231470072e7dc907896c52578b7b4b24e2acbe15047",
+   "bytes": 3398
+  },
+  "camara-141495": {
+   "file": "c277745d3e60235c.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141495.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/141495",
+   "fetched": "2026-12-02",
+   "sha256": "81e120641a7cc04a3ea195960932905fc21c746b0c1dafe97ef613eed544916f",
+   "bytes": 3137
+  },
+  "camara-141496": {
+   "file": "53a853daeea7dbd1.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141496.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/141496",
+   "fetched": "2026-12-02",
+   "sha256": "601ad00e1be437c822fb219c1e06f0dd243d8d8fa87a4873cbcf82f3ee00a5b1",
+   "bytes": 3500
   },
   "camara-141497": {
    "file": "43052e09a1e325fa.jpg",
@@ -1240,6 +1416,14 @@
    "sha256": "ecd9a8073695aa2319f5362ef24e7abb54c805ff4ef313cfe0b43b5107c3ef5a",
    "bytes": 3212
   },
+  "camara-141501": {
+   "file": "414ef440c0a34d33.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141501.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/141501",
+   "fetched": "2026-12-02",
+   "sha256": "d87cc1ca43169276f104d55f7fc31a6dceb93b3bc33d3c947f539c4953bbfdad",
+   "bytes": 3583
+  },
   "camara-141502": {
    "file": "8e2ce10cdb03318e.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141502.jpg",
@@ -1255,6 +1439,22 @@
    "fetched": "2026-11-29",
    "sha256": "14e54ff3d364531418cf92087e1094fe00c3de571cd108ce6b9579cef595f3be",
    "bytes": 4241
+  },
+  "camara-141504": {
+   "file": "4a85844eeb80370e.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141504.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/141504",
+   "fetched": "2026-12-02",
+   "sha256": "7aca362a780a69776ef37c7259c20d62cb576111473c810d649f9f9fd70069be",
+   "bytes": 3398
+  },
+  "camara-141506": {
+   "file": "35239bfd573be1ff.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141506.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/141506",
+   "fetched": "2026-12-02",
+   "sha256": "6602179b0cc66531c331c301806d3dee63b3f574efd92a5a20e5bbd58fc5eb31",
+   "bytes": 3436
   },
   "camara-141507": {
    "file": "9c9824cbc0d2e02d.jpg",
@@ -1288,6 +1488,14 @@
    "sha256": "6b65580531d3713bd375c4e28b389e7601b6fdbbf4add7cc2dae4c9d872aa4a7",
    "bytes": 2984
   },
+  "camara-141511": {
+   "file": "1fb81ff4df385e26.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141511.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/141511",
+   "fetched": "2026-12-02",
+   "sha256": "4aa35b834177536f9cbdbeb927a13520221cbf4a59c1785bac185ca556c3f74d",
+   "bytes": 3643
+  },
   "camara-141513": {
    "file": "e192b8fc138039d4.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141513.jpg",
@@ -1320,6 +1528,14 @@
    "sha256": "36f2d25eb7c756a93da2eca97067d1b754d820efcdde02bdc5e5457304d1f55a",
    "bytes": 3723
   },
+  "camara-141517": {
+   "file": "e37cb8fe25f500a0.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141517.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/141517",
+   "fetched": "2026-12-02",
+   "sha256": "cd9c9a65f32deda3795bc589afbaab4cfe45f27af23b5dd4f10c10fa22768690",
+   "bytes": 3539
+  },
   "camara-141518": {
    "file": "2418736e65bb5a83.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141518.jpg",
@@ -1336,6 +1552,14 @@
    "sha256": "40c665525cc962fdf7509d61b6bbaafd0b3c8f07b9bee29bf4da6304c5887951",
    "bytes": 3421
   },
+  "camara-141521": {
+   "file": "4460a36e7e8bc278.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141521.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/141521",
+   "fetched": "2026-12-02",
+   "sha256": "46ef90d671232cf3658bad8a87951d6a7cafe33cb7c0f52d5c1e341edf162d0a",
+   "bytes": 3616
+  },
   "camara-141522": {
    "file": "e1aac17e55a70b2b.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141522.jpg",
@@ -1351,6 +1575,14 @@
    "fetched": "2026-11-08",
    "sha256": "ece6ac1e149c5a689142526a0cd3c9f7d71db3eec899e7effd3ff1dbd7f44d72",
    "bytes": 3044
+  },
+  "camara-141524": {
+   "file": "2f7612eff80e7181.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141524.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/141524",
+   "fetched": "2026-12-02",
+   "sha256": "36dd9074cd9ba36ac16be231d7edc625f6dcaa667e70549240209140b68c3e23",
+   "bytes": 2783
   },
   "camara-141525": {
    "file": "084e298d238c7f72.jpg",
@@ -1376,6 +1608,14 @@
    "sha256": "ba3ba595bf3f8314047e264c484fe9ea170e91f3ef3914e2d35416b7e495d533",
    "bytes": 3437
   },
+  "camara-141530": {
+   "file": "88cdab552652fdbb.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141530.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/141530",
+   "fetched": "2026-12-02",
+   "sha256": "ebcfeceafb87f8c6a756ac7be1565260ad9deb59a4b4a51e1ec5f1c52b96f500",
+   "bytes": 3132
+  },
   "camara-141531": {
    "file": "aa26e228a0056aa2.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141531.jpg",
@@ -1384,6 +1624,14 @@
    "sha256": "013e3606f072ae43464ef096feff286d6d0add6f1742c30cb4da5cad22be9530",
    "bytes": 3482
   },
+  "camara-141532": {
+   "file": "71bdc36017c5235b.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141532.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/141532",
+   "fetched": "2026-12-02",
+   "sha256": "8b2c83fe036b7b8fae1c16def0296ba57a7e0af7c1bac8aeb1d8654d5d037a17",
+   "bytes": 3523
+  },
   "camara-141533": {
    "file": "b0b92c36887520de.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141533.jpg",
@@ -1391,6 +1639,14 @@
    "fetched": "2026-10-18",
    "sha256": "81998b7efeda6bac94f659eb6c19fbbe5f480b472e16baaa76e437810942eec1",
    "bytes": 3242
+  },
+  "camara-141534": {
+   "file": "ce7194691a1d09dd.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141534.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/141534",
+   "fetched": "2026-12-02",
+   "sha256": "3cd4735dbd991f9d24e0f396eb3076f076c30457bd36ac3ae0613eabb24f0df3",
+   "bytes": 3302
   },
   "camara-141535": {
    "file": "a0fdbd0703091936.jpg",
@@ -1416,6 +1672,14 @@
    "sha256": "d3a2c76e48dc4167adca515b2a901a425590f3da7dc21c2752130909c4a7fe96",
    "bytes": 2956
   },
+  "camara-141538": {
+   "file": "6853ac3eeab4cf72.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141538.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/141538",
+   "fetched": "2026-12-02",
+   "sha256": "bbe616a6df2cb06ed83b2d3225b0cf76b115b85ea59fc1da2fd4d6c19d66ad6e",
+   "bytes": 3317
+  },
   "camara-141539": {
    "file": "2d42d363f3db567c.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141539.jpg",
@@ -1423,6 +1687,22 @@
    "fetched": "2026-12-02",
    "sha256": "3ef60d7117fd27d37a433b90e1bf9a756be02965ea5d5952e652ea69fa4f89c7",
    "bytes": 2789
+  },
+  "camara-141540": {
+   "file": "dbeeca837efb3f01.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141540.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/141540",
+   "fetched": "2026-12-02",
+   "sha256": "29b2cc757240687d971e07d0a83e02ad591ff546ba426af8f9c32d9cf6627ed0",
+   "bytes": 3084
+  },
+  "camara-141541": {
+   "file": "be0831844c2e4c76.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141541.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/141541",
+   "fetched": "2026-12-02",
+   "sha256": "2b3f8eb31674452c32767d623d65510a2c49ac31a24a798bed18f39ff62fa2ee",
+   "bytes": 3566
   },
   "camara-141542": {
    "file": "8db74fd45034a660.jpg",
@@ -1456,6 +1736,30 @@
    "sha256": "91c02e228543913a9414f100a265cb48180cf8560466e0fb07c50d413e7e8f5b",
    "bytes": 4014
   },
+  "camara-141549": {
+   "file": "bcb3d4a12e846ae3.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141549.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/141549",
+   "fetched": "2026-12-02",
+   "sha256": "f3e412b60cff4201c694629bd21d735bee50ee6ed58984c62829df306732eee8",
+   "bytes": 3218
+  },
+  "camara-141550": {
+   "file": "7368299fd093c1dc.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141550.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/141550",
+   "fetched": "2026-12-02",
+   "sha256": "426c2aad997e545c01ecd026d9911b6bb5b345b9627b2666a5bf7c2ecd0b4383",
+   "bytes": 3372
+  },
+  "camara-141551": {
+   "file": "e9682418144c7007.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141551.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/141551",
+   "fetched": "2026-12-02",
+   "sha256": "f2db8c72416625495bf5837edac5f025b50a376720cfc7d57777ef6f5569d93c",
+   "bytes": 3115
+  },
   "camara-141552": {
    "file": "d74125dfa8f51a8d.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141552.jpg",
@@ -1472,6 +1776,14 @@
    "sha256": "932c5823879224a7f7c3a39224dc68ea52bc5b08f2c2a2670a3b33e007046a4a",
    "bytes": 3251
   },
+  "camara-141554": {
+   "file": "6c91e356dffa60b7.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141554.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/141554",
+   "fetched": "2026-12-02",
+   "sha256": "a3d83d3cde9f6049657a59764cc1deb6563b92626e62ff41e28a03085c0bfd9b",
+   "bytes": 3070
+  },
   "camara-141555": {
    "file": "e39442244b017ab1.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141555.jpg",
@@ -1479,6 +1791,14 @@
    "fetched": "2026-10-18",
    "sha256": "80abb51764562b5add4d3a9471845715de577588622cd92802ac9663179a5371",
    "bytes": 3143
+  },
+  "camara-141556": {
+   "file": "5d9b9ec5d37db5de.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/141556.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/141556",
+   "fetched": "2026-12-02",
+   "sha256": "a96ce2bafb013102d93e55a262c50ffdcd088b0faf16649ff466d55785b99766",
+   "bytes": 3312
   },
   "camara-141557": {
    "file": "f79c7730b0909762.jpg",
@@ -1680,6 +2000,30 @@
    "sha256": "dc286db17f020fd22f6228acfc95ed411438d9777a5a4cf5b6c541a52f833d22",
    "bytes": 3533
   },
+  "camara-152606": {
+   "file": "759dbdb3df08f1a3.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/152606.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/152606",
+   "fetched": "2026-12-02",
+   "sha256": "15f865f9d61a904038f38d3673d8c3ef5e79c86dbd193fa5675e9ff44a88e583",
+   "bytes": 3337
+  },
+  "camara-152607": {
+   "file": "988aec4672f337ff.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/152607.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/152607",
+   "fetched": "2026-12-02",
+   "sha256": "25d2c2b4e599ab10db57a9e7fb396f1cd96761f988ffccbc5e069fae48ce53d4",
+   "bytes": 3617
+  },
+  "camara-152608": {
+   "file": "39505a71e0083a4d.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/152608.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/152608",
+   "fetched": "2026-12-02",
+   "sha256": "c7ed6300067e0accfc21566cca1cabb5129298f1400cce8c4f00009417ee484e",
+   "bytes": 3259
+  },
   "camara-152610": {
    "file": "62c0e91c883c510a.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/152610.jpg",
@@ -1687,6 +2031,22 @@
    "fetched": "2026-11-08",
    "sha256": "11b7f7e033a78926e5375f6e2d6f1b40b14800821fd8ccea503266d9b22a1e8a",
    "bytes": 3372
+  },
+  "camara-152611": {
+   "file": "c3d1f8e7618a1b08.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/152611.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/152611",
+   "fetched": "2026-12-02",
+   "sha256": "27ec195f0c7791000cb15766b5b5a2fa47eddb785b0829b76460824cc2ecff52",
+   "bytes": 3003
+  },
+  "camara-153384": {
+   "file": "5ef1714ded31a538.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/153384.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/153384",
+   "fetched": "2026-12-02",
+   "sha256": "22df300687c5bc6fa6a5cb808f1199bb0959b55f6cd6dcb345a0bab73a03687f",
+   "bytes": 3530
   },
   "camara-153423": {
    "file": "c4f7f111979b685b.jpg",
@@ -1704,6 +2064,30 @@
    "sha256": "3bf0e2501b9922640c2a79dfb1f67562f65c5a6c7a9474755fcab5a0c0f81f0a",
    "bytes": 3914
   },
+  "camara-154417": {
+   "file": "55b1cbfd53412b6d.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/154417.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/154417",
+   "fetched": "2026-12-02",
+   "sha256": "08525d7071f84cc49ca59aad46a9b1f0f7e108305f5d97eef3614bbd3473ffe1",
+   "bytes": 3775
+  },
+  "camara-154734": {
+   "file": "e782df5e7d283e44.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/154734.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/154734",
+   "fetched": "2026-12-02",
+   "sha256": "a51e7cf76eb848988c645035f638832d6b4b9ab9af80e4c6269a25766c0c6c1a",
+   "bytes": 3331
+  },
+  "camara-154739": {
+   "file": "49038d758fabb699.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/154739.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/154739",
+   "fetched": "2026-12-02",
+   "sha256": "363146e39e38e098c4585257465c3e7d7d46a3b4acfae7c287d4df074d36e62a",
+   "bytes": 3330
+  },
   "camara-154919": {
    "file": "ab80c9a263acd85d.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/154919.jpg",
@@ -1711,6 +2095,14 @@
    "fetched": "2026-11-22",
    "sha256": "4fb7765113b3a97c9b7e7145b4b740842e4c9800aa32cc2229f85a53858e1cfb",
    "bytes": 3323
+  },
+  "camara-154996": {
+   "file": "ef38ab2eeb524101.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/154996.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/154996",
+   "fetched": "2026-12-02",
+   "sha256": "a6313b27eb698a0ea04eac426cdd4ab4192f454d0ad1e93bf4e01457103d8ace",
+   "bytes": 3428
   },
   "camara-154997": {
    "file": "ef42a5596ebd8356.jpg",
@@ -9152,6 +9544,30 @@
    "sha256": "f863cb58e9382333ff9ee2fef52371c8ccce516345223bb599711b40e2071920",
    "bytes": 3341
   },
+  "camara-3155": {
+   "file": "4e182e11cfb9c98e.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/3155.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/3155",
+   "fetched": "2026-12-02",
+   "sha256": "7656013f31fa1e91f332446d5e546eaf93211debec8838a462ce200fb1a1361d",
+   "bytes": 2986
+  },
+  "camara-4927": {
+   "file": "eacd6659a7d1777a.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/4927.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/4927",
+   "fetched": "2026-12-02",
+   "sha256": "044be7c91732da8906e28b5897b2673411b469126b6dc5cb9afb51f7145bc1a2",
+   "bytes": 3059
+  },
+  "camara-4928": {
+   "file": "8ff0d14cc18fcb1e.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/4928.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/4928",
+   "fetched": "2026-12-02",
+   "sha256": "041f981acd2e3f40fa707b3452ff441057ff506bb1bbea80c8ef577dbfa33855",
+   "bytes": 3303
+  },
   "camara-4929": {
    "file": "632bf68f55920e48.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/4929.jpg",
@@ -9288,6 +9704,22 @@
    "sha256": "13c6349be917fbd2edd9c537962657548ab782e837357d549fdc9ef640915407",
    "bytes": 2954
   },
+  "camara-73428": {
+   "file": "d2ec0fbdc0691cd6.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/73428.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/73428",
+   "fetched": "2026-12-02",
+   "sha256": "b6cd3aa5fe97c7820cd96812bfc86cbd8a7cf21a65a0f1daa347a50c65b84223",
+   "bytes": 3129
+  },
+  "camara-73431": {
+   "file": "b4c4fac18ca9b357.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/73431.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/73431",
+   "fetched": "2026-12-02",
+   "sha256": "7eb2de06afa2998c85e0eb947dd2f79cb4837038420f440a97d8c0baa998dd26",
+   "bytes": 3377
+  },
   "camara-73433": {
    "file": "1fa430d3edbcf610.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/73433.jpg",
@@ -9328,6 +9760,14 @@
    "sha256": "9f093fd61529e2c5fd839d3e130300ac386dffa5a69c533166c2acf44e0b6bf1",
    "bytes": 3144
   },
+  "camara-73456": {
+   "file": "daaf7efe413f74af.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/73456.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/73456",
+   "fetched": "2026-12-02",
+   "sha256": "b17125c8bc0a190bc092f57daf3d84673d254f352f01465ac0c4f0519e65c5f5",
+   "bytes": 3339
+  },
   "camara-73458": {
    "file": "c4198cba80985364.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/73458.jpg",
@@ -9367,6 +9807,14 @@
    "fetched": "2026-11-08",
    "sha256": "4de840e1fb91dfa142576bb5312ac00bffbbb945eff26e2a4ac430902f23b5ab",
    "bytes": 3181
+  },
+  "camara-73472": {
+   "file": "7db9b80427095517.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/73472.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/73472",
+   "fetched": "2026-12-02",
+   "sha256": "dd43250ad476ca1b9eb91617cee6b360074238e33af19a99c65b757027b11c77",
+   "bytes": 3308
   },
   "camara-73474": {
    "file": "1b1c9652d2a4519a.jpg",
@@ -9416,6 +9864,14 @@
    "sha256": "bf7ed9c3e80242ab83c789c33df55d0f252d1c72c30df4b42794b8cbb52ab476",
    "bytes": 3702
   },
+  "camara-73492": {
+   "file": "6cf33d0ca94997ff.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/73492.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/73492",
+   "fetched": "2026-12-02",
+   "sha256": "7a901a0d8f7ce7ad009058f3a188dec9e401d2f7952ed33fedf6b191283f516b",
+   "bytes": 3368
+  },
   "camara-73507": {
    "file": "260b3f4e05540673.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/73507.jpg",
@@ -9448,6 +9904,14 @@
    "sha256": "937020de450846b75f62d52377072f849cd4b351636537016bccc5226072bc45",
    "bytes": 3316
   },
+  "camara-73536": {
+   "file": "665da877e9a080ad.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/73536.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/73536",
+   "fetched": "2026-12-02",
+   "sha256": "b5ca268b153af897994d97ece66862945230820992460999e1a1bc236e89330a",
+   "bytes": 3156
+  },
   "camara-73540": {
    "file": "a43834dfa5fa7b7e.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/73540.jpg",
@@ -9464,6 +9928,14 @@
    "sha256": "cebb54d5dc5d7e7be10245c667805fd2b9e3fee5f40747e8b608456ca06a526f",
    "bytes": 3102
   },
+  "camara-73556": {
+   "file": "f456826d7f037dc2.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/73556.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/73556",
+   "fetched": "2026-12-02",
+   "sha256": "4b7af416db235243aa9a2e2345a49529a343a3f187eee027889cc72330272d15",
+   "bytes": 3566
+  },
   "camara-73559": {
    "file": "202b100c0171fafd.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/73559.jpg",
@@ -9479,6 +9951,14 @@
    "fetched": "2026-11-29",
    "sha256": "5bbd19ad1b53b1247dfeaead5fd3de7ebeb2608898a673c0eda6ae282ff45d24",
    "bytes": 3367
+  },
+  "camara-73565": {
+   "file": "8afe55f353ea9cf9.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/73565.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/73565",
+   "fetched": "2026-12-02",
+   "sha256": "ff8c6e7f0b16271e33eef52ff80cde4105f439bbfbe847e3fd63059e5a227a86",
+   "bytes": 3484
   },
   "camara-73568": {
    "file": "746e9b4da01f89fb.jpg",
@@ -9528,6 +10008,14 @@
    "sha256": "2461d586a55376a525022417e5f3f9f07ee339bb7b70bf5fec353714375b6e45",
    "bytes": 3517
   },
+  "camara-73594": {
+   "file": "8d95f0e77bef826e.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/73594.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/73594",
+   "fetched": "2026-12-02",
+   "sha256": "5564e8bc3680d8a39ce9ba6c2008100612ef3938b34ffd4b7ef4cc23424edc36",
+   "bytes": 3612
+  },
   "camara-73604": {
    "file": "eb9ef41aa2a1d06e.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/73604.jpg",
@@ -9535,6 +10023,14 @@
    "fetched": "2026-10-24",
    "sha256": "1284e1938724ab3d031ee594a23029c537ff1085f242f2c99db13e61cda53260",
    "bytes": 3195
+  },
+  "camara-73612": {
+   "file": "7b04fa1302931e90.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/73612.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/73612",
+   "fetched": "2026-12-02",
+   "sha256": "b4e75e9e97771bc136cbcd1825dd8d3fbfbfab54a0261d14aecc5ca44da5b22f",
+   "bytes": 3323
   },
   "camara-73653": {
    "file": "b8a534c89c613a44.jpg",
@@ -9552,6 +10048,14 @@
    "sha256": "36b9538ee46bc6b4a385e887fa63f4633855a25f7f1c7107d9a3adb391079a24",
    "bytes": 3181
   },
+  "camara-73658": {
+   "file": "a78d9773c70e56b7.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/73658.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/73658",
+   "fetched": "2026-12-02",
+   "sha256": "6ea585f0113db59ab2fdc00bc94ed11bcb8749806f8b75b22818c9946a9a80be",
+   "bytes": 3438
+  },
   "camara-73666": {
    "file": "71cbe7a983220457.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/73666.jpg",
@@ -9559,6 +10063,14 @@
    "fetched": "2026-12-02",
    "sha256": "64ac4c80d67304ac5566b8979fd35f36e402eff969b3d38e97d892aa2683e8d4",
    "bytes": 3673
+  },
+  "camara-73673": {
+   "file": "ec3a139986a9a109.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/73673.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/73673",
+   "fetched": "2026-12-02",
+   "sha256": "65bdc60262ab49e72c439abe64579827390c430a0833a404dadea1a4be1c64d6",
+   "bytes": 3169
   },
   "camara-73674": {
    "file": "462e835bee2efd76.jpg",
@@ -9631,6 +10143,14 @@
    "fetched": "2026-12-02",
    "sha256": "07b3a360d4274bb5a3939c55615c391d3561d5240ebb0d92f86315db612eb8ad",
    "bytes": 3096
+  },
+  "camara-73761": {
+   "file": "89bd3a4c64bfa80d.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/73761.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/73761",
+   "fetched": "2026-12-02",
+   "sha256": "3bb553028f7fc8c2d464f5a7ec542265953b5774a28993dad920d8e556c3da36",
+   "bytes": 3391
   },
   "camara-73764": {
    "file": "dac76c185a7eb53d.jpg",
@@ -9736,6 +10256,22 @@
    "sha256": "11a89791c0d57d54219834ce217b3bae14a54b245f9d6e04923bec3b0dc4ff7c",
    "bytes": 3612
   },
+  "camara-73809": {
+   "file": "50ef5122d1678042.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/73809.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/73809",
+   "fetched": "2026-12-02",
+   "sha256": "ff3d89f8f6bcab054ab549dbb1a28f95e99420db1c7c66a0f939503ba2935c25",
+   "bytes": 2752
+  },
+  "camara-73817": {
+   "file": "20c04d67541876cf.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/73817.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/73817",
+   "fetched": "2026-12-02",
+   "sha256": "69ecab21cee84a855c858f8037be781912d97aee94f1b952e965d1d42f168dc2",
+   "bytes": 3460
+  },
   "camara-73831": {
    "file": "280c3e427ba08610.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/73831.jpg",
@@ -9744,6 +10280,14 @@
    "sha256": "55aad1dfee3635a40daddb29fc83766330604dda6abbfe9c329e29b4d32cf3f7",
    "bytes": 3350
   },
+  "camara-73873": {
+   "file": "373a72b5206cc73d.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/73873.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/73873",
+   "fetched": "2026-12-02",
+   "sha256": "72e3faf3051230569a186ce9afb13cdae33b22fec2f3f1c1fe7625558022b145",
+   "bytes": 3022
+  },
   "camara-73874": {
    "file": "a243bf15b3ba746b.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/73874.jpg",
@@ -9751,6 +10295,22 @@
    "fetched": "2026-12-02",
    "sha256": "394f41e9a9c803bf2269cba48e58658e926e3c20885156a9e06a06b6bb6976d1",
    "bytes": 3422
+  },
+  "camara-73882": {
+   "file": "ed89b14b78019423.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/73882.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/73882",
+   "fetched": "2026-12-02",
+   "sha256": "edc01e2c3cf09423b4153adb5c6f4231a9f693457ddd9e10210451a755e5a0d5",
+   "bytes": 3225
+  },
+  "camara-73883": {
+   "file": "b63f9a868ec592d8.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/73883.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/73883",
+   "fetched": "2026-12-02",
+   "sha256": "d849daf09005e42171d3a2181a096c367adca3525a9d1087ced2dbcfee54299b",
+   "bytes": 3369
   },
   "camara-73891": {
    "file": "d3a2aa648f4bc1a9.jpg",
@@ -9800,6 +10360,14 @@
    "sha256": "f8bddeffe64c6ad3a11cec78942fe822ed5a62e45ce616838d095295cc5559cf",
    "bytes": 3618
   },
+  "camara-73928": {
+   "file": "7755bbbc0b8bd84b.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/73928.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/73928",
+   "fetched": "2026-12-02",
+   "sha256": "57a10675f880ddce6d1f7a7a0c7077e8cb138117411690a3459192a7517e5002",
+   "bytes": 3708
+  },
   "camara-73930": {
    "file": "fd8e6e91f4eced1e.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/73930.jpg",
@@ -9832,6 +10400,14 @@
    "sha256": "83e9cb84ad294c461c0dc9ffa0dedba49d0d55a15e5600c63e09bfa0fcae0014",
    "bytes": 3441
   },
+  "camara-73936": {
+   "file": "15c03917bb20f215.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/73936.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/73936",
+   "fetched": "2026-12-02",
+   "sha256": "56620e704577b976a42d6910be0756e2be4082c604ddb6387f181a8cd0101103",
+   "bytes": 2979
+  },
   "camara-73937": {
    "file": "92c112fcf4b15c7e.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/73937.jpg",
@@ -9839,6 +10415,14 @@
    "fetched": "2026-12-02",
    "sha256": "77d66455f91313f5b0fd959c9f9d7561e30b77074120fb8a1968d55a49bbe441",
    "bytes": 3067
+  },
+  "camara-73938": {
+   "file": "47971dd7c46540cb.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/73938.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/73938",
+   "fetched": "2026-12-02",
+   "sha256": "bc291ccfae5fc72502e4d4bbf542311f6da2fd765ee656903fe9b172cd9021cf",
+   "bytes": 2986
   },
   "camara-73940": {
    "file": "7049333b19c69a97.jpg",
@@ -9856,6 +10440,22 @@
    "sha256": "b81e9b12da8447c86db06a278a4bd7f237552e255d08e79e6503b44f9859b46e",
    "bytes": 3803
   },
+  "camara-73945": {
+   "file": "d7fcd6edc6e32f29.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/73945.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/73945",
+   "fetched": "2026-12-02",
+   "sha256": "db20915be3dc8a28eccfaf43e882f1ad0ccab95f99ed74b5b0cfa79517a3d603",
+   "bytes": 3287
+  },
+  "camara-73981": {
+   "file": "09dd5139aa479f31.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/73981.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/73981",
+   "fetched": "2026-12-02",
+   "sha256": "7351dfb715f38feb9c0888931e4e02da3388779baf47997c24081f74ae81f8ae",
+   "bytes": 3508
+  },
   "camara-73982": {
    "file": "5aab10bd75857bb2.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/73982.jpg",
@@ -9871,6 +10471,30 @@
    "fetched": "2026-11-29",
    "sha256": "ac0568aa0a5fcc4c39e84ef6f1ddbc21eb577ed7b516dcfceddac79ec6c7f08a",
    "bytes": 3266
+  },
+  "camara-73993": {
+   "file": "ea1cc75b6c0eb11e.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/73993.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/73993",
+   "fetched": "2026-12-02",
+   "sha256": "e35f17317779cfbbad63f49e5931520b8b0ab71eef3a726ffa675f86cb4493a7",
+   "bytes": 3141
+  },
+  "camara-73998": {
+   "file": "27b20fd8167890af.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/73998.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/73998",
+   "fetched": "2026-12-02",
+   "sha256": "a4fcefebdb3848e3513a82ed7204d3d1db88708ccd3dc1984777f42c44c2130c",
+   "bytes": 2985
+  },
+  "camara-74000": {
+   "file": "c641bdf50fcc1a73.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74000.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74000",
+   "fetched": "2026-12-02",
+   "sha256": "c12fcc580368c658509c45663a332148505d6f616738d1d3a22883f40ce001cd",
+   "bytes": 3513
   },
   "camara-74010": {
    "file": "1af29931e9401500.jpg",
@@ -9895,6 +10519,14 @@
    "fetched": "2026-11-29",
    "sha256": "2e73b306ff3d6d73c65d727139ad9d26d93e8ac836a25c7e24c64d376a0f82ba",
    "bytes": 2895
+  },
+  "camara-74027": {
+   "file": "10d61d3ba3f5cead.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74027.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74027",
+   "fetched": "2026-12-02",
+   "sha256": "41aeb2b20784b0fde6ca5c3d6620cf5e56e8ddd348bc64e9d6c8c21618c15dce",
+   "bytes": 3606
   },
   "camara-74037": {
    "file": "9bdbabf54c6c57e3.jpg",
@@ -9944,6 +10576,14 @@
    "sha256": "ab0edbb6ddc03c3a16e40e039b1d2f76e888ec8ea1b3b5ca757abdce9ddea22f",
    "bytes": 3454
   },
+  "camara-74045": {
+   "file": "27a6284798269594.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74045.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74045",
+   "fetched": "2026-12-02",
+   "sha256": "4f91b5e8c1e8b7e312efea2028a694fa3f6c78d4a14d7520d5e69ca17a93b3a4",
+   "bytes": 3681
+  },
   "camara-74047": {
    "file": "cfdaaf753fa713ff.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74047.jpg",
@@ -9992,6 +10632,14 @@
    "sha256": "666491b306f9cff48a8dd720b8da54dd3eedeb922f623be98f41eb1de802d75f",
    "bytes": 3186
   },
+  "camara-74055": {
+   "file": "6796eda483d5e574.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74055.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74055",
+   "fetched": "2026-12-02",
+   "sha256": "c1932910b03947f1ac977793548194a33163486d87a436fde0a82a892645cad7",
+   "bytes": 3123
+  },
   "camara-74056": {
    "file": "5b1a3d135f439fd5.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74056.jpg",
@@ -10016,6 +10664,14 @@
    "sha256": "474b9ed48cd7698b598d4a38878c18cdb5b0e5ce95e949369c11ed9ddea3c6e9",
    "bytes": 3465
   },
+  "camara-74059": {
+   "file": "f7296ebd1d55296b.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74059.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74059",
+   "fetched": "2026-12-02",
+   "sha256": "497f6f552cfc72c9b95c7af1733d38b880a13cd812b1b2bb177a1b251494e6ac",
+   "bytes": 3832
+  },
   "camara-74060": {
    "file": "300a173c1d46e09b.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74060.jpg",
@@ -10023,6 +10679,14 @@
    "fetched": "2026-10-24",
    "sha256": "470bda4734c76775d2deb499212386d946f6acf1efe70c49008a5b0f8cd162fc",
    "bytes": 3631
+  },
+  "camara-74061": {
+   "file": "74bc0301961fac73.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74061.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74061",
+   "fetched": "2026-12-02",
+   "sha256": "f955d9318abba87ac285855d210526ccd48a624b8ee578355a7f0c22f449d346",
+   "bytes": 3290
   },
   "camara-74062": {
    "file": "844571d15502c682.jpg",
@@ -10048,6 +10712,14 @@
    "sha256": "85c25963ca5206cc7b00f1fd29a08b9f457d610e24d4e768435fb8f72ee5658a",
    "bytes": 3708
   },
+  "camara-74076": {
+   "file": "1fc8cb47e0d2ba54.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74076.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74076",
+   "fetched": "2026-12-02",
+   "sha256": "d727f46a0b8ba021d72b97d262134d351426e1de6c29c16fae6b81e8f4a04836",
+   "bytes": 2970
+  },
   "camara-74077": {
    "file": "24751f00b7b914ad.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74077.jpg",
@@ -10063,6 +10735,14 @@
    "fetched": "2026-10-24",
    "sha256": "c3bc1ef8bc369654878b914d39841d400562fe7f88176f2953e765ff1e89cb63",
    "bytes": 3784
+  },
+  "camara-74082": {
+   "file": "6d44e0c3c6ee148e.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74082.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74082",
+   "fetched": "2026-12-02",
+   "sha256": "ffa1f0a81a256602636ce3429742686b0d80fba4f97c98591a4b31c3cfcca6a6",
+   "bytes": 3175
   },
   "camara-74084": {
    "file": "65fb5fb4c559482c.jpg",
@@ -10096,6 +10776,14 @@
    "sha256": "8169aefa8a72ccd6f712987bd5cb329132582c4ef4fb1340e440738d57f4a6e0",
    "bytes": 3671
   },
+  "camara-74102": {
+   "file": "9a1c46b1bdc341af.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74102.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74102",
+   "fetched": "2026-12-02",
+   "sha256": "0159f8c28ce8fb0d222843487980ccb45218cc4a086e7faec94321ed2b3e8285",
+   "bytes": 3167
+  },
   "camara-74103": {
    "file": "f055d7263c8e5cc2.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74103.jpg",
@@ -10111,6 +10799,14 @@
    "fetched": "2026-12-02",
    "sha256": "3b47ba55cd6f65bac6dbb8a3fb3bd6c27416e5b228bdf42963dd732af89067cf",
    "bytes": 3184
+  },
+  "camara-74108": {
+   "file": "22d6e086c9b32a61.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74108.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74108",
+   "fetched": "2026-12-02",
+   "sha256": "bf359ddcbecc350d696f9f4818a4862dfc51b423d2c3e01ce2908e8a40b923ba",
+   "bytes": 3652
   },
   "camara-74119": {
    "file": "49d9b2293ffe53b1.jpg",
@@ -10160,6 +10856,14 @@
    "sha256": "64e66eb95566770192329b6b1cc4df47366cbd24ea78536a5b1d27abda4befe4",
    "bytes": 3480
   },
+  "camara-74142": {
+   "file": "65c988c70f64258a.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74142.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74142",
+   "fetched": "2026-12-02",
+   "sha256": "83bf10fc3f31a3c8eb260c4a4ac44c227feb2dfc9b37cdd6507a78cba2fd0630",
+   "bytes": 3253
+  },
   "camara-74143": {
    "file": "63c3cc8357032d7e.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74143.jpg",
@@ -10175,6 +10879,14 @@
    "fetched": "2026-12-02",
    "sha256": "40faff25c818a21dcbbd0a9305f21f3f620695c8abb98fb438fa94956867e69e",
    "bytes": 3357
+  },
+  "camara-74148": {
+   "file": "a2033b248083ce7e.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74148.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74148",
+   "fetched": "2026-12-02",
+   "sha256": "565b5cba4df2445b9bf124b6ca142510ed8084a0f03b7d354240d679160c9755",
+   "bytes": 3494
   },
   "camara-74151": {
    "file": "7cfec346a06bcc33.jpg",
@@ -10256,6 +10968,14 @@
    "sha256": "eca67acf17d496264007f15ff22ed359ecd664bc8586dbf6519475ea92f0279c",
    "bytes": 3200
   },
+  "camara-74169": {
+   "file": "32d5a64c0e4d8218.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74169.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74169",
+   "fetched": "2026-12-02",
+   "sha256": "3f2510cba0bf3181120a6baf569b90522a1fb8e758c4e4ee593fbf30f395eeac",
+   "bytes": 3254
+  },
   "camara-74171": {
    "file": "7b9ac8dee664dcc3.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74171.jpg",
@@ -10320,6 +11040,14 @@
    "sha256": "bbe20f821502660ece7a65e653b9f39b51ed7704ed883c7d80353d626ac04289",
    "bytes": 2702
   },
+  "camara-74209": {
+   "file": "c568d31ec63b0285.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74209.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74209",
+   "fetched": "2026-12-02",
+   "sha256": "50797731bff72e0fd68c4420c41f575ff2f929992cb5959b6804f255de79adb1",
+   "bytes": 3461
+  },
   "camara-74210": {
    "file": "ba4bdb61280c619e.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74210.jpg",
@@ -10351,6 +11079,14 @@
    "fetched": "2026-12-02",
    "sha256": "e8f0e93d98f015297d99fc170be68fda5fe4a42a5da35c3a01bef9b3bc522e44",
    "bytes": 3483
+  },
+  "camara-74218": {
+   "file": "7fc68e072b196ad9.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74218.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74218",
+   "fetched": "2026-12-02",
+   "sha256": "1df621e8f614fba4d92a43cf50a792e33e8c1f76f9dfae8c463f5b1431a1554d",
+   "bytes": 3466
   },
   "camara-74222": {
    "file": "8396511dbff8fce0.jpg",
@@ -10416,6 +11152,14 @@
    "sha256": "8e33f1d6c9b3c363be824c82a26550bf98cec96ebafa39e5c5a55335ac3dcd41",
    "bytes": 3421
   },
+  "camara-74265": {
+   "file": "05563cb53d628829.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74265.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74265",
+   "fetched": "2026-12-02",
+   "sha256": "438dbbc1f47fedde6747d81fc618ea232e259448369ae6747560d951f5405bac",
+   "bytes": 3299
+  },
   "camara-74270": {
    "file": "86b554828290cb48.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74270.jpg",
@@ -10431,6 +11175,14 @@
    "fetched": "2026-10-24",
    "sha256": "8aa7d4c7f63e419e5cac05d88fb49e834335827f81cae0810adf1e1a6bcef860",
    "bytes": 3290
+  },
+  "camara-74274": {
+   "file": "168a84505d60777f.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74274.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74274",
+   "fetched": "2026-12-02",
+   "sha256": "9b54df95fc0c71a32cf618bc0b6ddd10cc8b76d2f5307ff081d7e69fc4977004",
+   "bytes": 3406
   },
   "camara-74275": {
    "file": "ddad9b460ee6b375.jpg",
@@ -10448,6 +11200,14 @@
    "sha256": "b116bf3fe5546f3cfda07c144a370917e9e4f1fe3d3a89f7f0f93cbd8810794f",
    "bytes": 2859
   },
+  "camara-74278": {
+   "file": "01b9f9d5dde46ffd.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74278.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74278",
+   "fetched": "2026-12-02",
+   "sha256": "c85604c59f9afda1e2cbd454f0bd13e3cf951bec5c055d8634561aa2dd8bd206",
+   "bytes": 3217
+  },
   "camara-74283": {
    "file": "d05b2939c84bd7a1.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74283.jpg",
@@ -10463,6 +11223,22 @@
    "fetched": "2026-12-02",
    "sha256": "8b789aeefe4839ef7a7b526109d0beea312107b9e78cace9ca4222a052af59b8",
    "bytes": 3056
+  },
+  "camara-74285": {
+   "file": "d09f0181db2ae3e3.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74285.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74285",
+   "fetched": "2026-12-02",
+   "sha256": "145802d2a6e91986382a568a3b58e8959ffbc105e5cb1ae65357ef4e2f5903cd",
+   "bytes": 3575
+  },
+  "camara-74286": {
+   "file": "9af334456dc0ba49.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74286.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74286",
+   "fetched": "2026-12-02",
+   "sha256": "4a7c20b7cbd21729b5e66ef83fec3aa44f912fb3fd185d9f4c75304301e757a3",
+   "bytes": 3569
   },
   "camara-74290": {
    "file": "e77e9ad3ff2c0647.jpg",
@@ -10496,6 +11272,14 @@
    "sha256": "ff4d143212210660cbe824c050cc65f66760590056fbbd1f7828d4c2973db6e6",
    "bytes": 3587
   },
+  "camara-74298": {
+   "file": "6ad18026943988c9.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74298.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74298",
+   "fetched": "2026-12-02",
+   "sha256": "48fce875949d0d876fc01d6a9524e24ba7a4a26fa323908aaf29f96a3ecee3ef",
+   "bytes": 3400
+  },
   "camara-74299": {
    "file": "01f671eafa168af6.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74299.jpg",
@@ -10503,6 +11287,14 @@
    "fetched": "2026-11-01",
    "sha256": "23d54ca6f66d1530c1c5509b2be8d7234f169797d973da047d1e46464216824e",
    "bytes": 3363
+  },
+  "camara-74300": {
+   "file": "e26a4a7bfc9287b5.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74300.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74300",
+   "fetched": "2026-12-02",
+   "sha256": "d15b2e187d8d5a7c197e403a0b01cd9f768e5d8f5343a8ad0027eb1d3616730d",
+   "bytes": 3291
   },
   "camara-74305": {
    "file": "bcddf6440de5383d.jpg",
@@ -10520,6 +11312,22 @@
    "sha256": "aed1978f15082a631c254622483a64835acd915653db9f7b52b0e9ed8cb5cca2",
    "bytes": 3072
   },
+  "camara-74309": {
+   "file": "149eca4ddc07b52b.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74309.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74309",
+   "fetched": "2026-12-02",
+   "sha256": "8a239d33ca76d99a2fb28aa98c3731ad8b70ee6eb0b3d95c47ab43f6fa88493c",
+   "bytes": 3319
+  },
+  "camara-74313": {
+   "file": "a396e47a7ab2ca05.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74313.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74313",
+   "fetched": "2026-12-02",
+   "sha256": "6542ae3bc98b8ae9a7c819cf04b6bd6ff02961dea1a7d92b95796e84b1687267",
+   "bytes": 3365
+  },
   "camara-74317": {
    "file": "557ceb24cfbb2a10.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74317.jpg",
@@ -10536,6 +11344,30 @@
    "sha256": "9e7374c2b856c6a68286d739296f8abb417778367f744fa102d2a1ae5fae41da",
    "bytes": 3439
   },
+  "camara-74321": {
+   "file": "fdddade3952552b4.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74321.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74321",
+   "fetched": "2026-12-02",
+   "sha256": "21d395a1c9e4d76e5e9ca0e6af75afcfcbd2965eec994283cea4335356cc651c",
+   "bytes": 3290
+  },
+  "camara-74324": {
+   "file": "7ff12737939fa990.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74324.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74324",
+   "fetched": "2026-12-02",
+   "sha256": "e744e59018ff46899f9250fee4010d1545031ab277fce7265b1e6006c1bda031",
+   "bytes": 3460
+  },
+  "camara-74341": {
+   "file": "234307c4a5d80747.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74341.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74341",
+   "fetched": "2026-12-02",
+   "sha256": "792b8bbdf124f07f6a7c1e57d79ed18fb4a2109dd09f36474a72fb01749b27e4",
+   "bytes": 2945
+  },
   "camara-74345": {
    "file": "4a6483a3d66bcff9.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74345.jpg",
@@ -10543,6 +11375,14 @@
    "fetched": "2026-12-02",
    "sha256": "459c95724dce54c2355c36e78645d99c4b39c7d54e4d543af4916efbd9978651",
    "bytes": 3284
+  },
+  "camara-74346": {
+   "file": "d0abf21590f2cd8d.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74346.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74346",
+   "fetched": "2026-12-02",
+   "sha256": "76a9f121dba9479245c63ffb599734b41da06468e5ac5d55b5f1f5b61f794b39",
+   "bytes": 3461
   },
   "camara-74351": {
    "file": "e3dfdb6cb6718627.jpg",
@@ -10576,6 +11416,22 @@
    "sha256": "9490fdcf0415cf9d4f3608e53c274634ffaff5caf6004fbfcd1870293514f6dc",
    "bytes": 3476
   },
+  "camara-74357": {
+   "file": "6ea98ec9dce1f0a3.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74357.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74357",
+   "fetched": "2026-12-02",
+   "sha256": "a07bcb731d2de5a8c74163aafdc1bddcea76fffde4c37c1d7f7bcff3b41ea40d",
+   "bytes": 4036
+  },
+  "camara-74358": {
+   "file": "fa86039b42edfde0.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74358.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74358",
+   "fetched": "2026-12-02",
+   "sha256": "af46c5ccb396e768d483ed0a60803886b690e5f3c8daf47296942b8a4d921b4d",
+   "bytes": 2918
+  },
   "camara-74359": {
    "file": "a72d7a7cbbf7fb31.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74359.jpg",
@@ -10607,6 +11463,22 @@
    "fetched": "2026-12-02",
    "sha256": "cd2dbbb2b123acacb868ffa1926ac4037f3f76f9aac4114a6fc3c74d13bedf45",
    "bytes": 2947
+  },
+  "camara-74368": {
+   "file": "d3f3259cbe74050b.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74368.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74368",
+   "fetched": "2026-12-02",
+   "sha256": "9e78a543f06a153414be019c4ebeb383d09843dd1101546b2327cd0104b7547a",
+   "bytes": 2870
+  },
+  "camara-74370": {
+   "file": "0a2b25c6649135d3.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74370.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74370",
+   "fetched": "2026-12-02",
+   "sha256": "b060049912d6d5540c7f91c0d71e26ec3de2e1b79e97fd69984181ec067ae4cb",
+   "bytes": 3662
   },
   "camara-74371": {
    "file": "12ca6f5be7c3c04f.jpg",
@@ -10664,6 +11536,14 @@
    "sha256": "ee41152cc38f53e71d467e4cdc7ae9b832333469f0729b48d023b0dfbf362fe7",
    "bytes": 3192
   },
+  "camara-74379": {
+   "file": "0e9a7ffe30ca5b91.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74379.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74379",
+   "fetched": "2026-12-02",
+   "sha256": "e56cae9a80c38bced0b6c82af54fbbb6a7318be05d0edabb838dc1f0fbccd05c",
+   "bytes": 3593
+  },
   "camara-74382": {
    "file": "51769eca8efe223c.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74382.jpg",
@@ -10696,6 +11576,14 @@
    "sha256": "12bcafe51f2e70d02964035ce6dfdc072dc1d8d166e90273923a7599fbe54284",
    "bytes": 3596
   },
+  "camara-74391": {
+   "file": "e246bc168b68261c.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74391.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74391",
+   "fetched": "2026-12-02",
+   "sha256": "6559cbe41ef425c5a15225f1d4f58f932f652535380499044d47334a1bd69567",
+   "bytes": 3071
+  },
   "camara-74392": {
    "file": "b2897371f5ddb8b0.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74392.jpg",
@@ -10711,6 +11599,14 @@
    "fetched": "2026-12-02",
    "sha256": "0307ef56eebc3a81488c812cf7fccd657c6d9f6892d4f2220f1847e6cee58a1c",
    "bytes": 3155
+  },
+  "camara-74397": {
+   "file": "1a732e83e133b621.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74397.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74397",
+   "fetched": "2026-12-02",
+   "sha256": "adbfcfc297bcfd76f37b860bf8a9cf5d94854eb2b818882b97c1a8d84141d8d8",
+   "bytes": 3971
   },
   "camara-74398": {
    "file": "fe62a5a63d9d5949.jpg",
@@ -10744,6 +11640,14 @@
    "sha256": "a0b82759678e677a3031adc547fe2d0d54778a89479ec17eac321edf59d6e2e7",
    "bytes": 2820
   },
+  "camara-74414": {
+   "file": "d7adf04edd0dc4fa.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74414.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74414",
+   "fetched": "2026-12-02",
+   "sha256": "3e6460d2a3c495100a5e53813ccb46b95362c3329d09dffab9ef0e8eff7a4224",
+   "bytes": 3436
+  },
   "camara-74417": {
    "file": "1881e672d209aab1.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74417.jpg",
@@ -10776,6 +11680,14 @@
    "sha256": "9238521d1c9e52d533998da85b106a8e100bf68a3cc09bfbca3e171761feb44c",
    "bytes": 2946
   },
+  "camara-74425": {
+   "file": "4063216e473acfd5.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74425.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74425",
+   "fetched": "2026-12-02",
+   "sha256": "1c77b829d01cd37841aab5e1e338c6b2dd4bcaae4af50d1765b5752a8f8ef90a",
+   "bytes": 3352
+  },
   "camara-74428": {
    "file": "97906956d7b4ef2f.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74428.jpg",
@@ -10783,6 +11695,14 @@
    "fetched": "2026-10-24",
    "sha256": "4196074d87c4243c71943af6f7bfb86cbf974cb9764ac51b853727cc41c6b21a",
    "bytes": 3684
+  },
+  "camara-74433": {
+   "file": "8cfea74cbc1044ac.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74433.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74433",
+   "fetched": "2026-12-02",
+   "sha256": "acb2eb93a10c7b2e5be1883e95ae3bc156a7a1c7e766160a499ea8f544ff300a",
+   "bytes": 3555
   },
   "camara-74435": {
    "file": "dd8123cb8cca3609.jpg",
@@ -10799,6 +11719,14 @@
    "fetched": "2026-11-22",
    "sha256": "fa62e17b6258d8f78d4817cfbab49fe2ed1d9c3a8f0c33bc3505df2881ce593e",
    "bytes": 3449
+  },
+  "camara-74441": {
+   "file": "681583a027c60e2c.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74441.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74441",
+   "fetched": "2026-12-02",
+   "sha256": "b3161909e69f0846ffbf1806bf7d14cb5e930669b913d831159730abc58f2b7b",
+   "bytes": 3464
   },
   "camara-74445": {
    "file": "75bb5f22818c989b.jpg",
@@ -10823,6 +11751,14 @@
    "fetched": "2026-10-24",
    "sha256": "da46be6198776b3b0bf6edd39575545b3c58e736368d229bbd63854fcde348eb",
    "bytes": 3987
+  },
+  "camara-74455": {
+   "file": "8f6cff2d84f208de.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74455.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74455",
+   "fetched": "2026-12-02",
+   "sha256": "639c7a8393a2e5816b27976a6411efa573617db7021f5cd157ddecc67ff2963d",
+   "bytes": 3365
   },
   "camara-74456": {
    "file": "b2b7a3ca520c6784.jpg",
@@ -10864,6 +11800,14 @@
    "sha256": "d23cd62e385a13252f0639e71c783c21e9891335714194822d9796fddc4f012f",
    "bytes": 3587
   },
+  "camara-74470": {
+   "file": "718a84cfd84751cd.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74470.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74470",
+   "fetched": "2026-12-02",
+   "sha256": "902a5c1c36af573e19751239540eee89144ae6b6263dfbeb6bef880c4686621b",
+   "bytes": 2893
+  },
   "camara-74471": {
    "file": "0c83d2778f486702.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74471.jpg",
@@ -10871,6 +11815,14 @@
    "fetched": "2026-11-08",
    "sha256": "509477bfea65ea06b67f840ed5a9ce3c2e79c49fee7e2c85cbd921de8010f66a",
    "bytes": 3295
+  },
+  "camara-74472": {
+   "file": "07c35fd8371116eb.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74472.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74472",
+   "fetched": "2026-12-02",
+   "sha256": "9dc6a89a5cfb2d78a4a482da0b55ccfb4a898c7734da962565b2a78553206ea9",
+   "bytes": 3474
   },
   "camara-74474": {
    "file": "0efccf1b88657adc.jpg",
@@ -10896,6 +11848,14 @@
    "sha256": "26f8e90d90d74057c47df567fd8869514400b772e2427a98fa1df9f9a38917d4",
    "bytes": 3275
   },
+  "camara-74517": {
+   "file": "c5125a2f84e3224f.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74517.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74517",
+   "fetched": "2026-12-02",
+   "sha256": "83adf84fcd68f421b5d432d8243b80b40a0b0b2e85a679121af3fea08e465d5d",
+   "bytes": 3322
+  },
   "camara-74533": {
    "file": "61cd65e23cd15619.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74533.jpg",
@@ -10920,6 +11880,22 @@
    "sha256": "d976634883d1eb36c2bf76ccdfcf6acbd474685c2a8c1da0590db1c227d1d964",
    "bytes": 3347
   },
+  "camara-74542": {
+   "file": "baa2fd1ab655e8c7.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74542.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74542",
+   "fetched": "2026-12-02",
+   "sha256": "5632945eaf29bb9cb628870f29013b002b1a3af7a75ab939df9cddc0552a7e04",
+   "bytes": 3482
+  },
+  "camara-74549": {
+   "file": "19e67db154c173bb.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74549.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74549",
+   "fetched": "2026-12-02",
+   "sha256": "5f043d2824799ded2c5755ba1706fe6851072e79cdd80008cb0fe18512acfc32",
+   "bytes": 3809
+  },
   "camara-74550": {
    "file": "f618d11401c27361.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74550.jpg",
@@ -10927,6 +11903,14 @@
    "fetched": "2026-11-01",
    "sha256": "1464114f35838a9c180dd7c79ba9e22fafb75b1ff9c2f4b9ae080d5d05c6c67d",
    "bytes": 3087
+  },
+  "camara-74552": {
+   "file": "70d47e02496afc28.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74552.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74552",
+   "fetched": "2026-12-02",
+   "sha256": "81119e7129f98e77dfcfa91155450506d79bc759cff395ca82ff96f1a3a2abac",
+   "bytes": 3397
   },
   "camara-74553": {
    "file": "83ed672ae149f3ae.jpg",
@@ -10992,6 +11976,14 @@
    "sha256": "81f7a25e7b98c387602230b10f7545986b6c7423f21c9f18cce68473d790c446",
    "bytes": 3107
   },
+  "camara-74580": {
+   "file": "dd90716422912b3d.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74580.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74580",
+   "fetched": "2026-12-02",
+   "sha256": "d3a3fc351be3334387fce4c8c16305a078ab07af3d203b01d6b98f88b7b89230",
+   "bytes": 3398
+  },
   "camara-74581": {
    "file": "38dff83fc2609607.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74581.jpg",
@@ -11008,6 +12000,30 @@
    "sha256": "8b989095cc826883172e2287b2c01ea58ca65350660a5499195b038542a59ea5",
    "bytes": 2919
   },
+  "camara-74587": {
+   "file": "d0eba59a5dccd9e8.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74587.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74587",
+   "fetched": "2026-12-02",
+   "sha256": "19f122569c3b8de3a14f85e5a9bdc07b26ebffaf1feef63856583e2bb198aa61",
+   "bytes": 3473
+  },
+  "camara-74590": {
+   "file": "8ce9f30cf446fa54.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74590.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74590",
+   "fetched": "2026-12-02",
+   "sha256": "6f92f4994e77adf9f2ed6758c9603dced4ad069a62b416934719575b7f274241",
+   "bytes": 2830
+  },
+  "camara-74593": {
+   "file": "b0aa801a2e094e22.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74593.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74593",
+   "fetched": "2026-12-02",
+   "sha256": "1ab4e46e6cba43538f9139733ccc1b18a61b17852c40afa849e258212a90e1f2",
+   "bytes": 3333
+  },
   "camara-74634": {
    "file": "18d13fc87bde074f.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74634.jpg",
@@ -11023,6 +12039,14 @@
    "fetched": "2026-12-02",
    "sha256": "f838a4f9f10738b9859f3b41bcf9bdbc33cd428b491214d27ad1df8b8fafe8e9",
    "bytes": 3463
+  },
+  "camara-74641": {
+   "file": "f38338f6c67cab03.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74641.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74641",
+   "fetched": "2026-12-02",
+   "sha256": "ecea670af90356c4ef944961c7ab64ec972f1631ff00461c96baa7ccfcff8726",
+   "bytes": 2958
   },
   "camara-74646": {
    "file": "bd16a8ab54264ce6.jpg",
@@ -11112,6 +12136,14 @@
    "sha256": "218e7263625be3dd33b9c3f8223976a95d8bf01d6beb20576013fa52c8953b35",
    "bytes": 3569
   },
+  "camara-74741": {
+   "file": "ec416bad0d53f02b.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74741.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74741",
+   "fetched": "2026-12-02",
+   "sha256": "574b6019c45a88bd4bbfbbad0bfa5f514e9aae3de51b767ef7c221930d55f2c2",
+   "bytes": 3414
+  },
   "camara-74742": {
    "file": "bb33a785d6d92179.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74742.jpg",
@@ -11127,6 +12159,22 @@
    "fetched": "2026-12-02",
    "sha256": "fbe9e5fc5833a295c395a5b8042dd7f73c02ed45c0322964b55746ce18fc45e8",
    "bytes": 3395
+  },
+  "camara-74745": {
+   "file": "8a8aaf3d74f94f1c.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74745.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74745",
+   "fetched": "2026-12-02",
+   "sha256": "76e5a29dd045e894b523b2eac920172f600798cc52053ae77106636dbd84d082",
+   "bytes": 3170
+  },
+  "camara-74747": {
+   "file": "6035a8f31bfd16a2.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74747.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74747",
+   "fetched": "2026-12-02",
+   "sha256": "09b9b6bae130125c2926816de29f63f174c9e88b963938dc3779d0be2777e89e",
+   "bytes": 3240
   },
   "camara-74749": {
    "file": "aea20fc768740a39.jpg",
@@ -11152,6 +12200,14 @@
    "sha256": "ce9063986c9dc9ef4ef16d8927151f993187454ce69ca3b33c46d24726ec647e",
    "bytes": 3197
   },
+  "camara-74754": {
+   "file": "1b8e65f10574af4b.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74754.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74754",
+   "fetched": "2026-12-02",
+   "sha256": "d734d513574032023993ddfe5cad04f07615dce7488db82f3cd644b1b8dd5d8b",
+   "bytes": 2920
+  },
   "camara-74762": {
    "file": "9c93103f2bf84ade.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74762.jpg",
@@ -11167,6 +12223,22 @@
    "fetched": "2026-12-02",
    "sha256": "96ba512824ed5aff77088765df7dc88af875d1713bbba3c6b936c47f3b4995df",
    "bytes": 3082
+  },
+  "camara-74777": {
+   "file": "d21d349e5fbc618d.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74777.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74777",
+   "fetched": "2026-12-02",
+   "sha256": "ae7c613b1bf5846cb085d15442d460df75def046b58b77e22d975146856b260e",
+   "bytes": 3428
+  },
+  "camara-74783": {
+   "file": "ffd2a75205184329.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74783.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74783",
+   "fetched": "2026-12-02",
+   "sha256": "003764701e0b50623e9363d1c4e5e5d7673e9262443b6b4967a36dc101f30a2f",
+   "bytes": 3760
   },
   "camara-74784": {
    "file": "1fce4208627e0101.jpg",
@@ -11192,6 +12264,14 @@
    "sha256": "3a0912540619420808caea24a830d4e1c01ae46ccd3b452e14a219100c8fb75f",
    "bytes": 2839
   },
+  "camara-74802": {
+   "file": "e60bff05a4f1e5f7.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74802.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74802",
+   "fetched": "2026-12-02",
+   "sha256": "d0ea5312788dfab1d7dd2210b3d765514ed5a269d14d3a171ce0a7a0d61595d0",
+   "bytes": 3135
+  },
   "camara-74806": {
    "file": "49bca43116062500.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74806.jpg",
@@ -11199,6 +12279,14 @@
    "fetched": "2026-11-22",
    "sha256": "c233aa5a94c8674dfd2a94215fc0e9d45f88d59b874f6add0b2bbd9995fd3b88",
    "bytes": 3550
+  },
+  "camara-74810": {
+   "file": "0f08208226d2b50b.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74810.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74810",
+   "fetched": "2026-12-02",
+   "sha256": "7654bfa6bd42ebbb50cd35dc87710e0c445fdbe9057a55c4477cb481e248cdd1",
+   "bytes": 3369
   },
   "camara-74812": {
    "file": "aa2b2b0727356542.jpg",
@@ -11232,6 +12320,14 @@
    "sha256": "42c569288107f421c690743a5975feac4f83ede3b32694350c3ed93c1f4d4b41",
    "bytes": 3193
   },
+  "camara-74835": {
+   "file": "7b92141cb9147ce4.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74835.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74835",
+   "fetched": "2026-12-02",
+   "sha256": "364358dca7c2c6ef76cbe76f7527fe943d20410f2a31f6d6a6fc135e231f2c1d",
+   "bytes": 3386
+  },
   "camara-74838": {
    "file": "839876fc9c5a46e3.jpg",
    "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74838.jpg",
@@ -11239,6 +12335,22 @@
    "fetched": "2026-12-02",
    "sha256": "fe59a1532de755e075b72f614ebb47e4b6c35064f4d05fabb8c3176d171edbf3",
    "bytes": 3518
+  },
+  "camara-74841": {
+   "file": "57b12032026b4351.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74841.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74841",
+   "fetched": "2026-12-02",
+   "sha256": "7c5919b0e38f49bbb26643f8cef657e177aab9baffca3bd60dd07f083140016c",
+   "bytes": 3400
+  },
+  "camara-74843": {
+   "file": "4a3f96ba22b8e05e.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/74843.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/74843",
+   "fetched": "2026-12-02",
+   "sha256": "0afa931285ea90fc7eb19894edf777d412c9a46c8b31fd6cfd5c0872f375eb42",
+   "bytes": 3189
   },
   "camara-74847": {
    "file": "efb254c108a04a85.jpg",
@@ -11359,6 +12471,14 @@
    "fetched": "2026-11-29",
    "sha256": "436a2a529c69ebc97ff497fae3e24955463b30a636bb7268a67dd04d7f840eb4",
    "bytes": 3426
+  },
+  "camara-81512": {
+   "file": "fad04f39bc0fc0f9.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/81512.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/81512",
+   "fetched": "2026-12-02",
+   "sha256": "51886ad49dd8c324cdd4caec1926fc4425338298cd17731e422a323ca42d56e7",
+   "bytes": 3355
   },
   "camara-88256": {
    "file": "f4beee8998cb9b7c.jpg",
@@ -11568,6 +12688,22 @@
    "sha256": "408048137f3142bf376b2e7d70cd01cdf67c3433b34a1b32bc30f90d03d064a2",
    "bytes": 3290
   },
+  "senado-1179": {
+   "file": "0a60888713ac33e1.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador1179.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/1179",
+   "fetched": "2026-12-02",
+   "sha256": "d15915ce9d7940b7e2b75e56be7adaf47c8d6a79319b9c898f5f17b1d8c40753",
+   "bytes": 3126
+  },
+  "senado-118": {
+   "file": "b305cbfe383db1b6.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador118.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/118",
+   "fetched": "2026-12-02",
+   "sha256": "9d068c2c6ad2d6e8cf637b0d48bd952b40f7e3f3b9a25ca25b45c76ecfe07586",
+   "bytes": 3763
+  },
   "senado-1186": {
    "file": "a2edded14e947ff3.jpg",
    "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador1186.jpg",
@@ -11648,6 +12784,14 @@
    "sha256": "93ce8004a03cb681065282e54457a83c15cad91633e9fce28e5148452875ab8d",
    "bytes": 4056
   },
+  "senado-28": {
+   "file": "7bd0e94ead2fa741.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador28.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/28",
+   "fetched": "2026-12-02",
+   "sha256": "e20c5db68d69c5e463ac3f3f15c38ab2ea4e5049839f472feae250137e7bca9f",
+   "bytes": 2674
+  },
   "senado-285": {
    "file": "a3f98fd244aa3494.jpg",
    "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador285.jpg",
@@ -11663,6 +12807,14 @@
    "fetched": "2026-11-22",
    "sha256": "53859f097ec26f001b49810486fffcd5c647b50d6073549dc2ab3b8e74a19157",
    "bytes": 7149
+  },
+  "senado-30": {
+   "file": "9d8669914d9a4f53.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador30.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/30",
+   "fetched": "2026-12-02",
+   "sha256": "6dff1b6c2f31c3c844770fb2a375d3069e9a9959af40a4def4748a37297f059a",
+   "bytes": 7582
   },
   "senado-3360": {
    "file": "1209554c44b56982.jpg",
@@ -11680,6 +12832,22 @@
    "sha256": "873f2ef407b64c2bbc206913f199927b7468675c165e90f762b2aa3e0da7e797",
    "bytes": 3772
   },
+  "senado-3362": {
+   "file": "ee91ed25e838103f.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador3362.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/3362",
+   "fetched": "2026-12-02",
+   "sha256": "4ae6ff79f7e521dc36155718529647179e8e074495f9ec7c6cb51ecf16c70721",
+   "bytes": 3457
+  },
+  "senado-3364": {
+   "file": "adee82c3585547a7.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador3364.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/3364",
+   "fetched": "2026-12-02",
+   "sha256": "fa50821f0d4fb6cc1dc14d35402029a469563a68ce6ee79a0febe44bbd13a4d2",
+   "bytes": 2850
+  },
   "senado-3366": {
    "file": "04e0da2aff633f38.jpg",
    "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador3366.jpg",
@@ -11687,6 +12855,14 @@
    "fetched": "2026-12-02",
    "sha256": "17a137e3082c6730cbf400285d840ba6e57065cfb109f54e36137675e171c28b",
    "bytes": 3483
+  },
+  "senado-3371": {
+   "file": "961e9726842fb999.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador3371.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/3371",
+   "fetched": "2026-12-02",
+   "sha256": "a6aa3866c531a08d123ac05babb73a8ff05b43d0c5a595b170c3c1fb73f8a99f",
+   "bytes": 3020
   },
   "senado-3372": {
    "file": "e56fe97092114fbc.jpg",
@@ -12048,6 +13224,14 @@
    "sha256": "cf53a61e8392ddade7b7a26bf0c19a6ff878b62a2c5e08ebc4bf507dc7817c1b",
    "bytes": 7406
   },
+  "senado-4792": {
+   "file": "f30fa7aee53f986d.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador4792.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/4792",
+   "fetched": "2026-12-02",
+   "sha256": "3b1d320fa8786f4a2aa6fd9924f9a5821e9db4f333d6eaaa72c97ff9a500b3f8",
+   "bytes": 3810
+  },
   "senado-4811": {
    "file": "7fe81199b3b26da2.jpg",
    "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador4811.jpg",
@@ -12080,6 +13264,14 @@
    "sha256": "57db101d3d6ed500636b5da6b00bed29c0bfdea1bd1662080c469ec92670e250",
    "bytes": 7386
   },
+  "senado-4885": {
+   "file": "5a4d3aea8b7d54f6.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador4885.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/4885",
+   "fetched": "2026-12-02",
+   "sha256": "18c43f142b758adb66903694e3ce4a2f4a18c0cac6cb18ecd9dedff64bf05c77",
+   "bytes": 2636
+  },
   "senado-4893": {
    "file": "7a78eb57c684371c.jpg",
    "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador4893.jpg",
@@ -12103,6 +13295,14 @@
    "fetched": "2026-12-02",
    "sha256": "da856b09f28a9181bcf9b78c63663c33981ffb39443a09eb7b0b066166b6dd7e",
    "bytes": 2925
+  },
+  "senado-4961": {
+   "file": "1d97c4ecc67f8342.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador4961.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/4961",
+   "fetched": "2026-12-02",
+   "sha256": "1f2aaf466cb321629765ea7e90195c89fa51f453a8df6d6b1018d80855ce0adc",
+   "bytes": 3353
   },
   "senado-4981": {
    "file": "9935316790c8cb1f.jpg",
