@@ -97,6 +97,14 @@ class ObservatoryTest(unittest.TestCase):
         self.assertEqual(rows["Assisted dying"]["never_spoke_or_asked"], 30)
         self.assertEqual(f["check"][0], f["check"][1])
 
+    def test_rows_carry_the_area_number(self):
+        # The Breakfast Briefing tags stories by area number, not name (02.12.2026).
+        result = observatory.run(self.conn, today=datetime.date(2026, 12, 2))
+        for f in result["published"]:
+            for r in f["rows"]:
+                if "area" in r:
+                    self.assertIn(r["area_id"], observatory.UK_AREAS)
+
     def test_unknown_area_tags_are_ignored(self):
         f = observatory.issue_carriers(self.conn, self.members)
         self.assertEqual(sum(r["contributions"] for r in f["rows"]), 3)

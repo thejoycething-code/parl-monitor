@@ -149,7 +149,7 @@ def conscience_issues(conn, members, since=SINCE):
     for a in sorted(per_area, key=lambda x: (-per_area[x][1] / max(per_area[x][0], 1), x)):
         total, split = per_area[a]
         w = worst.get(a)
-        rows.append({"area": AREA_NAMES.get(a, str(a)), "divisions": total, "split": split,
+        rows.append({"area": AREA_NAMES.get(a, str(a)), "area_id": a, "divisions": total, "split": split,
                      "largest_rebellion_pct": round(100 * w[0]) if w else None,
                      "largest_rebellion_party": w[1] if w else None})
         lines.append("%s: %d of %d Commons divisions split at least one party (%d%%)%s."
@@ -187,7 +187,7 @@ def issue_carriers(conn, members, since=SINCE):
         names = ", ".join("%s (%s, %d)" % (members.get(m, {}).get("name", m),
                                           members.get(m, {}).get("party", "?"), v)
                           for m, v in top[:3])
-        rows.append({"area": AREA_NAMES.get(a, str(a)), "contributions": n,
+        rows.append({"area": AREA_NAMES.get(a, str(a)), "area_id": a, "contributions": n,
                      "speakers": len(c), "top10_share": share})
         lines.append("%s: %d contributions from %d members; the top %d made %d%% of them. "
                      "Most active: %s." % (AREA_NAMES.get(a, a), n, len(c), TOP_N, share, names))
@@ -215,7 +215,7 @@ def rising_issues(conn, members, today=None):
     lines, rows = [], []
     for a in sorted(set(now) | set(before), key=lambda x: -(now[x] - before[x])):
         change = None if not before[a] else round(100 * (now[a] - before[a]) / before[a])
-        rows.append({"area": AREA_NAMES.get(a, str(a)), "last_12m": now[a],
+        rows.append({"area": AREA_NAMES.get(a, str(a)), "area_id": a, "last_12m": now[a],
                      "prior_12m": before[a], "change_pct": change})
         lines.append("%s: %d debate contributions and written questions in the last 12 "
                      "months, %d in the 12 before (%s)." % (
@@ -248,7 +248,7 @@ def questions_to_speeches(conn, members, since=SINCE, days=PQ_FOLLOW_DAYS):
                 followed += 1
         n = len(asked[a])
         pairs += n
-        rows.append({"area": AREA_NAMES.get(a, str(a)), "askers": n, "then_spoke": followed})
+        rows.append({"area": AREA_NAMES.get(a, str(a)), "area_id": a, "askers": n, "then_spoke": followed})
         lines.append("%s: %d members asked a written question; %d (%d%%) spoke in a debate "
                      "on it within %d days." % (AREA_NAMES.get(a, a), n, followed,
                                                 round(100 * followed / n), days))
@@ -289,7 +289,7 @@ def votes_without_voice(conn, members, since=SINCE, min_votes=3):
             continue
         flagged += len(silent)
         by_party = Counter(members[m]["party"] for m in silent)
-        rows.append({"area": AREA_NAMES.get(a, str(a)), "regular_voters": len(regular),
+        rows.append({"area": AREA_NAMES.get(a, str(a)), "area_id": a, "regular_voters": len(regular),
                      "never_spoke_or_asked": len(silent)})
         lines.append("%s: %d of %d current MPs who voted in %d+ of its %d divisions never "
                      "spoke, asked or signed an EDM on it (%s)." % (
