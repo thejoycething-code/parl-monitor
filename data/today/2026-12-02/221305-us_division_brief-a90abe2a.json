@@ -1,0 +1,6 @@
+{
+ "at": "2026-12-02T22:13:05+00:00",
+ "source": "us_division_brief",
+ "text": ":ballot_box_with_ballot: *US House, roll call 334, 2026-12-02: S 162: Recruiting Families Using Data Act of 2025*\nQuestion: On Motion to Suspend the Rules and Pass\nResult: Passed. Yea 382, Nay 42, Present 0, Not Voting 9.\nBy party (Yea–Nay): Republican 172–42; Democrat 209–0; Independent 1–0.\nMatched: bill only (Parental rights education).\n5CA: no 5CA reading for this vote yet (config/us_stance.yaml has no entry).\nBrief: https://github.com/thejoycething-code/parl-monitor/blob/main/data/briefs/us-division-house-119-2-334.md\nRecord: https://clerk.house.gov/Votes/2026334",
+ "job": "evening-chain"
+}
