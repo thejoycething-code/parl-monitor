@@ -1,41 +1,14 @@
 {
  "agenda": [],
  "cc": "it",
- "date": "2026-11-27",
- "debates": [
-  {
-   "agenda_point": false,
-   "areas": [
-    1
-   ],
-   "chamber": null,
-   "debate_id": "9cd3477b06b6",
-   "speakers": 2,
-   "speeches": 3,
-   "tier": 1,
-   "title": "Svolgimento di interpellanze urgenti: Intendimenti e iniziative in ordine al rispetto dei tempi di presentazione al Parlamento della relazione annuale sull'attuazione della legge 194 del 1978 in materia di interruzione volontaria della gravidanza - n. 2-00991",
-   "url": "https://www.camera.it/leg19/410?idSeduta=0754&tipo=stenografico#sed0754.stenografico.tit00040.sub00010.int00060"
-  },
-  {
-   "agenda_point": false,
-   "areas": [
-    8
-   ],
-   "chamber": null,
-   "debate_id": "4d803a62acf3",
-   "speakers": 2,
-   "speeches": 2,
-   "tier": 1,
-   "title": "Discussione del disegno di legge: S. 1809 - Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione Buddhista Italiana, in attuazione dell'articolo 8, terzo comma, della Costituzione (Approvato dal Senato) (A.C. 3001 ​)",
-   "url": "https://www.camera.it/leg19/410?idSeduta=0754&tipo=stenografico#sed0754.stenografico.tit00060.sub00010.int00040"
-  }
- ],
- "documents": 2,
+ "date": "2026-12-02",
+ "debates": [],
+ "documents": 1,
  "gaps": [],
  "key": null,
  "key_speakers": 5,
  "live": false,
  "published": true,
- "read_at": "2026-11-27T16:55",
+ "read_at": "2026-12-02T16:55",
  "source": "resoconto stenografico (Camera dei deputati)"
 }

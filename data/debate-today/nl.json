@@ -1,14 +1,58 @@
 {
- "agenda": [],
+ "agenda": [
+  {
+   "areas": [
+    6
+   ],
+   "body": "vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+   "time": "13:00",
+   "title": "Rapport wetsevaluatie verduidelijking wettelijke burgerschapsopdracht",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=ed850fd8-dac1-4438-afad-e76fd6c3c678",
+   "watched": false
+  },
+  {
+   "areas": [
+    6
+   ],
+   "body": "vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+   "time": "13:00",
+   "title": "Samen bouwen aan het beste burgerschapsonderwijs",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=ed850fd8-dac1-4438-afad-e76fd6c3c678",
+   "watched": false
+  },
+  {
+   "areas": [
+    3,
+    5
+   ],
+   "body": "vaste commissie voor Volksgezondheid, Welzijn en Sport",
+   "time": "14:00",
+   "title": "Kabinetsreactie advies Gezondheidsraad Transgenderzorg voor Jongeren",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=fe5b3cf9-8e2b-4ddf-8775-2c5f32692891",
+   "watched": false
+  }
+ ],
  "cc": "nl",
- "date": "2026-12-01",
- "debates": [],
+ "date": "2026-12-02",
+ "debates": [
+  {
+   "agenda_point": false,
+   "areas": [],
+   "chamber": null,
+   "debate_id": "09f0f2e4254e",
+   "speakers": 4,
+   "speeches": 5,
+   "tier": 1,
+   "title": "Begroting Sociale Zaken en Werkgelegenheid (37020-XV) 1TK",
+   "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Verslag(fe10be47-1e0b-44c8-92ef-2739852e6c99)/resource"
+  }
+ ],
  "documents": 1,
  "gaps": [],
  "key": null,
  "key_speakers": 5,
  "live": true,
  "published": true,
- "read_at": "2026-12-01T16:48",
+ "read_at": "2026-12-02T16:48",
  "source": "Handelingen (Tweede Kamer open data, Verslag)"
 }

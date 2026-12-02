@@ -1,14 +1,25 @@
 {
- "agenda": [],
+ "agenda": [
+  {
+   "areas": [
+    12
+   ],
+   "body": "Câmara, Comissão do Esporte",
+   "time": "11:00",
+   "title": "Altera a Lei nº 14.597, de 14 de junho de 2023, Lei Geral do Esporte, para dispor sobre a prevenção e o enfrentamento ao abuso, ao assédio e à exploração sexual no esporte.",
+   "url": "https://www.camara.leg.br/evento-legislativo/85538",
+   "watched": false
+  }
+ ],
  "cc": "br",
- "date": "2026-11-27",
+ "date": "2026-12-01",
  "debates": [],
- "documents": 1,
+ "documents": 0,
  "gaps": [],
  "key": null,
  "key_speakers": 5,
  "live": false,
- "published": true,
- "read_at": "2026-11-30T16:55",
+ "published": false,
+ "read_at": "2026-12-02T16:55",
  "source": "Senate shorthand notes (notas taquigráficas, legis.senado.leg.br/dadosabertos)"
 }

@@ -2,27 +2,27 @@
  "agenda": [
   {
    "areas": [
-    7
+    9
    ],
-   "body": "Commissie voor Justitie (wijziging 1, 2026-11-20)",
-   "time": "10:15",
-   "title": "Vraag van Dieter Keuten (VB) over \"De DSA en de privacy\" (56013341C)",
-   "url": "https://www.lachambre.be/emeeting/?organ=comm_K009&status=final&number=1&date=2026-11-25",
+   "body": "Commissie voor Sociale Zaken, Werk en Pensioenen",
+   "time": "14:00",
+   "title": "Vraag van Ellen Samyn (VB) over \"Het echtscheidingspensioen voor ambtenaren\" (56020671C)",
+   "url": "https://www.lachambre.be/emeeting/?organ=comm_K219&status=final&number=1&date=2026-12-02",
    "watched": false
   },
   {
    "areas": [
-    6
+    8
    ],
-   "body": "Commissie voor Binnenlandse Zaken, Veiligheid, Migratie en Bestuurszaken (wijziging 1, 2026-11-20)",
-   "time": "15:15",
-   "title": "Vraag van Claire Hugon Lecharlier (Ecolo-Groen) over \"De UPR van België en de rechten van het kind op het vlak van migratie\" (56021151C)",
-   "url": "https://www.lachambre.be/emeeting/?organ=comm_K221&status=final&number=3&date=2026-11-25",
+   "body": "Commissie voor Justitie",
+   "time": "14:15",
+   "title": "Vraag van Sam Van Rooy (VB) over \"De omzeiling van het boerkaverbod\" (56021320C)",
+   "url": "https://www.lachambre.be/emeeting/?organ=comm_K009&status=final&number=1&date=2026-12-02",
    "watched": false
   }
  ],
  "cc": "be",
- "date": "2026-11-25",
+ "date": "2026-12-02",
  "debates": [],
  "documents": 0,
  "gaps": [],
@@ -30,6 +30,6 @@
  "key_speakers": 5,
  "live": false,
  "published": false,
- "read_at": "2026-11-25T16:55",
+ "read_at": "2026-12-02T16:55",
  "source": "Integraal Verslag / Compte rendu intégral (lachambre.be)"
 }
