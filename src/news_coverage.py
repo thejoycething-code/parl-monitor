@@ -47,6 +47,11 @@ import urllib.parse
 from collections import Counter, defaultdict
 
 SILENCE_DAYS = 14
+# Feeds in the briefing's sweep that are Parliament or Government publishing
+# about itself, not coverage: a bill appearing in Parliament's own bills feed
+# is not the press noticing it.
+NOT_PRESS = {"bills from current parliamentary session"}
+GDELT_PACE = "api.gdeltproject.org=6"     # GDELT answers 429 to faster callers
 BREAK_WINDOW = 7
 GDELT_URL = "https://api.gdeltproject.org/api/v2/doc/doc"
 
@@ -140,6 +145,8 @@ def load_sweeps(root, since=None):
             if not url or url in seen:
                 continue
             seen.add(url)
+            if (it.get("outlet") or it.get("feed") or "").strip().lower() in NOT_PRESS:
+                continue
             out.append({"headline": it.get("headline") or "", "url": url,
                         "outlet": it.get("outlet") or it.get("feed") or "",
                         "published": (it.get("published") or "")[:10] or
@@ -214,7 +221,7 @@ def archive_through(articles):
     return max(days) if days else None
 
 
-def summarise(bill, arts, today, fresh=True):
+def summarise(bill, arts, today, fresh=True, gapped=False):
     """Coverage numbers and signals for one board bill."""
     days = sorted({d for d in (_d(a["published"]) for a in arts) if d})
     outlets = {a["outlet"] for a in arts if a["outlet"]}
@@ -231,7 +238,8 @@ def summarise(bill, arts, today, fresh=True):
     due_soon = nxt and today <= nxt <= today + datetime.timedelta(days=SILENCE_DAYS)
     moved_lately = moved and moved >= today - datetime.timedelta(days=SILENCE_DAYS)
     if fresh and bill.get("status") == "live" and (due_soon or moved_lately) and not recent:
-        signals.append("moving in silence")
+        # A source that failed for this bill makes silence unproven: say so instead.
+        signals.append("silence unconfirmed (a source failed)" if gapped else "moving in silence")
     if week.get(0) and len(week[0]) > max((len(v) for k, v in week.items() if k), default=0):
         signals.append("breaking through")
     if len(days) == 1:
@@ -259,7 +267,7 @@ def board_bills(conn, include_closed_days=60, today=None):
     return [dict(zip(keys, r)) for r in rows]
 
 
-def run(conn, articles, today=None):
+def run(conn, articles, today=None, gaps=()):
     today = today or datetime.date.today()
     bills = board_bills(conn, today=today)
     aliases = bill_aliases({b["bill_id"]: b["title"] for b in bills})
@@ -268,11 +276,12 @@ def run(conn, articles, today=None):
     # Silence is only evidence when the sweeps reach (nearly) today: a stale copy
     # of the archive would make every bill look unreported.
     fresh = bool(through and through >= today - datetime.timedelta(days=3))
-    rows = [summarise(b, hits.get(b["bill_id"], []), today, fresh) for b in bills]
+    rows = [summarise(b, hits.get(b["bill_id"], []), today, fresh, b["bill_id"] in set(gaps))
+            for b in bills]
     rows.sort(key=lambda r: (-len(r["signals"]), -r["outlets"], r["title"]))
     return {"generated": today.isoformat(), "articles_read": len(articles),
             "archive_through": through.isoformat() if through else None, "fresh": fresh,
-            "bills": rows, "aliases": aliases}
+            "bills": rows, "aliases": aliases, "gaps": sorted(set(gaps))}
 
 
 def to_markdown(result):

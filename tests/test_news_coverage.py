@@ -92,6 +92,12 @@ class SignalTest(unittest.TestCase):
         self.assertIn("moving in silence", rows[1]["signals"])
         self.assertNotIn("moving in silence", rows[2]["signals"])
 
+    def test_a_failed_source_downgrades_silence(self):
+        conn = board([(1, "Quiet Measures Bill", "2nd reading", "2026-12-09", "live", "2026-11-01")])
+        arts = [art("MPs and Loud Reform Bill", "2026-12-01")]
+        rows = coverage.run(conn, arts, today=TODAY, gaps=[1])["bills"]
+        self.assertEqual(rows[0]["signals"], ["silence unconfirmed (a source failed)"])
+
     def test_stale_archive_never_claims_silence(self):
         rows = self.rows([art("Quiet Measures Bill noted by minister", "2026-09-01")])
         self.assertEqual(rows[1]["signals"], ["one-day story"])
@@ -114,6 +120,9 @@ class SweepTest(unittest.TestCase):
             os.makedirs(os.path.join(root, "archive", day))
             with gzip.open(os.path.join(root, "archive", day, "sweep.json.gz"), "wt") as fh:
                 json.dump({"items": [item]}, fh)
+        own = dict(item, url="https://u/2", outlet="Bills from current Parliamentary Session")
+        with gzip.open(os.path.join(root, "archive", "20261002", "sweep.json.gz"), "wt") as fh:
+            json.dump({"items": [item, own]}, fh)
         got = coverage.load_sweeps(root)
         self.assertEqual(len(got), 1)
         self.assertEqual(got[0]["published"], "2026-10-01")

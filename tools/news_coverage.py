@@ -34,7 +34,9 @@ def main(argv=None):
         return 2
     conn = coverage.connect_ro(args.db)
     articles = coverage.load_sweeps(root)
+    gaps = []
     if args.gdelt:
+        os.environ.setdefault("PM_PACE_HOSTS", coverage.GDELT_PACE)
         from src.http import FetchError, HttpClient
         client = HttpClient(raw_dir=os.path.join(ROOT, "data", "raw"))
         bills = coverage.board_bills(conn)
@@ -43,8 +45,9 @@ def main(argv=None):
             try:
                 articles += coverage.gdelt_articles(client, bid, al)
             except FetchError as exc:
+                gaps.append(bid)
                 print("[gap] gdelt bill %s: %s" % (bid, exc), file=sys.stderr)
-    result = coverage.run(conn, articles)
+    result = coverage.run(conn, articles, gaps=gaps)
     md = coverage.to_markdown(result)
     if args.json:
         with open(args.json, "w", encoding="utf-8") as fh:
