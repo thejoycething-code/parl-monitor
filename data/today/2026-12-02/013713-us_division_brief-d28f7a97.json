@@ -1,0 +1,6 @@
+{
+ "at": "2026-12-02T01:37:13+00:00",
+ "source": "us_division_brief",
+ "text": ":ballot_box_with_ballot: *US House, roll call 333, 2026-12-01: H R 185: Responsible Legislating Act*\nQuestion: On Motion to Suspend the Rules and Pass, as Amended\nResult: Passed. Yea 419, Nay 4, Present 0, Not Voting 10.\nBy party (Yea–Nay): Republican 208–4; Democrat 210–0; Independent 1–0.\nMatched: bill only (Assisted dying, Prostitution, trafficking and sexual exploitation).\n5CA: no 5CA reading for this vote yet (config/us_stance.yaml has no entry).\nBrief: https://github.com/thejoycething-code/parl-monitor/blob/main/data/briefs/us-division-house-119-2-333.md\nRecord: https://clerk.house.gov/Votes/2026333",
+ "job": "overnight-watch"
+}
