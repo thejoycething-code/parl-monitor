@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 7 May 2018
 - **First elected:** 2006 (the first mandate in the record, from 16 May 2006; term 38)
 - **Terms served:** 3 (term 38, 39, 40)
-- **Years of service:** 12 (the days of every mandate added up, to 25 November 2026)
+- **Years of service:** 12 (the days of every mandate added up, to 2 December 2026)
 - **Periods:** 16 May 2006 to 7 May 2018 (Országgyűlés; term 38, 39, 40; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -43,7 +43,7 @@ The latest 20:
 | 12 Dec 2017 | nem\_szavazott | MSZP (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól szóló 2010. évi CIV. t… | free speech and civil liberties, tier 1 |
 | 12 Dec 2017 | nem\_szavazott | MSZP (at the vote) | önálló indítvány elfogadva; on: A nemzeti köznevelésről szóló 2011. évi. CXC. törvény módosításáról | parental rights and education, tier 2 |
 | 11 Dec 2017 | nem\_szavazott | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Milyen eredményeket ért el a kormány a nők elleni - és kapcsolati erőszak megelőzésév… | sex-based rights, tier 2 |
-| 28 Nov 2017 | igen | MSZP (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: A családtámogatások bővítésének szükségességéről | marriage and family, tier 1 |
+| 28 Nov 2017 | igen | MSZP (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: A családtámogatások bővítésének szükségességéről · their vote meant: a Yes vote backed putting onto the parliamentary agenda a proposal on the need to expand family benefits (read by the free session judge) | marriage and family, tier 1 |
 | 28 Nov 2017 | igen | MSZP (at the vote) | módosító javaslat fenntartása elutasítva; on: Az egyes családtámogatási tárgyú, valamint egyéb törvények módosításáról · their vote meant: to adopt a minority amendment (rejected in committee, kept to a vote by its author) to the text “Az egyes családtámogatási tárgyú, valamint egyéb törvények módosításáról” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 28 Nov 2017 | igen | MSZP (at the vote) | módosító javaslat fenntartása elutasítva; on: Az egyes családtámogatási tárgyú, valamint egyéb törvények módosításáról · their vote meant: to adopt a minority amendment (rejected in committee, kept to a vote by its author) to the text “Az egyes családtámogatási tárgyú, valamint egyéb törvények módosításáról” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 28 Nov 2017 | igen | MSZP (at the vote) | önálló indítvány elfogadva; on: Az egyes családtámogatási tárgyú, valamint egyéb törvények módosításáról · their vote meant: to pass the text “Az egyes családtámogatási tárgyú, valamint egyéb törvények módosításáról” as a whole (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |

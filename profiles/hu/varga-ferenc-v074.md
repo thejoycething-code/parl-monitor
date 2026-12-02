@@ -7,12 +7,14 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- Not in the service source read (hu-wapi, 25 November 2026: every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py): nothing is said about this member's service.
+- Not in the service source read (hu-wapi, 2 December 2026: every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py): nothing is said about this member's service.
 
 ## 5CA placement
 
-- marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-04-29; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/hu-5ca-*.csv).
+- marriage and family (Országgyűlés): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 18 months ago; consistent (3 items)).
+- parental rights and education (Országgyűlés): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 years ago; thin (only 1 evidence item on record)).
+- prostitution and trafficking (Országgyűlés): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 months ago; neutral (spoke, no stance)).
+- From the sheets (data/5ca/hu-5ca-*.csv): 3 of these 3 rest on speech readings.
 
 ## Party history
 
@@ -45,7 +47,7 @@ The latest 20:
 | 20 Oct 2025 | bejelentett\_hianyzo | független (at the vote) | Országgyűlés időkeretben történő tárgyaláshoz hozzájárult; on: A gyermekvédelmi rendszer súlyos válsága | parental rights and education, tier 2 |
 | 29 Sep 2025 | nem | független (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikor vállalnak végre felelősséget a gyermekvédelmi intézményekben történt gyermekbán… | parental rights and education, tier 2 |
 | 29 Sep 2025 | nem | független (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikor tesz végre érdemi lépést a kormány a kapcsolati erőszak megelőzése és megfelelő… | sex-based rights, tier 2 |
-| 29 Sep 2025 | nem | független (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: 15 év alatt egyszer sem jutott eszükbe emelni a családi pótlékot és még számos más al… | marriage and family, tier 1 |
+| 29 Sep 2025 | nem | független (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: 15 év alatt egyszer sem jutott eszükbe emelni a családi pótlékot és még számos más al… · their vote meant: a No vote opposed accepting that reply to the interpellation on family allowances and basic benefit levels (read by the free session judge) | marriage and family, tier 1 |
 | 29 Sep 2025 | nem | független (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Közel 2000 gyermek "ragadt" a gyermekvédelmi rendszerben, miközben több, mint 2700 cs… | parental rights and education, tier 2 |
 | 17 Jun 2025 | nem | független (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Nem szégyellik, hogy történelmi mélypontra süllyedt a magyar termékenységi arányszám? | surrogacy and embryology, tier 2 |
 | 11 Jun 2025 | nem | független (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Ezt nevezik önök gyermekvédelemnek? | parental rights and education, tier 2 |
@@ -56,7 +58,7 @@ The latest 20:
 
 - **Plenary votes** (derived): cast a vote in 182 of 234 recorded vote(s) (52 excused or on leave), 2025-12-08 to 2026-03-10.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-11-24. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-01. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

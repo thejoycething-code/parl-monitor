@@ -7,7 +7,14 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- Not in the service source read (hu-wapi, 25 November 2026: every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py): nothing is said about this member's service.
+- **Last period ended:** 28 October 2019
+- **First elected:** 2016 (the first mandate in the record, from 12 September 2016; term 40)
+- **Terms served:** 2 (term 40, 41)
+- **Years of service:** 3.1 (the days of every mandate added up, to 2 December 2026)
+- **Periods:** 12 September 2016 to 28 October 2019 (Országgyűlés; term 40, 41; Jobbik)
+- **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
+
+Group spells, as the source dates them: Jobbik (12 September 2016 to 28 October 2019).
 
 ## 5CA placement
 

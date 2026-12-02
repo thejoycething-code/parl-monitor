@@ -7,7 +7,14 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- Not in the service source read (hu-wapi, 25 November 2026: every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py): nothing is said about this member's service.
+- **Last period ended:** 6 April 2009
+- **First elected:** 2002 (the first mandate in the record, from 15 May 2002; term 37)
+- **Terms served:** 2 (term 37, 38)
+- **Years of service:** 6.9 (the days of every mandate added up, to 2 December 2026)
+- **Periods:** 15 May 2002 to 6 April 2009 (Országgyűlés; term 37, 38; MSZP)
+- **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
+
+Group spells, as the source dates them: MSZP (15 May 2002 to 6 April 2009).
 
 ## 5CA placement
 
@@ -38,12 +45,12 @@ The latest 20:
 | 30 Mar 2009 | igen | MSZP (at the vote) | Határozathozatal módosítókról; on: A bejegyzett élettársi kapcsolatról, az ezzel összefüggő, valamint az élettársi viszony igazolásának meg… · their vote meant: to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “A bejegyzett élettársi kapcsolatról, az ezzel összefüggő, valamint az élettársi viszony…” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 30 Mar 2009 | igen | MSZP (at the vote) | önálló indítvány elfogadva; on: Az anyakönyvezéssel összefüggő egyes törvények módosításáról | marriage and family, tier 2 |
 | 30 Mar 2009 | igen | MSZP (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvezéssel összefüggő egyes törvények módosításáról | marriage and family, tier 2 |
-| 23 Mar 2009 | igen | MSZP (at the vote) | Részletes vitára bocsátás; on: A bejegyzett élettársi kapcsolatról, az ezzel összefüggő, valamint az élettársi viszony igazolásának megkönn… | marriage and family, tier 1 |
+| 23 Mar 2009 | igen | MSZP (at the vote) | Részletes vitára bocsátás; on: A bejegyzett élettársi kapcsolatról, az ezzel összefüggő, valamint az élettársi viszony igazolásának megkönn… · their vote meant: voting Igen agreed to send the bill on registered cohabitation and related laws to detailed debate (read by the free session judge) | marriage and family, tier 1 |
 | 8 Dec 2008 | nem | MSZP (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvezéssel összefüggő egyes törvények módosításáról | marriage and family, tier 2 |
 | 8 Dec 2008 | nem | MSZP (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvezéssel összefüggő egyes törvények módosításáról | marriage and family, tier 2 |
 | 8 Dec 2008 | igen | MSZP (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvezéssel összefüggő egyes törvények módosításáról | marriage and family, tier 2 |
 | 24 Nov 2008 | igen | MSZP (at the vote) | Részletes vitára bocsátás; on: Az anyakönyvezéssel összefüggő egyes törvények módosításáról | marriage and family, tier 2 |
-| 3 Nov 2008 | igen | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikor veszik figyelembe végre a családvédelemmel foglalkozó szakemberek figyelmezteté… | marriage and family, tier 1 |
+| 3 Nov 2008 | igen | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikor veszik figyelembe végre a családvédelemmel foglalkozó szakemberek figyelmezteté… · their vote meant: voting Igen accepted the answer given to an interpellation asking when the children's weekly allowance rate would be restored (read by the free session judge) | marriage and family, tier 1 |
 | 13 Oct 2008 | igen | MSZP (at the vote) | önálló indítvány elfogadva; on: A családok támogatásáról szóló 1998. évi LXXXIV. törvény módosításáról | marriage and family, tier 2 |
 | 6 Oct 2008 | igen | MSZP (at the vote) | Határozathozatal módosítókról; on: A családok támogatásáról szóló 1998. évi LXXXIV. törvény módosításáról | marriage and family, tier 2 |
 | 29 Sep 2008 | igen | MSZP (at the vote) | Részletes vitára bocsátás; on: A családok támogatásáról szóló 1998. évi LXXXIV. törvény módosításáról | marriage and family, tier 2 |

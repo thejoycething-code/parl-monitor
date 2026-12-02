@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 15 November 2006
 - **First elected:** 1990 (the first mandate in the record, from 2 May 1990; term 34)
 - **Terms served:** 4 (term 34, 36, 37, 38)
-- **Years of service:** 1.5 (the days of every mandate added up, to 25 November 2026)
+- **Years of service:** 1.5 (the days of every mandate added up, to 2 December 2026)
 - **Periods:** 16 May 2006 to 15 November 2006 (Országgyűlés; term 38; SZDSZ); 15 May 2002 to 31 May 2002 (Országgyűlés; term 37; SZDSZ); 18 June 1998 to 2 November 1998 (Országgyűlés; term 36; SZDSZ); 2 May 1990 to 30 November 1990 (Országgyűlés; term 34; SZDSZ)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 

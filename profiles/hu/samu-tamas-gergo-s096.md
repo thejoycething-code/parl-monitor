@@ -7,7 +7,14 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- Not in the service source read (hu-wapi, 25 November 2026: every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py): nothing is said about this member's service.
+- **Last period ended:** 12 May 2011
+- **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
+- **Terms served:** 1 (term 39)
+- **Years of service:** 1 (the days of every mandate added up, to 2 December 2026)
+- **Periods:** 14 May 2010 to 12 May 2011 (Országgyűlés; term 39; Jobbik)
+- **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
+
+Group spells, as the source dates them: Jobbik (14 May 2010 to 12 May 2011).
 
 ## 5CA placement
 
@@ -27,8 +34,8 @@ The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 9 May 2011 | igen | Jobbik (at the vote) | Részletes vitára bocsátás; on: Az anyakönyvekről, a házasságkötési eljárásról és a névviselésről szóló 1982. évi 17. törvényerejű rendelet… | marriage and family, tier 1 |
-| 26 Apr 2011 | igen | Jobbik (at the vote) | Sürgősség elfogadva; on: Az anyakönyvekről, a házasságkötési eljárásról és a névviselésről szóló 1982. évi 17. törvényerejű rendelet és az… | marriage and family, tier 1 |
+| 9 May 2011 | igen | Jobbik (at the vote) | Részletes vitára bocsátás; on: Az anyakönyvekről, a házasságkötési eljárásról és a névviselésről szóló 1982. évi 17. törvényerejű rendelet… · their vote meant: voting to send the amendment to the laws on civil registers, marriage procedure and names to detailed debate (read by the free session judge) | marriage and family, tier 1 |
+| 26 Apr 2011 | igen | Jobbik (at the vote) | Sürgősség elfogadva; on: Az anyakönyvekről, a házasságkötési eljárásról és a névviselésről szóló 1982. évi 17. törvényerejű rendelet és az… · their vote meant: voting to treat the amendment to the laws on civil registers, marriage procedure and names under urgent procedure (read by the free session judge) | marriage and family, tier 1 |
 | 7 Mar 2011 | igen | Jobbik (at the vote) | Országgyűlés időkeretben történő tárgyaláshoz hozzájárult; on: A magyar népességfogyás megállításának sürgető szükségessége | marriage and family, tier 2 |
 | 7 Mar 2011 | tartozkodott | Jobbik (at the vote) | önálló indítvány elfogadva; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól szóló 2010. évi CIV. törvény és a médiaszolgá… | free speech and civil liberties, tier 1 |
 | 7 Mar 2011 | nem | Jobbik (at the vote) | Határozathozatal módosítókról; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól szóló 2010. évi CIV. törvény és a médiaszo… · **against their party's majority** (derived from the roll call) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |

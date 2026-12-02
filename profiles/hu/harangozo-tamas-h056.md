@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 8 May 2026
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 4 (term 39, 40, 41, 42)
-- **Years of service:** 16 (the days of every mandate added up, to 25 November 2026)
+- **Years of service:** 16 (the days of every mandate added up, to 2 December 2026)
 - **Periods:** 14 May 2010 to 8 May 2026 (Országgyűlés; term 39, 40, 41, 42; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -54,7 +54,7 @@ The latest 20:
 | 20 Oct 2025 | bejelentett\_hianyzo | MSZP (at the vote) | Országgyűlés időkeretben történő tárgyaláshoz hozzájárult; on: A gyermekvédelmi rendszer súlyos válsága | parental rights and education, tier 2 |
 | 29 Sep 2025 | nem | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikor vállalnak végre felelősséget a gyermekvédelmi intézményekben történt gyermekbán… | parental rights and education, tier 2 |
 | 29 Sep 2025 | nem | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikor tesz végre érdemi lépést a kormány a kapcsolati erőszak megelőzése és megfelelő… | sex-based rights, tier 2 |
-| 29 Sep 2025 | nem | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: 15 év alatt egyszer sem jutott eszükbe emelni a családi pótlékot és még számos más al… | marriage and family, tier 1 |
+| 29 Sep 2025 | nem | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: 15 év alatt egyszer sem jutott eszükbe emelni a családi pótlékot és még számos más al… · their vote meant: a No vote opposed accepting that reply to the interpellation on family allowances and basic benefit levels (read by the free session judge) | marriage and family, tier 1 |
 | 29 Sep 2025 | nem | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Közel 2000 gyermek "ragadt" a gyermekvédelmi rendszerben, miközben több, mint 2700 cs… | parental rights and education, tier 2 |
 | 17 Jun 2025 | jelen\_nem\_szavazott | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Nem szégyellik, hogy történelmi mélypontra süllyedt a magyar termékenységi arányszám? | surrogacy and embryology, tier 2 |
 | 11 Jun 2025 | nem | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Ezt nevezik önök gyermekvédelemnek? | parental rights and education, tier 2 |
@@ -65,7 +65,7 @@ The latest 20:
 
 - **Plenary votes** (derived): cast a vote in 189 of 234 recorded vote(s) (25 absent, 8 excused or on leave, 12 present, not voting), 2025-12-08 to 2026-03-10.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-11-24. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-01. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

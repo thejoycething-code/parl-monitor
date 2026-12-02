@@ -7,7 +7,14 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- Not in the service source read (hu-wapi, 25 November 2026: every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py): nothing is said about this member's service.
+- **Last period ended:** 5 May 2014
+- **First elected:** 1998 (the first mandate in the record, from 18 June 1998; term 36)
+- **Terms served:** 2 (term 36, 39)
+- **Years of service:** 7.9 (the days of every mandate added up, to 2 December 2026)
+- **Periods:** 14 May 2010 to 5 May 2014 (Országgyűlés; term 39; Jobbik / független); 18 June 1998 to 14 May 2002 (Országgyűlés; term 36; MIÉP)
+- **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
+
+Group spells, as the source dates them: MIÉP (18 June 1998 to 14 May 2002); Jobbik (14 May 2010 to 5 December 2012); független (6 December 2012 to 5 May 2014).
 
 ## 5CA placement
 

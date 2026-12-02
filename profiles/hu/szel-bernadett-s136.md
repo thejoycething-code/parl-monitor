@@ -7,7 +7,14 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- Not in the service source read (hu-wapi, 25 November 2026: every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py): nothing is said about this member's service.
+- **Last period ended:** 1 May 2022
+- **First elected:** 2012 (the first mandate in the record, from 13 February 2012; term 39)
+- **Terms served:** 3 (term 39, 40, 41)
+- **Years of service:** 10.2 (the days of every mandate added up, to 2 December 2026)
+- **Periods:** 13 February 2012 to 1 May 2022 (Országgyűlés; term 39, 40, 41; LMP / független / LMP)
+- **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
+
+Group spells, as the source dates them: LMP (13 February 2012 to 5 May 2014); független (12 February 2013 to 31 August 2013); LMP (6 May 2014 to 2 October 2018); független (2 October 2018 to 1 May 2022).
 
 ## 5CA placement
 

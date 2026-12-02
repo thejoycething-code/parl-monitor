@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 30 January 2023
 - **First elected:** 2022 (the first mandate in the record, from 2 May 2022; term 42)
 - **Terms served:** 1 (term 42)
-- **Years of service:** 0.8 (the days of every mandate added up, to 25 November 2026)
+- **Years of service:** 0.8 (the days of every mandate added up, to 2 December 2026)
 - **Periods:** 2 May 2022 to 30 January 2023 (Országgyűlés; term 42; DK)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -41,19 +41,19 @@ The latest 20:
 | 7 Dec 2022 | nem | DK (at the vote) | önálló indítvány egyszerű többséget igénylő része elfogadva; on: Az egyházakat érintő egyes törvények módosításáról | religious freedom, tier 2 |
 | 7 Dec 2022 | nem | DK (at the vote) | önálló indítvány minősített többséget igénylő része elfogadva; on: Az egyházakat érintő egyes törvények módosításáról | religious freedom, tier 2 |
 | 22 Nov 2022 | nem | DK (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Szelektív rezsiszabályok - az út szélén hagyott családok | marriage and family, tier 2 |
-| 8 Nov 2022 | nem | DK (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikor duplázzuk meg végre a családi pótlékot családi kártyán? | marriage and family, tier 1 |
-| 8 Nov 2022 | nem | DK (at the vote) | beszámolóról történő határozathozatalra felkérés elfogadva; on: A Hungary Helps Ügynökség Nonprofit Zrt. 2021. évi tevékenységéről és működ… | religious freedom, tier 1 |
+| 8 Nov 2022 | nem | DK (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikor duplázzuk meg végre a családi pótlékot családi kártyán? · their vote meant: a No vote rejected the government's answer to an interpellation asking when the family allowance would be doubled on the family card (read by the free session judge) | marriage and family, tier 1 |
+| 8 Nov 2022 | nem | DK (at the vote) | beszámolóról történő határozathozatalra felkérés elfogadva; on: A Hungary Helps Ügynökség Nonprofit Zrt. 2021. évi tevékenységéről és működ… · their vote meant: a No vote rejected the request that Parliament decide on the Hungary Helps Agency's report on its 2021 activities and operation (read by the free session judge) | religious freedom, tier 1 |
 | 25 Oct 2022 | nem | DK (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért nyerészkedik a Kormány a családokon, vállalkozásokon és önkormányzatokon a rezs… | marriage and family, tier 2 |
 | 4 Oct 2022 | nem | DK (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Hajlandó a kormány segíteni a fogyatékkal élőkkel foglalkozó civil szervezeteknek? | free speech and civil liberties, tier 2 |
-| 19 Jul 2022 | nem | DK (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mit tervez tenni a CSOK büntetőkamatainak csökkentése érdekében a kormány? | marriage and family, tier 1 |
+| 19 Jul 2022 | nem | DK (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mit tervez tenni a CSOK büntetőkamatainak csökkentése érdekében a kormány? · their vote meant: a No vote rejected the government's answer on its plans to reduce penalty interest on CSOK family home-subsidy loans (read by the free session judge) | marriage and family, tier 1 |
 | 19 Jul 2022 | bejelentett\_hianyzo | DK (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért tűrik az LMBTQP-propagandafelvonulásokat a tiltás helyett? | sex-based rights, tier 1 |
 | 21 Jun 2022 | tartozkodott | DK (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mi lesz a kormány elszabotált demográfiai földprogramjából? | marriage and family, tier 2 |
 | 14 Jun 2022 | nem | DK (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Hajlandó-e egy évtized után felülvizsgálni a kormány a tankötelezettségi korhatárt? | parental rights and education, tier 2 |
 | 14 Jun 2022 | nem | DK (at the vote) | beszámolóról történő határozathozatalra felkérés elfogadva; on: A Nemzeti Adatvédelmi és Információszabadság Hatóság Beszámolója a 2021. év… | free speech and civil liberties, tier 2 |
 | 14 Jun 2022 | nem | DK (at the vote) | beszámolóról történő határozathozatalra felkérés elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsának 2021. évi tevékenysé… | free speech and civil liberties, tier 2 |
 | 14 Jun 2022 | nem | DK (at the vote) | beszámolóról történő határozathozatalra felkérés elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsának 2020. évi tevékenysé… | free speech and civil liberties, tier 2 |
-| 14 Jun 2022 | nem | DK (at the vote) | önálló indítvány egyszerű többséget igénylő része elfogadva; on: Célkeresztben a házasság? · their vote meant: against passing it (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
-| 14 Jun 2022 | nem | DK (at the vote) | összegző módosító javaslat egyszerű többséget igénylő része elfogadva; on: Célkeresztben a házasság? · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 14 Jun 2022 | nem | DK (at the vote) | önálló indítvány egyszerű többséget igénylő része elfogadva; on: Célkeresztben a házasság? · their vote meant: a No vote opposed the simple-majority part of this standalone proposal, which covers passing its text (read by the free session judge) | marriage and family, tier 1 |
+| 14 Jun 2022 | nem | DK (at the vote) | összegző módosító javaslat egyszerű többséget igénylő része elfogadva; on: Célkeresztben a házasság? · their vote meant: a No vote opposed the simple-majority part of the Legislative Committee's consolidated amendment (read by the free session judge) | marriage and family, tier 1 |
 
 10 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

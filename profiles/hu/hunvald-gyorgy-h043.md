@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 30 September 2006
 - **First elected:** 2006 (the first mandate in the record, from 16 May 2006; term 38)
 - **Terms served:** 1 (term 38)
-- **Years of service:** 0.4 (the days of every mandate added up, to 25 November 2026)
+- **Years of service:** 0.4 (the days of every mandate added up, to 2 December 2026)
 - **Periods:** 16 May 2006 to 30 September 2006 (Országgyűlés; term 38; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -46,7 +46,7 @@ The latest 20:
 | 17 Jul 2006 | nem | MSZP (at the vote) | [önálló indítvány elutasítva; on: Az egyes szexuális és nemi irányultságokra, illetve az azokat képviselő politikai mozgalmakra utaló, azok…](https://www.parlament.hu/irom43/00294/00294.pdf) · **watched** · **against us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | sex-based rights, free speech and civil liberties, tier 2 |
 | 17 Jul 2006 | nem | MSZP (at the vote) | [Határozathozatal módosítókról; on: Az egyes szexuális és nemi irányultságokra, illetve az azokat képviselő politikai mozgalmakra utaló, azo…](https://www.parlament.hu/irom43/00294/00294.pdf) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | sex-based rights, free speech and civil liberties, tier 2 |
 | 17 Jul 2006 | nem | MSZP (at the vote) | [Határozathozatal módosítókról; on: Az egyes szexuális és nemi irányultságokra, illetve az azokat képviselő politikai mozgalmakra utaló, azo…](https://www.parlament.hu/irom43/00294/00294.pdf) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | sex-based rights, free speech and civil liberties, tier 2 |
-| 17 Jul 2006 | igen | MSZP (at the vote) | [Országgyűlés az interpellációs választ elfogadta; on: Meddig kell még a családoknak a megduplázott családi pótlék bevezetésére várni?](https://www.parlament.hu/irom43/00648/00648.pdf) | marriage and family, tier 1 |
+| 17 Jul 2006 | igen | MSZP (at the vote) | [Országgyűlés az interpellációs választ elfogadta; on: Meddig kell még a családoknak a megduplázott családi pótlék bevezetésére várni?](https://www.parlament.hu/irom43/00648/00648.pdf) · their vote meant: voting Igen accepted the answer given to an interpellation asking when the doubled family allowance would be introduced (read by the free session judge) | marriage and family, tier 1 |
 | 17 Jul 2006 | nem | MSZP (at the vote) | [Határozathozatal módosítókról; on: A Médiatanács elnökét és tagjait jelölő eseti bizottság létrehozásáról](https://www.parlament.hu/irom43/00437/00437.pdf) | free speech and civil liberties, tier 2 |
 | 17 Jul 2006 | nem | MSZP (at the vote) | [Határozathozatal módosítókról; on: A Médiatanács elnökét és tagjait jelölő eseti bizottság létrehozásáról](https://www.parlament.hu/irom43/00437/00437.pdf) | free speech and civil liberties, tier 2 |
 | 17 Jul 2006 | nem | MSZP (at the vote) | [Határozathozatal módosítókról; on: A Médiatanács elnökét és tagjait jelölő eseti bizottság létrehozásáról](https://www.parlament.hu/irom43/00437/00437.pdf) | free speech and civil liberties, tier 2 |

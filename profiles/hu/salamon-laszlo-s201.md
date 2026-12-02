@@ -7,7 +7,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- Not in the service source read (hu-wapi, 25 November 2026: every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py): nothing is said about this member's service.
+- Not in the service source read (hu-wapi, 2 December 2026: every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -34,7 +34,7 @@ The latest 20:
 | 17 Dec 2012 | nem | KDNP (at the vote) | Határozathozatal módosítókról; on: Magyarország Alaptörvényének harmadik módosítása · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | watched |
 | 17 Dec 2012 | nem | KDNP (at the vote) | Határozathozatal módosítókról; on: Magyarország Alaptörvényének harmadik módosítása · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | watched |
 | 11 Dec 2012 | igen | KDNP (at the vote) | Részletes vitára bocsátás; on: Magyarország Alaptörvényének harmadik módosítása · **watched** | watched |
-| 11 Dec 2012 | nem | KDNP (at the vote) | Az OGY nem veszi tárgysorozatba; on: A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közössé… | religious freedom, tier 1 |
+| 11 Dec 2012 | nem | KDNP (at the vote) | Az OGY nem veszi tárgysorozatba; on: A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közössé… · their vote meant: no meant rejecting that proposal, so Parliament would put the amendment to the 2011 freedom of conscience and religion act on its agenda (read by the free session judge) | religious freedom, tier 1 |
 | 11 Dec 2012 | jelen\_nem\_szavazott | KDNP (at the vote) | Az OGY nem veszi tárgysorozatba; on: A családbarát intézményekről | marriage and family, tier 2 |
 | 10 Dec 2012 | nem | KDNP (at the vote) | önálló indítvány elfogadva; on: Az alapcélként vallási tevékenységet végző Magyarországi Lectorium Rosicrucianum Egyesület egyházként törté… | religious freedom, tier 2 |
 | 3 Dec 2012 | nem | KDNP (at the vote) | Az OGY nem veszi tárgysorozatba; on: Magyarország Alaptörvényének módosítása · **watched** | watched |

@@ -7,7 +7,14 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- Not in the service source read (hu-wapi, 25 November 2026: every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py): nothing is said about this member's service.
+- **Last period ended:** 5 September 2016
+- **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
+- **Terms served:** 2 (term 39, 40)
+- **Years of service:** 6.3 (the days of every mandate added up, to 2 December 2026)
+- **Periods:** 14 May 2010 to 5 September 2016 (Országgyűlés; term 39, 40; LMP / független / LMP)
+- **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
+
+Group spells, as the source dates them: LMP (14 May 2010 to 5 May 2014); független (12 February 2013 to 31 August 2013); LMP (6 May 2014 to 5 September 2016).
 
 ## 5CA placement
 
@@ -27,7 +34,7 @@ The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 13 Jun 2016 | igen | LMP (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: Az Isztambuli Egyezmény elfogadásáról | sex-based rights, tier 1 |
+| 13 Jun 2016 | igen | LMP (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: Az Isztambuli Egyezmény elfogadásáról · their vote meant: a Yes vote backed placing the bill to adopt the Istanbul Convention on the parliamentary agenda (read by the free session judge) | sex-based rights, tier 1 |
 | 7 Jun 2016 | nem | LMP (at the vote) | önálló indítvány elfogadva; on: Magyarország Alaptörvényének hatodik módosítása · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | watched |
 | 7 Jun 2016 | igen | LMP (at the vote) | módosító javaslat fenntartása elutasítva; on: Magyarország Alaptörvényének hatodik módosítása · **watched** · their vote meant: to adopt a minority amendment (rejected in committee, kept to a vote by its author) to HU4 (every amendment to the Fundamental Law is triaged and read in full, whatever its words (Chris, 10 October…) (by rule, from the vote's wording and the bill) | watched |
 | 7 Jun 2016 | igen | LMP (at the vote) | módosító javaslat fenntartása elutasítva; on: Magyarország Alaptörvényének hatodik módosítása · **watched** · their vote meant: to adopt a minority amendment (rejected in committee, kept to a vote by its author) to HU4 (every amendment to the Fundamental Law is triaged and read in full, whatever its words (Chris, 10 October…) (by rule, from the vote's wording and the bill) | watched |
@@ -42,7 +49,7 @@ The latest 20:
 | 9 May 2016 | jelen\_nem\_szavazott | LMP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikor állítják vissza a szabad tankönyvválasztást? | parental rights and education, tier 2 |
 | 25 Apr 2016 | nem\_szavazott | LMP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Hányasra értékeli a kormány családpolitikáját? A társadalom 71%-a szerint megbukott! | marriage and family, tier 1 |
 | 25 Apr 2016 | nem\_szavazott | LMP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Hogyan épül tovább a narancssárga pártállam?! Avagy miért van szükség újabb központos… | marriage and family, tier 2 |
-| 12 Apr 2016 | igen | LMP (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: Egyes törvényeknek a véleménynyilvánítás szabadságának érvényesülése érdekében szüks… | free speech and civil liberties, tier 1 |
+| 12 Apr 2016 | igen | LMP (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: Egyes törvényeknek a véleménynyilvánítás szabadságának érvényesülése érdekében szüks… · their vote meant: a Yes vote backed placing the bill amending several laws to secure freedom of expression on the parliamentary agenda (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 12 Apr 2016 | igen | LMP (at the vote) | módosító javaslat fenntartása elutasítva; on: Az egyes szociális és gyermekvédelmi tárgyú, valamint a megváltozott munkaképességű személyek… | parental rights and education, tier 2 |
 | 12 Apr 2016 | igen | LMP (at the vote) | módosító javaslat fenntartása elutasítva; on: Az egyes szociális és gyermekvédelmi tárgyú, valamint a megváltozott munkaképességű személyek… | parental rights and education, tier 2 |
 | 12 Apr 2016 | igen | LMP (at the vote) | módosító javaslat fenntartása elutasítva; on: Az egyes szociális és gyermekvédelmi tárgyú, valamint a megváltozott munkaképességű személyek… | parental rights and education, tier 2 |

@@ -7,7 +7,14 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- Not in the service source read (hu-wapi, 25 November 2026: every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py): nothing is said about this member's service.
+- **Last period ended:** 31 January 2019
+- **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
+- **Terms served:** 3 (term 39, 40, 41)
+- **Years of service:** 8.7 (the days of every mandate added up, to 2 December 2026)
+- **Periods:** 14 May 2010 to 31 January 2019 (Országgyűlés; term 39, 40, 41; Jobbik)
+- **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
+
+Group spells, as the source dates them: Jobbik (14 May 2010 to 31 January 2019).
 
 ## 5CA placement
 
@@ -43,7 +50,7 @@ The latest 20:
 | 12 Dec 2018 | nem\_szavazott | Jobbik (at the vote) | összegző módosító javaslat elfogadva; on: A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási kö… | religious freedom, tier 1 |
 | 12 Dec 2018 | nem\_szavazott | Jobbik (at the vote) | önálló indítvány elfogadva; on: Egyes családtámogatási és nyugdíjbiztosítási tárgyú törvények módosításáról | marriage and family, tier 1 |
 | 12 Dec 2018 | nem\_szavazott | Jobbik (at the vote) | összegző módosító javaslat elfogadva; on: Egyes családtámogatási és nyugdíjbiztosítási tárgyú törvények módosításáról | marriage and family, tier 1 |
-| 27 Nov 2018 | igen | Jobbik (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: A demokrácia helyreállítása érdekében a családi pótlék emeléséről valamint az iskola… | marriage and family, tier 1 |
+| 27 Nov 2018 | igen | Jobbik (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: A demokrácia helyreállítása érdekében a családi pótlék emeléséről valamint az iskola… · their vote meant: yes supported placing the bill raising the family allowance and adding a school-start payment on the agenda; the House refused (read by the free session judge) | marriage and family, tier 1 |
 | 27 Nov 2018 | tartozkodott | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: Az egyesülési jogról, a közhasznú jogállásról, valamint a civil szervezetek működéséről és tá… | free speech and civil liberties, tier 2 |
 | 27 Nov 2018 | igen | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: Az egyesülési jogról, a közhasznú jogállásról, valamint a civil szervezetek működéséről és tá… | free speech and civil liberties, tier 2 |
 | 27 Nov 2018 | igen | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: Az egyesülési jogról, a közhasznú jogállásról, valamint a civil szervezetek működéséről és tá… | free speech and civil liberties, tier 2 |

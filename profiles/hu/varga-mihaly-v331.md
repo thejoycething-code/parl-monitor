@@ -7,7 +7,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- Not in the service source read (hu-wapi, 25 November 2026: every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py): nothing is said about this member's service.
+- Not in the service source read (hu-wapi, 2 December 2026: every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -50,7 +50,7 @@ The latest 20:
 | 5 Nov 2024 | bejelentett\_hianyzo | Fidesz (at the vote) | önálló indítvány elfogadva; on: A gyermekek védelme érdekében az internetes pornográf tartalmak elérhetőségének korlátozásáról, valamint eg… | parental rights and education, prostitution and trafficking, tier 2 |
 | 4 Nov 2024 | bejelentett\_hianyzo | Fidesz (at the vote) | beszámolóról történő határozathozatalra felkérés elfogadva; on: A Hungary Helps Ügynökség Nonprofit Zrt. 2023. évi tevékenységéről és működ… | religious freedom, tier 1 |
 | 11 Jun 2024 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Hány fideszes pedofil dolgozhat ma gyerekek között? | prostitution and trafficking, tier 2 |
-| 11 Jun 2024 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mi az, ami az elmúlt 14 évben nem változott?! Segítek: a családi pótlék, a gyes, a gy… | marriage and family, tier 1 |
+| 11 Jun 2024 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mi az, ami az elmúlt 14 évben nem változott?! Segítek: a családi pótlék, a gyes, a gy… · their vote meant: accepting the government's written answer to an interpellation on whether family allowance, childcare and maternity benefit amounts have changed (read by the free session judge) | marriage and family, tier 1 |
 | 11 Jun 2024 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A gyermekek védelme érdekében egyes törvények módosításáról | parental rights and education, tier 2 |
 | 11 Jun 2024 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A gyermekek védelme érdekében egyes törvények módosításáról | parental rights and education, tier 2 |
 

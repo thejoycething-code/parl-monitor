@@ -12,7 +12,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Serving since:** 9 May 2026 (Országgyűlés; term 43; Fidesz; the current unbroken run of periods, as the source dates them)
 - **First elected:** 2026 (the first mandate in the record, from 9 May 2026; term 43)
 - **Terms served:** 1 (term 43)
-- **Years of service:** 0.6 (the days of every mandate added up, to 25 November 2026)
+- **Years of service:** 0.6 (the days of every mandate added up, to 2 December 2026)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
 Group spells, as the source dates them: Fidesz (9 May 2026 to now).
@@ -21,29 +21,28 @@ Group spells, as the source dates them: Fidesz (9 May 2026 to now).
 
 - abortion (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Országgyűlés): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-30; weak (automatic verdict, not signed off)).
-- marriage and family (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Fidesz (first 9 May 2026, last 24 November 2026).
+- Recorded at votes in the store: Fidesz (first 9 May 2026, last 1 December 2026).
 
 ## Votes on our ground (86)
 
 Recorded positions (86): “nem” 46, “igen” 17, “bejelentett\_hianyzo” 10, “tartozkodott” 6, “nem\_szavazott” 5, “jelen\_nem\_szavazott” 2.
 By area (every vote): abortion: “nem” 2; parental rights and education: “nem” 7, “tartozkodott” 3, “igen” 1; free speech and civil liberties: “nem” 24, “igen” 14, “bejelentett\_hianyzo” 6, “jelen\_nem\_szavazott” 1, “tartozkodott” 1; religious freedom: “nem” 1; marriage and family: “nem” 9, “igen” 2, “tartozkodott” 2, “jelen\_nem\_szavazott” 1; prostitution and trafficking: “bejelentett\_hianyzo” 4, “nem” 1; watched only: “nem\_szavazott” 5, “nem” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 63 vote(s): with their party's majority 63, against it 0.
-With us or against us, on the 8 recorded vote(s) with a verdict: with us 5, against us 3 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 6, against us 5 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 24 Nov 2026 | nem | Fidesz (at the vote) | [önálló indítvány elfogadva; on: Egyes törvényeknek a családokat érintő kedvezmények átalakítását és az adójóváírás bevezetését érintő módos…](https://www.parlament.hu/irom43/00929/00929.pdf) | marriage and family, tier 2 |
-| 24 Nov 2026 | nem | Fidesz (at the vote) | [összegző módosító javaslat elfogadva; on: Egyes törvényeknek a családokat érintő kedvezmények átalakítását és az adójóváírás bevezetését ér…](https://www.parlament.hu/irom43/00929/00929.pdf) | marriage and family, tier 2 |
-| 24 Nov 2026 | igen | Fidesz (at the vote) | [módosító javaslat fenntartása elutasítva; on: Egyes törvényeknek a családokat érintő kedvezmények átalakítását és az adójóváírás bevezetésé…](https://www.parlament.hu/irom43/00929/00929.pdf) | marriage and family, tier 2 |
+| 24 Nov 2026 | nem | Fidesz (at the vote) | [önálló indítvány elfogadva; on: Egyes törvényeknek a családokat érintő kedvezmények átalakítását és az adójóváírás bevezetését érintő módos…](https://www.parlament.hu/irom43/00929/00929.pdf) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
+| 24 Nov 2026 | nem | Fidesz (at the vote) | [összegző módosító javaslat elfogadva; on: Egyes törvényeknek a családokat érintő kedvezmények átalakítását és az adójóváírás bevezetését ér…](https://www.parlament.hu/irom43/00929/00929.pdf) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
+| 24 Nov 2026 | igen | Fidesz (at the vote) | [módosító javaslat fenntartása elutasítva; on: Egyes törvényeknek a családokat érintő kedvezmények átalakítását és az adójóváírás bevezetésé…](https://www.parlament.hu/irom43/00929/00929.pdf) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 24 Nov 2026 | igen | Fidesz (at the vote) | [önálló indítvány elutasítva; on: A Független Közmédia Testület tagjainak megválasztásáról](https://www.parlament.hu/irom43/01152/01152.pdf) | free speech and civil liberties, tier 2 |
 | 24 Nov 2026 | igen | Fidesz (at the vote) | [önálló indítvány elutasítva; on: A Független Közmédia Testület tagjainak megválasztásáról](https://www.parlament.hu/irom43/01152/01152.pdf) | free speech and civil liberties, tier 2 |
 | 23 Nov 2026 | nem | Fidesz (at the vote) | [Országgyűlés az interpellációs választ elfogadta; on: Számíthatnak-e a családok a GYES és a GYET megduplázására 2027-ben, vagy ezt az ígére…](https://www.parlament.hu/irom43/01039/01039.pdf) | marriage and family, tier 1 |
@@ -78,15 +77,15 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | C) I. Tagság, tisztség, tevékenység (gazdálkodó szervezet, testület) | Perfekt-Power Kft 25% tulajdonos |  | díjazás nélkül |  |
 | C) I. Tagság, tisztség, tevékenység (gazdálkodó szervezet, testület) | Soft Auditor Kft. 2,5% tulajdonos |  |  |  |
 
-From Part C (economic interests) of the member's own declaration of assets, income and interests, as of 9 May 2026 (Act XXXVI of 2012, Annex 1), published by the Országgyűlés; family members' declarations are never published, and an item naming a relative is never stored; [the source's page](https://www.parlament.hu/documents/d/guest/kepviselok_20261028-1).
+From Part C (economic interests) of the member's own declaration of assets, income and interests, as of 9 May 2026 (Act XXXVI of 2012, Annex 1), published by the Országgyűlés; family members' declarations are never published, and an item naming a relative is never stored; [the source's page](https://www.parlament.hu/documents/d/guest/kepviselok_20261125).
 
 The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 417 of 502 recorded vote(s) (31 absent, 40 excused or on leave, 14 present, not voting), 2026-05-09 to 2026-11-24.
+- **Plenary votes** (derived): cast a vote in 418 of 503 recorded vote(s) (31 absent, 40 excused or on leave, 14 present, not voting), 2026-05-09 to 2026-12-01.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-11-24. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-01. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

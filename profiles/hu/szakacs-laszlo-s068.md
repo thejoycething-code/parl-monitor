@@ -7,7 +7,14 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- Not in the service source read (hu-wapi, 25 November 2026: every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py): nothing is said about this member's service.
+- **Last period ended:** 1 May 2022
+- **First elected:** 2006 (the first mandate in the record, from 16 May 2006; term 38)
+- **Terms served:** 3 (term 38, 40, 41)
+- **Years of service:** 10.4 (the days of every mandate added up, to 2 December 2026)
+- **Periods:** 2 December 2019 to 1 May 2022 (Országgyűlés; term 41; MSZP); 6 May 2014 to 7 May 2018 (Országgyűlés; term 40; MSZP); 16 May 2006 to 13 May 2010 (Országgyűlés; term 38; MSZP)
+- **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
+
+Group spells, as the source dates them: MSZP (16 May 2006 to 13 May 2010); MSZP (6 May 2014 to 7 May 2018); MSZP (2 December 2019 to 1 May 2022).
 
 ## 5CA placement
 

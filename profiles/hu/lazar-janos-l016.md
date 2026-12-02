@@ -11,7 +11,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 20 August 2026
 - **First elected:** 2002 (the first mandate in the record, from 15 May 2002; term 37)
 - **Terms served:** 7 (term 37, 38, 39, 40, 41, 42, 43)
-- **Years of service:** 24.3 (the days of every mandate added up, to 25 November 2026)
+- **Years of service:** 24.3 (the days of every mandate added up, to 2 December 2026)
 - **Periods:** 15 May 2002 to 20 August 2026 (Országgyűlés; term 37, 38, 39, 40, 41, 42, 43; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -67,7 +67,7 @@ The latest 20:
 
 - **Plenary votes** (derived): cast a vote in 209 of 490 recorded vote(s) (128 absent, 128 excused or on leave, 25 present, not voting), 2025-12-08 to 2026-08-11.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-11-24. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-01. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

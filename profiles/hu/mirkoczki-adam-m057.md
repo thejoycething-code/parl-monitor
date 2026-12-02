@@ -7,7 +7,14 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- Not in the service source read (hu-wapi, 25 November 2026: every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py): nothing is said about this member's service.
+- **Last period ended:** 25 October 2019
+- **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
+- **Terms served:** 3 (term 39, 40, 41)
+- **Years of service:** 9.5 (the days of every mandate added up, to 2 December 2026)
+- **Periods:** 14 May 2010 to 25 October 2019 (Országgyűlés; term 39, 40, 41; Jobbik)
+- **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
+
+Group spells, as the source dates them: Jobbik (14 May 2010 to 25 October 2019).
 
 ## 5CA placement
 
@@ -48,7 +55,7 @@ The latest 20:
 | 1 Jul 2019 | igen | Jobbik (at the vote) | önálló indítvány elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa tagjait jelölő eseti bizottság tisztségviselőinek és ta… | free speech and civil liberties, tier 2 |
 | 1 Jul 2019 | igen | Jobbik (at the vote) | önálló indítvány elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa tagjait jelölő eseti bizottság létrehozásáról | free speech and civil liberties, tier 2 |
 | 24 Jun 2019 | jelen\_nem\_szavazott | Jobbik (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mégis hogyan segíti a családokat a jövő évi költségvetés? | marriage and family, tier 2 |
-| 24 Jun 2019 | nem | Jobbik (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: A nők elleni erőszakról szóló Isztambuli Egyezmény: eredmények és kihívások | sex-based rights, tier 1 |
+| 24 Jun 2019 | nem | Jobbik (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: A nők elleni erőszakról szóló Isztambuli Egyezmény: eredmények és kihívások · their vote meant: no did not accept the government's answer to the interpellation on the Istanbul Convention on violence against women (read by the free session judge) | sex-based rights, tier 1 |
 | 17 Jun 2019 | jelen\_nem\_szavazott | Jobbik (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Nyaraljunk itthon, kivéve a rászoruló idősek, fogyatékosok és nagycsaládosok!? Avagy… | marriage and family, tier 2 |
 
 1025 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.

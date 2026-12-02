@@ -7,7 +7,14 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- Not in the service source read (hu-wapi, 25 November 2026: every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py): nothing is said about this member's service.
+- **Last period ended:** 31 May 2013
+- **First elected:** 2010 (the first mandate in the record, from 13 September 2010; term 39)
+- **Terms served:** 1 (term 39)
+- **Years of service:** 2.7 (the days of every mandate added up, to 2 December 2026)
+- **Periods:** 13 September 2010 to 31 May 2013 (Országgyűlés; term 39; KDNP)
+- **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
+
+Group spells, as the source dates them: KDNP (13 September 2010 to 31 May 2013).
 
 ## 5CA placement
 
@@ -45,7 +52,7 @@ The latest 20:
 | 21 May 2013 | igen | KDNP (at the vote) | Határozathozatal módosítókról; on: A vallási közösségek jogállásával és működésével összefüggő törvényeknek az Alaptörvény negyedik módosít… · their vote meant: to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “A vallási közösségek jogállásával és működésével összefüggő törvényeknek az Alaptörvény…” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 21 May 2013 | igen | KDNP (at the vote) | Határozathozatal módosítókról; on: A vallási közösségek jogállásával és működésével összefüggő törvényeknek az Alaptörvény negyedik módosít… · their vote meant: to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “A vallási közösségek jogállásával és működésével összefüggő törvényeknek az Alaptörvény…” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 13 May 2013 | igen | KDNP (at the vote) | Részletes vitára bocsátás; on: Egyes törvényeknek az elektronikus anyakönyv kialakításával összefüggésben szükséges módosításáról | marriage and family, tier 2 |
-| 6 May 2013 | igen | KDNP (at the vote) | Részletes vitára bocsátás; on: A vallási közösségek jogállásával és működésével összefüggő törvényeknek az Alaptörvény negyedik módosításáv… | religious freedom, tier 1 |
+| 6 May 2013 | igen | KDNP (at the vote) | Részletes vitára bocsátás; on: A vallási közösségek jogállásával és működésével összefüggő törvényeknek az Alaptörvény negyedik módosításáv… · their vote meant: a Yes vote allowed the bill amending laws on religious communities' status and operation, linked to the Fourth Amendment to the Fundamental Law, to proceed to detailed debate (read by the free session judge) | religious freedom, tier 1 |
 | 6 May 2013 | igen | KDNP (at the vote) | önálló indítvány elfogadva; on: Nemzeti Adatvédelmi és Információszabadság Hatóság beszámolója | free speech and civil liberties, tier 2 |
 
 531 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.

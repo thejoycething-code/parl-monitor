@@ -1,19 +1,19 @@
 # Hungary: member profiles
 
-Store read 25 November 2026. 916 member(s) listed (sitting, or with a record), 913 with a record on our ground (a profile each); 1569 vote(s) on our ground in the store.
+Store read 2 December 2026. 916 member(s) listed (sitting, or with a record), 913 with a record on our ground (a profile each); 1569 vote(s) on our ground in the store.
 24 vote position(s) name someone not matched to exactly one listed member; they are shown under the printed name.
 
 | Member | Party | Chamber | Constituency or region | Service | Votes | Authored | Questions | 5CA |
 |---|---|---|---|---|---|---|---|---|
 | [Áder János](ader-janos-a302.md) | Fidesz | Országgyűlés |  | last period ended 13 July 2009; first elected 1990; 5 terms, 19.2 years | 171 |  |  |  |
-| [Ágh Péter](agh-peter-a011.md) | Fidesz | Országgyűlés | Vas 2 | serving since 16 May 2006; first elected 2006; 6 terms, 20.5 years | 1560 |  |  | 7 area(s) (1 auto) |
+| [Ágh Péter](agh-peter-a011.md) | Fidesz | Országgyűlés | Vas 2 | serving since 16 May 2006; first elected 2006; 6 terms, 20.6 years | 1560 |  |  | 7 area(s) (2 auto) |
 | [Alexa György](alexa-gyorgy-a012.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2006; 1 term, 4 years | 188 |  |  | 2 area(s) |
 | [Alföldi Albert](alfoldi-albert-a123.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 1994; 3 terms, 9.5 years | 188 |  |  | 2 area(s) |
 | [Almássy Kornél](almassy-kornel-a013.md) | MDF | Országgyűlés |  | last period ended 13 May 2010; first elected 2006; 1 term, 4 years | 188 |  |  |  |
-| [Ander Balázs](ander-balazs-a716.md) | Jobbik | Országgyűlés |  | last period ended 8 May 2026; first elected 2014; 3 terms, 11.6 years | 539 |  |  | 4 area(s) (4 auto) |
+| [Ander Balázs](ander-balazs-a716.md) | Jobbik | Országgyűlés |  | last period ended 8 May 2026; first elected 2014; 3 terms, 11.6 years | 539 |  |  | 8 area(s) (6 speech, 2 auto) |
 | [Ángyán József](angyan-jozsef-a014.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2006; 2 terms, 8 years | 916 |  |  | 2 area(s) |
 | [Aradszki András](aradszki-andras-a016.md) | KDNP | Országgyűlés |  | last period ended 8 May 2026; first elected 2010; 4 terms, 16 years | 1286 |  |  | 4 area(s) (4 auto) |
-| [Arató Gergely](arato-gergely-a008.md) | DK | Országgyűlés |  | last period ended 8 May 2026; first elected 2002; 4 terms, 16 years | 518 |  |  | 5 area(s) (4 auto) |
+| [Arató Gergely](arato-gergely-a008.md) | DK | Országgyűlés |  | last period ended 8 May 2026; first elected 2002; 4 terms, 16 years | 518 |  |  | 7 area(s) (4 speech, 2 auto) |
 | [Arnóth Sándor](arnoth-sandor-a005.md) | Fidesz | Országgyűlés |  | last period ended 16 March 2011; first elected 1998; 4 terms, 9.1 years | 172 |  |  |  |
 | [Aszódi Pál](aszodi-pal-a015.md) | Fidesz | Országgyűlés |  | last period ended 27 February 2009; first elected 2006; 1 term, 2.8 years | 128 |  |  | 2 area(s) |
 | [Avarkeszi Dezső](avarkeszi-dezso-a126.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 1994; 4 terms, 15.9 years | 188 |  |  | 2 area(s) |
@@ -28,59 +28,59 @@ Store read 25 November 2026. 916 member(s) listed (sitting, or with a record), 9
 | Bajnai Gordon | független | Országgyűlés |  | last period ended 26 May 2014; first elected 2014; 1 term, 0.1 years |  |  |  |  |
 | [Bakonyi Tibor](bakonyi-tibor-b141.md) | MSZP | Országgyűlés |  | last period ended 19 June 2007; first elected 1994; 4 terms, 13 years | 91 |  |  | 2 area(s) |
 | [Bakos Bernadett](bakos-bernadett-b138.md) | LMP | Országgyűlés |  | last period ended 8 May 2026; first elected 2022; 1 term, 4 years | 143 |  |  | 1 area(s) (1 auto) |
-| [Bakos Csaba Attila](bakos-csaba-attila-002m.md) | TISZA | Országgyűlés | Somogy 3 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Balajti István](balajti-istvan-002t.md) | TISZA | Országgyűlés | Pest 8 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 2 area(s) (1 auto) |
-| [Balassa Péter](balassa-peter-b171.md) | Jobbik | Országgyűlés |  | last period ended 8 May 2026; first elected 2022; 1 term, 4 years | 143 |  |  | 1 area(s) (1 auto) |
+| [Bakos Csaba Attila](bakos-csaba-attila-002m.md) | TISZA | Országgyűlés | Somogy 3 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Balajti István](balajti-istvan-002t.md) | TISZA | Országgyűlés | Pest 8 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 3 area(s) (2 auto) |
+| [Balassa Péter](balassa-peter-b171.md) | Jobbik | Országgyűlés |  | last period ended 8 May 2026; first elected 2022; 1 term, 4 years | 143 |  |  | 2 area(s) (2 speech) |
 | [Balázs József](balazs-jozsef-b081.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
 | [Balczó Zoltán](balczo-zoltan-b022.md) | Jobbik | Országgyűlés |  | last period ended 1 May 2022; first elected 1998; 4 terms, 10.8 years | 837 |  |  | 3 area(s) (3 auto) |
 | [Balla Gergő](balla-gergo-b082.md) | Jobbik | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
-| [Balla György](balla-gyorgy-b007.md) | Fidesz | Országgyűlés | Országos lista | serving since 18 June 1998; first elected 1998; 8 terms, 28.4 years | 1560 |  |  | 5 area(s) (1 auto) |
-| [Balla Mihály](balla-mihaly-b008.md) | Fidesz | Országgyűlés | Nógrád 2 | serving since 18 June 1998; first elected 1998; 8 terms, 28.4 years | 1560 |  |  | 6 area(s) (1 auto) |
+| [Balla György](balla-gyorgy-b007.md) | Fidesz | Országgyűlés | Országos lista | serving since 18 June 1998; first elected 1998; 8 terms, 28.5 years | 1560 |  |  | 5 area(s) (2 auto) |
+| [Balla Mihály](balla-mihaly-b008.md) | Fidesz | Országgyűlés | Nógrád 2 | serving since 18 June 1998; first elected 1998; 8 terms, 28.5 years | 1560 |  |  | 6 area(s) (2 auto) |
 | [Balog Zoltán](balog-zoltan-b052.md) | Fidesz | Országgyűlés |  | last period ended 17 October 2018; first elected 2006; 4 terms, 12.4 years | 1163 |  |  | 2 area(s) |
 | [Balogh József](balogh-jozsef-b023.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 1998; 4 terms, 15.9 years | 916 |  |  |  |
 | [Balogh József](balogh-jozsef-b036.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2002; 2 terms, 8 years | 188 |  |  |  |
 | [Balogh László](balogh-laszlo-b025.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 1998; 3 terms, 11.9 years | 188 |  |  | 2 area(s) |
-| [Balogh Mihály](balogh-mihaly-001p.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 2 area(s) (1 auto) |
+| [Balogh Mihály](balogh-mihaly-001p.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 3 area(s) (2 auto) |
 | [Balsai István](balsai-istvan-b195.md) | Fidesz | Országgyűlés |  | last period ended 31 August 2011; first elected 1990; 6 terms, 21.3 years | 387 |  |  | 2 area(s) |
 | [Bana Tibor](bana-tibor-b084.md) | Jobbik | Országgyűlés |  | last period ended 1 May 2022; first elected 2010; 3 terms, 12 years | 1143 |  |  | 2 area(s) (2 auto) |
 | [Bangóné Borbély Ildikó](bangone-borbely-ildiko-b763.md) | MSZP | Országgyűlés |  | last period ended 1 May 2022; first elected 2014; 2 terms, 8 years | 415 |  |  | 3 area(s) (3 auto) |
-| [Bánki Erik](banki-erik-b009.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 1998; 7 terms, 26 years | 1188 |  |  | 5 area(s) (4 auto) |
-| [Bányai Gábor](banyai-gabor-b053.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2006; 5 terms, 20 years | 1474 |  |  | 5 area(s) (3 auto) |
+| [Bánki Erik](banki-erik-b009.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 1998; 7 terms, 26 years | 1188 |  |  | 7 area(s) (3 speech, 3 auto) |
+| [Bányai Gábor](banyai-gabor-b053.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2006; 5 terms, 20 years | 1474 |  |  | 5 area(s) (1 speech, 2 auto) |
 | [Barabásné Czövek Ágnes](barabasne-czovek-agnes-b054.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2006; 1 term, 4 years | 188 |  |  | 2 area(s) |
 | [Baracskai József](baracskai-jozsef-b085.md) | MSZP | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
 | [Bárándy Gergely](barandy-gergely-b055.md) | MSZP | Országgyűlés |  | last period ended 7 May 2018; first elected 2006; 3 terms, 12 years | 1144 |  |  | 2 area(s) |
 | [Baráth Etele](barath-etele-b147.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 1994; 4 terms, 15.9 years | 188 |  |  | 2 area(s) |
 | [Baráth Zsolt](barath-zsolt-b086.md) | Jobbik | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
-| [Barcza Attila](barcza-attila-b121.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2018; 2 terms, 8 years | 330 |  |  | 4 area(s) (4 auto) |
-| [Bárkányi Bence](barkanyi-bence-003y.md) | TISZA | Országgyűlés | Csongrád 3 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Barkóczi Balázs](barkoczi-balazs-b170.md) | DK | Országgyűlés |  | last period ended 8 May 2026; first elected 2022; 1 term, 4 years | 143 |  |  | 1 area(s) (1 auto) |
-| [Bartos Mónika](bartos-monika-b087.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2010; 4 terms, 16 years | 1286 |  |  | 4 area(s) (4 auto) |
+| [Barcza Attila](barcza-attila-b121.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2018; 2 terms, 8 years | 330 |  |  | 4 area(s) (1 speech, 3 auto) |
+| [Bárkányi Bence](barkanyi-bence-003y.md) | TISZA | Országgyűlés | Csongrád 3 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Barkóczi Balázs](barkoczi-balazs-b170.md) | DK | Országgyűlés |  | last period ended 8 May 2026; first elected 2022; 1 term, 4 years | 143 |  |  | 4 area(s) (4 speech) |
+| [Bartos Mónika](bartos-monika-b087.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2010; 4 terms, 16 years | 1286 |  |  | 4 area(s) (1 speech, 3 auto) |
 | [Básthy Tamás](basthy-tamas-b011.md) | KDNP | Országgyűlés |  | last period ended 5 May 2014; first elected 1998; 4 terms, 15.9 years | 916 |  |  | 2 area(s) |
 | [Bebes István](bebes-istvan-b012.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 1998; 4 terms, 15.9 years | 916 |  |  | 2 area(s) |
 | [Becsó Károly](becso-karoly-b119.md) | Fidesz | Országgyűlés |  | last period ended 1 May 2022; first elected 2018; 1 term, 4 years | 187 |  |  | 4 area(s) (4 auto) |
-| [Becsó Zsolt](becso-zsolt-b013.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 1998; 7 terms, 27.9 years | 1474 |  |  | 5 area(s) (4 auto) |
-| [Bedő Dávid](bedo-david-b139.md) | Momentum | Országgyűlés |  | last period ended 8 May 2026; first elected 2022; 1 term, 4 years | 143 |  |  |  |
+| [Becsó Zsolt](becso-zsolt-b013.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 1998; 7 terms, 27.9 years | 1474 |  |  | 5 area(s) (1 speech, 3 auto) |
+| [Bedő Dávid](bedo-david-b139.md) | Momentum | Országgyűlés |  | last period ended 8 May 2026; first elected 2022; 1 term, 4 years | 143 |  |  | 3 area(s) (3 speech) |
 | [Bedő Tamás](bedo-tamas-b056.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2006; 1 term, 4 years | 188 |  |  | 2 area(s) |
 | [Béki Gabriella](beki-gabriella-b344.md) | SZDSZ | Országgyűlés |  | last period ended 13 May 2010; first elected 1990; 5 terms, 20 years | 188 |  |  | 2 area(s) |
-| [Bencsik János](bencsik-janos-b034.md) | Fidesz | Országgyűlés | Országos lista | serving since 16 May 2006; 1 earlier period(s) from 18 June 1998; first elected 1998; 7 terms, 20.7 years | 1554 |  |  |  |
+| [Bencsik János](bencsik-janos-b034.md) | Fidesz | Országgyűlés | Országos lista | serving since 16 May 2006; 1 earlier period(s) from 18 June 1998; first elected 1998; 7 terms, 20.8 years | 1554 |  |  |  |
 | [Bencsik János](bencsik-janos-b132.md) | Jobbik | Országgyűlés |  | last period ended 1 May 2022; first elected 2019; 1 term, 3.2 years | 141 |  |  |  |
-| [Bencze János](bencze-janos-b172.md) | Jobbik | Országgyűlés |  | last period ended 8 May 2026; first elected 2022; 1 term, 4 years | 143 |  |  | 1 area(s) (1 auto) |
+| [Bencze János](bencze-janos-b172.md) | Jobbik | Országgyűlés |  | last period ended 8 May 2026; first elected 2022; 1 term, 4 years | 143 |  |  | 3 area(s) (3 speech) |
 | [Bene Ildikó](bene-ildiko-j012.md) | Fidesz | Országgyűlés |  | last period ended 7 May 2018; first elected 2010; 2 terms, 8 years | 956 |  |  |  |
-| [Benke József](benke-jozsef-0046.md) | TISZA | Országgyűlés | Somogy 2 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (1 auto) |
+| [Benke József](benke-jozsef-0046.md) | TISZA | Országgyűlés | Somogy 2 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
 | [Berényi László](berenyi-laszlo-b088.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
-| [Berki Ákos](berki-akos-001r.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Berki Sándor](berki-sandor-b163.md) | Párbeszéd | Országgyűlés |  | last period ended 8 May 2026; first elected 2022; 1 term, 4 years | 143 |  |  | 1 area(s) (1 auto) |
+| [Berki Ákos](berki-akos-001r.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Berki Sándor](berki-sandor-b163.md) | Párbeszéd | Országgyűlés |  | last period ended 8 May 2026; first elected 2022; 1 term, 4 years | 143 |  |  | 2 area(s) (2 speech) |
 | [Bernáth Ildikó](bernath-ildiko-b014.md) | Fidesz | Országgyűlés |  | last period ended 13 May 2010; first elected 1998; 3 terms, 11.9 years | 188 |  |  | 2 area(s) |
 | [Bertha Szilvia](bertha-szilvia-b095.md) | Jobbik | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
-| [Bicskei László](bicskei-laszlo-0031.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 3 area(s) (1 auto) |
+| [Bicskei László](bicskei-laszlo-0031.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (2 auto) |
 | [Bíró Ildikó](biro-ildiko-b058.md) | Fidesz | Országgyűlés |  | last period ended 13 May 2010; first elected 2006; 1 term, 4 years | 188 |  |  | 2 area(s) |
 | [Bíró Márk](biro-mark-b089.md) | Fidesz | Országgyűlés |  | last period ended 1 May 2022; first elected 2010; 3 terms, 12 years | 1143 |  |  | 4 area(s) (4 auto) |
-| [Boda Nikoletta](boda-nikoletta-001z.md) | TISZA | Országgyűlés | Budapest 11 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
+| [Boda Nikoletta](boda-nikoletta-001z.md) | TISZA | Országgyűlés | Budapest 11 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
 | [Bödecs Barna](bodecs-barna-b092.md) | Jobbik | Országgyűlés |  | last period ended 4 December 2012; first elected 2010; 1 term, 2.6 years | 551 |  |  |  |
-| [Bódis Kriszta](bodis-kriszta-000w.md) | TISZA | Országgyűlés | Budapest 2 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
+| [Bódis Kriszta](bodis-kriszta-000w.md) | TISZA | Országgyűlés | Budapest 2 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
 | [Bodó Imre](bodo-imre-b064.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2007; 2 terms, 6.5 years | 813 |  |  |  |
-| [Bodó Sándor](bodo-sandor-b103.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2011; 4 terms, 14.5 years | 1086 |  |  | 4 area(s) (4 auto) |
-| [Bodóczi István](bodoczi-istvan-0028.md) | TISZA | Országgyűlés | Békés 1 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
+| [Bodó Sándor](bodo-sandor-b103.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2011; 4 terms, 14.5 years | 1086 |  |  | 4 area(s) (1 speech, 3 auto) |
+| [Bodóczi István](bodoczi-istvan-0028.md) | TISZA | Országgyűlés | Békés 1 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
 | [Bohács Zsolt](bohacs-zsolt-b090.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
 | [Bőhm András](bohm-andras-b040.md) | SZDSZ | Országgyűlés |  | last period ended 13 May 2010; first elected 2002; 2 terms, 8 years | 188 |  |  | 2 area(s) |
 | [Bóka István](boka-istvan-b016.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 1998; 4 terms, 15.9 years | 916 |  |  | 2 area(s) |
@@ -90,11 +90,11 @@ Store read 25 November 2026. 916 member(s) listed (sitting, or with a record), 9
 | [Bóna Zoltán](bona-zoltan-b764.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2014; 3 terms, 12 years | 558 |  |  | 4 area(s) (4 auto) |
 | [Borbély Lénárd](borbely-lenard-b096.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
 | [Borenszki Ervin](borenszki-ervin-b059.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2006; 1 term, 4 years | 188 |  |  | 2 area(s) |
-| [Borics Mihály](borics-mihaly-002o.md) | TISZA | Országgyűlés | Fejér 2 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
+| [Borics Mihály](borics-mihaly-002o.md) | TISZA | Országgyűlés | Fejér 2 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
 | [Borkai Zsolt](borkai-zsolt-b077.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
 | [Böröcz László](borocz-laszlo-b123.md) | Fidesz | Országgyűlés |  | last period ended 1 May 2022; first elected 2018; 1 term, 4 years | 187 |  |  | 4 area(s) (4 auto) |
 | [Boross Péter](boross-peter-b001.md) | MDF | Országgyűlés |  | last period ended 31 January 2009; first elected 1994; 2 terms, 6.7 years | 128 |  |  | 2 area(s) |
-| [Borsós Gabriella](borsos-gabriella-001c.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
+| [Borsós Gabriella](borsos-gabriella-001c.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
 | [Borsos József](borsos-jozsef-b061.md) | Fidesz | Országgyűlés |  | last period ended 13 May 2010; first elected 2006; 1 term, 4 years | 188 |  |  | 2 area(s) |
 | [Bősz Anett](bosz-anett-b124.md) | Párbeszéd | Országgyűlés |  | last period ended 1 May 2022; first elected 2018; 1 term, 4 years | 187 |  |  | 3 area(s) (3 auto) |
 | [Bóth János](both-janos-b038.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2002; 2 terms, 8 years | 188 |  |  | 2 area(s) |
@@ -102,38 +102,38 @@ Store read 25 November 2026. 916 member(s) listed (sitting, or with a record), 9
 | [Botka László](botka-laszlo-b164.md) | MSZP | Országgyűlés |  | last period ended 16 October 2014; first elected 1994; 5 terms, 16.4 years | 929 |  |  | 2 area(s) |
 | [Brájer Éva](brajer-eva-b093.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
 | [Braun Márton](braun-marton-b018.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 1998; 4 terms, 15.9 years | 916 |  |  | 2 area(s) |
-| [Brenner Koloman](brenner-koloman-b120.md) | Jobbik | Országgyűlés |  | last period ended 8 May 2026; first elected 2018; 2 terms, 8 years | 330 |  |  | 4 area(s) (4 auto) |
-| [Bujdosó Andrea Anna](bujdoso-andrea-anna-000t.md) | TISZA | Országgyűlés | Pest 3 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
+| [Brenner Koloman](brenner-koloman-b120.md) | Jobbik | Országgyűlés |  | last period ended 8 May 2026; first elected 2018; 2 terms, 8 years | 330 |  |  | 4 area(s) (1 speech, 3 auto) |
+| [Bujdosó Andrea Anna](bujdoso-andrea-anna-000t.md) | TISZA | Országgyűlés | Pest 3 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
 | [Burány Sándor](burany-sandor-b166.md) | Párbeszéd | Országgyűlés |  | last period ended 1 May 2022; first elected 1994; 7 terms, 27.8 years | 1331 |  |  | 2 area(s) (1 auto) |
 | [Bús Balázs](bus-balazs-b094.md) | KDNP | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
 | [Buzás Péter](buzas-peter-b062.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2006; 1 term, 4 years | 188 |  |  |  |
-| [Csák László](csak-laszlo-003w.md) | TISZA | Országgyűlés | Hajdú-Bihar 3 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
+| [Csák László](csak-laszlo-003w.md) | TISZA | Országgyűlés | Hajdú-Bihar 3 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
 | [Csákabonyi Balázs](csakabonyi-balazs-b169.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 1994; 4 terms, 15.9 years | 188 |  |  | 2 area(s) |
 | [Csáky András](csaky-andras-c004.md) | MDF | Országgyűlés |  | last period ended 13 May 2010; first elected 1998; 3 terms, 11.9 years | 188 |  |  | 2 area(s) |
 | [Csampa Zsolt](csampa-zsolt-c016.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2002; 3 terms, 12 years | 916 |  |  | 2 area(s) |
 | [Csányi Tamás](csanyi-tamas-c046.md) | Jobbik | Országgyűlés |  | last period ended 1 May 2022; first elected 2019; 1 term, 3.2 years | 141 |  |  | 4 area(s) (4 auto) |
 | [Csapody Miklós](csapody-miklos-c272.md) | MDF | Országgyűlés |  | last period ended 13 May 2010; first elected 1990; 5 terms, 20 years | 188 |  |  | 2 area(s) |
-| [Csárdi Antal](csardi-antal-c044.md) | LMP | Országgyűlés |  | last period ended 8 May 2026; first elected 2018; 2 terms, 8 years | 330 |  |  | 4 area(s) (4 auto) |
+| [Csárdi Antal](csardi-antal-c044.md) | LMP | Országgyűlés |  | last period ended 8 May 2026; first elected 2018; 2 terms, 8 years | 330 |  |  | 6 area(s) (4 speech, 2 auto) |
 | [Császár Antal](csaszar-antal-c023.md) | Fidesz | Országgyűlés |  | last period ended 13 May 2010; first elected 2006; 1 term, 4 years | 188 |  |  | 2 area(s) |
-| [Császár Martin](csaszar-martin-001q.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 2 area(s) (1 auto) |
-| [Csatári Ernő](csatari-erno-002l.md) | TISZA | Országgyűlés | Somogy 4 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 1 area(s) (1 auto) |
-| [Cseh Katalin](cseh-katalin-c047.md) | Momentum | Országgyűlés |  | last period ended 8 May 2026; first elected 2024; 1 term, 1.4 years | 58 |  |  |  |
-| [Cseh Tamás](cseh-tamas-0045.md) | TISZA | Országgyűlés | Tolna 3 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 3 area(s) (1 auto) |
+| [Császár Martin](csaszar-martin-001q.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 3 area(s) (2 auto) |
+| [Csatári Ernő](csatari-erno-002l.md) | TISZA | Országgyűlés | Somogy 4 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 2 area(s) (2 auto) |
+| [Cseh Katalin](cseh-katalin-c047.md) | Momentum | Országgyűlés |  | last period ended 8 May 2026; first elected 2024; 1 term, 1.4 years | 58 |  |  | 8 area(s) (8 speech) |
+| [Cseh Tamás](cseh-tamas-0045.md) | TISZA | Országgyűlés | Tolna 3 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (2 auto) |
 | [Csenger-Zalán Zsolt](csenger-zalan-zsolt-c028.md) | Fidesz | Országgyűlés |  | last period ended 1 May 2022; first elected 2010; 3 terms, 12 years | 1143 |  |  | 4 area(s) (4 auto) |
 | [Cser-Palkovics András](cser-palkovics-andras-c024.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2006; 2 terms, 8 years | 916 |  |  | 2 area(s) |
-| [Cseresnyés Péter](cseresnyes-peter-c014.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2002; 6 terms, 24 years | 1474 |  |  | 5 area(s) (4 auto) |
+| [Cseresnyés Péter](cseresnyes-peter-c014.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2002; 6 terms, 24 years | 1474 |  |  | 5 area(s) (1 speech, 3 auto) |
 | [Cserna Gábor](cserna-gabor-c015.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2002; 2 terms, 7.2 years | 573 |  |  |  |
-| [Csézy Erzsébet](csezy-erzsebet-000u.md) | TISZA | Országgyűlés | Borsod-Abaúj-Zemplén 7 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
+| [Csézy Erzsébet](csezy-erzsebet-000u.md) | TISZA | Országgyűlés | Borsod-Abaúj-Zemplén 7 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
 | [Csiha Judit](csiha-judit-c173.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 1994; 4 terms, 15.9 years | 188 |  |  |  |
-| [Csiszár Béla](csiszar-bela-003r.md) | TISZA | Országgyűlés | Fejér 1 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (1 auto) |
+| [Csiszár Béla](csiszar-bela-003r.md) | TISZA | Országgyűlés | Fejér 1 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (1 speech, 1 auto) |
 | [Csizi Péter](csizi-peter-c032.md) | Fidesz | Országgyűlés |  | last period ended 7 May 2018; first elected 2010; 2 terms, 8 years | 956 |  |  |  |
 | [Csizmár Gábor](csizmar-gabor-c177.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 1994; 4 terms, 15.9 years | 188 |  |  | 2 area(s) |
 | [Csöbör Katalin](csobor-katalin-c030.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2010; 4 terms, 16 years | 1286 |  |  | 4 area(s) (4 auto) |
-| [Csontos Bence](csontos-bence-0034.md) | TISZA | Országgyűlés | Bács-Kiskun 6 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
+| [Csontos Bence](csontos-bence-0034.md) | TISZA | Országgyűlés | Bács-Kiskun 6 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
 | [Csontos János](csontos-janos-c012.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2002; 2 terms, 8 years | 188 |  |  |  |
-| [Csőszi Attila](csoszi-attila-002p.md) | TISZA | Országgyűlés | Bács-Kiskun 1 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
+| [Csőszi Attila](csoszi-attila-002p.md) | TISZA | Országgyűlés | Bács-Kiskun 1 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
 | [Csóti György](csoti-gyorgy-c123.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 1990; 3 terms, 10.5 years | 366 |  |  |  |
-| [Czakó Czirbus Pál](czako-czirbus-pal-003h.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
+| [Czakó Czirbus Pál](czako-czirbus-pal-003h.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
 | [Czerván György](czervan-gyorgy-c003.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 1998; 7 terms, 27.9 years | 1474 |  |  | 5 area(s) (4 auto) |
 | [Czinege Imre](czinege-imre-c010.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2002; 2 terms, 8 years | 188 |  |  | 2 area(s) |
 | [Czira Szabolcs](czira-szabolcs-c008.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 1998; 4 terms, 15.9 years | 916 |  |  | 2 area(s) |
@@ -154,81 +154,81 @@ Store read 25 November 2026. 916 member(s) listed (sitting, or with a record), 9
 | [Demeter Zoltán](demeter-zoltan-d026.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2010; 4 terms, 16 years | 1286 |  |  | 4 area(s) (4 auto) |
 | [Demszky Gábor](demszky-gabor-d746.md) | SZDSZ | Országgyűlés |  | last period ended 15 November 2006; first elected 1990; 4 terms, 1.5 years | 53 |  |  | 2 area(s) |
 | [Dér Zsuzsanna](der-zsuzsanna-d019.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2006; 1 term, 4 years | 188 |  |  | 2 area(s) |
-| [Deutsch Tamás](deutsch-tamas-d333.md) | Fidesz | Országgyűlés |  | last period ended 13 July 2009; first elected 1990; 5 terms, 19.2 years | 171 |  |  | 2 area(s) |
+| [Deutsch Tamás](deutsch-tamas-d333.md) | Fidesz | Országgyűlés |  | last period ended 13 July 2009; first elected 1990; 5 terms, 19.2 years | 171 |  |  | 3 area(s) (1 speech) |
 | [Dióssi Csaba](diossi-csaba-d025.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
-| [Diószegi Judit](dioszegi-judit-0027.md) | TISZA | Országgyűlés | Győr-Moson-Sopron 1 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Dócs Dávid](docs-david-d040.md) | Mi Hazánk | Országgyűlés | Országos lista | serving since 2 May 2022; first elected 2022; 2 terms, 4.6 years | 229 |  |  | 5 area(s) |
+| [Diószegi Judit](dioszegi-judit-0027.md) | TISZA | Országgyűlés | Győr-Moson-Sopron 1 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Dócs Dávid](docs-david-d040.md) | Mi Hazánk | Országgyűlés | Országos lista | serving since 2 May 2022; first elected 2022; 2 terms, 4.6 years | 229 |  |  | 6 area(s) (1 speech, 1 auto) |
 | [Domokos László](domokos-laszlo-d003.md) | Fidesz | Országgyűlés |  | last period ended 4 July 2010; first elected 1998; 4 terms, 12 years | 228 |  |  | 2 area(s) |
 | [Dömötör Csaba](domotor-csaba-d035.md) | Fidesz | Országgyűlés |  | last period ended 30 September 2024; first elected 2018; 2 terms, 6.4 years | 265 |  |  | 4 area(s) (1 speech, 3 auto) |
 | [Donáth László](donath-laszlo-d184.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 1994; 4 terms, 15.9 years | 188 |  |  | 2 area(s) |
 | [Dorkota Lajos](dorkota-lajos-d004.md) | Fidesz | Országgyűlés |  | last period ended 30 June 2013; first elected 1998; 4 terms, 15 years | 821 |  |  | 2 area(s) |
 | [Dorosz Dávid](dorosz-david-d027.md) | LMP | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
-| [Dr. Apáti István](dr-apati-istvan-a018.md) | Mi Hazánk | Országgyűlés | Országos lista | serving since 14 May 2010; first elected 2010; 5 terms, 16.5 years | 1372 |  |  | 6 area(s) (1 auto) |
-| [Dr. Árvay Nikolett](dr-arvay-nikolett-0032.md) | TISZA | Országgyűlés | Komárom-Esztergom 3 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) |
-| [Dr. Balatincz Péter](dr-balatincz-peter-003c.md) | TISZA | Országgyűlés | Veszprém 3 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 3 area(s) |
-| [Dr. Barna-Szabó Tímea](dr-barna-szabo-timea-002j.md) | TISZA | Országgyűlés | Szabolcs-Szatmár-Bereg 6 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 3 area(s) (1 auto) |
-| [Dr. Bihari Zoltán](dr-bihari-zoltan-0043.md) | TISZA | Országgyűlés | Borsod-Abaúj-Zemplén 6 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Dr. Bilisics Zita](dr-bilisics-zita-002z.md) | TISZA | Országgyűlés | Pest 9 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Dr. Bódis Péter](dr-bodis-peter-0026.md) | TISZA | Országgyűlés | Heves 1 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Dr. Bögi Viktória](dr-bogi-viktoria-002f.md) | TISZA | Országgyűlés | Fejér 3 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Dr. Bóka János](dr-boka-janos-b130.md) | Fidesz | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Dr. Bóka Zsolt](dr-boka-zsolt-0037.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 3 area(s) (1 auto) |
+| [Dr. Apáti István](dr-apati-istvan-a018.md) | Mi Hazánk | Országgyűlés | Országos lista | serving since 14 May 2010; first elected 2010; 5 terms, 16.6 years | 1372 |  |  | 7 area(s) (1 speech, 2 auto) |
+| [Dr. Árvay Nikolett](dr-arvay-nikolett-0032.md) | TISZA | Országgyűlés | Komárom-Esztergom 3 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (1 auto) |
+| [Dr. Balatincz Péter](dr-balatincz-peter-003c.md) | TISZA | Országgyűlés | Veszprém 3 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 2 area(s) |
+| [Dr. Barna-Szabó Tímea](dr-barna-szabo-timea-002j.md) | TISZA | Országgyűlés | Szabolcs-Szatmár-Bereg 6 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (2 auto) |
+| [Dr. Bihari Zoltán](dr-bihari-zoltan-0043.md) | TISZA | Országgyűlés | Borsod-Abaúj-Zemplén 6 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Dr. Bilisics Zita](dr-bilisics-zita-002z.md) | TISZA | Országgyűlés | Pest 9 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Dr. Bódis Péter](dr-bodis-peter-0026.md) | TISZA | Országgyűlés | Heves 1 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Dr. Bögi Viktória](dr-bogi-viktoria-002f.md) | TISZA | Országgyűlés | Fejér 3 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Dr. Bóka János](dr-boka-janos-b130.md) | Fidesz | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Dr. Bóka Zsolt](dr-boka-zsolt-0037.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (2 auto) |
 | [Dr. Budai Gyula](dr-budai-gyula-b076.md) | Fidesz | Országgyűlés |  | last period ended 3 August 2026; first elected 2010; 5 terms, 15.7 years | 1303 |  |  | 5 area(s) (3 auto) |
-| [Dr. Bugya László](dr-bugya-laszlo-0039.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Dr. Csibi Krisztina](dr-csibi-krisztina-0005.md) | Fidesz | Országgyűlés | Országos lista | serving since 24 February 2025; first elected 2025; 2 terms, 1.8 years | 135 |  |  | 2 area(s) (1 auto) |
-| [Dr. Csuzda Gábor](dr-csuzda-gabor-000e.md) | Fidesz | Országgyűlés | Borsod-Abaúj-Zemplén 3 | serving since 10 June 2025; first elected 2025; 2 terms, 1.5 years | 111 |  |  | 4 area(s) (1 auto) |
+| [Dr. Bugya László](dr-bugya-laszlo-0039.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Dr. Csibi Krisztina](dr-csibi-krisztina-0005.md) | Fidesz | Országgyűlés | Országos lista | serving since 24 February 2025; first elected 2025; 2 terms, 1.8 years | 135 |  |  | 3 area(s) (1 speech, 2 auto) |
+| [Dr. Csuzda Gábor](dr-csuzda-gabor-000e.md) | Fidesz | Országgyűlés | Borsod-Abaúj-Zemplén 3 | serving since 10 June 2025; first elected 2025; 2 terms, 1.5 years | 111 |  |  | 5 area(s) (2 auto) |
 | [Dr. Czipa András](dr-czipa-andras-0049.md) | TISZA | Országgyűlés | Borsod-Abaúj-Zemplén 2 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 2 area(s) (2 auto) |
-| [Dr. Dicső Viktória](dr-dicso-viktoria-003g.md) | TISZA | Országgyűlés | Szabolcs-Szatmár-Bereg 3 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 3 area(s) (1 auto) |
-| [Dr. Farkas Csongor](dr-farkas-csongor-003v.md) | TISZA | Országgyűlés | Jász-Nagykun-Szolnok 4 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Dr. Gáspár Levente](dr-gaspar-levente-0041.md) | TISZA | Országgyűlés | Veszprém 1 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Dr. Gurzó Mária](dr-gurzo-maria-002h.md) | TISZA | Országgyűlés | Békés 4 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Dr. Hallerné Dr. Nagy Anikó](dr-hallerne-dr-nagy-aniko-0042.md) | TISZA | Országgyűlés | Győr-Moson-Sopron 4 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
+| [Dr. Dicső Viktória](dr-dicso-viktoria-003g.md) | TISZA | Országgyűlés | Szabolcs-Szatmár-Bereg 3 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 2 area(s) (1 auto) |
+| [Dr. Farkas Csongor](dr-farkas-csongor-003v.md) | TISZA | Országgyűlés | Jász-Nagykun-Szolnok 4 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Dr. Gáspár Levente](dr-gaspar-levente-0041.md) | TISZA | Országgyűlés | Veszprém 1 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Dr. Gurzó Mária](dr-gurzo-maria-002h.md) | TISZA | Országgyűlés | Békés 4 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Dr. Hallerné Dr. Nagy Anikó](dr-hallerne-dr-nagy-aniko-0042.md) | TISZA | Országgyűlés | Győr-Moson-Sopron 4 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
 | [Dr. Hankó Balázs](dr-hanko-balazs-h092.md) | Fidesz | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
 | [Dr. Hantosi István](dr-hantosi-istvan-001m.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (1 speech, 2 auto) |
-| [Dr. Hargitai János](dr-hargitai-janos-h006.md) | KDNP | Országgyűlés | Országos lista | serving since 18 June 1998; first elected 1998; 8 terms, 28.4 years | 1560 |  |  | 7 area(s) (1 auto) |
-| [Dr. Hegedűs Barbara](dr-hegedus-barbara-0002.md) | Fidesz | Országgyűlés | Országos lista | serving since 4 November 2024; first elected 2024; 2 terms, 2.1 years | 151 |  |  | 6 area(s) (2 speech) |
-| [Dr. Hegedűs Zsolt Csaba](dr-hegedus-zsolt-csaba-000v.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) |
-| [Dr. Jakab Zsuzsanna](dr-jakab-zsuzsanna-0011.md) | TISZA | Országgyűlés | Budapest 12 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Dr. Juhász Áron](dr-juhasz-aron-003m.md) | TISZA | Országgyűlés | Heves 3 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 2 area(s) (1 auto) |
-| [Dr. Juhász Hajnalka](dr-juhasz-hajnalka-k155.md) | KDNP | Országgyűlés | Országos lista | serving since 8 May 2018; first elected 2018; 3 terms, 8.6 years | 416 |  |  | 7 area(s) (3 speech, 2 auto) |
-| [Dr. Kátai-Németh Vilmos](dr-katai-nemeth-vilmos-0019.md) | TISZA | Országgyűlés | Budapest 9 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 3 area(s) (1 auto) |
-| [Dr. Kincse Csongor](dr-kincse-csongor-001b.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Dr. Kiss Máté Zsolt](dr-kiss-mate-zsolt-001v.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Dr. Koncz Áron](dr-koncz-aron-0020.md) | TISZA | Országgyűlés | Budapest 4 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Dr. Koncz Zsófia](dr-koncz-zsofia-k163.md) | Fidesz | Országgyűlés | Országos lista | serving since 2 November 2020; first elected 2020; 3 terms, 6.1 years | 284 |  |  | 5 area(s) (1 auto) |
-| [Dr. Kovács Áron](dr-kovacs-aron-003q.md) | TISZA | Országgyűlés | Baranya 2 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (1 auto) |
-| [Dr. Kovács Gyula](dr-kovacs-gyula-003j.md) | TISZA | Országgyűlés | Bács-Kiskun 4 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Dr. Latorcai Csaba](dr-latorcai-csaba-l049.md) | KDNP | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (1 speech, 1 auto) |
-| [Dr. Lőrincz Viktória](dr-lorincz-viktoria-002i.md) | TISZA | Országgyűlés | Somogy 1 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (1 auto) |
-| [Dr. Máthé Zsuzsa](dr-mathe-zsuzsa-004q.md) | KDNP | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 6 area(s) (2 speech) |
-| [Dr. Miskolczi Orsolya](dr-miskolczi-orsolya-002b.md) | TISZA | Országgyűlés | Pest 5 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Dr. Nagy Márta](dr-nagy-marta-0040.md) | TISZA | Országgyűlés | Zala 1 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
+| [Dr. Hargitai János](dr-hargitai-janos-h006.md) | KDNP | Országgyűlés | Országos lista | serving since 18 June 1998; first elected 1998; 8 terms, 28.5 years | 1560 |  |  | 7 area(s) (2 auto) |
+| [Dr. Hegedűs Barbara](dr-hegedus-barbara-0002.md) | Fidesz | Országgyűlés | Országos lista | serving since 4 November 2024; first elected 2024; 2 terms, 2.1 years | 151 |  |  | 7 area(s) (3 speech, 1 auto) |
+| [Dr. Hegedűs Zsolt Csaba](dr-hegedus-zsolt-csaba-000v.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) |
+| [Dr. Jakab Zsuzsanna](dr-jakab-zsuzsanna-0011.md) | TISZA | Országgyűlés | Budapest 12 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Dr. Juhász Áron](dr-juhasz-aron-003m.md) | TISZA | Országgyűlés | Heves 3 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 3 area(s) (2 auto) |
+| [Dr. Juhász Hajnalka](dr-juhasz-hajnalka-k155.md) | KDNP | Országgyűlés | Országos lista | serving since 8 May 2018; first elected 2018; 3 terms, 8.6 years | 416 |  |  | 9 area(s) (6 speech, 2 auto) |
+| [Dr. Kátai-Németh Vilmos](dr-katai-nemeth-vilmos-0019.md) | TISZA | Országgyűlés | Budapest 9 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (2 auto) |
+| [Dr. Kincse Csongor](dr-kincse-csongor-001b.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Dr. Kiss Máté Zsolt](dr-kiss-mate-zsolt-001v.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Dr. Koncz Áron](dr-koncz-aron-0020.md) | TISZA | Országgyűlés | Budapest 4 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Dr. Koncz Zsófia](dr-koncz-zsofia-k163.md) | Fidesz | Országgyűlés | Országos lista | serving since 2 November 2020; first elected 2020; 3 terms, 6.1 years | 284 |  |  | 5 area(s) (2 auto) |
+| [Dr. Kovács Áron](dr-kovacs-aron-003q.md) | TISZA | Országgyűlés | Baranya 2 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
+| [Dr. Kovács Gyula](dr-kovacs-gyula-003j.md) | TISZA | Országgyűlés | Bács-Kiskun 4 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Dr. Latorcai Csaba](dr-latorcai-csaba-l049.md) | KDNP | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 6 area(s) (1 speech, 2 auto) |
+| [Dr. Lőrincz Viktória](dr-lorincz-viktoria-002i.md) | TISZA | Országgyűlés | Somogy 1 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
+| [Dr. Máthé Zsuzsa](dr-mathe-zsuzsa-004q.md) | KDNP | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 8 area(s) (3 speech, 1 auto) |
+| [Dr. Miskolczi Orsolya](dr-miskolczi-orsolya-002b.md) | TISZA | Országgyűlés | Pest 5 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Dr. Nagy Márta](dr-nagy-marta-0040.md) | TISZA | Országgyűlés | Zala 1 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
 | [Dr. Németh Csilla](dr-nemeth-csilla-003i.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (1 speech, 1 auto) |
 | [Dr. Orbán Anita](dr-orban-anita-000r.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 2 area(s) (1 auto) |
 | [Dr. Orbán Balázs](dr-orban-balazs-o015.md) | Fidesz | Országgyűlés | Országos lista | last period ended 22 September 2026; first elected 2022; 2 terms, 4.4 years | 207 |  |  | 2 area(s) (2 auto) |
-| [Dr. Panyi Miklós](dr-panyi-miklos-p067.md) | Fidesz | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 speech) |
-| [Dr. Porpáczy Krisztina](dr-porpaczy-krisztina-0030.md) | TISZA | Országgyűlés | Győr-Moson-Sopron 5 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (1 auto) |
+| [Dr. Panyi Miklós](dr-panyi-miklos-p067.md) | Fidesz | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (1 speech, 1 auto) |
+| [Dr. Porpáczy Krisztina](dr-porpaczy-krisztina-0030.md) | TISZA | Országgyűlés | Győr-Moson-Sopron 5 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
 | [Dr. Rák Richárd](dr-rak-richard-001j.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
 | [Dr. Ruszin-Szendi Romulusz](dr-ruszin-szendi-romulusz-0010.md) | TISZA | Országgyűlés | Hajdú-Bihar 5 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
-| [Dr. Ruzsa Diána](dr-ruzsa-diana-0024.md) | TISZA | Országgyűlés | Baranya 1 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Dr. Sárosi József](dr-sarosi-jozsef-002k.md) | TISZA | Országgyűlés | Tolna 1 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Dr. Sasi-Nagy Edit](dr-sasi-nagy-edit-001o.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Dr. Seszták Miklós](dr-sesztak-miklos-s093.md) | KDNP | Országgyűlés | Országos lista | serving since 14 May 2010; first elected 2010; 5 terms, 16.5 years | 1372 |  |  | 5 area(s) (2 auto) |
-| [Dr. Simicskó István](dr-simicsko-istvan-s011.md) | KDNP | Országgyűlés | Országos lista | serving since 18 June 1998; first elected 1998; 8 terms, 28.4 years | 1560 |  |  | 6 area(s) (2 auto) |
-| [Dr. Simon Krisztián Márk](dr-simon-krisztian-mark-001s.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Dr. Simon Zsuzsánna](dr-simon-zsuzsanna-0035.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (1 auto) |
-| [Dr. Sopov Ildikó Éva](dr-sopov-ildiko-eva-0025.md) | TISZA | Országgyűlés | Komárom-Esztergom 1 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 3 area(s) |
-| [Dr. Stumpf Péter](dr-stumpf-peter-004f.md) | TISZA | Országgyűlés | Csongrád 1 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Dr. Szabó Alexandra](dr-szabo-alexandra-002d.md) | TISZA | Országgyűlés | Budapest 14 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Dr. Szijjártó Gábor](dr-szijjarto-gabor-003s.md) | TISZA | Országgyűlés | Tolna 2 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Dr. Takács Árpád](dr-takacs-arpad-004v.md) | Fidesz | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 speech, 1 auto) |
-| [Dr. Tilki Attila](dr-tilki-attila-t023.md) | Fidesz | Országgyűlés | Szabolcs-Szatmár-Bereg 4 | serving since 16 May 2006; first elected 2006; 6 terms, 20.5 years | 1560 |  |  | 5 area(s) (1 auto) |
-| [Dr. Virágh Gabriella Mária](dr-viragh-gabriella-maria-002w.md) | TISZA | Országgyűlés | Budapest 8 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Dr. Vitányi István József](dr-vitanyi-istvan-jozsef-v008.md) | Fidesz | Országgyűlés | Hajdú-Bihar 4 | serving since 18 June 1998; first elected 1998; 8 terms, 28.4 years | 1560 |  |  | 6 area(s) (2 auto) |
+| [Dr. Ruzsa Diána](dr-ruzsa-diana-0024.md) | TISZA | Országgyűlés | Baranya 1 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Dr. Sárosi József](dr-sarosi-jozsef-002k.md) | TISZA | Országgyűlés | Tolna 1 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Dr. Sasi-Nagy Edit](dr-sasi-nagy-edit-001o.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Dr. Seszták Miklós](dr-sesztak-miklos-s093.md) | KDNP | Országgyűlés | Országos lista | serving since 14 May 2010; first elected 2010; 5 terms, 16.6 years | 1372 |  |  | 5 area(s) (2 auto) |
+| [Dr. Simicskó István](dr-simicsko-istvan-s011.md) | KDNP | Országgyűlés | Országos lista | serving since 18 June 1998; first elected 1998; 8 terms, 28.5 years | 1560 |  |  | 7 area(s) (2 speech, 2 auto) |
+| [Dr. Simon Krisztián Márk](dr-simon-krisztian-mark-001s.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Dr. Simon Zsuzsánna](dr-simon-zsuzsanna-0035.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
+| [Dr. Sopov Ildikó Éva](dr-sopov-ildiko-eva-0025.md) | TISZA | Országgyűlés | Komárom-Esztergom 1 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
+| [Dr. Stumpf Péter](dr-stumpf-peter-004f.md) | TISZA | Országgyűlés | Csongrád 1 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Dr. Szabó Alexandra](dr-szabo-alexandra-002d.md) | TISZA | Országgyűlés | Budapest 14 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Dr. Szijjártó Gábor](dr-szijjarto-gabor-003s.md) | TISZA | Országgyűlés | Tolna 2 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Dr. Takács Árpád](dr-takacs-arpad-004v.md) | Fidesz | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (1 speech, 2 auto) |
+| [Dr. Tilki Attila](dr-tilki-attila-t023.md) | Fidesz | Országgyűlés | Szabolcs-Szatmár-Bereg 4 | serving since 16 May 2006; first elected 2006; 6 terms, 20.6 years | 1560 |  |  | 5 area(s) (2 auto) |
+| [Dr. Virágh Gabriella Mária](dr-viragh-gabriella-maria-002w.md) | TISZA | Országgyűlés | Budapest 8 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Dr. Vitányi István József](dr-vitanyi-istvan-jozsef-v008.md) | Fidesz | Országgyűlés | Hajdú-Bihar 4 | serving since 18 June 1998; first elected 1998; 8 terms, 28.5 years | 1560 |  |  | 6 area(s) (3 auto) |
 | [Dragon Pál](dragon-pal-d176.md) | MDF | Országgyűlés |  | last period ended 17 April 2010; first elected 1990; 2 terms, 5.3 years | 60 |  |  |  |
-| [Dudás Róbert](dudas-robert-d039.md) | Jobbik | Országgyűlés |  | last period ended 8 May 2026; first elected 2019; 2 terms, 6.1 years | 219 |  |  | 3 area(s) (3 auto) |
-| [Dunai Mónika](dunai-monika-d751.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2014; 3 terms, 12 years | 558 |  |  | 4 area(s) (4 auto) |
-| [Dúró Dóra](duro-dora-d028.md) | Mi Hazánk | Országgyűlés | Országos lista | serving since 14 May 2010; first elected 2010; 5 terms, 16.5 years | 1372 |  |  | 8 area(s) (4 speech) |
+| [Dudás Róbert](dudas-robert-d039.md) | Jobbik | Országgyűlés |  | last period ended 8 May 2026; first elected 2019; 2 terms, 6.1 years | 219 |  |  | 5 area(s) (3 speech, 2 auto) |
+| [Dunai Mónika](dunai-monika-d751.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2014; 3 terms, 12 years | 558 |  |  | 5 area(s) (4 speech, 1 auto) |
+| [Dúró Dóra](duro-dora-d028.md) | Mi Hazánk | Országgyűlés | Országos lista | serving since 14 May 2010; first elected 2010; 5 terms, 16.6 years | 1372 |  |  | 9 area(s) (5 speech) |
 | [Ecsődi László](ecsodi-laszlo-e185.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 1994; 4 terms, 15.9 years | 188 |  |  | 2 area(s) |
 | [Egyed Zsolt](egyed-zsolt-e010.md) | Jobbik | Országgyűlés |  | last period ended 7 May 2018; first elected 2010; 2 terms, 8 years | 956 |  |  |  |
 | [Ékes Ilona](ekes-ilona-e008.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2006; 2 terms, 8 years | 916 |  |  | 2 area(s) |
@@ -236,10 +236,10 @@ Store read 25 November 2026. 916 member(s) listed (sitting, or with a record), 9
 | [Endrésik Zsolt](endresik-zsolt-e011.md) | Jobbik | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
 | [Eörsi Mátyás](eorsi-matyas-e262.md) | SZDSZ | Országgyűlés |  | last period ended 13 May 2010; first elected 1990; 5 terms, 20 years | 188 |  |  |  |
 | [Erdős Norbert](erdos-norbert-e006.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2002; 4 terms, 16 years | 1059 |  |  | 3 area(s) (1 auto) |
-| [Erős Gábor](eros-gabor-e016.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2022; 1 term, 4 years | 143 |  |  | 1 area(s) (1 auto) |
+| [Erős Gábor](eros-gabor-e016.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2022; 1 term, 4 years | 143 |  |  | 1 area(s) (1 speech) |
 | [Érsek Zsolt](ersek-zsolt-e188.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 1994; 4 terms, 15.9 years | 188 |  |  | 2 area(s) |
 | [Ertsey Katalin](ertsey-katalin-e012.md) | LMP | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
-| [F. Kovács Sándor](f-kovacs-sandor-k151.md) | Fidesz | Országgyűlés | Jász-Nagykun-Szolnok 3 | serving since 8 May 2018; first elected 2018; 3 terms, 8.6 years | 416 |  |  | 6 area(s) (1 auto) |
+| [F. Kovács Sándor](f-kovacs-sandor-k151.md) | Fidesz | Országgyűlés | Jász-Nagykun-Szolnok 3 | serving since 8 May 2018; first elected 2018; 3 terms, 8.6 years | 416 |  |  | 6 area(s) (2 auto) |
 | [Faragó Péter](farago-peter-f189.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 1994; 4 terms, 15.9 years | 188 |  |  | 2 area(s) |
 | [Farkas Flórián](farkas-florian-f015.md) | Fidesz | Országgyűlés |  | last period ended 1 May 2022; first elected 2002; 5 terms, 20 years | 1331 |  |  | 5 area(s) (4 auto) |
 | [Farkas Gergely](farkas-gergely-f028.md) | Jobbik | Országgyűlés |  | last period ended 1 May 2022; first elected 2010; 3 terms, 12 years | 1143 |  |  | 4 area(s) (4 auto) |
@@ -247,11 +247,11 @@ Store read 25 November 2026. 916 member(s) listed (sitting, or with a record), 9
 | [Farkas Örs](farkas-ors-f051.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2024; 1 term, 2.1 years | 91 |  |  | 1 area(s) (1 auto) |
 | [Farkas Sándor](farkas-sandor-f001.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 1998; 7 terms, 27.9 years | 1474 |  |  | 5 area(s) (4 auto) |
 | [Farkas Zoltán](farkas-zoltan-f027.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
-| [Fazekas Sándor](fazekas-sandor-f002.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 1998; 6 terms, 23.9 years | 1474 |  |  | 5 area(s) (4 auto) |
+| [Fazekas Sándor](fazekas-sandor-f002.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 1998; 6 terms, 23.9 years | 1474 |  |  | 6 area(s) (3 speech, 2 auto) |
 | [Fedor Vilmos](fedor-vilmos-f192.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 1994; 3 terms, 12 years | 188 |  |  | 2 area(s) |
 | [Fehérvári Tamás](fehervari-tamas-f003.md) | Fidesz | Országgyűlés |  | last period ended 13 May 2010; first elected 1998; 3 terms, 11.9 years | 188 |  |  | 2 area(s) |
 | [Fejér Andor](fejer-andor-f029.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
-| [Fekete-Győr András](fekete-gyor-andras-f047.md) | Momentum | Országgyűlés |  | last period ended 25 November 2024; first elected 2022; 1 term, 2.6 years | 84 |  |  |  |
+| [Fekete-Győr András](fekete-gyor-andras-f047.md) | Momentum | Országgyűlés |  | last period ended 25 November 2024; first elected 2022; 1 term, 2.6 years | 84 |  |  | 1 area(s) (1 speech) |
 | [Fenyvesi Zoltán](fenyvesi-zoltan-f040.md) | Fidesz | Országgyűlés |  | last period ended 1 May 2022; first elected 2018; 1 term, 4 years | 187 |  |  | 4 area(s) (4 auto) |
 | [Ferencz Orsolya](ferencz-orsolya-f049.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2023; 1 term, 2.9 years | 109 |  |  | 1 area(s) (1 auto) |
 | [Ferenczi Gábor](ferenczi-gabor-003z.md) | TISZA | Országgyűlés | Csongrád 4 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 80 |  |  |  |
@@ -264,17 +264,17 @@ Store read 25 November 2026. 916 member(s) listed (sitting, or with a record), 9
 | [Fogarasiné Deák Valéria](fogarasine-deak-valeria-f014.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2002; 2 terms, 8 years | 188 |  |  | 2 area(s) |
 | [Földesi Gyula](foldesi-gyula-f031.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2010; 2 terms, 8 years | 871 |  |  | 1 area(s) (1 auto) |
 | [Földesi Zoltán](foldesi-zoltan-f009.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 1994; 3 terms, 11.9 years | 188 |  |  | 2 area(s) |
-| [Földi Judit](foldi-judit-r046.md) | DK | Országgyűlés |  |  | 113 |  |  | 1 area(s) (1 auto) |
-| [Földi László](foldi-laszlo-f026.md) | KDNP | Országgyűlés |  | last period ended 8 May 2026; first elected 2010; 4 terms, 16 years | 1286 |  |  | 4 area(s) (4 auto) |
+| [Földi Judit](foldi-judit-r046.md) | DK | Országgyűlés |  | last period ended 8 May 2026; first elected 2023; 1 term, 3.2 years | 113 |  |  | 6 area(s) (6 speech) |
+| [Földi László](foldi-laszlo-f026.md) | KDNP | Országgyűlés |  | last period ended 8 May 2026; first elected 2010; 4 terms, 16 years | 1286 |  |  | 4 area(s) (1 speech, 3 auto) |
 | [Fónagy János](fonagy-janos-f006.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 1998; 7 terms, 27.9 years | 1474 |  |  | 5 area(s) (4 auto) |
 | [Font Sándor](font-sandor-f010.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 1998; 7 terms, 27.9 years | 1474 |  |  | 5 area(s) (4 auto) |
-| [Forsthoffer Ágnes](forsthoffer-agnes-000p.md) | TISZA | Országgyűlés | Veszprém 2 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 2 area(s) (1 auto) |
+| [Forsthoffer Ágnes](forsthoffer-agnes-000p.md) | TISZA | Országgyűlés | Veszprém 2 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 3 area(s) (2 auto) |
 | [Frankné dr. Kovács Szilvia](frankne-dr-kovacs-szilvia-f020.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2006; 1 term, 4 years | 188 |  |  | 2 area(s) |
 | [Fülöp Attila](fulop-attila-f043.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2025; 1 term, 1.1 years | 49 |  |  | 1 area(s) (1 auto) |
 | [Fülöp Erik](fulop-erik-f039.md) | Jobbik | Országgyűlés |  | last period ended 1 May 2022; first elected 2018; 1 term, 4 years | 187 |  |  | 4 area(s) (4 auto) |
 | [Fülöp István](fulop-istvan-f016.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2002; 3 terms, 12 years | 916 |  |  | 2 area(s) |
 | [Gaal Gergely](gaal-gergely-g065.md) | KDNP | Országgyűlés |  | last period ended 7 May 2018; first elected 2013; 2 terms, 1.8 years | 185 |  |  |  |
-| [Gajda Attila](gajda-attila-004g.md) | TISZA | Országgyűlés | Csongrád 2 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
+| [Gajda Attila](gajda-attila-004g.md) | TISZA | Országgyűlés | Csongrád 2 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
 | [Gajda Róbert](gajda-robert-g051.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
 | [Gajdos László](gajdos-laszlo-000o.md) | TISZA | Országgyűlés | Szabolcs-Szatmár-Bereg 1 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 2 area(s) (1 auto) |
 | [Gál J. Zoltán](gal-j-zoltan-g018.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2002; 2 terms, 8 years | 188 |  |  | 2 area(s) |
@@ -287,35 +287,35 @@ Store read 25 November 2026. 916 member(s) listed (sitting, or with a record), 9
 | [Géczi József Alajos](geczi-jozsef-alajos-g370.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 1991; 5 terms, 19.2 years | 188 |  |  | 2 area(s) |
 | [Gedei József](gedei-jozsef-g019.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2002; 2 terms, 8 years | 188 |  |  | 2 area(s) |
 | [Gegesy Ferenc](gegesy-ferenc-g037.md) | SZDSZ | Országgyűlés |  | last period ended 14 September 2008; first elected 2006; 1 term, 2.3 years | 120 |  |  | 2 area(s) |
-| [Gelencsér Attila](gelencser-attila-g049.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2010; 4 terms, 16 years | 1286 |  |  | 4 area(s) (4 auto) |
+| [Gelencsér Attila](gelencser-attila-g049.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2010; 4 terms, 16 years | 1286 |  |  | 4 area(s) (1 speech, 3 auto) |
 | [Gelencsér Ferenc](gelencser-ferenc-g077.md) | Momentum | Országgyűlés |  | last period ended 8 May 2026; first elected 2022; 1 term, 4 years | 143 |  |  |  |
 | Gémesi György | LMP | Országgyűlés |  | last period ended 30 May 2018; first elected 1998; 3 terms, 8 years |  |  |  |  |
 | [Godó Lajos](godo-lajos-g203.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 1994; 4 terms, 15.9 years | 188 |  |  | 2 area(s) |
 | [Gógl Árpád](gogl-arpad-g006.md) | Fidesz | Országgyűlés |  | last period ended 13 May 2010; first elected 1998; 3 terms, 11.9 years | 188 |  |  | 2 area(s) |
 | [Gőgös Zoltán](gogos-zoltan-g020.md) | MSZP | Országgyűlés |  | last period ended 7 May 2018; first elected 2002; 4 terms, 15.5 years | 1131 |  |  | 2 area(s) |
-| [Gombár Dávid](gombar-david-003e.md) | TISZA | Országgyűlés | Békés 2 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 3 area(s) (1 auto) |
+| [Gombár Dávid](gombar-david-003e.md) | TISZA | Országgyűlés | Békés 2 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (2 auto) |
 | [Göndör István](gondor-istvan-g205.md) | MSZP | Országgyűlés |  | last period ended 5 May 2014; first elected 1994; 5 terms, 19.9 years | 916 |  |  | 2 area(s) |
-| [Göröghné Bocskai Éva](goroghne-bocskai-eva-000z.md) | TISZA | Országgyűlés | Hajdú-Bihar 6 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Gréczy Zsolt](greczy-zsolt-g070.md) | DK | Országgyűlés |  | last period ended 8 May 2026; first elected 2018; 2 terms, 5.7 years | 250 |  |  | 2 area(s) (2 auto) |
+| [Göröghné Bocskai Éva](goroghne-bocskai-eva-000z.md) | TISZA | Országgyűlés | Hajdú-Bihar 6 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Gréczy Zsolt](greczy-zsolt-g070.md) | DK | Országgyűlés |  | last period ended 8 May 2026; first elected 2018; 2 terms, 5.7 years | 250 |  |  | 3 area(s) (3 speech) |
 | [Gruber Attila](gruber-attila-g025.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2002; 3 terms, 12 years | 916 |  |  |  |
 | [Gulyás Dénes](gulyas-denes-g038.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2006; 2 terms, 8 years | 916 |  |  | 2 area(s) |
-| [Gulyás Gergely](gulyas-gergely-g053.md) | Fidesz | Országgyűlés | Országos lista | serving since 14 May 2010; first elected 2010; 5 terms, 16.5 years | 1372 |  |  | 5 area(s) (2 auto) |
+| [Gulyás Gergely](gulyas-gergely-g053.md) | Fidesz | Országgyűlés | Országos lista | serving since 14 May 2010; first elected 2010; 5 terms, 16.6 years | 1372 |  |  | 5 area(s) (3 auto) |
 | [Gulyás József](gulyas-jozsef-g327.md) | SZDSZ | Országgyűlés |  | last period ended 13 May 2010; first elected 1990; 4 terms, 16.1 years | 188 |  |  | 2 area(s) |
 | [Gúr Nándor](gur-nandor-g023.md) | MSZP | Országgyűlés |  | last period ended 7 May 2018; first elected 2002; 4 terms, 16 years | 1144 |  |  | 2 area(s) |
-| [Gurmai Zita](gurmai-zita-g022.md) | MSZP | Országgyűlés |  | last period ended 8 May 2026; first elected 2002; 3 terms, 10.2 years | 330 |  |  | 3 area(s) (3 auto) |
+| [Gurmai Zita](gurmai-zita-g022.md) | MSZP | Országgyűlés |  | last period ended 8 May 2026; first elected 2002; 3 terms, 10.2 years | 330 |  |  | 6 area(s) (5 speech, 1 auto) |
 | [Gusztos Péter](gusztos-peter-g027.md) | SZDSZ | Országgyűlés |  | last period ended 13 May 2010; first elected 2002; 2 terms, 8 years | 188 |  |  | 2 area(s) |
-| [Gy. Németh Erzsébet](gy-nemeth-erzsebet-g024.md) | DK | Országgyűlés |  | last period ended 8 May 2026; first elected 2002; 3 terms, 12 years | 331 |  |  | 3 area(s) (1 auto) |
-| [Gyárfás Ildikó](gyarfas-ildiko-r311.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
+| [Gy. Németh Erzsébet](gy-nemeth-erzsebet-g024.md) | DK | Országgyűlés |  | last period ended 8 May 2026; first elected 2002; 3 terms, 12 years | 331 |  |  | 6 area(s) (4 speech) |
+| [Gyárfás Ildikó](gyarfas-ildiko-r311.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 1994; 4 terms, 15.9 years | 188 |  |  | 2 area(s) |
 | [Gyenes Géza](gyenes-geza-g055.md) | Jobbik | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
 | [Gyenesei István](gyenesei-istvan-g039.md) | független | Országgyűlés |  | last period ended 13 May 2010; first elected 2006; 1 term, 4 years | 188 |  |  | 2 area(s) |
 | [Gyimesi Endre](gyimesi-endre-g026.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2002; 3 terms, 12 years | 916 |  |  | 2 area(s) |
-| [Gyömbér Dávid](gyomber-david-003o.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Gyöngyösi István](gyongyosi-istvan-001n.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 2 area(s) (1 auto) |
+| [Gyömbér Dávid](gyomber-david-003o.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Gyöngyösi István](gyongyosi-istvan-001n.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 3 area(s) (2 auto) |
 | [Gyöngyösi Márton](gyongyosi-marton-g056.md) | Jobbik | Országgyűlés |  | last period ended 25 June 2019; first elected 2010; 3 terms, 9.1 years | 1028 |  |  | 1 area(s) (1 auto) |
-| [Gyopáros Alpár](gyoparos-alpar-g048.md) | Fidesz | Országgyűlés | Győr-Moson-Sopron 3 | serving since 30 November 2009; first elected 2009; 6 terms, 17 years | 1386 |  |  | 4 area(s) (2 auto) |
+| [Gyopáros Alpár](gyoparos-alpar-g048.md) | Fidesz | Országgyűlés | Győr-Moson-Sopron 3 | serving since 30 November 2009; first elected 2009; 6 terms, 17 years | 1386 |  |  | 4 area(s) (3 auto) |
 | [Győrffy Balázs](gyorffy-balazs-g057.md) | Fidesz | Országgyűlés |  | last period ended 9 July 2024; first elected 2010; 4 terms, 14.2 years | 1221 |  |  | 4 area(s) (4 auto) |
 | [György István](gyorgy-istvan-g058.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
-| [Gyuk Zsolt](gyuk-zsolt-001f.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
+| [Gyuk Zsolt](gyuk-zsolt-001f.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
 | [Gyula Ferencné](gyula-ferencne-g040.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2006; 1 term, 4 years | 188 |  |  | 2 area(s) |
 | [Gyurcsány Ferenc](gyurcsany-ferenc-g030.md) | DK | Országgyűlés |  | last period ended 9 May 2025; first elected 2006; 5 terms, 19 years | 1439 |  |  | 3 area(s) (3 auto) |
 | [Gyüre Csaba](gyure-csaba-g060.md) | Jobbik | Országgyűlés |  | last period ended 1 May 2022; first elected 2010; 3 terms, 11.1 years | 1096 |  |  | 4 area(s) (4 auto) |
@@ -328,47 +328,47 @@ Store read 25 November 2026. 916 member(s) listed (sitting, or with a record), 9
 | [Hajdu László](hajdu-laszlo-h211.md) | DK | Országgyűlés |  | last period ended 1 May 2022; first elected 1994; 5 terms, 19.9 years | 375 |  |  | 4 area(s) (3 auto) |
 | [Hajdu Márton](hajdu-marton-001k.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 3 area(s) (1 auto) |
 | [Hajnal Miklós](hajnal-miklos-h090.md) | Momentum | Országgyűlés |  | last period ended 8 May 2026; first elected 2022; 1 term, 4 years | 143 |  |  | 1 area(s) (1 auto) |
-| [Halász János](halasz-janos-h004.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 1998; 7 terms, 27.9 years | 1474 |  |  | 4 area(s) (4 auto) |
-| [Halmai Ferenc](halmai-ferenc-002e.md) | TISZA | Országgyűlés | Jász-Nagykun-Szolnok 2 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) |
+| [Halász János](halasz-janos-h004.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 1998; 7 terms, 27.9 years | 1474 |  |  | 5 area(s) (5 speech) |
+| [Halmai Ferenc](halmai-ferenc-002e.md) | TISZA | Országgyűlés | Jász-Nagykun-Szolnok 2 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (1 auto) |
 | [Halmai Gáborné](halmai-gaborne-h024.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2002; 2 terms, 8 years | 188 |  |  |  |
 | [Hankó Faragó Miklós](hanko-farago-miklos-h305.md) | SZDSZ | Országgyűlés |  | last period ended 13 May 2010; first elected 1990; 5 terms, 20 years | 188 |  |  | 2 area(s) |
 | [Hanó Miklós](hano-miklos-h010.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 1998; 2 terms, 7.9 years | 728 |  |  |  |
 | [Harangozó Gábor István](harangozo-gabor-istvan-h033.md) | MSZP | Országgyűlés |  | last period ended 7 May 2018; first elected 2010; 2 terms, 8 years | 956 |  |  |  |
 | [Harangozó Tamás](harangozo-tamas-h056.md) | MSZP | Országgyűlés |  | last period ended 8 May 2026; first elected 2010; 4 terms, 16 years | 1286 |  |  | 3 area(s) (3 auto) |
-| [Harrach Péter](harrach-peter-h007.md) | KDNP | Országgyűlés |  | last period ended 8 May 2026; first elected 1998; 7 terms, 27.9 years | 1474 |  |  | 4 area(s) (4 auto) |
+| [Harrach Péter](harrach-peter-h007.md) | KDNP | Országgyűlés |  | last period ended 8 May 2026; first elected 1998; 7 terms, 27.9 years | 1474 |  |  | 4 area(s) (1 speech, 3 auto) |
 | [Hárs Gábor](hars-gabor-h025.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2002; 2 terms, 8 years | 188 |  |  | 2 area(s) |
-| [Hatala-Orosz Csaba](hatala-orosz-csaba-0047.md) | TISZA | Országgyűlés | Borsod-Abaúj-Zemplén 4 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
+| [Hatala-Orosz Csaba](hatala-orosz-csaba-0047.md) | TISZA | Országgyűlés | Borsod-Abaúj-Zemplén 4 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
 | [Havas Szófia](havas-szofia-h031.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2003; 2 terms, 5.2 years | 96 |  |  |  |
 | [Havasi Balázs](havasi-balazs-003p.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 3 area(s) (1 auto) |
-| [Hegedüs Andrea](hegedus-andrea-h091.md) | DK | Országgyűlés |  | last period ended 8 May 2026; first elected 2022; 1 term, 4 years | 143 |  |  | 1 area(s) (1 auto) |
+| [Hegedüs Andrea](hegedus-andrea-h091.md) | DK | Országgyűlés |  | last period ended 8 May 2026; first elected 2022; 1 term, 4 years | 143 |  |  | 4 area(s) (4 speech) |
 | [Hegedűs Lorántné](hegedus-lorantne-h057.md) | Jobbik | Országgyűlés |  | last period ended 21 March 2019; first elected 2010; 3 terms, 8.9 years | 1003 |  |  | 1 area(s) (1 auto) |
 | [Hegedűs Tamás](hegedus-tamas-h058.md) | Jobbik | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
 | [Heintz Tamás](heintz-tamas-h037.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2006; 2 terms, 8 years | 916 |  |  | 2 area(s) |
-| [Héjj Dávid](hejj-david-h083.md) | Fidesz | Országgyűlés | Országos lista | serving since 8 May 2018; first elected 2018; 3 terms, 8.6 years | 416 |  |  | 5 area(s) (1 auto) |
-| [Hende Csaba](hende-csaba-h021.md) | Fidesz | Országgyűlés |  | last period ended 31 May 2025; first elected 2002; 6 terms, 23 years | 1449 |  |  | 5 area(s) (4 auto) |
-| [Hende Máté](hende-mate-002s.md) | TISZA | Országgyűlés | Pest 13 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
+| [Héjj Dávid](hejj-david-h083.md) | Fidesz | Országgyűlés | Országos lista | serving since 8 May 2018; first elected 2018; 3 terms, 8.6 years | 416 |  |  | 5 area(s) (2 auto) |
+| [Hende Csaba](hende-csaba-h021.md) | Fidesz | Országgyűlés |  | last period ended 31 May 2025; first elected 2002; 6 terms, 23 years | 1449 |  |  | 6 area(s) (2 speech, 3 auto) |
+| [Hende Máté](hende-mate-002s.md) | TISZA | Országgyűlés | Pest 13 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
 | [Herbály Imre](herbaly-imre-h216.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 1994; 4 terms, 15.9 years | 188 |  |  | 2 area(s) |
-| [Herczeg Tamás](herczeg-tamas-h081.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2018; 2 terms, 8 years | 330 |  |  | 4 area(s) (4 auto) |
+| [Herczeg Tamás](herczeg-tamas-h081.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2018; 2 terms, 8 years | 330 |  |  | 4 area(s) (3 speech, 1 auto) |
 | [Herczeg Zsolt](herczeg-zsolt-h089.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2022; 1 term, 4 years | 143 |  |  | 1 area(s) (1 auto) |
 | [Herényi Károly](herenyi-karoly-h013.md) | MDF | Országgyűlés |  | last period ended 13 May 2010; first elected 1998; 3 terms, 11.9 years | 188 |  |  | 2 area(s) |
 | [Heringes Anita](heringes-anita-h742.md) | MSZP | Országgyűlés |  | last period ended 7 May 2018; first elected 2014; 1 term, 4 years | 228 |  |  |  |
 | [Herman István Ervin](herman-istvan-ervin-h059.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
-| [Hidvéghi Balázs](hidveghi-balazs-h074.md) | Fidesz | Országgyűlés | Országos lista | serving since 30 September 2024; 1 earlier period(s) from 5 July 2013; first elected 2013; 3 terms, 3 years | 246 |  |  | 3 area(s) (1 speech) |
+| [Hidvéghi Balázs](hidveghi-balazs-h074.md) | Fidesz | Országgyűlés | Országos lista | serving since 30 September 2024; 1 earlier period(s) from 5 July 2013; first elected 2013; 3 terms, 3 years | 246 |  |  | 3 area(s) (1 speech, 1 auto) |
 | [Hiller István](hiller-istvan-h026.md) | MSZP | Országgyűlés |  | last period ended 8 May 2026; first elected 2002; 6 terms, 24 years | 1474 |  |  | 5 area(s) (3 auto) |
 | [Hirt Ferenc](hirt-ferenc-h038.md) | Fidesz | Országgyűlés |  | last period ended 7 December 2018; first elected 2006; 4 terms, 12.6 years | 1174 |  |  | 2 area(s) |
-| [Hiszékeny Dezső](hiszekeny-dezso-h743.md) | MSZP | Országgyűlés |  | last period ended 8 May 2026; first elected 2014; 3 terms, 12 years | 558 |  |  | 3 area(s) (3 auto) |
+| [Hiszékeny Dezső](hiszekeny-dezso-h743.md) | MSZP | Országgyűlés |  | last period ended 8 May 2026; first elected 2014; 3 terms, 12 years | 558 |  |  | 3 area(s) (1 speech, 2 auto) |
 | [Hock Zoltán](hock-zoltan-h039.md) | MDF | Országgyűlés |  | last period ended 13 May 2010; first elected 2006; 1 term, 4 years | 188 |  |  | 2 area(s) |
 | [Hoffman Pál](hoffman-pal-h062.md) | KDNP | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
 | [Hoffmann Rózsa](hoffmann-rozsa-h040.md) | KDNP | Országgyűlés |  | last period ended 7 May 2018; first elected 2006; 3 terms, 12 years | 1144 |  |  | 2 area(s) |
 | [Hohn Krisztina](hohn-krisztina-h084.md) | LMP | Országgyűlés |  | last period ended 1 May 2022; first elected 2018; 1 term, 3.9 years | 186 |  |  | 4 area(s) (4 auto) |
-| [Hollik István](hollik-istvan-h078.md) | KDNP | Országgyűlés |  | last period ended 8 May 2026; first elected 2015; 3 terms, 9.8 years | 429 |  |  | 3 area(s) (3 auto) |
+| [Hollik István](hollik-istvan-h078.md) | KDNP | Országgyűlés |  | last period ended 8 May 2026; first elected 2015; 3 terms, 9.8 years | 429 |  |  | 6 area(s) (4 speech, 2 auto) |
 | [Hollósi Antal Gábor](hollosi-antal-gabor-h060.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
-| [Hoppál Péter](hoppal-peter-h050.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2009; 5 terms, 17.1 years | 1345 |  |  | 4 area(s) (4 auto) |
-| [Hörcsik Richárd](horcsik-richard-h275.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 1990; 8 terms, 32 years | 1474 |  |  | 5 area(s) (4 auto) |
+| [Hoppál Péter](hoppal-peter-h050.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2009; 5 terms, 17.1 years | 1345 |  |  | 5 area(s) (2 speech, 3 auto) |
+| [Hörcsik Richárd](horcsik-richard-h275.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 1990; 8 terms, 32 years | 1474 |  |  | 5 area(s) (1 speech, 3 auto) |
 | [Horn Gábor](horn-gabor-h223.md) | SZDSZ | Országgyűlés |  | last period ended 13 May 2010; first elected 1994; 4 terms, 15.9 years | 188 |  |  | 2 area(s) |
 | [Horn Gyula](horn-gyula-h073.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 1990; 5 terms, 20 years | 188 |  |  | 2 area(s) |
-| [Hornung Ágnes](hornung-agnes-h079.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2023; 1 term, 2.4 years | 104 |  |  | 1 area(s) (1 auto) |
-| [Hortay Olivér](hortay-oliver-006e.md) | Fidesz | Országgyűlés | Országos lista | serving since 10 August 2026; first elected 2026; 1 term, 0.3 years | 50 |  |  | 1 area(s) (1 auto) |
+| [Hornung Ágnes](hornung-agnes-h079.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2023; 1 term, 2.4 years | 104 |  |  | 2 area(s) (2 speech) |
+| [Hortay Olivér](hortay-oliver-006e.md) | Fidesz | Országgyűlés | Országos lista | serving since 10 August 2026; first elected 2026; 1 term, 0.3 years | 50 |  |  | 2 area(s) (2 auto) |
 | [Horváth András Tibor](horvath-andras-tibor-h061.md) | MSZP | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
 | [Horváth Balázs](horvath-balazs-h141.md) | Fidesz | Országgyűlés |  | last period ended 2 July 2006; first elected 1990; 4 terms, 12.2 years | 5 |  |  |  |
 | [Horváth Csaba](horvath-csaba-h027.md) | MSZP | Országgyűlés |  | last period ended 7 October 2010; first elected 2002; 3 terms, 8.4 years | 267 |  |  |  |
@@ -376,8 +376,8 @@ Store read 25 November 2026. 916 member(s) listed (sitting, or with a record), 9
 | [Horváth István](horvath-istvan-h042.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2006; 5 terms, 20 years | 1474 |  |  | 5 area(s) (4 auto) |
 | [Horváth János](horvath-janos-h019.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 1998; 4 terms, 15.9 years | 916 |  |  | 2 area(s) |
 | [Horváth Klára](horvath-klara-k043.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2002; 2 terms, 8 years | 188 |  |  | 2 area(s) |
-| [Horváth László](horvath-laszlo-h366.md) | Fidesz | Országgyűlés | Országos lista | serving since 14 May 2010; 2 earlier period(s) from 27 November 1990; first elected 1990; 8 terms, 28 years | 1372 |  |  | 5 area(s) (1 auto) |
-| [Horváth Nándor Zsolt](horvath-nandor-zsolt-003k.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
+| [Horváth László](horvath-laszlo-h366.md) | Fidesz | Országgyűlés | Országos lista | serving since 14 May 2010; 2 earlier period(s) from 27 November 1990; first elected 1990; 8 terms, 28 years | 1372 |  |  | 6 area(s) (1 speech, 2 auto) |
+| [Horváth Nándor Zsolt](horvath-nandor-zsolt-003k.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
 | [Horváth Zoltán](horvath-zoltan-h071.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2012; 1 term, 1.9 years | 284 |  |  |  |
 | [Horváth Zsolt](horvath-zsolt-h018.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 1998; 4 terms, 15.9 years | 916 |  |  | 2 area(s) |
 | [Horváth Zsolt (Veszprém)](horvath-zsolt-veszprem-h046.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2006; 2 terms, 7.6 years | 876 |  |  |  |
@@ -393,45 +393,45 @@ Store read 25 November 2026. 916 member(s) listed (sitting, or with a record), 9
 | [Iváncsik Imre](ivancsik-imre-i225.md) | MSZP | Országgyűlés |  | last period ended 5 May 2014; first elected 1994; 5 terms, 19.9 years | 916 |  |  | 2 area(s) |
 | [Ivanics Ferenc](ivanics-ferenc-i003.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 1998; 4 terms, 15.9 years | 916 |  |  | 2 area(s) |
 | [Jakab István](jakab-istvan-j010.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2006; 5 terms, 20 years | 1474 |  |  | 4 area(s) (4 auto) |
-| [Jakab Péter](jakab-peter-j020.md) | Jobbik | Országgyűlés |  | last period ended 8 May 2026; first elected 2018; 2 terms, 8 years | 330 |  |  | 4 area(s) (4 auto) |
-| [Jámbor András Imre](jambor-andras-imre-j024.md) | Párbeszéd | Országgyűlés |  | last period ended 8 May 2026; first elected 2022; 1 term, 4 years | 143 |  |  | 1 area(s) (1 auto) |
+| [Jakab Péter](jakab-peter-j020.md) | Jobbik | Országgyűlés |  | last period ended 8 May 2026; first elected 2018; 2 terms, 8 years | 330 |  |  | 4 area(s) (1 speech, 3 auto) |
+| [Jámbor András Imre](jambor-andras-imre-j024.md) | Párbeszéd | Országgyűlés |  | last period ended 8 May 2026; first elected 2022; 1 term, 4 years | 143 |  |  | 4 area(s) (3 speech, 1 auto) |
 | [Jámbor Nándor](jambor-nandor-j017.md) | Jobbik | Országgyűlés |  | last period ended 5 May 2014; first elected 2011; 1 term, 2.9 years | 552 |  |  |  |
 | Janiczak Dávid | Jobbik | Országgyűlés |  | last period ended 9 May 2018; first elected 2018; 1 term, 0 years |  |  |  |  |
 | [Jánosi György](janosi-gyorgy-j368.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 1991; 5 terms, 19.2 years | 188 |  |  | 2 area(s) |
-| [Járosi Péter](jarosi-peter-003d.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
+| [Járosi Péter](jarosi-peter-003d.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
 | [Járvás István](jarvas-istvan-j001.md) | Fidesz | Országgyűlés |  | last period ended 13 May 2010; first elected 1998; 3 terms, 11.9 years | 188 |  |  | 2 area(s) |
 | [Jauernik István](jauernik-istvan-j228.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 1994; 4 terms, 15.9 years | 188 |  |  | 2 area(s) |
 | [Jávor Benedek](javor-benedek-j013.md) | LMP | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
-| [Jelencsik József](jelencsik-jozsef-002c.md) | TISZA | Országgyűlés | Pest 1 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Jójárt Erika](jojart-erika-0018.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
+| [Jelencsik József](jelencsik-jozsef-002c.md) | TISZA | Országgyűlés | Pest 1 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Jójárt Erika](jojart-erika-0018.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
 | [Józsa István](jozsa-istvan-j005.md) | MSZP | Országgyűlés |  | last period ended 7 May 2018; first elected 2002; 4 terms, 16 years | 1144 |  |  | 2 area(s) |
-| [Judák Zsolt](judak-zsolt-004c.md) | TISZA | Országgyűlés | Bács-Kiskun 3 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
+| [Judák Zsolt](judak-zsolt-004c.md) | TISZA | Országgyűlés | Bács-Kiskun 3 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
 | [Juhász Ferenc](juhasz-ferenc-j230.md) | MSZP | Országgyűlés |  | last period ended 5 May 2014; first elected 1994; 5 terms, 19.9 years | 916 |  |  | 2 area(s) |
 | [Juhász Gábor](juhasz-gabor-j231.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 1994; 4 terms, 15.9 years | 188 |  |  | 2 area(s) |
-| [Juhász Roland Csongor](juhasz-roland-csongor-004a.md) | TISZA | Országgyűlés | Borsod-Abaúj-Zemplén 1 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
+| [Juhász Roland Csongor](juhasz-roland-csongor-004a.md) | TISZA | Országgyűlés | Borsod-Abaúj-Zemplén 1 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
 | [Juhászné Lévai Katalin](juhaszne-levai-katalin-j232.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 1994; 4 terms, 15.9 years | 188 |  |  | 2 area(s) |
-| [Kalázdi-Kerekes Kinga](kalazdi-kerekes-kinga-001e.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
+| [Kalázdi-Kerekes Kinga](kalazdi-kerekes-kinga-001e.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
 | [Káli Sándor](kali-sandor-k036.md) | MSZP | Országgyűlés |  | last period ended 5 May 2014; first elected 2002; 3 terms, 12 years | 916 |  |  | 2 area(s) |
-| [Kállai Mária](kallai-maria-k153.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2018; 2 terms, 8 years | 330 |  |  | 4 area(s) (4 auto) |
+| [Kállai Mária](kallai-maria-k153.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2018; 2 terms, 8 years | 330 |  |  | 4 area(s) (1 speech, 3 auto) |
 | [Kálló Gergely](kallo-gergely-k161.md) | Jobbik | Országgyűlés |  | last period ended 1 May 2022; first elected 2020; 1 term, 2.1 years | 78 |  |  | 3 area(s) (3 auto) |
 | [Kálmán András](kalman-andras-k008.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 1998; 3 terms, 11.9 years | 188 |  |  | 2 area(s) |
-| [Kálmán Olga](kalman-olga-k170.md) | DK | Országgyűlés |  | last period ended 8 May 2026; first elected 2022; 1 term, 4 years | 143 |  |  | 1 area(s) (1 auto) |
+| [Kálmán Olga](kalman-olga-k170.md) | DK | Országgyűlés |  | last period ended 8 May 2026; first elected 2022; 1 term, 4 years | 143 |  |  | 4 area(s) (4 speech) |
 | [Kalmár Ferenc András](kalmar-ferenc-andras-k102.md) | KDNP | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
-| [Kanász-Nagy Máté](kanasz-nagy-mate-k168.md) | LMP | Országgyűlés |  | last period ended 8 May 2026; first elected 2022; 1 term, 4 years | 143 |  |  | 1 area(s) (1 auto) |
-| [Kapitány István](kapitany-istvan-000q.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 1 area(s) (1 auto) |
+| [Kanász-Nagy Máté](kanasz-nagy-mate-k168.md) | LMP | Országgyűlés |  | last period ended 8 May 2026; first elected 2022; 1 term, 4 years | 143 |  |  | 6 area(s) (6 speech) |
+| [Kapitány István](kapitany-istvan-000q.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 2 area(s) (2 auto) |
 | [Kapolyi László](kapolyi-laszlo-k034.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2002; 2 terms, 8 years | 188 |  |  | 2 area(s) |
-| [Kaprinyák Tibor](kaprinyak-tibor-001x.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Kapronczai Balázs](kapronczai-balazs-003l.md) | TISZA | Országgyűlés | Baranya 4 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
+| [Kaprinyák Tibor](kaprinyak-tibor-001x.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Kapronczai Balázs](kapronczai-balazs-003l.md) | TISZA | Országgyűlés | Baranya 4 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
 | [Kapus Krisztián](kapus-krisztian-k097.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
-| [Kara Ákos](kara-akos-k098.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2010; 4 terms, 16 years | 1286 |  |  | 4 area(s) (4 auto) |
+| [Kara Ákos](kara-akos-k098.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2010; 4 terms, 16 years | 1286 |  |  | 4 area(s) (1 speech, 3 auto) |
 | [Karácsony Gergely](karacsony-gergely-k104.md) | Párbeszéd | Országgyűlés |  | last period ended 28 May 2018; first elected 2010; 2 terms, 4 years | 728 |  |  |  |
 | [Karakó László](karako-laszlo-k046.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2002; 2 terms, 8 years | 728 |  |  |  |
 | [Kardosné Gyurkó Kata](kardosne-gyurko-kata-0072.md) | Fidesz | Országgyűlés | Országos lista | serving since 19 October 2026; first elected 2026; 1 term, 0.1 years | 12 |  |  | 2 area(s) (2 speech) |
-| [Kármán András](karman-andras-k122.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 1 area(s) (1 auto) |
+| [Kármán András](karman-andras-k122.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 2 area(s) (2 auto) |
 | [Kárpáti Tibor](karpati-tibor-k063.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2006; 1 term, 4 years | 188 |  |  | 2 area(s) |
 | [Karsai József](karsai-jozsef-k035.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2002; 2 terms, 8 years | 188 |  |  | 2 area(s) |
 | [Karsai Péter](karsai-peter-k219.md) | MDF | Országgyűlés |  | last period ended 13 May 2010; first elected 1990; 3 terms, 12.2 years | 188 |  |  |  |
-| [Karsai-Juhász Katalin](karsai-juhasz-katalin-004b.md) | TISZA | Országgyűlés | Bács-Kiskun 5 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 2 area(s) (1 auto) |
+| [Karsai-Juhász Katalin](karsai-juhasz-katalin-004b.md) | TISZA | Országgyűlés | Bács-Kiskun 5 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 3 area(s) (2 auto) |
 | [Karvalics Ottó](karvalics-otto-k092.md) | KDNP | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 2 terms, 4.2 years | 728 |  |  |  |
 | [Katanics Sándor](katanics-sandor-k064.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2006; 1 term, 4 years | 188 |  |  | 2 area(s) |
 | [Katona Béla](katona-bela-k157.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 1990; 5 terms, 20 years | 188 |  |  | 2 area(s) |
@@ -444,9 +444,9 @@ Store read 25 November 2026. 916 member(s) listed (sitting, or with a record), 9
 | [Keller László](keller-laszlo-k240.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 1994; 4 terms, 15.9 years | 188 |  |  | 2 area(s) |
 | [Kepli Lajos](kepli-lajos-k107.md) | Jobbik | Országgyűlés |  | last period ended 25 June 2019; first elected 2010; 3 terms, 9.1 years | 1028 |  |  | 1 area(s) (1 auto) |
 | [Kerényi János](kerenyi-janos-k012.md) | Fidesz | Országgyűlés |  | last period ended 1 May 2022; first elected 1998; 6 terms, 23.9 years | 1331 |  |  | 4 area(s) (4 auto) |
-| [Keresztes László Lóránt](keresztes-laszlo-lorant-k154.md) | LMP | Országgyűlés |  | last period ended 8 May 2026; first elected 2018; 2 terms, 8 years | 330 |  |  | 4 area(s) (4 auto) |
+| [Keresztes László Lóránt](keresztes-laszlo-lorant-k154.md) | LMP | Országgyűlés |  | last period ended 8 May 2026; first elected 2018; 2 terms, 8 years | 330 |  |  | 5 area(s) (1 speech, 4 auto) |
 | [Kész Zoltán](kesz-zoltan-k145.md) | független | Országgyűlés |  | last period ended 7 May 2018; first elected 2015; 1 term, 3.1 years | 181 |  |  |  |
-| [Király Nóra](kiraly-nora-000d.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2025; 1 term, 0.9 years | 25 |  |  |  |
+| [Király Nóra](kiraly-nora-000d.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2025; 1 term, 0.9 years | 25 |  |  | 1 area(s) (1 speech) |
 | [Kis Péter László](kis-peter-laszlo-k051.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2002; 2 terms, 8 years | 188 |  |  | 2 area(s) |
 | [Kis Zoltán](kis-zoltan-k261.md) | SZDSZ | Országgyűlés |  | last period ended 16 September 2007; first elected 1990; 5 terms, 17.4 years | 93 |  |  | 2 area(s) |
 | [Kispál Ferenc](kispal-ferenc-k065.md) | Fidesz | Országgyűlés |  | last period ended 12 October 2007; first elected 2006; 1 term, 1.4 years | 99 |  |  | 2 area(s) |
@@ -458,14 +458,14 @@ Store read 25 November 2026. 916 member(s) listed (sitting, or with a record), 9
 | [Kiss Péter](kiss-peter-k382.md) | MSZP | Országgyűlés |  | last period ended 29 July 2014; first elected 1992; 7 terms, 21.8 years | 927 |  |  | 2 area(s) |
 | [Kiss Sándor](kiss-sandor-k109.md) | Jobbik | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
 | [Kocsi László](kocsi-laszlo-k245.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 1994; 4 terms, 15.9 years | 188 |  |  | 2 area(s) |
-| [Kocsis Máté](kocsis-mate-k100.md) | Fidesz | Országgyűlés | Országos lista | serving since 8 May 2018; 1 earlier period(s) from 14 May 2010; first elected 2010; 4 terms, 12.5 years | 1144 |  |  | 4 area(s) (3 auto) |
+| [Kocsis Máté](kocsis-mate-k100.md) | Fidesz | Országgyűlés | Országos lista | serving since 8 May 2018; 1 earlier period(s) from 14 May 2010; first elected 2010; 4 terms, 12.6 years | 1144 |  |  | 5 area(s) (2 speech, 2 auto) |
 | [Kocsis-Cake Olivio](kocsis-cake-olivio-k159.md) | Párbeszéd | Országgyűlés |  | last period ended 1 May 2022; first elected 2018; 1 term, 3.9 years | 186 |  |  | 2 area(s) (2 auto) |
 | [Kőhegyi István](kohegyi-istvan-k086.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2009; 1 term, 1.2 years | 60 |  |  |  |
 | [Kóka János](koka-janos-k057.md) | SZDSZ | Országgyűlés |  | last period ended 13 May 2010; first elected 2006; 1 term, 4 years | 188 |  |  | 2 area(s) |
 | [Kökény Mihály](kokeny-mihaly-k247.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 1994; 4 terms, 15.9 years | 188 |  |  | 2 area(s) |
 | [Kolber István](kolber-istvan-k041.md) | MSZP | Országgyűlés |  | last period ended 5 May 2014; first elected 2002; 3 terms, 12 years | 916 |  |  | 2 area(s) |
-| [Komáromi Zoltán](komaromi-zoltan-k171.md) | DK | Országgyűlés |  | last period ended 8 May 2026; first elected 2022; 1 term, 4 years | 143 |  |  | 1 area(s) (1 auto) |
-| [Komjáthi Imre](komjathi-imre-k169.md) | MSZP | Országgyűlés |  | last period ended 8 May 2026; first elected 2022; 1 term, 4 years | 143 |  |  | 1 area(s) (1 auto) |
+| [Komáromi Zoltán](komaromi-zoltan-k171.md) | DK | Országgyűlés |  | last period ended 8 May 2026; first elected 2022; 1 term, 4 years | 143 |  |  | 3 area(s) (2 speech, 1 auto) |
+| [Komjáthi Imre](komjathi-imre-k169.md) | MSZP | Országgyűlés |  | last period ended 8 May 2026; first elected 2022; 1 term, 4 years | 143 |  |  | 5 area(s) (5 speech) |
 | [Koncz Ferenc](koncz-ferenc-k015.md) | Fidesz | Országgyűlés |  | last period ended 10 July 2020; first elected 1998; 4 terms, 11.8 years | 859 |  |  | 4 area(s) (4 auto) |
 | [Kontrát Károly](kontrat-karoly-k029.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2002; 6 terms, 24 years | 1474 |  |  | 4 area(s) (4 auto) |
 | [Kontur Pál](kontur-pal-k067.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2006; 2 terms, 8 years | 916 |  |  |  |
@@ -474,9 +474,9 @@ Store read 25 November 2026. 916 member(s) listed (sitting, or with a record), 9
 | [Kormos Dénes](kormos-denes-k068.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2006; 1 term, 4 years | 188 |  |  | 2 area(s) |
 | [Korondi Miklós](korondi-miklos-k118.md) | Jobbik | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
 | [Korózs Lajos](korozs-lajos-k254.md) | MSZP | Országgyűlés |  | last period ended 1 May 2022; first elected 1994; 6 terms, 23.9 years | 603 |  |  | 5 area(s) (3 auto) |
-| [Kósa Lajos](kosa-lajos-k325.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 1990; 9 terms, 36 years | 1474 |  |  | 4 area(s) (4 auto) |
+| [Kósa Lajos](kosa-lajos-k325.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 1990; 9 terms, 36 years | 1474 |  |  | 4 area(s) (2 speech, 2 auto) |
 | [Koscsó Lajos](koscso-lajos-k255.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 1994; 2 terms, 8 years | 188 |  |  | 2 area(s) |
-| [Kőszegi Krisztián](koszegi-krisztian-001u.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (1 auto) |
+| [Kőszegi Krisztián](koszegi-krisztian-001u.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
 | [Kőszegi Zoltán](koszegi-zoltan-k112.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
 | [Koszorús László](koszorus-laszlo-k069.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2006; 2 terms, 8 years | 916 |  |  |  |
 | [Kovács Ernő](kovacs-erno-k110.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
@@ -486,10 +486,10 @@ Store read 25 November 2026. 916 member(s) listed (sitting, or with a record), 9
 | [Kovács Kálmán](kovacs-kalman-k009.md) | SZDSZ | Országgyűlés |  | last period ended 13 May 2010; first elected 1998; 3 terms, 11.9 years | 188 |  |  | 2 area(s) |
 | [Kovács László](kovacs-laszlo-k108.md) | MSZP | Országgyűlés |  | last period ended 5 May 2014; first elected 1990; 5 terms, 18.5 years | 728 |  |  |  |
 | [Kovács Péter](kovacs-peter-k095.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
-| [Kovács Petra Judit](kovacs-petra-judit-0038.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 2 area(s) (1 auto) |
-| [Kovács Sándor](kovacs-sandor-k765.md) | Fidesz | Országgyűlés | Szabolcs-Szatmár-Bereg 5 | serving since 6 May 2014; first elected 2014; 4 terms, 12.6 years | 644 |  |  | 5 area(s) (1 auto) |
+| [Kovács Petra Judit](kovacs-petra-judit-0038.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 3 area(s) (2 auto) |
+| [Kovács Sándor](kovacs-sandor-k765.md) | Fidesz | Országgyűlés | Szabolcs-Szatmár-Bereg 5 | serving since 6 May 2014; first elected 2014; 4 terms, 12.6 years | 644 |  |  | 5 area(s) (2 auto) |
 | [Kovács Tibor](kovacs-tibor-k257.md) | MSZP | Országgyűlés |  | last period ended 5 May 2014; first elected 1994; 5 terms, 19.9 years | 916 |  |  | 2 area(s) |
-| [Kovács Zoltán](kovacs-zoltan-k018.md) | Fidesz | Országgyűlés |  | last period ended 31 May 2025; first elected 1998; 7 terms, 27 years | 1449 |  |  | 5 area(s) (4 auto) |
+| [Kovács Zoltán](kovacs-zoltan-k018.md) | Fidesz | Országgyűlés |  | last period ended 31 May 2025; first elected 1998; 7 terms, 27 years | 1449 |  |  | 6 area(s) (1 speech, 4 auto) |
 | [Kovács Zsolt](kovacs-zsolt-k167.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2022; 1 term, 4 years | 143 |  |  | 1 area(s) (1 auto) |
 | [Kővári János](kovari-janos-k094.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
 | [Kövér László](kover-laszlo-k308.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 1990; 9 terms, 36 years | 1474 |  |  | 5 area(s) (4 auto) |
@@ -501,9 +501,9 @@ Store read 25 November 2026. 916 member(s) listed (sitting, or with a record), 9
 | [Kukorelly Endre](kukorelly-endre-k114.md) | LMP | Országgyűlés |  | last period ended 23 September 2012; first elected 2010; 1 term, 2.4 years | 476 |  |  |  |
 | [Kulcsár Gergely](kulcsar-gergely-k115.md) | Jobbik | Országgyűlés |  | last period ended 7 May 2018; first elected 2010; 2 terms, 8 years | 956 |  |  |  |
 | [Kulcsár József Ferenc](kulcsar-jozsef-ferenc-k116.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
-| [Kulcsár Krisztián](kulcsar-krisztian-0016.md) | TISZA | Országgyűlés | Budapest 10 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
+| [Kulcsár Krisztián](kulcsar-krisztian-0016.md) | TISZA | Országgyűlés | Budapest 10 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
 | [Kuncze Gábor](kuncze-gabor-k225.md) | SZDSZ | Országgyűlés |  | last period ended 13 May 2010; first elected 1990; 5 terms, 20 years | 188 |  |  | 2 area(s) |
-| [Kunhalmi Ágnes](kunhalmi-agnes-k762.md) | MSZP | Országgyűlés |  | last period ended 8 May 2026; first elected 2014; 3 terms, 12 years | 558 |  |  | 3 area(s) (3 auto) |
+| [Kunhalmi Ágnes](kunhalmi-agnes-k762.md) | MSZP | Országgyűlés |  | last period ended 8 May 2026; first elected 2014; 3 terms, 12 years | 558 |  |  | 6 area(s) (5 speech, 1 auto) |
 | [Kupcsok Lajos](kupcsok-lajos-k117.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
 | [Kupper András](kupper-andras-k073.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2006; 2 terms, 8 years | 916 |  |  | 2 area(s) |
 | [Kuzma László](kuzma-laszlo-k050.md) | KDNP | Országgyűlés |  | last period ended 20 January 2010; first elected 2002; 2 terms, 7.7 years | 188 |  |  |  |
@@ -511,307 +511,307 @@ Store read 25 November 2026. 916 member(s) listed (sitting, or with a record), 9
 | [Laboda Gábor](laboda-gabor-l015.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2002; 2 terms, 8 years | 188 |  |  | 2 area(s) |
 | [Lakatosné Sira Magdolna](lakatosne-sira-magdolna-l033.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
 | [Lakos Imre](lakos-imre-l024.md) | SZDSZ | Országgyűlés |  | last period ended 13 May 2010; first elected 2006; 1 term, 4 years | 188 |  |  | 2 area(s) |
-| [Lamperth Mónika](lamperth-monika-l263.md) | MSZP | Országgyűlés |  |  | 916 |  |  | 2 area(s) |
+| [Lamperth Mónika](lamperth-monika-l263.md) | MSZP | Országgyűlés |  | last period ended 5 May 2014; first elected 1994; 5 terms, 19.9 years | 916 |  |  | 2 area(s) |
 | [Lanczendorfer Erzsébet](lanczendorfer-erzsebet-l025.md) | KDNP | Országgyűlés |  | last period ended 5 May 2014; first elected 2006; 2 terms, 8 years | 916 |  |  | 2 area(s) |
-| [Láng Zsolt](lang-zsolt-l034.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2010; 2 terms, 8 years | 871 |  |  | 1 area(s) (1 auto) |
-| [László Endre Márton](laszlo-endre-marton-0021.md) | TISZA | Országgyűlés | Pest 6 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [László Imre](laszlo-imre-l044.md) | DK | Országgyűlés |  |  | 89 |  |  | 2 area(s) (2 auto) |
+| [Láng Zsolt](lang-zsolt-l034.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2010; 2 terms, 8 years | 871 |  |  | 4 area(s) (3 speech, 1 auto) |
+| [László Endre Márton](laszlo-endre-marton-0021.md) | TISZA | Országgyűlés | Pest 6 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [László Imre](laszlo-imre-l044.md) | DK | Országgyűlés |  | last period ended 29 October 2019; first elected 2018; 1 term, 1.5 years | 89 |  |  | 2 area(s) (2 auto) |
 | [László Tamás](laszlo-tamas-l026.md) | Fidesz | Országgyűlés |  | last period ended 7 May 2018; first elected 2006; 3 terms, 12 years | 1144 |  |  | 2 area(s) |
 | [Lasztovicza Jenő](lasztovicza-jeno-l008.md) | Fidesz | Országgyűlés |  | last period ended 8 January 2015; first elected 1998; 5 terms, 16.6 years | 961 |  |  | 2 area(s) |
-| [Latorcai János](latorcai-janos-l001.md) | KDNP | Országgyűlés |  | last period ended 8 May 2026; first elected 1994; 8 terms, 31.9 years | 1474 |  |  | 5 area(s) (4 auto) |
+| [Latorcai János](latorcai-janos-l001.md) | KDNP | Országgyűlés |  | last period ended 8 May 2026; first elected 1994; 8 terms, 31.9 years | 1474 |  |  | 5 area(s) (1 speech, 3 auto) |
 | [Lázár János](lazar-janos-l016.md) | Fidesz | Országgyűlés |  | last period ended 20 August 2026; first elected 2002; 7 terms, 24.3 years | 1516 |  |  | 4 area(s) (3 auto) |
 | [Legény Zsolt](legeny-zsolt-l027.md) | MSZP | Országgyűlés |  | last period ended 7 May 2018; first elected 2006; 2 terms, 8 years | 416 |  |  | 2 area(s) |
 | [Lénárt László](lenart-laszlo-l019.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2002; 2 terms, 8 years | 188 |  |  | 2 area(s) |
-| [Lendvai Ildikó](lendvai-ildiko-l267.md) | MSZP | Országgyűlés |  |  | 916 |  |  | 2 area(s) |
+| [Lendvai Ildikó](lendvai-ildiko-l267.md) | MSZP | Országgyűlés |  | last period ended 5 May 2014; first elected 1994; 5 terms, 19.9 years | 916 |  |  | 2 area(s) |
 | [Lengyel Szilvia](lengyel-szilvia-l038.md) | LMP | Országgyűlés |  | last period ended 5 May 2014; first elected 2012; 1 term, 1.6 years | 249 |  |  |  |
 | [Lengyel Zoltán](lengyel-zoltan-l017.md) | Fidesz | Országgyűlés |  | last period ended 26 November 2009; first elected 2002; 2 terms, 7.5 years | 174 |  |  | 2 area(s) |
 | [Lenhardt Balázs](lenhardt-balazs-l036.md) | Jobbik | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
-| [Lezsák Sándor](lezsak-sandor-l269.md) | Fidesz | Országgyűlés |  |  | 1474 |  |  | 5 area(s) (4 auto) |
+| [Lezsák Sándor](lezsak-sandor-l269.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 1994; 8 terms, 31.9 years | 1474 |  |  | 5 area(s) (4 auto) |
 | [Lipők Sándor](lipok-sandor-l031.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
-| [Lőcsei Lajos](locsei-lajos-l046.md) | Momentum | Országgyűlés |  |  | 143 |  |  |  |
+| [Lőcsei Lajos](locsei-lajos-l046.md) | Momentum | Országgyűlés |  | last period ended 8 May 2026; first elected 2022; 1 term, 4 years | 143 |  |  | 1 area(s) (1 speech) |
 | [Lombos István](lombos-istvan-l028.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2006; 1 term, 4 years | 188 |  |  | 2 area(s) |
-| [Lontay László](lontay-laszlo-0044.md) | TISZA | Országgyűlés | Borsod-Abaúj-Zemplén 5 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 1 area(s) (1 auto) |
-| [Lovkó Csaba](lovko-csaba-003a.md) | TISZA | Országgyűlés | Zala 3 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Lukács Gábor](lukacs-gabor-001w.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
+| [Lontay László](lontay-laszlo-0044.md) | TISZA | Országgyűlés | Borsod-Abaúj-Zemplén 5 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 2 area(s) (2 auto) |
+| [Lovkó Csaba](lovko-csaba-003a.md) | TISZA | Országgyűlés | Zala 3 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Lukács Gábor](lukacs-gabor-001w.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
 | [Lukács László](lukacs-laszlo-l035.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
-| [Lukács László György](lukacs-laszlo-gyorgy-l042.md) | Jobbik | Országgyűlés |  |  | 550 |  |  | 4 area(s) (4 auto) |
-| [Lukács Tamás](lukacs-tamas-l218.md) | KDNP | Országgyűlés |  |  | 916 |  |  | 2 area(s) |
+| [Lukács László György](lukacs-laszlo-gyorgy-l042.md) | Jobbik | Országgyűlés |  | last period ended 8 May 2026; first elected 2014; 3 terms, 11.9 years | 550 |  |  | 5 area(s) (4 speech, 1 auto) |
+| [Lukács Tamás](lukacs-tamas-l218.md) | KDNP | Országgyűlés |  | last period ended 5 May 2014; first elected 1990; 3 terms, 12.1 years | 916 |  |  | 2 area(s) |
 | [Lukács Zoltán](lukacs-zoltan-l029.md) | MSZP | Országgyűlés |  | last period ended 7 May 2018; first elected 2006; 3 terms, 12 years | 1144 |  |  | 2 area(s) |
-| [Mádi László](madi-laszlo-m323.md) | Fidesz | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Magda Sándor](magda-sandor-m021.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Mágori Józsefné](magori-jozsefne-m049.md) | Fidesz | Országgyűlés |  |  | 728 |  |  |  |
-| [Magyar Anna](magyar-anna-m050.md) | Fidesz | Országgyűlés |  |  | 728 |  |  |  |
-| [Magyar Bálint](magyar-balint-m247.md) | SZDSZ | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
+| [Mádi László](madi-laszlo-m323.md) | Fidesz | Országgyűlés |  | last period ended 13 May 2010; first elected 1990; 5 terms, 20 years | 188 |  |  | 2 area(s) |
+| [Magda Sándor](magda-sandor-m021.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2002; 2 terms, 8 years | 188 |  |  | 2 area(s) |
+| [Mágori Józsefné](magori-jozsefne-m049.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
+| [Magyar Anna](magyar-anna-m050.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
+| [Magyar Bálint](magyar-balint-m247.md) | SZDSZ | Országgyűlés |  | last period ended 13 May 2010; first elected 1990; 5 terms, 20 years | 188 |  |  | 2 area(s) |
 | [Magyar Péter](magyar-peter-m076.md) | TISZA | Országgyűlés | Budapest 3 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 2 area(s) (1 auto) |
-| [Magyar Zoltán](magyar-zoltan-m051.md) | Jobbik | Országgyűlés |  |  | 1143 |  |  | 4 area(s) (4 auto) |
-| [Mandur László](mandur-laszlo-m022.md) | MSZP | Országgyűlés |  |  | 874 |  |  | 2 area(s) |
-| [Manninger Jenő](manninger-jeno-m014.md) | Fidesz | Országgyűlés |  |  | 1331 |  |  | 5 area(s) (4 auto) |
-| [Márfai Péter](marfai-peter-m273.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Márton Attila](marton-attila-m005.md) | Fidesz | Országgyűlés |  |  | 916 |  |  | 2 area(s) |
-| [Matolcsy György](matolcsy-gyorgy-m017.md) | Fidesz | Országgyűlés |  |  | 751 |  |  | 2 area(s) |
-| [Mátrai Márta](matrai-marta-m006.md) | Fidesz | Országgyűlés |  |  | 1474 |  |  | 5 area(s) (4 auto) |
-| [Mécs Imre](mecs-imre-m079.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Medgyasszay László](medgyasszay-laszlo-m132.md) | KDNP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Meggyes Tamás](meggyes-tamas-m032.md) | Fidesz | Országgyűlés |  |  | 916 |  |  | 2 area(s) |
-| [Mellár Tamás](mellar-tamas-m064.md) | Párbeszéd | Országgyűlés |  |  | 330 |  |  | 2 area(s) (2 auto) |
+| [Magyar Zoltán](magyar-zoltan-m051.md) | Jobbik | Országgyűlés |  | last period ended 1 May 2022; first elected 2010; 3 terms, 12 years | 1143 |  |  | 4 area(s) (4 auto) |
+| [Mandur László](mandur-laszlo-m022.md) | MSZP | Országgyűlés |  | last period ended 18 November 2013; first elected 2002; 3 terms, 11.5 years | 874 |  |  | 2 area(s) |
+| [Manninger Jenő](manninger-jeno-m014.md) | Fidesz | Országgyűlés |  | last period ended 1 May 2022; first elected 2002; 5 terms, 20 years | 1331 |  |  | 5 area(s) (4 auto) |
+| [Márfai Péter](marfai-peter-m273.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 1994; 3 terms, 12 years | 188 |  |  | 2 area(s) |
+| [Márton Attila](marton-attila-m005.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 1998; 4 terms, 15.9 years | 916 |  |  | 2 area(s) |
+| [Matolcsy György](matolcsy-gyorgy-m017.md) | Fidesz | Országgyűlés |  | last period ended 3 March 2013; first elected 2006; 2 terms, 6.8 years | 751 |  |  | 2 area(s) |
+| [Mátrai Márta](matrai-marta-m006.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 1998; 7 terms, 27.9 years | 1474 |  |  | 5 area(s) (3 speech, 1 auto) |
+| [Mécs Imre](mecs-imre-m079.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 1990; 5 terms, 19.8 years | 188 |  |  | 2 area(s) |
+| [Medgyasszay László](medgyasszay-laszlo-m132.md) | KDNP | Országgyűlés |  | last period ended 13 May 2010; first elected 1990; 5 terms, 20 years | 188 |  |  | 2 area(s) |
+| [Meggyes Tamás](meggyes-tamas-m032.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2006; 2 terms, 8 years | 916 |  |  | 2 area(s) |
+| [Mellár Tamás](mellar-tamas-m064.md) | Párbeszéd | Országgyűlés |  | last period ended 8 May 2026; first elected 2018; 2 terms, 8 years | 330 |  |  | 3 area(s) (1 speech, 2 auto) |
 | [Melléthei-Barna Márton](mellethei-barna-marton-0017.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (2 auto) |
-| [Menczer Erzsébet](menczer-erzsebet-m052.md) | Fidesz | Országgyűlés |  |  | 728 |  |  |  |
-| [Menczer Tamás](menczer-tamas-m066.md) | Fidesz | Országgyűlés |  |  | 143 |  |  | 1 area(s) (1 auto) |
-| [Mengyi Roland](mengyi-roland-m056.md) | Fidesz | Országgyűlés |  |  | 956 |  |  |  |
-| [Mester László](mester-laszlo-m023.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Mesterházy Attila](mesterhazy-attila-m026.md) | MSZP | Országgyűlés |  |  | 1331 |  |  | 5 area(s) (4 auto) |
-| [Mészáros Lajos](meszaros-lajos-m071.md) | Fidesz | Országgyűlés |  |  | 143 |  |  | 1 area(s) (1 auto) |
-| [Michl József](michl-jozsef-m048.md) | KDNP | Országgyűlés |  |  | 728 |  |  |  |
-| [Mihálffy Béla](mihalffy-bela-m072.md) | KDNP | Országgyűlés |  |  | 143 |  |  | 1 area(s) (1 auto) |
-| [Mihalovics Péter](mihalovics-peter-m053.md) | Fidesz | Országgyűlés |  |  | 728 |  |  |  |
-| [Mikola István](mikola-istvan-m020.md) | Fidesz | Országgyűlés |  |  | 342 |  |  | 2 area(s) |
-| [Mile Lajos](mile-lajos-m299.md) | LMP | Országgyűlés |  |  | 728 |  |  |  |
-| [Mirkóczki Ádám](mirkoczki-adam-m057.md) | Jobbik | Országgyűlés |  |  | 1045 |  |  | 2 area(s) (2 auto) |
-| [Mohácsi József](mohacsi-jozsef-m033.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Molnár Ágnes](molnar-agnes-m039.md) | Fidesz | Országgyűlés |  |  | 1474 |  |  | 5 area(s) (4 auto) |
-| [Molnár Albert](molnar-albert-m018.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Molnár Attila](molnar-attila-m054.md) | Fidesz | Országgyűlés |  |  | 728 |  |  |  |
-| [Molnár Béla](molnar-bela-m036.md) | KDNP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Molnár Csaba](molnar-csaba-m038.md) | független | Országgyűlés |  |  | 923 |  |  | 2 area(s) |
-| [Molnár Gyula](molnar-gyula-m282.md) | MSZP | Országgyűlés |  |  | 375 |  |  | 5 area(s) (3 auto) |
-| [Molnár János](molnar-janos-004h.md) | TISZA | Országgyűlés | Bács-Kiskun 2 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 2 area(s) (1 auto) |
-| [Molnár Lajos](molnar-lajos-m034.md) | SZDSZ | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Molnár László](molnar-laszlo-m025.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Molnár Oszkár](molnar-oszkar-m010.md) | független | Országgyűlés |  |  | 916 |  |  | 2 area(s) |
-| [Molnár Zoltán](molnar-zoltan-001a.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 3 area(s) (1 auto) |
-| [Molnár Zsolt](molnar-zsolt-m037.md) | MSZP | Országgyűlés |  |  | 1474 |  |  | 5 area(s) (3 auto) |
-| [Molnárné Dr. Lezsák Anna](molnarne-dr-lezsak-anna-004r.md) | Fidesz | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Móring József Attila](moring-jozsef-attila-m028.md) | KDNP | Országgyűlés |  |  | 1474 |  |  | 5 area(s) (4 auto) |
-| [Muhari Gergely](muhari-gergely-002u.md) | TISZA | Országgyűlés | Pest 14 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Müller Anna](muller-anna-0029.md) | TISZA | Országgyűlés | Budapest 13 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Murányi Levente](muranyi-levente-m055.md) | Jobbik | Országgyűlés |  |  | 728 |  |  |  |
-| [Nacsa Lőrinc](nacsa-lorinc-n048.md) | KDNP | Országgyűlés | Országos lista | serving since 8 May 2018; first elected 2018; 3 terms, 8.6 years | 416 |  |  | 5 area(s) (2 auto) |
-| [Nagy Andor](nagy-andor-n010.md) | KDNP | Országgyűlés |  |  | 825 |  |  | 2 area(s) |
-| [Nagy Bálint](nagy-balint-n053.md) | Fidesz | Országgyűlés | Országos lista | serving since 2 May 2022; first elected 2022; 2 terms, 4.6 years | 229 |  |  | 5 area(s) (1 auto) |
-| [Nagy Csaba](nagy-csaba-n032.md) | Fidesz | Országgyűlés |  |  | 1058 |  |  | 4 area(s) (4 auto) |
-| [Nagy Ervin](nagy-ervin-0012.md) | TISZA | Országgyűlés | Fejér 4 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 3 area(s) (1 auto) |
-| [Nagy Gábor Tamás](nagy-gabor-tamas-n006.md) | Fidesz | Országgyűlés |  |  | 916 |  |  | 2 area(s) |
-| [Nagy Imre](nagy-imre-n012.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Nagy István](nagy-istvan-n023.md) | Fidesz | Országgyűlés |  |  | 916 |  |  |  |
-| [Nagy István](nagy-istvan-n031.md) | Fidesz | Országgyűlés |  |  | 1286 |  |  |  |
-| [Nagy Jenő](nagy-jeno-n288.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Nagy Kálmán](nagy-kalman-n022.md) | KDNP | Országgyűlés |  |  | 916 |  |  | 2 area(s) |
-| [Nagy László](nagy-laszlo-n025.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Nagy Sándor](nagy-sandor-n024.md) | Fidesz | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Navracsics Tibor](navracsics-tibor-n026.md) | Fidesz | Országgyűlés |  |  | 1072 |  |  | 3 area(s) (1 auto) |
-| [Néher András](neher-andras-003x.md) | TISZA | Országgyűlés | Győr-Moson-Sopron 2 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Nemény András](nemeny-andras-n034.md) | MSZP | Országgyűlés |  |  | 728 |  |  |  |
-| [Németh Balázs Lajos](nemeth-balazs-lajos-004s.md) | Fidesz | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (1 speech, 1 auto) |
-| [Németh Szilárd István](nemeth-szilard-istvan-n020.md) | Fidesz | Országgyűlés |  |  | 1303 |  |  | 4 area(s) (4 auto) |
-| [Németh Zoltán](nemeth-zoltan-n033.md) | Fidesz | Országgyűlés |  |  | 728 |  |  |  |
-| [Németh Zsolt](nemeth-zsolt-n035.md) | Jobbik | Országgyűlés |  |  | 728 |  |  |  |
+| [Menczer Erzsébet](menczer-erzsebet-m052.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
+| [Menczer Tamás](menczer-tamas-m066.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2022; 1 term, 4 years | 143 |  |  | 1 area(s) (1 speech) |
+| [Mengyi Roland](mengyi-roland-m056.md) | Fidesz | Országgyűlés |  | last period ended 7 May 2018; first elected 2010; 2 terms, 8 years | 956 |  |  |  |
+| [Mester László](mester-laszlo-m023.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2002; 2 terms, 8 years | 188 |  |  | 2 area(s) |
+| [Mesterházy Attila](mesterhazy-attila-m026.md) | MSZP | Országgyűlés |  | last period ended 1 May 2022; first elected 2004; 5 terms, 17.7 years | 1331 |  |  | 5 area(s) (4 auto) |
+| [Mészáros Lajos](meszaros-lajos-m071.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2022; 1 term, 4 years | 143 |  |  | 2 area(s) (2 speech) |
+| [Michl József](michl-jozsef-m048.md) | KDNP | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
+| [Mihálffy Béla](mihalffy-bela-m072.md) | KDNP | Országgyűlés |  | last period ended 8 May 2026; first elected 2022; 1 term, 4 years | 143 |  |  | 3 area(s) (3 speech) |
+| [Mihalovics Péter](mihalovics-peter-m053.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
+| [Mikola István](mikola-istvan-m020.md) | Fidesz | Országgyűlés |  | last period ended 28 February 2011; first elected 2006; 2 terms, 4.8 years | 342 |  |  | 2 area(s) |
+| [Mile Lajos](mile-lajos-m299.md) | LMP | Országgyűlés |  | last period ended 5 May 2014; first elected 1990; 2 terms, 8.1 years | 728 |  |  |  |
+| [Mirkóczki Ádám](mirkoczki-adam-m057.md) | Jobbik | Országgyűlés |  | last period ended 25 October 2019; first elected 2010; 3 terms, 9.5 years | 1045 |  |  | 2 area(s) (2 auto) |
+| [Mohácsi József](mohacsi-jozsef-m033.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2006; 1 term, 4 years | 188 |  |  | 2 area(s) |
+| [Molnár Ágnes](molnar-agnes-m039.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2006; 5 terms, 20 years | 1474 |  |  | 5 area(s) (1 speech, 3 auto) |
+| [Molnár Albert](molnar-albert-m018.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2000; 3 terms, 10 years | 188 |  |  | 2 area(s) |
+| [Molnár Attila](molnar-attila-m054.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
+| [Molnár Béla](molnar-bela-m036.md) | KDNP | Országgyűlés |  | last period ended 13 May 2010; first elected 2006; 1 term, 4 years | 188 |  |  | 2 area(s) |
+| [Molnár Csaba](molnar-csaba-m038.md) | független | Országgyűlés |  | last period ended 20 June 2014; first elected 2006; 3 terms, 8.1 years | 923 |  |  | 2 area(s) |
+| [Molnár Gyula](molnar-gyula-m282.md) | MSZP | Országgyűlés |  | last period ended 1 May 2022; first elected 1994; 5 terms, 19.9 years | 375 |  |  | 5 area(s) (3 auto) |
+| [Molnár János](molnar-janos-004h.md) | TISZA | Országgyűlés | Bács-Kiskun 2 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 3 area(s) (2 auto) |
+| [Molnár Lajos](molnar-lajos-m034.md) | SZDSZ | Országgyűlés |  | last period ended 13 May 2010; first elected 2006; 1 term, 4 years | 188 |  |  | 2 area(s) |
+| [Molnár László](molnar-laszlo-m025.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2002; 2 terms, 8 years | 188 |  |  | 2 area(s) |
+| [Molnár Oszkár](molnar-oszkar-m010.md) | független | Országgyűlés |  | last period ended 5 May 2014; first elected 1998; 4 terms, 15.9 years | 916 |  |  | 2 area(s) |
+| [Molnár Zoltán](molnar-zoltan-001a.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (2 auto) |
+| [Molnár Zsolt](molnar-zsolt-m037.md) | MSZP | Országgyűlés |  | last period ended 8 May 2026; first elected 2006; 5 terms, 20 years | 1474 |  |  | 5 area(s) (3 auto) |
+| [Molnárné Dr. Lezsák Anna](molnarne-dr-lezsak-anna-004r.md) | Fidesz | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Móring József Attila](moring-jozsef-attila-m028.md) | KDNP | Országgyűlés |  | last period ended 8 May 2026; first elected 2002; 6 terms, 23.4 years | 1474 |  |  | 5 area(s) (2 speech, 2 auto) |
+| [Muhari Gergely](muhari-gergely-002u.md) | TISZA | Országgyűlés | Pest 14 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Müller Anna](muller-anna-0029.md) | TISZA | Országgyűlés | Budapest 13 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Murányi Levente](muranyi-levente-m055.md) | Jobbik | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
+| [Nacsa Lőrinc](nacsa-lorinc-n048.md) | KDNP | Országgyűlés | Országos lista | serving since 8 May 2018; first elected 2018; 3 terms, 8.6 years | 416 |  |  | 6 area(s) (1 speech, 3 auto) |
+| [Nagy Andor](nagy-andor-n010.md) | KDNP | Országgyűlés |  | last period ended 22 August 2013; first elected 2004; 3 terms, 8.7 years | 825 |  |  | 2 area(s) |
+| [Nagy Bálint](nagy-balint-n053.md) | Fidesz | Országgyűlés | Országos lista | serving since 2 May 2022; first elected 2022; 2 terms, 4.6 years | 229 |  |  | 5 area(s) (2 auto) |
+| [Nagy Csaba](nagy-csaba-n032.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2010; 3 terms, 12 years | 1058 |  |  | 5 area(s) (2 speech, 3 auto) |
+| [Nagy Ervin](nagy-ervin-0012.md) | TISZA | Országgyűlés | Fejér 4 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 2 area(s) (1 auto) |
+| [Nagy Gábor Tamás](nagy-gabor-tamas-n006.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 1998; 4 terms, 15.9 years | 916 |  |  | 2 area(s) |
+| [Nagy Imre](nagy-imre-n012.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2002; 2 terms, 8 years | 188 |  |  | 2 area(s) |
+| [Nagy István](nagy-istvan-n023.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2006; 2 terms, 8 years | 916 |  |  |  |
+| [Nagy István](nagy-istvan-n031.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2010; 4 terms, 16 years | 1286 |  |  |  |
+| [Nagy Jenő](nagy-jeno-n288.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 1994; 3 terms, 12 years | 188 |  |  | 2 area(s) |
+| [Nagy Kálmán](nagy-kalman-n022.md) | KDNP | Országgyűlés |  | last period ended 5 May 2014; first elected 2006; 2 terms, 8 years | 916 |  |  | 2 area(s) |
+| [Nagy László](nagy-laszlo-n025.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2006; 1 term, 4 years | 188 |  |  | 2 area(s) |
+| [Nagy Sándor](nagy-sandor-n024.md) | Fidesz | Országgyűlés |  | last period ended 13 May 2010; first elected 2006; 1 term, 4 years | 188 |  |  | 2 area(s) |
+| [Navracsics Tibor](navracsics-tibor-n026.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2006; 4 terms, 12.5 years | 1072 |  |  | 3 area(s) (1 auto) |
+| [Néher András](neher-andras-003x.md) | TISZA | Országgyűlés | Győr-Moson-Sopron 2 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Nemény András](nemeny-andras-n034.md) | MSZP | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
+| [Németh Balázs Lajos](nemeth-balazs-lajos-004s.md) | Fidesz | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 6 area(s) (1 speech, 2 auto) |
+| [Németh Szilárd István](nemeth-szilard-istvan-n020.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2004; 6 terms, 18.4 years | 1303 |  |  | 4 area(s) (1 speech, 3 auto) |
+| [Németh Zoltán](nemeth-zoltan-n033.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
+| [Németh Zsolt](nemeth-zsolt-n035.md) | Jobbik | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
 | [Németh Zsolt](nemeth-zsolt-n322.md) | Fidesz | Országgyűlés | Országos lista | serving since 2 May 1990; first elected 1990; 10 terms, 36.6 years | 1554 |  |  |  |
-| [Nógrádi László](nogradi-laszlo-n008.md) | KDNP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Nógrádi Zoltán](nogradi-zoltan-n017.md) | Fidesz | Országgyűlés |  |  | 916 |  |  | 2 area(s) |
-| [Novák Előd](novak-elod-n036.md) | Mi Hazánk | Országgyűlés | Országos lista | serving since 2 May 2022; 1 earlier period(s) from 14 May 2010; first elected 2010; 4 terms, 10.9 years | 1095 |  |  | 5 area(s) |
+| [Nógrádi László](nogradi-laszlo-n008.md) | KDNP | Országgyűlés |  | last period ended 13 May 2010; first elected 1998; 3 terms, 11.9 years | 188 |  |  | 2 area(s) |
+| [Nógrádi Zoltán](nogradi-zoltan-n017.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2002; 3 terms, 12 years | 916 |  |  | 2 area(s) |
+| [Novák Előd](novak-elod-n036.md) | Mi Hazánk | Országgyűlés | Országos lista | serving since 2 May 2022; 1 earlier period(s) from 14 May 2010; first elected 2010; 4 terms, 10.9 years | 1095 |  |  | 8 area(s) (3 speech, 1 auto) |
 | [Novák Katalin](novak-katalin-v064.md) | Fidesz | Országgyűlés |  |  | 187 |  |  | 4 area(s) (4 auto) |
-| [Nunkovics Tibor](nunkovics-tibor-n050.md) | Jobbik | Országgyűlés |  |  | 102 |  |  | 1 area(s) (1 auto) |
-| [Nyakó István](nyako-istvan-n003.md) | MSZP | Országgyűlés |  |  | 916 |  |  | 2 area(s) |
-| [Nyikos László](nyikos-laszlo-n002.md) | Jobbik | Országgyűlés |  |  | 728 |  |  |  |
-| [Nyitrai Zsolt](nyitrai-zsolt-n018.md) | Fidesz | Országgyűlés |  |  | 1474 |  |  | 4 area(s) (4 auto) |
-| [Nyitray András](nyitray-andras-n007.md) | Fidesz | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Nyul István](nyul-istvan-n015.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Obreczán Ferenc](obreczan-ferenc-o010.md) | Fidesz | Országgyűlés |  |  | 728 |  |  |  |
-| [Ódor Ferenc](odor-ferenc-o003.md) | Fidesz | Országgyűlés |  |  | 916 |  |  |  |
-| [Oláh Lajos](olah-lajos-o007.md) | DK | Országgyűlés |  |  | 1474 |  |  | 5 area(s) (4 auto) |
-| [Orbán Viktor](orban-viktor-o320.md) | Fidesz | Országgyűlés |  |  | 1474 |  |  | 4 area(s) (4 auto) |
-| [Orosz Anna](orosz-anna-o017.md) | Momentum | Országgyűlés |  |  | 108 |  |  |  |
-| [Orosz Sándor](orosz-sandor-o298.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Örvendi László](orvendi-laszlo-o008.md) | Fidesz | Országgyűlés |  |  | 916 |  |  | 2 area(s) |
-| [Osztolykán Ágnes](osztolykan-agnes-o011.md) | LMP | Országgyűlés |  |  | 728 |  |  |  |
-| [Ovádi Péter](ovadi-peter-o014.md) | Fidesz | Országgyűlés |  |  | 330 |  |  | 4 area(s) (4 auto) |
-| [Paizs József](paizs-jozsef-p030.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Pajtók Gábor](pajtok-gabor-p066.md) | Fidesz | Országgyűlés |  |  | 143 |  |  | 1 area(s) (1 auto) |
-| [Pál Béla](pal-bela-p299.md) | MSZP | Országgyűlés |  |  | 916 |  |  | 2 area(s) |
-| [Pál Tibor](pal-tibor-p017.md) | MSZP | Országgyűlés |  |  | 916 |  |  | 2 area(s) |
-| [Pálffy István](palffy-istvan-p047.md) | KDNP | Országgyűlés |  |  | 728 |  |  |  |
-| [Pálinkás József](palinkas-jozsef-p015.md) | Fidesz | Országgyűlés |  |  | 118 |  |  | 2 area(s) |
+| [Nunkovics Tibor](nunkovics-tibor-n050.md) | Jobbik | Országgyűlés |  | last period ended 1 May 2022; first elected 2019; 1 term, 2.8 years | 102 |  |  | 1 area(s) (1 auto) |
+| [Nyakó István](nyako-istvan-n003.md) | MSZP | Országgyűlés |  | last period ended 5 May 2014; first elected 1997; 4 terms, 12.7 years | 916 |  |  | 2 area(s) |
+| [Nyikos László](nyikos-laszlo-n002.md) | Jobbik | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
+| [Nyitrai Zsolt](nyitrai-zsolt-n018.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2002; 6 terms, 24 years | 1474 |  |  | 4 area(s) (4 auto) |
+| [Nyitray András](nyitray-andras-n007.md) | Fidesz | Országgyűlés |  | last period ended 13 May 2010; first elected 1998; 3 terms, 11.9 years | 188 |  |  | 2 area(s) |
+| [Nyul István](nyul-istvan-n015.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2002; 2 terms, 8 years | 188 |  |  | 2 area(s) |
+| [Obreczán Ferenc](obreczan-ferenc-o010.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
+| [Ódor Ferenc](odor-ferenc-o003.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 1998; 4 terms, 15.9 years | 916 |  |  |  |
+| [Oláh Lajos](olah-lajos-o007.md) | DK | Országgyűlés |  | last period ended 8 May 2026; first elected 2006; 5 terms, 20 years | 1474 |  |  | 5 area(s) (1 speech, 3 auto) |
+| [Orbán Viktor](orban-viktor-o320.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 1990; 9 terms, 36 years | 1474 |  |  | 4 area(s) (4 auto) |
+| [Orosz Anna](orosz-anna-o017.md) | Momentum | Országgyűlés |  | last period ended 5 May 2025; first elected 2022; 1 term, 3 years | 108 |  |  | 4 area(s) (4 speech) |
+| [Orosz Sándor](orosz-sandor-o298.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 1994; 4 terms, 15.9 years | 188 |  |  | 2 area(s) |
+| [Örvendi László](orvendi-laszlo-o008.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2006; 2 terms, 8 years | 916 |  |  | 2 area(s) |
+| [Osztolykán Ágnes](osztolykan-agnes-o011.md) | LMP | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
+| [Ovádi Péter](ovadi-peter-o014.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2018; 2 terms, 8 years | 330 |  |  | 4 area(s) (4 auto) |
+| [Paizs József](paizs-jozsef-p030.md) | MSZP | Országgyűlés |  | last period ended 24 January 2010; first elected 2006; 1 term, 3.7 years | 188 |  |  | 2 area(s) |
+| [Pajtók Gábor](pajtok-gabor-p066.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2022; 1 term, 4 years | 143 |  |  | 3 area(s) (3 speech) |
+| [Pál Béla](pal-bela-p299.md) | MSZP | Országgyűlés |  | last period ended 5 May 2014; first elected 1994; 5 terms, 19.9 years | 916 |  |  | 2 area(s) |
+| [Pál Tibor](pal-tibor-p017.md) | MSZP | Országgyűlés |  | last period ended 5 May 2014; first elected 2002; 3 terms, 12 years | 916 |  |  | 2 area(s) |
+| [Pálffy István](palffy-istvan-p047.md) | KDNP | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
+| [Pálinkás József](palinkas-jozsef-p015.md) | Fidesz | Országgyűlés |  | last period ended 6 May 2008; first elected 2006; 1 term, 2 years | 118 |  |  | 2 area(s) |
 | [Palóc André](paloc-andre-006f.md) | Fidesz | Országgyűlés | Országos lista | serving since 10 August 2026; first elected 2026; 1 term, 0.3 years | 50 |  |  | 2 area(s) (1 speech, 1 auto) |
-| [Pánczél Károly](panczel-karoly-p003.md) | Fidesz | Országgyűlés |  |  | 1474 |  |  | 5 area(s) (4 auto) |
-| [Papcsák Ferenc](papcsak-ferenc-p022.md) | Fidesz | Országgyűlés |  |  | 811 |  |  |  |
-| [Papp József](papp-jozsef-p018.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Papp Zsolt](papp-zsolt-004w.md) | Fidesz | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) |
-| [Pásztor Anett](pasztor-anett-001l.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (1 auto) |
-| [Patay Vilmos](patay-vilmos-p040.md) | Fidesz | Országgyűlés |  |  | 728 |  |  |  |
-| [Páva Zoltán](pava-zoltan-p304.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Pelczné Dr. Gáll Ildikó](pelczne-dr-gall-ildiko-p031.md) | Fidesz | Országgyűlés |  |  | 195 |  |  | 2 area(s) |
-| [Perjési Klára](perjesi-klara-p034.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Perticsné Kácsor Andrea](perticsne-kacsor-andrea-0022.md) | TISZA | Országgyűlés | Pest 10 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Pesti Imre](pesti-imre-p032.md) | Fidesz | Országgyűlés |  |  | 1474 |  |  | 4 area(s) (4 auto) |
-| [Petneházy Attila](petnehazy-attila-p609.md) | Fidesz | Országgyűlés |  |  | 228 |  |  |  |
-| [Pető Iván](peto-ivan-p189.md) | SZDSZ | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Pettkó András](pettko-andras-p023.md) | MDF | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Pichler Imre László](pichler-imre-laszlo-p024.md) | Fidesz | Országgyűlés |  |  | 728 |  |  |  |
-| [Pintér László](pinter-laszlo-p039.md) | Fidesz | Országgyűlés |  |  | 728 |  |  |  |
-| [Pintér Tamás](pinter-tamas-p057.md) | Jobbik | Országgyűlés |  |  | 179 |  |  | 2 area(s) (2 auto) |
-| [Pócs János](pocs-janos-p041.md) | Fidesz | Országgyűlés | Országos lista | serving since 14 May 2010; first elected 2010; 5 terms, 16.5 years | 1372 |  |  | 5 area(s) (2 auto) |
-| [Podolák György](podolak-gyorgy-p005.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Pogácsás Tibor](pogacsas-tibor-p006.md) | Fidesz | Országgyűlés |  |  | 1286 |  |  | 3 area(s) (3 auto) |
-| [Pokorni Zoltán](pokorni-zoltan-p306.md) | Fidesz | Országgyűlés |  |  | 916 |  |  | 2 area(s) |
-| [Polgár György](polgar-gyorgy-004d.md) | TISZA | Országgyűlés | Pest 12 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Polics József](polics-jozsef-p043.md) | Fidesz | Országgyűlés |  |  | 728 |  |  |  |
-| [Porcher Áron](porcher-aron-001y.md) | TISZA | Országgyűlés | Budapest 15 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Pörzse Sándor](porzse-sandor-p044.md) | Jobbik | Országgyűlés |  |  | 728 |  |  |  |
-| [Pósán László](posan-laszlo-p012.md) | Fidesz | Országgyűlés |  |  | 1474 |  |  | 5 area(s) (4 auto) |
-| [Pósfai Gábor](posfai-gabor-000x.md) | TISZA | Országgyűlés | Pest 2 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Pősze Lajos](posze-lajos-p045.md) | Jobbik | Országgyűlés |  |  | 728 |  |  |  |
-| [Potápi Árpád János](potapi-arpad-janos-p009.md) | Fidesz | Országgyűlés |  |  | 1409 |  |  | 5 area(s) (4 auto) |
-| [Potocskáné Kőrösi Anita](potocskane-korosi-anita-p060.md) | Jobbik | Országgyűlés |  |  | 187 |  |  | 4 area(s) (4 auto) |
-| [Puch László](puch-laszlo-p308.md) | MSZP | Országgyűlés |  |  | 916 |  |  | 2 area(s) |
-| [Puskás Imre](puskas-imre-p046.md) | Fidesz | Országgyűlés |  |  | 728 |  |  |  |
-| [Puskás Tivadar](puskas-tivadar-p033.md) | KDNP | Országgyűlés |  |  | 916 |  |  | 2 area(s) |
-| [Püski András](puski-andras-p025.md) | Fidesz | Országgyűlés |  |  | 188 |  |  |  |
-| [Rába László](raba-laszlo-r018.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Rácz István](racz-istvan-r019.md) | Fidesz | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Rácz Róbert](racz-robert-r015.md) | Fidesz | Országgyűlés |  |  | 927 |  |  |  |
-| [Radics Béla](radics-bela-004x.md) | Fidesz | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (1 speech, 1 auto) |
-| [Radnai Márk](radnai-mark-000s.md) | TISZA | Országgyűlés | Komárom-Esztergom 2 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Ráki Zsolt](raki-zsolt-0036.md) | TISZA | Országgyűlés | Békés 3 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Rákóczy Attila István](rakoczy-attila-istvan-r020.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Rápli Róbert](rapli-robert-003t.md) | TISZA | Országgyűlés | Vas 1 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
+| [Pánczél Károly](panczel-karoly-p003.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 1998; 7 terms, 27.9 years | 1474 |  |  | 5 area(s) (4 auto) |
+| [Papcsák Ferenc](papcsak-ferenc-p022.md) | Fidesz | Országgyűlés |  | last period ended 5 August 2015; first elected 2002; 3 terms, 9.2 years | 811 |  |  |  |
+| [Papp József](papp-jozsef-p018.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2002; 2 terms, 8 years | 188 |  |  | 2 area(s) |
+| [Papp Zsolt](papp-zsolt-004w.md) | Fidesz | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (1 auto) |
+| [Pásztor Anett](pasztor-anett-001l.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (1 speech, 1 auto) |
+| [Patay Vilmos](patay-vilmos-p040.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
+| [Páva Zoltán](pava-zoltan-p304.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 1994; 4 terms, 15.9 years | 188 |  |  | 2 area(s) |
+| [Pelczné Dr. Gáll Ildikó](pelczne-dr-gall-ildiko-p031.md) | Fidesz | Országgyűlés |  | last period ended 2 June 2010; first elected 2006; 2 terms, 4 years | 195 |  |  | 2 area(s) |
+| [Perjési Klára](perjesi-klara-p034.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2006; 1 term, 4 years | 188 |  |  | 2 area(s) |
+| [Perticsné Kácsor Andrea](perticsne-kacsor-andrea-0022.md) | TISZA | Országgyűlés | Pest 10 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Pesti Imre](pesti-imre-p032.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2006; 5 terms, 20 years | 1474 |  |  | 5 area(s) (3 speech, 2 auto) |
+| [Petneházy Attila](petnehazy-attila-p609.md) | Fidesz | Országgyűlés |  | last period ended 7 May 2018; first elected 2014; 1 term, 4 years | 228 |  |  |  |
+| [Pető Iván](peto-ivan-p189.md) | SZDSZ | Országgyűlés |  | last period ended 13 May 2010; first elected 1990; 5 terms, 20 years | 188 |  |  | 2 area(s) |
+| [Pettkó András](pettko-andras-p023.md) | MDF | Országgyűlés |  | last period ended 13 May 2010; first elected 2002; 2 terms, 8 years | 188 |  |  | 2 area(s) |
+| [Pichler Imre László](pichler-imre-laszlo-p024.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2002; 2 terms, 8 years | 728 |  |  |  |
+| [Pintér László](pinter-laszlo-p039.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
+| [Pintér Tamás](pinter-tamas-p057.md) | Jobbik | Országgyűlés |  | last period ended 28 October 2019; first elected 2016; 2 terms, 3.1 years | 179 |  |  | 2 area(s) (2 auto) |
+| [Pócs János](pocs-janos-p041.md) | Fidesz | Országgyűlés | Országos lista | serving since 14 May 2010; first elected 2010; 5 terms, 16.6 years | 1372 |  |  | 5 area(s) (3 auto) |
+| [Podolák György](podolak-gyorgy-p005.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 1998; 3 terms, 11.9 years | 188 |  |  | 2 area(s) |
+| [Pogácsás Tibor](pogacsas-tibor-p006.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 1998; 6 terms, 23.9 years | 1286 |  |  | 4 area(s) (3 speech, 1 auto) |
+| [Pokorni Zoltán](pokorni-zoltan-p306.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 1994; 5 terms, 19.9 years | 916 |  |  | 2 area(s) |
+| [Polgár György](polgar-gyorgy-004d.md) | TISZA | Országgyűlés | Pest 12 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Polics József](polics-jozsef-p043.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
+| [Porcher Áron](porcher-aron-001y.md) | TISZA | Országgyűlés | Budapest 15 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Pörzse Sándor](porzse-sandor-p044.md) | Jobbik | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
+| [Pósán László](posan-laszlo-p012.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 1998; 7 terms, 27.9 years | 1474 |  |  | 5 area(s) (1 speech, 3 auto) |
+| [Pósfai Gábor](posfai-gabor-000x.md) | TISZA | Országgyűlés | Pest 2 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Pősze Lajos](posze-lajos-p045.md) | Jobbik | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
+| [Potápi Árpád János](potapi-arpad-janos-p009.md) | Fidesz | Országgyűlés |  | last period ended 17 October 2024; first elected 1998; 7 terms, 26.3 years | 1409 |  |  | 5 area(s) (4 auto) |
+| [Potocskáné Kőrösi Anita](potocskane-korosi-anita-p060.md) | Jobbik | Országgyűlés |  | last period ended 1 May 2022; first elected 2018; 1 term, 4 years | 187 |  |  | 4 area(s) (4 auto) |
+| [Puch László](puch-laszlo-p308.md) | MSZP | Országgyűlés |  | last period ended 5 May 2014; first elected 1994; 5 terms, 19.9 years | 916 |  |  | 2 area(s) |
+| [Puskás Imre](puskas-imre-p046.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
+| [Puskás Tivadar](puskas-tivadar-p033.md) | KDNP | Országgyűlés |  | last period ended 5 May 2014; first elected 2006; 2 terms, 8 years | 916 |  |  | 2 area(s) |
+| [Püski András](puski-andras-p025.md) | Fidesz | Országgyűlés |  | last period ended 13 May 2010; first elected 2002; 2 terms, 8 years | 188 |  |  |  |
+| [Rába László](raba-laszlo-r018.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2006; 1 term, 4 years | 188 |  |  | 2 area(s) |
+| [Rácz István](racz-istvan-r019.md) | Fidesz | Országgyűlés |  | last period ended 13 May 2010; first elected 2006; 1 term, 4 years | 188 |  |  | 2 area(s) |
+| [Rácz Róbert](racz-robert-r015.md) | Fidesz | Országgyűlés |  | last period ended 23 July 2014; first elected 2002; 4 terms, 12.2 years | 927 |  |  |  |
+| [Radics Béla](radics-bela-004x.md) | Fidesz | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 speech) |
+| [Radnai Márk](radnai-mark-000s.md) | TISZA | Országgyűlés | Komárom-Esztergom 2 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 3 area(s) (1 auto) |
+| [Ráki Zsolt](raki-zsolt-0036.md) | TISZA | Országgyűlés | Békés 3 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Rákóczy Attila István](rakoczy-attila-istvan-r020.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2006; 1 term, 4 years | 188 |  |  | 2 area(s) |
+| [Rápli Róbert](rapli-robert-003t.md) | TISZA | Országgyűlés | Vas 1 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
 | [Répássy Róbert](repassy-robert-u002.md) | Fidesz | Országgyűlés |  |  | 1144 |  |  | 2 area(s) |
-| [Rétvári Bence](retvari-bence-r023.md) | KDNP | Országgyűlés | Országos lista | serving since 25 February 2008; first elected 2008; 6 terms, 18.8 years | 1443 |  |  | 6 area(s) (1 speech, 1 auto) |
-| [Révész Máriusz](revesz-mariusz-r005.md) | Fidesz | Országgyűlés |  |  | 1320 |  |  | 5 area(s) (4 auto) |
-| [Rig Lajos](rig-lajos-r038.md) | Jobbik | Országgyűlés |  |  | 358 |  |  | 4 area(s) (4 auto) |
-| [Ritter Imre](ritter-imre-r036.md) | Nemzetiségi képviselő | Országgyűlés |  |  | 330 |  |  | 4 area(s) (4 auto) |
-| [Riz Gábor](riz-gabor-r027.md) | Fidesz | Országgyűlés |  |  | 1286 |  |  | 4 area(s) (4 auto) |
-| [Riz Levente](riz-levente-r026.md) | Fidesz | Országgyűlés |  |  | 728 |  |  |  |
-| [Rogán Antal](rogan-antal-r008.md) | Fidesz | Országgyűlés |  |  | 1474 |  |  | 5 area(s) (4 auto) |
-| [Román István](roman-istvan-r030.md) | Fidesz | Országgyűlés |  |  | 728 |  |  |  |
-| [Rónai Sándor](ronai-sandor-r042.md) | DK | Országgyűlés |  |  | 35 |  |  | 1 area(s) (1 auto) |
-| [Rónaszékiné Keresztes Monika](ronaszekine-keresztes-monika-r028.md) | Fidesz | Országgyűlés |  |  | 728 |  |  |  |
-| [Rónavölgyi Endréné](ronavolgyi-endrene-r021.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Rost Andrea](rost-andrea-000n.md) | TISZA | Országgyűlés | Jász-Nagykun-Szolnok 1 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 2 area(s) (1 auto) |
-| [Rozgonyi Ernő](rozgonyi-erno-r009.md) | Jobbik | Országgyűlés |  |  | 728 |  |  |  |
-| [Rózsa Endre](rozsa-endre-r014.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Rózsahegyi Áron](rozsahegyi-aron-0048.md) | TISZA | Országgyűlés | Baranya 3 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 2 area(s) (1 auto) |
-| [Rubi Gergely](rubi-gergely-r029.md) | Jobbik | Országgyűlés |  |  | 728 |  |  |  |
-| [Rubovszky György](rubovszky-gyorgy-r315.md) | KDNP | Országgyűlés |  |  | 1123 |  |  | 2 area(s) |
-| [Sági István](sagi-istvan-s094.md) | Fidesz | Országgyűlés |  |  | 728 |  |  |  |
-| [Salacz László](salacz-laszlo-s772.md) | Fidesz | Országgyűlés |  |  | 558 |  |  | 4 area(s) (4 auto) |
+| [Rétvári Bence](retvari-bence-r023.md) | KDNP | Országgyűlés | Országos lista | serving since 25 February 2008; first elected 2008; 6 terms, 18.8 years | 1443 |  |  | 6 area(s) (2 speech, 1 auto) |
+| [Révész Máriusz](revesz-mariusz-r005.md) | Fidesz | Országgyűlés |  | last period ended 1 May 2022; first elected 1998; 6 terms, 23.5 years | 1320 |  |  | 5 area(s) (4 auto) |
+| [Rig Lajos](rig-lajos-r038.md) | Jobbik | Országgyűlés |  | last period ended 1 May 2022; first elected 2015; 2 terms, 7 years | 358 |  |  | 4 area(s) (4 auto) |
+| [Ritter Imre](ritter-imre-r036.md) | Nemzetiségi képviselő | Országgyűlés |  | last period ended 8 May 2026; first elected 2018; 2 terms, 8 years | 330 |  |  | 4 area(s) (4 auto) |
+| [Riz Gábor](riz-gabor-r027.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2010; 4 terms, 16 years | 1286 |  |  | 4 area(s) (4 auto) |
+| [Riz Levente](riz-levente-r026.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
+| [Rogán Antal](rogan-antal-r008.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 1998; 7 terms, 27.9 years | 1474 |  |  | 5 area(s) (4 auto) |
+| [Román István](roman-istvan-r030.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
+| [Rónai Sándor](ronai-sandor-r042.md) | DK | Országgyűlés |  | last period ended 8 May 2026; first elected 2025; 1 term, 1 years | 35 |  |  | 2 area(s) (1 speech, 1 auto) |
+| [Rónaszékiné Keresztes Monika](ronaszekine-keresztes-monika-r028.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
+| [Rónavölgyi Endréné](ronavolgyi-endrene-r021.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2006; 1 term, 4 years | 188 |  |  | 2 area(s) |
+| [Rost Andrea](rost-andrea-000n.md) | TISZA | Országgyűlés | Jász-Nagykun-Szolnok 1 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 3 area(s) (2 auto) |
+| [Rozgonyi Ernő](rozgonyi-erno-r009.md) | Jobbik | Országgyűlés |  | last period ended 5 May 2014; first elected 1998; 2 terms, 7.9 years | 728 |  |  |  |
+| [Rózsa Endre](rozsa-endre-r014.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2002; 2 terms, 8 years | 188 |  |  | 2 area(s) |
+| [Rózsahegyi Áron](rozsahegyi-aron-0048.md) | TISZA | Országgyűlés | Baranya 3 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 3 area(s) (2 auto) |
+| [Rubi Gergely](rubi-gergely-r029.md) | Jobbik | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
+| [Rubovszky György](rubovszky-gyorgy-r315.md) | KDNP | Országgyűlés |  | last period ended 21 June 2017; first elected 1994; 6 terms, 21.9 years | 1123 |  |  | 2 area(s) |
+| [Sági István](sagi-istvan-s094.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
+| [Salacz László](salacz-laszlo-s772.md) | Fidesz | Országgyűlés |  |  | 558 |  |  | 4 area(s) (1 speech, 3 auto) |
 | [Salamon László](salamon-laszlo-s201.md) | KDNP | Országgyűlés |  |  | 749 |  |  |  |
 | [Sallai R. Benedek](sallai-r-benedek-s768.md) | LMP | Országgyűlés |  |  | 228 |  |  |  |
-| [Samu Tamás Gergő](samu-tamas-gergo-s096.md) | Jobbik | Országgyűlés |  |  | 173 |  |  |  |
-| [Sándor István](sandor-istvan-s063.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Sándor Klára](sandor-klara-s064.md) | SZDSZ | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Sáringer-Kenyeres Tamás](saringer-kenyeres-tamas-s120.md) | KDNP | Országgyűlés |  |  | 728 |  |  |  |
-| [Sas Zoltán](sas-zoltan-s186.md) | Jobbik | Országgyűlés |  |  | 143 |  |  |  |
-| [Scheiring Gábor](scheiring-gabor-s099.md) | LMP | Országgyűlés |  |  | 728 |  |  |  |
-| [Schiffer András](schiffer-andras-s100.md) | LMP | Országgyűlés |  |  | 866 |  |  |  |
+| [Samu Tamás Gergő](samu-tamas-gergo-s096.md) | Jobbik | Országgyűlés |  | last period ended 12 May 2011; first elected 2010; 1 term, 1 years | 173 |  |  |  |
+| [Sándor István](sandor-istvan-s063.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2006; 1 term, 4 years | 188 |  |  | 2 area(s) |
+| [Sándor Klára](sandor-klara-s064.md) | SZDSZ | Országgyűlés |  | last period ended 13 May 2010; first elected 2006; 1 term, 4 years | 188 |  |  | 2 area(s) |
+| [Sáringer-Kenyeres Tamás](saringer-kenyeres-tamas-s120.md) | KDNP | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
+| [Sas Zoltán](sas-zoltan-s186.md) | Jobbik | Országgyűlés |  |  | 143 |  |  | 3 area(s) (3 speech) |
+| [Scheiring Gábor](scheiring-gabor-s099.md) | LMP | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
+| [Schiffer András](schiffer-andras-s100.md) | LMP | Országgyűlés |  | last period ended 5 September 2016; first elected 2010; 2 terms, 6.3 years | 866 |  |  |  |
 | [Schiffer János](schiffer-janos-s360.md) | MSZP | Országgyűlés |  |  | 147 |  |  |  |
-| [Schmidt Csaba](schmidt-csaba-s101.md) | Fidesz | Országgyűlés |  |  | 728 |  |  |  |
-| [Schmidt Ferenc](schmidt-ferenc-s009.md) | Fidesz | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Schmitt Pál](schmitt-pal-s059.md) | Fidesz | Országgyűlés |  |  | 74 |  |  |  |
+| [Schmidt Csaba](schmidt-csaba-s101.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
+| [Schmidt Ferenc](schmidt-ferenc-s009.md) | Fidesz | Országgyűlés |  | last period ended 13 May 2010; first elected 1998; 3 terms, 11.9 years | 188 |  |  | 2 area(s) |
+| [Schmitt Pál](schmitt-pal-s059.md) | Fidesz | Országgyűlés |  | last period ended 5 August 2010; first elected 2010; 1 term, 0.2 years | 74 |  |  |  |
 | [Schmuck Erzsébet](schmuck-erzsebet-s769.md) | LMP | Országgyűlés |  |  | 415 |  |  | 4 area(s) (4 auto) |
-| [Schön Péter](schon-peter-s122.md) | Jobbik | Országgyűlés |  |  | 728 |  |  |  |
-| [Schummer Orsolya](schummer-orsolya-001g.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 6 area(s) (2 speech, 1 auto) |
+| [Schön Péter](schon-peter-s122.md) | Jobbik | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
+| [Schummer Orsolya](schummer-orsolya-001g.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 7 area(s) (2 speech, 2 auto) |
 | [Schvarcz Tibor](schvarcz-tibor-s321.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Schwartz Béla](schwartz-bela-s065.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Sebestyén László](sebestyen-laszlo-s103.md) | Fidesz | Országgyűlés |  |  | 728 |  |  |  |
-| [Sebián-Petrovszki László](sebian-petrovszki-laszlo-s175.md) | DK | Országgyűlés |  |  | 236 |  |  | 4 area(s) (4 auto) |
-| [Sebők Éva](sebok-eva-s185.md) | Momentum | Országgyűlés |  |  | 143 |  |  |  |
-| [Selmeczi Gabriella](selmeczi-gabriella-s322.md) | Fidesz | Országgyűlés |  |  | 1474 |  |  | 5 area(s) (4 auto) |
+| [Schwartz Béla](schwartz-bela-s065.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2006; 1 term, 4 years | 188 |  |  | 2 area(s) |
+| [Sebestyén László](sebestyen-laszlo-s103.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
+| [Sebián-Petrovszki László](sebian-petrovszki-laszlo-s175.md) | DK | Országgyűlés |  |  | 236 |  |  | 6 area(s) (6 speech) |
+| [Sebők Éva](sebok-eva-s185.md) | Momentum | Országgyűlés |  |  | 143 |  |  | 1 area(s) (1 speech) |
+| [Selmeczi Gabriella](selmeczi-gabriella-s322.md) | Fidesz | Országgyűlés |  |  | 1474 |  |  | 7 area(s) (4 speech, 2 auto) |
 | [Semjén Zsolt](semjen-zsolt-s323.md) | KDNP | Országgyűlés |  |  | 1474 |  |  | 5 area(s) (4 auto) |
-| [Seszták Oszkár](sesztak-oszkar-s105.md) | KDNP | Országgyűlés |  |  | 728 |  |  |  |
-| [Simon Gábor](simon-gabor-s040.md) | MSZP | Országgyűlés |  |  | 914 |  |  |  |
-| [Simon Gábor](simon-gabor-s041.md) | MSZP | Országgyűlés |  |  | 916 |  |  |  |
-| [Simon Miklós](simon-miklos-s012.md) | Fidesz | Országgyűlés |  |  | 1474 |  |  | 5 area(s) (4 auto) |
-| [Simon Róbert Balázs](simon-robert-balazs-s774.md) | Fidesz | Országgyűlés |  |  | 558 |  |  | 4 area(s) (4 auto) |
-| [Simonka György](simonka-gyorgy-s106.md) | Fidesz | Országgyűlés |  |  | 1143 |  |  | 4 area(s) (4 auto) |
-| [Sneider Tamás](sneider-tamas-s107.md) | Jobbik | Országgyűlés |  |  | 1143 |  |  | 4 area(s) (4 auto) |
-| [Soltész Miklós](soltesz-miklos-s051.md) | KDNP | Országgyűlés |  |  | 1474 |  |  | 5 area(s) (4 auto) |
-| [Sós Tamás](sos-tamas-s042.md) | MSZP | Országgyűlés |  |  | 916 |  |  | 2 area(s) |
-| [Sóti Anikó Zsuzsanna](soti-aniko-zsuzsanna-001i.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Spaller Endre](spaller-endre-s108.md) | KDNP | Országgyűlés |  |  | 726 |  |  |  |
-| [Spiák Ibolya](spiak-ibolya-s073.md) | Fidesz | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Stágel Bence](stagel-bence-s132.md) | KDNP | Országgyűlés |  |  | 551 |  |  |  |
-| [Staudt Gábor](staudt-gabor-s109.md) | Jobbik | Országgyűlés |  |  | 1002 |  |  |  |
-| [Steiner Pál](steiner-pal-s043.md) | MSZP | Országgyűlés |  |  | 916 |  |  | 2 area(s) |
+| [Seszták Oszkár](sesztak-oszkar-s105.md) | KDNP | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
+| [Simon Gábor](simon-gabor-s040.md) | MSZP | Országgyűlés |  | last period ended 12 February 2014; first elected 2002; 3 terms, 11.8 years | 914 |  |  |  |
+| [Simon Gábor](simon-gabor-s041.md) | MSZP | Országgyűlés |  | last period ended 5 May 2014; first elected 2002; 3 terms, 12 years | 916 |  |  |  |
+| [Simon Miklós](simon-miklos-s012.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 1998; 7 terms, 27.9 years | 1474 |  |  | 5 area(s) (4 auto) |
+| [Simon Róbert Balázs](simon-robert-balazs-s774.md) | Fidesz | Országgyűlés |  |  | 558 |  |  | 4 area(s) (1 speech, 3 auto) |
+| [Simonka György](simonka-gyorgy-s106.md) | Fidesz | Országgyűlés |  | last period ended 1 May 2022; first elected 2010; 3 terms, 12 years | 1143 |  |  | 4 area(s) (4 auto) |
+| [Sneider Tamás](sneider-tamas-s107.md) | Jobbik | Országgyűlés |  | last period ended 1 May 2022; first elected 2010; 3 terms, 12 years | 1143 |  |  | 4 area(s) (4 auto) |
+| [Soltész Miklós](soltesz-miklos-s051.md) | KDNP | Országgyűlés |  | last period ended 8 May 2026; first elected 2002; 6 terms, 24 years | 1474 |  |  | 5 area(s) (4 auto) |
+| [Sós Tamás](sos-tamas-s042.md) | MSZP | Országgyűlés |  | last period ended 5 May 2014; first elected 2002; 3 terms, 12 years | 916 |  |  | 2 area(s) |
+| [Sóti Anikó Zsuzsanna](soti-aniko-zsuzsanna-001i.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Spaller Endre](spaller-endre-s108.md) | KDNP | Országgyűlés |  | last period ended 31 January 2014; first elected 2010; 1 term, 3.7 years | 726 |  |  |  |
+| [Spiák Ibolya](spiak-ibolya-s073.md) | Fidesz | Országgyűlés |  | last period ended 13 May 2010; first elected 2006; 1 term, 4 years | 188 |  |  | 2 area(s) |
+| [Stágel Bence](stagel-bence-s132.md) | KDNP | Országgyűlés |  | last period ended 31 May 2013; first elected 2010; 1 term, 2.7 years | 551 |  |  |  |
+| [Staudt Gábor](staudt-gabor-s109.md) | Jobbik | Országgyűlés |  | last period ended 31 January 2019; first elected 2010; 3 terms, 8.7 years | 1002 |  |  |  |
+| [Steiner Pál](steiner-pal-s043.md) | MSZP | Országgyűlés |  | last period ended 5 May 2014; first elected 2002; 3 terms, 12 years | 916 |  |  | 2 area(s) |
 | [Steinmetz Ádám](steinmetz-adam-s157.md) | Jobbik | Országgyűlés |  |  | 187 |  |  | 4 area(s) (4 auto) |
-| [Strompová Viktória](strompova-viktoria-002n.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
+| [Strompová Viktória](strompova-viktoria-002n.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 6 area(s) (1 speech, 2 auto) |
 | [Stummer János](stummer-janos-s156.md) | Jobbik | Országgyűlés |  |  | 212 |  |  | 4 area(s) (4 auto) |
 | [Suchman Tamás](suchman-tamas-s365.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Suhajda Krisztián](suhajda-krisztian-s139.md) | Jobbik | Országgyűlés |  |  | 173 |  |  |  |
+| [Suhajda Krisztián](suhajda-krisztian-s139.md) | Jobbik | Országgyűlés |  | last period ended 5 May 2014; first elected 2012; 1 term, 1.4 years | 173 |  |  |  |
 | [Süli János](suli-janos-s154.md) | KDNP | Országgyűlés |  |  | 330 |  |  | 4 area(s) (4 auto) |
-| [Szabadi István](szabadi-istvan-s184.md) | Mi Hazánk | Országgyűlés | Országos lista | serving since 2 May 2022; first elected 2022; 2 terms, 4.6 years | 229 |  |  | 5 area(s) |
-| [Szabadkai Tamás](szabadkai-tamas-s088.md) | MSZP | Országgyűlés |  |  | 68 |  |  |  |
-| [Szabados Ákos](szabados-akos-s046.md) | MSZP | Országgyűlés |  |  | 137 |  |  | 2 area(s) |
-| [Szabados József](szabados-jozsef-s066.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Szabó Csaba](szabo-csaba-s110.md) | Fidesz | Országgyűlés |  |  | 728 |  |  |  |
+| [Szabadi István](szabadi-istvan-s184.md) | Mi Hazánk | Országgyűlés | Országos lista | serving since 2 May 2022; first elected 2022; 2 terms, 4.6 years | 229 |  |  | 6 area(s) (1 speech, 1 auto) |
+| [Szabadkai Tamás](szabadkai-tamas-s088.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2008; 1 term, 1.7 years | 68 |  |  |  |
+| [Szabados Ákos](szabados-akos-s046.md) | MSZP | Országgyűlés |  | last period ended 6 April 2009; first elected 2002; 2 terms, 6.9 years | 137 |  |  | 2 area(s) |
+| [Szabados József](szabados-jozsef-s066.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2006; 1 term, 4 years | 188 |  |  | 2 area(s) |
+| [Szabó Csaba](szabo-csaba-s110.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
 | [Szabó Erika](szabo-erika-s352.md) | Fidesz | Országgyűlés |  |  | 916 |  |  | 2 area(s) |
 | [Szabó Éva](szabo-eva-v036.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Szabó Gábor](szabo-gabor-s123.md) | Jobbik | Országgyűlés |  |  | 728 |  |  |  |
+| [Szabó Gábor](szabo-gabor-s123.md) | Jobbik | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
 | [Szabó György](szabo-gyorgy-s748.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Szabó Gyula](szabo-gyula-s048.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
+| [Szabó Gyula](szabo-gyula-s048.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2002; 2 terms, 8 years | 188 |  |  | 2 area(s) |
 | [Szabó Hajnalka](szabo-hajnalka-s187.md) | Jobbik | Országgyűlés |  |  | 19 |  |  |  |
-| [Szabó Imre](szabo-imre-s021.md) | MSZP | Országgyűlés |  |  | 916 |  |  | 2 area(s) |
+| [Szabó Imre](szabo-imre-s021.md) | MSZP | Országgyűlés |  | last period ended 5 May 2014; first elected 1998; 4 terms, 15.9 years | 916 |  |  | 2 area(s) |
 | [Szabó Lajos](szabo-lajos-s313.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Szabó Rebeka](szabo-rebeka-s111.md) | Párbeszéd | Országgyűlés |  |  | 871 |  |  | 1 area(s) (1 auto) |
-| [Szabó Sándor](szabo-sandor-s773.md) | MSZP | Országgyűlés |  |  | 558 |  |  | 3 area(s) (3 auto) |
+| [Szabó Rebeka](szabo-rebeka-s111.md) | Párbeszéd | Országgyűlés |  | last period ended 8 May 2026; first elected 2010; 2 terms, 8 years | 871 |  |  | 5 area(s) (5 speech) |
+| [Szabó Sándor](szabo-sandor-s773.md) | MSZP | Országgyűlés |  |  | 558 |  |  | 3 area(s) (2 speech, 1 auto) |
 | [Szabó Szabolcs](szabo-szabolcs-s771.md) | Momentum | Országgyűlés |  |  | 558 |  |  | 4 area(s) (4 auto) |
-| [Szabó Tamás](szabo-tamas-s112.md) | Fidesz | Országgyűlés |  |  | 728 |  |  |  |
-| [Szabó Tibor](szabo-tibor-002r.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Szabó Timea](szabo-timea-s113.md) | Párbeszéd | Országgyűlés |  |  | 1286 |  |  | 2 area(s) (2 auto) |
-| [Szabó Tünde](szabo-tunde-s148.md) | Fidesz | Országgyűlés |  |  | 330 |  |  | 4 area(s) (4 auto) |
-| [Szabó Vilmos](szabo-vilmos-s023.md) | MSZP | Országgyűlés |  |  | 916 |  |  | 2 area(s) |
+| [Szabó Tamás](szabo-tamas-s112.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
+| [Szabó Tibor](szabo-tibor-002r.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Szabó Timea](szabo-timea-s113.md) | Párbeszéd | Országgyűlés |  | last period ended 8 May 2026; first elected 2010; 4 terms, 16 years | 1286 |  |  | 6 area(s) (6 speech) |
+| [Szabó Tünde](szabo-tunde-s148.md) | Fidesz | Országgyűlés |  |  | 330 |  |  | 4 area(s) (1 speech, 3 auto) |
+| [Szabó Vilmos](szabo-vilmos-s023.md) | MSZP | Országgyűlés |  | last period ended 5 May 2014; first elected 1998; 4 terms, 15.9 years | 916 |  |  | 2 area(s) |
 | [Szabó Zoltán](szabo-zoltan-s314.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Szabó Zsolt](szabo-zsolt-s124.md) | Fidesz | Országgyűlés |  |  | 1286 |  |  | 4 area(s) (4 auto) |
+| [Szabó Zsolt](szabo-zsolt-s124.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2010; 4 terms, 16 years | 1286 |  |  | 4 area(s) (2 speech, 2 auto) |
 | [Szabolcs Attila](szabolcs-attila-s770.md) | Fidesz | Országgyűlés |  |  | 228 |  |  |  |
-| [Szabóné Müller Timea](szabone-muller-timea-s067.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Szafkó Zoltán Péter](szafko-zoltan-peter-001d.md) | TISZA | Országgyűlés | Nógrád 1 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 2 area(s) (1 auto) |
-| [Szakács Imre](szakacs-imre-s024.md) | Fidesz | Országgyűlés |  |  | 916 |  |  | 2 area(s) |
-| [Szakács László](szakacs-laszlo-s068.md) | MSZP | Országgyűlés |  |  | 509 |  |  | 5 area(s) (3 auto) |
-| [Szakács Péter Lajos](szakacs-peter-lajos-003f.md) | TISZA | Országgyűlés | Szabolcs-Szatmár-Bereg 2 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Szalai Piroska](szalai-piroska-004t.md) | Fidesz | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (1 auto) |
-| [Szalay Ferenc](szalay-ferenc-s053.md) | Fidesz | Országgyűlés |  |  | 916 |  |  |  |
-| [Szalay Péter](szalay-peter-s134.md) | Fidesz | Országgyűlés |  |  | 581 |  |  |  |
-| [Szántó János](szanto-janos-s069.md) | MSZP | Országgyűlés |  |  | 120 |  |  | 2 area(s) |
-| [Szanyi Tibor](szanyi-tibor-s027.md) | MSZP | Országgyűlés |  |  | 916 |  |  | 2 area(s) |
-| [Szászfalvi László](szaszfalvi-laszlo-s013.md) | KDNP | Országgyűlés |  |  | 1474 |  |  | 5 area(s) (4 auto) |
-| [Szatmáry Kristóf](szatmary-kristof-s070.md) | Fidesz | Országgyűlés |  |  | 1474 |  |  | 5 area(s) (4 auto) |
-| [Szávay István](szavay-istvan-s115.md) | Jobbik | Országgyűlés |  |  | 1002 |  |  | 1 area(s) (1 auto) |
-| [Szeberényi Gyula Tamás](szeberenyi-gyula-tamas-s182.md) | Fidesz | Országgyűlés |  |  | 143 |  |  | 1 area(s) (1 auto) |
-| [Szedlák Attila](szedlak-attila-s116.md) | Fidesz | Országgyűlés |  |  | 728 |  |  |  |
+| [Szabóné Müller Timea](szabone-muller-timea-s067.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2006; 1 term, 4 years | 188 |  |  | 2 area(s) |
+| [Szafkó Zoltán Péter](szafko-zoltan-peter-001d.md) | TISZA | Országgyűlés | Nógrád 1 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 3 area(s) (2 auto) |
+| [Szakács Imre](szakacs-imre-s024.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 1998; 4 terms, 15.9 years | 916 |  |  | 2 area(s) |
+| [Szakács László](szakacs-laszlo-s068.md) | MSZP | Országgyűlés |  | last period ended 1 May 2022; first elected 2006; 3 terms, 10.4 years | 509 |  |  | 5 area(s) (3 auto) |
+| [Szakács Péter Lajos](szakacs-peter-lajos-003f.md) | TISZA | Országgyűlés | Szabolcs-Szatmár-Bereg 2 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Szalai Piroska](szalai-piroska-004t.md) | Fidesz | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
+| [Szalay Ferenc](szalay-ferenc-s053.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2002; 3 terms, 12 years | 916 |  |  |  |
+| [Szalay Péter](szalay-peter-s134.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2011; 1 term, 3.2 years | 581 |  |  |  |
+| [Szántó János](szanto-janos-s069.md) | MSZP | Országgyűlés |  | last period ended 3 June 2008; first elected 2006; 1 term, 2.1 years | 120 |  |  | 2 area(s) |
+| [Szanyi Tibor](szanyi-tibor-s027.md) | MSZP | Országgyűlés |  | last period ended 5 May 2014; first elected 1998; 4 terms, 15.9 years | 916 |  |  | 2 area(s) |
+| [Szászfalvi László](szaszfalvi-laszlo-s013.md) | KDNP | Országgyűlés |  | last period ended 8 May 2026; first elected 1998; 7 terms, 27.9 years | 1474 |  |  | 5 area(s) (1 speech, 3 auto) |
+| [Szatmáry Kristóf](szatmary-kristof-s070.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2006; 5 terms, 20 years | 1474 |  |  | 5 area(s) (1 speech, 3 auto) |
+| [Szávay István](szavay-istvan-s115.md) | Jobbik | Országgyűlés |  | last period ended 31 January 2019; first elected 2010; 3 terms, 8.7 years | 1002 |  |  | 1 area(s) (1 auto) |
+| [Szeberényi Gyula Tamás](szeberenyi-gyula-tamas-s182.md) | Fidesz | Országgyűlés |  |  | 143 |  |  | 1 area(s) (1 speech) |
+| [Szedlák Attila](szedlak-attila-s116.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
 | [Székely Sándor](szekely-sandor-s158.md) | DK | Országgyűlés |  |  | 187 |  |  | 3 area(s) (3 auto) |
 | [Szekeres Imre](szekeres-imre-s358.md) | MSZP | Országgyűlés |  |  | 916 |  |  |  |
 | [Szekeres Pál](szekeres-pal-s195.md) | Fidesz | Országgyűlés | Országos lista | serving since 21 September 2026; first elected 2026; 1 term, 0.2 years | 32 |  |  | 1 area(s) (1 auto) |
-| [Szekó József](szeko-jozsef-s117.md) | Fidesz | Országgyűlés |  |  | 728 |  |  |  |
-| [Székyné Dr. Sztrémi Melinda](szekyne-dr-sztremi-melinda-s125.md) | Fidesz | Országgyűlés |  |  | 728 |  |  |  |
-| [Szél Bernadett](szel-bernadett-s136.md) | LMP | Országgyűlés |  |  | 755 |  |  | 2 area(s) (2 auto) |
+| [Szekó József](szeko-jozsef-s117.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
+| [Székyné Dr. Sztrémi Melinda](szekyne-dr-sztremi-melinda-s125.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
+| [Szél Bernadett](szel-bernadett-s136.md) | LMP | Országgyűlés |  | last period ended 1 May 2022; first elected 2012; 3 terms, 10.2 years | 755 |  |  | 2 area(s) (2 auto) |
 | [Szelényi Zsuzsanna](szelenyi-zsuzsanna-s357.md) | független | Országgyűlés |  |  | 222 |  |  |  |
 | [Szemereyné Pataki Klaudia](szemereyne-pataki-klaudia-s140.md) | Fidesz | Országgyűlés |  |  | 141 |  |  |  |
-| [Szentkirályi Alexandra](szentkiralyi-alexandra-004y.md) | Fidesz | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Szép Béla](szep-bela-s071.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
+| [Szentkirályi Alexandra](szentkiralyi-alexandra-004y.md) | Fidesz | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Szép Béla](szep-bela-s071.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2006; 1 term, 4 years | 188 |  |  | 2 area(s) |
 | [Szijjártó Péter](szijjarto-peter-s054.md) | Fidesz | Országgyűlés |  | last period ended 15 July 2026; first elected 2002; 7 terms, 24.2 years | 1507 |  |  | 6 area(s) (3 auto) |
-| [Szilágyi György](szilagyi-gyorgy-s118.md) | Jobbik | Országgyűlés |  |  | 1143 |  |  | 2 area(s) (2 auto) |
-| [Szilágyi László](szilagyi-laszlo-s121.md) | LMP | Országgyűlés |  |  | 728 |  |  |  |
-| [Szilágyi Péter](szilagyi-peter-s119.md) | LMP | Országgyűlés |  |  | 728 |  |  |  |
+| [Szilágyi György](szilagyi-gyorgy-s118.md) | Jobbik | Országgyűlés |  | last period ended 1 May 2022; first elected 2010; 3 terms, 12 years | 1143 |  |  | 2 area(s) (2 auto) |
+| [Szilágyi László](szilagyi-laszlo-s121.md) | LMP | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
+| [Szilágyi Péter](szilagyi-peter-s119.md) | LMP | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
 | [Szili Katalin](szili-katalin-s372.md) | MSZP | Országgyűlés |  |  | 916 |  |  | 2 area(s) |
-| [Szimon Renáta](szimon-renata-002y.md) | TISZA | Országgyűlés | Pest 11 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Szirbik Imre](szirbik-imre-s072.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Szólláth Tibor Zoltán](szollath-tibor-zoltan-s126.md) | Fidesz | Országgyűlés |  |  | 728 |  |  |  |
+| [Szimon Renáta](szimon-renata-002y.md) | TISZA | Országgyűlés | Pest 11 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Szirbik Imre](szirbik-imre-s072.md) | MSZP | Országgyűlés |  | last period ended 13 May 2010; first elected 2006; 1 term, 4 years | 188 |  |  | 2 area(s) |
+| [Szólláth Tibor Zoltán](szollath-tibor-zoltan-s126.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2010; 1 term, 4 years | 728 |  |  |  |
 | [Sztojka Attila](sztojka-attila-s183.md) | Fidesz | Országgyűlés |  |  | 143 |  |  | 1 area(s) (1 auto) |
-| [Szűcs Dóra](szucs-dora-0013.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Szűcs Erika](szucs-erika-s056.md) | MSZP | Országgyűlés |  |  | 916 |  |  | 2 area(s) |
-| [Szűcs Gábor](szucs-gabor-004z.md) | Fidesz | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (1 speech) |
-| [Szűcs Lajos](szucs-lajos-s038.md) | Fidesz | Országgyűlés |  |  | 1474 |  |  | 5 area(s) (4 auto) |
-| [Takács Péter](takacs-peter-t062.md) | Fidesz | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
+| [Szűcs Dóra](szucs-dora-0013.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Szűcs Erika](szucs-erika-s056.md) | MSZP | Országgyűlés |  | last period ended 5 May 2014; first elected 2004; 3 terms, 9.7 years | 916 |  |  | 2 area(s) |
+| [Szűcs Gábor](szucs-gabor-004z.md) | Fidesz | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 6 area(s) (1 speech, 1 auto) |
+| [Szűcs Lajos](szucs-lajos-s038.md) | Fidesz | Országgyűlés |  | last period ended 8 May 2026; first elected 2001; 7 terms, 25.1 years | 1474 |  |  | 5 area(s) (1 speech, 3 auto) |
+| [Takács Péter](takacs-peter-t062.md) | Fidesz | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
 | [Talabér Márta](talaber-marta-t039.md) | Fidesz | Országgyűlés |  |  | 728 |  |  |  |
 | [Tállai András](tallai-andras-t002.md) | Fidesz | Országgyűlés |  |  | 1474 |  |  | 5 area(s) (4 auto) |
 | [Tamás Barnabás](tamas-barnabas-t043.md) | Fidesz | Országgyűlés |  |  | 728 |  |  |  |
-| [Tanács Zoltán](tanacs-zoltan-000y.md) | TISZA | Országgyűlés | Budapest 1 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
+| [Tanács Zoltán](tanacs-zoltan-000y.md) | TISZA | Országgyűlés | Budapest 1 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
 | [Tapolczai Gergely](tapolczai-gergely-t044.md) | Fidesz | Országgyűlés |  |  | 1286 |  |  | 4 area(s) (4 auto) |
-| [Tárkányi Zsolt](tarkanyi-zsolt-004e.md) | TISZA | Országgyűlés | Hajdú-Bihar 1 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 1 area(s) (1 auto) |
+| [Tárkányi Zsolt](tarkanyi-zsolt-004e.md) | TISZA | Országgyűlés | Hajdú-Bihar 1 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 2 area(s) (2 auto) |
 | [Tarlós István](tarlos-istvan-t040.md) | Fidesz | Országgyűlés |  |  | 103 |  |  |  |
 | [Tarnai Richárd](tarnai-richard-t041.md) | KDNP | Országgyűlés |  |  | 728 |  |  |  |
-| [Tarr Zoltán](tarr-zoltan-t067.md) | TISZA | Országgyűlés | Budapest 16 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
+| [Tarr Zoltán](tarr-zoltan-t067.md) | TISZA | Országgyűlés | Budapest 16 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 3 area(s) (1 auto) |
 | [Tasnádi Péter](tasnadi-peter-t030.md) | MSZP | Országgyűlés |  |  | 68 |  |  |  |
-| [Tasó László](taso-laszlo-t021.md) | Fidesz | Országgyűlés |  |  | 1474 |  |  | 5 area(s) (4 auto) |
+| [Tasó László](taso-laszlo-t021.md) | Fidesz | Országgyűlés |  |  | 1474 |  |  | 5 area(s) (1 speech, 3 auto) |
 | [Tatai-Tóth András](tatai-toth-andras-t385.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
 | [Teleki László](teleki-laszlo-t012.md) | MSZP | Országgyűlés |  |  | 374 |  |  |  |
 | [Tellér Gyula](teller-gyula-t084.md) | Fidesz | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
@@ -821,18 +821,18 @@ Store read 25 November 2026. 916 member(s) listed (sitting, or with a record), 9
 | [Tittmann János](tittmann-janos-t013.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
 | [Tóbiás József](tobias-jozsef-t005.md) | MSZP | Országgyűlés |  |  | 1233 |  |  | 2 area(s) |
 | [Toller László](toller-laszlo-t381.md) | MSZP | Országgyűlés |  |  | 128 |  |  |  |
-| [Tompa Enikő](tompa-eniko-002g.md) | TISZA | Országgyűlés | Hajdú-Bihar 2 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 2 area(s) (1 auto) |
+| [Tompa Enikő](tompa-eniko-002g.md) | TISZA | Országgyűlés | Hajdú-Bihar 2 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 3 area(s) (2 auto) |
 | [Tompa Sándor](tompa-sandor-t367.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Tompos Márton Kristóf](tompos-marton-kristof-t060.md) | Momentum | Országgyűlés |  |  | 143 |  |  | 1 area(s) (1 auto) |
-| [Tordai Bence](tordai-bence-t054.md) | Párbeszéd | Országgyűlés |  |  | 330 |  |  | 2 area(s) (2 auto) |
-| [Törő Gábor](toro-gabor-t036.md) | Fidesz | Országgyűlés |  |  | 1286 |  |  | 4 area(s) (4 auto) |
-| [Toroczkai László](toroczkai-laszlo-t058.md) | Mi Hazánk | Országgyűlés | Országos lista | serving since 2 May 2022; first elected 2022; 2 terms, 4.6 years | 229 |  |  | 4 area(s) (2 speech) |
+| [Tompos Márton Kristóf](tompos-marton-kristof-t060.md) | Momentum | Országgyűlés |  |  | 143 |  |  | 2 area(s) (1 speech, 1 auto) |
+| [Tordai Bence](tordai-bence-t054.md) | Párbeszéd | Országgyűlés |  |  | 330 |  |  | 6 area(s) (6 speech) |
+| [Törő Gábor](toro-gabor-t036.md) | Fidesz | Országgyűlés |  |  | 1286 |  |  | 4 area(s) (1 speech, 3 auto) |
+| [Toroczkai László](toroczkai-laszlo-t058.md) | Mi Hazánk | Országgyűlés | Országos lista | serving since 2 May 2022; first elected 2022; 2 terms, 4.6 years | 229 |  |  | 5 area(s) (3 speech) |
 | [Török Zsolt](torok-zsolt-t016.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
 | [Tóth András](toth-andras-t009.md) | Fidesz | Országgyűlés |  |  | 188 |  |  |  |
 | [Tóth András](toth-andras-t384.md) | MSZP | Országgyűlés |  |  | 188 |  |  |  |
-| [Tóth Bertalan](toth-bertalan-t025.md) | MSZP | Országgyűlés |  |  | 618 |  |  | 5 area(s) (3 auto) |
+| [Tóth Bertalan](toth-bertalan-t025.md) | MSZP | Országgyűlés |  |  | 618 |  |  | 5 area(s) (1 speech, 2 auto) |
 | [Tóth Csaba](toth-csaba-t045.md) | MSZP | Országgyűlés |  |  | 1050 |  |  | 3 area(s) (3 auto) |
-| [Tóth Endre](toth-endre-t061.md) | Momentum | Országgyűlés |  |  | 143 |  |  |  |
+| [Tóth Endre](toth-endre-t061.md) | Momentum | Országgyűlés |  |  | 143 |  |  | 3 area(s) (3 speech) |
 | [Tóth Ferenc](toth-ferenc-t010.md) | Fidesz | Országgyűlés |  |  | 916 |  |  | 2 area(s) |
 | [Tóth Gábor](toth-gabor-t008.md) | Fidesz | Országgyűlés |  |  | 916 |  |  | 2 area(s) |
 | [Tóth Gyula](toth-gyula-t014.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
@@ -841,28 +841,28 @@ Store read 25 November 2026. 916 member(s) listed (sitting, or with a record), 9
 | [Tóth József](toth-jozsef-t024.md) | MSZP | Országgyűlés |  |  | 188 |  |  |  |
 | [Tóth József](toth-jozsef-t042.md) | Fidesz | Országgyűlés |  |  | 728 |  |  |  |
 | [Tóth Károly](toth-karoly-t387.md) | MSZP | Országgyűlés |  |  | 188 |  |  |  |
-| [Tóth Norbert](toth-norbert-003b.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 3 area(s) (1 auto) |
-| [Tóth Tamás](toth-tamas-001t.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 3 area(s) (1 auto) |
+| [Tóth Norbert](toth-norbert-003b.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (2 auto) |
+| [Tóth Tamás](toth-tamas-001t.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (2 auto) |
 | [Tóth Tiborné dr.](toth-tiborne-dr-t027.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Tóthmajor Balázs](tothmajor-balazs-0023.md) | TISZA | Országgyűlés | Pest 4 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
-| [Trentin Balázs](trentin-balazs-002x.md) | TISZA | Országgyűlés | Budapest 7 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 3 area(s) |
-| [Trompler Ildikó](trompler-ildiko-002a.md) | TISZA | Országgyűlés | Pest 7 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
+| [Tóthmajor Balázs](tothmajor-balazs-0023.md) | TISZA | Országgyűlés | Pest 4 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
+| [Trentin Balázs](trentin-balazs-002x.md) | TISZA | Országgyűlés | Budapest 7 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (1 speech, 1 auto) |
+| [Trompler Ildikó](trompler-ildiko-002a.md) | TISZA | Országgyűlés | Pest 7 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
 | [Tukacs István](tukacs-istvan-t028.md) | MSZP | Országgyűlés |  |  | 1144 |  |  | 2 area(s) |
 | [Turi-Kovács Béla](turi-kovacs-bela-t004.md) | Fidesz | Országgyűlés |  |  | 1369 |  |  | 5 area(s) (4 auto) |
-| [Tuzson Bence](tuzson-bence-t687.md) | Fidesz | Országgyűlés | Országos lista | serving since 6 May 2014; first elected 2014; 4 terms, 12.6 years | 644 |  |  | 5 area(s) (1 auto) |
+| [Tuzson Bence](tuzson-bence-t687.md) | Fidesz | Országgyűlés | Országos lista | serving since 6 May 2014; first elected 2014; 4 terms, 12.6 years | 644 |  |  | 5 area(s) (2 auto) |
 | [Ughy Attila](ughy-attila-u001.md) | Fidesz | Országgyűlés |  |  | 728 |  |  |  |
 | [Ujhelyi István](ujhelyi-istvan-u004.md) | MSZP | Országgyűlés |  |  | 916 |  |  |  |
-| [Ujvári Szilvia](ujvari-szilvia-003u.md) | TISZA | Országgyűlés | Veszprém 4 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
+| [Ujvári Szilvia](ujvari-szilvia-003u.md) | TISZA | Országgyűlés | Veszprém 4 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
 | [Ungár Péter](ungar-peter-u006.md) | LMP | Országgyűlés |  |  | 330 |  |  | 4 area(s) (4 auto) |
-| [V. Németh Zsolt](v-nemeth-zsolt-n004.md) | Fidesz | Országgyűlés | Vas 3 | serving since 18 June 1998; first elected 1998; 8 terms, 28.4 years | 1560 |  |  | 7 area(s) (1 auto) |
-| [Vadai Ágnes](vadai-agnes-v013.md) | DK | Országgyűlés |  |  | 1474 |  |  | 5 area(s) (4 auto) |
+| [V. Németh Zsolt](v-nemeth-zsolt-n004.md) | Fidesz | Országgyűlés | Vas 3 | serving since 18 June 1998; first elected 1998; 8 terms, 28.5 years | 1560 |  |  | 7 area(s) (2 auto) |
+| [Vadai Ágnes](vadai-agnes-v013.md) | DK | Országgyűlés |  |  | 1474 |  |  | 6 area(s) (2 speech, 3 auto) |
 | [Vágó Gábor](vago-gabor-v049.md) | LMP | Országgyűlés |  |  | 728 |  |  |  |
 | [Vágó Sebestyén](vago-sebestyen-v050.md) | Jobbik | Országgyűlés |  |  | 956 |  |  |  |
-| [Vajda Zoltán](vajda-zoltan-v073.md) | MSZP | Országgyűlés |  |  | 143 |  |  | 1 area(s) (1 auto) |
+| [Vajda Zoltán](vajda-zoltan-v073.md) | MSZP | Országgyűlés |  |  | 143 |  |  | 1 area(s) (1 speech) |
 | [Vantara Gyula](vantara-gyula-v043.md) | Fidesz | Országgyűlés |  |  | 956 |  |  |  |
-| [Varga Balázs](varga-balazs-0033.md) | TISZA | Országgyűlés | Zala 2 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 3 area(s) (1 auto) |
-| [Varga Ferenc](varga-ferenc-v074.md) | Jobbik | Országgyűlés |  |  | 143 |  |  | 1 area(s) (1 auto) |
-| [Varga Gábor](varga-gabor-v048.md) | Fidesz | Országgyűlés | Fejér 5 | serving since 14 May 2010; first elected 2010; 5 terms, 16.5 years | 1372 |  |  | 5 area(s) (1 auto) |
+| [Varga Balázs](varga-balazs-0033.md) | TISZA | Országgyűlés | Zala 2 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (2 auto) |
+| [Varga Ferenc](varga-ferenc-v074.md) | Jobbik | Országgyűlés |  |  | 143 |  |  | 3 area(s) (3 speech) |
+| [Varga Gábor](varga-gabor-v048.md) | Fidesz | Országgyűlés | Fejér 5 | serving since 14 May 2010; first elected 2010; 5 terms, 16.6 years | 1372 |  |  | 5 area(s) (2 auto) |
 | [Varga Géza](varga-geza-v052.md) | Jobbik | Országgyűlés |  |  | 728 |  |  |  |
 | [Varga István](varga-istvan-v399.md) | Fidesz | Országgyűlés |  |  | 728 |  |  |  |
 | [Varga József](varga-jozsef-v021.md) | Fidesz | Országgyűlés |  |  | 1144 |  |  | 2 area(s) |
@@ -875,18 +875,18 @@ Store read 25 November 2026. 916 member(s) listed (sitting, or with a record), 9
 | [Varga Zoltán](varga-zoltan-v070.md) | DK | Országgyűlés |  |  | 223 |  |  |  |
 | [Varga-Damm Andrea](varga-damm-andrea-v068.md) | Jobbik | Országgyűlés |  |  | 187 |  |  | 4 area(s) (4 auto) |
 | [Vargha Tamás](vargha-tamas-v045.md) | Fidesz | Országgyűlés |  |  | 1286 |  |  | 4 area(s) (4 auto) |
-| [Varju László](varju-laszlo-v018.md) | DK | Országgyűlés |  |  | 1453 |  |  | 5 area(s) (4 auto) |
+| [Varju László](varju-laszlo-v018.md) | DK | Országgyűlés |  |  | 1453 |  |  | 6 area(s) (2 speech, 3 auto) |
 | [Vas Imre](vas-imre-v054.md) | Fidesz | Országgyűlés |  |  | 956 |  |  |  |
 | [Vas János](vas-janos-v033.md) | MDF | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
 | [Vastagh Pál](vastagh-pal-v190.md) | MSZP | Országgyűlés |  |  | 40 |  |  | 2 area(s) |
-| [Vécsey László](vecsey-laszlo-v044.md) | Fidesz | Országgyűlés |  |  | 1286 |  |  | 4 area(s) (4 auto) |
+| [Vécsey László](vecsey-laszlo-v044.md) | Fidesz | Országgyűlés |  |  | 1286 |  |  | 4 area(s) (1 speech, 3 auto) |
 | [Vécsi István](vecsi-istvan-v034.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
 | [Végh Noémi](vegh-noemi-v075.md) | Jobbik | Országgyűlés |  |  | 19 |  |  |  |
 | [Végh Tibor](vegh-tibor-v035.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
-| [Vejkey Imre](vejkey-imre-v055.md) | KDNP | Országgyűlés |  |  | 1286 |  |  | 4 area(s) (4 auto) |
+| [Vejkey Imre](vejkey-imre-v055.md) | KDNP | Országgyűlés |  |  | 1286 |  |  | 6 area(s) (6 speech) |
 | [Velez Árpád](velez-arpad-v041.md) | MSZP | Országgyűlés |  |  | 279 |  |  |  |
 | [Velkey Gábor](velkey-gabor-v039.md) | SZDSZ | Országgyűlés |  |  | 92 |  |  |  |
-| [Velkey György László](velkey-gyorgy-laszlo-0014.md) | TISZA | Országgyűlés | Budapest 6 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 4 area(s) (1 auto) |
+| [Velkey György László](velkey-gyorgy-laszlo-0014.md) | TISZA | Országgyűlés | Budapest 6 | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
 | [Veres Ádám](veres-adam-002q.md) | TISZA | Országgyűlés | Országos lista | serving since 9 May 2026; first elected 2026; 1 term, 0.6 years | 86 |  |  | 5 area(s) (2 auto) |
 | [Veres János](veres-janos-v403.md) | MSZP | Országgyűlés |  |  | 916 |  |  | 2 area(s) |
 | [Veress József](veress-jozsef-v037.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
@@ -896,7 +896,7 @@ Store read 25 November 2026. 916 member(s) listed (sitting, or with a record), 9
 | [Világosi Gábor](vilagosi-gabor-v276.md) | SZDSZ | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
 | [Vincze László](vincze-laszlo-v007.md) | Fidesz | Országgyűlés |  |  | 916 |  |  | 2 area(s) |
 | [Vinnai Győző](vinnai-gyozo-v056.md) | Fidesz | Országgyűlés |  |  | 1286 |  |  | 4 area(s) (4 auto) |
-| [Vitályos Eszter](vitalyos-eszter-z014.md) | Fidesz | Országgyűlés | Országos lista | serving since 20 September 2021; first elected 2021; 3 terms, 5.2 years | 242 |  |  | 5 area(s) (1 auto) |
+| [Vitályos Eszter](vitalyos-eszter-z014.md) | Fidesz | Országgyűlés | Országos lista | serving since 20 September 2021; first elected 2021; 3 terms, 5.2 years | 242 |  |  | 5 area(s) (2 auto) |
 | [Vitányi Iván](vitanyi-ivan-v047.md) | MSZP | Országgyűlés |  |  | 916 |  |  | 2 area(s) |
 | [Vojnik Mária](vojnik-maria-v009.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
 | [Volner János](volner-janos-v057.md) | Jobbik | Országgyűlés |  |  | 1143 |  |  | 3 area(s) (3 auto) |
@@ -908,15 +908,15 @@ Store read 25 November 2026. 916 member(s) listed (sitting, or with a record), 9
 | [Winkfein Csaba](winkfein-csaba-w004.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
 | [Wintermantel Zsolt](wintermantel-zsolt-w003.md) | Fidesz | Országgyűlés |  |  | 728 |  |  |  |
 | [Wittner Mária](wittner-maria-g036.md) | Fidesz | Országgyűlés |  | last period ended 5 May 2014; first elected 2006; 2 terms, 8 years | 916 |  |  | 2 area(s) |
-| [Witzmann Mihály](witzmann-mihaly-w704.md) | Fidesz | Országgyűlés | Országos lista | serving since 6 May 2014; first elected 2014; 4 terms, 12.6 years | 644 |  |  | 4 area(s) (2 auto) |
-| [Z. Kárpát Dániel](z-karpat-daniel-z012.md) | Jobbik | Országgyűlés |  |  | 1286 |  |  | 4 area(s) (4 auto) |
+| [Witzmann Mihály](witzmann-mihaly-w704.md) | Fidesz | Országgyűlés | Országos lista | serving since 6 May 2014; first elected 2014; 4 terms, 12.6 years | 644 |  |  | 4 area(s) (3 auto) |
+| [Z. Kárpát Dániel](z-karpat-daniel-z012.md) | Jobbik | Országgyűlés |  |  | 1286 |  |  | 7 area(s) (6 speech, 1 auto) |
 | [Zagyva György Gyula](zagyva-gyorgy-gyula-z010.md) | Jobbik | Országgyűlés |  |  | 728 |  |  |  |
 | [Zakó László](zako-laszlo-z001.md) | Jobbik | Országgyűlés |  |  | 728 |  |  |  |
 | [Zatykó János](zatyko-janos-y404.md) | MSZP | Országgyűlés |  |  | 188 |  |  | 2 area(s) |
 | [Zombor Gábor](zombor-gabor-z008.md) | Fidesz | Országgyűlés |  |  | 1331 |  |  | 5 area(s) (4 auto) |
 | [Zsiga Marcell](zsiga-marcell-z011.md) | Fidesz | Országgyűlés |  |  | 728 |  |  |  |
 | [Zsigmond Barna Pál](zsigmond-barna-pal-z015.md) | Fidesz | Országgyűlés |  |  | 330 |  |  | 4 area(s) (4 auto) |
-| [Zsigó Róbert](zsigo-robert-z004.md) | Fidesz | Országgyűlés | Országos lista | serving since 18 June 1998; first elected 1998; 8 terms, 28.4 years | 1560 |  |  | 7 area(s) (2 speech, 2 auto) |
+| [Zsigó Róbert](zsigo-robert-z004.md) | Fidesz | Országgyűlés | Országos lista | serving since 18 June 1998; first elected 1998; 8 terms, 28.5 years | 1560 |  |  | 7 area(s) (2 speech, 2 auto) |
 | [Bencsik János](bencsik-janos-name-bencsik-janos.md) |  |  |  |  | 6 |  |  |  |
 | [Ferenczi Gábor](ferenczi-gabor-name-ferenczi-gabor.md) |  |  |  |  | 6 |  |  |  |
 | [Kiss János](kiss-janos-name-kiss-janos.md) |  |  |  |  | 6 |  |  |  |
@@ -1516,8 +1516,8 @@ DERIVED from each roll call, as the UK's whip lists are read: a party's line is 
 - 'Their vote meant' (watched and tier-1 votes) says what the member's Yes or No did, in English, by rule from the vote's wording and the bill, by the free session judge, or as a person wrote it in config/vote-meanings-hu.yaml (which wins); it is what the vote did, never whose side it was on.
 - 5CA placement: the country's 5CA sheets (data/5ca/hu-5ca-*.csv, src/country5ca.py), from votes a named person signed off; where none places the member, from SPEECH READINGS, the free session judge's reading of their own speeches and questions (src/stance_pass.py), and then from AUTOMATIC verdicts, neither signed off.
 - Party line: no whip line is published here, so it is DERIVED from each roll call (src/party_line.py): the side most of the party's members who voted Yes or No took, for parties of three or more on that vote, ties left out, members with no group line never counted; only where the party is the party at the vote. 'Against their party's majority' marks a recorded Yes or No the other way; a free vote or an allowed split looks the same.
-- Length of service: the parliament's own record of each member's periods (src/member_service.py; hu-wapi read 25 November 2026: every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Where the source holds every term from 1990 (each member's own record), 'first elected' is the start of the first mandate in it, 'terms served' counts the terms with a mandate, and 'years of service' adds up the days of every mandate to the reading date; service before 1990 is not in it. For a member whose record is not read yet, nothing is said about a first term.
-- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; hu-bizottsagok read 2026-11-25 (299 row(s)); hu-vagyonnyilatkozat read 2026-11-25 (143 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml). 17 row(s) named no listed member and are not shown.
-- Attendance: plenary vote participation derived from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-11-24. Statuses are the record's own; excused absences are counted apart; nothing is inferred where a record lists no absences.
+- Length of service: the parliament's own record of each member's periods (src/member_service.py; hu-wapi read 2 December 2026: every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Where the source holds every term from 1990 (each member's own record), 'first elected' is the start of the first mandate in it, 'terms served' counts the terms with a mandate, and 'years of service' adds up the days of every mandate to the reading date; service before 1990 is not in it. For a member whose record is not read yet, nothing is said about a first term.
+- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; hu-bizottsagok read 2026-12-02 (301 row(s)); hu-vagyonnyilatkozat read 2026-12-02 (143 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml). 17 row(s) named no listed member and are not shown.
+- Attendance: plenary vote participation derived from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-01. Statuses are the record's own; excused absences are counted apart; nothing is inferred where a record lists no absences.
 - Source attribution: Votes, papers and members before the parliament's own feed from karzat (github.com/abognar-git/karzat, open data under CC BY 4.0), derived from the Országgyűlés's record licence CC BY 4.0; From the Országgyűlés's own record, through its W-API (www.parlament.hu) licence Registered use of the Országgyűlés's W-API (access code issued by the Office of the National Assembly, 20 October 2026); the record is the House's own; From the Országgyűlés's own record, through its public votes pages (www.parlament.hu).
 - Generated by tools/member_profiles.py from the store each week; do not edit by hand.

@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 7 May 2018
 - **First elected:** 2014 (the first mandate in the record, from 8 December 2014; term 40)
 - **Terms served:** 1 (term 40)
-- **Years of service:** 3.4 (the days of every mandate added up, to 25 November 2026)
+- **Years of service:** 3.4 (the days of every mandate added up, to 2 December 2026)
 - **Periods:** 8 December 2014 to 7 May 2018 (Országgyűlés; term 40; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -37,7 +37,7 @@ The latest 20:
 | 20 Feb 2018 | nem\_szavazott | MSZP (at the vote) | önálló indítvány elfogadva; on: Az 1568. évi tordai vallásügyi törvény jelentőségéről és a Vallásszabadság Napjáról | religious freedom, tier 1 |
 | 20 Feb 2018 | nem\_szavazott | MSZP (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: Az Isztambuli Egyezmény elfogadásáról | sex-based rights, tier 1 |
 | 19 Feb 2018 | bejelentett\_hianyzo | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért nyerészkedik az állam a földgázt használó családokon? | marriage and family, tier 2 |
-| 12 Dec 2017 | igen | MSZP (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól szóló 2010. évi CIV. t… | free speech and civil liberties, tier 1 |
+| 12 Dec 2017 | igen | MSZP (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól szóló 2010. évi CIV. t… · their vote meant: a Yes vote backed putting a proposal to amend the 2010 press freedom and media laws onto the parliamentary agenda (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 12 Dec 2017 | igen | MSZP (at the vote) | önálló indítvány elfogadva; on: A nemzeti köznevelésről szóló 2011. évi. CXC. törvény módosításáról | parental rights and education, tier 2 |
 | 11 Dec 2017 | nem\_szavazott | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Milyen eredményeket ért el a kormány a nők elleni - és kapcsolati erőszak megelőzésév… | sex-based rights, tier 2 |
 | 28 Nov 2017 | nem\_szavazott | MSZP (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: A családtámogatások bővítésének szükségességéről | marriage and family, tier 1 |
@@ -51,7 +51,7 @@ The latest 20:
 | 30 Oct 2017 | nem\_szavazott | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért akarja a kormány ellehetetleníteni a lombikkezeléseket végző magánintézeteket? | surrogacy and embryology, tier 1 |
 | 17 Oct 2017 | jelen\_nem\_szavazott | MSZP (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: Magyarország Alaptörvényének hetedik módosításáról · **watched** | watched |
 | 3 Oct 2017 | igen | MSZP (at the vote) | önálló indítvány elfogadva; on: Az egyrészről az Európai Unió és tagállamai, másrészről az Afganisztáni Iszlám Köztársaság közötti partners… | religious freedom, tier 2 |
-| 3 Oct 2017 | igen | MSZP (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól szóló 2010. évi CIV. t… | free speech and civil liberties, tier 1 |
+| 3 Oct 2017 | igen | MSZP (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól szóló 2010. évi CIV. t… · their vote meant: a Yes vote backed putting a proposal to amend the 2010 press freedom law onto the parliamentary agenda (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 18 Sep 2017 | nem | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért titkos a leendő Nemzeti Alaptanterv? | parental rights and education, tier 2 |
 | 18 Sep 2017 | jelen\_nem\_szavazott | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Iskolakezdés - a családoknak hitelfelvétel, a pedagógusoknak elmaradt béremelés? | marriage and family, tier 2 |
 

@@ -7,7 +7,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- Not in the service source read (hu-wapi, 25 November 2026: every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py): nothing is said about this member's service.
+- Not in the service source read (hu-wapi, 2 December 2026: every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -31,7 +31,7 @@ The latest 20:
 | 29 Nov 2010 | nem\_szavazott | Fidesz (at the vote) | Sürgősség elfogadva; on: Egyes szociális, gyermekvédelmi, családtámogatási, fogyatékosságügyi és foglalkoztatási tárgyú törvények módosítás… | parental rights and education, marriage and family, tier 1 |
 | 29 Nov 2010 | igen | Fidesz (at the vote) | Országgyűlés időkeretben történő tárgyaláshoz hozzájárult; on: A médiaszolgáltatásokról és a tömegkommunikációról | free speech and civil liberties, tier 2 |
 | 29 Nov 2010 | igen | Fidesz (at the vote) | Házszabálytól eltéréshez hozzájárulás; on: A médiaszolgáltatásokról és a tömegkommunikációról | free speech and civil liberties, tier 2 |
-| 2 Nov 2010 | igen | Fidesz (at the vote) | Sürgős kihirdetés kérése; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól | free speech and civil liberties, tier 1 |
+| 2 Nov 2010 | igen | Fidesz (at the vote) | Sürgős kihirdetés kérése; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól · their vote meant: voting to ask for urgent promulgation of the press freedom and media content law (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 2 Nov 2010 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól · their vote meant: to pass the text “A sajtószabadságról és a médiatartalmak alapvető szabályairól” as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 2 Nov 2010 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól · their vote meant: to pass the text “A sajtószabadságról és a médiatartalmak alapvető szabályairól” as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 18 Oct 2010 | nem\_szavazott | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért az egykulcsos adó neoliberális modelljét vezeti be a kormány a korábban megígér… | marriage and family, tier 2 |

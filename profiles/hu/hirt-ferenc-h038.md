@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 7 December 2018
 - **First elected:** 2006 (the first mandate in the record, from 16 May 2006; term 38)
 - **Terms served:** 4 (term 38, 39, 40, 41)
-- **Years of service:** 12.6 (the days of every mandate added up, to 25 November 2026)
+- **Years of service:** 12.6 (the days of every mandate added up, to 2 December 2026)
 - **Periods:** 16 May 2006 to 7 December 2018 (Országgyűlés; term 38, 39, 40, 41; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -47,7 +47,7 @@ The latest 20:
 | 26 Nov 2018 | bejelentett\_hianyzo | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: A családok éve azt jelenti, hogy idén a családokat kopasztják meg? Lehet, hogy Önökne… | marriage and family, tier 2 |
 | 13 Nov 2018 | bejelentett\_hianyzo | Fidesz (at the vote) | önálló indítvány elfogadva; on: A nemzeti köznevelésről szóló 2011. évi. CXC. törvény módosításáról | parental rights and education, tier 2 |
 | 13 Nov 2018 | bejelentett\_hianyzo | Fidesz (at the vote) | összegző módosító javaslat elfogadva; on: A nemzeti köznevelésről szóló 2011. évi. CXC. törvény módosításáról | parental rights and education, tier 2 |
-| 12 Nov 2018 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikor indul el végre a szemléletváltás is a családpolitikában? | marriage and family, tier 1 |
+| 12 Nov 2018 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikor indul el végre a szemléletváltás is a családpolitikában? · their vote meant: a Yes vote accepted the reply to an MP's question asking when family policy will finally change its outlook (read by the free session judge) | marriage and family, tier 1 |
 | 15 Oct 2018 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: A Családok Évében jár-e egy nagymama mellé egy nagypapa is a családba? | marriage and family, tier 2 |
 | 20 Jul 2018 | bejelentett\_hianyzo | Fidesz (at the vote) | [önálló indítvány elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa elnökének és tagjainak megválasztásáról](https://www.parlament.hu/irom43/00710/00710.pdf) | free speech and civil liberties, tier 2 |
 | 20 Jul 2018 | bejelentett\_hianyzo | Fidesz (at the vote) | [összegző módosító javaslat elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa elnökének és tagjainak megválasztásáról](https://www.parlament.hu/irom43/00710/00710.pdf) | free speech and civil liberties, tier 2 |

@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 16 March 2011
 - **First elected:** 1998 (the first mandate in the record, from 18 June 1998; term 36)
 - **Terms served:** 4 (term 36, 37, 38, 39)
-- **Years of service:** 9.1 (the days of every mandate added up, to 25 November 2026)
+- **Years of service:** 9.1 (the days of every mandate added up, to 2 December 2026)
 - **Periods:** 14 May 2010 to 16 March 2011 (Országgyűlés; term 39; Fidesz); 2 June 2008 to 29 September 2008 (Országgyűlés; term 38; Fidesz); 18 June 1998 to 15 May 2006 (Országgyűlés; term 36, 37; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -50,7 +50,7 @@ The latest 20:
 | 7 Mar 2011 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: A polgárok személyi adatainak és lakcímének nyilvántartásáról szóló 1992. évi LXVI. törvény, a magyar állam… | marriage and family, tier 2 |
 | 7 Mar 2011 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A polgárok személyi adatainak és lakcímének nyilvántartásáról szóló 1992. évi LXVI. törvény, a magyar ál… | marriage and family, tier 2 |
 | 7 Mar 2011 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A polgárok személyi adatainak és lakcímének nyilvántartásáról szóló 1992. évi LXVI. törvény, a magyar ál… | marriage and family, tier 2 |
-| 1 Mar 2011 | igen | Fidesz (at the vote) | Részletes vitára bocsátás; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól szóló 2010. évi CIV. törvény és a médiaszolgál… | free speech and civil liberties, tier 1 |
+| 1 Mar 2011 | igen | Fidesz (at the vote) | Részletes vitára bocsátás; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól szóló 2010. évi CIV. törvény és a médiaszolgál… · their vote meant: voting to send the amendment to the 2010 press freedom and media services laws to detailed debate (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 28 Feb 2011 | igen | Fidesz (at the vote) | Házszabálytól eltéréshez hozzájárulás; on: A magyar népességfogyás megállításának sürgető szükségessége | marriage and family, tier 2 |
 | 28 Feb 2011 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A polgárok személyi adatainak és lakcímének nyilvántartásáról szóló 1992. évi LXVI. törvény, a magyar ál… | marriage and family, tier 2 |
 | 28 Feb 2011 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A polgárok személyi adatainak és lakcímének nyilvántartásáról szóló 1992. évi LXVI. törvény, a magyar ál… | marriage and family, tier 2 |

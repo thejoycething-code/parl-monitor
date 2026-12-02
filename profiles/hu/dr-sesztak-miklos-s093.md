@@ -12,7 +12,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Serving since:** 14 May 2010 (Országgyűlés; term 39, 40, 41, 42, 43; KDNP; the current unbroken run of periods, as the source dates them)
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 5 (term 39, 40, 41, 42, 43)
-- **Years of service:** 16.5 (the days of every mandate added up, to 25 November 2026)
+- **Years of service:** 16.6 (the days of every mandate added up, to 2 December 2026)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
 Group spells, as the source dates them: KDNP (14 May 2010 to now).
@@ -21,14 +21,14 @@ Group spells, as the source dates them: KDNP (14 May 2010 to now).
 
 - abortion (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-19; weak (automatic verdict, not signed off)).
 - religious freedom (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-19; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: KDNP (first 14 May 2010, last 24 November 2026).
+- Recorded at votes in the store: KDNP (first 14 May 2010, last 1 December 2026).
 
 ## Votes on our ground (1372)
 
@@ -77,15 +77,15 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | C) I. Tagság, tisztség, tevékenység (gazdálkodó szervezet, testület) | Ramiris Autó KFT tulajdonos |  |  |  |
 | C) I. Tagság, tisztség, tevékenység (gazdálkodó szervezet, testület) | Seszták és Társa Ügyvédi Iroda - tag 2026. V.09.-éig osztalék még nem került |  | díjazás nélkül |  |
 
-From Part C (economic interests) of the member's own declaration of assets, income and interests, as of 9 May 2026 (Act XXXVI of 2012, Annex 1), published by the Országgyűlés; family members' declarations are never published, and an item naming a relative is never stored; [the source's page](https://www.parlament.hu/documents/d/guest/kepviselok_20261028-1).
+From Part C (economic interests) of the member's own declaration of assets, income and interests, as of 9 May 2026 (Act XXXVI of 2012, Annex 1), published by the Országgyűlés; family members' declarations are never published, and an item naming a relative is never stored; [the source's page](https://www.parlament.hu/documents/d/guest/kepviselok_20261125).
 
 The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 506 of 736 recorded vote(s) (40 absent, 159 excused or on leave, 31 present, not voting), 2025-12-08 to 2026-11-24.
+- **Plenary votes** (derived): cast a vote in 506 of 737 recorded vote(s) (40 absent, 160 excused or on leave, 31 present, not voting), 2025-12-08 to 2026-12-01.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-11-24. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-01. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

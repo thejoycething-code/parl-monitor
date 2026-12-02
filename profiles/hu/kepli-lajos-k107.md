@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 25 June 2019
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 3 (term 39, 40, 41)
-- **Years of service:** 9.1 (the days of every mandate added up, to 25 November 2026)
+- **Years of service:** 9.1 (the days of every mandate added up, to 2 December 2026)
 - **Periods:** 14 May 2010 to 25 June 2019 (Országgyűlés; term 39, 40, 41; Jobbik)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -37,7 +37,7 @@ The latest 20:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 24 Jun 2019 | nem | Jobbik (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mégis hogyan segíti a családokat a jövő évi költségvetés? | marriage and family, tier 2 |
-| 24 Jun 2019 | nem | Jobbik (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: A nők elleni erőszakról szóló Isztambuli Egyezmény: eredmények és kihívások | sex-based rights, tier 1 |
+| 24 Jun 2019 | nem | Jobbik (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: A nők elleni erőszakról szóló Isztambuli Egyezmény: eredmények és kihívások · their vote meant: no did not accept the government's answer to the interpellation on the Istanbul Convention on violence against women (read by the free session judge) | sex-based rights, tier 1 |
 | 17 Jun 2019 | nem\_szavazott | Jobbik (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Nyaraljunk itthon, kivéve a rászoruló idősek, fogyatékosok és nagycsaládosok!? Avagy… | marriage and family, tier 2 |
 | 12 Jun 2019 | igen | Jobbik (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: A gyermekes családok hajléktalanságának a megelőzéséhez szükséges egyes törvénymódos… | marriage and family, tier 2 |
 | 12 Jun 2019 | igen | Jobbik (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: Egyes törvényeknek a gyermekvállalás támogatásához szükséges módosításáról · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |

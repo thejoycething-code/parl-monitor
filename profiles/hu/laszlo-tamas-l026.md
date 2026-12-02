@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 7 May 2018
 - **First elected:** 2006 (the first mandate in the record, from 16 May 2006; term 38)
 - **Terms served:** 3 (term 38, 39, 40)
-- **Years of service:** 12 (the days of every mandate added up, to 25 November 2026)
+- **Years of service:** 12 (the days of every mandate added up, to 2 December 2026)
 - **Periods:** 16 May 2006 to 7 May 2018 (Országgyűlés; term 38, 39, 40; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -38,12 +38,12 @@ The latest 20:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 20 Feb 2018 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: Az 1568. évi tordai vallásügyi törvény jelentőségéről és a Vallásszabadság Napjáról · their vote meant: to pass the text “Az 1568. évi tordai vallásügyi törvény jelentőségéről és a Vallásszabadság Napjáról” as a whole (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
-| 20 Feb 2018 | nem | Fidesz (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: Az Isztambuli Egyezmény elfogadásáról | sex-based rights, tier 1 |
+| 20 Feb 2018 | nem | Fidesz (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: Az Isztambuli Egyezmény elfogadásáról · their vote meant: a No vote opposed putting a proposal to adopt the Istanbul Convention onto the parliamentary agenda (read by the free session judge) | sex-based rights, tier 1 |
 | 19 Feb 2018 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért nyerészkedik az állam a földgázt használó családokon? | marriage and family, tier 2 |
-| 12 Dec 2017 | nem | Fidesz (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól szóló 2010. évi CIV. t… | free speech and civil liberties, tier 1 |
+| 12 Dec 2017 | nem | Fidesz (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól szóló 2010. évi CIV. t… · their vote meant: a No vote opposed putting a proposal to amend the 2010 press freedom and media laws onto the parliamentary agenda (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 12 Dec 2017 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: A nemzeti köznevelésről szóló 2011. évi. CXC. törvény módosításáról | parental rights and education, tier 2 |
 | 11 Dec 2017 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Milyen eredményeket ért el a kormány a nők elleni - és kapcsolati erőszak megelőzésév… | sex-based rights, tier 2 |
-| 28 Nov 2017 | nem | Fidesz (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: A családtámogatások bővítésének szükségességéről | marriage and family, tier 1 |
+| 28 Nov 2017 | nem | Fidesz (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: A családtámogatások bővítésének szükségességéről · their vote meant: a No vote opposed putting onto the parliamentary agenda a proposal on the need to expand family benefits (read by the free session judge) | marriage and family, tier 1 |
 | 28 Nov 2017 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: Az egyes családtámogatási tárgyú, valamint egyéb törvények módosításáról · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 28 Nov 2017 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: Az egyes családtámogatási tárgyú, valamint egyéb törvények módosításáról · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 28 Nov 2017 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: Az egyes családtámogatási tárgyú, valamint egyéb törvények módosításáról · their vote meant: to pass the text “Az egyes családtámogatási tárgyú, valamint egyéb törvények módosításáról” as a whole (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
@@ -51,10 +51,10 @@ The latest 20:
 | 28 Nov 2017 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: A tizenkettedik életévüket be nem töltött gyermekek sérelmére elkövetett szexuális erőszakkal szembeni foko… | prostitution and trafficking, tier 2 |
 | 28 Nov 2017 | igen | Fidesz (at the vote) | összegző módosító javaslat elfogadva; on: A tizenkettedik életévüket be nem töltött gyermekek sérelmére elkövetett szexuális erőszakkal sze… | prostitution and trafficking, tier 2 |
 | 14 Nov 2017 | nem | Fidesz (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: A civil szervezetek önkényes, hátrányos vagy ésszerűtlen megkülönböztetésének megszü… | free speech and civil liberties, tier 2 |
-| 30 Oct 2017 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért akarja a kormány ellehetetleníteni a lombikkezeléseket végző magánintézeteket? | surrogacy and embryology, tier 1 |
+| 30 Oct 2017 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért akarja a kormány ellehetetleníteni a lombikkezeléseket végző magánintézeteket? · their vote meant: a Yes vote accepted the reply to an MP's question asking why the government wants to make private IVF clinics unworkable (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 17 Oct 2017 | nem | Fidesz (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: Magyarország Alaptörvényének hetedik módosításáról · **watched** | watched |
 | 3 Oct 2017 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: Az egyrészről az Európai Unió és tagállamai, másrészről az Afganisztáni Iszlám Köztársaság közötti partners… | religious freedom, tier 2 |
-| 3 Oct 2017 | nem | Fidesz (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól szóló 2010. évi CIV. t… | free speech and civil liberties, tier 1 |
+| 3 Oct 2017 | nem | Fidesz (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól szóló 2010. évi CIV. t… · their vote meant: a No vote opposed putting a proposal to amend the 2010 press freedom law onto the parliamentary agenda (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 18 Sep 2017 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért titkos a leendő Nemzeti Alaptanterv? | parental rights and education, tier 2 |
 | 18 Sep 2017 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Iskolakezdés - a családoknak hitelfelvétel, a pedagógusoknak elmaradt béremelés? | marriage and family, tier 2 |
 

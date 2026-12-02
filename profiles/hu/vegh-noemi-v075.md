@@ -7,7 +7,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- Not in the service source read (hu-wapi, 25 November 2026: every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py): nothing is said about this member's service.
+- Not in the service source read (hu-wapi, 2 December 2026: every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -27,16 +27,16 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 19 Jul 2022 | nem | Jobbik (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mit tervez tenni a CSOK büntetőkamatainak csökkentése érdekében a kormány? | marriage and family, tier 1 |
-| 19 Jul 2022 | nem | Jobbik (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért tűrik az LMBTQP-propagandafelvonulásokat a tiltás helyett? | sex-based rights, tier 1 |
+| 19 Jul 2022 | nem | Jobbik (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mit tervez tenni a CSOK büntetőkamatainak csökkentése érdekében a kormány? · their vote meant: a No vote rejected the government's answer on its plans to reduce penalty interest on CSOK family home-subsidy loans (read by the free session judge) | marriage and family, tier 1 |
+| 19 Jul 2022 | nem | Jobbik (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért tűrik az LMBTQP-propagandafelvonulásokat a tiltás helyett? · their vote meant: a No vote rejected the government's answer to an interpellation asking why LGBTQ+ parades are allowed rather than banned (read by the free session judge) | sex-based rights, tier 1 |
 | 21 Jun 2022 | nem\_szavazott | Jobbik (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mi lesz a kormány elszabotált demográfiai földprogramjából? | marriage and family, tier 2 |
 | 14 Jun 2022 | nem | Jobbik (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Hajlandó-e egy évtized után felülvizsgálni a kormány a tankötelezettségi korhatárt? | parental rights and education, tier 2 |
 | 14 Jun 2022 | nem | Jobbik (at the vote) | beszámolóról történő határozathozatalra felkérés elfogadva; on: A Nemzeti Adatvédelmi és Információszabadság Hatóság Beszámolója a 2021. év… | free speech and civil liberties, tier 2 |
 | 14 Jun 2022 | nem | Jobbik (at the vote) | beszámolóról történő határozathozatalra felkérés elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsának 2021. évi tevékenysé… | free speech and civil liberties, tier 2 |
 | 14 Jun 2022 | nem | Jobbik (at the vote) | beszámolóról történő határozathozatalra felkérés elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsának 2020. évi tevékenysé… | free speech and civil liberties, tier 2 |
-| 14 Jun 2022 | nem | Jobbik (at the vote) | önálló indítvány egyszerű többséget igénylő része elfogadva; on: Célkeresztben a házasság? · their vote meant: against passing it (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
-| 14 Jun 2022 | nem | Jobbik (at the vote) | összegző módosító javaslat egyszerű többséget igénylő része elfogadva; on: Célkeresztben a házasság? · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
-| 14 Jun 2022 | igen | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: Célkeresztben a házasság? · their vote meant: to adopt a minority amendment (rejected in committee, kept to a vote by its author) to the text “módosító javaslat fenntartása elutasítva” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 14 Jun 2022 | nem | Jobbik (at the vote) | önálló indítvány egyszerű többséget igénylő része elfogadva; on: Célkeresztben a házasság? · their vote meant: a No vote opposed the simple-majority part of this standalone proposal, which covers passing its text (read by the free session judge) | marriage and family, tier 1 |
+| 14 Jun 2022 | nem | Jobbik (at the vote) | összegző módosító javaslat egyszerű többséget igénylő része elfogadva; on: Célkeresztben a házasság? · their vote meant: a No vote opposed the simple-majority part of the Legislative Committee's consolidated amendment (read by the free session judge) | marriage and family, tier 1 |
+| 14 Jun 2022 | igen | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: Célkeresztben a házasság? · their vote meant: a Yes vote supported keeping a minority amendment alive for a final vote, after the committee had rejected it (read by the free session judge) | marriage and family, tier 1 |
 | 24 May 2022 | bejelentett\_hianyzo | Jobbik (at the vote) | [önálló indítvány egyszerű többséget igénylő része elfogadva; on: A gyermekek digitális eszközök káros hatásai elleni további védelméről](https://www.parlament.hu/irom43/00048/00048.pdf) · **watched** | parental rights and education, tier 2 |
 | 24 May 2022 | bejelentett\_hianyzo | Jobbik (at the vote) | [önálló indítvány minősített többséget igénylő része elfogadva; on: A gyermekek digitális eszközök káros hatásai elleni további védelméről](https://www.parlament.hu/irom43/00048/00048.pdf) · **watched** | parental rights and education, tier 2 |
 | 24 May 2022 | bejelentett\_hianyzo | Jobbik (at the vote) | [összegző módosító javaslat elfogadva; on: A gyermekek digitális eszközök káros hatásai elleni további védelméről](https://www.parlament.hu/irom43/00048/00048.pdf) · **watched** | parental rights and education, tier 2 |

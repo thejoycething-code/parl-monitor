@@ -7,7 +7,14 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- Not in the service source read (hu-wapi, 25 November 2026: every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py): nothing is said about this member's service.
+- **Last period ended:** 28 February 2011
+- **First elected:** 2006 (the first mandate in the record, from 16 May 2006; term 38)
+- **Terms served:** 2 (term 38, 39)
+- **Years of service:** 4.8 (the days of every mandate added up, to 2 December 2026)
+- **Periods:** 16 May 2006 to 28 February 2011 (Országgyűlés; term 38, 39; Fidesz)
+- **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
+
+Group spells, as the source dates them: Fidesz (16 May 2006 to 28 February 2011).
 
 ## 5CA placement
 
@@ -37,7 +44,7 @@ The latest 20:
 | 28 Feb 2011 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A polgárok személyi adatainak és lakcímének nyilvántartásáról szóló 1992. évi LXVI. törvény, a magyar ál… | marriage and family, tier 2 |
 | 28 Feb 2011 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A polgárok személyi adatainak és lakcímének nyilvántartásáról szóló 1992. évi LXVI. törvény, a magyar ál… | marriage and family, tier 2 |
 | 21 Feb 2011 | igen | Fidesz (at the vote) | Részletes vitára bocsátás; on: A polgárok személyi adatainak és lakcímének nyilvántartásáról szóló 1992. évi LXVI. törvény, a magyar államp… | marriage and family, tier 2 |
-| 23 Dec 2010 | igen | Fidesz (at the vote) | Sürgős kihirdetés kérése; on: Egyes szociális, gyermekvédelmi, családtámogatási, fogyatékosságügyi és foglalkoztatási tárgyú törvények módo… | parental rights and education, marriage and family, tier 1 |
+| 23 Dec 2010 | igen | Fidesz (at the vote) | Sürgős kihirdetés kérése; on: Egyes szociális, gyermekvédelmi, családtámogatási, fogyatékosságügyi és foglalkoztatási tárgyú törvények módo… · their vote meant: voting to ask for urgent promulgation of the amendment to social, child protection, family support, disability and employment laws (read by the free session judge) | parental rights and education, marriage and family, tier 1 |
 | 23 Dec 2010 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: Egyes szociális, gyermekvédelmi, családtámogatási, fogyatékosságügyi és foglalkoztatási tárgyú törvények mó… · their vote meant: to pass the text “Egyes szociális, gyermekvédelmi, családtámogatási, fogyatékosságügyi és foglalkoztatási…” as a whole (by rule, from the vote's wording and the bill) | parental rights and education, marriage and family, tier 1 |
 | 23 Dec 2010 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: Egyes szociális, gyermekvédelmi, családtámogatási, fogyatékosságügyi és foglalkoztatási tárgyú törvények… · their vote meant: to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “Egyes szociális, gyermekvédelmi, családtámogatási, fogyatékosságügyi és foglalkoztatási…” (by rule, from the vote's wording and the bill) | parental rights and education, marriage and family, tier 1 |
 | 21 Dec 2010 | igen | Fidesz (at the vote) | Sürgős kihirdetés kérése; on: A médiaszolgáltatásokról és a tömegkommunikációról | free speech and civil liberties, tier 2 |

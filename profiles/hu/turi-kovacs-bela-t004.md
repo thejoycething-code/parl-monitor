@@ -7,7 +7,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- Not in the service source read (hu-wapi, 25 November 2026: every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py): nothing is said about this member's service.
+- Not in the service source read (hu-wapi, 2 December 2026: every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -48,11 +48,11 @@ The latest 20:
 | 7 Dec 2022 | igen | Fidesz (at the vote) | önálló indítvány egyszerű többséget igénylő része elfogadva; on: Az egyházakat érintő egyes törvények módosításáról | religious freedom, tier 2 |
 | 7 Dec 2022 | igen | Fidesz (at the vote) | önálló indítvány minősített többséget igénylő része elfogadva; on: Az egyházakat érintő egyes törvények módosításáról | religious freedom, tier 2 |
 | 22 Nov 2022 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Szelektív rezsiszabályok - az út szélén hagyott családok | marriage and family, tier 2 |
-| 8 Nov 2022 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikor duplázzuk meg végre a családi pótlékot családi kártyán? | marriage and family, tier 1 |
-| 8 Nov 2022 | igen | Fidesz (at the vote) | beszámolóról történő határozathozatalra felkérés elfogadva; on: A Hungary Helps Ügynökség Nonprofit Zrt. 2021. évi tevékenységéről és működ… | religious freedom, tier 1 |
+| 8 Nov 2022 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikor duplázzuk meg végre a családi pótlékot családi kártyán? · their vote meant: a Yes vote accepted the government's answer to an interpellation asking when the family allowance would be doubled on the family card (read by the free session judge) | marriage and family, tier 1 |
+| 8 Nov 2022 | igen | Fidesz (at the vote) | beszámolóról történő határozathozatalra felkérés elfogadva; on: A Hungary Helps Ügynökség Nonprofit Zrt. 2021. évi tevékenységéről és működ… · their vote meant: a Yes vote agreed to the request that Parliament decide on the Hungary Helps Agency's report on its 2021 activities and operation (read by the free session judge) | religious freedom, tier 1 |
 | 25 Oct 2022 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért nyerészkedik a Kormány a családokon, vállalkozásokon és önkormányzatokon a rezs… | marriage and family, tier 2 |
 | 4 Oct 2022 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Hajlandó a kormány segíteni a fogyatékkal élőkkel foglalkozó civil szervezeteknek? | free speech and civil liberties, tier 2 |
-| 19 Jul 2022 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mit tervez tenni a CSOK büntetőkamatainak csökkentése érdekében a kormány? | marriage and family, tier 1 |
+| 19 Jul 2022 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mit tervez tenni a CSOK büntetőkamatainak csökkentése érdekében a kormány? · their vote meant: a Yes vote accepted the government's answer on its plans to reduce penalty interest on CSOK family home-subsidy loans (read by the free session judge) | marriage and family, tier 1 |
 
 1349 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

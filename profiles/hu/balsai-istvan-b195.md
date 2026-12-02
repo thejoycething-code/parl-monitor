@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 31 August 2011
 - **First elected:** 1990 (the first mandate in the record, from 2 May 1990; term 34)
 - **Terms served:** 6 (term 34, 35, 36, 37, 38, 39)
-- **Years of service:** 21.3 (the days of every mandate added up, to 25 November 2026)
+- **Years of service:** 21.3 (the days of every mandate added up, to 2 December 2026)
 - **Periods:** 2 May 1990 to 31 August 2011 (Országgyűlés; term 34, 35, 36, 37, 38, 39; MDF / MDF / független / Fidesz / Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -37,7 +37,7 @@ The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 12 Jul 2011 | igen | Fidesz (at the vote) | Sürgős kihirdetés kérése; on: A lelkiismeret és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közösségek jogá… | religious freedom, tier 1 |
+| 12 Jul 2011 | igen | Fidesz (at the vote) | Sürgős kihirdetés kérése; on: A lelkiismeret és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közösségek jogá… · their vote meant: voting yes asked for the church and religious freedom law to be promulgated urgently (read by the free session judge) | religious freedom, tier 1 |
 | 12 Jul 2011 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: A lelkiismeret és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közösségek jo… · their vote meant: to pass the text “A lelkiismeret és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és…” as a whole (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 12 Jul 2011 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: A lelkiismeret és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közösségek jo… · their vote meant: to pass the text “A lelkiismeret és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és…” as a whole (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 12 Jul 2011 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A lelkiismeret és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közösségek… · their vote meant: to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “A lelkiismeret és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és…” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |

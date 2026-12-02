@@ -7,7 +7,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- Not in the service source read (hu-wapi, 25 November 2026: every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py): nothing is said about this member's service.
+- Not in the service source read (hu-wapi, 2 December 2026: every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -29,9 +29,9 @@ The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 13 Dec 2023 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: A Hungary Helps Programról · their vote meant: to pass the text “önálló indítvány elfogadva” as a whole (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
-| 13 Dec 2023 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: A központi költségvetés címrendjének a Szuverenitásvédelmi Hivatallal összefüggő módosításáról · their vote meant: to pass the text “A központi költségvetés címrendjének a Szuverenitásvédelmi Hivatallal összefüggő…” as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 13 Dec 2023 | igen | Fidesz (at the vote) | összegző módosító javaslat elfogadva; on: A központi költségvetés címrendjének a Szuverenitásvédelmi Hivatallal összefüggő módosításáról · their vote meant: to adopt the Legislative Committee's consolidated amendments to the text “A központi költségvetés címrendjének a Szuverenitásvédelmi Hivatallal összefüggő…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 13 Dec 2023 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: A Hungary Helps Programról · their vote meant: voting Yes supported passing, as a whole, the bill on the Hungary Helps Programme (read by the free session judge) | religious freedom, tier 1 |
+| 13 Dec 2023 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: A központi költségvetés címrendjének a Szuverenitásvédelmi Hivatallal összefüggő módosításáról · their vote meant: voting Yes supported passing, as a whole, the bill amending the central budget's chapter structure for the Sovereignty Protection Office (read by the free session judge) | free speech and civil liberties, tier 1 |
+| 13 Dec 2023 | igen | Fidesz (at the vote) | összegző módosító javaslat elfogadva; on: A központi költségvetés címrendjének a Szuverenitásvédelmi Hivatallal összefüggő módosításáról · their vote meant: voting Yes supported the combined amendments to the bill on the central budget's chapter structure, linked to the Sovereignty Protection Office (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 13 Dec 2023 | igen | Fidesz (at the vote) | összegző módosító javaslat elfogadva; on: A köznevelés területén alkalmazandó diszkriminációellenes intézkedésekről | parental rights and education, tier 2 |
 | 13 Dec 2023 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A köznevelés területén alkalmazandó diszkriminációellenes intézkedésekről | parental rights and education, tier 2 |
 | 13 Dec 2023 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: A köznevelés területén alkalmazandó diszkriminációellenes intézkedésekről | parental rights and education, tier 2 |
@@ -40,7 +40,7 @@ The latest 20:
 | 12 Dec 2023 | igen | Fidesz (at the vote) | összegző módosító javaslat minősített többséget igénylő része elfogadva; on: Magyarország Alaptörvényének tizenkettedik módosítása · **watched** · their vote meant: to adopt the Legislative Committee's consolidated amendments (the part needing a two-thirds majority) to HU4 (every amendment to the Fundamental Law is triaged and read in full, whatever its words (Chris, 10 October…) (by rule, from the vote's wording and the bill) | watched |
 | 12 Dec 2023 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: Magyarország Alaptörvényének tizenkettedik módosítása · **watched** · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | watched |
 | 27 Nov 2023 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Milyen további lépéseket kíván tenni a nők elleni erőszakkal szemben folytatott küzde… | sex-based rights, tier 2 |
-| 9 Oct 2023 | igen | Fidesz (at the vote) | beszámolóról történő határozathozatalra felkérés elfogadva; on: A Hungary Helps Ügynökség Nonprofit Zrt. 2022. évi tevékenységéről és működ… | religious freedom, tier 1 |
+| 9 Oct 2023 | igen | Fidesz (at the vote) | beszámolóról történő határozathozatalra felkérés elfogadva; on: A Hungary Helps Ügynökség Nonprofit Zrt. 2022. évi tevékenységéről és működ… · their vote meant: yes agreed that the House should formally decide on the Hungary Helps Agency's report on its 2022 activities and operation (read by the free session judge) | religious freedom, tier 1 |
 | 4 Jul 2023 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért nem támogatja jobban a családok otthonteremtését a kormány? | marriage and family, tier 2 |
 | 4 Jul 2023 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mi marad a magyar családoknak a családok védelméből miután a családi támogatásokat el… | marriage and family, tier 2 |
 | 12 Jun 2023 | igen | Fidesz (at the vote) | beszámolóról történő határozathozatalra felkérés elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsának 2022. évi tevékenysé… | free speech and civil liberties, tier 2 |

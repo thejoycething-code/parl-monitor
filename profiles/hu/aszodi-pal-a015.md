@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 27 February 2009
 - **First elected:** 2006 (the first mandate in the record, from 16 May 2006; term 38)
 - **Terms served:** 1 (term 38)
-- **Years of service:** 2.8 (the days of every mandate added up, to 25 November 2026)
+- **Years of service:** 2.8 (the days of every mandate added up, to 2 December 2026)
 - **Periods:** 16 May 2006 to 27 February 2009 (Országgyűlés; term 38; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -41,7 +41,7 @@ The latest 20:
 | 8 Dec 2008 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvezéssel összefüggő egyes törvények módosításáról | marriage and family, tier 2 |
 | 8 Dec 2008 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvezéssel összefüggő egyes törvények módosításáról | marriage and family, tier 2 |
 | 24 Nov 2008 | nem | Fidesz (at the vote) | Részletes vitára bocsátás; on: Az anyakönyvezéssel összefüggő egyes törvények módosításáról | marriage and family, tier 2 |
-| 3 Nov 2008 | nem | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikor veszik figyelembe végre a családvédelemmel foglalkozó szakemberek figyelmezteté… | marriage and family, tier 1 |
+| 3 Nov 2008 | nem | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikor veszik figyelembe végre a családvédelemmel foglalkozó szakemberek figyelmezteté… · their vote meant: voting Nem refused to accept the answer given to an interpellation asking when the children's weekly allowance rate would be restored (read by the free session judge) | marriage and family, tier 1 |
 | 13 Oct 2008 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: A családok támogatásáról szóló 1998. évi LXXXIV. törvény módosításáról | marriage and family, tier 2 |
 | 6 Oct 2008 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A családok támogatásáról szóló 1998. évi LXXXIV. törvény módosításáról | marriage and family, tier 2 |
 | 29 Sep 2008 | igen | Fidesz (at the vote) | Részletes vitára bocsátás; on: A családok támogatásáról szóló 1998. évi LXXXIV. törvény módosításáról | marriage and family, tier 2 |

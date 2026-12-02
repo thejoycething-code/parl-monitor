@@ -7,7 +7,14 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- Not in the service source read (hu-wapi, 25 November 2026: every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py): nothing is said about this member's service.
+- **Last period ended:** 17 October 2024
+- **First elected:** 1998 (the first mandate in the record, from 18 June 1998; term 36)
+- **Terms served:** 7 (term 36, 37, 38, 39, 40, 41, 42)
+- **Years of service:** 26.3 (the days of every mandate added up, to 2 December 2026)
+- **Periods:** 18 June 1998 to 17 October 2024 (Országgyűlés; term 36, 37, 38, 39, 40, 41, 42; Fidesz)
+- **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
+
+Group spells, as the source dates them: Fidesz (18 June 1998 to 17 October 2024).
 
 ## 5CA placement
 
@@ -34,7 +41,7 @@ The latest 20:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 11 Jun 2024 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Hány fideszes pedofil dolgozhat ma gyerekek között? | prostitution and trafficking, tier 2 |
-| 11 Jun 2024 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mi az, ami az elmúlt 14 évben nem változott?! Segítek: a családi pótlék, a gyes, a gy… | marriage and family, tier 1 |
+| 11 Jun 2024 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mi az, ami az elmúlt 14 évben nem változott?! Segítek: a családi pótlék, a gyes, a gy… · their vote meant: accepting the government's written answer to an interpellation on whether family allowance, childcare and maternity benefit amounts have changed (read by the free session judge) | marriage and family, tier 1 |
 | 11 Jun 2024 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A gyermekek védelme érdekében egyes törvények módosításáról | parental rights and education, tier 2 |
 | 11 Jun 2024 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A gyermekek védelme érdekében egyes törvények módosításáról | parental rights and education, tier 2 |
 | 11 Jun 2024 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A gyermekek védelme érdekében egyes törvények módosításáról | parental rights and education, tier 2 |
@@ -49,7 +56,7 @@ The latest 20:
 | 11 Jun 2024 | igen | Fidesz (at the vote) | összegző módosító javaslat minősített többséget igénylő része elfogadva; on: Magyarország Alaptörvényének tizenharmadik módosítása · **watched** · their vote meant: to adopt the Legislative Committee's consolidated amendments (the part needing a two-thirds majority) to HU4 (every amendment to the Fundamental Law is triaged and read in full, whatever its words (Chris, 10 October…) (by rule, from the vote's wording and the bill) | watched |
 | 11 Jun 2024 | igen | Fidesz (at the vote) | önálló indítvány minősített többséget igénylő része elfogadva; on: Magyarország Alaptörvényének tizenharmadik módosítása · **watched** · their vote meant: to pass HU4 (every amendment to the Fundamental Law is triaged and read in full, whatever its words (Chris, 10 October…) as a whole (by rule, from the vote's wording and the bill) | watched |
 | 10 Jun 2024 | igen | Fidesz (at the vote) | beszámolóról történő határozathozatalra felkérés elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsának 2023. évi tevékenysé… | free speech and civil liberties, tier 2 |
-| 13 May 2024 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Önök beszélnek gyermekvédelemről, amikor az ellenzék egyetlen gyermekvédelmi törvényt… | parental rights and education, tier 1 |
+| 13 May 2024 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Önök beszélnek gyermekvédelemről, amikor az ellenzék egyetlen gyermekvédelmi törvényt… · their vote meant: accepting the government's written answer to an interpellation on child protection and its stance on opposition amendments (read by the free session judge) | parental rights and education, tier 1 |
 | 30 Apr 2024 | igen | Fidesz (at the vote) | összegző módosító javaslat egyszerű többséget igénylő része elfogadva; on: Oktatási, családügyi, kulturális tárgyú és kapcsolódó törvények… | marriage and family, tier 2 |
 | 30 Apr 2024 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: Oktatási, családügyi, kulturális tárgyú és kapcsolódó törvények módosításáról | marriage and family, tier 2 |
 | 30 Apr 2024 | igen | Fidesz (at the vote) | önálló indítvány egyszerű többséget igénylő része elfogadva; on: Oktatási, családügyi, kulturális tárgyú és kapcsolódó törvények módosításá… | marriage and family, tier 2 |
