@@ -72,8 +72,9 @@ COUNTED = {"AFIRMATIVO": "ayes", "NEGATIVO": "noes", "ABSTENCION": "abstentions"
 # Bumped when matching improves, so every year is read once more and the votes
 # the older matcher dropped are stored (2: the source's own roster names and
 # given-name prefixes, 28 November 2026; 3: initials, a missing first given name and a lost Ñ
-# with a shorter given name, 28 November 2026).
-MATCHER = 3
+# with a shorter given name, 28 November 2026; 4: nicknames (Juanjo) and former deputies
+# from votaciones-ar-datasets' own list, 2 December 2026).
+MATCHER = 4
 EXPEDIENTE = re.compile(r"\b0*(\d{1,5})-([A-Z]{1,3})-(\d{2,4})\b")
 
 
@@ -152,6 +153,17 @@ def merge_index(*indexes):
     return out
 
 
+# Given-name nicknames the vote lists print for a deputy whose roster name is full.
+NICKNAMES = {"JUANJO": "JUAN JOSE"}
+
+
+def _expand(words):
+    out = []
+    for w in words:
+        out.extend(NICKNAMES.get(w, w).split())
+    return out
+
+
 def _word_fits(a, b):
     """One given name against another: equal, or one is the other's initial ('W' and 'WALTER')."""
     return a == b or (len(a) == 1 and b.startswith(a)) or (len(b) == 1 and a.startswith(b))
@@ -162,6 +174,7 @@ def _given_fits(words, w2):
     ('GABRIELA' in 'GABRIELA BEATRIZ', 'RODOLFO' in 'LUIS RODOLFO', 'HECTOR W'
     in 'HECTOR WALTER'); the first word of the shorter list must be a full
     name or an initial of one of the longer's."""
+    words, w2 = _expand(words), _expand(w2)
     short, long_ = (words, w2) if len(words) <= len(w2) else (w2, words)
     if not short:
         return False

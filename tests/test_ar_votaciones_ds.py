@@ -107,6 +107,28 @@ class VotacionesDsTests(unittest.TestCase):
         self.assertIsNone(AD.match_name("BALDASSI, Juan", roster))
         self.assertIsNone(AD.match_name("LEGISLADOR, A DESIGNAR", roster))
 
+    def test_nicknames_and_former_deputies_from_the_dataset_list(self):
+        self.conn.execute("INSERT INTO ar_members (member_key, chamber, name) VALUES "
+                          "('dip/HCDN2359','diputados','BAHILLO, JUAN JOSE'), "
+                          "('dip/HCDN0972','diputados','AGUIRRE, HILDA')")
+        roster = A.roster_index(self.conn)
+        self.assertEqual(AD.match_name("BAHILLO, Juanjo", roster), "dip/HCDN2359")
+        deputies = (',legislador_id,id_hcdn,legislador,Afirmativos,Negativos,Abstenciones,Ausencias,Total,url_hcdn\n'
+                    '1,1643,1685,"ZAMORA, Claudia",66,13,1,88,168,u\n'
+                    '2,1,77,"AGUIRRE DE SORIA, Hilda Clelia",1,1,1,1,4,u\n'
+                    '3,2,162,"xx BORRAR, Manuel Isauro",1,1,1,1,4,u\n'
+                    '4,3,99,"LEGISLADOR, A DESIGNAR",1,1,1,1,4,u\n'
+                    '5,4,98,"NUÑEZ, José Carlos",1,1,1,1,4,u\n'
+                    '6,5,97,"PEREZ, Ana",1,1,1,1,4,u\n')
+        wanted = {A._name_key(n) for n in ("ZAMORA, Claudia", "AGUIRRE DE SORIA, Hilda Clelia",
+                                           "xx BORRAR, Manuel Isauro", "LEGISLADOR, A DESIGNAR",
+                                           "NUÑEZ, José Carlos")}
+        added = VDS.add_former(self.conn, deputies, roster, "2026-12-02", wanted)
+        self.assertEqual(added, ["ZAMORA, Claudia"])     # PEREZ casts no vote this year
+        self.assertEqual(AD.match_name("ZAMORA, Claudia", roster), "dip/VOT1685")
+        self.assertEqual(self.conn.execute("SELECT name FROM ar_members WHERE member_key='dip/VOT1685'").fetchone()[0],
+                         "ZAMORA, CLAUDIA")
+
     def test_a_better_matcher_reads_every_year_again(self):
         self.conn.execute("INSERT INTO ar_reads VALUES ('vds-year/2019','vds-year','{\"matcher\": 2}','x')")
         self.assertEqual(VDS.years_to_read(self.conn, 2019), [2019])
