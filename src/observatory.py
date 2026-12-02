@@ -23,6 +23,7 @@ a Mini job without being the second writer the store guard refuses.
 
 import datetime
 import json
+import os
 import sqlite3
 from collections import Counter, defaultdict
 
@@ -34,7 +35,21 @@ MIN_PARTY_VOTERS = 10         # ignore a party with fewer voters than this in a 
 PQ_FOLLOW_DAYS = 120          # a written question "leads to" a speech within this many days
 TOP_N = 10
 NOT_A_PARTY = {"Independent", "Non-affiliated", "Crossbench", "Speaker", "Unknown"}
-UK_AREAS = tuple(range(1, 14))
+
+
+
+def _uk_areas():
+    """The UK taxonomy's area numbers, read from config/taxonomy.yaml: nothing
+    may hardcode how many areas there are (tests/test_taxonomy_sync.py)."""
+    import yaml
+    path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                        "config", "taxonomy.yaml")
+    with open(path, encoding="utf-8") as fh:
+        areas = yaml.safe_load(fh)["areas"]
+    return tuple(sorted(int(k.split("_", 1)[0]) for k in areas))
+
+
+UK_AREAS = _uk_areas()
 
 
 def connect_ro(path):
@@ -240,8 +255,8 @@ def questions_to_speeches(conn, members, since=SINCE, days=PQ_FOLLOW_DAYS):
     recount = sum(1 for _ in conn.execute(
         "SELECT DISTINCT m.member_id, j.value FROM mp_events m, json_each("
         "CASE WHEN json_valid(m.areas) THEN m.areas ELSE '[]' END) j "
-        "WHERE m.kind='pq' AND m.date >= ? AND j.type='integer' AND j.value BETWEEN 1 AND 13",
-        (since,)))
+        "WHERE m.kind='pq' AND m.date >= ? AND j.type='integer' AND j.value BETWEEN ? AND ?",
+        (since, min(UK_AREAS), max(UK_AREAS))))
     return {"key": "questions_to_speeches", "title": "Do questions turn into speeches",
             "method": "Members whose first written question on an area since %s was followed "
                       "by a debate contribution on the same area within %d days." % (since, days),
