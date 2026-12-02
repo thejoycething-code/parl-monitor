@@ -1,16 +1,28 @@
 # Chile 5CA: sign these first
 
-Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-11-29, by rules, no AI call. **This list confirms nothing.** It ranks the 84 readings waiting in `config/cl_stance.yaml` (1 proposed, 2 procedural, 81 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-cl-readings.md`), then run its command. The full rules are at the end.
+Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-12-02, by rules, no AI call. **This list confirms nothing.** It ranks the 84 readings waiting in `config/cl_stance.yaml` (1 proposed, 2 procedural, 81 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-cl-readings.md`), then run its command. The full rules are at the end.
 
 The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named in `config/stance_signers.yaml` (Chris signs for every country) and any reading that still needs reading.
 
 **All the proposed ones below in one go**, once each is read and agreed (leave out any you do not accept):
 
-    python3 tools/country_5ca.py --cc cl --confirm senado-16709-f5b00dd9443e camara-89307 --by 'Christopher Joyce'
+    python3 tools/country_5ca.py --cc cl --confirm senado-16709-f5b00dd9443e --by 'Christopher Joyce'
 
 ## Top 20
 
-### 1. `senado-16709-f5b00dd9443e` Proyecto de ley, iniciado en Moción de los Honorables Senadores señoras Núñez y Órdenes, y señores Castro González, Gahona y Macaya, en prim
+### 1. `camara-91055` Boletín N° 18702-05 de la diputada Schneider Emilia Part 10 - Cap 06 - Prog 01 "Trimestralmente, dentro de los treinta días siguientes al té
+
+- **Why first (65 points):** tier 1; close: 71-72; split IND, PDG, PREP (13 against their group); meaning line ready; recent.
+- **When / result:** 2026-11-11; Cámara; Rechazado; Afirmativo 71, En contra 72
+- **On:** Ley de Presupuestos para el Sector Público correspondiente al año 2027
+- **Area:** marriage and family, migration
+- **Lobbies:** Afirmativo: IND 15, FA 11, PDG 11, PS 9, DC 7, PC 7, PPD 4, PL 2, PAH 1, ? 1, PREP 1, FRVS 1, PR 1. En contra: PREP 26, UDI 12, IND 10, RN 9, PNL 8, PCCH 2, EVOP 2, PDG 2, DEM 1
+- Meaning: **Afirmativo** = a Yes vote supported requiring the Human Rights Subsecretariat to report quarterly to Congress on fee-contracted staff paid from this budget item; **En contra** = a No vote rejected that proposed note, so no quarterly reports on fee-contracted staff under this item were added. _(read by the free session judge)_
+- **Proposed:** nothing: The kind of vote could not be read from its wording ('Boletín N° 18702-05 de la diputada Schneider Emilia Part 10 - Cap 06 - Prog 01 "Trimestralmente, dentro de los treinta d'): read the question put, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Boletín N° 18702-05 de la diputada Schneider Emilia Part 10 - Cap 06 - Prog 01 "Trimes))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-91055` in config/cl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc cl --confirm camara-91055 --by 'Christopher Joyce'`
+
+### 2. `senado-16709-f5b00dd9443e` Proyecto de ley, iniciado en Moción de los Honorables Senadores señoras Núñez y Órdenes, y señores Castro González, Gahona y Macaya, en prim
 
 - **Why first (60 points):** a vote on the whole text; the last such vote on its bill; tier 1; values proposed: one tick to sign; near-unanimous (17-0, lower); meaning line ready.
 - **When / result:** 2025-01-29; Senado; Afirmativo 17, En contra 0
@@ -23,79 +35,127 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: not placeable (unanimous (Afirmativo 17, En contra 0): it tells nobody apart)
 - **Sign:** `python3 tools/country_5ca.py --cc cl --confirm senado-16709-f5b00dd9443e --by 'Christopher Joyce'`
 
-### 2. `camara-91055` Boletín N° 18702-05 de la diputada Schneider Emilia Part 10 - Cap 06 - Prog 01 "Trimestralmente, dentro de los treinta días siguientes al té
-
-- **Why first (55 points):** tier 1; close: 71-72; split IND, PDG, PREP (13 against their group); recent.
-- **When / result:** 2026-11-11; Cámara; Rechazado; Afirmativo 71, En contra 72
-- **On:** Ley de Presupuestos para el Sector Público correspondiente al año 2027
-- **Area:** marriage and family, migration
-- **Lobbies:** Afirmativo: IND 15, FA 11, PDG 11, PS 9, DC 7, PC 7, PPD 4, PL 2, PAH 1, ? 1, PREP 1, FRVS 1, PR 1. En contra: PREP 26, UDI 12, IND 10, RN 9, PNL 8, PCCH 2, EVOP 2, PDG 2, DEM 1
-- Meaning: none yet (no line from a person, the judge or the rules).
-- **Proposed:** nothing: The kind of vote could not be read from its wording ('Boletín N° 18702-05 de la diputada Schneider Emilia Part 10 - Cap 06 - Prog 01 "Trimestralmente, dentro de los treinta d'): read the question put, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Boletín N° 18702-05 de la diputada Schneider Emilia Part 10 - Cap 06 - Prog 01 "Trimes))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-91055` in config/cl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc cl --confirm camara-91055 --by 'Christopher Joyce'`
-
 ### 3. `camara-91203` Boletín N° 18702-05 del diputado Olivares Javier Part 16 - Cap 02 - Prog 01 “El Ministerio de Salud, por intermedio del Fondo Nacional de Sa
 
-- **Why first (40 points):** tier 1; contested: 78-52; split IND, PDG (12 against their group); recent.
+- **Why first (50 points):** tier 1; contested: 78-52; split IND, PDG (12 against their group); meaning line ready; recent.
 - **When / result:** 2026-11-12; Cámara; Aprobado; Afirmativo 78, En contra 52, Abstain 1
 - **On:** Ley de Presupuestos para el Sector Público correspondiente al año 2027
 - **Area:** sex-based rights
 - **Lobbies:** Afirmativo: PREP 26, IND 12, UDI 11, PDG 11, RN 9, PNL 6, DEM 1, PCCH 1, EVOP 1. En contra: IND 11, FA 10, PS 9, DC 7, PC 7, PPD 3, PAH 1, PL 1, ? 1, PDG 1, PR 1. Abstain: EVOP 1
-- Meaning: none yet (no line from a person, the judge or the rules).
+- Meaning: **Afirmativo** = a Yes vote adopted a requirement for the Health Ministry, through the National Health Fund, to report quarterly in 2027 to budget and health committees on this programme's funds; **En contra** = a No vote rejected that quarterly reporting requirement, so the Health Ministry was not required to report on this programme's funds in 2027. _(read by the free session judge)_
 - **Proposed:** nothing: The kind of vote could not be read from its wording ('Boletín N° 18702-05 del diputado Olivares Javier Part 16 - Cap 02 - Prog 01 “El Ministerio de Salud, por intermedio del '): read the question put, then write yea/nay.
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Boletín N° 18702-05 del diputado Olivares Javier Part 16 - Cap 02 - Prog 01 “El Minist))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-91203` in config/cl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc cl --confirm camara-91203 --by 'Christopher Joyce'`
 
-### 4. `camara-90141` Boletín N° 18584-25 Indicación renovada de la diputada Schneider y los diputados Salinas, Pinilla y Araya, Jaime, para agregar un inciso fin
+### 4. `camara-91201` Boletín N° 18702-05 del diputado Irarrázaval Juan Part 16 - Cap 02 - Prog 01 En la Partida 16, Capítulo 02, Programa 01, agrégase la siguien
 
-- **Why first (38 points):** amendment-level (lower); tier 1; close-ish: 63-70; split IND, PDG (11 against their group); meaning line quotes the source; recent.
-- **When / result:** 2026-09-23; Cámara; Rechazado; Afirmativo 63, En contra 70, Abstain 1
-- **On:** Modifica el Código Penal para ampliar el ámbito de aplicación del delito de interrupción u obstaculización de la libre circulación y del funcionamiento de los servicios de transporte
-- **Area:** free speech and civil liberties
-- **Lobbies:** Afirmativo: IND 13, FA 11, PDG 11, PS 8, DC 6, PC 6, PPD 3, PL 2, PAH 1, ? 1, PR 1. En contra: PREP 24, UDI 12, RN 10, IND 9, PNL 8, PCCH 2, EVOP 2, PDG 2, DEM 1. Abstain: IND 1
-- Meaning: **Afirmativo** = to adopt the amendment or part put to the vote (“Boletín N° 18584-25 Indicación renovada de la diputada Schneider y…”) on the text “Modifica el Código Penal para ampliar el ámbito de aplicación del delito de interrupción…”; **En contra** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: An amendment, an article or one point ('Boletín N° 18584-25 Indicación renovada de la diputada Schneider y los diputados Salinas, Pinilla y Araya, Jaime, para a'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/n
-- **Auto-check:** left for a person: needs reading (amendment read, side unclear: Question text is truncated; it adds an exemption to the transport-obstruction offence, but the full wording could not be found.)
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-90141` in config/cl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc cl --confirm camara-90141 --by 'Christopher Joyce'`
-
-### 5. `camara-91201` Boletín N° 18702-05 del diputado Irarrázaval Juan Part 16 - Cap 02 - Prog 01 En la Partida 16, Capítulo 02, Programa 01, agrégase la siguien
-
-- **Why first (36 points):** tier 1; split DC, IND, PDG (14 against their group); recent.
+- **Why first (46 points):** tier 1; split DC, IND, PDG (14 against their group); meaning line ready; recent.
 - **When / result:** 2026-11-12; Cámara; Aprobado; Afirmativo 79, En contra 51, Abstain 2
 - **On:** Ley de Presupuestos para el Sector Público correspondiente al año 2027
 - **Area:** gender medicine and children
 - **Lobbies:** Afirmativo: PREP 26, IND 12, PDG 11, UDI 10, RN 9, PNL 6, PCCH 2, DC 2, EVOP 1. En contra: IND 11, FA 10, PS 10, PC 7, DC 5, PPD 3, PAH 1, PL 1, ? 1, PDG 1, PR 1. Abstain: DEM 1, EVOP 1
-- Meaning: none yet (no line from a person, the judge or the rules).
+- Meaning: **Afirmativo** = a Yes vote adopted a budget note requiring the National Health Fund to report before 31 January 2027 to congressional committees and the Comptroller General on this programme's resources; **En contra** = a No vote rejected the new note, so this reporting requirement on the programme's resources was not added to the budget. _(read by the free session judge)_
 - **Proposed:** nothing: The kind of vote could not be read from its wording ('Boletín N° 18702-05 del diputado Irarrázaval Juan Part 16 - Cap 02 - Prog 01 En la Partida 16, Capítulo 02, Programa 01,'): read the question put, then write yea/nay.
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Boletín N° 18702-05 del diputado Irarrázaval Juan Part 16 - Cap 02 - Prog 01 En la Par))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-91201` in config/cl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc cl --confirm camara-91201 --by 'Christopher Joyce'`
 
-### 6. `camara-36089` Boletín N° 12507-11 Modificaciones incorporadas por el Senado en el proyecto de ley, iniciado en mensaje, sobre “Reconocimiento y protección
+### 5. `camara-91229` Boletín N° 18702-05 del diputado Irarrázaval Juan Part 16 - Cap 10 - Prog 01 En la Partida 16, Capítulo 10 (Subsecretaría de Redes Asistenci
 
-- **Why first (36 points):** a vote on the whole text; the last such vote on its bill; tier 1; near-unanimous (113-2, lower); split RN (1 against their group); meaning line quotes the source.
-- **When / result:** 2021-09-09; Cámara; Aprobado; Afirmativo 113, En contra 2, Abstain 1
-- **On:** Reconocimiento y protección de los derechos de las personas con enfermedades terminales, y el buen morir
-- **Area:** assisted dying
-- **Lobbies:** Afirmativo: ? 90, RN 6, PS 3, UDI 2, IND 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, DC 1, PC 1, FRVS 1, PR 1. En contra: RN 1, ? 1. Abstain: ? 1
-- Meaning: **Afirmativo** = to pass the text “Reconocimiento y protección de los derechos de las personas con enfermedades terminales…” as a whole; **En contra** = against passing it. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for 12507-11: CitizenGO's position on 'Reconocimiento y protección de los derechos de las personas con enfermedades terminales, y el buen morir' needs a human reading. Add a `bill_
-- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 12507-11: CitizenGO's position on 'Reconocimiento y prot))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-36089` in config/cl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc cl --confirm camara-36089 --by 'Christopher Joyce'`
-
-### 7. `camara-91229` Boletín N° 18702-05 del diputado Irarrázaval Juan Part 16 - Cap 10 - Prog 01 En la Partida 16, Capítulo 10 (Subsecretaría de Redes Asistenci
-
-- **Why first (35 points):** tier 1; contested: 75-53; split IND (9 against their group); recent.
+- **Why first (45 points):** tier 1; contested: 75-53; split IND (9 against their group); meaning line ready; recent.
 - **When / result:** 2026-11-12; Cámara; Aprobado; Afirmativo 75, En contra 53, Abstain 3
 - **On:** Ley de Presupuestos para el Sector Público correspondiente al año 2027
 - **Area:** gender medicine and children
 - **Lobbies:** Afirmativo: PREP 26, PDG 12, UDI 10, RN 9, IND 9, PNL 6, PCCH 2, EVOP 1. En contra: IND 12, FA 10, PS 10, DC 7, PC 7, PPD 3, PAH 1, PL 1, ? 1, PR 1. Abstain: DEM 1, EVOP 1, IND 1
-- Meaning: none yet (no line from a person, the judge or the rules).
+- Meaning: **Afirmativo** = a Yes vote adopted the revised budget note requiring health services to report to the Health Ministry, by 31 January 2027, on psychological, hormonal and surgical gender-affirming interventions; **En contra** = a No vote rejected that revision, keeping the original wording of the health services' reporting note. _(read by the free session judge)_
 - **Proposed:** nothing: The kind of vote could not be read from its wording ('Boletín N° 18702-05 del diputado Irarrázaval Juan Part 16 - Cap 10 - Prog 01 En la Partida 16, Capítulo 10 (Subsecretarí'): read the question put, then write yea/nay.
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Boletín N° 18702-05 del diputado Irarrázaval Juan Part 16 - Cap 10 - Prog 01 En la Par))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-91229` in config/cl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc cl --confirm camara-91229 --by 'Christopher Joyce'`
 
-### 8. `camara-86576` Boletín N° 17870-05 Modificación introducida por el Senado que rechaza la asignación 112 “Programa de Apoyo a la Identidad de Género” del ít
+### 6. `camara-90141` Boletín N° 18584-25 Indicación renovada de la diputada Schneider y los diputados Salinas, Pinilla y Araya, Jaime, para agregar un inciso fin
+
+- **Why first (45 points):** amendment-level (lower); tier 1; close-ish: 63-70; split IND, PDG (11 against their group); meaning line ready; recent.
+- **When / result:** 2026-09-23; Cámara; Rechazado; Afirmativo 63, En contra 70, Abstain 1
+- **On:** Modifica el Código Penal para ampliar el ámbito de aplicación del delito de interrupción u obstaculización de la libre circulación y del funcionamiento de los servicios de transporte
+- **Area:** free speech and civil liberties
+- **Lobbies:** Afirmativo: IND 13, FA 11, PDG 11, PS 8, DC 6, PC 6, PPD 3, PL 2, PAH 1, ? 1, PR 1. En contra: PREP 24, UDI 12, RN 10, IND 9, PNL 8, PCCH 2, EVOP 2, PDG 2, DEM 1. Abstain: IND 1
+- Meaning: **Afirmativo** = voting Yes backed an amendment excluding temporary disruptions from peaceful protests, assemblies and strikes from the offence of obstructing transport; **En contra** = voting No opposed that amendment, leaving the offence of obstructing transport services unchanged. _(read by the free session judge)_
+- **Proposed:** nothing: An amendment, an article or one point ('Boletín N° 18584-25 Indicación renovada de la diputada Schneider y los diputados Salinas, Pinilla y Araya, Jaime, para a'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/n
+- **Auto-check:** left for a person: needs reading (amendment read, side unclear: Question text is truncated; it adds an exemption to the transport-obstruction offence, but the full wording could not be found.)
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-90141` in config/cl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc cl --confirm camara-90141 --by 'Christopher Joyce'`
+
+### 7. `camara-36089` Boletín N° 12507-11 Modificaciones incorporadas por el Senado en el proyecto de ley, iniciado en mensaje, sobre “Reconocimiento y protección
+
+- **Why first (43 points):** a vote on the whole text; the last such vote on its bill; tier 1; near-unanimous (113-2, lower); split RN (1 against their group); meaning line ready.
+- **When / result:** 2021-09-09; Cámara; Aprobado; Afirmativo 113, En contra 2, Abstain 1
+- **On:** Reconocimiento y protección de los derechos de las personas con enfermedades terminales, y el buen morir
+- **Area:** assisted dying
+- **Lobbies:** Afirmativo: ? 90, RN 6, PS 3, UDI 2, IND 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, DC 1, PC 1, FRVS 1, PR 1. En contra: RN 1, ? 1. Abstain: ? 1
+- Meaning: **Afirmativo** = voting Yes approved the Senate's amendments to the bill on rights for people with terminal illnesses and a good death; **En contra** = voting No rejected the Senate's amendments to the bill on rights for people with terminal illnesses and a good death. _(read by the free session judge)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for 12507-11: CitizenGO's position on 'Reconocimiento y protección de los derechos de las personas con enfermedades terminales, y el buen morir' needs a human reading. Add a `bill_
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 12507-11: CitizenGO's position on 'Reconocimiento y prot))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-36089` in config/cl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc cl --confirm camara-36089 --by 'Christopher Joyce'`
+
+### 8. `camara-22067` Boletín N° 7736-11 Se ha renovado una indicación de los diputados señores Calisto y Sabag, para sustituir el nuevo artículo 16 H (que pasó a
+
+- **Why first (42 points):** amendment-level (lower); watched bill 7736-11; close: 68-70; split PCS, RN (2 against their group); meaning line ready.
+- **When / result:** 2021-04-20; Cámara; Rechazado; Afirmativo 68, En contra 70, Abstain 4
+- **On:** Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable.
+- **Area:** abortion, assisted dying, religious freedom
+- **Lobbies:** Afirmativo: ? 53, RN 8, UDI 4, DC 1, PCS 1, FRVS 1. En contra: ? 56, PS 4, PC 2, LIBERAL 1, RD 1, PH 1, PPD 1, IND 1, PCS 1, RN 1, PR 1. Abstain: ? 4
+- Meaning: **Afirmativo** = a Yes backed a replacement article 16 G letting a doctor decline to perform euthanasia after declaring conscientious objection to the director; **En contra** = a No refused that replacement conscience-clause wording for article 16 G, leaving the text as it stood. _(read by the free session judge)_
+- **Proposed:** nothing: An amendment, an article or one point ('Boletín N° 7736-11 Se ha renovado una indicación de los diputados señores Calisto y Sabag, para sustituir el nuevo artíc'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/n
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Boletín N° 7736-11 Se ha renovado una indicación de los diputados señores Calisto y Sabag, para sust))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-22067` in config/cl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc cl --confirm camara-22067 --by 'Christopher Joyce'`
+
+### 9. `camara-91191` Boletín N° 18702-05 del diputado Irarrázaval Juan Part 16 - Cap 00 En la Partida 16, Ministerio de Salud, para sustituir la glosa 33, por un
+
+- **Why first (41 points):** tier 1; split FA, IND (11 against their group); meaning line ready; recent.
+- **When / result:** 2026-11-12; Cámara; Aprobado; Afirmativo 86, En contra 42, Abstain 3
+- **On:** Ley de Presupuestos para el Sector Público correspondiente al año 2027
+- **Area:** gender medicine and children
+- **Lobbies:** Afirmativo: PREP 26, PDG 12, UDI 11, IND 11, RN 9, DC 7, PNL 6, PCCH 2, FA 1, EVOP 1. En contra: IND 10, FA 9, PS 9, PC 7, PPD 3, PAH 1, PL 1, ? 1, PR 1. Abstain: DEM 1, EVOP 1, IND 1
+- Meaning: **Afirmativo** = a Yes vote approved the amendment requiring health services to report to the Health Ministry by 31 January 2027 on hormonal gender-affirming treatments given to under-18s since 2020; **En contra** = a No vote rejected the amendment, so its reporting requirement on these treatments for under-18s was not adopted. _(read by the free session judge)_
+- **Proposed:** nothing: The kind of vote could not be read from its wording ('Boletín N° 18702-05 del diputado Irarrázaval Juan Part 16 - Cap 00 En la Partida 16, Ministerio de Salud, para sustituir'): read the question put, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Boletín N° 18702-05 del diputado Irarrázaval Juan Part 16 - Cap 00 En la Partida 16, M))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-91191` in config/cl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc cl --confirm camara-91191 --by 'Christopher Joyce'`
+
+### 10. `camara-22049` Boletín N° 7736-11 Se ha renovado una indicación (5 y 14) de los diputados señores Gahona, Macaya y Sanhueza, para eliminar en el inciso ter
+
+- **Why first (38 points):** amendment-level (lower); watched bill 7736-11; close: 67-71; split RN (1 against their group); meaning line ready.
+- **When / result:** 2021-04-20; Cámara; Rechazado; Afirmativo 67, En contra 71, Abstain 2
+- **On:** Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable.
+- **Area:** assisted dying
+- **Lobbies:** Afirmativo: ? 53, RN 8, UDI 4, DC 1, FRVS 1. En contra: ? 56, PS 4, PC 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, IND 1, RN 1, PR 1. Abstain: ? 2
+- Meaning: **Afirmativo** = afirmativo backed Article 16 A(3) of the euthanasia bill with the words "may also be psychological in nature" removed, so psychological illness would not be expressly covered; **En contra** = en contra voted against removing those words, so Article 16 A(3) would keep saying a qualifying illness may also be psychological in nature. _(read by the free session judge)_
+- **Proposed:** nothing: An amendment, an article or one point ('Boletín N° 7736-11 Se ha renovado una indicación (5 y 14) de los diputados señores Gahona, Macaya y Sanhueza, para elimi'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/n
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Boletín N° 7736-11 Se ha renovado una indicación (5 y 14) de los diputados señores Gahona, Macaya y ))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-22049` in config/cl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc cl --confirm camara-22049 --by 'Christopher Joyce'`
+
+### 11. `camara-22051` Boletín N° 7736-11 Se ha renovado una indicación (12) de los diputados señores Undurraga y Álvarez, para agregar en el inciso final del artí
+
+- **Why first (38 points):** amendment-level (lower); watched bill 7736-11; close: 72-66; split RN (1 against their group); meaning line ready.
+- **When / result:** 2021-04-20; Cámara; Aprobado; Afirmativo 72, En contra 66, Abstain 3
+- **On:** Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable.
+- **Area:** assisted dying
+- **Lobbies:** Afirmativo: ? 59, RN 7, UDI 4, DC 1, FRVS 1. En contra: ? 52, PS 3, PC 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, IND 1, RN 1, PR 1. Abstain: PS 1, RN 1, ? 1
+- Meaning: **Afirmativo** = afirmativo approved adding a sentence to Article 16 A saying a Health Ministry regulation will set how doctors assess and diagnose whether an illness qualifies; **En contra** = en contra opposed adding a Health Ministry regulation setting how doctors must assess and diagnose whether an illness meets the bill's qualifying conditions. _(read by the free session judge)_
+- **Proposed:** nothing: An amendment, an article or one point ('Boletín N° 7736-11 Se ha renovado una indicación (12) de los diputados señores Undurraga y Álvarez, para agregar en el i'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/n
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Boletín N° 7736-11 Se ha renovado una indicación (12) de los diputados señores Undurraga y Álvarez, ))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-22051` in config/cl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc cl --confirm camara-22051 --by 'Christopher Joyce'`
+
+### 12. `camara-22057` Boletín N° 7736-11 Literal e) del artículo 16 B, contenido en el numeral 4) del artículo primero, con las modificaciones propuestas por la C
+
+- **Why first (36 points):** amendment-level (lower); watched bill 7736-11; close-ish: 75-67; split PS, RN (3 against their group); meaning line ready.
+- **When / result:** 2021-04-20; Cámara; Aprobado; Afirmativo 75, En contra 67, Abstain 1
+- **On:** Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable.
+- **Area:** assisted dying
+- **Lobbies:** Afirmativo: ? 59, RN 8, UDI 4, PS 2, DC 1, FRVS 1. En contra: ? 54, PC 2, PS 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, IND 1, RN 1, PR 1. Abstain: ? 1
+- Meaning: **Afirmativo** = a Yes approved part e) of article 16 B of the euthanasia bill, with the health committee's amendments, on medical help to hasten death; **En contra** = a No refused to approve that clause in the health committee's amended form. _(read by the free session judge)_
+- **Proposed:** nothing: An amendment, an article or one point ('Boletín N° 7736-11 Literal e) del artículo 16 B, contenido en el numeral 4) del artículo primero, con las modificaciones'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/n
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Boletín N° 7736-11 Literal e) del artículo 16 B, contenido en el numeral 4) del artículo primero, co))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-22057` in config/cl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc cl --confirm camara-22057 --by 'Christopher Joyce'`
+
+### 13. `camara-86576` Boletín N° 17870-05 Modificación introducida por el Senado que rechaza la asignación 112 “Programa de Apoyo a la Identidad de Género” del ít
 
 - **Why first (35 points):** tier 1; close: 61-57; split IND (4 against their group).
 - **When / result:** 2025-11-25; Cámara; Aprobado; Afirmativo 61, En contra 57, Abstain 3
@@ -107,7 +167,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Boletín N° 17870-05 Modificación introducida por el Senado que rechaza la asignación 1))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-86576` in config/cl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc cl --confirm camara-86576 --by 'Christopher Joyce'`
 
-### 9. `camara-86384` Boletín N° 17870-05 del diputado Romero Agustín Part 21 - Cap 10 - Prog 02 - Sub 24 - Item 03 Semestralmente, se deberá informar a la Comisi
+### 14. `camara-86384` Boletín N° 17870-05 del diputado Romero Agustín Part 21 - Cap 10 - Prog 02 - Sub 24 - Item 03 Semestralmente, se deberá informar a la Comisi
 
 - **Why first (35 points):** tier 1; close: 50-47; split IND (4 against their group).
 - **When / result:** 2025-11-18; Cámara; Rechazado; Afirmativo 50, En contra 47, Abstain 5
@@ -119,7 +179,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Boletín N° 17870-05 del diputado Romero Agustín Part 21 - Cap 10 - Prog 02 - Sub 24 - ))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-86384` in config/cl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc cl --confirm camara-86384 --by 'Christopher Joyce'`
 
-### 10. `camara-22050` Boletín N° 7736-11 Inciso tercero del artículo 16 A, contenido en el numeral 4) del artículo primero, en los términos sugeridos por la Comis
+### 15. `camara-22050` Boletín N° 7736-11 Inciso tercero del artículo 16 A, contenido en el numeral 4) del artículo primero, en los términos sugeridos por la Comis
 
 - **Why first (35 points):** watched bill 7736-11; close: 70-69.
 - **When / result:** 2021-04-20; Cámara; Rechazado; Afirmativo 70, En contra 69, Abstain 2
@@ -131,19 +191,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Boletín N° 7736-11 Inciso tercero del artículo 16 A, contenido en el numeral 4) del ar))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-22050` in config/cl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc cl --confirm camara-22050 --by 'Christopher Joyce'`
 
-### 11. `camara-22067` Boletín N° 7736-11 Se ha renovado una indicación de los diputados señores Calisto y Sabag, para sustituir el nuevo artículo 16 H (que pasó a
-
-- **Why first (35 points):** amendment-level (lower); watched bill 7736-11; close: 68-70; split PCS, RN (2 against their group); meaning line quotes the source.
-- **When / result:** 2021-04-20; Cámara; Rechazado; Afirmativo 68, En contra 70, Abstain 4
-- **On:** Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable.
-- **Area:** abortion, assisted dying, religious freedom
-- **Lobbies:** Afirmativo: ? 53, RN 8, UDI 4, DC 1, PCS 1, FRVS 1. En contra: ? 56, PS 4, PC 2, LIBERAL 1, RD 1, PH 1, PPD 1, IND 1, PCS 1, RN 1, PR 1. Abstain: ? 4
-- Meaning: **Afirmativo** = to adopt the amendment or part put to the vote (“Boletín N° 7736-11 Se ha renovado una indicación de los diputados…”) on 7736-11 (Euthanasia, the matrix bill: 'asistencia médica con el objeto de acelerar la muerte'); **En contra** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: An amendment, an article or one point ('Boletín N° 7736-11 Se ha renovado una indicación de los diputados señores Calisto y Sabag, para sustituir el nuevo artíc'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/n
-- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Boletín N° 7736-11 Se ha renovado una indicación de los diputados señores Calisto y Sabag, para sust))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-22067` in config/cl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc cl --confirm camara-22067 --by 'Christopher Joyce'`
-
-### 12. `camara-22079` Boletín N° 7736-11 Artículo 16 M, nuevo, contenido en el numeral 5) del artículo primero, en los términos sugeridos por la Comisión de Salud
+### 16. `camara-22079` Boletín N° 7736-11 Artículo 16 M, nuevo, contenido en el numeral 5) del artículo primero, en los términos sugeridos por la Comisión de Salud
 
 - **Why first (35 points):** watched bill 7736-11; close: 71-67.
 - **When / result:** 2021-04-20; Cámara; Aprobado; Afirmativo 71, En contra 67, Abstain 2
@@ -155,7 +203,31 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Boletín N° 7736-11 Artículo 16 M, nuevo, contenido en el numeral 5) del artículo prime))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-22079` in config/cl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc cl --confirm camara-22079 --by 'Christopher Joyce'`
 
-### 13. `camara-22068` Boletín N° 7736-11 Inciso segundo del artículo 16 G, contenido en el numeral 4) del artículo primero del proyecto, según el texto sugerido p
+### 17. `camara-22054` Boletín N° 7736-11 Se ha renovado una indicación (8 y 17) de los diputados señores Gahona, Macaya y Sanhueza, para eliminar en el literal c)
+
+- **Why first (32 points):** amendment-level (lower); watched bill 7736-11; close-ish: 62-75; split RN (1 against their group); meaning line ready.
+- **When / result:** 2021-04-20; Cámara; Rechazado; Afirmativo 62, En contra 75, Abstain 5
+- **On:** Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable.
+- **Area:** assisted dying
+- **Lobbies:** Afirmativo: ? 48, RN 8, UDI 4, DC 1, FRVS 1. En contra: ? 61, PS 3, PC 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, IND 1, RN 1, PR 1. Abstain: ? 4, PS 1
+- Meaning: **Afirmativo** = afirmativo voted to delete from letter c) of Article 16 B the sentence requiring an advance directive for patients who are unconscious or lack mental capacity; **En contra** = en contra voted against that deletion, so an advance directive would still be required for unconscious patients or those lacking mental capacity. _(read by the free session judge)_
+- **Proposed:** nothing: An amendment, an article or one point ('Boletín N° 7736-11 Se ha renovado una indicación (8 y 17) de los diputados señores Gahona, Macaya y Sanhueza, para elimi'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/n
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Boletín N° 7736-11 Se ha renovado una indicación (8 y 17) de los diputados señores Gahona, Macaya y ))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-22054` in config/cl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc cl --confirm camara-22054 --by 'Christopher Joyce'`
+
+### 18. `camara-22064` Boletín N° 7736-11 Se ha renovado una indicación (7 y 16) de los diputados señoras y señores Ossandón, José Miguel Castro, Andrés Celis y Eg
+
+- **Why first (32 points):** amendment-level (lower); watched bill 7736-11; close-ish: 63-74; split RN (1 against their group); meaning line ready.
+- **When / result:** 2021-04-20; Cámara; Rechazado; Afirmativo 63, En contra 74, Abstain 5
+- **On:** Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable.
+- **Area:** assisted dying
+- **Lobbies:** Afirmativo: ? 49, RN 8, UDI 4, DC 1, FRVS 1. En contra: ? 61, PS 3, PC 2, PCS 2, LIBERAL 1, PH 1, PPD 1, IND 1, RN 1, PR 1. Abstain: ? 4, PS 1
+- Meaning: **Afirmativo** = a Yes backed adding a requirement to article 16 E that a palliative care team at a tertiary centre assess the requester biopsychosocially; **En contra** = a No refused to add that requirement, leaving article 16 E without it. _(read by the free session judge)_
+- **Proposed:** nothing: An amendment, an article or one point ('Boletín N° 7736-11 Se ha renovado una indicación (7 y 16) de los diputados señoras y señores Ossandón, José Miguel Castr'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/n
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Boletín N° 7736-11 Se ha renovado una indicación (7 y 16) de los diputados señoras y señores Ossandó))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-22064` in config/cl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc cl --confirm camara-22064 --by 'Christopher Joyce'`
+
+### 19. `camara-22068` Boletín N° 7736-11 Inciso segundo del artículo 16 G, contenido en el numeral 4) del artículo primero del proyecto, según el texto sugerido p
 
 - **Why first (32 points):** watched bill 7736-11; close-ish: 75-66; split PS (1 against their group).
 - **When / result:** 2021-04-20; Cámara; Aprobado; Afirmativo 75, En contra 66, Abstain 1
@@ -167,7 +239,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Boletín N° 7736-11 Inciso segundo del artículo 16 G, contenido en el numeral 4) del ar))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-22068` in config/cl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc cl --confirm camara-22068 --by 'Christopher Joyce'`
 
-### 14. `camara-21519` Boletín N° 7736-11
+### 20. `camara-21519` Boletín N° 7736-11
 
 - **Why first (32 points):** watched bill 7736-11; close-ish: 74-61; split PS (1 against their group).
 - **When / result:** 2020-12-17; Cámara; Rechazado; Afirmativo 74, En contra 61, Abstain 4
@@ -179,91 +251,19 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Boletín N° 7736-11'): read the question put, then write yea/nay.))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-21519` in config/cl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc cl --confirm camara-21519 --by 'Christopher Joyce'`
 
-### 15. `camara-91191` Boletín N° 18702-05 del diputado Irarrázaval Juan Part 16 - Cap 00 En la Partida 16, Ministerio de Salud, para sustituir la glosa 33, por un
-
-- **Why first (31 points):** tier 1; split FA, IND (11 against their group); recent.
-- **When / result:** 2026-11-12; Cámara; Aprobado; Afirmativo 86, En contra 42, Abstain 3
-- **On:** Ley de Presupuestos para el Sector Público correspondiente al año 2027
-- **Area:** gender medicine and children
-- **Lobbies:** Afirmativo: PREP 26, PDG 12, UDI 11, IND 11, RN 9, DC 7, PNL 6, PCCH 2, FA 1, EVOP 1. En contra: IND 10, FA 9, PS 9, PC 7, PPD 3, PAH 1, PL 1, ? 1, PR 1. Abstain: DEM 1, EVOP 1, IND 1
-- Meaning: none yet (no line from a person, the judge or the rules).
-- **Proposed:** nothing: The kind of vote could not be read from its wording ('Boletín N° 18702-05 del diputado Irarrázaval Juan Part 16 - Cap 00 En la Partida 16, Ministerio de Salud, para sustituir'): read the question put, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Boletín N° 18702-05 del diputado Irarrázaval Juan Part 16 - Cap 00 En la Partida 16, M))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-91191` in config/cl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc cl --confirm camara-91191 --by 'Christopher Joyce'`
-
-### 16. `camara-89307` Boletín N° 16743-04 Indicación renovada, de la diputada Emilia Schneider, que agrega el siguiente número 4 nuevo al artículo primero del pro
-
-- **Why first (31 points):** amendment-level (lower); tier 1; contested: 59-85; split IND (10 against their group); meaning line ready; this year.
-- **When / result:** 2026-07-07; Cámara; Rechazado; Afirmativo 59, En contra 85
-- **On:** Modifica diversos cuerpos legales, con el objeto de facilitar la creación de nuevos establecimientos educacionales
-- **Area:** marriage and family, migration
-- **Lobbies:** Afirmativo: IND 14, FA 12, PS 9, PC 8, DC 6, PPD 4, PL 2, PAH 1, ? 1, FRVS 1, PR 1. En contra: PREP 27, UDI 12, PDG 12, RN 11, IND 10, PNL 8, PSC 2, EVOP 2, DEM 1
-- Meaning: **Afirmativo** = to adopt a renewed amendment by Emilia Schneider adding a new article on how potential demand must be estimated, to the bill that makes it easier to create new schools; **En contra** = to reject that amendment, leaving the bill on creating new schools without the added article on demand estimates. _(read by the free session judge)_
-- **Proposed:** procedural: evidence only, places nobody (Not scored (amendment reading, 2026-10-12): Amendment requires birth-rate and migration to be considered in school demand estimates; no CitizenGO stake.)
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-- **Sign:** `python3 tools/country_5ca.py --cc cl --confirm camara-89307 --by 'Christopher Joyce'`
-
-### 17. `camara-22049` Boletín N° 7736-11 Se ha renovado una indicación (5 y 14) de los diputados señores Gahona, Macaya y Sanhueza, para eliminar en el inciso ter
-
-- **Why first (31 points):** amendment-level (lower); watched bill 7736-11; close: 67-71; split RN (1 against their group); meaning line quotes the source.
-- **When / result:** 2021-04-20; Cámara; Rechazado; Afirmativo 67, En contra 71, Abstain 2
-- **On:** Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable.
-- **Area:** assisted dying
-- **Lobbies:** Afirmativo: ? 53, RN 8, UDI 4, DC 1, FRVS 1. En contra: ? 56, PS 4, PC 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, IND 1, RN 1, PR 1. Abstain: ? 2
-- Meaning: **Afirmativo** = to adopt the amendment or part put to the vote (“Boletín N° 7736-11 Se ha renovado una indicación (5 y 14) de los…”) on 7736-11 (Euthanasia, the matrix bill: 'asistencia médica con el objeto de acelerar la muerte'); **En contra** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: An amendment, an article or one point ('Boletín N° 7736-11 Se ha renovado una indicación (5 y 14) de los diputados señores Gahona, Macaya y Sanhueza, para elimi'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/n
-- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Boletín N° 7736-11 Se ha renovado una indicación (5 y 14) de los diputados señores Gahona, Macaya y ))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-22049` in config/cl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc cl --confirm camara-22049 --by 'Christopher Joyce'`
-
-### 18. `camara-22051` Boletín N° 7736-11 Se ha renovado una indicación (12) de los diputados señores Undurraga y Álvarez, para agregar en el inciso final del artí
-
-- **Why first (31 points):** amendment-level (lower); watched bill 7736-11; close: 72-66; split RN (1 against their group); meaning line quotes the source.
-- **When / result:** 2021-04-20; Cámara; Aprobado; Afirmativo 72, En contra 66, Abstain 3
-- **On:** Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable.
-- **Area:** assisted dying
-- **Lobbies:** Afirmativo: ? 59, RN 7, UDI 4, DC 1, FRVS 1. En contra: ? 52, PS 3, PC 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, IND 1, RN 1, PR 1. Abstain: PS 1, RN 1, ? 1
-- Meaning: **Afirmativo** = to adopt the amendment or part put to the vote (“Boletín N° 7736-11 Se ha renovado una indicación (12) de los…”) on 7736-11 (Euthanasia, the matrix bill: 'asistencia médica con el objeto de acelerar la muerte'); **En contra** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: An amendment, an article or one point ('Boletín N° 7736-11 Se ha renovado una indicación (12) de los diputados señores Undurraga y Álvarez, para agregar en el i'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/n
-- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Boletín N° 7736-11 Se ha renovado una indicación (12) de los diputados señores Undurraga y Álvarez, ))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-22051` in config/cl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc cl --confirm camara-22051 --by 'Christopher Joyce'`
-
-### 19. `camara-21518` Boletín N° 7736-11
-
-- **Why first (30 points):** watched bill 7736-11; contested: 79-54; split PS, RN (2 against their group).
-- **When / result:** 2020-12-17; Cámara; Aprobado; Afirmativo 79, En contra 54, Abstain 5
-- **On:** Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable.
-- **Area:** assisted dying
-- **Lobbies:** Afirmativo: ? 65, PS 3, PCS 2, PC 1, LIBERAL 1, RD 1, RN 1, PH 1, PPD 1, IND 1, FRVS 1, PR 1. En contra: ? 42, RN 7, UDI 3, PS 1, DC 1. Abstain: ? 4, UDI 1
-- Meaning: none yet (no line from a person, the judge or the rules).
-- **Proposed:** nothing: The kind of vote could not be read from its wording ('Boletín N° 7736-11'): read the question put, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Boletín N° 7736-11'): read the question put, then write yea/nay.))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-21518` in config/cl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc cl --confirm camara-21518 --by 'Christopher Joyce'`
-
-### 20. `camara-22057` Boletín N° 7736-11 Literal e) del artículo 16 B, contenido en el numeral 4) del artículo primero, con las modificaciones propuestas por la C
-
-- **Why first (29 points):** amendment-level (lower); watched bill 7736-11; close-ish: 75-67; split PS, RN (3 against their group); meaning line quotes the source.
-- **When / result:** 2021-04-20; Cámara; Aprobado; Afirmativo 75, En contra 67, Abstain 1
-- **On:** Derecho a optar voluntariamente para recibir asistencia médica con el objeto de acelerar la muerte en caso de enfermedad terminal e incurable.
-- **Area:** assisted dying
-- **Lobbies:** Afirmativo: ? 59, RN 8, UDI 4, PS 2, DC 1, FRVS 1. En contra: ? 54, PC 2, PS 2, PCS 2, LIBERAL 1, RD 1, PH 1, PPD 1, IND 1, RN 1, PR 1. Abstain: ? 1
-- Meaning: **Afirmativo** = to adopt the amendment or part put to the vote (“Boletín N° 7736-11 Literal e) del artículo 16 B, contenido en el…”) on 7736-11 (Euthanasia, the matrix bill: 'asistencia médica con el objeto de acelerar la muerte'); **En contra** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: An amendment, an article or one point ('Boletín N° 7736-11 Literal e) del artículo 16 B, contenido en el numeral 4) del artículo primero, con las modificaciones'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/n
-- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Boletín N° 7736-11 Literal e) del artículo 16 B, contenido en el numeral 4) del artículo primero, co))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-22057` in config/cl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc cl --confirm camara-22057 --by 'Christopher Joyce'`
-
 ## By area (rank in the whole list)
 
-- **abortion** (5 waiting): #11 `camara-22067` 2021-04-20, 35 pts; #62 `camara-22475` 2019-01-17, 6 pts; #63 `camara-37122` 2016-03-17, 6 pts
-- **assisted dying** (50 waiting): #6 `camara-36089` 2021-09-09, 36 pts; #10 `camara-22050` 2021-04-20, 35 pts; #11 `camara-22067` 2021-04-20, 35 pts
-- **gender medicine and children** (6 waiting): #5 `camara-91201` 2026-11-12, 36 pts; #7 `camara-91229` 2026-11-12, 35 pts; #9 `camara-86384` 2025-11-18, 35 pts
-- **sex-based rights** (9 waiting): #3 `camara-91203` 2026-11-12, 40 pts; #8 `camara-86576` 2025-11-25, 35 pts; #9 `camara-86384` 2025-11-18, 35 pts
-- **parental rights and education** (4 waiting): #1 `senado-16709-f5b00dd9443e` 2025-01-29, 60 pts; #9 `camara-86384` 2025-11-18, 35 pts; #55 `camara-10569` 2011-05-11, 18 pts
-- **free speech and civil liberties** (7 waiting): #4 `camara-90141` 2026-09-23, 38 pts; #47 `camara-25809` 2019-01-16, 21 pts; #56 `camara-86440` 2025-11-18, 16 pts
-- **religious freedom** (5 waiting): #11 `camara-22067` 2021-04-20, 35 pts; #48 `camara-52745` 2025-03-04, 20 pts; #53 `camara-86760` 2025-12-03, 18 pts
-- **marriage and family** (5 waiting): #2 `camara-91055` 2026-11-11, 55 pts; #16 `camara-89307` 2026-07-07, 31 pts; #58 `camara-27818` 2019-05-08, 13 pts
-- **surrogacy and embryology** (1 waiting): #1 `senado-16709-f5b00dd9443e` 2025-01-29, 60 pts
-- **migration** (5 waiting): #2 `camara-91055` 2026-11-11, 55 pts; #16 `camara-89307` 2026-07-07, 31 pts; #47 `camara-25809` 2019-01-16, 21 pts
-- **prostitution and trafficking** (4 waiting): #57 `camara-25821` 2019-01-16, 15 pts; #65 `camara-36038` 2019-04-23, 5 pts; #79 `camara-28746` 2022-10-24, -10 pts
+- **abortion** (5 waiting): #8 `camara-22067` 2021-04-20, 42 pts; #62 `camara-22475` 2019-01-17, 6 pts; #63 `camara-37122` 2016-03-17, 6 pts
+- **assisted dying** (50 waiting): #7 `camara-36089` 2021-09-09, 43 pts; #8 `camara-22067` 2021-04-20, 42 pts; #10 `camara-22049` 2021-04-20, 38 pts
+- **gender medicine and children** (6 waiting): #4 `camara-91201` 2026-11-12, 46 pts; #5 `camara-91229` 2026-11-12, 45 pts; #9 `camara-91191` 2026-11-12, 41 pts
+- **sex-based rights** (9 waiting): #3 `camara-91203` 2026-11-12, 50 pts; #13 `camara-86576` 2025-11-25, 35 pts; #14 `camara-86384` 2025-11-18, 35 pts
+- **parental rights and education** (4 waiting): #2 `senado-16709-f5b00dd9443e` 2025-01-29, 60 pts; #14 `camara-86384` 2025-11-18, 35 pts; #58 `camara-10569` 2011-05-11, 18 pts
+- **free speech and civil liberties** (7 waiting): #6 `camara-90141` 2026-09-23, 45 pts; #52 `camara-25809` 2019-01-16, 21 pts; #59 `camara-86440` 2025-11-18, 16 pts
+- **religious freedom** (5 waiting): #8 `camara-22067` 2021-04-20, 42 pts; #53 `camara-52745` 2025-03-04, 20 pts; #55 `camara-86760` 2025-12-03, 18 pts
+- **marriage and family** (5 waiting): #1 `camara-91055` 2026-11-11, 65 pts; #21 `camara-89307` 2026-07-07, 31 pts; #50 `camara-32562` 2021-12-07, 22 pts
+- **surrogacy and embryology** (1 waiting): #2 `senado-16709-f5b00dd9443e` 2025-01-29, 60 pts
+- **migration** (5 waiting): #1 `camara-91055` 2026-11-11, 65 pts; #21 `camara-89307` 2026-07-07, 31 pts; #52 `camara-25809` 2019-01-16, 21 pts
+- **prostitution and trafficking** (4 waiting): #60 `camara-25821` 2019-01-16, 15 pts; #65 `camara-36038` 2019-04-23, 5 pts; #77 `camara-28746` 2022-10-24, 0 pts
 
 ## How the points work
 

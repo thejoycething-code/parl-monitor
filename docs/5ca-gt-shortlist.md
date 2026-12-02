@@ -1,6 +1,6 @@
 # Guatemala 5CA: sign these first
 
-Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-11-29, by rules, no AI call. **This list confirms nothing.** It ranks the 5 readings waiting in `config/gt_stance.yaml` (0 proposed, 0 procedural, 5 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-gt-readings.md`), then run its command. The full rules are at the end.
+Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-12-02, by rules, no AI call. **This list confirms nothing.** It ranks the 5 readings waiting in `config/gt_stance.yaml` (0 proposed, 0 procedural, 5 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-gt-readings.md`), then run its command. The full rules are at the end.
 
 The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named in `config/stance_signers.yaml` (Chris signs for every country) and any reading that still needs reading.
 
@@ -28,7 +28,29 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('APROBACIÓN EN ÚNICO DEBATE DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA 6))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `gt-49416` in config/gt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc gt --confirm gt-49416 --by 'Christopher Joyce'`
 
-### 3. `gt-49419` APROBACIÓN DEL PREÁMBULO DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 6607
+### 3. `gt-49417` APROBACIÓN DEL TÍTULO I QUE CONTIENE LOS CAPÍTULOS I Y II Y LOS ARTÍCULOS DEL 1 AL 4 INCLUSIVE CON LA ENMIENDA INCORPORADA DEL PROYECTO DE D
+
+- **Why first (20 points):** amendment-level (lower); watched bill 6607; meaning line ready.
+- **When / result:** 2025-08-12; congreso; A favor 112, En contra 29
+- **Area:** religious freedom
+- **Lobbies:** A favor: VAMOS 35, UNE 19, CABAL 12, INDEPENDIENTE 10, VALOR 8, TODOS 6, VIVA 6, ELEFANTE 2, VOS 2, VICTORIA 2, CREO 2, AZUL 2, BIEN 2, PU 1, NOSOTROS 1, WINAQ-URNG- MAIZ 1, CAMBIO 1
+- Meaning: **A favor** = approving Title I and articles 1 to 4 of bill 6607, the Day of the Bible bill, with its incorporated amendment; **En contra** = rejecting Title I and articles 1 to 4 of bill 6607, the Day of the Bible bill, with the amendment included. _(read by the free session judge)_
+- **Proposed:** nothing: An amendment, an article or one point ('APROBACIÓN DEL TÍTULO I QUE CONTIENE LOS CAPÍTULOS I Y II Y LOS ARTÍCULOS DEL 1 AL 4 INCLUSIVE CON LA ENMIENDA INCORPORA'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/n
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('APROBACIÓN DEL TÍTULO I QUE CONTIENE LOS CAPÍTULOS I Y II Y LOS ARTÍCULOS DEL 1 AL 4 INCLUSIVE CON L))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `gt-49417` in config/gt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc gt --confirm gt-49417 --by 'Christopher Joyce'`
+
+### 4. `gt-49418` APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN TOTAL DEL ARTÍCULO 4 DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 6607
+
+- **Why first (20 points):** amendment-level (lower); watched bill 6607; meaning line ready.
+- **When / result:** 2025-08-12; congreso; A favor 114, En contra 26
+- **Area:** religious freedom
+- **Lobbies:** A favor: VAMOS 36, UNE 18, CABAL 12, INDEPENDIENTE 11, VALOR 8, TODOS 6, VIVA 6, CREO 3, BIEN 3, ELEFANTE 2, VOS 2, VICTORIA 2, AZUL 2, PU 1, NOSOTROS 1, CAMBIO 1
+- Meaning: **A favor** = replacing article 4 of bill 6607, the Day of the Bible bill, in full with the amendment's new wording; **En contra** = keeping article 4 of bill 6607 as originally drafted, rather than the replacement wording. _(read by the free session judge)_
+- **Proposed:** nothing: An amendment, an article or one point ('APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN TOTAL DEL ARTÍCULO 4 DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/n
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN TOTAL DEL ARTÍCULO 4 DEL PROYECTO DE DECRETO QUE DISPONE APRO))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `gt-49418` in config/gt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc gt --confirm gt-49418 --by 'Christopher Joyce'`
+
+### 5. `gt-49419` APROBACIÓN DEL PREÁMBULO DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 6607
 
 - **Why first (20 points):** watched bill 6607.
 - **When / result:** 2025-08-12; congreso; A favor 109, En contra 31
@@ -39,31 +61,9 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('APROBACIÓN DEL PREÁMBULO DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE ))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `gt-49419` in config/gt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc gt --confirm gt-49419 --by 'Christopher Joyce'`
 
-### 4. `gt-49417` APROBACIÓN DEL TÍTULO I QUE CONTIENE LOS CAPÍTULOS I Y II Y LOS ARTÍCULOS DEL 1 AL 4 INCLUSIVE CON LA ENMIENDA INCORPORADA DEL PROYECTO DE D
-
-- **Why first (13 points):** amendment-level (lower); watched bill 6607; meaning line quotes the source.
-- **When / result:** 2025-08-12; congreso; A favor 112, En contra 29
-- **Area:** religious freedom
-- **Lobbies:** A favor: VAMOS 35, UNE 19, CABAL 12, INDEPENDIENTE 10, VALOR 8, TODOS 6, VIVA 6, ELEFANTE 2, VOS 2, VICTORIA 2, CREO 2, AZUL 2, BIEN 2, PU 1, NOSOTROS 1, WINAQ-URNG- MAIZ 1, CAMBIO 1
-- Meaning: **A favor** = to adopt the amendment or part put to the vote (“APROBACIÓN DEL TÍTULO I QUE CONTIENE LOS CAPÍTULOS I Y II Y LOS…”) on 6607 (Day of the Bible, first Saturday of August (plenary 12 August 2025; voted on in the X legislature)); **En contra** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: An amendment, an article or one point ('APROBACIÓN DEL TÍTULO I QUE CONTIENE LOS CAPÍTULOS I Y II Y LOS ARTÍCULOS DEL 1 AL 4 INCLUSIVE CON LA ENMIENDA INCORPORA'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/n
-- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('APROBACIÓN DEL TÍTULO I QUE CONTIENE LOS CAPÍTULOS I Y II Y LOS ARTÍCULOS DEL 1 AL 4 INCLUSIVE CON L))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `gt-49417` in config/gt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc gt --confirm gt-49417 --by 'Christopher Joyce'`
-
-### 5. `gt-49418` APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN TOTAL DEL ARTÍCULO 4 DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 6607
-
-- **Why first (13 points):** amendment-level (lower); watched bill 6607; meaning line quotes the source.
-- **When / result:** 2025-08-12; congreso; A favor 114, En contra 26
-- **Area:** religious freedom
-- **Lobbies:** A favor: VAMOS 36, UNE 18, CABAL 12, INDEPENDIENTE 11, VALOR 8, TODOS 6, VIVA 6, CREO 3, BIEN 3, ELEFANTE 2, VOS 2, VICTORIA 2, AZUL 2, PU 1, NOSOTROS 1, CAMBIO 1
-- Meaning: **A favor** = to adopt the amendment or part put to the vote (“APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN TOTAL DEL ARTÍCULO 4 DEL…”) on 6607 (Day of the Bible, first Saturday of August (plenary 12 August 2025; voted on in the X legislature)); **En contra** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: An amendment, an article or one point ('APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN TOTAL DEL ARTÍCULO 4 DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/n
-- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN TOTAL DEL ARTÍCULO 4 DEL PROYECTO DE DECRETO QUE DISPONE APRO))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `gt-49418` in config/gt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc gt --confirm gt-49418 --by 'Christopher Joyce'`
-
 ## By area (rank in the whole list)
 
-- **religious freedom** (5 waiting): #1 `gt-49415` 2025-08-12, 20 pts; #2 `gt-49416` 2025-08-12, 20 pts; #3 `gt-49419` 2025-08-12, 20 pts
+- **religious freedom** (5 waiting): #1 `gt-49415` 2025-08-12, 20 pts; #2 `gt-49416` 2025-08-12, 20 pts; #3 `gt-49417` 2025-08-12, 20 pts
 
 ## How the points work
 

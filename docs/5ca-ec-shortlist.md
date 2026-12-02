@@ -1,6 +1,6 @@
 # Ecuador 5CA: sign these first
 
-Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-11-29, by rules, no AI call. **This list confirms nothing.** It ranks the 28 readings waiting in `config/ec_stance.yaml` (0 proposed, 0 procedural, 28 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-ec-readings.md`), then run its command. The full rules are at the end.
+Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-12-02, by rules, no AI call. **This list confirms nothing.** It ranks the 28 readings waiting in `config/ec_stance.yaml` (0 proposed, 0 procedural, 28 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-ec-readings.md`), then run its command. The full rules are at the end.
 
 The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named in `config/stance_signers.yaml` (Chris signs for every country) and any reading that still needs reading.
 
@@ -43,17 +43,52 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 
 ### 4. `ec-1005089` Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de p
 
-- **Why first (8 points):** tier 1; near-unanimous (144-0, lower); meaning line quotes the source; recent.
+- **Why first (15 points):** tier 1; near-unanimous (144-0, lower); meaning line ready; recent.
 - **When / result:** 2026-10-20; asamblea; Sí 144, No 0
 - **On:** Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de personas y el tráfico ilícito de migrantes, Unificado
 - **Area:** migration, prostitution and trafficking
 - **Lobbies:** Sí: Acción Democrática Nacional (ADN) 51, Revolución Ciudadana 48, ? 26, Pachakutik 7, 26 4, 15 3, Partido Social Cristiano 3, 16 2
-- Meaning: **Sí** = to approve the text “Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica…” at its second debate (the Assembly's final vote); **No** = against approving it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = yes voted to approve the full text of the bill reforming the organic law against human trafficking and migrant smuggling; **No** = no would have voted against approving the full text of that reform bill; no member chose No. _(read by the free session judge)_
 - **Proposed:** nothing: The kind of vote could not be read from its wording ('Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica '): read the question put, then write yea/nay.
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgáni))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `ec-1005089` in config/ec_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc ec --confirm ec-1005089 --by 'Christopher Joyce'`
 
-### 5. `ec-1001610` Conocer y resolver sobre el Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a Ley Orgánica de Comunicación / Aprobació
+### 5. `ec-1001694` Conocer y resolver sobre la Objeción Parcial al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación / Moción para el all
+
+- **Why first (15 points):** tier 1; meaning line ready.
+- **When / result:** 2019-02-14; asamblea; Sí 75, No 25, Abstain 13
+- **On:** Conocer y resolver sobre la Objeción Parcial al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación
+- **Area:** free speech and civil liberties
+- Meaning: **Sí** = yes backed accepting the President's partial veto of certain articles and provisions of the Communication Law reform; **No** = no opposed accepting the President's partial veto of those articles and provisions of the Communication Law reform. _(read by the free session judge)_
+- **Proposed:** nothing: The kind of vote could not be read from its wording ('Conocer y resolver sobre la Objeción Parcial al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación '): read the question put, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Conocer y resolver sobre la Objeción Parcial al Proyecto de Ley Orgánica Reformatoria ))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `ec-1001694` in config/ec_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc ec --confirm ec-1001694 --by 'Christopher Joyce'`
+
+### 6. `ec-1000926` Designación de los delegados para la selección y designación de las y los Consejeros principales y suplentes, representantes de la sociedad 
+
+- **Why first (15 points):** tier 1; meaning line ready.
+- **When / result:** 2016-07-13; asamblea; Sí 83, No 30
+- **On:** Designación de los delegados para la selección y designación de las y los Consejeros principales y suplentes, representantes de la sociedad civil ante los Consejos Nacionales para la Igualdad de Géner
+- **Area:** sex-based rights, migration
+- **Lobbies:** Sí: ? 82, Revolución Ciudadana 1. No: ? 30
+- Meaning: **Sí** = a Yes vote approved designating two delegates to the citizens' commission selecting civil-society councillors for national councils and the Ombudsman; **No** = a No vote opposed designating those delegates to the citizens' commission selecting civil-society councillors for national councils and the Ombudsman. _(read by the free session judge)_
+- **Proposed:** nothing: The kind of vote could not be read from its wording ('Designación de los delegados para la selección y designación de las y los Consejeros principales y suplentes, representa'): read the question put, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Designación de los delegados para la selección y designación de las y los Consejeros p))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `ec-1000926` in config/ec_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc ec --confirm ec-1000926 --by 'Christopher Joyce'`
+
+### 7. `ec-1000927` Designación de los delegados para la selección y designación de las y los Consejeros principales y suplentes, representantes de la sociedad 
+
+- **Why first (15 points):** tier 1; meaning line ready.
+- **When / result:** 2016-07-13; asamblea; Sí 87, No 30
+- **On:** Designación de los delegados para la selección y designación de las y los Consejeros principales y suplentes, representantes de la sociedad civil ante los Consejos Nacionales para la Igualdad de Géner
+- **Area:** sex-based rights, migration
+- **Lobbies:** Sí: ? 86, Revolución Ciudadana 1. No: ? 30
+- Meaning: **Sí** = a Yes vote appointed Tatiana Torres Tapia and Pablo Vásquez Vásquez as delegates to the citizen commission choosing civil society councillors and the Ombudsman; **No** = a No vote opposed appointing those two delegates to the citizen commission choosing civil society councillors and the Ombudsman. _(read by the free session judge)_
+- **Proposed:** nothing: The kind of vote could not be read from its wording ('Designación de los delegados para la selección y designación de las y los Consejeros principales y suplentes, representa'): read the question put, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Designación de los delegados para la selección y designación de las y los Consejeros p))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `ec-1000927` in config/ec_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc ec --confirm ec-1000927 --by 'Christopher Joyce'`
+
+### 8. `ec-1001610` Conocer y resolver sobre el Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a Ley Orgánica de Comunicación / Aprobació
 
 - **Why first (8 points):** tier 1; meaning line quotes the source.
 - **When / result:** 2018-12-18; asamblea; Sí 75, No 25, Abstain 7
@@ -64,7 +99,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Conocer y resolver sobre el Informe para Segundo Debate del Proyecto de Ley Orgánica R))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `ec-1001610` in config/ec_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc ec --confirm ec-1001610 --by 'Christopher Joyce'`
 
-### 6. `ec-1000455` Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / RECONSIDERACION DE LA VOTACION DE LA MOCION DEL ASAMBLEISTA ZEVALLOS
+### 9. `ec-1000455` Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / RECONSIDERACION DE LA VOTACION DE LA MOCION DEL ASAMBLEISTA ZEVALLOS
 
 - **Why first (8 points):** tier 1; meaning line quotes the source.
 - **When / result:** 2013-06-14; asamblea; Sí 107, No 25, Abstain 2
@@ -76,7 +111,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / RECONSIDERACIO))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `ec-1000455` in config/ec_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc ec --confirm ec-1000455 --by 'Christopher Joyce'`
 
-### 7. `ec-1000456` Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / VOTACION POR TÍTULOS
+### 10. `ec-1000456` Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / VOTACION POR TÍTULOS
 
 - **Why first (8 points):** tier 1; meaning line quotes the source.
 - **When / result:** 2013-06-14; asamblea; Sí 107, No 20
@@ -88,7 +123,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / VOTACION POR T))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `ec-1000456` in config/ec_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc ec --confirm ec-1000456 --by 'Christopher Joyce'`
 
-### 8. `ec-1000457` Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / CONSIDERANDOS, DENOMINACION Y TITULO I
+### 11. `ec-1000457` Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / CONSIDERANDOS, DENOMINACION Y TITULO I
 
 - **Why first (8 points):** tier 1; meaning line quotes the source.
 - **When / result:** 2013-06-14; asamblea; Sí 108, No 26, Abstain 1
@@ -100,7 +135,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / CONSIDERANDOS,))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `ec-1000457` in config/ec_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc ec --confirm ec-1000457 --by 'Christopher Joyce'`
 
-### 9. `ec-1000458` Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO II
+### 12. `ec-1000458` Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO II
 
 - **Why first (8 points):** tier 1; meaning line quotes the source.
 - **When / result:** 2013-06-14; asamblea; Sí 108, No 26, Abstain 1
@@ -112,7 +147,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO II'): r))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `ec-1000458` in config/ec_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc ec --confirm ec-1000458 --by 'Christopher Joyce'`
 
-### 10. `ec-1000459` Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO III
+### 13. `ec-1000459` Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO III
 
 - **Why first (8 points):** tier 1; meaning line quotes the source.
 - **When / result:** 2013-06-14; asamblea; Sí 108, No 26, Abstain 1
@@ -124,7 +159,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO III'): ))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `ec-1000459` in config/ec_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc ec --confirm ec-1000459 --by 'Christopher Joyce'`
 
-### 11. `ec-1000460` Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO IV
+### 14. `ec-1000460` Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO IV
 
 - **Why first (8 points):** tier 1; meaning line quotes the source.
 - **When / result:** 2013-06-14; asamblea; Sí 108, No 26, Abstain 1
@@ -136,7 +171,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO IV'): r))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `ec-1000460` in config/ec_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc ec --confirm ec-1000460 --by 'Christopher Joyce'`
 
-### 12. `ec-1000461` Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO V
+### 15. `ec-1000461` Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO V
 
 - **Why first (8 points):** tier 1; meaning line quotes the source.
 - **When / result:** 2013-06-14; asamblea; Sí 110, No 25
@@ -148,7 +183,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO V'): re))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `ec-1000461` in config/ec_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc ec --confirm ec-1000461 --by 'Christopher Joyce'`
 
-### 13. `ec-1000462` Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO VI
+### 16. `ec-1000462` Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO VI
 
 - **Why first (8 points):** tier 1; meaning line quotes the source.
 - **When / result:** 2013-06-14; asamblea; Sí 110, No 25
@@ -160,7 +195,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO VI'): r))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `ec-1000462` in config/ec_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc ec --confirm ec-1000462 --by 'Christopher Joyce'`
 
-### 14. `ec-1000463` Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / DISPOSICIONES DEROGATORIAS, TRANSITORIAS Y FINALES
+### 17. `ec-1000463` Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / DISPOSICIONES DEROGATORIAS, TRANSITORIAS Y FINALES
 
 - **Why first (8 points):** tier 1; meaning line quotes the source.
 - **When / result:** 2013-06-14; asamblea; Sí 108, No 26, Abstain 1
@@ -172,7 +207,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / DISPOSICIONES ))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `ec-1000463` in config/ec_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc ec --confirm ec-1000463 --by 'Christopher Joyce'`
 
-### 15. `ec-1000464` Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / RECONSIDERACION DE LAS VOTACIONES DE LA LEY DE COMUNICACION
+### 18. `ec-1000464` Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / RECONSIDERACION DE LAS VOTACIONES DE LA LEY DE COMUNICACION
 
 - **Why first (8 points):** tier 1; meaning line quotes the source.
 - **When / result:** 2013-06-14; asamblea; Sí 27, No 107, Abstain 1
@@ -184,7 +219,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / RECONSIDERACIO))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `ec-1000464` in config/ec_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc ec --confirm ec-1000464 --by 'Christopher Joyce'`
 
-### 16. `ec-1000120` Segundo Debate del Proyecto de Ley Orgánica de Comunicación / Archivar el Proyecto de Ley Orgánica de Comunicación
+### 19. `ec-1000120` Segundo Debate del Proyecto de Ley Orgánica de Comunicación / Archivar el Proyecto de Ley Orgánica de Comunicación
 
 - **Why first (8 points):** tier 1; meaning line quotes the source.
 - **When / result:** 2012-04-11; asamblea; Sí 36, No 64, Abstain 24
@@ -195,41 +230,6 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Proposed:** nothing: The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica de Comunicación / Archivar el Proyecto de Ley Orgánica de Comunicación'): read the question put, then write yea/nay.
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica de Comunicación / Archivar el Proyecto de ))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `ec-1000120` in config/ec_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc ec --confirm ec-1000120 --by 'Christopher Joyce'`
-
-### 17. `ec-1001694` Conocer y resolver sobre la Objeción Parcial al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación / Moción para el all
-
-- **Why first (5 points):** tier 1.
-- **When / result:** 2019-02-14; asamblea; Sí 75, No 25, Abstain 13
-- **On:** Conocer y resolver sobre la Objeción Parcial al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación
-- **Area:** free speech and civil liberties
-- Meaning: none yet (no line from a person, the judge or the rules).
-- **Proposed:** nothing: The kind of vote could not be read from its wording ('Conocer y resolver sobre la Objeción Parcial al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación '): read the question put, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Conocer y resolver sobre la Objeción Parcial al Proyecto de Ley Orgánica Reformatoria ))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `ec-1001694` in config/ec_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc ec --confirm ec-1001694 --by 'Christopher Joyce'`
-
-### 18. `ec-1000926` Designación de los delegados para la selección y designación de las y los Consejeros principales y suplentes, representantes de la sociedad 
-
-- **Why first (5 points):** tier 1.
-- **When / result:** 2016-07-13; asamblea; Sí 83, No 30
-- **On:** Designación de los delegados para la selección y designación de las y los Consejeros principales y suplentes, representantes de la sociedad civil ante los Consejos Nacionales para la Igualdad de Géner
-- **Area:** sex-based rights, migration
-- **Lobbies:** Sí: ? 82, Revolución Ciudadana 1. No: ? 30
-- Meaning: none yet (no line from a person, the judge or the rules).
-- **Proposed:** nothing: The kind of vote could not be read from its wording ('Designación de los delegados para la selección y designación de las y los Consejeros principales y suplentes, representa'): read the question put, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Designación de los delegados para la selección y designación de las y los Consejeros p))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `ec-1000926` in config/ec_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc ec --confirm ec-1000926 --by 'Christopher Joyce'`
-
-### 19. `ec-1000927` Designación de los delegados para la selección y designación de las y los Consejeros principales y suplentes, representantes de la sociedad 
-
-- **Why first (5 points):** tier 1.
-- **When / result:** 2016-07-13; asamblea; Sí 87, No 30
-- **On:** Designación de los delegados para la selección y designación de las y los Consejeros principales y suplentes, representantes de la sociedad civil ante los Consejos Nacionales para la Igualdad de Géner
-- **Area:** sex-based rights, migration
-- **Lobbies:** Sí: ? 86, Revolución Ciudadana 1. No: ? 30
-- Meaning: none yet (no line from a person, the judge or the rules).
-- **Proposed:** nothing: The kind of vote could not be read from its wording ('Designación de los delegados para la selección y designación de las y los Consejeros principales y suplentes, representa'): read the question put, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Designación de los delegados para la selección y designación de las y los Consejeros p))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `ec-1000927` in config/ec_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc ec --confirm ec-1000927 --by 'Christopher Joyce'`
 
 ### 20. `ec-1004205` Conocer el Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de personas y el tráfico i
 
@@ -246,11 +246,11 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 ## By area (rank in the whole list)
 
 - **abortion** (1 waiting): #1 `ec-1001962` 2019-09-17, 28 pts
-- **sex-based rights** (3 waiting): #18 `ec-1000926` 2016-07-13, 5 pts; #19 `ec-1000927` 2016-07-13, 5 pts; #22 `ec-1001498` 2018-09-13, -7 pts
-- **free speech and civil liberties** (22 waiting): #2 `ec-1000124` 2012-04-11, 28 pts; #3 `ec-1000122` 2012-04-11, 16 pts; #5 `ec-1001610` 2018-12-18, 8 pts
-- **religious freedom** (1 waiting): #22 `ec-1001498` 2018-09-13, -7 pts
-- **migration** (4 waiting): #4 `ec-1005089` 2026-10-20, 8 pts; #18 `ec-1000926` 2016-07-13, 5 pts; #19 `ec-1000927` 2016-07-13, 5 pts
-- **prostitution and trafficking** (3 waiting): #4 `ec-1005089` 2026-10-20, 8 pts; #20 `ec-1004205` 2025-12-09, 0 pts; #22 `ec-1001498` 2018-09-13, -7 pts
+- **sex-based rights** (3 waiting): #6 `ec-1000926` 2016-07-13, 15 pts; #7 `ec-1000927` 2016-07-13, 15 pts; #28 `ec-1001498` 2018-09-13, -7 pts
+- **free speech and civil liberties** (22 waiting): #2 `ec-1000124` 2012-04-11, 28 pts; #3 `ec-1000122` 2012-04-11, 16 pts; #5 `ec-1001694` 2019-02-14, 15 pts
+- **religious freedom** (1 waiting): #28 `ec-1001498` 2018-09-13, -7 pts
+- **migration** (4 waiting): #4 `ec-1005089` 2026-10-20, 15 pts; #6 `ec-1000926` 2016-07-13, 15 pts; #7 `ec-1000927` 2016-07-13, 15 pts
+- **prostitution and trafficking** (3 waiting): #4 `ec-1005089` 2026-10-20, 15 pts; #20 `ec-1004205` 2025-12-09, 0 pts; #28 `ec-1001498` 2018-09-13, -7 pts
 
 ## How the points work
 

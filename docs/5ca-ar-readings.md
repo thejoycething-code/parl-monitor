@@ -53,12 +53,12 @@ Counts: 0 proposed, 3 procedural (evidence only), 16 need reading, 2 confirmed (
 ### [x] `sen-acta-2486` EN GENERAL Y EN PARTICULAR: Modificación del Código Penal de la Nación sobre la sustracción y/o comercialización de menores de edad.
 
 - Afirmativo +2 / Negativo -2; confirmed by Christopher Joyce on 2026-10-28
-- Meaning: **Afirmativo** = to approve the text “Modificación del Código Penal de la Nación sobre la sustracción y/o comercialización de…” in general and in its articles, in one vote; **Negativo** = against approving it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Afirmativo** = yes voted to approve the bill amending the national Criminal Code on the abduction and sale of minors, both in general and article by article, in one vote; **Negativo** = no voted against approving that bill, both in general and in particular. _(read by the free session judge)_
 
 ### [x] `sen-acta-2480` EN GENERAL: Modificación del art. 139 del Código Penal tipificando la sustracción y/o comercialización de menores de edad.
 
 - Afirmativo +2 / Negativo -2; confirmed by Christopher Joyce on 2026-10-28
-- Meaning: **Afirmativo** = to adopt the amendment or part put to the vote (“EN GENERAL: Modificación del art. 139 del Código Penal tipificando la…”) on the text “Modificación del art. 139 del Código Penal tipificando la sustracción y/o…”; **Negativo** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Afirmativo** = a Yes vote approved, in general, the bill amending article 139 of the Criminal Code to make the taking and trading of minors a specific offence; **Negativo** = a No vote opposed approving the bill in general. No senator voted that way. _(read by the free session judge)_
 
 ## Collated only (an area excluded from the 5CA; places nobody, needs no one)
 

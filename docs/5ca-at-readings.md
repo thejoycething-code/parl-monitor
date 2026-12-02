@@ -65,6 +65,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 12 need reading, 21 confirme
 - **When / result:** 2023-12-20; Bundesrat; abgelehnt
 - **On:** Den Digital Services Act in der Praxis zum Leben erwecken
 - **Lobbies:** Dafür: SPÖ 7. Dagegen: ÖVP 17, FPÖ 9 (counts include members DERIVED from their group's vote, X5)
+- Meaning: **Dafür** = supporting the SPÖ motion to bring the Digital Services Act to life in practice; **Dagegen** = opposing the SPÖ motion to bring the Digital Services Act to life in practice. _(read by the free session judge)_
 - **Proposed direction:** Dafür -2 (Voted Dafür (for passing it) on 'Den Digital Services Act in der Praxis zum Leben erwecken': against CitizenGO's position.); Dagegen +2 (Voted Dagegen on 'Den Digital Services Act in der Praxis zum Leben erwecken': with CitizenGO's position.)
 - **Reasoning:** Area 7. Bill direction drafted: passing it is AGAINST us. SPÖ call to enforce the Digital Services Act harder against platforms: against us (area 7, online-speech overreach). Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies); 1 more
@@ -392,6 +393,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 12 need reading, 21 confirme
 
 - **When / result:** 2017-06-01; Bundesrat; abgelehnt; Dafür 11, Dagegen 47
 - **On:** Kopftuchverbot in Kindergärten, Schulen, Universitäten, im öffentlichen Dienst und öffentlichen Gebäuden (FPÖ)
+- Meaning: **Dafür** = a Yes vote backed the FPÖ motion to ban headscarves in kindergartens, schools, universities, the public service and public buildings; **Dagegen** = a No vote opposed the FPÖ motion to ban headscarves in kindergartens, schools, universities, the public service and public buildings. _(read by the free session judge)_
 - **Proposed direction:** Dafür +2 (Voted Dafür (for passing it) on 'Kopftuchverbot in Kindergärten, Schulen, Universitäten, im öffentlichen Dienst und öffentl': with CitizenGO's position.); Dagegen -2 (Voted Dagegen on 'Kopftuchverbot in Kindergärten, Schulen, Universitäten, im öffentlichen Dienst und öffentl': against CitizenGO's position.)
 - **Reasoning:** Area 8. Bill direction drafted: passing it is WITH us. A headscarf ban: religious-symbol bans are with us, veils included (Chris, 12 October 2026). Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies); 1 more
@@ -460,6 +462,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 12 need reading, 21 confirme
 
 - **When / result:** 2015-02-05; Bundesrat; abgelehnt; Dafür 8, Dagegen 51
 - **On:** Antrag, Einspruch zu erheben betr. Fortpflanzungsmedizinrechts-Änderungsgesetz 2015 (FPÖ)
+- Meaning: **Dafür** = a Yes vote backed lodging a Bundesrat objection (Einspruch) to the 2015 Reproductive Medicine Amendment Act, which would have delayed its passage; **Dagegen** = a No vote opposed lodging that objection, so the 2015 Reproductive Medicine Amendment Act could proceed without it. _(read by the free session judge)_
 - **Proposed direction:** Dafür +2 (Voted Dafür (to object to it) on 'Antrag, Einspruch zu erheben betr. Fortpflanzungsmedizinrechts-Änderungsgesetz 2015 (FPÖ)': with CitizenGO's position.); Dagegen -2 (Voted Dagegen on 'Antrag, Einspruch zu erheben betr. Fortpflanzungsmedizinrechts-Änderungsgesetz 2015 (FPÖ)': against CitizenGO's position.)
 - **Reasoning:** Area 10. Bill direction drafted: passing it is AGAINST us. The 2015 reproductive-medicine law: opens IVF to lesbian couples and allows egg donation and preimplantation diagnosis: against us (area 10). A motion to object to the bill, so the sides are swapped. Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies); 1 more
@@ -561,18 +564,19 @@ Counts: 53 proposed, 97 procedural (evidence only), 12 need reading, 21 confirme
 ### [ ] `XXVII/UEA/1237@XXVII/NRSITZ/266#TEXTOBJ_325496` Unselbständiger Entschließungsantrag
 
 - 2024-06-12; Not placeable: Child basic income: family-benefit design has no settled position (as Hungary's family allowance, 28 October 2026).
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Kindergrundsicherung - Jedes Kind hat das Recht auf ein Aufwachsen ohne finanzielle…”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = a Yes vote backed a non-binding resolution on the child basic security scheme (Kindergrundsicherung), stating every child has the right to grow up without financial worries; **Dagegen** = a No vote opposed that non-binding resolution on the child basic security scheme (Kindergrundsicherung). _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVII/A/2265@XXVII/NRSITZ/249#TEXTOBJ_315320` Antrag der Abgeordneten Henrike Brandstötter auf Fristsetzung zur Berichterstattung durch den Gleichbehandlungsausschuss (1475/GO)
 
 - 2024-01-31; Procedural (Antrag der Abgeordneten Henrike Brandstötter auf Fristsetzung zur Berichterstattung durch den Gleichbehandlungsausschuss): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
-- Meaning: **Dafür** = to agree the procedural motion (“Antrag der Abgeordneten Henrike Brandstötter auf…”) on the text “Gewalt gegen Frauen - Unabhängige staatliche Koordinierungsstelle im Kampf gegen Femizide…”: the handling, not the substance; **Dagegen** = against that procedural motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = voting for the procedural motion, setting a deadline for the equal treatment committee to report on a NEOS proposal for a femicide coordination office; **Dagegen** = voting against the procedural motion, so no deadline would be set for the committee's report on the NEOS femicide coordination proposal. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `BR/UEA-BR/613@BR/BRSITZ/948#TEXTOBJ_287353` Antrag
 
 - 2022-12-20; Not placeable: Outside CitizenGO's settled positions: violence against women (a femicide definition).
+- Meaning: **Dafür** = a Yes vote backed the motion calling for one legal definition of "femicide" so that gender-motivated killings of women are recorded and prevented better in crime statistics; **Dagegen** = a No vote opposed the motion calling for one legal definition of "femicide" in crime statistics. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVII/UEA/989@XXVII/NRSITZ/191#TEXTOBJ_286874` Unselbständiger Entschließungsantrag
@@ -584,7 +588,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 12 need reading, 21 confirme
 ### [ ] `XXVII/UEA/985@XXVII/NRSITZ/191#TEXTOBJ_287070` Unselbständiger Entschließungsantrag
 
 - 2022-12-15; Not placeable: Outside CitizenGO's settled positions: violence against women (a femicide definition).
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Gewalt gegen Frauen - Forderung einer einheitlichen Definition des Begriffs "Femizid" zur…”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = a Yes backed a uniform legal definition of "Femizid" to improve crime statistics on gender-motivated killings of women and prevention; **Dagegen** = a No rejected that call for a uniform definition of "Femizid", so the resolution was not adopted. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVII/A/2824@XXVII/NRSITZ/191#RU_286853` Unselbständiger Entschließungsantrag der Abgeordneten Dr. Susanne Fürst, Kolleginnen und Kollegen betreffend Auftreten gegen Christenverfolgung (989/UEA)
@@ -596,40 +600,43 @@ Counts: 53 proposed, 97 procedural (evidence only), 12 need reading, 21 confirme
 ### [ ] `XXVII/PET/60@NR/2022-10-13#1` Antrag, den Ausschussbericht zur Kenntnis zu nehmen
 
 - 2022-10-13; Not placeable: Outside CitizenGO's settled positions: violence against women.
+- Meaning: **Dafür** = a Yes vote agreed to note the committee's report on a petition calling for an end to femicide and violence against women; **Dagegen** = a No vote refused to note the committee's report on a petition calling for an end to femicide and violence against women. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVII/I/850@BR/BRSITZ/929#TEXTOBJ_251587` Antrag, keinen Einspruch zu erheben
 
 - 2021-07-15; Not placeable: 2021 Islam law amendment (more state oversight of mosques and funding after the Vienna attack): neither a symbol ban nor a freedom measure, so no settled position covers it. For Chris.
-- Meaning: **Dafür** = to raise no objection to the text “Bundesgesetz über die Rechtspersönlichkeit von religiösen Bekenntnisgemeinschaften…”, letting the law proceed; **Dagegen** = for objecting to it, sending it back to the Nationalrat. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = voting Yes agreed that the Federal Council would raise no objection to the amendment to the Islam Act on legal personality of religious communities; **Dagegen** = voting No meant objecting to the amendment to the Islam Act on legal personality of religious communities, which would send it back to the Nationalrat. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVII/I/850@XXVII/NRSITZ/115#TEXTOBJ_249829+2` Gesetzesvorschlag in dritter Lesung
 
 - 2021-07-07; Not placeable: 2021 Islam law amendment (more state oversight of mosques and funding after the Vienna attack): neither a symbol ban nor a freedom measure, so no settled position covers it. For Chris.
-- Meaning: **Dafür** = to pass the text “Bundesgesetz über die Rechtspersönlichkeit von religiösen Bekenntnisgemeinschaften…” at third reading; **Dagegen** = against passing it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = voting Yes passed, at third reading, the federal law on the legal personality of religious communities, which amends the Islam Act; **Dagegen** = voting No opposed passing, at third reading, the federal law on the legal personality of religious communities, which amends the Islam Act. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVII/I/850@XXVII/NRSITZ/115#TEXTOBJ_249829` Gesetzesvorschlag in zweiter Lesung
 
 - 2021-07-07; Not placeable: 2021 Islam law amendment (more state oversight of mosques and funding after the Vienna attack): neither a symbol ban nor a freedom measure, so no settled position covers it. For Chris.
-- Meaning: **Dafür** = to pass the text “Bundesgesetz über die Rechtspersönlichkeit von religiösen Bekenntnisgemeinschaften…” at second reading; **Dagegen** = against passing it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = voting Yes passed, at second reading, the federal law on the legal personality of religious communities, which amends the Islam Act; **Dagegen** = voting No opposed passing, at second reading, the federal law on the legal personality of religious communities, which amends the Islam Act. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVII/I/850@XXVII/NRSITZ/115#RU_249608` Unselbständiger Entschließungsantrag der Abgeordneten Mag. Jörg Leichtfried, Kolleginnen und Kollegen betreffend Schutz personenbezogener Daten/Religionsatlas/G
 
 - 2021-07-07; Not placeable: 2021 Islam law amendment (more state oversight of mosques and funding after the Vienna attack): neither a symbol ban nor a freedom measure, so no settled position covers it. For Chris.
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Bundesgesetz über die Rechtspersönlichkeit von religiösen Bekenntnisgemeinschaften…”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = voting Yes supported a non-binding resolution on data protection, the religion atlas and equal treatment of all religious communities, linked to the Islam Act amendment; **Dagegen** = voting No opposed a non-binding resolution on data protection, the religion atlas and equal treatment of all religious communities, linked to the Islam Act amendment. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVII/I/898@NR/2021-06-16#1` Abstimmung über die dem Auschussbericht beigedruckten Entschließung 63/AEA
 
 - 2021-06-16; Unanimous: a vote everyone cast the same way tells no member apart (as the Bundesrat Sterbeverfügung vote, Chris, 28 October 2026).
+- Meaning: **Dafür** = voting Yes adopted the committee's resolution urging that the unanimous 2019 motion to stop conversion therapies be finally implemented; **Dagegen** = voting No opposed the committee's resolution urging that the unanimous 2019 motion to stop conversion therapies be finally implemented. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVII/A/1600@XXVII/NRSITZ/111#Seite_0229.html` Abstimmung über die dem Auschussbericht beigedruckten Entschließung 63/AEA
 
 - 2021-06-16; Unanimous: a vote everyone cast the same way tells no member apart (as the Bundesrat Sterbeverfügung vote, Chris, 28 October 2026).
+- Meaning: **Dafür** = voting Yes adopted the committee's resolution urging that the unanimous 2019 motion to stop conversion therapies be finally implemented; **Dagegen** = voting No opposed the committee's resolution urging that the unanimous 2019 motion to stop conversion therapies be finally implemented. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVII/BI/7@XXVII/NRSITZ/89#TEXTOBJ_240227` Antrag, den Ausschussbericht zur Kenntnis zu nehmen
@@ -640,18 +647,19 @@ Counts: 53 proposed, 97 procedural (evidence only), 12 need reading, 21 confirme
 ### [ ] `XXVII/BI/31@XXVII/NRSITZ/89#TEXTOBJ_240227` Antrag, den Ausschussbericht zur Kenntnis zu nehmen
 
 - 2021-03-24; Unanimous: a vote everyone cast the same way tells no member apart (as the Bundesrat Sterbeverfügung vote, Chris, 28 October 2026).
+- Meaning: **Dafür** = voting Yes agreed to note the committee report on "Facts help!", a call for nationwide anonymised abortion statistics and anonymous research into reasons for abortion; **Dagegen** = voting No refused to note the committee report on "Facts help!", a call for nationwide anonymised abortion statistics and anonymous research into reasons for abortion. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVII/UEA/466@XXVII/NRSITZ/85#TEXTOBJ_237798` Unselbständiger Entschließungsantrag
 
 - 2021-02-24; Not placeable: Outside CitizenGO's settled positions: blood-donation rules.
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Blutspende-Diskriminierung von schwulen und bisexuellen Männern, sowie…”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = voting yes backed the SPÖ resolution to end blood donation discrimination against gay and bisexual men and transgender people; **Dagegen** = voting no opposed the SPÖ resolution to end blood donation discrimination against gay and bisexual men and transgender people. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVII/UEA/385@XXVII/NRSITZ/69#TEXTOBJ_231604` Unselbständiger Entschließungsantrag
 
 - 2020-12-10; Not placeable: Opposition call for more 'hate on the net' remedies for children: direction unclear without the text.
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Begleitmaßnahmen zur tatsächlichen Wirksamkeit der Rechtsmittel bezüglich "Hass im Netz"…”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = a yes vote supported the SPÖ's non-binding resolution asking for measures to make legal remedies against online hate effective for children and young people; **Dagegen** = a no vote opposed the SPÖ's non-binding resolution, so the call for support measures against online hate for young people was not adopted. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVII/A/724@XXVII/NRSITZ/47#TEXTOBJ_223045+2` Entschließungsantrag
@@ -687,16 +695,19 @@ Counts: 53 proposed, 97 procedural (evidence only), 12 need reading, 21 confirme
 ### [ ] `XXVI/AA/154@XXVI/NRSITZ/89#Seite_0226.html` Antrag
 
 - 2019-09-25; Not placeable: Outside CitizenGO's settled positions: domestic-violence protection.
+- Meaning: **Dafür** = yes supported the SPÖ motion on the 2019 Violence Protection Act; the House rejected it; **Dagegen** = no opposed the SPÖ motion on the 2019 Violence Protection Act, and the House rejected it. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVI/AA/152@XXVI/NRSITZ/89#Seite_0226.html` Antrag
 
 - 2019-09-25; Not placeable: Outside CitizenGO's settled positions: domestic-violence protection.
+- Meaning: **Dafür** = yes supported the SPÖ motion on the 2019 Violence Protection Act; the House rejected it; **Dagegen** = no opposed the SPÖ motion on the 2019 Violence Protection Act, and the House rejected it. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVI/AA/151@XXVI/NRSITZ/89#Seite_0224.html` Antrag
 
 - 2019-09-25; Not placeable: Outside CitizenGO's settled positions: domestic-violence protection.
+- Meaning: **Dafür** = yes supported the ÖVP motion on the 2019 Violence Protection Act; the House rejected it; **Dagegen** = no opposed the ÖVP motion on the 2019 Violence Protection Act, and the House rejected it. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVI/A/970@XXVI/NRSITZ/89#Seite_0226.html` Gesetzesvorschlag in dritter Lesung
@@ -768,6 +779,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 12 need reading, 21 confirme
 ### [ ] `XXVI/AA/99@XXVI/NRSITZ/84#Seite_0175.html` Antrag
 
 - 2019-07-02; Unanimous: a vote everyone cast the same way tells no member apart (as the Bundesrat Sterbeverfügung vote, Chris, 28 October 2026).
+- Meaning: **Dafür** = yes backed the SPÖ and ÖVP motion to stop conversion therapies, and the House adopted it; **Dagegen** = no opposed the SPÖ and ÖVP motion to stop conversion therapies. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVI/A/558@XXVI/NRSITZ/84#Seite_0175.html+2` Entschließungsantrag
@@ -791,6 +803,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 12 need reading, 21 confirme
 ### [ ] `XXVI/BI/55@XXVI/NRSITZ/76#Seite_0227.html` Antrag, den Ausschussbericht zur Kenntnis zu nehmen
 
 - 2019-05-16; Unanimous: a vote everyone cast the same way tells no member apart (as the Bundesrat Sterbeverfügung vote, Chris, 28 October 2026).
+- Meaning: **Dafür** = yes agreed to take note of the committee report on the motion titled 'No marriage for all!'; **Dagegen** = no opposed taking note of the committee report on the motion titled 'No marriage for all!'. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVI/A/605@XXVI/NRSITZ/66#Seite_0231.html+2` Entschließungsantrag
@@ -808,6 +821,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 12 need reading, 21 confirme
 ### [ ] `XXVI/PET/14@XXVI/NRSITZ/63#Seite_0270.html` Antrag, den Ausschussbericht zur Kenntnis zu nehmen
 
 - 2019-02-27; Unanimous: a vote everyone cast the same way tells no member apart (as the Bundesrat Sterbeverfügung vote, Chris, 28 October 2026).
+- Meaning: **Dafür** = yes agreed to take note of the committee report on examining the possibility and consequences of decriminalising assisted suicide; **Dagegen** = no opposed taking note of the committee report on examining the possibility and consequences of decriminalising assisted suicide. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVI/A/403@XXVI/NRSITZ/45#Seite_0090.html+2` Entschließungsantrag
@@ -837,26 +851,31 @@ Counts: 53 proposed, 97 procedural (evidence only), 12 need reading, 21 confirme
 ### [ ] `XXVI/BI/10@XXVI/NRSITZ/11#Seite_0053.html` Antrag, den Ausschussbericht zur Kenntnis zu nehmen
 
 - 2018-03-01; Unanimous: a vote everyone cast the same way tells no member apart (as the Bundesrat Sterbeverfügung vote, Chris, 28 October 2026).
+- Meaning: **Dafür** = a Yes vote backed the motion to note the committee report on a proposal for a nationwide anonymised statistic on abortions and their reasons; **Dagegen** = a No vote opposed the motion to note the committee report on a proposal for a nationwide anonymised statistic on abortions and their reasons. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXV/PET/102@XXV/NRSITZ/171#Seite_0247.html` Antrag, den Ausschussbericht zur Kenntnis zu nehmen
 
 - 2017-03-29; Procedural: taking note of a committee report closes the item; it is not a vote on its ask.
+- Meaning: **Dafür** = a Yes vote noted the committee report on a petition for anonymised statistical recording of abortions in Austria; **Dagegen** = a No vote declined to note the committee report on that petition for anonymised statistical recording of abortions in Austria. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXV/BI/69@XXV/NRSITZ/171#Seite_0247.html` Antrag, den Ausschussbericht zur Kenntnis zu nehmen
 
 - 2017-03-29; Procedural: taking note of a committee report closes the item; it is not a vote on its ask.
+- Meaning: **Dafür** = a Yes vote noted the committee report on a proposal for a nationwide anonymised statistic on abortions and research into their reasons; **Dagegen** = a No vote declined to note the committee report on that proposal for a nationwide anonymised abortion statistic and research into its reasons. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXV/PET/73@XXV/NRSITZ/146#Seite_0195.html` Antrag, den Ausschussbericht zur Kenntnis zu nehmen
 
 - 2016-10-12; Procedural: taking note of a committee report closes the item; it is not a vote on its ask.
+- Meaning: **Dafür** = a Yes vote noted the committee report on a petition about examining the decriminalisation of assisted suicide; **Dagegen** = a No vote declined to note the committee report on that petition about examining the decriminalisation of assisted suicide. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXV/BI/56@XXV/NRSITZ/86#Seite_0199.html` Antrag, den Ausschussbericht zur Kenntnis zu nehmen
 
 - 2015-07-09; Not placeable: Petition against the 2015 Islam law, 'for the equality of all citizens': no settled position covers it.
+- Meaning: **Dafür** = a Yes vote agreed to take note of the committee report on the item titled 'No to the draft new Islam Act'; **Dagegen** = a No vote declined to take note of the committee report on the item titled 'No to the draft new Islam Act'. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXV/A/612@XXV/NRSITZ/44#Seite_0083.html+2` Gesetzesvorschlag in dritter Lesung
@@ -892,6 +911,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 12 need reading, 21 confirme
 ### [ ] `XXIV/AEA/88@NR/2013-06-13#1` Antrag
 
 - 2013-06-13; Unanimous: a vote everyone cast the same way tells no member apart (as the Bundesrat Sterbeverfügung vote, Chris, 28 October 2026).
+- Meaning: **Dafür** = a Yes vote backed the motion calling for press and opinion freedom in China to be respected, and the motion was adopted; **Dagegen** = a No vote opposed the motion calling for press and opinion freedom in China to be respected. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXIV/A/1381@NR/2013-04-26#1` Antrag, den ablehnenden Ausschussbericht zur Kenntnis zu nehmen
@@ -943,16 +963,19 @@ Counts: 53 proposed, 97 procedural (evidence only), 12 need reading, 21 confirme
 ### [ ] `XXIV/AA/283@NR/2012-12-05#1` Antrag
 
 - 2012-12-05; Not placeable: The 2013 civil-status law creating the central civil-status register: no settled position on civil registers. For Chris if privacy should cover it.
+- Meaning: **Dafür** = yes meant passing the Personal Status Act 2013 on civil registration, with linked amendments to citizenship, registration and name change laws; **Dagegen** = no meant opposing the Personal Status Act 2013 and its linked amendments to citizenship, registration and name change laws. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXIV/BI/37@NR/2012-06-14#1` Antrag, den Ausschussbericht zur Kenntnis zu nehmen
 
 - 2012-06-14; Procedural: taking note of a committee report closes the item; it is not a vote on its ask.
+- Meaning: **Dafür** = yes meant agreeing to take note of the committee report on the citizens' initiative to stop data retention; **Dagegen** = no meant refusing to take note of the committee report on the citizens' initiative to stop data retention. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXIV/PET/136@NR/2012-03-29#1` Antrag, den Ausschussbericht zur Kenntnis zu nehmen
 
 - 2012-03-29; Procedural: taking note of a committee report closes the item; it is not a vote on its ask.
+- Meaning: **Dafür** = voting yes accepted the motion to take note of the committee report on a petition to amend section 107a of the Criminal Code, protecting freedom of opinion; **Dagegen** = voting no opposed taking note of that committee report on the petition to amend section 107a of the Criminal Code. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXIV/A/1666@NR/2011-12-06#2` Entschließungsantrag
@@ -970,6 +993,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 12 need reading, 21 confirme
 ### [ ] `XXIV/A/1557@NR/2011-12-06#1` Antrag, den Ausschussbericht zur Kenntnis zu nehmen
 
 - 2011-12-06; Not placeable: Green motion on preimplantation diagnosis: the motion's ask is not on the page, and the only vote is procedural.
+- Meaning: **Dafür** = voting yes accepted the motion to take note of the committee report on the Greens' motion on preimplantation genetic diagnosis (PID); **Dagegen** = voting no opposed taking note of the committee report on the Greens' motion on preimplantation genetic diagnosis (PID). _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXIV/UEA/671@NR/2011-07-06#1` Unselbständiger Entschließungsantrag
@@ -999,6 +1023,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 12 need reading, 21 confirme
 ### [ ] `XXIV/BI/18@NR/2010-04-22#1` Antrag, den Ausschussbericht zur Kenntnis zu nehmen
 
 - 2010-04-22; Procedural: taking note of a committee report closes the item; it is not a vote on its ask.
+- Meaning: **Dafür** = voting Dafür agreed to take note of the committee report on preventing mandatory data retention; **Dagegen** = voting Dagegen refused to take note of the committee report on preventing mandatory data retention. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXIV/A/773@NR/2009-11-19#2` Entschließungsantrag
@@ -1016,26 +1041,31 @@ Counts: 53 proposed, 97 procedural (evidence only), 12 need reading, 21 confirme
 ### [ ] `XXIV/AA/17@NR/2009-03-11#1` Antrag
 
 - 2009-03-11; Not placeable: Outside CitizenGO's settled positions: domestic-violence protection.
+- Meaning: **Dafür** = voting Dafür backed the motion on the second Protection Against Violence Act; **Dagegen** = voting Dagegen opposed the motion on the second Protection Against Violence Act. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXIV/AA/16@NR/2009-03-11#1` Antrag
 
 - 2009-03-11; Not placeable: Outside CitizenGO's settled positions: domestic-violence protection.
+- Meaning: **Dafür** = voting Dafür backed the motion on the second Protection Against Violence Act; **Dagegen** = voting Dagegen opposed the motion on the second Protection Against Violence Act. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXIV/AA/15@NR/2009-03-11#1` Antrag
 
 - 2009-03-11; Not placeable: Outside CitizenGO's settled positions: domestic-violence protection.
+- Meaning: **Dafür** = voting Dafür backed the motion on the second Protection Against Violence Act; **Dagegen** = voting Dagegen opposed the motion on the second Protection Against Violence Act. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXIV/AA/14@NR/2009-03-11#1` Antrag
 
 - 2009-03-11; Not placeable: Outside CitizenGO's settled positions: domestic-violence protection.
+- Meaning: **Dafür** = voting Dafür backed the motion on the second Protection Against Violence Act; **Dagegen** = voting Dagegen opposed the motion on the second Protection Against Violence Act. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXIV/AA/13@NR/2009-03-11#1` Antrag
 
 - 2009-03-11; Not placeable: Outside CitizenGO's settled positions: domestic-violence protection.
+- Meaning: **Dafür** = voting Dafür backed the motion on the second Protection Against Violence Act; **Dagegen** = voting Dagegen opposed the motion on the second Protection Against Violence Act. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXIV/A/271@NR/2009-03-11#7` Gesetzesvorschlag in dritter Lesung
@@ -1089,19 +1119,24 @@ Counts: 53 proposed, 97 procedural (evidence only), 12 need reading, 21 confirme
 ## Needs reading (no box: write the values first)
 
 - `XXVII/AA/364@XXVII/NRSITZ/247#TEXTOBJ_313433` 2023-12-15 Antrag [other]: The kind of vote could not be read from its wording ('Antrag'): read the question put, then write yea/nay.
+  - Meaning: **Dafür** = supporting the 2023 Act adjusting Austria's law on legal parentage (AbAG 2023); **Dagegen** = opposing the 2023 Act adjusting Austria's law on legal parentage (AbAG 2023). _(read by the free session judge)_
 - `XXVII/A/3754@XXVII/NRSITZ/247#RU_313394` 2023-12-15 Abänderungsantrag der Abgeordneten Mag. Michaela Steinacker, Mag. Agnes Sirkka Prammer, Kolleginnen und Kolleg [amendment]: An amendment, an article or one point ('Abänderungsantrag der Abgeordneten Mag. Michaela Steinacker, Mag. Agnes Sirkka Prammer, Kolleginnen und Kollegen (AA-364'): which side is ours depends on its text, which the store 
   - Meaning: **Dafür** = to adopt the amendment moved by Mag. Michaela Steinacker and others to XXVII/A/3754 (Abstammungsrechts-Anpassungsgesetz 2023 - AbAG 2023: Parentage law adjusted so a mother's female partner…); **Dagegen** = against adopting it. _(by rule, from the vote's wording and the bill)_
 - `XXVII/I/2202@XXVII/NRSITZ/241#RU_310845` 2023-11-24 Abänderungsantrag der Abgeordneten Dr. Christian Stocker, Mag. Georg Bürstmayr, Kolleginnen und Kollegen (AA-3 [amendment]: An amendment, an article or one point ('Abänderungsantrag der Abgeordneten Dr. Christian Stocker, Mag. Georg Bürstmayr, Kolleginnen und Kollegen (AA-350)'): which side is ours depends on its text, which the store does no
   - Meaning: **Dafür** = to adopt the amendment moved by Dr. Christian Stocker and others to XXVII/I/2202 (Meldegesetz, Personenstandsgesetz u.a., Änderung: Moves civil-status and registration procedures onto the…); **Dagegen** = against adopting it. _(by rule, from the vote's wording and the bill)_
 - `XXVII/AA/350@XXVII/NRSITZ/241#TEXTOBJ_310825` 2023-11-24 Antrag [other]: The kind of vote could not be read from its wording ('Antrag'): read the question put, then write yea/nay.
+  - Meaning: **Dafür** = yes backed the ÖVP and Green motion on Austria's registration, civil status and name-change laws; **Dagegen** = no rejected the ÖVP and Green motion on Austria's registration, civil status and name-change laws. _(read by the free session judge)_
 - `XXVII/A/943@XXVII/NRSITZ/139#Seite_0298.html` 2022-01-20 Antrag der Abgeordneten Mag. Meri Disoski, Nico Marchetti, Kolleginnen und Kollegen auf Rückverweisung an den  [other]: The kind of vote could not be read from its wording ('Antrag der Abgeordneten Mag. Meri Disoski, Nico Marchetti, Kolleginnen und Kollegen auf Rückverweisung an den Gleichbeha'): read the question put, then write yea/nay.
+  - Meaning: **Dafür** = voting Yes sent the NEOS motion to stop conversion therapies back to the Equal Treatment Committee for further work; **Dagegen** = voting No rejected sending the NEOS motion to stop conversion therapies back to the Equal Treatment Committee. _(read by the free session judge)_
 - `XXVII/I/1177@XXVII/NRSITZ/137#RU_259075` 2021-12-16 Abänderungsantrag der Abgeordneten Mag. Michaela Steinacker, Mag. Agnes Sirkka Prammer, Kolleginnen und Kolleg [amendment]: An amendment, an article or one point ('Abänderungsantrag der Abgeordneten Mag. Michaela Steinacker, Mag. Agnes Sirkka Prammer, Kolleginnen und Kollegen (AA-204'): which side is ours depends on its text, which the store 
   - Meaning: **Dafür** = to adopt the amendment moved by Mag. Michaela Steinacker and others to XXVII/I/1177 (Sterbeverfügungsgesetz; Suchtmittelgesetz, Strafgesetzbuch, Änderung: The 2021 law that legalised assisted…); **Dagegen** = against adopting it. _(by rule, from the vote's wording and the bill)_
 - `XXVII/AA/204@XXVII/NRSITZ/137#TEXTOBJ_259177` 2021-12-16 Antrag [other]: The kind of vote could not be read from its wording ('Antrag'): read the question put, then write yea/nay.
+  - Meaning: **Dafür** = voting Yes adopted the ÖVP and Green motion concerning the laws on end-of-life directives, narcotics and the criminal code; **Dagegen** = voting No opposed the ÖVP and Green motion concerning the laws on end-of-life directives, narcotics and the criminal code. _(read by the free session judge)_
 - `XXVII/I/463@XXVII/NRSITZ/69#RU_231547` 2020-12-10 Abänderungsantrag der Abgeordneten Eva-Maria Himmelbauer, BSc, Mag. Agnes Sirkka Prammer, Kolleginnen und Koll [amendment]: An amendment, an article or one point ('Abänderungsantrag der Abgeordneten Eva-Maria Himmelbauer, BSc, Mag. Agnes Sirkka Prammer, Kolleginnen und Kollegen (AA-9'): which side is ours depends on its text, which the store 
   - Meaning: **Dafür** = to adopt the amendment moved by Eva-Maria Himmelbauer and others to XXVII/I/463 (Kommunikationsplattformen-Gesetz; KommAustria-Gesetz, Änderung: The 'Hass im Netz' platforms law: platforms…); **Dagegen** = against adopting it. _(by rule, from the vote's wording and the bill)_
 - `XXVII/AA/91@XXVII/NRSITZ/69#TEXTOBJ_231604` 2020-12-10 Antrag [other]: The kind of vote could not be read from its wording ('Antrag'): read the question put, then write yea/nay.
 - `XXV/I/445@BR/BRSITZ/838#Seite_0065.html` 2015-02-05 Antrag der Bundesräte Monika Mühlwerth, Kolleginnen und Kollegen , Einspruch zu erheben (787/GO-BR/2015) [other]: The kind of vote could not be read from its wording ('Antrag der Bundesräte Monika Mühlwerth, Kolleginnen und Kollegen , Einspruch zu erheben (787/GO-BR/2015)'): read the question put, then write yea/nay.
+  - Meaning: **Dafür** = a Yes vote backed lodging a Bundesrat objection (Einspruch) to the 2015 Reproductive Medicine Amendment Act, which would have delayed its passage; **Dagegen** = a No vote opposed lodging that objection, so the 2015 Reproductive Medicine Amendment Act could proceed without it. _(read by the free session judge)_
 - `XXIV/I/2086@NR/2013-01-31#1` 2013-01-31 Abstimmung über die dem Auschussbericht beigedruckten Entschließung 77/AEA [other]: The kind of vote could not be read from its wording ('Abstimmung über die dem Auschussbericht beigedruckten Entschließung 77/AEA'): read the question put, then write yea/nay.
 - `XXIV/BI/37@NR/2013-01-31#1` 2013-01-31 Abstimmung über die dem Auschussbericht beigedruckten Entschließung 77/AEA [other]: The kind of vote could not be read from its wording ('Abstimmung über die dem Auschussbericht beigedruckten Entschließung 77/AEA'): read the question put, then write yea/nay.
 

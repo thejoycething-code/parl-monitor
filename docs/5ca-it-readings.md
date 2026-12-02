@@ -120,29 +120,29 @@ Counts: 2 proposed, 13 procedural (evidence only), 46 need reading, 547 confirme
 - `camera-vs19_752_002` 2026-11-25 MOZ 1-611 CPV 1 DISP - Votazione [other]: The kind of vote could not be read from its wording ('MOZ 1-611 CPV 1 DISP - Votazione'): read the question put, then write yea/nay.
 - `camera-vs19_752_001` 2026-11-25 MOZ 1-611 NO CPV 1 DISP - Votazione [other]: The kind of vote could not be read from its wording ('MOZ 1-611 NO CPV 1 DISP - Votazione'): read the question put, then write yea/nay.
 - `camera-vs19_748_004` 2026-11-18 EM 1.10 - Votazione [amendment]: An amendment, an article or one point ('EM 1.10 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 1 to the text “Conversione in legge, con modificazioni, del decreto-legge 8 ottobre 2026, n. 177…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Favorevole** = a Yes supported amendment 1.10 to the decree on urgent environmental inquiries, climate, circular economy and land reclamation measures; **Contrario** = a No opposed amendment 1.10 to the decree on urgent environmental inquiries, climate, circular economy and land reclamation measures. _(read by the free session judge)_
 - `camera-vs19_747_051` 2026-11-17 ODG 9/2830 E ABB/10 - Votazione Ordine del giorno 9/2830 E ABB/10 [amendment]: An amendment, an article or one point ('ODG 9/2830 E ABB/10 - Votazione Ordine del giorno 9/2830 E ABB/10'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Favorevole** = a Yes supported non-binding order of the day 9/2830 E ABB/10 on the bill on combating antisemitism and adopting an operational definition of it; **Contrario** = a No opposed non-binding order of the day 9/2830 E ABB/10 on the bill on combating antisemitism and adopting an operational definition of it. _(read by the free session judge)_
 - `camera-vs19_747_046` 2026-11-17 ODG 9/2830 E ABB/5 - Votazione Ordine del giorno 9/2830 E ABB/5 [amendment]: An amendment, an article or one point ('ODG 9/2830 E ABB/5 - Votazione Ordine del giorno 9/2830 E ABB/5'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Favorevole** = a Yes supported non-binding order of the day 9/2830 E ABB/5 on the bill on combating antisemitism and adopting an operational definition of it; **Contrario** = a No opposed non-binding order of the day 9/2830 E ABB/5 on the bill on combating antisemitism and adopting an operational definition of it. _(read by the free session judge)_
 - `camera-vs19_747_019` 2026-11-17 EM 1.1001 - Votazione [amendment]: An amendment, an article or one point ('EM 1.1001 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 1 to the text “Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Favorevole** = a Yes supported amendment 1.1001 to the bill on combating antisemitism and adopting an operational definition of antisemitism; **Contrario** = a No opposed amendment 1.1001 to the bill on combating antisemitism and adopting an operational definition of antisemitism. _(read by the free session judge)_
 - `camera-vs19_747_003` 2026-11-17 EM 1.2 - Votazione [amendment]: An amendment, an article or one point ('EM 1.2 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 1 to the text “Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Favorevole** = a Yes supported amendment 1.2 to the bill on combating antisemitism and adopting an operational definition of antisemitism; **Contrario** = a No opposed amendment 1.2 to the bill on combating antisemitism and adopting an operational definition of antisemitism. _(read by the free session judge)_
 - `camera-vs19_747_001` 2026-11-17 PDL 2830 E ABB - EM 1.1002 - Votazione [amendment]: An amendment, an article or one point ('PDL 2830 E ABB - EM 1.1002 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 1 to the text “Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Favorevole** = a Yes supported amendment 1.1002 to the bill on combating antisemitism and adopting an operational definition of antisemitism; **Contrario** = a No opposed amendment 1.1002 to the bill on combating antisemitism and adopting an operational definition of antisemitism. _(read by the free session judge)_
 - `camera-vs19_743_064` 2026-11-11 ODG 9/3121-A/31 - Votazione Ordine del giorno 9/3121-A/31 [amendment]: An amendment, an article or one point ('ODG 9/3121-A/31 - Votazione Ordine del giorno 9/3121-A/31'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 29 settembre 2026, n. 168, recante misure urgenti…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Favorevole** = a Yes supported non-binding order of the day 9/3121-A/31 on the decree on urgent justice measures and Interior Ministry functions; **Contrario** = a No opposed non-binding order of the day 9/3121-A/31 on the decree on urgent justice measures and Interior Ministry functions. _(read by the free session judge)_
 - `camera-vs19_735_007` 2026-10-28 ODG 9/2700-A/34 - Votazione Ordine del giorno 9/2700-A/34 [amendment]: An amendment, an article or one point ('ODG 9/2700-A/34 - Votazione Ordine del giorno 9/2700-A/34'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Delega al Governo in materia di professioni sanitarie e disposizioni relative alla…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Favorevole** = yes voted in favour of order of the day 9/2700-A/34, a non-binding motion asking the government to act on the health professions bill; **Contrario** = no voted against order of the day 9/2700-A/34, so the non-binding motion was not adopted. _(read by the free session judge)_
 - `camera-vs19_734_058` 2026-10-27 EM 3.52 - Votazione [amendment]: An amendment, an article or one point ('EM 3.52 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 3 to the text “Delega al Governo in materia di professioni sanitarie e disposizioni relative alla…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Favorevole** = yes voted to adopt amendment 3.52, a change to article 3 of the bill delegating health profession reforms to the government; **Contrario** = no voted against adopting amendment 3.52, so article 3 of the bill stayed as it stood. _(read by the free session judge)_
 - `camera-vs19_734_029` 2026-10-27 EM 3.16 - Votazione [amendment]: An amendment, an article or one point ('EM 3.16 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 3 to the text “Delega al Governo in materia di professioni sanitarie e disposizioni relative alla…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Favorevole** = yes voted to adopt amendment 3.16, a change to article 3 of the bill delegating health profession reforms to the government; **Contrario** = no voted against adopting amendment 3.16, so article 3 of the bill stayed as it stood. _(read by the free session judge)_
 - `camera-vs19_726_173` 2026-10-13 Articolo aggiuntivo 12.01000 SPORTIELLO GILDA (M5S) - Votazione Emendamento 12.01000 DDL n. 2789 [amendment]: An amendment, an article or one point ('Articolo aggiuntivo 12.01000 SPORTIELLO GILDA (M5S) - Votazione Emendamento 12.01000 DDL n. 2789'): which side is ours depends on its text, which the store does not hold. Read it, 
-  - Meaning: **Favorevole** = to adopt amendment 12.01000 to the text “Riconoscimento e tutela delle persone che assistono e si prendono cura dei propri cari”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Favorevole** = a Yes vote was a vote to add additional article 12.01000 to the bill on recognising and protecting people who care for their relatives; **Contrario** = a No vote kept the bill on recognising and protecting people who care for their relatives as it stood, without additional article 12.01000. _(read by the free session judge)_
 - `camera-vs19_726_020` 2026-10-13 Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789 [amendment]: An amendment, an article or one point ('Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/n
-  - Meaning: **Favorevole** = to adopt amendment 2.11 to the text “Riconoscimento e tutela delle persone che assistono e si prendono cura dei propri cari”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Favorevole** = a Yes vote was a vote to adopt amendment 2.11 to the bill on recognising and protecting people who care for their relatives; **Contrario** = a No vote kept the bill on recognising and protecting people who care for their relatives as it stood, without amendment 2.11. _(read by the free session judge)_
 - `senato-19-424-11` 2026-06-04 Em. 2.0.104, Maiorino e altri [amendment]: An amendment, an article or one point ('Em. 2.0.104, Maiorino e altri'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
   - **Read, side unclear:** Off the bill's subject; may be better not_scored. (text: https://github.com/SenatoDellaRepubblica/AkomaNtosoBulkData/blob/master/Leg19/Atto00059761/emend/01503375-em.akn.xml)
   - Meaning: **Favorevole** = adopted amendment 2.0.104 to the school informed-consent bill, an opposition amendment adding new text after article 2; **Contrario** = rejected that amendment, leaving the school informed-consent bill as drafted. _(read by the free session judge)_
@@ -150,7 +150,7 @@ Counts: 2 proposed, 13 procedural (evidence only), 46 need reading, 547 confirme
   - **Read, side unclear:** Split vote (1st part only). (text: https://github.com/SenatoDellaRepubblica/AkomaNtosoBulkData/blob/master/Leg19/Atto00059761/emend/01503336-em.akn.xml)
   - Meaning: **Favorevole** = adopted the first part of amendment 2.0.2 to the school informed-consent bill, an opposition amendment adding new text after article 2; **Contrario** = rejected that amendment, leaving the school informed-consent bill as drafted. _(read by the free session judge)_
 - `camera-vs19_571_024` 2025-11-25 ART AGG 8.03 - Votazione [amendment]: An amendment, an article or one point ('ART AGG 8.03 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt the amendment or part put to the vote (“ART AGG 8.03 - Votazione”) on the text “Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Favorevole** = voting Yes would have added additional article 8.03 to the bill introducing a crime of femicide and other measures against violence towards women; **Contrario** = voting No kept the bill introducing a crime of femicide unchanged, without additional article 8.03. _(read by the free session judge)_
 - `camera-vs19_564_003` 2025-11-12 EM 1.60, 1.61, 1.62 - Votazione [amendment]: An amendment, an article or one point ('EM 1.60, 1.61, 1.62 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
   - Meaning: **Favorevole** = to adopt amendment 1 to the text “EM 1.60, 1.61, 1.62 - Votazione”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `camera-vs19_563_014` 2025-11-11 EM 1.33 - Votazione [amendment]: An amendment, an article or one point ('EM 1.33 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
@@ -166,39 +166,39 @@ Counts: 2 proposed, 13 procedural (evidence only), 46 need reading, 547 confirme
 - `camera-vs19_384_002` 2024-11-20 EM 2.1002 - Votazione [amendment]: An amendment, an article or one point ('EM 2.1002 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
   - Meaning: **Favorevole** = to adopt amendment 2 to the text “Modifiche al codice penale, al codice di procedura penale e altre disposizioni per…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `camera-vs19_353_039` 2024-09-24 Articolo aggiuntivo 1.01 AMATO GAETANO (M5S) [amendment]: An amendment, an article or one point ('Articolo aggiuntivo 1.01 AMATO GAETANO (M5S)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt the amendment or part put to the vote (“Articolo aggiuntivo 1.01 AMATO GAETANO (M5S)”) on the text “Revisione della disciplina in materia di valutazione delle studentesse e degli studenti…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Favorevole** = a Yes vote backed additional article 1.01 by Amato, which would add a new provision to the school reform bill on student assessment and teacher authority; **Contrario** = a No vote rejected additional article 1.01 by Amato, so the school reform bill on student assessment and teacher authority gained no new article. _(read by the free session judge)_
 - `camera-vs19_353_037` 2024-09-24 Emendamento 1.59 CASO ANTONIO (M5S) [amendment]: An amendment, an article or one point ('Emendamento 1.59 CASO ANTONIO (M5S)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 1.59 to the text “Revisione della disciplina in materia di valutazione delle studentesse e degli studenti…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Favorevole** = a Yes vote backed amendment 1.59 by Caso to the school reform bill on student assessment, teacher authority and differentiated school tracks; **Contrario** = a No vote rejected amendment 1.59 by Caso, leaving the school reform bill on student assessment and teacher authority unchanged. _(read by the free session judge)_
 - `camera-vs19_353_015` 2024-09-24 Emendamento 1.29 PICCOLOTTI ELISABETTA (AVS) [amendment]: An amendment, an article or one point ('Emendamento 1.29 PICCOLOTTI ELISABETTA (AVS)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 1.29 to the text “Revisione della disciplina in materia di valutazione delle studentesse e degli studenti…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Favorevole** = a Yes vote backed amendment 1.29 by Piccolotti to the school reform bill on student assessment, teacher authority and differentiated school tracks; **Contrario** = a No vote rejected amendment 1.29 by Piccolotti, leaving the school reform bill on student assessment and teacher authority unchanged. _(read by the free session judge)_
 - `camera-vs19_344_031` 2024-09-11 Emendamento 9.1003 MAGI RICCARDO (M-+EUR) - Votazione Emendamento 9.1003 DDL n. 1660 [amendment]: An amendment, an article or one point ('Emendamento 9.1003 MAGI RICCARDO (M-+EUR) - Votazione Emendamento 9.1003 DDL n. 1660'): which side is ours depends on its text, which the store does not hold. Read it, then write y
-  - Meaning: **Favorevole** = to adopt amendment 9.1003 to the text “Disposizioni in materia di sicurezza pubblica, di tutela del personale in servizio…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Favorevole** = a Yes vote backed amendment 9.1003 by Magi to the public security bill on policing, prison rules and usury victims; **Contrario** = a No vote rejected amendment 9.1003 by Magi, leaving the public security bill on policing, prison rules and usury victims unchanged. _(read by the free session judge)_
 - `camera-vs19_336_097` 2024-07-30 Articolo aggiuntivo 13.03, inammissibile limitatamente alla lettera a), PAVANELLI EMMA (M5S) - Votazione Emend [amendment]: An amendment, an article or one point ('Articolo aggiuntivo 13.03, inammissibile limitatamente alla lettera a), PAVANELLI EMMA (M5S) - Votazione Emendamento 13.'): which side is ours depends on its text, which the store 
-  - Meaning: **Favorevole** = to adopt amendment 13.03 to the text “Conversione in legge, con modificazioni, del decreto-legge 25 giugno 2024, n. 84, recante…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Favorevole** = yes voted to adopt additional article 13.03 to the decree-law on critical raw materials, excluding letter a), which had been ruled inadmissible; **Contrario** = no voted against additional article 13.03, leaving the decree-law's text unchanged. _(read by the free session judge)_
 - `camera-vs19_336_083` 2024-07-30 Articolo aggiuntivo 9.01001 DONDI DANIELA (FDI) - Votazione Emendamento 9.01001 DDL n. 1930 [amendment]: An amendment, an article or one point ('Articolo aggiuntivo 9.01001 DONDI DANIELA (FDI) - Votazione Emendamento 9.01001 DDL n. 1930'): which side is ours depends on its text, which the store does not hold. Read it, then 
-  - Meaning: **Favorevole** = to adopt amendment 9.01001 to the text “Conversione in legge, con modificazioni, del decreto-legge 25 giugno 2024, n. 84, recante…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Favorevole** = yes voted to adopt additional article 9.01001 to the decree-law on critical raw materials of strategic interest; **Contrario** = no voted against additional article 9.01001, leaving the decree-law's text unchanged. _(read by the free session judge)_
 - `camera-vs19_336_081` 2024-07-30 Articolo aggiuntivo 9.04 PAVANELLI EMMA (M5S) - Votazione Emendamento 9.04 DDL n. 1930 [amendment]: An amendment, an article or one point ('Articolo aggiuntivo 9.04 PAVANELLI EMMA (M5S) - Votazione Emendamento 9.04 DDL n. 1930'): which side is ours depends on its text, which the store does not hold. Read it, then write
-  - Meaning: **Favorevole** = to adopt amendment 9.04 to the text “Conversione in legge, con modificazioni, del decreto-legge 25 giugno 2024, n. 84, recante…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Favorevole** = yes voted to adopt additional article 9.04 to the decree-law on critical raw materials of strategic interest; **Contrario** = no voted against additional article 9.04, leaving the decree-law's text unchanged. _(read by the free session judge)_
 - `camera-vs19_336_048` 2024-07-30 Emendamento 6.1001 DEL BARBA MAURO (IVICRE) [amendment]: An amendment, an article or one point ('Emendamento 6.1001 DEL BARBA MAURO (IVICRE)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 6.1001 to the text “Conversione in legge, con modificazioni, del decreto-legge 25 giugno 2024, n. 84, recante…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Favorevole** = yes voted to adopt amendment 6.1001 to the decree-law on critical raw materials of strategic interest; **Contrario** = no voted against amendment 6.1001, leaving the decree-law's text unchanged. _(read by the free session judge)_
 - `camera-vs19_336_047` 2024-07-30 Emendamento 6.16 PELUFFO VINICIO GIUSEPPE GUIDO (PD-IDP) [amendment]: An amendment, an article or one point ('Emendamento 6.16 PELUFFO VINICIO GIUSEPPE GUIDO (PD-IDP)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 6.16 to the text “Conversione in legge, con modificazioni, del decreto-legge 25 giugno 2024, n. 84, recante…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Favorevole** = yes voted to adopt amendment 6.16 to the decree-law on critical raw materials of strategic interest; **Contrario** = no voted against amendment 6.16, leaving the decree-law's text unchanged. _(read by the free session judge)_
 - `camera-vs19_336_045` 2024-07-30 Emendamento 6.14 GHIRRA FRANCESCA (AVS) [amendment]: An amendment, an article or one point ('Emendamento 6.14 GHIRRA FRANCESCA (AVS)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 6.14 to the text “Conversione in legge, con modificazioni, del decreto-legge 25 giugno 2024, n. 84, recante…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Favorevole** = yes voted to adopt amendment 6.14 to the decree-law on critical raw materials of strategic interest; **Contrario** = no voted against amendment 6.14, leaving the decree-law's text unchanged. _(read by the free session judge)_
 - `camera-vs19_216_045` 2023-12-19 Articolo aggiuntivo 6.01 COSTA SERGIO (M5S) - Votazione Emendamento 6.01 DDL n. 1555 [amendment]: An amendment, an article or one point ('Articolo aggiuntivo 6.01 COSTA SERGIO (M5S) - Votazione Emendamento 6.01 DDL n. 1555'): which side is ours depends on its text, which the store does not hold. Read it, then write y
-  - Meaning: **Favorevole** = to adopt amendment 6.01 to the text “Legge annuale per il mercato e la concorrenza 2022”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Favorevole** = voting Yes supported adding a new article 6.01, proposed by Sergio Costa, to the annual market and competition law for 2022; **Contrario** = voting No opposed adding that article, so the law stayed as it stood. _(read by the free session judge)_
 - `camera-vs19_185_043` 2023-10-26 Articolo aggiuntivo 16.02 ASCARI STEFANIA (M5S) - Votazione Emendamento 16.02 DDL n. 1294 [amendment]: An amendment, an article or one point ('Articolo aggiuntivo 16.02 ASCARI STEFANIA (M5S) - Votazione Emendamento 16.02 DDL n. 1294'): which side is ours depends on its text, which the store does not hold. Read it, then wr
-  - Meaning: **Favorevole** = to adopt amendment 16.02 to the text “Disposizioni per il contrasto della violenza sulle donne e della violenza domestica”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Favorevole** = yes backed additional article 16.02 to the bill on combating violence against women and domestic violence; **Contrario** = no opposed additional article 16.02, leaving the bill's text on combating violence against women and domestic violence as it stood. _(read by the free session judge)_
 - `camera-vs19_185_039` 2023-10-26 Articolo aggiuntivo 16.013 GHIRRA FRANCESCA (AVS) - Votazione Emendamento 16.013 DDL n. 1294 [amendment]: An amendment, an article or one point ('Articolo aggiuntivo 16.013 GHIRRA FRANCESCA (AVS) - Votazione Emendamento 16.013 DDL n. 1294'): which side is ours depends on its text, which the store does not hold. Read it, then
-  - Meaning: **Favorevole** = to adopt amendment 16.013 to the text “Disposizioni per il contrasto della violenza sulle donne e della violenza domestica”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Favorevole** = yes backed additional article 16.013 to the bill on combating violence against women and domestic violence; **Contrario** = no opposed additional article 16.013, leaving the bill's text on combating violence against women and domestic violence as it stood. _(read by the free session judge)_
 - `camera-vs19_185_038` 2023-10-26 Articolo aggiuntivo 16.012 ASCARI STEFANIA (M5S) - Votazione Emendamento 16.012 DDL n. 1294 [amendment]: An amendment, an article or one point ('Articolo aggiuntivo 16.012 ASCARI STEFANIA (M5S) - Votazione Emendamento 16.012 DDL n. 1294'): which side is ours depends on its text, which the store does not hold. Read it, then 
-  - Meaning: **Favorevole** = to adopt amendment 16.012 to the text “Disposizioni per il contrasto della violenza sulle donne e della violenza domestica”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Favorevole** = yes backed additional article 16.012 to the bill on combating violence against women and domestic violence; **Contrario** = no opposed additional article 16.012, leaving the bill's text on combating violence against women and domestic violence as it stood. _(read by the free session judge)_
 - `camera-vs19_185_037` 2023-10-26 Articolo aggiuntivo 16.0101 DORI DEVIS (AVS) - Votazione Emendamento 16.0101 DDL n. 1294 [amendment]: An amendment, an article or one point ('Articolo aggiuntivo 16.0101 DORI DEVIS (AVS) - Votazione Emendamento 16.0101 DDL n. 1294'): which side is ours depends on its text, which the store does not hold. Read it, then wri
-  - Meaning: **Favorevole** = to adopt amendment 16.0101 to the text “Disposizioni per il contrasto della violenza sulle donne e della violenza domestica”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Favorevole** = yes backed additional article 16.0101 to the bill on combating violence against women and domestic violence; **Contrario** = no opposed additional article 16.0101, leaving the bill's text on combating violence against women and domestic violence as it stood. _(read by the free session judge)_
 - `camera-vs19_185_036` 2023-10-26 Articolo aggiuntivo 16.0105 ASCARI STEFANIA (M5S) - Votazione Emendamento 16.0105 DDL n. 1294 [amendment]: An amendment, an article or one point ('Articolo aggiuntivo 16.0105 ASCARI STEFANIA (M5S) - Votazione Emendamento 16.0105 DDL n. 1294'): which side is ours depends on its text, which the store does not hold. Read it, the
-  - Meaning: **Favorevole** = to adopt amendment 16.0105 to the text “Disposizioni per il contrasto della violenza sulle donne e della violenza domestica”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Favorevole** = yes backed additional article 16.0105 to the bill on combating violence against women and domestic violence; **Contrario** = no opposed additional article 16.0105, leaving the bill's text on combating violence against women and domestic violence as it stood. _(read by the free session judge)_
 - `camera-vs19_009_046` 2022-11-10 Articolo aggiuntivo 21.05 BONETTI ELENA (AIV-RE) - Votazione Emendamento 21.05 DDL n. 0005 [amendment]: An amendment, an article or one point ('Articolo aggiuntivo 21.05 BONETTI ELENA (AIV-RE) - Votazione Emendamento 21.05 DDL n. 0005'): which side is ours depends on its text, which the store does not hold. Read it, then w
-  - Meaning: **Favorevole** = to adopt amendment 21.05 to the text “Conversione in legge, con modificazioni, del decreto-legge 23 settembre 2022, n. 144…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Favorevole** = a vote in favour of amendment 21.05, by Elena Bonetti, to the decree on energy policy, business productivity, social policy and the recovery plan; **Contrario** = a vote against amendment 21.05, leaving the decree on energy policy, business productivity, social policy and the recovery plan as it stood. _(read by the free session judge)_
 
 ## Confirmed
 
@@ -229,62 +229,62 @@ Counts: 2 proposed, 13 procedural (evidence only), 46 need reading, 547 confirme
 ### [x] `camera-vs19_718_018` ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed a non-binding motion on the decree requiring certain packaging to be compostable; the motion was not adopted; **Contrario** = voting No opposed adopting that non-binding motion on the decree requiring certain packaging to be compostable. _(read by the free session judge)_
 
 ### [x] `camera-vs19_704_037` ODG 9/3053/40 - Votazione Ordine del giorno 9/3053/40
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 12 giugno 2026, n. 100, recante misure urgenti in…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed non-binding motion 9/3053/40 on the decree on justice and the EU migration and asylum pact; the motion was not adopted; **Contrario** = voting No opposed adopting non-binding motion 9/3053/40 on the decree on justice and the EU migration and asylum pact. _(read by the free session judge)_
 
 ### [x] `camera-vs19_704_033` ODG 9/3053/36 - Votazione Ordine del giorno 9/3053/36
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 12 giugno 2026, n. 100, recante misure urgenti in…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed non-binding motion 9/3053/36 on the decree on justice and the EU migration and asylum pact; the motion was not adopted; **Contrario** = voting No opposed adopting non-binding motion 9/3053/36 on the decree on justice and the EU migration and asylum pact. _(read by the free session judge)_
 
 ### [x] `camera-vs19_704_027` ODG 9/3053/30 - Votazione Ordine del giorno 9/3053/30
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 12 giugno 2026, n. 100, recante misure urgenti in…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed non-binding motion 9/3053/30 on the decree on justice and the EU migration and asylum pact; the motion was not adopted; **Contrario** = voting No opposed adopting non-binding motion 9/3053/30 on the decree on justice and the EU migration and asylum pact. _(read by the free session judge)_
 
 ### [x] `camera-vs19_704_026` ODG 9/3053/28 - Votazione Ordine del giorno 9/3053/28
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 12 giugno 2026, n. 100, recante misure urgenti in…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed non-binding motion 9/3053/28 on the decree on justice and the EU migration and asylum pact; the motion was not adopted; **Contrario** = voting No opposed adopting non-binding motion 9/3053/28 on the decree on justice and the EU migration and asylum pact. _(read by the free session judge)_
 
 ### [x] `camera-vs19_704_024` ODG 9/3053/26 - Votazione Ordine del giorno 9/3053/26
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 12 giugno 2026, n. 100, recante misure urgenti in…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed non-binding motion 9/3053/26 on the decree on justice and the EU migration and asylum pact; the motion was not adopted; **Contrario** = voting No opposed adopting non-binding motion 9/3053/26 on the decree on justice and the EU migration and asylum pact. _(read by the free session judge)_
 
 ### [x] `camera-vs19_704_022` ODG 9/3053/24 - Votazione Ordine del giorno 9/3053/24
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 12 giugno 2026, n. 100, recante misure urgenti in…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed non-binding motion 9/3053/24 on the decree on justice and the EU migration and asylum pact; the motion was not adopted; **Contrario** = voting No opposed adopting non-binding motion 9/3053/24 on the decree on justice and the EU migration and asylum pact. _(read by the free session judge)_
 
 ### [x] `camera-vs19_704_017` ODG 9/3053/17 - Votazione Ordine del giorno 9/3053/17
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 12 giugno 2026, n. 100, recante misure urgenti in…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed non-binding motion 9/3053/17 on the decree on justice and the EU migration and asylum pact; the motion was not adopted; **Contrario** = voting No opposed adopting non-binding motion 9/3053/17 on the decree on justice and the EU migration and asylum pact. _(read by the free session judge)_
 
 ### [x] `camera-vs19_704_014` ODG 9/3053/14 - Votazione Ordine del giorno 9/3053/14
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 12 giugno 2026, n. 100, recante misure urgenti in…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed non-binding motion 9/3053/14 on the decree on justice and the EU migration and asylum pact; the motion was not adopted; **Contrario** = voting No opposed adopting non-binding motion 9/3053/14 on the decree on justice and the EU migration and asylum pact. _(read by the free session judge)_
 
 ### [x] `camera-vs19_704_013` ODG 9/3053/13 - Votazione Ordine del giorno 9/3053/13
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 12 giugno 2026, n. 100, recante misure urgenti in…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed non-binding motion 9/3053/13 on the decree on justice and the EU migration and asylum pact; the motion was not adopted; **Contrario** = voting No opposed adopting non-binding motion 9/3053/13 on the decree on justice and the EU migration and asylum pact. _(read by the free session judge)_
 
 ### [x] `camera-vs19_704_012` ODG 9/3053/12 - Votazione Ordine del giorno 9/3053/12
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 12 giugno 2026, n. 100, recante misure urgenti in…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed non-binding motion 9/3053/12 on the decree on justice and the EU migration and asylum pact; the motion was not adopted; **Contrario** = voting No opposed adopting non-binding motion 9/3053/12 on the decree on justice and the EU migration and asylum pact. _(read by the free session judge)_
 
 ### [x] `camera-vs19_704_010` ODG 9/3053/9 - Votazione Ordine del giorno 9/3053/9
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 12 giugno 2026, n. 100, recante misure urgenti in…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed non-binding motion 9/3053/9 on the decree on justice and the EU migration and asylum pact; the motion was not adopted; **Contrario** = voting No opposed adopting non-binding motion 9/3053/9 on the decree on justice and the EU migration and asylum pact. _(read by the free session judge)_
 
 ### [x] `camera-vs19_702_053` Ratifica accordo di cooperazione con l'Albania su diversi temi tra cui l'immigrazione
 
@@ -294,62 +294,62 @@ Counts: 2 proposed, 13 procedural (evidence only), 46 need reading, 547 confirme
 ### [x] `camera-vs19_687_097` ODG 9/2825-A/23 - Votazione Ordine del giorno 9/2825-A/23
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes meant adopting order of the day 9/2825-A/23, a non-binding motion on the youth and civil service bill; **Contrario** = voting No meant not adopting non-binding motion 9/2825-A/23 on the youth and civil service bill. _(read by the free session judge)_
 
 ### [x] `camera-vs19_687_066` EM 3.2 - Votazione
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 3 to the text “Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes meant adopting amendment 3.2 to the youth and civil service bill; **Contrario** = voting No meant not adopting amendment 3.2, so the youth and civil service bill stayed as it was. _(read by the free session judge)_
 
 ### [x] `camera-vs19_687_042` EM 2.15 - Votazione
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 2 to the text “Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes meant adopting amendment 2.15 to the youth and civil service bill; **Contrario** = voting No meant not adopting amendment 2.15, so the youth and civil service bill stayed as it was. _(read by the free session judge)_
 
 ### [x] `camera-vs19_687_024` EM 1.33 - Votazione
 
 - Favorevole -1 / Contrario +1; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 1 to the text “Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes meant adopting amendment 1.33 to the youth and civil service bill; **Contrario** = voting No meant not adopting amendment 1.33, so the youth and civil service bill stayed as it was. _(read by the free session judge)_
 
 ### [x] `camera-vs19_687_023` EM 1.32 - Votazione
 
 - Favorevole -1 / Contrario +1; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 1 to the text “Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes meant adopting amendment 1.32 to the youth and civil service bill; **Contrario** = voting No meant not adopting amendment 1.32, so the youth and civil service bill stayed as it was. _(read by the free session judge)_
 
 ### [x] `camera-vs19_687_022` EM 1.31 - Votazione
 
 - Favorevole -1 / Contrario +1; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 1 to the text “Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes meant adopting amendment 1.31 to the youth and civil service bill; **Contrario** = voting No meant not adopting amendment 1.31, so the youth and civil service bill stayed as it was. _(read by the free session judge)_
 
 ### [x] `camera-vs19_687_021` EM 1.30 - Votazione
 
 - Favorevole -1 / Contrario +1; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 1 to the text “Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes meant adopting amendment 1.30 to the youth and civil service bill; **Contrario** = voting No meant not adopting amendment 1.30, so the youth and civil service bill stayed as it was. _(read by the free session judge)_
 
 ### [x] `camera-vs19_687_020` EM 1.29 - Votazione
 
 - Favorevole -1 / Contrario +1; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 1 to the text “Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes meant adopting amendment 1.29 to the youth and civil service bill; **Contrario** = voting No meant not adopting amendment 1.29, so the youth and civil service bill stayed as it was. _(read by the free session judge)_
 
 ### [x] `camera-vs19_687_019` EM 1.28 - Votazione
 
 - Favorevole -1 / Contrario +1; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 1 to the text “Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes meant adopting amendment 1.28 to the youth and civil service bill; **Contrario** = voting No meant not adopting amendment 1.28, so the youth and civil service bill stayed as it was. _(read by the free session judge)_
 
 ### [x] `camera-vs19_687_018` EM 1.27 - Votazione
 
 - Favorevole -1 / Contrario +1; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 1 to the text “Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes meant adopting amendment 1.27 to the youth and civil service bill; **Contrario** = voting No meant not adopting amendment 1.27, so the youth and civil service bill stayed as it was. _(read by the free session judge)_
 
 ### [x] `camera-vs19_687_017` EM 1.26 - Votazione
 
 - Favorevole -1 / Contrario +1; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 1 to the text “Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed amendment 1.26 to the youth and universal civil service bill; the amendment was not adopted; **Contrario** = voting No opposed amendment 1.26 to the youth and universal civil service bill, leaving its text unchanged. _(read by the free session judge)_
 
 ### [x] `camera-vs19_687_016` EM 1.25 - Votazione
 
 - Favorevole -1 / Contrario +1; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 1 to the text “Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed amendment 1.25 to the youth and universal civil service bill; the amendment was not adopted; **Contrario** = voting No opposed amendment 1.25 to the youth and universal civil service bill, leaving its text unchanged. _(read by the free session judge)_
 
 ### [x] `camera-vs19_683_009` MOZ 1-586 - Votazione
 
@@ -362,52 +362,52 @@ Counts: 2 proposed, 13 procedural (evidence only), 46 need reading, 547 confirme
 ### [x] `camera-vs19_676_042` ODG 9/2947/16 - Votazione Ordine del giorno 9/2947/16
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 24 aprile 2026, n. 55, recante disposizioni…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes meant adopting order of the day 9/2947/16, a non-binding motion on the bill converting the decree on assisted voluntary returns into law; **Contrario** = voting No meant not adopting non-binding motion 9/2947/16 on the bill converting the decree on assisted voluntary returns into law. _(read by the free session judge)_
 
 ### [x] `camera-vs19_676_041` ODG 9/2947/15 - Votazione Ordine del giorno 9/2947/15
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 24 aprile 2026, n. 55, recante disposizioni…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes meant adopting order of the day 9/2947/15, a non-binding motion on the bill converting the decree on assisted voluntary returns into law; **Contrario** = voting No meant not adopting non-binding motion 9/2947/15 on the bill converting the decree on assisted voluntary returns into law. _(read by the free session judge)_
 
 ### [x] `camera-vs19_676_038` ODG 9/2947/11 - Votazione Ordine del giorno 9/2947/11
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 24 aprile 2026, n. 55, recante disposizioni…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes meant adopting order of the day 9/2947/11, a non-binding motion on the bill converting the decree on assisted voluntary returns into law; **Contrario** = voting No meant not adopting non-binding motion 9/2947/11 on the bill converting the decree on assisted voluntary returns into law. _(read by the free session judge)_
 
 ### [x] `camera-vs19_676_035` ODG 9/2947/8 - Votazione Ordine del giorno 9/2947/8
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 24 aprile 2026, n. 55, recante disposizioni…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes meant adopting order of the day 9/2947/8, a non-binding motion on the bill converting the decree on assisted voluntary returns into law; **Contrario** = voting No meant not adopting non-binding motion 9/2947/8 on the bill converting the decree on assisted voluntary returns into law. _(read by the free session judge)_
 
 ### [x] `camera-vs19_676_031` ODG 9/2947/4 - Votazione Ordine del giorno 9/2947/4
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 24 aprile 2026, n. 55, recante disposizioni…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes meant adopting order of the day 9/2947/4, a non-binding motion on the bill converting the decree on assisted voluntary returns into law; **Contrario** = voting No meant not adopting non-binding motion 9/2947/4 on the bill converting the decree on assisted voluntary returns into law. _(read by the free session judge)_
 
 ### [x] `camera-vs19_676_030` ODG 9/2947/3 - Votazione Ordine del giorno 9/2947/3
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 24 aprile 2026, n. 55, recante disposizioni…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes meant adopting order of the day 9/2947/3, a non-binding motion on the bill converting the decree on assisted voluntary returns into law; **Contrario** = voting No meant not adopting non-binding motion 9/2947/3 on the bill converting the decree on assisted voluntary returns into law. _(read by the free session judge)_
 
 ### [x] `camera-vs19_676_016` EM 1.26, 1.27 - Votazione
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 1 to the text “Conversione in legge del decreto-legge 24 aprile 2026, n. 55, recante disposizioni…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes meant adopting amendments 1.26 and 1.27 to the bill converting the decree on assisted voluntary returns into law; **Contrario** = voting No meant not adopting amendments 1.26 and 1.27 to the bill converting the decree on assisted voluntary returns into law. _(read by the free session judge)_
 
 ### [x] `camera-vs19_676_011` EM 1.17 - Votazione
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 1 to the text “Conversione in legge del decreto-legge 24 aprile 2026, n. 55, recante disposizioni…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes meant adopting amendment 1.17 to the bill converting the decree on assisted voluntary returns into law; **Contrario** = voting No meant not adopting amendment 1.17 to the bill converting the decree on assisted voluntary returns into law. _(read by the free session judge)_
 
 ### [x] `camera-vs19_676_006` EM 1.9 - Votazione
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 1 to the text “Conversione in legge del decreto-legge 24 aprile 2026, n. 55, recante disposizioni…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes meant adopting amendment 1.9 to the bill converting the decree on assisted voluntary returns into law; **Contrario** = voting No meant not adopting amendment 1.9 to the bill converting the decree on assisted voluntary returns into law. _(read by the free session judge)_
 
 ### [x] `camera-vs19_676_004` EM 1.8 - Votazione
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 1 to the text “Conversione in legge del decreto-legge 24 aprile 2026, n. 55, recante disposizioni…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes meant adopting amendment 1.8 to the bill converting the decree on assisted voluntary returns into law; **Contrario** = voting No meant not adopting amendment 1.8 to the bill converting the decree on assisted voluntary returns into law. _(read by the free session judge)_
 
 ### [x] `camera-vs19_673_016` RIS 6-260 NO PREM NO CPV 4, 22 DISP - Votazione Risoluzione 6_00260
 
@@ -479,12 +479,12 @@ Counts: 2 proposed, 13 procedural (evidence only), 46 need reading, 547 confirme
 ### [x] `camera-vs19_666_041` ODG 9/632-A E ABB/6 - Votazione Ordine del giorno 9/632-A E ABB/6
 
 - Favorevole +1 / Contrario -1; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Modifiche al codice di cui al decreto legislativo 30 giugno 2003, n. 196, in materia di…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed order of the day 9/632-A E ABB/6, a non-binding motion on the bill amending the data protection code on publishing acquittal rulings; **Contrario** = voting No rejected order of the day 9/632-A E ABB/6, a non-binding motion on the bill amending the data protection code on publishing acquittal rulings. _(read by the free session judge)_
 
 ### [x] `camera-vs19_666_040` ODG 9/632-A E ABB/5 - Votazione Ordine del giorno 9/632-A E ABB/5
 
 - Favorevole +1 / Contrario -1; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Modifiche al codice di cui al decreto legislativo 30 giugno 2003, n. 196, in materia di…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed order of the day 9/632-A E ABB/5, a non-binding motion on the bill amending the data protection code on publishing acquittal rulings; **Contrario** = voting No rejected order of the day 9/632-A E ABB/5, a non-binding motion on the bill amending the data protection code on publishing acquittal rulings. _(read by the free session judge)_
 
 ### [x] `camera-vs19_659_003` MOZ 1-534 NF CPV 17 DISP - Votazione
 
@@ -493,57 +493,57 @@ Counts: 2 proposed, 13 procedural (evidence only), 46 need reading, 547 confirme
 ### [x] `camera-vs19_648_118` ODG 9/2886/143 - Votazione Ordine del giorno 9/2886/143
 
 - Favorevole +1 / Contrario -1; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 24 febbraio 2026, n. 23…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed order of the day 9/2886/143, a non-binding motion on the bill converting decree-law 23/2026 on public security and immigration; **Contrario** = voting No rejected order of the day 9/2886/143, a non-binding motion on the bill converting decree-law 23/2026 on public security and immigration. _(read by the free session judge)_
 
 ### [x] `camera-vs19_648_110` ODG 9/2886/130 - Votazione Ordine del giorno 9/2886/130
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 24 febbraio 2026, n. 23…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed order of the day 9/2886/130, a non-binding motion on the bill converting decree-law 23/2026 on public security and immigration; **Contrario** = voting No rejected order of the day 9/2886/130, a non-binding motion on the bill converting decree-law 23/2026 on public security and immigration. _(read by the free session judge)_
 
 ### [x] `camera-vs19_648_106` ODG 9/2886/126 - Votazione Ordine del giorno 9/2886/126
 
 - Favorevole -2 / Contrario +2; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 24 febbraio 2026, n. 23…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed order of the day 9/2886/126, a non-binding motion on the bill converting decree-law 23/2026 on public security and immigration; **Contrario** = voting No rejected order of the day 9/2886/126, a non-binding motion on the bill converting decree-law 23/2026 on public security and immigration. _(read by the free session judge)_
 
 ### [x] `camera-vs19_648_104` ODG 9/2886/124 - Votazione Ordine del giorno 9/2886/124
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 24 febbraio 2026, n. 23…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed order of the day 9/2886/124, a non-binding motion on the bill converting decree-law 23/2026 on public security and immigration; **Contrario** = voting No rejected order of the day 9/2886/124, a non-binding motion on the bill converting decree-law 23/2026 on public security and immigration. _(read by the free session judge)_
 
 ### [x] `camera-vs19_648_086` ODG 9/2886/102 - Votazione Ordine del giorno 9/2886/102
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 24 febbraio 2026, n. 23…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed order of the day 9/2886/102, a non-binding motion on the bill converting decree-law 23/2026 on public security and immigration; **Contrario** = voting No rejected order of the day 9/2886/102, a non-binding motion on the bill converting decree-law 23/2026 on public security and immigration. _(read by the free session judge)_
 
 ### [x] `camera-vs19_648_074` ODG 9/2886/86 - Votazione Ordine del giorno 9/2886/86
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 24 febbraio 2026, n. 23…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed order of the day 9/2886/86, a non-binding motion on the bill converting decree-law 23/2026 on public security and immigration; **Contrario** = voting No rejected order of the day 9/2886/86, a non-binding motion on the bill converting decree-law 23/2026 on public security and immigration. _(read by the free session judge)_
 
 ### [x] `camera-vs19_648_035` ODG 9/2886/39 - Votazione Ordine del giorno 9/2886/39
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 24 febbraio 2026, n. 23…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed order of the day 9/2886/39, a non-binding motion on the bill converting decree-law 23/2026 on public security and immigration; **Contrario** = voting No rejected order of the day 9/2886/39, a non-binding motion on the bill converting decree-law 23/2026 on public security and immigration. _(read by the free session judge)_
 
 ### [x] `camera-vs19_648_019` ODG 9/2886/23 - Votazione Ordine del giorno 9/2886/23
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 24 febbraio 2026, n. 23…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed order of the day 9/2886/23, a non-binding motion on the bill converting decree-law 23/2026 on public security and immigration; **Contrario** = voting No rejected order of the day 9/2886/23, a non-binding motion on the bill converting decree-law 23/2026 on public security and immigration. _(read by the free session judge)_
 
 ### [x] `camera-vs19_648_017` ODG 9/2886/21 - Votazione Ordine del giorno 9/2886/21
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 24 febbraio 2026, n. 23…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed order of the day 9/2886/21, a non-binding motion on the bill converting decree-law 23/2026 on public security and immigration; **Contrario** = voting No rejected order of the day 9/2886/21, a non-binding motion on the bill converting decree-law 23/2026 on public security and immigration. _(read by the free session judge)_
 
 ### [x] `camera-vs19_648_007` ODG 9/2886/9 - Votazione Ordine del giorno 9/2886/9
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 24 febbraio 2026, n. 23…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed order of the day 9/2886/9, a non-binding motion on the bill converting decree-law 23/2026 on public security and immigration; **Contrario** = voting No rejected order of the day 9/2886/9, a non-binding motion on the bill converting decree-law 23/2026 on public security and immigration. _(read by the free session judge)_
 
 ### [x] `camera-vs19_648_005` ODG 9/2886/7 - Votazione Ordine del giorno 9/2886/7
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 24 febbraio 2026, n. 23…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed order of the day 9/2886/7, a non-binding motion on the bill converting decree-law 23/2026 on public security and immigration; **Contrario** = voting No rejected order of the day 9/2886/7, a non-binding motion on the bill converting decree-law 23/2026 on public security and immigration. _(read by the free session judge)_
 
 ### [x] `camera-vs19_643_002` MOZ 1-565 - Votazione
 
@@ -552,7 +552,7 @@ Counts: 2 proposed, 13 procedural (evidence only), 46 need reading, 547 confirme
 ### [x] `camera-vs19_641_005` ODG 9/2807-A/8 - Votazione Ordine del giorno 9/2807-A/8
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 19 febbraio 2026, n. 19…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed order of the day 9/2807-A/8, a non-binding motion on the bill converting decree-law 19/2026 on the recovery plan (PNRR) and cohesion policy; **Contrario** = voting No rejected order of the day 9/2807-A/8, a non-binding motion on the bill converting decree-law 19/2026 on the recovery plan (PNRR) and cohesion policy. _(read by the free session judge)_
 
 ### [x] `camera-vs19_631_017` RIS 6-246 NO CPV 13 DISP - Votazione Risoluzione 6_00246
 
@@ -577,7 +577,7 @@ Counts: 2 proposed, 13 procedural (evidence only), 46 need reading, 547 confirme
 ### [x] `camera-vs19_620_009` ODG 9/2753-A/21 - Votazione Ordine del giorno 9/2753-A/21
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 31 dicembre 2025, n. 200…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes supported order of the day 9/2753-A/21, a non-binding motion linked to the decree on regulatory deadlines; **Contrario** = voting No opposed that non-binding order of the day linked to the decree on regulatory deadlines. _(read by the free session judge)_
 
 ### [x] `camera-vs19_618_004` MOZ 1-542 NF RIF NO CPV 11 DISP - Votazione
 
@@ -594,7 +594,7 @@ Counts: 2 proposed, 13 procedural (evidence only), 46 need reading, 547 confirme
 ### [x] `camera-vs19_599_038` EM 4.1000 - Votazione
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 4 to the text “Delega al Governo per il sostegno delle attività educative e ricreative non formali”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes would have adopted amendment 4.1000 to the bill giving the government power to support non-formal educational and recreational activities; **Contrario** = voting No kept the bill on non-formal educational and recreational activities as it stood, without amendment 4.1000. _(read by the free session judge)_
 
 ### [x] `camera-vs19_598_009` RIS 6-234 - Votazione Risoluzione 6_00234
 
@@ -607,7 +607,7 @@ Counts: 2 proposed, 13 procedural (evidence only), 46 need reading, 547 confirme
 ### [x] `camera-vs19_589_097` ODG 9/2750/141 - Votazione Ordine del giorno 9/2750/141
 
 - Favorevole -2 / Contrario +2; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Bilancio di previsione dello Stato per l'anno finanziario 2026 e bilancio pluriennale per…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes supported order of the day 9/2750/141, a non-binding motion linked to the 2026 state budget and 2026-2028 multi-year budget; **Contrario** = voting No opposed that non-binding order of the day linked to the 2026 state budget and 2026-2028 multi-year budget. _(read by the free session judge)_
 
 ### [x] `camera-vs19_586_012` RIS 6-218 NO CPV 7 DISP - Votazione Risoluzione 6_00218
 
@@ -640,22 +640,22 @@ Counts: 2 proposed, 13 procedural (evidence only), 46 need reading, 547 confirme
 ### [x] `camera-vs19_581_084` ODG 9/2678-A/28 - Votazione Ordine del giorno 9/2678-A/28
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 29 ottobre 2025, n. 156…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes supported order of the day 9/2678-A/28, a non-binding motion linked to the decree-law on urgent economic measures; **Contrario** = voting No opposed that non-binding order of the day linked to the decree-law on urgent economic measures. _(read by the free session judge)_
 
 ### [x] `camera-vs19_580_034` EM 1.199 - Votazione
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 1 to the text “Legge annuale per il mercato e la concorrenza per il 2025”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes would have adopted amendment 1.199 to the annual law on market competition for 2025; **Contrario** = voting No kept the 2025 annual market and competition law as it stood, without amendment 1.199. _(read by the free session judge)_
 
 ### [x] `camera-vs19_577_087` ODG 9/2574-A/3 - Votazione Ordine del giorno 9/2574-A/3
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Delega al Governo per il recepimento delle direttive europee e l'attuazione di altri atti…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes supported order of the day 9/2574-A/3, a non-binding motion linked to the 2025 EU delegation law on transposing European directives; **Contrario** = voting No opposed that non-binding order of the day linked to the 2025 EU delegation law on transposing European directives. _(read by the free session judge)_
 
 ### [x] `camera-vs19_577_085` ODG 9/2574-A/1 - Votazione Ordine del giorno 9/2574-A/1
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Delega al Governo per il recepimento delle direttive europee e l'attuazione di altri atti…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes supported order of the day 9/2574-A/1, a non-binding motion linked to the 2025 EU delegation law on transposing European directives; **Contrario** = voting No opposed that non-binding order of the day linked to the 2025 EU delegation law on transposing European directives. _(read by the free session judge)_
 
 ### [x] `camera-vs19_576_041` ODG 9/2423-A E ABB/25 - Votazione Ordine del giorno 9/2423-A E ABB/25
 
@@ -815,107 +815,107 @@ Counts: 2 proposed, 13 procedural (evidence only), 46 need reading, 547 confirme
 ### [x] `camera-vs19_572_210` ODG 9/2655/32 - Votazione Ordine del giorno 9/2655/32
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Disposizioni per la semplificazione e la digitalizzazione dei procedimenti in materia di…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes supported order of the day 9/2655/32, a non-binding motion linked to provisions simplifying and digitalising economic procedures for citizens and businesses; **Contrario** = voting No opposed that non-binding order of the day linked to provisions simplifying and digitalising economic procedures for citizens and businesses. _(read by the free session judge)_
 
 ### [x] `camera-vs19_571_044` ODG 9/2528/25 - Votazione Ordine del giorno 9/2528/25
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote was in favour of a non-binding order of the day on the bill creating the crime of femicide and other measures against violence against women; **Contrario** = a No vote was against that non-binding order of the day on the femicide bill. _(read by the free session judge)_
 
 ### [x] `camera-vs19_571_042` ODG 9/2528/23 - Votazione Ordine del giorno 9/2528/23
 
 - Favorevole -2 / Contrario +2; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote was in favour of a non-binding order of the day on the bill creating the crime of femicide and other measures against violence against women; **Contrario** = a No vote was against that non-binding order of the day on the femicide bill. _(read by the free session judge)_
 
 ### [x] `camera-vs19_571_036` ODG 9/2528/16 - Votazione Ordine del giorno 9/2528/16
 
 - Favorevole -2 / Contrario +2; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes supported order of the day 9/2528/16, a non-binding motion linked to the bill introducing a crime of femicide and other measures against violence towards women; **Contrario** = voting No opposed that non-binding order of the day linked to the bill introducing a crime of femicide and other measures against violence towards women. _(read by the free session judge)_
 
 ### [x] `camera-vs19_571_035` ODG 9/2528/12 - Votazione Ordine del giorno 9/2528/12
 
 - Favorevole -2 / Contrario +2; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes supported order of the day 9/2528/12, a non-binding motion linked to the bill introducing a crime of femicide and other measures against violence towards women; **Contrario** = voting No opposed that non-binding order of the day linked to the bill introducing a crime of femicide and other measures against violence towards women. _(read by the free session judge)_
 
 ### [x] `camera-vs19_571_033` ODG 9/2528/7 - Votazione Ordine del giorno 9/2528/7
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes supported order of the day 9/2528/7, a non-binding motion linked to the bill introducing a crime of femicide and other measures against violence towards women; **Contrario** = voting No opposed that non-binding order of the day linked to the bill introducing a crime of femicide and other measures against violence towards women. _(read by the free session judge)_
 
 ### [x] `camera-vs19_571_032` ODG 9/2528/4 - Votazione Ordine del giorno 9/2528/4
 
 - Favorevole -2 / Contrario +2; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes supported order of the day 9/2528/4, a non-binding motion linked to the bill introducing a crime of femicide and other measures against violence towards women; **Contrario** = voting No opposed that non-binding order of the day linked to the bill introducing a crime of femicide and other measures against violence towards women. _(read by the free session judge)_
 
 ### [x] `camera-vs19_571_015` EM 4.1000 - Votazione
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 4 to the text “Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes would have adopted amendment 4.1000 to the bill introducing a crime of femicide and other measures against violence towards women; **Contrario** = voting No kept the bill introducing a crime of femicide unchanged, without amendment 4.1000. _(read by the free session judge)_
 
 ### [x] `camera-vs19_571_007` EM 2.4 - Votazione
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 2 to the text “Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes would have adopted amendment 2.4 to the bill introducing a crime of femicide and other measures against violence towards women; **Contrario** = voting No kept the bill introducing a crime of femicide unchanged, without amendment 2.4. _(read by the free session judge)_
 
 ### [x] `camera-vs19_569_002` ODG 9/1693-A/4 - Votazione Ordine del giorno 9/1693-A/4
 
 - Favorevole -2 / Contrario +2; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Modifica dell'articolo 609-bis del codice penale in materia di violenza sessuale e di…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote was in favour of a non-binding order of the day on the bill amending the penal code's sexual violence offence around freely expressed consent; **Contrario** = a No vote was against that non-binding order of the day on the sexual violence bill. _(read by the free session judge)_
 
 ### [x] `camera-vs19_569_001` PDL 1693-A - ODG 9/1693-A/1 - Votazione Ordine del giorno 9/1693-A/1
 
 - Favorevole -2 / Contrario +2; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Modifica dell'articolo 609-bis del codice penale in materia di violenza sessuale e di…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote was in favour of a non-binding order of the day on the bill amending the penal code's sexual violence offence around freely expressed consent; **Contrario** = a No vote was against that non-binding order of the day on the sexual violence bill. _(read by the free session judge)_
 
 ### [x] `camera-vs19_568_075` ODG 9/2643-A/26 - Votazione Ordine del giorno 9/2643-A/26
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 3 ottobre 2025, n. 146…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes meant adopting this non-binding order of the day on the decree-law on regular entry of foreign workers and migration management; **Contrario** = voting No meant opposing adoption of this non-binding order of the day on that decree-law. _(read by the free session judge)_
 
 ### [x] `camera-vs19_568_073` ODG 9/2643-A/24 - Votazione Ordine del giorno 9/2643-A/24
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 3 ottobre 2025, n. 146…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes meant adopting this non-binding order of the day on the decree-law on regular entry of foreign workers and migration management; **Contrario** = voting No meant opposing adoption of this non-binding order of the day on that decree-law. _(read by the free session judge)_
 
 ### [x] `camera-vs19_568_067` ODG 9/2643-A/10 - Votazione Ordine del giorno 9/2643-A/10
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 3 ottobre 2025, n. 146…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes meant adopting this non-binding order of the day on the decree-law on regular entry of foreign workers and migration management; **Contrario** = voting No meant opposing adoption of this non-binding order of the day on that decree-law. _(read by the free session judge)_
 
 ### [x] `camera-vs19_568_066` ODG 9/2643-A/9 - Votazione Ordine del giorno 9/2643-A/9
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 3 ottobre 2025, n. 146…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote was in favour of a non-binding order of the day on the decree on regular entry of foreign workers and migration management; **Contrario** = a No vote was against that non-binding order of the day on the decree. _(read by the free session judge)_
 
 ### [x] `camera-vs19_568_065` ODG 9/2643-A/8 - Votazione Ordine del giorno 9/2643-A/8
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 3 ottobre 2025, n. 146…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote was in favour of a non-binding order of the day on the decree on regular entry of foreign workers and migration management; **Contrario** = a No vote was against that non-binding order of the day on the decree. _(read by the free session judge)_
 
 ### [x] `camera-vs19_568_063` ODG 9/2643-A/4 - Votazione Ordine del giorno 9/2643-A/4
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 3 ottobre 2025, n. 146…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote was in favour of a non-binding order of the day on the decree on regular entry of foreign workers and migration management; **Contrario** = a No vote was against that non-binding order of the day on the decree. _(read by the free session judge)_
 
 ### [x] `camera-vs19_568_058` EM 8.3 - Votazione
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 8 to the text “Conversione in legge, con modificazioni, del decreto-legge 3 ottobre 2025, n. 146…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote was in favour of amendment 8.3 to the decree on regular entry of foreign workers and migration management; **Contrario** = a No vote was against amendment 8.3, keeping the decree's text as it stood. _(read by the free session judge)_
 
 ### [x] `camera-vs19_568_051` EM 7.10 - Votazione
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 7 to the text “Conversione in legge, con modificazioni, del decreto-legge 3 ottobre 2025, n. 146…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote was in favour of amendment 7.10 to the decree on regular entry of foreign workers and migration management; **Contrario** = a No vote was against amendment 7.10, keeping the decree's text as it stood. _(read by the free session judge)_
 
 ### [x] `camera-vs19_568_031` EM 3.6 - Votazione
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 3 to the text “Conversione in legge, con modificazioni, del decreto-legge 3 ottobre 2025, n. 146…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote was in favour of amendment 3.6 to the decree on regular entry of foreign workers and migration management; **Contrario** = a No vote was against amendment 3.6, keeping the decree's text as it stood. _(read by the free session judge)_
 
 ### [x] `camera-vs19_568_030` EM 3.5 - Votazione
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 3 to the text “Conversione in legge, con modificazioni, del decreto-legge 3 ottobre 2025, n. 146…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote was in favour of amendment 3.5 to the decree on regular entry of foreign workers and migration management; **Contrario** = a No vote was against amendment 3.5, keeping the decree's text as it stood. _(read by the free session judge)_
 
 ### [x] `camera-vs19_565_001` DDL 2423-A E AB - EM 1.134 - Votazione
 
@@ -935,12 +935,12 @@ Counts: 2 proposed, 13 procedural (evidence only), 46 need reading, 547 confirme
 ### [x] `camera-vs19_555_107` EM 19.9, 19.10 - Votazione
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 19 to the text “Misure per la semplificazione normativa e il miglioramento della qualità della normazione…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes meant adopting amendments 19.9 and 19.10 to the bill on regulatory simplification and delegated powers to the Government; **Contrario** = voting No meant rejecting amendments 19.9 and 19.10, leaving the bill as drafted. _(read by the free session judge)_
 
 ### [x] `camera-vs19_555_104` EM 19.5 - Votazione
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 19 to the text “Misure per la semplificazione normativa e il miglioramento della qualità della normazione…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes meant adopting amendment 19.5 to the bill on regulatory simplification and delegated powers to the Government; **Contrario** = voting No meant rejecting amendment 19.5, leaving the bill as drafted. _(read by the free session judge)_
 
 ### [x] `camera-vs19_552_042` Risoluzione n. 6-00212, ad eccezione del capoverso terzo della parte dispositiva, BOSCHI MARIA ELENA (IVICRE) ed altri - Votazione Risoluzione 6_00212
 
@@ -965,26 +965,27 @@ Counts: 2 proposed, 13 procedural (evidence only), 46 need reading, 547 confirme
 ### [x] `camera-vs19_547_037` Ordine del giorno n. 9/2369/9 MANZI IRENE (PD-IDP) - Votazione Ordine del giorno 9/2369/9 DDL n. 2369
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Disposizioni per la revisione dei servizi per i cittadini e le imprese all'estero”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes meant adopting this non-binding order of the day on the reform of services for citizens and businesses abroad; **Contrario** = voting No meant opposing adoption of this non-binding order of the day on that reform. _(read by the free session judge)_
 
 ### [x] `camera-vs19_547_035` Ordine del giorno n. 9/2369/6 PASTORELLA GIULIA (APERRE) - Votazione Ordine del giorno 9/2369/6 DDL n. 2369
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Disposizioni per la revisione dei servizi per i cittadini e le imprese all'estero”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes meant adopting this non-binding order of the day on the reform of services for citizens and businesses abroad; **Contrario** = voting No meant opposing adoption of this non-binding order of the day on that reform. _(read by the free session judge)_
 
 ### [x] `camera-vs19_547_019` Emendamento 1.4 RICCIARDI TONI (PD-IDP) - Votazione Emendamento 1.4 DDL n. 2369
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 1.4 to the text “Disposizioni per la revisione dei servizi per i cittadini e le imprese all'estero”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes meant adopting amendment 1.4 to the bill revising services for citizens and businesses abroad; **Contrario** = voting No meant rejecting amendment 1.4, leaving the bill as drafted. _(read by the free session judge)_
 
 ### [x] `camera-vs19_519_035` ODG 9/2526/7 - Votazione Ordine del giorno 9/2526/7
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 24 giugno 2025, n. 90, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a vote to adopt order of the day 9, a non-binding motion attached to the bill converting the decree on universities, research, education and health; **Contrario** = a vote against order of the day 9, so the bill converting that decree goes ahead without this non-binding commitment. _(read by the free session judge)_
 
 ### [x] `camera-vs19_498_194` SUBEM 0.19.200.4 - Votazione
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
+- Meaning: **Favorevole** = a Yes vote supported sub-amendment 0.19.200.4 to the bill containing provisions and government delegations on artificial intelligence; **Contrario** = a No vote opposed sub-amendment 0.19.200.4 to the bill containing provisions and government delegations on artificial intelligence. _(read by the free session judge)_
 
 ### [x] `camera-vs19_498_050` EM 7.2 - Votazione
 
@@ -1031,7 +1032,7 @@ Counts: 2 proposed, 13 procedural (evidence only), 46 need reading, 547 confirme
 ### [x] `camera-vs19_487_113` ODG 9/2355/151 - Votazione Ordine del giorno 9/2355/151
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 11 aprile 2025, n. 48, recante disposizioni…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting yes backed a non-binding order of the day (9/2355/151) on the public security decree-law of April 2025; **Contrario** = voting no opposed adopting that non-binding order of the day on the public security decree-law of April 2025. _(read by the free session judge)_
 
 ### [x] `camera-vs19_487_077` ODG 9/2355/107 - Votazione Ordine del giorno 9/2355/107
 
@@ -1056,22 +1057,22 @@ Counts: 2 proposed, 13 procedural (evidence only), 46 need reading, 547 confirme
 ### [x] `camera-vs19_482_085` ODG 9/2402/20 - Votazione Ordine del giorno 9/2402/20
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 36, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes meant adopting non-binding motion 9/2402/20 on the citizenship decree-law of March 2025; **Contrario** = voting No meant refusing to adopt non-binding motion 9/2402/20 on the citizenship decree-law of March 2025. _(read by the free session judge)_
 
 ### [x] `camera-vs19_482_084` ODG 9/2402/19 - Votazione Ordine del giorno 9/2402/19
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 36, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes meant adopting non-binding motion 9/2402/19 on the citizenship decree-law of March 2025; **Contrario** = voting No meant refusing to adopt non-binding motion 9/2402/19 on the citizenship decree-law of March 2025. _(read by the free session judge)_
 
 ### [x] `camera-vs19_482_083` ODG 9/2402/18 - Votazione Ordine del giorno 9/2402/18
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 36, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes meant adopting non-binding motion 9/2402/18 on the citizenship decree-law of March 2025; **Contrario** = voting No meant refusing to adopt non-binding motion 9/2402/18 on the citizenship decree-law of March 2025. _(read by the free session judge)_
 
 ### [x] `camera-vs19_482_081` ODG 9/2402/16 - Votazione Ordine del giorno 9/2402/16
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 36, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes meant adopting non-binding motion 9/2402/16 on the citizenship decree-law of March 2025; **Contrario** = voting No meant refusing to adopt non-binding motion 9/2402/16 on the citizenship decree-law of March 2025. _(read by the free session judge)_
 
 ### [x] `camera-vs19_482_079` ODG 9/2402/14 - Votazione Ordine del giorno 9/2402/14
 
@@ -1191,52 +1192,52 @@ Counts: 2 proposed, 13 procedural (evidence only), 46 need reading, 547 confirme
 ### [x] `camera-vs19_482_008` EM 1.6 - Votazione
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 1 to the text “Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 36, recante…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting yes backed amendment 1.6 to the citizenship decree-law of March 2025; the record does not say what it changed; **Contrario** = voting no opposed amendment 1.6 to the citizenship decree-law, so that change was not made. _(read by the free session judge)_
 
 ### [x] `camera-vs19_482_006` EM 1.7 - Votazione
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 1 to the text “Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 36, recante…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting yes backed amendment 1.7 to the citizenship decree-law of March 2025; the record does not say what it changed; **Contrario** = voting no opposed amendment 1.7 to the citizenship decree-law, so that change was not made. _(read by the free session judge)_
 
 ### [x] `camera-vs19_481_054` ODG 9/2329-A/57 - Votazione Ordine del giorno 9/2329-A/57
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 37, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes meant adopting non-binding motion 9/2329-A/57 on the March 2025 decree-law on combating irregular immigration; **Contrario** = voting No meant refusing to adopt non-binding motion 9/2329-A/57 on the March 2025 decree-law on combating irregular immigration. _(read by the free session judge)_
 
 ### [x] `camera-vs19_481_053` ODG 9/2329-A/56 - Votazione Ordine del giorno 9/2329-A/56
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 37, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes meant adopting non-binding motion 9/2329-A/56 on the March 2025 decree-law on combating irregular immigration; **Contrario** = voting No meant refusing to adopt non-binding motion 9/2329-A/56 on the March 2025 decree-law on combating irregular immigration. _(read by the free session judge)_
 
 ### [x] `camera-vs19_481_050` ODG 9/2329-A/50 - Votazione Ordine del giorno 9/2329-A/50
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 37, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes meant adopting non-binding motion 9/2329-A/50 on the March 2025 decree-law on combating irregular immigration; **Contrario** = voting No meant refusing to adopt non-binding motion 9/2329-A/50 on the March 2025 decree-law on combating irregular immigration. _(read by the free session judge)_
 
 ### [x] `camera-vs19_481_028` ODG 9/2329-A/28 - Votazione Ordine del giorno 9/2329-A/28
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 37, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes meant adopting non-binding motion 9/2329-A/28 on the March 2025 decree-law on combating irregular immigration; **Contrario** = voting No meant refusing to adopt non-binding motion 9/2329-A/28 on the March 2025 decree-law on combating irregular immigration. _(read by the free session judge)_
 
 ### [x] `camera-vs19_481_026` ODG 9/2329-A/26 - Votazione Ordine del giorno 9/2329-A/26
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 37, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes meant adopting non-binding motion 9/2329-A/26 on the March 2025 decree-law on combating irregular immigration; **Contrario** = voting No meant refusing to adopt non-binding motion 9/2329-A/26 on the March 2025 decree-law on combating irregular immigration. _(read by the free session judge)_
 
 ### [x] `camera-vs19_481_020` ODG 9/2329-A/20 - Votazione Ordine del giorno 9/2329-A/20
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 37, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes meant adopting non-binding motion 9/2329-A/20 on the March 2025 decree-law on combating irregular immigration; **Contrario** = voting No meant refusing to adopt non-binding motion 9/2329-A/20 on the March 2025 decree-law on combating irregular immigration. _(read by the free session judge)_
 
 ### [x] `camera-vs19_481_014` ODG 9/2329-A/14 - Votazione Ordine del giorno 9/2329-A/14
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 37, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes meant adopting non-binding motion 9/2329-A/14 on the March 2025 decree-law on combating irregular immigration; **Contrario** = voting No meant refusing to adopt non-binding motion 9/2329-A/14 on the March 2025 decree-law on combating irregular immigration. _(read by the free session judge)_
 
 ### [x] `camera-vs19_481_003` ODG 9/2329-A/3 - Votazione Ordine del giorno 9/2329-A/3
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 37, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes meant adopting non-binding motion 9/2329-A/3 on the March 2025 decree-law on combating irregular immigration; **Contrario** = voting No meant refusing to adopt non-binding motion 9/2329-A/3 on the March 2025 decree-law on combating irregular immigration. _(read by the free session judge)_
 
 ### [x] `camera-vs19_475_012` Mozione n. 1-00403 (Nuova formulazione) BONAFE' SIMONA (PD-IDP) ed altri - Votazione Mozione 1_00403
 
@@ -1254,7 +1255,7 @@ Counts: 2 proposed, 13 procedural (evidence only), 46 need reading, 547 confirme
 ### [x] `camera-vs19_450_078` Ordine del giorno n. 9/2084/20 DI BIASE MICHELA (PD-IDP) - Votazione Ordine del giorno 9/2084/20 PDL n. 2084
 
 - Favorevole +1 / Contrario -1; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Modifiche alla disciplina in materia di durata delle operazioni di intercettazione”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes was a vote to adopt order of the day 9/2084/20 by Michela Di Biase, a non-binding motion on the bill changing how long wiretaps may last; **Contrario** = a No was a vote against adopting order of the day 9/2084/20 by Michela Di Biase, a non-binding motion on the bill changing how long wiretaps may last. _(read by the free session judge)_
 
 ### [x] `camera-vs19_450_047` Risoluzione n. 6-00165 BOSCHI MARIA ELENA (IVICRE) ed altri - Votazione Risoluzione 6_00165
 
@@ -1275,12 +1276,12 @@ Counts: 2 proposed, 13 procedural (evidence only), 46 need reading, 547 confirme
 ### [x] `camera-vs19_431_062` Ordine del giorno n. 9/2245/108 DI SANZO CHRISTIAN DIEGO (PD-IDP) - Votazione Ordine del giorno 9/2245/108 DDL n. 2245
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 27 dicembre 2024, n. 202…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote was for a non-binding order of the day on the decree-law on urgent measures for statutory deadlines; **Contrario** = a No vote was against that non-binding order of the day, so it was not adopted. _(read by the free session judge)_
 
 ### [x] `camera-vs19_431_054` Ordine del giorno n. 9/2245/93 ONORI FEDERICA (APERRE) - Votazione Ordine del giorno 9/2245/93 DDL n. 2245
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 27 dicembre 2024, n. 202…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote was for a non-binding order of the day on the decree-law on urgent measures for statutory deadlines; **Contrario** = a No vote was against that non-binding order of the day, so it was not adopted. _(read by the free session judge)_
 
 ### [x] `camera-vs19_431_037` Ordine del giorno n. 9/2245/66 CASO ANTONIO (M5S) - Votazione Ordine del giorno 9/2245/66 DDL n. 2245
 
@@ -1290,12 +1291,12 @@ Counts: 2 proposed, 13 procedural (evidence only), 46 need reading, 547 confirme
 ### [x] `camera-vs19_431_026` Ordine del giorno n. 9/2245/54 ALIFANO ENRICA (M5S) - Votazione Ordine del giorno 9/2245/54 DDL n. 2245
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 27 dicembre 2024, n. 202…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote was for a non-binding order of the day on the decree-law on urgent measures for statutory deadlines; **Contrario** = a No vote was against that non-binding order of the day, so it was not adopted. _(read by the free session judge)_
 
 ### [x] `camera-vs19_431_015` Ordine del giorno n. 9/2245/40 BAKKALI OUIDAD (PD-IDP) - Votazione Ordine del giorno 9/2245/40 DDL n. 2245
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 27 dicembre 2024, n. 202…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote was for a non-binding order of the day on the decree-law on urgent measures for statutory deadlines; **Contrario** = a No vote was against that non-binding order of the day, so it was not adopted. _(read by the free session judge)_
 
 ### [x] `camera-vs19_429_024` Ordine del giorno n. 9/2184/42 CANTONE LUCIANO (M5S) - Votazione Ordine del giorno 9/2184/42 DDL n. 2184
 
@@ -1443,12 +1444,12 @@ Counts: 2 proposed, 13 procedural (evidence only), 46 need reading, 547 confirme
 ### [x] `camera-vs19_387_091` Ordine del giorno n. 9/2088-AR/98 MAGI RICCARDO (M-+EUR) - Votazione Ordine del giorno 9/2088-AR/98 DDL n. 2088
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote would have adopted this non-binding motion on the bill converting decree-law 145/2024 on foreign workers, labour-exploitation victims and migration flows; **Contrario** = a No vote opposed adopting this non-binding motion on the bill converting decree-law 145/2024 on foreign workers, labour-exploitation victims and migration flows. _(read by the free session judge)_
 
 ### [x] `camera-vs19_387_087` Ordine del giorno n. 9/2088-AR/90 FERRARA ANTONIO (M5S) - Votazione Ordine del giorno 9/2088-AR/90 DDL n. 2088
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote would have adopted this non-binding motion on the bill converting decree-law 145/2024 on foreign workers, labour-exploitation victims and migration flows; **Contrario** = a No vote opposed adopting this non-binding motion on the bill converting decree-law 145/2024 on foreign workers, labour-exploitation victims and migration flows. _(read by the free session judge)_
 
 ### [x] `camera-vs19_387_086` Ordine del giorno n. 9/2088-AR/89 RICCIARDI MARIANNA (M5S) - Votazione Ordine del giorno 9/2088-AR/89 DDL n. 2088
 
@@ -1458,122 +1459,122 @@ Counts: 2 proposed, 13 procedural (evidence only), 46 need reading, 547 confirme
 ### [x] `camera-vs19_387_085` Ordine del giorno n. 9/2088-AR/88 GUBITOSA MICHELE (M5S) - Votazione Ordine del giorno 9/2088-AR/88 DDL n. 2088
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote would have adopted this non-binding motion on the bill converting decree-law 145/2024 on foreign workers, labour-exploitation victims and migration flows; **Contrario** = a No vote opposed adopting this non-binding motion on the bill converting decree-law 145/2024 on foreign workers, labour-exploitation victims and migration flows. _(read by the free session judge)_
 
 ### [x] `camera-vs19_387_082` Ordine del giorno n. 9/2088-AR/85 SPORTIELLO GILDA (M5S) - Votazione Ordine del giorno 9/2088-AR/85 DDL n. 2088
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote would have adopted this non-binding motion on the bill converting decree-law 145/2024 on foreign workers, labour-exploitation victims and migration flows; **Contrario** = a No vote opposed adopting this non-binding motion on the bill converting decree-law 145/2024 on foreign workers, labour-exploitation victims and migration flows. _(read by the free session judge)_
 
 ### [x] `camera-vs19_387_081` Ordine del giorno n. 9/2088-AR/84 FENU EMILIANO (M5S) - Votazione Ordine del giorno 9/2088-AR/84 DDL n. 2088
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote would have adopted this non-binding motion on the bill converting decree-law 145/2024 on foreign workers, labour-exploitation victims and migration flows; **Contrario** = a No vote opposed adopting this non-binding motion on the bill converting decree-law 145/2024 on foreign workers, labour-exploitation victims and migration flows. _(read by the free session judge)_
 
 ### [x] `camera-vs19_387_080` Ordine del giorno n. 9/2088-AR/83 SCUTELLA' ELISA (M5S) - Votazione Ordine del giorno 9/2088-AR/83 DDL n. 2088
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote would have adopted this non-binding motion on the bill converting decree-law 145/2024 on foreign workers, labour-exploitation victims and migration flows; **Contrario** = a No vote opposed adopting this non-binding motion on the bill converting decree-law 145/2024 on foreign workers, labour-exploitation victims and migration flows. _(read by the free session judge)_
 
 ### [x] `camera-vs19_387_079` Ordine del giorno n. 9/2088-AR/82 IARIA ANTONINO (M5S) - Votazione Ordine del giorno 9/2088-AR/82 DDL n. 2088
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote would have adopted this non-binding motion on the bill converting decree-law 145/2024 on foreign workers, labour-exploitation victims and migration flows; **Contrario** = a No vote opposed adopting this non-binding motion on the bill converting decree-law 145/2024 on foreign workers, labour-exploitation victims and migration flows. _(read by the free session judge)_
 
 ### [x] `camera-vs19_387_069` Ordine del giorno n. 9/2088-AR/72 QUARTINI ANDREA (M5S) - Votazione Ordine del giorno 9/2088-AR/72 DDL n. 2088
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote would have adopted this non-binding motion on the bill converting decree-law 145/2024 on foreign workers, labour-exploitation victims and migration flows; **Contrario** = a No vote opposed adopting this non-binding motion on the bill converting decree-law 145/2024 on foreign workers, labour-exploitation victims and migration flows. _(read by the free session judge)_
 
 ### [x] `camera-vs19_387_066` Ordine del giorno n. 9/2088-AR/69 TORTO DANIELA (M5S) - Votazione Ordine del giorno 9/2088-AR/69 DDL n. 2088
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote would have adopted this non-binding motion on the bill converting decree-law 145/2024 on foreign workers, labour-exploitation victims and migration flows; **Contrario** = a No vote opposed adopting this non-binding motion on the bill converting decree-law 145/2024 on foreign workers, labour-exploitation victims and migration flows. _(read by the free session judge)_
 
 ### [x] `camera-vs19_387_065` Ordine del giorno n. 9/2088-AR/68 FONTANA ILARIA (M5S) - Votazione Ordine del giorno 9/2088-AR/68 DDL n. 2088
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote would have adopted this non-binding motion on the bill converting decree-law 145/2024 on foreign workers, labour-exploitation victims and migration flows; **Contrario** = a No vote opposed adopting this non-binding motion on the bill converting decree-law 145/2024 on foreign workers, labour-exploitation victims and migration flows. _(read by the free session judge)_
 
 ### [x] `camera-vs19_387_063` Ordine del giorno n. 9/2088-AR/66 PAVANELLI EMMA (M5S) - Votazione Ordine del giorno 9/2088-AR/66 DDL n. 2088
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote would have adopted this non-binding motion on the bill converting decree-law 145/2024 on foreign workers, labour-exploitation victims and migration flows; **Contrario** = a No vote opposed adopting this non-binding motion on the bill converting decree-law 145/2024 on foreign workers, labour-exploitation victims and migration flows. _(read by the free session judge)_
 
 ### [x] `camera-vs19_387_062` Ordine del giorno n. 9/2088-AR/65 PELLEGRINI MARCO (M5S) - Votazione Ordine del giorno 9/2088-AR/65 DDL n. 2088
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote would have adopted this non-binding motion on the bill converting decree-law 145/2024 on foreign workers, labour-exploitation victims and migration flows; **Contrario** = a No vote opposed adopting this non-binding motion on the bill converting decree-law 145/2024 on foreign workers, labour-exploitation victims and migration flows. _(read by the free session judge)_
 
 ### [x] `camera-vs19_387_061` Ordine del giorno n. 9/2088-AR/64 SANTILLO AGOSTINO (M5S) - Votazione Ordine del giorno 9/2088-AR/64 DDL n. 2088
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote would have adopted this non-binding motion on the bill converting decree-law 145/2024 on foreign workers, labour-exploitation victims and migration flows; **Contrario** = a No vote opposed adopting this non-binding motion on the bill converting decree-law 145/2024 on foreign workers, labour-exploitation victims and migration flows. _(read by the free session judge)_
 
 ### [x] `camera-vs19_387_059` Ordine del giorno n. 9/2088-AR/62 CAPPELLETTI ENRICO (M5S) - Votazione Ordine del giorno 9/2088-AR/62 DDL n. 2088
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote would have adopted this non-binding motion on the bill converting decree-law 145/2024 on foreign workers, labour-exploitation victims and migration flows; **Contrario** = a No vote opposed adopting this non-binding motion on the bill converting decree-law 145/2024 on foreign workers, labour-exploitation victims and migration flows. _(read by the free session judge)_
 
 ### [x] `camera-vs19_387_058` Ordine del giorno n. 9/2088-AR/61 COLUCCI ALFONSO (M5S) - Votazione Ordine del giorno 9/2088-AR/61 DDL n. 2088
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote backed this non-binding order of the day on the decree-law on foreign workers, labour exploitation victims and migration flows; **Contrario** = a No vote meant not adopting this non-binding order of the day on the decree-law on foreign workers, labour exploitation victims and migration flows. _(read by the free session judge)_
 
 ### [x] `camera-vs19_387_054` Ordine del giorno n. 9/2088-AR/57 SILVESTRI FRANCESCO (M5S) - Votazione Ordine del giorno 9/2088-AR/57 DDL n. 2088
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote backed this non-binding order of the day on the decree-law on foreign workers, labour exploitation victims and migration flows; **Contrario** = a No vote meant not adopting this non-binding order of the day on the decree-law on foreign workers, labour exploitation victims and migration flows. _(read by the free session judge)_
 
 ### [x] `camera-vs19_387_052` Ordine del giorno n. 9/2088-AR/55 CAROTENUTO DARIO (M5S) - Votazione Ordine del giorno 9/2088-AR/55 DDL n. 2088
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote backed this non-binding order of the day on the decree-law on foreign workers, labour exploitation victims and migration flows; **Contrario** = a No vote meant not adopting this non-binding order of the day on the decree-law on foreign workers, labour exploitation victims and migration flows. _(read by the free session judge)_
 
 ### [x] `camera-vs19_387_048` Ordine del giorno n. 9/2088-AR/51 DELL'OLIO GIANMAURO (M5S) - Votazione Ordine del giorno 9/2088-AR/51 DDL n. 2088
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote backed this non-binding order of the day on the decree-law on foreign workers, labour exploitation victims and migration flows; **Contrario** = a No vote meant not adopting this non-binding order of the day on the decree-law on foreign workers, labour exploitation victims and migration flows. _(read by the free session judge)_
 
 ### [x] `camera-vs19_387_041` Ordine del giorno n. 9/2088-AR/44 SIMIANI MARCO (PD-IDP) - Votazione Ordine del giorno 9/2088-AR/44 DDL n. 2088
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote backed this non-binding order of the day on the decree-law on foreign workers, labour exploitation victims and migration flows; **Contrario** = a No vote meant not adopting this non-binding order of the day on the decree-law on foreign workers, labour exploitation victims and migration flows. _(read by the free session judge)_
 
 ### [x] `camera-vs19_387_040` Ordine del giorno n. 9/2088-AR/43 DE LUCA PIERO (PD-IDP) - Votazione Ordine del giorno 9/2088-AR/43 DDL n. 2088
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote backed this non-binding order of the day on the decree-law on foreign workers, labour exploitation victims and migration flows; **Contrario** = a No vote meant not adopting this non-binding order of the day on the decree-law on foreign workers, labour exploitation victims and migration flows. _(read by the free session judge)_
 
 ### [x] `camera-vs19_387_038` Ordine del giorno n. 9/2088-AR/41, come riformulato, BAKKALI OUIDAD (PD-IDP) - Votazione Ordine del giorno 9/2088-AR/41, DDL n. 2088
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote backed this reworded non-binding order of the day on the decree-law on foreign workers, labour exploitation victims and migration flows; **Contrario** = a No vote meant opposing this reworded non-binding order of the day on the decree-law on foreign workers, labour exploitation victims and migration flows. _(read by the free session judge)_
 
 ### [x] `camera-vs19_387_030` Ordine del giorno n. 9/2088-AR/33 GIANASSI FEDERICO (PD-IDP) - Votazione Ordine del giorno 9/2088-AR/33 DDL n. 2088
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote backed this non-binding order of the day on the decree-law on foreign workers, labour exploitation victims and migration flows; **Contrario** = a No vote meant not adopting this non-binding order of the day on the decree-law on foreign workers, labour exploitation victims and migration flows. _(read by the free session judge)_
 
 ### [x] `camera-vs19_387_024` Ordine del giorno n. 9/2088-AR/27 RICCIARDI TONI (PD-IDP) - Votazione Ordine del giorno 9/2088-AR/27 DDL n. 2088
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote backed this non-binding order of the day on the decree-law on foreign workers, labour exploitation victims and migration flows; **Contrario** = a No vote meant not adopting this non-binding order of the day on the decree-law on foreign workers, labour exploitation victims and migration flows. _(read by the free session judge)_
 
 ### [x] `camera-vs19_387_010` Ordine del giorno n. 9/2088-AR/11 ONORI FEDERICA (APERRE) - Votazione Ordine del giorno 9/2088-AR/11 DDL n. 2088
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote backed this non-binding order of the day on the decree-law on foreign workers, labour exploitation victims and migration flows; **Contrario** = a No vote meant not adopting this non-binding order of the day on the decree-law on foreign workers, labour exploitation victims and migration flows. _(read by the free session judge)_
 
 ### [x] `camera-vs19_387_004` Ordine del giorno n. 9/2088-AR/5 BONELLI ANGELO (AVS) - Votazione Ordine del giorno 9/2088-AR/5 DDL n. 2088
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote backed this non-binding order of the day on the decree-law on foreign workers, labour exploitation victims and migration flows; **Contrario** = a No vote meant not adopting this non-binding order of the day on the decree-law on foreign workers, labour exploitation victims and migration flows. _(read by the free session judge)_
 
 ### [x] `camera-vs19_387_003` Ordine del giorno n. 9/2088-AR/4 BORRELLI FRANCESCO EMILIO (AVS) - Votazione Ordine del giorno 9/2088-AR/4 DDL n. 2088
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote backed this non-binding order of the day on the decree-law on foreign workers, labour exploitation victims and migration flows; **Contrario** = a No vote meant not adopting this non-binding order of the day on the decree-law on foreign workers, labour exploitation victims and migration flows. _(read by the free session judge)_
 
 ### [x] `camera-vs19_383_001` MOZ 1-250 UNF RIF - Votazione
 
@@ -1831,72 +1832,72 @@ Counts: 2 proposed, 13 procedural (evidence only), 46 need reading, 547 confirme
 ### [x] `camera-vs19_349_110` Ordine del giorno n. 9/1660/77 PASTORELLA GIULIA (APERRE)
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Disposizioni in materia di sicurezza pubblica, di tutela del personale in servizio…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote backed non-binding order of the day 9/1660/77 by Pastorella on the public security bill; **Contrario** = a No vote rejected non-binding order of the day 9/1660/77 by Pastorella on the public security bill. _(read by the free session judge)_
 
 ### [x] `camera-vs19_349_098` Ordine del giorno n. 9/1660/65 FARAONE DAVIDE (IVICRE) - Votazione Ordine del giorno 9/1660/65 DDL n. 1660
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Disposizioni in materia di sicurezza pubblica, di tutela del personale in servizio…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote backed non-binding order of the day 9/1660/65 by Faraone on the public security bill; **Contrario** = a No vote rejected non-binding order of the day 9/1660/65 by Faraone on the public security bill. _(read by the free session judge)_
 
 ### [x] `camera-vs19_349_094` Ordine del giorno n. 9/1660/61 ZANELLA LUANA (AVS) - Votazione Ordine del giorno 9/1660/61 DDL n. 1660
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Disposizioni in materia di sicurezza pubblica, di tutela del personale in servizio…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote backed non-binding order of the day 9/1660/61 by Zanella on the public security bill; **Contrario** = a No vote rejected non-binding order of the day 9/1660/61 by Zanella on the public security bill. _(read by the free session judge)_
 
 ### [x] `camera-vs19_349_090` Ordine del giorno n. 9/1660/57 MARI FRANCESCO (AVS) - Votazione Ordine del giorno 9/1660/57 DDL n. 1660
 
 - Favorevole +1 / Contrario -1; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Disposizioni in materia di sicurezza pubblica, di tutela del personale in servizio…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote backed non-binding order of the day 9/1660/57 by Mari on the public security bill; **Contrario** = a No vote rejected non-binding order of the day 9/1660/57 by Mari on the public security bill. _(read by the free session judge)_
 
 ### [x] `camera-vs19_349_053` Ordine del giorno n. 9/1660/19 BALDINO VITTORIA (M5S) - Votazione Ordine del giorno 9/1660/19 DDL n. 1660
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Disposizioni in materia di sicurezza pubblica, di tutela del personale in servizio…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote backed non-binding order of the day 9/1660/19 by Baldino on the public security bill; **Contrario** = a No vote rejected non-binding order of the day 9/1660/19 by Baldino on the public security bill. _(read by the free session judge)_
 
 ### [x] `camera-vs19_349_047` Ordine del giorno n. 9/1660/13 RICHETTI MATTEO (APERRE) - Votazione Ordine del giorno 9/1660/13 DDL n. 1660
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Disposizioni in materia di sicurezza pubblica, di tutela del personale in servizio…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote backed non-binding order of the day 9/1660/13 by Richetti on the public security bill; **Contrario** = a No vote rejected non-binding order of the day 9/1660/13 by Richetti on the public security bill. _(read by the free session judge)_
 
 ### [x] `camera-vs19_349_005` Emendamento 34.4 CAFIERO DE RAHO FEDERICO (M5S) - Votazione Emendamento 34.4 DDL n. 1660
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 34.4 to the text “Disposizioni in materia di sicurezza pubblica, di tutela del personale in servizio…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote backed amendment 34.4 by Cafiero De Raho to the public security bill on policing, prison rules and usury victims; **Contrario** = a No vote rejected amendment 34.4 by Cafiero De Raho, leaving the public security bill on policing, prison rules and usury victims unchanged. _(read by the free session judge)_
 
 ### [x] `camera-vs19_344_039` Emendamento 9.1004 ZARATTI FILIBERTO (AVS) - Votazione Emendamento 9.1004 DDL n. 1660
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 9.1004 to the text “Disposizioni in materia di sicurezza pubblica, di tutela del personale in servizio…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = yes voted to adopt amendment 9.1004 to article 9 of the public security bill; **Contrario** = no voted against amendment 9.1004, leaving article 9 of the public security bill as it stood. _(read by the free session judge)_
 
 ### [x] `camera-vs19_344_038` Emendamento 9.1012 BAKKALI OUIDAD (PD-IDP) - Votazione Emendamento 9.1012 DDL n. 1660
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 9.1012 to the text “Disposizioni in materia di sicurezza pubblica, di tutela del personale in servizio…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = yes voted to adopt amendment 9.1012 to article 9 of the public security bill; **Contrario** = no voted against amendment 9.1012, leaving article 9 of the public security bill as it stood. _(read by the free session judge)_
 
 ### [x] `camera-vs19_344_037` Emendamento 9.1010 RICHETTI MATTEO (APERRE) - Votazione Emendamento 9.1010 DDL n. 1660
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 9.1010 to the text “Disposizioni in materia di sicurezza pubblica, di tutela del personale in servizio…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = yes voted to adopt amendment 9.1010 to article 9 of the public security bill; **Contrario** = no voted against amendment 9.1010, leaving article 9 of the public security bill as it stood. _(read by the free session judge)_
 
 ### [x] `camera-vs19_344_036` Emendamento 9.1005 ZANELLA LUANA (AVS) - Votazione Emendamento 9.1005 DDL n. 1660
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 9.1005 to the text “Disposizioni in materia di sicurezza pubblica, di tutela del personale in servizio…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = yes voted to adopt amendment 9.1005 to article 9 of the public security bill; **Contrario** = no voted against amendment 9.1005, leaving article 9 of the public security bill as it stood. _(read by the free session judge)_
 
 ### [x] `camera-vs19_344_035` Emendamento 9.1013 BAKKALI OUIDAD (PD-IDP) - Votazione Emendamento 9.1013 DDL n. 1660
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 9.1013 to the text “Disposizioni in materia di sicurezza pubblica, di tutela del personale in servizio…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote backed amendment 9.1013 by Bakkali to the public security bill on policing, prison rules and usury victims; **Contrario** = a No vote rejected amendment 9.1013 by Bakkali, leaving the public security bill on policing, prison rules and usury victims unchanged. _(read by the free session judge)_
 
 ### [x] `camera-vs19_337_074` Ordine del giorno n. 9/1691/39 ASCARI STEFANIA (M5S)
 
 - Favorevole -2 / Contrario +2; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Istituzione della filiera formativa tecnologico-professionale”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = yes voted to adopt non-binding motion 9/1691/39 on the bill establishing technical and vocational training pathways; **Contrario** = no voted against adopting non-binding motion 9/1691/39 on that training bill. _(read by the free session judge)_
 
 ### [x] `camera-vs19_336_113` Ordine del giorno n. 9/1930/13 FONTANA ILARIA (M5S) - Votazione Ordine del giorno 9/1930/13 DDL n. 1930
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 25 giugno 2024, n. 84, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = yes voted to adopt non-binding motion 9/1930/13 on the decree-law on critical raw materials of strategic interest; **Contrario** = no voted against adopting non-binding motion 9/1930/13 on that decree-law. _(read by the free session judge)_
 
 ### [x] `camera-vs19_332_015` Ordine del giorno n. 9/1952/7 CAROTENUTO DARIO (M5S)
 
@@ -1906,52 +1907,52 @@ Counts: 2 proposed, 13 procedural (evidence only), 46 need reading, 547 confirme
 ### [x] `camera-vs19_331_124` Ordine del giorno n. 9/1975/86, limitatamente al capoverso secondo dell'impegno, QUARTAPELLE PROCOPIO LIA (PD-IDP)
 
 - Favorevole -1 / Contrario +1; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 7 giugno 2024, n. 73, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = yes voted to adopt the second paragraph of the commitments in non-binding motion 9/1975/86 on the healthcare waiting lists decree-law; **Contrario** = no voted against that second paragraph of motion 9/1975/86, leaving the commitments in it unadopted. _(read by the free session judge)_
 
 ### [x] `camera-vs19_331_123` Ordine del giorno n. 9/1975/86, limitatamente al capoverso primo dell'impegno, QUARTAPELLE PROCOPIO LIA (PD-IDP)
 
 - Favorevole -2 / Contrario +2; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 7 giugno 2024, n. 73, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = yes voted to adopt the first paragraph of the commitments in non-binding motion 9/1975/86 on the healthcare waiting lists decree-law; **Contrario** = no voted against that first paragraph of motion 9/1975/86, leaving the commitments in it unadopted. _(read by the free session judge)_
 
 ### [x] `camera-vs19_331_097` Ordine del giorno n. 9/1975/53 SPORTIELLO GILDA (M5S)
 
 - Favorevole -2 / Contrario +2; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 7 giugno 2024, n. 73, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = yes voted to adopt non-binding motion 9/1975/53 on the decree-law cutting healthcare waiting lists; **Contrario** = no voted against adopting non-binding motion 9/1975/53 on that decree-law. _(read by the free session judge)_
 
 ### [x] `camera-vs19_328_051` Ordine del giorno n. 9/1896/68 D'ORSO VALENTINA (M5S) - Votazione Ordine del giorno 9/1896/68 DDL n. 1896
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 29 maggio 2024, n. 69, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = yes voted to adopt non-binding motion 9/1896/68 on the decree-law simplifying building and planning rules; **Contrario** = no voted against adopting non-binding motion 9/1896/68 on that decree-law. _(read by the free session judge)_
 
 ### [x] `camera-vs19_328_019` Ordine del giorno n. 9/1896/36 FURFARO MARCO (PD-IDP) - Votazione Ordine del giorno 9/1896/36 DDL n. 1896
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 29 maggio 2024, n. 69, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = yes voted to adopt non-binding motion 9/1896/36 on the decree-law simplifying building and planning rules; **Contrario** = no voted against adopting non-binding motion 9/1896/36 on that decree-law. _(read by the free session judge)_
 
 ### [x] `camera-vs19_326_061` Ordine del giorno n. 9/1902/80 BERRUTO MAURO (PD-IDP) - Votazione Ordine del giorno 9/1902/80 DDL n. 1902
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 31 maggio 2024, n. 71, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = yes voted to adopt non-binding motion 9/1902/80 on the decree-law covering sport, school support for disabled pupils and universities; **Contrario** = no voted against adopting non-binding motion 9/1902/80 on that decree-law. _(read by the free session judge)_
 
 ### [x] `camera-vs19_326_013` Ordine del giorno n. 9/1902/19 ASCARI STEFANIA (M5S) - Votazione Ordine del giorno 9/1902/19 DDL n. 1902
 
 - Favorevole -2 / Contrario +2; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 31 maggio 2024, n. 71, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = yes voted to adopt non-binding motion 9/1902/19 on the decree-law covering sport, school support for disabled pupils and universities; **Contrario** = no voted against adopting non-binding motion 9/1902/19 on that decree-law. _(read by the free session judge)_
 
 ### [x] `camera-vs19_321_071` Ordine del giorno n. 9/1718/6 CASO ANTONIO (M5S) - Votazione Ordine del giorno 9/1718/6 DDL n. 1718
 
 - Favorevole +1 / Contrario -1; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Modifiche al codice penale, al codice di procedura penale, all'ordinamento giudiziario e…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote backed a non-binding order of the day on the bill amending the criminal code, criminal procedure code, judicial system and military code; **Contrario** = a No vote opposed that non-binding order of the day on the bill amending the criminal code, criminal procedure code, judicial system and military code. _(read by the free session judge)_
 
 ### [x] `camera-vs19_321_030` Emendamento 2.42 D'ORSO VALENTINA (M5S) - Votazione Emendamento 2.42 DDL n. 1718
 
 - Favorevole +1 / Contrario -1; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 2.42 to the text “Modifiche al codice penale, al codice di procedura penale, all'ordinamento giudiziario e…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = yes voted to adopt amendment 2.42 to the bill amending the criminal code, criminal procedure code, judicial system and military order code; **Contrario** = no voted against amendment 2.42, leaving the bill's text unchanged. _(read by the free session judge)_
 
 ### [x] `camera-vs19_317_016` Ordine del giorno n. 9/1933/16 GIANASSI FEDERICO (PD-IDP) - Votazione Ordine del giorno 9/1933/16 DDL n. 1933
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 7 maggio 2024, n. 60, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote backed a non-binding order of the day on the decree-law converting into law the 7 May 2024 decree on urgent cohesion policy measures; **Contrario** = a No vote opposed that non-binding order of the day on the decree-law converting into law the 7 May 2024 decree on urgent cohesion policy measures. _(read by the free session judge)_
 
 ### [x] `camera-vs19_314_075` Ordine del giorno n. 9/1737/2 AURIEMMA CARMELA (M5S) - Votazione Ordine del giorno 9/1737/2 PDL n. 1737
 
@@ -1961,10 +1962,12 @@ Counts: 2 proposed, 13 procedural (evidence only), 46 need reading, 547 confirme
 ### [x] `camera-vs19_314_040` Risoluzione n. 6-00124, ad eccezione dei capoversi secondo, sesto ed ottavo della parte dispositiva, ZANELLA LUANA (AVS) ed altri - Votazione Risoluzione 6_0012
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
+- Meaning: **Favorevole** = voting to adopt Resolution 6-00124, proposed by Luana Zanella and others, leaving out its second, sixth and eighth operative paragraphs; **Contrario** = voting against adopting Resolution 6-00124, proposed by Luana Zanella and others, leaving out its second, sixth and eighth operative paragraphs. _(read by the free session judge)_
 
 ### [x] `camera-vs19_314_006` Risoluzione n. 6-00121, sul capoverso quinto della parte dispositiva, FARAONE DAVIDE (IVICRE) ed altri - Votazione Risoluzione 6_00121
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
+- Meaning: **Favorevole** = voting to keep the fifth operative paragraph of Resolution 6-00121, proposed by Davide Faraone and others, in the text; **Contrario** = voting against keeping the fifth operative paragraph of Resolution 6-00121, proposed by Davide Faraone and others, in the text. _(read by the free session judge)_
 
 ### [x] `camera-vs19_314_001` Risoluzione n. 6-00120 FOTI TOMMASO (FDI), MOLINARI RICCARDO (LEGA), BARELLI PAOLO (FI-PPE) e LUPI MAURIZIO (NM-M) - Votazione Risoluzione 6_00120
 
@@ -1973,17 +1976,17 @@ Counts: 2 proposed, 13 procedural (evidence only), 46 need reading, 547 confirme
 ### [x] `camera-vs19_288_016` Ordine del giorno n. 9/1018/7 CIANI PAOLO (PD-IDP) - Votazione Ordine del giorno 9/1018/7 PDL n. 1018
 
 - Favorevole +2 / Contrario -2; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Modifica all'articolo 71 del codice del Terzo settore, di cui al decreto legislativo 3…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes supported a non-binding motion on the bill amending article 71 of the Third Sector Code on zoning rules for social promotion associations' premises; **Contrario** = voting No rejected that non-binding motion on zoning rules for association premises under the Third Sector Code. _(read by the free session judge)_
 
 ### [x] `camera-vs19_282_028` Ordine del giorno n. 9/1752/102 FERRARI SARA (PD-IDP) - Votazione Ordine del giorno 9/1752/102 DDL n. 1752
 
 - Favorevole -2 / Contrario +2; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 2 marzo 2024, n. 19, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes supported a non-binding order of the day on the bill converting decree-law 19 of 2024 on further urgent measures for Italy's recovery plan (PNRR); **Contrario** = voting No opposed that non-binding order of the day on the decree-law converting urgent measures for the recovery plan (PNRR). _(read by the free session judge)_
 
 ### [x] `camera-vs19_281_043` Ordine del giorno n. 9/1752/66 CARMINA IDA (M5S) - Votazione Ordine del giorno 9/1752/66 DDL n. 1752
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 2 marzo 2024, n. 19, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes supported a non-binding order of the day on the bill converting decree-law 19 of 2024 on further urgent measures for Italy's recovery plan (PNRR); **Contrario** = voting No opposed that non-binding order of the day on the decree-law converting urgent measures for the recovery plan (PNRR). _(read by the free session judge)_
 
 ### [x] `camera-vs19_273_007` Emendamento 2.9 ZANELLA LUANA (AVS) - Votazione Emendamento 2.9 DDL n. 1532
 
@@ -1993,34 +1996,42 @@ Counts: 2 proposed, 13 procedural (evidence only), 46 need reading, 547 confirme
 ### [x] `camera-vs19_266_013` Risoluzione n. 6-00105, limitatamente ai capoversi settimo e undicesimo della parte dispositiva, RICHETTI MATTEO (APERRE) ed altri - Votazione Risoluzione 6_001
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
+- Meaning: **Favorevole** = voting to adopt the seventh and eleventh operative paragraphs of Resolution 6-00105, proposed by Matteo Richetti and others; **Contrario** = voting against the seventh and eleventh operative paragraphs of Resolution 6-00105, proposed by Matteo Richetti and others. _(read by the free session judge)_
 
 ### [x] `camera-vs19_266_007` Risoluzione n. 6-00104, ad eccezione dei capoversi secondo, quarto, sesto, ottavo, dodicesimo, diciassettesimo, ventitreesimo, ventiquattresimo e venticinquesim
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
+- Meaning: **Favorevole** = voting to adopt Resolution 6-00104, proposed by Chiara Braga and others, leaving out its nine listed operative paragraphs; **Contrario** = voting against the rest of Resolution 6-00104, proposed by Chiara Braga and others, leaving out its nine listed operative paragraphs. _(read by the free session judge)_
 
 ### [x] `camera-vs19_266_002` Risoluzione n. 6-00102, limitatamente ai capoversi diciottesimo e diciannovesimo della parte dispositiva, GIGLIO VIGNA ALESSANDRO (LEGA), MANTOVANI LUCREZIA MAR
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
+- Meaning: **Favorevole** = voting to adopt the eighteenth and nineteenth operative paragraphs of Resolution 6-00102, proposed by Alessandro Giglio Vigna and others; **Contrario** = voting against the eighteenth and nineteenth operative paragraphs of Resolution 6-00102, proposed by Alessandro Giglio Vigna and others. _(read by the free session judge)_
 
 ### [x] `camera-vs19_251_128` Mozione n. 1-00246, sul capoverso quarto degli impegni FARAONE DAVIDE (IVICRE) ed altri - Votazione Mozione 1_00246
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
+- Meaning: **Favorevole** = voting to keep the fourth paragraph of the commitments in Motion 1-00246, proposed by Davide Faraone and others; **Contrario** = voting against keeping the fourth paragraph of the commitments in Motion 1-00246, proposed by Davide Faraone and others. _(read by the free session judge)_
 
 ### [x] `camera-vs19_251_127` Mozione n. 1-00246, sul capoverso terzo degli impegni FARAONE DAVIDE (IVICRE) ed altri - Votazione Mozione 1_00246
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
+- Meaning: **Favorevole** = voting to keep the third paragraph of the commitments in Motion 1-00246, proposed by Davide Faraone and others; **Contrario** = voting against keeping the third paragraph of the commitments in Motion 1-00246, proposed by Davide Faraone and others. _(read by the free session judge)_
 
 ### [x] `camera-vs19_251_037` Mozione n. 1-00244, sul capoverso sesto degli impegni ORRICO ANNA LAURA (M5S) ed altri - Votazione Mozione 1_00244
 
 - Favorevole +1 / Contrario -1; confirmed by Christopher Joyce on 2026-10-29
+- Meaning: **Favorevole** = voting to keep the sixth paragraph of the commitments in Motion 1-00244, proposed by Anna Laura Orrico and others; **Contrario** = voting against keeping the sixth paragraph of the commitments in Motion 1-00244, proposed by Anna Laura Orrico and others. _(read by the free session judge)_
 
 ### [x] `camera-vs19_237_025` Risoluzione n. 6-00070, ad eccezione dell'impegno n. 20, BRUNO RAFFAELE (M5S) ed altri (DOC LXXXVI 1) - Votazione Risoluzione 6_00070
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
+- Meaning: **Favorevole** = voting to adopt Resolution 6-00070, proposed by Raffaele Bruno and others, leaving out commitment 20; **Contrario** = voting against Resolution 6-00070, proposed by Raffaele Bruno and others, leaving out commitment 20. _(read by the free session judge)_
 
 ### [x] `camera-vs19_237_020` Risoluzione n. 6-00071, limitatamente alla parte dispositiva, ad eccezione degli impegni nn. 14, 20 e 27, GIORDANO ANTONIO (FDI), CANDIANI STEFANO (LEGA), ROSSE
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
+- Meaning: **Favorevole** = voting to adopt the operative part of Resolution 6-00071, proposed by Antonio Giordano and others, leaving out commitments 14, 20 and 27; **Contrario** = voting against the operative part of Resolution 6-00071, proposed by Antonio Giordano and others, leaving out commitments 14, 20 and 27. _(read by the free session judge)_
 
 ### [x] `camera-vs19_232_068` Ratifica accordo Italia-Albania in tema di immigrazione
 
@@ -2030,70 +2041,72 @@ Counts: 2 proposed, 13 procedural (evidence only), 46 need reading, 547 confirme
 ### [x] `camera-vs19_232_067` Ordine del giorno n. 9/1620/18 BORRELLI FRANCESCO EMILIO (AVS) - Votazione Ordine del giorno 9/1620/18 DDL n. 1620
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Ratifica ed esecuzione del Protocollo tra il Governo della Repubblica italiana e il…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting for non-binding order of the day 9/1620/18, a motion attached to the bill ratifying the Italy-Albania migration protocol; **Contrario** = voting against non-binding order of the day 9/1620/18, so the motion would not be adopted on the bill ratifying the Italy-Albania migration protocol. _(read by the free session judge)_
 
 ### [x] `camera-vs19_232_061` Ordine del giorno n. 9/1620/12 BONELLI ANGELO (AVS) - Votazione Ordine del giorno 9/1620/12 DDL n. 1620
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Ratifica ed esecuzione del Protocollo tra il Governo della Repubblica italiana e il…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting for non-binding order of the day 9/1620/12, a motion attached to the bill ratifying the Italy-Albania migration protocol; **Contrario** = voting against non-binding order of the day 9/1620/12, so the motion would not be adopted on the bill ratifying the Italy-Albania migration protocol. _(read by the free session judge)_
 
 ### [x] `camera-vs19_232_058` Ordine del giorno n. 9/1620/9 ZANELLA LUANA (AVS) - Votazione Ordine del giorno 9/1620/9 DDL n. 1620
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Ratifica ed esecuzione del Protocollo tra il Governo della Repubblica italiana e il…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting for non-binding order of the day 9/1620/9, a motion attached to the bill ratifying the Italy-Albania migration protocol; **Contrario** = voting against non-binding order of the day 9/1620/9, so the motion would not be adopted on the bill ratifying the Italy-Albania migration protocol. _(read by the free session judge)_
 
 ### [x] `camera-vs19_232_054` Ordine del giorno n. 9/1620/5 BONAFE' SIMONA (PD-IDP) - Votazione Ordine del giorno 9/1620/5 DDL n. 1620
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Ratifica ed esecuzione del Protocollo tra il Governo della Repubblica italiana e il…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting for non-binding order of the day 9/1620/5, a motion attached to the bill ratifying the Italy-Albania migration protocol; **Contrario** = voting against non-binding order of the day 9/1620/5, so the motion would not be adopted on the bill ratifying the Italy-Albania migration protocol. _(read by the free session judge)_
 
 ### [x] `camera-vs19_232_014` Emendamento 4.28 BONAFE' SIMONA (PD-IDP) - Votazione Emendamento 4.28 DDL n. 1620
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 4.28 to the text “Ratifica ed esecuzione del Protocollo tra il Governo della Repubblica italiana e il…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting for amendment 4.28, which would have changed article 4 of the bill ratifying the Italy-Albania migration protocol; **Contrario** = voting against amendment 4.28, so article 4 of the bill ratifying the Italy-Albania migration protocol would stay as drafted. _(read by the free session judge)_
 
 ### [x] `camera-vs19_232_010` Emendamento 4.24 BONAFE' SIMONA (PD-IDP) - Votazione Emendamento 4.24 DDL n. 1620
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 4.24 to the text “Ratifica ed esecuzione del Protocollo tra il Governo della Repubblica italiana e il…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting for amendment 4.24, which would have changed article 4 of the bill ratifying the Italy-Albania migration protocol; **Contrario** = voting against amendment 4.24, so article 4 of the bill ratifying the Italy-Albania migration protocol would stay as drafted. _(read by the free session judge)_
 
 ### [x] `camera-vs19_232_003` Emendamento 4.6 ROSATO ETTORE (APERRE) - Votazione Emendamento 4.6 DDL n. 1620
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 4.6 to the text “Ratifica ed esecuzione del Protocollo tra il Governo della Repubblica italiana e il…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting for amendment 4.6, which would have changed article 4 of the bill ratifying the Italy-Albania migration protocol; **Contrario** = voting against amendment 4.6, so article 4 of the bill ratifying the Italy-Albania migration protocol would stay as drafted. _(read by the free session judge)_
 
 ### [x] `camera-vs19_231_038` Emendamento 3.61 BONAFE' SIMONA (PD-IDP) - Votazione Emendamento 3.61 DDL n. 1620
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 3.61 to the text “Ratifica ed esecuzione del Protocollo tra il Governo della Repubblica italiana e il…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting for amendment 3.61, which would have changed article 3 of the bill ratifying the Italy-Albania migration protocol; **Contrario** = voting against amendment 3.61, so article 3 of the bill ratifying the Italy-Albania migration protocol would stay as drafted. _(read by the free session judge)_
 
 ### [x] `camera-vs19_231_026` Emendamento 3.37 FRATOIANNI NICOLA (AVS) - Votazione Emendamento 3.37 DDL n. 1620
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 3.37 to the text “Ratifica ed esecuzione del Protocollo tra il Governo della Repubblica italiana e il…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting for amendment 3.37, which would have changed article 3 of the bill ratifying the Italy-Albania migration protocol; **Contrario** = voting against amendment 3.37, so article 3 of the bill ratifying the Italy-Albania migration protocol would stay as drafted. _(read by the free session judge)_
 
 ### [x] `camera-vs19_231_022` Emendamento 3.31 BONAFE' SIMONA (PD-IDP) - Votazione Emendamento 3.31 DDL n. 1620
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 3.31 to the text “Ratifica ed esecuzione del Protocollo tra il Governo della Repubblica italiana e il…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting for amendment 3.31, which would have changed article 3 of the bill ratifying the Italy-Albania migration protocol; **Contrario** = voting against amendment 3.31, so article 3 of the bill ratifying the Italy-Albania migration protocol would stay as drafted. _(read by the free session judge)_
 
 ### [x] `camera-vs19_231_021` Emendamento 3.30 BONAFE' SIMONA (PD-IDP) - Votazione Emendamento 3.30 DDL n. 1620
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 3.30 to the text “Ratifica ed esecuzione del Protocollo tra il Governo della Repubblica italiana e il…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting for amendment 3.30, which would have changed article 3 of the bill ratifying the Italy-Albania migration protocol; **Contrario** = voting against amendment 3.30, so article 3 of the bill ratifying the Italy-Albania migration protocol would stay as drafted. _(read by the free session judge)_
 
 ### [x] `camera-vs19_231_017` Identici emendamenti 3.28 SCHULLIAN MANFRED (M-MIN) e 3.29 BONAFE' SIMONA (PD-IDP) - Votazione Emendamento 3.28 DDL n. 1620
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 3.28 to the text “Ratifica ed esecuzione del Protocollo tra il Governo della Repubblica italiana e il…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting for amendment 3.28 and its identical twin 3.29, which would have changed article 3 of the bill ratifying the Italy-Albania migration protocol; **Contrario** = voting against amendments 3.28 and 3.29, so article 3 of the bill ratifying the Italy-Albania migration protocol would stay as drafted. _(read by the free session judge)_
 
 ### [x] `camera-vs19_228_003` Risoluzione n. 6-00086, ad eccezione dei capoversi sesto, nono, undicesimo, dodicesimo, quattordicesimo, ventitreesimo, ventiquattresimo e ventiseiesimo della p
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
+- Meaning: **Favorevole** = voting to adopt Resolution 6-00086, proposed by Valentina D'Orso and others, leaving out its eight listed operative paragraphs; **Contrario** = voting against Resolution 6-00086, proposed by Valentina D'Orso and others, leaving out its eight listed operative paragraphs. _(read by the free session judge)_
 
 ### [x] `camera-vs19_228_002` Risoluzione n. 6-00085 ZANELLA LUANA (AVS) ed altri - Votazione Risoluzione 6_00085
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
+- Meaning: **Favorevole** = voting to adopt Resolution 6-00085, proposed by Luana Zanella and others; **Contrario** = voting against adopting Resolution 6-00085, proposed by Luana Zanella and others. _(read by the free session judge)_
 
 ### [x] `camera-vs19_222_031` Emendamento 1.30 COLUCCI ALFONSO (M5S) - Votazione Emendamento 1.30 DDL n. 1624
 
@@ -2128,10 +2141,12 @@ Counts: 2 proposed, 13 procedural (evidence only), 46 need reading, 547 confirme
 ### [x] `camera-vs19_212_004` Risoluzione n. 6-00073 MOLINARI RICCARDO (LEGA), FOTI TOMMASO (FDI), BARELLI PAOLO (FI-PPE), LUPI MAURIZIO (NM-M) ed altri - Votazione Risoluzione 6_00073
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
+- Meaning: **Favorevole** = voting to adopt Resolution 6-00073, proposed by Riccardo Molinari and others; **Contrario** = voting against adopting Resolution 6-00073, proposed by Riccardo Molinari and others. _(read by the free session judge)_
 
 ### [x] `camera-vs19_212_003` Risoluzione n. 6-00072, sulla premessa, congiuntamente ai capoversi quarto, quinto e settimo della parte dispositiva FARAONE DAVIDE (IVICRE) ed altri - Votazion
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
+- Meaning: **Favorevole** = voting to keep the preamble, together with the fourth, fifth and seventh operative paragraphs of Resolution 6-00072, proposed by Davide Faraone and others; **Contrario** = voting against keeping the preamble, together with the fourth, fifth and seventh operative paragraphs of Resolution 6-00072, proposed by Davide Faraone and others. _(read by the free session judge)_
 
 ### [x] `camera-vs19_204_047` Conversione decreto immigrazione e sicurezza
 
@@ -2141,57 +2156,57 @@ Counts: 2 proposed, 13 procedural (evidence only), 46 need reading, 547 confirme
 ### [x] `camera-vs19_204_036` Ordine del giorno n. 9/1458/73 ASCARI STEFANIA (M5S) - Votazione Ordine del giorno 9/1458/73 DDL n. 1458
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 5 ottobre 2023, n. 133…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = yes backed the non-binding motion attached to the bill converting the October 2023 immigration and international protection decree into law; **Contrario** = no opposed that non-binding motion on the bill converting the October 2023 immigration and international protection decree into law. _(read by the free session judge)_
 
 ### [x] `camera-vs19_204_033` Ordine del giorno n. 9/1458/70 CANTONE LUCIANO (M5S) - Votazione Ordine del giorno 9/1458/70 DDL n. 1458
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 5 ottobre 2023, n. 133…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = yes backed the non-binding motion attached to the bill converting the October 2023 immigration and international protection decree into law; **Contrario** = no opposed that non-binding motion on the bill converting the October 2023 immigration and international protection decree into law. _(read by the free session judge)_
 
 ### [x] `camera-vs19_204_029` Ordine del giorno n. 9/1458/67, limitatamente alla parte dispositiva, LOMUTI ARNALDO (M5S) - Votazione Ordine del giorno 9/1458/67, DDL n. 1458
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 5 ottobre 2023, n. 133…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = yes approved the operative part of Lomuti's non-binding motion on the bill converting the October 2023 immigration and international protection decree into law; **Contrario** = no voted against approving the operative part of Lomuti's non-binding motion on the bill converting the October 2023 immigration and international protection decree into law. _(read by the free session judge)_
 
 ### [x] `camera-vs19_204_022` Ordine del giorno n. 9/1458/60 SCUTELLA' ELISA (M5S) - Votazione Ordine del giorno 9/1458/60 DDL n. 1458
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 5 ottobre 2023, n. 133…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = yes backed the non-binding motion attached to the bill converting the October 2023 immigration and international protection decree into law; **Contrario** = no opposed that non-binding motion on the bill converting the October 2023 immigration and international protection decree into law. _(read by the free session judge)_
 
 ### [x] `camera-vs19_204_019` Ordine del giorno n. 9/1458/57 DI LAURO CARMEN (M5S) - Votazione Ordine del giorno 9/1458/57 DDL n. 1458
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 5 ottobre 2023, n. 133…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = yes backed the non-binding motion attached to the bill converting the October 2023 immigration and international protection decree into law; **Contrario** = no opposed that non-binding motion on the bill converting the October 2023 immigration and international protection decree into law. _(read by the free session judge)_
 
 ### [x] `camera-vs19_204_018` Ordine del giorno n. 9/1458/56 DONNO LEONARDO (M5S) - Votazione Ordine del giorno 9/1458/56 DDL n. 1458
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 5 ottobre 2023, n. 133…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = yes backed the non-binding motion attached to the bill converting the October 2023 immigration and international protection decree into law; **Contrario** = no opposed that non-binding motion on the bill converting the October 2023 immigration and international protection decree into law. _(read by the free session judge)_
 
 ### [x] `camera-vs19_204_016` Ordine del giorno n. 9/1458/54 COLUCCI ALFONSO (M5S) - Votazione Ordine del giorno 9/1458/54 DDL n. 1458
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 5 ottobre 2023, n. 133…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = yes backed the non-binding motion attached to the bill converting the October 2023 immigration and international protection decree into law; **Contrario** = no opposed that non-binding motion on the bill converting the October 2023 immigration and international protection decree into law. _(read by the free session judge)_
 
 ### [x] `camera-vs19_204_014` Ordine del giorno n. 9/1458/52 QUARTINI ANDREA (M5S) - Votazione Ordine del giorno 9/1458/52 DDL n. 1458
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 5 ottobre 2023, n. 133…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = yes backed the non-binding motion attached to the bill converting the October 2023 immigration and international protection decree into law; **Contrario** = no opposed that non-binding motion on the bill converting the October 2023 immigration and international protection decree into law. _(read by the free session judge)_
 
 ### [x] `camera-vs19_204_007` Ordine del giorno n. 9/1458/42 MARI FRANCESCO (AVS) - Votazione Ordine del giorno 9/1458/42 DDL n. 1458
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 5 ottobre 2023, n. 133…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = yes backed the non-binding motion attached to the bill converting the October 2023 immigration and international protection decree into law; **Contrario** = no opposed that non-binding motion on the bill converting the October 2023 immigration and international protection decree into law. _(read by the free session judge)_
 
 ### [x] `camera-vs19_204_005` Ordine del giorno n. 9/1458/39 FRATOIANNI NICOLA (AVS) - Votazione Ordine del giorno 9/1458/39 DDL n. 1458
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 5 ottobre 2023, n. 133…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes supported a non-binding order of the day on the bill converting the October 2023 immigration and security decree into law; **Contrario** = voting No opposed that non-binding order of the day, so the Chamber did not endorse it. _(read by the free session judge)_
 
 ### [x] `camera-vs19_204_004` Ordine del giorno n. 9/1458/38 PASTORINO LUCA (MISTO) - Votazione Ordine del giorno 9/1458/38 DDL n. 1458
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 5 ottobre 2023, n. 133…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes supported a non-binding order of the day on the bill converting the October 2023 immigration and security decree into law; **Contrario** = voting No opposed that non-binding order of the day, so the Chamber did not endorse it. _(read by the free session judge)_
 
 ### [x] `camera-vs19_203_034` Fiducia conversione decreto immigrazione e sicurezza
 
@@ -2217,32 +2232,32 @@ Counts: 2 proposed, 13 procedural (evidence only), 46 need reading, 547 confirme
 ### [x] `camera-vs19_190_003` Ordine del giorno n. 9/1517/11 FURFARO MARCO (PD-IDP) - Votazione Ordine del giorno 9/1517/11 DDL n. 1517
 
 - Favorevole -2 / Contrario +2; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 15 settembre 2023, n. 123…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = yes backed the non-binding motion attached to the bill converting the September 2023 decree on youth distress, educational poverty, juvenile crime and children's online safety into law; **Contrario** = no opposed that non-binding motion on the bill converting the September 2023 youth distress and children's online safety decree into law. _(read by the free session judge)_
 
 ### [x] `camera-vs19_187_020` Ordine del giorno n. 9/1416/33 PELLEGRINI MARCO (M5S) - Votazione Ordine del giorno 9/1416/33 DDL n. 1416
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 19 settembre 2023, n. 124…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = yes backed the non-binding motion attached to the bill converting the September 2023 decree on cohesion policy, Southern Italy's economy and immigration into law; **Contrario** = no opposed that non-binding motion on the bill converting the September 2023 decree on cohesion policy, Southern Italy's economy and immigration into law. _(read by the free session judge)_
 
 ### [x] `camera-vs19_185_064` Ordine del giorno n. 9/1294 E ABB/13 BONELLI ANGELO (AVS) - Votazione Ordine del giorno 9/1294 E ABB/13 DDL n. 1294
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Disposizioni per il contrasto della violenza sulle donne e della violenza domestica”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = yes backed Bonelli's non-binding motion on the bill on combating violence against women and domestic violence; **Contrario** = no opposed Bonelli's non-binding motion on the bill on combating violence against women and domestic violence. _(read by the free session judge)_
 
 ### [x] `camera-vs19_185_059` Ordine del giorno n. 9/1294 E ABB/4 ASCARI STEFANIA (M5S) - Votazione Ordine del giorno 9/1294 E ABB/4 DDL n. 1294
 
 - Favorevole -2 / Contrario +2; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Disposizioni per il contrasto della violenza sulle donne e della violenza domestica”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = yes backed the non-binding motion attached to the bill on combating violence against women and domestic violence; **Contrario** = no opposed that non-binding motion on the bill on combating violence against women and domestic violence. _(read by the free session judge)_
 
 ### [x] `camera-vs19_185_033` Emendamento 15.101 FORATTINI ANTONELLA (PD-IDP) - Votazione Emendamento 15.101 DDL n. 1294
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 15.101 to the text “Disposizioni per il contrasto della violenza sulle donne e della violenza domestica”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = yes backed amendment 15.101 to the bill on combating violence against women and domestic violence; **Contrario** = no opposed amendment 15.101, leaving the bill's text on combating violence against women and domestic violence as it stood. _(read by the free session judge)_
 
 ### [x] `camera-vs19_185_028` Emendamento 13.2 CAFIERO DE RAHO FEDERICO (M5S) - Votazione Emendamento 13.2 DDL n. 1294
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 13.2 to the text “Disposizioni per il contrasto della violenza sulle donne e della violenza domestica”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = yes backed amendment 13.2 to the bill on combating violence against women and domestic violence; **Contrario** = no opposed amendment 13.2, leaving the bill's text on combating violence against women and domestic violence as it stood. _(read by the free session judge)_
 
 ### [x] `camera-vs19_184_102` Risoluzione n. 6-00065, ad eccezione dei capoversi primo, secondo, terzo e settimo della parte dispositiva, RICHETTI MATTEO (AIV-RE) ed altri - Votazione Risolu
 
@@ -2302,22 +2317,22 @@ Counts: 2 proposed, 13 procedural (evidence only), 46 need reading, 547 confirme
 ### [x] `camera-vs19_168_003` Ordine del giorno n. 9/1373/4, come riformulato, ASCARI STEFANIA (M5S) - Votazione Ordine del giorno 9/1373/4, DDL n. 1373
 
 - Favorevole +2 / Contrario -2; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 10 agosto 2023, n. 105…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes approved a non-binding order of the day attached to the bill converting decree-law 105 of 2023; **Contrario** = voting No opposed that non-binding order of the day attached to the bill converting decree-law 105 of 2023. _(read by the free session judge)_
 
 ### [x] `camera-vs19_161_012` Ordine del giorno n. 9/1344/4 PICCOLOTTI ELISABETTA (AVS) - Votazione Ordine del giorno 9/1344/4 DDL n. 1344
 
 - Favorevole -2 / Contrario +2; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Disposizioni per l'assestamento del bilancio dello Stato per l'anno finanziario 2023”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote supported a non-binding motion attached to the 2023 State budget adjustment bill, which the chamber rejected; **Contrario** = a No vote opposed that non-binding motion on the 2023 State budget adjustment bill. _(read by the free session judge)_
 
 ### [x] `camera-vs19_157_014` Emendamento 3.200 delle Commissioni - Votazione Emendamento 3.200 PDL n. 0536
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 3.200 to the text “Modifiche al codice penale, alla legge 29 maggio 2017, n. 71, e al regio decreto-legge 20…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote adopted committee amendment 3.200 to the bill amending the criminal code on bullying and rehabilitative measures for minors; **Contrario** = a No vote opposed committee amendment 3.200, leaving that part of the bill as it stood. _(read by the free session judge)_
 
 ### [x] `camera-vs19_153_024` Ordine del giorno n. 9/418/7 ZANELLA LUANA (AVS) - Votazione Ordine del giorno 9/418/7 PDL n. 0418
 
 - Favorevole -2 / Contrario +2; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Introduzione dello sviluppo di competenze non cognitive e trasversali nei percorsi delle…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote supported a non-binding motion on the bill developing non-cognitive and transversal skills in schools and adult education; **Contrario** = a No vote opposed that non-binding motion on the bill developing non-cognitive and transversal skills in schools and adult education. _(read by the free session judge)_
 
 ### [x] `camera-vs19_147_042` Maternità surrogata reato universale
 
@@ -2540,34 +2555,37 @@ Counts: 2 proposed, 13 procedural (evidence only), 46 need reading, 547 confirme
 ### [x] `camera-vs19_137_098` Emendamento 5.51 ALIFANO ENRICA (M5S) - Votazione Emendamento 5.51 DDL n. 1038
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 5.51 to the text “Emendamento 5.51 ALIFANO ENRICA (M5S) - Votazione Emendamento 5.51 DDL n. 1038”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote adopted amendment 5.51 to the bill giving the government powers to reform the tax system; **Contrario** = a No vote opposed amendment 5.51, leaving the tax reform enabling bill as it stood. _(read by the free session judge)_
 
 ### [x] `camera-vs19_137_083` Emendamento 5.28 DELLA VEDOVA BENEDETTO (MISTO) - Votazione Emendamento 5.28 DDL n. 1038
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 5.28 to the text “Emendamento 5.28 DELLA VEDOVA BENEDETTO (MISTO) - Votazione Emendamento 5.28 DDL n. 1038”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote adopted amendment 5.28 to the bill giving the government powers to reform the tax system; **Contrario** = a No vote opposed amendment 5.28, leaving the tax reform enabling bill as it stood. _(read by the free session judge)_
 
 ### [x] `camera-vs19_137_033` Emendamento 2.64 ALIFANO ENRICA (M5S) - Votazione Emendamento 2.64 DDL n. 1038
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 2.64 to the text “Emendamento 2.64 ALIFANO ENRICA (M5S) - Votazione Emendamento 2.64 DDL n. 1038”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote adopted amendment 2.64 to the bill giving the government powers to reform the tax system; **Contrario** = a No vote opposed amendment 2.64, leaving the tax reform enabling bill as it stood. _(read by the free session judge)_
 
 ### [x] `camera-vs19_137_009` Emendamento 2.9 ALIFANO ENRICA (M5S) - Votazione Emendamento 2.9 DDL n. 1038
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 2.9 to the text “Emendamento 2.9 ALIFANO ENRICA (M5S) - Votazione Emendamento 2.9 DDL n. 1038”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote adopted amendment 2.9 to the bill giving the government powers to reform the tax system; **Contrario** = a No vote opposed amendment 2.9, leaving the tax reform enabling bill as it stood. _(read by the free session judge)_
 
 ### [x] `camera-vs19_128_015` Risoluzione n. 6-00042, limitatamente alla parte dispositiva, ad eccezione dei capoversi terzo e quinto, ZANELLA LUANA (AVS) ed altri - Votazione Risoluzione 6_
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
+- Meaning: **Favorevole** = a Yes vote supported approving the operative part of resolution 6-00042, leaving out its third and fifth paragraphs; **Contrario** = a No vote opposed approving the operative part of resolution 6-00042, leaving out its third and fifth paragraphs. _(read by the free session judge)_
 
 ### [x] `camera-vs19_128_007` Risoluzione n. 6-00040, ad eccezione delle lettere a) e b) del capoverso primo, della parte dispositiva, SCERRA FILIPPO (M5S) ed altri - Votazione Risoluzione 6
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
+- Meaning: **Favorevole** = a Yes vote supported approving resolution 6-00040, minus letters a) and b) of its first operative paragraph; **Contrario** = a No vote opposed approving resolution 6-00040, minus letters a) and b) of its first operative paragraph. _(read by the free session judge)_
 
 ### [x] `camera-vs19_128_003` Risoluzione n. 6-00039, ad eccezione dei capoversi dodicesimo e diciassettesimo, della parte dispositiva, BARELLI PAOLO (FI-PPE), LUPI MAURIZIO (NM-M), FOTI TOM
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
+- Meaning: **Favorevole** = a Yes vote approved resolution 6-00039 in the Chamber of Deputies, leaving out its twelfth and seventeenth operative paragraphs; **Contrario** = a No vote opposed approving resolution 6-00039, minus its twelfth and seventeenth operative paragraphs. _(read by the free session judge)_
 
 ### [x] `camera-vs19_128_002` Risoluzione n. 6-00038, limitatamente ai capoversi primo, secondo, terzo, quinto riformulato, sesto e settimo riformulato, della parte dispositiva, RICHETTI MAT
 
@@ -2576,129 +2594,137 @@ Counts: 2 proposed, 13 procedural (evidence only), 46 need reading, 547 confirme
 ### [x] `camera-vs19_114_050` Ordine del giorno n. 9/1114/89 PORTA FABIO (PD-IDP) - Votazione Ordine del giorno 9/1114/89 DDL n. 1114
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 22 aprile 2023, n. 44, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting in favour backed the non-binding order of the day on the urgent decree strengthening public administration capacity, but the Chamber rejected it; **Contrario** = voting against opposed adopting the non-binding order of the day on the urgent decree strengthening public administration capacity. _(read by the free session judge)_
 
 ### [x] `camera-vs19_108_003` Mozione n. 1-00141, come riformulata, GIRELLI GIAN ANTONIO (PD-IDP) ed altri - Votazione Mozione 1_00141
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
+- Meaning: **Favorevole** = a Yes vote approved motion 1-00141 in its reworded form; **Contrario** = a No vote opposed approving motion 1-00141 in its reworded form. _(read by the free session judge)_
 
 ### [x] `camera-vs19_097_077` Ordine del giorno n. 9/1112/84 BORRELLI FRANCESCO EMILIO (AVS) - Votazione Ordine del giorno 9/1112/84 DDL n. 1112
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 10 marzo 2023, n. 20, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed order of the day 9/1112/84, a non-binding motion on the decree on foreign worker entry and irregular immigration, but it was not adopted; **Contrario** = voting No opposed order of the day 9/1112/84, a non-binding motion on the decree on foreign worker entry and irregular immigration. _(read by the free session judge)_
 
 ### [x] `camera-vs19_097_076` Ordine del giorno n. 9/1112/83, limitatamente alla parte dispositiva, DORI DEVIS (AVS) - Votazione Ordine del giorno 9/1112/83, DDL n. 1112
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 10 marzo 2023, n. 20, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed the operative part of order of the day 9/1112/83, a non-binding motion on the decree on foreign worker entry and irregular immigration, but it was not adopted; **Contrario** = voting No opposed the operative part of order of the day 9/1112/83, a non-binding motion on the decree on foreign worker entry and irregular immigration. _(read by the free session judge)_
 
 ### [x] `camera-vs19_097_075` Ordine del giorno n. 9/1112/82 ZAN ALESSANDRO (PD-IDP) - Votazione Ordine del giorno 9/1112/82 DDL n. 1112
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 10 marzo 2023, n. 20, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed order of the day 9/1112/82, a non-binding motion on the decree on foreign worker entry and irregular immigration, but it was not adopted; **Contrario** = voting No opposed order of the day 9/1112/82, a non-binding motion on the decree on foreign worker entry and irregular immigration. _(read by the free session judge)_
 
 ### [x] `camera-vs19_097_072` Ordine del giorno n. 9/1112/79 GIANASSI FEDERICO (PD-IDP) - Votazione Ordine del giorno 9/1112/79 DDL n. 1112
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 10 marzo 2023, n. 20, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed order of the day 9/1112/79, a non-binding motion on the decree on foreign worker entry and irregular immigration, but it was not adopted; **Contrario** = voting No opposed order of the day 9/1112/79, a non-binding motion on the decree on foreign worker entry and irregular immigration. _(read by the free session judge)_
 
 ### [x] `camera-vs19_097_070` Ordine del giorno n. 9/1112/77 FORATTINI ANTONELLA (PD-IDP) - Votazione Ordine del giorno 9/1112/77 DDL n. 1112
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 10 marzo 2023, n. 20, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed order of the day 9/1112/77, a non-binding motion on the decree on foreign worker entry and irregular immigration, but it was not adopted; **Contrario** = voting No opposed order of the day 9/1112/77, a non-binding motion on the decree on foreign worker entry and irregular immigration. _(read by the free session judge)_
 
 ### [x] `camera-vs19_097_067` Ordine del giorno n. 9/1112/74 IACONO GIOVANNA (PD-IDP) - Votazione Ordine del giorno 9/1112/74 DDL n. 1112
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 10 marzo 2023, n. 20, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed order of the day 9/1112/74, a non-binding motion on the decree on foreign worker entry and irregular immigration, but it was not adopted; **Contrario** = voting No opposed order of the day 9/1112/74, a non-binding motion on the decree on foreign worker entry and irregular immigration. _(read by the free session judge)_
 
 ### [x] `camera-vs19_097_066` Ordine del giorno n. 9/1112/73 SCOTTO ARTURO (PD-IDP) - Votazione Ordine del giorno 9/1112/73 DDL n. 1112
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 10 marzo 2023, n. 20, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed order of the day 9/1112/73, a non-binding motion on the decree on foreign worker entry and irregular immigration, but it was not adopted; **Contrario** = voting No opposed order of the day 9/1112/73, a non-binding motion on the decree on foreign worker entry and irregular immigration. _(read by the free session judge)_
 
 ### [x] `camera-vs19_097_026` Ordine del giorno n. 9/1112/33 BONELLI ANGELO (AVS) - Votazione Ordine del giorno 9/1112/33 DDL n. 1112
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 10 marzo 2023, n. 20, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed order of the day 9/1112/33, a non-binding motion on the decree on foreign worker entry and irregular immigration, but it was not adopted; **Contrario** = voting No opposed order of the day 9/1112/33, a non-binding motion on the decree on foreign worker entry and irregular immigration. _(read by the free session judge)_
 
 ### [x] `camera-vs19_097_024` Ordine del giorno n. 9/1112/31 ZANELLA LUANA (AVS) - Votazione Ordine del giorno 9/1112/31 DDL n. 1112
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 10 marzo 2023, n. 20, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed order of the day 9/1112/31, a non-binding motion on the decree on foreign worker entry and irregular immigration, but it was not adopted; **Contrario** = voting No opposed order of the day 9/1112/31, a non-binding motion on the decree on foreign worker entry and irregular immigration. _(read by the free session judge)_
 
 ### [x] `camera-vs19_097_022` Ordine del giorno n. 9/1112/29 RICCIARDI RICCARDO (M5S) - Votazione Ordine del giorno 9/1112/29 DDL n. 1112
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 10 marzo 2023, n. 20, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed order of the day 9/1112/29, a non-binding motion on the decree on foreign worker entry and irregular immigration, but it was not adopted; **Contrario** = voting No opposed order of the day 9/1112/29, a non-binding motion on the decree on foreign worker entry and irregular immigration. _(read by the free session judge)_
 
 ### [x] `camera-vs19_097_020` Ordine del giorno n. 9/1112/27 DI LAURO CARMEN (M5S) - Votazione Ordine del giorno 9/1112/27 DDL n. 1112
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 10 marzo 2023, n. 20, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed order of the day 9/1112/27, a non-binding motion on the decree on foreign worker entry and irregular immigration, but it was not adopted; **Contrario** = voting No opposed order of the day 9/1112/27, a non-binding motion on the decree on foreign worker entry and irregular immigration. _(read by the free session judge)_
 
 ### [x] `camera-vs19_097_008` Ordine del giorno n. 9/1112/9 BALDINO VITTORIA (M5S) - Votazione Ordine del giorno 9/1112/9 DDL n. 1112
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 10 marzo 2023, n. 20, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed order of the day 9/1112/9, a non-binding motion on the decree on foreign worker entry and irregular immigration, but it was not adopted; **Contrario** = voting No opposed order of the day 9/1112/9, a non-binding motion on the decree on foreign worker entry and irregular immigration. _(read by the free session judge)_
 
 ### [x] `camera-vs19_097_005` Ordine del giorno n. 9/1112/6 AURIEMMA CARMELA (M5S) - Votazione Ordine del giorno 9/1112/6 DDL n. 1112
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 10 marzo 2023, n. 20, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes backed order of the day 9/1112/6, a non-binding motion on the decree on foreign worker entry and irregular immigration, but it was not adopted; **Contrario** = voting No opposed order of the day 9/1112/6, a non-binding motion on the decree on foreign worker entry and irregular immigration. _(read by the free session judge)_
 
 ### [x] `camera-vs19_097_002` Ordine del giorno n. 9/1112/2 (Versione corretta) CANDIANI STEFANO (LEGA) - Votazione Ordine del giorno 9/1112/2 DDL n. 1112
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 10 marzo 2023, n. 20, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = voting Yes adopted order of the day 9/1112/2, a non-binding motion on the decree on foreign worker entry and irregular immigration; **Contrario** = voting No opposed order of the day 9/1112/2, a non-binding motion on the decree on foreign worker entry and irregular immigration. _(read by the free session judge)_
 
 ### [x] `camera-vs19_077_025` Ordine del giorno n. 9/939/19, limitatamente alle premesse e ai capoversi primo, secondo, quarto e quinto della parte dispositiva, ZARATTI FILIBERTO (AVS) - Vot
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 2 marzo 2023, n. 16, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = to adopt the preamble and paragraphs one, two, four and five of Filiberto Zaratti's non-binding order of the day on the Ukraine protection decree; **Contrario** = to reject those parts of the order of the day, so the House does not endorse them. _(read by the free session judge)_
 
 ### [x] `camera-vs19_077_004` Emendamento 1.8 AURIEMMA CARMELA (M5S) - Votazione Emendamento 1.8 DDL n. 0939
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 1.8 to the text “Conversione in legge, con modificazioni, del decreto-legge 2 marzo 2023, n. 16, recante…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = to adopt amendment 1.8, proposed by Carmela Auriemma, to the decree-law on temporary protection for people from Ukraine; **Contrario** = to reject amendment 1.8, leaving the decree-law text unchanged. _(read by the free session judge)_
 
 ### [x] `camera-vs19_073_009` Risoluzione n. 6-00025, limitatamente ai capoversi sesto, decimo e undicesimo della parte dispositiva, MOLINARI RICCARDO (LEGA), CATTANEO ALESSANDRO (FI-PPE), L
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
+- Meaning: **Favorevole** = a Yes vote approved only the sixth, tenth and eleventh operative paragraphs of resolution 6-00025; **Contrario** = a No vote opposed approving only the sixth, tenth and eleventh operative paragraphs of resolution 6-00025. _(read by the free session judge)_
 
 ### [x] `camera-vs19_073_006` Risoluzione n. 6-00024, ad eccezione del capoverso primo della parte dispositiva, SERRACCHIANI DEBORA (PD-IDP) ed altri - Votazione Risoluzione 6_00024
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
+- Meaning: **Favorevole** = a Yes vote supported approving resolution 6-00024, minus the first paragraph of its operative part; **Contrario** = a No vote opposed approving resolution 6-00024, minus the first paragraph of its operative part. _(read by the free session judge)_
 
 ### [x] `camera-vs19_073_003` Risoluzione n. 6-00023, come riformulata, ad eccezione dei capoversi settimo, ottavo, decismo, dodicesimo, quattordicesimo, quindicesimo e sedicesimo della prem
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
+- Meaning: **Favorevole** = a Yes vote approved resolution 6-00023 as reworded, leaving out the listed paragraphs of its preamble and operative part; **Contrario** = a No vote opposed approving resolution 6-00023 as reworded, minus the listed paragraphs of its preamble and operative part. _(read by the free session judge)_
 
 ### [x] `camera-vs19_073_001` Risoluzione n. 6-00022, ad eccezione della lettera a) del capoverso primo della parte dispositiva, SILVESTRI FRANCESCO (M5S) ed altri - Votazione Risoluzione 6_
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
+- Meaning: **Favorevole** = a Yes vote supported approving resolution 6-00022, minus letter a) of its first operative paragraph; **Contrario** = a No vote opposed approving resolution 6-00022, minus letter a) of its first operative paragraph. _(read by the free session judge)_
 
 ### [x] `camera-vs19_072_012` Emendamento 1.4 QUARTINI ANDREA (M5S) - Votazione Emendamento 1.4 DDL n. 0977
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt amendment 1.4 to the text “Deleghe al Governo in materia di politiche in favore delle persone anziane”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = to adopt amendment 1.4, proposed by Andrea Quartini, to the bill delegating powers to government on policies for older people; **Contrario** = to reject amendment 1.4, leaving the bill on policies for older people unchanged. _(read by the free session judge)_
 
 ### [x] `camera-vs19_065_018` Mozione n. 1-00069, limitatamente alla parte dispositiva, come riformulata, ad eccezione del capoverso secondo, ZANELLA LUANA (AVS) ed altri - Votazione Mozione
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
+- Meaning: **Favorevole** = a Yes vote approved motion 1-00069's operative part as reformulated, minus its second paragraph; **Contrario** = a No vote opposed approving motion 1-00069's operative part as reformulated, minus its second paragraph. _(read by the free session judge)_
 
 ### [x] `camera-vs19_065_015` Mozione n. 1-00067 (Nuova formulazione), limitatamente alla parte dispositiva, come riformulata, FURFARO MARCO (PD-IDP) ed altri - Votazione Mozione 1_00067
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
+- Meaning: **Favorevole** = a Yes vote approved the operative part of motion 1-00067 in its new wording, as reformulated; **Contrario** = a No vote opposed approving the operative part of motion 1-00067 in its new wording, as reformulated. _(read by the free session judge)_
 
 ### [x] `camera-vs19_065_008` Mozione n. 1-00051, limitatamente alla parte dispositiva, ad eccezione dei capoversi terzo, quinto, settimo, ottavo e ventiquattresimo, come riformulato, SPORTI
 
 - out of play: Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical; confirmed by Christopher Joyce on 2026-10-29
+- Meaning: **Favorevole** = a Yes vote approved motion 1-00051's operative part as reworded, minus its third, fifth, seventh, eighth and twenty-fourth paragraphs; **Contrario** = a No vote opposed approving motion 1-00051's operative part as reworded, minus its third, fifth, seventh, eighth and twenty-fourth paragraphs. _(read by the free session judge)_
 
 ### [x] `camera-vs19_057_051` Ordine del giorno n. 9/888/42, nel testo riformulato, GRIMALDI MARCO (AVS) - Votazione Ordine del giorno 9/888/42, DDL n. 0888
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 29 dicembre 2022, n. 198…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = to adopt Marco Grimaldi's reworded non-binding order of the day on the decree extending deadlines for delegated legislation; **Contrario** = to reject that order of the day, so the House does not endorse it. _(read by the free session judge)_
 
 ### [x] `camera-vs19_052_001` Conversione decreto flussi migratori
 
@@ -2708,57 +2734,57 @@ Counts: 2 proposed, 13 procedural (evidence only), 46 need reading, 547 confirme
 ### [x] `camera-vs19_051_036` Ordine del giorno n. 9/750/43 QUARTINI ANDREA (M5S) - Votazione Ordine del giorno 9/750/43 DDL n. 0750
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 2 gennaio 2023, n. 1, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote supported non-binding motion 9/750/43 on the migration decree-law of 2 January 2023; the chamber rejected it; **Contrario** = a No vote opposed non-binding motion 9/750/43 on the migration decree-law of 2 January 2023. _(read by the free session judge)_
 
 ### [x] `camera-vs19_051_033` Ordine del giorno n. 9/750/40 COLUCCI ALFONSO (M5S) - Votazione Ordine del giorno 9/750/40 DDL n. 0750
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 2 gennaio 2023, n. 1, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote supported non-binding motion 9/750/40 on the migration decree-law of 2 January 2023; the chamber rejected it; **Contrario** = a No vote opposed non-binding motion 9/750/40 on the migration decree-law of 2 January 2023. _(read by the free session judge)_
 
 ### [x] `camera-vs19_051_031` Ordine del giorno n. 9/750/37 CARMINA IDA (M5S) - Votazione Ordine del giorno 9/750/37 DDL n. 0750
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 2 gennaio 2023, n. 1, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote supported non-binding motion 9/750/37 on the migration decree-law of 2 January 2023; the chamber rejected it; **Contrario** = a No vote opposed non-binding motion 9/750/37 on the migration decree-law of 2 January 2023. _(read by the free session judge)_
 
 ### [x] `camera-vs19_051_030` Ordine del giorno n. 9/750/36 IARIA ANTONINO (M5S) - Votazione Ordine del giorno 9/750/36 DDL n. 0750
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 2 gennaio 2023, n. 1, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote supported non-binding motion 9/750/36 on the migration decree-law of 2 January 2023; the chamber rejected it; **Contrario** = a No vote opposed non-binding motion 9/750/36 on the migration decree-law of 2 January 2023. _(read by the free session judge)_
 
 ### [x] `camera-vs19_051_025` Ordine del giorno n. 9/750/31 RICCIARDI TONI (PD-IDP) - Votazione Ordine del giorno 9/750/31 DDL n. 0750
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 2 gennaio 2023, n. 1, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote supported non-binding motion 9/750/31 on the migration decree-law of 2 January 2023; the chamber rejected it; **Contrario** = a No vote opposed non-binding motion 9/750/31 on the migration decree-law of 2 January 2023. _(read by the free session judge)_
 
 ### [x] `camera-vs19_051_010` Ordine del giorno n. 9/750/14 MARI FRANCESCO (AVS) - Votazione Ordine del giorno 9/750/14 DDL n. 0750
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 2 gennaio 2023, n. 1, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote supported non-binding motion 9/750/14 on the migration decree-law of 2 January 2023; the chamber rejected it; **Contrario** = a No vote opposed non-binding motion 9/750/14 on the migration decree-law of 2 January 2023. _(read by the free session judge)_
 
 ### [x] `camera-vs19_051_009` Ordine del giorno n. 9/750/13 FRATOIANNI NICOLA (AVS) - Votazione Ordine del giorno 9/750/13 DDL n. 0750
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 2 gennaio 2023, n. 1, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote supported non-binding motion 9/750/13 on the migration decree-law of 2 January 2023; the chamber rejected it; **Contrario** = a No vote opposed non-binding motion 9/750/13 on the migration decree-law of 2 January 2023. _(read by the free session judge)_
 
 ### [x] `camera-vs19_051_007` Ordine del giorno n. 9/750/11 EVI ELEONORA (AVS) - Votazione Ordine del giorno 9/750/11 DDL n. 0750
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 2 gennaio 2023, n. 1, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote supported non-binding motion 9/750/11 on the migration decree-law of 2 January 2023; the chamber rejected it; **Contrario** = a No vote opposed non-binding motion 9/750/11 on the migration decree-law of 2 January 2023. _(read by the free session judge)_
 
 ### [x] `camera-vs19_051_006` Ordine del giorno n. 9/750/10 GHIRRA FRANCESCA (AVS) - Votazione Ordine del giorno 9/750/10 DDL n. 0750
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 2 gennaio 2023, n. 1, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote supported non-binding motion 9/750/10 on the migration decree-law of 2 January 2023; the chamber rejected it; **Contrario** = a No vote opposed non-binding motion 9/750/10 on the migration decree-law of 2 January 2023. _(read by the free session judge)_
 
 ### [x] `camera-vs19_051_002` Ordine del giorno n. 9/750/5 D'ALESSIO ANTONIO (AIV-RE) - Votazione Ordine del giorno 9/750/5 DDL n. 0750
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 2 gennaio 2023, n. 1, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote supported non-binding motion 9/750/5 on the migration decree-law of 2 January 2023; the chamber rejected it; **Contrario** = a No vote opposed non-binding motion 9/750/5 on the migration decree-law of 2 January 2023. _(read by the free session judge)_
 
 ### [x] `camera-vs19_051_001` Ordine del giorno n. 9/750/4 FARAONE DAVIDE (AIV-RE) - Votazione Ordine del giorno 9/750/4 DDL n. 0750
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 2 gennaio 2023, n. 1, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = to adopt Davide Faraone's non-binding order of the day on the decree-law on managing migration flows; **Contrario** = to reject that order of the day, so the House does not endorse it. _(read by the free session judge)_
 
 ### [x] `camera-vs19_046_004` Emendamento 1.101 GIACHETTI ROBERTO (AIV-RE) - Votazione Emendamento 1.101 PDL n. 0303
 
@@ -2773,16 +2799,17 @@ Counts: 2 proposed, 13 procedural (evidence only), 46 need reading, 547 confirme
 ### [x] `camera-vs19_042_021` Ordine del giorno n. 9/640 e ABB./2, come riformulato, ASCARI STEFANIA (M5S) - Votazione Ordine del giorno 9/640 e ABB./2, PDL n. 0640
 
 - Favorevole -2 / Contrario +2; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Istituzione di una Commissione parlamentare di inchiesta sul femminicidio, nonché su ogni…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote adopted a non-binding motion on the bill setting up a parliamentary inquiry into femicide and all gender-based violence; **Contrario** = a No vote opposed adopting that non-binding motion on the femicide inquiry bill. _(read by the free session judge)_
 
 ### [x] `camera-vs19_039_018` Risoluzione n. 6-00019, limitatamente al capoverso quindicesimo della parte dispositiva, SILVESTRI FRANCESCO (M5S) ed altri - Votazione Risoluzione 6_00019
 
 - Favorevole -1 / Contrario +1; confirmed by Christopher Joyce on 2026-10-29
+- Meaning: **Favorevole** = a Yes vote supported approving only the fifteenth operative paragraph of resolution 6-00019; **Contrario** = a No vote opposed approving only the fifteenth operative paragraph of resolution 6-00019. _(read by the free session judge)_
 
 ### [x] `camera-vs19_027_045` Ordine del giorno n. 9/643-BIS/40 BOLDRINI LAURA (PD-IDP) - Votazione Ordine del giorno 9/643-BIS/40 DDL n. 0643-bis
 
 - out of play: Migration (area 11) is never scored.; confirmed by Christopher Joyce on 2026-10-29
-- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Bilancio di previsione dello Stato per l'anno finanziario 2023 e bilancio pluriennale per…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Favorevole** = a Yes vote supported non-binding motion 9/643-BIS/40 on the 2023 state budget and the 2023 to 2025 budget plan; the chamber rejected it; **Contrario** = a No vote opposed non-binding motion 9/643-BIS/40 on the 2023 state budget and the 2023 to 2025 budget plan. _(read by the free session judge)_
 
 ### [x] `camera-vs19_024_006` Risoluzione n. 6-00009, come riformulata, RICHETTI MATTEO (AIV-RE) ed altri - Votazione Risoluzione 6_00009
 

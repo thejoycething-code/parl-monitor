@@ -13,55 +13,55 @@ Counts: 0 proposed, 64 procedural (evidence only), 91 need reading, 8 confirmed 
 ### [ ] `cd/22546` Sometida a votación la propuesta de modificación presentada por el diputado Nolberto Ortiz de la Cruz, al artículo 146, leída por el diputado presidente.
 
 - 2026-07-20; Not scored (amendment reading, 2026-10-12): Amendment to article 146 on sexual harassment in public spaces; general criminal law, no clear CitizenGO stake and text not stated.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por el…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = adopted the amendment to article 146 of the Penal Code; the record does not say what it changed; **No** = rejected that amendment, so article 146 of the Penal Code stayed as the bill had it. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/22545` Sometida a votación la propuesta de modificación presentada por el diputado Nolberto Ortiz de la Cruz, al artículo 145, leída por el diputado presidente.
 
 - 2026-07-20; Not scored (amendment reading, 2026-10-12): Amendment to article 145 on sexual harassment; general criminal law, no clear CitizenGO stake and text not stated.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por el…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = adopted the amendment to article 145 of the Penal Code; the record does not say what it changed; **No** = rejected that amendment, so article 145 of the Penal Code stayed as the bill had it. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/22544` Sometida a votación la propuesta de modificación presentada por el diputado Julio Emil Durán Rodríguez, que dice: “Aplicar en las vistas las correcciones de dat
 
 - 2026-07-20; Not scored (amendment reading, 2026-10-12): Technical correction of data in the hearings per the Gaceta Oficial; drafting only.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por el…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = adopted the amendment making technical clean-up changes across the text, correcting data to match the Official Gazette, spelling, punctuation and capitalisation, and applying the legislative drafting manual; **No** = rejected those corrections, so the text kept its existing data, spelling, punctuation and drafting. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/22541` Sometida a votación, por segunda vez, la propuesta de modificación presentada por el diputado Abelardo Antonio Rutinel Arzeno, al artículo 198, leída por el dip
 
 - 2026-07-20; Not scored (amendment reading, 2026-10-12): Second vote on the article 198 personal-data amendment; no CitizenGO stake.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación, por segunda vez, la propuesta de modificación…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = on the second vote, adopted the amendment to article 198 of the Penal Code; the record does not say what it changed; **No** = on the second vote, rejected that amendment, so article 198 of the Penal Code stayed as the bill had it. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/22540` Sometida a votación la propuesta de modificación presentada por el diputado Abelardo Antonio Rutinel Arzeno, al artículo 198, leída por el diputado presidente.
 
 - 2026-07-20; Not scored (amendment reading, 2026-10-12): Amendment to article 198 on unauthorised collection and use of personal data; data-protection criminal law with no CitizenGO stake.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por el…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = adopted the amendment to article 198 of the Penal Code; the record does not say what it changed; **No** = rejected that amendment, so article 198 of the Penal Code stayed as the bill had it. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/22539` Sometida a votación la propuesta de modificación presentada por la diputada Tayluma Monserrat Calderón Fortuna, al artículo 354, leída por el diputado president
 
 - 2026-07-20; Not scored (amendment reading, 2026-10-12): Amendment to article 354 area on false documents and certificates (falsedad); unrelated to CitizenGO areas.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por la…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = adopted the amendment to article 354 of the Penal Code; the record does not say what it changed; **No** = rejected that amendment, so article 354 of the Penal Code stayed as the bill had it. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/22538` Sometida a votación, por segunda vez, la propuesta de modificación presentada por la diputada Estamy Rafaela Colón Tatis, al artículo 219, leída por el diputado
 
 - 2026-07-20; Not scored (amendment reading, 2026-10-12): Second vote on the article 219 amendment on committing offences with a minor; general criminal law with no clear CitizenGO stake.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación, por segunda vez, la propuesta de modificación…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = on the second vote, adopted the amendment to article 219 of the Penal Code; the record does not say what it changed; **No** = on the second vote, rejected that amendment, so article 219 of the Penal Code stayed as the bill had it. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/22537` Sometida a votación la propuesta de modificación presentada por la diputada Estamy Rafaela Colón Tatis, al artículo 219, leída por el diputado presidente.
 
 - 2026-07-20; Not scored (amendment reading, 2026-10-12): Amendment to article 219 on committing an offence accompanied by a minor; general criminal law with no clear CitizenGO stake.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por la…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = adopted the amendment to article 219 of the Penal Code; the record does not say what it changed; **No** = rejected that amendment, so article 219 of the Penal Code stayed as the bill had it. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/22535` Sometida a votación la propuesta de modificación presentada por el diputado Wandy Modesto Batista Gómez y Eugenio Cedeño Areche, que dice: “Modificar el artícul
 
 - 2026-07-20; Not scored (amendment reading, 2026-10-12): Extends the 30-year limitation rule for sexual offences under article 141 to people in situations of vulnerability; victim-protection drafting extension with no clear CitizenGO stake.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por el…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = adopted the amendment rewriting article 141 of the Penal Code, which concerns a time limit, in the wording the amendment sets out; **No** = rejected that rewriting, so article 141 kept the wording the bill had given it. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/22529` El diputado presidente propuso y sometió a votación que los proyectos de ley fuesen liberados de los trámites correspondientes.
@@ -73,67 +73,67 @@ Counts: 0 proposed, 64 procedural (evidence only), 91 need reading, 8 confirmed 
 ### [ ] `cd/22518` Sometida a votación la modificación propuesta por el diputado Eugenio Cedeño Areche, que dice: “Mantener los artículos 143 y 144 según el orden establecido en l
 
 - 2026-07-18; Not scored (amendment reading, 2026-10-12): Keeps articles 143 and 144 (stalking) in their existing order in the Penal Code; a structural drafting point only.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la modificación propuesta por el diputado Eugenio…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = keeping articles 143 and 144 in the order the Penal Code bill set, rather than moving them to the torture chapter; **No** = rejecting the amendment that keeps articles 143 and 144 in the bill's order, so the text stands as it was. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/22515` Sometida a votación, la modificación propuesta por el diputado Eugenio Cedeño Areche, que dice: “Mover los artículos 143 y 144 de la Ley Orgánica que instituye 
 
 - 2026-07-18; Not scored (amendment reading, 2026-10-12): Moves articles 143 and 144 (stalking) within the Penal Code; a structural drafting change only.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación, la modificación propuesta por el diputado…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = moving articles 143 and 144 of the Penal Code bill into the chapter on torture and cruel, inhuman or degrading treatment, and renumbering the articles; **No** = rejecting the move, so articles 143 and 144 stay where the committee report placed them. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/22514` Sometida a votación, la modificación propuesta por el diputado Eugenio Cedeño Areche, que dice: “Modificar el numeral 1) del párrafo IV del artículo 8 propuesto
 
 - 2026-07-18; Not scored (amendment reading, 2026-10-12): Edits item 1 of paragraph IV of article 8 on criminal liability of legal persons; no CitizenGO stake.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación, la modificación propuesta por el diputado…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = rewording point 1 of paragraph IV of article 8 of the Penal Code bill, on companies' liability and their compliance programmes; **No** = keeping point 1 of paragraph IV of article 8 of the Penal Code bill as the committee report had it. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/22512` Sometida a votación la modificación propuesta por la diputada Carolin Mercedes de la Cruz, que dice: “Modificar el artículo 144 propuesto en el informe, para qu
 
 - 2026-07-18; Not scored (amendment reading, 2026-10-12): Rewrites article 144 on aggravated stalking (acoso agravado); general criminal-law harassment with no clear CitizenGO stake.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la modificación propuesta por la diputada Carolin…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = adopted a rewording of the opening sentence of article 144 on aggravated harassment; the rest of the article stays as drafted; **No** = rejected that rewording, so article 144 kept the opening sentence the report proposed. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/22511` Sometida a votación la modificación propuesta por los diputados Carolin Mercedes de la Cruz y otros diputados, que dice: "Eliminar el párrafo del artículo 269 p
 
 - 2026-07-18; Not scored (amendment reading, 2026-10-12): Repeat vote to delete the paragraph of article 269 on trespass to property; unrelated to CitizenGO areas.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la modificación propuesta por los diputados…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = adopted the deletion of the article 269 paragraph proposed in the report, removing it from the bill; **No** = rejected the deletion, so the article 269 paragraph proposed in the report stayed in the bill. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/22510` Sometida a votación la modificación propuesta por los diputados Carolin Mercedes de la Cruz y otros diputados, que dice: ‘Eliminar el párrafo del artículo 269 p
 
 - 2026-07-18; Not scored (amendment reading, 2026-10-12): Deletes the paragraph of article 269 on trespass to property; unrelated to CitizenGO areas.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la modificación propuesta por los diputados…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = adopted the deletion of the paragraph of article 269 that the report proposed; **No** = rejected the deletion, so the paragraph of article 269 proposed in the report stayed in. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/22509` Sometida a votación la modificación propuesta por los diputados Carolin Mercedes de la Cruz y otros diputados, que dice: “Modificar el párrafo I del artículo 8 
 
 - 2026-07-18; Not scored (amendment reading, 2026-10-12): Edits paragraph I of article 8 on criminal liability of legal persons; corporate criminal law with no CitizenGO stake.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la modificación propuesta por los diputados…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = adopted changes to article 8 setting conditions for holding companies criminally liable, including identifying the individual wrongdoer and showing an institutional decision or express instruction; **No** = rejected those changes, so article 8 kept the report's wording on when companies can be held criminally liable. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/22508` Sometida a votación, por segunda vez, la modificación propuesta por los diputados Indhira Shary de Jesús Morla y otros diputados, leída por el presidente Alfred
 
 - 2026-07-18; Not scored (amendment reading, 2026-10-12): Second vote on the same article 238 fraud amendment (fraudulent sale of another's property); no CitizenGO stake.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación, por segunda vez, la modificación propuesta por…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = on the second vote, adopted the new paragraph in article 238 creating the offence of real estate fraud for disposing of property one has no right to; **No** = on the second vote, rejected that paragraph, so article 238 would not gain a new offence of real estate fraud. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/22507` Sometida a votación la modificación propuesta por los diputados Indhira Shary de Jesús Morla y otros diputados, leída por el presidente Alfredo Pacheco Osoria, 
 
 - 2026-07-18; Not scored (amendment reading, 2026-10-12): Adds fraudulent sale of another person's property as an aggravated fraud circumstance in article 238; no CitizenGO stake.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la modificación propuesta por los diputados…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = adopted a new paragraph in article 238 creating the offence of real estate fraud: selling, mortgaging or otherwise disposing of property one has no right to; **No** = rejected that paragraph, so article 238 would not gain a new offence of real estate fraud. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/22506` Sometida a votación la modificación propuesta por los diputados Braulio Espinal y otros diputados, que dice: “Modificar el numeral 4 del párrafo VI del artículo
 
 - 2026-07-18; Not scored (amendment reading, 2026-10-12): Edits item 4 of a corporate compliance-programme paragraph in article 8 on criminal liability of legal persons; no CitizenGO stake.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la modificación propuesta por los diputados…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = adopted a change to article 8 listing ongoing human rights and inclusive-workplace training for a company's staff among its measures; **No** = rejected that change, so article 8 kept the report's wording on staff training. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/22504` Sometida a votación la modificación propuesta por el diputado Charles Noel Mariotti Tapia, que dice: “Art. 393 Entrada en vigencia. La presente ley entrará en v
 
 - 2026-07-18; Not scored (amendment reading, 2026-10-12): Would delay entry into force of the amended Penal Code to 18 months; a timing point only, as abortion is already criminalised in both old and new codes.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la modificación propuesta por el diputado Charles…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = adopted a change so the new Penal Code takes effect 18 months after its publication; **No** = rejected that change, so the commencement date in the bill stayed as it was. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/22502` El diputado presidente propuso y sometió a votación que los proyectos de ley correspondientes a los puntos del 12.2 al 12.10 fuesen liberados del trámite de lec
@@ -157,157 +157,157 @@ Counts: 0 proposed, 64 procedural (evidence only), 91 need reading, 8 confirmed 
 ### [ ] `cd/21566` Sometida a votación la propuesta de modificación, leída por Secretaría, presentada por el diputado Adelso de Jesús Ruben Contreras, que dice: “Artículo Número 2
 
 - 2025-07-31; Not scored (amendment reading, 2026-10-12): Proposal on an article headed illegitimate vehicle searches and procedural guarantees; unrelated to CitizenGO areas.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación, leída por…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = adopts a new article 293 making it an offence for police or officials to search a motor vehicle without a court order, probable cause or free consent; **No** = leaves the Penal Code bill without a new article on unlawful vehicle searches by police or officials. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/21565` Sometida a votación la propuesta de modificación presentada por el diputado Brailyn Miguel Vargas Núñez, que dice: “1. Artículo 250, modificar donde dice ‘a que
 
 - 2025-07-31; Not scored (amendment reading, 2026-10-12): Rewords the wording of the extortion-type offence in article 250 on corporate liability for fraud; a criminal-law drafting point with no CitizenGO stake.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por el…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = adopts the amendment extending articles 250 and 253 of the Penal Code bill to cover digital assets such as cryptocurrencies, tokens and NFTs; **No** = keeps articles 250 and 253 of the Penal Code bill limited to valuables, funds and property, without adding digital assets. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/21564` Sometida a votación la modificación propuesta por el diputado Jorge Leonardo Tavárez Valdez, que dice: “Propuesta de Modificación al Artículo 78 del Proyecto de
 
 - 2025-07-31; Not scored (amendment reading, 2026-10-12): Dominican penal code amendment on a technical, criminal-procedure or non-CitizenGO matter (property, fraud, sexual-offence penalties, drafting); no stake in our areas.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la modificación propuesta por el diputado Jorge…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = adopts the rewritten article 78 of the Penal Code bill on how sentences end, with completion of the sentence listed first; **No** = keeps article 78 of the Penal Code bill as it stood, listing death, pardon and amnesty as the ways penalties end. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/21563` Sometida a votación la propuesta de modificación presentada por la diputada Gabriela María Abreu Santos, que dice: ‘Eliminar el inciso 3 del artículo 124 por re
 
 - 2025-07-31; Not scored (amendment reading, 2026-10-12): Dominican penal code amendment on a technical, criminal-procedure or non-CitizenGO matter (property, fraud, sexual-offence penalties, drafting); no stake in our areas.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por la…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = adopts the amendment deleting point 3 of article 124 of the Penal Code bill as a duplicate of the second paragraph of article 123; **No** = keeps point 3 of article 124 of the Penal Code bill as it stood, rejecting the proposal to delete it. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/21561` Sometida a votación la propuesta de modificación presentada por la diputada Dorina Yajaira Rodríguez Salazar y otros diputados, que dice: ‘Párrafo III. Artículo
 
 - 2025-07-31; Not scored (amendment reading, 2026-10-12): Dominican penal code amendment on a technical, criminal-procedure or non-CitizenGO matter (property, fraud, sexual-offence penalties, drafting); no stake in our areas.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por la…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = adding a paragraph to article 133 setting 20 to 30 years' prison for adults who sexually assault children, adolescents or vulnerable people; **No** = rejecting the new paragraph on sexual assault against children and vulnerable people, leaving article 133 without it. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/21560` Sometida a votación la propuesta de modificación presentada por el diputado Wandy Modesto Batista Gómez, que dice: ‘1. Propuesta de modificación del artículo 13
 
 - 2025-07-31; Not scored (amendment reading, 2026-10-12): Dominican penal code amendment on a technical, criminal-procedure or non-CitizenGO matter (property, fraud, sexual-offence penalties, drafting); no stake in our areas.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por el…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = rewording article 133 on sexual assault, arguing that the vulnerability condition is already covered in the next article; **No** = keeping article 133 on sexual assault as the committee report had it. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/21557` Sometida a votación la modificación presentada por el diputado Mélido Mercedes Castillo, que dice: “Modificar el numeral 6) del artículo 2 del informe, para que
 
 - 2025-07-31; Not scored (amendment reading, 2026-10-12): Redrafts the presumption-of-innocence principle in article 2; no CitizenGO stake.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la modificación presentada por el diputado Mélido…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = rewording principle 6 of article 2 on the presumption of innocence, so the prosecution must rebut that presumption; **No** = rejecting the rewording, leaving principle 6 of article 2 on the presumption of innocence as the committee report had it. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/21555` Sometida a votación la propuesta de modificación presentada por el diputado Wandy Modesto Batista Gómez, que dice: ‘Modificar el artículo 296 para que diga: ‘Ar
 
 - 2025-07-31; Not scored (amendment reading, 2026-10-12): Dominican penal code amendment on a technical, criminal-procedure or non-CitizenGO matter (property, fraud, sexual-offence penalties, drafting); no stake in our areas.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por el…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = rewording article 296 so an official who, without cause, fails to enforce a final court judgment faces fines of two to ten times a salary; **No** = keeping article 296 on officials who fail to enforce court judgments as the committee report had it. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/21554` Sometida a votación que la propuesta de modificación presentada por la diputada Mirna Josefina López Francisco de Matos fuese dejada sobre la mesa.
 
 - 2025-07-31; Not scored (amendment reading, 2026-10-12): Procedural motion to leave a deputy's proposal on the table, not a substantive amendment.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación que la propuesta de modificación presentada por…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = setting aside Mirna López's amendment to the Penal Code bill, so the House does not decide it now; **No** = rejecting the motion to set aside Mirna López's amendment, so the House keeps it under consideration. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/21513` Sometida a votación la modificación presentada por los diputados Eugenio Cedeño Areche, Daritza Felicidad Zapata Díaz y Robinson de Jesús Díaz Mejía, que dice: 
 
 - 2025-07-31; Not scored (amendment reading, 2026-10-12): Dominican penal code amendment on a technical, criminal-procedure or non-CitizenGO matter (property, fraud, sexual-offence penalties, drafting); no stake in our areas.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la modificación presentada por los diputados…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = reconsidering the penalty in article 133, paragraph III, on sexual assault, keeping the 10-to-20-year term from the Senate's version; **No** = keeping the penalty in article 133, paragraph III, as the committee report set it, rather than the Senate's 10-to-20-year term. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/21511` Sometida a votación la modificación propuesta por el diputado Braulio de Jesús Espinal Tavárez, que dice: “Modificar el artículo 297 propuesto en el informe eli
 
 - 2025-07-31; Not scored (amendment reading, 2026-10-12): Dominican penal code amendment on a technical, criminal-procedure or non-CitizenGO matter (property, fraud, sexual-offence penalties, drafting); no stake in our areas.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la modificación propuesta por el diputado Braulio…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = rewording article 297 on colluding public officials by removing the words "las instituciones" and making "depositarios" plural; **No** = keeping article 297 on colluding public officials worded as the committee report had it. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/21508` Sometida a votación la modificación propuesta por los diputados Eugenio Cedeño Areche y Carlos de Pérez Juan, que dice: “Modificar en el informe el art. 141 pár
 
 - 2025-07-31; Not scored (amendment reading, 2026-10-12): Dominican penal code amendment on a technical, criminal-procedure or non-CitizenGO matter (property, fraud, sexual-offence penalties, drafting); no stake in our areas.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la modificación propuesta por los diputados…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = setting a 30-year limitation period for sexual offences against children, disabled people and vulnerable people, counted from the victim's coming of age; **No** = rejecting the amendment, leaving the limitation period for these offences as the committee report had it. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/21507` Sometida a votación la modificación propuesta por el diputado Wandy Modesto Batista Gómez, que dice: “1. Modificar el mandato 58 del informe para que diga: ‘58.
 
 - 2025-07-31; Not scored (amendment reading, 2026-10-12): Dominican penal code amendment on a technical, criminal-procedure or non-CitizenGO matter (property, fraud, sexual-offence penalties, drafting); no stake in our areas.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la modificación propuesta por el diputado Wandy…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = adopting a batch of corrections to the report's wording of several Penal Code articles, including articles 147, 273, 275 and 276; **No** = rejecting the batch of corrections, so the committee report's wording for those articles stands. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/21506` Sometida a votación la modificación propuesta por la diputada Indhira Shary de Jesús de Morla, que dice: “La persona que se introduzca sin autorización en una p
 
 - 2025-07-31; Not scored (amendment reading, 2026-10-12): Dominican penal code amendment on a technical, criminal-procedure or non-CitizenGO matter (property, fraud, sexual-offence penalties, drafting); no stake in our areas.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la modificación propuesta por la diputada Indhira…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = adopting an amendment making unauthorised entry onto property without the owner's consent punishable by two to five years' minor imprisonment; **No** = rejecting the trespass amendment, leaving the bill's wording on unauthorised entry onto property as it stood. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/21553` Sometida a votación la propuesta de modificación presentada por los diputados Ydenia Doñé Tiburcio y Elías Wessin Chávez, que dice: ‘Agregar un párrafo al Artíc
 
 - 2025-07-30; Not scored (amendment reading, 2026-10-12): Adds a paragraph to the genocide article about displacement; unrelated to CitizenGO areas.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por los…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = sí adopted the amendment to the Penal Code's Article 83 saying lawful state migration policies do not count as forced group displacement; **No** = no voted against the amendment, so Article 83 of the Penal Code would not gain a clause excluding lawful state migration policies from forced group displacement. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/21551` Sometida a votación la propuesta de modificación presentada por el diputado Mélido Mercedes Castillo, que dice: ‘Eliminar el artículo 300, Contrato sin cumplimi
 
 - 2025-07-30; Not scored (amendment reading, 2026-10-12): Deletes article 300 on contracts lacking legal requirements; no CitizenGO stake.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por el…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = adopts the removal of article 300 from the Penal Code bill, which covers contracts made without meeting legal requirements; **No** = keeps article 300 in the Penal Code bill, which covers contracts made without meeting legal requirements. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/21548` Sometida a votación la propuesta de modificación presentada por el diputado Heriberto Aracena Montilla, que dice: Modificar el numeral 1) del artículo 236 para 
 
 - 2025-07-30; Not scored (amendment reading, 2026-10-12): Dominican penal code amendment on a technical, criminal-procedure or non-CitizenGO matter (property, fraud, sexual-offence penalties, drafting); no stake in our areas.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por el…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = adopts the amendment to point 1 of article 236 so the offence is aggravated when a motor vehicle or other public or private transport is used to commit it; **No** = keeps point 1 of article 236 of the Penal Code bill as it stood, without the wording on using motor vehicles or transport. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/21547` Sometida a votación la propuesta de modificación presentada por la diputada Ycelmary Brito O´Neal, que dice: 'Modificar el artículo 200 del proyecto, para que d
 
 - 2025-07-30; Not scored (amendment reading, 2026-10-12): Dominican penal code amendment on a technical, criminal-procedure or non-CitizenGO matter (property, fraud, sexual-offence penalties, drafting); no stake in our areas.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por la…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = adopts the amendment to article 200 extending forgery offences to fake printed, digital or electronic documents, signatures, seals and certificates; **No** = keeps article 200 of the Penal Code bill as it stood, rejecting the rewrite covering digital and electronic forged documents. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/21546` Sometida a votación la propuesta de modificación presentada por los diputados Charles Noel Mariotti Paz y Fanny Selinés Méndez Simonó, que dice: ‘Modificar el s
 
 - 2025-07-30; Not scored (amendment reading, 2026-10-12): Dominican penal code amendment on a technical, criminal-procedure or non-CitizenGO matter (property, fraud, sexual-offence penalties, drafting); no stake in our areas.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por los…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = adopts the reworded article after article 254 penalising habitual collection of public funds to lend on to third parties without authorisation; **No** = keeps the Penal Code bill without the reworded article after article 254 on unauthorised financial intermediation. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/21545` Sometida a votación la propuesta de modificación presentada por la diputada Llaniris del Carmen Espinal Cabrera, que dice: Agregar al numeral 4) del artículo 27
 
 - 2025-07-30; Not scored (amendment reading, 2026-10-12): Dominican penal code amendment on a technical, criminal-procedure or non-CitizenGO matter (property, fraud, sexual-offence penalties, drafting); no stake in our areas.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por la…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = adopts the amendment adding national parks and other protected area categories to point 4 of article 275 of the Penal Code bill; **No** = keeps point 4 of article 275 of the Penal Code bill without adding national parks or other protected areas. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/21542` Sometida a votación la propuesta de modificación al proyecto, presentada por el diputado Wandy Modesto Batista Gómez, que dice: ‘Agregar un artículo que regule 
 
 - 2025-07-30; Not scored (amendment reading, 2026-10-12): Dominican penal code amendment on a technical, criminal-procedure or non-CitizenGO matter (property, fraud, sexual-offence penalties, drafting); no stake in our areas.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación al proyecto…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = adopts a new article after article 71 requiring a court to order confinement in a clinic, institution or ward for people found not criminally responsible; **No** = leaves the Penal Code bill without a new article on security measures for people found not criminally responsible. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/21538` Sometida a votación la propuesta de modificación presentada por el diputado Wandy Modesto Batista Gómez del proyecto, que dice: “Propuesta de modificar el artíc
 
 - 2025-07-30; Not scored (amendment reading, 2026-10-12): Dominican penal code amendment on a technical, criminal-procedure or non-CitizenGO matter (property, fraud, sexual-offence penalties, drafting); no stake in our areas.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por el…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = adopts the amendment rewriting article 29 of the Penal Code bill on complementary penalties imposed alongside a main sentence, such as prison; **No** = keeps article 29 of the Penal Code bill as it stood, rejecting the rewrite of its rules on complementary penalties. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/21537` Sometida a votación la propuesta de modificación presentada por el diputado Carlos de Pérez Juan, que dice: ‘Artículo 240.- Excepciones de persecución penal por
 
 - 2025-07-30; Not scored (amendment reading, 2026-10-12): Dominican penal code amendment on a technical, criminal-procedure or non-CitizenGO matter (property, fraud, sexual-offence penalties, drafting); no stake in our areas.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por el…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = adopts the amendment to article 240 of the Penal Code bill, barring prosecution for robbery where the victim is a descendant, spouse or partner; **No** = rejects the amendment, leaving article 240 of the Penal Code bill without that exemption from prosecution for robbery. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/21535` Sometida a votación la propuesta de modificación al proyecto presentada por el diputado Edward Enrique Cruz Asunción: “Artículo 251. Entre los casos que tipific
 
 - 2025-07-30; Not scored (amendment reading, 2026-10-12): Dominican penal code amendment on a technical, criminal-procedure or non-CitizenGO matter (property, fraud, sexual-offence penalties, drafting); no stake in our areas.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación al proyecto…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = adopts the amendment adding Dominicans living abroad as a protected group in the aggravated fraud article of the Penal Code bill; **No** = keeps the aggravated fraud article of the Penal Code bill without adding Dominicans living abroad as a protected group. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/21534` Sometida a votación la propuesta de modificación, presentada por los diputados Wandy Modesto Batista Gómez y Alfredo Pacheco Osoria, que dice: ‘1. Eliminar el p
 
 - 2025-07-30; Not scored (amendment reading, 2026-10-12): Dominican penal code amendment on a technical, criminal-procedure or non-CitizenGO matter (property, fraud, sexual-offence penalties, drafting); no stake in our areas.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación, presentada por los…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = adopts the amendment deleting a paragraph of article 27 and setting ten to twenty years' prison for adults who sexually assault children or vulnerable people; **No** = keeps article 27 and article 133 of the Penal Code bill as they stood, rejecting the proposed sexual assault penalties. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/21529` El diputado presidente propuso y sometió a votación que fuesen dejados sobre la mesa todos los puntos de la estructura 11, excepto el punto 11.6, para pasar a c
 
 - 2025-07-30; Not scored (amendment reading, 2026-10-12): Procedural motion to leave items of structure 11 on the table, not an amendment on substance.
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“El diputado presidente propuso y sometió a votación que fuesen…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = sets aside all points of structure 11 except point 11.6, so that point 11.6 alone is taken up now; **No** = rejects setting aside the points of structure 11 other than 11.6, so they stay under consideration. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `cd/21528` El diputado presidente propuso y sometió a votación que en virtud de lo que establece el párrafo 1) del artículo 114 del Reglamento, el informe fuese liberado d
@@ -398,68 +398,68 @@ Counts: 0 proposed, 64 procedural (evidence only), 91 need reading, 8 confirmed 
 
 - `cd/22543` 2026-07-20 Sometida a votación la propuesta de modificación presentada por el diputado Nolberto Ortiz de la Cruz, al artí [amendment]: An amendment, an article or one point ('Sometida a votación la propuesta de modificación presentada por el diputado Nolberto Ortiz de la Cruz, al artículo 121, '): which side is ours depends on its text, which the store 
   - **Read, side unclear:** text not found
-  - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por el…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Sí** = adopted the amendment to article 121 of the Penal Code; the record does not say what it changed; **No** = rejected that amendment, so article 121 of the Penal Code stayed as the bill had it. _(read by the free session judge)_
 - `cd/22542` 2026-07-20 Sometida a votación la propuesta de modificación presentada por el diputado Wandy Modesto Batista Gómez y Euge [amendment]: An amendment, an article or one point ('Sometida a votación la propuesta de modificación presentada por el diputado Wandy Modesto Batista Gómez y Eugenio Cedeño'): which side is ours depends on its text, which the store 
   - **Read, side unclear:** text not found
-  - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por el…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Sí** = adopted the amendment adding a new article 11 that adds paragraph IV to article 173 of the Penal Code; **No** = rejected that amendment, so article 173 of the Penal Code did not gain the new paragraph IV. _(read by the free session judge)_
 - `cd/22536` 2026-07-20 Sometida a votación la propuesta de modificación presentada por la diputada Tayluma Monserrat Calderón Fortuna [amendment]: An amendment, an article or one point ('Sometida a votación la propuesta de modificación presentada por la diputada Tayluma Monserrat Calderón Fortuna, que dice'): which side is ours depends on its text, which the store 
   - **Read, side unclear:** text not found
-  - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por la…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Sí** = adopted the amendment adding a new article 5 that changes article 104 of the Penal Code; **No** = rejected that amendment, so article 104 of the Penal Code stayed unchanged by it. _(read by the free session judge)_
 - `cd/22534` 2026-07-20 Sometida a votación la propuesta de modificación presentada por el diputado Wandy Modesto Batista Gómez y Euge [amendment]: An amendment, an article or one point ('Sometida a votación la propuesta de modificación presentada por el diputado Wandy Modesto Batista Gómez y Eugenio Cedeño'): which side is ours depends on its text, which the store 
   - **Read, side unclear:** text not found
-  - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por el…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Sí** = adopted the amendment adding a new article 10 that adds paragraph III to article 142 of the Penal Code; **No** = rejected that amendment, so article 142 of the Penal Code did not gain the new paragraph III. _(read by the free session judge)_
 - `cd/22533` 2026-07-20 Sometida a votación la propuesta de modificación presentada por los diputados Wandy Modesto Batista Gómez y Eu [amendment]: An amendment, an article or one point ('Sometida a votación la propuesta de modificación presentada por los diputados Wandy Modesto Batista Gómez y Eugenio Cede'): which side is ours depends on its text, which the store 
   - **Read, side unclear:** text not found
-  - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por los…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Sí** = adopted the amendment adding a new article 11 that changes article 170 of the Penal Code; **No** = rejected that amendment, so article 170 of the Penal Code stayed as the bill had it. _(read by the free session judge)_
 - `cd/22532` 2026-07-20 Sometida a votación la propuesta de modificación presentada por la diputada Elida Yalis Soto Mordán, al artícu [amendment]: An amendment, an article or one point ('Sometida a votación la propuesta de modificación presentada por la diputada Elida Yalis Soto Mordán, al artículo 123, le'): which side is ours depends on its text, which the store 
   - **Read, side unclear:** text not found
   - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por la…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `cd/22530` 2026-07-20 Sometida a votación la propuesta de modificación presentada por los diputados Indhira Shary de Jesús de Morla  [amendment]: An amendment, an article or one point ('Sometida a votación la propuesta de modificación presentada por los diputados Indhira Shary de Jesús de Morla y Edward E'): which side is ours depends on its text, which the store 
   - **Read, side unclear:** text not found
-  - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por los…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Sí** = voting Sí adopted an amendment adding a new article 20 to the draft law, changing article 238 of the Penal Code (Law 74-25); **No** = voting No opposed the amendment, leaving the draft law's text on article 238 of the Penal Code unchanged. _(read by the free session judge)_
 - `cd/22519` 2026-07-18 Sometido a votación el informe presentado por la Comisión Bicameral que fusiona esta iniciativa con las inicia [other]: The kind of vote could not be read from its wording ('Sometido a votación el informe presentado por la Comisión Bicameral que fusiona esta iniciativa con las iniciativas núme'): read the question put, then write yea/nay.
 - `cd/22517` 2026-07-18 Sometidas a votación las modificaciones propuestas por el Bloque de diputados de la Fuerza del Pueblo, leídas  [amendment]: The kind of vote could not be read from its wording ('Sometidas a votación las modificaciones propuestas por el Bloque de diputados de la Fuerza del Pueblo, leídas por Secret'): read the question put, then write yea/nay.
   - **Read, side unclear:** bundle; text not found
   - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometidas a votación las modificaciones propuestas por el Bloque de…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `cd/22516` 2026-07-18 Sometida a votación, la modificación propuesta por el diputado Pedro Antonio Martínez Moronta, que dice: “1. M [amendment]: An amendment, an article or one point ('Sometida a votación, la modificación propuesta por el diputado Pedro Antonio Martínez Moronta, que dice: “1. Modificar e'): which side is ours depends on its text, which the store 
   - **Read, side unclear:** abortion-related; text not found
-  - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación, la modificación propuesta por el diputado Pedro…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Sí** = rewording article 110 of the Penal Code bill so forced abortion carries ten to twenty years' prison, and longer terms if the woman dies; **No** = keeping article 110 on forced abortion as the committee report had it, rather than the new wording. _(read by the free session judge)_
 - `cd/22513` 2026-07-18 Sometida a votación la modificación propuesta por el diputado Eugenio Cedeño Areche, que dice: “Modificar el a [amendment]: An amendment, an article or one point ('Sometida a votación la modificación propuesta por el diputado Eugenio Cedeño Areche, que dice: “Modificar el artículo 12'): which side is ours depends on its text, which the store 
   - **Read, side unclear:** free-speech link; text not found
-  - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la modificación propuesta por el diputado Eugenio…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Sí** = adopted a redefinition of cyber harassment in article 123, covering threatening, obscene, insulting or intimidating content shared through digital platforms; **No** = rejected that redefinition, so article 123 kept the cyber harassment wording the report proposed. _(read by the free session judge)_
 - `cd/22505` 2026-07-18 Sometida a votación la modificación propuesta por los diputados Amado Antonio Díaz Jiménez, Carolin Mercedes d [amendment]: An amendment, an article or one point ('Sometida a votación la modificación propuesta por los diputados Amado Antonio Díaz Jiménez, Carolin Mercedes de la Cruz '): which side is ours depends on its text, which the store 
   - **Read, side unclear:** free-speech link; text not found
-  - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la modificación propuesta por los diputados Amado…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Sí** = adopted changes to article 211 that list evidence-backed criticism of corruption and public affairs among the cases it covers; **No** = rejected those changes, so article 211 stayed as the report drafted it. _(read by the free session judge)_
 - `cd/22503` 2026-07-18 Sometida a votación la modificación propuesta por el diputado presidente Alfredo Pacheco Osoria, que dice: “Ag [amendment]: An amendment, an article or one point ('Sometida a votación la modificación propuesta por el diputado presidente Alfredo Pacheco Osoria, que dice: “Agregar un n'): which side is ours depends on its text, which the store 
   - **Read, side unclear:** check recital text in Diputados record
-  - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la modificación propuesta por el diputado…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Sí** = adopted a new fifth recital in the report noting that the new Penal Code introduces criminal liability for legal persons such as companies; **No** = rejected that new recital, so the report's preamble kept its existing recitals. _(read by the free session judge)_
 - `sen/2025-10-07/80/005` 2025-10-07 Sometida a votación la propuesta de modificación del senador Rafael Barón Duluc Rijo, correspondiente a la Ini [amendment]: An amendment, an article or one point ('Sometida a votación la propuesta de modificación del senador Rafael Barón Duluc Rijo, correspondiente a la Iniciativa nú'): which side is ours depends on its text, which the store 
   - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación del senador Rafael…”) on the text “Senado, acta 0080 del 2025-10-07, votación 005”; **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `cd/21562` 2025-07-31 Sometida a votación la propuesta de modificación presentada por el diputado Pedro Antonio Martínez Moronta, qu [amendment]: An amendment, an article or one point ('Sometida a votación la propuesta de modificación presentada por el diputado Pedro Antonio Martínez Moronta, que dice: ‘M'): which side is ours depends on its text, which the store 
   - **Read, side unclear:** Redrafts article 111 exemptions for interruption of pregnancy; full text truncated, so unclear whether it widens or narrows the abortion exception.
-  - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por el…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Sí** = rewording article 111 so an abortion by specialist medical staff with the woman's consent is not punishable in listed circumstances, such as avoiding a danger to her life; **No** = keeping article 111 on abortion exemptions as the committee report had it, rather than the rewording. _(read by the free session judge)_
 - `cd/21559` 2025-07-31 Sometida a votación la propuesta de modificación presentada por el diputado Willy Enrique Sánchez González, qu [amendment]: An amendment, an article or one point ('Sometida a votación la propuesta de modificación presentada por el diputado Willy Enrique Sánchez González, que dice: ‘E'): which side is ours depends on its text, which the store 
   - **Read, side unclear:** Full amendment text could not be retrieved (vote question truncated, SIL portal not machine-readable), so the effect on abortion, speech or religion cannot be judged.
-  - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por el…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Sí** = deleting paragraph I of article 8 of the Penal Code bill; **No** = keeping paragraph I of article 8 of the Penal Code bill. _(read by the free session judge)_
 - `cd/21558` 2025-07-31 Sometida a votación la propuesta de modificación presentada por los diputados Ydenia Doñé Tiburcio, Rafael Aug [amendment]: An amendment, an article or one point ('Sometida a votación la propuesta de modificación presentada por los diputados Ydenia Doñé Tiburcio, Rafael Augusto Casti'): which side is ours depends on its text, which the store 
   - **Read, side unclear:** Full amendment text could not be retrieved (vote question truncated, SIL portal not machine-readable), so the effect on abortion, speech or religion cannot be judged.
-  - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por los…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Sí** = adding a paragraph to article 184 so that freedom of thought, conscience and religion is respected, including conscientious objection; **No** = rejecting the new paragraph on freedom of thought, conscience and religion, leaving article 184 without it. _(read by the free session judge)_
 - `cd/21514` 2025-07-31 Sometido a votación el informe presentado por la Comisión Especial, con sus modificaciones. [other]: The kind of vote could not be read from its wording ('Sometido a votación el informe presentado por la Comisión Especial, con sus modificaciones.'): read the question put, then write yea/nay.
 - `cd/21512` 2025-07-31 Sometida a votación la modificación propuesta por el diputado José Manuel Caraballo Gómez, que dice: “Que en e [amendment]: An amendment, an article or one point ('Sometida a votación la modificación propuesta por el diputado José Manuel Caraballo Gómez, que dice: “Que en el artículo'): which side is ours depends on its text, which the store 
   - **Read, side unclear:** Full amendment text could not be retrieved (vote question truncated, SIL portal not machine-readable), so the effect on abortion, speech or religion cannot be judged.
-  - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la modificación propuesta por el diputado José…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Sí** = restoring principle 13 in article 2 to the wording the Senate sent over; **No** = keeping principle 13 in article 2 as the committee report had changed it, not restoring the Senate wording. _(read by the free session judge)_
 - `cd/21552` 2025-07-30 Sometida a votación la propuesta de modificación, leída por el diputado presidente, presentada por los diputad [amendment]: An amendment, an article or one point ('Sometida a votación la propuesta de modificación, leída por el diputado presidente, presentada por los diputados Ydenia '): which side is ours depends on its text, which the store 
   - **Read, side unclear:** Full amendment text could not be retrieved (vote question truncated, SIL portal not machine-readable), so the effect on abortion, speech or religion cannot be judged.
-  - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación, leída por el…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Sí** = adopts a new paragraph II to article 184 saying that refusing public services for failing legal requirements is not discrimination; **No** = keeps article 184 of the Penal Code bill without the paragraph exempting refusals of public services for failing legal requirements from discrimination. _(read by the free session judge)_
 - `cd/21550` 2025-07-30 Sometida a votación la propuesta de modificación presentada por el diputado Elías Wessin Chávez, que dice: “Ag [amendment]: An amendment, an article or one point ('Sometida a votación la propuesta de modificación presentada por el diputado Elías Wessin Chávez, que dice: “Agregar una '): which side is ours depends on its text, which the store 
   - **Read, side unclear:** Full amendment text could not be retrieved (vote question truncated, SIL portal not machine-readable), so the effect on abortion, speech or religion cannot be judged.
-  - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por el…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Sí** = adopts a new section on purely military offences committed by military personnel on duty, to be tried by military courts; **No** = leaves the Penal Code bill without a new section on strictly military offences tried by military courts. _(read by the free session judge)_
 - `cd/21549` 2025-07-30 Sometida a votación la propuesta de modificación presentada por la diputada Ycelmary Brito O´Neal, que dice: 1 [amendment]: An amendment, an article or one point ('Sometida a votación la propuesta de modificación presentada por la diputada Ycelmary Brito O´Neal, que dice: 1. Modifica'): which side is ours depends on its text, which the store 
   - **Read, side unclear:** Full amendment text could not be retrieved (vote question truncated, SIL portal not machine-readable), so the effect on abortion, speech or religion cannot be judged.
-  - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por la…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Sí** = adopts the amendment redefining defamation in article 219 of the Penal Code bill as publicly alleging a specific fact that harms a person's honour or reputation; **No** = keeps article 219 of the Penal Code bill as it stood, rejecting the new definition of defamation. _(read by the free session judge)_
 - `cd/21544` 2025-07-30 Sometida a votación la propuesta de modificación presentada por la diputada Rafaela González González, que dic [amendment]: An amendment, an article or one point ('Sometida a votación la propuesta de modificación presentada por la diputada Rafaela González González, que dice: ‘Propue'): which side is ours depends on its text, which the store 
   - **Read, side unclear:** Article 111 exception to sanction for termination of pregnancy to save the mother; full text truncated and scope (life only or wider causales) unknown.
-  - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por la…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Sí** = adopts the amendment to article 111 so that ending a pregnancy is not punished when, despite all available medical efforts, the mother's and foetus's lives cannot both be saved; **No** = keeps article 111 of the Penal Code bill as it stood, rejecting the added exception for ending a pregnancy where both lives cannot be saved. _(read by the free session judge)_
 - `cd/21543` 2025-07-30 Sometida a votación la propuesta de modificación, leída por el diputado presidente, presentada por la diputada [amendment]: An amendment, an article or one point ('Sometida a votación la propuesta de modificación, leída por el diputado presidente, presentada por la diputada Kinsberly'): which side is ours depends on its text, which the store 
   - **Read, side unclear:** Full amendment text could not be retrieved (vote question truncated, SIL portal not machine-readable), so the effect on abortion, speech or religion cannot be judged.
   - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación, leída por el…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
@@ -468,16 +468,16 @@ Counts: 0 proposed, 64 procedural (evidence only), 91 need reading, 8 confirmed 
   - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación, leída por el…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `cd/21540` 2025-07-30 Sometida a votación la propuesta de modificación presentada por el diputado José David Báez Reinoso, que dice: [amendment]: An amendment, an article or one point ('Sometida a votación la propuesta de modificación presentada por el diputado José David Báez Reinoso, que dice: “Modifica'): which side is ours depends on its text, which the store 
   - **Read, side unclear:** Full amendment text could not be retrieved (vote question truncated, SIL portal not machine-readable), so the effect on abortion, speech or religion cannot be judged.
-  - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por el…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Sí** = adopts the rewritten article 96 on inciting suicide, which punishes directly and decisively influencing another person to take their own life; **No** = keeps article 96 on inciting suicide as it stood in the Penal Code bill, rejecting the rewritten wording. _(read by the free session judge)_
 - `cd/21539` 2025-07-30 Sometida a votación la propuesta de modificación presentada por el diputado Ramón Antonio Raposo Rodríguez, qu [amendment]: An amendment, an article or one point ('Sometida a votación la propuesta de modificación presentada por el diputado Ramón Antonio Raposo Rodríguez, que dice: ‘E'): which side is ours depends on its text, which the store 
   - **Read, side unclear:** Full amendment text could not be retrieved (vote question truncated, SIL portal not machine-readable), so the effect on abortion, speech or religion cannot be judged.
-  - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por el…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Sí** = adopts the removal of article 397 from the Penal Code bill; **No** = keeps article 397 in the Penal Code bill, rejecting its proposed removal. _(read by the free session judge)_
 - `cd/21536` 2025-07-30 Sometida a votación la propuesta de modificación, presentada por el diputado Sadoky Duarte Suárez, leída por e [amendment]: An amendment, an article or one point ('Sometida a votación la propuesta de modificación, presentada por el diputado Sadoky Duarte Suárez, leída por el diputado'): which side is ours depends on its text, which the store 
   - **Read, side unclear:** Full amendment text could not be retrieved (vote question truncated, SIL portal not machine-readable), so the effect on abortion, speech or religion cannot be judged.
   - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación, presentada por el…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `cd/21533` 2025-07-30 Sometida a votación la propuesta de modificación presentada por el diputado presidente Alfredo Pacheco Osoria, [amendment]: An amendment, an article or one point ('Sometida a votación la propuesta de modificación presentada por el diputado presidente Alfredo Pacheco Osoria, que dice:'): which side is ours depends on its text, which the store 
   - **Read, side unclear:** Full amendment text could not be retrieved (vote question truncated, SIL portal not machine-readable), so the effect on abortion, speech or religion cannot be judged.
-  - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por el…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Sí** = adopts the amended article 13 of the Penal Code bill, making religious leaders personally criminally liable for offences committed while acting, or apparently acting, for a church; **No** = keeps article 13 of the Penal Code bill as it stood, without the proposed wording on criminal liability of religious leaders. _(read by the free session judge)_
 - `sen/2025-07-22/64/008` 2025-07-22 Sometida a votación la propuesta de modificación del senador Rafael Barón Duluc Rijo respecto a la Iniciativa  [amendment]: An amendment, an article or one point ('Sometida a votación la propuesta de modificación del senador Rafael Barón Duluc Rijo respecto a la Iniciativa 00218- 202'): which side is ours depends on its text, which the store 
   - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación del senador Rafael…”) on the text “Senado, acta 0064 del 2025-07-22, votación 008”; **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `sen/2025-07-22/64/004` 2025-07-22 Sometida a votación la propuesta de modificación del senador Andrés Guillermo Lama Pérez con respecto a la Ini [amendment]: An amendment, an article or one point ('Sometida a votación la propuesta de modificación del senador Andrés Guillermo Lama Pérez con respecto a la Iniciativa 00'): which side is ours depends on its text, which the store 
@@ -545,27 +545,27 @@ Counts: 0 proposed, 64 procedural (evidence only), 91 need reading, 8 confirmed 
 - `sen/117/038` 2022-06-22 Sometida a votación la Iniciativa núm. 01442-2021, Resolución que reconoce a José Luis Corripio Estrada (Don P [other]: The kind of vote could not be read from its wording ('Sometida a votación la Iniciativa núm. 01442-2021, Resolución que reconoce a José Luis Corripio Estrada (Don Pepín) por '): read the question put, then write yea/nay.
 - `sen/117/037` 2022-06-22 Sometida a votación la propuesta del senador presidente en funciones, Santiago José Zorrilla, para liberar de  [other]: The kind of vote could not be read from its wording ('Sometida a votación la propuesta del senador presidente en funciones, Santiago José Zorrilla, para liberar de lectura la'): read the question put, then write yea/nay.
 - `cd/17219` 2021-12-16 Sometida a votación la propuesta de modificación presentada por el diputado Juan Dionicio Rodríguez Restituyo, [amendment]: An amendment, an article or one point ('Sometida a votación la propuesta de modificación presentada por el diputado Juan Dionicio Rodríguez Restituyo, que dice:'): which side is ours depends on its text, which the store 
-  - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por el…”) on the text “Sometida a votación la propuesta de modificación presentada por el diputado Juan Dionicio…”; **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Sí** = voting yes adopted an amendment replacing the word 'illegal' with 'irregular' or 'undocumented' in article 86, on people entering or staying in the country; **No** = voting no rejected that amendment, so article 86 kept the word 'illegal' rather than 'irregular' or 'undocumented'. _(read by the free session judge)_
 - `cd/17215` 2021-12-16 Sometida a votación la propuesta de modificación presentada por el diputado Eugenio Cedeño Areche, que dice: ‘ [amendment]: An amendment, an article or one point ('Sometida a votación la propuesta de modificación presentada por el diputado Eugenio Cedeño Areche, que dice: ‘Modificar '): which side is ours depends on its text, which the store 
-  - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por el…”) on the text “Sometida a votación la propuesta de modificación presentada por el diputado Eugenio…”; **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Sí** = voting yes adopted an amendment to the penal code's abortion article that sets prison terms from one to ten years, depending on whether the woman consented; **No** = voting no rejected that amendment, so the penal code's abortion article kept its existing wording. _(read by the free session judge)_
 - `cd/17211` 2021-12-16 Sometida a votación la propuesta de modificación presentada por la diputada Aida Nilsa López Reyna de Ceballos [amendment]: An amendment, an article or one point ('Sometida a votación la propuesta de modificación presentada por la diputada Aida Nilsa López Reyna de Ceballos, que dice'): which side is ours depends on its text, which the store 
-  - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por la…”) on the text “Sometida a votación la propuesta de modificación presentada por la diputada Aida Nilsa…”; **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Sí** = voting yes adopted an amendment making abortion with the woman's consent not punishable where it avoids danger to her life or health; **No** = voting no rejected that amendment on the abortion exemption in article 112, leaving its existing wording unchanged. _(read by the free session judge)_
 - `cd/17210` 2021-12-16 Sometida a votación la propuesta de modificación presentada por el diputado Moisés Ayala que dice: ‘Modificar  [amendment]: An amendment, an article or one point ('Sometida a votación la propuesta de modificación presentada por el diputado Moisés Ayala que dice: ‘Modificar el artícul'): which side is ours depends on its text, which the store 
-  - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por el…”) on the text “Sometida a votación la propuesta de modificación presentada por el diputado Moisés Ayala…”; **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Sí** = voting yes adopted an amendment allowing abortion without punishment to save a mother's or foetus's life once all available medical means are exhausted; **No** = voting no rejected that amendment, leaving the existing wording of article 112 unchanged. _(read by the free session judge)_
 - `cd/17206` 2021-12-16 Sometida a votación la propuesta de modificación al informe presentada por la diputada Nelsa Shoraya Suárez Ar [amendment]: An amendment, an article or one point ('Sometida a votación la propuesta de modificación al informe presentada por la diputada Nelsa Shoraya Suárez Ariza, que d'): which side is ours depends on its text, which the store 
-  - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación al informe…”) on the text “Sometida a votación la propuesta de modificación al informe presentada por la diputada…”; **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Sí** = voting yes adopted an amendment to the penal code bill removing sexual orientation as a ground in two of its articles; **No** = voting no rejected that amendment, so the penal code bill kept sexual orientation as a ground in two of its articles. _(read by the free session judge)_
 - `cd/16481` 2021-06-30 Sometidas a votación las modificaciones propuestas por la diputada Ysabel de la Cruz Javier, que dicen: ‘Se mo [amendment]: An amendment, an article or one point ('Sometidas a votación las modificaciones propuestas por la diputada Ysabel de la Cruz Javier, que dicen: ‘Se modifica el '): which side is ours depends on its text, which the store 
-  - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometidas a votación las modificaciones propuestas por la diputada…”) on the text “Sometidas a votación las modificaciones propuestas por la diputada Ysabel de la Cruz…”; **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Sí** = voting Yes supported amendments to Article 109 on abortion, which penalise anyone who causes a pregnancy to end, even with the woman's consent; **No** = voting No opposed amendments to Article 109 on abortion, which would penalise anyone who causes a pregnancy to end, even with the woman's consent. _(read by the free session judge)_
 - `cd/16478` 2021-06-30 Sometida a votación la modificación propuesta por la diputada Ivannia Rivera Núñez, que dice: ‘Modificar el ar [amendment]: An amendment, an article or one point ('Sometida a votación la modificación propuesta por la diputada Ivannia Rivera Núñez, que dice: ‘Modificar el artículo 112'): which side is ours depends on its text, which the store 
-  - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la modificación propuesta por la diputada Ivannia…”) on the text “Sometida a votación la modificación propuesta por la diputada Ivannia Rivera Núñez, que…”; **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Sí** = voting Yes supported Ivannia Rivera Núñez's amendment to Article 112, under which abortion by medical staff in listed circumstances, including to protect a woman's life or health, is not punishable; **No** = voting No opposed Ivannia Rivera Núñez's amendment to Article 112, which would make abortion by medical staff non-punishable in listed circumstances, leaving the text as it stood. _(read by the free session judge)_
 - `cd/14831` 2020-11-18 Sometida a votación la propuesta de modificación al informe presentada por el diputado Eugenio Cedeño Areche,  [amendment]: An amendment, an article or one point ('Sometida a votación la propuesta de modificación al informe presentada por el diputado Eugenio Cedeño Areche, que dice: '): which side is ours depends on its text, which the store 
-  - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación al informe…”) on the text “Sometida a votación la propuesta de modificación al informe presentada por el diputado…”; **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Sí** = voting Sí meant adopting the amendment to delete the report's final line, "If child marriage were eliminated"; **No** = voting No meant rejecting that deletion, so the report's final line would remain as written. _(read by the free session judge)_
 - `cd/14829` 2020-11-18 Sometida a votación la propuesta de modificación al informe presentada por el diputado Eugenio Cedeño Areche,  [amendment]: An amendment, an article or one point ('Sometida a votación la propuesta de modificación al informe presentada por el diputado Eugenio Cedeño Areche, que dice: '): which side is ours depends on its text, which the store 
-  - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación al informe…”) on the text “Sometida a votación la propuesta de modificación al informe presentada por el diputado…”; **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Sí** = voting Sí meant adopting the amendment to the committee report's ninth recital, replacing "child marriage or union" with "early unions"; **No** = voting No meant rejecting that change, so the ninth recital would keep the wording "child marriage or union". _(read by the free session judge)_
 - `cd/14826` 2020-11-18 Sometida a votación la propuesta de modificación al proyecto presentada por el diputado Eugenio Cedeño Areche, [amendment]: An amendment, an article or one point ('Sometida a votación la propuesta de modificación al proyecto presentada por el diputado Eugenio Cedeño Areche, que dice:'): which side is ours depends on its text, which the store 
-  - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación al proyecto…”) on the text “Sometida a votación la propuesta de modificación al proyecto presentada por el diputado…”; **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Sí** = voting Sí meant adopting the amendment to delete the words "child marriage" from the bill's fifth recital; **No** = voting No meant rejecting that deletion, so the words "child marriage" would stay in the fifth recital. _(read by the free session judge)_
 - `cd/14825` 2020-11-18 Sometida a votación la propuesta de modificación al proyecto presentada por el diputado Eugenio Cedeño Areche, [amendment]: An amendment, an article or one point ('Sometida a votación la propuesta de modificación al proyecto presentada por el diputado Eugenio Cedeño Areche, que dice:'): which side is ours depends on its text, which the store 
-  - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación al proyecto…”) on the text “Sometida a votación la propuesta de modificación al proyecto presentada por el diputado…”; **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Sí** = voting Sí meant adopting the amendment to the bill's fourth recital, replacing "child marriage" with "unions of minors under 18"; **No** = voting No meant rejecting that amendment, so the fourth recital would keep the wording "child marriage". _(read by the free session judge)_
 
 ## Confirmed
 
@@ -577,7 +577,7 @@ Counts: 0 proposed, 64 procedural (evidence only), 91 need reading, 8 confirmed 
 ### [x] `cd/22531` Sometida a votación la propuesta de modificación presentada por los diputados Wandy Modesto Batista Gómez y Eugenio Cedeño Areche, que dice: “Modificar el artíc
 
 - Sí +2 / No -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por los…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = voting Sí adopted an amendment changing article 177 of the Penal Code (Law 74-25) as set out in article 12 of the draft law; **No** = voting No opposed the amendment, so article 177 as set out in article 12 of the draft law stayed as written. _(read by the free session judge)_
 
 ### [x] `cd/22520` Sometido a votación el proyecto de ley, con su informe que lo fusiona con las iniciativas números 06026-2024-2028-CD, 06015-2024-2028-CD, 04642-2024-2028-CD, 05
 
@@ -587,7 +587,7 @@ Counts: 0 proposed, 64 procedural (evidence only), 91 need reading, 8 confirmed 
 ### [x] `cd/21556` Sometida a votación la propuesta de modificación presentada por el diputado Mélido Mercedes Castillo, que dice: ‘Eliminar el artículo 189 relativo a la Prostitu
 
 - Sí -2 / No +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por el…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = deleting article 189 on prostitution from the Penal Code bill; **No** = keeping article 189 on prostitution in the Penal Code bill. _(read by the free session judge)_
 
 ### [x] `cd/21515` Sometido a votación el proyecto de ley, con su informe y sus modificaciones, en segunda discusión.
 
@@ -597,12 +597,12 @@ Counts: 0 proposed, 64 procedural (evidence only), 91 need reading, 8 confirmed 
 ### [x] `cd/21510` Sometida a votación, por segunda vez, la modificación propuesta por el diputado Eugenio Cedeño Areche y otros diputados, que dice: “Incluir dos párrafos al art 
 
 - Sí +2 / No -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación, por segunda vez, la modificación propuesta por…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = on a second vote, adding the same two paragraphs to article 184 protecting conscience and religious freedom, and refusals made on those grounds; **No** = on a second vote, rejecting the two paragraphs for article 184, so the article stays without them. _(read by the free session judge)_
 
 ### [x] `cd/21509` Sometida a votación la modificación propuesta por el diputado Eugenio Cedeño Areche y otros diputados, que dice: “Incluir dos párrafos al art 184 que se lean: P
 
 - Sí +2 / No -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la modificación propuesta por el diputado Eugenio…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Sí** = adding two paragraphs to article 184 so that conscience and religious freedom is protected, and refusing services on conscientious or religious grounds is not discrimination; **No** = rejecting the two new paragraphs, so article 184 stays without the conscience and religious protections. _(read by the free session judge)_
 
 ### [x] `cd/21441` Sometido a votación el proyecto de ley (contentivo del informe presentado por la Comisión Bicameral, que fusiona esta iniciativa con las números: 03715-2024-202
 
