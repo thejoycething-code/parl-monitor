@@ -28,7 +28,11 @@ The walk, all on SIL, one request a second:
 
 STORED ONLY WHEN IT ADDS UP: the list's positions must match the tally's
 favor, contra and abstención (and its rows the total). Otherwise a gap, and
-the vote is not stored.
+the vote is not stored. ONE EXCEPTION, the monitor's one-member-unknown rule
+(src/prov_store.PARTIAL, Chris 12 November 2026): a list exactly ONE senator
+short of the tally (one name missing, or one row with no single mark, and no
+side over its count) is stored, the printed names trusted, with tally_note
+starting "*" so every place that shows it can asterisk it.
 
 A SESSION IS READ ONCE (mx_sen_reads), except the last RECENT_DAYS, which are
 read again (SIL fills a session's trámites in over the following days).
@@ -60,6 +64,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import db, drain, mx_store  # noqa: E402
+from src.prov_store import PARTIAL, PARTIAL_WORDS  # noqa: E402
 from src.http import FetchError, HttpClient  # noqa: E402
 from src.robots_guard import guard  # noqa: E402
 
@@ -270,6 +275,46 @@ def check(detalle, rows):
     return "; ".join(bad) or None
 
 
+def one_unknown(detalle, rows):
+    """True when the list is exactly one senator short of the tally: one name
+    missing from a side, or one row with no single mark, and nothing else
+    wrong (no side over its count). The monitor's one-member-unknown rule."""
+    if detalle["favor"] is None:
+        return False
+    unmarked = sum(1 for _n, _p, x in rows if x is None)
+    got = {p: sum(1 for _n, _q, x in rows if x == p) for p in POSITIONS}
+    want = {"A favor": detalle["favor"], "En contra": detalle["contra"],
+            "Abstención": detalle["abstencion"]}
+    short = 0
+    for k, v in want.items():
+        if v is None:
+            continue
+        if got[k] > v:
+            return False
+        short += v - got[k]
+    return short == 1 and unmarked <= 1
+
+
+def partial_note(bad):
+    return "{0} {1} (SIL's list: {2})".format(PARTIAL, PARTIAL_WORDS, bad)
+
+
+# Sessions read before the one-unknown rule reached the Senate (2 December
+# 2026) whose votes were held back as one short are read once more.
+ONE_UNKNOWN_SINCE = "2026-12-02"
+HELD_BACK = re.compile(r"^Senate vote \d+/\d+ \((\d{4}-\d{2}-\d{2})\) not stored: ")
+
+
+def held_back_dates(conn):
+    """Dates of sessions with a vote held back before ONE_UNKNOWN_SINCE."""
+    try:
+        rows = conn.execute("SELECT detail FROM gaps WHERE feed = ? AND detail LIKE "
+                            "'Senate vote % not stored: %'", (FEED,)).fetchall()
+    except Exception:
+        return set()
+    return {m.group(1) for (d,) in rows for m in [HELD_BACK.match(d or "")] if m}
+
+
 # --- the walk ------------------------------------------------------------------
 
 class Refused(Exception):
@@ -305,21 +350,28 @@ def read_state(conn, key):
     return row
 
 
-def owed(conn, leg, session, date, today):
-    row = read_state(conn, "sen-{0}-{1}".format(leg, session))
-    if not row or row[0] != "read":
+def owed(conn, leg, session, date, today, held_back=()):
+    key = "sen-{0}-{1}".format(leg, session)
+    row = read_state(conn, key)
+    if not row or row[0] not in ("read", "short"):
         return True
+    if date in held_back:
+        on = conn.execute("SELECT read_on FROM mx_sen_reads WHERE session_key = ?",
+                          (key,)).fetchone()
+        if on and (on[0] or "") < ONE_UNKNOWN_SINCE:
+            return True
     recent = (datetime.date.fromisoformat(today) - datetime.timedelta(days=RECENT_DAYS)).isoformat()
     return (date or "") >= recent
 
 
-def store_vote(conn, leg, session, date, item, detalle, tramite, rows, today):
+def store_vote(conn, leg, session, date, item, detalle, tramite, rows, today, note=None):
     key = "sen-{0}-{1}-{2}".format(leg, item["asunto"], tramite)
     aus = sum(1 for r in rows if r[2] == "Ausente")
     conn.execute(
         "INSERT INTO mx_sen_divisions (division_key, legislature, asunto, tramite, session, date, "
-        "kind, title, favor, contra, abstencion, ausente, total, groups, url, first_seen) "
-        "VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) ON CONFLICT(division_key) DO UPDATE SET "
+        "kind, title, favor, contra, abstencion, ausente, total, groups, url, first_seen, tally_note) "
+        "VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) ON CONFLICT(division_key) DO UPDATE SET "
+        "tally_note=excluded.tally_note, "
         "session=excluded.session, date=excluded.date, kind=excluded.kind, title=excluded.title, "
         "favor=excluded.favor, contra=excluded.contra, abstencion=excluded.abstencion, "
         "ausente=excluded.ausente, total=excluded.total, groups=excluded.groups, url=excluded.url",
@@ -327,8 +379,10 @@ def store_vote(conn, leg, session, date, item, detalle, tramite, rows, today):
          detalle["title"] or item["title"], detalle["favor"], detalle["contra"],
          detalle["abstencion"], aus, detalle["total"],
          json.dumps(detalle["groups"], ensure_ascii=False), lista_url(item["asunto"], tramite),
-         today))
+         today, note))
     for name, party, pos in rows:
+        if pos is None:
+            continue  # the one unknown: no vote is stored for that row
         mk = member_key(leg, name)
         conn.execute(
             "INSERT INTO mx_sen_members (member_key, legislature, name, party, first_seen, last_seen) "
@@ -350,7 +404,7 @@ def read_session(run, leg, session, date):
         run.gap("Senate session {0} ({1}) unreadable: {2}".format(session, date, str(exc)[:100]))
         return False
     items = parse_asuntos(page)
-    asked = stored = 0
+    asked = stored = held = 0
     for item in items:
         if not may_have_roll_call(item):
             continue
@@ -372,11 +426,18 @@ def read_session(run, leg, session, date):
                     a, tramite, date, str(exc)[:100]))
                 continue
             bad = check(detalle, rows)
-            if bad:
+            note = None
+            if bad and one_unknown(detalle, rows):
+                note = partial_note(bad)
+                run.log("  mx-senate: vote {0}/{1} ({2}) stored with one senator unknown: {3}".format(
+                    a, tramite, date, bad))
+            elif bad:
+                held += 1
                 run.gap("Senate vote {0}/{1} ({2}) not stored: {3}".format(a, tramite, date, bad))
                 continue
             if not run.dry_run:
-                store_vote(run.conn, leg, session, date, item, detalle, tramite, rows, run.today)
+                store_vote(run.conn, leg, session, date, item, detalle, tramite, rows, run.today,
+                           note)
             stored += 1
     run.asked += asked
     run.votes += stored
@@ -386,7 +447,7 @@ def read_session(run, leg, session, date):
             "INSERT OR REPLACE INTO mx_sen_reads (session_key, legislature, session, date, asuntos, "
             "asked, votes, status, read_on) VALUES (?,?,?,?,?,?,?,?,?)",
             ("sen-{0}-{1}".format(leg, session), leg, session, date, len(items), asked, stored,
-             "read" if done else "partial", run.today))
+             ("short" if held else "read") if done else "partial", run.today))
         run.conn.commit()
     run.sessions += 1
     run.log("  mx-senate: {0} session {1} ({2}): {3} asunto(s), {4} dictamen(es) asked, "
@@ -402,7 +463,8 @@ def read_legislature(run, leg):
         run.gap("Senate sessions of the {0}th legislature unreadable: {1}".format(leg, str(exc)[:100]))
         return
     sessions = parse_sessions(page)
-    todo = [(s, d) for s, d, _k in sessions if owed(run.conn, leg, s, d, run.today)]
+    held_back = held_back_dates(run.conn)
+    todo = [(s, d) for s, d, _k in sessions if owed(run.conn, leg, s, d, run.today, held_back)]
     run.log("mx-senate: legislature {0}: {1} session(s) listed, {2} owed".format(
         leg, len(sessions), len(todo)))
     if not sessions:

@@ -203,7 +203,8 @@ SCHEMA = SCHEMA + (
         total        INTEGER,
         groups       TEXT,               -- JSON: SIL's tally by group
         url          TEXT,               -- the vote list on SIL
-        first_seen   TEXT
+        first_seen   TEXT,
+        tally_note   TEXT                -- '* ...' when one senator's vote is unknown
     )""",
     """CREATE TABLE IF NOT EXISTS mx_sen_votes (
         division_key TEXT NOT NULL,
@@ -237,9 +238,18 @@ TABLES = ("mx_members", "mx_iniciativas", "mx_divisions", "mx_votes", "mx_reserv
           "mx_sen_reads")
 
 
+# Columns added after a table first shipped (CREATE TABLE IF NOT EXISTS
+# leaves an existing table as it was).
+ADDED_COLUMNS = (("mx_sen_divisions", "tally_note", "TEXT"),)
+
+
 def ensure_schema(conn):
     for stmt in SCHEMA:
         conn.execute(stmt)
+    for table, column, kind in ADDED_COLUMNS:
+        have = {r[1] for r in conn.execute("PRAGMA table_info({0})".format(table))}
+        if column not in have:
+            conn.execute("ALTER TABLE {0} ADD COLUMN {1} {2}".format(table, column, kind))
     conn.commit()
     return conn
 

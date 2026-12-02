@@ -604,3 +604,13 @@ address, so the first Mini run waits until SIL answers the Air again. The
 reader asks SIL over https (its missing intermediate completed from
 config/mx-ca-intermediates.pem); the Air probe used http, so the first run
 confirms https serves the same pages.
+
+**One senator short (2 December 2026).** Run 2 (27 to 28 November) held back
+34 LXVI votes whose name list fell one short of SIL's own tally ("A favor 126
+listed, 127 counted"). The monitor's one-member-unknown rule (Chris, 12
+November 2026; src/prov_store.PARTIAL) now applies: a list exactly one
+senator short, with no side over its count, is stored with the printed names
+trusted, that senator's vote left out, and mx_sen_divisions.tally_note
+starting "*" so every place that shows it can asterisk it. Two or more short
+stays a gap; such a session is marked 'short' in mx_sen_reads. Sessions whose
+votes were held back before this rule are read once more by the next run.
