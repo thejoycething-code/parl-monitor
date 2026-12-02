@@ -7,6 +7,7 @@ session list, the session of 14 December 2010, and asunto 5146374's vote
 detail, senator list and trámites (the nacionalidad única reform, 86-42)."""
 
 import os
+import re
 import sqlite3
 import sys
 import unittest
@@ -136,11 +137,54 @@ class Walk(unittest.TestCase):
         self.assertFalse(s.owed(conn, 61, 2723536, "2010-12-14", "2026-11-25"))
         self.assertTrue(s.owed(conn, 61, 2723536, "2026-11-20", "2026-11-25"))
 
-    def test_short_list_is_a_gap(self):
+    def test_one_unmarked_row_is_stored_with_an_asterisk(self):
+        # One senator short (the one-member-unknown rule): stored, the
+        # printed names trusted, that senator's vote left out, the note "*".
         body = raw("legisladores-5146374-5147018.html").replace(b">X<", b"><", 1)
+        conn, run = self.run_session(lista=body)
+        self.assertEqual(run.gaps, 0)
+        note = conn.execute("SELECT tally_note FROM mx_sen_divisions").fetchone()[0]
+        self.assertTrue(note.startswith("*"), note)
+        self.assertIn("one member's vote unknown", note)
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM mx_sen_votes").fetchone()[0], 127)
+        self.assertEqual(conn.execute("SELECT status FROM mx_sen_reads").fetchone()[0], "read")
+
+    def test_one_missing_name_is_stored_with_an_asterisk(self):
+        body = re.sub(rb'<tr>\s*<td class="beige">1</td>.*?</tr>', b"",
+                      raw("legisladores-5146374-5147018.html"), count=1, flags=re.S)
+        conn, run = self.run_session(lista=body)
+        self.assertEqual(run.gaps, 0)
+        self.assertIn("A favor 85 listed, 86 counted",
+                      conn.execute("SELECT tally_note FROM mx_sen_divisions").fetchone()[0])
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM mx_sen_votes").fetchone()[0], 127)
+
+    def test_two_short_is_a_gap_and_the_session_is_short(self):
+        body = raw("legisladores-5146374-5147018.html").replace(b">X<", b"><", 2)
         conn, run = self.run_session(lista=body)
         self.assertEqual(run.gaps, 1)
         self.assertEqual(conn.execute("SELECT COUNT(*) FROM mx_sen_divisions").fetchone()[0], 0)
+        self.assertEqual(conn.execute("SELECT status FROM mx_sen_reads").fetchone()[0], "short")
+        self.assertFalse(s.owed(conn, 61, 2723536, "2010-12-14", "2026-12-25"))
+
+    def test_a_side_over_its_count_is_never_one_unknown(self):
+        det = {"favor": 2, "contra": 1, "abstencion": 0}
+        rows = [("a", "P", "A favor"), ("b", "P", "En contra"), ("c", "P", "En contra")]
+        self.assertFalse(s.one_unknown(det, rows))
+        self.assertTrue(s.one_unknown(det, rows[:2]))
+
+    def test_sessions_held_back_before_the_rule_are_read_again(self):
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE IF NOT EXISTS gaps (edition TEXT, feed TEXT, detail TEXT)")
+        mx_store.ensure_schema(conn)
+        conn.execute("INSERT INTO gaps VALUES ('2026-11-28', 'mx-senate', 'Senate vote 1/2 "
+                     "(2025-03-04) not stored: A favor 126 listed, 127 counted')")
+        conn.execute("INSERT INTO mx_sen_reads (session_key, legislature, session, date, status, "
+                     "read_on) VALUES ('sen-66-9', 66, 9, '2025-03-04', 'read', '2026-11-28')")
+        held = s.held_back_dates(conn)
+        self.assertEqual(held, {"2025-03-04"})
+        self.assertTrue(s.owed(conn, 66, 9, "2025-03-04", "2026-12-02", held))
+        conn.execute("UPDATE mx_sen_reads SET read_on = '2026-12-02'")
+        self.assertFalse(s.owed(conn, 66, 9, "2025-03-04", "2026-12-03", held))
 
 
 class Refusal(unittest.TestCase):
