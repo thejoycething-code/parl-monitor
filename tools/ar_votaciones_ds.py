@@ -36,6 +36,7 @@ import datetime
 import io
 import json
 import os
+import re
 import sys
 import time
 
@@ -53,12 +54,14 @@ CITE = "Nahuel Sotelo, votaciones-ar-datasets (MIT) https://github.com/nahuelhds
 BASE = "https://raw.githubusercontent.com/nahuelhds/votaciones-ar-datasets/master/data/diputados/csv/"
 VOTACIONES = BASE + "votaciones.csv"
 VOTOS = BASE + "votaciones_votos-{0}.csv"
+LEGISLADORES = BASE + "legisladores.csv"
+PLACEHOLDER = ("DESIGNAR", "INCORPORADO", "BORRAR", "PENDIENTE")
 FIRST_YEAR = 2010
 LAST_YEAR = 2019
 THROTTLE_S = 5.0
 GAPS_EXIT = 3
 SAME_MINUTES = 3
-MATCHER = 3                  # ar_argdatos.MATCHER: a better matcher reads every year again
+MATCHER = 4                  # ar_argdatos.MATCHER: a better matcher reads every year again
 
 
 def _argdatos():
@@ -183,6 +186,41 @@ def years_to_read(conn, since_year=FIRST_YEAR):
     return out
 
 
+def add_former(conn, text, roster, today, wanted=None):
+    """Former deputies our roster lacks, from the dataset's own list
+    (legisladores.csv: id_hcdn, the votaciones site's deputy number), stored as
+    'dip/VOT<id>' so their votes are kept. Only a name no stored deputy can
+    stand for and whose first surname word no stored deputy carries (so
+    'AGUIRRE DE SORIA, Hilda' is never a second Hilda Aguirre); placeholders
+    ('LEGISLADOR, A DESIGNAR', 'xx BORRAR') never; with `wanted` (name keys),
+    only deputies who vote in the year being read. Returns the names added."""
+    AD = _argdatos()
+    A, arr = AD._actas_tool(), AD._rollcalls()
+    firsts = {k.split(",", 1)[0].split()[0] for k in roster if "," in k and k.split(",", 1)[0].split()}
+    added = []
+    for r in csv.DictReader(io.StringIO(text or "")):
+        name, ident = (r.get("legislador") or "").strip(), (r.get("id_hcdn") or "").strip()
+        key = A._name_key(name)
+        if wanted is not None and key not in wanted:
+            continue
+        if not ident.isdigit() or "," not in key or name.lower().startswith(("xx", ".")) \
+                or any(p in key for p in PLACEHOLDER):
+            continue
+        surname, given = [p.strip() for p in key.split(",", 1)]
+        if not surname or not given or surname.split()[0] in firsts:
+            continue
+        lost = A._name_key(re.sub(r"[ñÑüÜ]", "", name))        # stored names that lost an Ñ or Ü
+        if AD._match_key(key, roster) or AD._match_key(lost, roster) or \
+                (lost.split(",", 1)[0].split() or [""])[0] in firsts:
+            continue
+        member = "dip/VOT{0}".format(ident)
+        arr.store_member(conn, member, "diputados", today, name=key, as_of="0000")
+        roster.setdefault(key, []).append(member)
+        added.append(name)
+    conn.commit()
+    return added
+
+
 def make_client(raw_dir=None):
     return guard(HttpClient(raw_dir=raw_dir or os.path.join(ROOT, "data", "raw"), max_retries=1), FEED)
 
@@ -212,6 +250,11 @@ def main(argv=None):
         conn.close()
         return GAPS_EXIT
     roster = A.roster_index(conn)
+    try:
+        deputies = client.get_text(LEGISLADORES, FEED, "vds-legisladores")
+    except FetchError as exc:
+        deputies = ""
+        print("  [gap] votaciones-ar-datasets deputies: {0}".format(str(exc)[:120]))
     held = held_times(conn)
     gaps = 0
     for year in years:
@@ -223,6 +266,11 @@ def main(argv=None):
             print("  [gap] votaciones-ar-datasets {0}: {1}".format(year, str(exc)[:120]))
             gaps += 1
             continue
+        added = add_former(conn, deputies, roster, today,
+                           {A._name_key(r.get("legislator")) for rows in votos.values() for r in rows})
+        if added:
+            print("ar-votaciones-ds: {0}: {1} former deputies added from the dataset's list: {2}".format(
+                year, len(added), ", ".join(added[:12])))
         stored, skipped, votes, dropped = store_year(conn, year, votaciones, votos, roster, held, today, tax, wl)
         print("ar-votaciones-ds: {0}: {1} vote(s) stored, {2} already held, {3} deputy vote(s), "
               "{4} unmatched name(s) dropped".format(year, stored, skipped, votes, dropped))

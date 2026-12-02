@@ -48,6 +48,12 @@ class HoldTests(unittest.TestCase):
         self.assertTrue(H.held("2026-12-05", self.path))
         self.assertFalse(H.held("2026-12-08", self.path))
 
+    def test_a_plain_refusal_holds_too_and_the_home_page_is_asked(self):
+        exc = urllib.error.HTTPError(H.CHECK_URL, 403, "Forbidden", {}, io.BytesIO(b"Forbidden"))
+        self.assertEqual(H.check("2026-12-05", Opener(exc), self.path), (403, True))
+        self.assertTrue(H.held("2026-12-05", self.path))
+        self.assertFalse(H.CHECK_URL.endswith("robots.txt"))
+
     def test_an_answer_without_a_challenge_lifts_it(self):
         H.record(403, True, "2026-11-28", self.path)
         H.record(200, False, "2026-12-05", self.path)
