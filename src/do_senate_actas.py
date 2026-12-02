@@ -317,10 +317,15 @@ def read_sheets(text, ocr_text="", votes=None):
     chars, "sheets": {vote n: rows}, "unmatched": n}. `found` is the alarm:
     a sheet-like table, or anything but boilerplate after the signatures."""
     _page, region = sheet_region(text)
+    # no signature heading and no acta number: either a sheet on its own or a
+    # document we cannot place (an older acta, a misfiled upload). Its prose is
+    # not "text after the signatures", so only a real sheet table counts there.
+    standalone = not SIGN_HEAD.search(text) and not ACTA_NO.search(text)
     region = region + ("\f" + ocr_text if ocr_text else "")
     sheets = parse_sheets(region)
     matched, unmatched = match_sheets(sheets, votes or [])
     rest = residual(region)
     lines = sum(len(s["rows"]) for s in sheets)
-    return {"found": bool(sheets) or len(rest) > 400, "lines": lines, "residual": len(rest),
+    found = bool(sheets) or (not standalone and len(rest) > 400)
+    return {"found": found, "lines": lines, "residual": len(rest),
             "sheets": matched, "unmatched": unmatched}
