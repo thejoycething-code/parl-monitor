@@ -5312,7 +5312,7 @@
       "sha256": "4510f67d09f308aca7cb581af0913ad89e5bf95dbb7b85f797bd1a9d9ad683db"
     },
     "2026-12-02": {
-      "bytes": 268492488,
+      "bytes": 268492698,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -5347,6 +5347,7 @@
         "hu-govdocs",
         "hu-ministers",
         "hu-wapi",
+        "ie-rollcalls",
         "it-agenda",
         "it-rollcalls",
         "member-intel",
@@ -5373,11 +5374,11 @@
         "uy-rollcalls",
         "whatson"
       ],
-      "files": 13145,
-      "parts": 8,
+      "files": 13148,
+      "parts": 9,
       "published_by": "local",
-      "published_utc": "2026-12-02T07:22:46Z",
-      "sha256": "8cbdbaec18ad3ee61f413b26c02113bd7ebf54648620228a8fcecce75a8b1bc0"
+      "published_utc": "2026-12-02T08:03:28Z",
+      "sha256": "13835253c80ce46e0ff87c171649ecb3623f9715252c4c8e29d0c8e87cfc4351"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
