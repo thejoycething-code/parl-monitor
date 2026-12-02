@@ -5312,24 +5312,31 @@
       "sha256": "4510f67d09f308aca7cb581af0913ad89e5bf95dbb7b85f797bd1a9d9ad683db"
     },
     "2026-12-02": {
-      "bytes": 6394090,
+      "bytes": 257320876,
       "feeds": [
         "au-tas-wayback",
+        "ch-pq-answers",
+        "fr-chamber",
+        "fr-pq-answers",
+        "hr-questions",
+        "hr-transcripts",
         "hu-gazette",
         "hu-govdocs",
         "hu-ministers",
         "hu-wapi",
         "member-intel",
         "mx-senate",
+        "pl-chamber",
+        "pt-dar",
         "us-division-brief",
         "us-record",
         "us-senate-record"
       ],
-      "files": 1092,
-      "parts": 4,
+      "files": 12925,
+      "parts": 5,
       "published_by": "local",
-      "published_utc": "2026-12-02T03:58:33Z",
-      "sha256": "2469f4ac8d034242acc25ca6e556f9bf784864c9c644a8187ca1299f9ba29377"
+      "published_utc": "2026-12-02T04:48:11Z",
+      "sha256": "d482432f95f149759657fdb70b4829f4eea558bdc276308e1e87aded4051f630"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
