@@ -71,8 +71,10 @@ def collect(conn, today=None):
             continue
         newest = _rows(conn, "SELECT MAX({0}) FROM {1}".format(col, name))[0][0] if col else None
         tables.append({"t": name, "w": what, "n": n[0][0], "d": str(newest)[:10] if newest else None})
-    return {"runs": runs, "gaps": sorted(gaps.values(), key=lambda g: (-g["n"], g["f"])), "tables": tables,
-            "gap_days": GAP_DAYS, "built": today.isoformat()}
+    from src import access_requests as ar
+    asks = ar.load()
+    return {"runs": runs, "gaps": ar.tag(sorted(gaps.values(), key=lambda g: (-g["n"], g["f"])), asks), "tables": tables,
+            "access": asks, "gap_days": GAP_DAYS, "built": today.isoformat()}
 
 
 CSS = """
@@ -86,6 +88,7 @@ table.cv { border-collapse:collapse; width:100%; font-size:.86rem; } .cv th { fo
 .cv td { padding:.5rem .6rem; border-bottom:1px solid #EEF1F6; vertical-align:top; } .cv td.n { text-align:right; font-variant-numeric:tabular-nums; }
 .cv-ok, .cv-late, .cv-old, .cv-none { font:700 .7rem Roboto, sans-serif; border-radius:999px; padding:.12rem .5rem; white-space:nowrap; }
 .cv-ok { background:#E6F4EA; color:#137333; } .cv-late { background:#FFF3CD; color:#8a5a00; } .cv-old { background:#FCEBEA; color:#B23A35; } .cv-none { background:#EEF1F6; color:#5F6670; }
+.cv-wait { font:700 .7rem Roboto, sans-serif; border-radius:999px; padding:.12rem .5rem; white-space:nowrap; background:#E8F0FE; color:#1A56C4; margin-left:.35rem; }
 .cv-ex { color:#5F6670; font-size:.8rem; margin-top:.2rem; } .cv-note { color:#8A9097; font-size:.8rem; }
 @media (max-width: 800px) { .cv-kpis { grid-template-columns:1fr 1fr; } }
 """
@@ -110,8 +113,12 @@ JS = r"""
       return '<tr><td><b>' + esc(r.s) + '</b></td><td>' + esc(r.r ? r.r.slice(0, 10) : '') + '</td><td>' + chip(age(r.r)) + '</td><td class="cv-note">' + esc(r.n) + '</td></tr>'; }).join('') + '</table>';
     var gaps = D.gaps.filter(function(g){ return !qq || (g.f + ' ' + g.ex.join(' ')).toLowerCase().indexOf(qq) >= 0; });
     document.getElementById('cv-gaps').innerHTML = gaps.length ? '<table class="cv"><tr><th>Feed</th><th class="n">Gap lines</th><th>Latest</th><th>Examples</th></tr>' + gaps.map(function(g){
-      return '<tr><td><b>' + esc(g.f) + '</b></td><td class="n">' + g.n.toLocaleString('en-GB') + '</td><td>' + esc(g.last) + '</td><td>' + g.ex.map(function(x){ return '<div class="cv-ex">' + esc(x) + '</div>'; }).join('') + '</td></tr>'; }).join('') + '</table>'
+      return '<tr><td><b>' + esc(g.f) + '</b>' + (g.pending ? '<span class="cv-wait">access pending</span>' : '') + '</td><td class="n">' + g.n.toLocaleString('en-GB') + '</td><td>' + esc(g.last) + '</td><td>' + g.ex.map(function(x){ return '<div class="cv-ex">' + esc(x) + '</div>'; }).join('') + '</td></tr>'; }).join('') + '</table>'
       : '<p class="cv-note">No gaps recorded' + (qq ? ' matching the search' : '') + '.</p>';
+    var asks = (D.access || []).filter(function(a){ return !qq || (a.cc + ' ' + a.what + ' ' + a.hosts.join(' ') + ' ' + a.note).toLowerCase().indexOf(qq) >= 0; });
+    document.getElementById('cv-access').innerHTML = asks.length ? '<table class="cv"><tr><th>What</th><th>Asked</th><th>Last chased</th><th>With</th></tr>' + asks.map(function(a){
+      return '<tr><td><b>' + esc(a.what) + '</b><span class="cv-wait">access pending</span><div class="cv-ex">' + esc(a.hosts.join(', ')) + '</div><div class="cv-ex">' + esc(a.note) + '</div></td><td>' + esc(a.asked) + '</td><td>' + esc(a.last) + '</td><td class="cv-note">' + esc(a["with"]) + '</td></tr>'; }).join('') + '</table>'
+      : '<p class="cv-note">No access requests pending' + (qq ? ' matching the search' : '') + '.</p>';
     document.getElementById('cv-tables').innerHTML = '<table class="cv"><tr><th>What</th><th>Table</th><th class="n">Rows</th><th>Newest</th></tr>' + D.tables.map(function(t){
       return '<tr><td>' + esc(t.w) + '</td><td class="cv-note">' + esc(t.t) + '</td><td class="n">' + (t.n == null ? '<span class="cv-none">missing</span>' : t.n.toLocaleString('en-GB')) + '</td><td>' + esc(t.d || '') + '</td></tr>'; }).join('') + '</table>';
   }
@@ -132,6 +139,7 @@ def page(data, eyebrow="Coverage", hint="e.g. NI, Holyrood, petitions"):
             '<div class="cv-bar"><input id="cv-q" type="search" placeholder="Filter sources and gaps, ' + e(hint) + '" aria-label="Filter"></div>'
             '<div class="cv-card"><h3>Sources<span>when each job last ran; over 8 days is late</span></h3><div id="cv-runs"></div></div>'
             '<div class="cv-card"><h3>Gaps<span>what a run could not read, by feed, last {0} days</span></h3><div id="cv-gaps"></div></div>'
+            '<div class="cv-card"><h3>Access pending<span>sites we asked for access; not read until they answer</span></h3><div id="cv-access"></div></div>'
             '<div class="cv-card"><h3>What the store holds<span>row counts and newest dates, as built {1}</span></h3><div id="cv-tables"></div></div>'
             '<p class="cv-note">A gap is a source the monitor tried and could not read in full (a site refusing us, a changed page, an unanswered robots.txt). '
             'It is recorded, never guessed around. Built from the store\'s source_runs and gaps tables.</p>'.format(data["gap_days"], e(data["built"])) +

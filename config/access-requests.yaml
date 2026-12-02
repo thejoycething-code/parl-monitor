@@ -1,0 +1,37 @@
+# Access requests awaiting an answer (Chris, 2 December 2026: mark the
+# Argentine Chamber and Tasmania "access pending" rather than plain gaps).
+# Read by src/access_requests.py for the Data health pages: each entry is a
+# card row, and a gap whose feed is listed (and whose detail matches `match`,
+# when given) is badged "access pending". Hand-edited: remove an entry when
+# the request is answered, and say what changed in the commit.
+#
+#   cc        the edition's country code (the UK page shows every entry)
+#   what      what the monitor cannot read until the answer comes
+#   hosts     the hosts the request is about (never fetched around)
+#   feeds     gaps-table feeds this request explains
+#   match     optional regex on the gap's detail (case-insensitive)
+#   asked     when the request went out; chased: later follow-ups
+#   with      who has it (an office, never a private address)
+#   note      one line on where it stands
+
+- id: ar-hcdn
+  cc: ar
+  what: "Diputados roll calls, bills and roster from the Chamber's own sites"
+  hosts: [www.hcdn.gob.ar, datos.hcdn.gob.ar, votaciones.hcdn.gob.ar]
+  feeds: [ar-hcdn-actas, ar-jgm-informes, ar-rollcalls]
+  match: "hcdn|diputados"
+  asked: 2026-11-25
+  chased: [2026-11-13, 2026-11-15, 2026-11-23]
+  with: "Dirección de Información Parlamentaria (Trabajo Especial N° 516)"
+  note: "Sites answer with a bot check since 24 November; the weekly holds every Chamber step. Roll calls to May 2019 and from 2024 come from open copies."
+
+- id: au-tas
+  cc: au
+  what: "Tasmanian divisions and Hansard from the Parliament's search engine"
+  hosts: [search.parliament.tas.gov.au, www.parliament.tas.gov.au]
+  feeds: [au-states]
+  match: "\\btas\\b|tasmania|parliament\\.tas"
+  asked: 2026-11-15
+  chased: [2026-11-25]
+  with: "Parliament of Tasmania ICT (request filed 17 November)"
+  note: "search.parliament.tas.gov.au robots.txt disallows all; www is behind a bot check."
