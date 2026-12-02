@@ -3,7 +3,7 @@
 
 > **How to read this edition.** Areas come from the shared taxonomy (v1.32), with Canadian names it cannot read added by key (config/watchlist-ca.yaml); its Canadian terms have not yet been reviewed by anyone who campaigns in Canada. Bills are matched on their long and short titles. A division can take its bill's areas, so every division says whether its **own** text matched or only its **bill** did. Results, tallies and party splits are the record; whether a vote helped or hurt is a human call and is never made here. Scores [0-3] and why-lines on petitions and Supreme Court judgments come from the judge (tools/ca_triage.py, Canadian frame); on divisions, bills, debates and written questions from the free session judge (tools/edition_judge.py). Testimony, committee reports and the Gazette are unscored.
 
-*Sitting this week:* House sitting (plenary Tue 1, Wed 2, Thu 3, Fri 4, Mon 7, Tue 8, Wed 9, Thu 10 and Fri 11 Dec) · Senate sitting (plenary Tue 1 Dec)
+*Sitting this week:* House sitting (plenary Tue 1, Wed 2, Thu 3, Fri 4, Mon 7, Tue 8, Wed 9, Thu 10 and Fri 11 Dec) · Senate sitting (plenary Tue 1 Dec) · Saskatchewan Legislature: on its agenda Tue 1, Wed 2, Thu 3, Mon 7, Tue 8, Wed 9 and Thu 10 Dec · Ontario Legislature: on its agenda Tue 1, Wed 2, Thu 3, Mon 7, Tue 8, Wed 9 and Thu 10 Dec
 
 ## This week · Tue 1 to Sun 13 December
 
@@ -13,6 +13,8 @@
 | Tue 1 Dec | HOUSE | [Bill S-209](https://www.ourcommons.ca/DocumentViewer/en/45-1/HUMA/meeting-59/notice), Human Resources, Skills and Social Development and the Status of Persons with Disabilities (HUMA) | free speech and civil liberties |
 | Tue 1 Dec | HOUSE | [Bill C-34, Safe Social Media Act](https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-57/notice), Canadian Heritage (CHPC), then Thu 3 Dec. *Watched: Government online-harms bill, successor to C-63 (44th).* | parental rights and education · free speech and civil liberties |
 | Tue 1 Dec | SENATE | [Resuming debate on the motion of the Honourable Senator Wallin, seconded by the Honourable Senator Quinn, for the second reading of Bill S-231, An Act to amend the Criminal Code. -](https://sencanada.ca/en/content/sen/chamber/451/orderpaper/108op_2026-12-01-e), Senate (Order Paper); also on the agenda: Second reading of Bill S-240, An Act to amend the Criminal Code of the Charter; Consideration of the seventh report of the Standing Senate Committee on Human Rights; Second reading of Bill S-252, An Act to amend the Criminal Code. -. *Watched: Senate MAID bill.* | assisted dying · parental rights and education · free speech and civil liberties · prostitution and trafficking |
+| Wed 2 Dec | SASKATCHEWAN LEGISLATURE | [Adjourned Debates: Bill No. 73 - The Medical Assistance in Dying Additional Safeguards Act be now read a second time. (Tajinder Grewal)](https://docs.legassembly.sk.ca/legdocs/Assembly/Orders/30L3S/20261202Orders-HTML.htm), bill stage, Legislative Assembly | assisted dying |
+| Wed 2 Dec | ONTARIO LEGISLATURE | [Second Reading: Bill 132, An Act to provide for the development of a provincial paediatric hospice palliative care strategy](https://www.ola.org/en/legislative-business/house-documents/parliament-44/session-1/2026-12-02/orders-notices), bill stage, Legislative Assembly; also on the agenda: Second Reading: Bill 137, An Act to create a committee respecting the online safety of; Second Reading: Bill 15, An Act to proclaim the month of October as Kids’ Online Safety | assisted dying · free speech and civil liberties |
 
 ## Further afield · Mon 14 December to 7 February
 
@@ -22,7 +24,7 @@
 
 *Presented to the House this week, or opened for signature. One line per text: a drive presented by many members is one line. The takeaway is the judge's why-line where scored. Presenting a petition does not mean a member endorses it.*
 
-- · [451-01418](https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=451-01418) (2 copies), paper petition, 76 signature(s): *Unscored.* For 18 years, the world-renowned Shen Yun - a dance and music show celebrating China before communism - packed Ottawa's National Arts Centre (NAC). Then the NA… *Presented by Bardish Chagger. Areas: Free speech, privacy and civil liberties.*
+- **[2]** [451-01418](https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=451-01418) (2 copies), paper petition, 76 signature(s): A publicly funded national arts venue allegedly dropped a performance under Chinese diplomatic pressure, raising expressive freedom concerns. Belongs in the weekly digest, not an urgent campaign trig… *Presented by Bardish Chagger. Areas: Free speech, privacy and civil liberties.*
 - *1 text(s) held back: judged below 2, or unjudged and matched only on a tier-2 term.*
 
 ## Secondary legislation
@@ -137,7 +139,7 @@
 *Context only: a judgment never places a parliamentarian. Judgments carry the judge's score where scored; leave to appeal is the early warning.*
 
 - **Judgments on our ground this week: 1.**
-  - · [2026 SCC 41](https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/21777/index.do) English Montreal School Board v. Quebec (Attorney General), 2026-11-27. *Unscored.* *Areas: Free speech, privacy and civil liberties, Freedom of religion.*
+  - **[3]** [2026 SCC 41](https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/21777/index.do) English Montreal School Board v. Quebec (Attorney General), 2026-11-27. The Court considered whether Quebec validly invoked the override clause for Bill 21's religious symbols ban, and whether courts may still rule on overridden laws. Freedom of religion is directly enga… *Areas: Free speech, privacy and civil liberties, Freedom of religion.*
 - **Leave to appeal granted on our ground, last 90 days: 0.**
 
 ### 5CA status
@@ -172,12 +174,12 @@
 
 ### Coverage
 
-- Countdown: the tables read the shared agenda (country_agenda, src/agendas/ca.py: the House's committee notices, Projected Order of Business and sitting calendar; the Senate's committee schedule and Order Paper), 4 row(s) on our ground or watched to Sun 7 Feb; agenda read Tue 1 Dec (agenda run 2026-12-01), 108 point(s), 8 on our ground or watched.
+- Countdown: the tables read the shared agenda (country_agenda, src/agendas/ca.py: the House's committee notices, Projected Order of Business and sitting calendar; the Senate's committee schedule and Order Paper), 6 row(s) on our ground or watched to Sun 7 Feb; agenda read Tue 1 Dec (agenda run 2026-12-01), 108 point(s), 8 on our ground or watched.
 - The agenda's own state: House committees: 20 meeting(s) noticed to 2026-12-03; the House's Projected Order of Business covers sitting 176 (2026-12-01) only; the House sits on 9 day(s) to 2027-02-02; Senate committees: 26 meeting(s) scheduled; the Senate's Order Paper for 2026-12-01: 49 bill item(s) that may be called.
 - Left out of the tables: 2 items the judge scored 0.
-- Big dates are rows the free session judge scored 3 (0 of 4 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Big dates are rows the free session judge scored 3 (0 of 6 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - **Secondary legislation:** Canada Gazette Parts I and II (mirrored) and the Scrutiny of Regulations committee's minutes: read 2026-12-01, 536 in the window, 11 on our ground.
-- **Collected:** 4164 House and 561 Senate divisions (160 on our ground, members' votes with their caucus at the vote), 2913 bills (204 this session), 1829 House and 1187 Senate sittings read, 4072 committee meetings read, House and Senate (7568 witness testimonies on our ground; 104 committee reports), 6484 petitions (1694 judged), 1533 Gazette issues, 1022 Supreme Court judgments and 184 leave decisions. Last pull: 2026-11-24.
+- **Collected:** 4164 House and 561 Senate divisions (160 on our ground, members' votes with their caucus at the vote), 2913 bills (204 this session), 1829 House and 1187 Senate sittings read, 4072 committee meetings read, House and Senate (7568 witness testimonies on our ground; 104 committee reports), 6484 petitions (1699 judged), 1533 Gazette issues, 1022 Supreme Court judgments and 184 leave decisions. Last pull: 2026-12-01.
 - **Read with a lag:** the Debates (Hansard) are read when the House publishes them, so the last sitting or two of a week can arrive next week; the Supreme Court's pages stop at Lexum's bot check and resume next run.
 - **Not collected:** the full House Order Paper (only the next sitting's Projected Order of Business), bill texts (PDF), the text of written-question responses, provincial legislatures and courts (CanLII needs a key).
 - **Unscored:** testimony, committee reports and the Gazette. The judge scores petitions and Supreme Court judgments (tools/ca_triage.py) and, since 22 October 2026, divisions, bills, debates and written questions (tools/edition_judge.py).
