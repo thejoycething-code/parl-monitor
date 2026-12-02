@@ -21,7 +21,7 @@ Legislative Assembly of Ontario. One profile per member with a record on our gro
 | [Paul Calandra](paul-calandra-paul-calandra.md) | PC | Markham - Stouffville | sitting | 0 | 6 | 7 |
 | [Raymond Sung Joon Cho](raymond-sung-joon-cho-raymond-sung-joon-cho.md) | PC | Scarborough North | sitting | 2 | 18 | 0 |
 | [Stan Cho](stan-cho-stan-cho.md) | PC | Willowdale | sitting | 0 | 5 | 0 |
-| [Aislinn Clancy](aislinn-clancy-aislinn-clancy.md) | GRN | Kitchener Centre | sitting | 0 | 0 | 4 |
+| [Aislinn Clancy](aislinn-clancy-aislinn-clancy.md) | GRN | Kitchener Centre | sitting | 0 | 0 | 5 |
 | [Steve Clark](steve-clark-steve-clark.md) | PC | Leeds - Grenville - Thousand Islands and Rideau Lakes | sitting | 4 | 22 | 15 |
 | [Lorne Coe](lorne-coe-lorne-coe.md) | PC | Whitby | sitting | 4 | 20 | 12 |
 | [Lucille Collard](lucille-collard-lucille-collard.md) | LIB | Ottawa - Vanier | sitting | 0 | 4 | 5 |
@@ -61,7 +61,7 @@ Legislative Assembly of Ontario. One profile per member with a record on our gro
 | [Natalia Kusendova-Bashta](natalia-kusendova-bashta-natalia-kusendova-bashta.md) | PC | Mississauga Centre | sitting | 0 | 3 | 2 |
 | [Anthony Leardi](anthony-leardi-anthony-leardi.md) | PC | Essex | sitting | 0 | 3 | 2 |
 | [Stephen Lecce](stephen-lecce-stephen-lecce.md) | PC | King - Vaughan | sitting | 0 | 6 | 9 |
-| [Sol Mamakwa](sol-mamakwa-sol-mamakwa.md) | NDP | Kiiwetinoong | sitting | 0 | 3 | 1 |
+| [Sol Mamakwa](sol-mamakwa-sol-mamakwa.md) | NDP | Kiiwetinoong | sitting | 0 | 3 | 2 |
 | [Todd J. McCarthy](todd-j-mccarthy-todd-j-mccarthy.md) | PC | Durham | sitting | 0 | 3 | 4 |
 | [Karen McCrimmon](karen-mccrimmon-karen-mccrimmon.md) | LIB | Kanata - Carleton | sitting | 0 | 0 | 1 |
 | [Graham McGregor](graham-mcgregor-graham-mcgregor.md) | PC | Brampton North | sitting | 0 | 3 | 2 |

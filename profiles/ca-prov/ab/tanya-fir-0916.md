@@ -70,12 +70,13 @@ Recorded positions (38): “Yea” 26, “Nay” 12. Only divisions whose printe
 | 2 June 2020 | Nay | United Conservative (at the vote) | [Bill 15 Choice in Education Act, 2020 Second Reading (the amendment was defeated on division, 7-28, 7-28)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_30/session_2/20200602_1200_01_vp.pdf) | parental rights education |
 | 21 October 2019 | Nay | United Conservative (at the vote) | [Bill 202 Child, Youth and Family Enhancement (Protecting Alberta’s Children) Am Motion (the motion was defeated on division, 11-43, 11-43)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_30/session_1/20191021_1200_01_vp.pdf) | abortion |
 
-## Debates on our ground they spoke in (4)
+## Debates on our ground they spoke in (5)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
+| 30 November 2026 | [AI Data Centre Projects](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20261130_1330_01_han.pdf) | 1 | abortion | Mr. Speaker, we want to make sure that women who make the decision to access abortion services can do so safely and receive comprehensive health services, inclu |
 | 20 November 2025 | [Bill 9](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20251120_1330_01_han.pdf) | 5 | gender medicine children, sex based rights, parental rights education | Mr. Speaker, our government is protecting children’s rights to make adult decisions when they are adults. Making decisions that are often permanent and irrevers |
 | 30 October 2024 | [Bill 24 - Alberta Bill of Rights Amendment Act, 2024](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_1/20241030_1330_01_han.pdf) | 1 | abortion, free speech, privacy and civil liberties | We know that the NDP, even as early as today, have criticized this government’s decision to protect free speech. They’ve criticized the right to protest, the ri |
 | 23 November 2023 | [Crisis in Gaza](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_1/20231123_1330_01_han.pdf) | 1 | free speech, privacy and civil liberties | As Albertans we must stand on guard against hate of all kinds from entering our borders. Sadly, during these past weeks we’ve seen a distinct rise of anti -Semi |

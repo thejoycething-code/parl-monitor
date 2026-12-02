@@ -15,7 +15,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 42th Legislature: PC, Mississauga - Streetsville; 11 July 2018 to 28 April 2022 (hansard-cover)
 - 42th Legislature: PC, Mi ssi ssauga - Streets ville; 2 October 2018 to 18 December 2018 (hansard-cover)
 - 43th Legislature: PC, Mississauga - Streetsville; 8 August 2022 to 12 December 2024 (hansard-cover)
-- 44th Legislature: PC, Mississauga - Streetsville; 14 April 2025 to 26 November 2026 (hansard-cover)
+- 44th Legislature: PC, Mississauga - Streetsville; 14 April 2025 to 1 December 2026 (hansard-cover)
 
 ## Votes on our ground (6)
 

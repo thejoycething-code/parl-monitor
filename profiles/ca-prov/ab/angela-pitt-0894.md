@@ -70,12 +70,13 @@ Recorded positions (32): “Yea” 25, “Nay” 7. Only divisions whose printed
 | 1 June 2016 | Nay | Wildrose (at the vote) | [Bill 20 Climate Leadership Implementation Act ($) Motion (the motion was carried on division, 41-18, 41-18)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_29/session_2/20160601_1200_01_vp.pdf) | assisted dying |
 | 1 December 2015 | Yea | Wildrose (at the vote) | [Bill 7 Alberta Human Rights Amendment Act, 2015 Second Reading (the motion was carried on division, 66-0, 66-0)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_29/session_1/20151201_1200_01_vp.pdf) | sex based rights |
 
-## Debates on our ground they spoke in (6)
+## Debates on our ground they spoke in (7)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
+| 1 December 2026 | [and Notwithstanding Clause](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20261201_1330_01_han.pdf) | 1 | free speech, privacy and civil liberties, freedom of religion | Mr. Speaker, our commitment to defending Alberta’s constitutional authority goes hand in hand with our commitment to defending the fundamental freedoms of Alber |
 | 18 March 2026 | [Presenting Petitions](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20260318_1330_01_han.pdf) | 1 | organ donation and transplant ethics | Thank you, Mr. Speaker. I have an approved petition to present that reads as follows. We, the undersigned residents of Alberta, petition the Legislative Assembl |
 | 26 November 2024 | [Bill 29 - Fairness and Safety in Sport Act](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_1/20241126_1330_01_han.pdf) | 1 | sex based rights | Mr. Speaker, the Committee of the Whole has had under consideration certain bills. The committee reports the following bill: Bill 29. The committee reports the |
 | 10 April 2018 | [Second Reading - (continued) - Bill 9 - Protecting Choice for Women Accessing - Health Care Act](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_29/session_4/20180410_1330_01_han.pdf) | 1 | abortion, parental rights education, free speech, privacy and civil liberties | Madam Speaker, any law that we pass in this Legislature must balance the objective that it is trying to achieve with the protection of our Charter rights and fr |

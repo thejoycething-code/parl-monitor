@@ -15,6 +15,7 @@ Legislative Assembly of British Columbia. One profile per member with a record o
 | [Spencer Chandra Herbert](spencer-chandra-herbert-13.md) | British Columbia New Democratic Party | Vancouver-West End | sitting | 5 | 8 | 19 |
 | [Raj Chouhan](raj-chouhan-16.md) | British Columbia New Democratic Party | Burnaby-New Westminster | sitting | 0 | 1 | 2 |
 | [Sheldon Clare](sheldon-clare-392.md) | Conservative Party of British Columbia | Prince George-North Cariboo | sitting | 3 | 4 | 2 |
+| [Laanas - Tamara Davidson](laanas-tamara-davidson-384.md) | British Columbia New Democratic Party | North Coast-Haida Gwaii | sitting | 5 | 5 | 0 |
 | [Pete Davis](pete-davis-377.md) | Conservative Party of British Columbia | Kootenay-Rockies | sitting | 2 | 3 | 0 |
 | [Gavin Dew](gavin-dew-375.md) | Conservative Party of British Columbia | Kelowna-Mission | sitting | 2 | 3 | 2 |
 | [Mandeep Dhaliwal](mandeep-dhaliwal-400.md) | Conservative Party of British Columbia | Surrey North | sitting | 3 | 4 | 0 |
@@ -99,7 +100,6 @@ Legislative Assembly of British Columbia. One profile per member with a record o
 | [Bob D'Eith](bob-d-eith-25.md) | British Columbia New Democratic Party | Maple Ridge-Mission | former | 0 | 3 | 1 |
 | [Marc Dalton](marc-dalton-126.md) | British Columbia Liberal Party | Maple Ridge-Mission | former | 0 | 0 | 3 |
 | [Judy Darcy](judy-darcy-95.md) | British Columbia New Democratic Party | New Westminster | former | 0 | 2 | 10 |
-| [Laanas - Tamara Davidson](laanas-tamara-davidson-384.md) | British Columbia New Democratic Party | North Coast-Haida Gwaii | former | 5 | 5 | 0 |
 | [Dan Davies](dan-davies-22.md) | British Columbia United | Peace River North | former | 0 | 3 | 1 |
 | [Brennan Day](brennan-day-367.md) | Independent | Courtenay-Comox | former | 3 | 3 | 2 |
 | [Michael de Jong](michael-de-jong-23.md) | British Columbia United | Abbotsford West | former | 0 | 3 | 9 |

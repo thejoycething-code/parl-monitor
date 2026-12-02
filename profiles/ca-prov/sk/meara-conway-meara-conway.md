@@ -13,7 +13,7 @@ Saskatchewan, Legislative Assembly of Saskatchewan. From the parliamentary monit
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
 - 29th Legislature: NDP, Regina Elphinstone-Centre; 30 November 2020 to 16 May 2024 (hansard-cover)
-- 30th Legislature: NDP, Regina Elphinstone-Centre; 25 November 2024 to 26 November 2026 (hansard-cover)
+- 30th Legislature: NDP, Regina Elphinstone-Centre; 25 November 2024 to 30 November 2026 (hansard-cover)
 
 ## 5CA placement
 

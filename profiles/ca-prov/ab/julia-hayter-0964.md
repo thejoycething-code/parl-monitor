@@ -52,12 +52,13 @@ Recorded positions (22): “Nay” 14, “Yea” 8. Only divisions whose printed
 | 30 October 2024 | Yea | Alberta New Democratic Party (at the vote) | [Bill 24 Alberta Bill of Rights Amendment Act, 2024 Committee of the Whole (the amendment was defeated on division, 17-46 (voice vote before the division: the right of the individual to access comprehensive reproductive healthcare; The question being put, the amendment was defeated), 17-46)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_1/20241030_1200_01_vp.pdf) | sex based rights, free speech, privacy and civil liberties |
 | 30 October 2024 | Yea | Alberta New Democratic Party (at the vote) | [Bill 24 Alberta Bill of Rights Amendment Act, 2024 Committee of the Whole (the amendment was defeated on division, 18-46 (voice vote before the division: The question being put, the amendment was defeated), 18-46)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_1/20241030_1200_01_vp.pdf) | sex based rights, free speech, privacy and civil liberties |
 
-## Debates on our ground they spoke in (9)
+## Debates on our ground they spoke in (10)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
+| 30 November 2026 | [AI Data Centre Projects](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20261130_1330_01_han.pdf) | 3 | abortion | Mr. Speaker, at the UCP AGM the health minister said it’s, quote, unfortunate, unquote, that abortion is legally protected in Canada. You know what’s unfortunat |
 | 29 October 2026 | [Bill 33 - Justice Statutes Amendment Act, 2026 (No. 2)](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20261029_1000_01_han.pdf) | 1 | parental rights education, free speech, privacy and civil liberties | Bill 33 does also address sextortion. This is when someone threatens to distribute intimate videos, images, and other content and then blackmails them. Somethin |
 | 12 May 2026 | [Bill 28 - Municipal Affairs and Housing Statutes - Amendment Act, 2026](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20260512_1330_01_han.pdf) | 2 | free speech, privacy and civil liberties | What Bill 28 proposes for public libraries should give every Albertan pause. But not too long because there are time allocations, so we’re not really properly d |
 | 12 May 2025 | [Second Reading - Bill 55 - Health Statutes Amendment Act, 2025](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_1/20250512_1330_01_han.pdf) | 1 | assisted dying | Reliance on “faith -based providers”, such as Covenant Health, denying access to healthcare for many people, such as LGBTQ+ individuals and those seeking reprod |

@@ -73,12 +73,14 @@ Recorded positions (40): “Yea” 29, “Nay” 11. Only divisions whose printe
 | 7 November 2019 | Yea | United Conservative (at the vote) | [Bill 207 Conscience Rights (Health Care Providers) Protection Act motion (the motion was carried on division, 36-15, 36-15)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_30/session_1/20191107_1200_01_vp.pdf) | sex based rights |
 | 21 October 2019 | Nay | United Conservative (at the vote) | [Bill 202 Child, Youth and Family Enhancement (Protecting Alberta’s Children) Am Motion (the motion was defeated on division, 11-43, 11-43)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_30/session_1/20191021_1200_01_vp.pdf) | abortion |
 
-## Debates on our ground they spoke in (34)
+## Debates on our ground they spoke in (36)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
+| 1 December 2026 | [Introduction of Guests](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20261201_1330_01_han.pdf) | 1 | parental rights education | Thank you, Mr. Speaker. I’m happy to introduce to everyone the home-school music program and school from Red Deer Catholic school division. Please stand up and |
+| 30 November 2026 | [Reproductive Health Care Access](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20261130_1330_01_han.pdf) | 2 | abortion | Thank you, Mr. Speaker. I’m happy to clarify that, no, we are not planning to restrict access to abortion in Alberta. As I said on the weekend, it is federal ju |
 | 26 November 2025 | [Bill 9 - Protecting Alberta’s Children Statutes Amendment Act, 2025](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20251126_1330_01_han.pdf) | 1 | gender medicine children, sex based rights, parental rights education | Albertans agree with this compassionate and responsible approach. The policies enacted under Bill 9 prohibiting gender reassignment surgeries for minors under 1 |
 | 12 May 2025 | [Second Reading - Bill 212 - Organ and Tissue Donor Information Agreement Act](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_1/20250512_1330_01_han.pdf) | 1 | organ donation and transplant ethics | Again, this bill, while very laudable because it does do all of those things that the member opposite was saying, is unnecessary because it is redundant. We’ve |
 | 6 May 2025 | [Organ and Tissue Donation](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_1/20250506_1330_01_han.pdf) | 1 | organ donation and transplant ethics | I’m happy to do that, Mr. Speaker. In fact, Alberta Health has been working with the Canada Revenue Agency for quite a while now to add that check box to Albert |

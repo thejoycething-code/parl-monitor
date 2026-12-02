@@ -14,7 +14,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 - 41th Legislature: NDP, Flin Flon; 16 May 2016 to 3 June 2019 (hansard-cover)
 - 42th Legislature: NDP, Flin Flon; 30 September 2019 to 1 June 2023 (hansard-cover)
-- 43th Legislature: NDP, Flin Flon; 9 November 2023 to 26 November 2026 (hansard-cover)
+- 43th Legislature: NDP, Flin Flon; 9 November 2023 to 30 November 2026 (hansard-cover)
 
 ## 5CA placement
 

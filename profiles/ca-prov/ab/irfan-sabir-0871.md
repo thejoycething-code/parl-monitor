@@ -88,12 +88,14 @@ Recorded positions (54): “Nay” 34, “Yea” 20. Only divisions whose printe
 | 1 June 2016 | Yea | Alberta New Democratic Party (at the vote) | [Bill 20 Climate Leadership Implementation Act ($) Motion (the motion was carried on division, 41-18, 41-18)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_29/session_2/20160601_1200_01_vp.pdf) | assisted dying |
 | 1 December 2015 | Yea | Alberta New Democratic Party (at the vote) | [Bill 7 Alberta Human Rights Amendment Act, 2015 Second Reading (the motion was carried on division, 66-0, 66-0)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_29/session_1/20151201_1200_01_vp.pdf) | sex based rights |
 
-## Debates on our ground they spoke in (47)
+## Debates on our ground they spoke in (49)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
+| 1 December 2026 | [Abortion Services](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20261201_1330_01_han.pdf) | 1 | abortion | Point of order. |
+| 1 December 2026 | [and Notwithstanding Clause](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20261201_1330_01_han.pdf) | 1 | free speech, privacy and civil liberties | Mr. Speaker, Quebec’s Bill 21 forces people to choose between their religious beliefs and their careers in public service. University of Waterloo political scie |
 | 3 November 2026 | [Bill 33 - Justice Statutes Amendment Act, 2026 (No. 2)](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20261103_1330_01_han.pdf) | 1 | free speech, privacy and civil liberties | I think that in this day and age we need to think about the impacts of online harms. We would have supported had government taken steps to ban social media for |
 | 31 March 2026 | [Second Reading - Bill 18 - Safeguards for Last Resort Termination of Life Act](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20260331_1330_01_han.pdf) | 1 | abortion, assisted dying | I remember when the then minister of health, the MLA for Edmonton-Glenora, brought forward legislation to put a bubble zone around abortion clinics where Albert |
 | 24 February 2026 | [Ramadan](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20260224_1330_01_han.pdf) | 1 | free speech, privacy and civil liberties | At a time when voices of division and anti-immigrant rhetoric are growing louder, I encourage all members of the Legislature to reach out to their Muslim neighb |

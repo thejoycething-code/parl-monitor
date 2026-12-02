@@ -4,7 +4,7 @@ British Columbia, Legislative Assembly of British Columbia. From the parliamenta
 
 - **Party:** British Columbia New Democratic Party; latest seen in the member list
 - **Constituency:** North Coast-Haida Gwaii
-- **Status:** former member
+- **Status:** sitting, on the legislature's current list
 - **Role:** Member of the Legislative Assembly (MLA)
 - **Source id:** `384`
 
@@ -14,6 +14,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 - 43th Legislature: British Columbia New Democratic Party, seat not recorded; 18 February 2025 to 28 May 2026 (party-hansard)
 - 43th Legislature: British Columbia New Democratic Party, North Coast-Haida Gwaii; 18 February 2025 to 22 September 2026 (api)
+- 44th Legislature: British Columbia New Democratic Party, North Coast-Haida Gwaii; 26 October 2026 to now (api)
 
 ## 5CA placement
 

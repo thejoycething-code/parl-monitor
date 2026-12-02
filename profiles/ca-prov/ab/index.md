@@ -5,7 +5,7 @@ Legislative Assembly of Alberta. One profile per member with a record on our gro
 | Member | Party | Constituency | Status | Placements | Votes | Debates |
 |---|---|---|---|---|---|---|
 | [Nagwan Al-Guneid](nagwan-al-guneid-0984.md) | NDP | Calgary-Glenmore | sitting | 5 | 18 | 2 |
-| [Mickey Amery](mickey-amery-0913.md) | UC | Calgary-Cross | sitting | 6 | 38 | 24 |
+| [Mickey Amery](mickey-amery-0913.md) | UC | Calgary-Cross | sitting | 6 | 38 | 26 |
 | [Brooks Arcand-Paul](brooks-arcand-paul-0955.md) | NDP | Edmonton-West Henday | sitting | 6 | 24 | 9 |
 | [Jackie Armstrong-Homeniuk](jackie-armstrong-homeniuk-0914.md) | UC | Fort Saskatchewan-Vegreville | sitting | 7 | 41 | 4 |
 | [Diana Batten](diana-batten-0983.md) | NDP | Calgary-Acadia | sitting | 4 | 28 | 2 |
@@ -29,14 +29,14 @@ Legislative Assembly of Alberta. One profile per member with a record on our gro
 | [Mike Ellis](mike-ellis-0832.md) | UC | Calgary-West | sitting | 6 | 50 | 10 |
 | [Sarah Elmeligi](sarah-elmeligi-0961.md) | NDP | Banff-Kananaskis | sitting | 5 | 28 | 6 |
 | [Janet Eremenko](janet-eremenko-0962.md) | NDP | Calgary-Currie | sitting | 6 | 30 | 4 |
-| [Tanya Fir](tanya-fir-0916.md) | UC | Calgary-Peigan | sitting | 6 | 38 | 4 |
+| [Tanya Fir](tanya-fir-0916.md) | UC | Calgary-Peigan | sitting | 6 | 38 | 5 |
 | [Kathleen Ganley](kathleen-ganley-0846.md) | NDP | Calgary-Mountain View | sitting | 6 | 32 | 21 |
 | [Nate Glubish](nate-glubish-0919.md) | UC | Strathcona-Sherwood Park | sitting | 7 | 38 | 3 |
 | [Nicole Goehring](nicole-goehring-0847.md) | NDP | Edmonton-Castle Downs | sitting | 7 | 51 | 23 |
 | [Christina Gray](christina-gray-0848.md) | NDP | Edmonton-Mill Woods | sitting | 7 | 45 | 30 |
 | [Pete Guthrie](pete-guthrie-0920.md) | PTP | Airdrie-Cochrane | sitting | 5 | 29 | 1 |
 | [Sharif Haji](sharif-haji-0963.md) | NDP | Edmonton-Decore | sitting | 5 | 24 | 3 |
-| [Julia Hayter](julia-hayter-0964.md) | NDP | Calgary-Edgemont | sitting | 5 | 22 | 9 |
+| [Julia Hayter](julia-hayter-0964.md) | NDP | Calgary-Edgemont | sitting | 5 | 22 | 10 |
 | [Sarah Hoffman](sarah-hoffman-0850.md) | NDP | Edmonton-Glenora | sitting | 8 | 55 | 56 |
 | [Nate Horner](nate-horner-0921.md) | UC | Drumheller-Stettler | sitting | 6 | 29 | 4 |
 | [Rhiannon Hoyle](rhiannon-hoyle-0965.md) | NDP | Edmonton-South | sitting | 4 | 27 | 10 |
@@ -48,7 +48,7 @@ Legislative Assembly of Alberta. One profile per member with a record on our gro
 | [Matt Jones](matt-jones-0923.md) | UC | Calgary-South East | sitting | 7 | 27 | 5 |
 | [Kyle Kasawski](kyle-kasawski-0967.md) | NDP | Sherwood Park | sitting | 5 | 31 | 4 |
 | [Samir Kayande](samir-kayande-0968.md) | NDP | Calgary-Elbow | sitting | 3 | 11 | 3 |
-| [Adriana LaGrange](adriana-lagrange-0924.md) | UC | Red Deer-North | sitting | 7 | 40 | 34 |
+| [Adriana LaGrange](adriana-lagrange-0924.md) | UC | Red Deer-North | sitting | 7 | 40 | 36 |
 | [Todd Loewen](todd-loewen-0890.md) | UC | Central Peace-Notley | sitting | 7 | 41 | 8 |
 | [Martin Long](martin-long-0925.md) | UC | West Yellowhead | sitting | 7 | 39 | 1 |
 | [Jackie Lovely](jackie-lovely-0926.md) | UC | Camrose | sitting | 7 | 41 | 3 |
@@ -58,16 +58,16 @@ Legislative Assembly of Alberta. One profile per member with a record on our gro
 | [Luanne Metz](luanne-metz-0969.md) | NDP | Calgary-Varsity | sitting | 6 | 30 | 11 |
 | [Rob Miyashiro](rob-miyashiro-0985.md) | NDP | Lethbridge-West | sitting | 3 | 2 | 4 |
 | [Dale Nally](dale-nally-0929.md) | UC | Morinville-St. Albert | sitting | 7 | 38 | 1 |
-| [Naheed Nenshi](naheed-nenshi-0987.md) | NDP | Edmonton-Strathcona | sitting | 4 | 7 | 10 |
+| [Naheed Nenshi](naheed-nenshi-0987.md) | NDP | Edmonton-Strathcona | sitting | 4 | 7 | 12 |
 | [Nathan Neudorf](nathan-neudorf-0930.md) | UC | Lethbridge-East | sitting | 6 | 39 | 5 |
 | [Demetrios Nicolaides](demetrios-nicolaides-0931.md) | UC | Calgary-Bow | sitting | 7 | 42 | 15 |
 | [Jason Nixon](jason-nixon-0892.md) | UC | Rimbey-Rocky Mountain House-Sundre | sitting | 6 | 46 | 18 |
-| [Rakhi Pancholi](rakhi-pancholi-0911.md) | NDP | Edmonton-Whitemud | sitting | 5 | 30 | 27 |
+| [Rakhi Pancholi](rakhi-pancholi-0911.md) | NDP | Edmonton-Whitemud | sitting | 5 | 30 | 28 |
 | [Chelsae Petrovic](chelsae-petrovic-0979.md) | UC | Livingstone-Macleod | sitting | 6 | 34 | 5 |
-| [Angela Pitt](angela-pitt-0894.md) | UC | Airdrie-East | sitting | 8 | 32 | 6 |
+| [Angela Pitt](angela-pitt-0894.md) | UC | Airdrie-East | sitting | 8 | 32 | 7 |
 | [Marie Renaud](marie-renaud-0869.md) | NDP | St. Albert | sitting | 8 | 51 | 33 |
 | [Garth Rowswell](garth-rowswell-0937.md) | UC | Vermilion-Lloydminster-Wainwright | sitting | 7 | 38 | 6 |
-| [Irfan Sabir](irfan-sabir-0871.md) | NDP | Calgary-Bhullar-McCall | sitting | 7 | 54 | 47 |
+| [Irfan Sabir](irfan-sabir-0871.md) | NDP | Calgary-Bhullar-McCall | sitting | 7 | 54 | 49 |
 | [Rajan Sawhney](rajan-sawhney-0940.md) | UC | Calgary-North West | sitting | 6 | 38 | 2 |
 | [Tara Sawyer](tara-sawyer-0986.md) | UC | Olds-Didsbury-Three Hills | sitting | 5 | 13 | 0 |
 | [Marlin Schmidt](marlin-schmidt-0872.md) | NDP | Edmonton-Gold Bar | sitting | 8 | 48 | 14 |
@@ -77,13 +77,13 @@ Legislative Assembly of Alberta. One profile per member with a record on our gro
 | [R.J. Sigurdson](r-j-sigurdson-0945.md) | UC | Highwood | sitting | 6 | 41 | 0 |
 | [Scott Sinclair](scott-sinclair-0980.md) | UC | Lesser Slave Lake | sitting | 6 | 26 | 2 |
 | [Peter Singh](peter-singh-0946.md) | UC | Calgary-East | sitting | 6 | 40 | 10 |
-| [Danielle Smith](danielle-smith-0814.md) | UC | Brooks-Medicine Hat | sitting | 5 | 16 | 22 |
+| [Danielle Smith](danielle-smith-0814.md) | UC | Brooks-Medicine Hat | sitting | 5 | 16 | 25 |
 | [Jason Stephan](jason-stephan-0947.md) | UC | Red Deer-South | sitting | 7 | 39 | 4 |
 | [Heather Sweet](heather-sweet-0877.md) | NDP | Edmonton-Manning | sitting | 5 | 23 | 8 |
 | [Lizette Tejada](lizette-tejada-0970.md) | NDP | Calgary-Klein | sitting | 5 | 24 | 11 |
 | [Searle Turton](searle-turton-0950.md) | UC | Spruce Grove-Stony Plain | sitting | 7 | 39 | 1 |
 | [Glenn van Dijken](glenn-van-dijken-0898.md) | UC | Athabasca-Barrhead-Westlock | sitting | 7 | 37 | 7 |
-| [Ron Wiebe](ron-wiebe-0981.md) | UC | Grande Prairie-Wapiti | sitting | 6 | 29 | 2 |
+| [Ron Wiebe](ron-wiebe-0981.md) | UC | Grande Prairie-Wapiti | sitting | 6 | 29 | 3 |
 | [Dan Williams](dan-williams-0952.md) | UC | Peace River | sitting | 6 | 37 | 50 |
 | [Rick Wilson](rick-wilson-0953.md) | UC | Maskwacis-Wetaskiwin | sitting | 7 | 40 | 0 |
 | [Justin Wright](justin-wright-0982.md) | UC | Cypress-Medicine Hat | sitting | 6 | 34 | 0 |

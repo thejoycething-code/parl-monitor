@@ -20,8 +20,8 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 - Abortion (Ontario): **--**: a vote, 9 years ago; strong (recorded vote, human-confirmed reading).
 - Assisted dying (Ontario): **--**: a vote, 10 years ago; strong (recorded vote, human-confirmed reading).
-- Parental rights education (Ontario): **--**: a vote, 9 years ago; strong (recorded vote, human-confirmed reading).
-- Freedom of religion (Ontario): **--**: a vote, 9 years ago; strong (recorded vote, human-confirmed reading).
+- Parental rights education (Ontario): **--**: a vote, 10 years ago; strong (recorded vote, human-confirmed reading).
+- Freedom of religion (Ontario): **--**: a vote, 10 years ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-on-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (19)

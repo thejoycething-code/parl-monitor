@@ -13,7 +13,7 @@ Ontario, Legislative Assembly of Ontario. From the parliamentary monitor's store
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
 - 44th Legislature: PC, Sault Ste. Marie; 14 April 2025 to 5 June 2025 (hansard-cover)
-- 44th Legislature: IND, Sault Ste. Marie; 20 October 2025 to 26 November 2026 (hansard-cover)
+- 44th Legislature: IND, Sault Ste. Marie; 20 October 2025 to 1 December 2026 (hansard-cover)
 
 ## Debates on our ground they spoke in (2)
 

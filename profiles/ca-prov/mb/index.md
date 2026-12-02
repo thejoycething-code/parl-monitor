@@ -39,7 +39,7 @@ Legislative Assembly of Manitoba. One profile per member with a record on our gr
 | [Mike Moroz](mike-moroz-mike-moroz.md) | NDP | River Heights | sitting | 3 | 6 | 2 |
 | [Jamie Moses](jamie-moses-jamie-moses.md) | NDP | St. Vital | sitting | 2 | 6 | 2 |
 | [Mike Moyes](mike-moyes-mike-moyes.md) | NDP | Riel | sitting | 3 | 6 | 1 |
-| [Konrad Narth](konrad-narth-konrad-narth.md) | PC | La Vérendrye | sitting | 3 | 6 | 4 |
+| [Konrad Narth](konrad-narth-konrad-narth.md) | PC | La Vérendrye | sitting | 3 | 6 | 5 |
 | [Lisa Naylor](lisa-naylor-lisa-naylor.md) | NDP | Wolseley | sitting | 3 | 8 | 14 |
 | [Greg Nesbitt](greg-nesbitt-greg-nesbitt.md) | PC | Riding Mountain | sitting | 2 | 12 | 6 |
 | [Logan Oxenham](logan-oxenham-logan-oxenham.md) | NDP | Kirkfield Park | sitting | 3 | 6 | 2 |

@@ -61,12 +61,13 @@ Recorded positions (30): “Nay” 21, “Yea” 9. Only divisions whose printed
 | 30 October 2024 | Yea | Alberta New Democratic Party (at the vote) | [Bill 24 Alberta Bill of Rights Amendment Act, 2024 Committee of the Whole (the amendment was defeated on division, 18-46 (voice vote before the division: The question being put, the amendment was defeated), 18-46)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_1/20241030_1200_01_vp.pdf) | sex based rights, free speech, privacy and civil liberties |
 | 21 October 2019 | Yea | Alberta New Democratic Party (at the vote) | [Bill 202 Child, Youth and Family Enhancement (Protecting Alberta’s Children) Am Motion (the motion was defeated on division, 11-43, 11-43)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_30/session_1/20191021_1200_01_vp.pdf) | abortion |
 
-## Debates on our ground they spoke in (27)
+## Debates on our ground they spoke in (28)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
+| 30 November 2026 | [Reproductive Health Care Access](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20261130_1330_01_han.pdf) | 3 | abortion, gender medicine children, freedom of religion | This weekend the minister of hospitals told UCP members that it’s, quote, unfortunate that women’s access to abortion is legally protected. She also said that t |
 | 10 December 2025 | [Third Reading - Bill 14 - Justice Statutes Amendment Act, 2025 - (continued)](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20251210_1330_01_han.pdf) | 1 | free speech, privacy and civil liberties | Now, of course, there’s been some lighthearted and amused conversation but also some very serious conversation in this House when it comes to Bill 14 about how |
 | 9 December 2025 | [Third Reading - Bill 9 - Protecting Alberta’s Children Statutes Amendment Act, 2025 - (continued) - ](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20251209_1930_01_han.pdf) | 1 | gender medicine children, sex based rights, parental rights education | The Premier repeatedly states that they don’t want children making decisions that will permanently affect their ability to have children later in life, but that |
 | 8 December 2025 | [Bill 14 - Justice Statutes Amendment Act, 2025](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20251208_1930_01_han.pdf) | 1 | free speech, privacy and civil liberties | But rather than respond to the fact that Albertans and, I’m certain, some of the members of the government’s party would like to see more of those values reflec |

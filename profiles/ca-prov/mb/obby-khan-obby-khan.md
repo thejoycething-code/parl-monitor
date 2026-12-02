@@ -14,7 +14,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 - 42th Legislature: PC, Fort Whyte; 4 April 2022 to 1 June 2023 (hansard-cover)
 - 43th Legislature: PC, Fort Whyte; 9 November 2023 to 1 June 2026 (hansard-cover)
-- 43th Legislature: Ind., Fort Whyte; 29 September 2026 to 26 November 2026 (hansard-cover)
+- 43th Legislature: Ind., Fort Whyte; 29 September 2026 to 30 November 2026 (hansard-cover)
 
 ## 5CA placement
 

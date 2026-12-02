@@ -19,7 +19,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## 5CA placement
 
-- Assisted dying (Alberta): **+**: a vote, 10 years ago; strong (recorded vote, human-confirmed reading).
+- Assisted dying (Alberta): **+**: a vote, 11 years ago; strong (recorded vote, human-confirmed reading).
 - Marriage family (Alberta): **+**: a vote, 8 years ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-ab-*.csv, tools/prov_5ca.py).
 

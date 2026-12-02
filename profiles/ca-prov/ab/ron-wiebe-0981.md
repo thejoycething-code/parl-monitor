@@ -60,11 +60,12 @@ Recorded positions (29): “Yea” 21, “Nay” 8. Only divisions whose printed
 | 30 October 2024 | Nay | United Conservative (at the vote) | [Bill 24 Alberta Bill of Rights Amendment Act, 2024 Committee of the Whole (the amendment was defeated on division, 17-46 (voice vote before the division: the right of the individual to access comprehensive reproductive healthcare; The question being put, the amendment was defeated), 17-46)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_1/20241030_1200_01_vp.pdf) | sex based rights, free speech, privacy and civil liberties |
 | 30 October 2024 | Nay | United Conservative (at the vote) | [Bill 24 Alberta Bill of Rights Amendment Act, 2024 Committee of the Whole (the amendment was defeated on division, 18-46 (voice vote before the division: The question being put, the amendment was defeated), 18-46)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_1/20241030_1200_01_vp.pdf) | sex based rights, free speech, privacy and civil liberties |
 
-## Debates on our ground they spoke in (2)
+## Debates on our ground they spoke in (3)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
+| 30 November 2026 | [Education Policies](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20261130_1330_01_han.pdf) | 2 | gender medicine children, parental rights education | Well, thank you, Mr. Speaker and to the minister. Given that our government has put in protections that require parental notifications and consent on any pronou |
 | 19 March 2026 | [Bill 18](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20260319_1000_01_han.pdf) | 1 | assisted dying | Well, thank you, Mr. Speaker. When medical assistance in dying, or MAID, was legalized in Canada in 2016, it was intended to be an option of last resort for tho |
 | 24 November 2025 | [New Stollery Children’s Hospital](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20251124_1330_01_han.pdf) | 1 | organ donation and transplant ethics | Thank you, Mr. Speaker. Earlier this morning the Minister of Infrastructure made a vital announcement on an important project to Alberta families. For years the |

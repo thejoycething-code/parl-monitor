@@ -13,7 +13,7 @@ Manitoba, Legislative Assembly of Manitoba. From the parliamentary monitor's sto
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
 - 42th Legislature: PC, Borderland; 30 September 2019 to 1 June 2023 (hansard-cover)
-- 43th Legislature: PC, Borderland; 9 November 2023 to 26 November 2026 (hansard-cover)
+- 43th Legislature: PC, Borderland; 9 November 2023 to 30 November 2026 (hansard-cover)
 
 ## 5CA placement
 

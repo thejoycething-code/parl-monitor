@@ -17,14 +17,14 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 42th Legislature: PC, Nipissing; 11 July 2018 to 28 April 2022 (hansard-cover)
 - 42th Legislature: PC, Nipis s ing; 2 October 2018 to 18 December 2018 (hansard-cover)
 - 43th Legislature: PC, Nipissing; 8 August 2022 to 12 December 2024 (hansard-cover)
-- 44th Legislature: PC, Nipissing; 14 April 2025 to 26 November 2026 (hansard-cover)
+- 44th Legislature: PC, Nipissing; 14 April 2025 to 1 December 2026 (hansard-cover)
 
 ## 5CA placement
 
 - Abortion (Ontario): **--**: a vote, 9 years ago; strong (recorded vote, human-confirmed reading).
 - Assisted dying (Ontario): **+**: a vote, 10 years ago; strong (recorded vote, human-confirmed reading).
-- Parental rights education (Ontario): **+**: a vote, 9 years ago; strong (recorded vote, human-confirmed reading).
-- Freedom of religion (Ontario): **+**: a vote, 9 years ago; strong (recorded vote, human-confirmed reading).
+- Parental rights education (Ontario): **+**: a vote, 10 years ago; strong (recorded vote, human-confirmed reading).
+- Freedom of religion (Ontario): **+**: a vote, 10 years ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-on-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (20)

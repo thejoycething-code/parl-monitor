@@ -34,7 +34,7 @@ Legislative Assembly of Saskatchewan. One profile per member with a record on ou
 | [David Marit](david-marit-david-marit.md) | SP | Wood River | sitting | 1 | 2 | 1 |
 | [Don McBean](don-mcbean-don-mcbean.md) | NDP | Saskatoon Chief Mistawasis | sitting | 0 | 0 | 1 |
 | [Blaine McLeod](blaine-mcleod-blaine-mcleod.md) | SP | Lumsden-Morse | sitting | 1 | 11 | 2 |
-| [Tim McLeod](tim-mcleod-tim-mcleod.md) | SP | Moose Jaw North | sitting | 1 | 10 | 1 |
+| [Tim McLeod](tim-mcleod-tim-mcleod.md) | SP | Moose Jaw North | sitting | 1 | 10 | 2 |
 | [Scott Moe](scott-moe-scott-moe.md) | SP | Rosthern-Shellbrook | sitting | 1 | 2 | 17 |
 | [Vicki Mowat](vicki-mowat-vicki-mowat.md) | NDP | Saskatoon Fairview | sitting | 1 | 11 | 23 |
 | [Betty Nippi-Albright](betty-nippi-albright-betty-nippi-albright.md) | Ind | Saskatoon Centre | sitting | 1 | 10 | 3 |
@@ -44,7 +44,7 @@ Legislative Assembly of Saskatchewan. One profile per member with a record on ou
 | [Alana Ross](alana-ross-alana-ross.md) | SP | Prince Albert Northcote | sitting | 0 | 0 | 2 |
 | [Jacqueline Roy](jacqueline-roy-jacqueline-roy.md) | NDP | Regina Northeast | sitting | 0 | 0 | 3 |
 | [Nicole Sarauer](nicole-sarauer-nicole-sarauer.md) | NDP | Regina Douglas Park | sitting | 1 | 11 | 17 |
-| [Brittney Senger](brittney-senger-brittney-senger.md) | NDP | Saskatoon Southeast | sitting | 0 | 0 | 2 |
+| [Brittney Senger](brittney-senger-brittney-senger.md) | NDP | Saskatoon Southeast | sitting | 0 | 0 | 3 |
 | [Doug Steele](doug-steele-doug-steele.md) | SP | Cypress Hills | sitting | 1 | 1 | 0 |
 | [Nathaniel Teed](nathaniel-teed-nathaniel-teed.md) | NDP | Saskatoon Meewasin | sitting | 1 | 11 | 30 |
 | [James Thorsteinson](james-thorsteinson-james-thorsteinson.md) | SP | Cut Knife-Turtleford | sitting | 0 | 0 | 1 |

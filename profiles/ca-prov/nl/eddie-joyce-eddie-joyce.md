@@ -28,7 +28,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - Legislature not recorded: party not recorded, Humber - Bay of Islands; 1 January 2024 to 31 December 2024 (summary-2024-bridged)
 - Legislature not recorded: party not recorded, Humber - Bay of Islands; 1 January 2025 to 31 December 2025 (summary-2025)
 - 51th Legislature: Independent/Non-Affiliated, Humber - Bay of Islands (roster)
-- 51th Legislature: Independent/Non-Affiliated, seat not recorded; 14 October 2025 to 30 November 2026 (party-standings)
+- 51th Legislature: Independent/Non-Affiliated, seat not recorded; 14 October 2025 to 2 December 2026 (party-standings)
 
 ## Debates on our ground they spoke in (2)
 

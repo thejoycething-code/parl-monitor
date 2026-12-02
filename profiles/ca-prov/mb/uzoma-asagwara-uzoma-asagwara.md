@@ -14,7 +14,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 - 42th Legislature: NDP, Union Station; 30 September 2019 to 1 June 2023 (hansard-cover)
 - 43th Legislature: NDP, Hon Union Station; 9 November 2023 to 24 November 2023 (hansard-cover)
-- 43th Legislature: NDP, Union Station; 27 November 2023 to 26 November 2026 (hansard-cover)
+- 43th Legislature: NDP, Union Station; 27 November 2023 to 30 November 2026 (hansard-cover)
 
 ## 5CA placement
 

@@ -70,12 +70,14 @@ Recorded positions (38): “Yea” 27, “Nay” 11. Only divisions whose printe
 | 17 June 2020 | Nay | United Conservative (at the vote) | [Bill 15 Choice in Education Act, 2020 Committee of the Whole (the amendment was defeated on division, 7-28, 7-28)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_30/session_2/20200617_1200_01_vp.pdf) | parental rights education |
 | 21 October 2019 | Nay | United Conservative (at the vote) | [Bill 202 Child, Youth and Family Enhancement (Protecting Alberta’s Children) Am Motion (the motion was defeated on division, 11-43, 11-43)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_30/session_1/20191021_1200_01_vp.pdf) | abortion |
 
-## Debates on our ground they spoke in (24)
+## Debates on our ground they spoke in (26)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
+| 1 December 2026 | [and Notwithstanding Clause](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20261201_1330_01_han.pdf) | 2 | freedom of religion | Mr. Speaker, the NDP may not like the notwithstanding clause but it’s part of the Canadian Constitution. The Supreme Court confirmed that in the decision that w |
+| 30 November 2026 | [Infrastructure Funding - 516. Mr. Deol moved: - Be it resolved that the Legislative Assembly - (a) a](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20261130_1330_01_han.pdf) | 1 | abortion | 2453 Oral Question Period Cabinet Travel Expenses .............................................................................................................. |
 | 26 November 2026 | [Government Motions](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20261126_1000_01_han.pdf) | 1 | free speech, privacy and civil liberties, freedom of religion | Thank you very much, Mr. Speaker, and thank you to members of the Assembly. We’re introducing this motion under the Alberta Sovereignty Within a United Canada A |
 | 25 November 2026 | [Alberta Sheriffs Police Service](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20261125_1330_01_han.pdf) | 1 | free speech, privacy and civil liberties, freedom of religion | Well, thank you very much, Mr. Speaker. Freedom of expression and freedom of religion are fundamental rights protected in the Charter. They’re also incredibly i |
 | 31 March 2026 | [Second Reading - Bill 18 - Safeguards for Last Resort Termination of Life Act](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20260331_1330_01_han.pdf) | 1 | assisted dying | Mr. Speaker, that information is sobering and it is saddening. It drives home just how important it is that we provide the necessary safeguards before things co |
