@@ -6,13 +6,19 @@ answers the Mac Mini and GitHub's runners with HTTP 403 and Cloudflare's
 "Just a moment..." page (probe-hosts run 45350023233). The project never
 works around a challenge, and access has been asked for (Gmail thread
 "TE 516", 25 November 2026). So the Argentina weekly asks one URL a week,
-www.hcdn.gob.ar/robots.txt, and records what it got in data/ar-hcdn-hold.json:
+the Chamber's home page (www.hcdn.gob.ar/), and records what it got in
+data/ar-hcdn-hold.json:
 
-  * a challenge: the hold is on. The weekly skips every hcdn step (the
+  * a challenge, or a refusal (403, 429, 503): the hold is on. The weekly skips every hcdn step (the
     datos.hcdn.gob.ar turn, the votaciones knock, the actas probe, the Jefe
     de Gabinete informes) and asks GitHub for no HCDN half; the day sweep
     skips its daily datos.hcdn.gob.ar request.
   * any other answer: the hold is off and everything runs as before.
+
+robots.txt is not asked for the hold (2 December 2026): on 28 November it
+answered 200 while every page behind it still answered 403 (the actas probe,
+the informes index), so the hold lifted and the weekly asked again for
+nothing. The home page answers as the pages do.
 
 The hold lapses by itself HOLD_DAYS after the last check, so a weekly that
 does not run cannot leave the readers switched off.
@@ -27,7 +33,8 @@ import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PATH = os.path.join(ROOT, "data", "ar-hcdn-hold.json")
-CHECK_URL = "https://www.hcdn.gob.ar/robots.txt"
+CHECK_URL = "https://www.hcdn.gob.ar/"
+REFUSED = (403, 429, 503)
 UA = "CitizenGO-ParlMonitor/1.0"
 HOLD_DAYS = 9
 CHALLENGE = ("Just a moment", "cf-chl", "challenge-platform", "cf-mitigated")
@@ -85,7 +92,7 @@ def check(today, opener=None, path=PATH):
             body = ""
     except Exception:  # noqa: BLE001 -- silence: no answer at all
         return 0, False
-    challenge = is_challenge(status, body, headers)
+    challenge = is_challenge(status, body, headers) or status in REFUSED
     record(status, challenge, today, path)
     return status, challenge
 
@@ -100,7 +107,7 @@ def main(argv=None):
         print("hcdn-hold: www.hcdn.gob.ar does not answer this machine")
         return 2
     if challenge:
-        print("hcdn-hold: www.hcdn.gob.ar answers with a bot challenge (HTTP {0}); every HCDN step "
+        print("hcdn-hold: www.hcdn.gob.ar answers with a bot challenge or a refusal (HTTP {0}); every HCDN step "
               "is held this week (access requested, TE 516, 25 November 2026)".format(status))
         return 0
     print("hcdn-hold: www.hcdn.gob.ar answered HTTP {0}, no challenge; the HCDN steps run".format(status))

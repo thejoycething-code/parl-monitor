@@ -75,8 +75,8 @@ fi
 # does not answer the Mini (AR4 as changed by Chris, 22 November 2026).
 if [ "${AR_GITHUB_HALF:-}" = "true" ]; then
   echo "ar-weekly: the GitHub half: one datos.hcdn.gob.ar turn and the Boletín Oficial's week"
-  # The HCDN hold (src/hcdn_hold.py): GitHub asks robots.txt once itself, and
-  # takes no datos.hcdn.gob.ar turn while the hosts answer with a challenge.
+  # The HCDN hold (src/hcdn_hold.py): GitHub asks the home page once itself, and
+  # takes no datos.hcdn.gob.ar turn while the hosts answer with a challenge or 403.
   r=0
   python3 -m src.hcdn_hold || r=$?
   if [ "$r" -eq 0 ]; then
@@ -118,11 +118,12 @@ if [ -z "${GITHUB_ACTIONS:-}" ]; then
   # timed out; the Senate answers). Chris, 22 November 2026: "Yes, change AR4":
   # while it does not answer here, GitHub's half reads it. Any HTTP answer at
   # all, even a refusal, keeps it on the Mini as before.
-  # THE HCDN HOLD (25 November 2026, src/hcdn_hold.py): that one robots.txt
-  # request also says whether the hosts answer with a bot challenge (every
+  # THE HCDN HOLD (25 November 2026, src/hcdn_hold.py): one home-page
+  # request says whether the hosts answer with a bot challenge (every
   # hcdn host has since 24 November, to the Mini and GitHub alike). While
   # they do, no step asks any hcdn host and GitHub is asked for no HCDN or
-  # register half; the first answer without a challenge lifts it.
+  # register half; the first answer without a challenge or refusal lifts it
+  # (the home page since 2 December: robots.txt answered while pages refused).
   NEED_HCDN=false
   r=0
   python3 -m src.hcdn_hold || r=$?
