@@ -525,6 +525,126 @@ def parse_tas(body):
     return out
 
 
+# --- Tasmania: the Votes and Proceedings PDF (archived copies) ---------------
+# Christopher, 2 December 2026 ("Do 1 through 5": Tasmania from the Wayback
+# Machine while the Parliament's own hosts are closed to us). A division in
+# `pdftotext -layout` text: "The House divided." (or Council, Committee),
+# a header "AYES 12   NOES 12", then two columns of names, the Noes column
+# starting under its header; "(Teller)" marks the tellers; PAIRS, when
+# printed, follow as two more columns. The result follows ("So it passed in
+# the Negative.", "It was resolved in the Affirmative."); a tied House
+# prints the Speaker's casting vote first.
+
+TASV_DIVIDED = re.compile(r"\b(?:House|Council|Committee|Assembly) divided\b", re.I)
+TASV_HEAD = re.compile(r"\bAYES\s*(\d+)\b.*?\bNOES\s*(\d+)\b")
+TASV_PAIRS = re.compile(r"^\s*PAIRS?\s*$", re.I)
+TASV_NAME = re.compile(r"^(?:Mr|Mrs|Ms|Miss|Mx|Dr|Prof|Hon|The Hon)\.?\s+\S")
+TASV_RESULT = re.compile(r"(?:resolved|passed) in the (Affirmative|Negative)", re.I)
+TASV_ITEM = re.compile(r"^\s{0,10}\d{1,3}\s{2,}\S")
+TASV_DATE = re.compile(r"^\s*(?:MONDAY|TUESDAY|WEDNESDAY|THURSDAY|FRIDAY|SATURDAY|SUNDAY),?\s+(\d{1,2}\s+[A-Z]+\s+\d{4})\s*$")
+TASV_BILL = re.compile(r"\bBill\s+\d{4}\b")
+_TASV_JOIN = {"of", "and", "for", "to", "the", "on", "in", "a", "an"}
+
+
+def tas_votes_date(text):
+    """The sitting day a Votes and Proceedings record is for (ISO), from its
+    head ('WEDNESDAY, 31 JULY 2019'); None when it has none."""
+    for line in (text or "").splitlines()[:40]:
+        m = TASV_DATE.match(line)
+        if m:
+            return iso_dmy_words(m.group(1).title())
+    return None
+
+
+def _tasv_cells(line, col):
+    """[(side, text)] of one name line: a cell starting at or after the Noes
+    header's column (less a little slack) is the right-hand column."""
+    out = []
+    for m in re.finditer(r"\S(?:.*?\S)?(?=\s{2,}|\s*$)", line):
+        out.append(("right" if m.start() >= col - 6 else "left", m.group(0).strip()))
+    return out
+
+
+def _tasv_heading(lines, i):
+    for k in range(i - 1, max(-1, i - 400), -1):
+        if TASV_ITEM.match(lines[k]):
+            text = " ".join(x.strip() for x in lines[k:min(i, k + 4)])
+            text = re.sub(r"(\w)-\s+(\w)", r"\1-\2", text)
+            m = None
+            for m in TASV_BILL.finditer(text):
+                pass
+            if not m:
+                return None
+            words = text[:m.start()].split()
+            take = []
+            for w in reversed(words):
+                if w[:1].isupper() or w[:1] in "(" or (w.lower() in _TASV_JOIN and take and w != "the"):
+                    take.insert(0, w)
+                    continue
+                break
+            while take and take[0].lower() in _TASV_JOIN:
+                take.pop(0)
+            return (" ".join(take) + " " + m.group(0)).strip() if take else None
+    return None
+
+
+def _tasv_question(lines, i):
+    for k in range(i - 1, max(-1, i - 10), -1):
+        if re.search(r"\bQuestion\b", lines[k]):
+            text = " ".join(x.strip() for x in lines[k:i])
+            m = re.search(r"(That\b.+)", text)
+            return m.group(1).strip(" ;.")[:400] if m else None
+    return None
+
+
+def parse_tas_votes(text):
+    """Divisions from a Tasmanian Votes and Proceedings record
+    (`pdftotext -layout` text), in the order printed."""
+    lines = (text or "").splitlines()
+    out, i = [], 0
+    while i < len(lines):
+        if not TASV_DIVIDED.search(lines[i]):
+            i += 1
+            continue
+        head = next((k for k in range(i + 1, min(len(lines), i + 6)) if TASV_HEAD.search(lines[k])), None)
+        if head is None:
+            i += 1
+            continue
+        hm = TASV_HEAD.search(lines[head])
+        col = lines[head].index("NOES", hm.start())
+        d = {"heading": _tasv_heading(lines, i), "question": _tasv_question(lines, i), "result": None,
+             "ayes": int(hm.group(1)), "noes": int(hm.group(2)), "pairs": 0, "votes": []}
+        pairs, k = False, head + 1
+        while k < len(lines):
+            line = lines[k]
+            if not line.strip():
+                k += 1
+                continue
+            if TASV_PAIRS.match(line):
+                pairs, k = True, k + 1
+                continue
+            cells = _tasv_cells(line, col)
+            names = [(side, c) for side, c in cells if TASV_NAME.match(c)]
+            if not names or len(names) != len(cells):
+                break
+            for side, c in names:
+                got = clean_name(c)
+                if got:
+                    d["votes"].append((got[0], "pair" if pairs else ("aye" if side == "left" else "no"), got[1]))
+            k += 1
+        for j in range(k, min(len(lines), k + 60)):
+            m = TASV_RESULT.search(lines[j])
+            if m:
+                d["result"] = lines[j].strip()
+                break
+            if TASV_DIVIDED.search(lines[j]):
+                break
+        d["pairs"] = sum(1 for v in d["votes"] if v[1] == "pair") // 2
+        out.append(d)
+        i = k
+    return out
+
+
 # --- The ACT: the daily Hansard PDF -------------------------------------------
 
 ACT_SKIP = re.compile(r"^PROOF\b|Legislative Assembly for the ACT|^P?\d{1,5}$")
