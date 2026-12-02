@@ -4477,7 +4477,7 @@
       "sha256": "e0e7f025868db050967ce3c5d251f9db615212eedbf3d4d5ffbaae03f03f07ef"
     },
     "2026-11-23": {
-      "bytes": 325209872,
+      "bytes": 325208080,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -4542,13 +4542,12 @@
         "whatson"
       ],
       "files": 142489,
-      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-12-02T17:10:44Z",
-      "sha256": "8c4af3f6d1c5c4d643021a7c211bae9c3d5c34c21de99084aee15d8d6c137082"
+      "published_utc": "2026-12-02T17:30:49Z",
+      "sha256": "666dda2f0b289aca8eadf2b48ddb977de4214ce7215a4543059a41193e9ee46a"
     },
     "2026-11-24": {
-      "bytes": 311925185,
+      "bytes": 312053309,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -4637,13 +4636,12 @@
         "whatson"
       ],
       "files": 134167,
-      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-12-02T17:10:44Z",
-      "sha256": "00dd053d9178a151ceea57b504b98f93e757fafe00967466511ca4996d940769"
+      "published_utc": "2026-12-02T17:30:49Z",
+      "sha256": "17ae5a9e43eff049801926b9547d83d76458cd814309dc1bbf14f1367ab87d84"
     },
     "2026-11-25": {
-      "bytes": 593733650,
+      "bytes": 593894292,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -4736,10 +4734,9 @@
         "whatson"
       ],
       "files": 121953,
-      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-12-02T17:10:44Z",
-      "sha256": "9cd90b4c18db5075c93b3296973cafbeca76ca4b973415cd062bf5a20afe46cd"
+      "published_utc": "2026-12-02T17:30:49Z",
+      "sha256": "3c8e51b647b6eaab8867f8c331ee3f9512db19de0d24bc41a0da061793da3343"
     },
     "2026-11-26": {
       "bytes": 594167312,
@@ -4822,7 +4819,7 @@
       "sha256": "7e7f715f9ac73ce256f4a01936c04f4bf09918d3a9a061c76ab3564db5da70ac"
     },
     "2026-11-27": {
-      "bytes": 576798753,
+      "bytes": 576854101,
       "feeds": [
         "ar-agenda",
         "ar-argdatos",
@@ -4917,10 +4914,9 @@
         "whatson"
       ],
       "files": 82095,
-      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-12-02T17:10:44Z",
-      "sha256": "fb2653a5ce0c26882af539daef240d53b078ca451699ec4b505c8c26383b66ad"
+      "published_utc": "2026-12-02T17:30:49Z",
+      "sha256": "ccd487db07182deef8d3a0d057912eded1a2d70ad48fbbe432453b4aa397a250"
     },
     "2026-11-28": {
       "bytes": 582364828,
@@ -5147,7 +5143,7 @@
       "sha256": "e5fc712b22e028cb44e0b6586586ad2b1a09f63abbca7a74793e97044045d2e3"
     },
     "2026-11-30": {
-      "bytes": 280052592,
+      "bytes": 280048174,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -5223,13 +5219,12 @@
         "whatson"
       ],
       "files": 12636,
-      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-12-02T17:10:44Z",
-      "sha256": "07028d6d62d978e0bf284e001aefc8184c04aa04f86118dee1cb49afb896ce67"
+      "published_utc": "2026-12-02T17:30:49Z",
+      "sha256": "98c0fb9e640347cdf4193c80de9f90c58c6be84b46371d34c0b9796be174687b"
     },
     "2026-12-01": {
-      "bytes": 343530287,
+      "bytes": 343602657,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -5311,13 +5306,13 @@
         "whatson"
       ],
       "files": 20856,
-      "parts": 16,
+      "parts": 17,
       "published_by": "local",
-      "published_utc": "2026-12-02T17:10:44Z",
-      "sha256": "f5cd6e895e11377739337f450be600998a0e51c68c75887ed3d7842136fdb458"
+      "published_utc": "2026-12-02T17:30:49Z",
+      "sha256": "4510f67d09f308aca7cb581af0913ad89e5bf95dbb7b85f797bd1a9d9ad683db"
     },
     "2026-12-02": {
-      "bytes": 281289550,
+      "bytes": 281286282,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -5394,10 +5389,10 @@
         "whatson"
       ],
       "files": 13336,
-      "parts": 15,
+      "parts": 16,
       "published_by": "local",
-      "published_utc": "2026-12-02T17:10:44Z",
-      "sha256": "3da2db004a034c32ef41804c288cc13fb48509bdeae197de2570ab664919b5aa"
+      "published_utc": "2026-12-02T17:30:49Z",
+      "sha256": "35d1b1a4f2c0b3e9b340e795befb38cb5c302e78c68dfaa15338fcc775c37dd5"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
