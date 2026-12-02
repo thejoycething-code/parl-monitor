@@ -4,6 +4,11 @@
     "reported": "2026-11-26",
     "reported_age": 12
   },
+  "feed:eu_agenda": {
+    "first": "2026-12-02",
+    "reported": "2026-12-02",
+    "reported_age": 11
+  },
   "feed:pl_rulings": {
     "first": "2026-11-26",
     "reported": "2026-11-26",
