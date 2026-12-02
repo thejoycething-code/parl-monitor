@@ -33,7 +33,7 @@ two "Terminally Ill Adults (End of Life) Bill"s are the reason IDs exist.
 
 Read-only on the store.
 
-    python3 tools/coverage.py [--briefing PATH] [--gdelt] [--out site/coverage.html]
+    python3 tools/news_coverage.py [--briefing PATH] [--gdelt] [--out site/coverage.html]
 """
 
 import datetime
