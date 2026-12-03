@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 6682030080,
+  "bytes": 6681468928,
   "form": "shards",
   "gz_bytes": 151627135,
-  "gz_total_bytes": 1337470738,
-  "manifest_sha256": "37e168d7d3f6b26118e22964c238107cdb6674dc5140aadb985c77327066c555",
+  "gz_total_bytes": 1337470776,
+  "manifest_sha256": "f6052faf8420b7a42a9582cd297660df542fe9319cafdd8009dea03002cae02c",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-03T09:42:28Z",
-  "sha256": "865c799eda7bb2e5124252ebfc0ee40652a557b1a29cdb2e556c06ebec7c0242",
+  "published_utc": "2026-12-03T13:39:03Z",
+  "sha256": "c777cee5bfe245fdf4e059177f16b10ede97491f63d84d87c5dee87cdb9f0711",
   "shards": {
     "ar": {
       "asset": "store-ar-25724e155d27d7af.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "f4f6d97faa1b9fe67efc7289a320799754685a83aeaffa4028184ca08c01ccb8"
     },
     "runs": {
-      "asset": "store-runs-0e8a699cb8ac0ef6.db.gz",
+      "asset": "store-runs-07d8bb09df94a755.db.gz",
       "bytes": 110592,
-      "gz_bytes": 31818,
-      "gz_sha256": "0e8a699cb8ac0ef6edccdb521fe7439f35fa6b17f5416e97187bb866b17d4d61",
-      "sha256": "79ae65eaa900688c863b4223459949ba214e065c427a30d32c1c5809407922e9"
+      "gz_bytes": 31856,
+      "gz_sha256": "07d8bb09df94a755ebb0bd646a14eb04498a89728d966ec3b5ba81184c270c3b",
+      "sha256": "164ba117c658efe9d77a5ffad97c4cdfc0139d902e5b603e3f41a935a34b8a39"
     },
     "sk": {
       "asset": "store-sk-4a5105a795b7ebad.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "e047341a2efbb2fdede1fa4ed1536116fae8dbb7e144f80d4fdd6cb6e413e8c7"
     }
   },
-  "store_sha": "6f813b07191fc93df96af2d0a6f7c55e9106b867be0fdf75f88dc28059ceeda7",
+  "store_sha": "18b465bc26356961c105a2f1e66a8f720207e43ba6b33dbb09983b538fd5a944",
   "tables": {
-    "_delta_applied": 649,
+    "_delta_applied": 650,
     "ad_spend": 1136,
     "amendment_text": 69002,
     "api_spend": 5416,
