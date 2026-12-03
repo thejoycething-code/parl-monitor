@@ -9,8 +9,17 @@ the bundle) whose filter list carries `ass` wins; if none does, the first that
 exists, and the caller fails where it always did.
 """
 
+import glob
+import os
 import shutil
 import subprocess
+
+# Builds with libass found on the Mini outside the running Python (3 December 2026:
+# the runner's venv had no imageio-ffmpeg, so the clip lane fell back on Homebrew's
+# ffmpeg and every Slack clip failed at the caption burn, "Error : Invalid argument").
+ELSEWHERE = ("/opt/homebrew/opt/ffmpeg-full/bin/ffmpeg",
+             "/Library/Frameworks/Python.framework/Versions/*/lib/python*/site-packages/imageio_ffmpeg/binaries/ffmpeg-*",
+             "~/Library/Python/*/lib/python/site-packages/imageio_ffmpeg/binaries/ffmpeg-*")
 
 
 def _has_libass(ff):
@@ -33,6 +42,10 @@ def candidates():
             found.append(bundled)
     except Exception:                                       # noqa: BLE001
         pass
+    for pattern in ELSEWHERE:
+        for ff in sorted(glob.glob(os.path.expanduser(pattern)), reverse=True):
+            if ff not in found and os.access(ff, os.X_OK) and not ff.endswith((".zip", ".txt")):
+                found.append(ff)
     return found
 
 
