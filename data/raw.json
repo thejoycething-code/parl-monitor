@@ -5399,9 +5399,15 @@
       "sha256": "995f89771d9e2846a1d4551b0ef0449e478d5aa9349173b94f2f2ef8902435b7"
     },
     "2026-12-03": {
-      "bytes": 3373728,
+      "bytes": 205755266,
       "feeds": [
         "attendance",
+        "ch-pq-answers",
+        "fr-chamber",
+        "fr-pq-answers",
+        "hr-questions",
+        "hr-transcripts",
+        "hu-wapi",
         "member-intel",
         "member-service",
         "nl-agenda",
@@ -5412,15 +5418,17 @@
         "nl-ministers",
         "nl-petitions",
         "nl-rollcalls",
+        "pl-chamber",
+        "pt-dar",
         "us-division-brief",
         "us-record",
         "us-senate-record"
       ],
-      "files": 90,
-      "parts": 2,
+      "files": 14186,
+      "parts": 3,
       "published_by": "local",
-      "published_utc": "2026-12-03T03:28:14Z",
-      "sha256": "f4b30a68355404f57f094d61a255a016d159dca47cb89cc1c1f974576bb61af5"
+      "published_utc": "2026-12-03T04:44:08Z",
+      "sha256": "a9732d2fa71477e15735f572d191fd46a0e3d54484bdab1c267eeaf6b4c4d30d"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
