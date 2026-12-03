@@ -51,7 +51,7 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary**: present at 111 of 119 sitting(s) (7 excused or with a reason given), 2026-01-05 to 2026-11-25.
+- **Plenary**: present at 114 of 122 sitting(s) (7 excused or with a reason given), 2026-01-05 to 2026-12-02.
 - **Salud**: attended 3 of 5 sitting(s) (1 excused or with a reason given), 2026-01-06 to 2026-03-03.
 - **Ética y Transparencia**: attended 3 of 5 sitting(s) (1 excused or with a reason given), 2026-01-06 to 2026-03-03.
 
