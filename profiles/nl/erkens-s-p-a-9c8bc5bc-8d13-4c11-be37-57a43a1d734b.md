@@ -24,7 +24,7 @@ Group spells, as the source dates them: VVD (31 March 2021 to 22 February 2026).
 - parental rights and education (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-10-02; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-10; weak (automatic verdict, not signed off)).
 - religious freedom (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-10-02; weak (automatic verdict, not signed off)).
-- surrogacy and embryology (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
 ## Votes on our ground (569)

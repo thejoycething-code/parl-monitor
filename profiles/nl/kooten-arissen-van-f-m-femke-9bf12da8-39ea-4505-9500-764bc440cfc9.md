@@ -17,11 +17,11 @@ Group spells, as the source dates them: PvdD (23 March 2017 to 14 October 2018);
 
 Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (204)
+## Votes on our ground (206)
 
 Recorded positions (1): “Niet deelgenomen” 1.
-DERIVED positions (203, from the group's vote, X5; not recorded per member): “Voor” 165, “Tegen” 38.
-By area (every vote): abortion: “Voor” 10, “Tegen” 3; assisted dying: “Voor” 8; gender medicine and children: “Voor” 7, “Tegen” 1; conversion practices: “Voor” 2; sex-based rights: “Voor” 30, “Tegen” 2; parental rights and education: “Voor” 20, “Tegen” 4; free speech and civil liberties: “Voor” 16, “Tegen” 3; religious freedom: “Tegen” 20, “Voor” 17, “Niet deelgenomen” 1; marriage and family: “Voor” 33, “Tegen” 5; surrogacy and embryology: “Voor” 7; prostitution and trafficking: “Voor” 23, “Tegen” 1; organ donation: “Voor” 1.
+DERIVED positions (205, from the group's vote, X5; not recorded per member): “Voor” 167, “Tegen” 38.
+By area (every vote): abortion: “Voor” 10, “Tegen” 3; assisted dying: “Voor” 8; gender medicine and children: “Voor” 7, “Tegen” 1; conversion practices: “Voor” 2; sex-based rights: “Voor” 30, “Tegen” 2; parental rights and education: “Voor” 20, “Tegen” 4; free speech and civil liberties: “Voor” 16, “Tegen” 3; religious freedom: “Tegen” 20, “Voor” 18, “Niet deelgenomen” 1; marriage and family: “Voor” 33, “Tegen” 5; surrogacy and embryology: “Voor” 7; prostitution and trafficking: “Voor” 24, “Tegen” 1; organ donation: “Voor” 1.
 
 The latest 20:
 
@@ -29,7 +29,9 @@ The latest 20:
 |---|---|---|---|---|
 | 2 Jul 2020 | Voor (DERIVED) | Groep Krol/vKA (group's vote on the day, X5) | [Motie van het lid Pia Dijkstra c.s. over de gehele informatiebeveiliging van het Donorregister bij het CIBG onderzoeken](https://www.tweedekamer.nl/zoeken?qry=2020Z13346) · their vote meant: to adopt the motion “Motie: Motie van het lid Pia Dijkstra c.s. over de gehele informatiebeveiliging van het…” (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
 | 2 Jul 2020 | Voor (DERIVED) | Groep Krol/vKA (group's vote on the day, X5) | [Motie van het lid Bergkamp c.s. over het op zorgvuldige en wetenschappelijke wijze oppakken van het onderzoek](https://www.tweedekamer.nl/zoeken?qry=2020Z13309) · bill's areas | marriage and family, tier 2 |
+| 2 Jul 2020 | Voor (DERIVED) | Groep Krol/vKA (group's vote on the day, X5) | [Gewijzigde motie van de leden Van der Graaf en Kuiken over een actieplan om verzuim en uitstroom terug te dringen bij de AVIM (t.v.v. 29628…](https://www.tweedekamer.nl/zoeken?qry=2020Z13007) · bill's areas · their vote meant: to adopt the motion “Motie: Gewijzigde motie van de leden Van der Graaf en Kuiken over een actieplan om…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 2 Jul 2020 | Voor (DERIVED) | Groep Krol/vKA (group's vote on the day, X5) | [Motie van de leden Bruins en Van der Graaf over maatwerk voor mensen die de prostitutie verlaten](https://www.tweedekamer.nl/zoeken?qry=2020Z12767) · their vote meant: to adopt the motion “Motie: Motie van de leden Bruins en Van der Graaf over maatwerk voor mensen die de…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 2 Jul 2020 | Voor (DERIVED) | Groep Krol/vKA (group's vote on the day, X5) | [Nader gewijzigde motie van de leden Van Helvert en Voordewind over een stevig mandaat voor een nieuwe EU-religiegezant (t.v.v. 32735-305)](https://www.tweedekamer.nl/zoeken?qry=2020Z12543) · bill's areas · their vote meant: to adopt the motion “Motie: Nader gewijzigde motie van de leden Van Helvert en Voordewind over een stevig…” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 30 Jun 2020 | Voor (DERIVED) | Groep Krol/vKA (group's vote on the day, X5) | [Gewijzigde motie van de leden Voordewind en Van Helvert over een quick scan naar de positie van christenen en andere religieuze minderheden…](https://www.tweedekamer.nl/zoeken?qry=2020Z12109) · their vote meant: to adopt the motion “Motie: Gewijzigde motie van de leden Voordewind en Van Helvert over een quick scan naar…” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 30 Jun 2020 | Voor (DERIVED) | Groep Krol/vKA (group's vote on the day, X5) | [Motie van het lid Ploumen over anticonceptie opnemen in het basispakket](https://www.tweedekamer.nl/zoeken?qry=2020Z12088) | abortion, tier 2 |
 | 30 Jun 2020 | Tegen (DERIVED) | Groep Krol/vKA (group's vote on the day, X5) | [Amendement van het lid Bisschop over een algemene formulering van artikel 1; on: Voorstel van wet van de leden Bergkamp, Özütok en Van den…](https://www.tweedekamer.nl/zoeken?qry=2019Z24281) · bill's areas | sex-based rights, tier 2 |
@@ -45,10 +47,8 @@ The latest 20:
 | 2 Jun 2020 | Tegen (DERIVED) | Groep Krol/vKA (group's vote on the day, X5) | [Motie van het lid Öztürk over geen boetes voor gezichtsbedekkende kleding in het openbaar vervoer](https://www.tweedekamer.nl/zoeken?qry=2020Z09699) | religious freedom, tier 2 |
 | 22 Apr 2020 | Voor (DERIVED) | Van Kooten-Arissen (group's vote on the day, X5) | [Tweede nader gewijzigd amendement van het lid Beertema ter vervanging nr. 18 over deelnemen aan vmbo-eindexamen in de geïntegreerde route;…](https://www.tweedekamer.nl/zoeken?qry=2020Z07309) · bill's areas | parental rights and education, tier 2 |
 | 22 Apr 2020 | Voor (DERIVED) | Van Kooten-Arissen (group's vote on the day, X5) | [Amendement van het lid Rog t.v.v. nr. 12 over afspraken over medezeggenschap in de samenwerkingsovereenkomst; on: Wijziging van onder ander…](https://www.tweedekamer.nl/zoeken?qry=2020Z07251) · bill's areas | parental rights and education, tier 2 |
-| 22 Apr 2020 | Voor (DERIVED) | Van Kooten-Arissen (group's vote on the day, X5) | [Gewijzigde motie van het lid Kwint c.s. over een passende plek op vmbo, entree-opleiding of mbo niveau 2 voor leerlingen uit de geïntegreer…](https://www.tweedekamer.nl/zoeken?qry=2020Z07218) · bill's areas | parental rights and education, tier 2 |
-| 22 Apr 2020 | Voor (DERIVED) | Van Kooten-Arissen (group's vote on the day, X5) | [Motie van de leden Van den Berge en Rog over het burgerschapsonderwijs in het mbo](https://www.tweedekamer.nl/zoeken?qry=2020Z07193) | parental rights and education, tier 2 |
 
-184 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+186 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

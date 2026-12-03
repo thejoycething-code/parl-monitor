@@ -24,14 +24,14 @@ Group spells, as the source dates them: VVD (23 March 2017 to 1 September 2021);
 - prostitution and trafficking (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-10; weak (automatic verdict, not signed off)).
 - religious freedom (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-10-02; weak (automatic verdict, not signed off)).
 - sex-based rights (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-09-09; weak (automatic verdict, not signed off)).
-- surrogacy and embryology (Tweede Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Tweede Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (687)
+## Votes on our ground (690)
 
 Recorded positions (9): “Tegen” 6, “Voor” 3.
-DERIVED positions (678, from the group's vote, X5; not recorded per member): “Voor” 349, “Tegen” 329.
-By area (every vote): abortion: “Tegen” 45, “Voor” 29; assisted dying: “Voor” 23, “Tegen” 21; gender medicine and children: “Voor” 15, “Tegen” 11; conversion practices: “Voor” 7, “Tegen” 1; sex-based rights: “Voor” 61, “Tegen” 37; parental rights and education: “Voor” 42, “Tegen” 37; free speech and civil liberties: “Tegen” 39, “Voor” 31; religious freedom: “Tegen” 56, “Voor” 44; marriage and family: “Voor” 48, “Tegen” 42; surrogacy and embryology: “Tegen” 17, “Voor” 9; prostitution and trafficking: “Voor” 60, “Tegen” 45; organ donation: “Voor” 9, “Tegen” 3.
+DERIVED positions (681, from the group's vote, X5; not recorded per member): “Voor” 351, “Tegen” 330.
+By area (every vote): abortion: “Tegen” 45, “Voor” 29; assisted dying: “Voor” 23, “Tegen” 21; gender medicine and children: “Voor” 15, “Tegen” 11; conversion practices: “Voor” 7, “Tegen” 1; sex-based rights: “Voor” 61, “Tegen” 37; parental rights and education: “Voor” 42, “Tegen” 37; free speech and civil liberties: “Tegen” 39, “Voor” 32; religious freedom: “Tegen” 56, “Voor” 46; marriage and family: “Voor” 48, “Tegen” 42; surrogacy and embryology: “Tegen” 17, “Voor” 9; prostitution and trafficking: “Voor” 60, “Tegen” 46; organ donation: “Voor” 9, “Tegen” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 9 vote(s): with their party's majority 9, against it 0.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 0, against us 5 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -60,7 +60,7 @@ The latest 20:
 | 9 Dec 2025 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Dobbe over ervaringsdeskundigheid vaker inzetten bij maatregelen in de jeugdbescherming](https://www.tweedekamer.nl/zoeken?qry=2025Z21222) | parental rights and education, tier 2 |
 | 9 Dec 2025 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Krul c.s. over onderzoek naar alternatieven van onderzoek met speciaal daarvoor gekweekte embryo's langjarig door laten g…](https://www.tweedekamer.nl/zoeken?qry=2025Z21126) · **watched** · their vote meant: to adopt the motion 36416 (Initiative bill (Paternotte, Bevers) lifting the temporary ban on creating embryos for research) (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 
-667 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+670 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (2)
 

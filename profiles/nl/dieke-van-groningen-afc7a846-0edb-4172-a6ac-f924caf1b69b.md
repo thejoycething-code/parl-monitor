@@ -23,11 +23,11 @@ Group spells, as the source dates them: VVD (11 September 2025 to 11 November 20
 - surrogacy and embryology (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (97)
+## Votes on our ground (108)
 
 Recorded positions (6): “Tegen” 5, “Voor” 1.
-DERIVED positions (91, from the group's vote, X5; not recorded per member): “Voor” 48, “Tegen” 43.
-By area (every vote): abortion: “Tegen” 12, “Voor” 3; assisted dying: “Voor” 2; sex-based rights: “Voor” 14, “Tegen” 4; parental rights and education: “Tegen” 5, “Voor” 4; free speech and civil liberties: “Voor” 11, “Tegen” 5; religious freedom: “Tegen” 15, “Voor” 7; marriage and family: “Voor” 4, “Tegen” 3; surrogacy and embryology: “Voor” 7, “Tegen” 6; prostitution and trafficking: “Tegen” 1.
+DERIVED positions (102, from the group's vote, X5; not recorded per member): “Voor” 54, “Tegen” 48.
+By area (every vote): abortion: “Tegen” 12, “Voor” 3; assisted dying: “Voor” 2; sex-based rights: “Voor” 17, “Tegen” 4; parental rights and education: “Tegen” 5, “Voor” 4; free speech and civil liberties: “Voor” 14, “Tegen” 9; religious freedom: “Tegen” 16, “Voor” 7; marriage and family: “Voor” 4, “Tegen” 3; surrogacy and embryology: “Voor” 7, “Tegen” 6; prostitution and trafficking: “Tegen” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 6 vote(s): with their party's majority 6, against it 0.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 0, against us 5.
 
@@ -35,8 +35,19 @@ The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 1 Dec 2026 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Gewijzigde motie van het lid Moorman c.s. over bij provincies aandacht vragen voor de ondersteuning van burgerinitiatieven gericht op de ve…](https://www.tweedekamer.nl/zoeken?qry=2026Z26840) | sex-based rights, tier 2 |
+| 1 Dec 2026 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid El Abassi over afzien van permanentmaking van de intrekkingsbevoegdheid](https://www.tweedekamer.nl/zoeken?qry=2026Z26486) · bill's areas | free speech and civil liberties, tier 2 |
+| 1 Dec 2026 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid El Abassi over inzicht in de beschikbare instrumenten tegen dreigingen buiten de reikwijdte van de intrekkingsbevoegdheid](https://www.tweedekamer.nl/zoeken?qry=2026Z26485) · bill's areas | free speech and civil liberties, tier 2 |
+| 1 Dec 2026 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid El Abassi over onafhankelijk onderzoek naar de effectiviteit van de intrekkingsbevoegdheid](https://www.tweedekamer.nl/zoeken?qry=2026Z26484) · bill's areas | free speech and civil liberties, tier 2 |
+| 1 Dec 2026 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Diederik van Dijk c.s. over de lijst van terroristische organisaties periodiek doorlichten en laten aansluiten bij de nat…](https://www.tweedekamer.nl/zoeken?qry=2026Z26482) · bill's areas | free speech and civil liberties, tier 2 |
+| 1 Dec 2026 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Diederik van Dijk over de toepassing van de bevoegdheid tot intrekking van het Nederlanderschap bij uitreizigers die zich…](https://www.tweedekamer.nl/zoeken?qry=2026Z26480) · bill's areas | free speech and civil liberties, tier 2 |
+| 1 Dec 2026 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Vondeling over het toevoegen van Hamas en Hezbollah aan de lijst met terroristische organisaties op basis waarvan het Ned…](https://www.tweedekamer.nl/zoeken?qry=2026Z26479) · bill's areas | free speech and civil liberties, tier 2 |
+| 1 Dec 2026 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Lammers over onderzoeken hoe persoonlijke, religieuze aandenkens uitgezonderd kunnen worden van het verbod op import van…](https://www.tweedekamer.nl/zoeken?qry=2026Z26461) · bill's areas · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 1 Dec 2026 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Podt over het effectiever aanpakken van misleidende websites die lhbti+-jongeren ontmoedigen om professionele hulp te zoe…](https://www.tweedekamer.nl/zoeken?qry=2026Z25958) | sex-based rights, tier 2 |
+| 1 Dec 2026 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Moorman over op International Coming Out Day de regenboogvlag hijsen voor het Kamergebouw](https://www.tweedekamer.nl/zoeken?qry=2026Z25955) | sex-based rights, tier 2 |
+| 26 Nov 2026 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Zwinkels over het toezicht op zeer grote onlineplatforms versterken](https://www.tweedekamer.nl/zoeken?qry=2026Z26197) · bill's areas · their vote meant: to adopt the motion “Motie: Motie van het lid Zwinkels over het toezicht op zeer grote onlineplatforms…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 24 Nov 2026 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Rajkowski c.s. over mogelijkheden in kaart brengen voor het opzetten van een Dutch response-account om desinformatie en v…](https://www.tweedekamer.nl/zoeken?qry=2026Z25595) | free speech and civil liberties, tier 2 |
-| 17 Nov 2026 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Lammers over inzicht in hoeveel politiecapaciteit er wordt besteed aan de beoordeling en behandeling van aangiften wegens…](https://www.tweedekamer.nl/zoeken?qry=2026Z24734) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 17 Nov 2026 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Lammers over inzicht in hoeveel politiecapaciteit er wordt besteed aan de beoordeling en behandeling van aangiften wegens…](https://www.tweedekamer.nl/zoeken?qry=2026Z24734) · their vote meant: a No voted against that motion asking for insight into how much police capacity goes on handling complaints of simple and group insult (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 30 Jun 2026 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Nader gewijzigde motie van het lid El Abassi over incidenten tegen moskeeën en islamitische instellingen landelijk registreren (t.v.v. 3694…](https://www.tweedekamer.nl/zoeken?qry=2026Z15024) | religious freedom, tier 2 |
 | 30 Jun 2026 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Gewijzigde motie van de leden El Abassi en Mathlouti over onderzoek verrichten naar aanvallen op moskeeën en islamitische instellingen in N…](https://www.tweedekamer.nl/zoeken?qry=2026Z15002) | religious freedom, tier 2 |
 | 30 Jun 2026 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Gewijzigde motie van de leden El Abassi en Mathlouti over met moskeekoepels, gemeenten, politie en het Contactorgaan Moslims en Overheid in…](https://www.tweedekamer.nl/zoeken?qry=2026Z14999) | religious freedom, tier 2 |
@@ -44,23 +55,12 @@ The latest 20:
 | 30 Jun 2026 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van de leden Wendel en Coenradie over mensen in een hospice toestaan om van hun ongezonde gewoonten te genieten](https://www.tweedekamer.nl/zoeken?qry=2026Z14471) | assisted dying, tier 2 |
 | 30 Jun 2026 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid El Abassi over ondersteuning voor noodzakelijke beveiligingsmaatregelen bij moskeeën en islamitische instellingen](https://www.tweedekamer.nl/zoeken?qry=2026Z14298) | religious freedom, tier 2 |
 | 30 Jun 2026 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid El Abassi over een nationaal coördinator moslimhaat en islamofobie instellen](https://www.tweedekamer.nl/zoeken?qry=2026Z14297) | religious freedom, tier 2 |
-| 30 Jun 2026 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid El Abassi over het opstellen van een nationale strategie tegen moslimhaat en islamofobie](https://www.tweedekamer.nl/zoeken?qry=2026Z14296) | religious freedom, tier 2 |
-| 30 Jun 2026 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Moorman over scholen voldoende ruimte bieden om gelijkwaardigheid te stimuleren in het kader van burgerschapsonderwijs](https://www.tweedekamer.nl/zoeken?qry=2026Z13423) | parental rights and education, tier 2 |
-| 30 Jun 2026 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van de leden Ceder en Moorman over het bestaande aanbod rond suïcidepreventie goed ontsluiten voor scholen](https://www.tweedekamer.nl/zoeken?qry=2026Z13419) | assisted dying, tier 2 |
-| 23 Jun 2026 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Van Groningen c.s. over onderzoek naar de strafbaarstelling van het online verspreiden van medische desinformatie](https://www.tweedekamer.nl/zoeken?qry=2026Z13843) | free speech and civil liberties, tier 2 |
-| 23 Jun 2026 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van de leden Kostić en Zalinyan over zich met medestanders in de EU inzetten voor een verbod op pfas-houdende bestrijdingsmiddelen](https://www.tweedekamer.nl/zoeken?qry=2026Z13568) · bill's areas · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 23 Jun 2026 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Diederik van Dijk c.s. over het onderzoeken van de situatie van Syrische christenen](https://www.tweedekamer.nl/zoeken?qry=2026Z13492) · bill's areas · their vote meant: to adopt the motion “Motie: Motie van het lid Diederik van Dijk c.s. over het onderzoeken van de situatie van…” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
-| 23 Jun 2026 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Raijer over afzien van een verlaging van de leerplichtige leeftijd naar 4 jaar](https://www.tweedekamer.nl/zoeken?qry=2026Z13342) | parental rights and education, tier 2 |
-| 23 Jun 2026 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Amendement van het lid Boomsma over het schrappen van de meld- en overlegplicht voor zover sprake is van seksuele intimidatie; on: Wijzigin…](https://www.tweedekamer.nl/zoeken?qry=2026Z11643) | prostitution and trafficking, tier 2 |
-| 16 Jun 2026 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Dobbe c.s. over de Ghanese wetgeving die inzet op strafbaarstelling en gevangenisstraf voor de lhbtiqa+-gemeenschap en bo…](https://www.tweedekamer.nl/zoeken?qry=2026Z12936) | sex-based rights, tier 2 |
-| 16 Jun 2026 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid El Abassi over versterking van de landelijke regie en doorzettingsmacht binnen de jeugdbescherming](https://www.tweedekamer.nl/zoeken?qry=2026Z12867) | parental rights and education, tier 2 |
-| 16 Jun 2026 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Van Meetelen over de jeugdbescherming landelijk en eenduidig organiseren](https://www.tweedekamer.nl/zoeken?qry=2026Z12864) | parental rights and education, tier 2 |
 
-77 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+88 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (5)
+## Committees and groups (8)
 
-- **Committees:** Vaste commissie voor Asiel en Migratie (PlvLid, since 24 November 2026); Vaste commissie voor Buitenlandse Handel en Ontwikkelingssamenwerking (Lid, since 24 November 2026); Vaste commissie voor Europese Zaken (Lid, since 24 November 2026); Vaste commissie voor Koninkrijksrelaties (PlvLid, since 24 November 2026); Vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening (PlvLid, since 24 November 2026).
+- **Committees:** **Vaste commissie voor Volksgezondheid, Welzijn en Sport (Lid, since 26 November 2026)** (on our ground: the health committee (euthanasia, abortion, embryo law)); Vaste commissie voor Asiel en Migratie (PlvLid, since 24 November 2026); Vaste commissie voor Binnenlandse Zaken (Lid, since 26 November 2026); Vaste commissie voor Buitenlandse Handel en Ontwikkelingssamenwerking (Lid, since 24 November 2026); Vaste commissie voor Europese Zaken (Lid, since 24 November 2026); Vaste commissie voor Koninkrijksrelaties (PlvLid, since 24 November 2026); Vaste commissie voor Sociale Zaken en Werkgelegenheid (Lid, since 26 November 2026); Vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening (PlvLid, since 24 November 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -75,8 +75,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
+- **vaste commissie voor Binnenlandse Zaken**: took part in 0 of 3 debate(s), 2026-11-26 to 2026-12-01.
+- **vaste commissie voor Volksgezondheid, Welzijn en Sport**: took part in 0 of 2 debate(s), 2026-11-26 to 2026-11-30.
+- **vaste commissie voor Asiel en Migratie**: took part in 0 of 1 debate(s), 2026-12-02 to 2026-12-02.
+- **vaste commissie voor Europese Zaken**: took part in 0 of 1 debate(s), 2026-11-26 to 2026-11-26.
 - **vaste commissie voor Infrastructuur en Waterstaat**: took part in 1 debate(s) (not a member), 2026-06-10 to 2026-06-10.
-- **vaste commissie voor Volksgezondheid, Welzijn en Sport**: took part in 1 debate(s) (not a member), 2026-06-22 to 2026-06-22.
+- **vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening**: took part in 0 of 1 debate(s), 2026-11-26 to 2026-11-26.
 
 Basis: sittings: the parliament's list of who took part; not a roll call (usually one member per party takes part in a committee debate). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

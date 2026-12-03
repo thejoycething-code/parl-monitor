@@ -165,7 +165,7 @@ Left blank at build time (rulebook cell 35).
 
 - Tier: B (open parliamentary data, the NL store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `2026P19751`, https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=142ed184-1d31-4622-8cd3-5778e3594559, areas 3 (gender medicine and children), 5 (sex-based rights).
-- Store takeaway: vaste commissie voor Volksgezondheid, Welzijn en Sport, Wed 9 Dec at 10:15
+- Store takeaway: vaste commissie voor Volksgezondheid, Welzijn en Sport, Wed 9 Dec at 15:30
 - Key dates: introduced 2026-12-09; last recorded event 2026-12-09; next 2026-12-09 (official agenda, 13 days away).
 - Launch window: earliest 2026-12-01, latest 2026-11-23; delivery 2026-12-07. Working days skip weekends only; the country's public holidays are not checked. URGENT: the key date is too close for a normal run.
 - SIGN-OFF: no bill direction on file for `2026P19751`. Add a `bill_directions` line (direction with/against, why) to config/nl_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc nl --confirm-direction 2026P19751 --by NAME`.
@@ -178,3 +178,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-11-26 tools/country_briefs.py drafted every cell
+- 2026-12-03 tools/country_briefs.py refreshed by the builder

@@ -23,14 +23,14 @@ Group spells, as the source dates them: D66 (23 March 2017 to 9 January 2022); D
 - marriage and family (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-02-12; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-10; weak (automatic verdict, not signed off)).
 - religious freedom (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-10-02; weak (automatic verdict, not signed off)).
-- surrogacy and embryology (Tweede Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Tweede Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (740)
+## Votes on our ground (743)
 
 Recorded positions (10): “Tegen” 5, “Voor” 4, “Niet deelgenomen” 1.
-DERIVED positions (730, from the group's vote, X5; not recorded per member): “Voor” 449, “Tegen” 281.
-By area (every vote): abortion: “Voor” 46, “Tegen” 34; assisted dying: “Voor” 32, “Tegen” 16; gender medicine and children: “Voor” 19, “Tegen” 9; conversion practices: “Voor” 7, “Tegen” 1; sex-based rights: “Voor” 77, “Tegen” 29; parental rights and education: “Voor” 56, “Tegen” 24; free speech and civil liberties: “Voor” 43, “Tegen” 33, “Niet deelgenomen” 1; religious freedom: “Voor” 56, “Tegen” 51; marriage and family: “Voor” 66, “Tegen” 41; surrogacy and embryology: “Tegen” 19, “Voor” 10; prostitution and trafficking: “Voor” 65, “Tegen” 43; organ donation: “Voor” 11, “Tegen” 2.
+DERIVED positions (733, from the group's vote, X5; not recorded per member): “Voor” 452, “Tegen” 281.
+By area (every vote): abortion: “Voor” 46, “Tegen” 34; assisted dying: “Voor” 32, “Tegen” 16; gender medicine and children: “Voor” 19, “Tegen” 9; conversion practices: “Voor” 7, “Tegen” 1; sex-based rights: “Voor” 77, “Tegen” 29; parental rights and education: “Voor” 56, “Tegen” 24; free speech and civil liberties: “Voor” 44, “Tegen” 33, “Niet deelgenomen” 1; religious freedom: “Voor” 58, “Tegen” 51; marriage and family: “Voor” 66, “Tegen” 41; surrogacy and embryology: “Tegen” 19, “Voor” 10; prostitution and trafficking: “Voor” 66, “Tegen” 43; organ donation: “Voor” 11, “Tegen” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 9 vote(s): with their party's majority 9, against it 0.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 1, against us 3 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -59,7 +59,7 @@ The latest 20:
 | 9 Dec 2025 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Dobbe over ervaringsdeskundigheid vaker inzetten bij maatregelen in de jeugdbescherming](https://www.tweedekamer.nl/zoeken?qry=2025Z21222) | parental rights and education, tier 2 |
 | 9 Dec 2025 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Krul c.s. over onderzoek naar alternatieven van onderzoek met speciaal daarvoor gekweekte embryo's langjarig door laten g…](https://www.tweedekamer.nl/zoeken?qry=2025Z21126) · **watched** · their vote meant: to adopt the motion 36416 (Initiative bill (Paternotte, Bevers) lifting the temporary ban on creating embryos for research) (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 
-720 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+723 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

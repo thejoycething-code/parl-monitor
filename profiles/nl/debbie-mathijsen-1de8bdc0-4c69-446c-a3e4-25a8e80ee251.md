@@ -16,15 +16,26 @@ Group spells, as the source dates them: PvdD (24 November 2026 to now).
 
 Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (1)
+## Votes on our ground (12)
 
-DERIVED positions (1, from the group's vote, X5; not recorded per member): “Voor” 1.
-By area (every vote): free speech and civil liberties: “Voor” 1.
+DERIVED positions (12, from the group's vote, X5; not recorded per member): “Voor” 8, “Tegen” 4.
+By area (every vote): sex-based rights: “Voor” 3; free speech and civil liberties: “Voor” 5, “Tegen” 3; religious freedom: “Tegen” 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 1 Dec 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Gewijzigde motie van het lid Moorman c.s. over bij provincies aandacht vragen voor de ondersteuning van burgerinitiatieven gericht op de ve…](https://www.tweedekamer.nl/zoeken?qry=2026Z26840) | sex-based rights, tier 2 |
+| 1 Dec 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid El Abassi over afzien van permanentmaking van de intrekkingsbevoegdheid](https://www.tweedekamer.nl/zoeken?qry=2026Z26486) · bill's areas | free speech and civil liberties, tier 2 |
+| 1 Dec 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid El Abassi over inzicht in de beschikbare instrumenten tegen dreigingen buiten de reikwijdte van de intrekkingsbevoegdheid](https://www.tweedekamer.nl/zoeken?qry=2026Z26485) · bill's areas | free speech and civil liberties, tier 2 |
+| 1 Dec 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid El Abassi over onafhankelijk onderzoek naar de effectiviteit van de intrekkingsbevoegdheid](https://www.tweedekamer.nl/zoeken?qry=2026Z26484) · bill's areas | free speech and civil liberties, tier 2 |
+| 1 Dec 2026 | Tegen (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid Diederik van Dijk c.s. over de lijst van terroristische organisaties periodiek doorlichten en laten aansluiten bij de nat…](https://www.tweedekamer.nl/zoeken?qry=2026Z26482) · bill's areas | free speech and civil liberties, tier 2 |
+| 1 Dec 2026 | Tegen (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid Diederik van Dijk over de toepassing van de bevoegdheid tot intrekking van het Nederlanderschap bij uitreizigers die zich…](https://www.tweedekamer.nl/zoeken?qry=2026Z26480) · bill's areas | free speech and civil liberties, tier 2 |
+| 1 Dec 2026 | Tegen (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid Vondeling over het toevoegen van Hamas en Hezbollah aan de lijst met terroristische organisaties op basis waarvan het Ned…](https://www.tweedekamer.nl/zoeken?qry=2026Z26479) · bill's areas | free speech and civil liberties, tier 2 |
+| 1 Dec 2026 | Tegen (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid Lammers over onderzoeken hoe persoonlijke, religieuze aandenkens uitgezonderd kunnen worden van het verbod op import van…](https://www.tweedekamer.nl/zoeken?qry=2026Z26461) · bill's areas · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 1 Dec 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid Podt over het effectiever aanpakken van misleidende websites die lhbti+-jongeren ontmoedigen om professionele hulp te zoe…](https://www.tweedekamer.nl/zoeken?qry=2026Z25958) | sex-based rights, tier 2 |
+| 1 Dec 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid Moorman over op International Coming Out Day de regenboogvlag hijsen voor het Kamergebouw](https://www.tweedekamer.nl/zoeken?qry=2026Z25955) | sex-based rights, tier 2 |
+| 26 Nov 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid Zwinkels over het toezicht op zeer grote onlineplatforms versterken](https://www.tweedekamer.nl/zoeken?qry=2026Z26197) · bill's areas · their vote meant: to adopt the motion “Motie: Motie van het lid Zwinkels over het toezicht op zeer grote onlineplatforms…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 24 Nov 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid Rajkowski c.s. over mogelijkheden in kaart brengen voor het opzetten van een Dutch response-account om desinformatie en v…](https://www.tweedekamer.nl/zoeken?qry=2026Z25595) | free speech and civil liberties, tier 2 |
 
 ## Committees and groups (13)
@@ -35,8 +46,13 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
+- **vaste commissie voor Asiel en Migratie**: took part in 0 of 1 debate(s), 2026-12-02 to 2026-12-02.
 - **vaste commissie voor Digitale Zaken**: took part in 0 of 1 debate(s), 2026-11-24 to 2026-11-24.
+- **vaste commissie voor Europese Zaken**: took part in 0 of 1 debate(s), 2026-11-26 to 2026-11-26.
+- **vaste commissie voor Financiën**: took part in 0 of 1 debate(s), 2026-11-26 to 2026-11-26.
+- **vaste commissie voor Justitie en Veiligheid**: took part in 0 of 1 debate(s), 2026-11-26 to 2026-11-26.
 - **vaste commissie voor Klimaat en Groene Groei**: took part in 0 of 1 debate(s), 2026-11-25 to 2026-11-25.
+- **vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening**: took part in 0 of 1 debate(s), 2026-11-26 to 2026-11-26.
 
 Basis: sittings: the parliament's list of who took part; not a roll call (usually one member per party takes part in a committee debate). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

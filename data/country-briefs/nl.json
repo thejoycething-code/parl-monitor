@@ -45,13 +45,14 @@
  },
  "nl-antwoorden-op-vragen-commissie-over-o-a-kabinets-2026p19645": {
   "changelog": [
-   "2026-11-26 tools/country_briefs.py drafted every cell"
+   "2026-11-26 tools/country_briefs.py drafted every cell",
+   "2026-12-03 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "bc4a65291a59f3bc13492d0fbad5a2cf6e1046e8af7e252a9fef75ab01473adf",
+  "content": "44bb685be829dedd7d0f1e8af7e5a5cb4446ae8d45b76389e81b4a9bfbbc60b6",
   "generated": "2026-11-26",
   "key": "2026P19645",
   "ready": false,
-  "sha": "ed6a457e23165930e247c66e7b3694334afebb2c717263b275dd240dd1a160eb",
+  "sha": "fe29d04065f199174d7871cc1e9cf7898579c5c44f6fbb96cb56becdc2cbedf5",
   "title": "Antwoorden op vragen commissie over o.a. kabinetsreactie op onderzoeksresultaten RISE-onderzoek naar de oorzaken en achtergronden van de stijging van euthanasie (Kamerstuk 32647-115)"
  },
  "nl-appreciatie-van-het-amendement-van-de-leden-fabe-2026p16137": {
@@ -98,6 +99,17 @@
   "ready": false,
   "sha": "7f36670315b4181931a50db8ff546bc185f592438199ff1e998fe2828d50ab88",
   "title": "Evaluatie Stichting donorgegevens kunstmatige bevruchting (Sdkb)"
+ },
+ "nl-fiche-aanbeveling-gemeenschappelijk-kader-leefti-2026p15943": {
+  "changelog": [
+   "2026-12-03 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "a1771b1712f7a467ef765306bef610bb177a8f9fe7a5769fb06aa3d97198ede7",
+  "generated": "2026-12-03",
+  "key": "2026P15943",
+  "ready": false,
+  "sha": "43a242c8fe74964f55764711d43262b47738e08080a346c43d2ea867114d1775",
+  "title": "Fiche: Aanbeveling gemeenschappelijk kader leeftijdsverificatie"
  },
  "nl-igj-jaarrapportage-2025-wet-afbreking-zwangersch-2026p16709": {
   "changelog": [
@@ -309,13 +321,14 @@
  },
  "nl-reactie-op-verzoek-commissie-over-de-brief-van-g-2026p19751": {
   "changelog": [
-   "2026-11-26 tools/country_briefs.py drafted every cell"
+   "2026-11-26 tools/country_briefs.py drafted every cell",
+   "2026-12-03 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "4a7dad5e2b446b240e30b0db6ebe390b9495cda2bf11a26b9e95db1f032120cf",
+  "content": "8cc2792c3a79a94bace570858d7025fd46a5a09a396c33e990c0e46b92c261fa",
   "generated": "2026-11-26",
   "key": "2026P19751",
   "ready": false,
-  "sha": "418aad86628cfd1345d049520033c9633c4d6dc751f99efd4890c8349ad990df",
+  "sha": "0a3921a738b32a6507a99bdd1e981fc9fdceda25e9c91908a6f7c5b7b5e3fad5",
   "title": "Reactie op verzoek commissie over de brief van Genspect mede namens ouders Oudergroep Gendervisie en oudergroep Troost met betrekking tot afzegging van rondetafelgesprek Transgenderzorg van 5 november 2026"
  },
  "nl-stand-van-zaken-uitvoering-moties-en-toezegging-2025p19414": {
@@ -339,5 +352,27 @@
   "ready": false,
   "sha": "79921ff0c5605d12a9933d503005ed163595a01b892c2cc7a368d2e22baa79c9",
   "title": "Transgenderzorg"
+ },
+ "nl-uitbreiding-mandaat-nationaal-rapporteur-mensenh-2026p19685": {
+  "changelog": [
+   "2026-12-03 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "260d37d466a036c5d418ed1202823574746e5127548a17c926bc54b38f1219d9",
+  "generated": "2026-12-03",
+  "key": "2026P19685",
+  "ready": false,
+  "sha": "7c4cd928330a7a727dbdf8bd99a6baba81d22586927606fd5fef7170ebebc565",
+  "title": "Uitbreiding mandaat Nationaal Rapporteur Mensenhandel en Seksueel Geweld Tegen Kinderen naar de BES eilanden"
+ },
+ "nl-wijziging-van-de-wet-veiligheid-en-kwaliteit-lic-2026p20256": {
+  "changelog": [
+   "2026-12-03 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "ce9cde0cc25cdd9aafdf935abb0d227d473b2f89bdcb3e162407ee9e6c93b9a8",
+  "generated": "2026-12-03",
+  "key": "2026P20256",
+  "ready": false,
+  "sha": "13a1ae49a754d3caa3bce662ef7bd3c3b2280dfffa620335881626a66b19c9c4",
+  "title": "Wijziging van de Wet veiligheid en kwaliteit lichaamsmateriaal, de Wet op de orgaandonatie en enkele andere wetten in verband met uitvoering van Verordening (EU) 2024/1938 betreffende kwaliteits-en veiligheidsnormen voor lichaamsmaterialen bedoeld voor toepassing op de mens (Uitvoeringswet SoHO-verordening)"
  }
 }
