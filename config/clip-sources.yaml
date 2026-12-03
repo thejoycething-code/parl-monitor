@@ -87,7 +87,14 @@ ca:
     of the Speaker on 22 October 2026: sent by Christopher to info@parl.gc.ca
     (General Information, to pass on; the Office publishes no direct address),
     copy infonet@parl.gc.ca (Technical Support), Gmail thread 1a1642351e99c696.
-    If granted, record it here and move to `allowed`.
+    If granted, record it here and move to `allowed`. 3 December 2026: the
+    403 has lifted (ourcommons.ca and parl.ca answer the Mini; Hansard is
+    readable again), but ParlVU and SenVU still disallow every robot. That
+    22 October letter reached the Library's LopInfo service, who answered on
+    23 October that they don't pass messages on: the Office of the Speaker
+    was never asked. From Slack: attach the downloaded speech to a message
+    tagging James Bot ("clip Garnett Genuis on 2 December, Canada"); the
+    clip tool finds the speech in ca_speeches and cuts it (src/file_clips.py).
   how_to_get: >-
     Open each `watch:` link in sequence.md, go to the time shown, and save the
     speech (the player's own clip or download, or a few minutes around the
@@ -110,6 +117,40 @@ ca:
     Video: House of Commons of Canada (excerpt, captioned). Reproduced under the
     Speaker's Permission; not an official version.
   logo: true
+  retention_days: 30
+  language: en
+
+au:
+  status: needs-agreement
+  source: "ParlView (parlview.aph.gov.au, now www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView); HouseLive (live.reps.gov.au) has the House's draft minutes and broadcast captions, no video"
+  how: >-
+    Not fetchable: www.aph.gov.au (ParlView, ParlInfo) refuses the Mini and
+    GitHub's runners with an Azure WAF 403, robots.txt included (checked again
+    3 December 2026; docs/australia-scope.md), and its robots.txt names
+    Claude's agents among about 170 AI agents with "Disallow: /". ParlView
+    offers a "Download Video" button to a person who accepts its Conditions
+    of Access. Speech times: Hansard's time.stamp on every speech (minute
+    resolution, through OpenAustralia), and HouseLive's broadcast captions.
+  terms: >-
+    Conditions of Access 5.12 (aph.gov.au/News_and_Events/Watch_Read_Listen/
+    Conditions_of_Access): broadcasting material "shall be used only for the
+    purposes of fair and accurate reports of proceedings", not for "political
+    party advertising or election campaigns", commercial sponsorship or
+    advertising; reports to give a "balanced presentation of differing
+    views"; broadcast material "may not be digitally manipulated". The 2013
+    resolutions lifted the old satire and ridicule ban. The site is CC BY-NC-ND
+    4.0 where not otherwise noted. Our captions, logo and name plate are a
+    modification, so a written request to the Department of Parliamentary
+    Services (or the Presiding Officers) comes first; the APH Web Manager,
+    emailed 9 October 2026, has not answered. The states (NSW, Vic, Qld, WA,
+    SA, Tas, ACT, NT) all tie reuse to fair and accurate reports and bar
+    political advertising; NSW, Qld, WA and SA also bar satire; SA bars any
+    modification; in Queensland a breach is a contempt (2018 precedent). All
+    need agreement first.
+  terms_url: "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/Conditions_of_Access"
+  credit: "Video: Parliament of Australia (ParlView)"
+  logo: false
+  edits: trim-only
   retention_days: 30
   language: en
 
