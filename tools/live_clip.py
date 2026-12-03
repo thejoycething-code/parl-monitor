@@ -878,19 +878,24 @@ SLACK_STATE = os.path.join(LIVE, "slack-requests.json")
 
 
 def slack_setup():
-    """-> the settings with the Monitor's Slack token, or None when Slack requests are off."""
+    """-> the Slack settings, or None when Slack requests are off.
+
+    On when James Bot's listener has an inbox folder (`slack.inbox`: tags from
+    any channel he is in), or when channels are polled with the Monitor's token."""
     sc = settings("slack")
-    if not sc.get("channels") or not sc.get("mention_ids"):
-        return None
+    folder = os.path.expanduser(sc.get("inbox") or "")
     from src.publish import load_secrets
     try:
         token = (load_secrets() or {}).get("slack_bot_token")
     except Exception:                                       # noqa: BLE001
         token = None
-    if not token:
-        print("  [gap] no slack_bot_token: Slack clip requests are off")
+    polls = bool(sc.get("channels") and sc.get("mention_ids") and token)
+    if not folder and not polls:
+        print("  [gap] no slack.inbox and nothing to poll: Slack clip requests are off")
         return None
-    return dict(sc, token=token, last=0.0)
+    if folder:
+        os.makedirs(folder, exist_ok=True)
+    return dict(sc, token=token, inbox=folder, polls=polls, last=0.0)
 
 
 def slack_due(slack):
@@ -911,39 +916,43 @@ def slack_page():
 
 def slack_requests(slack, cfg, yt, ff, conn, get=None, send=None, cut=None, log=print):
     from src import slack_clips as sc
-    state = json.load(open(SLACK_STATE)) if os.path.exists(SLACK_STATE) else {}
-    kw = {"get": get} if get else {}
-    try:
-        tags = sc.mentions(slack["token"], slack["channels"], slack["mention_ids"], state, log=log, **kw)
-    except Exception as exc:                                # noqa: BLE001
-        log("  slack: %s" % exc)
-        return []
-    os.makedirs(LIVE, exist_ok=True)
-    with open(SLACK_STATE, "w") as fh:
-        json.dump(state, fh)
-    send = send or (lambda ch, ts, text: sc.reply(ch, ts, text, token=slack["token"]))
+    tags = []
+    if slack.get("polls", True) and slack.get("channels"):
+        state = json.load(open(SLACK_STATE)) if os.path.exists(SLACK_STATE) else {}
+        kw = {"get": get} if get else {}
+        try:
+            tags = sc.mentions(slack["token"], slack["channels"], slack["mention_ids"], state, log=log, **kw)
+        except Exception as exc:                            # noqa: BLE001
+            log("  slack: %s" % exc)
+        os.makedirs(LIVE, exist_ok=True)
+        with open(SLACK_STATE, "w") as fh:
+            json.dump(state, fh)
+    if slack.get("inbox"):
+        tags += sc.inbox(slack["inbox"], log=log)
+    send = send or (lambda ch, ts, text: sc.reply(ch, ts, text, token=slack.get("token")))
     cut = cut or cut_request
     done = []
     for tag in tags:
+        where = tag.get("thread_ts") or tag["ts"]
         req, problem = sc.parse(tag["text"])
         if problem:
-            send(tag["channel"], tag["ts"], problem + " " + sc.HELP)
+            send(tag["channel"], where, problem + " " + sc.HELP)
             done.append((tag["ts"], "help"))
             continue
         req["id"] = "slack-" + tag["ts"].replace(".", "")
         req["from"] = "slack"
-        send(tag["channel"], tag["ts"], "Cutting it now. It takes a few minutes.")
+        send(tag["channel"], where, "Cutting it now. It takes a few minutes.")
         day = datetime.datetime.now(london()).date().isoformat()
         report(req, "cutting", day)
         try:
             clip = cut(req, cfg, yt, ff, conn)
             report(req, "ready", day)
-            send(tag["channel"], tag["ts"], sc.answer(clip, slack_page()))
+            send(tag["channel"], where, sc.answer(clip, slack_page()))
             done.append((tag["ts"], "ready"))
         except Exception as exc:                            # noqa: BLE001
             log("  slack request %s: %s" % (req["id"], exc))
             report(req, "couldn't be cut: %s" % str(exc)[:160], day)
-            send(tag["channel"], tag["ts"], "I couldn't cut that: %s" % str(exc)[:300])
+            send(tag["channel"], where, "I couldn't cut that: %s" % str(exc)[:300])
             done.append((tag["ts"], "failed"))
     return done
 

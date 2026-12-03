@@ -94,8 +94,23 @@ class Reply(unittest.TestCase):
 
         with tempfile.NamedTemporaryFile(suffix=".py") as fake:
             self.assertTrue(sc.reply("C1", "102.0", "hello", runner=runner, sender=fake.name))
-        self.assertEqual(calls[0][0][2:], ["post", "C1", "--thread", "102.0", "--no-joke"])
+        self.assertEqual(calls[0][0][2:], ["clip-reply", "C1", "102.0"])
         self.assertEqual(calls[0][1], "hello")
+
+    def test_an_older_sender_without_clip_reply_falls_back_to_post(self):
+        calls = []
+
+        class Proc:
+            def __init__(self, ok):
+                self.returncode, self.stdout, self.stderr = (0, '{"ok": true}\n', "") if ok else (2, "", "usage")
+
+        def runner(cmd, **kw):
+            calls.append(cmd[2:])
+            return Proc(cmd[2] == "post")
+
+        with tempfile.NamedTemporaryFile(suffix=".py") as fake:
+            self.assertTrue(sc.reply("C1", "102.0", "hello", runner=runner, sender=fake.name))
+        self.assertEqual(calls, [["clip-reply", "C1", "102.0"], ["post", "C1", "--thread", "102.0", "--no-joke"]])
 
     def test_no_sender_and_no_token_sends_nothing(self):
         self.assertFalse(sc.reply("C1", "1.0", "x", sender="/nonexistent/slack_bot.py"))
@@ -143,10 +158,34 @@ class Serve(unittest.TestCase):
             self.assertIn("no start time", sent[4][1])
             self.assertEqual(json.load(open(lc.SLACK_STATE)), {"C1": "103.0"})
 
-    def test_config_points_at_james_bot_in_campaigns(self):
+    def test_config_points_at_james_bot_wherever_he_is_tagged(self):
         cfg = live_clip().settings("slack")
         self.assertIn("U0CLE85KQEQ", cfg["mention_ids"])
-        self.assertIn("C9RH217PZ", cfg["channels"])
+        self.assertTrue(cfg["inbox"])
+        self.assertEqual(cfg["channels"], [])
+
+    def test_tags_from_james_bots_inbox_are_answered_in_their_thread(self):
+        lc = live_clip()
+        with tempfile.TemporaryDirectory() as tmp:
+            lc.LIVE = tmp
+            lc.publish = lambda *a: False
+            box = os.path.join(tmp, "inbox")
+            os.makedirs(box)
+            for name, tag in (("2.json", {"channel": "C7", "ts": "205.0", "thread_ts": "200.0", "user": "U1",
+                                          "text": "<@U0CLE85KQEQ> <%s> 1:00 to 2:00" % UK}),
+                              ("1.json", {"channel": "D1", "ts": "190.0", "text": "%s 3:00 to 4:00" % UK})):
+                with open(os.path.join(box, name), "w") as fh:
+                    json.dump(tag, fh)
+            with open(os.path.join(box, "bad.json"), "w") as fh:
+                fh.write("{")
+            sent = []
+            slack = {"token": None, "channels": [], "mention_ids": ["U0CLE85KQEQ"], "inbox": box, "polls": False}
+            done = lc.slack_requests(slack, {}, None, None, None, send=lambda ch, ts, text: sent.append((ch, ts)),
+                                     cut=lambda *a: {"seconds": 60, "link": UK}, log=lambda *a: None)
+            self.assertEqual(done, [("190.0", "ready"), ("205.0", "ready")])
+            self.assertEqual(sent, [("D1", "190.0"), ("D1", "190.0"), ("C7", "200.0"), ("C7", "200.0")])
+            self.assertEqual(os.listdir(box), [])
+            self.assertEqual(lc.slack_requests(slack, {}, None, None, None, send=None, cut=None, log=print), [])
 
 
 if __name__ == "__main__":

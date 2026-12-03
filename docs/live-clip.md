@@ -302,18 +302,26 @@ James Bot answers in the thread that it is cutting, then with the clip's
 length, the page to download every shape from, the source link and the text
 for X. A message it can't read gets an answer saying what to send.
 
-How: `serve` (the clip-requests lane on the Mini, 07:30 to 23:30) reads the
-channels in config/live-clip.yaml `slack` once a minute with the Monitor's own
-Slack app, keeps messages tagging `mention_ids` (James Bot, U0CLE85KQEQ), and
-cuts each one exactly as a request from the page (src/slack_clips.py). It
-answers as James Bot through the CoS's sender (slack_bot.py, as the Monday
-edition does), or as the Monitor's app where that sender is not installed. The
-first look at a channel only marks where it starts, so old tags are never cut.
+How (since 3 December 2026, Chris: "ensure James Bot can do it whereever
+tagged"): James Bot's own listener on the Mini (the CoS agent's agent.py,
+Socket Mode, launchd net.citizengo.cos-slack-agent) sees every tag of him in
+any channel he is in, thread replies included, and every DM to him. Each one
+carrying a Parliament TV or Oireachtas TV link is written, as one JSON file
+{channel, ts, thread_ts, text, user}, to the inbox folder in
+config/live-clip.yaml `slack.inbox` (~/.james-bot-clips), and the agent does
+not answer it itself. `serve` (the clip-requests lane, 07:30 to 23:30) reads
+and removes those files once a minute and cuts each one exactly as a request
+from the page (src/slack_clips.py `inbox`), answering in the tag's thread as
+James Bot through the CoS's sender (slack_bot.py). Tags made overnight wait in
+the folder and are cut at 07:30. To use James Bot in a new channel, invite him
+to it (`/invite @James Bot`).
 
-**Needs:** the Monitor's Slack app must have the `channels:history` scope
-(reinstall the app after adding it) and be in each channel. Without it the
-log says `missing_scope` and nothing is cut. Nothing is posted beyond the
-thread answers: clips stay on the staff site, under the same footage terms.
+The older way, polling channels with the Monitor's own Slack app, stays in the
+code but is off (`slack.channels` is empty): that app has only chat:write and
+canvases:write, and polling needs channels:history and a seat in each channel.
+
+Nothing is posted beyond the thread answers: clips stay on the staff site,
+under the same footage terms.
 
 ## The content engine: key-debate video, cut on request
 

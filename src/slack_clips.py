@@ -15,13 +15,22 @@ turns the message into the same request the Key debate today page sends
 thread with the clip and the page. A message it cannot read gets a short
 answer saying what to send.
 
-Reading: the Monitor's own Slack app (slack_bot_token, which needs the
+Reading, wherever James Bot is tagged (Chris, 3 December 2026: "ensure James
+Bot can do it whereever tagged"): James Bot's own listener (the CoS agent's
+agent.py on the Mini, Socket Mode, app_mention and DMs) drops each tag that
+carries a Parliament TV or Oireachtas TV link into the inbox folder
+(config/live-clip.yaml `slack.inbox`) as one JSON file, {channel, ts,
+thread_ts, text, user}; `inbox` reads and removes them. Any channel James Bot
+is in, thread replies and DMs included; nothing is polled.
+
+Reading by polling (the older way, off while `slack.channels` is empty): the Monitor's own Slack app (slack_bot_token, which needs the
 channels:history scope, and groups:history for a private channel) reads the
 channels in config/live-clip.yaml `slack.channels`, and keeps only messages
 that mention one of `slack.mention_ids` (James Bot's Slack user id). A tag
 inside a thread reply is not seen: tag James Bot in a new message.
 
-Answering: as James Bot, through the CoS's own sender (slack_bot.py; the
+Answering: as James Bot, through the CoS's own sender (slack_bot.py clip-reply, which
+posts only in a thread his listener handed over, else post; the
 Monitor holds no James Bot token, src/edition_thread.py), falling back to the
 Monitor's app when the sender is not on this machine.
 
@@ -135,18 +144,48 @@ def mentions(token, channels, mention_ids, state, get=_get, log=print):
     return out
 
 
+def inbox(folder, log=print):
+    """The tags James Bot's listener dropped in `folder`, oldest first; each file
+    is removed once read, so a tag is cut once."""
+    out = []
+    try:
+        names = sorted(n for n in os.listdir(folder) if n.endswith(".json"))
+    except OSError:
+        return out
+    for name in names:
+        path = os.path.join(folder, name)
+        try:
+            with open(path, encoding="utf-8") as fh:
+                tag = json.load(fh)
+        except (OSError, ValueError) as exc:
+            log("  slack inbox: %s: %s" % (name, exc))
+            tag = None
+        try:
+            os.remove(path)
+        except OSError:
+            continue
+        if isinstance(tag, dict) and tag.get("channel") and tag.get("ts"):
+            out.append({"channel": tag["channel"], "ts": str(tag["ts"]),
+                        "thread_ts": str(tag.get("thread_ts") or tag["ts"]),
+                        "text": tag.get("text") or "", "user": tag.get("user")})
+    return sorted(out, key=lambda t: float(t["ts"]))
+
+
 def reply(channel, thread_ts, text, token=None, runner=subprocess.run, sender=None):
     """Answer in the thread as James Bot; else as the Monitor's app. -> True when sent."""
     sender = sender or SENDER
     if sender and os.path.isfile(sender):
-        try:
-            proc = runner([os.environ.get("PYTHON", "python3"), sender, "post", channel, "--thread", thread_ts,
-                           "--no-joke"], input=text, capture_output=True, text=True, timeout=120)
-            last = (proc.stdout or "").strip().splitlines()[-1:] or ["{}"]
-            if proc.returncode == 0 and json.loads(last[0]).get("ok"):
-                return True
-        except Exception:  # noqa: BLE001  fall back to the Monitor's own app
-            pass
+        # clip-reply: any channel or DM where James Bot's listener handed a clip tag
+        # over; post: his approved channels (an older sender has only this)
+        for how in (["clip-reply", channel, thread_ts], ["post", channel, "--thread", thread_ts, "--no-joke"]):
+            try:
+                proc = runner([os.environ.get("PYTHON", "python3"), sender] + how, input=text,
+                              capture_output=True, text=True, timeout=120)
+                last = (proc.stdout or "").strip().splitlines()[-1:] or ["{}"]
+                if proc.returncode == 0 and json.loads(last[0]).get("ok"):
+                    return True
+            except Exception:  # noqa: BLE001  try the next way, then the Monitor's own app
+                pass
     if token:
         try:
             return bool(_post("chat.postMessage", {"channel": channel, "thread_ts": thread_ts, "text": text,

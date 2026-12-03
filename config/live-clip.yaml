@@ -87,8 +87,14 @@ ie:
 # in the message's thread, as James Bot where his sender is on the machine.
 # Empty `channels` or `mention_ids` turns it off.
 slack:
-  channels:
-    - C9RH217PZ          # #campaigns-en-gb
+  # Wherever James Bot is tagged (Chris, 3 December 2026): his listener on the
+  # Mini (CoS agent.py, Socket Mode) drops each tag with a Parliament TV or
+  # Oireachtas TV link here; serve reads and removes them. Any channel he is
+  # in, thread replies and DMs included.
+  inbox: ~/.james-bot-clips
+  # Polling with the Monitor's own app (needs channels:history, which it does
+  # not have): off while empty, as the inbox sees every channel.
+  channels: []
   mention_ids:
     - U0CLE85KQEQ        # James Bot
   every_seconds: 60
