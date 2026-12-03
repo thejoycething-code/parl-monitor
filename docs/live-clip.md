@@ -474,6 +474,16 @@ answered in one plain line; the detail stays in the clip log.
    tests/test_av_sync.py checks both on flash-and-beep footage to within a
    frame; docs/api-notes.md has the measurements.
 
+   Two more, found measuring every cutter on flash-and-beep footage the same
+   day. A cut starting between two frames put the sound up to 60 ms early
+   (an input `-ss`) or 40 ms late (a trim filter): every cut now starts on its
+   source's frame grid first (src/avsync.py `on_frame`; hlsfetch, socialcut,
+   speechcut, alignclip, country_clips). And the live listener's half-minute
+   chunks, joined by the concat demuxer, put the sound 10 ms later at every
+   join (0.4 s by the end of a 20-minute clip): they are joined by the concat
+   filter, each to its own length (socialcut.join_command `ends`).
+   tests/test_av_sync.py holds all of it.
+
 Fixed on the day: the Oireachtas archive item for a window is the one holding
 most of it (a window opened 40 seconds before Leaders' Questions had taken the
 motion before it, a minute of footage); and a ratio is never read inside a
