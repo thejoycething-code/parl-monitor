@@ -224,12 +224,15 @@ def credit_text(template, clip):
     if not template:
         return ""
     when = clip.get("start")
-    day = datetime.datetime.fromtimestamp(when, tz=london()).strftime("%-d %B %Y") if when else ""
+    if clip.get("date"):                                    # a clip from a sent file: the record's own date
+        day = datetime.date.fromisoformat(clip["date"]).strftime("%-d %B %Y")
+    else:
+        day = datetime.datetime.fromtimestamp(when, tz=london()).strftime("%-d %B %Y") if when else ""
     text = template.replace("{date}", day).replace("{house}", clip.get("house_name") or "")
     return re.sub(r"\s*,\s*(?=[,.])|^\s*,\s*", "", re.sub(r"\s+", " ", text)).strip()
 
 
-def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=print):
+def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=print, source=None):
     """Cut one clip in every format in ONE ffmpeg pass, from the sitting the
     Mini has already recorded (Chris, 29 November 2026: "All social cuts with
     logos must be available minutes after a speech has been made"). The
@@ -248,8 +251,12 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
     else:
         start, end = clip["start"], clip["end"]                 # a custom clip: exactly as asked
     dur = round(end - start, 3)
-    plan = lw.concat_plan(chunks, start, end)
-    if plan:
+    plan = None if source else lw.concat_plan(chunks, start, end)
+    if source:
+        # a whole file of our own (a video attached in Slack, src/file_clips.py): (path, time of its start)
+        source_file, offset = source[0], start - source[1]
+        source = ["-i", source_file]
+    elif plan:
         parts, offset = plan
         # The listener's half-minute chunks joined with the concat FILTER, each kept to its own
         # length on both streams. Not the concat demuxer: on flash-and-beep chunks it put the
@@ -285,7 +292,8 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
     credit = credit_text(cfg.get("credit") or "", clip)
     stem = os.path.join(final, cid)
     fontsdir = os.path.join(wdir, "fonts")
-    logo = os.path.abspath(sc.LOGO) if house_style and not clean and os.path.exists(sc.LOGO) else None
+    logo = (os.path.abspath(sc.LOGO) if house_style and not clean and cfg.get("logo", True)
+            and os.path.exists(sc.LOGO) else None)
     if house_style:
         sc.copy_fonts(fontsdir)
     keys = [f[0] for f in lw.FORMATS]
@@ -325,7 +333,21 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
             graph.append(chain + ",ass='%s':fontsdir='%s',format=yuv420p[v%s]" % (_esc(ass_path), _esc(fontsdir), k))
         else:
             w, h = [f for f in lw.FORMATS if f[0] == k][0][3:5]
-            graph.append("[s%s]%s[v%s]" % (k, lw.letterbox(w, h), k))
+            if not cfg.get("trim_captions"):
+                graph.append("[s%s]%s[v%s]" % (k, lw.letterbox(w, h), k))
+                continue
+            # trim-only with captions (config/clip-sources.yaml `edits: trim-only`, France's rule): the whole
+            # picture letterboxed, the passage's captions and the credit, nothing else: no logo, no name plate
+            sc.copy_fonts(fontsdir)
+            frame, _crop, pos, size, chars, words_per, (px, py), _logo_w = lw.HOUSE[k]
+            item = cclips.caption_item("", "", dur, heard, passage, chars, words_per)
+            items[k] = item
+            ass = sc.ass_document([] if clean else [item], sc.FONT, frame, pos, size, py, px, plate=False)
+            ass_path = "%s-%s.ass" % (os.path.join(wdir, cid), k)
+            with open(ass_path, "w", encoding="utf-8") as fh:
+                fh.write(cclips.with_credit(ass, credit, dur, 34 if frame[1] > frame[0] else 30, frame[0]))
+            graph.append("[s%s]%s,ass='%s':fontsdir='%s',format=yuv420p[v%s]"
+                         % (k, lw.letterbox(w, h), _esc(ass_path), _esc(fontsdir), k))
     graph.append("[sraw]null[vraw]")
     vt = has_videotoolbox(ff)
     cmd = [ff, "-y", "-loglevel", "error", "-ss", "%.3f" % offset, "-t", "%.3f" % dur] + source
@@ -700,6 +722,8 @@ def cut_request(req, cfg, yt, ff, conn, log=print):
     """One request -> (page path, clip) or raises with the reason staff see."""
     from src import debatepack as dp, alignclip
     from src import oireachtas_tv as otv
+    if req.get("kind") == "file":
+        return cut_file(req, ff, log=log)
     today = datetime.datetime.now(london()).date().isoformat()
     rid = req["id"]
     ie_src, ie_house = None, None
@@ -891,6 +915,62 @@ def cut_request(req, cfg, yt, ff, conn, log=print):
     return clip
 
 
+def cut_file(req, ff, log=print):
+    """A video attached to a James Bot message (src/file_clips.py) -> the clip,
+    cut under its parliament's own rule (req["settings"]: edits, credit, logo).
+    Nothing is fetched and nothing goes on the site: the file is the sender's,
+    and the clip goes back to the thread."""
+    from src import alignclip, speechcut, clip_describe as cd
+    path, rid = req["path"], req["id"]
+    if not os.path.exists(path):
+        raise ValueError("The video you sent has been cleared from the Mini: attach it again.")
+    cfg = dict(req.get("settings") or {})
+    cfg["trim_captions"] = True                             # trim-only still carries captions and credit
+    today = datetime.datetime.now(london()).date().isoformat()
+    out_folder = os.path.join(LIVE, "%s-file-%s" % (today, req.get("country") or "xx"))
+    wdir = os.path.join(out_folder, "windows")
+    os.makedirs(wdir, exist_ok=True)
+    stem = os.path.join(wdir, "file-%s" % rid)
+    lang = cfg.get("language") or "en"
+    log("  request %s: hearing the file sent (%s)" % (rid, os.path.basename(path)))
+    words = [tuple(w) for w in alignclip.transcribe(path, stem + ".wav", ff, model_size=cfg.get("whisper_model")
+                                                     or "small.en", words_json=stem + ".words.json",
+                                                     log=lambda *_x: None, language=lang)]
+    if not words:
+        raise ValueError("I couldn't hear any speech in the video you sent.")
+    dur = _duration(ff, path) or words[-1][2]
+    if req.get("start_in") and req.get("end_in"):
+        start, end = lw.parse_in(str(req["start_in"])), lw.parse_in(str(req["end_in"]))
+        if start is None or end is None or end <= start:
+            raise ValueError("Give the start and end as times into the video, like 3:10 to 4:25.")
+        end = min(float(end), dur)
+    else:
+        a, b = 0.0, dur
+        if req.get("speech_text"):
+            a, b, _h, _t = speechcut.trim_bounds(words, req["speech_text"], 0.0, (0.0, dur), log=log)
+        heard_all = [w for w in words if w[1] >= a - 0.05 and w[2] <= b + 0.3]
+        quote = lw.best_quote(lw.text_of(heard_all, 0, len(heard_all)), patterns_for([]))
+        start, end = cd.choose_span(words, a, b, req.get("topics") or [], quote=quote or "",
+                                    whole_speech=bool(req.get("whole")))
+        req["speech_seconds"] = round(b - a, 1)
+    member = req.get("member") or own_member(req.get("name"), [])
+    said = [w for w in words if w[1] >= start - 0.05 and w[2] <= end + 0.3]
+    cid = "own-" + rid[-10:]
+    clip = {"id": cid, "kind": "custom", "start": start, "end": end, "member": member,
+            "passage": lw.text_of(said, 0, len(said)) or "", "clean": bool(req.get("clean")),
+            "post_credit": cfg.get("post_credit") or "", "house_name": "",
+            "date": req.get("date") or ""}
+    files = render(out_folder, clip, member, cfg, ff, words, [], source=(path, 0.0), log=log)
+    if not files:
+        raise ValueError("The cut failed.")
+    quote = lw.best_quote(clip["passage"], patterns_for([]), side="open")
+    clip.update(files=files, seconds=files["seconds"], link=req.get("link") or "", quote=quote,
+                x_text=lw.x_text(lw.who_of(member), quote or clip["passage"], req.get("link") or "",
+                                 side="open", head=""),
+                request=rid, local_only=True, trim_only=cfg.get("edits") != "full")
+    return clip
+
+
 def report(req, status, day):
     """The request's answer for the page: live/<date>/requests.json."""
     path = os.path.join(LIVE, "requests-%s.json" % day)
@@ -1071,6 +1151,18 @@ def slack_requests(slack, cfg, yt, ff, conn, get=None, send=None, cut=None, find
                 continue
             if req is not None:
                 found = req.pop("found", "")
+        if req is None and (tag.get("files") or tag.get("file_error")):
+            # a video attached to the message: cut from the file (src/file_clips.py)
+            from src import file_clips as fc
+            try:
+                req = fc.request(tag, conn)
+            except Exception as exc:                        # noqa: BLE001
+                log("  slack request %s: %s" % (tag["ts"], exc))
+                send(tag["channel"], where, str(exc)[:400] if isinstance(exc, ValueError)
+                     else "I couldn't read the video you attached.")
+                done.append((tag["ts"], "help"))
+                continue
+            found = req.pop("found", "")
         if req is None:
             req, problem = sc.parse(tag["text"])
             if su.is_supercut(tag["text"]):                 # a supercut is always looked up (src/supercut.py)

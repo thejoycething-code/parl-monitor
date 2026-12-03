@@ -169,9 +169,13 @@ def inbox(folder, log=print):
         except OSError:
             continue
         if isinstance(tag, dict) and tag.get("channel") and tag.get("ts"):
-            out.append({"channel": tag["channel"], "ts": str(tag["ts"]),
-                        "thread_ts": str(tag.get("thread_ts") or tag["ts"]),
-                        "text": tag.get("text") or "", "user": tag.get("user")})
+            item = {"channel": tag["channel"], "ts": str(tag["ts"]),
+                    "thread_ts": str(tag.get("thread_ts") or tag["ts"]),
+                    "text": tag.get("text") or "", "user": tag.get("user")}
+            if tag.get("files") or tag.get("file_error"):  # a video attached (src/file_clips.py)
+                item["files"] = list(tag.get("files") or [])
+                item["file_error"] = tag.get("file_error") or ""
+            out.append(item)
     return sorted(out, key=lambda t: float(t["ts"]))
 
 
@@ -206,7 +210,9 @@ def answer(clip, page_url, shapes=None, found="", attached=False):
     who = lw.who_of(clip.get("member")) if clip.get("member") and clip["member"].get("name") else ""
     secs = clip.get("seconds") or (clip.get("end", 0) - clip.get("start", 0))
     names = ", ".join(cd.SHAPE_NAMES[k] for k in shapes)
-    style = ("clean: no logo, name or captions" if clip.get("clean") else "with captions and our logo")
+    style = ("clean: no logo, name or captions" if clip.get("clean")
+             else "trimmed only, with captions and the source's credit, as its terms require"
+             if clip.get("trim_only") else "with captions and our logo")
     head = "Your clip is ready%s (%s, %s, %s)." % (": " + who if who else "", cd.length(secs), names, style)
     lines = [head]
     if found:
@@ -218,7 +224,11 @@ def answer(clip, page_url, shapes=None, found="", attached=False):
     if clip.get("note"):
         lines.append("(%s%s.)" % (clip["note"][0].upper(), clip["note"][1:]))
     others = [cd.SHAPE_NAMES[k] for k in cd.ALL_SHAPES if k not in shapes]
-    if attached:
+    if clip.get("local_only"):
+        # cut from a file someone sent (src/file_clips.py): nothing goes on the page
+        if others:
+            lines.append("For %s, say so in this thread (\"now 16:9\")." % ", ".join(others))
+    elif attached:
         lines.append("Every shape (%s too, and the captions file) is on the page: %s"
                      % (", ".join(others), page_url) if others else "Captions file and raw cut on the page: "
                      + page_url)
