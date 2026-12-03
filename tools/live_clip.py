@@ -218,6 +218,18 @@ def _esc(path):
     return path.replace("\\", "\\\\").replace(":", "\\:").replace("'", "'\\\\\\''")
 
 
+def credit_text(template, clip):
+    """The burned-in credit, with the sitting's House and date where the template asks for them
+    (config/live-clip.yaml ie.credit; the PSI licence 4.1(3) asks for the date, and the narrow
+    shapes crop out the broadcaster's own dated logo)."""
+    if not template:
+        return ""
+    when = clip.get("start")
+    day = datetime.datetime.fromtimestamp(when, tz=london()).strftime("%-d %B %Y") if when else ""
+    text = template.replace("{date}", day).replace("{house}", clip.get("house_name") or "")
+    return re.sub(r"\s*,\s*(?=[,.])|^\s*,\s*", "", re.sub(r"\s+", " ", text)).strip()
+
+
 def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=print):
     """Cut one clip in every format in ONE ffmpeg pass, from the sitting the
     Mini has already recorded (Chris, 29 November 2026: "All social cuts with
@@ -259,9 +271,16 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
     party = (member or {}).get("party") or ""
     passage = clip["passage"]
     house_style = (cfg.get("edits") or "trim-only") == "full"
+    # A clean clip, by request only (Chris, 3 December 2026: "If requested also make it so it can pass on
+    # clean clips with no logo etc. but that is by request not default"): the house shapes' framing with
+    # no logo, name plate or captions. A source credit the licence asks for (Ireland's watermark,
+    # config/live-clip.yaml) stays.
+    clean = bool(clip.get("clean"))
+    panel = (cfg.get("layout") or "") == "panel"           # Ireland: picture above their straps, our panel below
+    credit = credit_text(cfg.get("credit") or "", clip)
     stem = os.path.join(final, cid)
     fontsdir = os.path.join(wdir, "fonts")
-    logo = os.path.abspath(sc.LOGO) if house_style and os.path.exists(sc.LOGO) else None
+    logo = os.path.abspath(sc.LOGO) if house_style and not clean and os.path.exists(sc.LOGO) else None
     if house_style:
         sc.copy_fonts(fontsdir)
     keys = [f[0] for f in lw.FORMATS]
@@ -275,16 +294,24 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
     for k in social:
         if house_style:
             frame, _crop, pos, size, chars, words_per, (px, py), logo_w = lw.HOUSE[k]
+            if panel and k == "landscape":
+                pos = lw.PANEL_LANDSCAPE_CAPTION                # above their strap, picture as broadcast
+            shape = lw.panel_filter(k) if panel and k != "landscape" else lw.frame_filter(k)
             item = cclips.caption_item(name, party, dur, heard, passage, chars, words_per)
             items[k] = item
-            ass = sc.ass_document([item], sc.FONT, frame, pos, size, py, px)
+            if clean and not credit:
+                graph.append("[s%s]%s,format=yuv420p[v%s]" % (k, shape, k))
+                continue
+            ass = sc.ass_document([] if clean else [item], sc.FONT, frame, pos, size, py, px,
+                                  plate=not (panel and k == "landscape"))
             ass_path = "%s-%s.ass" % (os.path.join(wdir, cid), k)
             with open(ass_path, "w", encoding="utf-8") as fh:
-                fh.write(cclips.with_credit(ass, cfg.get("credit") or "", dur, 34 if frame[1] > frame[0] else 30))
-            chain = "[s%s]%s" % (k, lw.frame_filter(k))
+                fh.write(cclips.with_credit(ass, credit, dur, 34 if frame[1] > frame[0] else 30, frame[0]))
+            chain = "[s%s]%s" % (k, shape)
             if logo:
                 graph.append("[l%s]scale=%d:-1[lg%s]" % (k, logo_w, k))
-                chain += "[f%s];[f%s][lg%s]overlay=%d:%d" % (k, k, k, lw.LOGO_AT[0], lw.LOGO_AT[1])
+                at = lw.PANEL_LANDSCAPE_LOGO_AT if panel and k == "landscape" else lw.LOGO_AT
+                chain += "[f%s];[f%s][lg%s]overlay=%d:%d" % (k, k, k, at[0], at[1])
             graph.append(chain + ",ass='%s':fontsdir='%s',format=yuv420p[v%s]" % (_esc(ass_path), _esc(fontsdir), k))
         else:
             w, h = [f for f in lw.FORMATS if f[0] == k][0][3:5]
@@ -781,16 +808,31 @@ def cut_request(req, cfg, yt, ff, conn, log=print):
         a, b = base + a, base + b
         heard_all = [w for w in words if w[1] >= a - 0.05 and w[2] <= b + 0.3]
         quote = lw.best_quote(lw.text_of(heard_all, 0, len(heard_all)), patterns_for([]))
-        start, end = cd.choose_span(words, a, b, req.get("topics") or [], quote=quote or "",
-                                    whole_speech=bool(req.get("whole")))
+        if req.get("passage"):                              # a supercut's part: its best whole sentences
+            from src import supercut as su
+            got = su.passage([w for w in words if w[1] >= a - 0.05 and w[2] <= b + 0.3],
+                             patterns_for(req.get("areas") or []))
+            if not got:
+                raise ValueError("No words heard in %s's speech." % (req.get("name") or "the"))
+            start, end = got
+        else:
+            start, end = cd.choose_span(words, a, b, req.get("topics") or [], quote=quote or "",
+                                        whole_speech=bool(req.get("whole")))
         req["speech_seconds"] = round(b - a, 1)
     said = [w for w in words if w[1] >= start - 0.05 and w[2] <= end + 0.3]
     cid = "own-" + rid[-10:]
     clip = {"id": cid, "kind": "custom", "start": start, "end": end, "member": member,
-            "passage": lw.text_of(said, 0, len(said)) or ""}
+            "passage": lw.text_of(said, 0, len(said)) or "", "clean": bool(req.get("clean")),
+            "post_credit": cfg.get("post_credit") or "",
+            "house_name": {"dail": "Dáil Éireann", "seanad": "Seanad Éireann"}.get(ie_house or "", "")}
     files = render(out_folder, clip, member, cfg, ff, words, chunks)
     if not files:
         raise ValueError("The cut failed.")
+    if req.get("no_site"):                                  # a supercut's part: the files, nothing published
+        link = otv.post_link(ie_house, start) if ie_house else dp.offset_link(
+            guid, datetime.datetime.fromtimestamp(start, tz=datetime.timezone.utc), event_start)
+        clip.update(files=files, seconds=files["seconds"], link=link, request=rid)
+        return clip
     site = {}
     for key in lw.FORMAT_KEYS + ("srt",):
         path = lw.site_path(page_day, slug, cid, key)
@@ -908,6 +950,31 @@ def serve(args):
 # once a minute beside the page's queue and answers in the Slack thread.
 
 SLACK_STATE = os.path.join(LIVE, "slack-requests.json")
+SLACK_THREADS = "slack-threads.json"     # in LIVE: each clip thread's last request, for replies in it
+THREADS_KEPT = 300
+
+
+def thread_requests(path=None):
+    path = path or os.path.join(LIVE, SLACK_THREADS)
+    try:
+        with open(path, encoding="utf-8") as fh:
+            return json.load(fh)
+    except (OSError, ValueError):
+        return {}
+
+
+def remember_request(key, req, path=None):
+    """Keep `req` as the thread's request (the newest THREADS_KEPT threads)."""
+    path = path or os.path.join(LIVE, SLACK_THREADS)
+    threads = thread_requests(path)
+    threads.pop(key, None)
+    threads[key] = {k: v for k, v in req.items() if k not in ("id", "from")}
+    threads = dict(list(threads.items())[-THREADS_KEPT:])
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as fh:
+        json.dump(threads, fh, ensure_ascii=False)
+    os.replace(tmp, path)
 
 
 def slack_setup():
@@ -957,8 +1024,10 @@ def failure_text(exc):
             "the clip log; try again in a few minutes, or ask Christopher.")
 
 
-def slack_requests(slack, cfg, yt, ff, conn, get=None, send=None, cut=None, find=None, attach=None, log=print):
+def slack_requests(slack, cfg, yt, ff, conn, get=None, send=None, cut=None, find=None, attach=None, log=print,
+                   threads_path=None):
     from src import slack_clips as sc
+    from src import supercut as su
     tags = []
     if slack.get("polls", True) and slack.get("channels"):
         state = json.load(open(SLACK_STATE)) if os.path.exists(SLACK_STATE) else {}
@@ -974,13 +1043,28 @@ def slack_requests(slack, cfg, yt, ff, conn, get=None, send=None, cut=None, find
         tags += sc.inbox(slack["inbox"], log=log)
     send = send or (lambda ch, ts, text: sc.reply(ch, ts, text, token=slack.get("token")))
     attach = attach or sc.reply_files
-    cut = cut or cut_request
-    find = find or (lambda text: describe(text, conn, log=log))
+    cut = cut or (lambda req, *a, **k: (supercut_request if req.get("kind") == "supercut" else cut_request)(
+        req, *a, **k))
+    find = find or (lambda text: (describe_supercut if su.is_supercut(text) else describe)(text, conn, log=log))
     done = []
     for tag in tags:
         where = tag.get("thread_ts") or tag["ts"]
-        req, problem = sc.parse(tag["text"])
-        found = ""
+        key = "%s/%s" % (tag["channel"], where)
+        prev = thread_requests(threads_path).get(key) if where != tag["ts"] else None
+        req, problem, found, change = None, None, "", None
+        if prev:
+            # a reply in a clip thread: the thread's request again, changed (sc.follow_up)
+            req, change = sc.follow_up(tag["text"], prev)
+            if req is None and change:
+                send(tag["channel"], where, change)
+                done.append((tag["ts"], "help"))
+                continue
+            if req is not None:
+                found = req.pop("found", "")
+        if req is None:
+            req, problem = sc.parse(tag["text"])
+            if su.is_supercut(tag["text"]):                 # a supercut is always looked up (src/supercut.py)
+                req, problem = None, "supercut"
         if problem:
             # no link and times: a request in words (src/clip_describe.py)
             send(tag["channel"], where, "Looking for it now.")
@@ -995,7 +1079,18 @@ def slack_requests(slack, cfg, yt, ff, conn, get=None, send=None, cut=None, find
             found = req.pop("found", "")
         req["id"] = "slack-" + tag["ts"].replace(".", "")
         req["from"] = "slack"
-        send(tag["channel"], where, ("Found it: %s. " % found if found else "") + "Cutting it now. It takes a few minutes.")
+        remember_request(key, dict(req, found=found), threads_path)
+        if change:
+            send(tag["channel"], where, "Cutting it %s now. It takes a few minutes." % (
+                "again" if change == "again" else "again with %s" % change))
+        elif req.get("kind") == "supercut":
+            send(tag["channel"], where, "Found it: %s. Cutting %d speakers' best passages now, %s. It takes "
+                 "ten minutes or so." % (found, len(req["parts"]), "both sides" if req.get("side") == "both"
+                                         else "our side only, as asked" if req.get("side") == "ally"
+                                         else "opponents only, as asked"))
+        else:
+            send(tag["channel"], where, ("Found it: %s. " % found if found else "")
+                 + "Cutting it now. It takes a few minutes.")
         day = datetime.datetime.now(london()).date().isoformat()
         report(req, "cutting", day)
         try:
@@ -1003,8 +1098,18 @@ def slack_requests(slack, cfg, yt, ff, conn, get=None, send=None, cut=None, find
             report(req, "ready", day)
             clip = dict(clip, speech_seconds=req.get("speech_seconds"), note=req.get("note") or "")
             shapes = req.get("shapes")
-            if attach(tag["channel"], where, sc.answer(clip, slack_page(), shapes, found, attached=True),
-                      sc.files_for(clip, shapes)):
+            if req.get("kind") == "supercut":
+                ie = "oireachtas" in (req.get("link") or "")
+                text = su.answer(req.get("title") or found, req.get("venue") or "", req.get("day") or "",
+                                 clip["parts"], clip["seconds"], shapes, req.get("side"), req.get("link"),
+                                 clean=req.get("clean"), credit=settings("ie").get("post_credit") if ie else "",
+                                 note=("%d speaker(s) couldn't be cut and are left out" % clip["missing"])
+                                 if clip.get("missing") else "")
+                if not attach(tag["channel"], where, text, sc.files_for(clip, shapes)):
+                    send(tag["channel"], where, text + "\n(The files couldn't be attached: ask Christopher.)")
+                done.append((tag["ts"], "ready"))
+            elif attach(tag["channel"], where, sc.answer(clip, slack_page(), shapes, found, attached=True),
+                        sc.files_for(clip, shapes)):
                 done.append((tag["ts"], "ready"))
             else:
                 send(tag["channel"], where, sc.answer(clip, slack_page(), shapes, found))
@@ -1068,7 +1173,7 @@ def describe(text, conn, client=None, today=None, events=None, manifest=None, lo
     topics = cd.topic_words(text, member)
     client = client or _client()
     base = {"kind": "archive", "name": member["name"], "topics": topics, "whole": cd.whole(text),
-            "shapes": cd.shapes(text)}
+            "shapes": cd.shapes(text), "clean": cd.clean(text)}
     if parl == "uk":
         found = _describe_uk(member, house, first, last, topics, uk_link, client, events=events,
                              manifest=manifest, log=log)
@@ -1171,8 +1276,9 @@ def _speeches(rows, member_id):
     return out
 
 
-def _ie_turns(xml_text, member_code):
-    """[{section, title, start, next, text}] of one member's turns in a day's record."""
+def _ie_turns(xml_text, member_code, section=None):
+    """[{section, title, start, next, text, code}] of one member's turns in a day's record
+    (every member's, in `section` if given, when member_code is None: a supercut)."""
     import xml.etree.ElementTree as ET
     from src import oireachtas_tv as otv
     root = ET.fromstring(xml_text.encode("utf-8") if isinstance(xml_text, str) else xml_text)
@@ -1205,7 +1311,8 @@ def _ie_turns(xml_text, member_code):
     timed = sorted([x for x in seq if x["start"] is not None], key=lambda x: x["start"])
     out = []
     for x in seq:
-        if x["code"] != member_code or x["start"] is None or len(x["text"].split()) < 25:
+        if (x["code"] != member_code if member_code else not x["code"]) or x["start"] is None \
+                or len(x["text"].split()) < 25 or (section and x["section"] != section):
             continue
         x["next"] = next((y["start"] for y in timed if y["start"] > x["start"]), None)
         out.append(x)
@@ -1298,6 +1405,220 @@ def _days(first, last):
     if first == last:
         return "on %s" % first.strftime("%A %-d %B")
     return "between %s and %s" % (first.strftime("%-d %B"), last.strftime("%-d %B"))
+
+
+# -- supercuts of a debate on our issues (src/supercut.py) ------------------------------
+#
+# Chris, 3 December 2026: "Also make it so it can do supercuts of debates on our
+# issues". A request naming the debate (or carrying its link) and the day is
+# found in the record; src/supercut.py picks a passage per speaker, both sides
+# by default; each is cut as a clip of its own (house style, or clean) and the
+# shapes are joined in debate order.
+
+SUPERCUT_WORDS = {"supercut", "super", "montage", "highlight", "highlights", "round", "roundup", "compilation",
+                  "mash", "mashup", "best", "bits", "side", "allies", "supporters", "opponents", "opponent",
+                  "against", "other", "seconds", "second", "secs", "minutes", "minute", "mins", "clean", "logo",
+                  "logos", "captions", "subs", "subtitles", "unbranded", "branding", "graphics", "raw", "issues",
+                  "issue"}
+SITTING_DAYS_LOOKED = 10
+
+
+def _issue_area(text):
+    """The taxonomy area a debate's words are most about (None when none)."""
+    from src import filter as filt
+    tax = filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml"))
+    best = (0, None)
+    for area in sorted(tax.terms):
+        if area == 11:
+            continue
+        hits = lw.mentions(text, patterns_for([area]))
+        if hits > best[0]:
+            best = (hits, area)
+    return best[1]
+
+
+def describe_supercut(text, conn, client=None, today=None, events=None, manifest=None, log=print):
+    """A supercut request in words -> {kind: 'supercut', parts: [part requests], ...}.
+    Raises ValueError with what to send instead when nothing fits."""
+    from src import clip_describe as cd
+    from src import oireachtas_tv as otv
+    from src import supercut as su
+    today = today or datetime.datetime.now(london()).date()
+    link = None
+    for m in re.finditer(r"<(https?://[^>|\s]+)(?:\|[^>]*)?>|(https?://\S+)", text or ""):
+        u = (m.group(1) or m.group(2) or "").rstrip(".,;)")
+        if lw.parse_link(u)[0] or otv.is_link(u):
+            link = u
+            break
+    topics = [w for w in cd.topic_words(text) if w not in SUPERCUT_WORDS]
+    first, last = cd.when(text, today)
+    client = client or _client()
+    side = su.side_wanted(text)
+    base = {"kind": "supercut", "shapes": cd.shapes(text), "clean": cd.clean(text), "side": side,
+            "target": su.target_seconds(text), "topics": topics}
+    ie_link = otv.parse_link(link)[0] if link else None
+    if ie_link or (not link and re.search(r"\b(d[aá]il|seanad|td|tds|senators?|oireachtas)\b", cd.fold(text))):
+        if ie_link:
+            first = last = datetime.date.fromisoformat(otv.parse_link(link)[1])
+        found = _supercut_ie(conn, ie_link, first, last, topics, client, log=log)
+    else:
+        found = _supercut_uk(conn, lw.parse_link(link)[0] if link else None, first, last, topics, client,
+                             events=events, manifest=manifest, log=log)
+    base.update(found)
+    parts = su.choose_speeches(found.pop("speeches"), patterns_for([base.get("area")] if base.get("area") else []),
+                               target=base["target"], side=side)
+    base.pop("speeches", None)
+    if not parts:
+        raise ValueError("I found “%s” but no one in it %son our issues: nothing to put in a supercut." % (
+            base["title"], {"ally": "on our side ", "opponent": "against us "}.get(side, "")))
+    base["parts"] = [{"kind": "archive", "link": base["link"], "start_in": p["start_in"], "end_in": p["end_in"],
+                      "speech_text": p["text"], "name": p["name"], "party": p.get("party") or "",
+                      "side": p.get("side") or "open", "passage": True, "no_site": True,
+                      "areas": [base["area"]] if base.get("area") else [], "clean": base["clean"]} for p in parts]
+    return base
+
+
+def _supercut_uk(conn, guid, first, last, topics, client, events=None, manifest=None, log=print):
+    """The best-matching Commons or Lords debate in the days asked (latest first) and its speeches."""
+    from src import debatepack as dp
+    from src import clip_describe as cd
+    from src import supercut as su
+    issue = patterns_for([])
+    found = []
+    day = last
+    looked = 0
+    while day >= first and looked < SITTING_DAYS_LOOKED:
+        if day.weekday() < 5:
+            looked += 1
+            for house in ("Commons", "Lords"):
+                try:
+                    have = dp._find_debate_once(client, day.isoformat(), "", house)
+                except Exception as exc:                    # noqa: BLE001
+                    log("  supercut: Hansard %s %s: %s" % (house, day, exc))
+                    have = []
+                for title, sec, ext in have:
+                    score = cd.score_text(title, topics) * 10 + lw.mentions(title, issue)
+                    if score:
+                        found.append((score, day.isoformat(), title, sec, ext, house))
+        day -= datetime.timedelta(days=1)
+    if not found:
+        raise ValueError("I couldn't find a debate called that in Hansard %s. Name the debate as Hansard "
+                         "titles it (\"Assisted Dying\", \"Terminally Ill Adults (End of Life) Bill\") and the day."
+                         % _days(first, last))
+    _score, day, title, sec, ext, house = max(found, key=lambda f: (f[0], f[1]))
+    title = " ".join(title.split())
+    rows = [r for r in dp.contributions(dp.fetch_debate(client, ext) or {}, day) if r.get("start")]
+    if not rows:
+        raise ValueError("Hansard has “%s” on %s but no times for its speeches yet: try again later." % (title, day))
+    area = _issue_area(" ".join(r["text"] for r in rows))
+    venue = UK_VENUES.get((sec or "").lower()) or ("House of Lords" if house == "Lords" else "House of Commons")
+    if not guid:
+        listed = events(day, house) if events else dp.search_events(day, house)
+        guid = dp.pick_event(listed, venue)
+        if not guid:
+            raise ValueError("I found “%s” (%s) but not its Parliament TV recording: send its link with "
+                             "\"supercut\"." % (title, day))
+    yt, _ff = tools()
+    _m, event_start = (manifest or dp.manifest_for)(guid, yt)
+    if not event_start:
+        raise ValueError("Parliament TV gave no start time for that recording.")
+    people = {str(m["id"]): m for m in members(conn, house)}
+    speeches = []
+    for mid in dict.fromkeys(r["member_id"] for r in rows if r.get("member_id") and not r.get("chair")):
+        who = people.get(str(mid)) or {}
+        for sp in _speeches(rows, mid):
+            end = sp["end"] or sp["start"] + datetime.timedelta(seconds=sp["est_seconds"])
+            a = (sp["start"] - event_start).total_seconds() - cd.WINDOW_MARGIN_S
+            b = (end - event_start).total_seconds() + cd.WINDOW_MARGIN_S
+            placed = score_of(conn, {"id": mid, "house": house}, area).get("placement") if area else ""
+            speeches.append({"member_id": mid, "name": who.get("name") or sp["name"],
+                             "party": who.get("party") or sp.get("party") or "",
+                             "side": lw.side_of(placed), "text": sp["text"], "start": sp["start"],
+                             "start_in": cd.clock(max(0, a)), "end_in": cd.clock(b), "chair": sp.get("chair")})
+    speeches.sort(key=lambda s: s["start"])
+    d = datetime.date.fromisoformat(day)
+    return {"title": title, "venue": venue, "day": d.strftime("%A %-d %B"), "area": area,
+            "link": "https://parliamentlive.tv/Event/Index/%s" % guid, "speeches": speeches,
+            "found": "%s (%s, %s)" % (title, venue, d.strftime("%A %-d %B"))}
+
+
+def _supercut_ie(conn, house, first, last, topics, client, log=print):
+    """The best-matching Dáil or Seanad debate in the store's speeches (ie_speeches) and its turns."""
+    from src import clip_describe as cd
+    from src import oireachtas_tv as otv
+    from src import ie_live
+    if conn is None:
+        raise ValueError("The Monitor's store isn't here, so I can't find the debate.")
+    rows = conn.execute("SELECT date, chamber, debate_section, section_title, COUNT(*), "
+                        "SUM(CASE WHEN matched_terms IS NOT NULL AND matched_terms NOT IN ('', '[]') THEN 1 ELSE 0 END) "
+                        "FROM ie_speeches WHERE date BETWEEN ? AND ? AND chamber IN ('dail', 'seanad') "
+                        "AND committee IS NULL GROUP BY date, chamber, debate_section, section_title",
+                        (first.isoformat(), last.isoformat())).fetchall()
+    scored = [(cd.score_text(r[3] or "", topics) * 10 + (r[5] or 0), r[0], r) for r in rows
+              if (not house or r[1] == house)]
+    scored = [s for s in scored if s[0]]
+    if not scored:
+        raise ValueError("I couldn't find a Dáil or Seanad debate like that %s in the record. Name the debate "
+                         "(\"Leaders' Questions\", the bill's name) and the day." % _days(first, last))
+    _s, day, (day, chamber, section, title, _n, _m) = max(scored, key=lambda s: (s[0], s[1]))
+    raw = client.get_text(ie_live.RECORD.format(chamber, day), otv.FEED, "supercut-%s-%s" % (chamber, day))
+    turns = _ie_turns(raw, None, section=section)
+    if not turns:
+        raise ValueError("The record for “%s” (%s) has no speeches with times yet." % (title, day))
+    area = _issue_area(" ".join(t["text"] for t in turns))
+    items = _ie_items(client, chamber, day)
+    people = {p["id"]: p for p in ie_members(conn, chamber)}
+    hms = lambda e: datetime.datetime.fromtimestamp(e, tz=otv.dublin()).strftime("%H:%M:%S")
+    speeches = []
+    for t in turns:
+        a, b = _ie_window(dict(t, day=day), items)
+        who = people.get(t["code"]) or {}
+        speeches.append({"member_id": t["code"], "name": who.get("name") or t["code"], "party": who.get("party") or "",
+                         "side": "open", "text": t["text"], "start": a, "start_in": hms(a), "end_in": hms(b)})
+    d = datetime.date.fromisoformat(day)
+    venue = lw.HOUSE_NAMES.get(chamber, chamber)
+    return {"title": (title or "the debate").split(" - ")[-1], "venue": venue, "day": d.strftime("%A %-d %B"),
+            "area": area, "link": otv.vod_day_url(chamber, day), "speeches": speeches,
+            "found": "%s (%s, %s)" % ((title or "the debate").split(" - ")[-1], venue, d.strftime("%A %-d %B"))}
+
+
+def supercut_request(req, cfg, yt, ff, conn, log=print, cut=None):
+    """Cut each part (cut_request, house style or clean) and join the shapes in
+    debate order. -> {files: {shape: path}, seconds, parts, ...}."""
+    cut = cut or cut_request
+    rid = req["id"]
+    shapes = req.get("shapes") or ["portrait"]
+    done = []
+    for i, part in enumerate(req["parts"]):
+        sub = dict(part, id="%s-p%d" % (rid, i + 1), shapes=shapes, clean=req.get("clean"))
+        try:
+            clip = cut(sub, cfg, yt, ff, conn, log=log)
+        except Exception as exc:                            # noqa: BLE001 - one speaker missing is not the end
+            log("  supercut %s: part %d (%s): %s" % (rid, i + 1, part.get("name"), exc))
+            continue
+        at = datetime.datetime.fromtimestamp(clip["start"], tz=london()).strftime("%H:%M:%S") \
+            if clip.get("start") else ""
+        done.append(dict(part, files=clip.get("files") or {}, seconds=clip.get("seconds") or 0,
+                         source_link=clip.get("link") or "", source_at=at))
+    if not done:
+        raise ValueError("None of the speeches could be cut.")
+    folder = os.path.join(LIVE, "supercuts", rid)
+    os.makedirs(folder, exist_ok=True)
+    files = {}
+    for k in list(dict.fromkeys(list(shapes) + ["portrait"])):
+        paths = [p["files"].get(k) for p in done]
+        if not all(paths):
+            continue
+        listing = os.path.join(folder, "%s.txt" % k)
+        with open(listing, "w") as fh:
+            for path in paths:
+                fh.write("file '%s'\n" % path.replace("'", "'\\''"))
+        out = os.path.join(folder, "supercut-%s-%s.mp4" % (rid[-10:], k))
+        run([ff, "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", listing, "-c", "copy",
+             "-movflags", "+faststart", out], timeout=600)
+        files[k] = out
+    return {"files": files, "seconds": round(sum(p["seconds"] for p in done), 1), "parts": done,
+            "missing": len(req["parts"]) - len(done)}
 
 
 # -- the content engine's video requests (citizengo-meta-reports collector/clip-queue.js) --

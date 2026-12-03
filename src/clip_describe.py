@@ -18,12 +18,13 @@ import datetime
 import re
 import unicodedata
 
-# The shapes render() makes (src/livewatch.py FORMATS), by the names people use.
+# The shapes render() makes (src/livewatch.py FORMATS), by the names people use. A ratio is not
+# part of a time: "1:12:40" holds no 1:1 (3 December 2026).
 SHAPE_WORDS = (
-    (r"16\s*[:x×/]\s*9|landscape|widescreen|wide\b|youtube|linkedin", "landscape"),
-    (r"9\s*[:x×/]\s*16|vertical|reels?\b|tik\s*tok|shorts\b|stor(?:y|ies)\b|upright", "vertical"),
-    (r"1\s*[:x×/]\s*1|square", "square"),
-    (r"4\s*[:x×/]\s*5|portrait|instagram feed|feed post", "portrait"),
+    (r"(?<![\d:.])16\s*[:x×/]\s*9(?![\d:])|landscape|widescreen|wide\b|youtube|linkedin", "landscape"),
+    (r"(?<![\d:.])9\s*[:x×/]\s*16(?![\d:])|vertical|reels?\b|tik\s*tok|shorts\b|stor(?:y|ies)\b|upright", "vertical"),
+    (r"(?<![\d:.])1\s*[:x×/]\s*1(?![\d:])|square", "square"),
+    (r"(?<![\d:.])4\s*[:x×/]\s*5(?![\d:])|portrait|instagram feed|feed post", "portrait"),
 )
 ALL_SHAPES = ("portrait", "landscape", "square", "vertical")
 SHAPE_NAMES = {"portrait": "4:5", "landscape": "16:9", "square": "square", "vertical": "9:16"}
@@ -34,7 +35,8 @@ _WHOLE = re.compile(r"\b(whole|full|entire|complete)\s+(of\s+)?(the\s+|his\s+|he
                     r"(speech|contribution|question|answer|intervention|thing)\b|\ball of it\b", re.I)
 
 # A message is a clip request in words when it asks for a clip and names a sitting thing.
-_ASK = re.compile(r"\b(clip|clips|cut|video|footage|reel)\b", re.I)
+_ASK = re.compile(r"\b(clip|clips|cut|video|footage|reel|super\s*-?\s*cut|montage|highlights?|compilation|"
+                  r"round\s*-?\s*up)\b", re.I)
 _SITTING = re.compile(r"\b(speech|speaking|spoke|said|says|saying|question|questions|answer|debate|pmqs|"
                       r"intervention|remarks|statement|commons|lords|westminster hall|d[aá]il|seanad|"
                       r"minister|deputy|senator|mp\b|peer|taoiseach|t[aá]naiste|leaders'? questions)", re.I)
@@ -81,6 +83,23 @@ def shapes(text):
         return list(ALL_SHAPES)
     found = [key for pattern, key in SHAPE_WORDS if re.search(pattern, text, re.I)]
     return [k for k in ALL_SHAPES if k in found] or [DEFAULT_SHAPE]
+
+
+_CLEAN = re.compile(r"\b(clean|unbranded|raw)\b(?!\s+(?:speech|question))|\bno\s+(logos?|branding|graphics|"
+                    r"subs|subtitles|captions|name\s*plates?|text)\b|\bwithout\s+(the\s+|our\s+|any\s+)?(logos?|"
+                    r"branding|graphics|subs|subtitles|captions|name\s*plates?)\b", re.I)
+_BRANDED = re.compile(r"\b(house style|branded|with (the |our )?(logo|captions|subtitles|subs))\b", re.I)
+
+
+def clean(text):
+    """True when a clean clip is asked for: no logo, name plate or captions
+    (Chris, 3 December 2026: "by request not default")."""
+    return bool(_CLEAN.search(text or ""))
+
+
+def branded(text):
+    """True when the house style is asked for again ("with our logo")."""
+    return bool(_BRANDED.search(text or ""))
 
 
 def whole(text):

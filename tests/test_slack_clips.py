@@ -27,7 +27,7 @@ class Parse(unittest.TestCase):
                                 % UK)
         self.assertIsNone(problem)
         self.assertEqual(req, {"kind": "archive", "link": UK, "start_in": "1:02:10", "end_in": "1:04:30",
-                               "name": "Danny Kruger", "shapes": ["portrait"]})
+                               "name": "Danny Kruger", "shapes": ["portrait"], "clean": False})
 
     def test_uk_start_in_the_link(self):
         req, _ = sc.parse("<@U0CLE85KQEQ> <%s?in=14:05:10> until 14:07:40" % UK)

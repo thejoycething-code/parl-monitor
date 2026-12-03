@@ -101,7 +101,7 @@ def parse(text):
         else:
             return None, "I need a start and an end time."
     return {"kind": "archive", "link": link, "start_in": start_in, "end_in": end_in, "name": name,
-            "shapes": cd.shapes(text)}, None
+            "shapes": cd.shapes(text), "clean": cd.clean(text)}, None
 
 
 # -- Slack ---------------------------------------------------------------------
@@ -206,8 +206,8 @@ def answer(clip, page_url, shapes=None, found="", attached=False):
     who = lw.who_of(clip.get("member")) if clip.get("member") and clip["member"].get("name") else ""
     secs = clip.get("seconds") or (clip.get("end", 0) - clip.get("start", 0))
     names = ", ".join(cd.SHAPE_NAMES[k] for k in shapes)
-    head = "Your clip is ready%s (%s, %s, with captions and our logo)." % (": " + who if who else "",
-                                                                        cd.length(secs), names)
+    style = ("clean: no logo, name or captions" if clip.get("clean") else "with captions and our logo")
+    head = "Your clip is ready%s (%s, %s, %s)." % (": " + who if who else "", cd.length(secs), names, style)
     lines = [head]
     if found:
         lines.append("Found: " + found + ".")
@@ -226,9 +226,90 @@ def answer(clip, page_url, shapes=None, found="", attached=False):
         lines.append("Download %s, and every other shape, from the page: %s" % (names, page_url))
     if clip.get("link"):
         lines.append("Source: " + clip["link"])
+    if clip.get("post_credit"):
+        lines.append(clip["post_credit"])
     if clip.get("x_text"):
         lines.append("Text for X:\n> " + clip["x_text"].replace("\n", "\n> "))
     return "\n".join(lines)
+
+
+# -- a reply in a clip thread: the same request again, changed ------------------
+#
+# Chris, 3 December 2026 (through the project's assistant): replies inside a
+# thread James Bot handed to the clip tool ("try again", "now as 16:9", "make
+# it longer", "start at 1:12:40") go to the clip tool, reusing the thread's
+# request with the change. Rules only, no model.
+
+FOLLOW_HELP = ("In this thread I can: try again; change the shape (\"now 16:9\", \"square and 9:16\", \"all "
+               "shapes\"); make it longer (\"the whole speech\") or shorter (\"just the best minute\"); make it clean (\"no "
+               "logo or captions\"); or cut "
+               "an exact stretch (\"from 1:12:40 to 1:14:00\", as on the page's link).")
+_AGAIN = re.compile(r"\b(again|retry|redo|re-?run|re-?cut|another go|one more time|try)\b", re.I)
+_LONGER = re.compile(r"\b(longer|whole|full|entire|complete|all of it|everything (he|she|they) said)\b", re.I)
+_SHORTER = re.compile(r"\b(shorter|best (bit|part|minute)|just (a|the|one) (minute|bit)|trim it)\b", re.I)
+_START = re.compile(r"\b(start|starting|begin|beginning|from)\b", re.I)
+PART_S = 75                                                  # "start at X" alone: this much from X
+
+
+def _shift(t, seconds):
+    """'1:12:40' + 75 -> '1:13:55' (the same shape as the time given)."""
+    parts = [int(p) for p in t.split(":")]
+    total = sum(p * 60 ** i for i, p in enumerate(reversed(parts))) + seconds
+    h, rest = divmod(total, 3600)
+    m, s = divmod(rest, 60)
+    return "%d:%02d:%02d" % (h, m, s)
+
+
+def follow_up(text, prev):
+    """A reply in a clip thread, against the thread's last request `prev`.
+
+    -> (request, what changed) to cut again; (None, FOLLOW_HELP) for a reply it
+    cannot read as a change; (None, None) when the reply is a new request of
+    its own (a link, or a clip asked of someone), to be read as one."""
+    text = _MENTION.sub(" ", text or "")
+    if any(lw.parse_link(u)[0] or otv.is_link(u) for u in
+           ((m.group(1) or m.group(2) or "").rstrip(".,;)") for m in _URL.finditer(text))):
+        return None, None
+    rest = text
+    for pattern, _key in cd.SHAPE_WORDS:
+        rest = re.sub(pattern, " ", rest, flags=re.I)
+    times = _TIME.findall(rest)
+    shaped = any(re.search(p, text, re.I) for p, _k in cd.SHAPE_WORDS) or bool(cd._ALL.search(text))
+    longer, shorter = bool(_LONGER.search(text)), bool(_SHORTER.search(text))
+    again = bool(_AGAIN.search(text))
+    clean, branded = cd.clean(text), cd.branded(text)
+    if cd.is_request(text) and not (again or longer or shorter or times or clean or branded):   # "clip Danny Kruger's speech": new
+        return None, None
+    if not (shaped or longer or shorter or times or again or clean or branded):
+        return None, FOLLOW_HELP
+    req = {k: v for k, v in prev.items() if k not in ("id", "from")}
+    said = []
+    if clean:
+        req["clean"] = True
+        said.append("no logo, name or captions")
+    elif branded:
+        req["clean"] = False
+        said.append("our logo, name and captions")
+    if shaped:
+        req["shapes"] = cd.shapes(text)
+        said.append(", ".join(cd.SHAPE_NAMES[k] for k in req["shapes"]))
+    if longer and not shorter:
+        req["whole"] = True
+        said.append("the whole speech")
+    elif shorter:
+        req["whole"] = False
+        said.append("the best part")
+    if len(times) >= 2 or (times and _START.search(text)):
+        irish = otv.is_link(req.get("link") or "")          # Irish clock times; UK: into the recording
+        start = _hms(times[0]) if irish else times[0]
+        end = (_hms(times[1]) if irish else times[1]) if len(times) >= 2 else _shift(start, PART_S)
+        req.update(start_in=start, end_in=end)
+        for k in ("speech_text", "whole"):                  # exact times: cut just that stretch
+            req.pop(k, None)
+        said.append("%s to %s" % (start, end))
+    elif times:
+        return None, FOLLOW_HELP
+    return req, ("again" if not said else "; ".join(said))
 
 
 def files_for(clip, shapes):

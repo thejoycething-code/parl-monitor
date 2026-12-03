@@ -8,6 +8,7 @@ import tempfile
 import unittest
 
 from src import clip_describe as cd
+from src import slack_clips as sc
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TODAY = datetime.date(2026, 12, 3)          # a Thursday
@@ -273,6 +274,232 @@ class SlackFlow(unittest.TestCase):
             self.assertIn("(1:15, 16:9, with captions and our logo)", text)
             self.assertIn("best 1:15 of a 4:20 speech", text)
             self.assertIn("4:5, square, 9:16 too", text)
+
+
+PREV_IE = {"kind": "archive", "link": "https://www.oireachtas.ie/en/oireachtas-tv/video-on-demand/dail/2026-12-02/",
+           "start_in": "12:01:30", "end_in": "12:06:24", "name": "Mary Lou McDonald", "topics": [],
+           "whole": False, "shapes": ["portrait"], "speech_text": "...",
+           "found": "Mary Lou McDonald, Leaders' Questions (the Dáil, Wednesday 2 December)"}
+
+
+class FollowUps(unittest.TestCase):
+    """A reply in a clip thread changes the thread's request (3 December 2026)."""
+
+    def test_try_again_is_the_same_request(self):
+        req, change = sc.follow_up("<@U0CLE85KQEQ> While I retool you. Try again", PREV_IE)
+        self.assertEqual(change, "again")
+        self.assertEqual(req["speech_text"], "...")
+        self.assertEqual(req["shapes"], ["portrait"])
+
+    def test_shapes_length_and_times(self):
+        req, change = sc.follow_up("now as 16:9", PREV_IE)
+        self.assertEqual(req["shapes"], ["landscape"])
+        self.assertEqual(change, "16:9")
+        req, change = sc.follow_up("make it longer", PREV_IE)
+        self.assertTrue(req["whole"])
+        self.assertEqual(change, "the whole speech")
+        self.assertFalse(sc.follow_up("shorter please", dict(PREV_IE, whole=True))[0]["whole"])
+        self.assertEqual(sc.follow_up("all shapes", PREV_IE)[0]["shapes"], list(cd.ALL_SHAPES))
+        # Irish clock times; one time with "start" takes PART_S from it; exact times drop the speech search
+        req, change = sc.follow_up("start at 12:03:10", PREV_IE)
+        self.assertEqual((req["start_in"], req["end_in"]), ("12:03:10", "12:04:25"))
+        self.assertNotIn("speech_text", req)
+        req, _ = sc.follow_up("from 12:03 to 12:04:30, square", PREV_IE)
+        self.assertEqual((req["start_in"], req["end_in"], req["shapes"]), ("12:03:00", "12:04:30", ["square"]))
+        uk = dict(PREV_IE, link="https://parliamentlive.tv/Event/Index/x")
+        req, _ = sc.follow_up("start at 1:12:40", uk)
+        self.assertEqual((req["start_in"], req["end_in"]), ("1:12:40", "1:13:55"))
+
+    def test_new_requests_and_chat(self):
+        self.assertEqual(sc.follow_up("can you clip Danny Kruger's speech yesterday?", PREV_IE), (None, None))
+        self.assertEqual(sc.follow_up("https://parliamentlive.tv/Event/Index/1b2c3d4e-0000-4000-8000-1234567890ab 1:00 2:00", PREV_IE), (None, None))
+        req, text = sc.follow_up("what a speech", PREV_IE)
+        self.assertIsNone(req)
+        self.assertEqual(text, sc.FOLLOW_HELP)
+
+    def test_a_reply_in_the_thread_is_cut_from_its_request(self):
+        lc = live_clip()
+        with tempfile.TemporaryDirectory() as tmp:
+            lc.LIVE = tmp
+            lc.publish = lambda *a: False
+            inbox = os.path.join(tmp, "inbox")
+            os.makedirs(inbox)
+            lc.remember_request("C9RH217PZ/100.0", PREV_IE)
+            with open(os.path.join(inbox, "1.json"), "w") as fh:
+                fh.write('{"channel": "C9RH217PZ", "ts": "200.0", "thread_ts": "100.0", '
+                         '"text": "<@U0CLE85KQEQ> now as 16:9 and the whole speech"}')
+            sent, cuts, attached = [], [], []
+
+            def cut(req, *a):
+                cuts.append(dict(req))
+                return {"seconds": 213, "files": {"landscape": __file__}}
+
+            def find(text):
+                raise AssertionError("a follow-up is not looked up again")
+
+            done = lc.slack_requests({"inbox": inbox}, {}, None, None, None,
+                                     send=lambda ch, ts, text: sent.append((ts, text)), cut=cut, find=find,
+                                     attach=lambda ch, ts, text, paths: attached.append((ts, text)) or True,
+                                     log=lambda *a: None)
+            self.assertEqual(done, [("200.0", "ready")])
+            self.assertEqual(sent, [("100.0", "Cutting it again with 16:9; the whole speech now. "
+                                              "It takes a few minutes.")])
+            self.assertEqual(cuts[0]["shapes"], ["landscape"])
+            self.assertTrue(cuts[0]["whole"])
+            self.assertEqual(cuts[0]["speech_text"], "...")
+            self.assertEqual(attached[0][0], "100.0")
+            self.assertIn("Found: Mary Lou McDonald", attached[0][1])
+            # the thread now remembers the changed request: "square" next keeps the whole speech
+            self.assertTrue(lc.thread_requests()["C9RH217PZ/100.0"]["whole"])
+
+    def test_a_first_request_is_remembered_for_its_thread(self):
+        lc = live_clip()
+        with tempfile.TemporaryDirectory() as tmp:
+            lc.LIVE = tmp
+            lc.publish = lambda *a: False
+            inbox = os.path.join(tmp, "inbox")
+            os.makedirs(inbox)
+            with open(os.path.join(inbox, "1.json"), "w") as fh:
+                fh.write('{"channel": "D1", "ts": "100.0", "text": "clip Mary Lou McDonald at Leaders\' Questions"}')
+            lc.slack_requests({"inbox": inbox}, {}, None, None, None, send=lambda *a: None,
+                              cut=lambda req, *a: (_ for _ in ()).throw(ValueError("no video")),
+                              find=lambda text: dict(PREV_IE), attach=lambda *a: True, log=lambda *a: None)
+            # remembered before the cut, so "try again" works after a failure
+            self.assertEqual(lc.thread_requests()["D1/100.0"]["found"], PREV_IE["found"])
+
+
+class Clean(unittest.TestCase):
+    """A clean clip by request only: no logo, name plate or captions (3 December 2026)."""
+
+    def test_words(self):
+        for text in ("Mary Lou McDonald at Leaders' Questions, clean please", "no logo", "without captions",
+                     "unbranded 9:16", "a raw cut", "no subs"):
+            self.assertTrue(cd.clean(text), text)
+        self.assertFalse(cd.clean("Danny Kruger's speech yesterday, 9:16"))
+        self.assertTrue(cd.branded("with our logo please"))
+        req, _ = sc.parse("<@U0CLE85KQEQ> https://parliamentlive.tv/Event/Index/1b2c3d4e-0000-4000-8000-1234567890ab "
+                          "1:00 2:00 clean, 9:16")
+        self.assertTrue(req["clean"])
+        self.assertEqual(req["shapes"], ["vertical"])
+        self.assertFalse(sc.parse("https://parliamentlive.tv/Event/Index/1b2c3d4e-0000-4000-8000-1234567890ab "
+                                  "1:00 2:00")[0]["clean"])
+
+    def test_follow_up_and_answer(self):
+        req, change = sc.follow_up("same again but clean", PREV_IE)
+        self.assertTrue(req["clean"])
+        self.assertEqual(change, "no logo, name or captions")
+        self.assertFalse(sc.follow_up("now with our logo", dict(PREV_IE, clean=True))[0]["clean"])
+        text = sc.answer({"seconds": 60, "clean": True, "link": "https://x",
+                          "post_credit": "Video: Oireachtas TV, (c) Houses of the Oireachtas"},
+                         "https://page", ["portrait"], attached=True)
+        self.assertIn("(1:00, 4:5, clean: no logo, name or captions)", text)
+        self.assertIn("Video: Oireachtas TV", text)
+        self.assertIn("with captions and our logo", sc.answer({"seconds": 60}, "https://page"))
+
+    def test_the_render_leaves_out_logo_name_and_captions(self):
+        lc = live_clip()
+        graphs = []
+
+        def run(cmd, timeout=None):
+            graphs.append(cmd)
+            return None
+
+        lc.run = run
+        lc.has_videotoolbox = lambda ff: False
+        words = [("Hello", 100.5, 101.0), ("there", 101.1, 101.6)]
+        member = {"name": "Mary Lou McDonald", "party": "Sinn Féin"}
+        with tempfile.TemporaryDirectory() as tmp:
+            src = os.path.join(tmp, "w.mp4")
+            open(src, "wb").close()
+            for clean, credit in ((True, ""), (True, "Oireachtas TV"), (False, "")):
+                graphs.clear()
+                clip = {"id": "own-1", "start": 100.0, "end": 102.0, "passage": "Hello there", "clean": clean}
+                lc.render(tmp, clip, member, {"edits": "full", "credit": credit}, "ffmpeg", words,
+                          [(90.0, 120.0, src)], log=lambda *a: None)
+                cmd = " ".join(graphs[0])
+                ass_files = [n for n in os.listdir(os.path.join(tmp, "windows")) if n.endswith(".ass")]
+                if clean and not credit:
+                    self.assertNotIn("ass=", cmd)
+                    self.assertNotIn("overlay", cmd)
+                elif clean:
+                    self.assertIn("ass=", cmd)              # the licence's credit only
+                    self.assertNotIn("overlay", cmd)
+                    with open(os.path.join(tmp, "windows", "own-1-portrait.ass"), encoding="utf-8") as fh:
+                        doc = fh.read()
+                    self.assertIn("Oireachtas TV", doc)
+                    self.assertNotIn("Mary Lou McDonald", doc)
+                    self.assertNotIn("Hello", doc)
+                else:
+                    self.assertIn("ass=", cmd)
+                    with open(os.path.join(tmp, "windows", "own-1-portrait.ass"), encoding="utf-8") as fh:
+                        self.assertIn("Hello", fh.read())
+                for n in ass_files:
+                    os.remove(os.path.join(tmp, "windows", n))
+
+
+class IrishLayout(unittest.TestCase):
+    """Oireachtas TV's burned-in graphics: picture above their straps, our panel below (3 December 2026)."""
+
+    def test_a_long_credit_breaks_onto_two_lines_in_narrow_frames(self):
+        from src import country_clips as cc
+        credit = "Oireachtas TV, Dáil Éireann, 2 December 2026. © Houses of the Oireachtas, reproduced under licence"
+        self.assertEqual(cc.credit_lines(credit, 34, 1080),
+                         r"Oireachtas TV, Dáil Éireann, 2 December 2026.\N© Houses of the Oireachtas, reproduced under licence")
+        self.assertEqual(cc.credit_lines(credit, 30, 1920), credit)
+        self.assertEqual(cc.credit_lines("Parliamentlive.tv", 34, 1080), "Parliamentlive.tv")
+
+    def test_the_panel_shapes(self):
+        from src import livewatch as lw
+        self.assertEqual(lw.panel_height("portrait"), 840)
+        self.assertIn("crop=864:672:528:0", lw.panel_filter("portrait"))
+        self.assertIn("pad=1080:1350:0:0", lw.panel_filter("portrait"))
+        for k in ("vertical", "square", "portrait"):
+            frame, _c, pos, _s, _ch, _w, (px, py), _l = lw.HOUSE[k]
+            self.assertGreater(py, lw.panel_height(k), k)              # the name plate is on the panel
+            self.assertGreater(pos[1] - 60, lw.panel_height(k), k)     # and so are the captions
+
+    def test_the_credit_carries_the_house_and_date(self):
+        lc = live_clip()
+        t = "Oireachtas TV, {house}, {date}. © Houses of the Oireachtas, reproduced under licence"
+        start = datetime.datetime(2026, 12, 2, 12, 3, tzinfo=datetime.timezone.utc).timestamp()
+        self.assertEqual(lc.credit_text(t, {"start": start, "house_name": "Dáil Éireann"}),
+                         "Oireachtas TV, Dáil Éireann, 2 December 2026. © Houses of the Oireachtas, "
+                         "reproduced under licence")
+        self.assertEqual(lc.credit_text(t, {"start": start}),
+                         "Oireachtas TV, 2 December 2026. © Houses of the Oireachtas, reproduced under licence")
+        self.assertEqual(lc.credit_text("", {"start": start}), "")
+        self.assertIn("{date}", lc.settings("ie")["credit"])
+        self.assertEqual(lc.settings("ie").get("layout"), "panel")
+        self.assertFalse(lc.settings("uk").get("layout"))
+
+    def test_render_uses_the_panel_and_no_plate_on_16_9(self):
+        lc = live_clip()
+        cmds = []
+        lc.run = lambda cmd, timeout=None: cmds.append(" ".join(cmd))
+        lc.has_videotoolbox = lambda ff: False
+        words = [("Hello.", 100.5, 101.0), ("There.", 101.1, 101.6)]
+        member = {"name": "Mary Lou McDonald", "party": "Sinn Féin"}
+        cfg = {"edits": "full", "layout": "panel", "credit": "Oireachtas TV, {house}, {date}."}
+        with tempfile.TemporaryDirectory() as tmp:
+            src = os.path.join(tmp, "w.mp4")
+            open(src, "wb").close()
+            clip = {"id": "own-2", "start": 1796220000.0, "end": 1796220002.0, "passage": "Hello. There.",
+                    "house_name": "Dáil Éireann"}
+            lc.render(tmp, clip, member, cfg, "ffmpeg", [(w, 1796219900 + a, 1796219900 + b) for w, a, b in words],
+                      [(1796219990.0, 1796220020.0, src)], log=lambda *a: None)
+            cmd = cmds[0]
+            self.assertIn("pad=1080:1350:0:0:color=0x52575C", cmd)              # 4:5, 1:1, 9:16 on the panel
+            self.assertIn("pad=1080:1920:0:0", cmd)
+            self.assertIn("scale=1920:1080:flags=lanczos,setsar=1", cmd)        # 16:9 as broadcast
+            w = os.path.join(tmp, "windows")
+            with open(os.path.join(w, "own-2-landscape.ass"), encoding="utf-8") as fh:
+                land = fh.read()
+            with open(os.path.join(w, "own-2-portrait.ass"), encoding="utf-8") as fh:
+                port = fh.read()
+            self.assertNotIn("Mary Lou McDonald", land)                          # their strap names her
+            self.assertIn("\\pos(960,610)", land)                               # captions above their strap
+            self.assertIn("Mary Lou McDonald", port)
+            self.assertIn("Oireachtas TV, Dáil Éireann, 2 December 2026.", port)
 
 
 class Failures(unittest.TestCase):
