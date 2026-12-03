@@ -1,86 +1,29 @@
 {
- "agenda": [
+ "agenda": [],
+ "cc": "ca",
+ "date": "2026-12-02",
+ "debates": [
   {
-   "areas": [
-    12
-   ],
-   "body": "Senate (Order Paper)",
-   "time": null,
-   "title": "Consideration of the seventh report of the Standing Senate Committee on Human Rights ( Bill S-235, An Act respecting the National Strategy to Combat Human Trafficking , with an amendment and observations ), presented in the Senate on November 25, 2026.—( Honourable Senator Senior )",
-   "url": "https://sencanada.ca/en/content/sen/chamber/451/orderpaper/108op_2026-12-01-e",
-   "watched": false
-  },
-  {
-   "areas": [
-    7
-   ],
-   "body": "Senate (Order Paper)",
-   "time": null,
-   "title": "Second reading of Bill S-252, An Act to amend the Criminal Code (consent to pornographic material).—( Honourable Senator Martin )",
-   "url": "https://sencanada.ca/en/content/sen/chamber/451/orderpaper/108op_2026-12-01-e",
-   "watched": false
-  },
-  {
-   "areas": [
-    2
-   ],
-   "body": "Senate (Order Paper)",
-   "time": null,
-   "title": "Resuming debate on the motion of the Honourable Senator Wallin, seconded by the Honourable Senator Quinn, for the second reading of Bill S-231, An Act to amend the Criminal Code (medical assistance in dying).—( Honourable Senator Black )",
-   "url": "https://sencanada.ca/en/content/sen/chamber/451/orderpaper/108op_2026-12-01-e",
-   "watched": true
-  },
-  {
-   "areas": [
-    6
-   ],
-   "body": "Senate (Order Paper)",
-   "time": null,
-   "title": "Second reading of Bill S-240, An Act to amend the Criminal Code (declaration of exception pursuant to subsection 33(1) of the Charter for mandatory minimum sentences for child sexual abuse and exploitation material offences).—( Honourable Senator Housakos )",
-   "url": "https://sencanada.ca/en/content/sen/chamber/451/orderpaper/108op_2026-12-01-e",
-   "watched": true
-  },
-  {
-   "areas": [
-    2
-   ],
-   "body": "Senate committee: Rules, Procedures and the Rights of Parliament",
-   "time": "09:30",
-   "title": "Case of privilege concerning the leak of information relating to the first report of the Special Joint Committee on Medical Assistance in Dying; Pursuant to rule 12-7(2)(a), consideration of possible amendments to the Rules",
-   "url": "https://sencanada.ca/en/committees/RPRD/noticeofmeeting/712298/45-1",
-   "watched": false
-  },
-  {
-   "areas": [
-    7
-   ],
-   "body": "House committee: Human Resources, Skills and Social Development and the Status of Persons with Disabilities (HUMA)",
-   "time": "11:00",
-   "title": "Bill S-209",
-   "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/HUMA/meeting-59/notice",
-   "watched": false
-  },
-  {
+   "agenda_point": false,
    "areas": [
     6,
     7
    ],
-   "body": "House committee: Canadian Heritage (CHPC)",
-   "time": "15:30",
-   "title": "Bill C-34, Safe Social Media Act",
-   "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-57/notice",
-   "watched": true
+   "chamber": "Senate",
+   "debate_id": "senate/2026-12-02/C-22",
+   "speakers": 3,
+   "speeches": 3,
+   "tier": 1,
+   "title": "Lawful Access Bill, 2026 — Third Reading—Debate",
+   "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/109db_2026-12-02-e"
   }
  ],
- "cc": "ca",
- "date": "2026-12-01",
- "debates": [],
  "documents": 1,
  "gaps": [],
  "key": null,
  "key_speakers": 5,
  "live": false,
  "published": true,
- "read_at": "2026-12-02T16:55",
+ "read_at": "2026-12-03T16:56",
  "source": "Journals of the Senate (unrevised), and the Senate Debates once out (sencanada.ca)"
 }
