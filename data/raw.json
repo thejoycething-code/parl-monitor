@@ -5399,7 +5399,7 @@
       "sha256": "995f89771d9e2846a1d4551b0ef0449e478d5aa9349173b94f2f2ef8902435b7"
     },
     "2026-12-03": {
-      "bytes": 205755266,
+      "bytes": 205755270,
       "feeds": [
         "attendance",
         "ch-pq-answers",
@@ -5425,10 +5425,10 @@
         "us-senate-record"
       ],
       "files": 14186,
-      "parts": 3,
+      "parts": 4,
       "published_by": "local",
-      "published_utc": "2026-12-03T04:44:08Z",
-      "sha256": "a9732d2fa71477e15735f572d191fd46a0e3d54484bdab1c267eeaf6b4c4d30d"
+      "published_utc": "2026-12-03T06:21:49Z",
+      "sha256": "f6fc259de69448347ee355f6f6dbcd8d8938c9e89570bd88c85abbb31f4e7ba7"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
