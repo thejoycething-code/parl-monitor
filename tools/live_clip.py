@@ -224,11 +224,16 @@ def credit_text(template, clip):
     if not template:
         return ""
     when = clip.get("start")
+    year = str(datetime.datetime.now(london()).year)
     if clip.get("date"):                                    # a clip from a sent file: the record's own date
-        day = datetime.date.fromisoformat(clip["date"]).strftime("%-d %B %Y")
+        got = datetime.date.fromisoformat(clip["date"])
+        day, year = got.strftime("%-d %B %Y"), str(got.year)
+    elif clip.get("from_file"):                             # a sent file's times are into the file, not a clock
+        day = ""
     else:
         day = datetime.datetime.fromtimestamp(when, tz=london()).strftime("%-d %B %Y") if when else ""
-    text = template.replace("{date}", day).replace("{house}", clip.get("house_name") or "")
+    text = (template.replace("{date}", day).replace("{house}", clip.get("house_name") or "")
+            .replace("{year}", year))
     return re.sub(r"\s*,\s*(?=[,.])|^\s*,\s*", "", re.sub(r"\s+", " ", text)).strip()
 
 
@@ -283,6 +288,10 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
     party = (member or {}).get("party") or ""
     passage = clip["passage"]
     house_style = (cfg.get("edits") or "trim-only") == "full"
+    # `crop: false` (config/clip-sources.yaml): the source's own mark must stay on screen (Brazil's Câmara:
+    # "A remoção da marca d'água é vedada"), so every shape keeps the whole picture, letterboxed, and our
+    # logo stays off the landscape picture where it could cover theirs. Captions, plate and credit as usual.
+    keep_picture = cfg.get("crop") is False
     # A clean clip, by request only (Chris, 3 December 2026: "If requested also make it so it can pass on
     # clean clips with no logo etc. but that is by request not default"): the house shapes' framing with
     # no logo, name plate or captions. A source credit the licence asks for (Ireland's watermark,
@@ -306,8 +315,9 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
                  "[pre]%s,split=%d%s" % (lw.graphics_blur(), len(social), "".join("[s%s]" % k for k in social))]
     else:
         graph = [base + ",split=%d%s" % (len(keys), "".join("[s%s]" % k for k in keys))]
+    logo_shapes = [k for k in social if not (keep_picture and k == "landscape")]
     if logo:
-        graph.append("[1:v]split=%d%s" % (len(social), "".join("[l%s]" % k for k in social)))
+        graph.append("[1:v]split=%d%s" % (len(logo_shapes), "".join("[l%s]" % k for k in logo_shapes)))
     items = {}
     for k in social:
         if house_style:
@@ -315,6 +325,8 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
             if panel and k == "landscape":
                 pos = lw.PANEL_LANDSCAPE_CAPTION                # above their strap, picture as broadcast
             shape = lw.panel_filter(k) if panel and k != "landscape" else lw.frame_filter(k)
+            if keep_picture:
+                shape = lw.letterbox(frame[0], frame[1])
             item = cclips.caption_item(name, party, dur, heard, passage, chars, words_per)
             items[k] = item
             if clean and not credit:
@@ -326,7 +338,7 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
             with open(ass_path, "w", encoding="utf-8") as fh:
                 fh.write(cclips.with_credit(ass, credit, dur, 34 if frame[1] > frame[0] else 30, frame[0]))
             chain = "[s%s]%s" % (k, shape)
-            if logo:
+            if logo and not (keep_picture and k == "landscape"):
                 graph.append("[l%s]scale=%d:-1[lg%s]" % (k, logo_w, k))
                 at = lw.PANEL_LANDSCAPE_LOGO_AT if panel and k == "landscape" else lw.LOGO_AT
                 chain += "[f%s];[f%s][lg%s]overlay=%d:%d" % (k, k, k, at[0], at[1])
@@ -959,7 +971,7 @@ def cut_file(req, ff, log=print):
     clip = {"id": cid, "kind": "custom", "start": start, "end": end, "member": member,
             "passage": lw.text_of(said, 0, len(said)) or "", "clean": bool(req.get("clean")),
             "post_credit": cfg.get("post_credit") or "", "house_name": "",
-            "date": req.get("date") or ""}
+            "date": req.get("date") or "", "from_file": True}
     files = render(out_folder, clip, member, cfg, ff, words, [], source=(path, 0.0), log=log)
     if not files:
         raise ValueError("The cut failed.")
