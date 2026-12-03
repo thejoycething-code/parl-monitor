@@ -774,8 +774,8 @@ def download_clip(manifest_base, start, end, out_path, yt_dlp="yt-dlp", ffmpeg=N
     Two routes. WINDOW: while the stream is live or freshly ended, the
     manifest takes start=...&end=... and returns just that span. OFFSET: once
     the sitting is an archive recording, the window is ignored, so the clip
-    is cut by offset from the recording's start with yt-dlp's section
-    download (ffmpeg does the cut). The caller says which (windowed), or
+    is cut by offset from the recording's start from its own HLS segments,
+    muxed on their timestamps (src/hlsfetch.cut_window). The caller says which (windowed), or
     it is probed."""
     start = start - datetime.timedelta(seconds=PAD_BEFORE)
     end = end + datetime.timedelta(seconds=PAD_AFTER)
@@ -789,10 +789,12 @@ def download_clip(manifest_base, start, end, out_path, yt_dlp="yt-dlp", ffmpeg=N
     else:
         if not (guid and event_start):
             raise RuntimeError("archive recording: need the event guid and its start to cut by offset")
-        a = (start - event_start).total_seconds()
-        b = (end - event_start).total_seconds()
-        cmd += ["--download-sections", "*{0}-{1}".format(_hms(a), _hms(b)), "--force-keyframes-at-cuts",
-                "https://parliamentlive.tv/Event/Index/{0}".format(guid)]
+        # Our own segment fetch, not yt-dlp's --download-sections: that cut the audio at
+        # the segment boundary and the video at the second, so the sound ran up to a
+        # segment (5.76 s) late (src/hlsfetch.cut_window, 3 December 2026).
+        from src import hlsfetch
+        return hlsfetch.cut_window(manifest_base, (start - event_start).total_seconds(),
+                                   (end - event_start).total_seconds(), out_path, ffmpeg or "ffmpeg", height=quality)
     out = subprocess.run(cmd, capture_output=True, text=True, timeout=1800, stdin=subprocess.DEVNULL)
     if out.returncode:
         raise RuntimeError("download failed: {0}".format((out.stderr or out.stdout).strip()[-300:]))

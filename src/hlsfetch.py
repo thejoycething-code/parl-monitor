@@ -148,3 +148,33 @@ def fetch_window(manifest_url, start_s, end_s, out_path, ffmpeg, height=1080,
         if os.path.exists(tmp):
             os.remove(tmp)
     return v_first, raw
+
+
+def cut_window(manifest_url, start_s, end_s, out_path, ffmpeg, height=1080, video_args=None, log=None):
+    """Write `out_path` holding exactly [start_s, end_s] of an archive sitting, sound on picture.
+
+    This replaces yt-dlp's `--download-sections` for archive recordings (3 December 2026).
+    That route asks ffmpeg to seek the video and audio renditions as two separate inputs:
+    the video is re-encoded from the exact second, but the audio is copied from the start
+    of the segment holding it, so the sound came out as late as the cut fell inside a
+    5.76 s segment (measured: 2.28 s on the first speaker of a Lords supercut; Chris:
+    "lips and voice aren't synced too well"). Here the segments are muxed on their own
+    timestamps (`fetch_window`) and the window is trimmed ONCE, both streams by the same
+    offset, re-encoding both so the cut is frame- and sample-exact."""
+    want = int(str(height or 576).lower().rstrip("p")) if str(height or "").lower().rstrip("p").isdigit() else 576
+    height = max([h for h in HEIGHT_TO_VIDEO if h <= want] or [min(HEIGHT_TO_VIDEO)])
+    tmp = os.path.splitext(out_path)[0] + "-segments.mp4"
+    first, _raw = fetch_window(manifest_url, start_s, end_s, tmp, ffmpeg, height=height, margin=0, log=log)
+    video_args = video_args or ["-c:v", "libx264", "-preset", "veryfast", "-crf", "17"]
+    # Trimmed by the decoded clock, both streams from the SAME instant, rather than by
+    # seeking the input: a seek lands each stream on its own frame or packet, and in a
+    # synthetic test it left the picture 60 ms behind the sound.
+    a, b = max(0.0, start_s - first), max(0.0, start_s - first) + (end_s - start_s)
+    graph = ("[0:v:0]trim=start={a:.3f}:end={b:.3f},setpts=PTS-{a:.3f}/TB[v];"
+             "[0:a:0]atrim=start={a:.3f}:end={b:.3f},asetpts=PTS-{a:.3f}/TB[a]").format(a=a, b=b)
+    subprocess.run([ffmpeg, "-y", "-loglevel", "error", "-i", tmp, "-filter_complex", graph,
+                    "-map", "[v]", "-map", "[a]", "-fps_mode", "passthrough"] + video_args +
+                   ["-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out_path],
+                   check=True, capture_output=True, stdin=subprocess.DEVNULL)
+    os.remove(tmp)
+    return out_path

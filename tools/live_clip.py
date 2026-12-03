@@ -177,8 +177,9 @@ def fetch_span(yt, ff, manifest, start, end, out_path, height, guid=None, event_
     by segment. An archive recording ignores them and returns the whole
     sitting (3 December 2026: 1,938 fragments, 2.8 GB, for a 90-second ask,
     so the fetch ran out of time), so with the event's guid and start the
-    span is cut by offset instead (yt-dlp --download-sections; src/debatepack
-    download_clip's archive route)."""
+    span is cut by offset instead, from the recording's own segments muxed on
+    their timestamps (src/hlsfetch.cut_window). Not yt-dlp's --download-sections:
+    that put the sound up to a segment (5.76 s) behind the picture."""
     from src import debatepack as dp
     cmd = [yt, "--no-warnings", "-f", dp.format_selector(height), "--merge-output-format", "mp4",
            "--ffmpeg-location", ff, "-o", out_path]
@@ -186,11 +187,9 @@ def fetch_span(yt, ff, manifest, start, end, out_path, height, guid=None, event_
         if honoured is None:
             honoured = dp.window_is_honoured(manifest, start, end)
         if not honoured:
-            a = (start - event_start).total_seconds()
-            b = (end - event_start).total_seconds()
-            run(cmd + ["--download-sections", "*%s-%s" % (dp._hms(a), dp._hms(b)), "--force-keyframes-at-cuts",
-                       "https://parliamentlive.tv/Event/Index/%s" % guid], timeout=900)
-            return out_path
+            from src import hlsfetch
+            return hlsfetch.cut_window(manifest, (start - event_start).total_seconds(),
+                                       (end - event_start).total_seconds(), out_path, ff, height=height)
     run(cmd + [dp.window_url(manifest, start, end)], timeout=600)
     return out_path
 
@@ -1582,6 +1581,12 @@ def _supercut_ie(conn, house, first, last, topics, client, log=print):
             "found": "%s (%s, %s)" % ((title or "the debate").split(" - ")[-1], venue, d.strftime("%A %-d %B"))}
 
 
+def join_command(ff, paths, out, key):
+    """The supercut's join: the concat filter, sound kept on picture (src/socialcut.join_command)."""
+    from src import socialcut as sc
+    return sc.join_command(ff, paths, out, lw.encoder(has_videotoolbox(ff), key))
+
+
 def supercut_request(req, cfg, yt, ff, conn, log=print, cut=None):
     """Cut each part (cut_request, house style or clean) and join the shapes in
     debate order. -> {files: {shape: path}, seconds, parts, ...}."""
@@ -1609,13 +1614,8 @@ def supercut_request(req, cfg, yt, ff, conn, log=print, cut=None):
         paths = [p["files"].get(k) for p in done]
         if not all(paths):
             continue
-        listing = os.path.join(folder, "%s.txt" % k)
-        with open(listing, "w") as fh:
-            for path in paths:
-                fh.write("file '%s'\n" % path.replace("'", "'\\''"))
         out = os.path.join(folder, "supercut-%s-%s.mp4" % (rid[-10:], k))
-        run([ff, "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", listing, "-c", "copy",
-             "-movflags", "+faststart", out], timeout=600)
+        run(join_command(ff, paths, out, k), timeout=900)
         files[k] = out
     return {"files": files, "seconds": round(sum(p["seconds"] for p in done), 1), "parts": done,
             "missing": len(req["parts"]) - len(done)}

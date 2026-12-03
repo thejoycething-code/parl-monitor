@@ -255,21 +255,21 @@ class ClipRouteTests(unittest.TestCase):
         self.assertFalse(dp.window_is_honoured("https://x/index.m3u8", start, end, fetch=fetch_arch))
 
     def test_archive_route_cuts_by_offset_from_the_recording_start(self):
+        """Through our own segment fetch, not yt-dlp's --download-sections, which put the
+        sound up to a segment behind the picture (3 December 2026)."""
+        from src import hlsfetch
         calls = []
-        real = dp.subprocess.run
-        dp.subprocess.run = lambda cmd, **kw: calls.append(cmd) or type("R", (), {"returncode": 0})()
+        real = hlsfetch.cut_window
+        hlsfetch.cut_window = lambda *a, **k: calls.append((a, k)) or a[3]
         try:
             es = datetime.datetime(2026, 9, 7, 15, 30, tzinfo=datetime.timezone.utc)
             start = datetime.datetime(2026, 9, 7, 16, 41, 0, tzinfo=dp.LONDON); end = start + datetime.timedelta(seconds=100)
             dp.download_clip("https://x/vod.m3u8", start, end, "out.mp4", "yt-dlp", None, "576", guid="G", event_start=es, windowed=False)
         finally:
-            dp.subprocess.run = real
-        cmd = calls[0]
-        self.assertIn("--download-sections", cmd)
-        i = cmd.index("--download-sections")
-        self.assertEqual(cmd[i + 1], "*00:10:55-00:12:44")        # 16:41:00 BST = 15:41Z = 660s after 15:30Z; -5s pad, +4s pad
-        self.assertEqual(cmd[-1], "https://parliamentlive.tv/Event/Index/G")
-        self.assertIn("bv*[height<=576]+ba/b[height<=576]/b", cmd)
+            hlsfetch.cut_window = real
+        (manifest, a, b, out, ff), kw = calls[0]
+        self.assertEqual((manifest, a, b, out), ("https://x/vod.m3u8", 655.0, 764.0, "out.mp4"))  # 660s after 15:30Z; -5s pad, +4s pad
+        self.assertEqual(kw["height"], "576")
 
 
 class ArchiveSearchTests(unittest.TestCase):
