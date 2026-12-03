@@ -5399,7 +5399,7 @@
       "sha256": "995f89771d9e2846a1d4551b0ef0449e478d5aa9349173b94f2f2ef8902435b7"
     },
     "2026-12-03": {
-      "bytes": 217063991,
+      "bytes": 226308537,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -5452,6 +5452,7 @@
         "pt-rollcalls",
         "sk-agenda",
         "sk-rollcalls",
+        "upr",
         "us-division-brief",
         "us-record",
         "us-schedule",
@@ -5459,11 +5460,10 @@
         "uy-rollcalls",
         "whatson"
       ],
-      "files": 14384,
-      "parts": 6,
+      "files": 14496,
       "published_by": "local",
-      "published_utc": "2026-12-03T06:53:22Z",
-      "sha256": "28f6732a398dac1f476784aaa75cc2f30ae09caaa64717229c8620370f19606e"
+      "published_utc": "2026-12-03T07:06:41Z",
+      "sha256": "af4947830594685b8e7065265d86964d4f2a4bb116abc128a5f1e90a9eed3596"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
