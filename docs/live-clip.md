@@ -446,6 +446,20 @@ answered in one plain line; the detail stays in the clip log.
    the narrow shapes. A clean Irish clip uses
    the same crop, so it is clean of their graphics too, credit kept.
 
+8. **Sound on picture** (Chris, 3 December 2026: "lips and voice aren't synced
+   too well. Fix this across all video editing tools"). Parliament TV archive
+   cuts were made with yt-dlp's `--download-sections`, which cut the video at
+   the second but the separate audio at the start of its 5.76 s segment, so
+   the sound ran up to a segment late (2.28 s on the first speaker of the demo
+   supercut). They now come from the archive's own segments, muxed on their
+   timestamps and trimmed once (src/hlsfetch.cut_window; also debate packs'
+   archive clips). Joins (supercuts, social-cut reels, country reels) use the
+   concat filter with each part's sound ended on its picture, via
+   src/socialcut.join_command, instead of the concat demuxer, whose picture
+   fell 20 to 30 ms further behind at each join (85 ms by a fourth speaker).
+   tests/test_av_sync.py checks both on flash-and-beep footage to within a
+   frame; docs/api-notes.md has the measurements.
+
 Fixed on the day: the Oireachtas archive item for a window is the one holding
 most of it (a window opened 40 seconds before Leaders' Questions had taken the
 motion before it, a minute of footage); and a ratio is never read inside a

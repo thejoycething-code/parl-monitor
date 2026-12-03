@@ -2019,3 +2019,21 @@ Measured from the laptop for `src/oireachtas_tv.py` (Dáil and Seanad clips).
 - The Akoma Ntoso record's `recordedTime` is to the minute and repeats
   through a section (the 26 November Oral Questions sections carry 08:47 on
   speech after speech), so it locates a window, not a cut point.
+
+## Parliament TV archive: separate audio and video renditions, and yt-dlp's sections (3 December 2026)
+
+The archive's HLS has video-only renditions (180p to 1080p) and one audio-only
+rendition, in 5.76 s TS segments; their own clocks differ by about 40 ms
+(video first PTS 63683.747, audio 63683.707 on the Lords sitting of 20
+November). `yt-dlp --download-sections` seeks the two renditions as separate
+ffmpeg inputs: it re-encodes the video from the exact second but copies the
+audio from the start of the segment holding it, so the cut's sound runs late by
+however far the cut fell into a segment (measured 2,279 ms on the first speaker
+of a supercut; anything from 0 to 5.8 s). Chris: "lips and voice aren't synced
+too well". Archive cuts now go through src/hlsfetch.cut_window: both
+renditions' segments muxed on their own timestamps, trimmed once by the decoded
+clock. Measured against a reference built from the raw segments: 20 ms, the
+measure's own floor. The live window (`?start=&end=`) returns whole segments of
+both renditions with matching sequence numbers; yt-dlp's merge of those
+measured 10 to 20 ms, so the live recording is left as it is. Oireachtas TV
+muxes audio into every rendition, so its cuts were always in sync (0 ms).
