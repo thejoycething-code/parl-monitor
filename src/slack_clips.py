@@ -29,7 +29,8 @@ channels in config/live-clip.yaml `slack.channels`, and keeps only messages
 that mention one of `slack.mention_ids` (James Bot's Slack user id). A tag
 inside a thread reply is not seen: tag James Bot in a new message.
 
-Answering: as James Bot, through the CoS's own sender (slack_bot.py; the
+Answering: as James Bot, through the CoS's own sender (slack_bot.py clip-reply, which
+posts only in a thread his listener handed over, else post; the
 Monitor holds no James Bot token, src/edition_thread.py), falling back to the
 Monitor's app when the sender is not on this machine.
 
@@ -174,14 +175,17 @@ def reply(channel, thread_ts, text, token=None, runner=subprocess.run, sender=No
     """Answer in the thread as James Bot; else as the Monitor's app. -> True when sent."""
     sender = sender or SENDER
     if sender and os.path.isfile(sender):
-        try:
-            proc = runner([os.environ.get("PYTHON", "python3"), sender, "post", channel, "--thread", thread_ts,
-                           "--no-joke"], input=text, capture_output=True, text=True, timeout=120)
-            last = (proc.stdout or "").strip().splitlines()[-1:] or ["{}"]
-            if proc.returncode == 0 and json.loads(last[0]).get("ok"):
-                return True
-        except Exception:  # noqa: BLE001  fall back to the Monitor's own app
-            pass
+        # clip-reply: any channel or DM where James Bot's listener handed a clip tag
+        # over; post: his approved channels (an older sender has only this)
+        for how in (["clip-reply", channel, thread_ts], ["post", channel, "--thread", thread_ts, "--no-joke"]):
+            try:
+                proc = runner([os.environ.get("PYTHON", "python3"), sender] + how, input=text,
+                              capture_output=True, text=True, timeout=120)
+                last = (proc.stdout or "").strip().splitlines()[-1:] or ["{}"]
+                if proc.returncode == 0 and json.loads(last[0]).get("ok"):
+                    return True
+            except Exception:  # noqa: BLE001  try the next way, then the Monitor's own app
+                pass
     if token:
         try:
             return bool(_post("chat.postMessage", {"channel": channel, "thread_ts": thread_ts, "text": text,

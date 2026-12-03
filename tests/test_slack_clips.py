@@ -94,8 +94,23 @@ class Reply(unittest.TestCase):
 
         with tempfile.NamedTemporaryFile(suffix=".py") as fake:
             self.assertTrue(sc.reply("C1", "102.0", "hello", runner=runner, sender=fake.name))
-        self.assertEqual(calls[0][0][2:], ["post", "C1", "--thread", "102.0", "--no-joke"])
+        self.assertEqual(calls[0][0][2:], ["clip-reply", "C1", "102.0"])
         self.assertEqual(calls[0][1], "hello")
+
+    def test_an_older_sender_without_clip_reply_falls_back_to_post(self):
+        calls = []
+
+        class Proc:
+            def __init__(self, ok):
+                self.returncode, self.stdout, self.stderr = (0, '{"ok": true}\n', "") if ok else (2, "", "usage")
+
+        def runner(cmd, **kw):
+            calls.append(cmd[2:])
+            return Proc(cmd[2] == "post")
+
+        with tempfile.NamedTemporaryFile(suffix=".py") as fake:
+            self.assertTrue(sc.reply("C1", "102.0", "hello", runner=runner, sender=fake.name))
+        self.assertEqual(calls, [["clip-reply", "C1", "102.0"], ["post", "C1", "--thread", "102.0", "--no-joke"]])
 
     def test_no_sender_and_no_token_sends_nothing(self):
         self.assertFalse(sc.reply("C1", "1.0", "x", sender="/nonexistent/slack_bot.py"))
