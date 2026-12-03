@@ -154,6 +154,181 @@ au:
   retention_days: 30
   language: en
 
+# Canada's provinces and territories (read 3 December 2026; docs/live-clip.md,
+# "Clips from a file you send"). None can be fetched by the tool, so each that
+# allows clips is `manual`: a person attaches the downloaded speech to a James
+# Bot message naming the province. "Except for length" in a province's terms is
+# read as trim-only: captions and the credit, nothing else, until its Speaker or
+# Clerk says captions are fine. Every one bars commercial use; Alberta, BC,
+# Nova Scotia and Newfoundland bar party or election advertising.
+ca-on:
+  status: manual
+  source: "Legislative Assembly of Ontario (ola.org video, the LAO's YouTube)"
+  terms: >-
+    ola.org copyright and privacy: the Speaker permits reuse of excerpts if the
+    use is "reasonable, fair and non-commercial, and must credit the
+    Assembly"; the coat of arms needs the Speaker's permission. No editing or
+    partisan clause. ola.org refuses robots at its firewall (403, robots.txt
+    included), so file only.
+  terms_url: "https://www.ola.org/en/office-assembly/copyright-privacy"
+  credit: "Video: Legislative Assembly of Ontario"
+  logo: true
+  retention_days: 30
+  language: en
+
+ca-qc:
+  status: manual
+  source: "Assemblée nationale du Québec (assnat.qc.ca video, 'Télécharger un extrait')"
+  terms: >-
+    assnat.qc.ca intellectual property: rebroadcasting the debates needs no
+    permission (ss. 48 and 49 of the Act respecting the National Assembly);
+    other reuse must be reasonable, fair, non-commercial and non-profit,
+    credit the source, not be "modified or altered", and not harm the honour
+    or reputation of the Assembly or the people shown; no promotional use
+    without permission (renseignements@assnat.qc.ca). Trim-only.
+  terms_url: "https://assnat.qc.ca/en/propos-site/droits-propriete-intellectuelle.html"
+  credit: "Source : Assemblée nationale du Québec"
+  edits: trim-only
+  logo: false
+  retention_days: 30
+  language: fr
+
+ca-ab:
+  status: manual
+  source: "Legislative Assembly of Alberta (Assembly Online, the Assembly's YouTube)"
+  terms: >-
+    Terms of use for audio and video recordings: excerpts for personal and
+    public non-commercial use; "may not be altered or modified, except for
+    length, or used in any form of undignified association"; not in
+    advertising for political party purposes or during general election or
+    by-election periods (laocommunications@assembly.ab.ca). Trim-only; not
+    during an Alberta election.
+  terms_url: "https://www.assembly.ab.ca/terms-of-use-for-audio-and-video-recordings"
+  credit: "Video: Legislative Assembly of Alberta"
+  edits: trim-only
+  logo: false
+  retention_days: 30
+  language: en
+
+ca-nl:
+  status: manual
+  source: "House of Assembly of Newfoundland and Labrador (assembly.nl.ca webcasts)"
+  terms: >-
+    Copyright and privacy statement: material "may not be altered or
+    modified, except for length", nor used in advertising for political
+    parties during election or by-election campaigns; commercial use needs
+    the Speaker's written approval (ClerkHOA@gov.nl.ca). Trim-only.
+  terms_url: "https://assembly.nl.ca/CopyrightPrivacyStatement.aspx"
+  credit: "Video: House of Assembly, Newfoundland and Labrador"
+  edits: trim-only
+  logo: false
+  retention_days: 30
+  language: en
+
+ca-nb:
+  status: manual
+  source: "Legislative Assembly of New Brunswick (legnb.ca webcasts, 'Download Webcast (MP4)')"
+  terms: >-
+    legnb.ca disclaimer: content may be reproduced for educational purposes,
+    private study, research or reporting without permission, provided it is
+    not presented as an official version. Nothing video-specific. The MP4s
+    sit on video.isilive.ca, whose robots.txt disallows everything: file only.
+  terms_url: "https://www.legnb.ca/en/disclaimer"
+  credit: "Video: Legislative Assembly of New Brunswick"
+  logo: true
+  retention_days: 30
+  language: null        # English or French per speech: detected
+
+ca-mb:
+  status: manual
+  source: "Legislative Assembly of Manitoba (ISILive video, the Assembly's YouTube)"
+  terms: >-
+    gov.mb.ca/legislature copyright: non-commercial use only; materials "may
+    not be altered or modified (except for length)" or used in any form of
+    undignified association; other uses need the Speaker's written
+    permission. Trim-only.
+  terms_url: "https://www.gov.mb.ca/legislature/copyright.html"
+  credit: "Video: Legislative Assembly of Manitoba"
+  edits: trim-only
+  logo: false
+  retention_days: 30
+  language: en
+
+ca-bc:
+  status: needs-agreement
+  agreement: null
+  source: "Legislative Assembly of British Columbia (video.leg.bc.ca, @BCLegislatureChannel)"
+  terms: >-
+    Guidelines for use of Hansard video: private study, research, criticism,
+    review or newspaper summary; not purposefully distorted; not for political
+    party advertising, election campaigns "or any other politically partisan
+    activity". Ask first (HansardServices@leg.bc.ca, or the media request form).
+  terms_url: "https://www.leg.bc.ca/parliamentary-business/broadcasts-and-webcasts/guidelines-for-use-of-hansard-video"
+
+ca-ns:
+  status: needs-agreement
+  agreement: null
+  source: "Nova Scotia House of Assembly (Legislative TV)"
+  terms: >-
+    Legislative TV terms (from search snippets; the site reset every
+    connection): educational and research purposes; original audio only;
+    not for political party advertising, election campaigns or any other
+    politically partisan activity. Ask first (LTV@novascotia.ca).
+  terms_url: "https://nslegislature.ca/legislative-business/legislative-tv"
+
+ca-pe:
+  status: needs-agreement
+  agreement: null
+  source: "Legislative Assembly of Prince Edward Island (archive.assembly.pe.ca)"
+  terms: >-
+    Reproduction "must be accurate, factual and complete and in no way serves
+    to editorialize, dramatize or misrepresent the video record"; breaches
+    may be an offence against the Assembly. Ask first.
+  terms_url: "https://www.assembly.pe.ca/node/3662"
+
+ca-sk:
+  status: not-built
+  source: "Legislative Assembly of Saskatchewan (Sliq Harmony)"
+  terms: >-
+    No current reuse terms found on 3 December 2026 (a 1988 Archives
+    checklist barred election-time use). Ask the Clerk.
+
+ca-terr:
+  status: not-built
+  source: "Yukon, Northwest Territories and Nunavut assemblies (own webcasts, YouTube)"
+  terms: >-
+    No reuse terms found for any of the three on 3 December 2026.
+
+eu:
+  status: manual
+  source: "European Parliament Multimedia Centre (multimedia.europarl.europa.eu, EP Live)"
+  how: >-
+    The Multimedia Centre's robots.txt disallows every Claude agent
+    (Claude-User, ClaudeBot and others), so the tool does not fetch from it:
+    a person downloads the speech with the Centre's own download and attaches
+    it to a James Bot message with the link to the full item, which the post
+    carries.
+  terms: >-
+    Legal notice, read 3 December 2026: reuse of EU-owned multimedia
+    ("© European Union, [year(s)] – Source: European Parliament") "is
+    authorised, for personal use or for further non-commercial or commercial
+    dissemination, provided that the entire item is reproduced and the
+    source is acknowledged"; "Any partial reproduction ... must also cite the
+    URL link of the complete item or the web page from which it was
+    sourced"; the author and source indications must not be deleted or
+    changed; the EP's own logo and trademarks need its prior consent (ours is
+    not theirs). Captions are not addressed; translated captions carry the
+    notice's translation disclaimer. Open terms, file route.
+  terms_url: "https://www.europarl.europa.eu/legal-notice/en/"
+  source_url: "https?://(?:multimedia|www)\\.europarl\\.europa\\.eu/[^\\s|>]+"
+  source_url_ask: >-
+    The European Parliament's terms ask that a clip cite the link to the full
+    video: send its Multimedia Centre link with the file.
+  credit: "© European Union, {year} – Source: European Parliament"
+  logo: true
+  retention_days: 30
+  language: null        # any of the EU's languages: detected
+
 ch:
   status: open
   source: "Parlament video archive (par-pcache.simplex.tv), linked from the Amtliches Bulletin"
@@ -308,14 +483,35 @@ be:
   language: null        # Dutch or French per speech: detected
 
 br:
-  status: not-built
-  source: "Camara dos Deputados (WebCamara, YouTube)"
+  status: manual
+  source: "Camara dos Deputados (WebCamara, TV Camara, YouTube)"
+  how: >-
+    Plenary transmissions only. No fetcher is built (camara.leg.br reset the
+    research connections on 3 December 2026), so a person downloads the
+    speech and attaches it to a James Bot message saying "Brazil".
   terms: >-
-    Videos of legislative activity are CC BY 4.0; the Camara's watermark must
-    not be removed. Open. Plenary speeches are collected from 11 October 2026
-    (tools/br_chamber.py, branch gaps-speeches); the clip step itself is not
-    built yet.
+    Videos of legislative transmissions are CC BY 4.0, and "A remoção da
+    marca d'água é vedada": every shape keeps the whole picture, letterboxed,
+    so the Camara's mark stays on screen, and our logo stays off the
+    landscape picture (crop: false). TV Camara's other programmes are
+    CC BY-NC-ND: not these. Clips can also be asked of
+    bancodeconteudo@camara.leg.br.
   terms_url: "https://www2.camara.leg.br/a-camara/documentos-e-pesquisa/arquivo/acervo-por-tipo/videos"
+  credit: "Vídeo: Câmara dos Deputados (CC BY 4.0)"
+  crop: false
+  logo: true
+  retention_days: 30
+  language: pt
+
+br-senado:
+  status: needs-agreement
+  agreement: null
+  source: "Senado Federal (TV Senado)"
+  terms: >-
+    senado.leg.br use policy (search summary; the page did not load): TV
+    Senado content may not be used for "propaganda política, ideológica,
+    comercial" or any transmission not expressly authorised
+    (seacer@senado.leg.br). Ask first.
 
 pl:
   status: not-built
@@ -334,29 +530,47 @@ hr:
     gaps-speeches); the video's reuse terms were not looked for. Not built.
 
 sk:
-  status: not-built
+  status: needs-agreement
+  agreement: null
   source: "NR SR video archive (tv.nrsr.sk, each speech's own video)"
   terms: >-
-    Speeches are collected from 11 October 2026 (tools/sk_chamber.py, branch
-    gaps-speeches), each with its own video link; the video's reuse terms were
-    not looked for. Not built.
+    Speeches are collected from 11 October 2026 (tools/sk_chamber.py), each
+    with its own video link. No reuse terms found on 3 December 2026, and the
+    Kancelaria limited automated access to /opendata/ on 21 October 2026:
+    ask with the pending request before any clip.
 
 it:
-  status: not-built
-  source: "webtv.camera.it, senato.it"
+  status: needs-agreement
+  agreement: null
+  source: "webtv.camera.it, webtv.senato.it"
   terms: >-
-    The Camera's legal notice reserves its multimedia under Law 633/1941
-    (original content reproducible with the source credited, video not
-    clearly covered). The Camera's speeches are collected from 21 October
-    2026 (tools/it_chamber.py, branch speeches-questions); the clip step is
-    not built while the video terms are unclear.
+    Camera legal notice (comunicazione.camera.it/policy/en_avvisolegale, read
+    3 December 2026): non-commercial use under CC BY-NC-ND 4.0; content "may
+    not be changed or used to create derivative works, without a prior
+    written authorisation of the Chamber", and items are reproduced in their
+    entirety. Senato (search summary): CC BY, derivative works need written
+    authorisation. A captioned excerpt is a changed work: ask first.
+  terms_url: "https://comunicazione.camera.it/policy/en_avvisolegale"
 
 es:
-  status: not-built
-  source: "Congreso de los Diputados, Canal Parlamento"
+  status: manual
+  source: "Congreso de los Diputados (congreso.es Archivo audiovisual, Canal Parlamento)"
+  how: >-
+    No fetcher and no Spanish speech collector: a person downloads the speech
+    from the Archivo audiovisual and attaches it to a James Bot message saying
+    "Spain" (or "Congreso") and the day, for the credit.
   terms: >-
-    No video reuse terms found on 11 October 2026; the Cortes are dissolved
-    until 23 December and there is no Spanish speech collector.
+    congreso.es aviso legal: reuse is allowed if "el contenido de la
+    información no sea alterado", the source is cited and the date of the
+    last update is given. The only video rule bars reusing the interpretation
+    recordings. Read as trim-only, like France: captions and the credit,
+    nothing else. The Senado has no terms found: not built.
+  terms_url: "https://www.congreso.es/es/cem/aviso-legal"
+  credit: "Fuente: Congreso de los Diputados, {date}"
+  edits: trim-only
+  logo: false
+  retention_days: 30
+  language: es
 
 # Speeches collected from 21 October 2026 (branch speeches-questions); no
 # clip tool for any of them, and their video terms were not looked for.
@@ -389,10 +603,14 @@ mx:
   status: not-built
   source: "Canal del Congreso (canaldelcongreso.gob.mx)"
   terms: >-
-    Cámara de Diputados speeches are collected from 29 October 2026 from the
-    Crónica's versiones estenográficas and the Diario de los Debates
-    (tools/mx_chamber.py, on GitHub's runners); the video's reuse terms were
-    not looked for. Not built.
+    Cámara de Diputados speeches are collected from 29 October 2026
+    (tools/mx_chamber.py). The Reglamento del Canal del Congreso, art. 6 (DOF
+    reform of 8 March 2017), as quoted in search results on 3 December 2026:
+    the signal and content are public and may be used by any medium "mencionando
+    la fuente y respetando el logotipo del Canal", except programmes whose
+    rights belong to third parties. The official text did not load (the
+    Canal's PDFs answer 404): read it before setting this to manual with
+    crop: false.
 do:
   status: not-built
   source: "Cámara de Diputados de la República Dominicana (its plenary broadcast)"
