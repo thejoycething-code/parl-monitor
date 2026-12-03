@@ -251,20 +251,26 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
     plan = lw.concat_plan(chunks, start, end)
     if plan:
         parts, offset = plan
-        listing = os.path.join(wdir, cid + ".concat.txt")
-        with open(listing, "w") as fh:
-            for path, keep in parts:
-                fh.write("file '%s'\noutpoint %.3f\n" % (path.replace("'", "'\\''"), keep))
-        source = ["-f", "concat", "-safe", "0", "-i", listing]
+        # The listener's half-minute chunks joined with the concat FILTER, each kept to its own
+        # length on both streams. Not the concat demuxer: on flash-and-beep chunks it put the
+        # sound 10 ms later at every join, 0.4 s by the end of a 20-minute clip (3 December 2026).
+        joined = os.path.join(wdir, cid + "-chunks.mp4")
+        run(sc.join_command(ff, [path for path, _keep in parts], joined,
+                            lw.encoder(has_videotoolbox(ff), "landscape"),
+                            ends=[keep for _path, keep in parts]), timeout=900)
+        source, source_file = ["-i", joined], joined
     elif fetch:
         log("  %s: not all recorded here; fetching it from Parliament" % cid)
         window = os.path.join(wdir, cid + "-window.mp4")
         a = datetime.datetime.fromtimestamp(start - lw.CUT_MARGIN_S, tz=datetime.timezone.utc)
         b = datetime.datetime.fromtimestamp(end + lw.CUT_MARGIN_S, tz=datetime.timezone.utc)
         fetch(a, b, window)
-        source, offset = ["-i", window], lw.CUT_MARGIN_S
+        source, source_file, offset = ["-i", window], window, lw.CUT_MARGIN_S
     else:
         return None
+    # the cut starts on a frame of the source, or the sound comes out up to 60 ms early (src/avsync.py)
+    from src import avsync
+    offset = avsync.on_frame(ff, source_file, offset)
     heard = [(w, x - start, y - start) for w, x, y in transcript if x >= start - 0.05 and y <= end + 0.6]
     name = (member or {}).get("name") or ""
     party = (member or {}).get("party") or ""
