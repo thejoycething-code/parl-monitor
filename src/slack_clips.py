@@ -237,8 +237,9 @@ def files_for(clip, shapes):
     return [files[k] for k in (shapes or [cd.DEFAULT_SHAPE]) if files.get(k) and os.path.isfile(files[k])]
 
 
-def reply_files(channel, thread_ts, text, paths, runner=subprocess.run, sender=None):
-    """Post the answer with the clips attached, as James Bot (slack_bot.py clip-file). -> True when sent."""
+def reply_files(channel, thread_ts, text, paths, runner=subprocess.run, sender=None, log=print):
+    """Post the answer with the clips attached, as James Bot (slack_bot.py clip-file). -> True when sent.
+    Why it was not sent (a missing files:write scope, say) goes to the log."""
     sender = sender or SENDER
     if not paths or not sender or not os.path.isfile(sender):
         return False
@@ -246,6 +247,11 @@ def reply_files(channel, thread_ts, text, paths, runner=subprocess.run, sender=N
         proc = runner([os.environ.get("PYTHON", "python3"), sender, "clip-file", channel, thread_ts] + list(paths),
                       input=text, capture_output=True, text=True, timeout=900)
         last = (proc.stdout or "").strip().splitlines()[-1:] or ["{}"]
-        return proc.returncode == 0 and bool(json.loads(last[0]).get("ok"))
-    except Exception:  # noqa: BLE001
+        answer = json.loads(last[0])
+        if proc.returncode == 0 and answer.get("ok"):
+            return True
+        log("  slack clip-file: %s" % (answer.get("error") or (proc.stderr or "").strip()[-200:]))
+        return False
+    except Exception as exc:  # noqa: BLE001
+        log("  slack clip-file: %s" % exc)
         return False
