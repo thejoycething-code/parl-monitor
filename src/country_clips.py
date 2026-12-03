@@ -826,11 +826,26 @@ def find_passage(words, passage, min_ratio=0.5):
 CREDIT_STYLE = "Style: Credit,{font},{size},&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.5,0,9,40,40,40,1"
 
 
-def with_credit(ass, credit, duration, size):
-    """Add the source credit, small, top right, for the clip's whole length."""
+def credit_lines(credit, size, width):
+    """The credit broken onto two lines (at a sentence end, else the comma
+    nearest the middle) when one line would run off a frame `width` wide;
+    the subtitles never wrap on their own (WrapStyle 2)."""
+    if not width or len(credit) * size * 0.52 <= width - 80:
+        return credit
+    cuts = [m.end() for m in re.finditer(r"\. ", credit)] or [m.end() for m in re.finditer(r", ", credit)]
+    if not cuts:
+        return credit
+    at = min(cuts, key=lambda c: abs(c - len(credit) / 2))
+    return credit[:at].rstrip() + r"\N" + credit[at:].lstrip()
+
+
+def with_credit(ass, credit, duration, size, width=None):
+    """Add the source credit, small, top right, for the clip's whole length,
+    on two lines where one would not fit a frame `width` wide."""
     from src import socialcut as sc
     if not credit:
         return ass
+    credit = credit_lines(credit, size, width)
     head, sep, events = ass.partition("[Events]")
     head = head.rstrip("\n") + "\n" + CREDIT_STYLE.format(font=sc.FONT, size=size) + "\n\n"
     line = "Dialogue: 3,%s,%s,Credit,,0,0,0,,%s\n" % (sc._ts(0.0), sc._ts(max(duration, 0.5)), credit)

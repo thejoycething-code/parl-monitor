@@ -592,8 +592,38 @@ HOUSE = {
     "portrait": ((1080, 1350), 864, (540, 1190), 62, 30, 4, (50, 960), 260),
 }
 LOGO_AT = (60, 70)
+PANEL_LANDSCAPE_LOGO_AT = (1620, 120)   # Irish 16:9: top right under the credit, clear of their bug top left
 X_VIDEO_MAX_S = 140        # X's longest video for an account without Premium (2m20s)
 CUSTOM_MIN_S, CUSTOM_MAX_S = 5.0, 20 * 60.0
+
+
+# Ireland's picture-plus-panel layout (Chris, 3 December 2026: "Can we do something about the Dail's
+# burned on graphics? Ideally by not having them?"). Oireachtas TV has no clean feed: every source
+# carries their logo bug (top left), an always-on business strap and, for about ten seconds a
+# speech, the member's strap, all in the lower third. So the narrow shapes take only the picture
+# above every strap (the top PANEL_ROWS of the 1080-tall source), keep the house crop width, and
+# put a house-colour panel below it; the name plate and captions (HOUSE's positions already fall
+# in it) and the credit go on the panel side. 16:9 and raw stay as broadcast, which keeps their
+# watermark; there our captions move above their strap and the name plate is left out (theirs
+# names the speaker).
+PANEL_ROWS = 672                    # source rows 0-448 of 720: above the office-holder strap (449)
+PANEL_COLOUR = "0x52575C"           # the house's dark grey (src/socialcut.py INK)
+PANEL_LANDSCAPE_CAPTION = (960, 610)
+
+
+def panel_height(key):
+    """The picture's height in the frame, panel below it."""
+    (w, _h), crop = HOUSE[key][0], HOUSE[key][1]
+    return int(round(PANEL_ROWS * w / float(crop or 1920))) // 2 * 2
+
+
+def panel_filter(key, anchor=0.5):
+    """ffmpeg filter for one narrow shape in Ireland's layout, from a 1920x1080 source."""
+    (w, h), crop = HOUSE[key][0], HOUSE[key][1]
+    crop = crop or 1920
+    x = int(max(0, min(1920 - crop, round(1920 * anchor - crop / 2.0))) // 2 * 2)
+    return ("crop=%d:%d:%d:0,scale=%d:%d:flags=lanczos,pad=%d:%d:0:0:color=%s,setsar=1"
+            % (crop, PANEL_ROWS, x, w, panel_height(key), w, h, PANEL_COLOUR))
 
 
 def frame_filter(key, anchor=0.5):

@@ -378,7 +378,7 @@ def ass_track(items, font=FONT):
     return ass_document(items, font, (FRAME_W, FRAME_H), CAPTION_POS, CAPTION_SIZE, PLATE_Y, 60)
 
 
-def ass_document(items, font, play, caption_pos, caption_size, plate_y, plate_x):
+def ass_document(items, font, play, caption_pos, caption_size, plate_y, plate_x, plate=True):
     """The one ASS builder behind both the vertical reel and the 16:9 full speech:
     same plate, same caption style, different canvas and positions."""
     play_w, play_h = play
@@ -400,13 +400,14 @@ def ass_document(items, font, play, caption_pos, caption_size, plate_y, plate_x)
         dur = it["duration"]
         a, b = off + 0.1, off + min(dur, PLATE_SECONDS)
         w = max(int(len(it["name"]) * 31 + 90), int(len(it.get("party", "")) * 21 + 90))
-        ev.append("Dialogue: 0,%s,%s,Shape,,0,0,0,,{\\an7\\pos(%d,%d)\\1c%s\\bord0\\shad0\\fad(120,120)\\p1}m 0 0 l %d 0 l %d 78 l 0 78{\\p0}"
-                  % (_ts(a), _ts(b), plate_x, plate_y, override_colour(BLUE), w, w))
-        ev.append("Dialogue: 0,%s,%s,Shape,,0,0,0,,{\\an7\\pos(%d,%d)\\1c%s\\bord0\\shad0\\fad(120,120)\\p1}m 0 0 l %d 0 l %d 60 l 0 60{\\p0}"
-                  % (_ts(a), _ts(b), plate_x, plate_y + 78, override_colour(INK), w, w))
-        ev.append("Dialogue: 1,%s,%s,Name,,0,0,0,,{\\pos(%d,%d)\\fad(120,120)}%s" % (_ts(a), _ts(b), plate_x + 28, plate_y + 8, it["name"]))
-        if it.get("party"):
-            ev.append("Dialogue: 1,%s,%s,Party,,0,0,0,,{\\pos(%d,%d)\\fad(120,120)}%s" % (_ts(a), _ts(b), plate_x + 28, plate_y + 86, it["party"]))
+        if plate:                                           # else the broadcaster's own strap names them
+            ev.append("Dialogue: 0,%s,%s,Shape,,0,0,0,,{\\an7\\pos(%d,%d)\\1c%s\\bord0\\shad0\\fad(120,120)\\p1}m 0 0 l %d 0 l %d 78 l 0 78{\\p0}"
+                      % (_ts(a), _ts(b), plate_x, plate_y, override_colour(BLUE), w, w))
+            ev.append("Dialogue: 0,%s,%s,Shape,,0,0,0,,{\\an7\\pos(%d,%d)\\1c%s\\bord0\\shad0\\fad(120,120)\\p1}m 0 0 l %d 0 l %d 60 l 0 60{\\p0}"
+                      % (_ts(a), _ts(b), plate_x, plate_y + 78, override_colour(INK), w, w))
+            ev.append("Dialogue: 1,%s,%s,Name,,0,0,0,,{\\pos(%d,%d)\\fad(120,120)}%s" % (_ts(a), _ts(b), plate_x + 28, plate_y + 8, it["name"]))
+            if it.get("party"):
+                ev.append("Dialogue: 1,%s,%s,Party,,0,0,0,,{\\pos(%d,%d)\\fad(120,120)}%s" % (_ts(a), _ts(b), plate_x + 28, plate_y + 86, it["party"]))
         cards = it["cards"]
         for i, (lines, s, e) in enumerate(cards):
             start = max(0.0, s - 0.1)                       # the deliberate lead-in

@@ -59,7 +59,12 @@ uk:
 ie:
   edits: full
   posts: plain
-  credit: "Oireachtas TV. © Houses of the Oireachtas, reproduced under licence"
+  # The sitting's House and date (PSI licence 4.1(3)); filled per clip (tools/live_clip.py credit_text).
+  credit: "Oireachtas TV, {house}, {date}. © Houses of the Oireachtas, reproduced under licence"
+  # Their logo bug and straps are burned in and no clean feed exists (3 December 2026): the narrow
+  # shapes show the picture above the straps with our panel below; 16:9 and raw stay as broadcast
+  # (src/livewatch.py PANEL_ROWS).
+  layout: panel
   post_credit: "Video: Oireachtas TV, © Houses of the Oireachtas, reproduced under the Oireachtas (Broadcast Proceedings) PSI Licence."
   # Almost all Dáil business is in English; Irish-language passages are
   # transcribed poorly by the English model and are better clipped by hand.
