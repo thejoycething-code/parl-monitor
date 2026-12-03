@@ -153,6 +153,15 @@ class Sources(unittest.TestCase):
         self.assertEqual(src["kind"], "vod")
         self.assertEqual(src["playlist"], ITEM + "hls_1.m3u8")
 
+    def test_a_window_opened_just_before_an_item_gets_that_item(self):
+        # 3 December 2026: a speech found in words opens its window a margin
+        # before the item's start; the item holding most of it is the one wanted,
+        # not the debate before (or nothing).
+        a, b = ts("2026-11-26T12:02:40+00:00"), ts("2026-11-26T12:03:20+00:00")
+        src = otv.source_for("dail", "2026-11-26", a, b, fetch=fake_fetch(PAGES), now=b + 30 * 86400)
+        self.assertEqual(src["kind"], "vod")
+        self.assertEqual(src["playlist"], ITEM + "hls_1.m3u8")
+
     def test_the_live_window_when_the_archive_has_nothing(self):
         t = ts("2026-11-26T15:00:00+00:00")
         pages = dict(PAGES, **{"https://dail.oireachtas.ie/hls.m3u8?start=": DAIL_MASTER.format(q="?start=x")})

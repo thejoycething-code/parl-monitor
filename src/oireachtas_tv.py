@@ -319,8 +319,14 @@ class Day:
         return item["_playlist"], item["_segments"]
 
     def covering(self, start, end=None):
-        """The archive item that holds `start` (and as much of the span as
-        it can), or None when nothing published holds it yet."""
+        """The archive item that holds the most of [start, end] (for a single
+        moment, the one holding it), or None when nothing published holds any.
+
+        Not simply the one holding `start`: a window opened a little before an
+        item (a speech found by words starts at "12:02 Leaders' Questions", less
+        a margin) would otherwise get the debate before it, which ended a minute
+        in (3 December 2026: Mary Lou McDonald's 2 December question was cut
+        from 60 seconds of the previous motion and failed)."""
         end = end if end is not None else start
         best = None
         for it in self.items():
@@ -330,9 +336,16 @@ class Day:
                 self.log("  item %s unreadable: %s" % (it.get("time"), exc))
                 continue
             sp = it.get("_span")
-            if not sp or not (sp[0] <= start < sp[1]):
+            if not sp:
                 continue
-            cover = min(sp[1], end) - start
+            if end > start:
+                cover = min(sp[1], end) - max(sp[0], start)
+                if cover <= 0:
+                    continue
+            elif sp[0] <= start < sp[1]:
+                cover = 0
+            else:
+                continue
             if best is None or cover > best[0]:
                 best = (cover, it)
         return best[1] if best else None
