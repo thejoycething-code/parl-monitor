@@ -33,7 +33,7 @@ import re
 import shutil
 import subprocess
 
-from src import alignclip
+from src import alignclip, avsync
 
 # CitizenGO brand tokens, Brand Guidelines (Updated Q3 2026): Brand Blue, Dark Gray, Light Gray.
 BLUE = "#4285F4"
@@ -462,7 +462,7 @@ def video_end(ff, path):
     return best * int(tb.group(1)) / float(tb.group(2)) if best is not None else None
 
 
-def join_command(ff, paths, out, video_args=None):
+def join_command(ff, paths, out, video_args=None, ends=None):
     """ffmpeg joining clips end to end, sound kept on picture: the concat FILTER,
     re-encoded once.
 
@@ -471,11 +471,15 @@ def join_command(ff, paths, out, video_args=None):
     longer than its picture (whole AAC frames), the demuxer starts the next part
     after the longer of the two, and the picture fell further behind the sound at
     every join (measured on a supercut: 61 ms by the third speaker, 85 ms by the
-    fourth). The filter ends every part on both streams together."""
+    fourth). The filter ends every part on both streams together.
+
+    `ends`, when given, are the seconds to keep of each part (the live listener's
+    chunks, each kept to its own wall-clock length); otherwise each part ends
+    with its picture."""
     cmd = [ff, "-y", "-loglevel", "error"]
     for path in paths:
         cmd += ["-i", path]
-    ends = [video_end(ff, p) for p in paths]
+    ends = list(ends) if ends is not None else [video_end(ff, p) for p in paths]
     graph, pads = [], ""
     for i, end in enumerate(ends):
         if end:
@@ -590,6 +594,7 @@ def build(pack_dir, ff, yt, render_only=False, log=print, whisper_model="small.e
             continue
         first, last, ratio = span
         start, end = cut_bounds(words, first, last)
+        start = avsync.on_frame(ff, window, start)      # a mid-frame start puts the sound up to 60 ms early
         part, vpart = os.path.join(hd, s + ".mp4"), os.path.join(hd, s + "-v.mp4")
         _run([ff, "-y", "-loglevel", "error", "-ss", "%.3f" % start, "-i", window, "-t", "%.3f" % (end - start),
               "-vf", "fps=25,format=yuv420p", "-c:v", "libx264", "-crf", "18", "-preset", "medium",

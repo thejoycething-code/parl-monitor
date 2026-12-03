@@ -101,8 +101,9 @@ def align(words, passage, min_ratio=0.6):
 
 
 def cut(media_path, start_s, end_s, out_path, ffmpeg, pad_before=0.35, pad_after=0.5):
-    ss = max(0.0, start_s - pad_before)
-    subprocess.run([ffmpeg, "-y", "-loglevel", "error", "-ss", "%.2f" % ss, "-i", media_path, "-t", "%.2f" % (end_s + pad_after - ss),
+    from src import avsync          # from a frame start: mid-frame, the sound comes out up to 60 ms early
+    ss = avsync.on_frame(ffmpeg, media_path, max(0.0, start_s - pad_before))
+    subprocess.run([ffmpeg, "-y", "-loglevel", "error", "-ss", "%.3f" % ss, "-i", media_path, "-t", "%.2f" % (end_s + pad_after - ss),
                     "-vf", "scale=1024:576,fps=25", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "aac", "-ar", "48000", "-ac", "2",
                     out_path], check=True, stdin=subprocess.DEVNULL)
     return out_path

@@ -804,11 +804,15 @@ def fetch_window(ff, span, out_path):
     over HTTP it seeks by byte range, so a speech in a four-hour sitting costs
     the speech. -> seconds of the source at which the window begins."""
     start = max(0.0, float(span.get("start") or 0.0))
+    # On the 25 fps grid (every European source here is 25 or 50 fps): a stream copy from a
+    # mid-frame second came out with the sound a frame late (src/avsync.py, 3 December 2026).
+    from src import avsync
+    start = avsync.on_frame(ff, None, start, grid=(0.0, avsync.DEFAULT_FRAME))
     cmd = [ff, "-y", "-loglevel", "error"]
     if str(span["media"]).startswith("http"):
         cmd += ["-user_agent", UA]
     if start:
-        cmd += ["-ss", "%.2f" % start]
+        cmd += ["-ss", "%.3f" % start]
     cmd += ["-i", span["media"]]
     if span.get("end") is not None:
         cmd += ["-t", "%.2f" % (float(span["end"]) - start)]
@@ -954,6 +958,8 @@ def cut_pack(pack_dir, sources=None, only=None, video=None, model=WHISPER_MODEL,
             continue
         window, words, (first, last, ratio), span = found
         start, end = sc.cut_bounds(words, first, last)
+        from src import avsync      # from a frame start: mid-frame, the sound comes out up to 60 ms early
+        start = avsync.on_frame(ff, window, start)
         part, vpart = os.path.join(wdir, s + "-part.mp4"), os.path.join(wdir, s + "-v.mp4")
         run([ff, "-y", "-loglevel", "error", "-ss", "%.3f" % start, "-i", window, "-t", "%.3f" % (end - start),
              "-vf", "scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2,fps=25,format=yuv420p",

@@ -26,7 +26,7 @@ import os
 import re
 import shutil
 
-from src import alignclip, socialcut as sc
+from src import alignclip, avsync, socialcut as sc
 
 MIN_WORDS = 120            # below this a contribution is an intervention
 MERGE_GAP_S = 240.0        # a speaker's next contribution within this of the last one's end is the same speech
@@ -372,6 +372,7 @@ def build(pack_dir, ff, log=print, whisper_model="small.en", only=None, provisio
         if r1 is None or r2 is None:
             log("  [trim] %s%s" % ("start from Hansard time" if r1 is None else "", "; end from Hansard time" if r2 is None else ""))
         part = os.path.join(hd, tag + ".mp4")
+        start = avsync.on_frame(ff, window, start)      # a mid-frame start puts the sound up to 60 ms early
         sc._run([ff, "-y", "-loglevel", "error", "-ss", "%.3f" % start, "-i", window, "-t", "%.3f" % (end - start),
                  "-vf", "fps=25,format=yuv420p", "-c:v", "libx264", "-crf", "18", "-preset", "medium",
                  "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2", part])

@@ -169,7 +169,9 @@ def cut_window(manifest_url, start_s, end_s, out_path, ffmpeg, height=1080, vide
     # Trimmed by the decoded clock, both streams from the SAME instant, rather than by
     # seeking the input: a seek lands each stream on its own frame or packet, and in a
     # synthetic test it left the picture 60 ms behind the sound.
-    a, b = max(0.0, start_s - first), max(0.0, start_s - first) + (end_s - start_s)
+    from src import avsync          # and from a frame start: mid-frame, the picture rounds and the sound does not
+    a = avsync.on_frame(ffmpeg, tmp, max(0.0, start_s - first))
+    b = a + (end_s - start_s)
     graph = ("[0:v:0]trim=start={a:.3f}:end={b:.3f},setpts=PTS-{a:.3f}/TB[v];"
              "[0:a:0]atrim=start={a:.3f}:end={b:.3f},asetpts=PTS-{a:.3f}/TB[a]").format(a=a, b=b)
     subprocess.run([ffmpeg, "-y", "-loglevel", "error", "-i", tmp, "-filter_complex", graph,
