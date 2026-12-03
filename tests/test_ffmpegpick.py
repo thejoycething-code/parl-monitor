@@ -37,5 +37,18 @@ class PickTests(unittest.TestCase):
             self.assertFalse(ffmpegpick._has_libass("/x"))
 
 
+    def test_builds_outside_the_running_python_are_candidates(self):
+        found = {"/Library/Frameworks/Python.framework/Versions/*/lib/python*/site-packages/imageio_ffmpeg/binaries/ffmpeg-*":
+                 ["/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/imageio_ffmpeg/"
+                  "binaries/ffmpeg-macos-aarch64-v7.1"]}
+        with mock.patch.object(ffmpegpick.shutil, "which", return_value="/opt/homebrew/bin/ffmpeg"), \
+                mock.patch.dict("sys.modules", {"imageio_ffmpeg": None}), \
+                mock.patch.object(ffmpegpick.glob, "glob", side_effect=lambda p: found.get(p, [])), \
+                mock.patch.object(ffmpegpick.os, "access", return_value=True):
+            got = ffmpegpick.candidates()
+        self.assertEqual(got[0], "/opt/homebrew/bin/ffmpeg")
+        self.assertIn(found[list(found)[0]][0], got)
+
+
 if __name__ == "__main__":
     unittest.main()

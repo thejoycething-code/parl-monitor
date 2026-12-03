@@ -323,6 +323,51 @@ canvases:write, and polling needs channels:history and a seat in each channel.
 Nothing is posted beyond the thread answers: clips stay on the staff site,
 under the same footage terms.
 
+### In words, and in the shape you want (3 December 2026)
+
+Chris: "Can you make it so you don't need exact time stamps but can be
+descriptive ... offer a variety of cuts, 16x9, 4:5, square, 9x16 with subs and
+logo in our usual style. If a size isn't requested default to 4:5."
+
+    @James Bot Danny Kruger's speech on assisted dying yesterday
+    @James Bot Mary Lou McDonald at Leaders' Questions on Tuesday, 9:16
+    @James Bot the whole of Jas Athwal's speech on 2 December, all shapes
+    @James Bot <Parliament TV link> Jas Athwal, the bit about libraries, square and 16:9
+
+James Bot's listener hands over any tag with a TV link, and any tag that asks
+for a clip (clip, cut, video, footage, reel) of a sitting thing (speech,
+question, debate, Commons, Dáil, Leaders' Questions...). The clip lane
+(`describe` in tools/live_clip.py, src/clip_describe.py):
+
+* **Who**: a member's name as the store holds it (a surname alone when no one
+  else has it); Commons and Lords, then the Dáil and Seanad.
+* **When**: today, yesterday, a weekday, "this week", "last week", a date; else
+  the last 14 days, latest first.
+* **What**: the words left over (the subject) pick the debate and the speech.
+* **Where it is**: Hansard's member search and the debate's contribution clocks
+  (a speech is joined across short interventions), then the sitting's
+  Parliament TV recording by venue; for Ireland, the day's debate record, placed
+  from the item's start on the Oireachtas TV day page plus the words spoken
+  before it (the record's recordedTime is only ten-minute marks).
+* **The cut**: that stretch is heard (with 40 seconds either side) and cut at the
+  speech's own first and last words (src/speechcut.trim_bounds). A speech up to
+  2:30 is cut whole; a longer one gives about 75 seconds around the subject,
+  else around the best quote, else the opening, ending on a sentence. "The whole
+  speech" cuts all of it (up to 20 minutes).
+* **Shapes**: every shape is cut with captions and our logo as always; the ones
+  asked for (4:5 by default; "all shapes" for every one) are attached in the
+  thread by James Bot (slack_bot.py `clip-file`, which needs the app's
+  files:write scope), with the page for the rest. If the upload fails the
+  answer links the page instead.
+
+Two fixes the first tests found (3 December 2026): an archive recording
+ignores the manifest's start/end and returns the whole sitting, so
+`fetch_span` cuts it by offset (yt-dlp --download-sections) when the window is
+not honoured; and the runner's venv has no imageio-ffmpeg, so
+src/ffmpegpick.py also looks for the bundled build under the framework Python
+(Homebrew's ffmpeg has no libass and cannot burn captions). A failure is
+answered in one plain line; the detail stays in the clip log.
+
 ## The content engine: key-debate video, cut on request
 
 Chris, 1 December 2026: "Is it possible to have it automatically suggest video

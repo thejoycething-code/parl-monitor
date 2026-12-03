@@ -170,14 +170,28 @@ def run(cmd, timeout=900):
     return out
 
 
-def fetch_span(yt, ff, manifest, start, end, out_path, height):
-    """The live stream between two wall-clock times, as an mp4, copied segment
-    by segment with no re-encoding (the live manifest honours start/end;
-    src/debatepack.window_is_honoured)."""
+def fetch_span(yt, ff, manifest, start, end, out_path, height, guid=None, event_start=None, honoured=None):
+    """A stretch of a sitting between two wall-clock times, as an mp4.
+
+    The live stream honours start/end on its manifest and is copied segment
+    by segment. An archive recording ignores them and returns the whole
+    sitting (3 December 2026: 1,938 fragments, 2.8 GB, for a 90-second ask,
+    so the fetch ran out of time), so with the event's guid and start the
+    span is cut by offset instead (yt-dlp --download-sections; src/debatepack
+    download_clip's archive route)."""
     from src import debatepack as dp
     cmd = [yt, "--no-warnings", "-f", dp.format_selector(height), "--merge-output-format", "mp4",
-           "--ffmpeg-location", ff, "-o", out_path, dp.window_url(manifest, start, end)]
-    run(cmd, timeout=600)
+           "--ffmpeg-location", ff, "-o", out_path]
+    if guid and event_start:
+        if honoured is None:
+            honoured = dp.window_is_honoured(manifest, start, end)
+        if not honoured:
+            a = (start - event_start).total_seconds()
+            b = (end - event_start).total_seconds()
+            run(cmd + ["--download-sections", "*%s-%s" % (dp._hms(a), dp._hms(b)), "--force-keyframes-at-cuts",
+                       "https://parliamentlive.tv/Event/Index/%s" % guid], timeout=900)
+            return out_path
+    run(cmd + [dp.window_url(manifest, start, end)], timeout=600)
     return out_path
 
 
@@ -197,7 +211,11 @@ def has_videotoolbox(ff):
 
 
 def _esc(path):
-    return path.replace("\\", "\\\\").replace(":", "\\:").replace("'", "\\'").replace(",", "\\,")
+    """A path for a filter option written inside single quotes (ass='...'):
+    backslash and colon escaped for the option parser; a single quote closes
+    the quoting, is passed escaped twice (graph, then option), and reopens it.
+    Spaces and commas are safe inside the quotes."""
+    return path.replace("\\", "\\\\").replace(":", "\\:").replace("'", "'\\\\\\''")
 
 
 def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=print):
@@ -745,12 +763,27 @@ def cut_request(req, cfg, yt, ff, conn, log=print):
             wb = datetime.datetime.fromtimestamp(end + lw.CUT_MARGIN_S, tz=datetime.timezone.utc)
         else:
             log("  request %s: fetching %.0fs from Parliament TV" % (rid, end - start))
-            fetch_span(yt, ff, manifest, wa, wb, window, 1080)
+            fetch_span(yt, ff, manifest, wa, wb, window, 1080, guid=guid, event_start=event_start)
         rel = alignclip.transcribe(window, window[:-4] + ".wav", ff, model_size=model,
                                    words_json=window[:-4] + ".words.json", log=lambda *_x: None)
         words = lw.absolute_words(rel, wa)
         chunks = [(wa.timestamp(), wb.timestamp() if not ie_house else wa.timestamp() + _duration(ff, window),
                    window)]
+    if req.get("speech_text") and words:
+        # A request in words (src/clip_describe.py): the record only places the
+        # speech to the minute, so find its first and last words in what was
+        # heard, then keep the whole of it or its best minute or so.
+        from src import speechcut, clip_describe as cd
+        base = min(w[1] for w in words)
+        rel_words = [(w, x - base, y - base) for w, x, y in words]
+        a, b, _h, _t = speechcut.trim_bounds(rel_words, req["speech_text"], base, (start + cd.WINDOW_MARGIN_S,
+                                                                                    end - cd.WINDOW_MARGIN_S), log=log)
+        a, b = base + a, base + b
+        heard_all = [w for w in words if w[1] >= a - 0.05 and w[2] <= b + 0.3]
+        quote = lw.best_quote(lw.text_of(heard_all, 0, len(heard_all)), patterns_for([]))
+        start, end = cd.choose_span(words, a, b, req.get("topics") or [], quote=quote or "",
+                                    whole_speech=bool(req.get("whole")))
+        req["speech_seconds"] = round(b - a, 1)
     said = [w for w in words if w[1] >= start - 0.05 and w[2] <= end + 0.3]
     cid = "own-" + rid[-10:]
     clip = {"id": cid, "kind": "custom", "start": start, "end": end, "member": member,
@@ -914,7 +947,17 @@ def slack_page():
     return base.rstrip("/") + "/debate-packs/today.html"
 
 
-def slack_requests(slack, cfg, yt, ff, conn, get=None, send=None, cut=None, log=print):
+def failure_text(exc):
+    """A short answer for the thread when a cut fails. The reasons written for
+    people (ValueError) are passed on; anything else (a command that failed, a
+    timeout) stays in the log, never in Slack."""
+    if isinstance(exc, ValueError) and str(exc):
+        return "I couldn't cut that: %s" % str(exc)[:300]
+    return ("I couldn't cut that one: something went wrong on my side fetching or cutting the video. It's in "
+            "the clip log; try again in a few minutes, or ask Christopher.")
+
+
+def slack_requests(slack, cfg, yt, ff, conn, get=None, send=None, cut=None, find=None, attach=None, log=print):
     from src import slack_clips as sc
     tags = []
     if slack.get("polls", True) and slack.get("channels"):
@@ -930,31 +973,331 @@ def slack_requests(slack, cfg, yt, ff, conn, get=None, send=None, cut=None, log=
     if slack.get("inbox"):
         tags += sc.inbox(slack["inbox"], log=log)
     send = send or (lambda ch, ts, text: sc.reply(ch, ts, text, token=slack.get("token")))
+    attach = attach or sc.reply_files
     cut = cut or cut_request
+    find = find or (lambda text: describe(text, conn, log=log))
     done = []
     for tag in tags:
         where = tag.get("thread_ts") or tag["ts"]
         req, problem = sc.parse(tag["text"])
+        found = ""
         if problem:
-            send(tag["channel"], where, problem + " " + sc.HELP)
-            done.append((tag["ts"], "help"))
-            continue
+            # no link and times: a request in words (src/clip_describe.py)
+            send(tag["channel"], where, "Looking for it now.")
+            try:
+                req = find(tag["text"])
+            except Exception as exc:                        # noqa: BLE001
+                log("  slack request %s: %s" % (tag["ts"], exc))
+                send(tag["channel"], where, "%s\n%s" % (str(exc)[:400] if isinstance(exc, ValueError)
+                                                        else "I couldn't look that up just now.", sc.HELP))
+                done.append((tag["ts"], "help"))
+                continue
+            found = req.pop("found", "")
         req["id"] = "slack-" + tag["ts"].replace(".", "")
         req["from"] = "slack"
-        send(tag["channel"], where, "Cutting it now. It takes a few minutes.")
+        send(tag["channel"], where, ("Found it: %s. " % found if found else "") + "Cutting it now. It takes a few minutes.")
         day = datetime.datetime.now(london()).date().isoformat()
         report(req, "cutting", day)
         try:
             clip = cut(req, cfg, yt, ff, conn)
             report(req, "ready", day)
-            send(tag["channel"], where, sc.answer(clip, slack_page()))
-            done.append((tag["ts"], "ready"))
+            clip = dict(clip, speech_seconds=req.get("speech_seconds"), note=req.get("note") or "")
+            shapes = req.get("shapes")
+            if attach(tag["channel"], where, sc.answer(clip, slack_page(), shapes, found, attached=True),
+                      sc.files_for(clip, shapes)):
+                done.append((tag["ts"], "ready"))
+            else:
+                send(tag["channel"], where, sc.answer(clip, slack_page(), shapes, found))
+                done.append((tag["ts"], "ready"))
         except Exception as exc:                            # noqa: BLE001
             log("  slack request %s: %s" % (req["id"], exc))
             report(req, "couldn't be cut: %s" % str(exc)[:160], day)
-            send(tag["channel"], where, "I couldn't cut that: %s" % str(exc)[:300])
+            send(tag["channel"], where, failure_text(exc))
             done.append((tag["ts"], "failed"))
     return done
+
+
+# -- requests in words (src/clip_describe.py) ------------------------------------------
+#
+# Chris, 3 December 2026: "Can you make it so you don't need exact time stamps
+# but can be descriptive". A tag naming a member (and, if they like, the day,
+# the subject, the sitting's link and the shapes) is found in the record:
+# Hansard for Westminster, the Oireachtas debate record for the Dáil and
+# Seanad. The record places the speech to the minute; cut_request then hears
+# that stretch and cuts it at the speech's own first and last words.
+
+UK_VENUES = {"commons chamber": "House of Commons", "westminster hall": "Westminster Hall",
+             "lords chamber": "House of Lords", "grand committee": "Lords Grand Committee"}
+
+
+def _client():
+    from src.http import HttpClient
+    return HttpClient(raw_dir=os.path.join(ROOT, "data", "raw"))
+
+
+def describe(text, conn, client=None, today=None, events=None, manifest=None, log=print):
+    """A clip request in words -> the request cut_request takes, with `found`
+    (what was found, for the thread's answer). Raises ValueError with what to
+    send instead when nothing fits."""
+    from src import clip_describe as cd
+    from src import oireachtas_tv as otv
+    today = today or datetime.datetime.now(london()).date()
+    link = None
+    for m in re.finditer(r"<(https?://[^>|\s]+)(?:\|[^>]*)?>|(https?://\S+)", text or ""):
+        u = (m.group(1) or m.group(2) or "").rstrip(".,;)")
+        if lw.parse_link(u)[0] or otv.is_link(u):
+            link = u
+            break
+    ie_link = otv.parse_link(link)[0] if link else None
+    uk_link = lw.parse_link(link)[0] if link and not ie_link else None
+    first, last = cd.when(text, today)
+    if ie_link:
+        first = last = datetime.date.fromisoformat(otv.parse_link(link)[1])
+    pools = []
+    if not uk_link:
+        pools += [("ie", h, ie_members(conn, h)) for h in ((ie_link,) if ie_link else ("dail", "seanad"))]
+    if not ie_link:
+        pools += [("uk", h, members(conn, h)) for h in ("Commons", "Lords")]
+    for parl, house, people in pools:
+        member = cd.find_member(text, people)
+        if member:
+            break
+    else:
+        raise ValueError("I couldn't tell whose speech you mean: give their name as it is in Parliament or "
+                         "the Oireachtas (\"Danny Kruger\", \"Mary Lou McDonald\").")
+    topics = cd.topic_words(text, member)
+    client = client or _client()
+    base = {"kind": "archive", "name": member["name"], "topics": topics, "whole": cd.whole(text),
+            "shapes": cd.shapes(text)}
+    if parl == "uk":
+        found = _describe_uk(member, house, first, last, topics, uk_link, client, events=events,
+                             manifest=manifest, log=log)
+    else:
+        found = _describe_ie(member, house, first, last, topics, client, log=log)
+    base.update(found)
+    return base
+
+
+def _pick(turns, topics):
+    """The best of [{text, title, when, ...}]: most topic words, then the latest day, then the longest."""
+    from src import clip_describe as cd
+    scored = [(cd.score_text(t["title"] + " " + t["text"], topics), t["day"], len(t["text"].split()), t)
+              for t in turns]
+    best = max(scored, key=lambda x: x[:3])
+    if topics and best[0] == 0:
+        latest = max(scored, key=lambda x: (x[1], x[2]))
+        latest[3]["note"] = "nothing matched “%s”, so this is the latest" % " ".join(topics)
+        return latest[3]
+    return best[3]
+
+
+def _describe_uk(member, house, first, last, topics, guid, client, events=None, manifest=None, log=print):
+    from src import debatepack as dp
+    from src import clip_describe as cd
+    url = ("{0}/search/contributions/Spoken.json?queryParameters.memberId={1}&queryParameters.startDate={2}"
+           "&queryParameters.endDate={3}&queryParameters.take=100").format(dp.HANSARD_API, member["id"],
+                                                                         first.isoformat(), last.isoformat())
+    found = client.get_json(url, "hansard", "clip-member-%s-%s" % (member["id"], last.isoformat()),
+                            archive=False) or {}
+    debates = {}
+    for r in found.get("Results") or []:
+        ext = r.get("DebateSectionExtId")
+        if not ext:
+            continue
+        d = debates.setdefault(ext, {"ext": ext, "title": (r.get("DebateSection") or "").strip(),
+                                     "venue": (r.get("Section") or "").strip(),
+                                     "day": (r.get("SittingDate") or "")[:10], "text": ""})
+        d["text"] += " " + (r.get("ContributionText") or "")
+    if not debates:
+        raise ValueError("I couldn't find %s speaking in Hansard %s. Hansard can take a few hours after a "
+                         "sitting: try again later, or send the Parliament TV link with the times."
+                         % (member["name"], _days(first, last)))
+    chosen = _pick(list(debates.values()), topics)
+    payload = dp.fetch_debate(client, chosen["ext"]) or {}
+    rows = _speeches(dp.contributions(payload, chosen["day"]), member["id"])
+    if not rows:
+        raise ValueError("Hansard has %s in “%s” but no time for the speech yet: send the Parliament TV "
+                         "link with the times." % (member["name"], chosen["title"]))
+    turns = [dict(text=r["text"], title=chosen["title"], day=chosen["day"], row=r) for r in rows]
+    row = _pick(turns, topics)["row"]
+    speech_start, speech_end = row["start"], row["end"] or row["start"] + datetime.timedelta(seconds=row["est_seconds"])
+    venue = UK_VENUES.get(chosen["venue"].lower())
+    if not guid:
+        if not venue:
+            raise ValueError("%s spoke in %s, which isn't on Parliament TV's main feeds: send its Parliament TV "
+                             "link with the times." % (member["name"], chosen["venue"] or "a committee"))
+        listed = events(chosen["day"], house) if events else dp.search_events(chosen["day"], house)
+        guid = dp.pick_event(listed, venue)
+        if not guid:
+            raise ValueError("I found the speech (“%s”, %s) but not its Parliament TV recording: send "
+                             "the link with the times." % (chosen["title"], chosen["day"]))
+    yt, _ff = tools()
+    _m, event_start = (manifest or dp.manifest_for)(guid, yt)
+    if not event_start:
+        raise ValueError("Parliament TV gave no start time for that recording.")
+    a = (speech_start - event_start).total_seconds() - cd.WINDOW_MARGIN_S
+    b = (speech_end - event_start).total_seconds() + cd.WINDOW_MARGIN_S
+    day = datetime.date.fromisoformat(chosen["day"])
+    return {"link": "https://parliamentlive.tv/Event/Index/%s" % guid, "start_in": cd.clock(max(0, a)),
+            "end_in": cd.clock(b), "speech_text": row["text"],
+            "found": "%s, %s (%s, %s)" % (member["name"], chosen["title"], venue or chosen["venue"],
+                                          day.strftime("%A %-d %B")),
+            "note": chosen.get("note") or ""}
+
+
+INTERVENTION_WORDS = 120      # another member's turn this short, between two of theirs, is an intervention
+
+
+def _speeches(rows, member_id):
+    """One member's speeches in a debate: their contributions with a clock,
+    joined across the short interventions they took ("Will the hon. Member
+    give way?"), so a speech is cut whole rather than its longest piece."""
+    out, cur, gap = [], None, 0
+    for r in rows:
+        mine = str(r.get("member_id")) == str(member_id)
+        if mine and r.get("start"):
+            if cur is not None and gap <= INTERVENTION_WORDS:
+                cur["text"] += " " + r["text"]
+                cur["end"] = r.get("end") or cur["end"]
+                cur["est_seconds"] += r.get("est_seconds") or 0
+            else:
+                cur = dict(r)
+                out.append(cur)
+            gap = 0
+        elif cur is not None:
+            gap += len((r.get("text") or "").split())
+            if gap > INTERVENTION_WORDS:
+                cur = None
+    return out
+
+
+def _ie_turns(xml_text, member_code):
+    """[{section, title, start, next, text}] of one member's turns in a day's record."""
+    import xml.etree.ElementTree as ET
+    from src import oireachtas_tv as otv
+    root = ET.fromstring(xml_text.encode("utf-8") if isinstance(xml_text, str) else xml_text)
+    local = otv._local
+    codes = {}
+    for el in root.iter():
+        if local(el.tag) == "TLCPerson":
+            href = el.get("href") or ""
+            codes[el.get("eId")] = href.rsplit("/", 1)[-1] if "/member/id/" in href else None
+    seq = []
+    for sec in root.iter():
+        if local(sec.tag) != "debateSection":
+            continue
+        heading = next((" ".join("".join(h.itertext()).split()) for h in sec if local(h.tag) == "heading"), "")
+        for sp in sec:
+            if local(sp.tag) != "speech":
+                continue
+            t = None
+            for el in sp.iter():
+                if local(el.tag) == "recordedTime" and el.get("time"):
+                    try:
+                        t = otv._pdt(el.get("time"))
+                    except ValueError:
+                        t = None
+                    break
+            words = " ".join(" ".join("".join(p.itertext()).split()) for p in sp.iter() if local(p.tag) == "p")
+            before = sum(len(x["text"].split()) for x in seq if x["section"] == sec.get("eId"))
+            seq.append({"section": sec.get("eId"), "title": heading, "code": codes.get((sp.get("by") or "").lstrip("#")),
+                        "start": t, "text": words, "before_words": before})
+    timed = sorted([x for x in seq if x["start"] is not None], key=lambda x: x["start"])
+    out = []
+    for x in seq:
+        if x["code"] != member_code or x["start"] is None or len(x["text"].split()) < 25:
+            continue
+        x["next"] = next((y["start"] for y in timed if y["start"] > x["start"]), None)
+        out.append(x)
+    return out
+
+
+def _describe_ie(member, house, first, last, topics, client, log=print):
+    from src import oireachtas_tv as otv
+    from src import ie_live
+    from src import clip_describe as cd
+    turns = []
+    day = last
+    while day >= first and len(turns) < 40:
+        if day.weekday() < 5:
+            try:
+                raw = client.get_text(ie_live.RECORD.format(house, day.isoformat()), otv.FEED,
+                                      "clip-%s-%s" % (house, day.isoformat()))
+            except Exception:                               # noqa: BLE001 - no sitting that day
+                raw = None
+            if raw:
+                try:
+                    for t in _ie_turns(raw, member["id"]):
+                        turns.append(dict(t, day=day.isoformat()))
+                except Exception as exc:                    # noqa: BLE001
+                    log("  clip describe: %s record %s: %s" % (house, day, exc))
+        day -= datetime.timedelta(days=1)
+    if not turns:
+        raise ValueError("I couldn't find %s speaking in the %s record %s. The record can take a day to appear: "
+                         "send the Oireachtas TV link with the times." % (member["name"],
+                                                                         lw.HOUSE_NAMES.get(house, house),
+                                                                         _days(first, last)))
+    t = _pick(turns, topics)
+    a, b = _ie_window(t, _ie_items(client, house, t["day"]))
+    hms = lambda e: datetime.datetime.fromtimestamp(e, tz=otv.dublin()).strftime("%H:%M:%S")
+    d = datetime.date.fromisoformat(t["day"])
+    return {"link": otv.vod_day_url(house, t["day"]), "start_in": hms(a), "end_in": hms(b),
+            "speech_text": t["text"],
+            "found": "%s, %s (%s, %s)" % (member["name"], (t["title"] or "the debate").split(" - ")[-1],
+                                          lw.HOUSE_NAMES.get(house, house), d.strftime("%A %-d %B")),
+            "note": t.get("note") or ""}
+
+
+IE_WORDS_PER_SECOND = 2.5
+
+
+def _ie_items(client, house, day):
+    """The day page's items [{time 'HH:MM', title}], or [] when it can't be read."""
+    from src import oireachtas_tv as otv
+    try:
+        return otv.day_items(client.get_text(otv.vod_day_url(house, day), otv.FEED, "clip-day-%s-%s" % (house, day)))
+    except Exception:                                       # noqa: BLE001
+        return []
+
+
+def _ie_window(turn, items):
+    """(start, end) epoch seconds to hear for one turn.
+
+    The record's recordedTime is coarse (ten-minute marks, 2 December 2026:
+    Leaders' Questions' speeches all read 12:00 or 12:10), so the turn is
+    placed from its item's start on the day page ("12:02 Leaders' Questions")
+    plus the words spoken before it in that section at spoken pace, with a
+    margin that grows the further in it is, and kept inside the record's marks."""
+    from src import clip_describe as cd
+    from src import oireachtas_tv as otv
+    length = len(turn["text"].split()) / IE_WORDS_PER_SECOND
+    item_start = None
+    title = cd.fold(turn.get("title") or "")
+    for it in items or []:
+        name = cd.fold(it.get("title") or "").rstrip(". ")
+        if name and (name in title or title in name) and re.fullmatch(r"\d{1,2}:\d{2}", it.get("time") or ""):
+            item_start = otv.clock(turn["day"], it["time"])
+            break
+    if item_start is not None:
+        into = turn.get("before_words", 0) / IE_WORDS_PER_SECOND
+        est = item_start + 10 + into
+        margin = cd.WINDOW_MARGIN_S + min(240.0, 0.12 * into)
+        a, b = est - margin, est + length + margin
+        if turn.get("start"):
+            a = max(a, turn["start"] - cd.WINDOW_MARGIN_S)
+        if turn.get("next"):
+            b = min(b, turn["next"] + length + cd.WINDOW_MARGIN_S)
+        if b - a > 60:
+            return a, b
+    a = turn["start"] - cd.WINDOW_MARGIN_S
+    nxt = turn.get("next") or turn["start"] + 600
+    return a, max(nxt, turn["start"] + length) + cd.WINDOW_MARGIN_S
+
+
+def _days(first, last):
+    if first == last:
+        return "on %s" % first.strftime("%A %-d %B")
+    return "between %s and %s" % (first.strftime("%-d %B"), last.strftime("%-d %B"))
 
 
 # -- the content engine's video requests (citizengo-meta-reports collector/clip-queue.js) --
