@@ -5399,7 +5399,7 @@
       "sha256": "995f89771d9e2846a1d4551b0ef0449e478d5aa9349173b94f2f2ef8902435b7"
     },
     "2026-12-03": {
-      "bytes": 232012275,
+      "bytes": 248581817,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -5435,6 +5435,7 @@
         "fr-chamber",
         "fr-pq-answers",
         "fr-rollcalls",
+        "gt-rollcalls",
         "hansard",
         "hn-rollcalls",
         "hr-questions",
@@ -5479,11 +5480,11 @@
         "uy-rollcalls",
         "whatson"
       ],
-      "files": 14684,
-      "parts": 8,
+      "files": 16018,
+      "parts": 9,
       "published_by": "local",
-      "published_utc": "2026-12-03T12:56:16Z",
-      "sha256": "2f85ec6201309493bb14ba8aedaf093ace6b5c4fbf0fabaca449ee3fd8933e3e"
+      "published_utc": "2026-12-03T14:55:07Z",
+      "sha256": "c7c1a60b5bf968377ed8c572b5236bcc5fdb1074ecff2d568ccc17247592ff50"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
