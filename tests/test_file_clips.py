@@ -107,6 +107,54 @@ class Request(unittest.TestCase):
             with self.assertRaises(ValueError):
                 fc.request({"text": "Canada", "files": [video(tmp, "notes.pdf")]}, store(), src=SRC)
 
+    def test_the_european_parliament_needs_the_full_items_link(self):
+        src = fc.sources()
+        with tempfile.TemporaryDirectory() as tmp:
+            with self.assertRaises(ValueError) as e:
+                fc.request({"text": "clip this from the European Parliament", "files": [video(tmp)]}, store(),
+                           today=TODAY, src=src)
+            self.assertIn("link to the full video", str(e.exception))
+            req = fc.request({"text": "European Parliament, 26 November: "
+                                      "<https://multimedia.europarl.europa.eu/en/video/x_I290001|EP Live>",
+                              "files": [video(tmp)]}, store(), today=TODAY, src=src)
+        self.assertEqual(req["country"], "eu")
+        self.assertEqual(req["link"], "https://multimedia.europarl.europa.eu/en/video/x_I290001")
+        self.assertEqual(req["date"], "2026-11-26")              # a named day dates the credit
+        lc = live_clip()
+        self.assertEqual(lc.credit_text(req["settings"]["credit"], {"date": req["date"], "from_file": True}),
+                         "© European Union, 2026 – Source: European Parliament")
+
+    def test_a_province_is_its_own_parliament_under_its_own_terms(self):
+        src = fc.sources()
+        with tempfile.TemporaryDirectory() as tmp:
+            req = fc.request({"text": "clip this from the Assemblée nationale du Québec", "files": [video(tmp)]},
+                             store(), today=TODAY, src=src)
+            self.assertEqual((req["country"], req["settings"]["edits"]), ("ca-qc", "trim-only"))
+            self.assertFalse(req["settings"]["logo"])
+            req = fc.request({"text": "Ontario, Queen's Park question period", "files": [video(tmp)]},
+                             store(), today=TODAY, src=src)
+            self.assertEqual((req["country"], req["settings"]["edits"]), ("ca-on", "full"))
+            with self.assertRaises(ValueError) as e:
+                fc.request({"text": "clip this from British Columbia", "files": [video(tmp)]}, store(),
+                           today=TODAY, src=src)
+            self.assertIn("British Columbia", str(e.exception))
+
+    def test_brazil_and_spain_carry_their_rules(self):
+        src = fc.sources()
+        with tempfile.TemporaryDirectory() as tmp:
+            br = fc.request({"text": "Brazil, Câmara dos Deputados", "files": [video(tmp)]}, store(), today=TODAY,
+                            src=src)
+            es = fc.request({"text": "Spain, Congreso de los Diputados, 2 December", "files": [video(tmp)]},
+                            store(), today=TODAY, src=src)
+        self.assertFalse(br["settings"]["crop"])                 # the Câmara's watermark stays on screen
+        self.assertEqual(br["settings"]["edits"], "full")
+        self.assertEqual((es["settings"]["edits"], es["settings"]["logo"]), ("trim-only", False))
+        self.assertEqual(live_clip().credit_text(es["settings"]["credit"], {"date": es["date"], "from_file": True}),
+                         "Fuente: Congreso de los Diputados, 2 December 2026")
+
+    def test_a_sent_file_without_a_date_never_reads_its_times_as_a_clock(self):
+        self.assertEqual(live_clip().credit_text("Video: X {date}", {"start": 3.0, "from_file": True}), "Video: X")
+
     def test_the_real_sources_file_reads(self):
         src = fc.sources()
         self.assertEqual(src["ca"]["status"], "manual")
@@ -195,6 +243,18 @@ class Cutting(unittest.TestCase):
         ass = open(os.path.join(self.tmp, "%s-file-ca" % datetime.datetime.now(live_clip().london()).date()
                                 .isoformat(), "windows", "own-slack-300-portrait.ass")).read()
         self.assertIn("Video: House of Commons of Canada", ass)
+
+    def test_crop_false_keeps_the_whole_picture_in_every_shape(self):
+        import subprocess
+        cfg = fc.settings("br", {"status": "manual", "credit": "Vídeo: Câmara dos Deputados", "crop": False,
+                                 "logo": True, "language": "en"})
+        clip = self.cut(cfg, start_in="0:03", end_in="0:09")
+        out = clip["files"]["portrait"]
+        # the 16:9 picture letterboxed into 9:16: the top rows are the pad, black
+        top = subprocess.run([self.ff, "-v", "error", "-ss", "2", "-i", out, "-frames:v", "1", "-vf",
+                              "crop=iw:40:0:0,scale=1:1", "-f", "rawvideo", "-pix_fmt", "gray", "-"],
+                             capture_output=True).stdout
+        self.assertLess(top[0], 30)
 
     def test_trim_only_keeps_the_picture_whole_with_captions_and_credit(self):
         clip = self.cut(fc.settings("fr", SRC["fr"]), start_in="0:03", end_in="0:09")

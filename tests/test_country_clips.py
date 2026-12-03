@@ -101,8 +101,11 @@ class Sources(unittest.TestCase):
     def test_every_speech_country_is_recorded(self):
         for code in [c for c, feeds in cs.COUNTRIES.items() if "speeches" in feeds]:
             self.assertIn(code, self.src)
-        for code in ("br", "pl", "it", "es"):
-            self.assertEqual(self.src[code]["status"], "not-built")
+        self.assertEqual(self.src["pl"]["status"], "not-built")
+        # 3 December 2026: terms read; clipped from a sent file (src/file_clips.py) or after permission
+        self.assertEqual([self.src[c]["status"] for c in ("br", "es", "it")], ["manual", "manual", "needs-agreement"])
+        self.assertEqual(self.src["es"]["edits"], "trim-only")
+        self.assertIs(self.src["br"]["crop"], False)
 
     def test_gate(self):
         self.assertIsNone(cc.gate(self.src, "ch"))
