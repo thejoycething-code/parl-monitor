@@ -27,7 +27,7 @@ class Parse(unittest.TestCase):
                                 % UK)
         self.assertIsNone(problem)
         self.assertEqual(req, {"kind": "archive", "link": UK, "start_in": "1:02:10", "end_in": "1:04:30",
-                               "name": "Danny Kruger"})
+                               "name": "Danny Kruger", "shapes": ["portrait"]})
 
     def test_uk_start_in_the_link(self):
         req, _ = sc.parse("<@U0CLE85KQEQ> <%s?in=14:05:10> until 14:07:40" % UK)
@@ -118,7 +118,7 @@ class Reply(unittest.TestCase):
     def test_the_answer_names_the_member_and_links_the_page(self):
         text = sc.answer({"member": {"name": "Danny Kruger", "party": "Reform UK", "house": "Commons"},
                           "seconds": 95, "link": UK, "x_text": "Quote"}, "https://site/debate-packs/today.html")
-        self.assertIn("Your clip is ready: Reform UK MP Danny Kruger (1:35).", text)
+        self.assertIn("Your clip is ready: Reform UK MP Danny Kruger (1:35, 4:5, with captions and our logo).", text)
         self.assertIn("https://site/debate-packs/today.html", text)
         self.assertIn("> Quote", text)
 
@@ -147,15 +147,20 @@ class Serve(unittest.TestCase):
                         "seconds": 60, "link": UK}
 
             slack = {"token": "t", "channels": ["C1"], "mention_ids": ["U0CLE85KQEQ"]}
+            def find(text):
+                raise ValueError("I couldn't tell whose speech you mean.")
+
             done = lc.slack_requests(slack, {}, None, None, None, get=lambda *a: msgs,
-                                     send=lambda ch, ts, text: sent.append((ts, text)), cut=cut, log=lambda *a: None)
+                                     send=lambda ch, ts, text: sent.append((ts, text)), cut=cut, find=find,
+                                     attach=lambda *a: False, log=lambda *a: None)
             self.assertEqual(done, [("101.0", "ready"), ("102.0", "help"), ("103.0", "failed")])
             self.assertEqual(cut_reqs[0]["id"], "slack-1010")
             self.assertEqual(cut_reqs[0]["name"], "Danny Kruger")
-            self.assertEqual([t for t, _ in sent], ["101.0", "101.0", "102.0", "103.0", "103.0"])
+            self.assertEqual([t for t, _ in sent], ["101.0", "101.0", "102.0", "102.0", "103.0", "103.0"])
             self.assertTrue(sent[1][1].startswith("Your clip is ready"))
-            self.assertIn("couldn't find a Parliament TV", sent[2][1])
-            self.assertIn("no start time", sent[4][1])
+            self.assertEqual(sent[2][1], "Looking for it now.")
+            self.assertIn("whose speech", sent[3][1])
+            self.assertIn("no start time", sent[5][1])
             self.assertEqual(json.load(open(lc.SLACK_STATE)), {"C1": "103.0"})
 
     def test_config_points_at_james_bot_wherever_he_is_tagged(self):

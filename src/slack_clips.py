@@ -44,17 +44,18 @@ import subprocess
 import urllib.parse
 import urllib.request
 
+from src import clip_describe as cd
 from src import livewatch as lw
 from src import oireachtas_tv as otv
 
 SENDER = os.environ.get("JAMES_BOT_SENDER") or os.path.expanduser(
     "~/Claude/os/automation/cos-agent/slack-app/slack_bot.py")
 
-HELP = ("Send a Parliament TV or Oireachtas TV link, the start and end times, and, if you like, "
-        "who is speaking. For example: `https://parliamentlive.tv/Event/Index/... 1:02:10 to 1:04:30 "
-        "Danny Kruger` (times into the recording, or put the start in the link's ?in=), or "
-        "`https://www.oireachtas.ie/en/oireachtas-tv/video-on-demand/dail/2026-11-26/ 12:03:10 to "
-        "12:05:00` (Irish clock times, as the Oireachtas TV page lists them).")
+HELP = ("Say whose speech, and if you like the day, the subject and the shapes: "
+        "`Danny Kruger's speech on assisted dying yesterday`, `Mary Lou McDonald at Leaders' Questions on "
+        "Tuesday, 9:16`, `the whole of Jas Athwal's speech on 2 December, all shapes`. I cut about a minute "
+        "of the best part unless you ask for the whole speech; 4:5 unless you ask for 16:9, square or 9:16. "
+        "For an exact stretch, send the Parliament TV or Oireachtas TV link and the start and end times.")
 
 _URL = re.compile(r"<(https?://[^>|\s]+)(?:\|[^>]*)?>|(https?://\S+)")
 _TIME = re.compile(r"(?<![\d:])(\d{1,2}:\d{2}(?::\d{2})?)(?![\d:])")
@@ -82,6 +83,8 @@ def parse(text):
     if not link:
         return None, "I couldn't find a Parliament TV or Oireachtas TV link."
     rest = _URL.sub(" ", _MENTION.sub(" ", text))
+    for pattern, _key in cd.SHAPE_WORDS:                      # "9:16" is a shape, not a time
+        rest = re.sub(pattern, " ", rest, flags=re.I)
     times = _TIME.findall(rest)
     words = [w for w in re.split(r"[\s,;:\-\u2013]+", _TIME.sub(" ", rest)) if w]
     name = " ".join(w for w in words if w.lower() not in _FILLER and re.match(r"[A-Z\u00c0-\u00de]", w))[:80]
@@ -97,7 +100,8 @@ def parse(text):
             start_in, end_in = "", times[0]
         else:
             return None, "I need a start and an end time."
-    return {"kind": "archive", "link": link, "start_in": start_in, "end_in": end_in, "name": name}, None
+    return {"kind": "archive", "link": link, "start_in": start_in, "end_in": end_in, "name": name,
+            "shapes": cd.shapes(text)}, None
 
 
 # -- Slack ---------------------------------------------------------------------
@@ -195,14 +199,53 @@ def reply(channel, thread_ts, text, token=None, runner=subprocess.run, sender=No
     return False
 
 
-def answer(clip, page_url):
-    """The thread's answer once the clip is cut."""
+def answer(clip, page_url, shapes=None, found="", attached=False):
+    """The thread's answer once the clip is cut: what was found, the shapes
+    attached (4:5 unless others were asked for), and where the rest are."""
+    shapes = shapes or [cd.DEFAULT_SHAPE]
     who = lw.who_of(clip.get("member")) if clip.get("member") and clip["member"].get("name") else ""
-    secs = int(round(clip.get("seconds") or (clip.get("end", 0) - clip.get("start", 0))))
-    head = "Your clip is ready%s (%d:%02d)." % (": " + who if who else "", secs // 60, secs % 60)
-    lines = [head, "Download every shape (16:9, 9:16, square, 4:5, captions) from the page: " + page_url]
+    secs = clip.get("seconds") or (clip.get("end", 0) - clip.get("start", 0))
+    names = ", ".join(cd.SHAPE_NAMES[k] for k in shapes)
+    head = "Your clip is ready%s (%s, %s, with captions and our logo)." % (": " + who if who else "",
+                                                                        cd.length(secs), names)
+    lines = [head]
+    if found:
+        lines.append("Found: " + found + ".")
+    whole = clip.get("speech_seconds")
+    if whole and whole > secs + 5:
+        lines.append("That's the best %s of a %s speech: ask for \"the whole speech\" to get all of it."
+                     % (cd.length(secs), cd.length(whole)))
+    if clip.get("note"):
+        lines.append("(%s%s.)" % (clip["note"][0].upper(), clip["note"][1:]))
+    others = [cd.SHAPE_NAMES[k] for k in cd.ALL_SHAPES if k not in shapes]
+    if attached:
+        lines.append("Every shape (%s too, and the captions file) is on the page: %s"
+                     % (", ".join(others), page_url) if others else "Captions file and raw cut on the page: "
+                     + page_url)
+    else:
+        lines.append("Download %s, and every other shape, from the page: %s" % (names, page_url))
     if clip.get("link"):
         lines.append("Source: " + clip["link"])
     if clip.get("x_text"):
         lines.append("Text for X:\n> " + clip["x_text"].replace("\n", "\n> "))
     return "\n".join(lines)
+
+
+def files_for(clip, shapes):
+    """The cut files to attach, in the shapes asked for."""
+    files = clip.get("files") or {}
+    return [files[k] for k in (shapes or [cd.DEFAULT_SHAPE]) if files.get(k) and os.path.isfile(files[k])]
+
+
+def reply_files(channel, thread_ts, text, paths, runner=subprocess.run, sender=None):
+    """Post the answer with the clips attached, as James Bot (slack_bot.py clip-file). -> True when sent."""
+    sender = sender or SENDER
+    if not paths or not sender or not os.path.isfile(sender):
+        return False
+    try:
+        proc = runner([os.environ.get("PYTHON", "python3"), sender, "clip-file", channel, thread_ts] + list(paths),
+                      input=text, capture_output=True, text=True, timeout=900)
+        last = (proc.stdout or "").strip().splitlines()[-1:] or ["{}"]
+        return proc.returncode == 0 and bool(json.loads(last[0]).get("ok"))
+    except Exception:  # noqa: BLE001
+        return False
