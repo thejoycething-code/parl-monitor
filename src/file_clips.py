@@ -47,6 +47,19 @@ CUTTABLE = ("manual", "open", "allowed")
 # comes before its country.
 NAMED = [
     ("au", r"\b(australia|australian|canberra|parlview|house of representatives|senate estimates)\b"),
+    ("eu", r"\b(european parliament|europarl|parlement europ[ée]en|parlamento europeo|europ[äa]isches parlament|"
+           r"strasbourg|ep plenary|meps?)\b|multimedia\.europarl\.europa\.eu"),
+    ("ca-on", r"\b(ontario|queen's park|legislative assembly of ontario)\b"),
+    ("ca-qc", r"\b(quebec|québec|assembl[ée]e nationale du qu[ée]bec|national assembly of quebec)\b"),
+    ("ca-ab", r"\b(alberta)\b"),
+    ("ca-nl", r"\b(newfoundland|labrador)\b"),
+    ("ca-nb", r"\b(new brunswick|nouveau-brunswick)\b"),
+    ("ca-mb", r"\b(manitoba)\b"),
+    ("ca-bc", r"\b(british columbia|victoria legislature)\b"),
+    ("ca-ns", r"\b(nova scotia)\b"),
+    ("ca-pe", r"\b(prince edward island|p\.?e\.?i\.?)\b"),
+    ("ca-sk", r"\b(saskatchewan)\b"),
+    ("ca-terr", r"\b(yukon|northwest territories|nunavut)\b"),
     ("ca", r"\b(canada|canadian|ottawa|parlvu|senvu|house of commons of canada|question period)\b"),
     ("nl", r"\b(netherlands|dutch|tweede kamer|debat direct)\b"),
     ("be", r"\b(belgium|belgian|la chambre|de kamer)\b"),
@@ -62,17 +75,19 @@ NAMED = [
     ("ar", r"\b(argentina|argentine)\b"),
 ]
 
-NAMES = {"au": "Australia", "ca": "Canada", "nl": "the Netherlands", "be": "Belgium", "it": "Italy",
+NAMES = {"ca-on": "Ontario", "ca-qc": "Quebec", "ca-ab": "Alberta", "ca-nl": "Newfoundland and Labrador",
+         "ca-nb": "New Brunswick", "ca-mb": "Manitoba", "ca-bc": "British Columbia", "ca-ns": "Nova Scotia",
+         "ca-pe": "Prince Edward Island", "ca-sk": "Saskatchewan", "ca-terr": "the territories",
+         "eu": "the European Parliament", "au": "Australia", "ca": "Canada", "nl": "the Netherlands", "be": "Belgium", "it": "Italy",
          "es": "Spain", "pt": "Portugal", "mx": "Mexico", "br": "Brazil", "pl": "Poland", "hu": "Hungary",
          "sk": "Slovakia", "hr": "Croatia", "ar": "Argentina", "ch": "Switzerland", "at": "Austria",
          "fr": "France", "ie": "Ireland", "do": "the Dominican Republic", "gt": "Guatemala"}
 
 # Why a parliament can't be cut from a file, in words staff read.
 WHY = {
-    "needs-agreement": ("%s's terms for its parliament's video need written permission first, and we "
-                        "don't have it yet, so I can't cut it, even from a file you send. Christopher is "
-                        "asking for it."),
-    "not-built": ("I haven't got %s's video terms on file yet, so I can't cut it, even from a file you send."),
+    "needs-agreement": ("The video terms for %s need written permission first, and we don't have it yet, so I "
+                        "can't cut it, even from a file you send."),
+    "not-built": ("I haven't got the video terms for %s on file yet, so I can't cut it, even from a file you send."),
 }
 
 
@@ -161,6 +176,7 @@ def settings(cc, entry):
             "credit": entry.get("credit") or "",
             "post_credit": " ".join(str(entry.get("post_credit") or entry.get("credit") or "").split()),
             "logo": bool(entry.get("logo", edits == "full")),
+            "crop": entry.get("crop", True) is not False,
             "posts": "plain", "whisper_model": "small" if (entry.get("language") or "en") != "en" else "small.en",
             "language": entry.get("language") or "en"}
 
@@ -192,6 +208,12 @@ def request(tag, conn, today=None, find_member=None, src=None):
     status = entry.get("status") or "not-built"
     if status not in CUTTABLE:
         raise ValueError(WHY.get(status, WHY["not-built"]) % NAMES.get(cc, cc.upper()))
+    source_link = ""
+    if entry.get("source_url"):                             # the EP: a part must cite the whole item's link
+        got = re.search(entry["source_url"], text)
+        if not got:
+            raise ValueError(entry.get("source_url_ask") or "Send the link to the full video with the file.")
+        source_link = got.group(0).rstrip(">|.,)")
     if member is None:
         member = find_member(text, people(conn, cc))
     first, last = cd.when(text, today)
@@ -204,8 +226,8 @@ def request(tag, conn, today=None, find_member=None, src=None):
     req = {"kind": "file", "country": cc, "path": paths[0], "name": name, "member": member,
            "topics": cd.topic_words(text, member) if member else cd.topic_words(text),
            "whole": cd.whole(text), "shapes": cd.shapes(text), "clean": cd.clean(text),
-           "settings": settings(cc, entry), "link": (found_speech or {}).get("link") or "",
-           "date": (found_speech or {}).get("date") or ""}
+           "settings": settings(cc, entry), "link": source_link or (found_speech or {}).get("link") or "",
+           "date": (found_speech or {}).get("date") or (first.isoformat() if first == last else "")}
     if len(times) >= 2:
         req["start_in"], req["end_in"] = times[0], times[1]
     if found_speech and found_speech.get("text"):
