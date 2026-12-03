@@ -489,6 +489,40 @@ most of it (a window opened 40 seconds before Leaders' Questions had taken the
 motion before it, a minute of footage); and a ratio is never read inside a
 time ("1:12:40" holds no 1:1).
 
+### Clips from a file you send (3 December 2026)
+
+Chris: "Let's work on clipping for Canada, Australia and all others now. Lead
+with Canada and Australia". Most parliaments' video can't be fetched by the
+tool: Canada's ParlVU and SenVU, the European Parliament's Multimedia Centre
+and Australia's aph.gov.au all bar robots or Claude agents. Where the terms
+allow clips anyway (`status: manual` in config/clip-sources.yaml), a person
+downloads the speech with the official player's own download and attaches it
+to the message tagging James Bot:
+
+    @James Bot clip Garnett Genuis on 2 December, 9:16   (the MP4 attached)
+
+- James Bot's listener saves the video beside the tag (CLIP_INBOX/files/) and
+  the clip server (src/file_clips.py, tools/live_clip.cut_file) tells the
+  parliament from the message or from whose name it is, finds the speech in
+  the store for its exact words and record link (Canada, the Netherlands),
+  and cuts the house shapes. The clips come back in the thread, never onto
+  the site.
+- Each parliament's own rule applies: `edits: trim-only` (France, Spain's
+  Congreso, Quebec, Alberta, Newfoundland and Labrador, Manitoba) keeps the
+  whole picture with only captions and the credit; `crop: false` (Brazil's
+  Câmara, whose watermark may not be removed) keeps the whole picture in
+  every shape and our logo off the landscape picture; `source_url` (the
+  European Parliament) refuses a clip until the message carries the link to
+  the full item, which the post then cites.
+- Refused, with the reason: `needs-agreement` (Australia and its states,
+  British Columbia, Nova Scotia, Prince Edward Island, Belgium, Italy,
+  Slovakia, Brazil's Senado) and anything whose terms we haven't read.
+- Times into the file ("from 3:10 to 4:25") cut exactly there; a named day
+  ("on 2 December") dates the credit where the terms ask for a date.
+- Downloading needs James Bot's `files:read` scope (manifest.yaml): until the
+  app is reinstalled with it, the bot answers that it couldn't download the
+  video.
+
 ## The content engine: key-debate video, cut on request
 
 Chris, 1 December 2026: "Is it possible to have it automatically suggest video
