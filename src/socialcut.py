@@ -437,6 +437,60 @@ def _run(cmd):
     subprocess.run(cmd, check=True, capture_output=True, stdin=subprocess.DEVNULL)
 
 
+JOIN_VIDEO = ["-c:v", "libx264", "-crf", "18", "-preset", "medium"]
+
+
+def video_end(ff, path):
+    """Seconds at which a file's picture ends (its last frame's time plus its
+    length), read from the packets without decoding; None when unreadable."""
+    try:
+        out = subprocess.run([ff, "-v", "error", "-i", path, "-map", "0:v:0", "-c", "copy", "-f", "framemd5", "-"],
+                             capture_output=True, text=True, timeout=120, stdin=subprocess.DEVNULL).stdout
+    except (OSError, subprocess.SubprocessError):
+        return None
+    tb = re.search(r"#tb 0: (\d+)/(\d+)", out)
+    if not tb:
+        return None
+    best = None
+    for line in out.splitlines():
+        if line.startswith("#"):
+            continue
+        f = [x.strip() for x in line.split(",")]
+        if len(f) >= 4 and f[2].lstrip("-").isdigit() and f[3].isdigit():
+            e = int(f[2]) + int(f[3])
+            best = e if best is None or e > best else best
+    return best * int(tb.group(1)) / float(tb.group(2)) if best is not None else None
+
+
+def join_command(ff, paths, out, video_args=None):
+    """ffmpeg joining clips end to end, sound kept on picture: the concat FILTER,
+    re-encoded once.
+
+    Not the concat demuxer with -c copy (3 December 2026, Chris: "lips and voice
+    aren't synced too well"): each part's sound runs a few hundredths of a second
+    longer than its picture (whole AAC frames), the demuxer starts the next part
+    after the longer of the two, and the picture fell further behind the sound at
+    every join (measured on a supercut: 61 ms by the third speaker, 85 ms by the
+    fourth). The filter ends every part on both streams together."""
+    cmd = [ff, "-y", "-loglevel", "error"]
+    for path in paths:
+        cmd += ["-i", path]
+    ends = [video_end(ff, p) for p in paths]
+    graph, pads = [], ""
+    for i, end in enumerate(ends):
+        if end:
+            # every part's sound cut (or padded with silence) to end with its picture
+            graph.append("[%d:v]trim=end=%.6f[v%d];[%d:a]atrim=end=%.6f,apad=whole_dur=%.6f[a%d]"
+                         % (i, end, i, i, end, end, i))
+            pads += "[v%d][a%d]" % (i, i)
+        else:
+            pads += "[%d:v][%d:a]" % (i, i)
+    graph.append("%sconcat=n=%d:v=1:a=1[v][a]" % (pads, len(paths)))
+    return cmd + ["-filter_complex", ";".join(graph), "-map", "[v]",
+                  "-map", "[a]"] + list(video_args or JOIN_VIDEO) + [
+        "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", out]
+
+
 def whole_debate_offset(state, media_name):
     """Seconds from the start of the sitting's recording to the start of the
     whole-debate file. Word times in whole-debate.words.json count from the file;
@@ -562,9 +616,7 @@ def build(pack_dir, ff, yt, render_only=False, log=print, whisper_model="small.e
         log("  %-28s %5.1fs  crop x=%d  match %.2f" % (e["name"], dur, x, ratio))
     # masters
     for key, out in (("part", "social-cut-1080.mp4"), ("vpart", "social-cut-vertical-1080.mp4")):
-        lst = os.path.join(hd, "concat-%s.txt" % key)
-        open(lst, "w").write("".join("file '%s'\n" % os.path.abspath(it[key]) for it in items))
-        _run([ff, "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", "-movflags", "+faststart", os.path.join(final, out)])
+        _run(join_command(ff, [os.path.abspath(it[key]) for it in items], os.path.join(final, out)))
     ass = ass_track(items)
     open(os.path.join(pack_dir, "social-cut.ass"), "w", encoding="utf-8").write(ass)
     fontsdir = os.path.join(hd, "fonts")

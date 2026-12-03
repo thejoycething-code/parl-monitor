@@ -154,10 +154,12 @@ class Cutting(unittest.TestCase):
             self.assertEqual(out["missing"], 1)
             self.assertEqual(out["seconds"], 40.0)
             self.assertEqual(sorted(out["files"]), ["portrait", "square"])
-            with open(os.path.join(tmp, "supercuts", "slack-1", "square.txt")) as fh:
-                listing = fh.read()
-            self.assertLess(listing.index("p1-sq.mp4"), listing.index("p3-sq.mp4"))
-            self.assertTrue(any("concat" in c for c in cmds))
+            join = [c for c in cmds if c[-1].endswith("-square.mp4")][0]
+            inputs = [join[i + 1] for i, x in enumerate(join) if x == "-i"]
+            self.assertEqual([os.path.basename(x) for x in inputs], ["slack-1-p1-sq.mp4", "slack-1-p3-sq.mp4"])
+            graph = join[join.index("-filter_complex") + 1]
+            self.assertIn("concat=n=2:v=1:a=1", graph)               # the filter, not the demuxer: sound stays on picture
+            self.assertNotIn("-c", join[:join.index("-filter_complex")])
 
     def test_a_supercut_request_in_slack(self):
         lc = live_clip()

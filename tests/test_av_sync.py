@@ -1,0 +1,157 @@
+"""Sound stays on picture through every cut and join (3 December 2026).
+
+Chris: "lips and voice aren't synced too well. Fix this across all video
+editing tools". Measured: Parliament TV archive cuts made with yt-dlp's
+--download-sections had the sound up to a segment late (2.28 s on the first
+speaker of a Lords supercut), because the audio rendition was copied from the
+start of its segment while the video was re-encoded from the exact second; and
+joining parts with the concat demuxer let the picture drift a little further
+behind at every join (85 ms by the fourth speaker).
+
+These tests build synthetic footage with a white flash and a beep at the same
+instants, push it through the real ffmpeg commands, and find both again in
+the output: they must line up within one frame (40 ms at 25 fps).
+"""
+
+import os
+import shutil
+import subprocess
+import tempfile
+import unittest
+
+from src import hlsfetch
+from src import socialcut as sc
+from src.ffmpegpick import find_ffmpeg
+
+FF = find_ffmpeg()
+HAVE_FF = bool(FF and (os.path.exists(FF) or shutil.which(FF)))
+FRAME = 0.04
+PULSE = "between(mod(t,2),1,1.04)"          # a 40 ms flash and beep at 1, 3, 5, ... s
+
+
+def run(cmd):
+    subprocess.run(cmd, check=True, capture_output=True, stdin=subprocess.DEVNULL)
+
+
+def flashes(path):
+    """Times of the white flashes (frames whose mean brightness jumps)."""
+    out = subprocess.run([FF, "-v", "error", "-i", path, "-map", "0:v:0", "-vf", "scale=16:16,format=gray",
+                          "-f", "rawvideo", "-"], capture_output=True, check=True).stdout
+    probe = subprocess.run([FF, "-hide_banner", "-v", "info", "-i", path, "-map", "0:v:0", "-vf", "showinfo",
+                            "-f", "null", "-"],
+                           capture_output=True, text=True).stderr
+    times = [float(x.split()[0]) for x in probe.split("pts_time:")[1:]]
+    means = [sum(out[i * 256:(i + 1) * 256]) / 256.0 for i in range(len(out) // 256)]
+    hits, last = [], -9
+    for t, m in zip(times, means):
+        if m > 128 and t - last > 1:
+            hits.append(t)
+            last = t
+    return hits
+
+
+def beeps(path, rate=8000):
+    """Times of the beeps' onsets, on the file's own clock (start padded)."""
+    import array
+    out = subprocess.run([FF, "-v", "error", "-i", path, "-map", "0:a:0", "-af", "aresample=async=1:first_pts=0",
+                          "-ac", "1", "-ar", str(rate), "-f", "s16le", "-"], capture_output=True, check=True).stdout
+    samples = array.array("h", out)
+    hits, last = [], -9.0
+    for i, v in enumerate(samples):
+        t = i / rate
+        if abs(v) > 1500 and t - last > 1:
+            hits.append(t)
+            last = t
+    return hits
+
+
+def skews(path):
+    """Beep minus flash, seconds, for each pulse in the file (positive: sound late)."""
+    f = flashes(path)
+    b = beeps(path)
+    pairs = []
+    for t in f:
+        near = [x for x in b if abs(x - t) < 0.9]
+        if near:
+            pairs.append(min(near, key=lambda x: abs(x - t)) - t)
+    return pairs
+
+
+def source(path, seconds, audio_lead=0.0):
+    """Footage with the pulse on both streams; `audio_lead` starts the sound that much early."""
+    run([FF, "-y", "-v", "error",
+         "-f", "lavfi", "-i", "color=c=black:s=320x180:r=25:d=%s,drawbox=c=white:t=fill:enable='%s'" % (seconds, PULSE),
+         "-f", "lavfi", "-i", "sine=f=1000:r=48000:d=%s,volume=eval=frame:volume='%s'" % (seconds, PULSE),
+         "-c:v", "libx264", "-g", "50", "-pix_fmt", "yuv420p", "-c:a", "aac", "-shortest", path])
+
+
+@unittest.skipUnless(HAVE_FF, "needs ffmpeg")
+class TheMeasure(unittest.TestCase):
+    def test_finds_a_known_offset(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            good, late = os.path.join(tmp, "good.mp4"), os.path.join(tmp, "late.mp4")
+            source(good, 6)
+            run([FF, "-y", "-v", "error", "-i", good, "-itsoffset", "0.2", "-i", good, "-map", "0:v", "-map", "1:a",
+                 "-c", "copy", late])
+            self.assertTrue(all(abs(s) <= FRAME for s in skews(good)), skews(good))
+            self.assertTrue(all(abs(s - 0.2) <= FRAME for s in skews(late)), skews(late))
+
+
+@unittest.skipUnless(HAVE_FF, "needs ffmpeg")
+class Joins(unittest.TestCase):
+    def test_parts_joined_stay_in_sync(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            parts = []
+            for i, secs in enumerate((4.3, 4.1, 4.7, 4.2)):             # odd lengths: the sound overruns
+                p = os.path.join(tmp, "p%d.mp4" % i)
+                source(p, secs)
+                parts.append(p)
+            out = os.path.join(tmp, "joined.mp4")
+            run(sc.join_command(FF, parts, out, ["-c:v", "libx264", "-preset", "ultrafast"]))
+            got = skews(out)
+            self.assertGreaterEqual(len(got), 7)
+            self.assertTrue(all(abs(s) <= FRAME for s in got), got)
+
+
+@unittest.skipUnless(HAVE_FF, "needs ffmpeg")
+class ArchiveCut(unittest.TestCase):
+    """hlsfetch.cut_window against a fake Parliament TV archive: separate audio and video
+    renditions in 2 s segments, the audio's clock starting 40 ms before the video's, as
+    measured on the real archive."""
+
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp()
+        src = os.path.join(self.tmp, "src.mp4")
+        source(src, 12)
+        d = self.tmp
+        run([FF, "-y", "-v", "error", "-i", src, "-map", "0:v", "-c", "copy", "-output_ts_offset", "100.04",
+             "-f", "hls", "-hls_time", "2", "-hls_playlist_type", "vod",
+             "-hls_segment_filename", os.path.join(d, "v%d.ts"), os.path.join(d, "vod-idx-video=1300000.m3u8")])
+        run([FF, "-y", "-v", "error", "-i", src, "-map", "0:a", "-c", "copy", "-output_ts_offset", "100.04",
+             "-f", "hls", "-hls_time", "2", "-hls_playlist_type", "vod",
+             "-hls_segment_filename", os.path.join(d, "a%d.ts"), os.path.join(d, "vod-idx-audio_eng=64000.m3u8")])
+        with open(os.path.join(d, "master.m3u8"), "w") as fh:
+            fh.write('#EXTM3U\n#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="a",URI="vod-idx-audio_eng=64000.m3u8"\n')
+        self._get = hlsfetch._get
+
+        def fake_get(url, *a, **k):
+            with open(os.path.join(d, url.rsplit("/", 1)[1]), "rb") as fh:
+                return fh.read()
+        hlsfetch._get = fake_get
+
+    def tearDown(self):
+        hlsfetch._get = self._get
+        shutil.rmtree(self.tmp)
+
+    def test_a_cut_inside_a_segment_keeps_sound_on_picture(self):
+        out = os.path.join(self.tmp, "cut.mp4")
+        hlsfetch.cut_window("https://example.invalid/x/master.m3u8", 2.5, 9.5, out, FF, height=576,
+                            video_args=["-c:v", "libx264", "-preset", "ultrafast"])
+        got = skews(out)
+        self.assertGreaterEqual(len(got), 3)
+        self.assertTrue(all(abs(s) <= FRAME for s in got), got)
+        self.assertLess(abs(flashes(out)[0] - 0.5), 2.5 * FRAME)    # the 3 s pulse, 0.5 s into a cut from 2.5 s
+
+
+if __name__ == "__main__":
+    unittest.main()

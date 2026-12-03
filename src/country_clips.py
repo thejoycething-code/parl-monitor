@@ -1000,11 +1000,9 @@ def cut_pack(pack_dir, sources=None, only=None, video=None, model=WHISPER_MODEL,
     if len(items) > 1 and trim:
         log("  no reel: the agreement allows trimming only, not joining clips")
     elif len(items) > 1:
-        lst = os.path.join(wdir, "concat.txt")
-        with open(lst, "w") as fh:
-            fh.write("".join("file '%s'\n" % os.path.abspath(p) for p in items))
-        _run([ff, "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy",
-              "-movflags", "+faststart", os.path.join(final, "{0}-reel-vertical.mp4".format(cc))])
+        from src import socialcut as sc
+        _run(sc.join_command(ff, [os.path.abspath(p) for p in items],
+                             os.path.join(final, "{0}-reel-vertical.mp4".format(cc))))
     write_report(pack_dir, cc, entry, report, locate_only)
     return report
 
