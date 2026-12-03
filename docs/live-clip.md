@@ -368,6 +368,87 @@ src/ffmpegpick.py also looks for the bundled build under the framework Python
 (Homebrew's ffmpeg has no libass and cannot burn captions). A failure is
 answered in one plain line; the detail stays in the clip log.
 
+### How a James Bot clip request works now (3 December 2026)
+
+1. **Ask in a plain sentence**, tagging James Bot in any channel he is in, or
+   in a DM with him: whose speech, and if you like the day, the subject and
+   the shapes. "Can you clip Jas Athwal's speech on digital exclusion on 2
+   December?" A Parliament TV or Oireachtas TV link with start and end times
+   still works for an exact stretch.
+2. **Shapes**: 4:5 unless you ask for 16:9, square, 9:16 or "all shapes".
+   House style: captions, the member's name plate and our logo (and, for
+   Oireachtas TV, the licence's small credit, top right).
+3. **Clean, by request only**: "clean", "no logo", "no captions",
+   "unbranded" or "raw" cuts the same shapes with no logo, name plate or
+   captions. Oireachtas TV clips keep the licence's credit (the PSI licence
+   asks for a watermark where practical); the captions file still comes, and
+   the reply carries the source link and the licence credit line.
+4. **The clips arrive in the thread**: James Bot attaches the asked-for shapes
+   as files (the app's files:write scope, approved and reinstalled 3 December
+   2026), so anyone in the channel can download them without a Monitor login.
+   The reply gives the length, the shapes, what was found, the source link
+   and a suggested X post, and links the page for the other shapes.
+5. **Change it in the thread**: reply in the same thread, tagging James Bot
+   in a channel ("try again", "now as 16:9", "square and 9:16", "make it
+   longer" or "the whole speech", "shorter", "clean", "with our logo",
+   "start at 1:12:40", "from 12:03 to 12:04:30"). His listener hands a reply
+   in a clip thread to the clip lane when it reads as a change
+   (agent.py `_CLIP_FOLLOW`); the lane cuts the thread's last request again
+   with the change (src/slack_clips.py `follow_up`; each thread's request is
+   kept in data/live/slack-threads.json). Times are Irish clock times for
+   Oireachtas TV and times into the recording (as on the page's link) for
+   Parliament TV; one time with "start" or "from" cuts 75 seconds from it.
+   A new request ("clip Danny Kruger's speech yesterday") in the thread is
+   read as a new one. Anything else gets a one-line list of what can be
+   changed. All rules, no model.
+
+6. **Supercuts of a debate on our issues** (Chris, 3 December 2026: "Also
+   make it so it can do supercuts of debates on our issues"): "a supercut of
+   the Complications from Abortions bill debate on 20 November", "highlights
+   of the assisted dying debate yesterday, our side only, 2 minutes", or
+   "supercut" with the debate's Parliament TV or Oireachtas TV link. The
+   debate is found by its title and day (Hansard's section trees for
+   Westminster, the store's ie_speeches for the Dáil and Seanad). src/supercut.py
+   picks one passage per speaker, the best on our issues by the taxonomy's
+   terms, each a run of whole sentences of about 15 to 30 seconds (never
+   spliced inside a sentence), in debate order, about 90 seconds in all (30
+   seconds to 3 minutes as asked). Chairs, short interventions and anyone who
+   said nothing on our issues are left out. Both sides by default, round-robin
+   by the 5CA placement where the monitor has one, else by party, because
+   Parliament's terms ask for fair excerpts in context and the Oireachtas
+   licence for balance; one side only when asked ("our side", "opponents"),
+   and the reply says it is not a balanced picture. Each passage is cut as its
+   own clip (name plate, captions and logo, or clean) and the shapes are
+   joined (tools/live_clip.py `supercut_request`); the reply lists every
+   speaker with their side, where they come in the supercut and when they
+   said it, with the source link. A speaker whose part fails is left out and
+   the reply says how many.
+
+7. **Oireachtas TV's burned-in graphics** (Chris, 3 December 2026: "Can we do
+   something about the Dail's burned on graphics? Ideally by not having
+   them?"). No clean feed exists: the live stream, the on-demand copies (byte
+   for byte the live stream), the MP4 download and the hourly files all carry
+   their logo bug (top left, with the date), an always-on business strap and,
+   for about ten seconds a speech, the member's strap, all in the lower third.
+   The PSI licence asks for source, copyright, "reproduced under Licence" and
+   the date, by watermark where practical (4.1(1)-(4)), and bars State crests
+   such as the harp unless integral (4.1(7)); nothing in it requires keeping
+   their straps. So `ie.layout: panel` (src/livewatch.py PANEL_ROWS,
+   panel_filter): 4:5, square and 9:16 show only the picture above every strap
+   (source rows 0-448 of 720) at the house crop width, with a house-grey panel
+   below carrying our name plate and captions; 16:9 and raw stay as broadcast
+   (their watermark kept), with our captions moved above their strap and no
+   name plate of ours (theirs names the speaker). The burned-in credit now
+   names the House and the sitting's date ("Oireachtas TV, Dáil Éireann, 2
+   December 2026. © Houses of the Oireachtas, reproduced under licence"),
+   since the narrow shapes crop out their dated logo. A clean Irish clip uses
+   the same crop, so it is clean of their graphics too, credit kept.
+
+Fixed on the day: the Oireachtas archive item for a window is the one holding
+most of it (a window opened 40 seconds before Leaders' Questions had taken the
+motion before it, a minute of footage); and a ratio is never read inside a
+time ("1:12:40" holds no 1:1).
+
 ## The content engine: key-debate video, cut on request
 
 Chris, 1 December 2026: "Is it possible to have it automatically suggest video
