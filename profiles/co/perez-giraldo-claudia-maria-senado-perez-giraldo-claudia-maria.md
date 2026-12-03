@@ -26,7 +26,7 @@ Every vote:
 | 9 Jul 2019 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 231 de 2018 Senado, 025 de 2017 Cámara: COMISIÓN DE LA MUJER “POR MEDIO DEL CUAL SE MODIFICA LA LEY 136 DE 1994, EL… | sex-based rights, tier 2 |
 | 4 Apr 2018 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 58 de 2017 Senado: CONVENIO SOBRE CIBERDELINCUENCIA “POR MEDIO DE LA CUAL SE APRUEBA EL “CONVENIO SOBRE LA CIBERDELI… | free speech and civil liberties, tier 2 |
 | 20 Mar 2018 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 123 de 2016 Senado, 082 de 2015 Cámara: Infertilidad Por medio de la cual se reconoce la infertilidad como una enfer… · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | surrogacy and embryology, tier 1 |
-| 14 Jun 2017 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 044 de 2015 Senado, 180 de 2015 Cámara: Plasmar voluntad de ser donante de órganos Por medio de la cual se ordena a… | organ donation, tier 1 |
+| 14 Jun 2017 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 044 de 2015 Senado, 180 de 2015 Cámara: Plasmar voluntad de ser donante de órganos Por medio de la cual se ordena a… · their vote meant: a Yes vote backed the bill letting people record on their identity card and driving licence a wish to be an organ donor, effective only after death (read by the free session judge) | organ donation, tier 1 |
 
 ## Bills and items on our ground they authored or introduced (1)
 

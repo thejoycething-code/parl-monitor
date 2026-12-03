@@ -14,7 +14,7 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 14 Jun 2017 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 044 de 2015 Senado, 180 de 2015 Cámara: Plasmar voluntad de ser donante de órganos Por medio de la cual se ordena a… | organ donation, tier 1 |
+| 14 Jun 2017 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 044 de 2015 Senado, 180 de 2015 Cámara: Plasmar voluntad de ser donante de órganos Por medio de la cual se ordena a… · their vote meant: a Yes vote backed the bill letting people record on their identity card and driving licence a wish to be an organ donor, effective only after death (read by the free session judge) | organ donation, tier 1 |
 
 ## Notes
 
