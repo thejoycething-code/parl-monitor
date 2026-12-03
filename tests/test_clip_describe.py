@@ -416,7 +416,7 @@ class Clean(unittest.TestCase):
                 clip = {"id": "own-1", "start": 100.0, "end": 102.0, "passage": "Hello there", "clean": clean}
                 lc.render(tmp, clip, member, {"edits": "full", "credit": credit}, "ffmpeg", words,
                           [(90.0, 120.0, src)], log=lambda *a: None)
-                cmd = " ".join(graphs[0])
+                cmd = " ".join(graphs[-1])             # the render; the chunks are joined first
                 ass_files = [n for n in os.listdir(os.path.join(tmp, "windows")) if n.endswith(".ass")]
                 if clean and not credit:
                     self.assertNotIn("ass=", cmd)
@@ -487,7 +487,10 @@ class IrishLayout(unittest.TestCase):
                     "house_name": "Dáil Éireann"}
             lc.render(tmp, clip, member, cfg, "ffmpeg", [(w, 1796219900 + a, 1796219900 + b) for w, a, b in words],
                       [(1796219990.0, 1796220020.0, src)], log=lambda *a: None)
-            cmd = cmds[0]
+            cmd = cmds[-1]                          # the render; the chunks are joined first
+            # the recorded chunks joined by the concat filter, each to its own length (sound on picture)
+            self.assertIn("atrim=end=30.000000,apad=whole_dur=30.000000", cmds[0])
+            self.assertNotIn("-f concat", cmds[0])
             self.assertIn("pad=1080:1350:0:0:color=0x52575C", cmd)              # 4:5, 1:1, 9:16 on the panel
             self.assertIn("pad=1080:1920:0:0", cmd)
             self.assertIn("scale=1920:1080:flags=lanczos,setsar=1", cmd)        # 16:9 as broadcast
@@ -520,7 +523,7 @@ class IrishLayout(unittest.TestCase):
                     "house_name": "Dáil Éireann"}
             lc.render(tmp, clip, member, cfg, "ffmpeg", [(w, 1796219900 + a, 1796219900 + b) for w, a, b in words],
                       [(1796219990.0, 1796220020.0, src)], log=lambda *a: None)
-            graph = cmds[0][cmds[0].index("-filter_complex") + 1]
+            graph = cmds[-1][cmds[-1].index("-filter_complex") + 1]
             self.assertIn("split=2[sraw][pre]", graph)                       # raw leaves before the blur
             self.assertIn("[pre]" + lw.graphics_blur(), graph)
             self.assertNotIn("color=0x52575C", graph)                       # no panel

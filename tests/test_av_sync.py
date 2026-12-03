@@ -19,7 +19,8 @@ import subprocess
 import tempfile
 import unittest
 
-from src import hlsfetch
+from src import avsync, hlsfetch
+from src import livewatch as lw
 from src import socialcut as sc
 from src.ffmpegpick import find_ffmpeg
 
@@ -151,6 +152,57 @@ class ArchiveCut(unittest.TestCase):
         self.assertGreaterEqual(len(got), 3)
         self.assertTrue(all(abs(s) <= FRAME for s in got), got)
         self.assertLess(abs(flashes(out)[0] - 0.5), 2.5 * FRAME)    # the 3 s pulse, 0.5 s into a cut from 2.5 s
+
+
+@unittest.skipUnless(HAVE_FF, "needs ffmpeg")
+class MidFrameStarts(unittest.TestCase):
+    """A cut starting between two frames: the picture rounds, the sound does not."""
+
+    def test_the_grid_of_our_footage(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            src = os.path.join(tmp, "src.mp4")
+            source(src, 4)
+            offset, step = avsync.frame_grid(FF, src)
+            self.assertAlmostEqual(step, 0.04, places=3)
+            self.assertAlmostEqual(offset, 0.0, places=3)        # not the AAC priming's negative start
+            self.assertAlmostEqual(avsync.on_frame(FF, src, 13.3, (offset, step)), 13.28, places=3)
+            self.assertAlmostEqual(avsync.on_frame(FF, src, 13.31, (offset, step)), 13.32, places=3)
+
+    def test_a_seek_from_a_snapped_start_stays_in_sync(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            src, out = os.path.join(tmp, "src.mp4"), os.path.join(tmp, "out.mp4")
+            source(src, 24)
+            start = avsync.on_frame(FF, src, 13.3)               # unsnapped: the sound came out 41-57 ms early
+            run([FF, "-y", "-v", "error", "-ss", "%.3f" % start, "-i", src, "-t", "8",
+                 "-c:v", "libx264", "-preset", "ultrafast", "-c:a", "aac", out])
+            got = skews(out)
+            self.assertGreaterEqual(len(got), 3)
+            self.assertTrue(all(abs(s) <= FRAME for s in got), got)
+
+
+@unittest.skipUnless(HAVE_FF, "needs ffmpeg")
+class LiveChunks(unittest.TestCase):
+    """The live listener's chunks, each recorded as its own file, joined for a clip.
+    Through the concat demuxer the sound fell 10 ms further behind at every join."""
+
+    def test_chunks_joined_by_their_own_lengths_stay_in_sync(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            src = os.path.join(tmp, "src.mp4")
+            source(src, 32)
+            chunks = []
+            for i in range(8):
+                p = os.path.join(tmp, "c%d.mp4" % i)
+                run([FF, "-y", "-v", "error", "-ss", str(i * 4), "-i", src, "-t", "4",
+                     "-c:v", "libx264", "-preset", "ultrafast", "-c:a", "aac", p])
+                chunks.append([100 + i * 4, 104 + i * 4, p])
+            parts, offset = lw.concat_plan(chunks, 101.3, 130.7)
+            joined = os.path.join(tmp, "joined.mp4")
+            run(sc.join_command(FF, [p for p, _k in parts], joined, ["-c:v", "libx264", "-preset", "ultrafast"],
+                                ends=[k for _p, k in parts]))
+            got = skews(joined)
+            self.assertGreaterEqual(len(got), 14)
+            self.assertTrue(all(abs(s) <= FRAME for s in got), got)
+            self.assertLess(max(got) - min(got), FRAME)           # and no drift from first to last
 
 
 if __name__ == "__main__":
