@@ -469,7 +469,7 @@ class IrishLayout(unittest.TestCase):
                          "Oireachtas TV, 2 December 2026. © Houses of the Oireachtas, reproduced under licence")
         self.assertEqual(lc.credit_text("", {"start": start}), "")
         self.assertIn("{date}", lc.settings("ie")["credit"])
-        self.assertEqual(lc.settings("ie").get("layout"), "panel")
+        self.assertEqual(lc.settings("ie").get("layout"), "blur")
         self.assertFalse(lc.settings("uk").get("layout"))
 
     def test_render_uses_the_panel_and_no_plate_on_16_9(self):
@@ -500,6 +500,45 @@ class IrishLayout(unittest.TestCase):
             self.assertIn("\\pos(960,610)", land)                               # captions above their strap
             self.assertIn("Mary Lou McDonald", port)
             self.assertIn("Oireachtas TV, Dáil Éireann, 2 December 2026.", port)
+
+
+    def test_render_blurs_their_graphics_in_every_social_shape(self):
+        """Chris, 3 December 2026: "The top third zoom isn't working ... Maybe add a blur to the burned on
+        Dail menu?" Full frame, cropped as for Westminster, their graphics blurred; raw as broadcast."""
+        from src import livewatch as lw
+        lc = live_clip()
+        cmds = []
+        lc.run = lambda cmd, timeout=None: cmds.append(cmd)
+        lc.has_videotoolbox = lambda ff: False
+        words = [("Hello.", 100.5, 101.0), ("There.", 101.1, 101.6)]
+        member = {"name": "Mary Lou McDonald", "party": "Sinn Féin"}
+        cfg = {"edits": "full", "layout": "blur", "credit": "Oireachtas TV, {house}, {date}."}
+        with tempfile.TemporaryDirectory() as tmp:
+            src = os.path.join(tmp, "w.mp4")
+            open(src, "wb").close()
+            clip = {"id": "own-3", "start": 1796220000.0, "end": 1796220002.0, "passage": "Hello. There.",
+                    "house_name": "Dáil Éireann"}
+            lc.render(tmp, clip, member, cfg, "ffmpeg", [(w, 1796219900 + a, 1796219900 + b) for w, a, b in words],
+                      [(1796219990.0, 1796220020.0, src)], log=lambda *a: None)
+            graph = cmds[0][cmds[0].index("-filter_complex") + 1]
+            self.assertIn("split=2[sraw][pre]", graph)                       # raw leaves before the blur
+            self.assertIn("[pre]" + lw.graphics_blur(), graph)
+            self.assertNotIn("color=0x52575C", graph)                       # no panel
+            for x, y, w, h in lw.IE_GRAPHICS:
+                self.assertIn("drawbox=x=%d:y=%d:w=%d:h=%d:color=white" % (x, y, w, h), graph)
+            with open(os.path.join(tmp, "windows", "own-3-landscape.ass"), encoding="utf-8") as fh:
+                land = fh.read()
+            self.assertIn("Mary Lou McDonald", land)                         # our plate, over the blurred band
+            self.assertIn("Oireachtas TV, Dáil Éireann, 2 December 2026.", land)
+
+    def test_the_blur_covers_every_strap_measured(self):
+        from src import livewatch as lw
+        def covered(x0, y0, x1, y1):
+            return any(bx <= x0 * 1.5 and by <= y0 * 1.5 and bx + bw >= x1 * 1.5 and by + bh >= y1 * 1.5
+                       for bx, by, bw, bh in lw.IE_GRAPHICS)
+        for strap in ((72, 48, 184, 164), (128, 559, 1152, 664), (167, 517, 1152, 558), (675, 449, 1152, 558)):
+            self.assertTrue(covered(*strap) or (covered(strap[0], 506, strap[2], strap[3])
+                                                and covered(strap[0], strap[1], strap[2], 506)), strap)
 
 
 class Failures(unittest.TestCase):

@@ -626,6 +626,38 @@ def panel_filter(key, anchor=0.5):
             % (crop, PANEL_ROWS, x, w, panel_height(key), w, h, PANEL_COLOUR))
 
 
+# Ireland's blurred-graphics layout (Chris, 3 December 2026, on the panel: "The top third zoom
+# isn't working so may need a rethink? Maybe add a blur to the burned on Dail menu?"). Every shape
+# takes the full broadcast frame and is cropped as for Westminster; the places where Oireachtas TV
+# burns in its graphics are blurred first, on the 1920x1080 frame, behind a feathered mask: their
+# logo bug (top left, with the date), the always-on business strap and the member's strap above
+# it (lower third), and the office-holder strap's wider block (right of the lower third). Measured
+# on the 1280x720 source (x0, y0, x1, y1): bug (72,48)-(184,164), business (128,559)-(1152,664),
+# member (167,517)-(1152,558), office-holder (675,449)-(1152,558); here x1.5, with a margin.
+# Our name plate and captions sit over the blurred band, so it is their calm backdrop. The raw
+# file stays as broadcast.
+IE_GRAPHICS = ((90, 56, 204, 204),           # their logo bug and date
+               (174, 758, 1572, 252),        # member strap + business strap, x 116-1164, y 505-673 of 720
+               (996, 658, 750, 110))         # the office-holder strap's taller block
+# down to a 48th and back up, then smoothed: their lettering is 40 to 90 px tall at 1080p, and a
+# plain box blur left "DÁIL ÉIREANN" readable
+GRAPHICS_BLUR = "scale=40:24:flags=area,scale=1920:1080:flags=bicubic,gblur=sigma=12"
+GRAPHICS_FEATHER = 10
+
+
+def graphics_blur(regions=IE_GRAPHICS):
+    """ffmpeg filter chain (one input, one output, 1920x1080 yuv420p) blurring `regions`
+    [(x, y, w, h)] behind a feathered mask; the rest of the picture untouched."""
+    boxes = ",".join("drawbox=x=%d:y=%d:w=%d:h=%d:color=white:t=fill" % r for r in regions)
+    return ("split=3[gb_a][gb_b][gb_m];[gb_b]%s[gb_blur];"
+            "[gb_m]format=gray,drawbox=x=0:y=0:w=iw:h=ih:color=black:t=fill,%s,gblur=sigma=%d,"
+            # drawbox paints video range (16-235): stretched to 0-255, or 8%% of their
+            # lettering shows through the blur and 6%% of blur lies over everything else
+            "lut=c0='clip((val-16)*255/219\\,0\\,255)'[gb_mask];"
+            "[gb_blur][gb_mask]alphamerge[gb_top];[gb_a][gb_top]overlay=format=auto,format=yuv420p"
+            % (GRAPHICS_BLUR, boxes, GRAPHICS_FEATHER))
+
+
 def frame_filter(key, anchor=0.5):
     """ffmpeg filter for one house-style shape, from a 1920x1080 source."""
     (w, h), crop = HOUSE[key][0], HOUSE[key][1]

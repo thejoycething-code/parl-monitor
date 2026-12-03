@@ -446,6 +446,20 @@ answered in one plain line; the detail stays in the clip log.
    the narrow shapes. A clean Irish clip uses
    the same crop, so it is clean of their graphics too, credit kept.
 
+   **Replaced the same day by a blur** (Chris, on the 4:5: "The top third zoom
+   isn't working so may need a rethink? Maybe add a blur to the burned on Dail
+   menu?"): `ie.layout: blur`. Every social shape now takes the full frame,
+   cropped as for Westminster, and their graphics are blurred first on the
+   1920x1080 frame behind a feathered mask (src/livewatch.py IE_GRAPHICS,
+   graphics_blur): the logo bug with its date, the business strap, the
+   member's strap and the office-holder strap's block. The blur scales the
+   picture down to 40x24 and back, so no lettering survives; the mask is
+   stretched to full range so none shows through. Our name plate and captions
+   sit over the blurred band, logo top left, dated credit top right. Clean
+   Irish clips get the same blur and the credit only. The raw file stays as
+   broadcast. The licence prefers keeping existing watermarks but requires
+   only acknowledgement, which the burned-in dated credit gives.
+
 8. **Sound on picture** (Chris, 3 December 2026: "lips and voice aren't synced
    too well. Fix this across all video editing tools"). Parliament TV archive
    cuts were made with yt-dlp's `--download-sections`, which cut the video at

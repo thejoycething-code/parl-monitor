@@ -284,9 +284,14 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
         sc.copy_fonts(fontsdir)
     keys = [f[0] for f in lw.FORMATS]
     social = [k for k in keys if k != "raw"]
-    graph = ["[0:v]scale=1920:1080:force_original_aspect_ratio=decrease:flags=lanczos,"
-             "pad=1920:1080:(ow-iw)/2:(oh-ih)/2,fps=25,format=yuv420p,split=%d%s"
-             % (len(keys), "".join("[s%s]" % k for k in keys))]
+    base = ("[0:v]scale=1920:1080:force_original_aspect_ratio=decrease:flags=lanczos,"
+            "pad=1920:1080:(ow-iw)/2:(oh-ih)/2,fps=25,format=yuv420p")
+    if (cfg.get("layout") or "") == "blur" and house_style:
+        # Ireland: their burned-in graphics blurred in every social shape; raw stays as broadcast
+        graph = [base + ",split=2[sraw][pre]",
+                 "[pre]%s,split=%d%s" % (lw.graphics_blur(), len(social), "".join("[s%s]" % k for k in social))]
+    else:
+        graph = [base + ",split=%d%s" % (len(keys), "".join("[s%s]" % k for k in keys))]
     if logo:
         graph.append("[1:v]split=%d%s" % (len(social), "".join("[l%s]" % k for k in social)))
     items = {}
