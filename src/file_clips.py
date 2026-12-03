@@ -1,0 +1,217 @@
+"""Clips cut from a video someone attaches to a James Bot message (3 December 2026).
+
+Chris: "Let's work on clipping for Canada, Australia and all others now. Lead
+with Canada and Australia". Neither can be fetched by the tool: Canada's
+ParlVU and SenVU disallow every robot, and Australia's aph.gov.au refuses the
+Mini at its firewall, robots.txt included (docs/live-clip.md, "Other
+parliaments"). Where a parliament's terms allow clips but its video can't be
+fetched (config/clip-sources.yaml `status: manual`), a person downloads the
+speech from the official player and attaches the file to a message tagging
+James Bot:
+
+    @James Bot clip Garnett Genuis on 2 December   (with the MP4 attached)
+
+James Bot's listener saves the attachment beside the tag (the CoS agent's
+agent.py, CLIP_INBOX/files/); the clip server then:
+
+  * tells the parliament from the message ("Canada", "the Commons in
+    Ottawa", "Tweede Kamer") or from whose name it is (the store's members of
+    each parliament with a file route);
+  * refuses, with the reason, a parliament whose terms need an agreement we
+    don't have (`needs-agreement`, Australia) or whose terms were never read
+    (`not-built`, or no entry at all);
+  * looks the speech up in the store (ca_speeches, nl_speeches) for its text,
+    so the cut starts and ends on the speech's own first and last words, and
+    its Hansard link for the post; without it, the best minute of the file by
+    the words of the message;
+  * cuts the house shapes under the parliament's own `edits:` rule and
+    `credit:`: trim-only (France's rule, and any parliament whose terms allow
+    no change but length) keeps the whole picture, letterboxed, with nothing
+    on it but the captions and the credit.
+
+Nothing is fetched from the parliament: the file is the person's.
+"""
+
+import datetime
+import os
+import re
+
+import yaml
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SOURCES = os.path.join(ROOT, "config", "clip-sources.yaml")
+VIDEO_EXT = (".mp4", ".mov", ".m4v", ".mkv", ".webm", ".ts", ".avi")
+CUTTABLE = ("manual", "open", "allowed")
+
+# The parliament named in a message. First match wins, so a province or state
+# comes before its country.
+NAMED = [
+    ("au", r"\b(australia|australian|canberra|parlview|house of representatives|senate estimates)\b"),
+    ("ca", r"\b(canada|canadian|ottawa|parlvu|senvu|house of commons of canada|question period)\b"),
+    ("nl", r"\b(netherlands|dutch|tweede kamer|debat direct)\b"),
+    ("be", r"\b(belgium|belgian|la chambre|de kamer)\b"),
+    ("it", r"\b(italy|italian|camera dei deputati|senato)\b"),
+    ("es", r"\b(spain|spanish|congreso de los diputados)\b"),
+    ("pt", r"\b(portugal|portuguese|assembleia da rep[uú]blica)\b"),
+    ("mx", r"\b(mexico|mexican|canal del congreso)\b"),
+    ("br", r"\b(brazil|brazilian|c[aâ]mara dos deputados|senado federal)\b"),
+    ("pl", r"\b(poland|polish|sejm)\b"),
+    ("hu", r"\b(hungary|hungarian|orsz[aá]ggy[uű]l[eé]s)\b"),
+    ("sk", r"\b(slovakia|slovak)\b"),
+    ("hr", r"\b(croatia|croatian|sabor)\b"),
+    ("ar", r"\b(argentina|argentine)\b"),
+]
+
+NAMES = {"au": "Australia", "ca": "Canada", "nl": "the Netherlands", "be": "Belgium", "it": "Italy",
+         "es": "Spain", "pt": "Portugal", "mx": "Mexico", "br": "Brazil", "pl": "Poland", "hu": "Hungary",
+         "sk": "Slovakia", "hr": "Croatia", "ar": "Argentina", "ch": "Switzerland", "at": "Austria",
+         "fr": "France", "ie": "Ireland", "do": "the Dominican Republic", "gt": "Guatemala"}
+
+# Why a parliament can't be cut from a file, in words staff read.
+WHY = {
+    "needs-agreement": ("%s's terms for its parliament's video need written permission first, and we "
+                        "don't have it yet, so I can't cut it, even from a file you send. Christopher is "
+                        "asking for it."),
+    "not-built": ("I haven't got %s's video terms on file yet, so I can't cut it, even from a file you send."),
+}
+
+
+def sources(path=SOURCES):
+    with open(path, encoding="utf-8") as fh:
+        return yaml.safe_load(fh) or {}
+
+
+def video_files(tag):
+    """The attached videos James Bot's listener saved: [path], existing ones only."""
+    out = []
+    for f in tag.get("files") or []:
+        p = f.get("path") if isinstance(f, dict) else f
+        if p and str(p).lower().endswith(VIDEO_EXT) and os.path.exists(p):
+            out.append(p)
+    return out
+
+
+def named_country(text):
+    t = text or ""
+    for cc, pattern in NAMED:
+        if re.search(pattern, t, re.I):
+            return cc
+    return None
+
+
+def people(conn, cc):
+    """Members of a parliament with a file route, shaped like tools/live_clip.members()."""
+    if conn is None:
+        return []
+    try:
+        if cc == "ca":
+            latest = conn.execute("SELECT max(last_seen) FROM ca_members").fetchone()[0]
+            rows = [(r[0], r[1], r[2] or "", r[3] or "", "Commons") for r in conn.execute(
+                "SELECT person_id, name, party, constituency FROM ca_members WHERE last_seen >= ?",
+                (latest,)).fetchall()]
+            latest = conn.execute("SELECT max(last_seen) FROM ca_senators").fetchone()[0]
+            rows += [(r[0], r[1], r[2] or "", r[3] or "", "Senate") for r in conn.execute(
+                "SELECT person_id, name, affiliation, province FROM ca_senators WHERE last_seen >= ?",
+                (latest,)).fetchall()]
+        elif cc == "nl":
+            rows = [(r[0], r[1], r[2] or "", "", "Tweede Kamer") for r in conn.execute(
+                "SELECT persoon_id, name, fractie, '' FROM nl_members").fetchall()]
+        else:
+            return []
+    except Exception:                                       # noqa: BLE001 - a store without the table
+        return []
+    return [{"id": r[0], "name": r[1], "party": r[2], "seat": r[3], "house": r[4], "x": ""} for r in rows]
+
+
+def speech(conn, cc, member, first, last):
+    """The member's speech in the store between two dates, longest first:
+    {"text", "link", "date", "time"} or None."""
+    if conn is None or not member or not member.get("id"):
+        return None
+    try:
+        if cc == "ca":
+            rows = conn.execute(
+                "SELECT speech_id, sitting_key, date, time, text FROM ca_speeches WHERE person_id = ? "
+                "AND date BETWEEN ? AND ? ORDER BY length(text) DESC", (str(member["id"]), first.isoformat(),
+                                                                       last.isoformat())).fetchall()
+            if not rows:
+                return None
+            sid, key, date, time, text = rows[0]
+            link = ""
+            m = re.match(r"(\d+-\d+)-(\d+)$", key or "")
+            if m:
+                link = ("https://www.ourcommons.ca/documentviewer/en/%s/house/sitting-%s/hansard#Int-%s"
+                        % (m.group(1), m.group(2), sid))
+            return {"text": text or "", "link": link, "date": date, "time": time or ""}
+        if cc == "nl":
+            rows = conn.execute(
+                "SELECT text, url, date FROM nl_speeches WHERE person_id = ? AND date BETWEEN ? AND ? "
+                "ORDER BY length(text) DESC", (str(member["id"]), first.isoformat(), last.isoformat())).fetchall()
+            if rows:
+                return {"text": rows[0][0] or "", "link": rows[0][1] or "", "date": rows[0][2], "time": ""}
+    except Exception:                                       # noqa: BLE001
+        return None
+    return None
+
+
+def settings(cc, entry):
+    """The render settings for a parliament from its clip-sources.yaml entry."""
+    edits = entry.get("edits") or "full"
+    return {"edits": edits if edits in ("full", "trim-only") else "trim-only",
+            "credit": entry.get("credit") or "",
+            "post_credit": " ".join(str(entry.get("post_credit") or entry.get("credit") or "").split()),
+            "logo": bool(entry.get("logo", edits == "full")),
+            "posts": "plain", "whisper_model": "small" if (entry.get("language") or "en") != "en" else "small.en",
+            "language": entry.get("language") or "en"}
+
+
+def request(tag, conn, today=None, find_member=None, src=None):
+    """A James Bot tag with an attached video -> the request cut_request takes,
+    with `found`. Raises ValueError with the reason staff see."""
+    from src import clip_describe as cd
+    from src import slack_clips as slc
+    today = today or datetime.date.today()
+    find_member = find_member or cd.find_member
+    paths = video_files(tag)
+    if not paths:
+        raise ValueError(tag.get("file_error") or "I couldn't open the video you attached: send it as an MP4.")
+    text = tag.get("text") or ""
+    src = sources() if src is None else src
+    cc = named_country(text)
+    member = None
+    if cc is None:
+        for c in ("ca", "nl"):
+            got = find_member(text, people(conn, c))
+            if got:
+                cc, member = c, got
+                break
+    if cc is None:
+        raise ValueError("Which parliament is it from? Say so in the message (\"Canada\", \"the Netherlands\") "
+                         "with whose speech it is.")
+    entry = src.get(cc) or {}
+    status = entry.get("status") or "not-built"
+    if status not in CUTTABLE:
+        raise ValueError(WHY.get(status, WHY["not-built"]) % NAMES.get(cc, cc.upper()))
+    if member is None:
+        member = find_member(text, people(conn, cc))
+    first, last = cd.when(text, today)
+    found_speech = speech(conn, cc, member, first, last) if member else None
+    rest = text
+    for pattern, _key in cd.SHAPE_WORDS:                    # "9:16" is a shape, not a time
+        rest = re.sub(pattern, " ", rest, flags=re.I)
+    times = slc._TIME.findall(rest)                         # "from 3:10 to 4:25": into the file
+    name = (member or {}).get("name") or ""
+    req = {"kind": "file", "country": cc, "path": paths[0], "name": name, "member": member,
+           "topics": cd.topic_words(text, member) if member else cd.topic_words(text),
+           "whole": cd.whole(text), "shapes": cd.shapes(text), "clean": cd.clean(text),
+           "settings": settings(cc, entry), "link": (found_speech or {}).get("link") or "",
+           "date": (found_speech or {}).get("date") or ""}
+    if len(times) >= 2:
+        req["start_in"], req["end_in"] = times[0], times[1]
+    if found_speech and found_speech.get("text"):
+        req["speech_text"] = found_speech["text"]
+    bits = [name or "the speech", "from the file you sent"]
+    if found_speech:
+        bits.append("matched to %s's record of %s" % (NAMES.get(cc, cc), found_speech.get("date")))
+    req["found"] = " ".join(bits) + " (%s)" % NAMES.get(cc, cc)
+    return req
