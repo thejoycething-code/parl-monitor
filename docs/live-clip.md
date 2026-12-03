@@ -438,10 +438,12 @@ answered in one plain line; the detail stays in the clip log.
    (source rows 0-448 of 720) at the house crop width, with a house-grey panel
    below carrying our name plate and captions; 16:9 and raw stay as broadcast
    (their watermark kept), with our captions moved above their strap and no
-   name plate of ours (theirs names the speaker). The burned-in credit now
+   name plate of ours (theirs names the speaker), and our logo top right under
+   the credit, clear of their bug. The burned-in credit now
    names the House and the sitting's date ("Oireachtas TV, Dáil Éireann, 2
    December 2026. © Houses of the Oireachtas, reproduced under licence"),
-   since the narrow shapes crop out their dated logo. A clean Irish clip uses
+   since the narrow shapes crop out their dated logo; it takes two lines in
+   the narrow shapes. A clean Irish clip uses
    the same crop, so it is clean of their graphics too, credit kept.
 
 Fixed on the day: the Oireachtas archive item for a window is the one holding
