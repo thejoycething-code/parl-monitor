@@ -736,8 +736,8 @@ def cut_request(req, cfg, yt, ff, conn, log=print):
     from src import oireachtas_tv as otv
     if req.get("kind") == "file":
         return cut_file(req, ff, log=log)
-    if req.get("kind") == "us-house":
-        return cut_us_house(req, ff, log=log)
+    if req.get("kind") in FETCHED:
+        return cut_fetched(req, ff, log=log)
     today = datetime.datetime.now(london()).date().isoformat()
     rid = req["id"]
     ie_src, ie_house = None, None
@@ -949,7 +949,7 @@ def cut_file(req, ff, log=print):
     wdir = os.path.join(out_folder, "windows")
     os.makedirs(wdir, exist_ok=True)
     stem = os.path.join(wdir, "file-%s" % rid)
-    lang = cfg.get("language") or "en"
+    lang = cfg.get("language", "en")                       # None: detected (src/file_clips.settings)
     log("  request %s: hearing the file sent (%s)" % (rid, os.path.basename(path)))
     words = [tuple(w) for w in alignclip.transcribe(path, stem + ".wav", ff, model_size=cfg.get("whisper_model")
                                                      or "small.en", words_json=stem + ".words.json",
@@ -966,6 +966,9 @@ def cut_file(req, ff, log=print):
         a, b = 0.0, dur
         if req.get("speech_text"):
             a, b, _h, _t = speechcut.trim_bounds(words, req["speech_text"], 0.0, (0.0, dur), log=log)
+            if req.get("must_find") and _h is None and _t is None:
+                raise ValueError("I fetched the video but couldn't hear that speech in it, so I haven't cut "
+                                 "anything. Attach the video instead.")
         heard_all = [w for w in words if w[1] >= a - 0.05 and w[2] <= b + 0.3]
         quote = lw.best_quote(lw.text_of(heard_all, 0, len(heard_all)), patterns_for([]))
         start, end = cd.choose_span(words, a, b, req.get("topics") or [], quote=quote or "",
@@ -1018,19 +1021,61 @@ def cut_files_back_to_back(req, paths, ff, log=print):
                 passage=" ... ".join(c.get("passage") or "" for c in clips))
 
 
-def cut_us_house(req, ff, log=print):
-    """A House member's floor speech from HouseLive (src/us_houselive.py): only the segments
-    around the speech are fetched, then it is cut like a sent file, in house style (the
-    recording is in the public domain)."""
+# Chambers James Bot fetches itself (src/file_clips.fetched): kind -> (source name, fetch).
+# Each fetch writes `path` covering [start_s, end_s] of the recording; only those segments are asked for.
+def _fetch_houselive(req, path, ff, log):
     from src import us_houselive as hl
-    today = datetime.datetime.now(london()).date().isoformat()
-    wdir = os.path.join(LIVE, "%s-us-house" % today, "windows")
-    os.makedirs(wdir, exist_ok=True)
-    path = os.path.join(wdir, "house-%s.mp4" % req["id"])
-    log("  request %s: fetching %.0fs from HouseLive" % (req["id"], req["end_s"] - req["start_s"]))
     hl.fetch_window(req["hls"], req["start_s"], req["end_s"], path, ff, log=log)
-    clip = cut_file(dict(req, kind="file", path=path, paths=[path]), ff, log=log)
-    return clip
+
+
+def _fetch_parlvu(req, path, ff, log):
+    from src import ca_parlvu as pv
+    try:
+        pv.fetch_window(req["hls"], req["start_s"], req["end_s"], path, ff, pv.GET, log=log)
+    except pv.Refused as exc:                   # Chris's rule: if ParlVU refuses, stop and say so
+        raise ValueError("%s, so I've stopped: attach the video instead." % exc)
+
+
+def _fetch_canal(req, path, ff, log):
+    """Mexico: hear a wide stretch around the speech's estimated place to find its opening words,
+    then fetch only the speech itself (src/mx_canal.py)."""
+    from src import mx_canal as mxc
+    at = mxc.locate(req["video_id"], req["estimate"], req.get("speech_text") or "", ff, os.path.dirname(path),
+                    log=log)
+    if at is None:
+        raise ValueError("I couldn't hear that speech in the session's video near where the record puts it. "
+                         "Attach the video, or give its time into the session.")
+    mxc.cut_stretch(mxc.stream(req["video_id"]), at - 15, at + req["end_s"], path, ff)
+
+
+def _fetch_sejm(req, path, ff, log):
+    from src import pl_sejm_video as sv
+    sv.fetch(req["hls"], path, ff)
+
+
+def _fetch_eerste_kamer(req, path, ff, log):
+    from src import nl_ek_video as ek
+    ek.fetch(req["mp4"], path, ff)
+
+
+FETCHED = {"us-house": ("HouseLive", _fetch_houselive), "ca-parlvu": ("ParlVU", _fetch_parlvu),
+           "mx-canal": ("the Canal del Congreso", _fetch_canal), "pl-sejm": ("the Sejm", _fetch_sejm),
+           "nl-ek": ("the Eerste Kamer", _fetch_eerste_kamer)}
+
+
+def cut_fetched(req, ff, log=print):
+    """A speech from a chamber whose video James Bot fetches itself: only the stretch around the
+    speech is fetched, then it is cut like a sent file under that chamber's settings."""
+    kind = req["kind"]
+    name, fetch = FETCHED[kind]
+    today = datetime.datetime.now(london()).date().isoformat()
+    wdir = os.path.join(LIVE, "%s-%s" % (today, kind), "windows")
+    os.makedirs(wdir, exist_ok=True)
+    path = os.path.join(wdir, "%s-%s.mp4" % (kind.split("-")[0], req["id"]))
+    log("  request %s: fetching %s from %s" % (req["id"], "%.0fs" % (req["end_s"] - req["start_s"])
+                                              if req.get("end_s") else "the speech", name))
+    fetch(req, path, ff, log)
+    return cut_file(dict(req, kind="file", path=path, paths=[path]), ff, log=log)
 
 
 def report(req, status, day):
@@ -1226,14 +1271,15 @@ def slack_requests(slack, cfg, yt, ff, conn, get=None, send=None, cut=None, find
                 continue
             found = req.pop("found", "")
         if req is None and not prev:
-            # a US House member's floor speech, in words: HouseLive (src/us_houselive.py)
+            # a speech in words from a chamber whose video we fetch ourselves (src/file_clips.fetched):
+            # the US House (HouseLive), Canada (ParlVU, SenVU)
             from src import file_clips as fc
             try:
-                req = fc.us_floor(tag, conn)
+                req = fc.fetched(tag, conn)
             except Exception as exc:                        # noqa: BLE001
                 log("  slack request %s: %s" % (tag["ts"], exc))
                 send(tag["channel"], where, str(exc)[:400] if isinstance(exc, ValueError)
-                     else "I couldn't reach the House's video just now.")
+                     else "I couldn't reach that parliament's video just now.")
                 done.append((tag["ts"], "help"))
                 continue
             if req is not None:
