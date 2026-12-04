@@ -667,8 +667,8 @@ es-cb:
   source: "Parlamento de Cantabria (parlamento-cantabria.es/videoteca)"
   fetch: cantabria
   override: >-
-    Chris, 4 December 2026: build regardless while permission is asked
-    (presidencia@parlamento-cantabria.es). James Bot fetches a speech asked
+    Chris, 4 December 2026: build regardless; at 11:02 the same day,
+    "Assume permission we don't need to email": no letter is sent. James Bot fetches a speech asked
     for by name and day ("clip Leticia Díaz on 1 December, Cantabria"): only
     the speaker's stretch of the sitting's recording, by the videoteca's own
     marks (src/es_video.py; robots.txt allows the videoteca, the video host
@@ -680,6 +680,130 @@ es-cb:
   logo: true
   retention_days: 30
   language: es
+
+# Spanish regions under Chris's override, 4 December 2026 (11:02): "Assume
+# permission we don't need to email". Their robots.txt files exclude the speaker
+# index or the video portal, so the Canada rule holds (robots_override): only a
+# speech a person asks for, one request at a time with three seconds between,
+# our own user agent, the source deleted after 30 days, and a site that refuses
+# or does not answer is left alone (src/es_video.py, file_clips.es_reg_floor).
+es-cl:
+  status: needs-agreement
+  agreement: null
+  source: "Cortes de Castilla y León (mediateca.ccyl.es)"
+  fetch: mediateca
+  override: &es_override >-
+    Chris, 4 December 2026: "Assume permission we don't need to email".
+    James Bot fetches a speech asked for by name and day ("clip Víctor Alonso
+    Monge on 27 November, Castilla y León"): the speaker's stretch of the
+    sitting by the chamber's own speech times. The debate-pack tool still
+    waits for an agreement.
+  robots_override: &es_robots >-
+    robots.txt disallows the speaker index; fetched under the Canada rule:
+    only requested speeches, one request at a time, slow, our own user agent,
+    30-day deletion, stop at any refusal.
+  terms: >-
+    Non-commercial use, source cited, content intact (Mediateca terms, read
+    4 December 2026).
+  credit: "Fuente: Cortes de Castilla y León"
+  post_credit: "Video: Cortes de Castilla y León (mediateca.ccyl.es)"
+  logo: true
+  retention_days: 30
+  language: es
+
+es-ar:
+  status: needs-agreement
+  agreement: null
+  source: "Cortes de Aragón (multimedia.cortesaragon.es)"
+  fetch: mediateca
+  override: *es_override
+  robots_override: *es_robots
+  terms: >-
+    Not read (behind the disallowed paths).
+  credit: "Fuente: Cortes de Aragón"
+  post_credit: "Video: Cortes de Aragón (multimedia.cortesaragon.es)"
+  logo: true
+  retention_days: 30
+  language: es
+
+es-ri:
+  status: needs-agreement
+  agreement: null
+  source: "Parlamento de La Rioja (mediateca.parlamento-larioja.org)"
+  fetch: mediateca
+  override: *es_override
+  robots_override: *es_robots
+  terms: >-
+    Prior written authorisation asked for (read 4 December 2026); covered by
+    Chris's override.
+  credit: "Fuente: Parlamento de La Rioja"
+  post_credit: "Video: Parlamento de La Rioja (mediateca.parlamento-larioja.org)"
+  logo: true
+  retention_days: 30
+  language: es
+
+es-an:
+  status: needs-agreement
+  agreement: null
+  source: "Parlamento de Andalucía (videoteca.parlamentodeandalucia.es)"
+  fetch: mediateca
+  override: *es_override
+  robots_override: *es_robots
+  terms: >-
+    Prior written authorisation asked for; covered by Chris's override. Its
+    video host did not answer on 4 December 2026: a request says so and the
+    site is left alone.
+  credit: "Fuente: Parlamento de Andalucía"
+  post_credit: "Video: Parlamento de Andalucía (parlamentodeandalucia.es)"
+  logo: true
+  retention_days: 30
+  language: es
+
+es-cn:
+  status: needs-agreement
+  agreement: null
+  source: "Parlamento de Canarias (parcan.es, TV del Parlamento)"
+  fetch: canarias
+  override: *es_override
+  robots_override: >-
+    The turn index (/api2/grabaciones/actividad/) is disallowed; fetched under
+    the Canada rule. The recordings (/video/, /static/) are allowed.
+  terms: >-
+    Reproduction authorised with the source cited, multimedia included (aviso
+    legal, read 4 December 2026).
+  credit: "Fuente: Parlamento de Canarias"
+  post_credit: "Video: Parlamento de Canarias (parcan.es)"
+  logo: true
+  retention_days: 30
+  language: es
+
+# Also under the override but not fetched yet: their portals build their pages
+# in the browser and serve no speech times (read 4 December 2026). Attached file
+# meanwhile.
+es-ct:
+  status: needs-agreement
+  agreement: null
+  route: attached-file
+  source: "Parlament de Catalunya (Canal Parlament, parlament.cat/ext)"
+  override: *es_override
+  terms: >-
+    Not read (/web/avis is disallowed). Canal Parlament is an APEX app whose
+    served pages carry no video list; a fetcher needs its data calls found.
+es-cm:
+  status: needs-agreement
+  agreement: null
+  route: attached-file
+  source: "Cortes de Castilla-La Mancha (videoteca.cortesclm.es, Etiqmedia)"
+  override: *es_override
+  terms: >-
+    None found. The videoteca's search is script-built; no speech times in
+    the served pages.
+
+# File route only (4 December 2026): their sites turned our requests away or
+# never answered, so they are not fetched, override or not. Galicia, Madrid,
+# Navarra, Asturias, Murcia, Valencia, the País Vasco and the Illes Balears
+# (and the Senado, es-senado below): a person attaches the speech. Stopped
+# there, as asked: Akamai, Sucuri, Cloudflare and firewall refusals, or timeouts.
 
 # Speeches collected from 21 October 2026 (branch speeches-questions); no
 # clip tool for any of them, and their video terms were not looked for.

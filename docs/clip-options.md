@@ -55,7 +55,9 @@ only, to check before relying on it.
 | Eerste Kamer | per-speech MP4 (blob host) | **yes** | yes | images not republished without permission (read) | **fetched on request** (Chris's override, 4 Dec); permission asked | pers@eerstekamer.nl |
 | Italy Camera, Senato | own | - | - | CC BY-NC-ND; derivatives need authorisation | needs-permission | - |
 | Spain Congreso | per-intervention MP4 (open data) | **yes** from the Mini (the laptop gets 403) | yes | unaltered, source cited; never the interpretation (read) | **fetched on request**, trim-only, floor sound only (4 Dec) | comunicacion@congreso.es (via search) |
-| Parlamento de Cantabria | videoteca MP4 + per-speaker marks | **yes** | yes | none published | **fetched on request** (Chris's override, 4 Dec); permission to ask | presidencia@parlamento-cantabria.es |
+| Parlamento de Cantabria | videoteca MP4 + per-speaker marks | **yes** | yes | none published | **fetched on request** (Chris's override, 4 Dec; permission assumed, no email) | presidencia@parlamento-cantabria.es |
+| Castilla y León, Aragón, La Rioja, Andalucía | Mediateca HLS + per-speech markers | robots-excluded (override) | yes | CyL non-commercial; LR/AN written permission | **fetched on request** (Chris's override, Canada rule); Andalucía not answering | none sent |
+| Parlamento de Canarias | MP4 per recording + turn index | index robots-excluded (override) | yes | reproduction with source | **fetched on request** (Chris's override, Canada rule) | none sent |
 | Spain Senado | senado.es | Akamai 403 | probably | reuse conditions not read | attached-file (provisional) | Atención al Ciudadano |
 | Portugal | av.parlamento.pt | Google and Bing only | - | none found | needs-permission | Gabinete de Comunicação |
 | Poland Sejm | API + HLS (blueonline) | **yes** | yes, to the second | none found | **fetched on request** (Chris's override, 4 Dec); permission asked | pytaniadziennikarskie@sejm.gov.pl |
@@ -131,8 +133,8 @@ only, to check before relying on it.
 ## Spain and its regions (4 December 2026)
 
 Chris: "can we build it for Spain and all Spanish regions", on the Poland terms
-(ask permission, build regardless; follow published terms; respect robots; stop at
-blocks). All 19 chambers were read the same day.
+(follow published terms; respect robots; stop at blocks). All 19 chambers were
+read the same day.
 
 - **Built**: the **Congreso** (its open data lists every intervention with its own
   MP4; trim-only under the aviso legal; the second sound track, the interpretation,
@@ -140,21 +142,32 @@ blocks). All 19 chambers were read the same day.
   Cantabria** (videoteca marks per speaker, MP4 with byte ranges; no terms, so
   Chris's override). The Cortes were dissolved on 6 October and sit again on 23
   December; the Diputación Permanente's interventions are listed meanwhile.
-- **robots.txt disallows the video or its index**: Aragón, Castilla y León and La
-  Rioja (one "Mediateca" platform: per-speaker "Oradores" index, every route
-  behind `/*?`, which is disallowed; Andalucía's video host looks the same),
-  Castilla-La Mancha (`Disallow: /` on its video host), Catalunya and
-  Extremadura. One letter per platform would open three or four chambers.
-- **Turned our requests away or never answered** (stopped there, as asked):
-  Senado and Galicia (Akamai 403), Madrid (Sucuri), Navarra and Asturias
-  (challenge pages), Murcia (firewall), Valencia, the País Vasco, the Illes
-  Balears and Andalucía's video host (timeouts).
-- **Canarias**: the best terms (reproduction allowed with the source, multimedia
-  included) and whole-sitting MP4s, but its speaker index is under `/api2/`,
-  which robots.txt disallows, and its transcripts are six months behind: attached
-  file until it allows the index.
+- **Built under Chris's override** (4 December 2026, 11:02: "Assume permission we
+  don't need to email"; no letters sent): **Castilla y León, Aragón, La Rioja and
+  Andalucía** (one "Mediateca" platform: the person's sittings from
+  `/library/people/<id>`, each speech's start and end from
+  `/api/items/<item>/markers.json`, the sitting's HLS from its watch page; the
+  markers' own download links want a login, so they are not used) and **Canarias**
+  (the day's recordings from `/video/archivo/`, turns with clock times from
+  `/api2/grabaciones/actividad/<g>/`, the MP4 and its START_TIME from the recording's
+  page). robots.txt excludes those indexes, so the Canada rule holds: only a speech
+  a person asks for, one request at a time with three seconds between, our own user
+  agent, 30-day deletion, and a site that refuses or does not answer is left alone.
+  Andalucía's video host did not answer on 4 December: a request says so. Ask
+  "clip Víctor Alonso Monge on 27 November, Castilla y León". `es-cl`, `es-ar`,
+  `es-ri`, `es-an`, `es-cn` in clip-sources.
+- **Under the override but not fetched yet**: **Catalunya** (Canal Parlament is an
+  APEX app; its served pages carry no video list) and **Castilla-La Mancha** (an
+  Etiqmedia videoteca whose search is built in the browser). Attached file
+  meanwhile; a fetcher needs their data calls found. Extremadura (`Disallow: /`)
+  was not in Chris's list.
+- **File route only** (they turned our requests away or never answered; stopped
+  there): Senado and Galicia (Akamai 403), Madrid (Sucuri), Navarra and Asturias
+  (challenge pages), Murcia (firewall), Valencia, the País Vasco and the Illes
+  Balears (timeouts).
 - Terms read: Castilla y León allows non-commercial use, source cited, content
-  intact; La Rioja and Andalucía ask prior written permission.
+  intact; Canarias allows reproduction with the source; La Rioja and Andalucía ask
+  prior written permission (covered by the override).
 
 ## Canada: the robots override
 

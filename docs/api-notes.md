@@ -2133,3 +2133,19 @@ sitting page groups marks by `data-grabacionid`; each speaker row has
 ("... - VOX_0.jpg") and `data-marca-time` (seconds); the recording's MP4 is in
 the play button's `data-ficheros` (HTML-escaped JSON) on
 videoteca.parlamento-cantabria.es (no robots.txt; byte ranges answered 206).
+
+## Spanish regional video (4 December 2026, under Chris's override)
+
+- Mediateca (mediateca.ccyl.es, multimedia.cortesaragon.es, mediateca.parlamento-larioja.org; Andalucía's
+  videoteca.parlamentodeandalucia.es timed out): `/api/people.json?name=<surname>&all=true&snapshoot=false`
+  finds people; `/library/people/<id>` lists their sittings ("dd/mm/yyyy HH:MM", `open_graphic(<item>)`);
+  `/api/items/<item>/markers.json` gives speech markers with `speaker.id`, `tm_start`, `tm_end`. Each
+  marker's `download` link (`/f/media/<master>.mp4?...&start=&end=`) answers 401 without a login, so the
+  watch page's HLS (`:1943/vod/_definst/.../playlist.m3u8`) is cut instead (ffmpeg -ss reads only the
+  segments needed: 12 s of CyL took 6 s). `/api/people/<id>/interventions.json` needs `leg_id` and gives
+  only totals per body.
+- Canarias: `/api2/grabaciones/actividad/<g>/` gives every turn's wall-clock `hora` and `texto` (speakers
+  as "Surname, Forename"; agenda items start with their number); `START_TIME` on `/video/jornada/<j>/<g>/`
+  is the recording's start in seconds after midnight (37980 for 10:33 on 10 November 2026).
+- Castilla-La Mancha's videoteca (http only) is an Etiqmedia portal; `/api/` is 404. Catalunya's Canal
+  Parlament (`/ext/f?p=700:1`) serves an APEX shell with no video list.
