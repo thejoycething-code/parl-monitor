@@ -2149,3 +2149,9 @@ videoteca.parlamento-cantabria.es (no robots.txt; byte ranges answered 206).
   is the recording's start in seconds after midnight (37980 for 10:33 on 10 November 2026).
 - Castilla-La Mancha's videoteca (http only) is an Etiqmedia portal; `/api/` is 404. Catalunya's Canal
   Parlament (`/ext/f?p=700:1`) serves an APEX shell with no video list.
+- Alternatives probed from the Mini, 4 December 2026 (11:48 brief): videoteca.jgpa.es (Asturias) is a Mediateca
+  with open markers (HLS on wmserver.jgpa.es); mediateca.asambleamadrid.es answers but `/api/items/<id>/markers.json`,
+  `/sections.json` and `/api/masters/<id>/timeline.json` return `403 Login Required` (HLS on
+  streaming.asambleamadrid.es is open); Irekia `/es/web_tv/<id>-pleno-...` pages name the sitting's MP4 on
+  bideoak2.euskadi.eus. vod.parlamentodegalicia.gal is a Wowza host that answers; mediateca. is Akamai 403.
+  sede. hosts answer for Madrid, Navarra and Murcia (no video there).

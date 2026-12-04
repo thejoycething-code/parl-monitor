@@ -799,11 +799,102 @@ es-cm:
     None found. The videoteca's search is script-built; no speech times in
     the served pages.
 
-# File route only (4 December 2026): their sites turned our requests away or
-# never answered, so they are not fetched, override or not. Galicia, Madrid,
-# Navarra, Asturias, Murcia, Valencia, the País Vasco and the Illes Balears
-# (and the Senado, es-senado below): a person attaches the speech. Stopped
-# there, as asked: Akamai, Sucuri, Cloudflare and firewall refusals, or timeouts.
+# Alternatives for the chambers that turned us away (Chris, 4 December 2026,
+# 11:48: "Find alternatives for all the blocks. It's okay to ignore robots on
+# this if possible"). Other hosts of each chamber were probed from the Mini
+# with our own user agent; nothing behind a bot check, login or IP block is
+# fetched, and the Canada rule holds (requested speeches only, one request at a
+# time, slow, 30-day deletion).
+es-as:
+  status: needs-agreement
+  agreement: null
+  source: "Junta General del Principado de Asturias (videoteca.jgpa.es)"
+  fetch: mediateca
+  override: >-
+    Chris, 4 December 2026: "Find alternatives for all the blocks". www.jgpa.es
+    shows a challenge page; its videoteca (the Mediateca platform) answers, with
+    open speech times. Asked for by name and day ("clip Álvaro Queipo on 10
+    November, Asturias").
+  robots_override: *es_robots
+  terms: >-
+    Not read (www.jgpa.es is behind a challenge page).
+  credit: "Fuente: Junta General del Principado de Asturias"
+  post_credit: "Video: Junta General del Principado de Asturias (videoteca.jgpa.es)"
+  logo: true
+  retention_days: 30
+  language: es
+
+es-vc:
+  status: needs-agreement
+  agreement: null
+  source: "Corts Valencianes (mediateca.cortsvalencianes.es)"
+  fetch: mediateca
+  override: >-
+    Chris, 4 December 2026: "Find alternatives for all the blocks". Its
+    Mediateca is the same platform as Castilla y León's, so a request by name
+    and day is wired; on 4 December every Corts host timed out from the Mini
+    and the laptop, so a request says the site did not answer and leaves it.
+  robots_override: *es_robots
+  terms: >-
+    Not read (no answer).
+  credit: "Fuente: Corts Valencianes"
+  post_credit: "Video: Corts Valencianes (cortsvalencianes.es)"
+  logo: true
+  retention_days: 30
+  language: es
+
+es-md:
+  status: needs-agreement
+  agreement: null
+  source: "Asamblea de Madrid (mediateca.asambleamadrid.es)"
+  fetch: link
+  override: >-
+    Chris, 4 December 2026: "Find alternatives for all the blocks".
+    www.asambleamadrid.es is behind Sucuri; its Mediateca answers, but its
+    speech times want a login, so they are not used. A person sends the
+    sitting's link with the times ("clip Rocío Monasterio <watch link> from
+    10:00 to 12:30"; a link copied from the player at a moment carries its
+    start, so the end is enough) and James Bot cuts that stretch of the HLS.
+  robots_override: *es_robots
+  terms: >-
+    The transparency FAQ says downloads are not offered "for technical
+    reasons"; no reuse terms found. Chris's override.
+  credit: "Fuente: Asamblea de Madrid"
+  post_credit: "Video: Asamblea de Madrid (asambleamadrid.es)"
+  logo: true
+  retention_days: 30
+  language: es
+
+es-pv:
+  status: needs-agreement
+  agreement: null
+  source: "Parlamento Vasco, sittings carried whole by the Basque Government's Irekia (irekia.euskadi.eus)"
+  fetch: link
+  override: >-
+    Chris, 4 December 2026: "Find alternatives for all the blocks". Every
+    legebiltzarra.eus host timed out; Irekia (Parlamento TV, category 191)
+    carries each plenary whole as an MP4 (bideoak2.euskadi.eus), with no speech
+    times. A person sends the Irekia link with the times ("clip <link> from
+    1:00:00 to 1:02:00").
+  terms: >-
+    Irekia's terms not read; the Parlamento's own did not answer.
+  credit: "Fuente: Parlamento Vasco (Irekia)"
+  post_credit: "Video: Parlamento Vasco, via Irekia (irekia.euskadi.eus)"
+  logo: true
+  retention_days: 30
+  language: es
+
+# Still file route only (4 December 2026): every host found refuses or does not
+# answer, and their other copies are on YouTube, which is not fetched (its terms
+# bar downloads; Chris to decide). A person attaches the speech.
+#   Senado: every senado.es host 403 (Akamai); YouTube ElSenadoTV.
+#   Galicia: mediateca.parlamentodegalicia.gal 403 (Akamai); its Wowza host
+#     vod.parlamentodegalicia.gal answers, but stream names come only from the
+#     mediateca.
+#   Navarra: Cloudflare 403 on parlamentodenavarra.es; only sede. answers.
+#   Murcia: firewall (400) and timeouts; past plenaries on its YouTube channel,
+#     live on La 7.
+#   Illes Balears: timeouts; its sittings are on YouTube (Canal Parlament).
 
 # Speeches collected from 21 October 2026 (branch speeches-questions); no
 # clip tool for any of them, and their video terms were not looked for.

@@ -161,10 +161,24 @@ read the same day.
   Etiqmedia videoteca whose search is built in the browser). Attached file
   meanwhile; a fetcher needs their data calls found. Extremadura (`Disallow: /`)
   was not in Chris's list.
-- **File route only** (they turned our requests away or never answered; stopped
-  there): Senado and Galicia (Akamai 403), Madrid (Sucuri), Navarra and Asturias
-  (challenge pages), Murcia (firewall), Valencia, the País Vasco and the Illes
-  Balears (timeouts).
+- **Alternatives for the blocks** (Chris, 4 December 2026, 11:48: "Find alternatives
+  for all the blocks. It's okay to ignore robots on this if possible"). Each
+  chamber's other hosts were probed from the Mini with our own user agent; nothing
+  behind a bot check, a login or an IP block is fetched.
+  - **Asturias**: www.jgpa.es shows a challenge page, but videoteca.jgpa.es is a
+    Mediateca with open speech times: fetched by name and day (`es-as`).
+  - **Madrid**: www.asambleamadrid.es is behind Sucuri; mediateca.asambleamadrid.es
+    answers, but its speech times want a login. A person sends the watch link with
+    the times and James Bot cuts that stretch (`es-md`).
+  - **País Vasco**: legebiltzarra.eus times out; the Basque Government's Irekia
+    carries each plenary whole (MP4). Link with times, as for Madrid (`es-pv`).
+  - **Valencia**: its Mediateca is the same platform, so it is wired by name and
+    day (`es-vc`), but every Corts host timed out on 4 December; a request says so.
+  - **Still file route**: the Senado (every host Akamai 403), Galicia (mediateca 403;
+    its Wowza host answers but needs the mediateca's stream names), Navarra
+    (Cloudflare), Murcia (firewall, timeouts) and the Illes Balears (timeouts).
+    Their sittings are also on YouTube, which is not fetched: YouTube's terms bar
+    downloads, so that is Chris's call.
 - Terms read: Castilla y León allows non-commercial use, source cited, content
   intact; Canarias allows reproduction with the source; La Rioja and Andalucía ask
   prior written permission (covered by the override).
