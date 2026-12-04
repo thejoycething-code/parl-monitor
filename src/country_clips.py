@@ -79,7 +79,7 @@ UA = "CitizenGO-ParlMonitor/1.0 (contact: cjoyce@citizengo.net)"
 FEED = "clips"
 
 STATUSES = ("open", "manual", "needs-agreement", "allowed", "not-built")
-EDITS = ("full", "trim-only")
+EDITS = ("full", "trim-only", "playback")       # playback: Australia (Chris, 3 December 2026)
 AGREEMENT_FIELDS = ("date", "grantor", "conditions")
 # trim-only: the only ffmpeg filters allowed (resize, letterbox, pixel format,
 # frame rate, sample aspect, burned subtitles) and the only subtitle styles.
@@ -116,8 +116,8 @@ def load_sources(path=CONFIG):
             raise ValueError("{0}: status must be one of {1}".format(cc, ", ".join(STATUSES)))
         if (entry.get("edits") or "full") not in EDITS:
             raise ValueError("{0}: edits must be one of {1}".format(cc, ", ".join(EDITS)))
-        if trim_only(entry) and entry.get("logo"):
-            raise ValueError("{0}: edits: trim-only allows no logo overlay (logo: false)".format(cc))
+        if (entry.get("edits") in ("trim-only", "playback")) and entry.get("logo"):
+            raise ValueError("{0}: edits: {1} allows no logo overlay (logo: false)".format(cc, entry["edits"]))
     return data
 
 

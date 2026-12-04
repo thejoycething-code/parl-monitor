@@ -46,6 +46,9 @@ CUTTABLE = ("manual", "open", "allowed")
 # The parliament named in a message. First match wins, so a province or state
 # comes before its country.
 NAMED = [
+    ("au-states", r"\b(new south wales|nsw parliament|parliament of victoria|victorian parliament|queensland|"
+                  r"western australia|south australia|tasmania|tasmanian|northern territory|"
+                  r"act legislative assembly)\b"),
     ("au", r"\b(australia|australian|canberra|parlview|house of representatives|senate estimates)\b"),
     ("eu", r"\b(european parliament|europarl|parlement europ[ée]en|parlamento europeo|europ[äa]isches parlament|"
            r"strasbourg|ep plenary|meps?)\b|multimedia\.europarl\.europa\.eu"),
@@ -73,15 +76,17 @@ NAMED = [
     ("sk", r"\b(slovakia|slovak)\b"),
     ("hr", r"\b(croatia|croatian|sabor)\b"),
     ("ar", r"\b(argentina|argentine)\b"),
+    ("us", r"\b(united states|congress|congressman|congresswoman|house floor|senate floor|houselive|"
+           r"capitol hill)\b|\bu\.?s\.? (house|senate|congress|representative|senator)\b"),
 ]
 
-NAMES = {"ca-on": "Ontario", "ca-qc": "Quebec", "ca-ab": "Alberta", "ca-nl": "Newfoundland and Labrador",
+NAMES = {"au-states": "Australia's state and territory parliaments", "ca-on": "Ontario", "ca-qc": "Quebec", "ca-ab": "Alberta", "ca-nl": "Newfoundland and Labrador",
          "ca-nb": "New Brunswick", "ca-mb": "Manitoba", "ca-bc": "British Columbia", "ca-ns": "Nova Scotia",
          "ca-pe": "Prince Edward Island", "ca-sk": "Saskatchewan", "ca-terr": "the territories",
          "eu": "the European Parliament", "au": "Australia", "ca": "Canada", "nl": "the Netherlands", "be": "Belgium", "it": "Italy",
          "es": "Spain", "pt": "Portugal", "mx": "Mexico", "br": "Brazil", "pl": "Poland", "hu": "Hungary",
          "sk": "Slovakia", "hr": "Croatia", "ar": "Argentina", "ch": "Switzerland", "at": "Austria",
-         "fr": "France", "ie": "Ireland", "do": "the Dominican Republic", "gt": "Guatemala"}
+         "us": "the United States", "fr": "France", "ie": "Ireland", "do": "the Dominican Republic", "gt": "Guatemala"}
 
 # Why a parliament can't be cut from a file, in words staff read.
 WHY = {
@@ -128,6 +133,15 @@ def people(conn, cc):
             rows += [(r[0], r[1], r[2] or "", r[3] or "", "Senate") for r in conn.execute(
                 "SELECT person_id, name, affiliation, province FROM ca_senators WHERE last_seen >= ?",
                 (latest,)).fetchall()]
+        elif cc == "au":
+            rows = [(r[0], r[1], r[2] or "", r[3] or "", "House of Representatives" if r[4] == "house" else "Senate")
+                    for r in conn.execute("SELECT person_id, name, party, electorate, house FROM au_members "
+                                          "WHERE current = 1").fetchall()]
+        elif cc == "us":
+            latest = conn.execute("SELECT max(last_seen) FROM us_members").fetchone()[0]
+            rows = [(r[0], r[1], r[2] or "", r[3] or "", "House" if r[4] == "house" else "Senate") for r in
+                    conn.execute("SELECT bioguide, name, party, state, chamber FROM us_members WHERE last_seen >= ?",
+                                 (latest,)).fetchall()]
         elif cc == "nl":
             rows = [(r[0], r[1], r[2] or "", "", "Tweede Kamer") for r in conn.execute(
                 "SELECT persoon_id, name, fractie, '' FROM nl_members").fetchall()]
@@ -172,7 +186,7 @@ def speech(conn, cc, member, first, last):
 def settings(cc, entry):
     """The render settings for a parliament from its clip-sources.yaml entry."""
     edits = entry.get("edits") or "full"
-    return {"edits": edits if edits in ("full", "trim-only") else "trim-only",
+    return {"edits": edits if edits in ("full", "trim-only", "playback") else "trim-only",
             "credit": entry.get("credit") or "",
             "post_credit": " ".join(str(entry.get("post_credit") or entry.get("credit") or "").split()),
             "logo": bool(entry.get("logo", edits == "full")),
@@ -196,7 +210,7 @@ def request(tag, conn, today=None, find_member=None, src=None):
     cc = named_country(text)
     member = None
     if cc is None:
-        for c in ("ca", "nl"):
+        for c in ("ca", "nl", "au", "us"):
             got = find_member(text, people(conn, c))
             if got:
                 cc, member = c, got
@@ -223,7 +237,7 @@ def request(tag, conn, today=None, find_member=None, src=None):
         rest = re.sub(pattern, " ", rest, flags=re.I)
     times = slc._TIME.findall(rest)                         # "from 3:10 to 4:25": into the file
     name = (member or {}).get("name") or ""
-    req = {"kind": "file", "country": cc, "path": paths[0], "name": name, "member": member,
+    req = {"kind": "file", "country": cc, "path": paths[0], "paths": paths, "name": name, "member": member,
            "topics": cd.topic_words(text, member) if member else cd.topic_words(text),
            "whole": cd.whole(text), "shapes": cd.shapes(text), "clean": cd.clean(text),
            "settings": settings(cc, entry), "link": source_link or (found_speech or {}).get("link") or "",
@@ -236,4 +250,51 @@ def request(tag, conn, today=None, find_member=None, src=None):
     if found_speech:
         bits.append("matched to %s's record of %s" % (NAMES.get(cc, cc), found_speech.get("date")))
     req["found"] = " ".join(bits) + " (%s)" % NAMES.get(cc, cc)
+    if cc == "us" and member:
+        member["party"] = PARTY_US.get(member.get("party"), member.get("party"))
+    return req
+
+
+PARTY_US = {"D": "Democrat", "R": "Republican", "I": "Independent"}
+
+
+def us_floor(tag, conn, today=None, find_member=None, src=None, find_speech=None, days=7):
+    """A request in words for a US House member's floor speech, cut from HouseLive
+    (src/us_houselive.py) -> the request, or None when the message isn't about
+    Congress. A senator: ValueError (the Senate's video refuses us; send the file)."""
+    from src import clip_describe as cd
+    from src import us_houselive as hl
+    text = tag.get("text") or ""
+    if named_country(text) != "us":
+        return None
+    today = today or datetime.date.today()
+    find_member = find_member or cd.find_member
+    member = find_member(text, people(conn, "us"))
+    if not member:
+        raise ValueError("Whose speech? Name the member of Congress (\"clip Steny Hoyer on 2 December\").")
+    if member.get("house") == "Senate":
+        raise ValueError("The Senate's floor video can't be fetched from here (senate.gov refuses us). Download "
+                         "%s's speech from the Senate's floor video and attach it to your message, saying "
+                         "\"Senate\"." % member["name"])
+    src = sources() if src is None else src
+    first, last = cd.when(text, today)
+    find_speech = find_speech or hl.find_speech
+    got, day = None, last
+    while day >= max(first, last - datetime.timedelta(days=days)):
+        got = find_speech(day, member["name"])
+        if got and got.get("turns"):
+            break
+        got = None
+        day -= datetime.timedelta(days=1)
+    if not got:
+        raise ValueError("I couldn't find %s speaking on the House floor %s. Give the day (\"on 2 December\"), "
+                         "or attach the video." % (member["name"], "that day" if first == last
+                                                  else "in the last week"))
+    member = dict(member, party=PARTY_US.get(member.get("party"), member.get("party")))
+    req = {"kind": "us-house", "country": "us", "name": member["name"], "member": member,
+           "hls": got["hls"], "start_s": got["start"], "end_s": got["end"], "speech_text": got.get("text") or "",
+           "topics": cd.topic_words(text, member), "whole": cd.whole(text), "shapes": cd.shapes(text),
+           "clean": cd.clean(text), "settings": settings("us", src.get("us") or {}), "link": got["page"],
+           "date": day.isoformat()}
+    req["found"] = "%s on the House floor, %s (HouseLive)" % (member["name"], day.strftime("%-d %B %Y"))
     return req

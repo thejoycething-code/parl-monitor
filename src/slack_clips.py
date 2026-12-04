@@ -211,7 +211,8 @@ def answer(clip, page_url, shapes=None, found="", attached=False):
     secs = clip.get("seconds") or (clip.get("end", 0) - clip.get("start", 0))
     names = ", ".join(cd.SHAPE_NAMES[k] for k in shapes)
     style = ("clean: no logo, name or captions" if clip.get("clean")
-             else "trimmed only, with captions and the source's credit, as its terms require"
+             else "played as broadcast, nothing added, as its terms require: put the credit below in the post"
+             if clip.get("playback") else "trimmed only, with captions and the source's credit, as its terms require"
              if clip.get("trim_only") else "with captions and our logo")
     head = "Your clip is ready%s (%s, %s, %s)." % (": " + who if who else "", cd.length(secs), names, style)
     lines = [head]

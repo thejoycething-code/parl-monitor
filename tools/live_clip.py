@@ -736,6 +736,8 @@ def cut_request(req, cfg, yt, ff, conn, log=print):
     from src import oireachtas_tv as otv
     if req.get("kind") == "file":
         return cut_file(req, ff, log=log)
+    if req.get("kind") == "us-house":
+        return cut_us_house(req, ff, log=log)
     today = datetime.datetime.now(london()).date().isoformat()
     rid = req["id"]
     ie_src, ie_house = None, None
@@ -933,11 +935,15 @@ def cut_file(req, ff, log=print):
     Nothing is fetched and nothing goes on the site: the file is the sender's,
     and the clip goes back to the thread."""
     from src import alignclip, speechcut, clip_describe as cd
+    paths = req.get("paths") or [req["path"]]
+    if len(paths) > 1:
+        return cut_files_back_to_back(req, paths, ff, log=log)
     path, rid = req["path"], req["id"]
     if not os.path.exists(path):
         raise ValueError("The video you sent has been cleared from the Mini: attach it again.")
     cfg = dict(req.get("settings") or {})
-    cfg["trim_captions"] = True                             # trim-only still carries captions and credit
+    # trim-only still carries captions and credit; playback (Australia) carries nothing at all
+    cfg["trim_captions"] = cfg.get("edits") == "trim-only"
     today = datetime.datetime.now(london()).date().isoformat()
     out_folder = os.path.join(LIVE, "%s-file-%s" % (today, req.get("country") or "xx"))
     wdir = os.path.join(out_folder, "windows")
@@ -979,7 +985,51 @@ def cut_file(req, ff, log=print):
     clip.update(files=files, seconds=files["seconds"], link=req.get("link") or "", quote=quote,
                 x_text=lw.x_text(lw.who_of(member), quote or clip["passage"], req.get("link") or "",
                                  side="open", head=""),
-                request=rid, local_only=True, trim_only=cfg.get("edits") != "full")
+                request=rid, local_only=True, trim_only=cfg.get("edits") == "trim-only",
+                playback=cfg.get("edits") == "playback")
+    return clip
+
+
+def cut_files_back_to_back(req, paths, ff, log=print):
+    """Several videos sent together -> each cut on its own, then played back to back with
+    hard cuts, shape by shape (Australia's rule: solo or back to back, nothing else).
+    A trim-only parliament allows one continuous span only, so it is refused."""
+    from src import socialcut
+    cfg = req.get("settings") or {}
+    if cfg.get("edits") == "trim-only":
+        raise ValueError("This parliament's terms allow one continuous clip only: send one video at a time.")
+    clips = []
+    for i, p in enumerate(paths[:8]):
+        clips.append(cut_file(dict(req, path=p, paths=[p], id="%s-%d" % (req["id"], i + 1),
+                                   start_in=None, end_in=None, speech_text=req.get("speech_text") if i == 0
+                                   else None), ff, log=log))
+    first = clips[0]
+    out_dir = os.path.dirname(first["files"]["landscape"])
+    files = {}
+    for k, path in first["files"].items():
+        if k in ("seconds", "srt") or not all(os.path.exists(c["files"].get(k) or "") for c in clips):
+            continue
+        out = os.path.join(out_dir, "own-%s-back-to-back-%s.mp4" % (req["id"][-10:], k))
+        run(socialcut.join_command(ff, [c["files"][k] for c in clips], out), timeout=1800)
+        files[k] = out
+    files["seconds"] = round(sum(c["seconds"] for c in clips), 1)
+    return dict(first, files=files, seconds=files["seconds"], parts=len(clips),
+                note="%d videos played back to back" % len(clips),
+                passage=" ... ".join(c.get("passage") or "" for c in clips))
+
+
+def cut_us_house(req, ff, log=print):
+    """A House member's floor speech from HouseLive (src/us_houselive.py): only the segments
+    around the speech are fetched, then it is cut like a sent file, in house style (the
+    recording is in the public domain)."""
+    from src import us_houselive as hl
+    today = datetime.datetime.now(london()).date().isoformat()
+    wdir = os.path.join(LIVE, "%s-us-house" % today, "windows")
+    os.makedirs(wdir, exist_ok=True)
+    path = os.path.join(wdir, "house-%s.mp4" % req["id"])
+    log("  request %s: fetching %.0fs from HouseLive" % (req["id"], req["end_s"] - req["start_s"]))
+    hl.fetch_window(req["hls"], req["start_s"], req["end_s"], path, ff, log=log)
+    clip = cut_file(dict(req, kind="file", path=path, paths=[path]), ff, log=log)
     return clip
 
 
@@ -1175,6 +1225,19 @@ def slack_requests(slack, cfg, yt, ff, conn, get=None, send=None, cut=None, find
                 done.append((tag["ts"], "help"))
                 continue
             found = req.pop("found", "")
+        if req is None and not prev:
+            # a US House member's floor speech, in words: HouseLive (src/us_houselive.py)
+            from src import file_clips as fc
+            try:
+                req = fc.us_floor(tag, conn)
+            except Exception as exc:                        # noqa: BLE001
+                log("  slack request %s: %s" % (tag["ts"], exc))
+                send(tag["channel"], where, str(exc)[:400] if isinstance(exc, ValueError)
+                     else "I couldn't reach the House's video just now.")
+                done.append((tag["ts"], "help"))
+                continue
+            if req is not None:
+                found = req.pop("found", "")
         if req is None:
             req, problem = sc.parse(tag["text"])
             if su.is_supercut(tag["text"]):                 # a supercut is always looked up (src/supercut.py)
