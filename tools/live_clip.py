@@ -1095,7 +1095,8 @@ def _fetch_cantabria(req, path, ff, log):
 FETCHED = {"us-house": ("HouseLive", _fetch_houselive), "ca-parlvu": ("ParlVU", _fetch_parlvu),
            "mx-canal": ("the Canal del Congreso", _fetch_canal), "pl-sejm": ("the Sejm", _fetch_sejm),
            "nl-ek": ("the Eerste Kamer", _fetch_eerste_kamer), "es-congreso": ("the Congreso", _fetch_congreso),
-           "es-cantabria": ("the Parlamento de Cantabria", _fetch_cantabria)}
+           "es-cantabria": ("the Parlamento de Cantabria", _fetch_cantabria),
+           "es-regional": ("a Spanish regional parliament", _fetch_cantabria)}
 
 
 def cut_fetched(req, ff, log=print):

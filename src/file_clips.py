@@ -73,6 +73,11 @@ NAMED = [
     ("it", r"\b(italy|italian|camera dei deputati|senato)\b"),
     ("mx", r"\b(mexico|mexican|canal del congreso)\b"),
     ("es-cb", r"\b(cantabria|parlamento de cantabria)\b"),
+    ("es-cl", r"\b(castilla y le[oó]n)\b"),
+    ("es-ar", r"\b(arag[oó]n)\b"),
+    ("es-ri", r"\b(la rioja)\b"),
+    ("es-an", r"\b(andaluc[ií]a|andalusia)\b"),
+    ("es-cn", r"\b(canarias|canary islands)\b"),
     ("es", r"\b(spain|spanish|congreso de los diputados|(?<!canal del )congreso)\b"),
     ("pt", r"\b(portugal|portuguese|assembleia da rep[uú]blica)\b"),
     ("br", r"\b(brazil|brazilian|c[aâ]mara dos deputados|senado federal)\b"),
@@ -90,7 +95,9 @@ NAMES = {"au-states": "Australia's state and territory parliaments", "ca-on": "O
          "ca-pe": "Prince Edward Island", "ca-sk": "Saskatchewan", "ca-terr": "the territories",
          "eu": "the European Parliament", "nl-ek": "the Eerste Kamer", "gb-sct": "the Scottish Parliament",
          "gb-wls": "the Senedd", "de": "the Bundestag", "au": "Australia", "ca": "Canada", "nl": "the Netherlands", "be": "Belgium", "it": "Italy",
-         "es": "Spain", "es-cb": "the Parlamento de Cantabria", "pt": "Portugal", "mx": "Mexico", "br": "Brazil", "pl": "Poland", "hu": "Hungary",
+         "es": "Spain", "es-cb": "the Parlamento de Cantabria", "es-cl": "the Cortes de Castilla y León",
+         "es-ar": "the Cortes de Aragón", "es-ri": "the Parlamento de La Rioja", "es-an": "the Parlamento de Andalucía",
+         "es-cn": "the Parlamento de Canarias", "pt": "Portugal", "mx": "Mexico", "br": "Brazil", "pl": "Poland", "hu": "Hungary",
          "sk": "Slovakia", "hr": "Croatia", "ar": "Argentina", "ch": "Switzerland", "at": "Austria",
          "us": "the United States", "fr": "France", "ie": "Ireland", "do": "the Dominican Republic", "gt": "Guatemala"}
 
@@ -569,8 +576,59 @@ def es_cb_floor(tag, conn, today=None, src=None, get=None):
     return req
 
 
+REGIONS = {"es-cl": "Cortes de Castilla y León", "es-ar": "Cortes de Aragón", "es-ri": "Parlamento de La Rioja",
+           "es-an": "Parlamento de Andalucía", "es-cn": "Parlamento de Canarias"}
+
+
+def es_reg_floor(tag, conn, today=None, src=None, get=None):
+    """A request in words for a speech in one of the Spanish regional parliaments under Chris's override of
+    4 December 2026 (Castilla y León, Aragón, La Rioja, Andalucía: the Mediateca; Canarias: parcan.es):
+    the speaker's stretch of the sitting's recording by the chamber's own speech times -> the request,
+    or None when not about one of them."""
+    from src import clip_describe as cd
+    from src import es_video as ev
+    text = tag.get("text") or ""
+    cc = named_country(text)
+    if cc not in REGIONS:
+        return None
+    house = REGIONS[cc]
+    today = today or datetime.date.today()
+    name = _asked_name(text)
+    example = "(\"clip <name> on 1 December, %s\")" % house.split(" de ", 1)[-1]
+    if not name:
+        raise ValueError("Whose speech? Name the deputy %s." % example)
+    first, last = cd.when(text, today)
+    if first != last:
+        raise ValueError("Which day? Give the sitting's date %s." % example)
+    get = get or ev._get
+    try:
+        if cc == "es-cn":
+            got = ev.canarias_speeches(last, name, get)
+        else:
+            got = ev.mediateca_speeches(ev.MEDIATECA[cc], last, name, get)
+            if got:
+                ev._pause(get)
+                got[0]["mp4"] = ev.mediateca_stream(get(got[0]["watch"]).decode("utf-8", "replace"))
+    except OSError as e:          # refused or no answer: the site is left alone (the Canada rule)
+        raise ValueError("The %s's video site didn't answer (%s); I've left it alone." % (house, e.__class__.__name__))
+    if not got:
+        raise ValueError("I couldn't find %s speaking in the %s on %s." % (name, house, last.strftime("%-d %B")))
+    turn = got[0]
+    member = {"id": "", "name": turn["name"], "party": turn["party"], "seat": "", "house": house, "x": ""}
+    at, end = turn["at"], turn["end"]
+    req = {"kind": "es-regional", "country": cc, "name": turn["name"], "member": member,
+           "mp4": turn["mp4"], "from_s": max(0.0, at - 5), "to_s": end + 3, "start_s": 0.0, "end_s": 0.0,
+           "topics": cd.topic_words(text), "whole": cd.whole(text), "shapes": cd.shapes(text), "clean": cd.clean(text),
+           "settings": settings(cc, (src if src is not None else sources()).get(cc) or {}),
+           "link": turn["page"], "date": last.isoformat()}
+    req["found"] = "%s in the %s, %s, %d:%02d to %d:%02d into the recording%s" % (
+        turn["name"], house, last.strftime("%-d %B %Y"), at // 60, at % 60, end // 60, end % 60,
+        " (%d turns that day: the longest)" % len(got) if len(got) > 1 else "")
+    return req
+
+
 # Chambers whose video James Bot fetches itself when a speech is asked for by name, in order.
-FETCHERS = ("us_floor", "ca_floor", "mx_floor", "pl_floor", "nl_ek_floor", "es_floor", "es_cb_floor")
+FETCHERS = ("us_floor", "ca_floor", "mx_floor", "pl_floor", "nl_ek_floor", "es_floor", "es_cb_floor", "es_reg_floor")
 
 
 def fetched(tag, conn, **kw):

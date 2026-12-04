@@ -147,5 +147,118 @@ class Cantabria(unittest.TestCase):
                            get=get)
 
 
+# -- Regions under Chris's override (shapes as served 4 December 2026) ----------------------
+
+PEOPLE = {"data": {"list": {"people": [
+    {"id": 2311, "givenname": "Víctor David ", "surname": "Alonso Monge", "displayname": "Alonso Monge, Víctor David"},
+    {"id": 99, "givenname": "Ana", "surname": "Monge Ruiz", "displayname": "Monge Ruiz, Ana"}]}}}
+PERSON = """
+<a class="gallery_item" href="https://mediateca.ccyl.es:443/watch?id=MzA0NDNm"><img/></a>
+<a href="https://mediateca.ccyl.es:443/watch?id=MzA0NDNm" class="h2"><span>Comisión de Economía y Hacienda - 082M</span></a>
+<div style="margin-top:10px; font-size:12px">
+            27/11/2026 09:53
+<a href="#" ng-click="open_graphic(9989, $event)">2 Intervenciones, 15m. 24s.</a>
+<a class="gallery_item" href="https://mediateca.ccyl.es:443/watch?id=MTg2NGEz"><img/></a>
+<a href="https://mediateca.ccyl.es:443/watch?id=MTg2NGEz" class="h2"><span>Comisión de Agricultura - 077M</span></a>
+            19/11/2026 10:25
+<a href="#" ng-click="open_graphic(9983, $event)">1 Intervenciones</a>
+"""
+SPEAKER = {"id": 2311, "surname": "Alonso Monge", "givenname": "Víctor David", "politics": "Popular"}
+MARKERS = {"data": {"list": {"markers": [
+    {"markeable_type": "annotation", "tm_start": 633.1, "text": "Comienza la sesión"},
+    {"markeable_type": "speech", "tm_start": 670.104, "tm_end": 1296.49, "duration": 626,
+     "speaker": {"id": 674, "surname": "Vallejo Quevedo", "givenname": "María Paloma", "politics": "Popular"},
+     "href": "https://mediateca.ccyl.es:443/watch?id=MzA0NDNm&start=670"},
+    {"markeable_type": "speech", "tm_start": 1387.484, "tm_end": 1974.726, "duration": 587, "speaker": SPEAKER,
+     "href": "https://mediateca.ccyl.es:443/watch?id=MzA0NDNm&start=1387"},
+    {"markeable_type": "speech", "tm_start": 3000.0, "tm_end": 3100.0, "duration": 100, "speaker": SPEAKER,
+     "href": "https://mediateca.ccyl.es:443/watch?id=MzA0NDNm&start=3000"}]}}}
+WATCH = ('<source src="https://mediateca.ccyl.es:1943/vod/_definst/ccyl/archive/default/'
+         'mp4:I09989PX-30443f9b-mp4_h264_720p_aac_stereo.mp4/playlist.m3u8">')
+
+DAY = """<a href="/video/jornada/65364/">10:30 Pleno del Parlamento</a>
+<a href="/video/jornada/65364/11397/"><img alt="Grabación 10:33"></a>
+<a href="/video/jornada/65364/11398/"><img alt="Grabación 16:00"></a>"""
+ACTIVIDAD = [{"hora": "10:33:07", "texto": "La señora presidenta"},
+             {"hora": "10:40:11", "texto": "Ramírez Cubas, José Bruno"},
+             {"hora": "10:41:00", "texto": "La señora presidenta"},
+             {"hora": "10:41:38", "texto": "1.8 - 11L/PO/P-3202 si se adecúa la nueva oferta de FP, dirigida al Sr. consejero."},
+             {"hora": "10:41:51", "texto": "Curbelo Curbelo, Casimiro"},
+             {"hora": "10:44:29", "texto": "La señora presidenta"}]
+RECORDING = """<script>var START_TIME = 37980;</script>
+<a href="https://www.parcan.es/static/grabaciones_v2/I05428PX-2f46b024-mp4_h264_720p_aac_stereo.mp4">MP4</a>"""
+
+
+def regional_get(url):
+    pages = {
+        "https://mediateca.ccyl.es/api/people.json?name=Monge&all=true&snapshoot=false": json.dumps(PEOPLE),
+        "https://mediateca.ccyl.es/library/people/2311": PERSON,
+        "https://mediateca.ccyl.es/library/people/99": "",
+        "https://mediateca.ccyl.es/api/items/9989/markers.json": json.dumps(MARKERS),
+        "https://mediateca.ccyl.es:443/watch?id=MzA0NDNm": WATCH,
+        "https://www.parcan.es/video/archivo/2026/11/10/": DAY,
+        "https://www.parcan.es/api2/grabaciones/actividad/11397/": json.dumps(ACTIVIDAD),
+        "https://www.parcan.es/api2/grabaciones/actividad/11398/": "[]",
+        "https://www.parcan.es/video/jornada/65364/11397/": RECORDING,
+    }
+    if url not in pages:
+        raise AssertionError("not expected: " + url)
+    return pages[url].encode("utf-8")
+
+
+class Mediateca(unittest.TestCase):
+    def test_the_persons_sittings_with_their_days(self):
+        self.assertEqual(ev.mediateca_items(PERSON), [
+            (9989, datetime.date(2026, 11, 27), "https://mediateca.ccyl.es:443/watch?id=MzA0NDNm"),
+            (9983, datetime.date(2026, 11, 19), "https://mediateca.ccyl.es:443/watch?id=MTg2NGEz")])
+
+    def test_only_the_persons_speeches(self):
+        got = ev.mediateca_turns(MARKERS, 2311)
+        self.assertEqual([(t["name"], t["party"], t["at"], t["end"]) for t in got],
+                         [("Víctor David Alonso Monge", "Popular", 1387.484, 1974.726),
+                          ("Víctor David Alonso Monge", "Popular", 3000.0, 3100.0)])
+        self.assertEqual(got[0]["watch"], "https://mediateca.ccyl.es:443/watch?id=MzA0NDNm")
+
+    def test_a_deputy_by_name_and_day(self):
+        req = fc.es_reg_floor({"text": "clip Víctor Alonso Monge on 27 November, Castilla y León"}, None,
+                              today=datetime.date(2026, 12, 4), get=regional_get, src={})
+        self.assertEqual((req["kind"], req["country"]), ("es-regional", "es-cl"))
+        self.assertAlmostEqual(req["from_s"], 1382.484)
+        self.assertAlmostEqual(req["to_s"], 1977.726)
+        self.assertTrue(req["mp4"].endswith("/playlist.m3u8"))
+        self.assertEqual(req["member"]["house"], "Cortes de Castilla y León")
+        self.assertIn("2 turns that day", req["found"])
+
+    def test_regions_are_named_before_spain(self):
+        self.assertEqual(fc.named_country("clip X on 2 December, Aragón"), "es-ar")
+        self.assertEqual(fc.named_country("clip X on 2 December, La Rioja"), "es-ri")
+        self.assertEqual(fc.named_country("clip X on 2 December, Andalucía"), "es-an")
+        self.assertEqual(fc.named_country("clip X on 2 December, Canarias"), "es-cn")
+        self.assertEqual(fc.named_country("clip X on 2 December, Castilla y León"), "es-cl")
+
+    def test_a_site_that_does_not_answer_is_left_alone(self):
+        def refuse(url):
+            raise OSError("timed out")
+        with self.assertRaises(ValueError) as e:
+            fc.es_reg_floor({"text": "clip Ana Pérez on 2 December, Andalucía"}, None,
+                            today=datetime.date(2026, 12, 4), get=refuse, src={})
+        self.assertIn("left it alone", str(e.exception))
+
+
+class Canarias(unittest.TestCase):
+    def test_turns_run_to_the_next_entry(self):
+        self.assertEqual(ev.canarias_turns(ACTIVIDAD, "José Bruno Ramírez"),
+                         [("José Bruno Ramírez Cubas", 38411, 38460)])
+        self.assertEqual(ev.canarias_turns(ACTIVIDAD, "Casimiro Curbelo"),
+                         [("Casimiro Curbelo Curbelo", 38511, 38669)])
+
+    def test_a_deputy_by_name_and_day(self):
+        req = fc.es_reg_floor({"text": "clip Casimiro Curbelo on 10 November, Canarias"}, None,
+                              today=datetime.date(2026, 12, 4), get=regional_get, src={})
+        self.assertEqual(req["country"], "es-cn")
+        self.assertEqual((req["from_s"], req["to_s"]), (526.0, 692.0))   # 10:41:51 - 10:33:00, less 5; 10:44:29 plus 3
+        self.assertTrue(req["mp4"].startswith("https://www.parcan.es/static/grabaciones_v2/"))
+
+
 if __name__ == "__main__":
     unittest.main()
