@@ -5488,7 +5488,7 @@
       "sha256": "aba8f625e8cac99ac8745b76139e277af30b7762de016860beb507df3510a519"
     },
     "2026-12-04": {
-      "bytes": 1928219,
+      "bytes": 202848613,
       "feeds": [
         "au-agenda",
         "au-committees",
@@ -5501,15 +5501,22 @@
         "au-seat-results",
         "au-secleg",
         "au-states",
+        "ch-pq-answers",
+        "fr-chamber",
+        "hr-questions",
+        "hr-transcripts",
+        "hu-wapi",
+        "pl-chamber",
+        "pt-dar",
         "us-division-brief",
         "us-record",
         "us-senate-record"
       ],
-      "files": 260,
-      "parts": 2,
+      "files": 13572,
+      "parts": 3,
       "published_by": "local",
-      "published_utc": "2026-12-04T02:32:53Z",
-      "sha256": "76f8b9be7ce907aad3074b871718c261cf124af6d11ec6bd89a1ffc44b4d4ef8"
+      "published_utc": "2026-12-04T04:44:14Z",
+      "sha256": "504087b9a91f0b5436aafabca0104626750d389a845f3f7f669493d6a7479550"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
