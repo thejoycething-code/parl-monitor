@@ -399,6 +399,8 @@ class CutTests(unittest.TestCase):
 
     def test_hardware_encoder_when_there(self):
         self.assertIn("h264_videotoolbox", lw.encoder(True, "square"))
+        # the House stream carries caption SEI that VideoToolbox would pass through broken
+        self.assertEqual(lw.encoder(True, "raw")[-2:], ["-a53cc", "0"])
         self.assertIn("libx264", lw.encoder(False, "raw"))
 
     def test_concat_plan_from_the_recording(self):

@@ -672,7 +672,7 @@ def encoder(has_videotoolbox, key):
     (several times faster than libx264 on the Mini's CPU), else libx264."""
     rate = "8M" if key == "raw" else "5M"
     if has_videotoolbox:
-        return ["-c:v", "h264_videotoolbox", "-b:v", rate, "-maxrate", rate, "-profile:v", "high"]
+        return ["-c:v", "h264_videotoolbox", "-b:v", rate, "-maxrate", rate, "-profile:v", "high", "-a53cc", "0"]
     return ["-c:v", "libx264", "-crf", "18" if key == "raw" else "21", "-preset", "veryfast", "-maxrate", rate,
             "-bufsize", "10M"]
 
@@ -722,7 +722,7 @@ def proxy_name(n):
 def proxy_command(ff, chunk, out, offset_s, has_videotoolbox):
     """ffmpeg for one 360p segment of the page's player, timed to follow on
     from the last (`offset_s` from the first segment's start)."""
-    enc = (["-c:v", "h264_videotoolbox", "-b:v", "600k"] if has_videotoolbox else
+    enc = (["-c:v", "h264_videotoolbox", "-b:v", "600k", "-a53cc", "0"] if has_videotoolbox else
            ["-c:v", "libx264", "-preset", "veryfast", "-b:v", "600k", "-maxrate", "700k", "-bufsize", "1400k"])
     return ([ff, "-y", "-loglevel", "error", "-i", chunk, "-vf", "scale=-2:%d,format=yuv420p" % PROXY_HEIGHT]
             + enc + ["-g", "50", "-c:a", "aac", "-b:a", "64k", "-ac", "2", "-ar", "48000",
