@@ -2,10 +2,10 @@
 Parlamento de Cantabria, the two Spanish chambers whose video a program may fetch per speech.
 
 Chris, 4 December 2026: "How about Spain, can we build it for Spain and all Spanish
-regions". The other seventeen chambers were read the same day (docs/clip-options.md):
-six disallow robots on their video, ten turned our requests away or never answered,
-and the Canarias index sits under a disallowed path, so they stay on the attached-file
-route.
+regions". All nineteen chambers were read the same day (docs/clip-options.md). At 11:02
+Chris overrode the robots exclusions of Castilla y León, Aragón, La Rioja, Andalucía and
+Canarias (readers at the end of this module); the chambers that turned our requests away
+stay on the attached-file route.
 
 Congreso (terms read: reuse allowed unaltered, with the source; trim-only). Its open
 data lists every intervention, rebuilt daily:
@@ -22,7 +22,7 @@ Each intervention is its own MP4 (640x360). It carries two sound tracks: the flo
 reusing the interpretation, so only the first track is kept. The index is 57 MB, so it
 is read once a day and kept beside the clips.
 
-Cantabria (no reuse terms published: Chris's override, permission asked). Its videoteca
+Cantabria (no reuse terms published: Chris's override; permission assumed, no letter). Its videoteca
 is plain pages (robots.txt allows them; the video host has none):
 
     parlamento-cantabria.es/videoteca/sesiones?page=<n>     cards: link, <time datetime>
@@ -227,8 +227,166 @@ def cantabria_speeches(day, name, get=_get):
 
 
 def cut_stretch(url, lo, hi, out_path, ffmpeg):
-    """[lo, hi] seconds of a remote MP4 (byte ranges: only that stretch is read)."""
+    """[lo, hi] seconds of a remote MP4 (byte ranges: only that stretch is read), encoded afresh: a copied
+    stretch starts between keyframes and its first seconds break into blocks (Cantabria, 4 December 2026)."""
     subprocess.run([ffmpeg, "-y", "-loglevel", "error", "-user_agent", user_agent(), "-ss", "%.2f" % max(0.0, lo),
-                    "-i", url, "-t", "%.2f" % (hi - max(0.0, lo)), "-map", "0:v:0", "-map", "0:a:0", "-c", "copy",
+                    "-i", url, "-t", "%.2f" % (hi - max(0.0, lo)), "-map", "0:v:0", "-map", "0:a:0",
+                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-c:a", "aac", "-b:a", "160k",
                     "-movflags", "+faststart", out_path],
                    check=True, capture_output=True, stdin=subprocess.DEVNULL, timeout=1800)
+
+
+# -- Regions under Chris's override (4 December 2026) -------------------------------------
+#
+# Chris, 4 December 2026 (11:02): "Assume permission we don't need to email". Their robots.txt files
+# exclude the speaker indexes, so the Canada rule holds: only a speech a person asks for, one request at a
+# time with a pause between, our own user agent, the source deleted after 30 days, and a site that turns
+# us away is left alone.
+#
+# Mediateca (one platform, Castilla y León, Aragón, La Rioja and Andalucía):
+#     /api/people.json?name=<surname>&all=true&snapshoot=false     -> people [{"id", "displayname"}]
+#     /library/people/<id>[?page=n]                                -> sittings, newest first: watch link,
+#                                                                     "dd/mm/yyyy HH:MM", open_graphic(<item>)
+#     /api/items/<item>/markers.json                               -> markers: "speech" ones carry speaker
+#                                                                     {id, givenname, surname, politics},
+#                                                                     tm_start and tm_end in seconds
+#     /watch?id=<id>                                               -> the sitting's HLS playlist (.m3u8)
+# (Each marker's own "download" link wants a login, so it is not used.)
+#
+# Canarias (parcan.es):
+#     /video/archivo/YYYY/MM/DD/                 -> the day's recordings /video/jornada/<j>/<g>/
+#     /api2/grabaciones/actividad/<g>/           -> turns [{"hora": "10:40:11", "texto": "Surname, Forename"}]
+#     /video/jornada/<j>/<g>/                    -> START_TIME (seconds after midnight) and the MP4
+
+MEDIATECA = {"es-cl": "https://mediateca.ccyl.es", "es-ar": "https://multimedia.cortesaragon.es",
+             "es-ri": "https://mediateca.parlamento-larioja.org", "es-an": "https://videoteca.parlamentodeandalucia.es"}
+CANARIAS = "https://www.parcan.es"
+
+
+def _pause(get):
+    if get is _get:
+        time.sleep(GAP)
+
+
+def mediateca_people(host, name, get=_get):
+    """People whose name matches the one asked for -> [(id, "Forename Surname")]."""
+    words = name.split()
+    q = urllib.request.quote(words[-1] if words else name)
+    got = json.loads(get("%s/api/people.json?name=%s&all=true&snapshoot=false" % (host, q)).decode("utf-8"))
+    out = []
+    for p in ((got.get("data") or {}).get("list") or {}).get("people") or []:
+        if same_person(name, p.get("displayname") or ""):
+            out.append((p["id"], "%s %s" % ((p.get("givenname") or "").strip(), (p.get("surname") or "").strip())))
+    return out
+
+
+def mediateca_items(page):
+    """A person's page -> [(item_id, date, watch_url)] in the page's order (newest first)."""
+    out, watch, day = [], None, None
+    for m in re.finditer(r'href="([^"]*/watch\?id=[^"&]+)"|(\d\d/\d\d/\d{4}) \d\d:\d\d|open_graphic\((\d+)', page):
+        if m.group(1):
+            watch = m.group(1)
+        elif m.group(2):
+            day = datetime.datetime.strptime(m.group(2), "%d/%m/%Y").date()
+        elif day and watch:
+            out.append((int(m.group(3)), day, watch))
+            day = None
+    return out
+
+
+def mediateca_turns(got, person_id):
+    """An item's markers -> the person's speeches [{"name", "party", "at", "end", "watch"}]."""
+    out = []
+    for k in ((got.get("data") or {}).get("list") or {}).get("markers") or []:
+        who = k.get("speaker") or {}
+        if k.get("markeable_type") != "speech" or who.get("id") != person_id or k.get("tm_start") is None:
+            continue
+        at = float(k["tm_start"])
+        end = float(k["tm_end"]) if k.get("tm_end") is not None else at + float(k.get("duration") or 600)
+        out.append({"name": "%s %s" % ((who.get("givenname") or "").strip(), (who.get("surname") or "").strip()),
+                    "party": (who.get("politics") or "").strip(), "at": at, "end": end,
+                    "watch": re.sub(r"&start=\d+.*$", "", k.get("href") or "")})
+    return out
+
+
+def mediateca_stream(page):
+    """A watch page -> its HLS playlist."""
+    m = re.search(r'(https?://[^"\'\s]+?playlist\.m3u8)', page)
+    if not m:
+        raise ValueError("The recording's page no longer names its video.")
+    return m.group(1)
+
+
+def mediateca_speeches(host, day, name, get=_get, pages=PAGES):
+    """The member's speeches on `day` -> [{"name", "party", "at", "end", "watch", "page"}], longest first."""
+    out = []
+    for pid, _full in mediateca_people(host, name, get):
+        for n in range(1, pages + 1):
+            _pause(get)
+            url = "%s/library/people/%d" % (host, pid) + ("?page=%d" % n if n > 1 else "")
+            items = mediateca_items(get(url).decode("utf-8", "replace"))
+            for item, when, _watch in items:
+                if when == day:
+                    _pause(get)
+                    got = json.loads(get("%s/api/items/%d/markers.json" % (host, item)).decode("utf-8"))
+                    out += [dict(t, page=url) for t in mediateca_turns(got, pid)]
+            if not items or min(w for _i, w, _x in items) < day:
+                break
+    return sorted(out, key=lambda k: -(k["end"] - k["at"]))
+
+
+def _secs(hms):
+    h, m, s = (int(x) for x in hms.split(":"))
+    return h * 3600 + m * 60 + s
+
+
+def canarias_recordings(page):
+    """A day's page -> [(jornada, grabacion)] in order."""
+    out = []
+    for j, g in re.findall(r'href="/video/jornada/(\d+)/(\d+)/"', page):
+        if (j, g) not in out:
+            out.append((j, g))
+    return out
+
+
+def canarias_turns(rows, name):
+    """The recording's turns -> the member's [(name, from, to)] in seconds after midnight; a turn runs to the
+    next entry (anyone's, or an agenda item's) or ten minutes when it is the last."""
+    times = sorted(_secs(r["hora"]) for r in rows if re.match(r"\d\d:\d\d:\d\d$", r.get("hora") or ""))
+    out = []
+    for r in rows:
+        text = (r.get("texto") or "").strip()
+        if not re.match(r"[^\d,][^,]{1,60},\s*[^,]{1,40}$", text) or not same_person(name, text):
+            continue
+        at = _secs(r["hora"])
+        nxt = [t for t in times if t > at]
+        last, first = [p.strip() for p in text.split(",", 1)]
+        out.append(("%s %s" % (first, last), at, nxt[0] if nxt else at + 600))
+    return out
+
+
+def canarias_recording(page):
+    """A recording's page -> (START_TIME, MP4)."""
+    s = re.search(r"START_TIME\s*=\s*(\d+)", page)
+    v = re.search(r'(https://www\.parcan\.es/static/grabaciones_v2/[^"\'\s]+\.mp4)', page)
+    if not (s and v):
+        raise ValueError("The Parlamento de Canarias recording's page no longer names its video.")
+    return int(s.group(1)), v.group(1)
+
+
+def canarias_speeches(day, name, get=_get):
+    """The member's turns on `day` -> [{"name", "party", "at", "end", "mp4", "page"}], longest first."""
+    out = []
+    page = get("%s/video/archivo/%04d/%02d/%02d/" % (CANARIAS, day.year, day.month, day.day)).decode("utf-8", "replace")
+    for j, g in canarias_recordings(page):
+        _pause(get)
+        turns = canarias_turns(json.loads(get("%s/api2/grabaciones/actividad/%s/" % (CANARIAS, g)).decode("utf-8")),
+                               name)
+        if not turns:
+            continue
+        _pause(get)
+        url = "%s/video/jornada/%s/%s/" % (CANARIAS, j, g)
+        start, mp4 = canarias_recording(get(url).decode("utf-8", "replace"))
+        out += [{"name": who, "party": "", "at": float(a - start), "end": float(b - start), "mp4": mp4, "page": url}
+                for who, a, b in turns if a >= start]
+    return sorted(out, key=lambda k: -(k["end"] - k["at"]))
