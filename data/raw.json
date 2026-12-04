@@ -5493,7 +5493,7 @@
       "sha256": "6bcf87f2ebdc8a534f0551e2b0292b2af706267a1520b8f07c4ccab5027743cf"
     },
     "2026-12-04": {
-      "bytes": 206964732,
+      "bytes": 207385839,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -5510,7 +5510,6 @@
         "au-secleg",
         "au-states",
         "be-rollcalls",
-        "bills",
         "bo-rollcalls",
         "br-agenda",
         "br-chamber",
@@ -5521,19 +5520,18 @@
         "ch-agenda",
         "ch-pq-answers",
         "ch-rollcalls",
-        "consultation",
         "de-agenda",
         "do-rollcalls",
         "ec-rollcalls",
         "fr-chamber",
         "fr-rollcalls",
-        "hansard",
         "hn-rollcalls",
         "holyrood",
         "hr-questions",
         "hr-rollcalls",
         "hr-transcripts",
         "hu-wapi",
+        "ie-rollcalls",
         "it-agenda",
         "it-rollcalls",
         "legislation-gov-uk",
@@ -5549,7 +5547,6 @@
         "pt-dar",
         "pt-govdocs",
         "pt-rollcalls",
-        "si",
         "sk-agenda",
         "sk-rollcalls",
         "us-division-brief",
@@ -5559,11 +5556,11 @@
         "uy-rollcalls",
         "whatson"
       ],
-      "files": 13798,
-      "parts": 6,
+      "files": 13805,
+      "parts": 7,
       "published_by": "local",
-      "published_utc": "2026-12-04T07:45:14Z",
-      "sha256": "9da08d6111fe505b5d0cd2e04f3906f873ded314acde3bb99b9d6b8f6c1362d0"
+      "published_utc": "2026-12-04T07:50:30Z",
+      "sha256": "eb84d3d6cf1a42ec9d84389ca3f6072e3e3a03e8de6453be9d650ae01a75e5da"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
