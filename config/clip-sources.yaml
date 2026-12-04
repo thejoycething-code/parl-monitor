@@ -722,7 +722,11 @@ mx:
   credit: "Fuente: Canal del Congreso"
   post_credit: "Video: Canal del Congreso (fuente), its logo kept on screen."
   logo: true
-  crop: false             # the Canal's logo and the sign-language inset stay in the picture
+  # Filled like every other country (Chris, 4 December 2026: letterboxing "isn't like the
+  # others"). The Canal's mark (the "DIPUTADOS 45.1" block with its logo, lower left on every
+  # frame of the session) would fall outside the narrow shapes' centre crop, so it is copied,
+  # unaltered, into their top right; the 16:9 shape shows the whole picture, mark included.
+  keep_mark: [64, 866, 336, 120]
   retention_days: 30
   language: es
 

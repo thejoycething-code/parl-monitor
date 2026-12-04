@@ -196,6 +196,8 @@ def settings(cc, entry):
             "post_credit": " ".join(str(entry.get("post_credit") or entry.get("credit") or "").split()),
             "logo": bool(entry.get("logo", edits == "full")),
             "crop": entry.get("crop", True) is not False,
+            # the source's own mark, kept on screen in the narrow shapes ([x, y, w, h] on 1920x1080)
+            "keep_mark": list(entry["keep_mark"]) if entry.get("keep_mark") else None,
             # language: null in the entry means detect it (the Senedd: Welsh or English)
             "posts": "plain", "whisper_model": "small" if entry.get("language", "en") != "en" else "small.en",
             "language": entry.get("language", "en")}

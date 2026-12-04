@@ -108,7 +108,9 @@ class Sources(unittest.TestCase):
         self.assertEqual(self.src["pl"]["fetch"], "sejm")
         with self.assertRaises(cc.ClipRefused):
             cc.gate(self.src, "pl")
-        self.assertEqual((self.src["mx"]["status"], self.src["mx"]["crop"]), ("manual", False))
+        self.assertEqual(self.src["mx"]["status"], "manual")
+        self.assertNotIn("crop", self.src["mx"])                     # filled like the others, the mark kept
+        self.assertEqual(self.src["mx"]["keep_mark"], [64, 866, 336, 120])
         with self.assertRaises(cc.ClipRefused):
             cc.gate(self.src, "mx")
         # 3 December 2026: terms read; clipped from a sent file (src/file_clips.py) or after permission
