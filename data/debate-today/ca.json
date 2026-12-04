@@ -1,21 +1,34 @@
 {
- "agenda": [],
- "cc": "ca",
- "date": "2026-12-02",
- "debates": [
+ "agenda": [
   {
-   "agenda_point": false,
    "areas": [
     6,
     7
    ],
+   "body": "House committee: Canadian Heritage (CHPC)",
+   "time": "11:00",
+   "title": "Bill C-34, Safe Social Media Act",
+   "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-58/notice",
+   "watched": true
+  }
+ ],
+ "cc": "ca",
+ "date": "2026-12-03",
+ "debates": [
+  {
+   "agenda_point": false,
+   "areas": [
+    5,
+    6,
+    7
+   ],
    "chamber": "Senate",
-   "debate_id": "senate/2026-12-02/C-22",
-   "speakers": 3,
-   "speeches": 3,
+   "debate_id": "senate/2026-12-03/S-252",
+   "speakers": 2,
+   "speeches": 2,
    "tier": 1,
-   "title": "Lawful Access Bill, 2026 — Third Reading—Debate",
-   "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/109db_2026-12-02-e"
+   "title": "Criminal Code — Bill to Amend—Second Reading",
+   "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/110db_2026-12-03-e"
   }
  ],
  "documents": 1,
@@ -24,6 +37,6 @@
  "key_speakers": 5,
  "live": false,
  "published": true,
- "read_at": "2026-12-03T16:56",
+ "read_at": "2026-12-04T16:55",
  "source": "Journals of the Senate (unrevised), and the Senate Debates once out (sencanada.ca)"
 }

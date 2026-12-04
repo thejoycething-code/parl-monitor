@@ -1,72 +1,39 @@
 {
- "agenda": [
-  {
-   "areas": [
-    1
-   ],
-   "body": "Câmara, Comissão de Constituição e Justiça e de Cidadania",
-   "time": "10:00",
-   "title": "Dispõe sobre a criação do PROGRAMA PARADA SEGURA, assegurando aos usuários prioritários (PCDs, idosos, gestantes, lactantes, pessoas com criança de colo, obesos e portadores de TEA) do transporte de plataformas de aplicativos de transporte, maior comodidade e segurança em sua viagem, dando outras providências.",
-   "url": "https://www.camara.leg.br/evento-legislativo/85487",
-   "watched": false
-  },
-  {
-   "areas": [
-    14
-   ],
-   "body": "Câmara, Comissão de Previdência, Assistência Social, Infância, Adolescência e Família",
-   "time": "14:00",
-   "title": "Altera a da Lei nº 13.756, de 12 de dezembro de 2018, para destinar percentual do produto da arrecadação dos operadores da loteria de apostas de quota fixa para o Fundo Nacional de Assistência Social - FNAS.",
-   "url": "https://www.camara.leg.br/evento-legislativo/85517",
-   "watched": false
-  },
-  {
-   "areas": [
-    6,
-    7
-   ],
-   "body": "Câmara, Comissão de Comunicação",
-   "time": "14:00",
-   "title": "Institui diretrizes nacionais para a promoção da saúde mental de crianças e adolescentes no ambiente digital, mediante mecanismos obrigatórios de alerta de uso contínuo e pausas saudáveis em plataformas digitais, e dá outras providências.",
-   "url": "https://www.camara.leg.br/evento-legislativo/85521",
-   "watched": false
-  },
-  {
-   "areas": [
-    6
-   ],
-   "body": "Câmara, Comissão de Comunicação",
-   "time": "14:00",
-   "title": "Acrescenta o art. 27-A à Lei nº 15.211, de 17 de setembro de 2025 (ECA digital), para dispor sobre o dever de comunicação, preservação e encaminhamento de denúncias de graves violações de direitos contra crianças e adolescentes em ambiente digital.",
-   "url": "https://www.camara.leg.br/evento-legislativo/85521",
-   "watched": false
-  }
- ],
+ "agenda": [],
  "cc": "br",
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "debates": [
   {
    "agenda_point": false,
+   "areas": [],
+   "chamber": "Senado",
+   "debate_id": "sf-reuniao-15130",
+   "speakers": 2,
+   "speeches": 3,
+   "tier": 1,
+   "title": "CDH: 11º Evento Remota (2026-12-03)",
+   "url": "https://legis.senado.leg.br/dadosabertos/taquigrafia/notas/reuniao/15130"
+  },
+  {
+   "agenda_point": false,
    "areas": [
-    7,
-    8,
-    14
+    10
    ],
    "chamber": "Senado",
-   "debate_id": "sf-594184",
-   "speakers": 4,
-   "speeches": 5,
+   "debate_id": "sf-598969",
+   "speakers": 2,
+   "speeches": 2,
    "tier": 1,
-   "title": "Plenário do Senado, 162ª sessão deliberativa ordinária (2026-12-02)",
-   "url": "https://legis.senado.leg.br/dadosabertos/taquigrafia/notas/sessao/594184"
+   "title": "Plenário do Senado, 163ª sessão especial (2026-12-03)",
+   "url": "https://legis.senado.leg.br/dadosabertos/taquigrafia/notas/sessao/598969"
   }
  ],
- "documents": 13,
+ "documents": 3,
  "gaps": [],
  "key": null,
  "key_speakers": 5,
  "live": false,
  "published": true,
- "read_at": "2026-12-03T16:56",
+ "read_at": "2026-12-04T16:56",
  "source": "Senate shorthand notes (notas taquigráficas, legis.senado.leg.br/dadosabertos)"
 }

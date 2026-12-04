@@ -1,14 +1,28 @@
 {
  "agenda": [],
  "cc": "it",
- "date": "2026-12-03",
- "debates": [],
+ "date": "2026-12-04",
+ "debates": [
+  {
+   "agenda_point": false,
+   "areas": [
+    9
+   ],
+   "chamber": null,
+   "debate_id": "2594fef2222b",
+   "speakers": 2,
+   "speeches": 2,
+   "tier": 1,
+   "title": "Svolgimento di interpellanze urgenti: Intendimenti e iniziative di competenza in merito alla rete dei punti nascita, con particolare riferimento alle aree interne e alla Regione Basilicata - n. 2-01001",
+   "url": "https://www.camera.it/leg19/410?idSeduta=0757&tipo=stenografico#sed0757.stenografico.tit00020.sub00030.int00060"
+  }
+ ],
  "documents": 1,
  "gaps": [],
  "key": null,
  "key_speakers": 5,
  "live": false,
  "published": true,
- "read_at": "2026-12-03T16:56",
+ "read_at": "2026-12-04T16:55",
  "source": "resoconto stenografico (Camera dei deputati)"
 }
