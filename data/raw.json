@@ -5485,7 +5485,7 @@
       "sha256": "aba8f625e8cac99ac8745b76139e277af30b7762de016860beb507df3510a519"
     },
     "2026-12-04": {
-      "bytes": 208529113,
+      "bytes": 208564243,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -5501,6 +5501,7 @@
         "au-seat-results",
         "au-secleg",
         "au-states",
+        "au-tas-wayback",
         "be-rollcalls",
         "bo-rollcalls",
         "br-agenda",
@@ -5551,11 +5552,11 @@
         "uy-rollcalls",
         "whatson"
       ],
-      "files": 13842,
-      "parts": 8,
+      "files": 13846,
+      "parts": 9,
       "published_by": "local",
-      "published_utc": "2026-12-04T08:42:03Z",
-      "sha256": "f54d99012b53d92646e035a06b01e4f13b6ed0903e641d5832dd8cd6b6242e4f"
+      "published_utc": "2026-12-04T09:49:01Z",
+      "sha256": "1a8b3c37f67f9fb60b3d962e8e5753b377bdb26b3977fbc14130e9fed1510fc6"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
