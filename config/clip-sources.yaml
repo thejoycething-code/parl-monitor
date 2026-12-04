@@ -1084,7 +1084,15 @@ gb-sct:
   edits: trim-only        # no editing but verbatim captions; no logos
   logo: false
   crop: false
-  end_card: required      # the Parliament's end card goes on the end: not yet added by the tool
+  # the Parliament's own end cards (parliament.scot, "Download end cards", February 2026), three seconds after
+  # the speech on every shape; 4:5 takes the square card on the card's lilac
+  end_card:
+    seconds: 3
+    colour: "#B884CB"
+    images:
+      landscape: docs/logos/scottish-parliament-end-landscape.png
+      vertical: docs/logos/scottish-parliament-end-vertical.png
+      square: docs/logos/scottish-parliament-end-square.png
   language: en
   decision: "Chris, 4 December 2026: wire it into James Bot (attached file)."
   source: "Scottish Parliament TV (scottishparliament.tv): its clip tool emails a download link"

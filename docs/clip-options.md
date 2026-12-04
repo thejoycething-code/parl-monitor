@@ -31,7 +31,7 @@ only, to check before relying on it.
 | Chamber | Video | Fetch | Per speech | Terms in a line | Route | Write to |
 |---|---|---|---|---|---|---|
 | UK Commons, Lords | parliamentlive.tv | yes | yes | PRU terms; full house style chosen 29 Nov | **open** | - |
-| Scottish Parliament | scottishparliament.tv | no rules; download emailed | clip tool | fair and accurate report; captions and end card only; no logos; no party political use (read) | attached-file, trim-only (wired 4 Dec; end card still to add) | Robin.Davidson@parliament.scot |
+| Scottish Parliament | scottishparliament.tv | no rules; download emailed | clip tool | fair and accurate report; captions and end card only; no logos; no party political use (read) | attached-file, trim-only, the Parliament's own end card (3 s, lilac) on every shape (wired 4 Dec) | Robin.Davidson@parliament.scot |
 | Senedd | senedd.tv | robots: none | clip tool | free reuse; captions only; no satire or commercial publicity (read) | attached-file, trim-only (wired 4 Dec; Welsh or English heard) | contact@senedd.wales |
 | NI Assembly | niassembly.tv | allowed | not checked | no linking, copying or download without agreement (read) | needs-permission | info@niassembly.gov.uk |
 | Ireland | Oireachtas TV | yes | yes | PSI Licence | **open** | - |
@@ -224,6 +224,6 @@ day for Chris to send (Sejm: Biuro Obsługi Medialnej; Eerste Kamer: press offic
    record would let James Bot find a senator in the Canal's session as it does a
    deputy.
 3. **French Sénat**: wire the file route with its logo kept, like the three wired
-   on 4 December; and the Scottish Parliament's end card.
+   on 4 December.
 4. **ALESP, Bayern, Rheinland-Pfalz, Campania, California Senate**: one email or
    one reading each to confirm campaign use.

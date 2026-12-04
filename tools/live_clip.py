@@ -240,6 +240,25 @@ def credit_text(template, clip):
 MARK_MARGIN = (40, 110)      # a kept source mark: from the right edge, and below the credit line
 
 
+def _closing(card, k, frame):
+    """Filter lines closing shape `k` ([c k] video, [a k] sound, [e k] the card's picture) with the end card,
+    sound silent: [v k] and [o k]. A brand card is its mark on its colour; a chamber's card is its own image
+    for the shape, fitted and padded with the card's colour (Scotland's 4:5 takes its square card)."""
+    cw, ch = frame
+    colour = card["colour"].lstrip("#")
+    if "images" in card:
+        lines = ["[e%s]scale=%d:%d:force_original_aspect_ratio=decrease,pad=%d:%d:(ow-iw)/2:(oh-ih)/2:color=0x%s,"
+                 "fps=25,format=yuv420p,setsar=1,fade=t=in:st=0:d=0.25[ec%s]" % (k, cw, ch, cw, ch, colour, k)]
+    else:
+        lines = ["color=c=0x%s:s=%dx%d:r=25:d=%.2f,format=yuv420p[bg%s]" % (colour, cw, ch, card["seconds"], k),
+                 "[e%s]scale=%d:-1[em%s]" % (k, int(cw * card["width"]) // 2 * 2, k),
+                 "[bg%s][em%s]overlay=(W-w)/2:(H-h)/2:shortest=1,fade=t=in:st=0:d=0.25,format=yuv420p,setsar=1[ec%s]"
+                 % (k, k, k)]
+    return lines + ["[a%s]aresample=48000,aformat=channel_layouts=stereo[ar%s]" % (k, k),
+                    "anullsrc=r=48000:cl=stereo,atrim=0:%.2f[az%s]" % (card["seconds"], k),
+                    "[c%s][ar%s][ec%s][az%s]concat=n=2:v=1:a=1[v%s][o%s]" % (k, k, k, k, k, k)]
+
+
 def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=print, source=None):
     """Cut one clip in every format in ONE ffmpeg pass, from the sitting the
     Mini has already recorded (Chris, 29 November 2026: "All social cuts with
@@ -312,6 +331,13 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
     card = brand["end_card"] if house_style and not clean and brand["end_card"] else None
     if card and not os.path.exists(card["logo"]):
         card = None
+    # the chamber's own end card, one image a shape (config/clip-sources.yaml `end_card`: the Scottish
+    # Parliament's terms require it), over the brand's: on every shape but raw, trim-only or not
+    own_card = cfg.get("end_card") if isinstance(cfg.get("end_card"), dict) and not clean else None
+    if own_card and all(os.path.exists(v) for v in own_card["images"].values()):
+        card = own_card
+    elif own_card:
+        log("  %s: the chamber's end card images are missing; none added" % cid)
     if house_style:
         sc.copy_fonts(fontsdir)
     keys = [f[0] for f in lw.FORMATS]
@@ -376,16 +402,7 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
             graph.append(chain + ",ass='%s':fontsdir='%s',format=yuv420p%s[%s%s]"
                          % (_esc(ass_path), _esc(fontsdir), ",setsar=1" if card else "", "c" if card else "v", k))
             if card:
-                # the closing card: the brand's mark on its colour, after the speech, sound silent
-                cw, ch = frame
-                graph.append("color=c=0x%s:s=%dx%d:r=25:d=%.2f,format=yuv420p[bg%s]"
-                             % (card["colour"].lstrip("#"), cw, ch, card["seconds"], k))
-                graph.append("[e%s]scale=%d:-1[em%s]" % (k, int(cw * card["width"]) // 2 * 2, k))
-                graph.append("[bg%s][em%s]overlay=(W-w)/2:(H-h)/2:shortest=1,fade=t=in:st=0:d=0.25,format=yuv420p,setsar=1[ec%s]"
-                             % (k, k, k))
-                graph.append("[a%s]aresample=48000,aformat=channel_layouts=stereo[ar%s]" % (k, k))
-                graph.append("anullsrc=r=48000:cl=stereo,atrim=0:%.2f[az%s]" % (card["seconds"], k))
-                graph.append("[c%s][ar%s][ec%s][az%s]concat=n=2:v=1:a=1[v%s][o%s]" % (k, k, k, k, k, k))
+                graph += _closing(card, k, frame)
         else:
             w, h = [f for f in lw.FORMATS if f[0] == k][0][3:5]
             if not cfg.get("trim_captions"):
@@ -401,20 +418,28 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
             ass_path = "%s-%s.ass" % (os.path.join(wdir, cid), k)
             with open(ass_path, "w", encoding="utf-8") as fh:
                 fh.write(cclips.with_credit(ass, credit, dur, 34 if frame[1] > frame[0] else 30, frame[0]))
-            graph.append("[s%s]%s,ass='%s':fontsdir='%s',format=yuv420p[v%s]"
-                         % (k, lw.letterbox(w, h), _esc(ass_path), _esc(fontsdir), k))
+            graph.append("[s%s]%s,ass='%s':fontsdir='%s',format=yuv420p%s[%s%s]"
+                         % (k, lw.letterbox(w, h), _esc(ass_path), _esc(fontsdir), ",setsar=1" if card else "",
+                            "c" if card else "v", k))
+            if card:
+                graph += _closing(card, k, frame)
     graph.append("[sraw]null[vraw]")
     carded = [k for k in social if card and k in items and not (clean and not credit)]
     if carded:
         n = len(carded)
-        graph.append("[%d:v]split=%d%s" % (1 + bool(logo), n, "".join("[e%s]" % k for k in carded)))
+        first = 1 + bool(logo)
+        if "images" in card:
+            graph += ["[%d:v]null[e%s]" % (first + i, k) for i, k in enumerate(carded)]
+        else:
+            graph.append("[%d:v]split=%d%s" % (first, n, "".join("[e%s]" % k for k in carded)))
         graph.append("[0:a]asplit=%d%s" % (n + 1, "".join("[a%s]" % k for k in carded) + "[araw]"))
     vt = has_videotoolbox(ff)
     cmd = [ff, "-y", "-loglevel", "error", "-ss", "%.3f" % offset, "-t", "%.3f" % dur] + source
     if logo:
         cmd += ["-i", logo]
     if carded:
-        cmd += ["-loop", "1", "-t", "%.2f" % card["seconds"], "-i", os.path.abspath(card["logo"])]
+        for img in ([card["images"][k] for k in carded] if "images" in card else [card["logo"]]):
+            cmd += ["-loop", "1", "-t", "%.2f" % card["seconds"], "-i", os.path.abspath(img)]
     cmd += ["-filter_complex", ";".join(graph)]
     outs = {}
     for k in keys:

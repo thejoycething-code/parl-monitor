@@ -222,7 +222,20 @@ def settings(cc, entry):
             "brand": entry.get("brand") or "citizengo",
             # the source's own burned-in graphics to blur in the social shapes ([[x, y, w, h], ...] on
             # 1920x1080), as Ireland's are: Murcia's live subtitles under our captions
-            "blur": [list(r) for r in entry["blur"]] if entry.get("blur") else None}
+            "blur": [list(r) for r in entry["blur"]] if entry.get("blur") else None,
+            # the chamber's own end card, an image a shape, added after the speech (Scotland's terms)
+            "end_card": _end_card(entry.get("end_card"))}
+
+
+def _end_card(spec):
+    """clip-sources.yaml `end_card: {seconds, colour, images: {shape: path}}` -> the render's card, or None
+    (`end_card: required` alone, or a card naming no images, adds nothing)."""
+    if not isinstance(spec, dict) or not spec.get("images"):
+        return None
+    images = dict(spec["images"])
+    images.setdefault("portrait", images.get("square"))         # 4:5 takes the square card, padded
+    return {"seconds": float(spec.get("seconds") or 3.0), "colour": spec.get("colour") or "#000000",
+            "images": {k: v for k, v in images.items() if v}}
 
 
 def brand_asked(text):

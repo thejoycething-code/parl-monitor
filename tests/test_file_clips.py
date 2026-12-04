@@ -310,6 +310,24 @@ class Cutting(unittest.TestCase):
         self.assertTrue(os.path.exists(clip["files"]["portrait"]))
         self.assertTrue(os.path.exists(clip["files"]["landscape"]))
 
+    def test_scotland_ends_on_the_parliaments_own_card(self):
+        # Scotland (4 December 2026): trim-only, and its terms require its end card on the clip
+        import yaml
+        entry = yaml.safe_load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                                                 "config", "clip-sources.yaml")))["gb-sct"]
+        cfg = fc.settings("gb-sct", entry)
+        self.assertEqual(cfg["edits"], "trim-only")
+        self.assertEqual(cfg["end_card"]["seconds"], 3.0)
+        self.assertEqual(cfg["end_card"]["images"]["portrait"], cfg["end_card"]["images"]["square"])
+        plain = self.cut(dict(cfg, end_card=None), start_in="0:03", end_in="0:09", shapes=["portrait"])
+        p0 = self._seconds(plain["files"]["portrait"])
+        clip = self.cut(cfg, start_in="0:03", end_in="0:09", shapes=["portrait", "landscape", "vertical"])
+        for k in ("portrait", "landscape", "vertical"):
+            self.assertAlmostEqual(self._seconds(clip["files"][k]) - p0, 3.0, delta=0.3, msg=k)
+
+    def test_end_card_required_alone_adds_nothing(self):
+        self.assertIsNone(fc.settings("gb-sct", {"end_card": "required"})["end_card"])
+
     def test_in_citizengo_style_overrides_the_chamber(self):
         req = fc.with_brand({"settings": {"brand": "hazteoir"}}, "clip Rubén Martínez Alpañez, in CitizenGO style")
         self.assertEqual(req["settings"]["brand"], "citizengo")
