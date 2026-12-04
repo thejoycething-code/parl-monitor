@@ -1,9 +1,21 @@
 {
- "fetched_on": "2026-12-03",
+ "fetched_on": "2026-12-04",
  "reply": {
   "message": null,
-  "resultcount": 1,
+  "resultcount": 2,
   "results": [
+   {
+    "columns": {
+     "appno": "14444/20",
+     "conclusion": "Inadmissible",
+     "docname": "A.A. v. T\u00dcRK\u0130YE",
+     "doctype": "HEDEC",
+     "itemid": "001-254070",
+     "kpdate": "2026-11-10T00:00:00",
+     "rank": "6.569182",
+     "respondent": "TUR"
+    }
+   },
    {
     "columns": {
      "appno": "5142/16",
@@ -12,12 +24,12 @@
      "doctype": "HEJUD",
      "itemid": "001-252514",
      "kpdate": "2026-10-01T00:00:00",
-     "rank": "12.999885",
+     "rank": "12.997932",
      "respondent": "ARM"
     }
    }
   ]
  },
- "start": "2026-09-04",
+ "start": "2026-09-05",
  "term": "freedom of religion"
 }
