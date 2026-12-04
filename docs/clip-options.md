@@ -174,11 +174,24 @@ read the same day.
     carries each plenary whole (MP4). Link with times, as for Madrid (`es-pv`).
   - **Valencia**: its Mediateca is the same platform, so it is wired by name and
     day (`es-vc`), but every Corts host timed out on 4 December; a request says so.
-  - **Still file route**: the Senado (every host Akamai 403), Galicia (mediateca 403;
-    its Wowza host answers but needs the mediateca's stream names), Navarra
-    (Cloudflare), Murcia (firewall, timeouts) and the Illes Balears (timeouts).
-    Their sittings are also on YouTube, which is not fetched: YouTube's terms bar
-    downloads, so that is Chris's call.
+  - **YouTube** (Chris, 4 December 2026, 12:48: "If they're live on YouTube we
+    can go for those"): Murcia, the Illes Balears, Catalunya and Castilla-La Mancha
+    from each chamber's own channel, verified as the chamber's (`fetch: youtube`,
+    src/es_youtube.py). By name and day, the sitting is found by its date in the
+    title and the speaker's turn in the channel's captions ("tiene la palabra"),
+    then only that stretch is fetched; or a YouTube link with times. The chamber
+    is credited and the source deleted after 30 days.
+  - **Still file route**: the Senado (every host Akamai 403; its own channel has
+    only institutional acts), Galicia (mediateca 403; its Wowza host answers but
+    needs the mediateca's stream names; no official channel) and Navarra
+    (Cloudflare; its channel holds only old Navarra TV programmes).
+- **HazteOir style** (Chris, 4 December 2026: "For Spanish clips we likely want to
+  default to the HazteOir branding"): every Spanish chamber has `brand: hazteoir`.
+  Taken from HazteOir's current videos: no logo on the picture, an orange name
+  plate (#ED8D22), white bold captions, and a 2-second orange closing card with
+  the white HO | HAZTEOIR.ORG mark (docs/logos/hazteoir-white.png). "In CitizenGO
+  style" in a request gives ours. The Congreso is trim-only, so its clips carry
+  no brand: HazteOir.org goes in the post text.
 - Terms read: Castilla y León allows non-commercial use, source cited, content
   intact; Canarias allows reproduction with the source; La Rioja and Andalucía ask
   prior written permission (covered by the override).

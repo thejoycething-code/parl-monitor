@@ -653,10 +653,19 @@ es:
     nothing else. The Senado has no terms found: not built.
   terms_url: "https://www.congreso.es/es/cem/aviso-legal"
   credit: "Fuente: Congreso de los Diputados, {date}"
+  # trim-only: no brand on the picture, so HazteOir goes in the post text
+  post_credit: "Vídeo: Congreso de los Diputados, {date}. HazteOir.org"
   edits: trim-only
   logo: false
   retention_days: 30
   language: es
+  brand: hazteoir
+
+# Spanish clips wear HazteOir's style (brand: hazteoir; Chris, 4 December 2026:
+# "For Spanish clips we likely want to default to the HazteOir branding"): its
+# orange name plate and closing card, no logo on the picture. "In CitizenGO
+# style" in a request gives ours. The Congreso is trim-only, so its clips are
+# not branded: HazteOir goes in the post text only.
 
 # The Parlamento de Cantabria (4 December 2026): no reuse terms published;
 # permission asked. Chris, 4 December 2026 (for Spain and its regions, as for
@@ -680,6 +689,7 @@ es-cb:
   logo: true
   retention_days: 30
   language: es
+  brand: hazteoir
 
 # Spanish regions under Chris's override, 4 December 2026 (11:02): "Assume
 # permission we don't need to email". Their robots.txt files exclude the speaker
@@ -710,6 +720,7 @@ es-cl:
   logo: true
   retention_days: 30
   language: es
+  brand: hazteoir
 
 es-ar:
   status: needs-agreement
@@ -725,6 +736,7 @@ es-ar:
   logo: true
   retention_days: 30
   language: es
+  brand: hazteoir
 
 es-ri:
   status: needs-agreement
@@ -741,6 +753,7 @@ es-ri:
   logo: true
   retention_days: 30
   language: es
+  brand: hazteoir
 
 es-an:
   status: needs-agreement
@@ -758,6 +771,7 @@ es-an:
   logo: true
   retention_days: 30
   language: es
+  brand: hazteoir
 
 es-cn:
   status: needs-agreement
@@ -776,28 +790,85 @@ es-cn:
   logo: true
   retention_days: 30
   language: es
+  brand: hazteoir
 
 # Also under the override but not fetched yet: their portals build their pages
 # in the browser and serve no speech times (read 4 December 2026). Attached file
 # meanwhile.
+# Official YouTube channels (Chris, 4 December 2026, 12:48: "If they're live on
+# YouTube we can go for those"). Only a channel verified as the chamber's own,
+# only the requested speaker's stretch (yt-dlp, the speaker's turn found in the
+# channel's captions by "tiene la palabra"), the chamber credited, its terms
+# followed, 30-day deletion (src/es_youtube.py, file_clips.es_yt_floor).
+es-mu:
+  status: needs-agreement
+  agreement: null
+  source: "Asamblea Regional de Murcia (its own YouTube channel, UCGWt3Hunyq2i8Qso_de8x5g)"
+  fetch: youtube
+  channel: UCGWt3Hunyq2i8Qso_de8x5g
+  override: &es_youtube >-
+    Chris, 4 December 2026 (12:48): "If they're live on YouTube we can go for
+    those". The chamber's own channel carries its plenaries whole; James Bot
+    fetches the speaker's stretch asked for by name and day ("clip Rubén
+    Martínez Alpañez on 11 November, Murcia") or a YouTube link with times.
+  terms: >-
+    YouTube's terms; the chamber's own site did not answer. Credit the chamber.
+  credit: "Fuente: Asamblea Regional de Murcia"
+  post_credit: "Video: Asamblea Regional de Murcia (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+  brand: hazteoir
+
+es-ib:
+  status: needs-agreement
+  agreement: null
+  source: "Parlament de les Illes Balears (its own YouTube channel, UCpLm25L3R1VVOQDFiSCCmDA)"
+  fetch: youtube
+  channel: UCpLm25L3R1VVOQDFiSCCmDA
+  override: *es_youtube
+  terms: >-
+    YouTube's terms; parlamentib.es timed out. Credit the chamber.
+  credit: "Fuente: Parlament de les Illes Balears"
+  post_credit: "Video: Parlament de les Illes Balears (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+  brand: hazteoir
+
 es-ct:
   status: needs-agreement
   agreement: null
-  route: attached-file
-  source: "Parlament de Catalunya (Canal Parlament, parlament.cat/ext)"
-  override: *es_override
+  source: "Parlament de Catalunya (its own YouTube channel, UCeaOTM-Usz7hp4t43t6Kt2A)"
+  fetch: youtube
+  channel: UCeaOTM-Usz7hp4t43t6Kt2A
+  override: *es_youtube
   terms: >-
-    Not read (/web/avis is disallowed). Canal Parlament is an APEX app whose
-    served pages carry no video list; a fetcher needs its data calls found.
+    YouTube's terms; parlament.cat/web/avis is disallowed and canalparlament.cat
+    did not answer. Credit the chamber.
+  credit: "Font: Parlament de Catalunya"
+  post_credit: "Video: Parlament de Catalunya (YouTube)"
+  logo: true
+  retention_days: 30
+  language: ca
+  brand: hazteoir
+
 es-cm:
   status: needs-agreement
   agreement: null
-  route: attached-file
-  source: "Cortes de Castilla-La Mancha (videoteca.cortesclm.es, Etiqmedia)"
-  override: *es_override
+  source: "Cortes de Castilla-La Mancha (its own YouTube channel, UCnv_UB9qXkE8YWpDOp6_p2g)"
+  fetch: youtube
+  channel: UCnv_UB9qXkE8YWpDOp6_p2g
+  override: *es_youtube
   terms: >-
-    None found. The videoteca's search is script-built; no speech times in
-    the served pages.
+    YouTube's terms; the videoteca's search is script-built with no speech
+    times served. Credit the chamber.
+  credit: "Fuente: Cortes de Castilla-La Mancha"
+  post_credit: "Video: Cortes de Castilla-La Mancha (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+  brand: hazteoir
 
 # Alternatives for the chambers that turned us away (Chris, 4 December 2026,
 # 11:48: "Find alternatives for all the blocks. It's okay to ignore robots on
@@ -823,6 +894,7 @@ es-as:
   logo: true
   retention_days: 30
   language: es
+  brand: hazteoir
 
 es-vc:
   status: needs-agreement
@@ -842,6 +914,7 @@ es-vc:
   logo: true
   retention_days: 30
   language: es
+  brand: hazteoir
 
 es-md:
   status: needs-agreement
@@ -864,6 +937,7 @@ es-md:
   logo: true
   retention_days: 30
   language: es
+  brand: hazteoir
 
 es-pv:
   status: needs-agreement
@@ -883,18 +957,18 @@ es-pv:
   logo: true
   retention_days: 30
   language: es
+  brand: hazteoir
 
 # Still file route only (4 December 2026): every host found refuses or does not
-# answer, and their other copies are on YouTube, which is not fetched (its terms
-# bar downloads; Chris to decide). A person attaches the speech.
-#   Senado: every senado.es host 403 (Akamai); YouTube ElSenadoTV.
+# answer, and no channel of the chamber's own carries its sittings. A person
+# attaches the speech.
+#   Senado: every senado.es host 403 (Akamai); its own channel carries only
+#     institutional acts, not plenaries.
 #   Galicia: mediateca.parlamentodegalicia.gal 403 (Akamai); its Wowza host
 #     vod.parlamentodegalicia.gal answers, but stream names come only from the
-#     mediateca.
-#   Navarra: Cloudflare 403 on parlamentodenavarra.es; only sede. answers.
-#   Murcia: firewall (400) and timeouts; past plenaries on its YouTube channel,
-#     live on La 7.
-#   Illes Balears: timeouts; its sittings are on YouTube (Canal Parlament).
+#     mediateca; no official channel.
+#   Navarra: Cloudflare 403 on parlamentodenavarra.es; its channel holds only
+#     old Navarra TV programmes.
 
 # Speeches collected from 21 October 2026 (branch speeches-questions); no
 # clip tool for any of them, and their video terms were not looked for.
@@ -1133,6 +1207,7 @@ es-senado:
   edits: trim-only
   logo: false
   source: "Senado de España (senado.es video; YouTube ElSenadoTV)"
+  brand: hazteoir
   terms: >-
     senado.es answers 403 (Akamai) even for robots.txt: blocked. Its aviso
     jurídico points to separate "condiciones de reutilización" that were not

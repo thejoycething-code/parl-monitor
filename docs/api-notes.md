@@ -2155,3 +2155,9 @@ videoteca.parlamento-cantabria.es (no robots.txt; byte ranges answered 206).
   streaming.asambleamadrid.es is open); Irekia `/es/web_tv/<id>-pleno-...` pages name the sitting's MP4 on
   bideoak2.euskadi.eus. vod.parlamentodegalicia.gal is a Wowza host that answers; mediateca. is Akamai 403.
   sede. hosts answer for Madrid, Navarra and Murcia (no video there).
+- Spanish chambers' YouTube channels (4 December 2026): the laptop's yt-dlp 2025.10.14 fails ("page needs to be
+  reloaded"); the Mini's 2026.08.19 works with `--js-runtimes node:/opt/homebrew/bin/node`. Auto-captions (json3)
+  carry the floor's "tiene la palabra" (Catalan "té la paraula"), which marks each turn; a name is matched on its
+  surname words within 25 words before the mark, never past the previous mark. `--download-sections` left the audio
+  late, so the stretch is cut with ffmpeg `-ss` on both `yt-dlp -g` URLs and re-encoded. The Senado's own channel
+  carries no plenaries; Navarra's holds only old Navarra TV programmes; Galicia has no official channel.
