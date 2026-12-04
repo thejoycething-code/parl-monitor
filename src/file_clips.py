@@ -255,7 +255,7 @@ def request(tag, conn, today=None, find_member=None, src=None):
     return req
 
 
-PARTY_US = {"D": "Democrat", "R": "Republican", "I": "Independent"}
+PARTY_US = {"D": "Democratic", "R": "Republican", "I": "Independent"}   # "Democratic Representative ..."
 
 
 def us_floor(tag, conn, today=None, find_member=None, src=None, find_speech=None, days=7):

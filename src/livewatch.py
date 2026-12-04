@@ -428,7 +428,9 @@ def who_of(member):
     if not member or not member.get("name"):
         return ""
     party = (member.get("party") or "").strip()
-    role = {"Lords": "peer", "dail": "TD", "seanad": "Senator"}.get(member.get("house"), "MP")
+    # "House" and "Senate": the US Congress (src/file_clips.people), "Democratic Representative Steny H. Hoyer"
+    role = {"Lords": "peer", "dail": "TD", "seanad": "Senator", "House": "Representative",
+            "Senate": "Senator"}.get(member.get("house"), "MP")
     if party in NO_PARTY:
         who = member["name"]
     else:

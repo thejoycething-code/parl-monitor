@@ -114,7 +114,9 @@ class Request(unittest.TestCase):
         req = fc.us_floor({"text": "clip Steny Hoyer on the House floor, 2 December, 9:16"}, store(),
                           today=datetime.date(2026, 12, 3), find_speech=self.find)
         self.assertEqual((req["kind"], req["name"], req["date"]), ("us-house", "Steny H. Hoyer", "2026-12-02"))
-        self.assertEqual(req["member"]["party"], "Democrat")
+        self.assertEqual(req["member"]["party"], "Democratic")
+        from src import livewatch as lw
+        self.assertEqual(lw.who_of(req["member"]), "Democratic Representative Steny H. Hoyer")   # not "MP"
         self.assertEqual(req["shapes"], ["vertical"])
         self.assertTrue(req["settings"]["logo"])
         self.assertIn("HouseLive", req["found"])
