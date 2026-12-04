@@ -171,6 +171,8 @@ def _name_forms(member):
     parts = name.split()
     if len(parts) >= 2:
         forms.add(parts[-1])
+    if len(parts) >= 3:
+        forms.add("%s %s" % (parts[0], parts[-1]))        # "Karina Bosak" for Karina Anna Bosak
     last = fold(member.get("last_name") or "")
     if last:
         forms.add(last)

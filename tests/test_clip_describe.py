@@ -73,6 +73,12 @@ class Member(unittest.TestCase):
         self.assertEqual(cd.find_member("clip Edward Leigh on the Bill", PEOPLE)["id"], 1)
         self.assertEqual(cd.find_member("Baroness Finlay of Llandaff yesterday", PEOPLE)["id"], 2)
 
+    def test_a_middle_name_may_be_left_out(self):
+        # the Sejm has two Bosaks, so the surname alone names no one; first name and surname do
+        sejm = [{"id": "10/30", "name": "Karina Anna Bosak"}, {"id": "10/29", "name": "Krzysztof Bosak"}]
+        self.assertEqual(cd.find_member("clip Karina Bosak on 20 October, Sejm", sejm)["id"], "10/30")
+        self.assertIsNone(cd.find_member("clip Bosak on 20 October, Sejm", sejm))
+
     def test_a_surname_only_when_no_one_shares_it(self):
         self.assertEqual(cd.find_member("Athwal's speech", PEOPLE)["id"], 5227)
         self.assertIsNone(cd.find_member("Kruger's speech", PEOPLE))
