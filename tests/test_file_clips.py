@@ -301,6 +301,15 @@ class Cutting(unittest.TestCase):
         self.assertAlmostEqual(self._seconds(clip["files"]["portrait"]) - p0, 2.0, delta=0.3)
         self.assertTrue(os.path.exists(clip["files"]["square"]))
 
+    def test_a_source_with_burned_in_subtitles_has_them_blurred(self):
+        # Murcia (4 December 2026): its live subtitles would sit under ours
+        cfg = fc.settings("es-mu", {"status": "needs-agreement", "credit": "Fuente: x", "logo": True,
+                                    "language": "es", "brand": "hazteoir", "blur": [[560, 925, 800, 140]]})
+        self.assertEqual(cfg["blur"], [[560, 925, 800, 140]])
+        clip = self.cut(cfg, start_in="0:03", end_in="0:09", shapes=["portrait", "landscape"])
+        self.assertTrue(os.path.exists(clip["files"]["portrait"]))
+        self.assertTrue(os.path.exists(clip["files"]["landscape"]))
+
     def test_in_citizengo_style_overrides_the_chamber(self):
         req = fc.with_brand({"settings": {"brand": "hazteoir"}}, "clip Rubén Martínez Alpañez, in CitizenGO style")
         self.assertEqual(req["settings"]["brand"], "citizengo")

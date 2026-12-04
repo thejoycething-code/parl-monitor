@@ -814,6 +814,9 @@ es-mu:
   terms: >-
     YouTube's terms; the chamber's own site did not answer. Credit the chamber.
   credit: "Fuente: Asamblea Regional de Murcia"
+  # its live subtitles are burned in (x 660-1260, y 940-1050 at 1080p): blurred under our captions in the
+  # social shapes; the sign-language inset (bottom right) stays, outside the narrow crops
+  blur: [[560, 925, 800, 140]]
   post_credit: "Video: Asamblea Regional de Murcia (YouTube)"
   logo: true
   retention_days: 30

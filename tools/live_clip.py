@@ -327,13 +327,16 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
     # terms say must stay on screen, which the narrow shapes' centre crop would cut off (Mexico's Canal del
     # Congreso: "respetando el logotipo del Canal"). It is copied, unaltered, into the top right of each
     # narrow shape; the landscape shape shows the whole picture, mark included.
-    mark = (cfg.get("keep_mark") if house_style and not keep_picture and not clean
-            and (cfg.get("layout") or "") != "blur" else None)
+    # `blur: [[x, y, w, h], ...]` (clip-sources.yaml): the source's own burned-in graphics, blurred like
+    # Ireland's (Murcia's live subtitles would sit under our captions)
+    blurred = (cfg.get("layout") or "") == "blur" or bool(cfg.get("blur"))
+    mark = (cfg.get("keep_mark") if house_style and not keep_picture and not clean and not blurred else None)
     narrow = [k for k in keys if k not in ("raw", "landscape")] if mark else []
-    if (cfg.get("layout") or "") == "blur" and house_style:
+    if blurred and house_style:
         # Ireland: their burned-in graphics blurred in every social shape; raw stays as broadcast
+        regions = [tuple(int(v) for v in r) for r in cfg["blur"]] if cfg.get("blur") else lw.IE_GRAPHICS
         graph = [base + ",split=2[sraw][pre]",
-                 "[pre]%s,split=%d%s" % (lw.graphics_blur(), len(social), "".join("[s%s]" % k for k in social))]
+                 "[pre]%s,split=%d%s" % (lw.graphics_blur(regions), len(social), "".join("[s%s]" % k for k in social))]
     else:
         graph = [base + ",split=%d%s" % (len(keys) + bool(narrow), "".join("[s%s]" % k for k in keys)
                                           + ("[smark]" if narrow else ""))]

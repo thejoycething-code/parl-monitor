@@ -219,7 +219,10 @@ def settings(cc, entry):
             "posts": "plain", "whisper_model": "small" if entry.get("language", "en") != "en" else "small.en",
             "language": entry.get("language", "en"),
             # whose style the clip wears (src/socialcut.BRANDS): HazteOir for Spain, CitizenGO elsewhere
-            "brand": entry.get("brand") or "citizengo"}
+            "brand": entry.get("brand") or "citizengo",
+            # the source's own burned-in graphics to blur in the social shapes ([[x, y, w, h], ...] on
+            # 1920x1080), as Ireland's are: Murcia's live subtitles under our captions
+            "blur": [list(r) for r in entry["blur"]] if entry.get("blur") else None}
 
 
 def brand_asked(text):
@@ -737,7 +740,9 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None)
             raise ValueError("I couldn't find %s given the floor in the %s's sittings of %s on its YouTube channel."
                              % (name, house, last.strftime("%-d %B")))
         turn = got[0]
-        video, lo, hi, title = turn["video"], max(0.0, turn["at"] - 3), turn["end"] + 2, turn["title"]
+        # from a second after "tiene la palabra": the president's handover is not the deputy's speech
+        video, lo, hi, title = turn["video"], turn["at"], turn["end"] + 2, turn["title"]
+        sitting = last
         found = "%s in the %s, %s (%s), %d:%02d to %d:%02d into the video%s" % (
             name, house, last.strftime("%-d %B %Y"), title, turn["at"] // 60, turn["at"] % 60,
             turn["end"] // 60, turn["end"] % 60, " (%d turns that day: the longest)" % len(got) if len(got) > 1 else "")
@@ -747,7 +752,8 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None)
            "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,
            "topics": cd.topic_words(text), "whole": link is not None or cd.whole(text), "shapes": cd.shapes(text),
            "clean": cd.clean(text), "settings": settings(cc, (src if src is not None else sources()).get(cc) or {}),
-           "link": "https://www.youtube.com/watch?v=%s&t=%ds" % (video, int(lo)), "date": today.isoformat()}
+           "link": "https://www.youtube.com/watch?v=%s&t=%ds" % (video, int(lo)),
+           "date": (sitting if link is None else today).isoformat()}
     req["found"] = found
     return req
 

@@ -63,7 +63,8 @@ class Requests(unittest.TestCase):
         req = fc.es_yt_floor({"text": "clip Rubén Martínez Alpañez on 11 November, Murcia"}, None,
                              today=datetime.date(2026, 12, 4), src={}, speeches=speeches)
         self.assertEqual((req["kind"], req["country"], req["video"]), ("es-youtube", "es-mu", "TbilEaNcwTk"))
-        self.assertEqual((req["from_s"], req["to_s"]), (1002.0, 1123.0))
+        self.assertEqual((req["from_s"], req["to_s"]), (1005.0, 1123.0))   # from after the handover
+        self.assertEqual(req["date"], "2026-11-11")                        # the sitting, not today
         self.assertEqual(req["member"]["house"], "Asamblea Regional de Murcia")
 
     def test_a_link_from_a_chambers_own_channel_only(self):
