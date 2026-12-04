@@ -237,6 +237,9 @@ def credit_text(template, clip):
     return re.sub(r"\s*,\s*(?=[,.])|^\s*,\s*", "", re.sub(r"\s+", " ", text)).strip()
 
 
+MARK_MARGIN = (40, 110)      # a kept source mark: from the right edge, and below the credit line
+
+
 def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=print, source=None):
     """Cut one clip in every format in ONE ffmpeg pass, from the sitting the
     Mini has already recorded (Chris, 29 November 2026: "All social cuts with
@@ -307,14 +310,30 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
         sc.copy_fonts(fontsdir)
     keys = [f[0] for f in lw.FORMATS]
     social = [k for k in keys if k != "raw"]
-    base = ("[0:v]scale=1920:1080:force_original_aspect_ratio=decrease:flags=lanczos,"
-            "pad=1920:1080:(ow-iw)/2:(oh-ih)/2,fps=25,format=yuv420p")
+    # black borders burned into the source (letterboxed or pillarboxed footage) come off first, so every
+    # shape is filled by picture (Chris, 4 December 2026: "it has black bars")
+    unbox = lw.borders(ff, source_file, offset + min(5.0, dur / 4.0), min(20.0, max(2.0, dur)))
+    if unbox:
+        log("  %s: black borders in the source; cropping them off (%s)" % (cid, unbox))
+    base = ("[0:v]%sscale=1920:1080:force_original_aspect_ratio=decrease:flags=lanczos,"
+            "pad=1920:1080:(ow-iw)/2:(oh-ih)/2,fps=25,format=yuv420p" % (unbox + "," if unbox else ""))
+    # `keep_mark: [x, y, w, h]` (config/clip-sources.yaml, on the 1920x1080 picture): a mark the source's
+    # terms say must stay on screen, which the narrow shapes' centre crop would cut off (Mexico's Canal del
+    # Congreso: "respetando el logotipo del Canal"). It is copied, unaltered, into the top right of each
+    # narrow shape; the landscape shape shows the whole picture, mark included.
+    mark = (cfg.get("keep_mark") if house_style and not keep_picture and not clean
+            and (cfg.get("layout") or "") != "blur" else None)
+    narrow = [k for k in keys if k not in ("raw", "landscape")] if mark else []
     if (cfg.get("layout") or "") == "blur" and house_style:
         # Ireland: their burned-in graphics blurred in every social shape; raw stays as broadcast
         graph = [base + ",split=2[sraw][pre]",
                  "[pre]%s,split=%d%s" % (lw.graphics_blur(), len(social), "".join("[s%s]" % k for k in social))]
     else:
-        graph = [base + ",split=%d%s" % (len(keys), "".join("[s%s]" % k for k in keys))]
+        graph = [base + ",split=%d%s" % (len(keys) + bool(narrow), "".join("[s%s]" % k for k in keys)
+                                          + ("[smark]" if narrow else ""))]
+    if narrow:
+        graph.append("[smark]crop=%d:%d:%d:%d,split=%d%s" % (tuple(int(v) for v in mark[2:4] + mark[0:2])
+                                                             + (len(narrow), "".join("[m%s]" % k for k in narrow))))
     logo_shapes = [k for k in social if not (keep_picture and k == "landscape")]
     if logo:
         graph.append("[1:v]split=%d%s" % (len(logo_shapes), "".join("[l%s]" % k for k in logo_shapes)))
@@ -338,6 +357,9 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
             with open(ass_path, "w", encoding="utf-8") as fh:
                 fh.write(cclips.with_credit(ass, credit, dur, 34 if frame[1] > frame[0] else 30, frame[0]))
             chain = "[s%s]%s" % (k, shape)
+            if k in narrow:
+                chain += "[g%s];[g%s][m%s]overlay=%d:%d" % (k, k, k, frame[0] - int(mark[2]) - MARK_MARGIN[0],
+                                                            MARK_MARGIN[1])
             if logo and not (keep_picture and k == "landscape"):
                 graph.append("[l%s]scale=%d:-1[lg%s]" % (k, logo_w, k))
                 at = lw.PANEL_LANDSCAPE_LOGO_AT if panel and k == "landscape" else lw.LOGO_AT

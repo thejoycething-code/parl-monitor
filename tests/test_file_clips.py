@@ -9,6 +9,7 @@ import tempfile
 import unittest
 
 from src import file_clips as fc
+from src import livewatch as lw
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TODAY = datetime.date(2026, 12, 3)
@@ -271,6 +272,26 @@ class Cutting(unittest.TestCase):
                              capture_output=True).stdout
         self.assertLess(top[0], 30)
 
+    def test_a_kept_source_mark_goes_into_the_narrow_shapes(self):
+        # Mexico (4 December 2026): filled like the others, the Canal's mark copied into the top right
+        cfg = fc.settings("mx", {"status": "manual", "credit": "Fuente: Canal del Congreso", "logo": True,
+                                 "keep_mark": [64, 866, 336, 120], "language": "en"})
+        self.assertEqual(cfg["keep_mark"], [64, 866, 336, 120])
+        self.assertTrue(cfg["crop"])
+        clip = self.cut(cfg, start_in="0:03", end_in="0:09", shapes=["portrait", "square"])
+        self.assertTrue(os.path.exists(clip["files"]["portrait"]))
+
+    def test_burned_in_black_borders_are_found(self):
+        import subprocess
+        boxed = os.path.join(self.tmp, "boxed.mp4")
+        subprocess.run([self.ff, "-y", "-v", "error", "-f", "lavfi", "-i", "testsrc2=s=1280x544:r=25:d=6",
+                        "-vf", "pad=1280:720:0:88:black", "-pix_fmt", "yuv420p", boxed], check=True)
+        self.assertEqual(lw.borders(self.ff, boxed, 1.0, 4.0), "crop=1280:544:0:88")
+        full = os.path.join(self.tmp, "full.mp4")
+        subprocess.run([self.ff, "-y", "-v", "error", "-f", "lavfi", "-i", "testsrc2=s=1280x720:r=25:d=6",
+                        "-pix_fmt", "yuv420p", full], check=True)
+        self.assertEqual(lw.borders(self.ff, full, 1.0, 4.0), "")
+
     def test_playback_adds_nothing_to_the_picture(self):
         cfg = fc.settings("au", {"status": "manual", "edits": "playback", "logo": False,
                                  "credit": "Video: Parliament of Australia (ParlView)",
@@ -313,3 +334,27 @@ class Cutting(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class BlackBorders(unittest.TestCase):
+    """lw.parse_cropdetect: only a steady crop well inside the frame counts as burned-in borders."""
+    HEAD = "Stream #0:0: Video: h264 (High), yuv420p, 1280x720 [SAR 1:1 DAR 16:9], 25 fps\n"
+
+    def report(self, *crops):
+        return self.HEAD + "".join("[Parsed_cropdetect_1] x1:0 crop=%s\n" % c for c in crops)
+
+    def test_letterboxed_footage(self):
+        self.assertEqual(lw.parse_cropdetect(self.report(*["1280:544:0:88"] * 9 + ["1280:720:0:0"])),
+                         "crop=1280:544:0:88")
+
+    def test_pillarboxed_footage(self):
+        self.assertEqual(lw.parse_cropdetect(self.report(*["960:720:160:0"] * 5)), "crop=960:720:160:0")
+
+    def test_a_full_picture_is_left_alone(self):
+        self.assertEqual(lw.parse_cropdetect(self.report(*["1280:720:0:0"] * 5)), "")
+        self.assertEqual(lw.parse_cropdetect(self.report(*["1264:712:8:4"] * 5)), "")      # a thin edge only
+
+    def test_dark_scenes_and_flicker_are_not_borders(self):
+        self.assertEqual(lw.parse_cropdetect(self.report(*["320:180:480:270"] * 5)), "")    # mostly black
+        self.assertEqual(lw.parse_cropdetect(self.report("1280:544:0:88", "1280:720:0:0", "1280:600:0:60")), "")
+        self.assertEqual(lw.parse_cropdetect(""), "")

@@ -56,6 +56,7 @@ import hashlib
 import json
 import os
 import re
+import subprocess
 import unicodedata
 
 # Chris, 29 November 2026: "We need to tweet almost immediately after it
@@ -774,6 +775,38 @@ def archive_problem(guid, start_in, end_in):
     if end_in - start_in > CUSTOM_MAX_S:
         return "A clip can be at most 20 minutes."
     return ""
+
+
+def parse_cropdetect(stderr, share=0.6, slack=0.97, least=0.5):
+    """ffmpeg cropdetect's report -> "crop=w:h:x:y" when the picture has black borders burned in
+    (the same crop in at least `share` of the frames, smaller than the frame by more than 3%), else "".
+    A dark scene can read as a small crop now and then; a crop under half the frame is never taken."""
+    size = re.search(r"Video: .*?(\d{3,5})x(\d{3,5})", stderr or "")
+    crops = re.findall(r"crop=(\d+):(\d+):(\d+):(\d+)", stderr or "")
+    if not size or not crops:
+        return ""
+    W, H = int(size.group(1)), int(size.group(2))
+    best = max(set(crops), key=crops.count)
+    w, h, x, y = (int(v) for v in best)
+    if crops.count(best) < share * len(crops) or w < least * W or h < least * H:
+        return ""
+    if w > slack * W and h > slack * H:
+        return ""
+    return "crop=%d:%d:%d:%d" % (w // 2 * 2, h // 2 * 2, x // 2 * 2, y // 2 * 2)
+
+
+def borders(ff, path, offset=0.0, seconds=20.0, run=None):
+    """Black borders burned into a source (letterboxed or pillarboxed footage) -> an ffmpeg crop
+    filter that removes them, or "". Applied to every source before the house shapes, so a
+    letterboxed broadcast fills the frame like any other (Chris, 4 December 2026)."""
+    run = run or subprocess.run
+    try:
+        out = run([ff, "-hide_banner", "-ss", "%.2f" % max(0.0, offset), "-i", path, "-t", "%.1f" % seconds,
+                   "-vf", "fps=2,cropdetect=24:2:0", "-an", "-f", "null", "-"],
+                  capture_output=True, text=True, stdin=subprocess.DEVNULL, timeout=300).stderr
+    except Exception:                                       # noqa: BLE001 - no crop rather than no clip
+        return ""
+    return parse_cropdetect(out)
 
 
 def letterbox(width, height):
