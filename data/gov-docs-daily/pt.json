@@ -42,20 +42,6 @@
    "title": "Resolução do Conselho de Ministros n.º 214/2026: Designa o presidente e um vogal do conselho diretivo da Agência para a Integração, Migrações e Asilo, I. P.",
    "url": "https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/214-2026-1190825215"
   },
-  "dr2c:aviso/26936-2026-1187561678": {
-   "body": "Negócios Estrangeiros",
-   "closing_date": null,
-   "doc_id": "dr2c:aviso/26936-2026-1187561678",
-   "doc_type": "publication",
-   "published": "2026-10-29",
-   "refs": [],
-   "seen": "2026-10-29",
-   "source": "dr2c",
-   "status": "Diário da República, Série II-C",
-   "summary": "Negócios Estrangeiros - Camões - Instituto da Cooperação e da Língua, IP Cessa a comissão de serviço de Maria Ângela da Costa Barroqueiro no cargo de professor da rede do ensino português no estrangeiro.",
-   "title": "Aviso n.º 26936/2026/2: Negócios Estrangeiros - Camões - Instituto da Cooperação e da Língua, IP Cessa a comissão de serviço de Maria Ângela da Costa Barroqueiro no cargo de professor da rede do ensino português no estrangeiro.",
-   "url": "https://diariodarepublica.pt/dr/detalhe/aviso/26936-2026-1187561678"
-  },
   "dr2c:aviso/27194-2026-1189962386": {
    "body": "Negócios Estrangeiros - Secretaria-Geral",
    "closing_date": null,
@@ -293,48 +279,6 @@
    "summary": "Presidência do Conselho de Ministros - Agência para a Integração, Migrações e Asilo, IP Consolidação definitiva da mobilidade na categoria da técnica superior Dora Faria Calejo Machado Pires.",
    "title": "Despacho (extrato) n.º 14689/2026: Presidência do Conselho de Ministros - Agência para a Integração, Migrações e Asilo, IP Consolidação definitiva da mobilidade na categoria da técnica superior Dora Faria Calejo Machado Pires.",
    "url": "https://diariodarepublica.pt/dr/detalhe/despacho-extrato/14689-2026-1201986680"
-  },
-  "dr2c:despacho/13200-2026-1187561677": {
-   "body": "Negócios Estrangeiros",
-   "closing_date": null,
-   "doc_id": "dr2c:despacho/13200-2026-1187561677",
-   "doc_type": "regulation",
-   "published": "2026-10-29",
-   "refs": [],
-   "seen": "2026-10-29",
-   "source": "dr2c",
-   "status": "Diário da República, Série II-C",
-   "summary": "Negócios Estrangeiros - Gabinete do Ministro de Estado e dos Negócios Estrangeiros Prorrogação da permanência em posto de vários funcionários diplomáticos.",
-   "title": "Despacho n.º 13200/2026: Negócios Estrangeiros - Gabinete do Ministro de Estado e dos Negócios Estrangeiros Prorrogação da permanência em posto de vários funcionários diplomáticos.",
-   "url": "https://diariodarepublica.pt/dr/detalhe/despacho/13200-2026-1187561677"
-  },
-  "dr2c:despacho/13201-2026-1187561679": {
-   "body": "Negócios Estrangeiros",
-   "closing_date": null,
-   "doc_id": "dr2c:despacho/13201-2026-1187561679",
-   "doc_type": "regulation",
-   "published": "2026-10-29",
-   "refs": [],
-   "seen": "2026-10-29",
-   "source": "dr2c",
-   "status": "Diário da República, Série II-C",
-   "summary": "Negócios Estrangeiros - Camões - Instituto da Cooperação e da Língua, IP Cessa funções, a seu pedido, João Paulo Raposo Pereira no cargo de chefe de divisão de Programação, Formação e Certificação.",
-   "title": "Despacho n.º 13201/2026: Negócios Estrangeiros - Camões - Instituto da Cooperação e da Língua, IP Cessa funções, a seu pedido, João Paulo Raposo Pereira no cargo de chefe de divisão de Programação, Formação e Certificação.",
-   "url": "https://diariodarepublica.pt/dr/detalhe/despacho/13201-2026-1187561679"
-  },
-  "dr2c:despacho/13202-2026-1187561680": {
-   "body": "Negócios Estrangeiros",
-   "closing_date": null,
-   "doc_id": "dr2c:despacho/13202-2026-1187561680",
-   "doc_type": "regulation",
-   "published": "2026-10-29",
-   "refs": [],
-   "seen": "2026-10-29",
-   "source": "dr2c",
-   "status": "Diário da República, Série II-C",
-   "summary": "Negócios Estrangeiros - Camões - Instituto da Cooperação e da Língua, IP Cessa funções, a seu pedido, Susana Cristina Miguel Godinho no cargo de chefe de divisão de Assuntos Multilaterais.",
-   "title": "Despacho n.º 13202/2026: Negócios Estrangeiros - Camões - Instituto da Cooperação e da Língua, IP Cessa funções, a seu pedido, Susana Cristina Miguel Godinho no cargo de chefe de divisão de Assuntos Multilaterais.",
-   "url": "https://diariodarepublica.pt/dr/detalhe/despacho/13202-2026-1187561680"
   },
   "dr2c:despacho/13289-2026-1188733011": {
    "body": "Presidência do Conselho de Ministros - Gabinete da Secretária-Geral do Sistema de Segurança Interna",
@@ -1136,5 +1080,5 @@
   }
  },
  "keep_days": 35,
- "updated": "2026-12-03"
+ "updated": "2026-12-04"
 }
