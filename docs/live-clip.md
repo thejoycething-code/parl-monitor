@@ -523,6 +523,20 @@ to the message tagging James Bot:
   app is reinstalled with it, the bot answers that it couldn't download the
   video.
 
+### Australia as broadcast, and the US House in words (3 December 2026)
+
+- Australia (Chris: "We're not going to manipulate clips from Australia, only
+  play them back to back or solo"): `edits: playback`. Attach the speech from
+  ParlView; the clip is one continuous span with nothing added (no captions,
+  logo, plate or crop; the narrow shapes letterboxed), and the credit goes in
+  the answer for the post. Attach several videos to get them back to back.
+  The tool never fetches from aph.gov.au; the states stay refused.
+- The US House, in words: "@James Bot clip Steny Hoyer on 2 December". The
+  speech is found in HouseLive's captions and only its segments are fetched
+  (src/us_houselive.py), then cut in house style (public domain). No day
+  named: the last week is searched. The Senate's video refuses us, so a
+  senator's speech is attached as a file, saying "Senate".
+
 ## The content engine: key-debate video, cut on request
 
 Chris, 1 December 2026: "Is it possible to have it automatically suggest video

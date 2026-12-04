@@ -1,0 +1,129 @@
+# Clip options for every parliament the Monitor covers
+
+Research of 4 December 2026, asked by Chris ("start looking for options for all
+parliaments"). For each chamber: where its video is, whether a program may fetch
+it (robots.txt, blocks), whether speeches have their own times, the reuse terms
+in a line, the best route, and who to write to where that would change the route.
+`config/clip-sources.yaml` carries the result per chamber (a `route:` field on the
+new entries).
+
+Method: robots.txt first, one request at a time and seconds apart, with an honest
+research user agent; no fetch from a host whose robots.txt names Claude's agents
+or blocks every robot (Canada's ParlVU is the one exception Chris made, below).
+"Read" means the terms page was read on the day; "reported" means a search summary
+only, to check before relying on it.
+
+## Routes
+
+- **open**: the tool fetches the speech and cuts it in the house style.
+- **trim-only**: open or attached, but the terms allow nothing beyond a cut (no
+  logo, crop, name plate; captions and credit at most). Australia's **playback**
+  is stricter still: solo or back to back, nothing added.
+- **attached-file**: the tool may not fetch (robots, blocks, YouTube or Facebook
+  only); a person downloads the speech with the site's own button and attaches it
+  to a message tagging James Bot.
+- **needs-permission**: the terms ask for written consent, or none are published
+  and the default is all rights reserved.
+- **none**: the terms or the access rule it out.
+
+## Where things stand
+
+| Chamber | Video | Fetch | Per speech | Terms in a line | Route | Write to |
+|---|---|---|---|---|---|---|
+| UK Commons, Lords | parliamentlive.tv | yes | yes | PRU terms; full house style chosen 29 Nov | **open** | - |
+| Scottish Parliament | scottishparliament.tv | no rules; download emailed | clip tool | fair and accurate report; captions and end card only; no logos; no party political use (read) | attached-file | Robin.Davidson@parliament.scot |
+| Senedd | senedd.tv | robots: none | clip tool | free reuse; captions only; no satire or commercial publicity (read) | attached-file | contact@senedd.wales |
+| NI Assembly | niassembly.tv | allowed | not checked | no linking, copying or download without agreement (read) | needs-permission | info@niassembly.gov.uk |
+| Ireland | Oireachtas TV | yes | yes | PSI Licence | **open** | - |
+| Canada Commons, Senate | ParlVU, SenVU | robots: none (Chris's override, below) | Hansard timestamps | Speaker's Permission; research, criticism, review | attached-file now | Office of the Speaker (emailed 3 Dec) |
+| Canada provinces | own players | varies | varies | see clip-sources ca-* | manual / trim-only / needs-agreement | per province |
+| Australia | ParlView | not fetched | - | CC BY-NC-ND 4.0 | **playback**, attached file | - |
+| Australian states | own sites, YouTube | most 403 | - | no unauthorised use | needs-permission | - |
+| US House | HouseLive | yes | from captions | public domain (17 U.S.C. 105) | **open** (built today) | - |
+| US Senate | senate.gov | 403 to everyone | - | public domain | attached-file | - |
+| US states | Sliq, Granicus, own, channels | mostly no | some | advocacy barred in FL, WA (read), AR, IN, WI, KY (reported) | attached-file / none | per state |
+| European Parliament | Multimedia Centre | robots bars Claude agents | yes | reuse with source and link to the full item (read) | attached-file | - |
+| Assemblée nationale | own | yes | yes | written agreement 12 Oct | **trim-only** | - |
+| French Sénat | videos.senat.fr | robots bars Claude agents | emailed cut | keep Sénat logo, no reframing or retouching (read) | attached-file, trim-only | cellule-internet@senat.fr |
+| Bundestag | Mediathek | webtv: none | yes | excerpts, name plate, subtitles; no added logos (read) | attached-file | Bundestag contact form |
+| Bundesrat | Mediathek (Kaltura) | media paths disallowed | yes | crop and resize only without consent (read) | attached-file, trim-only | pressestelle@bundesrat.de |
+| Austria Nationalrat | Mediathek | yes | yes | open | **open** | - |
+| Switzerland | simplex.tv | yes | yes | no added graphics | **open** (no logo) | - |
+| Belgian Chamber | media.lachambre.be | yes (Crawl-delay 5) | yes | no video licence | needs-permission | the Chamber |
+| Belgian Senate | senate.be | allowed | not checked | none found | needs-permission | communication service |
+| Tweede Kamer | Debat Direct | no | - | edited extracts allowed | attached-file | - |
+| Eerste Kamer | per-speech MP4 (blob host) | **yes** | yes | images not republished without permission (read) | needs-permission, then **open** | postbus@eerstekamer.nl |
+| Italy Camera, Senato | own | - | - | CC BY-NC-ND; derivatives need authorisation | needs-permission | - |
+| Spain Congreso | own | no | yes | trim-only | attached-file, trim-only | - |
+| Spain Senado | senado.es | Akamai 403 | probably | reuse conditions not read | attached-file (provisional) | Atención al Ciudadano |
+| Portugal | av.parlamento.pt | Google and Bing only | - | none found | needs-permission | Gabinete de Comunicação |
+| Poland Sejm | API + HLS (blueonline) | **yes** | yes, to the second | none found | needs-permission, then **open** | Centrum Informacyjne Sejmu |
+| Poland Senat | senat.gov.pl | Cloudflare | - | none found | needs-permission | Kancelaria Senatu |
+| Hungary | parlament.hu | robots now plain | not checked | none found | needs-permission | Országgyűlés Hivatala |
+| Slovakia | tv.nrsr.sk | limited by the Kancelária | yes | none | needs-permission | - |
+| Croatia | edoc.sabor.hr | allowed | edoc | photos only covered | needs-permission | mediji@sabor.hr |
+| Mexico Cámara, Senado | Canal del Congreso VOD | **yes** (byte ranges) | whole sessions | public; cite the source, keep the Canal's logo (read, 2005 text) | **open** once the 2017 text is read | - |
+| Brazil Câmara | own | resets our connections | yes | CC BY 4.0, keep the watermark | attached-file | bancodeconteudo@camara.leg.br |
+| Brazil Senado | Senado Multimídia | allowed | yes | no political or ideological propaganda (read) | needs-permission | seacer@senado.leg.br |
+| Argentina | YouTube; hcdn.gob.ar bars Claude agents | no | no | none found | needs-permission | Senado TV, HCDN Prensa |
+| Dominican Republic | YouTube; senadord bars Claude agents | no | no | all rights reserved (read) | needs-permission | info@camaradediputados.gob.do |
+| Guatemala | Facebook, YouTube | Incapsula | no | none found | needs-permission | information request channel |
+| Colombia | YouTube, Facebook | no | no | Cámara: no reproduction without written consent (read) | needs-permission | atencionciudadanacongreso@senado.gov.co |
+| Chile, Uruguay | own TV, YouTube | Cloudflare / 403 | Chile Senado markers (reported) | none found | needs-permission | press offices |
+| Paraguay, Peru, Ecuador, Bolivia, Costa Rica, El Salvador, Honduras, Panama | YouTube, Facebook | no own archive | no | none found; Ecuador all rights reserved | needs-permission | contacts in research notes |
+| Nicaragua, Venezuela | Facebook, ANTV | blocked / timed out | no | none | none in practice | Chris's call |
+
+### Subnational
+
+- **German Landtage**: own Mediatheken, several with per-speech clips. **Bayern**
+  (excerpts for political reporting; name, party and date may be overlaid; credit
+  "Bayerischer Landtag") and **Rheinland-Pfalz** (political reporting, credit,
+  no alteration: trim-only) publish usable terms. Both would become attached-file
+  routes with a yes from the press office that campaign posts count as "political
+  reporting". NRW refused our fetch; the rest have terms not yet read.
+- **Italian regions, Spanish communities, Austrian Länder, Swiss cantons**: own
+  archives or YouTube, no published video terms. Lombardy disallows every robot;
+  Madrid, Galicia and Navarra answer 403. Emilia-Romagna (concilium.tv, indexed
+  by speech) and Geneva (Vidéo Mémorial) are the best technical candidates.
+  Attached-file at best.
+- **Belgian regions**: the Flemish Parliament names Claude's agents in robots.txt;
+  Brussels and the German-speaking Community answer 403; Wallonia and the
+  Federation allow robots but publish no terms. Attached-file at best.
+- **Brazilian states**: ALESP's portal is CC BY 4.0 but the licence page does not
+  mention video (ask comitedoportal@al.sp.gov.br; if yes, the strongest open
+  candidate in Latin America). Others: TV channels and YouTube.
+- **Mexican states, Argentine provinces, Peruvian regions**: YouTube and Facebook
+  only. Attached-file, usually none (no speech times).
+- **Polish voivodeships**: sessions must by law be streamed, recorded and
+  published (2018); whether the recordings are free of copyright as official
+  material is unsettled. Attached-file.
+- **Australian states**: as configured, needs-permission, file only.
+- **US states**: see the table. Arizona (no copyright asserted, reported) and Texas
+  (its ban on legislative video in political advertising repealed in 2019, read)
+  are the candidates for attached-file with credit; Utah, Washington (TVW) and
+  California (CalMatters Digital Democracy) have per-bill or per-speaker video.
+- Hosts that timed out on the day (Saarland, Valencia, the Basque Parliament,
+  Tirol, ALMG, ALRS, diputados.gob.mx, asamblea.go.cr, canalcongreso.gov.co,
+  cdtv.cl, antv.gob.ve) are worth one retry from the Mini before any decision.
+
+## Canada: the robots override
+
+Chris, 3 December 2026: fetch ParlVU and SenVU for chosen speeches only, despite
+their robots.txt: one request at a time, at most one every 5 s, our own user
+agent, only the speech's segments or byte ranges, deleted after 30 days; the
+Speaker asked by email the same day. Recorded as `robots_override` on `ca` in
+clip-sources. The first probe from the Mini, on 4 December, was stopped by
+Claude's own permission check before any request was sent; it waits for Chris to
+allow it. Until then Canada stays on the attached-file route.
+
+## What would open the most
+
+1. **Mexico** (both chambers): read the 2017 consolidated text of the Canal's
+   Reglamento from the Mini; then build the VOD fetch (byte ranges, whole
+   sessions, Diputados speeches found by their words). No letter needed.
+2. **Poland's Sejm** and the **Eerste Kamer**: the video is already fetchable per
+   speech; a yes from each chamber makes them open.
+3. **Bundestag, Senedd, Scottish Parliament, French Sénat**: terms allow clips
+   from a downloaded file now; each needs its own settings (no logo; trim plus
+   captions; Sénat logo kept) wired into the file route.
+4. **ALESP, Bayern, Rheinland-Pfalz**: one email each to confirm campaign use.

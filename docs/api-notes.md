@@ -2037,3 +2037,31 @@ measure's own floor. The live window (`?start=&end=`) returns whole segments of
 both renditions with matching sequence numbers; yt-dlp's merge of those
 measured 10 to 20 ms, so the live recording is left as it is. Oireachtas TV
 muxes audio into every rendition, so its cuts were always in sync (0 ms).
+
+## HouseLive: the House's floor video, captions and their lag (3 December 2026)
+
+live.house.gov (the Clerk's HouseLive player, no robots.txt: 404) reads
+`https://liveproxy-azapp-prod-eastus2-003.azurewebsites.net` (robots.txt empty).
+`/broadcastevents/YYYYMMDD` (the hyphenated date answers 404) returns the
+day's recording: HLS and DASH manifests on an Azure Front Door CDN
+(`houseliveprod-*.a01.azurefd.net`, no robots.txt) and a WebVTT captions
+file. Both records state the recording is in the public domain (17 U.S.C.
+105). The HLS master has 240p to 720p video renditions in 2 s fMP4 segments
+with an init segment (`#EXT-X-MAP`) and one separate 128k AAC rendition; a
+day runs about 7.5 hours (13,635 segments on 2 December).
+
+The captions start with `NOTE CAPTIONS TIME OFFSET: 00:04:37.270`, which is
+added to every cue to give recording time. Every speaker is labelled
+"UNIDENTIFIED SPEAKER:", so a member's turn is found from the chair's words
+("THE CHAIR RECOGNIZES THE GENTLEMAN FROM MARYLAND, MR. HOYER") and ends where
+the chair takes the floor back ("TIME HAS EXPIRED", the next recognition);
+"WITHOUT OBJECTION" mid-speech is not an end. Names are sometimes misheard
+("MR. WEED" for Tony Wied). The live captions run about 14 s behind the
+sound (Hoyer, 2 December: captioned at 345.0 s, heard at 330.0 s), so the
+window is fetched early and the speech is then found by its words.
+
+Fetching segments one at a time from the laptop ran at about 400 KB/s (a
+five-minute speech at 720p is about 120 MB); four at a time is used.
+
+The Senate's floor video (www.senate.gov) answers 403 at its CDN to the
+laptop, the Mac Mini and GitHub's runners alike, robots.txt included.
