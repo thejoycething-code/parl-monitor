@@ -76,7 +76,20 @@ class Request(unittest.TestCase):
                 fc.request({"text": "clip Old Member", "files": [video(tmp)]}, store(), today=TODAY, src=SRC)
         self.assertIn("Which parliament", str(e.exception))
 
-    def test_australia_and_belgium_need_permission_first(self):
+    def test_australia_is_played_as_broadcast_and_its_states_refused(self):
+        src = fc.sources()
+        with tempfile.TemporaryDirectory() as tmp:
+            req = fc.request({"text": "clip this from the House of Representatives, Australia",
+                              "files": [video(tmp, "a.mp4"), video(tmp, "b.mp4")]}, store(), today=TODAY, src=src)
+            self.assertEqual((req["country"], req["settings"]["edits"]), ("au", "playback"))
+            self.assertFalse(req["settings"]["logo"])
+            self.assertEqual(len(req["paths"]), 2)                # back to back
+            with self.assertRaises(ValueError) as e:
+                fc.request({"text": "clip this from the Parliament of Victoria", "files": [video(tmp)]}, store(),
+                           today=TODAY, src=src)
+            self.assertIn("written permission", str(e.exception))
+
+    def test_belgium_and_any_needs_agreement_parliament_need_permission_first(self):
         with tempfile.TemporaryDirectory() as tmp:
             for text, country in (("clip Peter Dutton in the House of Representatives, Australia", "Australia"),
                                   ("clip this from La Chambre", "Belgium")):
@@ -158,7 +171,9 @@ class Request(unittest.TestCase):
     def test_the_real_sources_file_reads(self):
         src = fc.sources()
         self.assertEqual(src["ca"]["status"], "manual")
-        self.assertEqual(src["au"]["status"], "needs-agreement")
+        self.assertEqual((src["au"]["status"], src["au"]["edits"]), ("manual", "playback"))
+        self.assertEqual(src["au-states"]["status"], "needs-agreement")
+        self.assertEqual(src["us"]["status"], "open")
 
 
 class SlackRoute(unittest.TestCase):
@@ -255,6 +270,34 @@ class Cutting(unittest.TestCase):
                               "crop=iw:40:0:0,scale=1:1", "-f", "rawvideo", "-pix_fmt", "gray", "-"],
                              capture_output=True).stdout
         self.assertLess(top[0], 30)
+
+    def test_playback_adds_nothing_to_the_picture(self):
+        cfg = fc.settings("au", {"status": "manual", "edits": "playback", "logo": False,
+                                 "credit": "Video: Parliament of Australia (ParlView)",
+                                 "post_credit": "Video: Parliament of Australia (ParlView), played as broadcast."})
+        clip = self.cut(cfg, start_in="0:03", end_in="0:09")
+        self.assertTrue(clip["playback"])
+        self.assertFalse(clip["trim_only"])
+        wdir = os.path.join(self.tmp, "%s-file-ca" % datetime.datetime.now(live_clip().london()).date().isoformat(),
+                            "windows")
+        self.assertFalse([f for f in os.listdir(wdir) if f.endswith(".ass")])   # no captions, credit or plate
+        from src import slack_clips as slc
+        text = slc.answer(dict(clip, post_credit=cfg["post_credit"]), "", ["portrait"])
+        self.assertIn("played as broadcast, nothing added", text)
+        self.assertIn("Parliament of Australia (ParlView), played as broadcast.", text)
+
+    def test_several_files_play_back_to_back(self):
+        import shutil
+        from tests.test_av_sync import source
+        second = os.path.join(self.tmp, "second.mp4")
+        source(second, 12)
+        cfg = fc.settings("au", {"status": "manual", "edits": "playback", "logo": False})
+        clip = self.cut(cfg, paths=[self.path, second], whole=True)
+        self.assertEqual(clip["parts"], 2)
+        self.assertTrue(os.path.exists(clip["files"]["portrait"]))
+        with self.assertRaises(ValueError):
+            self.cut(fc.settings("fr", SRC["fr"]), paths=[self.path, second])
+        shutil.os.remove(second)
 
     def test_trim_only_keeps_the_picture_whole_with_captions_and_credit(self):
         clip = self.cut(fc.settings("fr", SRC["fr"]), start_in="0:03", end_in="0:09")

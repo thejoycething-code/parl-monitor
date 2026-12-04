@@ -101,7 +101,12 @@ class Sources(unittest.TestCase):
     def test_every_speech_country_is_recorded(self):
         for code in [c for c, feeds in cs.COUNTRIES.items() if "speeches" in feeds]:
             self.assertIn(code, self.src)
-        self.assertEqual(self.src["pl"]["status"], "not-built")
+        # 4 December 2026 (docs/clip-options.md): no published video terms, so ask first; Mexico's
+        # terms are open but the 2017 text is unread and nothing is built yet
+        self.assertEqual(self.src["pl"]["status"], "needs-agreement")
+        with self.assertRaises(cc.ClipRefused):
+            cc.gate(self.src, "pl")
+        self.assertEqual(self.src["mx"]["status"], "not-built")
         # 3 December 2026: terms read; clipped from a sent file (src/file_clips.py) or after permission
         self.assertEqual([self.src[c]["status"] for c in ("br", "es", "it")], ["manual", "manual", "needs-agreement"])
         self.assertEqual(self.src["es"]["edits"], "trim-only")
