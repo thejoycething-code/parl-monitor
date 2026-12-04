@@ -2161,3 +2161,13 @@ videoteca.parlamento-cantabria.es (no robots.txt; byte ranges answered 206).
   surname words within 25 words before the mark, never past the previous mark. `--download-sections` left the audio
   late, so the stretch is cut with ffmpeg `-ss` on both `yt-dlp -g` URLs and re-encoded. The Senado's own channel
   carries no plenaries; Navarra's holds only old Navarra TV programmes; Galicia has no official channel.
+- Spain's regional deputies and parties (tools/esr_members.py, 4 December 2026). Own lists that answer us and
+  robots.txt allows: parcan.es `/composicion/diputados/busqueda_por_grupo_parlamentario/11/` (70, by group) and
+  parlament.cat `/web/composicio/ple-parlament/circumscripcio-electoral/` (135, by group, `p_codi` ids). Not
+  reachable: asambleamurcia.es (400 firewall, every path), asambleamadrid.es (Sucuri redirect), parlamentib.es
+  (connection reset), cortesclm.es `/web2/paginas/diputados.php` (robots.txt disallows /web2/). The Spanish
+  Wikipedia has no "Anexo" deputy lists for current regional legislatures; "XIII Legislatura de la Asamblea de
+  Madrid" has a full "Pleno" table (134 of 135 with party). Wikidata's current P39 statements are thin: on
+  4 December Murcia 0, Castilla-La Mancha 0, Canarias 0, Madrid 3, Illes Balears 21, País Vasco 8, Galicia 3,
+  Navarra 32, Valencia 99, Castilla y León 79 (15 with a party). The 2023 proclamations of elected deputies
+  in the regional bulletins (BORM, DOCM; both hosts answer) would fill Murcia and Castilla-La Mancha: not built.

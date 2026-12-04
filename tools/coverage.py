@@ -692,6 +692,8 @@ FEEDS = [
     ("esr_laws", "last_seen", 31, 31, "Spanish regional laws in the BOE (Spain weekly)"),
     ("esr_reads", "last_seen", 7, 4, "Spanish regional layer, sources read (Spain weekly)"),
     ("esr_bills", "last_seen", 7, 4, "Spanish regional parliaments' bills in passage (Spain weekly)"),
+    # Re-stamped on every read for each region read (tools/esr_members.py, 4 December 2026).
+    ("esr_members", "last_seen", 7, 4, "Spanish regional deputies and parties (Spain weekly)"),
     # Australia's states and territories (tools/au_states.py, 13 October
     # 2026), a step of the Australia weekly. MEASURED which re-stamp:
     # aus_reads is stamped for every source on every run (failures included,
@@ -1481,6 +1483,9 @@ EXEMPT = {
 # get no heartbeat expectation. They still stamp one when they run, which
 # is what makes the clobber check work for them too.
 ON_DEMAND = {
+    "Spain regional deputies backfill": "Mac Mini only, by hand (jobs/esr-members-backfill.sh, 4 December "
+                                        "2026): the first read of Spain's regional deputies and parties "
+                                        "(tools/esr_members.py), which the Spain weekly then reads each week",
     "Live clips": "Mac Mini only (jobs/live-clip.sh, weekdays 09:15, 28 November 2026): clips speeches "
                   "from the live stream on days flagged in config/debate_watch.yaml; never publishes the store",
     "Clip requests": "Mac Mini only (jobs/clip-requests.sh, daily 07:30 to 23:30, 29 November 2026): cuts "

@@ -56,6 +56,14 @@ if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/es_regions.py --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
     || echo "  [gap] es-regions: the regional layer recorded gaps or failed; last run's rows stand"
 fi
+# The regional deputies and their parties (tools/esr_members.py, 4 December
+# 2026), for the name plate of a clip whose source gives the name only: each
+# parliament's own list where it answers, the Spanish Wikipedia, else Wikidata.
+# About fifteen requests. A region not read keeps its rows and is a [gap] line.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  python3 tools/esr_members.py \
+    || echo "  [gap] esr-members: some regions were not read; their stored rows stand"
+fi
 # Forward regional agendas (tools/regional_agenda_step.sh, 16 October 2026):
 # the regional parliaments' upcoming plenary and committee agendas, orders of
 # the day and session calendars into regional_agenda, for the countdown. At
