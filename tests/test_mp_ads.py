@@ -81,6 +81,27 @@ class AdsTests(unittest.TestCase):
         self.assertFalse(mp_ads.own_page("Jo Smith", "Jo Bloggs", set(), "1"))
         self.assertTrue(mp_ads.own_page("Anything", "Jo Bloggs", {"1"}, "1"))
 
+    def test_members_abroad_are_asked_in_their_own_country_and_rotated(self):
+        conn, client = store(), FakeClient()
+        rosters = {"br": [("camara-1", "Jo Bloggs"), ("camara-2", "Ana Souza")], "us": [("B000001", "Jo Bloggs")]}
+        mp_ads.run(conn, client, "SECRET", TAX, WL, "2026-12-04", log=lambda *_: None, rosters=rosters, limit=2)
+        asked = [u for u, _h in client.calls if "after=abc" not in u]
+        self.assertEqual(len(asked), 3)                     # the UK member and two abroad
+        self.assertIn("%5B%22BR%22%5D", asked[1])
+        got = on_record.ads_summary(conn, "camara-1", "br")
+        self.assertEqual((got["ads"], got["ours"]), (2, 1))
+        self.assertIsNone(on_record.ads_summary(conn, "camara-2", "br"))
+        # The next run starts with the one not yet asked.
+        self.assertEqual(mp_ads.due_abroad(conn, rosters, 1), [("us", "B000001", "Jo Bloggs")])
+
+    def test_the_parliaments_abroad_match_the_profiles(self):
+        from src import country_politicians
+        self.assertEqual(country_politicians.ADS_ABROAD, frozenset(mp_ads.ABROAD))
+
+    def test_accented_names_and_chamber_titles_match(self):
+        self.assertTrue(mp_ads.own_page("Dep. José Martínez Diputado", "José Martínez", set(), "1"))
+        self.assertTrue(mp_ads.own_page("Senador Joao da Silva", "João da Silva", set(), "1"))
+
     def test_the_ad_library_is_a_documented_api(self):
         self.assertTrue(robots_guard.is_documented_api(mp_ads.API + "?x=1"))
 

@@ -117,13 +117,23 @@ MP_ADS_SQL = """CREATE TABLE IF NOT EXISTS mp_ads (
   -- 5"). areas: the taxonomy areas its text is on ([] when none of ours).
   ad_id TEXT PRIMARY KEY, member_id INTEGER, page_id TEXT, page_name TEXT,
   started TEXT, stopped TEXT, body TEXT, snapshot_url TEXT,
-  spend_lower TEXT, spend_upper TEXT, bylines TEXT, areas TEXT, first_seen TEXT NOT NULL
+  spend_lower TEXT, spend_upper TEXT, bylines TEXT, areas TEXT, first_seen TEXT NOT NULL,
+  -- Outside the UK (4 December 2026): the country and the profile's key;
+  -- member_id is then NULL. tools/mp_ads.ensure adds them to older stores.
+  cc TEXT NOT NULL DEFAULT 'uk', member_key TEXT
 )"""
 
 MP_AD_PAGES_SQL = """CREATE TABLE IF NOT EXISTS mp_ad_pages (
   -- The Facebook page IDs a member's ads were paid from, once matched by name.
   member_id INTEGER NOT NULL, page_id TEXT NOT NULL, page_name TEXT, first_seen TEXT NOT NULL,
   PRIMARY KEY (member_id, page_id)
+)"""
+
+MP_AD_CHECKS_SQL = """CREATE TABLE IF NOT EXISTS mp_ad_checks (
+  -- When tools/mp_ads.py last asked Meta's Ad Library about a member outside
+  -- the UK (4 December 2026): each run takes the members asked longest ago.
+  cc TEXT NOT NULL, member_key TEXT NOT NULL, checked TEXT NOT NULL,
+  PRIMARY KEY (cc, member_key)
 )"""
 
 TARGET_ASKS_SQL = """CREATE TABLE IF NOT EXISTS target_asks (
@@ -2451,7 +2461,7 @@ CREATE TABLE IF NOT EXISTS sec_leg_runs (
   PRIMARY KEY (cc, source, run_date)
 );
 """
-SCHEMA = SCHEMA + ";\n".join((BRIEF_STAGE_WATCH_SQL, BRIEF_EVALUATE_SQL, MEMBER_POSTS_SQL, SOCIAL_SEEN_SQL, SOCIAL_SCAN_SQL, ON_RECORD_CHECKS_SQL, MP_ADS_SQL, MP_AD_PAGES_SQL, AD_SPEND_SQL, LOBBYING_SQL, TARGET_ASKS_SQL, TARGET_SNAPSHOTS_SQL, OPPOSITION_ITEMS_SQL, OPPOSITION_ECHOES_SQL, PETITION_ALERTS_SQL, RESPONSE_DRAFTS_SQL, RESPONSE_GUIDES_SQL)) + ";\n"
+SCHEMA = SCHEMA + ";\n".join((BRIEF_STAGE_WATCH_SQL, BRIEF_EVALUATE_SQL, MEMBER_POSTS_SQL, SOCIAL_SEEN_SQL, SOCIAL_SCAN_SQL, ON_RECORD_CHECKS_SQL, MP_ADS_SQL, MP_AD_PAGES_SQL, MP_AD_CHECKS_SQL, AD_SPEND_SQL, LOBBYING_SQL, TARGET_ASKS_SQL, TARGET_SNAPSHOTS_SQL, OPPOSITION_ITEMS_SQL, OPPOSITION_ECHOES_SQL, PETITION_ALERTS_SQL, RESPONSE_DRAFTS_SQL, RESPONSE_GUIDES_SQL)) + ";\n"
 
 
 # NOT SENT IS NOT A GAP (22 November 2026, Chris: "Yes, quiet them"). A
@@ -3238,6 +3248,7 @@ TABLES = (
     "ad_spend",               # members' election ad spend, Google's report (src/ad_spend.py, 24 November 2026)
     "lobbying",               # members named in lobbying returns, Ireland first (src/lobbying.py, 24 November 2026)
     "mp_ad_pages",
+    "mp_ad_checks",           # members abroad asked about, for rotation (tools/mp_ads.py, 4 December 2026)
     "target_asks",
     "target_snapshots",
     "opposition_items",

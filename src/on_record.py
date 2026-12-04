@@ -209,13 +209,21 @@ def checked(conn):
         "SELECT word_ref, vote_ref, verdict FROM on_record_checks")}
 
 
-def ads_summary(conn, member_id):
+def ads_summary(conn, member_id, cc="uk"):
     """A member's own paid political ads (tools/mp_ads.py), for a profile:
-    {'ads': n, 'ours': n, 'since': date, 'latest': [(started, body, url)]} or None."""
+    {'ads': n, 'ours': n, 'since': date, 'latest': [(started, body, url)]} or None.
+    `member_id` is the profile's key; outside the UK give `cc` (4 December 2026)."""
     if not _has(conn, "mp_ads"):
         return None
-    rows = conn.execute("SELECT started, body, snapshot_url, areas FROM mp_ads WHERE member_id = ? "
-                        "ORDER BY started DESC", (member_id,)).fetchall()
+    if cc == "uk":
+        rows = conn.execute("SELECT started, body, snapshot_url, areas FROM mp_ads WHERE member_id = ? "
+                            "ORDER BY started DESC", (member_id,)).fetchall()
+    else:
+        try:
+            rows = conn.execute("SELECT started, body, snapshot_url, areas FROM mp_ads WHERE cc = ? AND "
+                                "member_key = ? ORDER BY started DESC", (cc, str(member_id))).fetchall()
+        except Exception:                                   # noqa: BLE001 (a store before 4 December 2026)
+            return None
     if not rows:
         return None
     ours = [r[:3] for r in rows if _areas(r[3])]
