@@ -148,6 +148,14 @@ class EersteKamer(unittest.TestCase):
         self.assertEqual(ek.candidates("Theo Oplaat"), ["theo_oplaat", "oplaat"])
         self.assertEqual(fc._asked_name("<@U0> clip Theo Oplaat on 7 October 2025, Eerste Kamer"), "Theo Oplaat")
 
+    def test_a_year_written_out_is_kept(self):
+        from src import clip_describe as cd
+        today = datetime.date(2026, 12, 4)
+        self.assertEqual(cd.when("clip Oplaat on 7 October 2025", today)[0], datetime.date(2025, 10, 7))
+        self.assertEqual(cd.when("clip Oplaat on October 7, 2025", today)[0], datetime.date(2025, 10, 7))
+        self.assertEqual(cd.when("clip Oplaat on 7 October", today)[0], datetime.date(2026, 10, 7))
+        self.assertEqual(cd.when("clip Oplaat on 7 December", today)[0], datetime.date(2025, 12, 7))
+
     def test_a_speech_page_to_its_own_mp4(self):
         got = ek.speeches(datetime.date(2025, 10, 7), "Theo Oplaat", get)
         self.assertEqual(len(got), 1)

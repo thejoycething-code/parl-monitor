@@ -125,10 +125,11 @@ def when(text, today):
         a, b = m.group(1), m.group(2)
         day, month = (a, b) if a.isdigit() else (b, a)
         if month in MONTHS and day.isdigit() and 1 <= int(day) <= 31:
-            year = today.year
+            y = re.match(r",?\s+(20\d\d)\b", t[m.end():])          # "7 October 2025", "October 7, 2025"
+            year = int(y.group(1)) if y else today.year
             try:
                 d = datetime.date(year, MONTHS[month], int(day))
-                if d > today:
+                if d > today and not y:
                     d = datetime.date(year - 1, MONTHS[month], int(day))
                 return d, d
             except ValueError:
