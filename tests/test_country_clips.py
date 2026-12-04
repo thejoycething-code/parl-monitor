@@ -101,12 +101,16 @@ class Sources(unittest.TestCase):
     def test_every_speech_country_is_recorded(self):
         for code in [c for c, feeds in cs.COUNTRIES.items() if "speeches" in feeds]:
             self.assertIn(code, self.src)
-        # 4 December 2026 (docs/clip-options.md): no published video terms, so ask first; Mexico's
-        # terms are open but the 2017 text is unread and nothing is built yet
+        # 4 December 2026 (docs/clip-options.md): the Sejm publishes no video terms, so the debate-pack
+        # tool waits for the agreement; James Bot fetches a speech asked for by name (Chris's override).
+        # Mexico: the debate-pack tool needs --video; James Bot fetches from the Canal del Congreso.
         self.assertEqual(self.src["pl"]["status"], "needs-agreement")
+        self.assertEqual(self.src["pl"]["fetch"], "sejm")
         with self.assertRaises(cc.ClipRefused):
             cc.gate(self.src, "pl")
-        self.assertEqual(self.src["mx"]["status"], "not-built")
+        self.assertEqual((self.src["mx"]["status"], self.src["mx"]["crop"]), ("manual", False))
+        with self.assertRaises(cc.ClipRefused):
+            cc.gate(self.src, "mx")
         # 3 December 2026: terms read; clipped from a sent file (src/file_clips.py) or after permission
         self.assertEqual([self.src[c]["status"] for c in ("br", "es", "it")], ["manual", "manual", "needs-agreement"])
         self.assertEqual(self.src["es"]["edits"], "trim-only")

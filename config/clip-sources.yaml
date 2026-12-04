@@ -71,15 +71,18 @@ nl:
   language: nl
 
 ca:
-  status: manual
+  status: manual          # the debate-pack tool still needs --video: only James Bot fetches, on request
+  fetch: parlvu
   robots_override: >-
-    Chris, 3 December 2026: fetch ParlVU and SenVU for chosen speeches only,
-    despite their robots.txt (one request at a time, at most one every 5 s,
-    our own user agent, only the speech's segments or byte ranges, deleted
-    after 30 days); the Speaker asked by email the same day. Not yet in use:
-    the first probe from the Mini (4 December) was stopped by Claude's own
-    permission check before any request was sent, so this waits for Chris to
-    allow it. Until then the attached-file route below stands.
+    Chris, 3 December 2026: "With Canada find a way of downloading byte by
+    byte"; 4 December: "Yes allow the ParlVU fetch on the Mini". ParlVU's and
+    SenVU's robots.txt disallow every robot; we fetch anyway, for chosen
+    speeches only: one request at a time, at least 5 s apart, our own user
+    agent, only the speech's segments (src/ca_parlvu.py), deleted with the
+    clip lane's windows within 30 days. If ParlVU refuses, the tool stops and
+    says so. The Speaker was asked by email on 3 December. A tag like "clip
+    Leslyn Lewis on 30 November, Canada" is found in ca_speeches, fetched and
+    cut; an attached file still works as before.
   source: "House of Commons video: ParlVU (parlvu.parl.gc.ca) and the House's own player (ourcommons.ca/embed); Senate: SenVU (senparlvu.parl.gc.ca)"
   how: >-
     ParlVU's robots.txt disallows every path (#351), and ourcommons.ca and
@@ -582,6 +585,18 @@ pl:
     broadcast counts is unsettled. Ask the Centrum Informacyjne Sejmu (ul.
     Wiejska 4/6/8, 00-902 Warszawa) before the first clip; if granted this
     becomes open. docs/clip-options.md (research, 4 December 2026).
+  fetch: sejm
+  override: >-
+    Chris, 4 December 2026: "Email for permission but build regardless. This
+    is democracy." James Bot fetches a speech asked for by name ("clip Łukasz
+    Mejza on 19 November, Sejm"), exactly from the API's timings, in house
+    style (src/pl_sejm_video.py); the debate-pack tool still waits for the
+    agreement. The Centrum Informacyjne Sejmu is being asked.
+  credit: "Video: Sejm RP"
+  post_credit: "Video: Kancelaria Sejmu (sejm.gov.pl)"
+  logo: true
+  retention_days: 30
+  language: pl
 
 hr:
   status: needs-agreement
@@ -676,28 +691,40 @@ hu:
     W-API letter. docs/clip-options.md (research, 4 December 2026).
 
 mx:
-  status: not-built
+  status: manual          # the debate-pack tool needs --video; James Bot fetches a speech asked for by name
+  fetch: canal
+  decision: >-
+    Chris, 4 December 2026: "Yes build Mexico". A tag like "clip Laura
+    Hernández García on 19 November, Mexico" is found in mx_speeches, placed
+    in the session by its turn in the Crónica, heard in the Canal's video and
+    cut (src/mx_canal.py).
   source: "Canal del Congreso VOD (vod.canaldelcongreso.gob.mx): both chambers' plenaries"
   how: >-
-    vod.canaldelcongreso.gob.mx is a keyless JSON API (/api/videos: 1,612
-    items, 154 plenaries of the Cámara and the Senado, every one
-    allowDownload: true) whose /stream answers byte ranges, so only the
-    speech's span need be fetched. Whole sessions only, no speaker index:
-    stored Diputados speeches (tools/mx_chamber.py) would be found in the
-    session by their words; Senate clips need times given by hand. The VOD
-    host has no robots rules; www.canaldelcongreso.gob.mx disallows /api/ for
-    itself (a strict reading would carry that over: Chris to decide).
+    vod.canaldelcongreso.gob.mx is a keyless JSON API (/api/videos: every
+    plenary of the Cámara and the Senado, allowDownload: true) whose /stream
+    answers byte ranges, so only the speech's stretch is fetched. Whole
+    sessions only, no speaker index: a stored speech's place in the Crónica's
+    text gives its rough place in the video (19 November: three minutes out
+    over a three-hour session); half an hour of low-resolution sound around
+    it is heard with a fast model to find the opening words, then the speech
+    alone is fetched at 720p. Senate speeches are not stored, so the Senado
+    is by attached file. The VOD host has no robots rules (the main
+    www.canaldelcongreso.gob.mx disallows /api/ on itself).
   terms: >-
     Reglamento del Canal de Televisión del Congreso General, art. 6, read in
-    the original DOF of 18 May 2005 (sil.gobernacion.gob.mx) on 4 December
-    2026: "La señal y los contenidos del Canal serán públicos. Podrán ser
-    empleados por cualquier medio de comunicación, mencionando la fuente y
-    respetando el logotipo del Canal", except third parties' programmes. No
-    limit on political use. The consolidated text (reform of 8 March 2017) is
-    quoted the same in search results but was not read (diputados.gob.mx
-    times out from the UK): read it from the Mini before this goes open, with
-    crop: false and our logo clear of the Canal's. docs/clip-options.md (research, 4 December 2026).
+    the DOF of 18 May 2005 (sil.gobernacion.gob.mx) on 4 December 2026: "La
+    señal y los contenidos del Canal serán públicos. Podrán ser empleados por
+    cualquier medio de comunicación, mencionando la fuente y respetando el
+    logotipo del Canal", except third parties' programmes. No limit on
+    political use. The 8 March 2017 consolidation is quoted the same in search
+    results; its official copies (diputados.gob.mx, the Canal's own PDF,
+    tabasco.gob.mx) time out or 404 from the UK and the Mini.
   credit: "Fuente: Canal del Congreso"
+  post_credit: "Video: Canal del Congreso (fuente), its logo kept on screen."
+  logo: true
+  crop: false             # the Canal's logo and the sign-language inset stay in the picture
+  retention_days: 30
+  language: es
 
 do:
   status: needs-agreement
@@ -728,8 +755,14 @@ gt:
 # needs-agreement) until Chris picks it.
 
 gb-sct:
-  status: not-built
+  status: manual
   route: attached-file
+  edits: trim-only        # no editing but verbatim captions; no logos
+  logo: false
+  crop: false
+  end_card: required      # the Parliament's end card goes on the end: not yet added by the tool
+  language: en
+  decision: "Chris, 4 December 2026: wire it into James Bot (attached file)."
   source: "Scottish Parliament TV (scottishparliament.tv): its clip tool emails a download link"
   terms: >-
     parliament.scot "Social media use of Parliament TV clips" (read 4 December
@@ -743,8 +776,14 @@ gb-sct:
   credit: "Contains information licensed under the Scottish Parliament Copyright Licence"
 
 gb-wls:
-  status: not-built
+  status: manual
   route: attached-file
+  edits: trim-only        # captions allowed, nothing else altered
+  logo: false
+  crop: false
+  credit: "Video: Senedd Cymru / Welsh Parliament (senedd.tv)"
+  language: null          # Welsh or English: detected
+  decision: "Chris, 4 December 2026: wire it into James Bot (attached file)."
   source: "Senedd.tv (its clip and download tool)"
   terms: >-
     senedd.tv's robots.txt disallows every robot: no tool fetch. The Senedd's
@@ -785,10 +824,12 @@ fr-senat:
   credit: "Images fournies par le Sénat français"
 
 de:
-  status: not-built
+  status: manual
   route: attached-file
-  logo: false
+  logo: false             # 4.3: no added graphics; name plates and subtitles are allowed (4.1, 4.2)
   crop: false
+  language: de
+  decision: "Chris, 4 December 2026: wire it into James Bot (attached file)."
   source: "Bundestag Mediathek (one video per speech; player and streams on webtv.bundestag.de)"
   terms: >-
     webtv.bundestag.de disallows every robot: no tool fetch. The Mediathek's
@@ -827,6 +868,17 @@ nl-ek:
     colofon says image material may not be republished without the Eerste
     Kamer's permission. Ask via its contact form (postbus@eerstekamer.nl);
     once granted this becomes open.
+  fetch: eerste-kamer
+  override: >-
+    Chris, 4 December 2026: "Email for permission but build regardless. This
+    is democracy." James Bot fetches a speech asked for by name ("clip Oplaat
+    on 7 October 2025, Eerste Kamer"): the spreekbeurt's own MP4, in house
+    style (src/nl_ek_video.py). The Eerste Kamer is being asked.
+  credit: "Video: Eerste Kamer der Staten-Generaal"
+  post_credit: "Video: Eerste Kamer der Staten-Generaal (eerstekamer.nl)"
+  logo: true
+  retention_days: 30
+  language: nl
 
 es-senado:
   status: not-built
