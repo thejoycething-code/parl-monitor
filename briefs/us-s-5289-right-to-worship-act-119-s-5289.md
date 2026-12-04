@@ -33,13 +33,13 @@ Freedom
 
 ### 🔒 Background / Context
 
-What: S. 5289: Right to Worship Act. Who: Sen. Cruz, Ted [R-TX]. The decision lies with the United States Congress. Where it stands: Read twice and referred to the Committee on the Judiciary. (last recorded event: 2026-08-06). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: S. 5289: Right to Worship Act. Who: Sen. Cruz, Ted [R-TX]. The decision lies with the United States Congress. Where it stands: Committee on the Judiciary. Ordered to be reported with an amendment in the nature of a substitute favorably. (last recorded event: 2026-12-01). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
 Path to victory: [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: S. 5289: Right to Worship Act (119/s/5289)
 - Who: Sen. Cruz, Ted [R-TX]; United States Congress
-- Stage: Read twice and referred to the Committee on the Judiciary. (2026-08-06)
+- Stage: Committee on the Judiciary. Ordered to be reported with an amendment in the nature of a substitute favorably. (2026-12-01)
 - Next date: none published
 - 5CA summary: In this edition's own 5CA sheets (data/5ca/us-5ca-*.csv, signed readings only); not copied into this brief.
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
@@ -95,7 +95,7 @@ All members of the United States Congress (members of Congress).
 
 ### 🔒 What is happening that we are responding to?
 
-2026-08-06: S. 5289: Right to Worship Act, stage 'Read twice and referred to the Committee on the Judiciary.'.
+2026-12-01: S. 5289: Right to Worship Act, stage 'Committee on the Judiciary. Ordered to be reported with an amendment in the nature of a substitute favorably.'.
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -161,7 +161,7 @@ Left blank at build time (rulebook cell 35).
 - Tier: B (open parliamentary data, the US store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `119/s/5289`, https://www.congress.gov/bill/119th-congress/senate-bill/5289, areas 8 (religious freedom).
 - Store takeaway: Sponsored by Sen. Cruz, Ted [R-TX]
-- Key dates: introduced 2026-08-06; last recorded event 2026-08-06; next none in the store (no Urgent proposed: news-only dates never trigger it).
+- Key dates: introduced 2026-12-01; last recorded event 2026-12-01; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-26; delivery 2026-11-16 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `119/s/5289`. Add a `bill_directions` line (direction with/against, why) to config/us_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc us --confirm-direction 119/s/5289 --by NAME`.
 - 5CA: In this edition's own 5CA sheets (data/5ca/us-5ca-*.csv, signed readings only); not copied into this brief.
@@ -173,3 +173,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-21 tools/country_briefs.py drafted every cell
+- 2026-12-04 tools/country_briefs.py refreshed by the builder

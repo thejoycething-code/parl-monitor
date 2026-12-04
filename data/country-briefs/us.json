@@ -243,13 +243,14 @@
  },
  "us-s-5289-right-to-worship-act-119-s-5289": {
   "changelog": [
-   "2026-10-21 tools/country_briefs.py drafted every cell"
+   "2026-10-21 tools/country_briefs.py drafted every cell",
+   "2026-12-04 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "ebc88fbdd3560060d6ae16a56a3559ed5ec6db94523a6f74273ab41e2bf5aeea",
+  "content": "42c62f5abfb1c0877fc8197bb20bf4ef3f42788844e6b9a80455ba341ee81b4f",
   "generated": "2026-10-21",
   "key": "119/s/5289",
   "ready": false,
-  "sha": "b4f1169cd7a01fa320d512641af74b058c5137212b3fe8f340844eeb9ec3e129",
+  "sha": "0ce8f0bdb92ee7d2b81ec36feb6d366a8aa89342e30e02c140d3785e05ff3e14",
   "title": "S. 5289: Right to Worship Act"
  },
  "us-s-5565-abortion-is-health-care-everywhere-act-of-119-s-5565": {
@@ -284,6 +285,17 @@
   "ready": false,
   "sha": "4e7fe358c19192e18519a44024056b333f0baf59daa11afa34963488727bb8ab",
   "title": "S. 5735: A bill to allow Americans to receive paid leave time to process and address their own health needs and the health needs of their partners during the period following a pregnancy loss, an intrauterine insemination or an assisted reproductive technology procedure that did not result in a live birth, a stillbirth, a failed adoption arrangement, a failed surrogacy arrangement, or a diagnosis or event that impacts pregnancy or fertility, to support related research and education, and for other purposes."
+ },
+ "us-s-5823-james-t-woods-community-safety-act-119-s-5823": {
+  "changelog": [
+   "2026-12-04 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "ea98da44190087a5f2d77b6472af9cbd2f0b935ae0bdc1499c50594165ebddd4",
+  "generated": "2026-12-04",
+  "key": "119/s/5823",
+  "ready": false,
+  "sha": "3bac1d69fb34a769752e2bcc9f72c5864ce2b04115ed643cad8b5f30409970b0",
+  "title": "S. 5823: James T. Woods Community Safety Act"
  },
  "us-s-res-912-a-resolution-recognizing-the-50th-anni-119-sres-912": {
   "changelog": [
