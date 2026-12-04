@@ -117,7 +117,10 @@ MP_ADS_SQL = """CREATE TABLE IF NOT EXISTS mp_ads (
   -- 5"). areas: the taxonomy areas its text is on ([] when none of ours).
   ad_id TEXT PRIMARY KEY, member_id INTEGER, page_id TEXT, page_name TEXT,
   started TEXT, stopped TEXT, body TEXT, snapshot_url TEXT,
-  spend_lower TEXT, spend_upper TEXT, bylines TEXT, areas TEXT, first_seen TEXT NOT NULL
+  spend_lower TEXT, spend_upper TEXT, bylines TEXT, areas TEXT, first_seen TEXT NOT NULL,
+  -- Outside the UK (4 December 2026): the country and the profile's key;
+  -- member_id is then NULL. tools/mp_ads.ensure adds them to older stores.
+  cc TEXT NOT NULL DEFAULT 'uk', member_key TEXT
 )"""
 
 MP_AD_PAGES_SQL = """CREATE TABLE IF NOT EXISTS mp_ad_pages (
@@ -2458,7 +2461,7 @@ CREATE TABLE IF NOT EXISTS sec_leg_runs (
   PRIMARY KEY (cc, source, run_date)
 );
 """
-SCHEMA = SCHEMA + ";\n".join((BRIEF_STAGE_WATCH_SQL, BRIEF_EVALUATE_SQL, MEMBER_POSTS_SQL, SOCIAL_SEEN_SQL, SOCIAL_SCAN_SQL, ON_RECORD_CHECKS_SQL, MP_ADS_SQL, MP_AD_PAGES_SQL, AD_SPEND_SQL, LOBBYING_SQL, TARGET_ASKS_SQL, TARGET_SNAPSHOTS_SQL, OPPOSITION_ITEMS_SQL, OPPOSITION_ECHOES_SQL, PETITION_ALERTS_SQL, RESPONSE_DRAFTS_SQL, RESPONSE_GUIDES_SQL)) + ";\n"
+SCHEMA = SCHEMA + ";\n".join((BRIEF_STAGE_WATCH_SQL, BRIEF_EVALUATE_SQL, MEMBER_POSTS_SQL, SOCIAL_SEEN_SQL, SOCIAL_SCAN_SQL, ON_RECORD_CHECKS_SQL, MP_ADS_SQL, MP_AD_PAGES_SQL, MP_AD_CHECKS_SQL, AD_SPEND_SQL, LOBBYING_SQL, TARGET_ASKS_SQL, TARGET_SNAPSHOTS_SQL, OPPOSITION_ITEMS_SQL, OPPOSITION_ECHOES_SQL, PETITION_ALERTS_SQL, RESPONSE_DRAFTS_SQL, RESPONSE_GUIDES_SQL)) + ";\n"
 
 
 # NOT SENT IS NOT A GAP (22 November 2026, Chris: "Yes, quiet them"). A
