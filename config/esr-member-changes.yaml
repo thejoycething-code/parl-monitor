@@ -1,0 +1,14 @@
+# Spain's regional deputies whose party has changed since the source tools/esr_members.py reads for
+# their region was printed (src/esr_members.apply_changes). Today only Murcia, read from the 2023
+# proclamation in the BORM: the Asamblea's own list answers a firewall 400. One entry per deputy,
+# with the report it rests on. party: null puts no party on the plate (a wrong party is worse than none).
+# Add an entry when a deputy leaves their group; a run whose entry matches no deputy says so.
+es-mu:
+  - name: José Ángel Antelo Paredes
+    party: null
+    grupo: Grupo Mixto (expelled from the VOX group, March 2026; left VOX, May 2026)
+    source: https://www.articulo14.es/espana-por-la-igualdad/vox-expulsa-a-antelo-del-grupo-parlamentario-en-murcia-y-le-exige-que-entregue-el-acta-de-diputado-20260304.html
+  - name: Virginia Martínez García
+    party: null
+    grupo: Grupo Mixto (left VOX, April 2026)
+    source: https://www.vozpopuli.com/espana/murcia/el-pp-se-libera-de-vox-en-murcia-y-amarra-la-legislatura-con-la-salida-al-grupo-mixto-de-la-diputada-virginia-martinez.html

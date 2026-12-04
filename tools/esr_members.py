@@ -7,7 +7,9 @@ source gives a name only (the YouTube chambers, a Madrid or Basque link, Canaria
     python3 tools/esr_members.py --only es-mu,es-ct
 
 4 December 2026 (the standing rule: fill every gap the data allows). Each region's own list where it
-answers and robots.txt allows it, else the Spanish Wikipedia's legislature article, else Wikidata.
+answers and robots.txt allows it, else the Spanish Wikipedia's legislature article, else the
+official bulletin's proclamation of the elected (Murcia), else Wikidata; then the corrections in
+config/esr-member-changes.yaml.
 About fifteen requests, one at a time. A source that reads fewer rows than its floor is refused (a
 changed page must not empty a parliament): its stored rows stand and the run records a [gap].
 A step of jobs/es-weekly.sh. Writes esr_members, esr_reads and the shared gaps table only.
@@ -24,7 +26,10 @@ from urllib.parse import quote, urlencode
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
+import yaml  # noqa: E402
+
 from src import db, es_regions_store, esr_members as esm  # noqa: E402
+from src.pq_answers_es import pdf_text  # noqa: E402
 from src.http import FetchError, HttpClient  # noqa: E402
 from src.robots_guard import guard  # noqa: E402
 
@@ -43,9 +48,14 @@ OWN = {
 WIKI = {
     "es-md": ("XIII Legislatura de la Asamblea de Madrid", 120),   # 135 seats
 }
+# region -> (url, key prefix, floor): the Junta Electoral's proclamation of the elected, as the bulletin printed it
+BULLETIN = {
+    "es-mu": ("https://www.borm.es/services/anuncio/ano/2023/numero/3692/pdf", "borm:2023-3692", 40),  # 45 seats
+}
+CHANGES = os.path.join(ROOT, "config", "esr-member-changes.yaml")
 # region -> (deputy position item, first day of the current legislature): Wikidata, the fallback
 WIKIDATA = {
-    "es-mu": ("Q29996650", "2023-05-28"), "es-cm": ("Q22998723", "2023-05-28"),
+    "es-cm": ("Q22998723", "2023-05-28"),
     "es-ib": ("Q28137076", "2023-05-28"), "es-pv": ("Q28778415", "2024-04-21"),
     "es-ga": ("Q43198218", "2024-02-18"), "es-nc": ("Q60226157", "2023-05-28"),
     "es-ex": ("Q22999968", "2023-05-28"), "es-vc": ("Q21609684", "2023-05-28"),
@@ -67,6 +77,10 @@ def read(client, region):
         p = (client.get_json(url, FEED, region + "-eswiki") or {}).get("parse") or {}
         page = "https://es.wikipedia.org/wiki/" + quote(article.replace(" ", "_"))
         return esm.parse_wiki_pleno(p.get("wikitext") or ""), "eswiki", page, floor
+    if region in BULLETIN:
+        url, prefix, floor = BULLETIN[region]
+        text = pdf_text(client.get_bytes(url, FEED, region + "-bulletin"))
+        return esm.parse_proclamation(text, prefix), "bulletin", url, floor
     position, since = WIKIDATA[region]
     url = SPARQL + "?format=json&query=" + quote(esm.wikidata_query(position, since), safe="")
     rows = esm.parse_wikidata(client.get_json(url, FEED, region + "-wikidata"))
@@ -87,12 +101,14 @@ def main(argv=None):
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--only", help="comma-separated regions (es-mu,es-ct)")
     args = ap.parse_args(argv)
-    regions = [r for r in list(OWN) + list(WIKI) + list(WIKIDATA)
+    regions = [r for r in list(OWN) + list(WIKI) + list(BULLETIN) + list(WIKIDATA)
                if not args.only or r in args.only.split(",")]
     client = make_client(args.raw_dir)
     today = datetime.date.today().isoformat()
     conn = None if args.dry_run else es_regions_store.ensure_schema(db.connect(args.db))
     gaps = 0
+    with open(CHANGES, encoding="utf-8") as fh:
+        changes = yaml.safe_load(fh) or {}
     for region in regions:
         try:
             rows, source, url, floor = read(client, region)
@@ -103,6 +119,10 @@ def main(argv=None):
                 conn.execute("INSERT OR IGNORE INTO gaps (edition, feed, detail) VALUES (?,?,?)",
                              (today, FEED, "%s: %s" % (region, str(exc)[:200])))
             continue
+        for ch in esm.apply_changes(rows, changes.get(region)):
+            gaps += 1
+            print("  [gap] esr-members %s: the change for %s fits no one deputy; check %s"
+                  % (region, ch.get("name"), os.path.relpath(CHANGES, ROOT)))
         with_party = sum(1 for r in rows if r["party"])
         if len(rows) < floor:
             gaps += 1

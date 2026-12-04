@@ -2170,4 +2170,16 @@ videoteca.parlamento-cantabria.es (no robots.txt; byte ranges answered 206).
   Madrid" has a full "Pleno" table (134 of 135 with party). Wikidata's current P39 statements are thin: on
   4 December Murcia 0, Castilla-La Mancha 0, Canarias 0, Madrid 3, Illes Balears 21, País Vasco 8, Galicia 3,
   Navarra 32, Valencia 99, Castilla y León 79 (15 with a party). The 2023 proclamations of elected deputies
-  in the regional bulletins (BORM, DOCM; both hosts answer) would fill Murcia and Castilla-La Mancha: not built.
+  in the regional bulletins would fill Murcia and Castilla-La Mancha. Built for Murcia the same day: BORM
+  14 June 2023, anuncio 3692 (`/services/anuncio/ano/2023/numero/3692/pdf`, the Junta Electoral Provincial's
+  definitive results), whose text "se proclama electos a los siguientes candidatos" numbers all 45 with their
+  list (PP 21, PSOE 13, VOX 9, Podemos-IU-AV 2). borm.es answers the Mini plainly; from the laptop it redirects
+  to a Radware bot check (validate.perfdrive.com), which the guard refuses, so it is read on the Mini only. As
+  printed in 2023 it is stale where deputies have left their group since: config/esr-member-changes.yaml
+  corrects them (Antelo, March 2026, and Virginia Martínez, April 2026, both to the Grupo Mixto, no party).
+  Castilla-La Mancha has no source we may read: docm.jccm.es robots.txt disallows `/docm/descargarArchivo.do*`
+  and `/portaldocm/descargarArchivo.do*` (every document), the results notice (DOCM 114, 16 June 2023,
+  2023/5411) included; cortesclm.es puts its deputies and its own bulletin under `/web2/paginas/`
+  (disallowed); elecciones.castillalamancha.es does not resolve; sede.cortesclm.es fails certificate
+  verification (incomplete chain); Wikidata has no XI-legislature statements and the Spanish Wikipedia no
+  member table. A Castilla-La Mancha clip keeps the name only.

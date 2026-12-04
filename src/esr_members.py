@@ -18,6 +18,14 @@ reachable, then the Spanish Wikipedia, then Wikidata):
   * THE SPANISH WIKIPEDIA (Action API): Madrid's "XIII Legislatura de la
     Asamblea de Madrid", whose "Pleno" table gives every member with group and
     party. The other regions have no current-legislature list there.
+  * THE OFFICIAL BULLETIN: the Junta Electoral's proclamation of the deputies
+    elected, as the region's bulletin printed it (Murcia: BORM 14 June 2023,
+    anuncio 3692, "se proclama electos a los siguientes candidatos", each name
+    with its list). It is the list as elected: a deputy who has since left the
+    group is corrected from config/esr-member-changes.yaml (a press-sourced
+    note per deputy), and one who took a seat later is simply not matched.
+    Castilla-La Mancha's DOCM forbids its documents in robots.txt
+    (/docm/descargarArchivo.do*), so is not read.
   * WIKIDATA: every current P39 statement of the region's deputy position
     (no end, started in the current legislature), with the statement's P4100
     (parliamentary group) or the person's P102 (party). Thin on 4 December 2026
@@ -221,6 +229,50 @@ def parse_wikidata(reply):
         rows.append({"key": r["key"], "name": r["name"], "grupo": "; ".join(sorted(r["groups"])) or None,
                      "party": party})
     return sorted(rows, key=lambda r: r["key"])
+
+
+_PROCLAIMED = re.compile(r"\(\s*(\d{1,3})\s*\)\s*([^()\n]+?)\s*\(([^()\n]+)\)")
+
+
+def title_name(printed):
+    """'RUBEN MARTINEZ ALPAÑEZ' -> 'Ruben Martinez Alpañez'; 'MARIA DE LA CONCEPCION' keeps 'de la' small."""
+    out = []
+    for w in " ".join(printed.split()).split(" "):
+        out.append(w.lower() if w.lower() in _PARTICLES else w[:1].upper() + w[1:].lower())
+    return " ".join(out)
+
+
+def parse_proclamation(text, key_prefix):
+    """A Junta Electoral's proclamation of the elected, as a bulletin prints it: '(40) RUBEN MARTINEZ
+    ALPAÑEZ (VOX)', numbered from 1, after 'se proclama electos'. Rows keyed `key_prefix:<n>`."""
+    text = text or ""
+    at = re.search(r"proclama[n]?\s+electo", text, re.I)
+    if not at:
+        return []
+    rows, seen = [], set()
+    for m in _PROCLAIMED.finditer(text, at.end()):
+        n, name, lista = int(m.group(1)), m.group(2), m.group(3)
+        if n in seen or n != len(seen) + 1 or not re.fullmatch(r"[A-ZÁÉÍÓÚÑÜÇ' .\-]+", name.strip()):
+            break                                   # the list ends where the numbering does
+        seen.add(n)
+        rows.append({"key": "%s:%d" % (key_prefix, n), "name": title_name(name), "grupo": lista.strip(),
+                     "party": short_party(lista)})
+    return rows
+
+
+def apply_changes(rows, changes):
+    """Corrections since the source was printed: [{"name", "party" (None: no party on the plate)}, ...].
+    A change matching no row, or two, is returned unapplied, so the caller can say so."""
+    unapplied = []
+    for ch in changes or []:
+        asked = set(words(ch.get("name")))
+        hits = [r for r in rows if len(asked) >= 2 and asked <= set(words(r["name"]))]
+        if len(hits) != 1:
+            unapplied.append(ch)
+            continue
+        hits[0]["party"] = short_party(ch["party"]) if ch.get("party") else None
+        hits[0]["grupo"] = ch.get("grupo") or hits[0].get("grupo")
+    return unapplied
 
 
 def store(conn, region, rows, source, url, today):

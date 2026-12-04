@@ -68,6 +68,23 @@ WIKIDATA = {"results": {"bindings": [
 ]}}
 
 
+BORM = """NÚMERO DE VOTOS OBTENIDO POR CADA CANDIDATURA
+13 VOX Ciento veintiun mil trescientos veintiuno  121.321 9
+De acuerdo con los resultados r eflejados en el presente cuadro,  se proclama electos a los siguientes
+candidatos:
+ (1) FERNANDO LOPEZ MIRAS (PP)
+ (2) MARIA DE LA CONCEPCION RUIZ CABALLERO (PP)
+   (3) MARIA MARIN MARTINEZ (PODEMOS +IU-VERDES + AV)
+   (4) JOSE ANGEL ANTELO PAREDES (VOX)
+   (5) RUBEN MARTINEZ ALPAÑEZ (VOX)
+   (6) VIRGINIA MARTINEZ GARCIA (VOX)
+NPE: A-140623-3692
+Página 18542Número 135 Miércoles, 14 de junio de 2023
+Residentes Ausentes en el Extranjero
+ (1) CONSULADO (X)
+"""
+
+
 def store_with(rows_by_region):
     conn = sqlite3.connect(":memory:")
     es_regions_store.ensure_schema(conn)
@@ -109,6 +126,40 @@ class Parsers(unittest.TestCase):
                             ("GP Nueva Canarias-Bloque Canarista (NC-bc)", "NC-BC"),
                             ("Grup Mixt", None), ("Diputada no adscrita", None), ("", None)):
             self.assertEqual(esm.short_party(text), short, text)
+
+
+class Bulletin(unittest.TestCase):
+    def test_the_proclamation_list(self):
+        rows = esm.parse_proclamation(BORM, "borm:2023-3692")
+        self.assertEqual([(r["key"], r["name"], r["party"]) for r in rows], [
+            ("borm:2023-3692:1", "Fernando Lopez Miras", "PP"),
+            ("borm:2023-3692:2", "Maria de la Concepcion Ruiz Caballero", "PP"),
+            ("borm:2023-3692:3", "Maria Marin Martinez", "Podemos"),
+            ("borm:2023-3692:4", "Jose Angel Antelo Paredes", "VOX"),
+            ("borm:2023-3692:5", "Ruben Martinez Alpañez", "VOX"),
+            ("borm:2023-3692:6", "Virginia Martinez Garcia", "VOX")])   # the numbering restarting ends it
+        self.assertEqual(esm.parse_proclamation("no proclamation here (1) A B (PP)", "x"), [])
+
+    def test_a_deputy_who_left_shows_no_party(self):
+        import os
+        import yaml
+        rows = esm.parse_proclamation(BORM, "borm:2023-3692")
+        changes = yaml.safe_load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                                                   "config", "esr-member-changes.yaml"), encoding="utf-8"))
+        self.assertEqual(esm.apply_changes(rows, changes["es-mu"]), [])
+        conn = sqlite3.connect(":memory:")
+        es_regions_store.ensure_schema(conn)
+        esm.store(conn, "es-mu", rows, "bulletin", "https://x", "2026-12-04")
+        self.assertEqual(esm.party_of(conn, "es-mu", "Rubén Martínez Alpañez"), "VOX")      # accents folded
+        self.assertIsNone(esm.party_of(conn, "es-mu", "José Ángel Antelo Paredes"))         # Grupo Mixto now
+        self.assertIsNone(esm.party_of(conn, "es-mu", "Virginia Martínez"))
+        self.assertEqual(esm.party_of(conn, "es-mu", "María Marín"), "Podemos")
+
+    def test_a_change_fitting_no_one_is_handed_back(self):
+        rows = esm.parse_proclamation(BORM, "p")
+        left = esm.apply_changes(rows, [{"name": "Nadie Nunca", "party": None}, {"name": "Martinez", "party": None}])
+        self.assertEqual(len(left), 2)
+        self.assertEqual(sum(1 for r in rows if r["party"]), 6)
 
 
 class Match(unittest.TestCase):
