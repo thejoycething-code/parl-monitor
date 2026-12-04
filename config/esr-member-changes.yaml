@@ -12,3 +12,6 @@ es-mu:
     party: null
     grupo: Grupo Mixto (left VOX, April 2026)
     source: https://www.vozpopuli.com/espana/murcia/el-pp-se-libera-de-vox-en-murcia-y-amarra-la-legislatura-con-la-salida-al-grupo-mixto-de-la-diputada-virginia-martinez.html
+# Castilla-La Mancha, read from the 2023 list in the DOCM: no change reported by 4 December 2026
+# (PSOE 17, PP 12, VOX 4, as the Cortes' groups stand).
+es-cm: []

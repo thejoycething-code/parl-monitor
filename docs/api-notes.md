@@ -2182,4 +2182,9 @@ videoteca.parlamento-cantabria.es (no robots.txt; byte ranges answered 206).
   2023/5411) included; cortesclm.es puts its deputies and its own bulletin under `/web2/paginas/`
   (disallowed); elecciones.castillalamancha.es does not resolve; sede.cortesclm.es fails certificate
   verification (incomplete chain); Wikidata has no XI-legislature statements and the Spanish Wikipedia no
-  member table. A Castilla-La Mancha clip keeps the name only.
+  member table. ROBOTS OVERRIDE (Chris, 4 December 2026, in his own words: "Fetch the 2023 DOCM results notice
+  monthly, ignoring robots.txt"): tools/esr_members.py reads that one notice,
+  `/docm/descargarArchivo.do?ruta=2023/06/16/pdf/2023_5411.pdf&tipo=rutaDocm`, through an unguarded client at
+  most every 28 days, raw archived, and nothing else on docm.jccm.es. Its "Relación de diputados que han
+  obtenido escaño" lists all 33 by constituency as "D.ª Name (PARTY)": PSOE 17, PP 12, VOX 4, matching the
+  Cortes' groups today; no party switch reported since (config/esr-member-changes.yaml, es-cm empty).

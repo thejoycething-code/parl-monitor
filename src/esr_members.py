@@ -24,8 +24,10 @@ reachable, then the Spanish Wikipedia, then Wikidata):
     with its list). It is the list as elected: a deputy who has since left the
     group is corrected from config/esr-member-changes.yaml (a press-sourced
     note per deputy), and one who took a seat later is simply not matched.
-    Castilla-La Mancha's DOCM forbids its documents in robots.txt
-    (/docm/descargarArchivo.do*), so is not read.
+    Castilla-La Mancha: the Junta Electoral's list of the 33 elected in the
+    DOCM (16 June 2023, 2023/5411), whose robots.txt forbids every document:
+    read once a month under Chris's override of 4 December 2026, that notice
+    only.
   * WIKIDATA: every current P39 statement of the region's deputy position
     (no end, started in the current legislature), with the statement's P4100
     (parliamentary group) or the person's P102 (party). Thin on 4 December 2026
@@ -258,6 +260,24 @@ def parse_proclamation(text, key_prefix):
         rows.append({"key": "%s:%d" % (key_prefix, n), "name": title_name(name), "grupo": lista.strip(),
                      "party": short_party(lista)})
     return rows
+
+
+_DOCM_LINE = re.compile(r"^\s*D\.(?:ª|a)?\s+(.+?)\s*\(([^()]+)\)\s*$", re.M)
+
+
+def parse_docm_elected(text, key_prefix):
+    """The Junta Electoral de Castilla-La Mancha's 'Relación de diputados que han obtenido escaño', as the DOCM
+    printed it (16 June 2023, 2023/5411): 'D.ª Josefa Navarrete Pérez (PSOE)' by constituency, up to the
+    'Resumen'. Rows keyed `key_prefix:<n>` in printed order."""
+    text = text or ""
+    at = re.search(r"Relaci[oó]n de diputados que han obtenido esca[nñ]o", text, re.I)
+    if not at:
+        return []
+    end = re.search(r"\nResumen de los resultados", text[at.end():])
+    part = text[at.end():at.end() + end.start()] if end else text[at.end():]
+    return [{"key": "%s:%d" % (key_prefix, i), "name": " ".join(m.group(1).split()), "grupo": m.group(2).strip(),
+             "party": short_party(m.group(2))}
+            for i, m in enumerate(_DOCM_LINE.finditer(part), 1)]
 
 
 def apply_changes(rows, changes):

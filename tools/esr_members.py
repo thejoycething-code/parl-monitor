@@ -8,7 +8,8 @@ source gives a name only (the YouTube chambers, a Madrid or Basque link, Canaria
 
 4 December 2026 (the standing rule: fill every gap the data allows). Each region's own list where it
 answers and robots.txt allows it, else the Spanish Wikipedia's legislature article, else the
-official bulletin's proclamation of the elected (Murcia), else Wikidata; then the corrections in
+official bulletin's list of the elected (Murcia; Castilla-La Mancha monthly, under Chris's robots.txt
+override of 4 December 2026, that one notice only), else Wikidata; then the corrections in
 config/esr-member-changes.yaml.
 About fifteen requests, one at a time. A source that reads fewer rows than its floor is refused (a
 changed page must not empty a parliament): its stored rows stand and the run records a [gap].
@@ -48,14 +49,20 @@ OWN = {
 WIKI = {
     "es-md": ("XIII Legislatura de la Asamblea de Madrid", 120),   # 135 seats
 }
-# region -> (url, key prefix, floor): the Junta Electoral's proclamation of the elected, as the bulletin printed it
+# region -> the Junta Electoral's list of the elected, as the region's bulletin printed it: url, key prefix, the
+# parser, floor; `every_days` reads it at most that often; `robots` False fetches it though robots.txt disallows it
 BULLETIN = {
-    "es-mu": ("https://www.borm.es/services/anuncio/ano/2023/numero/3692/pdf", "borm:2023-3692", 40),  # 45 seats
+    "es-mu": {"url": "https://www.borm.es/services/anuncio/ano/2023/numero/3692/pdf", "prefix": "borm:2023-3692",
+              "parse": esm.parse_proclamation, "floor": 40},                                  # 45 seats
+    # Chris, 4 December 2026: "Fetch the 2023 DOCM results notice monthly, ignoring robots.txt". This one
+    # notice, once a month; nothing else on docm.jccm.es, whose robots.txt disallows every document.
+    "es-cm": {"url": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2023/06/16/pdf/2023_5411.pdf&tipo=rutaDocm",
+              "prefix": "docm:2023-5411", "parse": esm.parse_docm_elected, "floor": 30,          # 33 seats
+              "every_days": 28, "robots": False},
 }
 CHANGES = os.path.join(ROOT, "config", "esr-member-changes.yaml")
 # region -> (deputy position item, first day of the current legislature): Wikidata, the fallback
 WIKIDATA = {
-    "es-cm": ("Q22998723", "2023-05-28"),
     "es-ib": ("Q28137076", "2023-05-28"), "es-pv": ("Q28778415", "2024-04-21"),
     "es-ga": ("Q43198218", "2024-02-18"), "es-nc": ("Q60226157", "2023-05-28"),
     "es-ex": ("Q22999968", "2023-05-28"), "es-vc": ("Q21609684", "2023-05-28"),
@@ -65,8 +72,9 @@ WIKIDATA = {
 }
 
 
-def read(client, region):
-    """(rows, source, url, floor) for one region."""
+def read(client, region, plain=None):
+    """(rows, source, url, floor) for one region. `plain` is the unguarded client for a bulletin read under
+    a robots.txt override (BULLETIN[...]["robots"] False)."""
     if region in OWN:
         url, parse, floor = OWN[region]
         return parse(client.get_text(url, FEED, region + "-own")), "own", url, floor
@@ -78,13 +86,32 @@ def read(client, region):
         page = "https://es.wikipedia.org/wiki/" + quote(article.replace(" ", "_"))
         return esm.parse_wiki_pleno(p.get("wikitext") or ""), "eswiki", page, floor
     if region in BULLETIN:
-        url, prefix, floor = BULLETIN[region]
-        text = pdf_text(client.get_bytes(url, FEED, region + "-bulletin"))
-        return esm.parse_proclamation(text, prefix), "bulletin", url, floor
+        b = BULLETIN[region]
+        via = client if b.get("robots", True) else plain
+        if via is None:
+            raise ValueError("a robots.txt override needs the plain client")
+        text = pdf_text(via.get_bytes(b["url"], FEED, region + "-bulletin"))
+        return b["parse"](text, b["prefix"]), "bulletin", b["url"], b["floor"]
     position, since = WIKIDATA[region]
     url = SPARQL + "?format=json&query=" + quote(esm.wikidata_query(position, since), safe="")
     rows = esm.parse_wikidata(client.get_json(url, FEED, region + "-wikidata"))
     return rows, "wikidata", "https://www.wikidata.org/wiki/" + position, 0
+
+
+def not_due(conn, region, today):
+    """True when a bulletin read at most every N days was read within N days (and so is not fetched)."""
+    every = (BULLETIN.get(region) or {}).get("every_days")
+    if not every or conn is None:
+        return False
+    got = conn.execute("SELECT last_seen FROM esr_reads WHERE source=?", ("members-" + region,)).fetchone()
+    if not got or not got[0]:
+        return False
+    return (datetime.date.fromisoformat(today) - datetime.date.fromisoformat(got[0][:10])).days < every
+
+
+def make_plain_client(raw_dir=None):
+    """No robots guard: only for a BULLETIN entry marked robots False (a decision of Chris's, named there)."""
+    return HttpClient(raw_dir=raw_dir or os.path.join(ROOT, "data", "raw"))
 
 
 def make_client(raw_dir=None):
@@ -104,14 +131,19 @@ def main(argv=None):
     regions = [r for r in list(OWN) + list(WIKI) + list(BULLETIN) + list(WIKIDATA)
                if not args.only or r in args.only.split(",")]
     client = make_client(args.raw_dir)
+    plain = make_plain_client(args.raw_dir) if any(BULLETIN[r].get("robots", True) is False
+                                                   for r in regions if r in BULLETIN) else None
     today = datetime.date.today().isoformat()
     conn = None if args.dry_run else es_regions_store.ensure_schema(db.connect(args.db))
     gaps = 0
     with open(CHANGES, encoding="utf-8") as fh:
         changes = yaml.safe_load(fh) or {}
     for region in regions:
+        if not_due(conn, region, today):
+            print("esr-members %s: read within %d days; not due" % (region, BULLETIN[region]["every_days"]))
+            continue
         try:
-            rows, source, url, floor = read(client, region)
+            rows, source, url, floor = read(client, region, plain)
         except (FetchError, ValueError) as exc:
             gaps += 1
             print("  [gap] esr-members %s: not read (%s)" % (region, str(exc)[:100]))

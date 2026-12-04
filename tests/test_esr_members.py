@@ -128,7 +128,54 @@ class Parsers(unittest.TestCase):
             self.assertEqual(esm.short_party(text), short, text)
 
 
+DOCM = """La Presidenta de la Junta Electoral
+LUISA MARÍA GÓMEZ GARRIDO
+Relación de diputados que han obtenido escaño y formación política y circunscripción a que pertenecen
+Albacete
+D.ª Josefa Navarrete Pérez (PSOE)
+D. Francisco José Cobo Navarro (VOX)
+AÑO XLII  Núm. 114 16 de junio de 2023 21577
+Toledo
+D. Emiliano García-Page Sánchez (PSOE)
+D. Francisco Javier Núñez Núñez (PP)
+Resumen de los resultados de las elecciones a Cortes de Castilla-La Mancha celebradas el día 28 de mayo de
+D. Nadie Después (PP)
+"""
+
+
 class Bulletin(unittest.TestCase):
+    def test_the_docm_list_of_the_elected(self):
+        rows = esm.parse_docm_elected(DOCM, "docm:2023-5411")
+        self.assertEqual([(r["key"], r["name"], r["party"]) for r in rows], [
+            ("docm:2023-5411:1", "Josefa Navarrete Pérez", "PSOE"),
+            ("docm:2023-5411:2", "Francisco José Cobo Navarro", "VOX"),
+            ("docm:2023-5411:3", "Emiliano García-Page Sánchez", "PSOE"),
+            ("docm:2023-5411:4", "Francisco Javier Núñez Núñez", "PP")])        # the summary ends the list
+        conn = store_with({"es-cm": rows})
+        self.assertEqual(esm.party_of(conn, "es-cm", "Emiliano García-Page"), "PSOE")
+        self.assertEqual(esm.party_of(conn, "es-cm", "Paco Núñez"), None)         # one word only
+
+    def test_the_robots_override_is_the_docm_notice_alone_and_monthly(self):
+        import importlib.util
+        import os
+        root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        spec = importlib.util.spec_from_file_location("esr_tool", os.path.join(root, "tools", "esr_members.py"))
+        tool = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(tool)
+        overridden = {r: b["url"] for r, b in tool.BULLETIN.items() if b.get("robots", True) is False}
+        self.assertEqual(list(overridden), ["es-cm"])
+        self.assertIn("2023_5411.pdf", overridden["es-cm"])
+        self.assertEqual(tool.BULLETIN["es-cm"]["every_days"], 28)
+        conn = store_with({})
+        self.assertFalse(tool.not_due(conn, "es-cm", "2026-12-04"))           # never read: due
+        conn.execute("INSERT INTO esr_reads (source, last_seen, items, status) VALUES (?,?,?,?)",
+                     ("members-es-cm", "2026-12-04", 33, "ok"))
+        self.assertTrue(tool.not_due(conn, "es-cm", "2026-12-31"))
+        self.assertFalse(tool.not_due(conn, "es-cm", "2027-01-01"))
+        self.assertFalse(tool.not_due(conn, "es-mu", "2026-12-05"))           # weekly: always read
+        with self.assertRaises(ValueError):
+            tool.read(object(), "es-cm", None)                                  # never through the guard by mistake
+
     def test_the_proclamation_list(self):
         rows = esm.parse_proclamation(BORM, "borm:2023-3692")
         self.assertEqual([(r["key"], r["name"], r["party"]) for r in rows], [
