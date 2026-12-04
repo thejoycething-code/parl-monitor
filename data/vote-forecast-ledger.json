@@ -43,6 +43,13 @@
      "on": "2026-12-03",
      "p_win": 0.37,
      "with_us": 289.2
+    },
+    {
+     "against": 299.6,
+     "model": "member+line",
+     "on": "2026-12-04",
+     "p_win": 0.37,
+     "with_us": 289.2
     }
    ],
    "issue": "assisted-suicide-2026",
