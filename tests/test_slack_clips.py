@@ -192,6 +192,34 @@ class Serve(unittest.TestCase):
             self.assertEqual(os.listdir(box), [])
             self.assertEqual(lc.slack_requests(slack, {}, None, None, None, send=None, cut=None, log=print), [])
 
+    def test_a_new_speech_by_name_in_an_old_clip_thread_is_a_new_request(self):
+        from src import file_clips as fc
+        lc = live_clip()
+        with tempfile.TemporaryDirectory() as tmp:
+            lc.LIVE = tmp
+            lc.publish = lambda *a: False
+            threads = os.path.join(tmp, "threads.json")
+            lc.remember_request("D1/100.0", {"link": UK, "start": 60, "end": 120}, path=threads)
+            box = os.path.join(tmp, "inbox")
+            os.makedirs(box)
+            with open(os.path.join(box, "1.json"), "w") as fh:
+                json.dump({"channel": "D1", "ts": "105.0", "thread_ts": "100.0", "user": "U1",
+                           "text": "<@U0CLE85KQEQ> clip Łukasz Mejza on 19 November, Sejm"}, fh)
+            asked, cuts, sent = [], [], []
+            saved = fc.fetched
+            fc.fetched = lambda tag, conn, **kw: asked.append(tag["ts"]) or {
+                "kind": "pl-sejm", "hls": "x", "found": "Found it: Łukasz Mejza"}
+            try:
+                slack = {"token": None, "channels": [], "mention_ids": ["U0CLE85KQEQ"], "inbox": box, "polls": False}
+                done = lc.slack_requests(slack, {}, None, None, None, send=lambda ch, ts, text: sent.append(text),
+                                         cut=lambda req, *a, **k: cuts.append(req["kind"]) or {"seconds": 60, "link": UK},
+                                         log=lambda *a: None, threads_path=threads)
+            finally:
+                fc.fetched = saved
+            self.assertEqual(done, [("105.0", "ready")])
+            self.assertEqual((asked, cuts), (["105.0"], ["pl-sejm"]))       # fetched once, cut as a new request
+            self.assertFalse([t for t in sent if t.startswith("In this thread I can")])
+
 
 if __name__ == "__main__":
     unittest.main()

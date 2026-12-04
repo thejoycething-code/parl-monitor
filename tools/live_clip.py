@@ -1248,10 +1248,19 @@ def slack_requests(slack, cfg, yt, ff, conn, get=None, send=None, cut=None, find
         where = tag.get("thread_ts") or tag["ts"]
         key = "%s/%s" % (tag["channel"], where)
         prev = thread_requests(threads_path).get(key) if where != tag["ts"] else None
-        req, problem, found, change = None, None, "", None
+        req, problem, found, change, fresh = None, None, "", None, None
         if prev:
             # a reply in a clip thread: the thread's request again, changed (sc.follow_up)
             req, change = sc.follow_up(tag["text"], prev)
+            if req is None and change:
+                # not a change to this thread's clip: a new speech asked for by name in the same thread?
+                from src import file_clips as fc
+                try:
+                    fresh = fc.fetched(tag, conn) if fc.named_country(tag["text"]) else None
+                except Exception as exc:                    # noqa: BLE001 - answered below, as a new request
+                    fresh = exc
+                if fresh is not None:
+                    prev, change = None, None
             if req is None and change:
                 send(tag["channel"], where, change)
                 done.append((tag["ts"], "help"))
@@ -1275,7 +1284,9 @@ def slack_requests(slack, cfg, yt, ff, conn, get=None, send=None, cut=None, find
             # the US House (HouseLive), Canada (ParlVU, SenVU)
             from src import file_clips as fc
             try:
-                req = fc.fetched(tag, conn)
+                if isinstance(fresh, Exception):
+                    raise fresh
+                req = fresh if fresh is not None else fc.fetched(tag, conn)
             except Exception as exc:                        # noqa: BLE001
                 log("  slack request %s: %s" % (tag["ts"], exc))
                 send(tag["channel"], where, str(exc)[:400] if isinstance(exc, ValueError)
