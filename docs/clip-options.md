@@ -31,11 +31,11 @@ only, to check before relying on it.
 | Chamber | Video | Fetch | Per speech | Terms in a line | Route | Write to |
 |---|---|---|---|---|---|---|
 | UK Commons, Lords | parliamentlive.tv | yes | yes | PRU terms; full house style chosen 29 Nov | **open** | - |
-| Scottish Parliament | scottishparliament.tv | no rules; download emailed | clip tool | fair and accurate report; captions and end card only; no logos; no party political use (read) | attached-file | Robin.Davidson@parliament.scot |
-| Senedd | senedd.tv | robots: none | clip tool | free reuse; captions only; no satire or commercial publicity (read) | attached-file | contact@senedd.wales |
+| Scottish Parliament | scottishparliament.tv | no rules; download emailed | clip tool | fair and accurate report; captions and end card only; no logos; no party political use (read) | attached-file, trim-only (wired 4 Dec; end card still to add) | Robin.Davidson@parliament.scot |
+| Senedd | senedd.tv | robots: none | clip tool | free reuse; captions only; no satire or commercial publicity (read) | attached-file, trim-only (wired 4 Dec; Welsh or English heard) | contact@senedd.wales |
 | NI Assembly | niassembly.tv | allowed | not checked | no linking, copying or download without agreement (read) | needs-permission | info@niassembly.gov.uk |
 | Ireland | Oireachtas TV | yes | yes | PSI Licence | **open** | - |
-| Canada Commons, Senate | ParlVU, SenVU | robots: none (Chris's override, below) | Hansard timestamps | Speaker's Permission; research, criticism, review | attached-file now | Office of the Speaker (emailed 3 Dec) |
+| Canada Commons, Senate | ParlVU, SenVU | robots: none (Chris's override, below) | Hansard timestamps (5 min) | Speaker's Permission; research, criticism, review | **fetched on request** by James Bot (built 4 Dec) | Office of the Speaker (emailed 3 Dec) |
 | Canada provinces | own players | varies | varies | see clip-sources ca-* | manual / trim-only / needs-agreement | per province |
 | Australia | ParlView | not fetched | - | CC BY-NC-ND 4.0 | **playback**, attached file | - |
 | Australian states | own sites, YouTube | most 403 | - | no unauthorised use | needs-permission | - |
@@ -45,24 +45,24 @@ only, to check before relying on it.
 | European Parliament | Multimedia Centre | robots bars Claude agents | yes | reuse with source and link to the full item (read) | attached-file | - |
 | Assemblée nationale | own | yes | yes | written agreement 12 Oct | **trim-only** | - |
 | French Sénat | videos.senat.fr | robots bars Claude agents | emailed cut | keep Sénat logo, no reframing or retouching (read) | attached-file, trim-only | cellule-internet@senat.fr |
-| Bundestag | Mediathek | webtv: none | yes | excerpts, name plate, subtitles; no added logos (read) | attached-file | Bundestag contact form |
+| Bundestag | Mediathek | webtv: none | yes | excerpts, name plate, subtitles; no added logos (read) | attached-file, no logo (wired 4 Dec) | Bundestag contact form |
 | Bundesrat | Mediathek (Kaltura) | media paths disallowed | yes | crop and resize only without consent (read) | attached-file, trim-only | pressestelle@bundesrat.de |
 | Austria Nationalrat | Mediathek | yes | yes | open | **open** | - |
 | Switzerland | simplex.tv | yes | yes | no added graphics | **open** (no logo) | - |
 | Belgian Chamber | media.lachambre.be | yes (Crawl-delay 5) | yes | no video licence | needs-permission | the Chamber |
 | Belgian Senate | senate.be | allowed | not checked | none found | needs-permission | communication service |
 | Tweede Kamer | Debat Direct | no | - | edited extracts allowed | attached-file | - |
-| Eerste Kamer | per-speech MP4 (blob host) | **yes** | yes | images not republished without permission (read) | needs-permission, then **open** | postbus@eerstekamer.nl |
+| Eerste Kamer | per-speech MP4 (blob host) | **yes** | yes | images not republished without permission (read) | **fetched on request** (Chris's override, 4 Dec); permission asked | pers@eerstekamer.nl |
 | Italy Camera, Senato | own | - | - | CC BY-NC-ND; derivatives need authorisation | needs-permission | - |
 | Spain Congreso | own | no | yes | trim-only | attached-file, trim-only | - |
 | Spain Senado | senado.es | Akamai 403 | probably | reuse conditions not read | attached-file (provisional) | Atención al Ciudadano |
 | Portugal | av.parlamento.pt | Google and Bing only | - | none found | needs-permission | Gabinete de Comunicação |
-| Poland Sejm | API + HLS (blueonline) | **yes** | yes, to the second | none found | needs-permission, then **open** | Centrum Informacyjne Sejmu |
+| Poland Sejm | API + HLS (blueonline) | **yes** | yes, to the second | none found | **fetched on request** (Chris's override, 4 Dec); permission asked | pytaniadziennikarskie@sejm.gov.pl |
 | Poland Senat | senat.gov.pl | Cloudflare | - | none found | needs-permission | Kancelaria Senatu |
 | Hungary | parlament.hu | robots now plain | not checked | none found | needs-permission | Országgyűlés Hivatala |
 | Slovakia | tv.nrsr.sk | limited by the Kancelária | yes | none | needs-permission | - |
 | Croatia | edoc.sabor.hr | allowed | edoc | photos only covered | needs-permission | mediji@sabor.hr |
-| Mexico Cámara, Senado | Canal del Congreso VOD | **yes** (byte ranges) | whole sessions | public; cite the source, keep the Canal's logo (read, 2005 text) | **open** once the 2017 text is read | - |
+| Mexico Cámara, Senado | Canal del Congreso VOD | **yes** (byte ranges) | whole sessions | public; cite the source, keep the Canal's logo (read, 2005 text) | **fetched on request**, Diputados (built 4 Dec); Senado by file | - |
 | Brazil Câmara | own | resets our connections | yes | CC BY 4.0, keep the watermark | attached-file | bancodeconteudo@camara.leg.br |
 | Brazil Senado | Senado Multimídia | allowed | yes | no political or ideological propaganda (read) | needs-permission | seacer@senado.leg.br |
 | Argentina | YouTube; hcdn.gob.ar bars Claude agents | no | no | none found | needs-permission | Senado TV, HCDN Prensa |
@@ -106,24 +106,55 @@ only, to check before relying on it.
   Tirol, ALMG, ALRS, diputados.gob.mx, asamblea.go.cr, canalcongreso.gov.co,
   cdtv.cl, antv.gob.ve) are worth one retry from the Mini before any decision.
 
+## More chambers (second sweep, 4 December 2026)
+
+- **Wallonia**: recordings stated to be free of copyright ("libres de tout droit
+  d'auteur", read); the video host's robots.txt disallows us, so attached-file.
+  Contact courriel@parlement-wallonie.be.
+- **California Senate**: vod.senate.ca.gov serves MP4 with WebVTT captions to a
+  program; the reuse rule (Proposition 54) is not yet read. Candidate for a fetch.
+- **Bayern, Brandenburg**: non-commercial political use allowed (read); cuts and
+  a name and party plate allowed; our logo and captions need the press office's
+  consent. Attached-file, no logo.
+- **Campania**: CC BY 4.0 (read): open in principle. **Toscana**: CC BY-NC-SA,
+  video on YouTube: attached-file with credit.
+- **Baden-Württemberg, Hamburg**: trim-only. **Geneva, Thüringen,
+  Sachsen-Anhalt**: playback only. **Minnesota House**: attached-file.
+- Downgraded on reading the terms: Emilia-Romagna to needs-permission; Vaud to
+  none; Niedersachsen, Berlin, Hessen, Mecklenburg-Vorpommern, Bremen, Zürich,
+  Bern and Andalucía to needs-permission.
+- **Sachsen**'s robots.txt names our user agent and closes its video path to it:
+  respected, not fetched. Texas House's robots.txt names Claude's agents and
+  Catalonia disallows its video portal: not fetched.
+
 ## Canada: the robots override
 
 Chris, 3 December 2026: fetch ParlVU and SenVU for chosen speeches only, despite
 their robots.txt: one request at a time, at most one every 5 s, our own user
 agent, only the speech's segments or byte ranges, deleted after 30 days; the
 Speaker asked by email the same day. Recorded as `robots_override` on `ca` in
-clip-sources. The first probe from the Mini, on 4 December, was stopped by
-Claude's own permission check before any request was sent; it waits for Chris to
-allow it. Until then Canada stays on the attached-file route.
+clip-sources. Chris allowed the fetch from the Mini on 4 December
+(src/ca_parlvu.py): the day's sitting from the Harmony API, the floor rendition's
+10 s segments for the speech's Hansard time with 45 s before, five seconds
+between requests, and a stop at any 401, 403, 429 or challenge page. A trial
+(Leslyn Lewis, 30 November) took 29 requests over 211 s. Only James Bot fetches,
+on a request by name; the debate-pack tool still needs a file.
+
+## Sejm and Eerste Kamer: Chris's override
+
+Chris, 4 December 2026: "Email for permission but build regardless. This is
+democracy." Both are fetched per speech on request (src/pl_sejm_video.py,
+src/nl_ek_video.py), with credit and the chamber's own picture untouched, and
+recorded as `override` in clip-sources. Permission letters were drafted the same
+day for Chris to send (Sejm: Biuro Obsługi Medialnej; Eerste Kamer: press office).
 
 ## What would open the most
 
-1. **Mexico** (both chambers): read the 2017 consolidated text of the Canal's
-   Reglamento from the Mini; then build the VOD fetch (byte ranges, whole
-   sessions, Diputados speeches found by their words). No letter needed.
-2. **Poland's Sejm** and the **Eerste Kamer**: the video is already fetchable per
-   speech; a yes from each chamber makes them open.
-3. **Bundestag, Senedd, Scottish Parliament, French Sénat**: terms allow clips
-   from a downloaded file now; each needs its own settings (no logo; trim plus
-   captions; Sénat logo kept) wired into the file route.
-4. **ALESP, Bayern, Rheinland-Pfalz**: one email each to confirm campaign use.
+1. **Replies from the Sejm and the Eerste Kamer** turn the override into consent.
+2. **Mexico's Senado**: speeches are not in the store; adding its stenographic
+   record would let James Bot find a senator in the Canal's session as it does a
+   deputy.
+3. **French Sénat**: wire the file route with its logo kept, like the three wired
+   on 4 December; and the Scottish Parliament's end card.
+4. **ALESP, Bayern, Rheinland-Pfalz, Campania, California Senate**: one email or
+   one reading each to confirm campaign use.

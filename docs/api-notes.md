@@ -2065,3 +2065,50 @@ five-minute speech at 720p is about 120 MB); four at a time is used.
 
 The Senate's floor video (www.senate.gov) answers 403 at its CDN to the
 laptop, the Mac Mini and GitHub's runners alike, robots.txt included.
+
+## ParlVU and SenVU: Sliq Harmony behind the Commons' and Senate's video (4 December 2026)
+
+Fetched under Chris's robots override (docs/clip-options.md). Both sites run
+Sliq Harmony 5.6 with the same keyless API: `/Harmony/en/api/Data/
+GetContentEntityByYMD/YYYYMMDD/-1` lists the day's events (Id, Title "HoC
+Sitting No. 177" or "Senate sitting no. 106", ActualStart), and
+`/Harmony/en/api/PowerBrowserData/GetStreamData?id=<Id>` its renditions. "Floor
+Video" (the original voice, 1080p) is on parlvuvod01.azureedge.net (Wowza):
+playlist.m3u8 to chunklist.m3u8, 10 s MPEG-TS segments. The file name carries
+the recording's clock start (`_14-01-58_VH.mp4`), which with Hansard's speech
+time gives the offset. Hansard's times (ca_speeches.time) step by five minutes
+and run past midnight as '24:25'; Senate senator ids match ca_senators.
+
+## Canal del Congreso VOD (4 December 2026)
+
+`https://vod.canaldelcongreso.gob.mx/api/videos` lists every item (1,612 on
+the day): id, title, duration as "HH:MM:SS:FF" (frames last), customCreatedAt,
+allowDownload. `/api/videos/<id>/stream?resolution=720p|360p` is an MP4 that
+answers byte ranges (206), so ffmpeg -ss over HTTP reads only the stretch.
+Whole sessions only, no speaker index: a turn's share of the Crónica's text
+placed Laura Hernández García (19 November, turn 121) at 9,798 s; she was heard
+at 9,612 s. The 2017 text of the Canal's Reglamento could not be read
+(diputados.gob.mx timed out; the Canal's PDF link answers 404).
+
+## Sejm video API (4 December 2026)
+
+`api.sejm.gov.pl/sejm/term10/proceedings/<sitting>/<date>/transcripts` times
+each statement to the second (startDateTime, endDateTime, Warsaw time, no
+offset). `/videos/<date>` lists transmissions; the sitting's has type
+"posiedzenie" and a videoLink on sejm.c.blueonline.tv that takes
+`?start=<epoch ms>&stop=<epoch ms>` and redirects to the segments; ffmpeg
+-c copy reads it whole.
+
+## Eerste Kamer speech pages (4 December 2026)
+
+Each spreekbeurt is `www.eerstekamer.nl/plenair/<YYYYMMDD>/<surname>` (then
+`_2`, `_3` for later turns that day), linking a `/debat_gemist_video?...` page
+whose player names the speech's own MP4 on debatgemistaccount.blob.core.
+windows.net. The site's /contact and /colofon answer 404; the press page is
+/pers.
+
+## Robots changes seen on 4 December 2026
+
+parlament.hu's robots.txt is now a plain allow. Sachsen's Landtag names our
+user agent (CitizenGO-ParlMonitor) and disallows its video path to it: not
+fetched.
