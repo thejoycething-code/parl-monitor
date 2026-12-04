@@ -41,6 +41,7 @@ import re
 import subprocess
 import time
 import unicodedata
+import urllib.error
 import urllib.request
 
 CONGRESO = "https://www.congreso.es"
@@ -259,7 +260,15 @@ def cut_stretch(url, lo, hi, out_path, ffmpeg):
 #     /video/jornada/<j>/<g>/                    -> START_TIME (seconds after midnight) and the MP4
 
 MEDIATECA = {"es-cl": "https://mediateca.ccyl.es", "es-ar": "https://multimedia.cortesaragon.es",
-             "es-ri": "https://mediateca.parlamento-larioja.org", "es-an": "https://videoteca.parlamentodeandalucia.es"}
+             "es-ri": "https://mediateca.parlamento-larioja.org", "es-an": "https://videoteca.parlamentodeandalucia.es",
+             "es-as": "https://videoteca.jgpa.es", "es-vc": "https://mediateca.cortsvalencianes.es"}
+# Chambers whose recordings James Bot cuts from a link with the times given (Chris, 4 December 2026, 11:48:
+# "Find alternatives for all the blocks"): the Asamblea de Madrid's Mediateca answers but wants a login for its
+# speech times, and the Parlamento Vasco's own site does not answer while the Basque Government's Irekia
+# carries its sittings whole.
+LINKED = {"mediateca.asambleamadrid.es": ("es-md", "Asamblea de Madrid"),
+          "www.irekia.euskadi.eus": ("es-pv", "Parlamento Vasco")}
+LINKED.update({h.split("//", 1)[1]: (cc, None) for cc, h in MEDIATECA.items()})
 CANARIAS = "https://www.parcan.es"
 
 
@@ -304,7 +313,7 @@ def mediateca_turns(got, person_id):
         at = float(k["tm_start"])
         end = float(k["tm_end"]) if k.get("tm_end") is not None else at + float(k.get("duration") or 600)
         out.append({"name": "%s %s" % ((who.get("givenname") or "").strip(), (who.get("surname") or "").strip()),
-                    "party": (who.get("politics") or "").strip(), "at": at, "end": end,
+                    "party": re.sub(r"^Grupo Parlamentario\s+", "", (who.get("politics") or "").strip()), "at": at, "end": end,
                     "watch": re.sub(r"&start=\d+.*$", "", k.get("href") or "")})
     return out
 
@@ -324,7 +333,12 @@ def mediateca_speeches(host, day, name, get=_get, pages=PAGES):
         for n in range(1, pages + 1):
             _pause(get)
             url = "%s/library/people/%d" % (host, pid) + ("?page=%d" % n if n > 1 else "")
-            items = mediateca_items(get(url).decode("utf-8", "replace"))
+            try:
+                items = mediateca_items(get(url).decode("utf-8", "replace"))
+            except urllib.error.HTTPError as e:
+                if e.code != 404:                    # a person with no page of sittings
+                    raise
+                break
             for item, when, _watch in items:
                 if when == day:
                     _pause(get)
@@ -390,3 +404,41 @@ def canarias_speeches(day, name, get=_get):
         out += [{"name": who, "party": "", "at": float(a - start), "end": float(b - start), "mp4": mp4, "page": url}
                 for who, a, b in turns if a >= start]
     return sorted(out, key=lambda k: -(k["end"] - k["at"]))
+
+
+def offset(text):
+    """'1:02:03' -> 3723.0; '2:03' -> 123.0 (minutes and seconds)."""
+    parts = [int(x) for x in text.split(":")]
+    return float(parts[0] * 3600 + parts[1] * 60 + parts[2]) if len(parts) == 3 else float(parts[0] * 60 + parts[1])
+
+
+def linked(text):
+    """A message carrying a link to a recording James Bot cuts by its times -> (host, url, from_s, to_s), or None.
+    Times are offsets into the recording ("from 1:15:30 to 1:18:00"); a Mediateca link copied from the
+    player at a moment carries its own start (&start=<seconds>), so one time is then enough: the end."""
+    m = re.search(r"https?://([a-z0-9.-]+)(?::\d+)?/[^\s|>]*", text or "", re.I)
+    if not m or m.group(1).lower() not in LINKED:
+        return None
+    url = html.unescape(m.group(0))
+    rest = (text[:m.start()] + " " + text[m.end():]).replace("|", " ")
+    times = [offset(t) for t in re.findall(r"(?<![\d:])(\d{1,2}:\d\d(?::\d\d)?)(?![\d:])", rest)]
+    start = re.search(r"[?&]start=(\d+)", url)
+    if len(times) >= 2:
+        lo, hi = times[0], times[1]
+    elif len(times) == 1 and start:
+        lo, hi = float(start.group(1)), times[0]
+    else:
+        raise ValueError("Which stretch? Give the times into the recording (\"clip <link> from 1:15:30 to 1:18:00\").")
+    if not 0 < hi - lo <= 1800:
+        raise ValueError("The end has to come after the start, and within half an hour of it.")
+    return m.group(1).lower(), re.sub(r"[?&]start=\d+", "", url), lo, hi
+
+
+def linked_video(host, page):
+    """The recording's page -> the video to cut (a Mediateca's HLS, or Irekia's MP4)."""
+    if host == "www.irekia.euskadi.eus":
+        m = re.search(r'(https://bideoak\d*\.euskadi\.eus/[^"\'\s]+\.mp4)', page)
+        if not m:
+            raise ValueError("The Irekia page no longer names its video.")
+        return m.group(1)
+    return mediateca_stream(page)

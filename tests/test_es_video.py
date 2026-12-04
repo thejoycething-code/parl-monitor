@@ -235,6 +235,8 @@ class Mediateca(unittest.TestCase):
         self.assertEqual(fc.named_country("clip X on 2 December, Andalucía"), "es-an")
         self.assertEqual(fc.named_country("clip X on 2 December, Canarias"), "es-cn")
         self.assertEqual(fc.named_country("clip X on 2 December, Castilla y León"), "es-cl")
+        self.assertEqual(fc.named_country("clip X on 10 November, Asturias"), "es-as")
+        self.assertEqual(fc.named_country("clip X on 10 November, Corts Valencianes"), "es-vc")
 
     def test_a_site_that_does_not_answer_is_left_alone(self):
         def refuse(url):
@@ -258,6 +260,51 @@ class Canarias(unittest.TestCase):
         self.assertEqual(req["country"], "es-cn")
         self.assertEqual((req["from_s"], req["to_s"]), (526.0, 692.0))   # 10:41:51 - 10:33:00, less 5; 10:44:29 plus 3
         self.assertTrue(req["mp4"].startswith("https://www.parcan.es/static/grabaciones_v2/"))
+
+
+class Linked(unittest.TestCase):
+    """Chambers cut from a link with the times (Chris, 4 December 2026: "Find alternatives for all the blocks")."""
+    MADRID = "https://mediateca.asambleamadrid.es/watch?id=Y2FjM2Fk"
+    IREKIA = "https://www.irekia.euskadi.eus/es/web_tv/27998-pleno-ordinario-2026"
+
+    def get(self, url):
+        pages = {self.MADRID: '<source src="https://streaming.asambleamadrid.es:443/vod/_definst/amadrid/archive/'
+                              'legs013/mp4:I03920PX-6c73e3c1-mp4_h264_360p_aac_stereo.mp4/playlist.m3u8">',
+                 self.IREKIA: '<video src="https://bideoak2.euskadi.eus/2026/12/03/news_114691/html5/SAR13_SDP.mp4">'}
+        return pages[url].encode("utf-8")
+
+    def test_two_times_into_the_recording(self):
+        self.assertEqual(ev.linked("clip %s from 1:15:30 to 1:18:00" % self.IREKIA),
+                         ("www.irekia.euskadi.eus", self.IREKIA, 4530.0, 4680.0))
+
+    def test_a_player_link_carries_its_start(self):
+        # Slack wraps links in <...> and escapes the ampersand
+        got = ev.linked("<@U0CLE85KQEQ> clip <%s&amp;start=600> to 12:30" % self.MADRID)
+        self.assertEqual(got, ("mediateca.asambleamadrid.es", self.MADRID, 600.0, 750.0))
+
+    def test_other_links_are_not_ours(self):
+        self.assertIsNone(ev.linked("clip https://www.youtube.com/watch?v=abc from 1:00 to 2:00"))
+        with self.assertRaises(ValueError):
+            ev.linked("clip %s please" % self.IREKIA)
+
+    def test_madrid_and_the_basque_parliament(self):
+        req = fc.es_link_floor({"text": "clip Rocío Monasterio %s from 10:00 to 12:30" % self.MADRID}, None,
+                               get=self.get, src={})
+        self.assertEqual((req["country"], req["member"]["house"], req["name"]),
+                         ("es-md", "Asamblea de Madrid", "Rocío Monasterio"))
+        self.assertTrue(req["mp4"].endswith("playlist.m3u8"))
+        req = fc.es_link_floor({"text": "clip %s from 1:00:00 to 1:02:00" % self.IREKIA}, None, get=self.get, src={})
+        self.assertEqual((req["country"], req["from_s"], req["to_s"]), ("es-pv", 3600.0, 3720.0))
+        self.assertTrue(req["mp4"].endswith("SAR13_SDP.mp4"))
+
+    def test_regional_members_are_deputies(self):
+        from src import livewatch as lw
+        self.assertEqual(lw.who_of({"name": "Álvaro Queipo", "party": "Popular",
+                                    "house": "Junta General del Principado de Asturias"}), "Popular deputy Álvaro Queipo")
+        self.assertEqual(ev.mediateca_turns({"data": {"list": {"markers": [
+            {"markeable_type": "speech", "tm_start": 1.0, "tm_end": 2.0, "href": "",
+             "speaker": {"id": 1, "givenname": "A", "surname": "B", "politics": "Grupo Parlamentario Popular"}}]}}},
+            1)[0]["party"], "Popular")
 
 
 if __name__ == "__main__":

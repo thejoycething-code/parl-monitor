@@ -1292,7 +1292,8 @@ def slack_requests(slack, cfg, yt, ff, conn, get=None, send=None, cut=None, find
                 # not a change to this thread's clip: a new speech asked for by name in the same thread?
                 from src import file_clips as fc
                 try:
-                    fresh = fc.fetched(tag, conn) if fc.named_country(tag["text"]) else None
+                    fresh = (fc.fetched(tag, conn) if fc.named_country(tag["text"]) or fc.links_ours(tag["text"])
+                             else None)
                 except Exception as exc:                    # noqa: BLE001 - answered below, as a new request
                     fresh = exc
                 if fresh is not None:

@@ -432,7 +432,10 @@ def who_of(member):
     # "House" and "Senate": the US Congress (src/file_clips.people), "Democratic Representative Steny H. Hoyer"
     role = {"Lords": "peer", "dail": "TD", "seanad": "Senator", "House": "Representative",
             "Senate": "Senator", "Cámara de Diputados": "deputy", "Eerste Kamer": "senator",
-            "Congreso": "deputy", "Parlamento de Cantabria": "deputy"}.get(member.get("house"), "MP")
+            "Congreso": "deputy", "Parlamento de Cantabria": "deputy"}.get(member.get("house"))
+    if role is None:   # Spain's regional chambers (src/file_clips.REGIONS): diputados
+        role = "deputy" if (member.get("house") or "").startswith(
+            ("Cortes de", "Parlamento de", "Parlamento Vasco", "Asamblea de", "Junta General", "Corts")) else "MP"
     if party in NO_PARTY:
         who = member["name"]
     else:

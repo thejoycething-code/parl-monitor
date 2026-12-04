@@ -78,6 +78,8 @@ NAMED = [
     ("es-ri", r"\b(la rioja)\b"),
     ("es-an", r"\b(andaluc[ií]a|andalusia)\b"),
     ("es-cn", r"\b(canarias|canary islands)\b"),
+    ("es-as", r"\b(asturias|junta general)\b"),
+    ("es-vc", r"\b(corts valencianes|valencia|valencian|comunitat valenciana)\b"),
     ("es", r"\b(spain|spanish|congreso de los diputados|(?<!canal del )congreso)\b"),
     ("pt", r"\b(portugal|portuguese|assembleia da rep[uú]blica)\b"),
     ("br", r"\b(brazil|brazilian|c[aâ]mara dos deputados|senado federal)\b"),
@@ -97,7 +99,8 @@ NAMES = {"au-states": "Australia's state and territory parliaments", "ca-on": "O
          "gb-wls": "the Senedd", "de": "the Bundestag", "au": "Australia", "ca": "Canada", "nl": "the Netherlands", "be": "Belgium", "it": "Italy",
          "es": "Spain", "es-cb": "the Parlamento de Cantabria", "es-cl": "the Cortes de Castilla y León",
          "es-ar": "the Cortes de Aragón", "es-ri": "the Parlamento de La Rioja", "es-an": "the Parlamento de Andalucía",
-         "es-cn": "the Parlamento de Canarias", "pt": "Portugal", "mx": "Mexico", "br": "Brazil", "pl": "Poland", "hu": "Hungary",
+         "es-cn": "the Parlamento de Canarias", "es-as": "the Junta General de Asturias",
+         "es-vc": "the Corts Valencianes", "es-md": "the Asamblea de Madrid", "es-pv": "the Parlamento Vasco", "pt": "Portugal", "mx": "Mexico", "br": "Brazil", "pl": "Poland", "hu": "Hungary",
          "sk": "Slovakia", "hr": "Croatia", "ar": "Argentina", "ch": "Switzerland", "at": "Austria",
          "us": "the United States", "fr": "France", "ie": "Ireland", "do": "the Dominican Republic", "gt": "Guatemala"}
 
@@ -577,7 +580,8 @@ def es_cb_floor(tag, conn, today=None, src=None, get=None):
 
 
 REGIONS = {"es-cl": "Cortes de Castilla y León", "es-ar": "Cortes de Aragón", "es-ri": "Parlamento de La Rioja",
-           "es-an": "Parlamento de Andalucía", "es-cn": "Parlamento de Canarias"}
+           "es-an": "Parlamento de Andalucía", "es-cn": "Parlamento de Canarias",
+           "es-as": "Junta General del Principado de Asturias", "es-vc": "Corts Valencianes"}
 
 
 def es_reg_floor(tag, conn, today=None, src=None, get=None):
@@ -627,8 +631,43 @@ def es_reg_floor(tag, conn, today=None, src=None, get=None):
     return req
 
 
+def links_ours(text):
+    """True when the message carries a link to a recording cut by its times (src/es_video.LINKED)."""
+    from src import es_video as ev
+    return any(h in (text or "").lower() for h in ev.LINKED)
+
+
+def es_link_floor(tag, conn, today=None, src=None, get=None):
+    """A link to a Spanish chamber's recording with the stretch's times (src/es_video.linked): the Asamblea
+    de Madrid, the Parlamento Vasco by Irekia, or any Mediateca chamber -> the request, or None when the
+    message carries no such link."""
+    from src import clip_describe as cd
+    from src import es_video as ev
+    text = tag.get("text") or ""
+    got = ev.linked(text)
+    if got is None:
+        return None
+    host, url, lo, hi = got
+    cc, house = ev.LINKED[host]
+    house = house or REGIONS[cc]
+    get = get or ev._get
+    try:
+        video = ev.linked_video(host, get(url).decode("utf-8", "replace"))
+    except OSError as e:          # refused or no answer: the site is left alone
+        raise ValueError("The %s's video site didn't answer (%s); I've left it alone." % (house, e.__class__.__name__))
+    name = _asked_name(text)
+    member = {"id": "", "name": name, "party": "", "seat": "", "house": house, "x": ""}
+    req = {"kind": "es-regional", "country": cc, "name": name, "member": member, "mp4": video,
+           "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,
+           "topics": cd.topic_words(text), "whole": True, "shapes": cd.shapes(text), "clean": cd.clean(text),
+           "settings": settings(cc, (src if src is not None else sources()).get(cc) or {}),
+           "link": url, "date": (today or datetime.date.today()).isoformat()}
+    req["found"] = "%s, %d:%02d to %d:%02d into the recording" % (house, lo // 60, lo % 60, hi // 60, hi % 60)
+    return req
+
+
 # Chambers whose video James Bot fetches itself when a speech is asked for by name, in order.
-FETCHERS = ("us_floor", "ca_floor", "mx_floor", "pl_floor", "nl_ek_floor", "es_floor", "es_cb_floor", "es_reg_floor")
+FETCHERS = ("es_link_floor", "us_floor", "ca_floor", "mx_floor", "pl_floor", "nl_ek_floor", "es_floor", "es_cb_floor", "es_reg_floor")
 
 
 def fetched(tag, conn, **kw):
