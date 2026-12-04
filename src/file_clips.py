@@ -613,6 +613,13 @@ REGIONS = {"es-cl": "Cortes de Castilla y León", "es-ar": "Cortes de Aragón", 
            "es-as": "Junta General del Principado de Asturias", "es-vc": "Corts Valencianes"}
 
 
+def _esr_party(conn, region, name):
+    """A Spanish regional deputy's party from esr_members (tools/esr_members.py) when the source gives only
+    the name: one confident match or "" (the plate then shows the name alone)."""
+    from src import esr_members as esm
+    return esm.party_of(conn, region, name) or ""
+
+
 def es_reg_floor(tag, conn, today=None, src=None, get=None):
     """A request in words for a speech in one of the Spanish regional parliaments under Chris's override of
     4 December 2026 (Castilla y León, Aragón, La Rioja, Andalucía: the Mediateca; Canarias: parcan.es):
@@ -647,7 +654,9 @@ def es_reg_floor(tag, conn, today=None, src=None, get=None):
     if not got:
         raise ValueError("I couldn't find %s speaking in the %s on %s." % (name, house, last.strftime("%-d %B")))
     turn = got[0]
-    member = {"id": "", "name": turn["name"], "party": turn["party"], "seat": "", "house": house, "x": ""}
+    # Canarias's turns name the speaker only: the party from the store's roster (tools/esr_members.py)
+    member = {"id": "", "name": turn["name"], "party": turn["party"] or _esr_party(conn, cc, turn["name"]),
+              "seat": "", "house": house, "x": ""}
     at, end = turn["at"], turn["end"]
     req = {"kind": "es-regional", "country": cc, "name": turn["name"], "member": member,
            "mp4": turn["mp4"], "from_s": max(0.0, at - 5), "to_s": end + 3, "start_s": 0.0, "end_s": 0.0,
@@ -686,7 +695,7 @@ def es_link_floor(tag, conn, today=None, src=None, get=None):
     except OSError as e:          # refused or no answer: the site is left alone
         raise ValueError("The %s's video site didn't answer (%s); I've left it alone." % (house, e.__class__.__name__))
     name = _asked_name(text)
-    member = {"id": "", "name": name, "party": "", "seat": "", "house": house, "x": ""}
+    member = {"id": "", "name": name, "party": _esr_party(conn, cc, name), "seat": "", "house": house, "x": ""}
     req = {"kind": "es-regional", "country": cc, "name": name, "member": member, "mp4": video,
            "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,
            "topics": cd.topic_words(text), "whole": True, "shapes": cd.shapes(text), "clean": cd.clean(text),
@@ -747,7 +756,7 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None)
             name, house, last.strftime("%-d %B %Y"), title, turn["at"] // 60, turn["at"] % 60,
             turn["end"] // 60, turn["end"] % 60, " (%d turns that day: the longest)" % len(got) if len(got) > 1 else "")
     house = yt.CHANNELS[cc][1]
-    member = {"id": "", "name": name, "party": "", "seat": "", "house": house, "x": ""}
+    member = {"id": "", "name": name, "party": _esr_party(conn, cc, name), "seat": "", "house": house, "x": ""}
     req = {"kind": "es-youtube", "country": cc, "name": name, "member": member, "video": video,
            "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,
            "topics": cd.topic_words(text), "whole": link is not None or cd.whole(text), "shapes": cd.shapes(text),
