@@ -636,10 +636,15 @@ it:
 es:
   status: manual
   source: "Congreso de los Diputados (congreso.es Archivo audiovisual, Canal Parlamento)"
+  fetch: congreso
   how: >-
-    No fetcher and no Spanish speech collector: a person downloads the speech
-    from the Archivo audiovisual and attaches it to a James Bot message saying
-    "Spain" (or "Congreso") and the day, for the credit.
+    James Bot fetches a speech asked for by name and day ("clip Blanca Armario
+    on 24 February, Congreso"), 4 December 2026 (src/es_video.py): the
+    intervention's own MP4 from the Congreso's open data (robots allows it;
+    the video host's robots.txt answers 403, read as no rules), with the floor
+    sound only: the interpretation track is never used. Or a person attaches
+    the speech from the Archivo audiovisual. The Senado's site turns our
+    requests away (Akamai 403): file route only.
   terms: >-
     congreso.es aviso legal: reuse is allowed if "el contenido de la
     información no sea alterado", the source is cited and the date of the
@@ -650,6 +655,29 @@ es:
   credit: "Fuente: Congreso de los Diputados, {date}"
   edits: trim-only
   logo: false
+  retention_days: 30
+  language: es
+
+# The Parlamento de Cantabria (4 December 2026): no reuse terms published;
+# permission asked. Chris, 4 December 2026 (for Spain and its regions, as for
+# Poland): "Email for permission but build regardless."
+es-cb:
+  status: needs-agreement
+  agreement: null
+  source: "Parlamento de Cantabria (parlamento-cantabria.es/videoteca)"
+  fetch: cantabria
+  override: >-
+    Chris, 4 December 2026: build regardless while permission is asked
+    (presidencia@parlamento-cantabria.es). James Bot fetches a speech asked
+    for by name and day ("clip Leticia Díaz on 1 December, Cantabria"): only
+    the speaker's stretch of the sitting's recording, by the videoteca's own
+    marks (src/es_video.py; robots.txt allows the videoteca, the video host
+    has none). The debate-pack tool still waits for the agreement.
+  terms: >-
+    None published (aviso legal and videoteca read 4 December 2026).
+  credit: "Fuente: Parlamento de Cantabria"
+  post_credit: "Video: Parlamento de Cantabria (parlamento-cantabria.es)"
+  logo: true
   retention_days: 30
   language: es
 

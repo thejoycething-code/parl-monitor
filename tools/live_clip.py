@@ -1080,9 +1080,22 @@ def _fetch_eerste_kamer(req, path, ff, log):
     ek.fetch(req["mp4"], path, ff)
 
 
+def _fetch_congreso(req, path, ff, log):
+    """Spain's Congreso: the intervention's own MP4, floor sound only (src/es_video.py)."""
+    from src import es_video as ev
+    ev.fetch_floor(req["mp4"], path, ff)
+
+
+def _fetch_cantabria(req, path, ff, log):
+    """The Parlamento de Cantabria: only the speaker's stretch of the sitting's recording."""
+    from src import es_video as ev
+    ev.cut_stretch(req["mp4"], req["from_s"], req["to_s"], path, ff)
+
+
 FETCHED = {"us-house": ("HouseLive", _fetch_houselive), "ca-parlvu": ("ParlVU", _fetch_parlvu),
            "mx-canal": ("the Canal del Congreso", _fetch_canal), "pl-sejm": ("the Sejm", _fetch_sejm),
-           "nl-ek": ("the Eerste Kamer", _fetch_eerste_kamer)}
+           "nl-ek": ("the Eerste Kamer", _fetch_eerste_kamer), "es-congreso": ("the Congreso", _fetch_congreso),
+           "es-cantabria": ("the Parlamento de Cantabria", _fetch_cantabria)}
 
 
 def cut_fetched(req, ff, log=print):
