@@ -54,7 +54,10 @@ import json
 import os
 import re
 
-from src import ad_spend, lobbying, politicians as pol
+from src import ad_spend, lobbying, on_record, politicians as pol
+
+# The parliaments tools/mp_ads.py reads Meta's Ad Library for (its ABROAD).
+ADS_ABROAD = frozenset(("br", "ar", "cl", "mx", "au", "us"))
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -534,6 +537,7 @@ def gather(conn, cc, today, site_dir, prefix=False):
                 "photo": pol._devolved_photo(cc, key), "bio": bios.get("{0}:{1}".format(cc, key)),
                 "whip": pol.whip_record(i, rows_of.get(i, []), lines, words, groups, side_of) if i is not None else {"n": 0, "defied": []},
                 "ad_spend": ad_spend.summary(conn, cc, key),
+                "ads": on_record.ads_summary(conn, key, cc) if cc in ADS_ABROAD else None,
                 "fec_media": ad_spend.fec_summary(conn, cc, key),
                 "lobbying": lobbying.summary(conn, cc, key, today),
             })

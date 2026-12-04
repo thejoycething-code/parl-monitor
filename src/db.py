@@ -126,6 +126,13 @@ MP_AD_PAGES_SQL = """CREATE TABLE IF NOT EXISTS mp_ad_pages (
   PRIMARY KEY (member_id, page_id)
 )"""
 
+MP_AD_CHECKS_SQL = """CREATE TABLE IF NOT EXISTS mp_ad_checks (
+  -- When tools/mp_ads.py last asked Meta's Ad Library about a member outside
+  -- the UK (4 December 2026): each run takes the members asked longest ago.
+  cc TEXT NOT NULL, member_key TEXT NOT NULL, checked TEXT NOT NULL,
+  PRIMARY KEY (cc, member_key)
+)"""
+
 TARGET_ASKS_SQL = """CREATE TABLE IF NOT EXISTS target_asks (
   -- A drafted ask to one persuadable member on one live bill, in their own
   -- words where they have any (tools/target_asks.py, the free session judge;
@@ -3238,6 +3245,7 @@ TABLES = (
     "ad_spend",               # members' election ad spend, Google's report (src/ad_spend.py, 24 November 2026)
     "lobbying",               # members named in lobbying returns, Ireland first (src/lobbying.py, 24 November 2026)
     "mp_ad_pages",
+    "mp_ad_checks",           # members abroad asked about, for rotation (tools/mp_ads.py, 4 December 2026)
     "target_asks",
     "target_snapshots",
     "opposition_items",
