@@ -54,7 +54,8 @@ only, to check before relying on it.
 | Tweede Kamer | Debat Direct | no | - | edited extracts allowed | attached-file | - |
 | Eerste Kamer | per-speech MP4 (blob host) | **yes** | yes | images not republished without permission (read) | **fetched on request** (Chris's override, 4 Dec); permission asked | pers@eerstekamer.nl |
 | Italy Camera, Senato | own | - | - | CC BY-NC-ND; derivatives need authorisation | needs-permission | - |
-| Spain Congreso | own | no | yes | trim-only | attached-file, trim-only | - |
+| Spain Congreso | per-intervention MP4 (open data) | **yes** from the Mini (the laptop gets 403) | yes | unaltered, source cited; never the interpretation (read) | **fetched on request**, trim-only, floor sound only (4 Dec) | comunicacion@congreso.es (via search) |
+| Parlamento de Cantabria | videoteca MP4 + per-speaker marks | **yes** | yes | none published | **fetched on request** (Chris's override, 4 Dec); permission to ask | presidencia@parlamento-cantabria.es |
 | Spain Senado | senado.es | Akamai 403 | probably | reuse conditions not read | attached-file (provisional) | Atención al Ciudadano |
 | Portugal | av.parlamento.pt | Google and Bing only | - | none found | needs-permission | Gabinete de Comunicação |
 | Poland Sejm | API + HLS (blueonline) | **yes** | yes, to the second | none found | **fetched on request** (Chris's override, 4 Dec); permission asked | pytaniadziennikarskie@sejm.gov.pl |
@@ -126,6 +127,34 @@ only, to check before relying on it.
 - **Sachsen**'s robots.txt names our user agent and closes its video path to it:
   respected, not fetched. Texas House's robots.txt names Claude's agents and
   Catalonia disallows its video portal: not fetched.
+
+## Spain and its regions (4 December 2026)
+
+Chris: "can we build it for Spain and all Spanish regions", on the Poland terms
+(ask permission, build regardless; follow published terms; respect robots; stop at
+blocks). All 19 chambers were read the same day.
+
+- **Built**: the **Congreso** (its open data lists every intervention with its own
+  MP4; trim-only under the aviso legal; the second sound track, the interpretation,
+  is never used; video is 640x360, so clips are soft) and the **Parlamento de
+  Cantabria** (videoteca marks per speaker, MP4 with byte ranges; no terms, so
+  Chris's override). The Cortes were dissolved on 6 October and sit again on 23
+  December; the Diputación Permanente's interventions are listed meanwhile.
+- **robots.txt disallows the video or its index**: Aragón, Castilla y León and La
+  Rioja (one "Mediateca" platform: per-speaker "Oradores" index, every route
+  behind `/*?`, which is disallowed; Andalucía's video host looks the same),
+  Castilla-La Mancha (`Disallow: /` on its video host), Catalunya and
+  Extremadura. One letter per platform would open three or four chambers.
+- **Turned our requests away or never answered** (stopped there, as asked):
+  Senado and Galicia (Akamai 403), Madrid (Sucuri), Navarra and Asturias
+  (challenge pages), Murcia (firewall), Valencia, the País Vasco, the Illes
+  Balears and Andalucía's video host (timeouts).
+- **Canarias**: the best terms (reproduction allowed with the source, multimedia
+  included) and whole-sitting MP4s, but its speaker index is under `/api2/`,
+  which robots.txt disallows, and its transcripts are six months behind: attached
+  file until it allows the index.
+- Terms read: Castilla y León allows non-commercial use, source cited, content
+  intact; La Rioja and Andalucía ask prior written permission.
 
 ## Canada: the robots override
 

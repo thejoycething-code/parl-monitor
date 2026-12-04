@@ -2112,3 +2112,24 @@ windows.net. The site's /contact and /colofon answer 404; the press page is
 parlament.hu's robots.txt is now a plain allow. Sachsen's Landtag names our
 user agent (CitizenGO-ParlMonitor) and disallows its video path to it: not
 fetched.
+
+## Congreso de los Diputados: interventions and their video (4 December 2026)
+
+`www.congreso.es/es/opendata/intervenciones` links a daily
+`/webpublica/opendata/intervenciones/IntervencionesCronologicamente__<stamp>.json`
+(57 MB, 43,143 rows on the day, UTF-8 with a BOM): ORADOR ("Surname, Forename
+(GROUP)"), SESION (dd/mm/yyyy), ORGANO, INICIOINTERVENCION and FININTERVENCION
+(HH:MM), ENLACEDESCARGADIRECTA (the intervention's own MP4 on www.congreso.es),
+ENLACEDIFERIDO (the player). Each MP4 is 640x360 with two AAC tracks: "qaa", the
+floor (default, first) and "spa", the interpretation. From the Mac Mini the house
+UA reads www.congreso.es; static.congreso.es answers 403 even for robots.txt; the
+laptop got 403 from www and an F5 challenge from app.congreso.es.
+
+## Parlamento de Cantabria videoteca (4 December 2026)
+
+`/videoteca/sesiones?page=<n>` lists sittings (link, `<time datetime>`). A
+sitting page groups marks by `data-grabacionid`; each speaker row has
+`alt="Surname, Forename"`, the party at the end of the photo's file name
+("... - VOX_0.jpg") and `data-marca-time` (seconds); the recording's MP4 is in
+the play button's `data-ficheros` (HTML-escaped JSON) on
+videoteca.parlamento-cantabria.es (no robots.txt; byte ranges answered 206).
