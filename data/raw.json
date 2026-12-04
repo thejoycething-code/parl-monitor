@@ -5485,7 +5485,7 @@
       "sha256": "aba8f625e8cac99ac8745b76139e277af30b7762de016860beb507df3510a519"
     },
     "2026-12-04": {
-      "bytes": 207385839,
+      "bytes": 208529113,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -5524,6 +5524,7 @@
         "hr-transcripts",
         "hu-wapi",
         "ie-rollcalls",
+        "igov",
         "it-agenda",
         "it-rollcalls",
         "legislation-gov-uk",
@@ -5533,6 +5534,7 @@
         "nl-sweep",
         "pa-rollcalls",
         "pe-rollcalls",
+        "pga",
         "pl-agenda",
         "pl-chamber",
         "pl-rollcalls",
@@ -5541,6 +5543,7 @@
         "pt-rollcalls",
         "sk-agenda",
         "sk-rollcalls",
+        "uncal",
         "us-division-brief",
         "us-record",
         "us-schedule",
@@ -5548,11 +5551,11 @@
         "uy-rollcalls",
         "whatson"
       ],
-      "files": 13805,
-      "parts": 7,
+      "files": 13842,
+      "parts": 8,
       "published_by": "local",
-      "published_utc": "2026-12-04T07:50:30Z",
-      "sha256": "eb84d3d6cf1a42ec9d84389ca3f6072e3e3a03e8de6453be9d650ae01a75e5da"
+      "published_utc": "2026-12-04T08:42:03Z",
+      "sha256": "f54d99012b53d92646e035a06b01e4f13b6ed0903e641d5832dd8cd6b6242e4f"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
