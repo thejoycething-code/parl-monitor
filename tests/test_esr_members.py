@@ -169,7 +169,9 @@ class Bulletin(unittest.TestCase):
         conn = store_with({})
         self.assertFalse(tool.not_due(conn, "es-cm", "2026-12-04"))           # never read: due
         conn.execute("INSERT INTO esr_reads (source, last_seen, items, status) VALUES (?,?,?,?)",
-                     ("members-es-cm", "2026-12-04", 33, "ok"))
+                     ("members-es-cm", "2026-12-04", 0, "ok"))                    # an earlier Wikidata read
+        self.assertFalse(tool.not_due(conn, "es-cm", "2026-12-05"))
+        esm.store(conn, "es-cm", esm.parse_docm_elected(DOCM, "d"), "bulletin", "https://x", "2026-12-04")
         self.assertTrue(tool.not_due(conn, "es-cm", "2026-12-31"))
         self.assertFalse(tool.not_due(conn, "es-cm", "2027-01-01"))
         self.assertFalse(tool.not_due(conn, "es-mu", "2026-12-05"))           # weekly: always read
