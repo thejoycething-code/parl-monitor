@@ -72,6 +72,14 @@ nl:
 
 ca:
   status: manual
+  robots_override: >-
+    Chris, 3 December 2026: fetch ParlVU and SenVU for chosen speeches only,
+    despite their robots.txt (one request at a time, at most one every 5 s,
+    our own user agent, only the speech's segments or byte ranges, deleted
+    after 30 days); the Speaker asked by email the same day. Not yet in use:
+    the first probe from the Mini (4 December) was stopped by Claude's own
+    permission check before any request was sent, so this waits for Chris to
+    allow it. Until then the attached-file route below stands.
   source: "House of Commons video: ParlVU (parlvu.parl.gc.ca) and the House's own player (ourcommons.ca/embed); Senate: SenVU (senparlvu.parl.gc.ca)"
   how: >-
     ParlVU's robots.txt disallows every path (#351), and ourcommons.ca and
@@ -121,7 +129,16 @@ ca:
   language: en
 
 au:
-  status: needs-agreement
+  status: manual
+  decision: >-
+    Chris, 3 December 2026: "We're not going to manipulate clips from
+    Australia, only play them back to back or solo so continue there." So
+    `edits: playback`: a clip is one continuous span played as broadcast,
+    alone or several back to back with hard cuts; no logo, captions, name
+    plate, crop, zoom or speed change; the 9:16, 4:5 and square shapes are the
+    whole picture letterboxed; the credit and source go in the post text, not
+    on the picture. From a file a person sends only: the tool never fetches
+    from aph.gov.au. The states stay refused (au-states).
   source: "ParlView (parlview.aph.gov.au, now www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView); HouseLive (live.reps.gov.au) has the House's draft minutes and broadcast captions, no video"
   how: >-
     Not fetchable: www.aph.gov.au (ParlView, ParlInfo) refuses the Mini and
@@ -149,8 +166,42 @@ au:
     need agreement first.
   terms_url: "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/Conditions_of_Access"
   credit: "Video: Parliament of Australia (ParlView)"
+  post_credit: "Video: Parliament of Australia (ParlView), played as broadcast. CC BY-NC-ND 4.0."
   logo: false
-  edits: trim-only
+  edits: playback
+  retention_days: 30
+  language: en
+
+au-states:
+  status: needs-agreement
+  agreement: null
+  source: "The state and territory parliaments (NSW, Victoria, Queensland, WA, SA, Tasmania, ACT, NT)"
+  terms: >-
+    All tie reuse to fair and accurate reports and bar political advertising;
+    NSW, Qld, WA and SA also bar satire; SA bars any modification; in
+    Queensland a breach is a contempt. Ask each first (see au above).
+
+us:
+  status: open
+  decision: >-
+    Chris, 3 December 2026: "Likewise with the US we are within the rules so
+    proceed." House Rule V says coverage "may not be used for any political
+    purpose" or in commercial advertising; Chris judges issue campaigning
+    within it.
+  source: "House: HouseLive (live.house.gov; API and CDN in src/us_houselive.py). Senate: the Senate's floor video"
+  how: >-
+    House: asked in words ("clip Steny Hoyer on 2 December"), the speech is
+    found in HouseLive's captions and only its segments are fetched (robots:
+    the API's robots.txt is empty, the CDN has none). Senate: www.senate.gov
+    refuses the Mini and GitHub's runners (403, robots.txt included), so a
+    person downloads the speech and attaches it, saying "Senate".
+  terms: >-
+    The House's own records say: "Pursuant to Title 17 Section 105 of the
+    United States Code, this file is not subject to copyright protection and
+    is in the public domain." House style.
+  credit: "Video: U.S. House of Representatives (HouseLive)"
+  post_credit: "Video: U.S. House of Representatives, HouseLive (public domain)."
+  logo: true
   retention_days: 30
   language: en
 
@@ -514,20 +565,35 @@ br-senado:
     (seacer@senado.leg.br). Ask first.
 
 pl:
-  status: not-built
-  source: "Sejm transmissions (sejm.gov.pl, the Sejm's YouTube)"
+  status: needs-agreement
+  agreement: null
+  source: "Sejm transmissions: api.sejm.gov.pl (videos, transcripts) and HLS on sejm.c.blueonline.tv"
+  how: >-
+    The best-placed collector of all, once allowed: the API's
+    /proceedings/<n>/<date>/transcripts gives every statement's start and end
+    to the second, and the HLS playlist takes a start time
+    (playlist.m3u8?start=<epoch ms>). api.sejm.gov.pl allows every robot;
+    sejm.c.blueonline.tv has no robots.txt; www.sejm.gov.pl sits behind an
+    Imperva challenge (not needed). Speeches are collected from 11 October
+    2026 (tools/pl_chamber.py).
   terms: >-
-    No reuse terms for the video found on 11 October 2026. Speeches are
-    collected from 11 October 2026 (tools/pl_chamber.py, branch
-    gaps-speeches: the transcript endpoint answered on the retry); clips wait
-    for reuse terms.
+    No reuse terms for the video found (4 December 2026). Article 4 of the
+    copyright act excludes official documents and materials; whether a
+    broadcast counts is unsettled. Ask the Centrum Informacyjne Sejmu (ul.
+    Wiejska 4/6/8, 00-902 Warszawa) before the first clip; if granted this
+    becomes open. docs/clip-options.md (research, 4 December 2026).
 
 hr:
-  status: not-built
-  source: "Hrvatski sabor (edoc.sabor.hr 'Snimka rasprave', the Sabor's video)"
+  status: needs-agreement
+  agreement: null
+  source: "Hrvatski sabor (edoc.sabor.hr 'Snimka rasprave', Saborska TV)"
   terms: >-
-    Speeches are collected from 11 October 2026 (tools/hr_chamber.py, branch
-    gaps-speeches); the video's reuse terms were not looked for. Not built.
+    The Sabor's Multimedia page (sabor.hr/en/press/multimedia, read 4
+    December 2026) covers photos only (free with credit "Croatian Parliament
+    / photographer", no significant edits); nothing on video. sabor.hr allows
+    robots except admin and search; edoc.sabor.hr has no robots.txt. Speeches
+    are collected from 11 October 2026 (tools/hr_chamber.py). Ask the press
+    office, mediji@sabor.hr. docs/clip-options.md (research, 4 December 2026).
 
 sk:
   status: needs-agreement
@@ -575,53 +641,275 @@ es:
 # Speeches collected from 21 October 2026 (branch speeches-questions); no
 # clip tool for any of them, and their video terms were not looked for.
 pt:
-  status: not-built
-  source: "ARTV / Canal Parlamento (canal.parlamento.pt)"
+  status: needs-agreement
+  agreement: null
+  source: "ARTV / Canal Parlamento (canal.parlamento.pt, av.parlamento.pt)"
   terms: >-
-    Speeches are collected from 21 October 2026 from the Diário da
-    Assembleia (tools/pt_chamber.py); the video's reuse terms were not looked
-    for. Not built.
+    av.parlamento.pt's robots.txt lets only Googlebot and bingbot in
+    (User-agent: * Disallow: /); no video reuse terms found (4 December 2026).
+    Speeches are collected from 21 October 2026 (tools/pt_chamber.py). Ask the
+    Assembleia da República (Gabinete de Comunicação, Palácio de São Bento,
+    1249-068 Lisboa). docs/clip-options.md (research, 4 December 2026).
 
 ar:
-  status: not-built
-  source: "Senado TV (senado.gob.ar)"
+  status: needs-agreement
+  agreement: null
+  source: "Senado TV (YouTube senadotvargentina, linked from senado.gob.ar)"
   terms: >-
-    Senate speeches are collected from 21 October 2026 from the versiones
-    taquigráficas (tools/ar_chamber.py); the video's reuse terms were not
-    looked for. Not built.
+    The Senate's sessions are on YouTube and Facebook only (no own archive);
+    no reuse terms found (4 December 2026). YouTube's terms bar downloading,
+    so even with permission a person must get the file from the Senate and
+    attach it. Senate speeches are collected from 21 October 2026
+    (tools/ar_chamber.py). The Diputados' www.hcdn.gob.ar names Claude's
+    agents in robots.txt: never fetched. docs/clip-options.md (research, 4 December 2026).
 
 hu:
-  status: not-built
+  status: needs-agreement
+  agreement: null
   source: "Országgyűlés video archive (parlament.hu)"
   terms: >-
-    Speeches are collected from 21 October 2026 through the W-API
-    (tools/hu_chamber.py); www.parlament.hu sits behind a CAPTCHA for anyone
-    but the Mac Mini, and the video's reuse terms were not looked for. Not
-    built.
+    No video reuse terms found (4 December 2026). Speeches are collected from
+    21 October 2026 through the W-API (tools/hu_chamber.py). On 4 December
+    www.parlament.hu/robots.txt answered the laptop as plain text (allow all),
+    not the CAPTCHA docs/hungary-scope.md records. Ask the Országgyűlés
+    Hivatala (1055 Budapest, Kossuth Lajos tér 1-3), perhaps with the pending
+    W-API letter. docs/clip-options.md (research, 4 December 2026).
 
 mx:
   status: not-built
-  source: "Canal del Congreso (canaldelcongreso.gob.mx)"
+  source: "Canal del Congreso VOD (vod.canaldelcongreso.gob.mx): both chambers' plenaries"
+  how: >-
+    vod.canaldelcongreso.gob.mx is a keyless JSON API (/api/videos: 1,612
+    items, 154 plenaries of the Cámara and the Senado, every one
+    allowDownload: true) whose /stream answers byte ranges, so only the
+    speech's span need be fetched. Whole sessions only, no speaker index:
+    stored Diputados speeches (tools/mx_chamber.py) would be found in the
+    session by their words; Senate clips need times given by hand. The VOD
+    host has no robots rules; www.canaldelcongreso.gob.mx disallows /api/ for
+    itself (a strict reading would carry that over: Chris to decide).
   terms: >-
-    Cámara de Diputados speeches are collected from 29 October 2026
-    (tools/mx_chamber.py). The Reglamento del Canal del Congreso, art. 6 (DOF
-    reform of 8 March 2017), as quoted in search results on 3 December 2026:
-    the signal and content are public and may be used by any medium "mencionando
-    la fuente y respetando el logotipo del Canal", except programmes whose
-    rights belong to third parties. The official text did not load (the
-    Canal's PDFs answer 404): read it before setting this to manual with
-    crop: false.
+    Reglamento del Canal de Televisión del Congreso General, art. 6, read in
+    the original DOF of 18 May 2005 (sil.gobernacion.gob.mx) on 4 December
+    2026: "La señal y los contenidos del Canal serán públicos. Podrán ser
+    empleados por cualquier medio de comunicación, mencionando la fuente y
+    respetando el logotipo del Canal", except third parties' programmes. No
+    limit on political use. The consolidated text (reform of 8 March 2017) is
+    quoted the same in search results but was not read (diputados.gob.mx
+    times out from the UK): read it from the Mini before this goes open, with
+    crop: false and our logo clear of the Canal's. docs/clip-options.md (research, 4 December 2026).
+  credit: "Fuente: Canal del Congreso"
+
 do:
-  status: not-built
-  source: "Cámara de Diputados de la República Dominicana (its plenary broadcast)"
+  status: needs-agreement
+  agreement: null
+  source: "Cámara de Diputados de la República Dominicana (YouTube CamaraDiputadosRD)"
   terms: >-
-    Cámara de Diputados speeches are collected from 13 November 2026 from the
-    SIL's Debates and Actas (tools/do_chamber.py); the video's reuse terms
-    were not looked for. Not built.
+    Video on YouTube and Facebook only. The site's 'Términos de uso' link is a
+    404 and the footer says "Todos los derechos reservados" (read 4 December
+    2026). Speeches are collected from 13 November 2026 (tools/do_chamber.py).
+    Ask info@camaradediputados.gob.do. The Senado's www.senadord.gob.do names
+    ClaudeBot in robots.txt: never fetched. docs/clip-options.md (research, 4 December 2026).
+
 gt:
-  status: not-built
-  source: "Congreso de la República de Guatemala (its plenary broadcast)"
+  status: needs-agreement
+  agreement: null
+  source: "Congreso de la República de Guatemala (Facebook and YouTube)"
   terms: >-
-    Congreso plenary speeches are read from the Diario de Sesiones PDFs the
-    Congreso sent under information request 727-2026 (tools/gt_chamber.py,
-    19 November 2026); the video's reuse terms were not looked for. Not built.
+    No reuse terms found; www.congreso.gob.gt is behind Incapsula for the
+    laptop. Speeches are read from the Diario de Sesiones PDFs sent under
+    information request 727-2026 (tools/gt_chamber.py). The same information
+    request channel could ask for the video files. docs/clip-options.md (research, 4 December 2026).
+
+
+# --- 4 December 2026: every other parliament the Monitor covers -----------------
+# Research in docs/clip-options.md. `route` is the best route the terms and the
+# hosts allow today (open / trim-only / attached-file / needs-permission / none);
+# none of these is wired into James Bot yet, so each stays not-built (or
+# needs-agreement) until Chris picks it.
+
+gb-sct:
+  status: not-built
+  route: attached-file
+  source: "Scottish Parliament TV (scottishparliament.tv): its clip tool emails a download link"
+  terms: >-
+    parliament.scot "Social media use of Parliament TV clips" (read 4 December
+    2026): only for a fair and accurate report of proceedings; no party
+    political use, advertising or endorsement; no editing, adding or digital
+    manipulation except verbatim captions; no logos or campaign emblems, no
+    music; credit "Contains information licensed under the Scottish Parliament
+    Copyright Licence" and the end card. So trim, captions and end card, our
+    logo off. Questions: Robin.Davidson@parliament.scot.
+  terms_url: "https://www.parliament.scot/about/how-parliament-works/policies/social-media-use-of-parliament-tv-clips"
+  credit: "Contains information licensed under the Scottish Parliament Copyright Licence"
+
+gb-wls:
+  status: not-built
+  route: attached-file
+  source: "Senedd.tv (its clip and download tool)"
+  terms: >-
+    senedd.tv's robots.txt disallows every robot: no tool fetch. The Senedd's
+    copyright terms (read 4 December 2026) allow clips to be downloaded and
+    reused free without asking, accurately and not in a misleading context;
+    no satire, no commercial publicity; captions allowed, nothing else
+    altered; name the source. So trim and captions, our logo off. Automated
+    access: contact@senedd.wales.
+  terms_url: "https://senedd.wales/commission/access-to-information/copyright/"
+
+gb-nir:
+  status: needs-agreement
+  agreement: null
+  route: needs-permission
+  source: "NI Assembly TV (niassembly.tv)"
+  terms: >-
+    The Assembly's copyright guidelines (read 4 December 2026): broadcasts of
+    proceedings may not be linked to, reproduced, copied or downloaded without
+    formal agreement from the Communications Office (Room B4, Parliament
+    Buildings, Belfast BT4 3XX; info@niassembly.gov.uk).
+  terms_url: "https://www.niassembly.gov.uk/about-the-assembly/corporate-information/copyright-guidelines"
+
+fr-senat:
+  status: not-built
+  route: attached-file
+  edits: trim-only
+  logo: false
+  crop: false
+  source: "Sénat video portal (videos.senat.fr): per-intervention cuts sent by email link"
+  terms: >-
+    videos.senat.fr names Claude's agents in robots.txt: never fetched. The
+    Sénat's mentions légales, video section (read 4 December 2026): the Sénat
+    logo must stay on every extract and the credit read "images fournies par
+    le Sénat français"; no reframing, photomontage, retouching or digital
+    manipulation. So trim-only, whole picture letterboxed; burned captions
+    are arguably retouching: ask cellule-internet@senat.fr first.
+  terms_url: "https://www.senat.fr/mentions-legales.html"
+  credit: "Images fournies par le Sénat français"
+
+de:
+  status: not-built
+  route: attached-file
+  logo: false
+  crop: false
+  source: "Bundestag Mediathek (one video per speech; player and streams on webtv.bundestag.de)"
+  terms: >-
+    webtv.bundestag.de disallows every robot: no tool fetch. The Mediathek's
+    Nutzungsbedingungen (read 4 December 2026): free for parliamentary
+    reporting; excerpts, name plates, voiceover and subtitles allowed; no
+    added graphics other than broadcaster idents (so no CitizenGO logo); no
+    distortion; not for commercial advertising; credit "Deutscher
+    Bundestag". A person downloads the speech in the player and attaches it;
+    the speech list is already read (src/de_debatepack.py).
+  terms_url: "https://www.bundestag.de/mediathek/nutzungsbedingungen-247892"
+  credit: "Deutscher Bundestag"
+
+de-br:
+  status: not-built
+  route: attached-file
+  edits: trim-only
+  logo: false
+  source: "Bundesrat Mediathek (one Kaltura video per speech)"
+  terms: >-
+    Kaltura's robots.txt disallows the media paths: no tool fetch. The
+    Bundesrat's legal notice (English, read 4 December 2026): political
+    reporting allowed; no advertising; nothing beyond colour grading,
+    cropping and resizing without written consent (so captions, logo and
+    name plate need pressestelle@bundesrat.de); credit "Bundesrat".
+  terms_url: "https://www.bundesrat.de/EN/service-navi-en/impressum-en/impressum-en-node.html"
+  credit: "Bundesrat"
+
+nl-ek:
+  status: needs-agreement
+  agreement: null
+  route: needs-permission
+  source: "Eerste Kamer: a per-speech MP4 for each spreekbeurt (debatgemistaccount.blob.core.windows.net)"
+  terms: >-
+    Technically open: each speech is its own MP4 on a blob host with no
+    robots.txt, byte ranges served (checked 4 December 2026). But the
+    colofon says image material may not be republished without the Eerste
+    Kamer's permission. Ask via its contact form (postbus@eerstekamer.nl);
+    once granted this becomes open.
+
+es-senado:
+  status: not-built
+  route: attached-file
+  edits: trim-only
+  logo: false
+  source: "Senado de España (senado.es video; YouTube ElSenadoTV)"
+  terms: >-
+    senado.es answers 403 (Akamai) even for robots.txt: blocked. Its aviso
+    jurídico points to separate "condiciones de reutilización" that were not
+    read (search summary only). Treat as trim-only like the Congreso until
+    they are.
+
+pl-senat:
+  status: needs-agreement
+  agreement: null
+  route: needs-permission
+  source: "Senat RP transmissions (senat.gov.pl)"
+  terms: >-
+    senat.gov.pl is behind a Cloudflare challenge (docs/poland-scope.md); no
+    reuse terms found. Ask the Kancelaria Senatu (ul. Wiejska 6, 00-902
+    Warszawa).
+
+be-senat:
+  status: needs-agreement
+  agreement: null
+  route: needs-permission
+  source: "Belgian Senate (senate.be 'revoir')"
+  terms: >-
+    robots.txt allows all; no video terms found (4 December 2026). Ask the
+    Senate's communication service via the senate.be contact page.
+
+latam:
+  status: needs-agreement
+  agreement: null
+  route: needs-permission
+  source: >-
+    Colombia, Chile, Uruguay, Paraguay, Peru, Ecuador, Bolivia, Costa Rica,
+    El Salvador, Honduras, Panama (both chambers where bicameral)
+  terms: >-
+    Every one publishes plenaries on YouTube or Facebook (Ecuador also a live
+    stream of its own) and none publishes video reuse terms; Colombia's
+    Cámara forbids reproduction without prior written authorisation, and
+    Ecuador and the Dominican Republic reserve all rights. YouTube's terms
+    bar downloading, so even with permission a person attaches a file the
+    chamber sends. Blocked hosts (senado.cl, tv.senado.cl, camara.cl,
+    parlamento.gub.uy) were not probed further. Nicaragua and Venezuela:
+    none in practice. Contacts per chamber in docs/clip-options.md.
+
+# Subnational: one entry per group. Each body is listed in docs/clip-options.md.
+subnational-de:
+  status: not-built
+  route: attached-file
+  source: "German Landtage: own Mediatheken, several with per-speech clips"
+  terms: >-
+    Bayern (excerpts for political reporting, name, party and date may be
+    overlaid, credit "Bayerischer Landtag") and Rheinland-Pfalz (political
+    reporting, credit "Landtag Rheinland-Pfalz", no alteration: trim-only)
+    publish usable terms; the rest were not read. NRW's Mediathek refused
+    our fetch. A person downloads and attaches.
+
+subnational-other:
+  status: not-built
+  route: attached-file
+  source: >-
+    Italian regions, Spanish autonomous communities, Belgian regions and
+    communities, Austrian Länder, Swiss cantons, Brazilian, Mexican and
+    Argentine states and provinces, Peruvian regions, Polish voivodeships
+  terms: >-
+    No published video reuse terms found for any body (4 December 2026);
+    many publish on YouTube or Facebook only. Flemish Parliament names
+    Claude's agents in robots.txt and Lombardy's council disallows every
+    robot: never fetched. ALESP (São Paulo) licenses its portal CC BY 4.0;
+    whether that covers TV Alesp video is asked of comitedoportal@al.sp.gov.br.
+
+us-states:
+  status: not-built
+  route: attached-file
+  source: "US state legislatures: Sliq, Granicus, own archives, public-affairs channels"
+  terms: >-
+    Sliq's shared host disallows every robot and Granicus names Claude's
+    agents: file only. Political or advocacy use is barred by the Florida
+    Channel (read), TVW in Washington (read) and reportedly Arkansas House,
+    Indiana, WisconsinEye and Kentucky: none there without permission.
+    Arizona reportedly asserts no copyright; Texas repealed its ban on
+    legislative video in political advertising (Gov. Code 306.005, 2019).
