@@ -141,6 +141,22 @@ class Sejm(unittest.TestCase):
         self.assertEqual(req["end_s"], 139 + 2 * sv.MARGIN)
         self.assertIn("18:22:16 to 18:24:35", req["found"])
 
+    def test_a_statement_handed_in_in_writing_has_no_video(self):
+        conn = store()
+        conn.execute("INSERT INTO pl_speeches VALUES ('69/2026-11-19#221', '69/2026-11-19', '2026-11-19', ?, '10/240')",
+                     ("x" * 500,))                                       # longer, so tried first
+        written = dict(TRANSCRIPTS, statements=TRANSCRIPTS["statements"] + [
+            {"num": 221, "memberID": 240, "name": "Łukasz Mejza", "unspoken": True}])
+        def get2(url, timeout=60):
+            return json.dumps(written).encode() if "/transcripts" in url else get(url)
+        req = fc.pl_floor({"text": "clip Łukasz Mejza on 19 November, Sejm"}, conn,
+                          today=datetime.date(2026, 12, 4), get=get2, src={"pl": {}})
+        self.assertIn("start=1795108928000", req["hls"])                 # the spoken one, #220
+        conn.execute("DELETE FROM pl_speeches WHERE speech_id LIKE '%#220'")
+        with self.assertRaisesRegex(ValueError, "in writing, not spoken"):
+            fc.pl_floor({"text": "clip Łukasz Mejza on 19 November, Sejm"}, conn,
+                        today=datetime.date(2026, 12, 4), get=get2, src={"pl": {}})
+
 
 class EersteKamer(unittest.TestCase):
     def test_page_names(self):
@@ -174,8 +190,10 @@ class EersteKamer(unittest.TestCase):
 class Dispatch(unittest.TestCase):
     def test_every_fetched_chamber_has_a_cutter(self):
         import tools.live_clip as lc
-        self.assertEqual(sorted(lc.FETCHED), ["ca-parlvu", "mx-canal", "nl-ek", "pl-sejm", "us-house"])
-        self.assertEqual(fc.FETCHERS, ("us_floor", "ca_floor", "mx_floor", "pl_floor", "nl_ek_floor"))
+        self.assertEqual(sorted(lc.FETCHED), ["ca-parlvu", "es-cantabria", "es-congreso", "mx-canal", "nl-ek", "pl-sejm",
+                                              "us-house"])
+        self.assertEqual(fc.FETCHERS, ("us_floor", "ca_floor", "mx_floor", "pl_floor", "nl_ek_floor", "es_floor",
+                                       "es_cb_floor"))
 
     def test_the_file_route_chambers(self):
         src = fc.sources()

@@ -411,7 +411,7 @@ PARTY_SHORT = {"Labour (Co-op)": "Labour", "Liberal Democrat": "Lib Dem", "Scott
                "Democratic Unionist Party": "DUP", "Social Democratic & Labour Party": "SDLP",
                "Ulster Unionist Party": "UUP", "Green Party": "Green", "Traditional Unionist Voice": "TUV",
                "Independent Labour": "Independent", "Conservative Independent": "Independent"}
-NO_PARTY = ("", "Bishops", "Speaker", "Lord Speaker")
+NO_PARTY = ("", "Bishops", "Speaker", "Lord Speaker", "niez.")      # niez.: the Sejm's unaffiliated MPs
 
 
 def x_handle(value):
@@ -431,7 +431,8 @@ def who_of(member):
     party = (member.get("party") or "").strip()
     # "House" and "Senate": the US Congress (src/file_clips.people), "Democratic Representative Steny H. Hoyer"
     role = {"Lords": "peer", "dail": "TD", "seanad": "Senator", "House": "Representative",
-            "Senate": "Senator", "Cámara de Diputados": "deputy", "Eerste Kamer": "senator"}.get(member.get("house"), "MP")
+            "Senate": "Senator", "Cámara de Diputados": "deputy", "Eerste Kamer": "senator",
+            "Congreso": "deputy", "Parlamento de Cantabria": "deputy"}.get(member.get("house"), "MP")
     if party in NO_PARTY:
         who = member["name"]
     else:

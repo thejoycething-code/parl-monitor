@@ -47,9 +47,12 @@ def _at(stamp):
 
 
 def statement(sitting, day, num, get=_get):
-    """The statement's {"start", "end", "name", "memberID"} (aware datetimes), or None."""
+    """The statement's {"start", "end", "name", "memberID"} (aware datetimes), {"unspoken": True} for one
+    handed in to the record in writing and never delivered (no video), or None."""
     got = json.loads(get("%s/proceedings/%s/%s/transcripts" % (API, sitting, day.isoformat())).decode("utf-8"))
     for s in got.get("statements") or []:
+        if s.get("num") == num and s.get("unspoken"):
+            return {"unspoken": True, "name": s.get("name") or ""}
         if s.get("num") == num and s.get("startDateTime") and s.get("endDateTime"):
             return {"start": _at(s["startDateTime"]), "end": _at(s["endDateTime"]), "name": s.get("name") or "",
                     "memberID": s.get("memberID")}

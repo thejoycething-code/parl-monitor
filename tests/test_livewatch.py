@@ -179,6 +179,8 @@ class NamingTests(unittest.TestCase):
                                     "house": "Lords"}), "Crossbench peer Baroness Finlay of Llandaff")
         self.assertEqual(lw.who_of({"name": "Lord Bishop of Newcastle", "party": "Bishops", "house": "Lords"}),
                          "Lord Bishop of Newcastle")
+        # the Sejm's unaffiliated MPs carry "niez." (niezrzeszony) as their club: no party in the title
+        self.assertEqual(lw.who_of({"name": "Łukasz Mejza", "party": "niez.", "house": "Sejm"}), "Łukasz Mejza")
 
     def test_handle_where_we_hold_one(self):
         m = {"name": "Jim Shannon", "party": "Democratic Unionist Party", "house": "Commons",

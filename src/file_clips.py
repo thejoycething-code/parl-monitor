@@ -71,9 +71,10 @@ NAMED = [
     ("nl", r"\b(netherlands|dutch|tweede kamer|debat direct)\b"),
     ("be", r"\b(belgium|belgian|la chambre|de kamer)\b"),
     ("it", r"\b(italy|italian|camera dei deputati|senato)\b"),
-    ("es", r"\b(spain|spanish|congreso de los diputados)\b"),
-    ("pt", r"\b(portugal|portuguese|assembleia da rep[uú]blica)\b"),
     ("mx", r"\b(mexico|mexican|canal del congreso)\b"),
+    ("es-cb", r"\b(cantabria|parlamento de cantabria)\b"),
+    ("es", r"\b(spain|spanish|congreso de los diputados|(?<!canal del )congreso)\b"),
+    ("pt", r"\b(portugal|portuguese|assembleia da rep[uú]blica)\b"),
     ("br", r"\b(brazil|brazilian|c[aâ]mara dos deputados|senado federal)\b"),
     ("pl", r"\b(poland|polish|sejm)\b"),
     ("hu", r"\b(hungary|hungarian|orsz[aá]ggy[uű]l[eé]s)\b"),
@@ -89,7 +90,7 @@ NAMES = {"au-states": "Australia's state and territory parliaments", "ca-on": "O
          "ca-pe": "Prince Edward Island", "ca-sk": "Saskatchewan", "ca-terr": "the territories",
          "eu": "the European Parliament", "nl-ek": "the Eerste Kamer", "gb-sct": "the Scottish Parliament",
          "gb-wls": "the Senedd", "de": "the Bundestag", "au": "Australia", "ca": "Canada", "nl": "the Netherlands", "be": "Belgium", "it": "Italy",
-         "es": "Spain", "pt": "Portugal", "mx": "Mexico", "br": "Brazil", "pl": "Poland", "hu": "Hungary",
+         "es": "Spain", "es-cb": "the Parlamento de Cantabria", "pt": "Portugal", "mx": "Mexico", "br": "Brazil", "pl": "Poland", "hu": "Hungary",
          "sk": "Slovakia", "hr": "Croatia", "ar": "Argentina", "ch": "Switzerland", "at": "Austria",
          "us": "the United States", "fr": "France", "ie": "Ireland", "do": "the Dominican Republic", "gt": "Guatemala"}
 
@@ -425,9 +426,17 @@ def pl_floor(tag, conn, today=None, find_member=None, src=None, get=None):
     if not rows:
         raise ValueError("I couldn't find %s speaking in the Sejm's record %s. Give the day (\"on 19 November\")."
                          % (member["name"], "that day" if first == last else "lately"))
-    sid, doc, date, said = rows[0]
-    day = datetime.date.fromisoformat(date)
-    st = sv.statement(doc.split("/")[0], day, int(sid.rsplit("#", 1)[1]), get or sv._get)
+    written = 0
+    for sid, doc, date, said in rows:                       # the longest first; a written statement has no video
+        day = datetime.date.fromisoformat(date)
+        st = sv.statement(doc.split("/")[0], day, int(sid.rsplit("#", 1)[1]), get or sv._get)
+        if st and st.get("unspoken"):
+            written += 1
+            continue
+        break
+    else:
+        raise ValueError("%s's %s handed in to the Sejm's record in writing, not spoken, so there is no video."
+                         % (member["name"], "statement that day was" if written == 1 else "statements then were"))
     tr = sv.transmission(day, st["start"], get or sv._get) if st else None
     if not st or not tr:
         raise ValueError("The Sejm hasn't published the video timings for that speech yet.")
@@ -490,8 +499,74 @@ def nl_ek_floor(tag, conn, today=None, src=None, get=None, days=7):
     return req
 
 
+def es_floor(tag, conn, today=None, src=None, get=None, cache_dir=None):
+    """A request in words for a speech in the Congreso de los Diputados: its own MP4 from the Congreso's
+    open data (src/es_video.py) -> the request, or None when the message isn't about the Congreso."""
+    from src import clip_describe as cd
+    from src import es_video as ev
+    text = tag.get("text") or ""
+    if named_country(text) != "es":
+        return None
+    today = today or datetime.date.today()
+    name = _asked_name(text)
+    if not name:
+        raise ValueError("Whose speech? Name the deputy (\"clip Blanca Armario on 24 February, Congreso\").")
+    first, last = cd.when(text, today)
+    rows = ev.congreso_index(cache_dir or os.path.join(ROOT, "data", "live"), get=get or ev._get, today=today)
+    got = ev.congreso_speeches(rows, name, first, last)
+    if not got:
+        raise ValueError("I couldn't find %s speaking in the Congreso %s. Give the day (\"on 24 February\")."
+                         % (name, "that day" if first == last else "lately"))
+    turn = got[0]
+    who, party = ev.speaker(turn["ORADOR"])
+    member = {"id": "", "name": who, "party": party, "seat": "", "house": "Congreso", "x": ""}
+    req = {"kind": "es-congreso", "country": "es", "name": who, "member": member,
+           "mp4": turn["ENLACEDESCARGADIRECTA"], "start_s": 0.0, "end_s": 0.0, "topics": cd.topic_words(text),
+           "whole": cd.whole(text), "shapes": cd.shapes(text), "clean": cd.clean(text),
+           "settings": settings("es", (src if src is not None else sources()).get("es") or {}),
+           "link": turn.get("ENLACEDIFERIDO") or ev.INDEX_PAGE, "date": turn["day"].isoformat()}
+    req["found"] = "%s in the Congreso, %s, %s to %s (%s)" % (
+        who, turn["day"].strftime("%-d %B %Y"), turn["INICIOINTERVENCION"], turn["FININTERVENCION"],
+        " ".join((turn.get("OBJETOINICIATIVA") or turn.get("ORGANO") or "").split())[:120])
+    return req
+
+
+def es_cb_floor(tag, conn, today=None, src=None, get=None):
+    """A request in words for a speech in the Parlamento de Cantabria: the speaker's stretch of the sitting's
+    recording, by its own marks (src/es_video.py) -> the request, or None when not about Cantabria."""
+    from src import clip_describe as cd
+    from src import es_video as ev
+    text = tag.get("text") or ""
+    if named_country(text) != "es-cb":
+        return None
+    today = today or datetime.date.today()
+    name = _asked_name(text)
+    if not name:
+        raise ValueError("Whose speech? Name the deputy (\"clip Leticia Díaz on 1 December, Cantabria\").")
+    first, last = cd.when(text, today)
+    if first != last:
+        raise ValueError("Which day? Give the sitting's date (\"clip Leticia Díaz on 1 December, Cantabria\").")
+    got = ev.cantabria_speeches(last, name, get or ev._get)
+    if not got:
+        raise ValueError("I couldn't find %s speaking in the Parlamento de Cantabria on %s."
+                         % (name, last.strftime("%-d %B")))
+    turn = got[0]
+    member = {"id": "", "name": turn["name"], "party": turn["party"], "seat": "", "house": "Parlamento de Cantabria",
+              "x": ""}
+    end = turn["end"] or turn["at"] + 600
+    req = {"kind": "es-cantabria", "country": "es-cb", "name": turn["name"], "member": member,
+           "mp4": turn["mp4"], "from_s": max(0.0, turn["at"] - 5), "to_s": end + 3, "start_s": 0.0, "end_s": 0.0,
+           "topics": cd.topic_words(text), "whole": cd.whole(text), "shapes": cd.shapes(text), "clean": cd.clean(text),
+           "settings": settings("es-cb", (src if src is not None else sources()).get("es-cb") or {}),
+           "link": turn["page"], "date": last.isoformat()}
+    req["found"] = "%s in the Parlamento de Cantabria, %s, %d:%02d to %d:%02d into the recording%s" % (
+        turn["name"], last.strftime("%-d %B %Y"), turn["at"] // 60, turn["at"] % 60, end // 60, end % 60,
+        " (%d turns that day: the longest)" % len(got) if len(got) > 1 else "")
+    return req
+
+
 # Chambers whose video James Bot fetches itself when a speech is asked for by name, in order.
-FETCHERS = ("us_floor", "ca_floor", "mx_floor", "pl_floor", "nl_ek_floor")
+FETCHERS = ("us_floor", "ca_floor", "mx_floor", "pl_floor", "nl_ek_floor", "es_floor", "es_cb_floor")
 
 
 def fetched(tag, conn, **kw):
