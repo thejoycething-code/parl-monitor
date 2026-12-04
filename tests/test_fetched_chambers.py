@@ -190,10 +190,10 @@ class EersteKamer(unittest.TestCase):
 class Dispatch(unittest.TestCase):
     def test_every_fetched_chamber_has_a_cutter(self):
         import tools.live_clip as lc
-        self.assertEqual(sorted(lc.FETCHED), ["ca-parlvu", "es-cantabria", "es-congreso", "es-regional", "mx-canal", "nl-ek",
+        self.assertEqual(sorted(lc.FETCHED), ["ca-parlvu", "es-cantabria", "es-congreso", "es-regional", "es-youtube", "mx-canal", "nl-ek",
                                               "pl-sejm", "us-house"])
         self.assertEqual(fc.FETCHERS, ("es_link_floor", "us_floor", "ca_floor", "mx_floor", "pl_floor", "nl_ek_floor", "es_floor",
-                                       "es_cb_floor", "es_reg_floor"))
+                                       "es_cb_floor", "es_reg_floor", "es_yt_floor"))
 
     def test_the_file_route_chambers(self):
         src = fc.sources()

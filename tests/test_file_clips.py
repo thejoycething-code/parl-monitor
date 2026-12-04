@@ -281,6 +281,32 @@ class Cutting(unittest.TestCase):
         clip = self.cut(cfg, start_in="0:03", end_in="0:09", shapes=["portrait", "square"])
         self.assertTrue(os.path.exists(clip["files"]["portrait"]))
 
+    def _seconds(self, path):
+        import re, subprocess
+        err = subprocess.run([self.ff, "-i", path], capture_output=True, text=True).stderr
+        h, m, sec = re.search(r"Duration: (\d+):(\d+):([\d.]+)", err).groups()
+        return int(h) * 3600 + int(m) * 60 + float(sec)
+
+    def test_hazteoir_style_ends_on_its_orange_card(self):
+        # Spain (4 December 2026): HazteOir's style, its orange name plate and a 2-second closing card
+        cfg = fc.settings("es-cl", {"status": "needs-agreement", "credit": "Fuente: Cortes de Castilla y León",
+                                    "logo": True, "language": "es", "brand": "hazteoir"})
+        self.assertEqual(cfg["brand"], "hazteoir")
+        plain = self.cut(fc.settings("es-cl", {"status": "needs-agreement", "credit": "Fuente: x", "logo": True,
+                                               "language": "es"}),
+                         start_in="0:03", end_in="0:09", shapes=["portrait"])
+        p0 = self._seconds(plain["files"]["portrait"])
+        clip = self.cut(cfg, start_in="0:03", end_in="0:09", shapes=["portrait", "square"])
+        self.assertEqual(clip["brand"], "hazteoir")
+        self.assertAlmostEqual(self._seconds(clip["files"]["portrait"]) - p0, 2.0, delta=0.3)
+        self.assertTrue(os.path.exists(clip["files"]["square"]))
+
+    def test_in_citizengo_style_overrides_the_chamber(self):
+        req = fc.with_brand({"settings": {"brand": "hazteoir"}}, "clip Rubén Martínez Alpañez, in CitizenGO style")
+        self.assertEqual(req["settings"]["brand"], "citizengo")
+        self.assertEqual(fc.with_brand({"settings": {"brand": "hazteoir"}}, "clip him")["settings"]["brand"],
+                         "hazteoir")
+
     def test_burned_in_black_borders_are_found(self):
         import subprocess
         boxed = os.path.join(self.tmp, "boxed.mp4")

@@ -81,3 +81,10 @@ nothing.
 
 Party logos are registered trademarks. Publishing them is CitizenGO's
 judgement, not mine.
+
+## Clip brands
+
+`citizengo-white.png` is the logo on CitizenGO clips. `hazteoir-white.png` (906x166, white on transparent)
+is HazteOir's end-card mark, cut from the end card of its own videos (4 December 2026) because its site
+serves the logo only at 220x52: Spanish clips close on it, white on HazteOir orange (#ED8D22, the orange of
+the logo on hazteoir.org).

@@ -304,8 +304,14 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
     credit = credit_text(cfg.get("credit") or "", clip)
     stem = os.path.join(final, cid)
     fontsdir = os.path.join(wdir, "fonts")
-    logo = (os.path.abspath(sc.LOGO) if house_style and not clean and cfg.get("logo", True)
-            and os.path.exists(sc.LOGO) else None)
+    # the clip's brand (config/clip-sources.yaml `brand`; "in CitizenGO style" asks for ours): its logo,
+    # name plate colours and end card. HazteOir's videos carry no mark on the picture and close on a card.
+    brand = sc.BRANDS.get(cfg.get("brand") or "citizengo") or sc.BRANDS["citizengo"]
+    logo = (os.path.abspath(brand["logo"]) if brand["logo"] and house_style and not clean and cfg.get("logo", True)
+            and os.path.exists(brand["logo"]) else None)
+    card = brand["end_card"] if house_style and not clean and brand["end_card"] else None
+    if card and not os.path.exists(card["logo"]):
+        card = None
     if house_style:
         sc.copy_fonts(fontsdir)
     keys = [f[0] for f in lw.FORMATS]
@@ -352,7 +358,7 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
                 graph.append("[s%s]%s,format=yuv420p[v%s]" % (k, shape, k))
                 continue
             ass = sc.ass_document([] if clean else [item], sc.FONT, frame, pos, size, py, px,
-                                  plate=not (panel and k == "landscape"))
+                                  plate=not (panel and k == "landscape"), plate_colours=brand["plate"])
             ass_path = "%s-%s.ass" % (os.path.join(wdir, cid), k)
             with open(ass_path, "w", encoding="utf-8") as fh:
                 fh.write(cclips.with_credit(ass, credit, dur, 34 if frame[1] > frame[0] else 30, frame[0]))
@@ -364,7 +370,19 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
                 graph.append("[l%s]scale=%d:-1[lg%s]" % (k, logo_w, k))
                 at = lw.PANEL_LANDSCAPE_LOGO_AT if panel and k == "landscape" else lw.LOGO_AT
                 chain += "[f%s];[f%s][lg%s]overlay=%d:%d" % (k, k, k, at[0], at[1])
-            graph.append(chain + ",ass='%s':fontsdir='%s',format=yuv420p[v%s]" % (_esc(ass_path), _esc(fontsdir), k))
+            graph.append(chain + ",ass='%s':fontsdir='%s',format=yuv420p%s[%s%s]"
+                         % (_esc(ass_path), _esc(fontsdir), ",setsar=1" if card else "", "c" if card else "v", k))
+            if card:
+                # the closing card: the brand's mark on its colour, after the speech, sound silent
+                cw, ch = frame
+                graph.append("color=c=0x%s:s=%dx%d:r=25:d=%.2f,format=yuv420p[bg%s]"
+                             % (card["colour"].lstrip("#"), cw, ch, card["seconds"], k))
+                graph.append("[e%s]scale=%d:-1[em%s]" % (k, int(cw * card["width"]) // 2 * 2, k))
+                graph.append("[bg%s][em%s]overlay=(W-w)/2:(H-h)/2:shortest=1,fade=t=in:st=0:d=0.25,format=yuv420p,setsar=1[ec%s]"
+                             % (k, k, k))
+                graph.append("[a%s]aresample=48000,aformat=channel_layouts=stereo[ar%s]" % (k, k))
+                graph.append("anullsrc=r=48000:cl=stereo,atrim=0:%.2f[az%s]" % (card["seconds"], k))
+                graph.append("[c%s][ar%s][ec%s][az%s]concat=n=2:v=1:a=1[v%s][o%s]" % (k, k, k, k, k, k))
         else:
             w, h = [f for f in lw.FORMATS if f[0] == k][0][3:5]
             if not cfg.get("trim_captions"):
@@ -383,15 +401,23 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
             graph.append("[s%s]%s,ass='%s':fontsdir='%s',format=yuv420p[v%s]"
                          % (k, lw.letterbox(w, h), _esc(ass_path), _esc(fontsdir), k))
     graph.append("[sraw]null[vraw]")
+    carded = [k for k in social if card and k in items and not (clean and not credit)]
+    if carded:
+        n = len(carded)
+        graph.append("[%d:v]split=%d%s" % (1 + bool(logo), n, "".join("[e%s]" % k for k in carded)))
+        graph.append("[0:a]asplit=%d%s" % (n + 1, "".join("[a%s]" % k for k in carded) + "[araw]"))
     vt = has_videotoolbox(ff)
     cmd = [ff, "-y", "-loglevel", "error", "-ss", "%.3f" % offset, "-t", "%.3f" % dur] + source
     if logo:
         cmd += ["-i", logo]
+    if carded:
+        cmd += ["-loop", "1", "-t", "%.2f" % card["seconds"], "-i", os.path.abspath(card["logo"])]
     cmd += ["-filter_complex", ";".join(graph)]
     outs = {}
     for k in keys:
         out = "%s-%s.mp4" % (stem, k)
-        cmd += ["-map", "[v%s]" % k, "-map", "0:a?"] + lw.encoder(vt, k) + [
+        audio = "[o%s]" % k if k in carded else "[araw]" if carded and k == "raw" else "0:a?"
+        cmd += ["-map", "[v%s]" % k, "-map", audio] + lw.encoder(vt, k) + [
             "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", out]
         outs[k] = out
     run(cmd, timeout=max(600, int(dur * 6)))
@@ -1010,7 +1036,7 @@ def cut_file(req, ff, log=print):
     clip.update(files=files, seconds=files["seconds"], link=req.get("link") or "", quote=quote,
                 x_text=lw.x_text(lw.who_of(member), quote or clip["passage"], req.get("link") or "",
                                  side="open", head=""),
-                request=rid, local_only=True, trim_only=cfg.get("edits") == "trim-only",
+                request=rid, local_only=True, trim_only=cfg.get("edits") == "trim-only", brand=cfg.get("brand"),
                 playback=cfg.get("edits") == "playback")
     return clip
 
@@ -1092,11 +1118,18 @@ def _fetch_cantabria(req, path, ff, log):
     ev.cut_stretch(req["mp4"], req["from_s"], req["to_s"], path, ff)
 
 
+def _fetch_youtube(req, path, ff, log):
+    """A Spanish chamber's own YouTube channel: only the stretch asked for (src/es_youtube.py)."""
+    from src import es_youtube as yt
+    yt.fetch_stretch(req["video"], req["from_s"], req["to_s"], path, ff)
+
+
 FETCHED = {"us-house": ("HouseLive", _fetch_houselive), "ca-parlvu": ("ParlVU", _fetch_parlvu),
            "mx-canal": ("the Canal del Congreso", _fetch_canal), "pl-sejm": ("the Sejm", _fetch_sejm),
            "nl-ek": ("the Eerste Kamer", _fetch_eerste_kamer), "es-congreso": ("the Congreso", _fetch_congreso),
            "es-cantabria": ("the Parlamento de Cantabria", _fetch_cantabria),
-           "es-regional": ("a Spanish regional parliament", _fetch_cantabria)}
+           "es-regional": ("a Spanish regional parliament", _fetch_cantabria),
+           "es-youtube": ("a Spanish chamber's YouTube channel", _fetch_youtube)}
 
 
 def cut_fetched(req, ff, log=print):

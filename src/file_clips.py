@@ -79,6 +79,10 @@ NAMED = [
     ("es-an", r"\b(andaluc[ií]a|andalusia)\b"),
     ("es-cn", r"\b(canarias|canary islands)\b"),
     ("es-as", r"\b(asturias|junta general)\b"),
+    ("es-mu", r"\b(murcia|asamblea regional)\b"),
+    ("es-ib", r"\b(balears|baleares|balearic|mallorca|parlament de les illes)\b"),
+    ("es-ct", r"\b(catalunya|catalu[nñ]a|catalonia|catalan parliament)\b"),
+    ("es-cm", r"\b(castilla[- ]la mancha|cortes de castilla-la mancha)\b"),
     ("es-vc", r"\b(corts valencianes|valencia|valencian|comunitat valenciana)\b"),
     ("es", r"\b(spain|spanish|congreso de los diputados|(?<!canal del )congreso)\b"),
     ("pt", r"\b(portugal|portuguese|assembleia da rep[uú]blica)\b"),
@@ -100,7 +104,9 @@ NAMES = {"au-states": "Australia's state and territory parliaments", "ca-on": "O
          "es": "Spain", "es-cb": "the Parlamento de Cantabria", "es-cl": "the Cortes de Castilla y León",
          "es-ar": "the Cortes de Aragón", "es-ri": "the Parlamento de La Rioja", "es-an": "the Parlamento de Andalucía",
          "es-cn": "the Parlamento de Canarias", "es-as": "the Junta General de Asturias",
-         "es-vc": "the Corts Valencianes", "es-md": "the Asamblea de Madrid", "es-pv": "the Parlamento Vasco", "pt": "Portugal", "mx": "Mexico", "br": "Brazil", "pl": "Poland", "hu": "Hungary",
+         "es-vc": "the Corts Valencianes", "es-mu": "the Asamblea Regional de Murcia",
+         "es-ib": "the Parlament de les Illes Balears", "es-ct": "the Parlament de Catalunya",
+         "es-cm": "the Cortes de Castilla-La Mancha", "es-md": "the Asamblea de Madrid", "es-pv": "the Parlamento Vasco", "pt": "Portugal", "mx": "Mexico", "br": "Brazil", "pl": "Poland", "hu": "Hungary",
          "sk": "Slovakia", "hr": "Croatia", "ar": "Argentina", "ch": "Switzerland", "at": "Austria",
          "us": "the United States", "fr": "France", "ie": "Ireland", "do": "the Dominican Republic", "gt": "Guatemala"}
 
@@ -211,7 +217,27 @@ def settings(cc, entry):
             "keep_mark": list(entry["keep_mark"]) if entry.get("keep_mark") else None,
             # language: null in the entry means detect it (the Senedd: Welsh or English)
             "posts": "plain", "whisper_model": "small" if entry.get("language", "en") != "en" else "small.en",
-            "language": entry.get("language", "en")}
+            "language": entry.get("language", "en"),
+            # whose style the clip wears (src/socialcut.BRANDS): HazteOir for Spain, CitizenGO elsewhere
+            "brand": entry.get("brand") or "citizengo"}
+
+
+def brand_asked(text):
+    """'in CitizenGO style' -> 'citizengo'; 'HazteOir style' -> 'hazteoir'; else None."""
+    t = (text or "").lower()
+    if re.search(r"\bcitizen\s?go\b[^.]{0,20}\b(style|brand|logo|branding)\b|\bin citizen\s?go\b|\bas citizen\s?go\b", t):
+        return "citizengo"
+    if re.search(r"\bhazte\s?o[ií]r\b[^.]{0,20}\b(style|brand|logo|branding)\b|\bin hazte\s?o[ií]r\b", t):
+        return "hazteoir"
+    return None
+
+
+def with_brand(req, text):
+    """The brand asked for in the message, over the chamber's own."""
+    asked = brand_asked(text)
+    if req is not None and asked and isinstance(req.get("settings"), dict):
+        req["settings"]["brand"] = asked
+    return req
 
 
 def request(tag, conn, today=None, find_member=None, src=None):
@@ -271,7 +297,7 @@ def request(tag, conn, today=None, find_member=None, src=None):
     req["found"] = " ".join(bits) + " (%s)" % NAMES.get(cc, cc)
     if cc == "us" and member:
         member["party"] = PARTY_US.get(member.get("party"), member.get("party"))
-    return req
+    return with_brand(req, tag.get("text"))
 
 
 PARTY_US = {"D": "Democratic", "R": "Republican", "I": "Independent"}   # "Democratic Representative ..."
@@ -634,7 +660,8 @@ def es_reg_floor(tag, conn, today=None, src=None, get=None):
 def links_ours(text):
     """True when the message carries a link to a recording cut by its times (src/es_video.LINKED)."""
     from src import es_video as ev
-    return any(h in (text or "").lower() for h in ev.LINKED)
+    from src import es_youtube as yt
+    return any(h in (text or "").lower() for h in ev.LINKED) or yt.linked_quietly(text)
 
 
 def es_link_floor(tag, conn, today=None, src=None, get=None):
@@ -666,8 +693,68 @@ def es_link_floor(tag, conn, today=None, src=None, get=None):
     return req
 
 
+def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None):
+    """A speech in a Spanish chamber whose sittings are on its own YouTube channel (src/es_youtube.py): by
+    name and day, found by the chair's "tiene la palabra" in the captions, or from a YouTube link of that
+    channel with the times -> the request, or None when the message is about neither."""
+    from src import clip_describe as cd
+    from src import es_youtube as yt
+    text = tag.get("text") or ""
+    cc = named_country(text)
+    try:
+        link = yt.linked(text)
+    except ValueError:
+        if cc in yt.CHANNELS:
+            raise
+        return None                  # a YouTube link without times, not about these chambers
+    if link is None and cc not in yt.CHANNELS:
+        return None
+    today = today or datetime.date.today()
+    name = _asked_name(text)
+    if link is not None:
+        video, lo, hi = link
+        try:
+            channel = (channel_of or yt.channel_of)(video)
+        except OSError as e:
+            raise ValueError("YouTube didn't give me that video (%s)." % e)
+        cc = next((c for c, v in yt.CHANNELS.items() if v[0] == channel), None)
+        if cc is None:
+            return None              # not a chamber's own channel: left to the other routes
+        title, found = "", "%s, %d:%02d to %d:%02d into the video" % (yt.CHANNELS[cc][1], lo // 60, lo % 60,
+                                                                       hi // 60, hi % 60)
+    else:
+        house = yt.CHANNELS[cc][1]
+        if not name:
+            raise ValueError("Whose speech? Name the deputy (\"clip <name> on 11 November, %s\")." % house)
+        first, last = cd.when(text, today)
+        if first != last:
+            raise ValueError("Which day? Give the sitting's date (\"clip %s on 11 November, %s\")." % (name, house))
+        try:
+            got = (speeches or yt.speeches)(cc, last, name)
+        except OSError as e:
+            raise ValueError("YouTube didn't answer for the %s (%s)." % (house, e))
+        if not got:
+            raise ValueError("I couldn't find %s given the floor in the %s's sittings of %s on its YouTube channel."
+                             % (name, house, last.strftime("%-d %B")))
+        turn = got[0]
+        video, lo, hi, title = turn["video"], max(0.0, turn["at"] - 3), turn["end"] + 2, turn["title"]
+        found = "%s in the %s, %s (%s), %d:%02d to %d:%02d into the video%s" % (
+            name, house, last.strftime("%-d %B %Y"), title, turn["at"] // 60, turn["at"] % 60,
+            turn["end"] // 60, turn["end"] % 60, " (%d turns that day: the longest)" % len(got) if len(got) > 1 else "")
+    house = yt.CHANNELS[cc][1]
+    member = {"id": "", "name": name, "party": "", "seat": "", "house": house, "x": ""}
+    req = {"kind": "es-youtube", "country": cc, "name": name, "member": member, "video": video,
+           "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,
+           "topics": cd.topic_words(text), "whole": link is not None or cd.whole(text), "shapes": cd.shapes(text),
+           "clean": cd.clean(text), "settings": settings(cc, (src if src is not None else sources()).get(cc) or {}),
+           "link": "https://www.youtube.com/watch?v=%s&t=%ds" % (video, int(lo)), "date": today.isoformat()}
+    req["found"] = found
+    return req
+
+
 # Chambers whose video James Bot fetches itself when a speech is asked for by name, in order.
-FETCHERS = ("es_link_floor", "us_floor", "ca_floor", "mx_floor", "pl_floor", "nl_ek_floor", "es_floor", "es_cb_floor", "es_reg_floor")
+FETCHERS = ("es_link_floor", "us_floor", "ca_floor", "mx_floor", "pl_floor", "nl_ek_floor", "es_floor", "es_cb_floor", "es_reg_floor",
+            "es_yt_floor")
 
 
 def fetched(tag, conn, **kw):
@@ -675,5 +762,5 @@ def fetched(tag, conn, **kw):
     for name in FETCHERS:
         req = globals()[name](tag, conn, **kw)
         if req is not None:
-            return req
+            return with_brand(req, tag.get("text"))
     return None

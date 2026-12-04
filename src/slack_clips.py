@@ -203,6 +203,11 @@ def reply(channel, thread_ts, text, token=None, runner=subprocess.run, sender=No
     return False
 
 
+def _brand_label(brand):
+    from src import socialcut as sc
+    return (sc.BRANDS.get(brand or "citizengo") or sc.BRANDS["citizengo"])["label"]
+
+
 def answer(clip, page_url, shapes=None, found="", attached=False):
     """The thread's answer once the clip is cut: what was found, the shapes
     attached (4:5 unless others were asked for), and where the rest are."""
@@ -213,7 +218,8 @@ def answer(clip, page_url, shapes=None, found="", attached=False):
     style = ("clean: no logo, name or captions" if clip.get("clean")
              else "played as broadcast, nothing added, as its terms require: put the credit below in the post"
              if clip.get("playback") else "trimmed only, with captions and the source's credit, as its terms require"
-             if clip.get("trim_only") else "with captions and our logo")
+             + ("; HazteOir's name goes in the post text, not on the picture" if clip.get("brand") == "hazteoir" else "")
+             if clip.get("trim_only") else "with captions and %s" % _brand_label(clip.get("brand")))
     head = "Your clip is ready%s (%s, %s, %s)." % (": " + who if who else "", cd.length(secs), names, style)
     lines = [head]
     if found:

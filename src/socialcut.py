@@ -38,6 +38,18 @@ from src import alignclip, avsync
 # CitizenGO brand tokens, Brand Guidelines (Updated Q3 2026): Brand Blue, Dark Gray, Light Gray.
 BLUE = "#4285F4"
 INK = "#52575C"                  # Dark Gray; was #202124 before 7 Oct 2026
+# Clip brands (config/clip-sources.yaml `brand`). CitizenGO: our logo top left, the blue and grey name
+# plate. HazteOir (Chris, 4 December 2026: "For Spanish clips we likely want to default to the HazteOir
+# branding"), as its own videos run: no mark on the picture, the name plate in its orange over the grey,
+# and a closing card, its white mark on orange (docs/logos/README.md).
+BRANDS = {
+    "citizengo": {"logo": os.path.join("docs", "logos", "citizengo-white.png"), "plate": (BLUE, INK),
+                  "end_card": None, "label": "our logo"},
+    "hazteoir": {"logo": None, "plate": ("#ED8D22", INK),
+                 "end_card": {"logo": os.path.join("docs", "logos", "hazteoir-white.png"), "colour": "#ED8D22",
+                              "seconds": 2.0, "width": 0.7},
+                 "label": "HazteOir's style: its orange name plate and end card"},
+}
 MUTED = "#C4C4C4"                # Light Gray
 FONTS_DIR = os.path.join("docs", "fonts")
 # Roboto is the brand face. Put Roboto-*.ttf in docs/fonts/ to use it; until then libass
@@ -378,10 +390,11 @@ def ass_track(items, font=FONT):
     return ass_document(items, font, (FRAME_W, FRAME_H), CAPTION_POS, CAPTION_SIZE, PLATE_Y, 60)
 
 
-def ass_document(items, font, play, caption_pos, caption_size, plate_y, plate_x, plate=True):
+def ass_document(items, font, play, caption_pos, caption_size, plate_y, plate_x, plate=True, plate_colours=None):
     """The one ASS builder behind both the vertical reel and the 16:9 full speech:
     same plate, same caption style, different canvas and positions."""
     play_w, play_h = play
+    top, bottom = plate_colours or (BLUE, INK)
     head = "\n".join([
         "[Script Info]", "ScriptType: v4.00+", "PlayResX: %d" % play_w, "PlayResY: %d" % play_h,
         "WrapStyle: 2", "ScaledBorderAndShadow: yes", "",
@@ -402,9 +415,9 @@ def ass_document(items, font, play, caption_pos, caption_size, plate_y, plate_x,
         w = max(int(len(it["name"]) * 31 + 90), int(len(it.get("party", "")) * 21 + 90))
         if plate:                                           # else the broadcaster's own strap names them
             ev.append("Dialogue: 0,%s,%s,Shape,,0,0,0,,{\\an7\\pos(%d,%d)\\1c%s\\bord0\\shad0\\fad(120,120)\\p1}m 0 0 l %d 0 l %d 78 l 0 78{\\p0}"
-                      % (_ts(a), _ts(b), plate_x, plate_y, override_colour(BLUE), w, w))
+                      % (_ts(a), _ts(b), plate_x, plate_y, override_colour(top), w, w))
             ev.append("Dialogue: 0,%s,%s,Shape,,0,0,0,,{\\an7\\pos(%d,%d)\\1c%s\\bord0\\shad0\\fad(120,120)\\p1}m 0 0 l %d 0 l %d 60 l 0 60{\\p0}"
-                      % (_ts(a), _ts(b), plate_x, plate_y + 78, override_colour(INK), w, w))
+                      % (_ts(a), _ts(b), plate_x, plate_y + 78, override_colour(bottom), w, w))
             ev.append("Dialogue: 1,%s,%s,Name,,0,0,0,,{\\pos(%d,%d)\\fad(120,120)}%s" % (_ts(a), _ts(b), plate_x + 28, plate_y + 8, it["name"]))
             if it.get("party"):
                 ev.append("Dialogue: 1,%s,%s,Party,,0,0,0,,{\\pos(%d,%d)\\fad(120,120)}%s" % (_ts(a), _ts(b), plate_x + 28, plate_y + 86, it["party"]))
