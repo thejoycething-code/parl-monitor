@@ -416,8 +416,9 @@ def ass_document(items, font, play, caption_pos, caption_size, plate_y, plate_x,
         if plate:                                           # else the broadcaster's own strap names them
             ev.append("Dialogue: 0,%s,%s,Shape,,0,0,0,,{\\an7\\pos(%d,%d)\\1c%s\\bord0\\shad0\\fad(120,120)\\p1}m 0 0 l %d 0 l %d 78 l 0 78{\\p0}"
                       % (_ts(a), _ts(b), plate_x, plate_y, override_colour(top), w, w))
-            ev.append("Dialogue: 0,%s,%s,Shape,,0,0,0,,{\\an7\\pos(%d,%d)\\1c%s\\bord0\\shad0\\fad(120,120)\\p1}m 0 0 l %d 0 l %d 60 l 0 60{\\p0}"
-                      % (_ts(a), _ts(b), plate_x, plate_y + 78, override_colour(bottom), w, w))
+            if it.get("party"):                         # no party known (a YouTube sitting): no empty bar
+                ev.append("Dialogue: 0,%s,%s,Shape,,0,0,0,,{\\an7\\pos(%d,%d)\\1c%s\\bord0\\shad0\\fad(120,120)\\p1}m 0 0 l %d 0 l %d 60 l 0 60{\\p0}"
+                          % (_ts(a), _ts(b), plate_x, plate_y + 78, override_colour(bottom), w, w))
             ev.append("Dialogue: 1,%s,%s,Name,,0,0,0,,{\\pos(%d,%d)\\fad(120,120)}%s" % (_ts(a), _ts(b), plate_x + 28, plate_y + 8, it["name"]))
             if it.get("party"):
                 ev.append("Dialogue: 1,%s,%s,Party,,0,0,0,,{\\pos(%d,%d)\\fad(120,120)}%s" % (_ts(a), _ts(b), plate_x + 28, plate_y + 86, it["party"]))
