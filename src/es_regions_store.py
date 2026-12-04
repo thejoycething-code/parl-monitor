@@ -155,11 +155,24 @@ SCHEMA = (
         items        INTEGER,             -- rows the last read listed
         status       TEXT                 -- 'ok', or the last failure, short
     )""",
+    """CREATE TABLE IF NOT EXISTS esr_members (
+        region       TEXT NOT NULL,       -- the clip tag: 'es-mu', 'es-ct', ... (config/clip-sources.yaml)
+        member_key   TEXT NOT NULL,       -- 'parcan:11012', 'parlament:2519', 'wikidata:Q123', 'eswiki:<article>'
+        name         TEXT NOT NULL,       -- given names first: 'Jana María González Alonso'
+        party        TEXT,                -- short, as a name plate shows it: 'PP', 'VOX', 'Junts'; NULL unknown
+        grupo        TEXT,                -- the parliamentary group as the source prints it
+        source       TEXT NOT NULL,       -- 'own', 'eswiki', 'wikidata'
+        source_url   TEXT,
+        current      INTEGER NOT NULL DEFAULT 1,   -- 1 on the latest read of its source, 0 gone
+        first_seen   TEXT,
+        last_seen    TEXT,
+        PRIMARY KEY (region, member_key)
+    )""",
     "CREATE INDEX IF NOT EXISTS esr_laws_region ON esr_laws (region, published)",
     "CREATE INDEX IF NOT EXISTS esr_bills_region ON esr_bills (region, first_seen)",
 )
 
-TABLES = ("esr_laws", "esr_bills", "esr_reads")
+TABLES = ("esr_laws", "esr_bills", "esr_reads", "esr_members")
 
 
 def ensure_schema(conn):

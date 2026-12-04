@@ -210,6 +210,10 @@ DOCUMENTED_APIS = (
     # October 2026: Chris approved Wikipedia for them; tools/pull_ca_wiki_history.py).
     # The same documented API and etiquette; only api.php.
     "https://en.wikipedia.org/w/api.php",
+    # The Spanish Wikipedia's Action API, for Spain's regional deputies and their parties (4 December
+    # 2026: Chris's standing rule, fill every gap the data allows; tools/esr_members.py), where a
+    # parliament's own list is blocked or script-built. The same documented API and etiquette; only api.php.
+    "https://es.wikipedia.org/w/api.php",
     "https://api.github.com/",
     "https://raw.githubusercontent.com/",
     "https://parliamentary-monitor.vercel.app/",
