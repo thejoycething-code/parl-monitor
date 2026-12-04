@@ -1,0 +1,316 @@
+{
+ "event_start": "2026-12-04T09:33:59+00:00",
+ "title": "Relationships and Sex Education (Further Education Sector) Bill",
+ "house": "Commons",
+ "date": "2026-12-04",
+ "ext_id": "CEDF5AF2-CFB0-4CAF-832C-09E0779FC2FB",
+ "event": "a070e798-493c-4968-a165-848e428a6b11",
+ "divisions": [],
+ "location": "Commons Chamber",
+ "manifest": "https://2F0F8Fc-az-westeurope-fsly.cdn.redbee.live/ukparliament/parliamentlive/assets/a070e798-493c-4968-a165-848e428a6b11_0D62A9b/materials/Zj7gJnd4kB_0D62A9b/vod-idx.ism/.m3u8",
+ "directions": {
+  "5000": {
+   "stance": -2,
+   "why": "Moves Second Reading of Bill making sex education statutory after 16; no parental role mentioned.",
+   "words": 2085,
+   "by": "session"
+  },
+  "5150": {
+   "stance": -2,
+   "why": "Campaigns for lifelong sex education and backs the Bill, working with MakeLoveNotPorn; no parental role.",
+   "words": 931,
+   "by": "session"
+  },
+  "4818": {
+   "stance": 0,
+   "why": "Opposition frontbench: broad agreement on age-appropriate RSE, notes Conservative 2017 Act; no clear direction on the Bill.",
+   "words": 790,
+   "by": "session"
+  },
+  "5220": {
+   "stance": -1,
+   "why": "Supports extending RSE curriculum to ages 16 to 18; framed around social media, no parental role.",
+   "words": 771,
+   "by": "session"
+  },
+  "5030": {
+   "stance": -1,
+   "why": "Backs the Bill and more sex education, citing rising terminations and online influences; no parental role.",
+   "words": 755,
+   "by": "session"
+  },
+  "5127": {
+   "stance": -1,
+   "why": "Backs the Bill and more relationship and sex education, preferring state provision over social media.",
+   "words": 722,
+   "by": "session"
+  },
+  "5064": {
+   "stance": -1,
+   "why": "Welcomes the Bill; wants statutory teaching on consent and sexual health after 16.",
+   "words": 706,
+   "by": "session"
+  },
+  "5294": {
+   "stance": -1,
+   "why": "Calls the Bill common sense; wants guaranteed statutory sex education for every young person to 18.",
+   "words": 678,
+   "by": "session"
+  },
+  "5033": {
+   "stance": -1,
+   "why": "Minister warmly praises the Bill and Department for Education engagement; supportive of statutory extension.",
+   "words": 667,
+   "by": "session"
+  },
+  "5254": {
+   "stance": -1,
+   "why": "Wholeheartedly supports mandatory RSE to 18 including coercive control; no parental role mentioned.",
+   "words": 654,
+   "by": "session"
+  },
+  "5156": {
+   "stance": -1,
+   "why": "Backs the Bill as urgent; wants statutory education on consent and coercion while in education.",
+   "words": 575,
+   "by": "session"
+  },
+  "5293": {
+   "stance": -1,
+   "why": "Says it is wrong RSE becomes non-mandatory at 16; wants statutory provision including pornography.",
+   "words": 545,
+   "by": "session"
+  },
+  "5139": {
+   "stance": -1,
+   "why": "Supports curriculum teaching on consent and relationships; stresses RSHE content, no parental role.",
+   "words": 462,
+   "by": "session"
+  },
+  "5239": {
+   "stance": -1,
+   "why": "Supports compulsory post-16 relationship and sex education as violence prevention; no parental role.",
+   "words": 446,
+   "by": "session"
+  },
+  "5098": {
+   "stance": 0,
+   "why": "Brief intervention asking about disability representation in PSHE; no clear direction.",
+   "words": 49,
+   "by": "session"
+  }
+ },
+ "areas": [
+  5,
+  6
+ ],
+ "speakers": [
+  {
+   "key": "5000",
+   "name": "Alistair Strathern",
+   "party": "Lab",
+   "seat": "Hitchin",
+   "spans": [
+    [
+     "2026-12-04T13:05:00+00:00",
+     "2026-12-04T13:15:00+00:00"
+    ],
+    [
+     "2026-12-04T14:13:00+00:00",
+     "2026-12-04T14:14:25+00:00"
+    ]
+   ],
+   "first": "2026-12-04T13:05:00+00:00"
+  },
+  {
+   "key": "5150",
+   "name": "Samantha Niblett",
+   "party": "Lab",
+   "seat": "South Derbyshire",
+   "spans": [
+    [
+     "2026-12-04T13:27:00+00:00",
+     "2026-12-04T13:32:00+00:00"
+    ]
+   ],
+   "first": "2026-12-04T13:27:00+00:00"
+  },
+  {
+   "key": "4818",
+   "name": "Saqib Bhatti",
+   "party": "Con",
+   "seat": "Meriden and Solihull East",
+   "spans": [
+    [
+     "2026-12-04T14:04:00+00:00",
+     "2026-12-04T14:08:00+00:00"
+    ]
+   ],
+   "first": "2026-12-04T14:04:00+00:00"
+  },
+  {
+   "key": "5220",
+   "name": "Tristan Osborne",
+   "party": "Lab",
+   "seat": "Chatham and Aylesford",
+   "spans": [
+    [
+     "2026-12-04T13:36:00+00:00",
+     "2026-12-04T13:38:44.739884+00:00"
+    ],
+    [
+     "2026-12-04T13:39:06.936416+00:00",
+     "2026-12-04T13:41:00+00:00"
+    ]
+   ],
+   "first": "2026-12-04T13:36:00+00:00"
+  },
+  {
+   "key": "5030",
+   "name": "Dr Simon Opher",
+   "party": "Lab",
+   "seat": "Stroud",
+   "spans": [
+    [
+     "2026-12-04T13:41:00+00:00",
+     "2026-12-04T13:45:33.067332+00:00"
+    ],
+    [
+     "2026-12-04T13:45:39.426434+00:00",
+     "2026-12-04T13:46:00+00:00"
+    ]
+   ],
+   "first": "2026-12-04T13:41:00+00:00"
+  },
+  {
+   "key": "5127",
+   "name": "John Slinger",
+   "party": "Lab",
+   "seat": "Rugby",
+   "spans": [
+    [
+     "2026-12-04T13:50:00+00:00",
+     "2026-12-04T13:54:54+00:00"
+    ]
+   ],
+   "first": "2026-12-04T13:50:00+00:00"
+  },
+  {
+   "key": "5064",
+   "name": "Steve Race",
+   "party": "Lab",
+   "seat": "Exeter",
+   "spans": [
+    [
+     "2026-12-04T13:23:00+00:00",
+     "2026-12-04T13:27:00+00:00"
+    ]
+   ],
+   "first": "2026-12-04T13:23:00+00:00"
+  },
+  {
+   "key": "5294",
+   "name": "Amanda Martin",
+   "party": "Lab",
+   "seat": "Portsmouth North",
+   "spans": [
+    [
+     "2026-12-04T14:00:00+00:00",
+     "2026-12-04T14:03:53.267882+00:00"
+    ]
+   ],
+   "first": "2026-12-04T14:00:00+00:00"
+  },
+  {
+   "key": "5033",
+   "name": "Josh MacAlister",
+   "party": null,
+   "seat": null,
+   "spans": [
+    [
+     "2026-12-04T14:08:00+00:00",
+     "2026-12-04T14:12:32+00:00"
+    ]
+   ],
+   "first": "2026-12-04T14:08:00+00:00"
+  },
+  {
+   "key": "5254",
+   "name": "Alison Hume",
+   "party": "Lab",
+   "seat": "Scarborough and Whitby",
+   "spans": [
+    [
+     "2026-12-04T13:56:00+00:00",
+     "2026-12-04T14:00:00+00:00"
+    ]
+   ],
+   "first": "2026-12-04T13:56:00+00:00"
+  },
+  {
+   "key": "5156",
+   "name": "Jess Asato",
+   "party": "Lab",
+   "seat": "Lowestoft",
+   "spans": [
+    [
+     "2026-12-04T13:19:00+00:00",
+     "2026-12-04T13:22:56+00:00"
+    ]
+   ],
+   "first": "2026-12-04T13:19:00+00:00"
+  },
+  {
+   "key": "5293",
+   "name": "Cat Eccles",
+   "party": "Lab",
+   "seat": "Stourbridge",
+   "spans": [
+    [
+     "2026-12-04T13:46:00+00:00",
+     "2026-12-04T13:49:44+00:00"
+    ]
+   ],
+   "first": "2026-12-04T13:46:00+00:00"
+  },
+  {
+   "key": "5139",
+   "name": "Emily Darlington",
+   "party": "Lab",
+   "seat": "Milton Keynes Central",
+   "spans": [
+    [
+     "2026-12-04T13:32:00+00:00",
+     "2026-12-04T13:35:10+00:00"
+    ]
+   ],
+   "first": "2026-12-04T13:32:00+00:00"
+  },
+  {
+   "key": "5239",
+   "name": "Sarah Gibson",
+   "party": "LD",
+   "seat": "Chippenham",
+   "spans": [
+    [
+     "2026-12-04T13:15:00+00:00",
+     "2026-12-04T13:18:04+00:00"
+    ]
+   ],
+   "first": "2026-12-04T13:15:00+00:00"
+  },
+  {
+   "key": "5098",
+   "name": "Dr Marie Tidball",
+   "party": "Lab",
+   "seat": "Penistone and Stocksbridge",
+   "spans": [
+    [
+     "2026-12-04T13:38:44.739884+00:00",
+     "2026-12-04T13:39:06.936416+00:00"
+    ]
+   ],
+   "first": "2026-12-04T13:38:44.739884+00:00"
+  }
+ ]
+}
