@@ -525,6 +525,10 @@ def es_floor(tag, conn, today=None, src=None, get=None, cache_dir=None):
            "whole": cd.whole(text), "shapes": cd.shapes(text), "clean": cd.clean(text),
            "settings": settings("es", (src if src is not None else sources()).get("es") or {}),
            "link": turn.get("ENLACEDIFERIDO") or ev.INDEX_PAGE, "date": turn["day"].isoformat()}
+    # the aviso legal's credit names the day, in Spanish, on the picture and in the post alike
+    fecha = ev.fecha(turn["day"])
+    for key in ("credit", "post_credit"):
+        req["settings"][key] = (req["settings"].get(key) or "").replace("{date}", fecha)
     req["found"] = "%s in the Congreso, %s, %s to %s (%s)" % (
         who, turn["day"].strftime("%-d %B %Y"), turn["INICIOINTERVENCION"], turn["FININTERVENCION"],
         " ".join((turn.get("OBJETOINICIATIVA") or turn.get("ORGANO") or "").split())[:120])

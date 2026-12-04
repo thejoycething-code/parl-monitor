@@ -63,6 +63,15 @@ def _get(url, timeout=120):
         return fh.read()
 
 
+MESES = ("enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre",
+         "noviembre", "diciembre")
+
+
+def fecha(day):
+    """24 February 2026 -> '24 de febrero de 2026'."""
+    return "%d de %s de %d" % (day.day, MESES[day.month - 1], day.year)
+
+
 def fold(text):
     s = unicodedata.normalize("NFKD", text or "").encode("ascii", "ignore").decode().lower()
     return " ".join(re.sub(r"[^a-z]+", " ", s).split())
@@ -158,10 +167,12 @@ def cantabria_sittings(day, get=_get, pages=PAGES):
 
 def cantabria_marks(page):
     """A sitting page -> [{"name", "party", "at", "end", "mp4"}] in order; a speech ends at the next mark
-    (any mark, an agenda item's or a speaker's) of the same recording, or with the recording."""
-    files, marks, rec, party = {}, [], None, ""
+    (any mark, an agenda item's or a speaker's) of the same recording, or with the recording.
+    The page lists every mark twice (by agenda item inside its recording, then again by person), so a
+    mark is kept once, by its id, where it first appears, and ends come from the recording's own times."""
+    files, marks, rec, party, seen = {}, [], None, "", set()
     for m in re.finditer(r'data-grabacionid="(\d+)"|data-grabacion-id="(\d+)"\s+data-ficheros=\'([^\']*)\''
-                         r'|alt="([^"]+)"|data-marca-time="(\d+)"|src="[^"]*?-%20([^"/]+?)_\d+\.(?:jpe?g|png)"',
+                         r'|alt="([^"]+)"|data-marca-id="(\d+)"\s+data-marca-time="(\d+)"|src="[^"]*?-%20([^"/]+?)_\d+\.(?:jpe?g|png)"',
                          page):
         if m.group(1):
             rec = m.group(1)
@@ -171,24 +182,33 @@ def cantabria_marks(page):
                 files[m.group(2)] = next((f["src"] for f in got if str(f.get("src", "")).endswith(".mp4")), None)
             except ValueError:
                 pass
-        elif m.group(6):
-            party = urllib.request.unquote(m.group(6))
+        elif m.group(7):
+            party = urllib.request.unquote(m.group(7))
         elif m.group(4) and "," in m.group(4):
             last, first = [p.strip() for p in html.unescape(m.group(4)).split(",", 1)]
             marks.append({"name": "%s %s" % (first, last), "party": party, "rec": rec, "at": None})
             party = ""
         elif m.group(5):
-            at = float(m.group(5))
-            if marks and marks[-1]["at"] is None:
+            mid, at = m.group(5), float(m.group(6))
+            waiting = marks and marks[-1]["at"] is None
+            if mid in seen:
+                if waiting:
+                    marks.pop()                                      # the by-person list: seen already
+                continue
+            seen.add(mid)
+            if waiting:
                 marks[-1]["at"] = at
             else:
                 marks.append({"name": "", "rec": rec, "at": at})        # an agenda item's own mark
     marks = [k for k in marks if k["at"] is not None]
+    times = {}
+    for k in marks:
+        times.setdefault(k["rec"], set()).add(k["at"])
     out = []
-    for i, k in enumerate(marks):
+    for k in marks:
         if not k["name"]:
             continue
-        nxt = [n["at"] for n in marks[i + 1:] if n["rec"] == k["rec"] and n["at"] > k["at"]]
+        nxt = sorted(t for t in times[k["rec"]] if t > k["at"])
         out.append({"name": k["name"], "party": k["party"], "at": k["at"], "end": nxt[0] if nxt else None,
                     "mp4": files.get(k["rec"])})
     return out

@@ -38,6 +38,12 @@ SITTING = '''
   <button type="button" data-grabacion-id="1966312"
     data-ficheros='&#x5B;&#x7B;&quot;url&quot;&#x3A;&quot;2026&#x5C;&#x2F;12&#x5C;&#x2F;1&#x5C;&#x2F;8224.mp4&quot;,&quot;src&quot;&#x3A;&quot;https&#x3A;&#x5C;&#x2F;&#x5C;&#x2F;videoteca.parlamento-cantabria.es&#x5C;&#x2F;videosdownload&#x5C;&#x2F;2026&#x5C;&#x2F;12&#x5C;&#x2F;1&#x5C;&#x2F;8224.mp4&quot;&#x7D;&#x5D;'>
   </button>
+</div>
+<div class="by-person">
+  <img src="/sites/default/files/Leticia%20D%C3%ADaz%20Rodr%C3%ADguez%20-%20VOX_0.jpg" alt="Díaz Rodríguez, Leticia" />
+  <button data-marca-id="1966326" data-marca-time="5427"></button>
+  <img src="/sites/default/files/Leticia%20D%C3%ADaz%20Rodr%C3%ADguez%20-%20VOX_0.jpg" alt="Díaz Rodríguez, Leticia" />
+  <button data-marca-id="1966340" data-marca-time="7226"></button>
 </div>'''
 LIST = '''
 <a href="/videoteca/sesion/rueda-de-prensa-del-grupo-parlamentario-popular-134">x</a>
@@ -90,6 +96,8 @@ class Congreso(unittest.TestCase):
         self.assertEqual(req["settings"]["edits"], "trim-only")
         self.assertIn("18:23 to 18:29", req["found"])
         self.assertIn("educación sexual integral", req["found"])
+        self.assertEqual(req["settings"]["credit"], "Fuente: Congreso de los Diputados, 24 de febrero de 2026")
+        self.assertEqual(req["settings"]["post_credit"], "Fuente: Congreso de los Diputados, 24 de febrero de 2026")
 
     def test_only_the_floor_sound_is_kept(self):
         import subprocess
@@ -114,6 +122,7 @@ class Congreso(unittest.TestCase):
 
 class Cantabria(unittest.TestCase):
     def test_marks_run_to_the_next_mark(self):
+        # the page lists the marks again by person further down: each is kept once, where it first appears
         got = ev.cantabria_marks(SITTING)
         self.assertEqual([(k["name"], k["party"], k["at"], k["end"]) for k in got], [
             ("Natividad Pérez Salazar", "VOX", 805.0, 5427.0),
