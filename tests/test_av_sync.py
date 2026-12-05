@@ -299,17 +299,30 @@ class TheStartCheck(unittest.TestCase):
             after = skews(fixed)
             self.assertTrue(all(abs(s) <= FRAME for s in after), (before, after))
 
-    def test_a_sound_that_starts_first_is_left_as_the_source_has_it(self):
+    def test_a_sound_that_starts_first_loses_its_head_and_stays_on_picture(self):
         with tempfile.TemporaryDirectory() as tmp:
             src = os.path.join(tmp, "src.mp4")
             source(src, 8)
-            v = hls(src, tmp, "v", "v", 0.101, vf="trim=start_frame=3")
-            a = hls(src, tmp, "a", "a", 0.101)
+            # the picture from its fourth frame, stamped where it was: on picture by the file's times, but its
+            # sound starts 120 ms first, so a player that starts both at zero plays the sound 120 ms early
+            # (the renders of 5 December started their picture a frame late: Dame Sarah MacIntosh)
             f = os.path.join(tmp, "first.mp4")
-            run([FF, "-y", "-v", "error", "-copyts", "-i", v, "-copyts", "-i", a, "-map", "0:v:0", "-map", "1:a:0",
-                 "-c", "copy", "-muxpreload", "0", "-muxdelay", "0", f])
-            before, logs = open(f, "rb").read(), []
+            run([FF, "-y", "-v", "error", "-i", src, "-filter_complex", "[0:v]trim=start_frame=3[v]", "-map", "[v]",
+                 "-map", "0:a", "-c:v", "libx264", "-c:a", "aac", f])
+            before, logs = skews(f), []
+            self.assertTrue(all(x < -0.09 for x in before), before)
             off = avsync.even_starts(FF, f, log=logs.append)
             self.assertLess(off, -0.04)
-            self.assertEqual(open(f, "rb").read(), before)
-            self.assertIn("kept", logs[0])
+            self.assertIn("head trimmed", logs[0])
+            # both start together now, and every flash still meets its beep
+            self.assertLessEqual(abs(avsync.stream_offset(FF, f)), 0.025)
+            after = skews(f)
+            self.assertTrue(all(abs(x) <= FRAME for x in after), (before, after))
+
+    def test_the_encoders_priming_is_not_the_sounds_start(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            src = os.path.join(tmp, "src.mp4")
+            source(src, 3)
+            out = os.path.join(tmp, "enc.mp4")
+            run([FF, "-y", "-v", "error", "-i", src, "-c:v", "libx264", "-c:a", "aac", out])
+            self.assertLess(abs(avsync.stream_offset(FF, out)), FRAME / 2)

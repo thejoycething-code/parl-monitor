@@ -111,28 +111,50 @@ def cut_renditions(ff, video, audio, lo, hi, out_path, video_args=None, margin=4
 
 def stream_offset(ff, path):
     """Where the sound starts against the picture in a file, seconds (positive: the sound starts later),
-    from the first packets; 0.0 when unreadable."""
+    from the first packets; 0.0 when unreadable. The AAC encoder's priming packet, stamped before zero and
+    dropped by every player, is not the sound's start (counting it read 61 ms for a one-frame start)."""
     v = _first_packets(ff, path, "v", 4)
     a = _first_packets(ff, path, "a", 4)
     if not v or not a:
         return 0.0
-    return min(p for p, _d in a) - min(p for p, _d in v)
+    heard = [p for p, _d in a if p >= 0] or [p for p, _d in a]
+    return min(heard) - min(p for p, _d in v)
 
 
-def even_starts(ff, path, log=None, limit=0.04):
-    """The check after a render. When the sound starts more than `limit` after the picture, the file is
-    written again with silence before the sound so both start at 0, their relation kept (a player or a
-    platform that ignores the file's start times would otherwise play the sound late). A sound that starts
-    before the picture is logged and left: the render keeps the source's own relation, and padding the
-    picture in front was measured to move it (5 December 2026). Returns the offset found."""
+def even_starts(ff, path, log=None, limit=0.025):
+    """The check after a render: sound and picture made to start together (within one AAC frame, 21 ms), their
+    relation kept, so a player or a platform that ignores the file's start times can't play them apart.
+    A sound that starts late gets silence before it. A sound that starts first loses its head, the stretch
+    before the picture's first frame, both streams moved back by the same amount (5 December 2026: the
+    renders' picture started a frame after their sound; padding the picture in front instead was measured
+    to move it, so it isn't done). Returns the offset found."""
     off = stream_offset(ff, path)
     if abs(off) <= limit:
         return off
     name = os.path.basename(path)
     if off < 0:
         if log:
-            log("  A/V check: %s's sound starts %d ms before its picture (as in the source); kept"
-                % (name, int(round(-off * 1000))))
+            log("  A/V check: %s's sound starts %d ms before its picture; its head trimmed so both start "
+                "together" % (name, int(round(-off * 1000))))
+        tmp = path + ".even.mp4"
+        first = min(p for p, _d in _first_packets(ff, path, "v", 4))
+        try:
+            # on the file's own clock (-copyts): the sound from the picture's first frame, then both moved
+            # back by that much, the picture copied untouched
+            subprocess.run([ff, "-y", "-loglevel", "error", "-copyts", "-i", path, "-map", "0:v:0", "-map", "0:a:0",
+                            "-c:v", "copy", "-af", "atrim=start=%.6f" % first, "-c:a", "aac", "-b:a", "160k",
+                            "-output_ts_offset", "%.6f" % -first, "-muxpreload", "0", "-muxdelay", "0",
+                            "-movflags", "+faststart", tmp],
+                           check=True, capture_output=True, stdin=subprocess.DEVNULL, timeout=1800)
+            if abs(stream_offset(ff, tmp)) <= abs(off):
+                os.replace(tmp, path)
+                return off
+        except (OSError, subprocess.SubprocessError):
+            pass
+        if os.path.exists(tmp):
+            os.remove(tmp)
+        if log:
+            log("  A/V check: %s couldn't be evened; kept as rendered" % name)
         return off
     if log:
         log("  A/V check: %s's sound starts %d ms after its picture; silence put before it" % (
