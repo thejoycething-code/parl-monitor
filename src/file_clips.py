@@ -122,7 +122,7 @@ NAMED = [
 NAMES = {"un": "the United Nations", "au-states": "Australia's state and territory parliaments", "ca-on": "Ontario", "ca-qc": "Quebec", "ca-ab": "Alberta", "ca-nl": "Newfoundland and Labrador",
          "ca-nb": "New Brunswick", "ca-mb": "Manitoba", "ca-bc": "British Columbia", "ca-ns": "Nova Scotia",
          "ca-pe": "Prince Edward Island", "ca-sk": "Saskatchewan", "ca-terr": "the territories",
-         "eu": "the European Parliament", "nl-ek": "the Eerste Kamer", "gb-sct": "the Scottish Parliament",
+         "eu": "the European Parliament", "eu-ebs": "the EU's chambers (EbS)", "nl-ek": "the Eerste Kamer", "gb-sct": "the Scottish Parliament",
          "gb-wls": "the Senedd", "gb-nir": "the Northern Ireland Assembly", "gb-lon": "the London Assembly", "de": "the Bundestag", "de-br": "the Bundesrat", "pl-senat": "the Senat RP", "br-senado": "the Senado Federal", "au": "Australia", "ca": "Canada", "nl": "the Netherlands", "be": "Belgium", "it": "Italy",
          "es": "Spain", "es-cb": "the Parlamento de Cantabria", "es-cl": "the Cortes de Castilla y León",
          "es-ar": "the Cortes de Aragón", "es-ri": "the Parlamento de La Rioja", "es-an": "the Parlamento de Andalucía",
@@ -1127,6 +1127,83 @@ def un_floor(tag, conn, today=None, src=None, speeches=None, page=None, folder=N
     return req
 
 
+def ebs_floor(tag, conn, today=None, src=None, speeches=None, item=None):
+    """A speech in one of the EU's chambers from EbS (src/ebs.py): the European Parliament's plenary, the
+    Council's public sessions, the Committee of the Regions, the Commission and the European Council. By name
+    and day (the portal's own statement items, else the chair's handover in the English interpretation's
+    transcript), or from a portal link with the times -> the request. None when the message is about none of
+    them, or when an EP speech isn't on EbS that day (the EP's YouTube channel is tried next)."""
+    from src import clip_describe as cd
+    from src import ebs
+    text = tag.get("text") or ""
+    link = ebs.linked(text)
+    body = ebs.body_of(text)
+    if link is None and (body is None or not re.search(r"\bclip\b", text, re.I)):
+        return None
+    today = today or datetime.date.today()
+    name = _asked_name(text)
+    if link is not None:
+        ref, lo, hi = link
+        try:
+            media = (item or ebs.media)(ref)
+        except (OSError, ValueError) as e:
+            raise ValueError("The EU's Audiovisual Service didn't give me %s (%s)." % (ref, e))
+        sitting = datetime.date.fromisoformat((media.get("startDateTime") or today.isoformat())[:10])
+        house = ebs.institution(media) or "the EU"
+        found = "%s (%s), %d:%02d to %d:%02d into the item" % (
+            ebs.text_of(media.get("summaries")) or ebs.text_of(media.get("titles")), ref,
+            lo // 60, lo % 60, hi // 60, hi % 60)
+        whole = True
+    else:
+        house = ebs.BODY_NAMES[body]
+        if not name:
+            raise ValueError("Whose speech? Name the speaker (\"clip <name> at %s on 24 November\")." % house)
+        first, last = cd.when(text, today)
+        if first != last:
+            raise ValueError("Which day? Give the sitting's date (\"clip %s at %s on 24 November\")."
+                             % (name, house))
+        try:
+            got = (speeches or ebs.speeches)(body, last, name)
+        except (OSError, ValueError) as e:
+            raise ValueError("The EU's Audiovisual Service didn't answer for %s (%s)." % (last.strftime("%-d %B"), e))
+        if not got:
+            if body == "ep":
+                return None              # not on EbS that day: the EP's own YouTube channel is tried next
+            raise ValueError("I couldn't find %s speaking at %s on %s in EbS's programme. Send the item's link "
+                             "on audiovisual.ec.europa.eu with the times instead." % (name, house,
+                                                                                     last.strftime("%-d %B")))
+        turn = got[0]
+        media, lo, hi, sitting = turn["media"], turn["at"], turn["end"], last
+        ref = media.get("reference")
+        found = "%s at %s, %s (%s, %s), %d:%02d to %d:%02d into the item%s" % (
+            name, house, last.strftime("%-d %B %Y"), ebs.text_of(media.get("titles")), ref,
+            int(lo) // 60, int(lo) % 60, int(hi) // 60, int(hi) % 60,
+            " (%d turns: the longest)" % len(got) if len(got) > 1 else "")
+        whole = cd.whole(text) or turn.get("whole")
+    ep = ebs.institution(media) == "European Parliament"
+    cc = "eu" if ep else "eu-ebs"
+    cfg = (src if src is not None else sources()).get(cc) or {}
+    sett = settings(cc, cfg)
+    sett["credit"] = ebs.credit_of(media)
+    # CC BY: credit, and the changes said; the EP: the link to the complete item
+    sett["post_credit"] = "%s. Clip edited and captioned by CitizenGO. Full item: %s" % (sett["credit"],
+                                                                                       ebs.PAGE % ref)
+    try:
+        party = _yt_party(conn, "eu", name) if ep and name and conn is not None else ""
+    except Exception:                                       # noqa: BLE001 - a store without the roster
+        party = ""
+    member = {"id": "", "name": name or "", "party": party or "",
+              "seat": "", "house": house if house.startswith("the ") else "the " + house, "x": ""}
+    req = {"kind": "ebs", "country": cc, "name": name, "member": member, "source": ebs.files(media),
+           "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0, "topics": cd.topic_words(text),
+           "shapes": cd.shapes(text), "whole": whole, "clean": cd.clean(text), "settings": sett,
+           "link": ebs.PAGE % ref, "date": sitting.isoformat()}
+    if not req["source"]:
+        raise ValueError("EbS has no video file for %s yet. Try again later, or attach the video." % ref)
+    req["found"] = found + warned(terms_warning(cfg))
+    return req
+
+
 def msps(conn):
     """Current MSPs as members ("Constance, Angela" read as "Angela Constance")."""
     try:
@@ -1239,7 +1316,7 @@ def wls_floor(tag, conn, today=None, find_member=None, get=None, src=None):
 
 # Chambers whose video James Bot fetches itself when a speech is asked for by name, in order.
 FETCHERS = ("es_link_floor", "sct_floor", "wls_floor", "us_floor", "ca_floor", "mx_floor", "pl_floor", "nl_ek_floor", "es_floor", "es_cb_floor", "es_reg_floor",
-            "un_floor", "us_state_floor", "es_yt_floor")
+            "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
 
 
 def fetched(tag, conn, **kw):

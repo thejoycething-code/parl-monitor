@@ -445,6 +445,22 @@ un:
   language: [en, fr, es, ru, zh, ar]
   captions: en
 
+eu-ebs:
+  name: the EU's chambers on EbS
+  # Chris, 5 December 2026: "Also the UN and EU's various debates and chambers". src/ebs.py.
+  status: open
+  fetch: ebs
+  source: "Europe by Satellite (EbS), the European Commission's Audiovisual Service (audiovisual.ec.europa.eu): the EP plenary, the Council's public sessions, the Committee of the Regions, the Commission"
+  how: "The day's programme (the portal's own API, which its pages call) lists each item with its MP4 renditions and the English interpretation's machine transcript; a speech asked for by name is found by the chair's handover in that transcript, and only the stretch is fetched, with the floor sound. No robots.txt on the API or the video hosts."
+  terms: "Conditions of use, read 5 December 2026: \"Unless otherwise indicated ... content owned by the EU on this website is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). This means that reuse is allowed provided appropriate credit is given and changes made are clearly indicated. Any reuse must not distort the original meaning or message of the content.\" Notice: \"© European Union, 202X, licensed under CC BY 4.0\". EP plenary items carry the EP's own credit, and the post cites the full item's page."
+  terms_url: https://audiovisual.ec.europa.eu/en/conditions-of-use
+  credit: "© European Union, {year}, licensed under CC BY 4.0 – Source: EbS"
+  post_credit: "© European Union, {year}, licensed under CC BY 4.0 – Source: EbS. Clip edited and captioned by CitizenGO."
+  logo: true
+  retention_days: 30
+  language: [en, de, fr, it, es, pl, nl, pt, ro, el, hu, cs, sv, bg, da, fi, sk, hr, lt, lv, sl, et, ga, mt]
+  captions: en
+
 ch:
   status: open
   source: "Parlament video archive (par-pcache.simplex.tv), linked from the Amtliches Bulletin"

@@ -1203,6 +1203,12 @@ def _fetch_un(req, path, ff, log):
     un.fetch_stretch(req["entry"], req["from_s"], req["to_s"], path, ff)
 
 
+def _fetch_ebs(req, path, ff, log):
+    """EbS (the EU's chambers): only the stretch asked for, with the floor sound (src/ebs.py)."""
+    from src import ebs
+    ebs.fetch_stretch(req["source"], req["from_s"], req["to_s"], path, ff)
+
+
 def _fetch_holyrood(req, path, ff, log):
     """Holyrood: hear the item's sound outward from the speech's place in the Official Report until its
     opening words are found, then fetch only the speech (src/sp_tv.py)."""
@@ -1226,7 +1232,7 @@ FETCHED = {"sp-tv": ("Scottish Parliament TV", _fetch_holyrood), "us-house": ("H
            "es-cantabria": ("the Parlamento de Cantabria", _fetch_cantabria),
            "es-regional": ("a Spanish regional parliament", _fetch_cantabria),
            "es-youtube": ("the chamber's YouTube channel", _fetch_youtube),
-           "un-webtv": ("UN Web TV", _fetch_un)}
+           "un-webtv": ("UN Web TV", _fetch_un), "ebs": ("EbS", _fetch_ebs)}
 
 
 def cut_fetched(req, ff, log=print):
