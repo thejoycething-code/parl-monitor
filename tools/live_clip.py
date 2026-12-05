@@ -259,7 +259,7 @@ def _closing(card, k, frame):
                     "[c%s][ar%s][ec%s][az%s]concat=n=2:v=1:a=1[v%s][o%s]" % (k, k, k, k, k, k)]
 
 
-def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=print, source=None):
+def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=print, source=None, wide=()):
     """Cut one clip in every format in ONE ffmpeg pass, from the sitting the
     Mini has already recorded (Chris, 29 November 2026: "All social cuts with
     logos must be available minutes after a speech has been made"). The
@@ -278,6 +278,7 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
     else:
         start, end = clip["start"], clip["end"]                 # a custom clip: exactly as asked
     dur = round(end - start, 3)
+    source_arg = source
     plan = None if source else lw.concat_plan(chunks, start, end)
     if source:
         # a whole file of our own (a video attached in Slack, src/file_clips.py): (path, time of its start)
@@ -347,8 +348,16 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
     unbox = lw.borders(ff, source_file, offset + min(5.0, dur / 4.0), min(20.0, max(2.0, dur)))
     if unbox:
         log("  %s: black borders in the source; cropping them off (%s)" % (cid, unbox))
-    base = ("[0:v]%sscale=1920:1080:force_original_aspect_ratio=decrease:flags=lanczos,"
-            "pad=1920:1080:(ow-iw)/2:(oh-ih)/2,fps=25,format=yuv420p" % (unbox + "," if unbox else ""))
+    picture = ("%sscale=1920:1080:force_original_aspect_ratio=decrease:flags=lanczos,"
+               "pad=1920:1080:(ow-iw)/2:(oh-ih)/2" % (unbox + "," if unbox else ""))
+    base = "[0:v]" + picture + ",fps=25,format=yuv420p"
+    # every cropped shape keeps the speaker in its centre, shot by shot (Chris, 5 December 2026: "We should
+    # always ensure the speaker is centre"; src/speakercrop.py); `wide`: shapes whose crop failed the check
+    # after the render, now the whole picture over a blurred copy of itself
+    from src import speakercrop
+    filled = [k for k in keys if k not in ("raw", "landscape")] if not keep_picture else []
+    track = (speakercrop.find(ff, ["-ss", "%.3f" % offset, "-t", "%.3f" % dur] + source, picture, log=log)
+             if filled else [(0.0, 0.5)])
     # `keep_mark: [x, y, w, h]` (config/clip-sources.yaml, on the 1920x1080 picture): a mark the source's
     # terms say must stay on screen, which the narrow shapes' centre crop would cut off (Mexico's Canal del
     # Congreso: "respetando el logotipo del Canal"). It is copied, unaltered, into the top right of each
@@ -378,7 +387,9 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
             frame, _crop, pos, size, chars, words_per, (px, py), logo_w = lw.HOUSE[k]
             if panel and k == "landscape":
                 pos = lw.PANEL_LANDSCAPE_CAPTION                # above their strap, picture as broadcast
-            shape = lw.panel_filter(k) if panel and k != "landscape" else lw.frame_filter(k)
+            shape = lw.panel_filter(k, track) if panel and k != "landscape" else lw.frame_filter(k, track)
+            if k in wide and not panel:
+                shape = speakercrop.wide_fill(frame[0], frame[1], "w" + k)
             if keep_picture:
                 shape = lw.letterbox(frame[0], frame[1])
             item = cclips.caption_item(name, party, dur, heard, passage, chars, words_per)
@@ -408,7 +419,9 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
             # every shape filled with picture, centre-cropped (Chris, 5 December 2026: "Holyrood isn't cropping
             # correctly"), unless the chamber's terms keep a mark on screen or his rule says as broadcast
             # (`crop: false`: Australia, the Câmara's watermark, the Sénat's logo): then letterboxed
-            fit = lw.frame_filter(k) if keep_picture is False and k != "landscape" else lw.letterbox(w, h)
+            fit = lw.frame_filter(k, track) if keep_picture is False and k != "landscape" else lw.letterbox(w, h)
+            if k in wide and keep_picture is False and k != "landscape":
+                fit = speakercrop.wide_fill(w, h, "w" + k)
             if not cfg.get("trim_captions"):
                 graph.append("[s%s]%s[v%s]" % (k, fit, k))
                 continue
@@ -453,6 +466,14 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
             "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", out]
         outs[k] = out
     run(cmd, timeout=max(600, int(dur * 6)))
+    # the check: a face near the centre of every cropped shape, else that shape again, wider
+    if filled and not wide and not panel:
+        off = [k for k in filled if not speakercrop.check_centred(ff, outs[k], log=log)]
+        if off:
+            log("  %s: no face near the centre of %s; rendering %s again as the whole picture over a blur"
+                % (cid, ", ".join(off), "it" if len(off) == 1 else "them"))
+            return render(folder, clip, member, cfg, ff, transcript, chunks, fetch=fetch, log=log,
+                          source=source_arg, wide=tuple(off))
     if not items:
         items["landscape"] = cclips.caption_item(name, party, dur, heard, passage, speechcut.CAPTION_MAX_CHARS,
                                                  speechcut.CAPTION_MAX_WORDS)
