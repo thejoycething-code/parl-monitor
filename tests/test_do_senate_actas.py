@@ -131,6 +131,12 @@ class StoreTest(unittest.TestCase):
         self.conn = db.init_db(db.connect(":memory:"))
         do_store.ensure_schema(self.conn)
         self.today = "2026-11-19"
+        # the press and deduction rules on their own: the 22 July vote board
+        # (data/do/senate-boards) would outrank them (tests/test_do_senate_boards.py)
+        self._boards, tool.BOARDS = tool.BOARDS, os.path.join(ROOT, "tests", "no-such-dir")
+
+    def tearDown(self):
+        tool.BOARDS = self._boards
 
     def store(self, stem, dissent=None):
         return tool.store_acta(self.conn, acta(stem), {"uuid": stem, "name": stem}, self.today,
