@@ -285,6 +285,19 @@ any other riding on the roster. A test on one sitting each found 10 Ontario, 13 
 Ministers answering, whom the Speaker calls by portfolio, aren't found by name yet. Terms as before: Alberta and
 Manitoba trim-only, Ontario crediting the Assembly.
 
+## The rest of Latin America by name (5 December 2026)
+
+Each chamber's own YouTube channel, the chair's "tiene la palabra" with the member named after (as Argentina's
+and Guatemala's): Chile's Cámara (UCYd5k2TyOyOmUJNx0SH17KA) and Senado (UC4GJ43VNn4AYfiYa0RBCHQg), Colombia's
+Cámara (UCzescUFTh2jiZkYIx9uZtqA) and Senado (Canal Congreso, UCJfKMFp7dtO8mpHT56X0kJQ), Peru
+(UC9HLcODpEZuBRLSKXZx5igw), Ecuador (UCtNaMr4K4bZgpvz2bzcyjjw), Honduras (UCguBXb_wIEfgOh5R3lHCSJw), Panama
+(UCt2lW_EYkj8swSLv6-Ec8Qg), El Salvador (UC-2FS9wRyGWheaIxYuC19Iw), Uruguay's Cámara (UCUxioxgZ7obrP3wVJApAK1w),
+Bolivia's Cámara (UCqdy6912wyJdrBjUx77PHhA) and Paraguay's two chambers (SenadoTV, UCMXLvWR4z1Z4P4JvubxMQtg, the
+title says whose sitting). Undated titles (Ecuador, Honduras, Panama, El Salvador) go by the stream's own date.
+A live probe found named handovers in Chile's Senado, Colombia's Cámara, Peru and Bolivia ("Tiene la palabra el
+representante Santiago Osorio"). Reuse terms not yet read: built under Chris's standing rule, in house style.
+Not found: Costa Rica, Nicaragua, Venezuela, Uruguay's Senado, Bolivia's Senado.
+
 ## The European Parliament by name; the Council, the Commission, PACE and the UN (5 December 2026)
 
 The Parliament's own YouTube channel (UCvU4p_w08osQsrNi_I4ZtDA) streams two or three of each week's plenary and

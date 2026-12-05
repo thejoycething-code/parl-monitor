@@ -1,6 +1,7 @@
 """Spanish chambers fetched from their own YouTube channels (src/es_youtube.py), 4 December 2026. Caption
 shapes as YouTube served them for the Asamblea Regional de Murcia's sitting of 11 November 2026; no network."""
 
+import re
 import datetime
 import unittest
 
@@ -545,3 +546,32 @@ class CanadianProvinces(unittest.TestCase):
         with self.assertRaises(ValueError):
             fc.es_yt_floor({"text": "clip Doug Ford on 3 December, Ontario"}, conn, today=datetime.date(2026, 12, 5),
                            speeches=lambda cc, d, n, **kw: [])
+
+
+class RestOfLatinAmerica(unittest.TestCase):
+    """Chile, Colombia, Peru, Ecuador, Honduras, Panama, El Salvador, Uruguay, Bolivia and Paraguay (5 December 2026)."""
+
+    def test_named(self):
+        for text, cc in (("clip Diego Schalper on 4 November, Chile", "cl"), ("clip X on 2 December, Senado de Chile", "cl-sen"),
+                         ("clip X on 2 December, Colombia", "co"), ("clip X on 1 December, Senado de Colombia", "co-sen"),
+                         ("clip X on 3 December, Perú", "pe"), ("clip X on 3 December, Ecuador", "ec"),
+                         ("clip X on 3 December, Honduras", "hn"), ("clip X on 3 December, Panamá", "pa"),
+                         ("clip X on 3 December, El Salvador", "sv"), ("clip X on 2 December, Uruguay", "uy"),
+                         ("clip X on 3 December, Bolivia", "bo"), ("clip X on 7 October, Senado del Paraguay", "py-sen"),
+                         ("clip X on 5 November, Paraguay", "py-dip")):
+            self.assertEqual(fc.named_country(text), cc, text)
+            self.assertIn(cc, yt.CHANNELS)
+            self.assertTrue(yt.name_after(cc))
+
+    def test_titles_dated(self):
+        import datetime
+        cases = (("cl", "Sesión de Sala N°88 - Miércoles 4 noviembre 2026", datetime.date(2026, 11, 4)),
+                 ("cl-sen", "Sesión de Sala Ordinaria - 02 de Diciembre 2026", datetime.date(2026, 12, 2)),
+                 ("co", "Plenaria Cámara de Representantes: Proyectos de Ley  - 01/12/2026", datetime.date(2026, 12, 1)),
+                 ("co-sen", "PLENARIA  DEL SENADO DE LA REPÚBLICA - 1 DE DICIEMBRE 2026", datetime.date(2026, 12, 1)),
+                 ("pe", "🔴EN VIVO: Sesión del Pleno de la Cámara de Diputados l 04 DE DICIEMBRE", datetime.date(2026, 12, 4)),
+                 ("bo", "13° Sesión Ordinaria Cámara de Diputados 03/12/2026", datetime.date(2026, 12, 3)),
+                 ("py-sen", "SESIÓN ORDINARIA DE LA CÁMARA DE SENADORES - 07/10/2026", datetime.date(2026, 10, 7)))
+        for cc, title, day in cases:
+            listed = [(i, t) for i, t in [("v", title)] if re.search(yt.SITTING[cc], t, re.I)]
+            self.assertEqual(yt.on_day(listed, day, cc), [("v", " ".join(title.split()))], cc)

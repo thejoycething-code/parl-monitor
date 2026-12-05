@@ -1168,6 +1168,165 @@ gt:
     information request 727-2026 (tools/gt_chamber.py). The same information
     request channel could ask for the video files. docs/clip-options.md (research, 4 December 2026).
 
+# The rest of Latin America by name and day (5 December 2026), on each chamber's own YouTube channel, the
+# chair's "tiene la palabra" with the name after (src/es_youtube.py). Reuse terms not yet read: built under Chris's
+# standing rule ("Assume permission we don't need to email"), in house style.
+cl:
+  name: "Cámara de Diputadas y Diputados de Chile"
+  status: manual
+  route: attached-file
+  fetch: youtube
+  channel: UCYd5k2TyOyOmUJNx0SH17KA
+  credit: "Video: Cámara de Diputadas y Diputados de Chile"
+  post_credit: "Video: Cámara de Diputadas y Diputados de Chile (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+cl-sen:
+  name: "Senado de Chile"
+  status: manual
+  route: attached-file
+  fetch: youtube
+  channel: UC4GJ43VNn4AYfiYa0RBCHQg
+  credit: "Video: Senado de Chile"
+  post_credit: "Video: Senado de Chile (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+co:
+  name: "Cámara de Representantes de Colombia"
+  status: manual
+  route: attached-file
+  fetch: youtube
+  channel: UCzescUFTh2jiZkYIx9uZtqA
+  credit: "Video: Cámara de Representantes de Colombia"
+  post_credit: "Video: Cámara de Representantes de Colombia (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+co-sen:
+  name: "Senado de la República de Colombia"
+  status: manual
+  route: attached-file
+  fetch: youtube
+  channel: UCJfKMFp7dtO8mpHT56X0kJQ
+  credit: "Video: Senado de la República de Colombia"
+  post_credit: "Video: Senado de la República de Colombia (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+pe:
+  name: "Congreso de la República del Perú"
+  status: manual
+  route: attached-file
+  fetch: youtube
+  channel: UC9HLcODpEZuBRLSKXZx5igw
+  credit: "Video: Congreso de la República del Perú"
+  post_credit: "Video: Congreso de la República del Perú (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+ec:
+  name: "Asamblea Nacional del Ecuador"
+  status: manual
+  route: attached-file
+  fetch: youtube
+  channel: UCtNaMr4K4bZgpvz2bzcyjjw
+  credit: "Video: Asamblea Nacional del Ecuador"
+  post_credit: "Video: Asamblea Nacional del Ecuador (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+hn:
+  name: "Congreso Nacional de Honduras"
+  status: manual
+  route: attached-file
+  fetch: youtube
+  channel: UCguBXb_wIEfgOh5R3lHCSJw
+  credit: "Video: Congreso Nacional de Honduras"
+  post_credit: "Video: Congreso Nacional de Honduras (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+pa:
+  name: "Asamblea Nacional de Panamá"
+  status: manual
+  route: attached-file
+  fetch: youtube
+  channel: UCt2lW_EYkj8swSLv6-Ec8Qg
+  credit: "Video: Asamblea Nacional de Panamá"
+  post_credit: "Video: Asamblea Nacional de Panamá (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+sv:
+  name: "Asamblea Legislativa de El Salvador"
+  status: manual
+  route: attached-file
+  fetch: youtube
+  channel: UC-2FS9wRyGWheaIxYuC19Iw
+  credit: "Video: Asamblea Legislativa de El Salvador"
+  post_credit: "Video: Asamblea Legislativa de El Salvador (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+uy:
+  name: "Cámara de Representantes del Uruguay"
+  status: manual
+  route: attached-file
+  fetch: youtube
+  channel: UCUxioxgZ7obrP3wVJApAK1w
+  credit: "Video: Cámara de Representantes del Uruguay"
+  post_credit: "Video: Cámara de Representantes del Uruguay (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+bo:
+  name: "Cámara de Diputados de Bolivia"
+  status: manual
+  route: attached-file
+  fetch: youtube
+  channel: UCqdy6912wyJdrBjUx77PHhA
+  credit: "Video: Cámara de Diputados de Bolivia"
+  post_credit: "Video: Cámara de Diputados de Bolivia (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+py-sen:
+  name: "Cámara de Senadores del Paraguay"
+  status: manual
+  route: attached-file
+  fetch: youtube
+  channel: UCMXLvWR4z1Z4P4JvubxMQtg
+  credit: "Video: Cámara de Senadores del Paraguay"
+  post_credit: "Video: Cámara de Senadores del Paraguay (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+py-dip:
+  name: "Cámara de Diputados del Paraguay"
+  status: manual
+  route: attached-file
+  fetch: youtube
+  channel: UCMXLvWR4z1Z4P4JvubxMQtg
+  credit: "Video: Cámara de Diputados del Paraguay"
+  post_credit: "Video: Cámara de Diputados del Paraguay (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
 
 # --- 4 December 2026: every other parliament the Monitor covers -----------------
 # Research in docs/clip-options.md. `route` is the best route the terms and the

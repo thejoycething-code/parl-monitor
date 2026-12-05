@@ -135,6 +135,20 @@ CHANNELS.update(SECOND_CHANNELS)
 LATAM_CHANNELS = {
     "do": ("UCG3gW8j5ILGpBN0EoO0yOJg", "Cámara de Diputados de la República Dominicana", "es"),
     "gt": ("UCg27KalFYqF2nRpR129L4Nw", "Congreso de la República de Guatemala", "es"),
+    # the rest of Latin America (5 December 2026)
+    "cl": ("UCYd5k2TyOyOmUJNx0SH17KA", "Cámara de Diputadas y Diputados de Chile", "es"),
+    "cl-sen": ("UC4GJ43VNn4AYfiYa0RBCHQg", "Senado de Chile", "es"),
+    "co": ("UCzescUFTh2jiZkYIx9uZtqA", "Cámara de Representantes de Colombia", "es"),
+    "co-sen": ("UCJfKMFp7dtO8mpHT56X0kJQ", "Senado de la República de Colombia", "es"),
+    "pe": ("UC9HLcODpEZuBRLSKXZx5igw", "Congreso de la República del Perú", "es"),
+    "ec": ("UCtNaMr4K4bZgpvz2bzcyjjw", "Asamblea Nacional del Ecuador", "es"),
+    "hn": ("UCguBXb_wIEfgOh5R3lHCSJw", "Congreso Nacional de Honduras", "es"),
+    "pa": ("UCt2lW_EYkj8swSLv6-Ec8Qg", "Asamblea Nacional de Panamá", "es"),
+    "sv": ("UC-2FS9wRyGWheaIxYuC19Iw", "Asamblea Legislativa de El Salvador", "es"),
+    "uy": ("UCUxioxgZ7obrP3wVJApAK1w", "Cámara de Representantes del Uruguay", "es"),
+    "bo": ("UCqdy6912wyJdrBjUx77PHhA", "Cámara de Diputados de Bolivia", "es"),
+    "py-sen": ("UCMXLvWR4z1Z4P4JvubxMQtg", "Cámara de Senadores del Paraguay", "es"),
+    "py-dip": ("UCMXLvWR4z1Z4P4JvubxMQtg", "Cámara de Diputados del Paraguay", "es"),
 }
 CHANNELS.update(LATAM_CHANNELS)
 # The European Parliament's own channel streams its main plenary and committee debates whole, one debate a
@@ -164,6 +178,12 @@ SITTING = {"gb-lon": r"plenary|mayor's question time", "de": r"Sitzung des Bunde
            # medidas – 2/12/26"); its committees go by their initials ("CAS analisa ...")
            "br-senado": r"\bsess[aã]o\b|\bplen[aá]rio\b|^(senado|congresso) (analisa|vota|aprova|debate)\b",
            "do": r"sesi[oó]n|intervenci[oó]n|discurso", "gt": r"sesi[oó]n",
+           "cl": r"sesi[oó]n de sala|emisi[oó]n en directo", "cl-sen": r"sesi[oó]n de sala",
+           "co": r"\bplenaria\b", "co-sen": r"plenaria\s+del\s+senado", "pe": r"\bpleno\b",
+           "ec": r"\bdel pleno\b|plenary session", "hn": r"transmisi[oó]n congreso|national congress broadcast",
+           "pa": r"pleno de la asamblea", "sv": r"sesi[oó]n plenaria|plenary session", "uy": r"\bsesi[oó]n\b",
+           "bo": r"\bsesi[oó]n\b", "py-sen": r"sesi[oó]n.*(senadores|sala del congreso)",
+           "py-dip": r"sesi[oó]n.*diputados",
            "eu": r"."}       # every stream is a debate; the channel's videos (explainers) come after them
 # one channel for both chambers: a sitting's title says whose it is ("MS House Floor", "MS Senate Floor")
 SHARED = {cc: (r"\bsenate\b" if cc.endswith("-sen") else r"\b(house|assembly)\b")
@@ -246,7 +266,10 @@ def date_forms(day, cc=""):
         return {"%d/%d/%02d" % (day.day, day.month, day.year % 100), day.strftime("%d/%m/%y"),
                 day.strftime("%d/%m/%Y"), "%d/%d/%d" % (day.day, day.month, day.year)}
     mes = MESES[day.month - 1]
-    return {"%d de %s de %d" % (day.day, mes, day.year), "%02d de %s de %d" % (day.day, mes, day.year),
+    if cc in ("pe", "uy"):           # "04 DE DICIEMBRE", "Miércoles 02 de diciembre": no year
+        return date_forms(day) | {"%02d de %s" % (day.day, mes), "%d de %s" % (day.day, mes)}
+    return {"%d %s %d" % (day.day, mes, day.year),           # Chile's "Miércoles 4 noviembre 2026"
+            "%d de %s de %d" % (day.day, mes, day.year), "%02d de %s de %d" % (day.day, mes, day.year),
             "%d de %s %d" % (day.day, mes, day.year), "%02d de %s %d" % (day.day, mes, day.year), "%02d.%02d.%d" % (day.day, day.month, day.year),
             "%02d-%02d-%02d" % (day.day, day.month, day.year % 100), "%d-%d-%d" % (day.day, day.month, day.year),
             "%02d_%02d_%d" % (day.day, day.month, day.year),
