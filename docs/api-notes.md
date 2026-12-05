@@ -2188,3 +2188,15 @@ videoteca.parlamento-cantabria.es (no robots.txt; byte ranges answered 206).
   most every 28 days, raw archived, and nothing else on docm.jccm.es. Its "Relación de diputados que han
   obtenido escaño" lists all 33 by constituency as "D.ª Name (PARTY)": PSOE 17, PP 12, VOX 4, matching the
   Cortes' groups today; no party switch reported since (config/esr-member-changes.yaml, es-cm empty).
+
+## EbS, the Commission's Audiovisual Service (5 December 2026)
+
+- API (the portal's own, called by its pages): `https://8hwk2cyeyb.execute-api.eu-west-1.amazonaws.com/parrotfish-prod/`.
+  `ebs/grid?channelName=EBS|EBSPLUS&dateFrom=YYYYMMDD&dateTo=YYYYMMDD&withCompleteThesaurusData=true` -> a list of
+  `{date, channel, programs: [{titles, transmissions: [{media}]}]}`; `channelName` is required (a bare
+  `date=` answers 400). `media?reference=I-298111` -> one item. `media/search?keywords=...` also works.
+- Each media record carries `hls[].videos` (`1080p-qaa.mp4` muxed with the floor sound; `1080p.mp4`,
+  `720p.mp4`, `480p.mp4` picture only), `hls[].audios` (`qaa.mp4` floor, `eng.mp4` and the other interpretations)
+  and `subtitles[]` (AWS Transcribe JSON on s3.eu-west-1, one per language, machine-made).
+- No robots.txt on the API host (403), the video host (404) or the thumbnails host (404).
+- `1080p.mp4` is slow to probe (its index at the end); `1080p-qaa.mp4` probes at once.

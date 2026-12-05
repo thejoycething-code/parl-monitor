@@ -516,3 +516,26 @@ windows. Audit:
 - Measuring sync on the speaker's lips was tried (inner-lip opening against loudness): the correlation on
   real clips was too weak (0.05 to 0.35) to judge or re-cut on, so the checks rest on the timestamps and the
   flash-and-beep tests (tests/test_av_sync.py: split renditions, copied windows, the start check).
+
+## The EU's chambers from EbS (5 December 2026)
+
+Chris: "Also the UN and EU's various debates and chambers". The EP's Multimedia Centre stays closed (its
+robots.txt names Claude's agents). Europe by Satellite, the Commission's Audiovisual Service
+(audiovisual.ec.europa.eu), carries the EP plenary item by item (each debate's opening statements, the MEPs'
+debate, the closing statements), the Committee of the Regions' plenary, the Commission's press room, the
+European Council's statements and some Council public sessions. Its content is CC BY 4.0 unless marked
+otherwise (conditions of use, read 5 December): the credit, and the changes said, which the post does
+("Clip edited and captioned by CitizenGO"), with the full item's page as the EP's legal notice asks.
+
+src/ebs.py. The day's programme (the portal's own API) gives each item's MP4 (`1080p-qaa.mp4`: the picture with
+the floor sound in one file, so nothing to keep in step) and the English interpretation's machine transcript,
+word by word. A speech asked for by name is the portal's own single-speaker item ("Speech by António COSTA") when
+there is one, else the turn after the chair's handover in the transcript ("The next speaker is Mr ...",
+"I give the floor to ..."), the name matched as the transcript spells it ("Mularczuk"). No sound is heard to
+find it. Captions are the lane's own: the floor sound heard, translated into English. An EP speech not on EbS
+that day falls through to the EP's YouTube channel. Ask: "clip <name> at the European Parliament on 24
+November", or send an item link (audiovisual.ec.europa.eu/en/media/video/I-...) with the times.
+
+The Council's own site (video.consilium.europa.eu) has every public session, but its listing and player sit
+under /api/, which its robots.txt disallows: not fetched. Its sessions are reached through EbS where EbS
+carries them.
