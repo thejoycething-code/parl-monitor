@@ -1221,8 +1221,8 @@ def _fetch_consilium(req, path, ff, log):
     cut on their shared clock, fetched under our own user agent (src/consilium.py)."""
     from src import avsync
     from src.es_video import user_agent
-    avsync.cut_renditions(ff, req["source"]["video"], req["source"].get("audio"), req["from_s"], req["to_s"],
-                          path, log=log, user_agent=user_agent())
+    avsync.cut_renditions(avsync.system_ffmpeg(ff), req["source"]["video"], req["source"].get("audio"),
+                          req["from_s"], req["to_s"], path, log=log, user_agent=user_agent())
 
 
 def _fetch_holyrood(req, path, ff, log):

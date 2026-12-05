@@ -142,3 +142,32 @@ class Sources(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Cut(unittest.TestCase):
+    def test_the_lane_cuts_with_the_system_ffmpeg(self):
+        # the bundled ffmpeg 7.1 cut an empty file from the Council's HLS (5 December 2026)
+        from src import avsync
+        from tools import live_clip
+        req = {"source": {"video": "https://s/720p.m3u8", "audio": "https://s/a01.m3u8"}, "from_s": 10.0, "to_s": 20.0}
+        with mock.patch.object(avsync, "system_ffmpeg", return_value="/sys/ffmpeg"), \
+                mock.patch.object(avsync, "cut_renditions") as cut:
+            live_clip._fetch_consilium(req, "/tmp/x.mp4", "/bundled/ffmpeg", print)
+        self.assertEqual(cut.call_args[0][0], "/sys/ffmpeg")
+        self.assertIn("CitizenGO", cut.call_args[1]["user_agent"])
+
+    def test_an_empty_cut_is_an_error(self):
+        import subprocess
+        from src import avsync
+        out = tempfile.mktemp(suffix=".mp4")
+        self.addCleanup(lambda: os.path.exists(out) and os.remove(out))
+
+        def run(cmd, **_kw):
+            if cmd[-1] == out:
+                with open(out, "wb") as fh:
+                    fh.write(b"\0" * 261)
+            return subprocess.CompletedProcess(cmd, 0, "", "")
+        with mock.patch("subprocess.run", side_effect=run), mock.patch.object(avsync, "file_start", return_value=0.0), \
+                mock.patch.object(avsync, "_first_packets", return_value=[(0.0, 0.04)]):
+            with self.assertRaises(ValueError):
+                avsync.cut_renditions("ff", "v.m3u8", "a.m3u8", 10, 20, out)

@@ -20,6 +20,19 @@ def _input(path, user_agent=None):
     return (["-user_agent", user_agent] if user_agent and "://" in path else []) + ["-i", path]
 
 
+def system_ffmpeg(ff):
+    """The system's ffmpeg (Homebrew's on the Mini) when there is one, else `ff`.
+
+    5 December 2026: the lane's bundled ffmpeg 7.1 cut an empty file from the Council of the EU's HLS (its
+    playlists are byte ranges into one fragmented MP4): with -copyts its seek and the trim on the source's
+    timestamps never met, after reading for four minutes. Homebrew's ffmpeg 9 cut the same stretch in 15 s."""
+    import shutil
+    for p in ("/opt/homebrew/bin/ffmpeg", "/usr/local/bin/ffmpeg", shutil.which("ffmpeg")):
+        if p and os.path.exists(p):
+            return p
+    return ff
+
+
 def _first_packets(ff, path, stream, n, user_agent=None):
     """[(pts seconds, duration seconds)] of a stream's first packets, no decoding."""
     try:
@@ -111,6 +124,8 @@ def cut_renditions(ff, video, audio, lo, hi, out_path, video_args=None, margin=4
                    + video_args + ["-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart",
                                    out_path],
                    check=True, capture_output=True, stdin=subprocess.DEVNULL, timeout=timeout)
+    if os.path.exists(out_path) and os.path.getsize(out_path) < 4096:
+        raise ValueError("the cut came out empty (%s read nothing between %.1f and %.1f s)" % (ff, lo, hi))
     if log:
         log("  cut on one clock: picture from %.3f s, sound from %.3f s on the source's timestamps" % (a, a))
     return out_path
