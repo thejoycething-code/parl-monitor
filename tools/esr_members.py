@@ -153,7 +153,7 @@ def main(argv=None):
                 conn.execute("INSERT OR IGNORE INTO gaps (edition, feed, detail) VALUES (?,?,?)",
                              (today, FEED, "%s: %s" % (region, str(exc)[:200])))
             continue
-        for ch in esm.apply_changes(rows, changes.get(region)):
+        for ch in (esm.apply_changes(rows, changes.get(region)) if rows else []):   # nothing read: no warning
             gaps += 1
             print("  [gap] esr-members %s: the change for %s fits no one deputy; check %s"
                   % (region, ch.get("name"), os.path.relpath(CHANGES, ROOT)))

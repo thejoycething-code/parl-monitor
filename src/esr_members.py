@@ -319,6 +319,11 @@ def party_of(conn, region, name):
                            (region,)).fetchall()
     except Exception:                       # no table yet (a store before 4 December 2026)
         return None
+    return match_party(got, name)
+
+
+def match_party(got, name):
+    """[(listed name, party)] and an asked name -> the one listed person's party under the rule above, else None."""
     asked = set(words(name))
     fits = []
     for row_name, party in got:
