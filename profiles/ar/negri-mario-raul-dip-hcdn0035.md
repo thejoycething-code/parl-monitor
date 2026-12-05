@@ -25,13 +25,14 @@ Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 Recorded positions (32): “AFIRMATIVO” 20, “AUSENTE” 10, “ABSTENCION” 1, “NEGATIVO” 1.
 By area (every vote): abortion: “AFIRMATIVO” 1; assisted dying: “AFIRMATIVO” 1; sex-based rights: “AFIRMATIVO” 5, “AUSENTE” 2; parental rights and education: “AFIRMATIVO” 2; free speech and civil liberties: “AFIRMATIVO” 2, “AUSENTE” 1; surrogacy and embryology: “AFIRMATIVO” 5, “ABSTENCION” 1, “AUSENTE” 1; prostitution and trafficking: “AUSENTE” 6, “AFIRMATIVO” 5, “NEGATIVO” 1; organ donation: “AFIRMATIVO” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 10 Nov 2022 | AUSENTE | Ucr (as listed, not at the vote) | [O.D. 388 - PROTOCOLO VIOLENCIA DE GÉNERO Y/O DISCRIMINACIÓN EN EL DEPORTE - VOT. GRAL. Y PART.](https://votaciones.hcdn.gob.ar/pdf/acta/4659) | sex-based rights, tier 2 |
-| 6 Jul 2022 | AFIRMATIVO | Ucr (as listed, not at the vote) | [o.d. 65 - Acceso de los pacientes a las prestaciones integrales sobre cuidados paliativos en sus distintas modalidades.](https://votaciones.hcdn.gob.ar/pdf/acta/4556) | assisted dying, tier 2 |
+| 6 Jul 2022 | AFIRMATIVO | Ucr (as listed, not at the vote) | [o.d. 65 - Acceso de los pacientes a las prestaciones integrales sobre cuidados paliativos en sus distintas modalidades.](https://votaciones.hcdn.gob.ar/pdf/acta/4556) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 | 12 Nov 2020 | AFIRMATIVO | Ucr (as listed, not at the vote) | [Exp. 84-S-20. Programa Nacional de concientización del Grooming o ciberacoso contra niños, niñas y adolescentes.](https://votaciones.hcdn.gob.ar/pdf/acta/4040) | parental rights and education, free speech and civil liberties, prostitution and trafficking, tier 1 |
 | 24 Apr 2019 | AUSENTE | Unión Cívica Radical (at the vote) | [Expedientes 1203-D-18 OD: 586, 536-D-18 OD: 799, 859-D-17 OD: 541. Votación en general y particular.Modificación sobre garantía extendida.M…](https://votaciones.hcdn.gob.ar/137OT03_06_R03.pdf) | sex-based rights, tier 2 |
 | 4 Jul 2018 | AFIRMATIVO | Unión Cívica Radical (at the vote) | [Expediente 27-S-2017. Votación en General y Particular - Régimen de subsidios especiales para los menores huérfanos de madre por causa de f…](https://votaciones.hcdn.gob.ar/136OE08_22_R10.pdf) | sex-based rights, tier 2 |

@@ -54,6 +54,11 @@
   "last": "2026-12-05",
   "reason": "500"
  },
+ "https://sjconsulta.csjn.gov.ar": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "reason": "The read operation timed out"
+ },
  "https://www.almg.gov.br": {
   "first": "2026-11-21",
   "last": "2026-12-05",

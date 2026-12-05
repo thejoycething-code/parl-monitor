@@ -24,13 +24,14 @@ Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
 Recorded positions (6): “AFIRMATIVO” 4, “AUSENTE” 1, “NEGATIVO” 1.
 By area (every vote): assisted dying: “AFIRMATIVO” 1; sex-based rights: “AFIRMATIVO” 2; prostitution and trafficking: “AFIRMATIVO” 1, “AUSENTE” 1, “NEGATIVO” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 10 Nov 2022 | AFIRMATIVO | PTS-FRENTE DE IZQUIERDA Y DE TRABAJADORES UNIDAD (as listed, not at the vote) | [O.D. 388 - PROTOCOLO VIOLENCIA DE GÉNERO Y/O DISCRIMINACIÓN EN EL DEPORTE - VOT. GRAL. Y PART.](https://votaciones.hcdn.gob.ar/pdf/acta/4659) | sex-based rights, tier 2 |
-| 6 Jul 2022 | AFIRMATIVO | PTS-FRENTE DE IZQUIERDA Y DE TRABAJADORES UNIDAD (as listed, not at the vote) | [o.d. 65 - Acceso de los pacientes a las prestaciones integrales sobre cuidados paliativos en sus distintas modalidades.](https://votaciones.hcdn.gob.ar/pdf/acta/4556) | assisted dying, tier 2 |
+| 6 Jul 2022 | AFIRMATIVO | PTS-FRENTE DE IZQUIERDA Y DE TRABAJADORES UNIDAD (as listed, not at the vote) | [o.d. 65 - Acceso de los pacientes a las prestaciones integrales sobre cuidados paliativos en sus distintas modalidades.](https://votaciones.hcdn.gob.ar/pdf/acta/4556) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 | 24 Nov 2016 | NEGATIVO | PTS - Frente de Izquierda (at the vote) | [Expediente 3805-D-2016 y otro Orden del Día 924 - Votación en General. Ley 24.660 de Pena Privativa de la Libertad. Modificación sobre rein…](https://votaciones.hcdn.gob.ar/proxy/pdf/2016/134OE20_11_R21.pdf) | prostitution and trafficking, tier 2 |
 | 23 Nov 2016 | AFIRMATIVO | PTS - Frente de Izquierda (at the vote) | [Expediente 5789-D-2016 Orden del Día 887 - Votación en General y Particular. Código Penal. Modificación sobre Abuso Sexual.](https://votaciones.hcdn.gob.ar/proxy/pdf/2016/134OE20_10_R21.pdf) | prostitution and trafficking, tier 2 |
 | 8 Oct 2015 | AUSENTE | PTS-FRENTE DE IZQUIERDA Y DE TRABAJADORES UNIDAD (as listed, not at the vote) | [Imprescriptibilidad de la acción penal en los delitos contra la integridad sexual cuyas víctimas sean menores de edad.](https://votaciones.hcdn.gob.ar/pdf/acta/8) | prostitution and trafficking, tier 2 |

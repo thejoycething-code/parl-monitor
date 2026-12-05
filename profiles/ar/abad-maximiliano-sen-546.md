@@ -14,7 +14,7 @@ Argentina, Senado. From the parliamentary monitor's store; positions are as the 
 
 ## 5CA placement
 
-- free speech and civil liberties (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 months ago; consistent (2 items)).
+- free speech and civil liberties (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 months ago; consistent (2 items)).
 - prostitution and trafficking (Senado): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/ar-5ca-*.csv): 1 of these 2 rest on speech readings.
 
@@ -37,7 +37,7 @@ Every vote:
 | 26 Sep 2024 | AFIRMATIVO | UCR - UNIÓN CÍVICA RADICAL (at the vote) | [Ampliación del Registro Nacional de Datos Genéticos.; on: PROYECTO DE LEY EN REVISION QUE MODIFICA SU SIMILAR 26.879 - CREACION DEL REGISTR…](https://www.senado.gob.ar/votaciones/detalleActa/2517) · bill's areas | prostitution and trafficking |
 | 26 Sep 2024 | NEGATIVO | UCR - UNIÓN CÍVICA RADICAL (at the vote) | [Ampliación del Registro Nacional de Datos Genéticos.; on: PROYECTO DE LEY EN REVISION QUE MODIFICA SU SIMILAR 26.879 - CREACION DEL REGISTR…](https://www.senado.gob.ar/votaciones/detalleActa/2516) · bill's areas | prostitution and trafficking |
 | 22 Aug 2024 | AUSENTE | UCR - UNIÓN CÍVICA RADICAL (at the vote) | [Modificación del Código Penal de la Nación sobre la sustracción y/o comercialización de menores de edad.; on: LOSADA Y GALARETTO: PROYECTO…](https://www.senado.gob.ar/votaciones/detalleActa/2486) | prostitution and trafficking, tier 1 |
-| 4 Jul 2024 | AFIRMATIVO | UCR - UNIÓN CÍVICA RADICAL (at the vote) | [Modificación del art. 139 del Código Penal tipificando la sustracción y/o comercialización de menores de edad.; on: LOSADA Y GALARETTO: PRO…](https://www.senado.gob.ar/votaciones/detalleActa/2480) · **with us** (confirmed reading) · their vote meant: to adopt the amendment or part put to the vote (“EN GENERAL: Modificación del art. 139 del Código Penal tipificando la…”) on the text “Modificación del art. 139 del Código Penal tipificando la sustracción y/o…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 4 Jul 2024 | AFIRMATIVO | UCR - UNIÓN CÍVICA RADICAL (at the vote) | [Modificación del art. 139 del Código Penal tipificando la sustracción y/o comercialización de menores de edad.; on: LOSADA Y GALARETTO: PRO…](https://www.senado.gob.ar/votaciones/detalleActa/2480) · **with us** (confirmed reading) · their vote meant: a Yes vote approved, in general, the bill amending article 139 of the Criminal Code to make the taking and trading of minors a specific offence (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 18 Apr 2024 | AFIRMATIVO | UCR - UNIÓN CÍVICA RADICAL (at the vote) | [Acuerdos internacionales relacionados con el Mercosur, servicios aéreos, asistencia jurídica y tratados de extradición. Establecimiento del…](https://www.senado.gob.ar/votaciones/detalleActa/2443) | religious freedom, tier 2 |
 
 ## Committees and groups (17)
@@ -70,7 +70,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 195 of 211 recorded vote(s) (16 absent), 2025-12-26 to 2026-11-26.
+- **Plenary votes** (derived): cast a vote in 208 of 224 recorded vote(s) (16 absent), 2025-12-26 to 2026-11-26.
 
 Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-11-27. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

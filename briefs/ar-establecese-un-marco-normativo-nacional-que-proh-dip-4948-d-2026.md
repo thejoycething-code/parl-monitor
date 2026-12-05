@@ -35,13 +35,13 @@ Other
 
 What: ESTABLECESE UN MARCO NORMATIVO NACIONAL QUE PROHIBA EN JURISDICCION FEDERAL LOS ESTABLECIMIENTOS DE EXPLOTACION SEXUAL EN TODAS SUS MODALIDADES. Who: Basualdo, Carolina. The decision lies with the Senado de la Nación. Where it stands: [CAMPAIGNER: the current stage] (last recorded event: 2026-09-23). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 50 with us, 1 against, 21 undecided or with no record (Senado de la Nación). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 51 with us, 1 against, 20 undecided or with no record (Senado de la Nación). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: ESTABLECESE UN MARCO NORMATIVO NACIONAL QUE PROHIBA EN JURISDICCION FEDERAL LOS ESTABLECIMIENTOS DE EXPLOTACION SEXUAL EN TODAS SUS MODALIDADES. (dip/4948-D-2026)
 - Who: Basualdo, Carolina; Senado de la Nación
 - Stage: ? (2026-09-23)
 - Next date: none published
-- 5CA summary: 50 with us, 1 against, 21 undecided or with no record (Senado de la Nación).
+- 5CA summary: 51 with us, 1 against, 20 undecided or with no record (Senado de la Nación).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 71; all
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 50 with us, 1 against, 21 undecided or with no record (Senado de la Nación).
+1. **Vote arithmetic:** 51 with us, 1 against, 20 undecided or with no record (Senado de la Nación).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -152,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Senado de la Nación): ++ x0  + x50  0 x21  - x0  -- x1. Targets (Y): 71. The sheet is beside this file: ar-establecese-un-marco-normativo-nacional-que-proh-dip-4948-d-2026-5ca.csv.
+Five Column Analysis (Senado de la Nación): ++ x0  + x51  0 x20  - x0  -- x1. Targets (Y): 71. The sheet is beside this file: ar-establecese-un-marco-normativo-nacional-que-proh-dip-4948-d-2026-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -179,3 +179,4 @@ Changelog:
 - 2026-10-31 tools/country_briefs.py refreshed by the builder
 - 2026-11-14 tools/country_briefs.py refreshed by the builder
 - 2026-11-24 tools/country_briefs.py refreshed by the builder
+- 2026-12-05 tools/country_briefs.py refreshed by the builder

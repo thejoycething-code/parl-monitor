@@ -2,15 +2,14 @@
 
 Argentina, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Argentina members](index.md).
 
-- **Party:** IZQUIERDA SOCIALISTA - FRENTE DE IZQUIERDA UNIDAD; latest seen in the member list
+- **Party:** Izquierda Socialista - Frente de Izquierda Unidad; latest seen in the member list
 - **Constituency or region:** BUENOS AIRES
 - **Status:** sitting, on the source's current list
 - **Source id:** `dip/HCDN2278`
 
 ## Length of service
 
-- **Last period ended:** 9 December 2025
-- **Periods:** at least from 10 December 2021 to 9 December 2025 (Cámara de Diputados; IZQUIERDA SOCIALISTA - FRENTE DE IZQUIERDA UNIDAD)
+- **Serving since:** at least 26 August 2026 (Cámara de Diputados; Izquierda Socialista - Frente de Izquierda Unidad; the current unbroken run of periods, as the source dates them)
 - **What the source covers:** each sitting member's current mandate on the Senate and Diputados rosters (the member's own mandate dates); earlier mandates are not read. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
