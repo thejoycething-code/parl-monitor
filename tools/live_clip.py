@@ -1209,6 +1209,15 @@ def _fetch_ebs(req, path, ff, log):
     ebs.fetch_stretch(req["source"], req["from_s"], req["to_s"], path, ff)
 
 
+def _fetch_consilium(req, path, ff, log):
+    """The Council of the EU's video site: only the stretch asked for, the 720p picture and the floor sound
+    cut on their shared clock, fetched under our own user agent (src/consilium.py)."""
+    from src import avsync
+    from src.es_video import user_agent
+    avsync.cut_renditions(ff, req["source"]["video"], req["source"].get("audio"), req["from_s"], req["to_s"],
+                          path, log=log, user_agent=user_agent())
+
+
 def _fetch_holyrood(req, path, ff, log):
     """Holyrood: hear the item's sound outward from the speech's place in the Official Report until its
     opening words are found, then fetch only the speech (src/sp_tv.py)."""
@@ -1232,7 +1241,8 @@ FETCHED = {"sp-tv": ("Scottish Parliament TV", _fetch_holyrood), "us-house": ("H
            "es-cantabria": ("the Parlamento de Cantabria", _fetch_cantabria),
            "es-regional": ("a Spanish regional parliament", _fetch_cantabria),
            "es-youtube": ("the chamber's YouTube channel", _fetch_youtube),
-           "un-webtv": ("UN Web TV", _fetch_un), "ebs": ("EbS", _fetch_ebs)}
+           "un-webtv": ("UN Web TV", _fetch_un), "ebs": ("EbS", _fetch_ebs),
+           "consilium": ("the Council of the EU's video site", _fetch_consilium)}
 
 
 def cut_fetched(req, ff, log=print):

@@ -473,6 +473,22 @@ eu-ebs:
   language: [en, de, fr, it, es, pl, nl, pt, ro, el, hu, cs, sv, bg, da, fi, sk, hr, lt, lv, sl, et, ga, mt]
   captions: en
 
+eu-council:
+  name: the Council of the EU
+  # Chris, 5 December 2026, 11:42: "Ignore robots for the Council of the EU video site". src/consilium.py.
+  status: open
+  fetch: consilium
+  source: "The Council of the EU's video site (video.consilium.europa.eu): its public sessions, with each delegation's turn marked"
+  how: "The day's public sessions from the home page's server render; the session's page carries its agenda items and each delegation's turn (start, stop); the stretch is cut from the stream's 720p picture and floor sound (a01) on their shared clock. robots.txt disallows /api/, which is not called; robots.txt is set aside for this site on Chris's word, for requested sessions only, a few seconds between pages, under our own user agent, nothing past a bot check."
+  terms: "Copyright notice, read 5 December 2026: \"Reproducing content from this website is authorised, provided that: the source is acknowledged; the original meaning or message is not distorted; any change to the content is clearly indicated.\" Audiovisual material falls under the general rules. Notice: \"© European Union, 2026.\""
+  terms_url: https://www.consilium.europa.eu/en/about-site/copyright/
+  credit: "© European Union, {year} – Source: Council of the EU"
+  post_credit: "© European Union, {year} – Source: Council of the EU. Clip edited and captioned by CitizenGO."
+  logo: true
+  retention_days: 30
+  language: [en, de, fr, it, es, pl, nl, pt, ro, el, hu, cs, sv, bg, da, fi, sk, hr, lt, lv, sl, et, ga, mt]
+  captions: en
+
 ch:
   status: open
   source: "Parlament video archive (par-pcache.simplex.tv), linked from the Amtliches Bulletin"

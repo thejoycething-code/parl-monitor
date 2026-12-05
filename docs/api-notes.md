@@ -2200,3 +2200,24 @@ videoteca.parlamento-cantabria.es (no robots.txt; byte ranges answered 206).
   and `subtitles[]` (AWS Transcribe JSON on s3.eu-west-1, one per language, machine-made).
 - No robots.txt on the API host (403), the video host (404) or the thumbnails host (404).
 - `1080p.mp4` is slow to probe (its index at the end); `1080p-qaa.mp4` probes at once.
+
+## The Council of the EU's video site (5 December 2026)
+
+video.consilium.europa.eu, a Remix app. robots.txt disallows /api/ (Chris set robots aside for this site;
+/api/ is still not called).
+
+- Listing: `/home/en?typeIds=<type>&from=YYYY-MM-DD&to=YYYY-MM-DD` (`page=N`, six to a page). `startDate` and
+  `endDate` are ignored. The server render (`window.__remixContext = {...};</script>`) has
+  `state.loaderData["routes/home.$locale"].archivedEvents.results[]`: publicId, eventType, scheduledStart,
+  title (localized). Public sessions: type `53f0bd20-a432-48e5-8a41-abc00d141cd9`. Several configurations can sit
+  on one day (4 December 2026: JHA 28803 and Competitiveness 28805, 28807, 28808).
+- Event: `/event/en/<publicId>`, `loaderData["routes/event.$locale.$publicId"]`: `event.chapters[]` (agenda
+  items) each with `interventions[]` {start, stop, speaker{name, localizedName}}, speakers being delegations;
+  `playUrl` (the master playlist), `categoryName`, `eventTitle`. Localized fields key English as
+  `895faff8-037e-4aec-aa7d-0b754cb9604f`. The delegations list's entries carry `name` here but only
+  `localizedName` on the home page.
+- Stream: streams.public.prd.counavservices.eu/event/<uuid>/index.m3u8: picture 360p to 1080p, sound a01
+  ("Original", LANGUAGE mul, the floor) and a02.. the interpretations. Media playlists are byte ranges into
+  one fragmented MP4 per rendition on vod.prd.counavservices.eu, each dated by #EXT-X-PROGRAM-DATE-TIME. For
+  28805 the 720p starts 08:43:19.541, a01 08:43:19.466; the renditions' timestamps keep the 75 ms step, so
+  turn times are counted from the earlier date and cut with avsync.cut_renditions.

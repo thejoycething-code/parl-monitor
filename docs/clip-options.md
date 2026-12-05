@@ -536,9 +536,9 @@ find it. Captions are the lane's own: the floor sound heard, translated into Eng
 that day falls through to the EP's YouTube channel. Ask: "clip <name> at the European Parliament on 24
 November", or send an item link (audiovisual.ec.europa.eu/en/media/video/I-...) with the times.
 
-The Council's own site (video.consilium.europa.eu) has every public session, but its listing and player sit
-under /api/, which its robots.txt disallows: not fetched. Its sessions are reached through EbS where EbS
-carries them.
+The Council's own site (video.consilium.europa.eu) has every public session, with each delegation's turn
+marked: fetched since Chris's 11:42 word (below), src/consilium.py. A minister asked for by name still goes to
+EbS's transcripts.
 
 ## Fair dealing for the chambers that wanted written permission (5 December 2026)
 
@@ -550,5 +550,19 @@ manual`, `basis: fair-dealing`. "The Australian states would still play as broad
 logo, captions, name plate or crop, the narrow shapes letterboxed, the credit in the post text. A file sent with
 a request is cut now; each chamber's own fetch route follows.
 
-Also 11:42: "Ignore robots for the Council of the EU video site" (video.consilium.europa.eu, whose robots.txt
-disallows /api/).
+## The Council of the EU's video site (5 December 2026)
+
+Chris, 11:42: "Ignore robots for the Council of the EU video site" (video.consilium.europa.eu, whose robots.txt
+disallows /api/). src/consilium.py, config `eu-council` (status open). The /api/ paths are still not called:
+the pages' own server render carries what is needed. Fetched only for a request: the day's listing (public
+sessions), each session's page, its master and two media playlists, then only the stretch, a few seconds
+between pages, under our own user agent; nothing past a bot check; the cut kept 30 days.
+
+The site names delegations, not people ("Ireland", "European Commission"): ask "clip Poland at the
+Competitiveness Council on 4 December" (the longest of the delegation's turns, in the session whose
+configuration the message names), or send a session link with the times ("clip
+https://video.consilium.europa.eu/event/en/28805 from 20:00 to 23:10"). Picture (720p) and floor sound
+("Original", a01) are separate renditions cut on their shared clock; captions in English, the speaker
+centred, as for every clip. Terms: the Council's copyright notice authorises reproduction with the source
+acknowledged, the meaning kept and changes indicated: "© European Union, 2026 – Source: Council of the EU",
+and the post says the clip was edited and links the full session.

@@ -127,7 +127,7 @@ NAMED = [
 NAMES = {"un": "the United Nations", "au-states": "Australia's state and territory parliaments", "ca-on": "Ontario", "ca-qc": "Quebec", "ca-ab": "Alberta", "ca-nl": "Newfoundland and Labrador",
          "ca-nb": "New Brunswick", "ca-mb": "Manitoba", "ca-bc": "British Columbia", "ca-ns": "Nova Scotia",
          "ca-pe": "Prince Edward Island", "ca-sk": "Saskatchewan", "ca-terr": "the territories",
-         "eu": "the European Parliament", "eu-ebs": "the EU's chambers (EbS)", "nl-ek": "the Eerste Kamer", "gb-sct": "the Scottish Parliament",
+         "eu": "the European Parliament", "eu-ebs": "the EU's chambers (EbS)", "eu-council": "the Council of the EU", "nl-ek": "the Eerste Kamer", "gb-sct": "the Scottish Parliament",
          "gb-wls": "the Senedd", "gb-nir": "the Northern Ireland Assembly", "gb-lon": "the London Assembly", "de": "the Bundestag", "de-br": "the Bundesrat", "pl-senat": "the Senat RP", "br-senado": "the Senado Federal", "au": "Australia", "ca": "Canada", "nl": "the Netherlands", "be": "Belgium", "it": "Italy",
          "es": "Spain", "es-cb": "the Parlamento de Cantabria", "es-cl": "the Cortes de Castilla y León",
          "es-ar": "the Cortes de Aragón", "es-ri": "the Parlamento de La Rioja", "es-an": "the Parlamento de Andalucía",
@@ -1135,6 +1135,74 @@ def un_floor(tag, conn, today=None, src=None, speeches=None, page=None, folder=N
     return req
 
 
+def council_floor(tag, conn, today=None, src=None, find=None, play=None, event=None):
+    """A delegation's turn at a public session of the Council of the EU, from the Council's own video site
+    (src/consilium.py): by the delegation and day ("clip Poland at the Competitiveness Council on 4
+    December"), or the session's link with the times -> the request. None when the message isn't about the
+    Council, or names no delegation that spoke (a minister by name goes to EbS's transcripts next)."""
+    from src import clip_describe as cd
+    from src import consilium as co
+    text = tag.get("text") or ""
+    if not co.asked(text) or not re.search(r"\bclip\b", text, re.I):
+        return None
+    today = today or datetime.date.today()
+    public_id, span = co.linked(text), co.span(text)
+    if public_id is not None and span is not None:
+        try:
+            ev = (event or co.event)(public_id)
+        except (OSError, ValueError, KeyError) as e:
+            raise ValueError("The Council's video site didn't give me session %s (%s)." % (public_id, e))
+        who, item, (lo, hi), turns = "", "", span, 1
+    else:
+        day = None
+        if public_id is None:
+            first, day = cd.when(text, today)
+            if first != day:
+                raise ValueError("Which day? Give the session's date (\"clip Poland at the Competitiveness "
+                                 "Council on 4 December\").")
+        try:
+            got = (find or co.find)(day, text, public_id=public_id)
+        except (OSError, ValueError, KeyError) as e:
+            raise ValueError("The Council's video site didn't answer (%s)." % e)
+        if not got:
+            if public_id is not None:
+                raise ValueError("Which delegation, or which minutes? Name the country (\"clip Poland ...\") "
+                                 "or give the times (\"from 20:00 to 23:10\").")
+            return None                     # no delegation named that spoke: EbS's transcripts are tried next
+        ev, who, turns = got[0]["event"], got[0]["who"], len(got[0]["turns"])
+        item, a, b = max(got[0]["turns"], key=lambda t: (t[2] - t[1]).total_seconds())
+    try:
+        z = (play or co.renditions)(ev["play"], day=ev["day"], public_id=ev["publicId"])
+    except (OSError, ValueError) as e:
+        raise ValueError("The Council's stream for session %s didn't answer (%s)." % (ev["publicId"], e))
+    if who:
+        if z["zero"] is None:
+            raise ValueError("The Council's stream for session %s has no clock to cut by." % ev["publicId"])
+        lo = (a - z["zero"]).total_seconds()
+        hi = min((b - z["zero"]).total_seconds(), lo + co.LONGEST)
+    where = ev["category"] or "Council of the EU"
+    found = "%s%s, %s (%s%s), %d:%02d to %d:%02d into the session%s" % (
+        who + " at the " if who else "", where, ev["day"].strftime("%-d %B %Y"), item or ev["title"] or "session",
+        ", session %s" % ev["publicId"], int(lo) // 60, int(lo) % 60, int(hi) // 60, int(hi) % 60,
+        " (%d turns: the longest)" % turns if turns > 1 else "")
+    cfg = (src if src is not None else sources()).get("eu-council") or {}
+    sett = settings("eu-council", cfg)
+    sett["credit"] = co.credit(ev["day"])
+    link = co.PAGE % ev["publicId"]
+    sett["post_credit"] = "%s. Clip edited and captioned by CitizenGO. Full session: %s" % (sett["credit"], link)
+    person = _asked_name(text)
+    if person and (co.named(person, [who]) or co.LINK.search(person)):
+        person = ""                         # the asked "name" is the delegation itself
+    member = {"id": "", "name": person or who, "party": who if person else "", "seat": "",
+              "house": "the " + where, "x": ""}
+    req = {"kind": "consilium", "country": "eu-council", "name": member["name"], "member": member,
+           "source": {"video": z["video"], "audio": z["audio"]}, "from_s": lo, "to_s": hi, "start_s": 0.0,
+           "end_s": 0.0, "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": True,
+           "clean": cd.clean(text), "settings": sett, "link": link, "date": ev["day"].isoformat()}
+    req["found"] = found + warned(terms_warning(cfg))
+    return req
+
+
 def ebs_floor(tag, conn, today=None, src=None, speeches=None, item=None):
     """A speech in one of the EU's chambers from EbS (src/ebs.py): the European Parliament's plenary, the
     Council's public sessions, the Committee of the Regions, the Commission and the European Council. By name
@@ -1324,7 +1392,7 @@ def wls_floor(tag, conn, today=None, find_member=None, get=None, src=None):
 
 # Chambers whose video James Bot fetches itself when a speech is asked for by name, in order.
 FETCHERS = ("es_link_floor", "sct_floor", "wls_floor", "us_floor", "ca_floor", "mx_floor", "pl_floor", "nl_ek_floor", "es_floor", "es_cb_floor", "es_reg_floor",
-            "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
+            "council_floor", "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
 
 
 def fetched(tag, conn, **kw):
