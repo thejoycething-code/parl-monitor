@@ -169,6 +169,15 @@ EU_CHANNELS = {
     "eu": ("UCvU4p_w08osQsrNi_I4ZtDA", "European Parliament", "en"),
 }
 CHANNELS.update(EU_CHANNELS)
+# Slovakia's National Council (5 December 2026; Chris, 17:36: "Try and solve ways around Slovakia (its
+# robots.txt names Claude directly)"). nrsr.sk is never fetched, and STVR's NR SR live channel reads its stream
+# from /json/, which stvr.sk's robots.txt disallows. "Skrátená politika" streams every sitting day whole from
+# the Council's own broadcast ("Záznam: Národná rada Slovenskej republiky NRSR", ten hours, undated: the
+# stream's own date places it), with Slovak captions. Its chairs: "Pán poslanec Vančo, nech sa páči."
+SK_CHANNELS = {
+    "sk": ("UCQyZflelMIrwYVshNa-dUAw", "National Council of the Slovak Republic", "sk"),
+}
+CHANNELS.update(SK_CHANNELS)
 # Canadian provinces whose terms allow clips and who post every sitting on their own channel (5 December 2026):
 # Ontario ("2026-12-03 Question Period"), Alberta ("December 2nd, 2026 - Afternoon Session") and Manitoba
 # ("House Broadcast - November 23, 2026"). Their Speakers call a member by riding, not name ("I recognize the
@@ -196,7 +205,7 @@ SITTING = {"gb-lon": r"plenary|mayor's question time", "de": r"Sitzung des Bunde
            "cr": r"plenario legislativo", "uy-sen": r"sesi[oó]n de la c[aá]mara (de )?senadores|asamblea general",
            "bo-sen": r"sesi[oó]n (ordinaria|extraordinaria)", "ni": r"sesi[oó]n (plenaria|ordinaria)|plenary session",
            "ve": r"sesi[oó]n (ordinaria|especial|extraordinaria) de la asamblea nacional",
-           "eu": r"."}       # every stream is a debate; the channel's videos (explainers) come after them
+           "eu": r".", "sk": r"N[aá]rodn[aá] rada Slovenskej republiky"}       # every stream is a debate; the channel's videos (explainers) come after them
 # one channel for both chambers: a sitting's title says whose it is ("MS House Floor", "MS Senate Floor")
 SHARED = {cc: (r"\bsenate\b" if cc.endswith("-sen") else r"\b(house|assembly)\b")
           for cc, v in US_CHANNELS.items() if sum(1 for w in US_CHANNELS.values() if w[0] == v[0]) > 1}
@@ -431,6 +440,14 @@ def mark_assembly_member(words, i):
     return (0, 4) if ">>" in near or any(_w(words, k) == "please" for k in range(i + 1, i + 5)) else None
 
 
+def mark_paci(words, i):
+    """A Slovak chair: "Pán poslanec Vančo, nech sa páči." (the name before), now and then "Nech sa páči, pani
+    poslankyňa Jurík" (after); a speaker's "čo sa im páči" is no handover."""
+    if _w(words, i) != "paci" or _w(words, i - 1) != "sa" or _w(words, i - 2) != "nech":
+        return None
+    return (8, 4)
+
+
 def mark_change(words, i):
     """The European Parliament's chair: the member named just before the captions' change of speaker ("I give
     the floor to Mr Mincev. >>", "Thank you. Susanna Ceccardi. >>"), the speech after it."""
@@ -438,7 +455,7 @@ def mark_change(words, i):
 
 
 MARKERS = {"eu": mark_change, "gb-lon": mark_assembly_member, "gb-nir": mark_called, "de": mark_wort, "de-br": mark_wort, "pl-senat": mark_prosze,
-           "br-senado": mark_palavra}
+           "br-senado": mark_palavra, "sk": mark_paci}
 ONE_VOICE = {"gb-lon"}             # the Mayor answers a member without the Chair's handover
 CALLED = set(MARKERS)              # their chairs name the member around a handover word of their own
 

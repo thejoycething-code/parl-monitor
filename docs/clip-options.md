@@ -576,8 +576,14 @@ and the post says the clip was edited and links the full session.
 - **Italy, Chamber of Deputies** (src/it_camera.py, `it_floor`): WebTV's Assemblea page (the latest sittings)
   and the sitting's index of speeches (speaker, start, length) against its MP4. Ask "clip <name> in the Italian
   Chamber on 4 December". The Senate (webtv.senato.it) is still sent as a file.
-- **Slovakia**: tv.nrsr.sk and www.nrsr.sk's robots.txt names ClaudeBot, Claude-User and the other Claude
-  agents: never fetched. Sent as a file.
+- **Slovakia** (src/es_youtube.py `sk`, `es_yt_floor`; Chris, 17:36, "Try and solve ways around Slovakia"):
+  tv.nrsr.sk and www.nrsr.sk's robots.txt names ClaudeBot, Claude-User and the other Claude agents: never
+  fetched. STVR's NR SR live channel (stvr.sk/televizia/live-nr-sr) reads its stream from stvr.sk/json/, which
+  its robots.txt disallows, and keeps no archive. TASR's channel posts excerpts only. "Skrátená politika", a
+  third party, streams each sitting day whole from the Council's own broadcast ("Záznam: Národná rada
+  Slovenskej republiky NRSR", about ten hours, undated: the stream's own date places it) with Slovak captions;
+  the chair's "Pán poslanec Vančo, nech sa páči" names the speaker. Credited to the Council. Ask "clip Jozef
+  Vančo in the Slovak Parliament on 4 December".
 - **Hungary** (src/hu_video.py, `hu_floor`; Chris, 17:36, "Try and solve ways around ... Hungary (behind a
   CAPTCHA)"): parlament.hu's video pages are still not read. The Assembly streams each sitting day whole on its
   own YouTube channel (@OrszaggyulesELO, "2026. december 2. - Az Országgyűlés ülésének élő közvetítése"), and

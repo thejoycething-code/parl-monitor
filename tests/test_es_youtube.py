@@ -618,3 +618,43 @@ class DevolvedRoles(unittest.TestCase):
                          "SNP MSP Heather Anderson")
         self.assertEqual(lw.who_of({"name": "Rhun ap Iorwerth", "party": "Plaid Cymru", "house": "Senedd"}),
                          "Plaid Cymru MS Rhun ap Iorwerth")
+
+
+class Slovakia(unittest.TestCase):
+    """The National Council of the Slovak Republic, from the whole-day streams of its broadcast on "Skrátená
+    politika" (5 December 2026): the sitting of 4 December, captions trimmed to the stretches around each "nech
+    sa páči"."""
+
+    def words(self):
+        import json
+        import os
+        path = os.path.join(os.path.dirname(__file__), "fixtures", "sk_youtube", "captions-Urd1OmARnGU.json")
+        with open(path, encoding="utf-8") as fh:
+            return [tuple(w) for w in json.load(fh)]
+
+    def test_the_name_before_nech_sa_paci(self):
+        vanco = yt.turns_en(self.words(), "Jozef Vančo", marker=yt.MARKERS["sk"])
+        self.assertEqual([413, 2313, 4418, 6944], [round(a) for a, _b in vanco])
+        self.assertEqual(549, round(vanco[-1][1] - vanco[-1][0]))   # the rapporteur's turn, to the next handover
+
+    def test_a_speakers_own_paci_is_no_handover(self):
+        words = said("Pán poslanec Pročko, nech sa páči. >> Ďakujem. A bude robiť to, čo sa im páči. Koniec.", 0.0)
+        self.assertEqual(1, len([i for i in range(len(words)) if yt.mark_paci(words, i)]))
+
+    def test_the_day_is_the_streams_own(self):
+        listed = [("L", "LIVE: Národná rada Slovenskej republiky NRSR"),
+                  ("U", "Záznam: Národná rada Slovenskej republiky NRSR"),
+                  ("P", "Záznam: Národná rada Slovenskej republiky NRSR"),
+                  ("x", "Deň 04 - Nahrávka z Poľovníckej chaty v Čifároch")]
+        dates = {"L": datetime.date(2026, 12, 5), "U": datetime.date(2026, 12, 4), "P": datetime.date(2026, 12, 3)}
+        got = yt.speeches("sk", datetime.date(2026, 12, 4), "Jozef Vančo", list_fn=lambda _c: listed,
+                          captions_fn=lambda v, *_a: self.words() if v == "U" else [],
+                          facts_fn=lambda v, _l=None: (dates.get(v), None))
+        self.assertEqual({"U"}, {g["video"] for g in got})
+        self.assertEqual(6944, round(got[0]["at"]))                     # the longest first
+
+    def test_named_and_credited_as_the_councils(self):
+        self.assertEqual("sk", fc.named_country("clip Jozef Vančo in the Slovak Parliament on 4 December"))
+        src = fc.sources()["sk"]
+        self.assertEqual(src["channel"], yt.CHANNELS["sk"][0])
+        self.assertEqual("Video: Národná rada SR", src["credit"])

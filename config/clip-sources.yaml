@@ -756,16 +756,24 @@ sk:
   route: attached-file
   name: Národná rada Slovenskej republiky
   credit: "Video: Národná rada SR"
-  post_credit: "Video: Národná rada SR (tv.nrsr.sk), used for reporting and comment."
+  post_credit: "Video: Národná rada SR (its broadcast, as streamed on YouTube by Skrátená politika), used for reporting and comment."
   logo: true
   retention_days: 30
   language: sk
-  source: "NR SR video archive (tv.nrsr.sk, each speech's own video)"
+  source: "NR SR broadcast, streamed whole by Skrátená politika on YouTube"
   terms: >-
     Speeches are collected from 11 October 2026 (tools/sk_chamber.py), each
     with its own video link. No reuse terms found on 3 December 2026, and the
     Kancelaria limited automated access to /opendata/ on 21 October 2026:
     ask with the pending request before any clip.
+  # Chris, 5 December 2026 (17:36): "Try and solve ways around Slovakia (its robots.txt names Claude
+  # directly)". tv.nrsr.sk and www.nrsr.sk are never fetched; STVR's NR SR live channel reads its stream from
+  # stvr.sk/json/, which its robots.txt disallows. "Skrátená politika" streams each sitting day whole from the
+  # Council's own broadcast ("Záznam: Národná rada Slovenskej republiky NRSR"), with Slovak captions: by name
+  # and day, the chair's "Pán poslanec Vančo, nech sa páči" (src/es_youtube.py). A third party's relay: the
+  # picture and the credit are the Council's.
+  fetch: youtube
+  channel: UCQyZflelMIrwYVshNa-dUAw
 
 it:
   # Chris, 5 December 2026 (11:42): "Clip all under fair dealing: The Australian states, Croatia, Slovakia,
