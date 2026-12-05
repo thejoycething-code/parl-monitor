@@ -74,6 +74,11 @@ class UnWebTv(unittest.TestCase):
         self.assertIsNone(fc.un_floor({"text": "clip Tom Smith in the Georgia General Assembly on 3 December"},
                                       sqlite3.connect(":memory:")))
 
+    def test_named_so_a_thread_takes_it_as_a_new_request(self):
+        self.assertEqual(fc.named_country("clip the United Kingdom at the Security Council on 3 December"), "un")
+        self.assertEqual(fc.named_country("clip Spain at the UN General Assembly on 3 December"), "un")
+        self.assertNotEqual(fc.named_country("clip Tom Smith in the Georgia General Assembly on 3 December"), "un")
+
     def test_the_decision_is_recorded(self):
         entry = fc.sources()["un"]
         self.assertEqual(entry["basis"], "fair-dealing")

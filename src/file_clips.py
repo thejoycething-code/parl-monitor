@@ -59,6 +59,8 @@ NAMED = [
                   r"western australia|south australia|tasmania|tasmanian|northern territory|"
                   r"act legislative assembly)\b"),
     ("au", r"\b(australia|australian|canberra|parlview|house of representatives|senate estimates)\b"),
+    ("un", r"\b(united nations|un web ?tv|webtv\.un\.org|security council|unga|human rights council)\b|"
+           r"\b(un|u\.n\.)\b.{0,30}\bgeneral assembly\b"),
     ("eu", r"\b(european parliament|europarl|parlement europ[ée]en|parlamento europeo|europ[äa]isches parlament|"
            r"strasbourg|ep plenary|meps?)\b|multimedia\.europarl\.europa\.eu"),
     ("ca-on", r"\b(ontario|queen's park|legislative assembly of ontario)\b"),
@@ -117,7 +119,7 @@ NAMED = [
            r"capitol hill)\b|\bu\.?s\.? (house|senate|congress|representative|senator)\b"),
 ]
 
-NAMES = {"au-states": "Australia's state and territory parliaments", "ca-on": "Ontario", "ca-qc": "Quebec", "ca-ab": "Alberta", "ca-nl": "Newfoundland and Labrador",
+NAMES = {"un": "the United Nations", "au-states": "Australia's state and territory parliaments", "ca-on": "Ontario", "ca-qc": "Quebec", "ca-ab": "Alberta", "ca-nl": "Newfoundland and Labrador",
          "ca-nb": "New Brunswick", "ca-mb": "Manitoba", "ca-bc": "British Columbia", "ca-ns": "Nova Scotia",
          "ca-pe": "Prince Edward Island", "ca-sk": "Saskatchewan", "ca-terr": "the territories",
          "eu": "the European Parliament", "nl-ek": "the Eerste Kamer", "gb-sct": "the Scottish Parliament",
