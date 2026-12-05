@@ -260,6 +260,19 @@ every Senado reply carries the warning line. Live tests: Ricarda Lang, Bundestag
 1:24:37); Boris Rhein, Bundesrat 20 November; Krzysztof Brejza, Senat 26 November; Izalci Lucas, Senado
 2 December. The Spanish Senado stays file-only: senado.es answers 403 and its channel carries no plenaries.
 
+## The Dominican Republic and Guatemala by name (5 December 2026)
+
+Both chambers post every sitting on their own YouTube channels: the Cámara de Diputados RD
+(UCG3gW8j5ILGpBN0EoO0yOJg, "Sesión Ordinaria No.028, miércoles 02 de diciembre 2026", and a video per floor
+speech) and the Congreso de Guatemala (UCg27KalFYqF2nRpR129L4Nw, "#SesiónExtraordinaria ... 04/12/2026").
+Their chairs name the member after "tiene la palabra", as Argentina's do. Built without asking under Chris's
+rule; the Cámara's site says "Todos los derechos reservados", so every Dominican reply carries the warning.
+Live tests: Wandy Batista and José David Báez, 2 December; José Chic, Guatemala, 4 December.
+
+Still to do by this route, once a chamber's own channel is confirmed: Croatia's Internet TV Hrvatskoga sabora
+(UCZPtjvmbCqm2Wbl2FCsXb4Q) posts every sitting day ("1 12 2026 - 13. sjednica") but without captions, so it
+needs the Sabor's own timed record instead.
+
 ## United States: the states, the territories and the Senate (5 December 2026)
 
 Chris, 5 December 2026: "I want US congress and all local legislatures too".

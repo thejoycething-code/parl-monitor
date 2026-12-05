@@ -88,6 +88,8 @@ NAMED = [
     ("es-ct", r"\b(catalunya|catalu[nñ]a|catalonia|catalan parliament)\b"),
     ("es-cm", r"\b(castilla[- ]la mancha|cortes de castilla-la mancha)\b"),
     ("es-vc", r"\b(corts valencianes|valencia|valencian|comunitat valenciana)\b"),
+    ("do", r"\b(dominican republic|rep[uú]blica dominicana|dominicana|dominican)\b"),
+    ("gt", r"\b(guatemala|guatemalan|guatemalteco)\b"),
     ("es", r"\b(spain|spanish|congreso de los diputados|(?<!canal del )congreso)\b"),
     ("pt", r"\b(portugal|portuguese|assembleia da rep[uú]blica)\b"),
     ("br", r"\b(brazil|brazilian|c[aâ]mara dos deputados|senado federal)\b"),

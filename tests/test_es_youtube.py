@@ -374,3 +374,29 @@ class SecondChambers(unittest.TestCase):
         self.assertIn("propaganda", fc.terms_warning(src["br-senado"]))
         for cc in ("de", "de-br", "pl-senat", "br-senado"):
             self.assertEqual(src[cc]["channel"], yt.CHANNELS[cc][0], cc)
+
+
+class DominicanRepublicAndGuatemala(unittest.TestCase):
+    """The Cámara de Diputados RD and the Congreso de Guatemala on their own channels (5 December 2026)."""
+
+    def test_titles_and_the_name_after_the_handover(self):
+        day = datetime.date(2026, 12, 2)
+        listed = [("s", "EN VIVO |Segunda Legislatura Ordinaria 2026 Sesión Ordinaria No.028, miércoles 02 de "
+                        "diciembre 2026."), ("x", "Sesión Ordinaria No.026, martes 01 de diciembre 2026.")]
+        self.assertEqual([i for i, _t in yt.on_day(listed, day, "do")], ["s"])
+        self.assertEqual([i for i, _t in yt.on_day([("g", "#EnVivo: 58ª Sesión Ordinaria. 10/11/2026")],
+                                                   datetime.date(2026, 11, 10), "gt")], ["g"])
+        self.assertTrue(yt.name_after("do") and yt.name_after("gt"))
+        words = (said("Bien, tiene la palabra el diputado Wandy Batista.", 0.0)
+                 + said("Gracias, presidente. Buenas tardes, colegas todos. " * 3, 4.0)
+                 + said("Ahora tiene la palabra el colega Paulino.", 40.0))
+        self.assertEqual(len(yt.turns(words, "Wandy Batista", after=True)), 1)
+
+    def test_naming_them_before_spain(self):
+        for text, cc in (("clip Wandy Batista on 2 December, Dominican Republic", "do"),
+                         ("clip Ana Pérez on 10 November, Congreso de Guatemala", "gt"),
+                         ("clip Blanca Armario on 24 February, Congreso", "es")):
+            self.assertEqual(fc.named_country(text), cc, text)
+        src = fc.sources()
+        self.assertIn("derechos reservados", fc.terms_warning(src["do"]))
+        self.assertEqual(fc.terms_warning(src["gt"]), "")

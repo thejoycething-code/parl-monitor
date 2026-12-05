@@ -126,13 +126,21 @@ SECOND_CHANNELS = {
     "br-senado": ("UCLgti7NuK0RuW9wty-fxPjQ", "Senado Federal", "pt"),
 }
 CHANNELS.update(SECOND_CHANNELS)
+# Latin American chambers on their own channels (5 December 2026), whose chairs speak like Argentina's: "tiene
+# la palabra el diputado Wandy Batista" (the name after)
+LATAM_CHANNELS = {
+    "do": ("UCG3gW8j5ILGpBN0EoO0yOJg", "Cámara de Diputados de la República Dominicana", "es"),
+    "gt": ("UCg27KalFYqF2nRpR129L4Nw", "Congreso de la República de Guatemala", "es"),
+}
+CHANNELS.update(LATAM_CHANNELS)
 # the whole sitting's video, where a channel also posts its parts (the Bundestag's agenda items) or other
 # events: only these are searched, by the date in the title or else the video's own date
 SITTING = {"de": r"Sitzung des Bundestages", "de-br": r"Plenarsitzung des Bundesrates",
            "pl-senat": r"posiedzenie senatu",
            # TV Senado names a plenary by its business ("Senado analisa Fundo Constitucional do DF e outras
            # medidas – 2/12/26"); its committees go by their initials ("CAS analisa ...")
-           "br-senado": r"\bsess[aã]o\b|\bplen[aá]rio\b|^(senado|congresso) (analisa|vota|aprova|debate)\b"}
+           "br-senado": r"\bsess[aã]o\b|\bplen[aá]rio\b|^(senado|congresso) (analisa|vota|aprova|debate)\b",
+           "do": r"sesi[oó]n|intervenci[oó]n|discurso", "gt": r"sesi[oó]n"}
 # one channel for both chambers: a sitting's title says whose it is ("MS House Floor", "MS Senate Floor")
 SHARED = {cc: (r"\bsenate\b" if cc.endswith("-sen") else r"\b(house|assembly)\b")
           for cc, v in US_CHANNELS.items() if sum(1 for w in US_CHANNELS.values() if w[0] == v[0]) > 1}
@@ -211,7 +219,7 @@ def date_forms(day, cc=""):
                 day.strftime("%d/%m/%Y"), "%d/%d/%d" % (day.day, day.month, day.year)}
     mes = MESES[day.month - 1]
     return {"%d de %s de %d" % (day.day, mes, day.year), "%02d de %s de %d" % (day.day, mes, day.year),
-            "%d de %s %d" % (day.day, mes, day.year), "%02d.%02d.%d" % (day.day, day.month, day.year),
+            "%d de %s %d" % (day.day, mes, day.year), "%02d de %s %d" % (day.day, mes, day.year), "%02d.%02d.%d" % (day.day, day.month, day.year),
             "%02d-%02d-%02d" % (day.day, day.month, day.year % 100), "%d-%d-%d" % (day.day, day.month, day.year),
             "%02d_%02d_%d" % (day.day, day.month, day.year),
             day.strftime("%Y%m%d"), day.strftime("%d/%m/%Y"), "%d/%d/%d" % (day.day, day.month, day.year),
@@ -255,7 +263,7 @@ def words_of(json3):
 
 def name_after(cc):
     """Argentina's chairs name the member after "tiene la palabra"; Spain's before it."""
-    return str(cc).startswith("ar-")
+    return str(cc).startswith("ar-") or cc in LATAM_CHANNELS
 
 
 def turns(words, name, after=False):

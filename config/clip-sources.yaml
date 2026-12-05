@@ -1069,8 +1069,22 @@ mx:
   language: es
 
 do:
-  status: needs-agreement
+  name: Cámara de Diputados de la República Dominicana
+  # built without asking (Chris's standing rule, 4 December 2026): by name and day (5 December 2026), the
+  # sitting or the member's own floor-speech video on the Cámara's YouTube channel (src/es_youtube.py)
+  status: manual
   agreement: null
+  route: attached-file
+  fetch: youtube
+  channel: UCG3gW8j5ILGpBN0EoO0yOJg
+  credit: "Video: Cámara de Diputados RD"
+  post_credit: "Video: Cámara de Diputados de la República Dominicana (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+  warning: >-
+    the Cámara reserves all rights to its video ("Todos los derechos
+    reservados") and we have not asked. Check before posting.
   source: "Cámara de Diputados de la República Dominicana (YouTube CamaraDiputadosRD)"
   terms: >-
     Video on YouTube and Facebook only. The site's 'Términos de uso' link is a
@@ -1080,8 +1094,19 @@ do:
     ClaudeBot in robots.txt: never fetched. docs/clip-options.md (research, 4 December 2026).
 
 gt:
-  status: needs-agreement
+  name: Congreso de la República de Guatemala
+  # built without asking (Chris's standing rule): by name and day (5 December 2026), the session on the
+  # Congreso's own YouTube channel (src/es_youtube.py); www.congreso.gob.gt itself is not fetched
+  status: manual
   agreement: null
+  route: attached-file
+  fetch: youtube
+  channel: UCg27KalFYqF2nRpR129L4Nw
+  credit: "Video: Congreso de la República de Guatemala"
+  post_credit: "Video: Congreso de la República de Guatemala (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
   source: "Congreso de la República de Guatemala (Facebook and YouTube)"
   terms: >-
     No reuse terms found; www.congreso.gob.gt is behind Incapsula for the
