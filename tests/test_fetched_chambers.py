@@ -203,7 +203,7 @@ class Dispatch(unittest.TestCase):
             self.assertEqual(src[cc]["status"], "manual")
             self.assertFalse(fc.settings(cc, src[cc])["logo"])
         self.assertEqual(fc.settings("gb-sct", src["gb-sct"])["edits"], "trim-only")
-        self.assertIsNone(fc.settings("gb-wls", src["gb-wls"])["language"])        # Welsh or English
+        self.assertEqual(fc.settings("gb-wls", src["gb-wls"])["language"], ["cy", "en"])   # Welsh or English
         self.assertEqual(fc.named_country("clip Stephen Kerr at Holyrood"), "gb-sct")
         self.assertEqual(fc.named_country("clip it, Senedd"), "gb-wls")
         self.assertEqual(fc.named_country("Bundestag speech"), "de")

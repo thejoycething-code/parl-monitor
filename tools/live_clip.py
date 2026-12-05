@@ -1029,11 +1029,15 @@ def cut_file(req, ff, log=print):
     wdir = os.path.join(out_folder, "windows")
     os.makedirs(wdir, exist_ok=True)
     stem = os.path.join(wdir, "file-%s" % rid)
-    lang = cfg.get("language", "en")                       # None: detected (src/file_clips.settings)
+    lang = cfg.get("language", "en")                       # a list: the likeliest of the chamber's languages
     log("  request %s: hearing the file sent (%s)" % (rid, os.path.basename(path)))
+    alignclip.HEARD.clear()
     words = [tuple(w) for w in alignclip.transcribe(path, stem + ".wav", ff, model_size=cfg.get("whisper_model")
                                                      or "small.en", words_json=stem + ".words.json",
-                                                     log=lambda *_x: None, language=lang)]
+                                                     log=lambda *_x: None, language=lang,
+                                                     captions=cfg.get("captions"))]
+    heard_note = ("captions translated into English from %s by machine" % LANGUAGES.get(
+        alignclip.HEARD.get("language"), alignclip.HEARD.get("language"))) if alignclip.HEARD.get("translated") else ""
     if not words:
         raise ValueError("I couldn't hear any speech in the video you sent.")
     dur = _duration(ff, path) or words[-1][2]
@@ -1061,6 +1065,8 @@ def cut_file(req, ff, log=print):
             "passage": lw.text_of(said, 0, len(said)) or "", "clean": bool(req.get("clean")),
             "post_credit": cfg.get("post_credit") or "", "house_name": "",
             "date": req.get("date") or "", "from_file": True}
+    if heard_note:
+        clip["note"] = heard_note
     files = render(out_folder, clip, member, cfg, ff, words, [], source=(path, 0.0), log=log)
     if not files:
         raise ValueError("The cut failed.")
@@ -1154,6 +1160,13 @@ def _fetch_youtube(req, path, ff, log):
     """A Spanish chamber's own YouTube channel: only the stretch asked for (src/es_youtube.py)."""
     from src import es_youtube as yt
     yt.fetch_stretch(req["video"], req["from_s"], req["to_s"], path, ff)
+
+
+LANGUAGES = {"de": "German", "fr": "French", "it": "Italian", "es": "Spanish", "pl": "Polish", "nl": "Dutch",
+             "pt": "Portuguese", "ro": "Romanian", "el": "Greek", "hu": "Hungarian", "cs": "Czech", "sv": "Swedish",
+             "bg": "Bulgarian", "da": "Danish", "fi": "Finnish", "sk": "Slovak", "hr": "Croatian", "lt": "Lithuanian",
+             "lv": "Latvian", "sl": "Slovenian", "et": "Estonian", "ga": "Irish", "mt": "Maltese", "ru": "Russian",
+             "zh": "Chinese", "ar": "Arabic", "cy": "Welsh"}
 
 
 def _fetch_un(req, path, ff, log):

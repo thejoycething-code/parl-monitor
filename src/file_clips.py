@@ -313,8 +313,12 @@ def settings(cc, entry):
             # the source's own mark, kept on screen in the narrow shapes ([x, y, w, h] on 1920x1080)
             "keep_mark": list(entry["keep_mark"]) if entry.get("keep_mark") else None,
             # language: null in the entry means detect it (the Senedd: Welsh or English)
-            "posts": "plain", "whisper_model": "small" if entry.get("language", "en") != "en" else "small.en",
+            # the chamber's languages: a code, or a list Whisper chooses among (never one outside it); the
+            # captions' language ("en" for the European Parliament and the UN: other languages translated)
+            "posts": "plain", "whisper_model": "small" if (entry.get("language", "en") != "en"
+                                                           or entry.get("captions") not in (None, "en")) else "small.en",
             "language": entry.get("language", "en"),
+            "captions": entry.get("captions"),
             # whose style the clip wears (src/socialcut.BRANDS): HazteOir for Spain, CitizenGO elsewhere
             "brand": entry.get("brand") or "citizengo",
             # the source's own burned-in graphics to blur in the social shapes ([[x, y, w, h], ...] on
@@ -345,11 +349,29 @@ def brand_asked(text):
     return None
 
 
+LANGUAGE_NAMES = {"english": "en", "welsh": "cy", "irish": "ga", "gaelic": "gd", "french": "fr", "german": "de",
+                  "spanish": "es", "italian": "it", "portuguese": "pt", "polish": "pl", "dutch": "nl",
+                  "hungarian": "hu", "croatian": "hr", "slovak": "sk", "catalan": "ca", "basque": "eu",
+                  "galician": "gl", "arabic": "ar", "russian": "ru", "chinese": "zh"}
+
+
+def captions_asked(text):
+    """"captions in French" -> "fr", else None."""
+    m = re.search(r"\b(?:captions?|subtitles?|subs)\s+in\s+([A-Za-z]+)", text or "", re.I)
+    return LANGUAGE_NAMES.get(m.group(1).lower()) if m else None
+
+
 def with_brand(req, text):
-    """The brand asked for in the message, over the chamber's own."""
+    """The brand asked for in the message, over the chamber's own; and the captions' language, if asked
+    ("captions in French"), over the chamber's default."""
     asked = brand_asked(text)
     if req is not None and asked and isinstance(req.get("settings"), dict):
         req["settings"]["brand"] = asked
+    lang = captions_asked(text)
+    if req is not None and lang and isinstance(req.get("settings"), dict):
+        req["settings"]["captions"] = lang
+        if req["settings"].get("whisper_model") == "small.en" and lang != "en":
+            req["settings"]["whisper_model"] = "small"
     return req
 
 

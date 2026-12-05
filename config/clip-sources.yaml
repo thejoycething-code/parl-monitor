@@ -303,7 +303,7 @@ ca-nb:
   credit: "Video: Legislative Assembly of New Brunswick"
   logo: true
   retention_days: 30
-  language: null        # English or French per speech: detected
+  language: [en, fr]    # English or French per speech: the likelier of the two
 
 ca-mb:
   status: manual
@@ -398,7 +398,11 @@ eu:
   credit: "© European Union, {year} – Source: European Parliament"
   logo: true
   retention_days: 30
-  language: null        # any of the EU's languages: detected
+  # Chris, 5 December 2026: "EU and UN subs should default to English": a speech in another of the EU's
+  # languages is captioned in English (Whisper's translation; the YouTube streams are mostly the English
+  # interpretation already); "captions in French" asks otherwise
+  language: [en, de, fr, it, es, pl, nl, pt, ro, el, hu, cs, sv, bg, da, fi, sk, hr, lt, lv, sl, et, ga, mt]
+  captions: en
   # By name and day as well (5 December 2026): the debates the Parliament streams whole on its own YouTube
   # channel (src/es_youtube.py), English interpretation, the chair's handover before the captions' change of
   # speaker. The YouTube link to the whole debate is the "URL link of the complete item" the terms ask for.
@@ -436,7 +440,10 @@ un:
   post_credit: "Video: UN Web TV, United Nations (webtv.un.org), used for reporting and comment."
   logo: true             # ours, never the UN's emblem
   retention_days: 30
-  language: en
+  # the floor sound is kept; captions in English ("EU and UN subs should default to English"): a speech in
+  # another of the UN's languages is translated
+  language: [en, fr, es, ru, zh, ar]
+  captions: en
 
 ch:
   status: open
@@ -460,7 +467,7 @@ ch:
   post_credit: "Video: (c) ParlCH"
   logo: false
   retention_days: 30
-  language: null        # German, French or Italian per speech: detected
+  language: [de, fr, it] # German, French or Italian per speech: the likeliest
 
 at:
   status: open
@@ -564,7 +571,7 @@ ie:
   post_credit: "Video: Oireachtas TV, © Houses of the Oireachtas, reproduced under the Oireachtas (Broadcast Proceedings) PSI Licence"
   logo: true
   retention_days: 30
-  language: null        # English or Irish per speech: detected
+  language: [en, ga]    # English or Irish per speech: the likelier
 
 be:
   status: needs-agreement
@@ -589,7 +596,7 @@ be:
   post_credit: "Video: La Chambre / De Kamer (media.lachambre.be)"
   logo: true
   retention_days: 30
-  language: null        # Dutch or French per speech: detected
+  language: [nl, fr]    # Dutch or French per speech: the likelier
 
 br:
   status: manual
@@ -1374,7 +1381,7 @@ gb-wls:
   edits: trim-only        # captions allowed, nothing else altered
   logo: false
   credit: "Video: Senedd Cymru / Welsh Parliament (senedd.tv)"
-  language: null          # Welsh or English: detected
+  language: [cy, en]      # Welsh or English: the likelier
   decision: "Chris, 4 December 2026: wire it into James Bot (attached file)."
   source: "Senedd.tv (its clip and download tool)"
   terms: >-

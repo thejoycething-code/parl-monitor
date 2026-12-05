@@ -447,3 +447,17 @@ day for Chris to send (Sejm: Biuro Obsługi Medialnej; Eerste Kamer: press offic
    on 4 December.
 4. **ALESP, Bayern, Rheinland-Pfalz, Campania, California Senate**: one email or
    one reading each to confirm campaign use.
+
+## Caption languages: pinned, and English for the EU and the UN (5 December 2026)
+
+Whisper heard David McAllister's English speech in the European Parliament as Welsh, because the EU's entry left
+the language to detection. Chris: "EU and UN subs should default to English". Now no chamber detects freely:
+`language` is one code or the chamber's own list ([cy, en] for the Senedd, [en, ga] for the Oireachtas, [nl, fr]
+for Belgium, [de, fr, it] for Switzerland, [en, fr] for New Brunswick), and Whisper takes the likeliest of those
+only (src/alignclip.pinned). The European Parliament and the UN carry `captions: en`: a speech in another of their
+languages is captioned by Whisper's translation into English, and the reply says so ("captions translated into
+English from German by machine"); the clip keeps the floor sound. The European Parliament's YouTube streams are
+mostly its English interpretation already. "Captions in French" (or subtitles in ...) in a request asks for
+another language. Using the UN's English interpretation track for the captions instead of a translation is not
+built yet.
+
