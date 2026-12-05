@@ -5583,8 +5583,18 @@
       "sha256": "055ff9aa3327e3dac896e50c0eeb2114f6584e488e1c70ddb41cf7f1cdd0c8ad"
     },
     "2026-12-05": {
-      "bytes": 19342164,
+      "bytes": 25515235,
       "feeds": [
+        "at-agenda",
+        "at-chamber",
+        "at-courts",
+        "at-govdocs",
+        "at-landtage",
+        "at-ministers",
+        "at-petitions",
+        "at-regional-agenda",
+        "at-ris",
+        "at-rollcalls",
         "be-agenda",
         "be-chamber",
         "be-govdocs-health",
@@ -5615,13 +5625,14 @@
         "it-regions",
         "it-rollcalls",
         "it-secleg",
-        "member-intel"
+        "member-intel",
+        "member-service"
       ],
-      "files": 2005,
-      "parts": 3,
+      "files": 2416,
+      "parts": 4,
       "published_by": "local",
-      "published_utc": "2026-12-05T03:05:33Z",
-      "sha256": "662487219be561499530db8f1891f879249a6c0ee32bf29e3dd19fb1742ca1b1"
+      "published_utc": "2026-12-05T03:19:10Z",
+      "sha256": "ee2f1e2b7b2873025cd26f5d068da034a8ca95350b35e3648e7dfad22d5d8879"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

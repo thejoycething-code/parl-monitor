@@ -55,9 +55,9 @@ The latest 20:
 
 35 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (10)
+## Committees and groups (11)
 
-- **Committees:** **Ausschuss für Menschenrechte und Volksanwaltschaft (Mitglied, since 7 March 2025)** (on our ground: the human rights committee); **Justizausschuss (Mitglied, since 7 March 2025)** (on our ground: the justice committee); Ausschuss für Bauten und Wohnen (Ersatzmitglied, since 7 March 2025); Ausschuss für Konsumentenschutz (Mitglied, since 7 March 2025); Ausschuss für Konsumentenschutz (Schriftführer, since 11 March 2025); Rechnungshofausschuss (Mitglied, since 7 March 2025); Sportausschuss (Ersatzmitglied, since 7 March 2025); Verfassungsausschuss (Ersatzmitglied, since 7 March 2025).
+- **Committees:** **Ausschuss für Menschenrechte und Volksanwaltschaft (Mitglied, since 7 March 2025)** (on our ground: the human rights committee); **Justizausschuss (Mitglied, since 7 March 2025)** (on our ground: the justice committee); Ausschuss für Bauten und Wohnen (Ersatzmitglied, since 7 March 2025); Ausschuss für Konsumentenschutz (Mitglied, since 7 March 2025); Ausschuss für Konsumentenschutz (Schriftführer, since 11 March 2025); Rechnungshofausschuss (Mitglied, since 7 March 2025); Sportausschuss (Ersatzmitglied, since 7 March 2025); Unterausschuss des Außenpolitischen Ausschusses: Südtirol (Mitglied, since 2 December 2026); Verfassungsausschuss (Ersatzmitglied, since 7 March 2025).
 - **Cross-party groups:** Parlamentarische Gruppe Österreich-Bosnien-Herzegowina, Kosovo (Mitglied).
 - **Inquiries:** Untersuchungsausschuss: Pilnacek-Untersuchungsausschuss (Mitglied, since 22 October 2025).
 
