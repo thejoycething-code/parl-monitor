@@ -580,6 +580,11 @@ and the post says the clip was edited and links the full session.
   agents: never fetched. Sent as a file.
 - **Hungary**: parlament.hu's video archive answers with a CAPTCHA page: not fetched (no getting past a bot
   check). Sent as a file.
-- **Portugal**: av.parlamento.pt's robots.txt disallows all but Google and Bing; canal.parlamento.pt has none.
-  Not yet built.
-- **Croatia, the Australian states**: not yet built; sent as a file.
+- **Portugal**: av.parlamento.pt's robots.txt disallows all but Google and Bing. canal.parlamento.pt (ARTV) has
+  no robots.txt, but its Plenário list is filled from the video host. Not built: it needs Chris's word to set
+  robots aside for av.parlamento.pt, as he did for the Council. Sent as a file.
+- **Croatia**: edoc.sabor.hr has no robots.txt. Each agenda item's "Snimka rasprave" (VideoTDR.aspx) plays the
+  sitting's HLS (itv2.sabor.hr/HLSArchive/...) between start and end offsets; the transcript (FonogramView) lists
+  the speeches in order but carries no times, so a speech would have to be found by hearing the item's sound
+  (as for Holyrood). Not yet built; sent as a file.
+- **The Australian states**: not yet built; sent as a file, played as broadcast.
