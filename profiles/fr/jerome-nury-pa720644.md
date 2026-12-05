@@ -19,8 +19,9 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
-- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- religious freedom (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
+- surrogacy and embryology (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 5 rest on speech readings.
 
 ## Party history
 
@@ -31,7 +32,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 Recorded positions (64): “contre” 36, “pour” 24, “abstention” 4.
 By area (every vote): abortion: “contre” 5, “pour” 4; assisted dying: “pour” 16, “contre” 7, “abstention” 4; sex-based rights: “pour” 2; free speech and civil liberties: “contre” 2; religious freedom: “contre” 14; surrogacy and embryology: “contre” 8, “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 60 vote(s): with their party's majority 55, against it 5.
-With us or against us, on the 29 recorded vote(s) with a verdict: with us 28, against us 1 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 32 recorded vote(s) with a verdict: with us 28, against us 4 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,9 +55,9 @@ The latest 20:
 | 22 Jan 2026 | contre | DR (at the vote) | [l'amendement n° 6 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musu…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5099) | religious freedom, tier 2 |
 | 22 Jan 2026 | contre | DR (at the vote) | [l'amendement n° 5 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musu…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5098) | religious freedom, tier 2 |
 | 22 Jan 2026 | contre | DR (at the vote) | [l'amendement n° 20 de Mme Voynet à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères mus…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5097) | religious freedom, tier 2 |
-| 22 Jan 2026 | contre | DR (at the vote) | [l'amendement n° 4 de M. Le Gall et l'amendement identique suivant à l'article unique de la proposition de résolution européenne visant à in…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5096) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 22 Jan 2026 | contre | DR (at the vote) | [l'amendement n° 4 de M. Le Gall et l'amendement identique suivant à l'article unique de la proposition de résolution européenne visant à in…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5096) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting No rejected amendment 4 by M. Le Gall, leaving the resolution on the Muslim Brotherhood as it stood (read by the free session judge) | religious freedom, tier 1 |
 | 22 Jan 2026 | contre | DR (at the vote) | [l'amendement n° 12 de M. Guibert à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères mus…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5095) · **against their party's majority** (derived from the roll call) | religious freedom, tier 2 |
-| 22 Jan 2026 | contre | DR (at the vote) | [l'amendement n° 3 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musu…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5094) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 22 Jan 2026 | contre | DR (at the vote) | [l'amendement n° 3 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musu…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5094) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting No rejected amendment 3 by M. Le Gall, leaving the resolution on the Muslim Brotherhood as it stood (read by the free session judge) | religious freedom, tier 1 |
 
 44 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

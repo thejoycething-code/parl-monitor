@@ -17,13 +17,13 @@ Group spells, as the source dates them: NI (13 November 2025 to 13 November 2025
 ## 5CA placement
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 17 November 2025, last 24 November 2026).
+- Recorded at votes in the store: EPR (first 17 November 2025, last 3 December 2026).
 
 ## Votes on our ground (52)
 
@@ -86,7 +86,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 10 of 65 sitting(s) (51 excused or with a reason given), 2025-11-19 to 2026-11-25.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 11 of 69 sitting(s) (54 excused or with a reason given), 2025-11-19 to 2026-12-03.
 - **Commission des affaires sociales**: attended 0 of 2 sitting(s), 2026-01-28 to 2026-04-28.
 - **Commission des affaires étrangères**: attended 0 of 1 sitting(s) (1 excused or with a reason given), 2025-11-26 to 2025-11-26.
 

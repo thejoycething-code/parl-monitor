@@ -18,14 +18,14 @@ Group spells, as the source dates them: NI (10 June 2023 to 10 June 2023); GDR -
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: GDR-NUPES (first 27 June 2023, last 3 June 2024); GDR (first 8 October 2024, last 17 November 2026).
+- Recorded at votes in the store: GDR-NUPES (first 27 June 2023, last 3 June 2024); GDR (first 8 October 2024, last 3 December 2026).
 
 ## Votes on our ground (14)
 
@@ -51,7 +51,7 @@ Every vote:
 | 5 Jun 2025 | abstention | GDR (at the vote) | [l'amendement n° 27 de M. Boyard à l'article 1er bis de la proposition de loi visant à accorder le versement des allocations familiales dès…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2268) | marriage and family, tier 2 |
 | 27 May 2025 | abstention | GDR (at the vote) | [l’ensemble de la proposition de loi relative au droit à l’aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/2107) · **watched** | assisted dying, tier 1 |
 | 27 May 2025 | pour | GDR (at the vote) | [l’ensemble de la proposition de loi visant à garantir l'égal accès de tous à l’accompagnement et aux soins palliatifs (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2106) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
-| 30 Jan 2024 | pour | GDR-NUPES (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 30 Jan 2024 | pour | GDR-NUPES (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting for the constitutional bill as a whole, which would enshrine the freedom to resort to abortion in the constitution (read by the free session judge) | abortion, tier 1 |
 
 ## Committees and groups (13)
 
@@ -85,8 +85,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 16 of 187 sitting(s) (164 excused or with a reason given), 2024-07-20 to 2026-11-25.
-- **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 8 of 36 sitting(s) (3 excused or with a reason given), 2024-10-03 to 2026-10-22.
+- **Commission de la défense nationale et des forces armées**: attended 16 of 189 sitting(s) (166 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 8 of 37 sitting(s) (3 excused or with a reason given), 2024-10-03 to 2026-12-03.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 32 of 33 sitting(s), 2025-01-14 to 2025-06-10.
 - **Délégation aux outre-mer**: attended 10 of 24 sitting(s), 2024-10-02 to 2026-11-19.
 - **Commission des affaires sociales**: attended 5 of 11 sitting(s) (1 excused or with a reason given), 2025-01-27 to 2026-06-10.

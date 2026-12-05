@@ -18,13 +18,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
+- parental rights and education (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; consistent (2 items)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
-- religious freedom (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 12 months ago; consistent (4 items)).
-- sex-based rights (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 19 months ago; thin (only 1 evidence item on record)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 7 rest on speech readings.
+- religious freedom (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (13 items)).
+- sex-based rights (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 20 months ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 3 of these 8 rest on speech readings.
 
 ## Party history
 
@@ -35,13 +36,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 Recorded positions (188): “pour” 119, “contre” 56, “abstention” 13.
 By area (every vote): abortion: “contre” 3, “pour” 3; assisted dying: “pour” 109, “contre” 35, “abstention” 11; free speech and civil liberties: “contre” 4, “pour” 4, “abstention” 2; religious freedom: “contre” 13, “pour” 2; marriage and family: “contre” 1; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 175 vote(s): with their party's majority 172, against it 3.
-With us or against us, on the 81 recorded vote(s) with a verdict: with us 70, against us 11 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 86 recorded vote(s) with a verdict: with us 71, against us 15 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 9 Oct 2026 | pour | RN (at the vote) | [l'amendement n° 244 de M. Ménagé et les amendements identiques suivants de suppression de l'article 62 (examen prioritaire) de la propositi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8641) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 244 (to delete the provision) to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 9 Oct 2026 | pour | RN (at the vote) | [l'amendement n° 244 de M. Ménagé et les amendements identiques suivants de suppression de l'article 62 (examen prioritaire) de la propositi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8641) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote was a vote to delete article 62 (priority examination) from the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 21 Jul 2026 | abstention | RN (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | contre | RN (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jun 2026 | contre | RN (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -96,7 +97,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 61 of 186 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission des affaires culturelles et de l'éducation**: attended 61 of 187 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-12-02.
 - **Commission des affaires sociales**: attended 12 of 26 sitting(s) (1 excused or with a reason given), 2025-04-09 to 2026-02-11.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 4 of 20 sitting(s), 2025-07-02 to 2025-12-10.
 - **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 1 of 20 sitting(s), 2026-06-09 to 2026-11-25.

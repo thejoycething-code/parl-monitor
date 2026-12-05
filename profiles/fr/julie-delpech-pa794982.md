@@ -18,29 +18,30 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-18; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
+- parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-01; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RE (first 11 July 2022, last 5 June 2024); EPR (first 9 October 2024, last 19 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RE (first 11 July 2022, last 5 June 2024); EPR (first 9 October 2024, last 3 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (248)
 
 Recorded positions (248): “contre” 203, “pour” 45.
 By area (every vote): abortion: “pour” 7, “contre” 4; assisted dying: “contre” 182, “pour” 27; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 6, “pour” 2; religious freedom: “contre” 9; marriage and family: “pour” 1; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 247 vote(s): with their party's majority 244, against it 3.
-With us or against us, on the 190 recorded vote(s) with a verdict: with us 13, against us 177 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 195 recorded vote(s) with a verdict: with us 14, against us 181 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 6 Oct 2026 | pour | EPR (at the vote) | [l'amendement n° 728 de Mme de Pélichy et les amendements identiques suivants après l'article 17 de la proposition de loi apportant une répo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8542) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 728 to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 6 Oct 2026 | pour | EPR (at the vote) | [l'amendement n° 728 de Mme de Pélichy et les amendements identiques suivants après l'article 17 de la proposition de loi apportant une répo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8542) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote added amendment 728 and identical amendments after article 17 of the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 15 Jul 2026 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jun 2026 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 1333 de M. Ray à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de v…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7641) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -88,7 +89,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 82 of 209 sitting(s) (7 excused or with a reason given), 2024-09-25 to 2026-11-25.
+- **Commission des affaires culturelles et de l'éducation**: attended 82 of 210 sitting(s) (7 excused or with a reason given), 2024-09-25 to 2026-12-02.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 2 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 17 of 44 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-10-27.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 1 of 29 sitting(s), 2025-03-05 to 2025-07-02.

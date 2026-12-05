@@ -18,13 +18,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 17 October 2018); LT
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- religious freedom (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; neutral (spoke, no stance)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: NI (first 4 July 2017, last 9 October 2018); LT (first 18 October 2018, last 15 February 2022); LIOT (first 12 July 2022, last 6 June 2024); LIOT (first 9 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: NI (first 4 July 2017, last 9 October 2018); LT (first 18 October 2018, last 15 February 2022); LIOT (first 12 July 2022, last 6 June 2024); LIOT (first 9 October 2024, last 30 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (53)
 
@@ -37,7 +38,7 @@ The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 13 Oct 2026 | pour | LIOT (at the vote) | [l'amendement n° 2 de Mme Thiébault-Martinez à l'article 28 de la proposition de loi apportant une réponse intégrale au phénomène des violen…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8698) · bill's areas · their vote meant: to adopt amendment 2 to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 13 Oct 2026 | pour | LIOT (at the vote) | [l'amendement n° 2 de Mme Thiébault-Martinez à l'article 28 de la proposition de loi apportant une réponse intégrale au phénomène des violen…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8698) · bill's areas · their vote meant: yes voted to adopt amendment 2 to article 28 of the bill giving a comprehensive response to sexual and sexist violence against women and children, at second reading (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 21 Jul 2026 | pour | LIOT (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | contre | LIOT (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jun 2026 | contre | LIOT (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -49,7 +50,7 @@ The latest 20:
 | 15 May 2025 | pour | LIOT (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre la pédocriminalité (première lecture).; on: Lutter contre la pédocriminalité](https://www.assemblee-nationale.fr/dyn/17/scrutins/1725) · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: voted to pass, as a whole and at first reading, the bill to combat the sexual abuse of children (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 14 May 2025 | pour | LIOT (at the vote) | [l'article 8 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première lecture).](https://www.assemblee-nationale.fr/dyn/17/scrutins/1672) | assisted dying, tier 2 |
 | 14 May 2025 | pour | LIOT (at the vote) | [l'amendement n° 599 de Mme Colin-Oesterlé à l'article 8 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (premi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1671) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
-| 14 May 2025 | contre | LIOT (at the vote) | [l'amendement n° 316 de M. Le Fur et les amendements identiques suivants à l'article 8 de la proposition de loi relative à l'accompagnement…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1670) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 14 May 2025 | contre | LIOT (at the vote) | [l'amendement n° 316 de M. Le Fur et les amendements identiques suivants à l'article 8 de la proposition de loi relative à l'accompagnement…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1670) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting No meant refusing amendment 316 and the identical amendments that follow, leaving the article unchanged (read by the free session judge) | assisted dying, tier 1 |
 | 6 Jun 2024 | abstention | LIOT (at the vote) | [l'amendement n° 3308 de Mme Maillart-Méhaignerie de rédaction globale de l'article 5 bis du projet de loi relatif à l'accompagnement des ma…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4068) | assisted dying, tier 2 |
 | 6 Jun 2024 | contre | LIOT (at the vote) | [l'amendement n° 2467 de Mme Simonnet à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première le…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4066) | assisted dying, tier 2 |
 | 6 Jun 2024 | pour | LIOT (at the vote) | [l'amendement n° 555 de Mme Petex et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnement des malad…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4062) | assisted dying, tier 2 |
@@ -60,9 +61,9 @@ The latest 20:
 
 33 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (12)
+## Committees and groups (11)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 18 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission des affaires sociales (Secrétaire, since 18 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
+- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 2 December 2026).
 - **Cross-party groups:** Déserts médicaux et accès aux soins (Membre, since 21 January 2025); Économie, sécurité et souveraineté numériques (Membre, since 17 October 2025); Langues et cultures régionales (Membre, since 21 January 2025); Langues et cultures régionales (Vice-Président, since 12 February 2025); Littoral (Membre, since 21 January 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 21 January 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 21 January 2025); Simplification administrative (Membre, since 21 January 2025).
 - **Delegations:** Délégation aux outre-mer (Membre, since 20 September 2024).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
@@ -90,14 +91,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 59 of 227 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission des affaires sociales**: attended 60 of 231 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-12-01.
 - **PO847238**: attended 1 of 33 sitting(s), 2024-10-09 to 2026-07-08.
 - **Délégation aux outre-mer**: attended 1 of 24 sitting(s), 2024-10-02 to 2026-11-19.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 9 of 15 sitting(s), 2024-10-15 to 2026-06-03.
 - **Commission des affaires économiques**: attended 1 of 7 sitting(s), 2025-01-13 to 2026-10-07.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 4 sitting(s), 2026-05-20 to 2026-12-03.
 - **Commission des affaires étrangères**: attended 0 of 2 sitting(s), 2026-05-06 to 2026-05-06.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2024-11-06 to 2024-11-06.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 1 sitting(s), 2026-05-20 to 2026-05-20.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

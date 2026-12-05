@@ -18,20 +18,23 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- parental rights and education (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; conflicting (5 items point the other way)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
+- sex-based rights (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; conflicting (1 item point the other way)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: RE (first 11 July 2022, last 4 June 2024); EPR (first 9 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RE (first 11 July 2022, last 4 June 2024); EPR (first 9 October 2024, last 30 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (170)
 
 Recorded positions (170): “contre” 140, “pour” 30.
 By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “contre” 99, “pour” 18; sex-based rights: “pour” 2; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 29, “pour” 7; marriage and family: “contre” 9, “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 170 vote(s): with their party's majority 169, against it 1.
-With us or against us, on the 133 recorded vote(s) with a verdict: with us 19, against us 114 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 134 recorded vote(s) with a verdict: with us 19, against us 115 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -101,7 +104,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 91 of 187 sitting(s), 2024-09-25 to 2026-11-25.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 91 of 189 sitting(s), 2024-09-25 to 2026-12-02.
 - **Commission des affaires économiques**: attended 36 of 123 sitting(s), 2024-07-20 to 2025-10-15.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 0 of 47 sitting(s), 2026-02-18 to 2026-07-08.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 0 of 38 sitting(s), 2026-02-25 to 2026-06-17.

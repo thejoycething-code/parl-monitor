@@ -16,11 +16,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## 5CA placement
 
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-09; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (15 items)).
 - marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
-- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 6 rest on speech readings.
 
 ## Party history
 
@@ -31,7 +33,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 Recorded positions (504): “pour” 341, “contre” 129, “abstention” 34.
 By area (every vote): abortion: “abstention” 6, “contre” 1, “pour” 1; assisted dying: “pour” 326, “contre” 83, “abstention” 26; sex-based rights: “pour” 5, “abstention” 2; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 4; religious freedom: “contre” 11, “pour” 2; marriage and family: “contre” 34, “pour” 3; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 470 vote(s): with their party's majority 470, against it 0.
-With us or against us, on the 313 recorded vote(s) with a verdict: with us 302, against us 11 (34 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 319 recorded vote(s) with a verdict: with us 305, against us 14 (40 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

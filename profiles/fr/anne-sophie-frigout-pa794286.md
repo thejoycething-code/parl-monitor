@@ -34,7 +34,7 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 24 Nov 2022 | pour | RN (at the vote) | [l'ensemble de la proposition de loi constitutionnelle visant à protéger et à garantir le droit fondamental à l'interruption volontaire de g…](https://www.assemblee-nationale.fr/dyn/16/scrutins/629) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “Protéger et garantir le droit fondamental à l’interruption volontaire de grossesse et à…” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 24 Nov 2022 | pour | RN (at the vote) | [l'ensemble de la proposition de loi constitutionnelle visant à protéger et à garantir le droit fondamental à l'interruption volontaire de g…](https://www.assemblee-nationale.fr/dyn/16/scrutins/629) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Pour vote approved the whole constitutional bill that would protect and guarantee abortion and contraception as fundamental rights (read by the free session judge) | abortion, tier 1 |
 
 ## Notes
 

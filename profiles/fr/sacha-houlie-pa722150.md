@@ -17,23 +17,26 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (4 items)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- parental rights and education (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (2 items)).
+- religious freedom (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (4 items)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 4 of these 8 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 5 June 2024); NI (first 23 October 2024, last 8 September 2025); SOC (first 23 October 2025, last 24 November 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 5 June 2024); NI (first 23 October 2024, last 8 September 2025); SOC (first 23 October 2025, last 1 December 2026).
 
 ## Votes on our ground (209)
 
 Recorded positions (209): “contre” 123, “pour” 85, “abstention” 1.
 By area (every vote): abortion: “pour” 12, “contre” 5; assisted dying: “contre” 90, “pour” 15, “abstention” 1; conversion practices: “pour” 3; free speech and civil liberties: “pour” 4, “contre” 2; religious freedom: “pour” 42, “contre” 22; marriage and family: “pour” 1; surrogacy and embryology: “pour” 8, “contre” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 197 vote(s): with their party's majority 188, against it 9.
-With us or against us, on the 126 recorded vote(s) with a verdict: with us 8, against us 118 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 127 recorded vote(s) with a verdict: with us 8, against us 119 (27 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -41,7 +44,7 @@ The latest 20:
 |---|---|---|---|---|
 | 21 Jul 2026 | pour | SOC (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | pour | SOC (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 2 Jul 2026 | pour | SOC (at the vote) | [l'amendement n° 310 de M. Molac à l'article 3 du projet de loi sur la justice criminelle et le respect des victimes (première lecture).; on…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7934) · bill's areas · their vote meant: to adopt amendment 310 to the text “Projet de loi sur la justice criminelle et le respect des victimes” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 2 Jul 2026 | pour | SOC (at the vote) | [l'amendement n° 310 de M. Molac à l'article 3 du projet de loi sur la justice criminelle et le respect des victimes (première lecture).; on…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7934) · bill's areas · their vote meant: voting Yes meant adopting amendment 310 to article 3 of the criminal justice and victims' respect bill (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 30 Jun 2026 | pour | SOC (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 251 de M. Hetzel à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7662) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 438 de Mme Gruet à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7661) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -87,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires culturelles et de l'éducation**: attended 31 of 111 sitting(s) (11 excused or with a reason given), 2024-07-20 to 2026-06-17.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 64 of 101 sitting(s) (1 excused or with a reason given), 2024-09-25 to 2026-11-25.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 64 of 106 sitting(s) (1 excused or with a reason given), 2024-09-25 to 2026-12-03.
 - **Commission des affaires sociales**: attended 28 of 59 sitting(s), 2024-10-24 to 2026-09-30.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 1 of 47 sitting(s), 2026-02-18 to 2026-07-08.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 0 of 44 sitting(s), 2025-07-09 to 2025-12-10.

@@ -18,25 +18,26 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MODEM (first 4 July 2017, last 23 September 2020); DEM (first 6 October 2020, last 15 February 2022); DEM (first 11 July 2022, last 6 June 2024); DEM (first 9 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: MODEM (first 4 July 2017, last 23 September 2020); DEM (first 6 October 2020, last 15 February 2022); DEM (first 11 July 2022, last 6 June 2024); DEM (first 9 October 2024, last 3 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (363)
 
 Recorded positions (363): “contre” 262, “pour” 97, “abstention” 4.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 239, “pour” 45, “abstention” 4; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 5, “contre” 4; religious freedom: “pour” 38, “contre” 18; surrogacy and embryology: “pour” 6; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 357 vote(s): with their party's majority 350, against it 7.
-With us or against us, on the 243 recorded vote(s) with a verdict: with us 43, against us 200 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 245 recorded vote(s) with a verdict: with us 43, against us 202 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 13 Oct 2026 | pour | DEM (at the vote) | [l'amendement n° 2 de Mme Thiébault-Martinez à l'article 28 de la proposition de loi apportant une réponse intégrale au phénomène des violen…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8698) · bill's areas · their vote meant: to adopt amendment 2 to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 13 Oct 2026 | pour | DEM (at the vote) | [l'amendement n° 2 de Mme Thiébault-Martinez à l'article 28 de la proposition de loi apportant une réponse intégrale au phénomène des violen…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8698) · bill's areas · their vote meant: yes voted to adopt amendment 2 to article 28 of the bill giving a comprehensive response to sexual and sexist violence against women and children, at second reading (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 21 Jul 2026 | pour | DEM (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | pour | DEM (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jun 2026 | pour | DEM (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -89,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 158 of 317 sitting(s) (35 excused or with a reason given), 2024-07-29 to 2026-11-25.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 160 of 319 sitting(s) (35 excused or with a reason given), 2024-07-29 to 2026-12-02.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 32 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 15 sitting(s), 2024-07-20 to 2026-06-03.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 3 sitting(s), 2025-02-12 to 2025-10-08.

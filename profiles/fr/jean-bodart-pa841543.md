@@ -16,7 +16,7 @@ Group spells, as the source dates them: LIOT (20 April 2026 to now).
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
@@ -60,7 +60,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 27 of 45 sitting(s), 2026-04-28 to 2026-11-25.
+- **Commission des affaires culturelles et de l'éducation**: attended 27 of 46 sitting(s), 2026-04-28 to 2026-12-02.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 4 of 4 sitting(s), 2026-04-27 to 2026-04-27.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 2 sitting(s), 2026-10-01 to 2026-10-01.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 1 sitting(s), 2026-10-21 to 2026-10-21.

@@ -16,13 +16,13 @@ Group spells, as the source dates them: NI (27 April 2026 to 28 April 2026); Dem
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 4 May 2026, last 26 November 2026).
+- Recorded at votes in the store: DEM (first 4 May 2026, last 3 December 2026).
 
 ## Votes on our ground (41)
 
@@ -35,7 +35,7 @@ The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 13 Oct 2026 | pour | DEM (at the vote) | [l'amendement n° 2 de Mme Thiébault-Martinez à l'article 28 de la proposition de loi apportant une réponse intégrale au phénomène des violen…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8698) · bill's areas · their vote meant: to adopt amendment 2 to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 13 Oct 2026 | pour | DEM (at the vote) | [l'amendement n° 2 de Mme Thiébault-Martinez à l'article 28 de la proposition de loi apportant une réponse intégrale au phénomène des violen…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8698) · bill's areas · their vote meant: yes voted to adopt amendment 2 to article 28 of the bill giving a comprehensive response to sexual and sexist violence against women and children, at second reading (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 21 Jul 2026 | pour | DEM (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | contre | DEM (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jun 2026 | contre | DEM (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -58,18 +58,19 @@ The latest 20:
 
 21 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (10)
+## Committees and groups (11)
 
-- **Committees:** Commission des affaires économiques (Membre, since 28 April 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 28 April 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi visant la relance et la décentralisation du logement (Membre suppléant, since 1 December 2026).
 - **Cross-party groups:** Commerce, artisanat et métiers d'art (Membre, since 21 July 2026); Déserts médicaux et accès aux soins (Membre, since 21 July 2026); Eau et biodiversité (Membre, since 21 July 2026); Gastronomie, métiers de bouche et arts de la table (Membre, since 21 July 2026); Gens du voyage (Membre, since 21 July 2026); Impact des changements climatiques (Membre, since 21 July 2026); Ruralité (Membre, since 20 May 2026); Tourisme et patrimoine (Membre, since 21 July 2026); Vigne, vin et œnologie (Membre, since 21 July 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 50 of 81 sitting(s) (1 excused or with a reason given), 2026-04-28 to 2026-11-25.
+- **Commission des affaires économiques**: attended 50 of 86 sitting(s) (1 excused or with a reason given), 2026-04-28 to 2026-12-02.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2026-10-07 to 2026-10-07.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-11-25 to 2026-11-25.
+- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi visant la relance et la décentralisation du logement**: attended 1 of 1 sitting(s), 2026-12-02 to 2026-12-02.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

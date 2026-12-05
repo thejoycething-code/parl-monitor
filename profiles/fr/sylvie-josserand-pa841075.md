@@ -27,14 +27,14 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (236): “pour” 138, “contre” 86, “abstention” 12.
 By area (every vote): abortion: “pour” 1; assisted dying: “pour” 116, “contre” 31, “abstention” 8; sex-based rights: “abstention” 2; free speech and civil liberties: “contre” 20, “pour” 18, “abstention” 2; marriage and family: “contre” 33, “pour” 3; surrogacy and embryology: “contre” 1; prostitution and trafficking: “contre” 1; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 224 vote(s): with their party's majority 222, against it 2.
-With us or against us, on the 140 recorded vote(s) with a verdict: with us 127, against us 13 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 142 recorded vote(s) with a verdict: with us 128, against us 14 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 15 Jul 2026 | contre | RN (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 2 Jul 2026 | contre | RN (at the vote) | [l'amendement n° 310 de M. Molac à l'article 3 du projet de loi sur la justice criminelle et le respect des victimes (première lecture).; on…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7934) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 2 Jul 2026 | contre | RN (at the vote) | [l'amendement n° 310 de M. Molac à l'article 3 du projet de loi sur la justice criminelle et le respect des victimes (première lecture).; on…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7934) · bill's areas · their vote meant: voting No meant not adopting amendment 310, so article 3 of the criminal justice and victims' respect bill stayed as it was (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 30 Jun 2026 | contre | RN (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | contre | RN (at the vote) | [l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7492) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 880 de M. Juvin à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7491) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 880 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -68,8 +68,9 @@ The latest 20:
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à mettre fin au devoir conjugal**: attended 0 of 1 sitting(s), 2026-11-26 to 2026-11-26.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à modifier la définition pénale du viol et des agressions sexuelles**: attended 1 of 1 sitting(s), 2025-10-21 to 2025-10-21.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi organique relatif au renforcement des juridictions criminelles**: attended 1 of 1 sitting(s), 2026-07-08 to 2026-07-08.
+- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relatif à la protection des enfants**: attended 0 of 1 sitting(s), 2026-12-03 to 2026-12-03.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi sur la justice criminelle et le respect des victimes**: attended 1 of 1 sitting(s), 2026-07-08 to 2026-07-08.
-- **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 1 of 1 sitting(s), 2025-06-05 to 2025-06-05.
+- 1 more body(ies) in the store.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

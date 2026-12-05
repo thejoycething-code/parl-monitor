@@ -18,28 +18,28 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-06; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (3 items)).
 - marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 19 July 2022, last 4 June 2024); RN (first 22 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 19 July 2022, last 4 June 2024); RN (first 22 October 2024, last 1 December 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
 ## Votes on our ground (660)
 
 Recorded positions (660): “pour” 498, “contre” 128, “abstention” 34.
 By area (every vote): abortion: “abstention” 2, “pour” 2, “contre” 1; assisted dying: “pour” 492, “contre” 101, “abstention” 32; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 4, “contre” 2; marriage and family: “contre” 23, “pour” 1; surrogacy and embryology: “contre” 1; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 626 vote(s): with their party's majority 625, against it 1.
-With us or against us, on the 502 recorded vote(s) with a verdict: with us 484, against us 18 (42 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 505 recorded vote(s) with a verdict: with us 486, against us 19 (45 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 15 Jul 2026 | contre | RN (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 2 Jul 2026 | contre | RN (at the vote) | [l'amendement n° 310 de M. Molac à l'article 3 du projet de loi sur la justice criminelle et le respect des victimes (première lecture).; on…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7934) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 2 Jul 2026 | contre | RN (at the vote) | [l'amendement n° 310 de M. Molac à l'article 3 du projet de loi sur la justice criminelle et le respect des victimes (première lecture).; on…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7934) · bill's areas · their vote meant: voting No meant not adopting amendment 310, so article 3 of the criminal justice and victims' respect bill stayed as it was (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 30 Jun 2026 | contre | RN (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 488 de Mme Gruet à l'article 12 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7782) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 488 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 483 de Mme Gruet et l'amendement identique suivant à l'article 11 de la proposition de loi relative au droit à l'aide à mou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7781) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 483 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -96,7 +96,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 45 of 133 sitting(s) (19 excused or with a reason given), 2024-07-20 to 2026-04-07.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 20 of 44 sitting(s) (2 excused or with a reason given), 2025-02-11 to 2026-11-25.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 21 of 48 sitting(s) (2 excused or with a reason given), 2025-02-11 to 2026-12-03.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 1 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission des affaires étrangères**: attended 0 of 7 sitting(s) (3 excused or with a reason given), 2025-10-22 to 2026-07-08.
 - **Commission des affaires sociales**: attended 0 of 2 sitting(s) (1 excused or with a reason given), 2025-06-10 to 2025-06-11.

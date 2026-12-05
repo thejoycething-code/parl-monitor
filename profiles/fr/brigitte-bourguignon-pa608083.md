@@ -56,6 +56,12 @@ The latest 20:
 
 19 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Attendance
+
+- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relatif à la protection des enfants**: attended 1 of 1 sitting(s), 2026-12-03 to 2026-12-03.
+
+Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+
 ## Notes
 
 - Party: The political group the scrutin names at each vote.

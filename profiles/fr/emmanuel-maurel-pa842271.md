@@ -16,13 +16,13 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); GDR (1
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: GDR (first 8 October 2024, last 25 November 2026).
+- Recorded at votes in the store: GDR (first 8 October 2024, last 3 December 2026).
 
 ## Votes on our ground (16)
 
@@ -50,7 +50,7 @@ Every vote:
 | 5 Jun 2025 | contre | GDR (at the vote) | [l'amendement n° 43 de Mme Ranc à l'article premier de la proposition de loi visant à accorder le versement des allocations familiales dès l…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2264) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 27 May 2025 | pour | GDR (at the vote) | [l’ensemble de la proposition de loi relative au droit à l’aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/2107) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 May 2025 | pour | GDR (at the vote) | [l’ensemble de la proposition de loi visant à garantir l'égal accès de tous à l’accompagnement et aux soins palliatifs (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2106) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
-| 6 May 2025 | pour | GDR (at the vote) | [l'amendement n° 16 de M. Bouyx à l'article unique de la proposition de résolution européenne appelant à la libération immédiate et incondit…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1556) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 16 to the text “l'amendement n° 16 de M. Bouyx à l'article unique de la proposition de résolution…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 6 May 2025 | pour | GDR (at the vote) | [l'amendement n° 16 de M. Bouyx à l'article unique de la proposition de résolution européenne appelant à la libération immédiate et incondit…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1556) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes was a vote to adopt amendment 16 by M. Bouyx to the European resolution calling for Boualem Sansal's immediate and unconditional release (read by the free session judge) | free speech and civil liberties, tier 1 |
 
 ## Committees and groups (10)
 
@@ -75,8 +75,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 102 of 294 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-11-18.
-- **Commission des affaires européennes**: attended 10 of 67 sitting(s), 2024-11-20 to 2026-11-25.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 102 of 296 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires européennes**: attended 10 of 68 sitting(s), 2024-11-20 to 2026-12-02.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 28 of 64 sitting(s), 2025-11-12 to 2026-04-27.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 1 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 9 of 38 sitting(s), 2026-02-25 to 2026-06-17.

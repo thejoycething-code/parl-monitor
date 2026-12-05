@@ -29,7 +29,7 @@ Group spells, as the source dates them: NI (22 October 2024 to 22 October 2024);
 Recorded positions (209): “contre” 178, “pour” 30, “abstention” 1.
 By area (every vote): assisted dying: “contre” 175, “pour” 26, “abstention” 1; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 3, “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 207 vote(s): with their party's majority 203, against it 4.
-With us or against us, on the 167 recorded vote(s) with a verdict: with us 26, against us 141 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 168 recorded vote(s) with a verdict: with us 26, against us 142 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

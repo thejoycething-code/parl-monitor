@@ -18,14 +18,15 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LIOT 
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 18 July 2022, last 5 June 2024); LIOT (first 26 October 2024, last 17 November 2026).
+- Recorded at votes in the store: LIOT (first 18 July 2022, last 5 June 2024); LIOT (first 26 October 2024, last 1 December 2026).
 
 ## Votes on our ground (9)
 
@@ -46,7 +47,7 @@ Every vote:
 | 27 May 2025 | pour | LIOT (at the vote) | [l’ensemble de la proposition de loi relative au droit à l’aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/2107) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 May 2025 | pour | LIOT (at the vote) | [l’ensemble de la proposition de loi visant à garantir l'égal accès de tous à l’accompagnement et aux soins palliatifs (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2106) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 15 May 2025 | pour | LIOT (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre la pédocriminalité (première lecture).; on: Lutter contre la pédocriminalité](https://www.assemblee-nationale.fr/dyn/17/scrutins/1725) · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: voted to pass, as a whole and at first reading, the bill to combat the sexual abuse of children (read by the free session judge) | prostitution and trafficking, tier 1 |
-| 30 Jan 2024 | pour | LIOT (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 30 Jan 2024 | pour | LIOT (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting for the constitutional bill as a whole, which would enshrine the freedom to resort to abortion in the constitution (read by the free session judge) | abortion, tier 1 |
 
 ## Committees and groups (13)
 
@@ -84,8 +85,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 21 of 175 sitting(s) (150 excused or with a reason given), 2024-07-20 to 2026-11-25.
-- **Commission des affaires européennes**: attended 2 of 78 sitting(s) (16 excused or with a reason given), 2024-10-16 to 2026-11-25.
+- **Commission des affaires étrangères**: attended 21 of 177 sitting(s) (152 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires européennes**: attended 2 of 79 sitting(s) (16 excused or with a reason given), 2024-10-16 to 2026-12-02.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 1 of 58 sitting(s), 2025-11-12 to 2026-04-01.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 1 of 49 sitting(s), 2024-10-22 to 2025-04-02.
 - **Délégation aux outre-mer**: attended 5 of 24 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-11-19.

@@ -18,26 +18,36 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); HOR (
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 12 July 2022, last 5 June 2024); HOR (first 8 October 2024, last 26 November 2026).
+- Recorded at votes in the store: HOR (first 12 July 2022, last 5 June 2024); HOR (first 8 October 2024, last 3 December 2026).
 
-## Votes on our ground (292)
+## Votes on our ground (300)
 
-Recorded positions (292): “contre” 158, “pour” 63, “nonVotant” 57, “abstention” 14.
-By area (every vote): abortion: “pour” 5, “contre” 4; assisted dying: “contre” 104, “nonVotant” 57, “pour” 49, “abstention” 14; free speech and civil liberties: “contre” 5, “pour” 3; religious freedom: “contre” 12, “pour” 1; marriage and family: “contre” 33, “pour” 1; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 1.
+Recorded positions (300): “contre” 158, “nonVotant” 65, “pour” 63, “abstention” 14.
+By area (every vote): abortion: “pour” 5, “contre” 4; assisted dying: “contre” 104, “nonVotant” 57, “pour” 49, “abstention” 14; free speech and civil liberties: “contre” 5, “pour” 3; religious freedom: “contre” 12, “pour” 1; marriage and family: “contre” 33, “pour” 1; surrogacy and embryology: “nonVotant” 8, “pour” 3; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 216 vote(s): with their party's majority 200, against it 16.
-With us or against us, on the 124 recorded vote(s) with a verdict: with us 59, against us 65 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 128 recorded vote(s) with a verdict: with us 59, against us 69 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 2 Dec 2026 | nonVotant | HOR (at the vote) | [l'ensemble de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non m…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10285) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | nonVotant | HOR (at the vote) | [l'article 5 de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10284) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | nonVotant | HOR (at the vote) | [l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femme…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10283) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | nonVotant | HOR (at the vote) | [l'amendement n° 2 de Mme Gruet et l'amendement identique suivant à l'article premier de la proposition de loi autorisant le diagnostic préi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10282) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | nonVotant | HOR (at the vote) | [l'amendement n° 95 de M. Hetzel à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10281) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | nonVotant | HOR (at the vote) | [l'amendement n° 4 de Mme Gruet à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au b…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10280) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | nonVotant | HOR (at the vote) | [l'amendement n° 81 de Mme Lorho à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10279) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | nonVotant | HOR (at the vote) | [l'amendement n° 7 de M. Simion et l'amendement identique suivant à l'article premier de la proposition de loi autorisant le diagnostic préi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10278) | surrogacy and embryology, tier 1 |
 | 21 Jul 2026 | pour | HOR (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | contre | HOR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jun 2026 | contre | HOR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -50,21 +60,13 @@ The latest 20:
 | 22 Jun 2026 | nonVotant | HOR (at the vote) | [l'amendement n° 1083 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7447) · **watched** | assisted dying, tier 1 |
 | 22 Jun 2026 | nonVotant | HOR (at the vote) | [l'amendement n° 219 de Mme Lorho à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7446) · **watched** | assisted dying, tier 1 |
 | 22 Jun 2026 | nonVotant | HOR (at the vote) | [l'amendement n° 350 de Mme Mansouri à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7445) · **watched** | assisted dying, tier 1 |
-| 22 Jun 2026 | nonVotant | HOR (at the vote) | [l'amendement n° 22 de M. Hetzel et l'amendement identique suivant à l'article 2 de la proposition de loi relative au droit à l'aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7444) · **watched** | assisted dying, tier 1 |
-| 22 Jun 2026 | nonVotant | HOR (at the vote) | [l'amendement n° 102 de M. Bentz et l'amendement identique suivant à l'article 2 de la proposition de loi relative au droit à l'aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7443) · **watched** | assisted dying, tier 1 |
-| 22 Jun 2026 | nonVotant | HOR (at the vote) | [l'amendement n° 1078 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7442) · **watched** | assisted dying, tier 1 |
-| 25 Feb 2026 | contre | HOR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5729) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 25 Feb 2026 | pour | HOR (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
-| 25 Feb 2026 | contre | HOR (at the vote) | [l'article 9 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5727) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 25 Feb 2026 | pour | HOR (at the vote) | [l'amendement n° 5 de M. Valletoux à l'article 9 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxiè…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5726) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 5 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 25 Feb 2026 | contre | HOR (at the vote) | [l'article 6 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5725) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-272 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+280 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (20)
+## Committees and groups (21)
 
 - **Committees:** Commission des affaires économiques (Membre, since 4 November 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 23 September 2026).
-- **Cross-party groups:** Antisémitisme (Membre, since 28 January 2025); Attractivité économique et export (Membre, since 23 October 2026); Chasse et pêche (Membre, since 28 January 2025); Commerce, artisanat et métiers d'art (Membre, since 5 March 2025); Déserts médicaux et accès aux soins (Membre, since 28 January 2025); Eau et biodiversité (Membre, since 23 October 2026); Économie fluviale et maritime et filière halieutique (Membre, since 28 January 2025); Économie sociale et solidaire et responsabilité sociétale des entreprises (Membre, since 28 January 2025); Économie, sécurité et souveraineté numériques (Membre, since 23 October 2026); Énergies durables et hydrogène (Membre, since 28 January 2025); Forêt et filière bois (Membre, since 28 January 2025); Impact des changements climatiques (Membre, since 23 October 2026); Littoral (Membre, since 23 October 2026); Ruralité (Membre, since 28 January 2025); Tourisme et patrimoine (Membre, since 28 January 2025); Vie associative, éducation populaire et bénévolat (Membre, since 23 October 2026).
+- **Cross-party groups:** Antisémitisme (Membre, since 28 January 2025); Attractivité économique et export (Membre, since 23 October 2026); Chasse et pêche (Membre, since 28 January 2025); Commerce, artisanat et métiers d'art (Membre, since 5 March 2025); Déserts médicaux et accès aux soins (Membre, since 28 January 2025); Eau et biodiversité (Membre, since 23 October 2026); Économie fluviale et maritime et filière halieutique (Membre, since 28 January 2025); Économie sociale et solidaire et responsabilité sociétale des entreprises (Membre, since 28 January 2025); Économie, sécurité et souveraineté numériques (Membre, since 23 October 2026); Énergies durables et hydrogène (Membre, since 28 January 2025); Forêt et filière bois (Membre, since 28 January 2025); Groupe d'études à vocation internationale Taïwan (Membre, since 3 December 2026); Impact des changements climatiques (Membre, since 23 October 2026); Littoral (Membre, since 23 October 2026); Ruralité (Membre, since 28 January 2025); Tourisme et patrimoine (Membre, since 28 January 2025); Vie associative, éducation populaire et bénévolat (Membre, since 23 October 2026).
 - **Delegations:** Délégation chargée des groupes d’études (Membre, since 10 December 2025); Délégation chargée des groupes d’études (Président, since 10 December 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -122,7 +124,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 54 of 234 sitting(s) (34 excused or with a reason given), 2025-01-28 to 2026-11-25.
+- **Commission des affaires économiques**: attended 54 of 239 sitting(s) (34 excused or with a reason given), 2025-01-28 to 2026-12-02.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 1 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 1 of 47 sitting(s), 2026-01-22 to 2026-06-09.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 2 of 43 sitting(s) (1 excused or with a reason given), 2025-03-20 to 2025-07-09.

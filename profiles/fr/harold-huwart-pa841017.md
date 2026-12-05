@@ -29,7 +29,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LIOT (
 Recorded positions (32): “contre” 18, “pour” 11, “abstention” 3.
 By area (every vote): assisted dying: “contre” 16, “pour” 10, “abstention” 3; free speech and civil liberties: “contre” 2, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 17 vote(s): with their party's majority 17, against it 0.
-With us or against us, on the 19 recorded vote(s) with a verdict: with us 3, against us 16 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 20 recorded vote(s) with a verdict: with us 3, against us 17 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

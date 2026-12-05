@@ -16,10 +16,10 @@ Group spells, as the source dates them: NI (22 June 2022 to 15 September 2022); 
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (2 items)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 3 rest on speech readings.
 
 ## Party history
 
@@ -30,7 +30,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 15 September 2022); 
 Recorded positions (404): “contre” 310, “pour” 80, “abstention” 12, “nonVotant” 2.
 By area (every vote): abortion: “pour” 4, “contre” 2, “nonVotant” 1; assisted dying: “contre” 308, “pour” 71, “abstention” 6; sex-based rights: “pour” 1; marriage and family: “abstention” 6, “pour” 3; surrogacy and embryology: “nonVotant” 1; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 147 vote(s): with their party's majority 139, against it 8.
-With us or against us, on the 252 recorded vote(s) with a verdict: with us 33, against us 219 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 254 recorded vote(s) with a verdict: with us 35, against us 219 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

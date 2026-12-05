@@ -2,8 +2,9 @@
 
 France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
 
-- **Party:** not given by the source
-- **Status:** not on the source's current list
+- **Party:** DEM; latest seen in the member list
+- **Constituency or region:** Eure-et-Loir, circonscription 4
+- **Status:** sitting, on the source's current list
 - **Source id:** `PA793644`
 
 ## Length of service
@@ -34,7 +35,20 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 30 Jan 2024 | pour | DEM (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 30 Jan 2024 | pour | DEM (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting for the constitutional bill as a whole, which would enshrine the freedom to resort to abortion in the constitution (read by the free session judge) | abortion, tier 1 |
+
+## Committees and groups (1)
+
+- **Committees:** **Commission des affaires sociales (Membre, since 3 December 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Attendance
+
+- **Commission des affaires économiques**: attended 1 of 3 sitting(s), 2026-12-02 to 2026-12-02.
+- **Commission des affaires sociales**: attended 0 of 2 sitting(s), 2026-12-01 to 2026-12-01.
+
+Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 
