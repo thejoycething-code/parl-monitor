@@ -575,7 +575,14 @@ and the post says the clip was edited and links the full session.
   kept.
 - **Italy, Chamber of Deputies** (src/it_camera.py, `it_floor`): WebTV's Assemblea page (the latest sittings)
   and the sitting's index of speeches (speaker, start, length) against its MP4. Ask "clip <name> in the Italian
-  Chamber on 4 December". The Senate (webtv.senato.it) is still sent as a file.
+  Chamber on 4 December".
+- **Italy, Senate** (src/it_senato.py, `it_sen_floor`; Chris, 17:36, "Try and solve ways around ... the Italian
+  Senate"): webtv.senato.it's archive answers our user agent with an empty 202, a bot check: not used. The
+  Senate's YouTube channel keeps only its live channels (SENATO 1 to 8). Radio Radicale records every public
+  sitting whole and indexes each speech (speaker, group, length, offset into the recording); its pages are
+  CC BY-NC-SA 4.0 and its robots.txt names no Claude agent (Crawl-delay 10, honoured; /archivio, /trascrizioni
+  and the JSON paths never read). Credited to the Senate and Radio Radicale. Ask "clip Matteo Renzi in the
+  Italian Senate on 26 November".
 - **Slovakia** (src/es_youtube.py `sk`, `es_yt_floor`; Chris, 17:36, "Try and solve ways around Slovakia"):
   tv.nrsr.sk and www.nrsr.sk's robots.txt names ClaudeBot, Claude-User and the other Claude agents: never
   fetched. STVR's NR SR live channel (stvr.sk/televizia/live-nr-sr) reads its stream from stvr.sk/json/, which

@@ -799,6 +799,36 @@ it:
     authorisation. A captioned excerpt is a changed work: ask first.
   terms_url: "https://comunicazione.camera.it/policy/en_avvisolegale"
 
+it-sen:
+  # Chris, 5 December 2026 (11:42): "Clip all under fair dealing: ... Italy"; (17:36): "Try and solve ways
+  # around ... the Italian Senate". Fair dealing (CDPA s.30), as for the Chamber: short, in context, credited.
+  # webtv.senato.it's archive answers our user agent with an empty 202 (a bot check: not used), and the
+  # Senate's YouTube channel keeps no sittings. Radio Radicale records every public sitting and indexes each
+  # speech with its offset into the recording (src/it_senato.py); its site is CC BY-NC-SA 4.0 unless marked
+  # otherwise, so the credit names it and the licence.
+  status: manual
+  basis: fair-dealing
+  route: attached-file
+  name: Senato della Repubblica
+  credit: "Video: Senato della Repubblica, via Radio Radicale (CC BY-NC-SA 4.0)"
+  post_credit: "Video: Senato della Repubblica, recorded by Radio Radicale (radioradicale.it, CC BY-NC-SA 4.0), used for reporting and comment."
+  logo: true
+  retention_days: 30
+  language: it
+  source: "Radio Radicale's recording of the sitting (radioradicale.it/videoparlamento/senato)"
+  how: >-
+    The Videoparlamento page lists the Senate's sittings by day; a sitting's
+    page lists each speech with its speaker, group and length, and its
+    player settings give each speech's offset into the sitting's HLS
+    recording (video.radioradicale.it). Crawl-delay 10 honoured; /archivio,
+    /trascrizioni and the JSON paths are never read.
+  terms: >-
+    radioradicale.it: "Salvo dove diversamente specificato i file pubblicati
+    su questo sito sono rilasciati con licenza Creative Commons: Attribuzione
+    BY-NC-SA 4.0" (read 5 December 2026). Non-commercial, share-alike: our
+    clips rest on fair dealing, credited to the Senate and Radio Radicale.
+  terms_url: "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+
 es:
   status: manual
   source: "Congreso de los Diputados (congreso.es Archivo audiovisual, Canal Parlamento)"

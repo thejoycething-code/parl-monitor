@@ -127,7 +127,7 @@ NAMED = [
 NAMES = {"un": "the United Nations", "au-states": "Australia's state and territory parliaments", "ca-on": "Ontario", "ca-qc": "Quebec", "ca-ab": "Alberta", "ca-nl": "Newfoundland and Labrador",
          "ca-nb": "New Brunswick", "ca-mb": "Manitoba", "ca-bc": "British Columbia", "ca-ns": "Nova Scotia",
          "ca-pe": "Prince Edward Island", "ca-sk": "Saskatchewan", "ca-terr": "the territories",
-         "eu": "the European Parliament", "eu-ebs": "the EU's chambers (EbS)", "eu-council": "the Council of the EU", "nl-ek": "the Eerste Kamer", "gb-sct": "the Scottish Parliament",
+         "eu": "the European Parliament", "eu-ebs": "the EU's chambers (EbS)", "eu-council": "the Council of the EU", "it-sen": "the Italian Senate", "nl-ek": "the Eerste Kamer", "gb-sct": "the Scottish Parliament",
          "gb-wls": "the Senedd", "gb-nir": "the Northern Ireland Assembly", "gb-lon": "the London Assembly", "de": "the Bundestag", "de-br": "the Bundesrat", "pl-senat": "the Senat RP", "br-senado": "the Senado Federal", "au": "Australia", "ca": "Canada", "nl": "the Netherlands", "be": "Belgium", "it": "Italy",
          "es": "Spain", "es-cb": "the Parlamento de Cantabria", "es-cl": "the Cortes de Castilla y León",
          "es-ar": "the Cortes de Aragón", "es-ri": "the Parlamento de La Rioja", "es-an": "the Parlamento de Andalucía",
@@ -1237,6 +1237,50 @@ def hu_floor(tag, conn, today=None, src=None, find=None, speaker=None):
     return req
 
 
+def it_sen_floor(tag, conn, today=None, src=None, find=None):
+    """A senator's speech in the Italian Senate's plenary by name and day, cut from Radio Radicale's record of
+    the sitting (src/it_senato.py; fair dealing, Chris 5 December 2026) -> the request, or None when the
+    message isn't about the Senate."""
+    from src import clip_describe as cd
+    from src import it_senato as its
+    text = tag.get("text") or ""
+    if (named_country(text) != "it" or not re.search(r"\bclip\b", text, re.I) or re.search(ELSEWHERE, text, re.I)
+            or not re.search(r"\bsenat", text, re.I)):
+        return None
+    today = today or datetime.date.today()
+    name = _asked_name(text)
+    if not name or name.lower() in ("italy", "italian", "the"):
+        raise ValueError("Whose speech? Name the senator (\"clip Matteo Renzi in the Italian Senate on 26 "
+                         "November\").")
+    first, last = cd.when(text, today)
+    if first != last:
+        raise ValueError("Which day? Give the sitting's date (\"clip %s in the Italian Senate on 26 November\")."
+                         % name)
+    try:
+        got = (find or its.find)(last, name)
+    except (OSError, ValueError) as e:
+        raise ValueError("Radio Radicale didn't answer for the Senate's sitting of %s (%s)."
+                         % (last.strftime("%-d %B"), e))
+    if not got:
+        raise ValueError("I couldn't find %s speaking in the Senate on %s in Radio Radicale's record of its "
+                         "sittings. Send the video file instead." % (name, last.strftime("%-d %B")))
+    s, ts = got[0]["sitting"], got[0]["turns"]
+    url, lo, hi, who, label = max(ts, key=lambda t: t[2] - t[1])
+    cfg = (src if src is not None else sources()).get("it-sen") or {}
+    sett = settings("it-sen", cfg)
+    member = {"id": "", "name": who, "party": label, "seat": "", "house": "the Italian Senate", "x": ""}
+    found = "%s (%s), the Senate, %s, %d:%02d:%02d to %d:%02d:%02d into Radio Radicale's recording%s" % (
+        who, label or "senator", s["title"] or last.strftime("%-d %B %Y"), int(lo) // 3600, int(lo) % 3600 // 60,
+        int(lo) % 60, int(hi) // 3600, int(hi) % 3600 // 60, int(hi) % 60,
+        " (%d speeches: the longest)" % len(ts) if len(ts) > 1 else "")
+    req = {"kind": "it-camera", "country": "it-sen", "name": who, "member": member, "source": {"mp4": url},
+           "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0, "topics": cd.topic_words(text),
+           "shapes": cd.shapes(text), "whole": cd.whole(text), "clean": cd.clean(text), "settings": sett,
+           "link": s["link"], "date": last.isoformat()}
+    req["found"] = found + warned(terms_warning(cfg))
+    return req
+
+
 def be_floor(tag, conn, today=None, src=None, find=None):
     """A speech in the Belgian Chamber's plenary by name and day, cut from the Chamber's own video archive
     (src/be_video.py; fair dealing, Chris 5 December 2026) -> the request, or None when the message isn't
@@ -1536,7 +1580,7 @@ def wls_floor(tag, conn, today=None, find_member=None, get=None, src=None):
 
 # Chambers whose video James Bot fetches itself when a speech is asked for by name, in order.
 FETCHERS = ("es_link_floor", "council_floor", "sct_floor", "wls_floor", "us_floor", "ca_floor", "mx_floor", "pl_floor", "nl_ek_floor", "es_floor", "es_cb_floor", "es_reg_floor",
-            "be_floor", "it_floor", "hu_floor", "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
+            "be_floor", "it_floor", "it_sen_floor", "hu_floor", "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
 
 
 def fetched(tag, conn, **kw):
