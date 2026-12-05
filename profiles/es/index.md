@@ -1,6 +1,6 @@
 # Spain: member profiles
 
-Store read 28 November 2026. 1223 member(s) listed (sitting, or with a record), 1223 with a record on our ground (a profile each); 592 vote(s) on our ground in the store.
+Store read 5 December 2026. 1223 member(s) listed (sitting, or with a record), 1223 with a record on our ground (a profile each); 592 vote(s) on our ground in the store.
 116644 vote position(s) name someone not matched to exactly one listed member; they are shown under the printed name.
 
 | Member | Party | Chamber | Constituency or region | Service | Votes | Authored | Questions | 5CA |
