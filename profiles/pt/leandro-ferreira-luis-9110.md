@@ -64,15 +64,16 @@ The latest 20:
 |---|---|---|---|---|
 | 6 Mar 2026 | [Altera o regime jurídico de mudança de sexo e de nome próprio no registo civil](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356298) | XVII/J/486 | author | sex-based rights, **watched** |
 
-## Committees and groups (1)
+## Committees and groups (5)
 
+- **Committees:** Comissão de Assuntos Europeus (Suplente, since 2 December 2026); Comissão de Cultura, Comunicação, Juventude e Desporto (Efetivo, since 2 December 2026); Comissão de Economia e Coesão Territorial (Efetivo, since 2 December 2026); Comissão Eventual para a Resiliência Nacional, Prevenção de Catástrofes Naturais e Acompanhamento do Portugal Transformação, Recuperação e Resiliência (PTRR) (Efetivo, since 2 December 2026).
 - **Cross-party groups:** Grupo Parlamentar de Amizade Portugal - Tailândia (Vice-Presidente, since 19 December 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 95 of 101 sitting(s) (6 excused or with a reason given), 2025-10-27 to 2026-10-21.
+- **Plenary**: present at 98 of 104 sitting(s) (6 excused or with a reason given), 2025-10-27 to 2026-12-04.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
