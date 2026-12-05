@@ -14,7 +14,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
-- gambling and betting (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 months ago; neutral (spoke, no stance)).
+- gambling and betting (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 months ago; neutral (spoke, no stance)).
 - religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv): 1 of these 3 rest on speech readings.
 
@@ -26,7 +26,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 Recorded positions (19): “Sim” 16, “Não” 3.
 By area (every vote): abortion: “Sim” 4, “Não” 1; sex-based rights: “Sim” 1; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 7, “Não” 1; marriage and family: “Sim” 1; gambling and betting: “Sim” 1; drug decriminalisation: “Sim” 1.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -43,7 +43,7 @@ Every vote:
 | 17 Mar 2026 | Não | PODE (at the vote) | [Rejeitado o Requerimento. Sim: 97; Não: 258; Abstenção: 3; Total: 358.; on: PL 4709/2025: Dispõe sobre a prevenção e repressão ao “golpe do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2563330) · bill's areas | free speech and civil liberties, tier 2 |
 | 3 Mar 2026 | Sim | PODE (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 317; Não: 117; Total: 434.; on: PL 4183/2024: Garante o internamento voluntári…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2466097) · bill's areas | drug decriminalisation, tier 2 |
 | 12 Nov 2025 | Sim | PODE (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 303; Não: 55; Total: 358.; on: PL 4709/2025: Dispõe sobre a prevenção e repres…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2563330) · bill's areas | free speech and civil liberties, tier 2 |
-| 5 Nov 2025 | Sim | PODE (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 313; Não: 119; Abstenção: 1; Total: 433.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: to adopt the amendment or part put to the vote (“Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 313…”) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
+| 5 Nov 2025 | Sim | PODE (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 313; Não: 119; Abstenção: 1; Total: 433.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: approving an urgency request to fast-track the bill suspending CONANDA Resolution 258/2024 on abortion care for girls who are rape victims (read by the free session judge) | abortion, tier 2 |
 | 5 Nov 2025 | Sim | PODE (at the vote) | [Aprovado o Projeto de Decreto Legislativo nº 3, de 2025. Sim: 317; Não: 111; Abstenção: 1; Total: 429.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) as a whole (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Sim | PODE (at the vote) | [Aprovado o Requerimento. Sim: 310; Não: 120; Abstenção: 1; Total: 431.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de deze…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: to approve a procedural request (requerimento) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Não | PODE (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
@@ -52,20 +52,20 @@ Every vote:
 | 8 Oct 2025 | Sim | PODE (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 | 12 Aug 2025 | Sim | PODE (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
 
-## Committees and groups (9)
+## Committees and groups (10)
 
 - **Committees:** Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Suplente, since 9 February 2026); Comissão de Minas e Energia (Suplente, since 3 February 2026); Comissão de Saúde (Suplente, since 3 February 2026); Comissão de Viação e Transportes (Titular, since 3 February 2026).
-- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa do Mutualismo (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro).
+- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa do Mutualismo (Membro); Frente Parlamentar Mista em Defesa das Universidades Públicas Estaduais e Municipais (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 84 of 86 sitting(s), 2026-02-02 to 2026-11-26.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 0 of 62 sitting(s) as a substitute (Suplente), 2026-02-24 to 2026-11-25.
-- **Comissão de Saúde**: attended 0 of 54 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-11-25.
-- **Comissão de Viação e Transportes**: attended 32 of 51 sitting(s), 2026-02-03 to 2026-11-25.
-- **Comissão de Minas e Energia**: attended 6 of 39 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-11-26.
+- **Plenary**: present at 87 of 89 sitting(s), 2026-02-02 to 2026-12-04.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 0 of 65 sitting(s) as a substitute (Suplente), 2026-02-24 to 2026-12-03.
+- **Comissão de Saúde**: attended 0 of 55 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-02.
+- **Comissão de Viação e Transportes**: attended 32 of 52 sitting(s), 2026-02-03 to 2026-12-02.
+- **Comissão de Minas e Energia**: attended 6 of 41 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-02.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

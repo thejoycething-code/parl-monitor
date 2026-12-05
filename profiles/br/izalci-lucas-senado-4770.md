@@ -20,7 +20,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 26 February 2019, last 13 March 2024); PL (first 10 April 2024, last 18 November 2026).
+- Recorded at votes in the store: PSDB (first 26 February 2019, last 13 March 2024); PL (first 10 April 2024, last 2 December 2026).
 
 ## Votes on our ground (13)
 
@@ -36,7 +36,7 @@ Every vote:
 | 22 May 2024 | Sim | PL (at the vote) | [Votação nominal do Projeto de Lei Complementar nº 150, de 2021, nos termos dos pareceres.; on: PLP 150/2021: Altera a Lei Complementar nº 7…](https://www25.senado.leg.br/web/atividade/materias/-/materia/150077) · bill's areas | sex-based rights, tier 2 |
 | 12 Dec 2023 | Sim | PSDB (at the vote) | [Votação nominal da Emenda nº 157 ao Projeto de Lei nº 3.626, de 2023, destacada.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 | 12 Dec 2023 | P-NRV | PSDB (at the vote) | [Votação nominal da Emenda nº 147 ao Projeto de Lei nº 3.626, de 2023, destacada.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 1 |
-| 12 Dec 2023 | Sim | PSDB (at the vote) | [Votação nominal da Emenda nº 139 ao Projeto de Lei nº 3.626, de 2023, destacada.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · their vote meant: to adopt amendment 139 to the text “Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 2001, a Lei nº 5.768, de 20 de…” (by rule, from the vote's wording and the bill) | gambling and betting, tier 1 |
+| 12 Dec 2023 | Sim | PSDB (at the vote) | [Votação nominal da Emenda nº 139 ao Projeto de Lei nº 3.626, de 2023, destacada.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · their vote meant: voting Yes supported Amendment 139 to the bill regulating fixed-odds betting, which had been separated for its own roll-call vote (read by the free session judge) | gambling and betting, tier 1 |
 | 20 Jun 2023 | Sim | PSDB (at the vote) | [Votação nominal da Emenda nº 131 à Medida Provisória nº 1.165, de 2023, destacada.; on: MPV 1165/2023: Institui a Estratégia Nacional de Fo…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351990) · bill's areas | abortion, marriage and family, tier 2 |
 | 31 Aug 2022 | Não | PSDB (at the vote) | [Votação nominal do Parágrafo único do art. 5º do Projeto de Lei de Conversão nº 23, de 2022, destacado.; on: MPV 1116/2022: Institui o Prog…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2321689) · bill's areas | abortion, marriage and family, tier 2 |
 | 16 Nov 2021 | Sim | PSDB (at the vote) | [Votação nominal do Projeto de Lei Complementar nº 134, de 2019, nos termos do Parecer.; on: PLP 134/2019: Estabelece as condições legais re…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas | religious freedom, tier 2 |

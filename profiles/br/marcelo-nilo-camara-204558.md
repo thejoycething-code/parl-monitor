@@ -4,12 +4,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - **Party:** REPUBLICANOS; latest seen in the member list
 - **Constituency or region:** BA
-- **Status:** not on the source's current list
+- **Status:** sitting, on the source's current list
 - **Source id:** `camara-204558`
 
 ## Length of service
 
-- **Periods:** 8 April 2026 to ? (Câmara dos Deputados; legislature 57; REPUBLICANOS); 1 February 2019 to 31 January 2023 (Câmara dos Deputados; legislature 56; PSB)
+- **Serving since:** 8 April 2026 (Câmara dos Deputados; legislature 57; REPUBLICANOS; the current unbroken run of periods, as the source dates them)
+- **Earlier periods:** 1 February 2019 to 31 January 2023 (legislature 56; PSB)
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
@@ -48,16 +49,57 @@ The latest 20:
 | 4 May 2022 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 358; não: 32; abstenção: 1; total: 391.; on: PL 4606/2019: Veda qualquer alter…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2216376) · bill's areas | religious freedom, tier 2 |
 | 24 Feb 2022 | Não | PSB (at the vote) | [Rejeitada a Emenda de Plenário nº 7. Sim: 166; não: 255; abstenção: 6; total: 427.; on: PL 2234/2022: Revoga os dispositivos legais que men…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Liberado | gambling and betting, tier 2 |
 | 24 Feb 2022 | Sim | PSB (at the vote) | [Mantido o texto. Sim: 234; não: 175; abstenção: 9; total: 418.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
-| 24 Feb 2022 | Não | PSB (at the vote) | [Rejeitada a Emenda de Plenário nº 6. Sim: 129; não: 265; abstenção: 7; total: 401.; on: PL 2234/2022: Revoga os dispositivos legais que men…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Liberado · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | gambling and betting, tier 1 |
+| 24 Feb 2022 | Não | PSB (at the vote) | [Rejeitada a Emenda de Plenário nº 6. Sim: 129; não: 265; abstenção: 7; total: 401.; on: PL 2234/2022: Revoga os dispositivos legais que men…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Liberado · their vote meant: voting não opposed plenary amendment 6, so the gambling and betting bill kept its text without that change (read by the free session judge) | gambling and betting, tier 1 |
 | 24 Feb 2022 | Sim | PSB (at the vote) | [Mantido o texto. Sim: 355; não: 36; abstenção: 5; total: 396.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
 | 24 Feb 2022 | Não | PSB (at the vote) | [Rejeitada a Emenda de Plenário nº 37. Sim: 162; não: 224; abstenção: 5; total: 391.; on: PL 2234/2022: Revoga os dispositivos legais que me…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas | gambling and betting, tier 2 |
 | 23 Feb 2022 | Sim | PSB (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei 442, de 1991, adotada pelo relator da Comissão Especial, ressalvados os Destaque…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas | gambling and betting, tier 2 |
 
 53 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Declared interests (32)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Ações (inclusive as provenientes de linha telefônica) | ACOES IBOVESPA INDEXADO DO BANCO DO BRASIL S.A ACAOCODIGO BBAS3 (QTD EM 31/12/2021 600 ACOES) |  | R$ 1.400,00 |  |
+| Apartamento | APTO ADQ. ATRAVES DA CONSTRUTORA CP2 NO EDF RIOSOLIMOES - CAMINHO DAS ARVORES SALVADOR-BA |  | R$ 150.000,00 |  |
+| Apartamento | APTO. 1102 NO COND. VILLAGGIO PANAMBY HORTOFLORESTAL, ATRAVES DE INSTRUMENTO PART. DE CESSAO DEDIREITOS. DATA 30/07/2010 TENDO COMO CEDENTE EDINEUZAFERRAZ SILVA ROCHA CPF 373.130.965-34 E OASEMPRE |  | R$ 1.092.478,26 |  |
+| Apartamento | APTO. 1301 NO EDF. EDUARDO MANET, RUA CLARIVALDOPRADO VALLADARES NO 119, REFORMADO GASTOS EM 2008R$ 3.262,00, 2009 R$ 5.000,00 |  | R$ 45.000,00 |  |
+| Apartamento | APTO. 402, EDF. PALACE RESIDENCE NA RUA DO EBANO -ITAIGAR |  | R$ 131.181,65 |  |
+| Apartamento | APTO. 604, NO ED SAN PABLO, NA RUA WANDERLEI DE PINHONO 466, ITAIGARA |  | R$ 137.164,71 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | APLICACAO FIC FI EM ACOES BRADESCO |  | R$ 228,52 |  |
+| Caderneta de poupança | SALDO EM CADERNETA DE POUPANCA BRADESCO S.A |  | R$ 11.648,89 |  |
+| Caderneta de poupança | SALDO EM CADERNETA DE POUPANCA CEF S.A |  | R$ 120.470,44 |  |
+| Caderneta de poupança | SALDO EM CADERNETA DE POUPANCA OURO BANCO DOBRASIL S.A |  | R$ 402.692,52 |  |
+| Casa | CASA NO 08 DO VILAGE VILLA DA PRAIA QUADRA AA DOLOTEAMENTO CANTO DO MAR 2A ETAPA A, GUARAJUBA, NODISTRITO DE MONTE GORDO CAMACARI-BA |  | R$ 150.000,00 |  |
+| Casa | CASA NO 30, QUADRA 03, NO CONDOMINIO SOL MARINAJACUIPE, NO MUNICIPIO DE CAMACARI - CONF. CONTRATO DEPERMUTA DE IMOVEL DA FAZENDA LAGOA DO MATO COM 350TAREFAS, EM 14/01/2003 |  | R$ 60.000,00 |  |
+| Crédito decorrente de empréstimo | CREDITO DE EMPRESTIMO A MARCELO DANTAS VEIGA, CPF040.754.525-57. AUMENTO DO EMPRESTIMO EM 2015 R$251.500,00. |  | R$ 401.500,00 |  |
+| Crédito decorrente de empréstimo | CREDITO DE EMPRESTIMO A NATALIA PINTO SANTANA NILO,CPF 041.819.295-23. AUMENTO DE EMPRESTIMO EM 2015 R$201.500,00. EMPRESTIMO 2016 R$ 320.000,00 |  | R$ 671.500,00 |  |
+| Crédito decorrente de empréstimo | CREDITO DE EMPRESTIMO PARA MARCELA PINTO SANTANANILO, CPF 834.960.335-68 |  | R$ 178.000,00 |  |
+| Crédito decorrente de empréstimo | CREDITO DE EMPRESTIMO PARA RENATA PINTO SANTANANILO, CPF 016.305.765-65 R$ 237.000,00 |  | R$ 237.000,00 |  |
+| Depósito bancário em conta corrente no país | SALDO EM CONTA CORRENTE BANCO DO BRASIL S.A |  | R$ 13.311,28 |  |
+| Depósito bancário em conta corrente no país | SALDO EM CONTA CORRENTE BRADESCO S.A |  | R$ 1,00 |  |
+| Depósito bancário em conta corrente no país | SALDO EM CONTA VGBL BANCO BRADESCO S.A |  | R$ 319.599,57 |  |
+| Outros bens e direitos | SALDO EM PREVIDENCIA PRIVADA VGBL - CEF S.A |  | R$ 475.000,00 |  |
+| Outros bens imóveis | CANTO DO MAR 2A ETAPA B, SETOR 2 NO 03 QD 3 PRAIA DEGUARAJUBA CAMACARI-BA. GASTOS EM 2009 R$20.000,00 |  | R$ 120.000,00 |  |
+| Outros bens imóveis | VILLAGE MAR AZUL NO COND. MAR AZUL, CASA 04 ADQ EN2003 EM GUARAJUBA |  | R$ 50.000,00 |  |
+| Sala ou conjunto | SALA 404 NO EDF. SALVADOR TRADE CENTER, AV TANCREDONEVES NO 1632 TORRE NORTE, ADQ. DA ODEBRECHT EM 2003. |  | R$ 55.000,00 |  |
+| Sala ou conjunto | SALA NO ALFA MALL ALFAVILLE SALVADOR LTDA, NA AV.PARALELA DE 56M2. NO VALOR DE R$ 139.000,00 |  | R$ 139.000,00 |  |
+| Terreno | FAZENDA ABOBOEIRA NIRF 5814614-8, COM 190,6 TAREFAS, EM04/07/2009, VENDEDORES JOAO ANANIAS DE MATA CPF063.248.785-20 E JIVANETE ALVES RIBEIRO CPF 935.734.725-91POR R$ 152.480,00 EM TRES PARCELAS |  | R$ 152.480,00 |  |
+| Terreno | FAZENDA ABOBOEIRA NO MUNICIPIO DE JEREMOABO ADQ.ATRAVES DE PEDRO JULIAO PARENTE |  | R$ 40.000,00 |  |
+| Terreno | FAZENDA BELA VISTA, COM 300 TAREFAS, NO MUNICIPIO DEJEREMOABO-BA. ADQUIRIDA DE JOSEFA PEREIRA DE OLIVEIRAE FILHOS POR R$ 150.000,00 |  | R$ 150.000,00 |  |
+| Terreno | FAZENDA FUSAO DE TANQUE BAIXO E BAIXAO DAS PIAS, COM310 TAREFAS, PERTENCENTES A EDSON DE CARVALHO NILO,CPF 010.574.055-15, FABRICIO RIBEIRO NILO, CPF 566.442.995-04, MARIA JOSE FELICIO DOS SANTOS, |  | R$ 310.000,00 |  |
+| Terreno | FAZENDA LAGOA DO MATO NO MUNICIPIO DE JEREMOABO-BA |  | R$ 5.351,50 |  |
+| Terreno | FAZENDA RIACHO NO MUNICIPIO DE JEREMOABO-BA ADQ. DEERIVALDO CARVALHO SOUZA E EDILEUZA DA GLORIA SOUZA |  | R$ 20.000,00 |  |
+| Terreno | FAZENDA SERRINHA, MUNICIPIO DE SERRINHA - SITIO DOQUINTO, COM 65HA, DE JOAO ANANIAS DE MATOS, CPF063.248.785-20, POR R$ 74.750,00 |  | R$ 74.750,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | VEICULO PAJERO TR4 2013/2014 BRANCO RENAVAN: 222232 DAMITSUBISHI MOTORS CNPJ:42.132.795/0001-31 POR R$77.000,00, EM 30/10/2013, DA SEGUINTE FORMA R$ 27.000,00 AVISTA E FINANCIANDO R$ 50.000,00 EM 3 |  | R$ 82.025,73 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 60 of 64 sitting(s), 2026-04-08 to 2026-11-26.
+- **Plenary**: present at 63 of 67 sitting(s), 2026-04-08 to 2026-12-04.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

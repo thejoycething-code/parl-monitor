@@ -27,7 +27,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 Recorded positions (27): “Sim” 21, “Não” 6.
 By area (every vote): abortion: “Sim” 3, “Não” 1; sex-based rights: “Sim” 1; parental rights and education: “Sim” 3, “Não” 2; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 8, “Não” 1; marriage and family: “Sim” 1; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 1; drug decriminalisation: “Não” 1.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -46,7 +46,7 @@ The latest 20:
 | 17 Mar 2026 | Não | PP (at the vote) | [Rejeitado o Requerimento. Sim: 97; Não: 258; Abstenção: 3; Total: 358.; on: PL 4709/2025: Dispõe sobre a prevenção e repressão ao “golpe do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2563330) · bill's areas | free speech and civil liberties, tier 2 |
 | 16 Mar 2026 | Sim | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD).; on: PL 759/2026: Altera a redação do § 9º do artigo 26 da Lei n° 9.394 de 20 de de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604749) · bill's areas | free speech and civil liberties, tier 2 |
 | 12 Nov 2025 | Sim | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 303; Não: 55; Total: 358.; on: PL 4709/2025: Dispõe sobre a prevenção e repres…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2563330) · bill's areas | free speech and civil liberties, tier 2 |
-| 5 Nov 2025 | Sim | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 313; Não: 119; Abstenção: 1; Total: 433.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: to adopt the amendment or part put to the vote (“Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 313…”) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
+| 5 Nov 2025 | Sim | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 313; Não: 119; Abstenção: 1; Total: 433.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: approving an urgency request to fast-track the bill suspending CONANDA Resolution 258/2024 on abortion care for girls who are rape victims (read by the free session judge) | abortion, tier 2 |
 | 5 Nov 2025 | Sim | PP (at the vote) | [Aprovado o Projeto de Decreto Legislativo nº 3, de 2025. Sim: 317; Não: 111; Abstenção: 1; Total: 429.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) as a whole (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Sim | PP (at the vote) | [Aprovado o Requerimento. Sim: 310; Não: 120; Abstenção: 1; Total: 431.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de deze…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: to approve a procedural request (requerimento) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Não | PP (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
@@ -56,9 +56,9 @@ The latest 20:
 
 7 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (19)
+## Committees and groups (20)
 
-- **Committees:** **Comissão de Defesa dos Direitos da Mulher (Suplente, since 6 May 2026)** (on our ground: the women's rights committee, where abortion bills are read); Comissão de Legislação Participativa (Titular, since 4 February 2026); Comissão de Relações Exteriores e de Defesa Nacional (Titular, since 9 June 2026); Comissão de Segurança Pública e Combate ao Crime Organizado (Suplente, since 3 February 2026); Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25) (Titular, since 3 September 2025); Comissão Especial sobre Inteligência Artificial (PL 2338/23) (Suplente, since 29 April 2025); Comissão Externa sobre Prevenção e Enfrentamento da Violência Sexual Infantojuvenil (Titular, since 11 May 2026).
+- **Committees:** **Comissão de Defesa dos Direitos da Mulher (Suplente, since 6 May 2026)** (on our ground: the women's rights committee, where abortion bills are read); Comissão de Legislação Participativa (Titular, since 4 February 2026); Comissão de Relações Exteriores e de Defesa Nacional (Titular, since 9 June 2026); Comissão de Segurança Pública e Combate ao Crime Organizado (Suplente, since 3 February 2026); Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25) (Titular, since 3 September 2025); Comissão Especial sobre Inteligência Artificial (PL 2338/23) (Suplente, since 29 April 2025); Comissão Especial sobre Maioridade Penal (PEC 032/15) (Titular, since 27 November 2026); Comissão Externa sobre Prevenção e Enfrentamento da Violência Sexual Infantojuvenil (Titular, since 11 May 2026).
 - **Cross-party groups:** Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar Brasil - Israel (Membro); Frente Parlamentar de Combate à Ludopatia e de Proteção de Crianças e Adolescentes contra os Riscos das Apostas e Jogos de Azar. (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa do Futebol Feminino (Membro); Frente Parlamentar em Defesa do Mutualismo (Membro); Frente Parlamentar em Defesa dos Animais (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista de Portos e Aeroportos (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro); Frente Parlamentar Mista em Defesa da União Nacional dos Legisladores e Legislativos Estaduais (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -77,14 +77,15 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 84 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Plenary**: present at 87 of 89 sitting(s), 2026-02-02 to 2026-12-04.
 - **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 24 of 35 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-11-25.
-- **Comissão de Defesa dos Direitos da Mulher**: attended 7 of 27 sitting(s) as a substitute (Suplente), 2026-05-06 to 2026-11-25.
+- **Comissão de Defesa dos Direitos da Mulher**: attended 7 of 30 sitting(s) as a substitute (Suplente), 2026-05-06 to 2026-12-03.
 - **Comissão de Legislação Participativa**: attended 11 of 25 sitting(s), 2026-02-04 to 2026-11-25.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 6 of 15 sitting(s), 2026-06-09 to 2026-11-25.
-- **Comissão Externa sobre Prevenção e Enfrentamento da Violência Sexual Infantojuvenil**: attended 7 of 10 sitting(s), 2026-05-12 to 2026-11-26.
+- **Comissão Externa sobre Prevenção e Enfrentamento da Violência Sexual Infantojuvenil**: attended 7 of 12 sitting(s), 2026-05-12 to 2026-12-03.
 - **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 5 sitting(s) (not a member), 2026-03-04 to 2026-04-15.
 - **Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25)**: attended 1 of 1 sitting(s), 2026-03-04 to 2026-03-04.
+- **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 1 of 1 sitting(s), 2026-12-02 to 2026-12-02.
 - **Subcomissão Especial dos Direitos dos Presos do 8 de Janeiro (CSPCCO/SUB8J)**: attended 1 sitting(s) (not a member), 2026-05-05 to 2026-05-05.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

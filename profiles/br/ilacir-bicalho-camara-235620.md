@@ -42,7 +42,7 @@ Every vote:
 
 ## Attendance
 
-- **Plenary**: present at 42 of 67 sitting(s), 2026-03-25 to 2026-11-26.
+- **Plenary**: present at 42 of 70 sitting(s), 2026-03-25 to 2026-12-04.
 - **Comissão de Minas e Energia**: attended 2 sitting(s) (not a member), 2026-07-01 to 2026-07-08.
 - **Comissão de Viação e Transportes**: attended 1 sitting(s) (not a member), 2026-07-01 to 2026-07-01.
 

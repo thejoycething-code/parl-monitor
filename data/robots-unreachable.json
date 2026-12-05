@@ -11,12 +11,12 @@
  },
  "https://brasilparticipativo.presidencia.gov.br": {
   "first": "2026-11-21",
-  "last": "2026-11-28",
+  "last": "2026-12-05",
   "reason": "<urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:1082)>"
  },
  "https://dadosabertos.almg.gov.br": {
   "first": "2026-11-21",
-  "last": "2026-11-28",
+  "last": "2026-12-05",
   "reason": "<urlopen error timed out>"
  },
  "https://data.niassembly.gov.uk": {
@@ -41,7 +41,7 @@
  },
  "https://sapl.al.ma.leg.br": {
   "first": "2026-11-21",
-  "last": "2026-11-28",
+  "last": "2026-12-05",
   "reason": "<urlopen error timed out>"
  },
  "https://service.salzburg.gv.at": {
@@ -56,7 +56,7 @@
  },
  "https://www.almg.gov.br": {
   "first": "2026-11-21",
-  "last": "2026-11-28",
+  "last": "2026-12-05",
   "reason": "<urlopen error timed out>"
  },
  "https://www.annaturley.org": {

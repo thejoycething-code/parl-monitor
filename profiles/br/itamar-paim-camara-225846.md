@@ -56,7 +56,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 50 of 53 sitting(s), 2026-05-05 to 2026-11-26.
+- **Plenary**: present at 53 of 56 sitting(s), 2026-05-05 to 2026-12-04.
 - **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 6 sitting(s) (not a member), 2026-06-17 to 2026-11-11.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 4 sitting(s) (not a member), 2026-06-09 to 2026-09-01.
 - **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 3 sitting(s) (not a member), 2026-08-12 to 2026-11-04.

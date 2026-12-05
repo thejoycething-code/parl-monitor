@@ -59,10 +59,10 @@ The latest 20:
 
 75 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (7)
+## Committees and groups (8)
 
 - **Committees:** Comissão de Ciência, Tecnologia e Inovação (Titular, since 3 February 2026); Comissão de Saúde (Suplente, since 3 February 2026); Comissão Especial sobre Maioridade Penal (PEC 032/15) (Suplente, since 12 August 2026); Comissão Mista de Orçamento (Titular, since 15 June 2026).
-- **Cross-party groups:** Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista em Defesa da União Nacional dos Legisladores e Legislativos Estaduais (Membro).
+- **Cross-party groups:** Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista do Serviço Exterior Brasileiro (Membro); Frente Parlamentar Mista em Defesa da União Nacional dos Legisladores e Legislativos Estaduais (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -107,11 +107,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 85 of 86 sitting(s), 2026-02-02 to 2026-11-26.
-- **Comissão de Saúde**: attended 8 of 54 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-11-25.
-- **Comissão de Ciência, Tecnologia e Inovação**: attended 12 of 20 sitting(s), 2026-02-03 to 2026-11-18.
+- **Plenary**: present at 88 of 89 sitting(s), 2026-02-02 to 2026-12-04.
+- **Comissão de Saúde**: attended 8 of 55 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-02.
+- **Comissão de Ciência, Tecnologia e Inovação**: attended 14 of 22 sitting(s), 2026-02-03 to 2026-12-02.
 - **Comissão Mista de Orçamento**: attended 10 of 17 sitting(s), 2026-06-16 to 2026-11-25.
-- **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 4 of 9 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-11-25.
+- **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 4 of 10 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-12-02.
 - **Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19)**: attended 1 sitting(s) (not a member), 2026-04-13 to 2026-04-13.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

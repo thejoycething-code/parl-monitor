@@ -94,8 +94,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 21 of 85 sitting(s), 2026-02-03 to 2026-11-26.
-- **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 1 of 9 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-11-25.
+- **Plenary**: present at 23 of 88 sitting(s), 2026-02-03 to 2026-12-04.
+- **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 1 of 10 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-12-02.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 1 sitting(s) (not a member), 2026-02-03 to 2026-02-03.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

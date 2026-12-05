@@ -44,7 +44,7 @@ Every vote:
 
 ## Attendance
 
-- **Plenary**: present at 41 of 65 sitting(s), 2026-04-07 to 2026-11-26.
+- **Plenary**: present at 41 of 68 sitting(s), 2026-04-07 to 2026-12-04.
 - **Comissão de Saúde**: attended 11 sitting(s) (not a member), 2026-04-08 to 2026-07-08.
 - **Comissão de Administração e Serviço Público**: attended 2 sitting(s) (not a member), 2026-05-19 to 2026-05-19.
 - **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 1 sitting(s) (not a member), 2026-05-26 to 2026-05-26.

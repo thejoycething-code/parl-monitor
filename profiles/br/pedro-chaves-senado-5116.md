@@ -29,7 +29,7 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 19 Apr 2017 | Não | PSC (at the vote) | [Votação que torna inelegível agente público denunciado por envolvimento com prostituição infantil.; on: SF PLS 209/2008: Altera a Lei nº 64…](https://www25.senado.leg.br/web/atividade/materias/-/materia/85326) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | prostitution and trafficking, tier 1 |
+| 19 Apr 2017 | Não | PSC (at the vote) | [Votação que torna inelegível agente público denunciado por envolvimento com prostituição infantil.; on: SF PLS 209/2008: Altera a Lei nº 64…](https://www25.senado.leg.br/web/atividade/materias/-/materia/85326) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No vote rejected amending the Ineligibility Law to bar public officials charged with involvement in child prostitution from standing for office (read by the free session judge) | prostitution and trafficking, tier 1 |
 
 ## Notes
 

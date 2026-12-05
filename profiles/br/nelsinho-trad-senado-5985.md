@@ -21,7 +21,7 @@ Party spells, as the source dates them: PSD (1 January 2019 to now).
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 26 February 2019, last 18 November 2026).
+- Recorded at votes in the store: PSD (first 26 February 2019, last 2 December 2026).
 
 ## Votes on our ground (13)
 

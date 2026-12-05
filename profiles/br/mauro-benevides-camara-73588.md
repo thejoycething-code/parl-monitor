@@ -36,7 +36,7 @@ Every vote:
 
 ## Attendance
 
-- **Plenary**: present at 0 of 62 sitting(s), 2026-04-14 to 2026-11-26.
+- **Plenary**: present at 0 of 65 sitting(s), 2026-04-14 to 2026-12-04.
 - **Comissão de Finanças e Tributação**: attended 5 sitting(s) (not a member), 2026-04-14 to 2026-05-27.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
