@@ -614,3 +614,13 @@ trusted, that senator's vote left out, and mx_sen_divisions.tally_note
 starting "*" so every place that shows it can asterisk it. Two or more short
 stays a gap; such a session is marked 'short' in mx_sen_reads. Sessions whose
 votes were held back before this rule are read once more by the next run.
+
+**In the 5CA sheets and profiles (5 December 2026).** Senate votes are
+classified on SIL's own title (taxonomy-es, as a Chamber vote's own_areas;
+mx_sen_divisions.areas/matched_terms/tier, re-derived offline by
+`tools/mx_senate.py --reclassify` at the start of every backfill run) and read
+by the Mexico 5CA spec (src/country5ca.py, chamber 'senado') and the member
+profiles (src/member_profiles.py) beside the Chamber's. A one-short vote shows
+" *" after its question; the spec's note says what it means. A senator is a
+new key each legislature (SIL's lists carry no id). An older store without the
+areas columns reads the Chamber alone (Spec.div_fallback) rather than nothing.

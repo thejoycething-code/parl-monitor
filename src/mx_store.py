@@ -240,7 +240,11 @@ TABLES = ("mx_members", "mx_iniciativas", "mx_divisions", "mx_votes", "mx_reserv
 
 # Columns added after a table first shipped (CREATE TABLE IF NOT EXISTS
 # leaves an existing table as it was).
-ADDED_COLUMNS = (("mx_sen_divisions", "tally_note", "TEXT"),)
+ADDED_COLUMNS = (("mx_sen_divisions", "tally_note", "TEXT"),
+                 # Areas on SIL's own title (5 December 2026), as mx_divisions.own_areas.
+                 ("mx_sen_divisions", "areas", "TEXT"),
+                 ("mx_sen_divisions", "matched_terms", "TEXT"),
+                 ("mx_sen_divisions", "tier", "INTEGER"))
 
 
 def ensure_schema(conn):

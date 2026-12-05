@@ -315,6 +315,43 @@ def held_back_dates(conn):
     return {m.group(1) for (d,) in rows for m in [HELD_BACK.match(d or "")] if m}
 
 
+# --- areas --------------------------------------------------------------------
+# A Senate vote is classified on SIL's own title (its denominación), as a
+# Chamber vote's own_areas are (tools/mx_rollcalls.classify: taxonomy-es over
+# the text and its accent-free copy). SIL names no iniciativa number for the
+# Chamber's watchlist, so the title is all there is.
+
+_TAX = []
+
+
+def taxonomy():
+    if not _TAX:
+        import mx_rollcalls
+        _TAX.append(mx_rollcalls.load_taxonomy())
+    return _TAX[0]
+
+
+def classify(title):
+    """(areas JSON, matched_terms JSON, tier) for a Senate vote's title."""
+    import mx_rollcalls
+    res = mx_rollcalls.classify(taxonomy(), title or "")
+    return (mx_store.dumps(res.issue_areas or []), mx_store.dumps(res.matched_terms or []),
+            res.tier)
+
+
+def reclassify(conn, log=print):
+    changed = 0
+    for key, title, areas in conn.execute(
+            "SELECT division_key, title, areas FROM mx_sen_divisions").fetchall():
+        new, terms, tier = classify(title)
+        changed += new != (areas or "[]")
+        conn.execute("UPDATE mx_sen_divisions SET areas=?, matched_terms=?, tier=? "
+                     "WHERE division_key=?", (new, terms, tier, key))
+    conn.commit()
+    log("mx-senate: reclassified; {0} vote(s) changed area".format(changed))
+    return changed
+
+
 # --- the walk ------------------------------------------------------------------
 
 class Refused(Exception):
@@ -380,6 +417,9 @@ def store_vote(conn, leg, session, date, item, detalle, tramite, rows, today, no
          detalle["abstencion"], aus, detalle["total"],
          json.dumps(detalle["groups"], ensure_ascii=False), lista_url(item["asunto"], tramite),
          today, note))
+    areas, terms, tier = classify(detalle["title"] or item["title"])
+    conn.execute("UPDATE mx_sen_divisions SET areas=?, matched_terms=?, tier=? WHERE division_key=?",
+                 (areas, terms, tier, key))
     for name, party, pos in rows:
         if pos is None:
             continue  # the one unknown: no vote is stored for that row
@@ -485,6 +525,8 @@ def main(argv=None):
     ap.add_argument("--legislatures", nargs="+", type=int, default=[66, 65, 64, 63, 62, 61])
     ap.add_argument("--budget-seconds", type=float, default=3600.0)
     ap.add_argument("--dry-run", action="store_true", help="fetch and check; store nothing")
+    ap.add_argument("--reclassify", action="store_true",
+                    help="re-derive the stored votes' areas from their titles, offline")
     args = ap.parse_args(argv)
     bad = [x for x in args.legislatures if x not in LEGISLATURES]
     if bad:
@@ -492,6 +534,10 @@ def main(argv=None):
     today = datetime.date.today().isoformat()
     conn = db.init_db(db.connect(args.db))
     mx_store.ensure_schema(conn)
+    if args.reclassify:
+        reclassify(conn)
+        conn.close()
+        return 0
     run = Run(conn, make_client(args.raw_dir), today, drain.Budget(args.budget_seconds),
               dry_run=args.dry_run)
     for leg in args.legislatures:

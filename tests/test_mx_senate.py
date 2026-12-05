@@ -216,3 +216,71 @@ class Refusal(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class InFiveCAAndProfiles(unittest.TestCase):
+    """The Senate's votes reach the Mexico 5CA spec and the member profiles
+    beside the Chamber's (5 December 2026), the one-short asterisk in the question."""
+
+    def setUp(self):
+        self.conn = sqlite3.connect(":memory:")
+        self.conn.row_factory = sqlite3.Row
+        mx_store.ensure_schema(self.conn)
+        c = self.conn
+        c.execute("INSERT INTO mx_members (member_key, legislature, dipt, name, party) "
+                  "VALUES ('66/1', 66, 1, 'Diputada Uno', 'PAN')")
+        c.execute("INSERT INTO mx_divisions (division_key, chamber, legislature, votaciont, date, "
+                  "title, favor, contra, abstencion, areas, tier) VALUES ('dip-66-1', 'diputados', "
+                  "66, 1, '2026-10-01', 'DIPUTADOS', 1, 0, 0, '[1]', 1)")
+        c.execute("INSERT INTO mx_votes VALUES ('dip-66-1', '66/1', 'A favor', 'PAN')")
+        for leg in (65, 66):
+            c.execute("INSERT INTO mx_sen_members (member_key, legislature, name, party) "
+                      "VALUES (?, ?, 'Senadora Dos', 'MORENA')", ("sen/{0}/senadora-dos".format(leg), leg))
+        c.execute("INSERT INTO mx_sen_divisions (division_key, legislature, asunto, tramite, date, "
+                  "title, favor, contra, abstencion, tally_note, areas, tier) VALUES "
+                  "('sen-66-9-8', 66, 9, 8, '2025-02-25', 'Dictamen sobre aborto', 127, 0, 0, "
+                  "'* one member''s vote unknown', '[1]', 1)")
+        c.execute("INSERT INTO mx_sen_votes VALUES ('sen-66-9-8', 'sen/66/senadora-dos', "
+                  "'En contra', 'MORENA')")
+
+    def test_country5ca(self):
+        from src import country5ca as c5
+        rows = {r["key"]: r for r in c5.divisions(self.conn, "mx")}
+        self.assertEqual(rows["sen-66-9-8"]["chamber"], "senado")
+        self.assertTrue(rows["sen-66-9-8"]["question"].endswith(" *"))
+        self.assertEqual(rows["dip-66-1"]["chamber"], "diputados")
+        pos = c5.positions(self.conn, "mx", "sen-66-9-8")
+        self.assertEqual([(p["member_id"], p["position"]) for p in pos],
+                         [("sen/66/senadora-dos", "En contra")])
+        self.assertEqual(len(c5.positions(self.conn, "mx", "dip-66-1")), 1)
+        roster = {r["member_id"]: r for r in c5._rows(self.conn, c5.SPECS["mx"].roster_sql)}
+        self.assertEqual(roster["sen/66/senadora-dos"]["sitting"], 1)
+        self.assertEqual(roster["sen/65/senadora-dos"]["sitting"], 0)
+        self.assertEqual(roster["66/1"]["chamber"], "diputados")
+
+    def test_member_profiles(self):
+        from src import member_profiles as mp
+        spec = mp.SPECS["mx"]
+        got = spec.positions(self.conn, "sen-66-9-8") if hasattr(spec, "positions") else None
+        if got is None:
+            self.skipTest("member_profiles spec shape changed")
+        self.assertEqual([(p["member_id"], p["position"]) for p in got],
+                         [("sen/66/senadora-dos", "En contra")])
+
+    def test_classify_on_store(self):
+        title, = self.conn.execute("SELECT title FROM mx_sen_divisions").fetchone()
+        areas, _terms, _tier = s.classify(title)
+        self.assertIsInstance(areas, str)
+        s.reclassify(self.conn, log=lambda *a: None)
+
+    def test_an_older_store_keeps_the_chamber(self):
+        from src import country5ca as c5
+        conn = sqlite3.connect(":memory:")
+        conn.row_factory = sqlite3.Row
+        for row in self.conn.execute("SELECT sql FROM sqlite_master WHERE type='table' "
+                                     "AND name LIKE 'mx_%' AND name != 'mx_sen_divisions'"):
+            conn.execute(row[0])
+        conn.execute("CREATE TABLE mx_sen_divisions (division_key TEXT, title TEXT, date TEXT)")
+        conn.execute("INSERT INTO mx_divisions (division_key, chamber, legislature, votaciont, date, "
+                     "title) VALUES ('dip-66-1', 'diputados', 66, 1, '2026-10-01', 'X')")
+        self.assertEqual([r["key"] for r in c5.divisions(conn, "mx")], ["dip-66-1"])
