@@ -673,3 +673,40 @@ class ScheduledStreams(unittest.TestCase):
                           captions_fn=lambda v, *_a: said("Pán poslanec Vančo, nech sa páči. Ďakujem za slovo.", 0.0),
                           facts_fn=facts)
         self.assertEqual({"U"}, {g["video"] for g in got})
+
+
+class CutRetry(unittest.TestCase):
+    """A cut the video host refuses once is tried again with fresh addresses (5 December 2026)."""
+
+    def run_cut(self, failures):
+        import subprocess
+        asked, cuts, waits = [], [], []
+
+        def run(args):
+            asked.append(args)
+            return "https://v/%d https://a/%d\n" % (len(asked), len(asked))
+
+        def cut(ff, v, a, lo, hi, out):
+            cuts.append(v)
+            if len(cuts) <= failures:
+                raise subprocess.CalledProcessError(8, [ff])
+        try:
+            yt.fetch_stretch("Urd1OmARnGU", 6940, 6960, "/tmp/x.mp4", "ffmpeg", run=run, cut=cut, sleep=waits.append)
+            return cuts, waits, None
+        except subprocess.CalledProcessError as e:
+            return cuts, waits, e
+
+    def test_a_refusal_is_tried_again_with_fresh_addresses(self):
+        cuts, waits, err = self.run_cut(1)
+        self.assertIsNone(err)
+        self.assertEqual(["https://v/1", "https://v/2"], cuts)
+        self.assertEqual([yt.CUT_BACKOFF], waits)
+
+    def test_two_refusals_give_up(self):
+        cuts, waits, err = self.run_cut(2)
+        self.assertIsNotNone(err)
+        self.assertEqual(2, len(cuts))
+
+    def test_a_good_cut_is_not_repeated(self):
+        cuts, waits, err = self.run_cut(0)
+        self.assertEqual((1, [], None), (len(cuts), waits, err))

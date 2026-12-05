@@ -29,6 +29,7 @@ import re
 import shutil
 import subprocess
 import tempfile
+import time
 
 from src import es_video as ev
 
@@ -646,13 +647,27 @@ def linked(text):
     return m.group(1), lo, hi
 
 
-def fetch_stretch(video, lo, hi, out_path, ffmpeg, height=720):
+CUT_TRIES = 2                       # 5 December 2026: googlevideo refused one read of a Slovak stream (ffmpeg exit 8)
+CUT_BACKOFF = 5.0                   # seconds before the second try, which asks YouTube for fresh addresses
+
+
+def fetch_stretch(video, lo, hi, out_path, ffmpeg, height=720, run=None, cut=None, sleep=time.sleep):
     """[lo, hi] seconds of the video: its picture and sound renditions cut on their shared clock and
-    re-encoded (src/avsync.cut_renditions; seeking each rendition apart can put the sound off the picture)."""
+    re-encoded (src/avsync.cut_renditions; seeking each rendition apart can put the sound off the picture).
+    A cut that fails (the video host refusing a read, or nothing read) is tried once more with fresh
+    addresses after a short wait."""
     from src import avsync
-    urls = _run(["-g", "-f", "bv*[height<=%d][vcodec^=avc1]+ba[ext=m4a]/bv*[height<=%d]+ba/b" % (height, height),
-                 "https://www.youtube.com/watch?v=%s" % video]).split()
-    avsync.cut_renditions(ffmpeg, urls[0], urls[1] if len(urls) > 1 else None, lo, hi, out_path)
+    run, cut = run or _run, cut or avsync.cut_renditions
+    for n in range(CUT_TRIES):
+        urls = run(["-g", "-f", "bv*[height<=%d][vcodec^=avc1]+ba[ext=m4a]/bv*[height<=%d]+ba/b" % (height, height),
+                    "https://www.youtube.com/watch?v=%s" % video]).split()
+        try:
+            cut(ffmpeg, urls[0], urls[1] if len(urls) > 1 else None, lo, hi, out_path)
+            return
+        except (subprocess.CalledProcessError, ValueError):
+            if n + 1 == CUT_TRIES:
+                raise
+            sleep(CUT_BACKOFF * (n + 1))
 
 
 def linked_quietly(text):
