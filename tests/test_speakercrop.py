@@ -146,3 +146,15 @@ class TheRender(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Cuts(unittest.TestCase):
+
+    def test_a_cut_where_the_picture_changes(self):
+        import tempfile
+        size = sp.THUMB_W * sp.THUMB_H
+        with tempfile.TemporaryDirectory() as tmp:
+            frames = [bytes([40]) * size, bytes([42]) * size, bytes([200]) * size, bytes([198]) * size]
+            open(os.path.join(tmp, sp.THUMBS), "wb").write(b"".join(frames))
+            paths = [os.path.join(tmp, "%05d.jpg" % (i + 1)) for i in range(4)]
+            self.assertEqual(sp.cut_points(paths), [0, 2])

@@ -74,26 +74,38 @@ def detect(folder, exe):
     return json.loads(out or "{}")
 
 
+THUMB_W, THUMB_H = 64, 36
+THUMBS = "thumbs.gray"
+
+
 def sample(ff, inputs, folder, prefilter="", fps=SAMPLE_FPS):
     """Frames of the picture as it reaches the crop: `inputs` are ffmpeg's input arguments (with -ss/-t),
-    `prefilter` the chain that makes the 1920x1080 frame. Returns the frame files in order."""
-    chain = (prefilter + "," if prefilter else "") + "fps=%g,scale=%d:%d" % (fps, SAMPLE_W, SAMPLE_H)
-    subprocess.run([ff, "-y", "-loglevel", "error"] + inputs + ["-vf", chain, "-an", "-q:v", "4",
-                                                                os.path.join(folder, "%05d.jpg")],
+    `prefilter` the chain that makes the 1920x1080 frame. Writes the frames (JPEG, for the face finder) and,
+    alongside, a 64x36 grey thumbnail of each (raw bytes, for finding the cuts with no imaging library).
+    Returns the frame files in order."""
+    chain = (prefilter + "," if prefilter else "") + "fps=%g" % fps
+    graph = ("[0:v]%s,split[sp_a][sp_b];[sp_a]scale=%d:%d[sp_jpg];[sp_b]scale=%d:%d:flags=area,format=gray[sp_th]"
+             % (chain, SAMPLE_W, SAMPLE_H, THUMB_W, THUMB_H))
+    subprocess.run([ff, "-y", "-loglevel", "error"] + inputs
+                   + ["-filter_complex", graph, "-map", "[sp_jpg]", "-an", "-q:v", "4",
+                      os.path.join(folder, "%05d.jpg"), "-map", "[sp_th]", "-an", "-f", "rawvideo",
+                      os.path.join(folder, THUMBS)],
                    check=True, capture_output=True, timeout=900, stdin=subprocess.DEVNULL)
     return sorted(glob.glob(os.path.join(folder, "*.jpg")))
 
 
 def cut_points(paths, threshold=CUT_DIFF):
-    """Indices of the frames that open a new shot (always 0)."""
-    from PIL import Image, ImageChops, ImageStat
-    starts, prev = [0], None
-    for i, p in enumerate(paths):
-        with Image.open(p) as im:
-            small = im.convert("L").resize((64, 36))
-        if prev is not None and ImageStat.Stat(ImageChops.difference(small, prev)).mean[0] > threshold:
+    """Indices of the frames that open a new shot (always 0): where the mean grey-level change between
+    one thumbnail and the next passes `threshold` (thumbs.gray beside the frames)."""
+    if not paths:
+        return [0]
+    raw = open(os.path.join(os.path.dirname(paths[0]), THUMBS), "rb").read()
+    size = THUMB_W * THUMB_H
+    starts = [0]
+    for i in range(1, min(len(paths), len(raw) // size)):
+        a, b = raw[(i - 1) * size:i * size], raw[i * size:(i + 1) * size]
+        if sum(abs(x - y) for x, y in zip(a, b)) / float(size) > threshold:
             starts.append(i)
-        prev = small
     return starts
 
 
