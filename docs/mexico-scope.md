@@ -635,7 +635,11 @@ History probe (tools/mx_history_probe.py, run 47498237596, GitHub runner):
   September 2021 (the LXV), matching each speaker to the deputies of the
   sitting's own legislature. The LXIV's sittings (2018-21) are not in that
   list: they sit under /Estenografia/index.html and /DDebates/index.html, and
-  an eXist search on port 8080 over plain HTTP (not used). Not yet read.
+  an eXist search on port 8080 over plain HTTP (not used). Since 5 December
+  2026 mx_chamber walks those two indexes once (LXIV_INDEXES, at most 12 pages
+  each), remembers the dated LXIV documents in data/mx-chamber-state.json, and
+  reads them after the LXV, newest first. A layout it does not know shows as a
+  'layout not recognised' gap.
 - **Proposiciones.** Every Gaceta issue since 2018 is filed under its own
   legislature (/Gaceta/64/..., src/agendas/mx.day_url via leg_of). Before 2024
   the Anexo III is often the Iniciativas (2018-10-02, 2020-03-03, 2021-10-05,
