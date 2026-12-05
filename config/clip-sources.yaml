@@ -987,8 +987,11 @@ pt:
     1249-068 Lisboa). docs/clip-options.md (research, 4 December 2026).
 
 ar:
-  status: needs-agreement
+  # "Argentina" with no chamber named: a request by name goes to the Senate or the Diputados by the national
+  # rosters (src/file_clips.es_yt_floor); the chambers' own entries (ar-dip, ar-sen, the provinces) are below
+  status: manual
   agreement: null
+  override: "Chris, 5 December 2026: \"Can we add Argentina and its provinces too\" (see ar-dip)."
   source: "Senado TV (YouTube senadotvargentina, linked from senado.gob.ar)"
   terms: >-
     The Senate's sessions are on YouTube and Facebook only (no own archive);
@@ -1081,6 +1084,9 @@ gt:
 gb-sct:
   status: manual
   route: attached-file
+  # by name and day too (5 December 2026, src/sp_tv.py): the Official Report places the speech in its item,
+  # Scottish Parliament TV (no robots.txt) holds the item's video; plenary only, committees stay file-only
+  fetch: sp-tv
   edits: trim-only        # no editing but verbatim captions; no logos
   logo: false
   crop: false
@@ -1110,6 +1116,9 @@ gb-sct:
 gb-wls:
   status: manual
   route: attached-file
+  # by name and day (5 December 2026, src/senedd_tv.py): link and times only. The Record places the speech to
+  # the second on Senedd.tv; its player refuses direct requests, so the reply is the speech's own link
+  fetch: link-and-times
   edits: trim-only        # captions allowed, nothing else altered
   logo: false
   crop: false
@@ -1298,3 +1307,508 @@ us-states:
     Indiana, WisconsinEye and Kentucky: none there without permission.
     Arizona reportedly asserts no copyright; Texas repealed its ban on
     legislative video in political advertising (Gov. Code 306.005, 2019).
+
+# ---- Argentina: the Congress and the provincial legislatures, 5 December 2026 ----
+# Chris (5 December 2026): "Can we add Argentina and its provinces too", under the rules he set for Spain:
+# built regardless of permission, no permission emails; each chamber's own YouTube channel where it streams
+# its sittings (src/es_youtube.py: by name and day from the chair's "tiene la palabra" in the captions, or
+# the member's own speech video where the channel posts one, or a link with times), else an attached file.
+# Never any hcdn.gob.ar host (docs/argentina-scope.md, rule AR4): the Diputados come from their channel only.
+# Party: the national rosters (ar_members) give the bloc; the provinces give the name only.
+ar-dip:
+  status: manual
+  agreement: null
+  source: "Cámara de Diputados de la Nación (its own YouTube channel, UC5KfW9_wv4tqbIPgY8tMG-w)"
+  fetch: youtube
+  channel: UC5KfW9_wv4tqbIPgY8tMG-w
+  override: &ar_youtube >-
+    Chris, 5 December 2026: "Can we add Argentina and its provinces too", built as Spain's
+    chambers were (regardless of permission; the chamber's own YouTube channel). James Bot fetches
+    only the speaker's stretch, asked for by name and day or by a link with times; an attached file
+    works too.
+  terms: >-
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber.
+  credit: "Fuente: Cámara de Diputados de la Nación"
+  post_credit: "Video: Cámara de Diputados de la Nación (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+ar-sen:
+  status: manual
+  agreement: null
+  source: "Senado de la Nación (its own YouTube channel, UCStm2uvQKowSXrnCzTWAn6Q)"
+  fetch: youtube
+  channel: UCStm2uvQKowSXrnCzTWAn6Q
+  override: *ar_youtube
+  terms: >-
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber.
+  credit: "Fuente: Senado de la Nación"
+  post_credit: "Video: Senado de la Nación (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+ar-c:
+  status: manual
+  agreement: null
+  source: "Legislatura de la Ciudad de Buenos Aires (its own YouTube channel, UC6AHvTa7a-iAeZmcjnagPVQ)"
+  fetch: youtube
+  channel: UC6AHvTa7a-iAeZmcjnagPVQ
+  override: *ar_youtube
+  terms: >-
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber.
+  credit: "Fuente: Legislatura de la Ciudad de Buenos Aires"
+  post_credit: "Video: Legislatura de la Ciudad de Buenos Aires (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+ar-b-dip:
+  status: manual
+  agreement: null
+  source: "Cámara de Diputados de la Provincia de Buenos Aires (its own YouTube channel, UCQ75bCTMGKHlnGCJre2VDxQ)"
+  fetch: youtube
+  channel: UCQ75bCTMGKHlnGCJre2VDxQ
+  override: *ar_youtube
+  terms: >-
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber.
+  credit: "Fuente: Cámara de Diputados de la Provincia de Buenos Aires"
+  post_credit: "Video: Cámara de Diputados de la Provincia de Buenos Aires (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+ar-b-sen:
+  status: manual
+  agreement: null
+  source: "Senado de la Provincia de Buenos Aires (its own YouTube channel, UC3uOQCIWR-nPgdzv-ZIdGdw)"
+  fetch: youtube
+  channel: UC3uOQCIWR-nPgdzv-ZIdGdw
+  override: *ar_youtube
+  terms: >-
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber.
+  credit: "Fuente: Senado de la Provincia de Buenos Aires"
+  post_credit: "Video: Senado de la Provincia de Buenos Aires (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+ar-k-dip:
+  status: manual
+  agreement: null
+  source: "Cámara de Diputados de Catamarca (its own YouTube channel, UCZFcNG6O6VeHBAL3PaIwp0Q)"
+  fetch: youtube
+  channel: UCZFcNG6O6VeHBAL3PaIwp0Q
+  override: *ar_youtube
+  terms: >-
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber.
+  credit: "Fuente: Cámara de Diputados de Catamarca"
+  post_credit: "Video: Cámara de Diputados de Catamarca (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+ar-h:
+  status: manual
+  agreement: null
+  source: "Cámara de Diputados del Chaco (its own YouTube channel, UCQ0qn9ILr5BXj5Pw0x32bLA)"
+  fetch: youtube
+  channel: UCQ0qn9ILr5BXj5Pw0x32bLA
+  override: *ar_youtube
+  terms: >-
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber.
+  credit: "Fuente: Cámara de Diputados del Chaco"
+  post_credit: "Video: Cámara de Diputados del Chaco (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+ar-u:
+  status: manual
+  agreement: null
+  source: "Legislatura del Chubut (its own YouTube channel, UCZ8NnJma59nCU9Ijcw2p3pg)"
+  fetch: youtube
+  channel: UCZ8NnJma59nCU9Ijcw2p3pg
+  override: *ar_youtube
+  terms: >-
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber.
+  credit: "Fuente: Legislatura del Chubut"
+  post_credit: "Video: Legislatura del Chubut (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+ar-x:
+  status: manual
+  agreement: null
+  source: "Legislatura de Córdoba (its own YouTube channel, UCuBF5oa2wSvwj7EYHK2EOKQ)"
+  fetch: youtube
+  channel: UCuBF5oa2wSvwj7EYHK2EOKQ
+  override: *ar_youtube
+  terms: >-
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber.
+  credit: "Fuente: Legislatura de Córdoba"
+  post_credit: "Video: Legislatura de Córdoba (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+ar-w-dip:
+  status: manual
+  agreement: null
+  source: "Cámara de Diputados de Corrientes (its own YouTube channel, UCaKzoDdrgujAXRX83vAukqw)"
+  fetch: youtube
+  channel: UCaKzoDdrgujAXRX83vAukqw
+  override: *ar_youtube
+  terms: >-
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber.
+  credit: "Fuente: Cámara de Diputados de Corrientes"
+  post_credit: "Video: Cámara de Diputados de Corrientes (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+ar-w-sen:
+  status: manual
+  agreement: null
+  source: "Senado de Corrientes (its own YouTube channel, UCG53mcv5LYAOzJrLGnGTy-A)"
+  fetch: youtube
+  channel: UCG53mcv5LYAOzJrLGnGTy-A
+  override: *ar_youtube
+  terms: >-
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber.
+  credit: "Fuente: Senado de Corrientes"
+  post_credit: "Video: Senado de Corrientes (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+ar-e-sen:
+  status: manual
+  agreement: null
+  source: "Senado de Entre Ríos (its own YouTube channel, UCj0dNRrNFOyz5g-LoUEG8Mg)"
+  fetch: youtube
+  channel: UCj0dNRrNFOyz5g-LoUEG8Mg
+  override: *ar_youtube
+  terms: >-
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber.
+  credit: "Fuente: Senado de Entre Ríos"
+  post_credit: "Video: Senado de Entre Ríos (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+ar-p:
+  status: manual
+  agreement: null
+  source: "Legislatura de Formosa (its own YouTube channel, UCFNa_SeBIdWqBlwJLN_XHbg)"
+  fetch: youtube
+  channel: UCFNa_SeBIdWqBlwJLN_XHbg
+  override: *ar_youtube
+  terms: >-
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber.
+  credit: "Fuente: Legislatura de Formosa"
+  post_credit: "Video: Legislatura de Formosa (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+ar-f:
+  status: manual
+  agreement: null
+  source: "Legislatura de La Rioja (its own YouTube channel, UCdVmZM0qL7qBF_n9Xr94ztA)"
+  fetch: youtube
+  channel: UCdVmZM0qL7qBF_n9Xr94ztA
+  override: *ar_youtube
+  terms: >-
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber.
+  credit: "Fuente: Legislatura de La Rioja"
+  post_credit: "Video: Legislatura de La Rioja (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+ar-m-sen:
+  status: manual
+  agreement: null
+  source: "Senado de Mendoza (its own YouTube channel, UCCOUNrdFWrKAEWvHnCAPDcA)"
+  fetch: youtube
+  channel: UCCOUNrdFWrKAEWvHnCAPDcA
+  override: *ar_youtube
+  terms: >-
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber.
+  credit: "Fuente: Senado de Mendoza"
+  post_credit: "Video: Senado de Mendoza (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+ar-n:
+  status: manual
+  agreement: null
+  source: "Cámara de Representantes de Misiones (its own YouTube channel, UC3p0Vbh8o3rvK6GF9R-EoUA)"
+  fetch: youtube
+  channel: UC3p0Vbh8o3rvK6GF9R-EoUA
+  override: *ar_youtube
+  terms: >-
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber.
+  credit: "Fuente: Cámara de Representantes de Misiones"
+  post_credit: "Video: Cámara de Representantes de Misiones (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+ar-q:
+  status: manual
+  agreement: null
+  source: "Legislatura del Neuquén (its own YouTube channel, UCe9zoG87bDXXNpd_7dRVWtg)"
+  fetch: youtube
+  channel: UCe9zoG87bDXXNpd_7dRVWtg
+  override: *ar_youtube
+  terms: >-
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber.
+  credit: "Fuente: Legislatura del Neuquén"
+  post_credit: "Video: Legislatura del Neuquén (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+ar-r:
+  status: manual
+  agreement: null
+  source: "Legislatura de Río Negro (its own YouTube channel, UCVpVCcU35rfgAb4etaDOqQg)"
+  fetch: youtube
+  channel: UCVpVCcU35rfgAb4etaDOqQg
+  override: *ar_youtube
+  terms: >-
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber.
+  credit: "Fuente: Legislatura de Río Negro"
+  post_credit: "Video: Legislatura de Río Negro (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+ar-a-dip:
+  status: manual
+  agreement: null
+  source: "Cámara de Diputados de Salta (its own YouTube channel, UCsnG0KeevsvKUdMqZmoqs9A)"
+  fetch: youtube
+  channel: UCsnG0KeevsvKUdMqZmoqs9A
+  override: *ar_youtube
+  terms: >-
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber.
+  credit: "Fuente: Cámara de Diputados de Salta"
+  post_credit: "Video: Cámara de Diputados de Salta (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+ar-a-sen:
+  status: manual
+  agreement: null
+  source: "Senado de Salta (its own YouTube channel, UCtAVTuWAKFw8tUrcjHz57Yw)"
+  fetch: youtube
+  channel: UCtAVTuWAKFw8tUrcjHz57Yw
+  override: *ar_youtube
+  terms: >-
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber.
+  credit: "Fuente: Senado de Salta"
+  post_credit: "Video: Senado de Salta (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+ar-j:
+  status: manual
+  agreement: null
+  source: "Cámara de Diputados de San Juan (its own YouTube channel, UCdaBPf51idsbBbJ4yPmlucQ)"
+  fetch: youtube
+  channel: UCdaBPf51idsbBbJ4yPmlucQ
+  override: *ar_youtube
+  terms: >-
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber.
+  credit: "Fuente: Cámara de Diputados de San Juan"
+  post_credit: "Video: Cámara de Diputados de San Juan (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+ar-d-dip:
+  status: manual
+  agreement: null
+  source: "Cámara de Diputados de San Luis (its own YouTube channel, UCm2Wryf2GiBXWEjUHUJhEqw)"
+  fetch: youtube
+  channel: UCm2Wryf2GiBXWEjUHUJhEqw
+  override: *ar_youtube
+  terms: >-
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber.
+  credit: "Fuente: Cámara de Diputados de San Luis"
+  post_credit: "Video: Cámara de Diputados de San Luis (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+ar-z:
+  status: manual
+  agreement: null
+  source: "Legislatura de Santa Cruz (its own YouTube channel, UCNfsNMoyLSpczRgGbWyCTmA)"
+  fetch: youtube
+  channel: UCNfsNMoyLSpczRgGbWyCTmA
+  override: *ar_youtube
+  terms: >-
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber.
+  credit: "Fuente: Legislatura de Santa Cruz"
+  post_credit: "Video: Legislatura de Santa Cruz (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+ar-s-sen:
+  status: manual
+  agreement: null
+  source: "Senado de Santa Fe (its own YouTube channel, UCg0Jjl-JBsFE8O2jwmDz6kA)"
+  fetch: youtube
+  channel: UCg0Jjl-JBsFE8O2jwmDz6kA
+  override: *ar_youtube
+  terms: >-
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber.
+  credit: "Fuente: Senado de Santa Fe"
+  post_credit: "Video: Senado de Santa Fe (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+ar-v:
+  status: manual
+  agreement: null
+  source: "Legislatura de Tierra del Fuego (its own YouTube channel, UCUqi2Dzv3qPliJQsRw8al2w)"
+  fetch: youtube
+  channel: UCUqi2Dzv3qPliJQsRw8al2w
+  override: *ar_youtube
+  terms: >-
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber.
+  credit: "Fuente: Legislatura de Tierra del Fuego"
+  post_credit: "Video: Legislatura de Tierra del Fuego (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+ar-t:
+  status: manual
+  agreement: null
+  source: "Legislatura de Tucumán (its own YouTube channel, UCpg4_5EjXCt10wpqZZJEJZQ)"
+  fetch: youtube
+  channel: UCpg4_5EjXCt10wpqZZJEJZQ
+  override: *ar_youtube
+  terms: >-
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber.
+  credit: "Fuente: Legislatura de Tucumán"
+  post_credit: "Video: Legislatura de Tucumán (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+ar-y:
+  status: manual
+  agreement: null
+  route: attached-file
+  source: "Legislatura de Jujuy"
+  override: *ar_youtube
+  terms: >-
+    No channel of its own found; its sittings go out on Canal 4 Jujuy (5 December 2026): an attached file only.
+  credit: "Fuente: Legislatura de Jujuy"
+  logo: true
+  retention_days: 30
+  language: es
+
+ar-l:
+  status: manual
+  agreement: null
+  route: attached-file
+  source: "Cámara de Diputados de La Pampa"
+  override: *ar_youtube
+  terms: >-
+    No channel found; its site did not resolve (5 December 2026): an attached file only.
+  credit: "Fuente: Cámara de Diputados de La Pampa"
+  logo: true
+  retention_days: 30
+  language: es
+
+ar-g:
+  status: manual
+  agreement: null
+  route: attached-file
+  source: "Cámara de Diputados de Santiago del Estero"
+  override: *ar_youtube
+  terms: >-
+    No channel found; its site did not resolve (5 December 2026): an attached file only.
+  credit: "Fuente: Cámara de Diputados de Santiago del Estero"
+  logo: true
+  retention_days: 30
+  language: es
+
+ar-k-sen:
+  status: manual
+  agreement: null
+  route: attached-file
+  source: "Senado de Catamarca"
+  override: *ar_youtube
+  terms: >-
+    No channel found (5 December 2026): an attached file only.
+  credit: "Fuente: Senado de Catamarca"
+  logo: true
+  retention_days: 30
+  language: es
+
+ar-d-sen:
+  status: manual
+  agreement: null
+  route: attached-file
+  source: "Senado de San Luis"
+  override: *ar_youtube
+  terms: >-
+    No channel found (5 December 2026): an attached file only.
+  credit: "Fuente: Senado de San Luis"
+  logo: true
+  retention_days: 30
+  language: es
+
+ar-s-dip:
+  status: manual
+  agreement: null
+  route: attached-file
+  source: "Cámara de Diputados de Santa Fe"
+  override: *ar_youtube
+  terms: >-
+    Streams on its own player and Twitch only (diputadossantafe.gov.ar) (5 December 2026): an attached file only.
+  credit: "Fuente: Cámara de Diputados de Santa Fe"
+  logo: true
+  retention_days: 30
+  language: es
+
+ar-e-dip:
+  status: manual
+  agreement: null
+  route: attached-file
+  source: "Cámara de Diputados de Entre Ríos"
+  override: *ar_youtube
+  terms: >-
+    Its channel carries no sittings (5 December 2026): an attached file only.
+  credit: "Fuente: Cámara de Diputados de Entre Ríos"
+  logo: true
+  retention_days: 30
+  language: es
+
+ar-m-dip:
+  status: manual
+  agreement: null
+  route: attached-file
+  source: "Cámara de Diputados de Mendoza"
+  override: *ar_youtube
+  terms: >-
+    No channel of its own confirmed (Legislatura TV carries the Senate) (5 December 2026): an attached file only.
+  credit: "Fuente: Cámara de Diputados de Mendoza"
+  logo: true
+  retention_days: 30
+  language: es

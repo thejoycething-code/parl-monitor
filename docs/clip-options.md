@@ -68,7 +68,7 @@ only, to check before relying on it.
 | Mexico Cámara, Senado | Canal del Congreso VOD | **yes** (byte ranges) | whole sessions | public; cite the source, keep the Canal's logo (read, 2005 text) | **fetched on request**, Diputados (built 4 Dec); Senado by file | - |
 | Brazil Câmara | own | resets our connections | yes | CC BY 4.0, keep the watermark | attached-file | bancodeconteudo@camara.leg.br |
 | Brazil Senado | Senado Multimídia | allowed | yes | no political or ideological propaganda (read) | needs-permission | seacer@senado.leg.br |
-| Argentina | YouTube; hcdn.gob.ar bars Claude agents | no | no | none found | needs-permission | Senado TV, HCDN Prensa |
+| Argentina | each chamber's own YouTube channel; hcdn.gob.ar never fetched | no | no | none found | by name, link or file (Chris, 5 Dec) | none sent |
 | Dominican Republic | YouTube; senadord bars Claude agents | no | no | all rights reserved (read) | needs-permission | info@camaradediputados.gob.do |
 | Guatemala | Facebook, YouTube | Incapsula | no | none found | needs-permission | information request channel |
 | Colombia | YouTube, Facebook | no | no | Cámara: no reproduction without written consent (read) | needs-permission | atencionciudadanacongreso@senado.gov.co |
@@ -195,6 +195,65 @@ read the same day.
 - Terms read: Castilla y León allows non-commercial use, source cited, content
   intact; Canarias allows reproduction with the source; La Rioja and Andalucía ask
   prior written permission (covered by the override).
+
+## Scotland: Holyrood by name (5 December 2026)
+
+Chris, 5 December 2026: "Keep going on all legislatures in all countries we operate. That includes Holyrood and the Senedd."
+"clip <MSP> on <day>, Holyrood" now needs no attached file (src/sp_tv.py, src/file_clips.sct_floor):
+
+| Step | Source | Note |
+|---|---|---|
+| The speech | data.parliament.scot `orsplenarymeeting?year=` | Draft rows within a day. `Time.Start` is the meeting's start on every row, so it gives the item, not the time. The member's longest contribution that day is taken. |
+| The video | scottishparliament.tv `/archive?DateFrom=dd/mm/yyyy` then `/meeting/<slug>` then `/Player/PlaybackModel/<eventId>` | One video per item of business; the heading is matched to the slug; for split items the part whose `eventDescription` lists the member comes first. No robots.txt. |
+| The place | the audio-only HLS, heard 20 minutes at a time with Whisper tiny, outward from the speech's place in the item's text | Live test, Heather Anderson, 26 November: found at 494 s of General Questions (Part 2), cut in 94 s. |
+
+The cut keeps Scotland's rules: trim-only, verbatim captions, no logos, the Parliament's own end card. Committees stay attached-file.
+
+## Wales: the Senedd by name, link and times (5 December 2026)
+
+"clip <MS> on <day>, Senedd" is answered with the speech's own Senedd.tv link and its start and end
+(src/senedd_tv.py, src/file_clips.wls_floor). record.senedd.wales (robots.txt allows all) exports each
+plenary's transcript XML (`XMLExport/?committee=908`, then `Download?meetingID=N&xmlDownloadType=EnglishTranscript`).
+Every contribution carries `ContributionTime` and a Senedd.tv link with `startPos`, its second into the video.
+The end is the next contribution's second.
+
+The video is not fetched. www.senedd.tv's page embeds `player.senedd.tv/Player/Index/<guid>`, and a direct
+request to that player is sent to `/Player/Error`. There is no PlaybackModel like Scottish Parliament TV's.
+Getting round an embed-only check would be getting round an access check, so we don't. Attached videos are
+still cut (trim-only). Live test, 2 December: Zaynub Akbar 11:04 to 12:09; Sioned Williams 12:09 to 14:25.
+
+## Argentina: the Congress and the provinces (5 December 2026)
+
+Chris: "Can we add Argentina and its provinces too", under his Spanish rules (built regardless of
+permission, no emails, the chambers' own YouTube channels). James Bot finds a speech asked for by name and
+day ("clip Cecilia Moreau on 2 December, Diputados Argentina"; "clip Darío Peralta on 3 December,
+Legislatura del Neuquén") on the chamber's own channel (src/es_youtube.py):
+
+- **The member's own video** where the channel posts one per speech (the Diputados: "Diputada Moreau,
+  Cecilia - UxP - Sesión Preparatoria 02-12-2026"; Buenos Aires province's Diputados; Catamarca): the
+  whole video.
+- **Else the sitting's captions**: Argentina's chairs name the member AFTER "tiene la palabra" ("Tiene la
+  palabra el diputado Darío Peralta"), so the turn runs from the name to the next handover; the sitting's
+  last turn, which no handover ends, ranks below one that has an end.
+- **The day**: from the title in the forms the channels use ("26 DE NOVIEMBRE DE 2026", "26-11-26",
+  "26/11/2026", "26_11_2026"); a channel whose titles carry no date ("19ª Sesión Ordinaria") goes by the
+  video's own stream date, the newest eight sittings looked at. Titles are asked for in Spanish: YouTube
+  otherwise hands the Mini machine-translated English ones, with the month first.
+- **Party**: the national rosters (ar_members) give the bloc (LLA, UxP, PRO, UCR, FIT-U, CC-ARI,
+  Provincias Unidas, PJ, Encuentro Federal, Innovación Federal); a bloc not on that list, and every
+  provincial member, shows the name only. "Argentina" with no chamber goes to the Senate when the name is a
+  senator's, else the Diputados.
+- **Never hcdn.gob.ar** (docs/argentina-scope.md, rule AR4): the Diputados come from their channel only.
+
+| Chamber | Route | Channel |
+|---|---|---|
+| Diputados de la Nación | by name (own videos, captions), link | UC5KfW9_wv4tqbIPgY8tMG-w |
+| Senado de la Nación | by name (captions), link | UCStm2uvQKowSXrnCzTWAn6Q (sessions "SESIÓN 06-08-26") |
+| Legislatura de la Ciudad (CABA) | by name, link; recent uploads mostly committees | UC6AHvTa7a-iAeZmcjnagPVQ |
+| Buenos Aires: Diputados, Senado | by name, link | UCQ75bCTMGKHlnGCJre2VDxQ, UC3uOQCIWR-nPgdzv-ZIdGdw |
+| Catamarca Diputados; Chaco; Chubut; Córdoba; Formosa; La Rioja; Misiones; Neuquén; Río Negro; San Juan; San Luis Diputados; Santa Cruz; Tierra del Fuego; Tucumán | by name, link | config/clip-sources.yaml |
+| Corrientes (both); Entre Ríos Senado; Mendoza Senado; Salta (both); Santa Fe Senado | by name, link (some channels' newest sittings are old) | config/clip-sources.yaml |
+| Jujuy; La Pampa; Santiago del Estero; Catamarca Senado; San Luis Senado; Santa Fe Diputados (own player, Twitch); Entre Ríos Diputados; Mendoza Diputados | attached file only: no channel of their own with sittings found | |
 
 ## Canada: the robots override
 

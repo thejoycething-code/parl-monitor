@@ -36,10 +36,44 @@ CHANNELS = {
     "es-ib": ("UCpLm25L3R1VVOQDFiSCCmDA", "Parlament de les Illes Balears", "es"),
     "es-ct": ("UCeaOTM-Usz7hp4t43t6Kt2A", "Parlament de Catalunya", "ca"),
     "es-cm": ("UCnv_UB9qXkE8YWpDOp6_p2g", "Cortes de Castilla-La Mancha", "es"),
+    # Argentina, 5 December 2026 (Chris: "Can we add Argentina and its provinces too"): each chamber's own
+    # channel, keyed ar-<ISO 3166-2:AR letter>[-dip|-sen]; the chair names the member after "tiene la palabra"
+    "ar-dip": ("UC5KfW9_wv4tqbIPgY8tMG-w", "Cámara de Diputados de la Nación", "es"),
+    "ar-sen": ("UCStm2uvQKowSXrnCzTWAn6Q", "Senado de la Nación", "es"),
+    "ar-c": ("UC6AHvTa7a-iAeZmcjnagPVQ", "Legislatura de la Ciudad de Buenos Aires", "es"),
+    "ar-b-dip": ("UCQ75bCTMGKHlnGCJre2VDxQ", "Cámara de Diputados de la Provincia de Buenos Aires", "es"),
+    "ar-b-sen": ("UC3uOQCIWR-nPgdzv-ZIdGdw", "Senado de la Provincia de Buenos Aires", "es"),
+    "ar-k-dip": ("UCZFcNG6O6VeHBAL3PaIwp0Q", "Cámara de Diputados de Catamarca", "es"),
+    "ar-h": ("UCQ0qn9ILr5BXj5Pw0x32bLA", "Cámara de Diputados del Chaco", "es"),
+    "ar-u": ("UCZ8NnJma59nCU9Ijcw2p3pg", "Legislatura del Chubut", "es"),
+    "ar-x": ("UCuBF5oa2wSvwj7EYHK2EOKQ", "Legislatura de Córdoba", "es"),
+    "ar-w-dip": ("UCaKzoDdrgujAXRX83vAukqw", "Cámara de Diputados de Corrientes", "es"),
+    "ar-w-sen": ("UCG53mcv5LYAOzJrLGnGTy-A", "Senado de Corrientes", "es"),
+    "ar-e-sen": ("UCj0dNRrNFOyz5g-LoUEG8Mg", "Senado de Entre Ríos", "es"),
+    "ar-p": ("UCFNa_SeBIdWqBlwJLN_XHbg", "Legislatura de Formosa", "es"),
+    "ar-f": ("UCdVmZM0qL7qBF_n9Xr94ztA", "Legislatura de La Rioja", "es"),
+    "ar-m-sen": ("UCCOUNrdFWrKAEWvHnCAPDcA", "Senado de Mendoza", "es"),
+    "ar-n": ("UC3p0Vbh8o3rvK6GF9R-EoUA", "Cámara de Representantes de Misiones", "es"),
+    "ar-q": ("UCe9zoG87bDXXNpd_7dRVWtg", "Legislatura del Neuquén", "es"),
+    "ar-r": ("UCVpVCcU35rfgAb4etaDOqQg", "Legislatura de Río Negro", "es"),
+    "ar-a-dip": ("UCsnG0KeevsvKUdMqZmoqs9A", "Cámara de Diputados de Salta", "es"),
+    "ar-a-sen": ("UCtAVTuWAKFw8tUrcjHz57Yw", "Senado de Salta", "es"),
+    "ar-j": ("UCdaBPf51idsbBbJ4yPmlucQ", "Cámara de Diputados de San Juan", "es"),
+    "ar-d-dip": ("UCm2Wryf2GiBXWEjUHUJhEqw", "Cámara de Diputados de San Luis", "es"),
+    "ar-z": ("UCNfsNMoyLSpczRgGbWyCTmA", "Legislatura de Santa Cruz", "es"),
+    "ar-s-sen": ("UCg0Jjl-JBsFE8O2jwmDz6kA", "Senado de Santa Fe", "es"),
+    "ar-v": ("UCUqi2Dzv3qPliJQsRw8al2w", "Legislatura de Tierra del Fuego", "es"),
+    "ar-t": ("UCpg4_5EjXCt10wpqZZJEJZQ", "Legislatura de Tucumán", "es"),
 }
+# channels whose sitting titles carry no date ("19ª Sesión Ordinaria"): the day is the video's own date
+UNDATED = {"ar-k-dip", "ar-h", "ar-w-dip", "ar-w-sen", "ar-e-sen", "ar-f", "ar-z", "ar-s-sen", "ar-a-dip", "ar-a-sen",
+           "ar-c", "ar-b-sen"}
+UNDATED_LOOKS = 8                   # newest sitting videos whose own date is asked for
 NOT_THEM = {"presidente", "presidenta", "president", "consejero", "consejera", "conseller", "consellera",
             "vicepresidente", "vicepresidenta", "vicepresident", "vicepresidenta", "ministro", "ministra"}
 LOOK_BACK = 25                      # words before "la palabra" in which the member is named
+OPEN_END = 600                      # seconds given to the sitting's last turn, which no next handover ends
+LOOK_AHEAD = 10                     # words after it, where Argentina's chairs name them ("... el señor diputado Pérez")
 LISTED = 80                         # newest videos looked through on each of the channel's tabs
 
 
@@ -58,32 +92,46 @@ def _base():
     return cmd
 
 
-def _run(args, timeout=300):
-    got = subprocess.run(_base() + args, capture_output=True, text=True, timeout=timeout, stdin=subprocess.DEVNULL)
+def _run(args, timeout=300, lang=None):
+    # the channel's own language for titles: without it YouTube may hand back machine-translated English ones
+    # ("ORDINARY SESSION - NOVEMBER 25, 2026"), whose dates the title match cannot read
+    extra = ["--extractor-args", "youtube:lang=%s" % lang] if lang else []
+    got = subprocess.run(_base() + extra + args, capture_output=True, text=True, timeout=timeout, stdin=subprocess.DEVNULL)
     if got.returncode != 0:
         raise OSError((got.stderr or "yt-dlp failed").strip().splitlines()[-1][:200])
     return got.stdout
 
 
+MESES = ("enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre",
+         "noviembre", "diciembre")
+
+
 def date_forms(day):
-    """The ways the channels write a sitting's day in its title."""
-    return {day.strftime("%Y%m%d"), day.strftime("%d/%m/%Y"), "%d/%d/%d" % (day.day, day.month, day.year),
+    """The ways the channels write a sitting's day in its title ("3 de diciembre de 2026": Argentina's)."""
+    mes = MESES[day.month - 1]
+    return {"%d de %s de %d" % (day.day, mes, day.year), "%02d de %s de %d" % (day.day, mes, day.year),
+            "%d de %s %d" % (day.day, mes, day.year), "%02d.%02d.%d" % (day.day, day.month, day.year),
+            "%02d-%02d-%02d" % (day.day, day.month, day.year % 100), "%d-%d-%d" % (day.day, day.month, day.year),
+            "%02d_%02d_%d" % (day.day, day.month, day.year),
+            day.strftime("%Y%m%d"), day.strftime("%d/%m/%Y"), "%d/%d/%d" % (day.day, day.month, day.year),
             "%d/%02d/%d" % (day.day, day.month, day.year), day.strftime("%d/%m/%y"), day.strftime("%d-%m-%Y")}
 
 
 def on_day(listing, day):
     """[(id, title)] -> those whose title carries the day, sittings (pleno, ple, plenaria) first."""
     forms = date_forms(day)
-    got = [(i, t) for i, t in listing if any(re.search(r"(?<![\d/])%s(?![\d/])" % re.escape(f), t) for f in forms)]
-    return sorted(got, key=lambda it: 0 if re.search(r"\bple(no|ns|naria)?\b", it[1], re.I) else 1)
+    listing = [(i, " ".join(t.split())) for i, t in listing]
+    got = [(i, t) for i, t in listing
+           if any(re.search(r"(?<![\d/.-])%s(?![\d]|[/.-]\d)" % re.escape(f), t, re.I) for f in forms)]
+    return sorted(got, key=lambda it: 0 if re.search(r"\b(ple(no|ns|naria)?|sesi[oó]n)\b", it[1], re.I) else 1)
 
 
-def listing(channel):
+def listing(channel, lang=None):
     out = []
     for tab in ("streams", "videos"):
         try:
             text = _run(["--flat-playlist", "-I", "1:%d" % LISTED, "--print", "%(id)s\t%(title)s",
-                         "https://www.youtube.com/channel/%s/%s" % (channel, tab)])
+                         "https://www.youtube.com/channel/%s/%s" % (channel, tab)], lang=lang)
         except OSError:
             continue
         out += [tuple(line.split("\t", 1)) for line in text.splitlines() if "\t" in line]
@@ -101,13 +149,20 @@ def words_of(json3):
     return out
 
 
-def turns(words, name):
+def name_after(cc):
+    """Argentina's chairs name the member after "tiene la palabra"; Spain's before it."""
+    return str(cc).startswith("ar-")
+
+
+def turns(words, name, after=False):
     """The member's turns [(from, to)] in seconds: from each "tiene la palabra" given to them to the next.
     Every surname word asked for named just before it ("Martínez Alpañez", not "Martínez Nieto"), or the last
     one alone ("Gracias, señor Antelo"); the first surname alone only when neither is ever heard."""
     marks = [i for i in range(1, len(words) - 1)
              if ev.fold(words[i][1]) == "la" and ev.fold(words[i + 1][1]) in ("palabra", "paraula")
-             and ev.fold(words[i - 1][1]) in ("tiene", "tienen", "te", "ten", "tens")]
+             and (after or ev.fold(words[i - 1][1]) in ("tiene", "tienen", "te", "ten", "tens"))]
+    if after:     # "Tiene la palabra. La palabra, diputada Huanque": one handover, the later mark
+        marks = [m for k, m in enumerate(marks) if k + 1 == len(marks) or marks[k + 1] - m > 3]
     names = [w for w in ev.fold(name).split() if len(w) > 2]
     surnames = names[1:] or names
     found = set()
@@ -115,13 +170,24 @@ def turns(words, name):
         if k == 2 and found:
             break
         for n, i in enumerate(marks):
+            if after:
+                stop = min(i + 2 + LOOK_AHEAD, marks[n + 1] if n + 1 < len(marks) else len(words))
+                ahead = [ev.fold(w) for _t, w in words[i + 2:stop]]
+                hits = [k for k, w in enumerate(ahead) if w in need]
+                if not hits or not all(w in ahead for w in need) or set(ahead[:hits[0]]) & NOT_THEM:
+                    continue
+                last = i + 2 + hits[-1]
+                start = words[min(last + 1, len(words) - 1)][0] + 0.5
+                end = words[marks[n + 1]][0] if n + 1 < len(marks) else start + OPEN_END
+                found.add((start, end))
+                continue
             since = marks[n - 1] + 2 if n else 0          # never back past the floor given before
             before = [ev.fold(w) for _t, w in words[max(since, i - LOOK_BACK):i]]
             hits = [k for k, w in enumerate(before) if w in need]
             if not hits or not all(w in before for w in need) or set(before[hits[-1]:]) & NOT_THEM:
                 continue
             start = words[i + 1][0] + 1.0
-            end = words[marks[n + 1]][0] if n + 1 < len(marks) else start + 600
+            end = words[marks[n + 1]][0] if n + 1 < len(marks) else start + OPEN_END
             found.add((start, end))
     return sorted(found)
 
@@ -136,15 +202,46 @@ def captions(video, lang, folder):
         return words_of(json.load(fh))
 
 
-def speeches(cc, day, name, list_fn=listing, captions_fn=captions):
-    """The member's turns on `day` on the chamber's channel -> [{"video", "title", "at", "end"}], longest first."""
+def video_facts(video, lang=None):
+    """(day, seconds) of one video: its stream's or upload's date, and its length; (None, None) unknown."""
+    got = _run(["--skip-download", "--print", "%(release_date)s %(upload_date)s %(duration)s",
+                "https://www.youtube.com/watch?v=%s" % video], lang=lang).split()
+    when = next((w for w in got[:2] if re.fullmatch(r"\d{8}", w)), None)
+    secs = float(got[2]) if len(got) > 2 and re.fullmatch(r"[\d.]+", got[2]) else None
+    return (datetime.datetime.strptime(when, "%Y%m%d").date() if when else None), secs
+
+
+def own_video(listed, name):
+    """A video of the member's speech alone, as several Argentine channels post ("Diputada Moreau, Cecilia - UxP
+    - Sesión Preparatoria 02-12-2026"): every word of the asked name in its title -> (id, title), else None."""
+    need = [w for w in ev.fold(name).split() if len(w) > 2]
+    for video, title in listed:
+        have = set(ev.fold(title).split())
+        if len(need) >= 2 and all(w in have for w in need):
+            return video, title
+    return None
+
+
+def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=video_facts):
+    """The member's turns on `day` on the chamber's channel -> [{"video", "title", "at", "end"}], longest first.
+    A video of their speech alone that day is the whole of it; else the sittings' captions are searched."""
     channel, _house, lang = CHANNELS[cc]
+    listed = list_fn(channel, lang) if list_fn is listing else list_fn(channel)
+    days = on_day(listed, day)
+    if not days and cc in UNDATED:
+        looks = [(i, t) for i, t in listed if re.search(r"sesi[oó]n", t, re.I)][:UNDATED_LOOKS]
+        days = [(i, t) for i, t in looks if facts_fn(i, lang)[0] == day]
+    alone = own_video(days, name)
+    if alone:
+        secs = facts_fn(alone[0], lang)[1] or 600.0
+        return [{"video": alone[0], "title": alone[1], "at": 0.0, "end": secs, "whole_video": True}]
     out = []
     with tempfile.TemporaryDirectory() as folder:
-        for video, title in on_day(list_fn(channel), day):
-            for a, b in turns(captions_fn(video, lang, folder), name):
+        for video, title in days:
+            for a, b in turns(captions_fn(video, lang, folder), name, after=name_after(cc)):
                 out.append({"video": video, "title": title, "at": a, "end": b})
-    return sorted(out, key=lambda k: -(k["end"] - k["at"]))
+    # a turn the next handover ends before one only guessed at (the sitting's last: often the closing)
+    return sorted(out, key=lambda k: (abs(k["end"] - k["at"] - OPEN_END) < 0.01, -(k["end"] - k["at"])))
 
 
 def channel_of(video):

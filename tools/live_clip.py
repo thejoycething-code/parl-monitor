@@ -1152,12 +1152,29 @@ def _fetch_youtube(req, path, ff, log):
     yt.fetch_stretch(req["video"], req["from_s"], req["to_s"], path, ff)
 
 
-FETCHED = {"us-house": ("HouseLive", _fetch_houselive), "ca-parlvu": ("ParlVU", _fetch_parlvu),
+def _fetch_holyrood(req, path, ff, log):
+    """Holyrood: hear the item's sound outward from the speech's place in the Official Report until its
+    opening words are found, then fetch only the speech (src/sp_tv.py)."""
+    from src import sp_tv
+    for v in req["videos"]:
+        length = sp_tv.duration(v["audio"], ff) or sp_tv.duration(v["hls"], ff)
+        if not length:
+            continue
+        at = sp_tv.locate(v["audio"], length, req.get("fraction", 0.0) * length, req.get("speech_text") or "", ff,
+                          os.path.dirname(path), log=log)
+        if at is not None:
+            sp_tv.cut_stretch(v["hls"], at - 15, min(length, at + req["end_s"]), path, ff)
+            return
+    raise ValueError("I couldn't hear that speech in Scottish Parliament TV's video of the item. "
+                     "Attach the video, or give its time into the video.")
+
+
+FETCHED = {"sp-tv": ("Scottish Parliament TV", _fetch_holyrood), "us-house": ("HouseLive", _fetch_houselive), "ca-parlvu": ("ParlVU", _fetch_parlvu),
            "mx-canal": ("the Canal del Congreso", _fetch_canal), "pl-sejm": ("the Sejm", _fetch_sejm),
            "nl-ek": ("the Eerste Kamer", _fetch_eerste_kamer), "es-congreso": ("the Congreso", _fetch_congreso),
            "es-cantabria": ("the Parlamento de Cantabria", _fetch_cantabria),
            "es-regional": ("a Spanish regional parliament", _fetch_cantabria),
-           "es-youtube": ("a Spanish chamber's YouTube channel", _fetch_youtube)}
+           "es-youtube": ("the chamber's YouTube channel", _fetch_youtube)}
 
 
 def cut_fetched(req, ff, log=print):

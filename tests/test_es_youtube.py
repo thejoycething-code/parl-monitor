@@ -82,3 +82,93 @@ class Requests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+# Argentina, 5 December 2026: the chair names the member after "tiene la palabra" (the Legislatura del
+# Neuquén's sitting of 3 December 2026, as its captions read)
+NEUQUEN = yt.words_of(captions([
+    (3250, "Dios. Tiene la palabra el diputado Darío Peralta. Gracias, presidenta. Buenos días"),
+    (3261, "diputado. Tiene la palabra, diputada Paola Cabeza. Gracias, presidenta."),
+    (3438, "primero. Tiene la palabra diputado Dario Peralta. Gracias, presidenta. Permítame"),
+    (3491, "diputado. Tiene la palabra, diputada Lorena Parrili. Gracias, presidenta."),
+    (3756, "homenaje. Tiene la palabra. La palabra, diputada Moni Huanque. Gracias, presidenta."),
+    (4322, "Aprobado. Tiene la palabra el señor presidente del bloque. Gracias."),
+    (4372, "diputado. Tiene la palabra el diputado Darío Martínez. Gracias, señora presidenta"),
+]))
+
+
+class Argentina(unittest.TestCase):
+    def test_named_after_the_handover(self):
+        got = yt.turns(NEUQUEN, "Darío Peralta", after=True)
+        self.assertEqual([(round(a), round(b)) for a, b in got], [(3253, 3262), (3441, 3492)])   # accent folded
+        self.assertEqual(yt.turns(NEUQUEN, "Darío Peralta"), [])        # Spain's order finds nothing here
+
+    def test_a_repeated_handover_is_one(self):
+        got = yt.turns(NEUQUEN, "Moni Huanque", after=True)
+        self.assertEqual(len(got), 1)
+        self.assertEqual(round(got[0][1]), 4323)
+
+    def test_the_sittings_last_turn_ranks_below_one_with_an_end(self):
+        got = yt.speeches("ar-q", datetime.date(2026, 12, 3), "Darío Martínez",
+                          list_fn=lambda ch: [("v1", "27a. SESIÓN ORDINARIA, jueves 03 de Diciembre de 2026")],
+                          captions_fn=lambda v, lang, f: NEUQUEN + yt.words_of(captions([
+                              (5000, "Tiene la palabra el diputado Darío Martínez. Gracias.")])))
+        self.assertEqual([round(g["at"]) for g in got], [4375, 5003])     # 4375-5000 ended; 5003 open
+
+    def test_titles_as_the_argentine_channels_write_the_day(self):
+        day = datetime.date(2026, 11, 26)
+        for title in ("35ª SESIÓN ORDINARIA LEGISLATIVA 26  DE NOVIEMBRE DE 2026", "SESIÓN 26-11-26",
+                      "Sesión Legislatura de Río Negro del 26-11-2026", "26/11/2026 - Sesión de la Cámara",
+                      "SESIÓN ORDINARIA 26_11_2026", "13ª Sesión Período Ordinario - 26 de Noviembre 2026."):
+            self.assertEqual(len(yt.on_day([("v", title)], day)), 1, title)
+        self.assertEqual(yt.on_day([("v", "SESIÓN 126-11-26")], day), [])
+
+    def test_the_members_own_video_is_the_whole_speech(self):
+        listed = [("a", "Diputada Moreau, Cecilia - UxP - Sesión Preparatoria 02-12-2026"),
+                  ("b", "SESIÓN PREPARATORIA: 2 de diciembre de 2026 - Diputados Argentina")]
+        got = yt.speeches("ar-dip", datetime.date(2026, 12, 2), "Cecilia Moreau", list_fn=lambda ch: listed,
+                          captions_fn=lambda *a: self.fail("no captions needed"), facts_fn=lambda v, lang: (None, 122.0))
+        self.assertEqual(got, [{"video": "a", "title": listed[0][1], "at": 0.0, "end": 122.0, "whole_video": True}])
+
+    def test_an_undated_channel_goes_by_the_videos_own_day(self):
+        listed = [("a", "19ª Sesión Ordinaria"), ("b", "18ª Sesión Ordinaria"), ("c", "Reconocimiento")]
+        days = {"a": datetime.date(2026, 12, 3), "b": datetime.date(2026, 11, 26)}
+        got = yt.speeches("ar-w-dip", datetime.date(2026, 11, 26), "Darío Peralta", list_fn=lambda ch: listed,
+                          captions_fn=lambda v, lang, f: NEUQUEN if v == "b" else [],
+                          facts_fn=lambda v, lang: (days.get(v), 9000.0))
+        self.assertEqual({g["video"] for g in got}, {"b"})
+
+    def test_which_chamber_a_message_names(self):
+        for text, cc in (("clip Cecilia Moreau on 2 December, Diputados Argentina", "ar-dip"),
+                         ("clip X on 3 December, Senado de la Nación", "ar-sen"),
+                         ("clip X on 3 December, Legislatura de Córdoba", "ar-x"),
+                         ("clip X on 26 November, Senado bonaerense", "ar-b-sen"),
+                         ("clip X on 3 December, Neuquén", "ar-q"),
+                         ("clip X on 2 December, Argentina", "ar"),
+                         ("clip X on 3 December, Legislatura de La Rioja", "ar-f"),
+                         ("clip X on 3 December, Parlamento de La Rioja", "es-ri"),
+                         ("clip X, Parlamento de Andalucía, diputada por Córdoba", "es-an"),
+                         ("clip Rubén Martínez Alpañez on 11 November, Murcia", "es-mu")):
+            self.assertEqual(fc.named_country(text), cc, text)
+
+    def test_the_bloc_from_the_national_roster(self):
+        import sqlite3
+        from src import ar_store
+        conn = sqlite3.connect(":memory:")
+        ar_store.ensure_schema(conn)
+        for key, chamber, name, bloc in (("dip/1", "diputados", "MOREAU, CECILIA", "UNIN POR LA PATRIA"),
+                                         ("dip/2", "diputados", "BREGMAN, MYRIAM", "PTS-FRENTE DE IZQUIERDA Y DE TRABAJADORES UNIDAD"),
+                                         ("sen/1", "senado", "ABAD, MAXIMILIANO", "UCR - UNIÓN CÍVICA RADICAL"),
+                                         ("dip/3", "diputados", "PEREZ, ANA", "UN BLOQUE NUEVO")):
+            conn.execute("INSERT INTO ar_members (member_key, chamber, name, bloc, current) VALUES (?,?,?,?,1)",
+                         (key, chamber, name, bloc))
+        self.assertEqual(fc._ar_party(conn, "ar-dip", "Cecilia Moreau"), "UxP")       # its accents lost, still read
+        self.assertEqual(fc._ar_party(conn, "ar-dip", "Myriam Bregman"), "FIT-U")
+        self.assertEqual(fc._ar_party(conn, "ar-sen", "Maximiliano Abad"), "UCR")
+        self.assertEqual(fc._ar_party(conn, "ar-dip", "Ana Pérez"), "")                # a bloc not known: none
+        self.assertEqual(fc._ar_party(conn, "ar-q", "Darío Peralta"), "")              # a province: none
+        req = fc.es_yt_floor({"text": "clip Maximiliano Abad on 3 December, Argentina"}, conn,
+                             today=datetime.date(2026, 12, 5), src={},
+                             speeches=lambda cc, d, n: [{"video": "v", "title": "SESIÓN 03-12-26", "at": 10.0,
+                                                         "end": 100.0, "cc": cc}])
+        self.assertEqual((req["country"], req["member"]["party"]), ("ar-sen", "UCR"))   # the roster chose the Senate
