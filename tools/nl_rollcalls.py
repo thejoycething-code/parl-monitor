@@ -432,12 +432,30 @@ def check_pending(conn, today, log=print):
               - datetime.timedelta(days=PENDING_GAP_DAYS)).isoformat()
     rows = conn.execute("SELECT besluit_id, zaak_nummer, date FROM nl_divisions "
                         "WHERE positions_pending=1 AND date < ?", (cutoff,)).fetchall()
+    # A vote over a year old that is already a recorded gap is a permanent
+    # hole in the source (5 December 2026: 118 votes of 2010-14 re-flagged
+    # every week), not news: named once, then counted in one line.
+    year_ago = (datetime.date.fromisoformat(today) - datetime.timedelta(days=365)).isoformat()
+    known = set()
+    if rows:
+        known = {d for (d,) in conn.execute(
+            "SELECT detail FROM gaps WHERE feed=? AND edition < ? AND detail LIKE 'vote % on %'",
+            (FEED, today))}
+    flagged = old = 0
     for besluit_id, zaak, date in rows:
-        _gap(conn, today, "vote {0} on {1} ({2}): no positions after {3} days".format(
-            besluit_id, zaak, date, PENDING_GAP_DAYS))
+        detail = "vote {0} on {1} ({2}): no positions after {3} days".format(
+            besluit_id, zaak, date, PENDING_GAP_DAYS)
+        if date < year_ago and detail in known:
+            old += 1
+            continue
+        _gap(conn, today, detail)
         log("  [gap] vote on {0} ({1}): still no positions".format(zaak, date))
+        flagged += 1
+    if old:
+        log("  nl-rollcalls: {0} older vote(s) still without positions, recorded as gaps "
+            "before; not named again".format(old))
     conn.commit()
-    return len(rows)
+    return flagged
 
 
 def pull_fracties(conn, client, today):

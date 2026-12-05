@@ -254,6 +254,14 @@ class StoreTests(unittest.TestCase):
         self.assertEqual(nlr.check_pending(self.conn, TODAY, log=quiet), 0)
         self.assertEqual(nlr.check_pending(self.conn, "2026-10-30", log=quiet), 1)
 
+    def test_an_old_vote_without_positions_is_named_once(self):
+        nlr.pull_decisions(self.conn, FakeClient([fixture("besluiten.json")]), TODAY,
+                           "2025-11-12", NO_TAX, log=quiet)
+        self.assertEqual(nlr.check_pending(self.conn, "2028-01-01", log=quiet), 1)
+        self.assertEqual(nlr.check_pending(self.conn, "2028-01-08", log=quiet), 0)
+        self.assertEqual(self.conn.execute(
+            "SELECT COUNT(*) FROM gaps WHERE feed=?", (nlr.FEED,)).fetchone()[0], 1)
+
     def test_the_window(self):
         self.assertEqual(nlr.window_start(self.conn, TODAY), nlr.TERM_START)
         nlr.pull_decisions(self.conn, FakeClient([fixture("besluiten.json")]), TODAY,
