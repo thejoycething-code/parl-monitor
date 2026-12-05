@@ -91,6 +91,12 @@ PROFILE_BUDGET_S = 600.0
 # their own clock, each day once: a day with no issue (404) or no Anexo III is
 # recorded in mx_record_reads too, so it is never asked again.
 LXVI_FROM = "2024-09-01"
+# Back to the LXIV (5 December 2026, Chris: "merge and continue" on the
+# history probe, run 47498237596): every issue since 1 September 2018 is
+# filed under its own legislature (mxa.day_url). Before 2024 the Anexo III is
+# often the Iniciativas, so the proposiciones anexo is found by its title
+# (proposiciones_anexo).
+HISTORY_FROM = "2018-09-01"
 BACKLOG_BUDGET_S = 900.0
 
 NUMBER_WORDS = {
@@ -126,11 +132,11 @@ def name_key(name):
     return " ".join(sorted(w for w in re.split(r"[^a-z]+", fold(name)) if len(w) > 1))
 
 
-def members_by_name(conn):
+def members_by_name(conn, legislature=LEGISLATURE):
     out = {}
     try:
         rows = conn.execute("SELECT member_key, name FROM mx_members WHERE legislature = ?",
-                            (LEGISLATURE,)).fetchall()
+                            (legislature,)).fetchall()
     except Exception:                               # noqa: BLE001
         return out
     for key, name in rows:
@@ -164,7 +170,8 @@ PRESENTER = re.compile(
 
 # An Anexo III that is the proposiciones (its index title reads "Proposiciones
 # con punto de acuerdo ..." or similar).
-PROPOSICIONES_TITLE = re.compile(r"proposici|punto de acuerdo", re.I)
+PROPOSICIONES_TITLE = re.compile(r"proposici|punto de acuerdo|puntos de acuerdo", re.I)
+INICIATIVAS_TITLE = re.compile(r"^\s*iniciativas\b", re.I)
 
 
 def proposiciones(page, date, url):
@@ -187,23 +194,47 @@ def proposiciones(page, date, url):
     return out
 
 
-def sub_pages(page):
-    """The per-group pages an Anexo III lists: [(code, href, title)]."""
-    return [(c, h, t) for c, h, t in mxa.anexos(page) if re.match(r"III-\d+$", c)
-            and h.endswith(".html")]
+def sub_pages(page, code="III"):
+    """The per-group pages an Anexo III (or the proposiciones anexo `code`)
+    lists: [(code, href, title)]."""
+    return [(c, h, t) for c, h, t in mxa.anexos(page)
+            if re.match(r"{0}-\d+$".format(re.escape(code)), c) and h.endswith(".html")]
+
+
+def proposiciones_anexo(page):
+    """(code, href, title) of the issue's proposiciones anexo, or None. The
+    Anexo III, unless the issue titles it otherwise (before 2024 the III is
+    often the Iniciativas) and another top-level anexo is titled
+    proposiciones / puntos de acuerdo, which is then taken."""
+    top = [(c, h, t) for c, h, t in mxa.anexos(page) if "-" not in c]
+    third = [a for a in top if a[0] == "III"]
+    if third and (PROPOSICIONES_TITLE.search(third[0][2] or "") or not INICIATIVAS_TITLE.search(
+            third[0][2] or "")):
+        return third[0]
+    named = [a for a in top if PROPOSICIONES_TITLE.search(a[2] or "")]
+    if named:
+        return named[0]
+    return third[0] if third else None
 
 
 def read_proposiciones(run, client, issues, wl=None):
     """Every issue's Anexo III, its group pages, each proposición classified."""
     for iso, (url, page) in sorted(issues.items()):
-        third = [(c, h, t) for c, h, t in mxa.anexos(page) if c == "III"]
-        if not third:
+        chosen = proposiciones_anexo(page)
+        if not chosen:
             continue
+        third = [chosen]
         doc_id = "prop/{0}".format(iso)
         if not run.dry_run and cs.read_state(run.conn, CC, doc_id)[1] == "read" and iso < run.today:
             cs.seen(run.conn, CC, doc_id, run.today)
             continue
-        href, title = third[0][1], third[0][2] or ""
+        code, href, title = third[0][0], third[0][1], third[0][2] or ""
+        if href.endswith(".html") and INICIATIVAS_TITLE.search(title):
+            # Before 2024 (history probe, 5 December 2026) the III is often the
+            # Iniciativas, and no anexo of that issue is titled proposiciones:
+            # read, version saying why, so a later reader can ask these again.
+            run.read(doc_id, "questions", iso, "no proposiciones anexo", 0, 0, 0)
+            continue
         if not href.endswith(".html"):
             if not PROPOSICIONES_TITLE.search(title):
                 # A PDF Anexo III that holds something else (25 November 2026,
@@ -217,19 +248,19 @@ def read_proposiciones(run, client, issues, wl=None):
             continue
         pages = []
         try:
-            ipage = mxa.decode(client.get_bytes(BASE + href, FEED, "gaceta-{0}-III".format(iso)))
+            ipage = mxa.decode(client.get_bytes(BASE + href, FEED, "gaceta-{0}-{1}".format(iso, code)))
         except FetchError as exc:
             run.gap("proposiciones of {0} unreadable: {1}".format(iso, str(exc)[:100]))
             continue
         pages.append((BASE + href, ipage))
-        for code, sub, _t in sub_pages(ipage):
+        for sub_code, sub, _t in sub_pages(ipage, code):
             if run.out_of_time("proposiciones pages", len(pages)):
                 break
             try:
                 pages.append((BASE + sub, mxa.decode(client.get_bytes(
-                    BASE + sub, FEED, "gaceta-{0}-{1}".format(iso, code)))))
+                    BASE + sub, FEED, "gaceta-{0}-{1}".format(iso, sub_code)))))
             except FetchError as exc:
-                run.gap("proposiciones {0} of {1} unreadable: {2}".format(code, iso, str(exc)[:100]))
+                run.gap("proposiciones {0} of {1} unreadable: {2}".format(sub_code, iso, str(exc)[:100]))
         n = matched = chars = 0
         for purl, p in pages:
             for prop in proposiciones(p, iso, purl):
@@ -240,7 +271,7 @@ def read_proposiciones(run, client, issues, wl=None):
                     continue
                 matched += 1
                 anchor = purl.rsplit("/", 1)[-1].replace(".html", "")
-                run.question({"question_id": "{0}/prop/{1}#{2}".format(LEGISLATURE, anchor, prop["n"]),
+                run.question({"question_id": "{0}/prop/{1}#{2}".format(mxa.leg_of(iso), anchor, prop["n"]),
                               "kind": "proposicion", "date": iso, "title": prop["title"],
                               "text": prop["text"], "asker": prop["asker"], "party": prop["party"],
                               "addressee": None, "answered": "untracked", "url": prop["url"]}, m)
@@ -250,7 +281,7 @@ def read_proposiciones(run, client, issues, wl=None):
                 .format(iso, n, len(pages), matched))
 
 
-def read_backlog(run, client, budget, floor=LXVI_FROM):
+def read_backlog(run, client, budget, floor=HISTORY_FROM):
     """Proposiciones of the day issues older than the walk, newest first, back
     to floor, until budget runs out. Returns the days asked."""
     if run.stopped:
@@ -277,7 +308,7 @@ def read_backlog(run, client, budget, floor=LXVI_FROM):
                 else:
                     run.gap("Gaceta issue of {0} unreadable: {1}".format(iso, str(exc)[:100]))
                 continue
-            if not [c for c, _h, _t in mxa.anexos(page) if c == "III"]:
+            if not proposiciones_anexo(page):
                 run.read(doc_id, "questions", iso, "no Anexo III", 0, 0, len(page))
                 continue
             read_proposiciones(run, client, {iso: (url, page)})
@@ -461,7 +492,7 @@ def main(argv=None):
                     help="also SITL curricula, when {0} days have passed".format(PROFILE_DAYS))
     ap.add_argument("--profile-budget-seconds", type=float, default=PROFILE_BUDGET_S)
     ap.add_argument("--backlog-seconds", type=float, default=BACKLOG_BUDGET_S,
-                    help="for the older issues' proposiciones, back to {0} (0: none)".format(LXVI_FROM))
+                    help="for the older issues' proposiciones, back to {0} (0: none)".format(HISTORY_FROM))
     ap.add_argument("--dry-run", action="store_true", help="fetch and count; store nothing")
     args = ap.parse_args(argv)
     today = datetime.date.today().isoformat()
@@ -490,7 +521,7 @@ def main(argv=None):
         before = run.questions
         asked = read_backlog(run, client, drain.Budget(args.backlog_seconds))
         print("mx-gaceta: backlog: {0} older day(s) asked back to {1}, {2} proposición(es) on our "
-              "ground".format(asked, LXVI_FROM, run.questions - before))
+              "ground".format(asked, HISTORY_FROM, run.questions - before))
     # 3. Seat changes.
     members = members_by_name(conn)
     events = []

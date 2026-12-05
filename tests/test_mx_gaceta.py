@@ -335,3 +335,38 @@ class Wiring(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class HistoryAnexo(unittest.TestCase):
+    """5 December 2026 (history probe run 47498237596): before 2024 the Anexo
+    III is often the Iniciativas; the proposiciones anexo is found by title,
+    and each issue is filed under its own legislature."""
+
+    def issue(self, *anexos):
+        return "".join('<p><a href="/Gaceta/64/2019/oct/20191001-{0}.html">Anexo {0}</a> {1}</p>'
+                       .format(c, t) for c, t in anexos)
+
+    def test_iii_titled_proposiciones(self):
+        page = self.issue(("II", "Iniciativas"), ("III", "Proposiciones"))
+        self.assertEqual(g.proposiciones_anexo(page)[0], "III")
+
+    def test_iii_is_iniciativas_and_another_is_proposiciones(self):
+        page = self.issue(("III", "Iniciativas"), ("IV", "Proposiciones con punto de acuerdo"))
+        self.assertEqual(g.proposiciones_anexo(page)[0], "IV")
+
+    def test_iii_is_iniciativas_alone(self):
+        page = self.issue(("III", "Iniciativas"))
+        self.assertEqual(g.proposiciones_anexo(page)[2], "Iniciativas")
+
+    def test_untitled_iii_is_still_taken(self):
+        page = self.issue(("III", ""))
+        self.assertEqual(g.proposiciones_anexo(page)[0], "III")
+
+    def test_sub_pages_of_another_code(self):
+        page = self.issue(("IV", "Proposiciones"), ("IV-1", "Morena"), ("III-1", "x"))
+        self.assertEqual([c for c, _h, _t in g.sub_pages(page, "IV")], ["IV-1"])
+
+    def test_day_url_by_legislature(self):
+        self.assertIn("/Gaceta/64/2019/", g.mxa.day_url("2019-10-01"))
+        self.assertIn("/Gaceta/65/2021/", g.mxa.day_url("2021-09-01"))
+        self.assertIn("/Gaceta/66/2026/", g.mxa.day_url("2026-10-13"))
