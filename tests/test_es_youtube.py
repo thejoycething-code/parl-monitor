@@ -172,3 +172,74 @@ class Argentina(unittest.TestCase):
                              speeches=lambda cc, d, n: [{"video": "v", "title": "SESIÓN 03-12-26", "at": 10.0,
                                                          "end": 100.0, "cc": cc}])
         self.assertEqual((req["country"], req["member"]["party"]), ("ar-sen", "UCR"))   # the roster chose the Senate
+
+
+def said(text, t0=0.0, step=0.5):
+    return [(t0 + k * step, w) for k, w in enumerate(text.split())]
+
+
+class UnitedStates(unittest.TestCase):
+    """The state and territorial chambers on their own YouTube channels (5 December 2026)."""
+
+    def test_the_chair_recognises_by_name_either_side(self):
+        words = (said("The chair recognizes Senator Smith. Thank you, Mr. President. I rise today " * 1, 0.0)
+                 + said("for twelve seconds of speech about the bill before us here today and more", 10.0)
+                 + said("Representative Lee, you are recognized. Thank you.", 40.0)
+                 + said("words of hers go on and on for a good while longer still", 45.0)
+                 + said("The gentleman from Ames is recognized.", 90.0))
+        smith = yt.turns_en(words, "John Smith")
+        self.assertEqual(len(smith), 1)
+        self.assertAlmostEqual(smith[0][0], 3.0)         # half a second into the word after "Smith."
+        self.assertAlmostEqual(smith[0][1], 42.0)        # the next recognition
+        lee = yt.turns_en(words, "Ann Lee")
+        self.assertEqual(len(lee), 1)
+        self.assertAlmostEqual(lee[0][0], 43.0)          # after "recognized." (42.0), not after "Lee,"
+        self.assertAlmostEqual(lee[0][1], 92.5)
+        self.assertEqual(yt.turns_en(words, "Pat Jones"), [])
+
+    def test_month_first_titles_and_shared_channels(self):
+        day = datetime.date(2026, 12, 3)
+        listed = [("a", "House Session - 12/3/2026"), ("b", "MS Senate Floor - 3 December, 2026"),
+                  ("c", "MS House Floor - December 3, 2026"), ("d", "Committee - 3/12/2026")]
+        self.assertEqual([i for i, _t in yt.on_day(listed, day, "us-mi-house")], ["a", "b", "c"])
+        self.assertEqual([i for i, _t in yt.on_day(listed, day, "us-ms-sen")], ["b"])
+        self.assertEqual([i for i, _t in yt.on_day(listed, day, "us-ms-house")], ["a", "c"])
+        # a Spanish channel still reads day first
+        self.assertEqual([i for i, _t in yt.on_day([("d", "Pleno 3/12/2026")], day, "es-mu")], ["d"])
+
+    def test_naming_a_state_chamber(self):
+        for text, cc in (("clip Jane Doe on 3 December, Michigan House", "us-mi-house"),
+                         ("clip Sen. Bob Roe on 2 December, Georgia State Senate", "us-ga-sen"),
+                         ("clip Ann Lee, Maryland House of Delegates", "us-md-house"),
+                         ("clip Ann Lee, West Virginia House of Delegates", "us-wv-house"),
+                         ("clip Ann Lee on 4 December, Guam Legislature", "us-gu"),
+                         ("clip Ana Ruiz, Senado de Puerto Rico", "us-pr-sen"),
+                         ("clip Ann Lee, New Mexico House", "us-nm-house"),
+                         ("clip Ann Lee, New York State Assembly", "us-ny-asm"),
+                         ("clip Steny Hoyer on 2 December, Congress", "us"),
+                         ("clip Laura Hernández on 19 November, Mexico", "mx")):
+            self.assertEqual(fc.named_country(text), cc, text)
+        self.assertEqual(fc._asked_name("clip Sen. Bob Roe on 2 December, Georgia State Senate"), "Bob Roe")
+
+    def test_a_state_off_youtube_takes_a_file_with_the_warning(self):
+        src = {"us-fl-sen": {"name": "Florida Senate", "host": "The Florida Channel", "advocacy": "banned",
+                             "advocacy_quote": "not for advocacy"}}
+        with self.assertRaises(ValueError) as e:
+            fc.us_state_floor({"text": "clip Ann Lee on 3 December, Florida Senate"}, None, src=src)
+        self.assertIn("The Florida Channel", str(e.exception))
+        self.assertIn("Warning: Florida Senate's video terms ban political or advocacy use", str(e.exception))
+        self.assertIsNone(fc.us_state_floor({"text": "clip Ann Lee on 3 December, Michigan House"}, None, src=src))
+
+    def test_a_state_on_youtube_by_name_and_day(self):
+        import sqlite3
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE uss_people (state TEXT, name TEXT, party TEXT, chamber TEXT)")
+        conn.execute("INSERT INTO uss_people VALUES ('ny', 'Andrea Stewart-Cousins', 'Democratic', 'upper')")
+        src = {"us-ny-sen": {"name": "New York State Senate", "advocacy": "banned", "advocacy_quote": "Rule XVI"}}
+        req = fc.es_yt_floor({"text": "clip Senator Andrea Stewart-Cousins on 3 December, New York State Senate"},
+                             conn, today=datetime.date(2026, 12, 5), src=src,
+                             speeches=lambda cc, d, n: [{"video": "v", "title": "Session - 12/03/2026", "at": 10.0,
+                                                         "end": 100.0}])
+        self.assertEqual(req["country"], "us-ny-sen")
+        self.assertEqual(req["member"]["party"], "Democratic")
+        self.assertIn("Warning: New York State Senate's video terms", req["found"])

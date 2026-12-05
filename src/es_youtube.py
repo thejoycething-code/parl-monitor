@@ -65,6 +65,56 @@ CHANNELS = {
     "ar-v": ("UCUqi2Dzv3qPliJQsRw8al2w", "Legislatura de Tierra del Fuego", "es"),
     "ar-t": ("UCpg4_5EjXCt10wpqZZJEJZQ", "Legislatura de Tucumán", "es"),
 }
+# The United States, 5 December 2026 (Chris: "I want US congress and all local legislatures too"): each state
+# or territorial chamber whose own channel posts its floor sessions (docs/clip-options.md, the US states table).
+# The chair recognises the member by name ("the chair recognizes Senator Smith", "Representative Lee, you are
+# recognized"); Puerto Rico's chairs say "tiene la palabra" like Spain's.
+US_CHANNELS = {
+    "us-ga-house": ("UCv17R5VZDLw8m4QRWUjeP_g", "Georgia House of Representatives", "en"),
+    "us-ga-sen": ("UCDLbb1s6XgLi1uB3z6NKL2w", "Georgia State Senate", "en"),
+    "us-hi-house": ("UCvoLAX1ww3e63K8qQ5of0bw", "Hawaii House of Representatives", "en"),
+    "us-hi-sen": ("UCekvvdL_uyq2DUyj1GjlrOA", "Hawaii State Senate", "en"),
+    "us-ks-house": ("UC_0NO-Pb96CFABvxDwXAq8A", "Kansas House of Representatives", "en"),
+    "us-ks-sen": ("UC_0NO-Pb96CFABvxDwXAq8A", "Kansas Senate", "en"),
+    "us-md-house": ("UCqELNxEkj2ZNATl4eXWouRw", "Maryland House of Delegates", "en"),
+    "us-md-sen": ("UC965i3n0wndwj90muUZlyFQ", "Maryland Senate", "en"),
+    "us-mi-house": ("UCVum0HokJ_mBA7Wdl4bggIg", "Michigan House of Representatives", "en"),
+    "us-mn-house": ("UCfR6kiQaeJLkxUyPaeouZTw", "Minnesota House of Representatives", "en"),
+    "us-mn-sen": ("UCWzzi_90dqxz5pB-FJVSpIg", "Minnesota Senate", "en"),
+    "us-ms-house": ("UCaLmAgbQMuI7kLvDNV6LluA", "Mississippi House of Representatives", "en"),
+    "us-ms-sen": ("UCaLmAgbQMuI7kLvDNV6LluA", "Mississippi Senate", "en"),
+    "us-mo-sen": ("UCAVVWIzSIjg5UkVjfqboVQA", "Missouri Senate", "en"),
+    "us-nv-asm": ("UC-k1jpdoDwTC475c1CX9cEA", "Nevada Assembly", "en"),
+    "us-nv-sen": ("UC-k1jpdoDwTC475c1CX9cEA", "Nevada Senate", "en"),
+    "us-nh-house": ("UCxqjz56akoWRL_5vyaQDtvQ", "New Hampshire House of Representatives", "en"),
+    "us-nh-sen": ("UCjBZdtrjRnQdmg-2MPMiWrA", "New Hampshire Senate", "en"),
+    "us-ny-sen": ("UCVJzgJ1u9YANbvHDHryZO2g", "New York State Senate", "en"),
+    "us-nc-house": ("UC-MHnEY6_Ha-PrivtOcofaw", "North Carolina House of Representatives", "en"),
+    "us-ok-house": ("UCcCoB6IesaSZbFDKX4XBFaA", "Oklahoma House of Representatives", "en"),
+    "us-ok-sen": ("UCKWsX-cI9McY45XmlXRChdg", "Oklahoma Senate", "en"),
+    "us-vt-house": ("UCC1w34Iyg1vB_HT6dt_4eMA", "Vermont House of Representatives", "en"),
+    "us-vt-sen": ("UCzLp8k98JCMi2GQSfEhUv2g", "Vermont Senate", "en"),
+    "us-va-house": ("UCN10eq8DjstsfvE269q9Guw", "Virginia House of Delegates", "en"),
+    "us-va-sen": ("UC9r1OpPhTY1VmL05bemQD0w", "Senate of Virginia", "en"),
+    "us-wv-house": ("UCyawg6i7FZaV8hH-e3c8zlQ", "West Virginia House of Delegates", "en"),
+    "us-wy-house": ("UCZNA0zn1VU1ATv3XugYmFGw", "Wyoming House of Representatives", "en"),
+    "us-wy-sen": ("UCZNA0zn1VU1ATv3XugYmFGw", "Wyoming Senate", "en"),
+    "us-dc": ("UCXTTGvPOwbn3QSov4FaQU-w", "Council of the District of Columbia", "en"),
+    "us-pr-house": ("UCm0SWjunIA5PDT9l4qW59Kw", "Cámara de Representantes de Puerto Rico", "es"),
+    "us-pr-sen": ("UC4B_LPWngCxJS9bUzFVf0gA", "Senado de Puerto Rico", "es"),
+    "us-gu": ("UCWGC3ELFeriK7HtSuf70tyg", "Guam Legislature", "en"),
+    "us-vi": ("UCyXCXXn1yQlsBtckDFkalYA", "Legislature of the Virgin Islands", "en"),
+    "us-as-sen": ("UCeSMSVIwVJqdd1Bwm7qDUPg", "American Samoa Senate", "en"),
+    "us-mp-house": ("UCfgf4PtzxS4SN6y-hDI3lrg", "Northern Mariana Islands House of Representatives", "en"),
+    "us-mp-sen": ("UCsFKOUFN4eaFSRmV5isbh5A", "Northern Mariana Islands Senate", "en"),
+}
+CHANNELS.update(US_CHANNELS)
+# one channel for both chambers: a sitting's title says whose it is ("MS House Floor", "MS Senate Floor")
+SHARED = {cc: (r"\bsenate\b" if cc.endswith("-sen") else r"\b(house|assembly)\b")
+          for cc, v in US_CHANNELS.items() if sum(1 for w in US_CHANNELS.values() if w[0] == v[0]) > 1}
+MONTHS = ("January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
+          "November", "December")
+RECOGNISED = re.compile(r"recogni[sz](e|ed|es|ing)$")
 # channels whose sitting titles carry no date ("19ª Sesión Ordinaria"): the day is the video's own date
 UNDATED = {"ar-k-dip", "ar-h", "ar-w-dip", "ar-w-sen", "ar-e-sen", "ar-f", "ar-z", "ar-s-sen", "ar-a-dip", "ar-a-sen",
            "ar-c", "ar-b-sen"}
@@ -106,8 +156,22 @@ MESES = ("enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto
          "noviembre", "diciembre")
 
 
-def date_forms(day):
+def us_date_forms(day):
+    """An American channel's ways: month first ("December 3, 2026", "12/3/2026", "2026-12-03", "4 December, 2026")."""
+    month = MONTHS[day.month - 1]
+    return {"%s %d, %d" % (month, day.day, day.year), "%s %d %d" % (month, day.day, day.year),
+            "%s %d, %d" % (month[:3], day.day, day.year), "%s. %d, %d" % (month[:3], day.day, day.year),
+            "%d %s, %d" % (day.day, month, day.year), "%d %s %d" % (day.day, month, day.year),
+            "%d/%d/%d" % (day.month, day.day, day.year), "%02d/%02d/%d" % (day.month, day.day, day.year),
+            "%d/%d/%02d" % (day.month, day.day, day.year % 100), "%02d/%02d/%02d" % (day.month, day.day, day.year % 100),
+            "%d-%d-%d" % (day.month, day.day, day.year), "%02d-%02d-%d" % (day.month, day.day, day.year),
+            "%02d.%02d.%02d" % (day.month, day.day, day.year % 100), day.isoformat(), day.strftime("%Y%m%d")}
+
+
+def date_forms(day, cc=""):
     """The ways the channels write a sitting's day in its title ("3 de diciembre de 2026": Argentina's)."""
+    if str(cc).startswith("us-") and CHANNELS.get(cc, ("", "", "en"))[2] == "en":
+        return us_date_forms(day)
     mes = MESES[day.month - 1]
     return {"%d de %s de %d" % (day.day, mes, day.year), "%02d de %s de %d" % (day.day, mes, day.year),
             "%d de %s %d" % (day.day, mes, day.year), "%02d.%02d.%d" % (day.day, day.month, day.year),
@@ -117,13 +181,16 @@ def date_forms(day):
             "%d/%02d/%d" % (day.day, day.month, day.year), day.strftime("%d/%m/%y"), day.strftime("%d-%m-%Y")}
 
 
-def on_day(listing, day):
+def on_day(listing, day, cc=""):
     """[(id, title)] -> those whose title carries the day, sittings (pleno, ple, plenaria) first."""
-    forms = date_forms(day)
+    forms = date_forms(day, cc)
+    if cc in SHARED:
+        listing = [(i, t) for i, t in listing if re.search(SHARED[cc], t, re.I)]
     listing = [(i, " ".join(t.split())) for i, t in listing]
     got = [(i, t) for i, t in listing
            if any(re.search(r"(?<![\d/.-])%s(?![\d]|[/.-]\d)" % re.escape(f), t, re.I) for f in forms)]
-    return sorted(got, key=lambda it: 0 if re.search(r"\b(ple(no|ns|naria)?|sesi[oó]n)\b", it[1], re.I) else 1)
+    return sorted(got, key=lambda it: 0 if re.search(r"\b(ple(no|ns|naria)?|sesi[oó]n|session|floor|hemiciclo)\b",
+                                                     it[1], re.I) else 1)
 
 
 def listing(channel, lang=None):
@@ -192,6 +259,29 @@ def turns(words, name, after=False):
     return sorted(found)
 
 
+def turns_en(words, name, back=8, ahead=10):
+    """An American chamber: the member's turns [(from, to)] from each time the chair recognises them by name
+    ("the chair recognizes Senator Smith", "Representative Smith, you are recognized") to the next recognition.
+    The surname must be heard within a few words of "recognize"; the turn starts after the later of the two."""
+    marks = [i for i, (_t, w) in enumerate(words) if RECOGNISED.match(ev.fold(w).strip(".,;:!?"))]
+    names = [w for w in ev.fold(name).split() if len(w) > 1]
+    surname = names[-1:] or names
+    found = set()
+    for n, i in enumerate(marks):
+        lo = max(marks[n - 1] + 1 if n else 0, i - back)
+        hi = min(marks[n + 1] if n + 1 < len(marks) else len(words), i + 1 + ahead)
+        window = [(k, ev.fold(words[k][1]).strip(".,;:!?'")) for k in range(lo, hi)]
+        hits = [k for k, w in window if w in surname]
+        if not hits:
+            continue
+        last = max(i, max(hits))
+        start = words[min(last + 1, len(words) - 1)][0] + 0.5
+        end = words[marks[n + 1]][0] if n + 1 < len(marks) else start + OPEN_END
+        if end - start > 5:
+            found.add((start, end))
+    return sorted(found)
+
+
 def captions(video, lang, folder):
     _run(["--skip-download", "--write-auto-subs", "--sub-langs", "%s-orig,%s" % (lang, lang), "--sub-format", "json3",
           "-o", os.path.join(folder, "%(id)s.%(ext)s"), "https://www.youtube.com/watch?v=%s" % video])
@@ -227,7 +317,7 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
     A video of their speech alone that day is the whole of it; else the sittings' captions are searched."""
     channel, _house, lang = CHANNELS[cc]
     listed = list_fn(channel, lang) if list_fn is listing else list_fn(channel)
-    days = on_day(listed, day)
+    days = on_day(listed, day, cc)
     if not days and cc in UNDATED:
         looks = [(i, t) for i, t in listed if re.search(r"sesi[oó]n", t, re.I)][:UNDATED_LOOKS]
         days = [(i, t) for i, t in looks if facts_fn(i, lang)[0] == day]
@@ -238,7 +328,9 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
     out = []
     with tempfile.TemporaryDirectory() as folder:
         for video, title in days:
-            for a, b in turns(captions_fn(video, lang, folder), name, after=name_after(cc)):
+            heard = captions_fn(video, lang, folder)
+            got = (turns_en(heard, name) if lang == "en" else turns(heard, name, after=name_after(cc)))
+            for a, b in got:
                 out.append({"video": video, "title": title, "at": a, "end": b})
     # a turn the next handover ends before one only guessed at (the sitting's last: often the closing)
     return sorted(out, key=lambda k: (abs(k["end"] - k["at"] - OPEN_END) < 0.01, -(k["end"] - k["at"])))

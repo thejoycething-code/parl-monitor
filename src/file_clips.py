@@ -162,9 +162,53 @@ def ar_chamber(text):
     return None
 
 
+US_STATES = (("al", "alabama"), ("ak", "alaska"), ("az", "arizona"), ("ar", "arkansas"), ("ca", "california"),
+             ("co", "colorado"), ("ct", "connecticut"), ("de", "delaware"), ("fl", "florida"), ("ga", "georgia"),
+             ("hi", "hawaii"), ("id", "idaho"), ("il", "illinois"), ("in", "indiana"), ("ia", "iowa"),
+             ("ks", "kansas"), ("ky", "kentucky"), ("la", "louisiana"), ("me", "maine"), ("md", "maryland"),
+             ("ma", "massachusetts"), ("mi", "michigan"), ("mn", "minnesota"), ("ms", "mississippi"),
+             ("mo", "missouri"), ("mt", "montana"), ("ne", "nebraska"), ("nv", "nevada"), ("nh", "new hampshire"),
+             ("nj", "new jersey"), ("nm", "new mexico"), ("ny", "new york"), ("nc", "north carolina"),
+             ("nd", "north dakota"), ("oh", "ohio"), ("ok", "oklahoma"), ("or", "oregon"), ("pa", "pennsylvania"),
+             ("ri", "rhode island"), ("sc", "south carolina"), ("sd", "south dakota"), ("tn", "tennessee"),
+             ("tx", "texas"), ("ut", "utah"), ("vt", "vermont"), ("va", "virginia"), ("wa", "washington"),
+             ("wv", "west virginia"), ("wi", "wisconsin"), ("wy", "wyoming"),
+             ("dc", r"d\.?c\.? council|council of the district of columbia|district of columbia"),
+             ("pr", r"puerto rico"), ("gu", r"guam"), ("vi", r"(?:us |u\.s\. )?virgin islands"),
+             ("as", r"american samoa"), ("mp", r"northern mariana(?:s| islands)?|\bcnmi\b"))
+US_ONE_HOUSE = {"ne", "dc", "gu", "vi"}
+US_ASSEMBLY = {"ca", "nv", "ny", "wi", "nj"}
+US_CUE = r"\b(state senate|state house|senate|house|assembly|legislature|general assembly|delegates?|council|" \
+         r"assemblymember|state senator|state representative|senado|senador|senadora|c[aá]mara)\b"
+
+
+def us_chamber(text):
+    """The US state or territorial chamber a message names with a legislative word ("Michigan House", "Georgia
+    State Senate", "Guam Legislature") -> 'us-mi-house', 'us-ga-sen', 'us-gu', or None."""
+    t = text or ""
+    if not re.search(US_CUE, t, re.I):
+        return None
+    for code, pattern in US_STATES:
+        if code == "va" and re.search(r"west virginia", t, re.I):
+            continue
+        if code == "wa" and re.search(r"washington,? d\.?c|district of columbia", t, re.I):
+            continue
+        if re.search(r"\b(?:%s)\b" % pattern, t, re.I):
+            if code in US_ONE_HOUSE:
+                return "us-" + code
+            if re.search(r"\bsenad|\bsenate|\bsenator|\bsen\.", t, re.I):
+                return "us-%s-sen" % code
+            return "us-%s-%s" % (code, "asm" if code in US_ASSEMBLY and re.search(r"assembl", t, re.I) else "house")
+    return None
+
+
 def named_country(text):
     t = text or ""
     other = next((cc for cc, pattern in NAMED if re.search(pattern, t, re.I)), None)
+    us = us_chamber(t)
+    if us and (other in (None, "us", "mx", "ca-bc", "es-vc") or re.search(r"\bstate (senate|house|legislature)\b",
+                                                                        t, re.I)):
+        return us
     ar = ar_chamber(t)
     # an Argentine province's name alone ("Córdoba", "La Rioja") yields to another parliament's name, unless
     # the message says it is Argentine ("Legislatura", "provincia", "Argentina")
@@ -538,11 +582,17 @@ def pl_floor(tag, conn, today=None, find_member=None, src=None, get=None):
 
 def _asked_name(text):
     t = re.sub(r"<@[^>]+>", " ", text or "")
+    t = re.sub(r"\b(clip\s+(?:of\s+)?)(?:senator|sen\.|representative|rep\.|delegate|del\.|assemblymember|"
+               r"assembly(?:wo)?man|councilmember|senadora?|representante)\s+", r"\1", t, flags=re.I)
     m = re.search(r"\bclip\s+(?:of\s+)?((?:[A-ZÀ-Þ][\w'’\-]+|van|de|der|den|ten|ter|het)"
                   r"(?:\s+(?:[A-ZÀ-Þ][\w'’\-]+|van|de|der|den|ten|ter|het))*)", t)
     if not m:
         return ""
     words = m.group(1).split()
+    while words and words[0].lower().rstrip(".") in ("senator", "sen", "representative", "rep", "delegate", "del",
+                                                     "assemblymember", "assemblyman", "assemblywoman",
+                                                     "councilmember", "senador", "senadora", "representante"):
+        words.pop(0)
     while words and words[-1].lower() in ("van", "de", "der", "den", "ten", "ter", "het", "eerste", "kamer"):
         words.pop()
     return " ".join(w for w in words if w.lower() not in ("eerste", "kamer"))
@@ -707,7 +757,45 @@ def _ar_member(conn, chamber, name):
 
 
 def _yt_party(conn, cc, name):
+    if str(cc).startswith("us-"):
+        return _us_state_party(conn, cc, name)
     return _ar_party(conn, cc, name) if str(cc).startswith("ar-") else _esr_party(conn, cc, name)
+
+
+def _us_state_party(conn, cc, name):
+    """A state legislator's party from the Open States roster (uss_people), when the name fits one person."""
+    from src import esr_members as esm
+    parts = cc.split("-")
+    chamber = {"sen": "upper", "house": "lower", "asm": "lower"}.get(parts[2] if len(parts) > 2 else "", "legislature")
+    try:
+        got = conn.execute("SELECT name, party FROM uss_people WHERE state = ? AND chamber IN (?, 'legislature')",
+                           (parts[1], chamber)).fetchall()
+    except Exception:                                       # noqa: BLE001 - a store without the roster
+        return None
+    return esm.match_party(got, name) if got else None
+
+
+def terms_warning(entry):
+    """The one-line warning for a chamber whose video terms ban political or advocacy use, else ""."""
+    if (entry or {}).get("advocacy") != "banned":
+        return ""
+    return (" Warning: %s's video terms ban political or advocacy use (%s). Check before posting."
+            % (entry.get("name") or "this chamber", entry.get("advocacy_quote") or "see its terms"))
+
+
+def us_state_floor(tag, conn, today=None, src=None, **_kw):
+    """A US state or territorial chamber whose floor video James Bot can't fetch: say where it is, and that an
+    attached video is cut; the warning when its terms ban advocacy. None for the chambers on YouTube
+    (es_yt_floor) and for messages about no state."""
+    from src import es_youtube as yt
+    cc = named_country(tag.get("text") or "")
+    if not str(cc).startswith("us-") or cc in yt.CHANNELS or yt.linked_quietly(tag.get("text")):
+        return None
+    entry = (src if src is not None else sources()).get(cc) or {}
+    where = entry.get("host") or "its own site"
+    raise ValueError(("%s posts its floor video on %s, which I can't fetch by name yet. Attach the video (or a "
+                      "YouTube link with the times) and I'll cut it.%s")
+                     % (entry.get("name") or cc, where, terms_warning(entry)))
 
 
 def es_reg_floor(tag, conn, today=None, src=None, get=None):
@@ -829,7 +917,7 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None)
     else:
         house = yt.CHANNELS[cc][1]
         if not name:
-            raise ValueError("Whose speech? Name the deputy (\"clip <name> on 11 November, %s\")." % house)
+            raise ValueError("Whose speech? Name the member (\"clip <name> on 11 November, %s\")." % house)
         first, last = cd.when(text, today)
         if first != last:
             raise ValueError("Which day? Give the sitting's date (\"clip %s on 11 November, %s\")." % (name, house))
@@ -856,7 +944,7 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None)
            "clean": cd.clean(text), "settings": settings(cc, (src if src is not None else sources()).get(cc) or {}),
            "link": "https://www.youtube.com/watch?v=%s&t=%ds" % (video, int(lo)),
            "date": (sitting if link is None else today).isoformat()}
-    req["found"] = found
+    req["found"] = found + terms_warning((src if src is not None else sources()).get(cc))
     return req
 
 
@@ -972,7 +1060,7 @@ def wls_floor(tag, conn, today=None, find_member=None, get=None, src=None):
 
 # Chambers whose video James Bot fetches itself when a speech is asked for by name, in order.
 FETCHERS = ("es_link_floor", "sct_floor", "wls_floor", "us_floor", "ca_floor", "mx_floor", "pl_floor", "nl_ek_floor", "es_floor", "es_cb_floor", "es_reg_floor",
-            "es_yt_floor")
+            "us_state_floor", "es_yt_floor")
 
 
 def fetched(tag, conn, **kw):

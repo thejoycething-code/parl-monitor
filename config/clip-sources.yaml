@@ -1812,3 +1812,1227 @@ ar-m-dip:
   logo: true
   retention_days: 30
   language: es
+
+# US states and territories (5 December 2026; Chris: "I want US congress and all local legislatures too").
+# Chambers posting floor sessions on their own YouTube channel are fetched by name and day (src/es_youtube.py,
+# US_CHANNELS: the chair's "recognizes" in the captions); the rest take an attached file. `advocacy: banned`
+# chambers are built all the same, and James Bot adds a one-line warning to its reply (src/file_clips.terms_warning).
+# Research table: docs/clip-options.md, "United States: the states".
+us-al-sen:
+  name: Alabama Senate
+  status: manual
+  route: attached-file
+  host: as House
+  credit: 'Source: Alabama Senate'
+  post_credit: 'Video: Alabama Senate'
+  logo: true
+  retention_days: 30
+  language: en
+us-al-house:
+  name: Alabama House
+  status: manual
+  route: attached-file
+  host: alison.legislature.state.al.us live stream only; the Legislature keeps no archive. Route ? (live only)
+  credit: 'Source: Alabama House'
+  post_credit: 'Video: Alabama House'
+  logo: true
+  retention_days: 30
+  language: en
+us-ak-sen:
+  name: Alaska Senate
+  status: manual
+  route: attached-file
+  host: as House
+  advocacy: banned
+  advocacy_quote: 'Gavel Alaska: content "for campaign advertising is prohibited"'
+  advocacy_source: https://ktoo.org/gavel/media-use-policy
+  credit: 'Source: Alaska Senate'
+  post_credit: 'Video: Alaska Senate'
+  logo: true
+  retention_days: 30
+  language: en
+us-ak-house:
+  name: Alaska House
+  status: manual
+  route: attached-file
+  host: Gavel Alaska (KTOO) ktoo.org/gavel/archive; also akl.tv
+  advocacy: banned
+  advocacy_quote: 'Gavel Alaska: content "for campaign advertising is prohibited"'
+  advocacy_source: https://ktoo.org/gavel/media-use-policy
+  credit: 'Source: Alaska House'
+  post_credit: 'Video: Alaska House'
+  logo: true
+  retention_days: 30
+  language: en
+us-az-sen:
+  name: Arizona Senate
+  status: manual
+  route: attached-file
+  host: as House
+  credit: 'Source: Arizona Senate'
+  post_credit: 'Video: Arizona Senate'
+  logo: true
+  retention_days: 30
+  language: en
+us-az-house:
+  name: Arizona House
+  status: manual
+  route: attached-file
+  host: azleg.gov via Granicus (azleg.granicus.com). Route DL (Granicus MP4, unverified)
+  credit: 'Source: Arizona House'
+  post_credit: 'Video: Arizona House'
+  logo: true
+  retention_days: 30
+  language: en
+us-ar-sen:
+  name: Arkansas Senate
+  status: manual
+  route: attached-file
+  host: senate.arkansas.gov video archive (unverified)
+  credit: 'Source: Arkansas Senate'
+  post_credit: 'Video: Arkansas Senate'
+  logo: true
+  retention_days: 30
+  language: en
+us-ar-house:
+  name: Arkansas House
+  status: manual
+  route: attached-file
+  host: arkansashouse.org video archive (Sliq; unverified)
+  advocacy: banned
+  advocacy_quote: 'Ark. Code 10-2-131: House video may not be used "in political or campaign advertising"'
+  advocacy_source: https://talkbusiness.net/2011/04/questions-raised-with-new-arkansas-house-video-audio-rules/
+  credit: 'Source: Arkansas House'
+  post_credit: 'Video: Arkansas House'
+  logo: true
+  retention_days: 30
+  language: en
+us-ca-sen:
+  name: California Senate
+  status: manual
+  route: attached-file
+  host: senate.ca.gov media archive (https://senate.ca.gov/streaming-media-television)
+  credit: 'Source: California Senate'
+  post_credit: 'Video: California Senate'
+  logo: true
+  retention_days: 30
+  language: en
+us-ca-house:
+  name: California House
+  status: manual
+  route: attached-file
+  host: its own site
+  credit: 'Source: California House'
+  post_credit: 'Video: California House'
+  logo: true
+  retention_days: 30
+  language: en
+us-ca-asm:
+  name: California Assembly
+  status: manual
+  route: attached-file
+  host: assembly.ca.gov media archive; Digital Democracy (CalMatters) has transcripts
+  credit: 'Source: California Assembly'
+  post_credit: 'Video: California Assembly'
+  logo: true
+  retention_days: 30
+  language: en
+us-co-sen:
+  name: Colorado Senate
+  status: manual
+  route: attached-file
+  host: as House
+  credit: 'Source: Colorado Senate'
+  post_credit: 'Video: Colorado Senate'
+  logo: true
+  retention_days: 30
+  language: en
+us-co-house:
+  name: Colorado House
+  status: manual
+  route: attached-file
+  host: leg.colorado.gov "Watch and Listen" (Sliq Harmony; unverified). Route DL (HLS)
+  credit: 'Source: Colorado House'
+  post_credit: 'Video: Colorado House'
+  logo: true
+  retention_days: 30
+  language: en
+us-ct-sen:
+  name: Connecticut Senate
+  status: manual
+  route: attached-file
+  host: CT-N
+  advocacy: banned
+  advocacy_quote: 'CT-N: use "in the context of political advertising or communication is expressly forbidden"'
+  advocacy_source: https://ct-n.com/terms.asp
+  credit: 'Source: Connecticut Senate'
+  post_credit: 'Video: Connecticut Senate'
+  logo: true
+  retention_days: 30
+  language: en
+us-ct-house:
+  name: Connecticut House
+  status: manual
+  route: attached-file
+  host: CT-N (ct-n.com) archive
+  advocacy: banned
+  advocacy_quote: 'CT-N: use "in the context of political advertising or communication is expressly forbidden"'
+  advocacy_source: https://ct-n.com/terms.asp
+  credit: 'Source: Connecticut House'
+  post_credit: 'Video: Connecticut House'
+  logo: true
+  retention_days: 30
+  language: en
+us-de-sen:
+  name: Delaware Senate
+  status: manual
+  route: attached-file
+  host: as House
+  credit: 'Source: Delaware Senate'
+  post_credit: 'Video: Delaware Senate'
+  logo: true
+  retention_days: 30
+  language: en
+us-de-house:
+  name: Delaware House
+  status: manual
+  route: attached-file
+  host: legis.delaware.gov live and archive (unverified)
+  credit: 'Source: Delaware House'
+  post_credit: 'Video: Delaware House'
+  logo: true
+  retention_days: 30
+  language: en
+us-fl-sen:
+  name: Florida Senate
+  status: manual
+  route: attached-file
+  host: Florida Channel; flsenate.gov media
+  advocacy: banned
+  advocacy_quote: 'The Florida Channel: "CANNOT be used for political, campaign, advocacy or commercial purposes"'
+  advocacy_source: https://thefloridachannel.org/termsofuse/
+  credit: 'Source: Florida Senate'
+  post_credit: 'Video: Florida Senate'
+  logo: true
+  retention_days: 30
+  language: en
+us-fl-house:
+  name: Florida House
+  status: manual
+  route: attached-file
+  host: The Florida Channel (thefloridachannel.org); myfloridahouse.gov video. Route PO (editing/embedding prohibited)
+  advocacy: banned
+  advocacy_quote: 'The Florida Channel: "CANNOT be used for political, campaign, advocacy or commercial purposes"'
+  advocacy_source: https://thefloridachannel.org/termsofuse/
+  credit: 'Source: Florida House'
+  post_credit: 'Video: Florida House'
+  logo: true
+  retention_days: 30
+  language: en
+us-ga-sen:
+  name: Georgia State Senate
+  status: manual
+  fetch: youtube
+  channel: UCDLbb1s6XgLi1uB3z6NKL2w
+  source: Georgia State Senate (its own YouTube channel, UCDLbb1s6XgLi1uB3z6NKL2w)
+  credit: 'Source: Georgia State Senate'
+  post_credit: 'Video: Georgia State Senate (YouTube)'
+  logo: true
+  retention_days: 30
+  language: en
+us-ga-house:
+  name: Georgia House of Representatives
+  status: manual
+  fetch: youtube
+  channel: UCv17R5VZDLw8m4QRWUjeP_g
+  source: Georgia House of Representatives (its own YouTube channel, UCv17R5VZDLw8m4QRWUjeP_g)
+  credit: 'Source: Georgia House of Representatives'
+  post_credit: 'Video: Georgia House of Representatives (YouTube)'
+  logo: true
+  retention_days: 30
+  language: en
+us-hi-sen:
+  name: Hawaii State Senate
+  status: manual
+  fetch: youtube
+  channel: UCekvvdL_uyq2DUyj1GjlrOA
+  source: Hawaii State Senate (its own YouTube channel, UCekvvdL_uyq2DUyj1GjlrOA)
+  credit: 'Source: Hawaii State Senate'
+  post_credit: 'Video: Hawaii State Senate (YouTube)'
+  logo: true
+  retention_days: 30
+  language: en
+us-hi-house:
+  name: Hawaii House of Representatives
+  status: manual
+  fetch: youtube
+  channel: UCvoLAX1ww3e63K8qQ5of0bw
+  source: Hawaii House of Representatives (its own YouTube channel, UCvoLAX1ww3e63K8qQ5of0bw)
+  credit: 'Source: Hawaii House of Representatives'
+  post_credit: 'Video: Hawaii House of Representatives (YouTube)'
+  logo: true
+  retention_days: 30
+  language: en
+us-id-sen:
+  name: Idaho Senate
+  status: manual
+  route: attached-file
+  host: as House
+  credit: 'Source: Idaho Senate'
+  post_credit: 'Video: Idaho Senate'
+  logo: true
+  retention_days: 30
+  language: en
+us-id-house:
+  name: Idaho House
+  status: manual
+  route: attached-file
+  host: Idaho in Session (Idaho Public Television) idahoptv.org/shows/idahoinsession
+  credit: 'Source: Idaho House'
+  post_credit: 'Video: Idaho House'
+  logo: true
+  retention_days: 30
+  language: en
+us-il-sen:
+  name: Illinois Senate
+  status: manual
+  route: attached-file
+  host: ilga.gov (unverified)
+  credit: 'Source: Illinois Senate'
+  post_credit: 'Video: Illinois Senate'
+  logo: true
+  retention_days: 30
+  language: en
+us-il-house:
+  name: Illinois House
+  status: manual
+  route: attached-file
+  host: ilga.gov live and archived video (unverified)
+  credit: 'Source: Illinois House'
+  post_credit: 'Video: Illinois House'
+  logo: true
+  retention_days: 30
+  language: en
+us-in-sen:
+  name: Indiana Senate
+  status: manual
+  route: attached-file
+  host: iga.in.gov (unverified)
+  credit: 'Source: Indiana Senate'
+  post_credit: 'Video: Indiana Senate'
+  logo: true
+  retention_days: 30
+  language: en
+us-in-house:
+  name: Indiana House
+  status: manual
+  route: attached-file
+  host: iga.in.gov video archive (unverified)
+  credit: 'Source: Indiana House'
+  post_credit: 'Video: Indiana House'
+  logo: true
+  retention_days: 30
+  language: en
+us-ia-sen:
+  name: Iowa Senate
+  status: manual
+  route: attached-file
+  host: as House
+  credit: 'Source: Iowa Senate'
+  post_credit: 'Video: Iowa Senate'
+  logo: true
+  retention_days: 30
+  language: en
+us-ia-house:
+  name: Iowa House
+  status: manual
+  route: attached-file
+  host: legis.iowa.gov live and archive (Sliq; unverified). Route DL? (HLS)
+  credit: 'Source: Iowa House'
+  post_credit: 'Video: Iowa House'
+  logo: true
+  retention_days: 30
+  language: en
+us-ks-sen:
+  name: Kansas Senate
+  status: manual
+  fetch: youtube
+  channel: UC_0NO-Pb96CFABvxDwXAq8A
+  source: Kansas Senate (its own YouTube channel, UC_0NO-Pb96CFABvxDwXAq8A)
+  credit: 'Source: Kansas Senate'
+  post_credit: 'Video: Kansas Senate (YouTube)'
+  logo: true
+  retention_days: 30
+  language: en
+us-ks-house:
+  name: Kansas House of Representatives
+  status: manual
+  fetch: youtube
+  channel: UC_0NO-Pb96CFABvxDwXAq8A
+  source: Kansas House of Representatives (its own YouTube channel, UC_0NO-Pb96CFABvxDwXAq8A)
+  credit: 'Source: Kansas House of Representatives'
+  post_credit: 'Video: Kansas House of Representatives (YouTube)'
+  logo: true
+  retention_days: 30
+  language: en
+us-ky-sen:
+  name: Kentucky Senate
+  status: manual
+  route: attached-file
+  host: KET
+  credit: 'Source: Kentucky Senate'
+  post_credit: 'Video: Kentucky Senate'
+  logo: true
+  retention_days: 30
+  language: en
+us-ky-house:
+  name: Kentucky House
+  status: manual
+  route: attached-file
+  host: KET ket.org/legislature (live and archive; app)
+  credit: 'Source: Kentucky House'
+  post_credit: 'Video: Kentucky House'
+  logo: true
+  retention_days: 30
+  language: en
+us-la-sen:
+  name: Louisiana Senate
+  status: manual
+  route: attached-file
+  host: senate.la.gov video archive (unverified)
+  credit: 'Source: Louisiana Senate'
+  post_credit: 'Video: Louisiana Senate'
+  logo: true
+  retention_days: 30
+  language: en
+us-la-house:
+  name: Louisiana House
+  status: manual
+  route: attached-file
+  host: house.louisiana.gov video archive player (unverified)
+  credit: 'Source: Louisiana House'
+  post_credit: 'Video: Louisiana House'
+  logo: true
+  retention_days: 30
+  language: en
+us-me-sen:
+  name: Maine Senate
+  status: manual
+  route: attached-file
+  host: legislature.maine.gov Senate floor video (unverified)
+  credit: 'Source: Maine Senate'
+  post_credit: 'Video: Maine Senate'
+  logo: true
+  retention_days: 30
+  language: en
+us-me-house:
+  name: Maine House
+  status: manual
+  route: attached-file
+  host: legislature.maine.gov House floor video (unverified). Route PO/YT partial
+  credit: 'Source: Maine House'
+  post_credit: 'Video: Maine House'
+  logo: true
+  retention_days: 30
+  language: en
+us-md-sen:
+  name: Maryland Senate
+  status: manual
+  fetch: youtube
+  channel: UC965i3n0wndwj90muUZlyFQ
+  source: Maryland Senate (its own YouTube channel, UC965i3n0wndwj90muUZlyFQ)
+  credit: 'Source: Maryland Senate'
+  post_credit: 'Video: Maryland Senate (YouTube)'
+  logo: true
+  retention_days: 30
+  language: en
+us-md-house:
+  name: Maryland House of Delegates
+  status: manual
+  fetch: youtube
+  channel: UCqELNxEkj2ZNATl4eXWouRw
+  source: Maryland House of Delegates (its own YouTube channel, UCqELNxEkj2ZNATl4eXWouRw)
+  credit: 'Source: Maryland House of Delegates'
+  post_credit: 'Video: Maryland House of Delegates (YouTube)'
+  logo: true
+  retention_days: 30
+  language: en
+us-ma-sen:
+  name: Massachusetts Senate
+  status: manual
+  route: attached-file
+  host: malegislature.gov Events archive
+  credit: 'Source: Massachusetts Senate'
+  post_credit: 'Video: Massachusetts Senate'
+  logo: true
+  retention_days: 30
+  language: en
+us-ma-house:
+  name: Massachusetts House
+  status: manual
+  route: attached-file
+  host: malegislature.gov Events archive (sessions in numbered video parts, back to 2007)
+  credit: 'Source: Massachusetts House'
+  post_credit: 'Video: Massachusetts House'
+  logo: true
+  retention_days: 30
+  language: en
+us-mi-sen:
+  name: Michigan Senate
+  status: manual
+  route: attached-file
+  host: Senate TV, senate.michigan.gov (player; duplication request form)
+  credit: 'Source: Michigan Senate'
+  post_credit: 'Video: Michigan Senate'
+  logo: true
+  retention_days: 30
+  language: en
+us-mi-house:
+  name: Michigan House of Representatives
+  status: manual
+  fetch: youtube
+  channel: UCVum0HokJ_mBA7Wdl4bggIg
+  source: Michigan House of Representatives (its own YouTube channel, UCVum0HokJ_mBA7Wdl4bggIg)
+  credit: 'Source: Michigan House of Representatives'
+  post_credit: 'Video: Michigan House of Representatives (YouTube)'
+  logo: true
+  retention_days: 30
+  language: en
+us-mn-sen:
+  name: Minnesota Senate
+  status: manual
+  fetch: youtube
+  channel: UCWzzi_90dqxz5pB-FJVSpIg
+  source: Minnesota Senate (its own YouTube channel, UCWzzi_90dqxz5pB-FJVSpIg)
+  credit: 'Source: Minnesota Senate'
+  post_credit: 'Video: Minnesota Senate (YouTube)'
+  logo: true
+  retention_days: 30
+  language: en
+us-mn-house:
+  name: Minnesota House of Representatives
+  status: manual
+  fetch: youtube
+  channel: UCfR6kiQaeJLkxUyPaeouZTw
+  source: Minnesota House of Representatives (its own YouTube channel, UCfR6kiQaeJLkxUyPaeouZTw)
+  credit: 'Source: Minnesota House of Representatives'
+  post_credit: 'Video: Minnesota House of Representatives (YouTube)'
+  logo: true
+  retention_days: 30
+  language: en
+us-ms-sen:
+  name: Mississippi Senate
+  status: manual
+  fetch: youtube
+  channel: UCaLmAgbQMuI7kLvDNV6LluA
+  source: Mississippi Senate (its own YouTube channel, UCaLmAgbQMuI7kLvDNV6LluA)
+  credit: 'Source: Mississippi Senate'
+  post_credit: 'Video: Mississippi Senate (YouTube)'
+  logo: true
+  retention_days: 30
+  language: en
+us-ms-house:
+  name: Mississippi House of Representatives
+  status: manual
+  fetch: youtube
+  channel: UCaLmAgbQMuI7kLvDNV6LluA
+  source: Mississippi House of Representatives (its own YouTube channel, UCaLmAgbQMuI7kLvDNV6LluA)
+  credit: 'Source: Mississippi House of Representatives'
+  post_credit: 'Video: Mississippi House of Representatives (YouTube)'
+  logo: true
+  retention_days: 30
+  language: en
+us-mo-sen:
+  name: Missouri Senate
+  status: manual
+  fetch: youtube
+  channel: UCAVVWIzSIjg5UkVjfqboVQA
+  source: Missouri Senate (its own YouTube channel, UCAVVWIzSIjg5UkVjfqboVQA)
+  credit: 'Source: Missouri Senate'
+  post_credit: 'Video: Missouri Senate (YouTube)'
+  logo: true
+  retention_days: 30
+  language: en
+us-mo-house:
+  name: Missouri House
+  status: manual
+  route: attached-file
+  host: house.mo.gov live and archive (unverified)
+  credit: 'Source: Missouri House'
+  post_credit: 'Video: Missouri House'
+  logo: true
+  retention_days: 30
+  language: en
+us-mt-sen:
+  name: Montana Senate
+  status: manual
+  route: attached-file
+  host: as House
+  credit: 'Source: Montana Senate'
+  post_credit: 'Video: Montana Senate'
+  logo: true
+  retention_days: 30
+  language: en
+us-mt-house:
+  name: Montana House
+  status: manual
+  route: attached-file
+  host: leg.mt.gov via Sliq Harmony; MPAN. Route DL? (HLS)
+  credit: 'Source: Montana House'
+  post_credit: 'Video: Montana House'
+  logo: true
+  retention_days: 30
+  language: en
+us-ne:
+  name: Nebraska Legislature (unicameral)
+  status: manual
+  route: attached-file
+  host: Nebraska Public Media (nebraskapublicmedia.org) live and archive
+  credit: 'Source: Nebraska Legislature (unicameral)'
+  post_credit: 'Video: Nebraska Legislature (unicameral)'
+  logo: true
+  retention_days: 30
+  language: en
+us-nv-sen:
+  name: Nevada Senate
+  status: manual
+  fetch: youtube
+  channel: UC-k1jpdoDwTC475c1CX9cEA
+  source: Nevada Senate (its own YouTube channel, UC-k1jpdoDwTC475c1CX9cEA)
+  credit: 'Source: Nevada Senate'
+  post_credit: 'Video: Nevada Senate (YouTube)'
+  logo: true
+  retention_days: 30
+  language: en
+us-nv-house:
+  name: Nevada House
+  status: manual
+  route: attached-file
+  host: its own site
+  credit: 'Source: Nevada House'
+  post_credit: 'Video: Nevada House'
+  logo: true
+  retention_days: 30
+  language: en
+us-nv-asm:
+  name: Nevada Assembly
+  status: manual
+  fetch: youtube
+  channel: UC-k1jpdoDwTC475c1CX9cEA
+  source: Nevada Assembly (its own YouTube channel, UC-k1jpdoDwTC475c1CX9cEA)
+  credit: 'Source: Nevada Assembly'
+  post_credit: 'Video: Nevada Assembly (YouTube)'
+  logo: true
+  retention_days: 30
+  language: en
+us-nh-sen:
+  name: New Hampshire Senate
+  status: manual
+  fetch: youtube
+  channel: UCjBZdtrjRnQdmg-2MPMiWrA
+  source: New Hampshire Senate (its own YouTube channel, UCjBZdtrjRnQdmg-2MPMiWrA)
+  credit: 'Source: New Hampshire Senate'
+  post_credit: 'Video: New Hampshire Senate (YouTube)'
+  logo: true
+  retention_days: 30
+  language: en
+us-nh-house:
+  name: New Hampshire House of Representatives
+  status: manual
+  fetch: youtube
+  channel: UCxqjz56akoWRL_5vyaQDtvQ
+  source: New Hampshire House of Representatives (its own YouTube channel, UCxqjz56akoWRL_5vyaQDtvQ)
+  credit: 'Source: New Hampshire House of Representatives'
+  post_credit: 'Video: New Hampshire House of Representatives (YouTube)'
+  logo: true
+  retention_days: 30
+  language: en
+us-nj-sen:
+  name: New Jersey Senate
+  status: manual
+  route: attached-file
+  host: as Assembly
+  credit: 'Source: New Jersey Senate'
+  post_credit: 'Video: New Jersey Senate'
+  logo: true
+  retention_days: 30
+  language: en
+us-nj-house:
+  name: New Jersey House
+  status: manual
+  route: attached-file
+  host: its own site
+  credit: 'Source: New Jersey House'
+  post_credit: 'Video: New Jersey House'
+  logo: true
+  retention_days: 30
+  language: en
+us-nj-asm:
+  name: New Jersey General Assembly
+  status: manual
+  route: attached-file
+  host: njleg.state.nj.us media archive (unverified)
+  credit: 'Source: New Jersey General Assembly'
+  post_credit: 'Video: New Jersey General Assembly'
+  logo: true
+  retention_days: 30
+  language: en
+us-nm-sen:
+  name: New Mexico Senate
+  status: manual
+  route: attached-file
+  host: as House
+  credit: 'Source: New Mexico Senate'
+  post_credit: 'Video: New Mexico Senate'
+  logo: true
+  retention_days: 30
+  language: en
+us-nm-house:
+  name: New Mexico House
+  status: manual
+  route: attached-file
+  host: nmlegis.gov webcast (Sliq Harmony; unverified). Route DL? (HLS)
+  credit: 'Source: New Mexico House'
+  post_credit: 'Video: New Mexico House'
+  logo: true
+  retention_days: 30
+  language: en
+us-ny-sen:
+  name: New York State Senate
+  status: manual
+  fetch: youtube
+  channel: UCVJzgJ1u9YANbvHDHryZO2g
+  source: New York State Senate (its own YouTube channel, UCVJzgJ1u9YANbvHDHryZO2g)
+  advocacy: banned
+  advocacy_quote: 'Senate Rule XVI: not for "campaign or political purposes or to promote or oppose a ballot issue"'
+  advocacy_source: https://www.nysenate.gov/legislation/laws/CMS/R16S1
+  credit: 'Source: New York State Senate'
+  post_credit: 'Video: New York State Senate (YouTube)'
+  logo: true
+  retention_days: 30
+  language: en
+us-ny-house:
+  name: New York State Assembly
+  status: manual
+  route: attached-file
+  host: its own site
+  advocacy: banned
+  advocacy_quote: 'Assembly rules: not for "campaign or political purposes or to promote or oppose a ballot issue"'
+  advocacy_source: https://assembly.ny.gov/Rules/?sec=r10
+  credit: 'Source: New York State Assembly'
+  post_credit: 'Video: New York State Assembly'
+  logo: true
+  retention_days: 30
+  language: en
+us-ny-asm:
+  name: New York Assembly
+  status: manual
+  route: attached-file
+  host: nyassembly.gov/av
+  advocacy: banned
+  advocacy_quote: 'Assembly rules: not for "campaign or political purposes or to promote or oppose a ballot issue"'
+  advocacy_source: https://assembly.ny.gov/Rules/?sec=r10
+  credit: 'Source: New York Assembly'
+  post_credit: 'Video: New York Assembly'
+  logo: true
+  retention_days: 30
+  language: en
+us-nc-sen:
+  name: North Carolina Senate
+  status: manual
+  route: attached-file
+  host: ncleg.gov audio/video (unverified)
+  credit: 'Source: North Carolina Senate'
+  post_credit: 'Video: North Carolina Senate'
+  logo: true
+  retention_days: 30
+  language: en
+us-nc-house:
+  name: North Carolina House of Representatives
+  status: manual
+  fetch: youtube
+  channel: UC-MHnEY6_Ha-PrivtOcofaw
+  source: North Carolina House of Representatives (its own YouTube channel, UC-MHnEY6_Ha-PrivtOcofaw)
+  credit: 'Source: North Carolina House of Representatives'
+  post_credit: 'Video: North Carolina House of Representatives (YouTube)'
+  logo: true
+  retention_days: 30
+  language: en
+us-nd-sen:
+  name: North Dakota Senate
+  status: manual
+  route: attached-file
+  host: as House
+  credit: 'Source: North Dakota Senate'
+  post_credit: 'Video: North Dakota Senate'
+  logo: true
+  retention_days: 30
+  language: en
+us-nd-house:
+  name: North Dakota House
+  status: manual
+  route: attached-file
+  host: ndlegis.gov video (Sliq; unverified). Route DL? (HLS)
+  credit: 'Source: North Dakota House'
+  post_credit: 'Video: North Dakota House'
+  logo: true
+  retention_days: 30
+  language: en
+us-oh-sen:
+  name: Ohio Senate
+  status: manual
+  route: attached-file
+  host: Ohio Channel
+  advocacy: banned
+  advocacy_quote: The Ohio Channel bars use of its footage "for political purposes"
+  advocacy_source: https://www.wcbe.org/post/ohio-channel-says-cordray-cant-use-its-footage-campaign-ads
+  credit: 'Source: Ohio Senate'
+  post_credit: 'Video: Ohio Senate'
+  logo: true
+  retention_days: 30
+  language: en
+us-oh-house:
+  name: Ohio House
+  status: manual
+  route: attached-file
+  host: The Ohio Channel (ohiochannel.org)
+  advocacy: banned
+  advocacy_quote: The Ohio Channel bars use of its footage "for political purposes"
+  advocacy_source: https://www.wcbe.org/post/ohio-channel-says-cordray-cant-use-its-footage-campaign-ads
+  credit: 'Source: Ohio House'
+  post_credit: 'Video: Ohio House'
+  logo: true
+  retention_days: 30
+  language: en
+us-ok-sen:
+  name: Oklahoma Senate
+  status: manual
+  fetch: youtube
+  channel: UCKWsX-cI9McY45XmlXRChdg
+  source: Oklahoma Senate (its own YouTube channel, UCKWsX-cI9McY45XmlXRChdg)
+  credit: 'Source: Oklahoma Senate'
+  post_credit: 'Video: Oklahoma Senate (YouTube)'
+  logo: true
+  retention_days: 30
+  language: en
+us-ok-house:
+  name: Oklahoma House of Representatives
+  status: manual
+  fetch: youtube
+  channel: UCcCoB6IesaSZbFDKX4XBFaA
+  source: Oklahoma House of Representatives (its own YouTube channel, UCcCoB6IesaSZbFDKX4XBFaA)
+  credit: 'Source: Oklahoma House of Representatives'
+  post_credit: 'Video: Oklahoma House of Representatives (YouTube)'
+  logo: true
+  retention_days: 30
+  language: en
+us-or-sen:
+  name: Oregon Senate
+  status: manual
+  route: attached-file
+  host: as House
+  credit: 'Source: Oregon Senate'
+  post_credit: 'Video: Oregon Senate'
+  logo: true
+  retention_days: 30
+  language: en
+us-or-house:
+  name: Oregon House
+  status: manual
+  route: attached-file
+  host: oregonlegislature.gov / OLIS video (unverified)
+  credit: 'Source: Oregon House'
+  post_credit: 'Video: Oregon House'
+  logo: true
+  retention_days: 30
+  language: en
+us-pa-sen:
+  name: Pennsylvania Senate
+  status: manual
+  route: attached-file
+  host: pasen.gov session video (unverified)
+  credit: 'Source: Pennsylvania Senate'
+  post_credit: 'Video: Pennsylvania Senate'
+  logo: true
+  retention_days: 30
+  language: en
+us-pa-house:
+  name: Pennsylvania House
+  status: manual
+  route: attached-file
+  host: pahouse.com session video (unverified); PCN is a TV network
+  credit: 'Source: Pennsylvania House'
+  post_credit: 'Video: Pennsylvania House'
+  logo: true
+  retention_days: 30
+  language: en
+us-ri-sen:
+  name: Rhode Island Senate
+  status: manual
+  route: attached-file
+  host: Capitol TV
+  credit: 'Source: Rhode Island Senate'
+  post_credit: 'Video: Rhode Island Senate'
+  logo: true
+  retention_days: 30
+  language: en
+us-ri-house:
+  name: Rhode Island House
+  status: manual
+  route: attached-file
+  host: Capitol TV, rilegislature.gov/CapTV
+  credit: 'Source: Rhode Island House'
+  post_credit: 'Video: Rhode Island House'
+  logo: true
+  retention_days: 30
+  language: en
+us-sc-sen:
+  name: South Carolina Senate
+  status: manual
+  route: attached-file
+  host: as House
+  credit: 'Source: South Carolina Senate'
+  post_credit: 'Video: South Carolina Senate'
+  logo: true
+  retention_days: 30
+  language: en
+us-sc-house:
+  name: South Carolina House
+  status: manual
+  route: attached-file
+  host: scstatehouse.gov/video/archives.php
+  credit: 'Source: South Carolina House'
+  post_credit: 'Video: South Carolina House'
+  logo: true
+  retention_days: 30
+  language: en
+us-sd-sen:
+  name: South Dakota Senate
+  status: manual
+  route: attached-file
+  host: as House
+  credit: 'Source: South Dakota Senate'
+  post_credit: 'Video: South Dakota Senate'
+  logo: true
+  retention_days: 30
+  language: en
+us-sd-house:
+  name: South Dakota House
+  status: manual
+  route: attached-file
+  host: sdlegislature.gov / SDPB live and archive (unverified)
+  credit: 'Source: South Dakota House'
+  post_credit: 'Video: South Dakota House'
+  logo: true
+  retention_days: 30
+  language: en
+us-tn-sen:
+  name: Tennessee Senate
+  status: manual
+  route: attached-file
+  host: capitol.tn.gov video
+  credit: 'Source: Tennessee Senate'
+  post_credit: 'Video: Tennessee Senate'
+  logo: true
+  retention_days: 30
+  language: en
+us-tn-house:
+  name: Tennessee House
+  status: manual
+  route: attached-file
+  host: capitol.tn.gov / wapp.capitol.tn.gov video calendars with time-stamped bill clips
+  credit: 'Source: Tennessee House'
+  post_credit: 'Video: Tennessee House'
+  logo: true
+  retention_days: 30
+  language: en
+us-tx-sen:
+  name: Texas Senate
+  status: manual
+  route: attached-file
+  host: senate.texas.gov AV archive (unverified)
+  credit: 'Source: Texas Senate'
+  post_credit: 'Video: Texas Senate'
+  logo: true
+  retention_days: 30
+  language: en
+us-tx-house:
+  name: Texas House
+  status: manual
+  route: attached-file
+  host: house.texas.gov video (Granicus; unverified)
+  credit: 'Source: Texas House'
+  post_credit: 'Video: Texas House'
+  logo: true
+  retention_days: 30
+  language: en
+us-ut-sen:
+  name: Utah Senate
+  status: manual
+  route: attached-file
+  host: le.utah.gov floor archive
+  credit: 'Source: Utah Senate'
+  post_credit: 'Video: Utah Senate'
+  logo: true
+  retention_days: 30
+  language: en
+us-ut-house:
+  name: Utah House
+  status: manual
+  route: attached-file
+  host: le.utah.gov floor archive (floorArchive.jsp with bill markers; video since 2008)
+  credit: 'Source: Utah House'
+  post_credit: 'Video: Utah House'
+  logo: true
+  retention_days: 30
+  language: en
+us-vt-sen:
+  name: Vermont Senate
+  status: manual
+  fetch: youtube
+  channel: UCzLp8k98JCMi2GQSfEhUv2g
+  source: Vermont Senate (its own YouTube channel, UCzLp8k98JCMi2GQSfEhUv2g)
+  credit: 'Source: Vermont Senate'
+  post_credit: 'Video: Vermont Senate (YouTube)'
+  logo: true
+  retention_days: 30
+  language: en
+us-vt-house:
+  name: Vermont House of Representatives
+  status: manual
+  fetch: youtube
+  channel: UCC1w34Iyg1vB_HT6dt_4eMA
+  source: Vermont House of Representatives (its own YouTube channel, UCC1w34Iyg1vB_HT6dt_4eMA)
+  credit: 'Source: Vermont House of Representatives'
+  post_credit: 'Video: Vermont House of Representatives (YouTube)'
+  logo: true
+  retention_days: 30
+  language: en
+us-va-sen:
+  name: Senate of Virginia
+  status: manual
+  fetch: youtube
+  channel: UC9r1OpPhTY1VmL05bemQD0w
+  source: Senate of Virginia (its own YouTube channel, UC9r1OpPhTY1VmL05bemQD0w)
+  credit: 'Source: Senate of Virginia'
+  post_credit: 'Video: Senate of Virginia (YouTube)'
+  logo: true
+  retention_days: 30
+  language: en
+us-va-house:
+  name: Virginia House of Delegates
+  status: manual
+  fetch: youtube
+  channel: UCN10eq8DjstsfvE269q9Guw
+  source: Virginia House of Delegates (its own YouTube channel, UCN10eq8DjstsfvE269q9Guw)
+  credit: 'Source: Virginia House of Delegates'
+  post_credit: 'Video: Virginia House of Delegates (YouTube)'
+  logo: true
+  retention_days: 30
+  language: en
+us-wa-sen:
+  name: Washington Senate
+  status: manual
+  route: attached-file
+  host: TVW
+  advocacy: banned
+  advocacy_quote: TVW forbids campaign use; its signal is "subject to licensure"
+  advocacy_source: https://tvw.org/terms-of-use
+  credit: 'Source: Washington Senate'
+  post_credit: 'Video: Washington Senate'
+  logo: true
+  retention_days: 30
+  language: en
+us-wa-house:
+  name: Washington House
+  status: manual
+  route: attached-file
+  host: TVW (tvw.org) archive
+  advocacy: banned
+  advocacy_quote: TVW forbids campaign use; its signal is "subject to licensure"
+  advocacy_source: https://tvw.org/terms-of-use
+  credit: 'Source: Washington House'
+  post_credit: 'Video: Washington House'
+  logo: true
+  retention_days: 30
+  language: en
+us-wv-sen:
+  name: West Virginia Senate
+  status: manual
+  route: attached-file
+  host: wvlegislature.gov Senate floor video (unverified)
+  credit: 'Source: West Virginia Senate'
+  post_credit: 'Video: West Virginia Senate'
+  logo: true
+  retention_days: 30
+  language: en
+us-wv-house:
+  name: West Virginia House of Delegates
+  status: manual
+  fetch: youtube
+  channel: UCyawg6i7FZaV8hH-e3c8zlQ
+  source: West Virginia House of Delegates (its own YouTube channel, UCyawg6i7FZaV8hH-e3c8zlQ)
+  credit: 'Source: West Virginia House of Delegates'
+  post_credit: 'Video: West Virginia House of Delegates (YouTube)'
+  logo: true
+  retention_days: 30
+  language: en
+us-wi-sen:
+  name: Wisconsin Senate
+  status: manual
+  route: attached-file
+  host: WisconsinEye
+  advocacy: banned
+  advocacy_quote: 'WisconsinEye: use "for political purposes is prohibited"'
+  advocacy_source: https://wiseye.org/user-agreement/
+  credit: 'Source: Wisconsin Senate'
+  post_credit: 'Video: Wisconsin Senate'
+  logo: true
+  retention_days: 30
+  language: en
+us-wi-house:
+  name: Wisconsin House
+  status: manual
+  route: attached-file
+  host: its own site
+  advocacy: banned
+  advocacy_quote: 'WisconsinEye: use "for political purposes is prohibited"'
+  advocacy_source: https://wiseye.org/user-agreement/
+  credit: 'Source: Wisconsin House'
+  post_credit: 'Video: Wisconsin House'
+  logo: true
+  retention_days: 30
+  language: en
+us-wi-asm:
+  name: Wisconsin Assembly
+  status: manual
+  route: attached-file
+  host: WisconsinEye (wiseye.org) archive
+  advocacy: banned
+  advocacy_quote: 'WisconsinEye: use "for political purposes is prohibited"'
+  advocacy_source: https://wiseye.org/user-agreement/
+  credit: 'Source: Wisconsin Assembly'
+  post_credit: 'Video: Wisconsin Assembly'
+  logo: true
+  retention_days: 30
+  language: en
+us-wy-sen:
+  name: Wyoming Senate
+  status: manual
+  fetch: youtube
+  channel: UCZNA0zn1VU1ATv3XugYmFGw
+  source: Wyoming Senate (its own YouTube channel, UCZNA0zn1VU1ATv3XugYmFGw)
+  credit: 'Source: Wyoming Senate'
+  post_credit: 'Video: Wyoming Senate (YouTube)'
+  logo: true
+  retention_days: 30
+  language: en
+us-wy-house:
+  name: Wyoming House of Representatives
+  status: manual
+  fetch: youtube
+  channel: UCZNA0zn1VU1ATv3XugYmFGw
+  source: Wyoming House of Representatives (its own YouTube channel, UCZNA0zn1VU1ATv3XugYmFGw)
+  credit: 'Source: Wyoming House of Representatives'
+  post_credit: 'Video: Wyoming House of Representatives (YouTube)'
+  logo: true
+  retention_days: 30
+  language: en
+us-dc:
+  name: Council of the District of Columbia
+  status: manual
+  fetch: youtube
+  channel: UCXTTGvPOwbn3QSov4FaQU-w
+  source: Council of the District of Columbia (its own YouTube channel, UCXTTGvPOwbn3QSov4FaQU-w)
+  credit: 'Source: Council of the District of Columbia'
+  post_credit: 'Video: Council of the District of Columbia (YouTube)'
+  logo: true
+  retention_days: 30
+  language: en
+us-pr-sen:
+  name: Senado de Puerto Rico
+  status: manual
+  fetch: youtube
+  channel: UC4B_LPWngCxJS9bUzFVf0gA
+  source: Senado de Puerto Rico (its own YouTube channel, UC4B_LPWngCxJS9bUzFVf0gA)
+  credit: 'Source: Senado de Puerto Rico'
+  post_credit: 'Video: Senado de Puerto Rico (YouTube)'
+  logo: true
+  retention_days: 30
+  language: es
+us-pr-house:
+  name: Cámara de Representantes de Puerto Rico
+  status: manual
+  fetch: youtube
+  channel: UCm0SWjunIA5PDT9l4qW59Kw
+  source: Cámara de Representantes de Puerto Rico (its own YouTube channel, UCm0SWjunIA5PDT9l4qW59Kw)
+  credit: 'Source: Cámara de Representantes de Puerto Rico'
+  post_credit: 'Video: Cámara de Representantes de Puerto Rico (YouTube)'
+  logo: true
+  retention_days: 30
+  language: es
+us-gu:
+  name: Guam Legislature
+  status: manual
+  fetch: youtube
+  channel: UCWGC3ELFeriK7HtSuf70tyg
+  source: Guam Legislature (its own YouTube channel, UCWGC3ELFeriK7HtSuf70tyg)
+  credit: 'Source: Guam Legislature'
+  post_credit: 'Video: Guam Legislature (YouTube)'
+  logo: true
+  retention_days: 30
+  language: en
+us-vi:
+  name: Legislature of the Virgin Islands
+  status: manual
+  fetch: youtube
+  channel: UCyXCXXn1yQlsBtckDFkalYA
+  source: Legislature of the Virgin Islands (its own YouTube channel, UCyXCXXn1yQlsBtckDFkalYA)
+  credit: 'Source: Legislature of the Virgin Islands'
+  post_credit: 'Video: Legislature of the Virgin Islands (YouTube)'
+  logo: true
+  retention_days: 30
+  language: en
+us-as-sen:
+  name: American Samoa Senate
+  status: manual
+  fetch: youtube
+  channel: UCeSMSVIwVJqdd1Bwm7qDUPg
+  source: American Samoa Senate (its own YouTube channel, UCeSMSVIwVJqdd1Bwm7qDUPg)
+  credit: 'Source: American Samoa Senate'
+  post_credit: 'Video: American Samoa Senate (YouTube)'
+  logo: true
+  retention_days: 30
+  language: en
+us-as-house:
+  name: American Samoa House (Fono)
+  status: manual
+  route: attached-file
+  host: none found
+  credit: 'Source: American Samoa House (Fono)'
+  post_credit: 'Video: American Samoa House (Fono)'
+  logo: true
+  retention_days: 30
+  language: en
+us-mp-sen:
+  name: Northern Mariana Islands Senate
+  status: manual
+  fetch: youtube
+  channel: UCsFKOUFN4eaFSRmV5isbh5A
+  source: Northern Mariana Islands Senate (its own YouTube channel, UCsFKOUFN4eaFSRmV5isbh5A)
+  credit: 'Source: Northern Mariana Islands Senate'
+  post_credit: 'Video: Northern Mariana Islands Senate (YouTube)'
+  logo: true
+  retention_days: 30
+  language: en
+us-mp-house:
+  name: Northern Mariana Islands House of Representatives
+  status: manual
+  fetch: youtube
+  channel: UCfgf4PtzxS4SN6y-hDI3lrg
+  source: Northern Mariana Islands House of Representatives (its own YouTube channel, UCfgf4PtzxS4SN6y-hDI3lrg)
+  credit: 'Source: Northern Mariana Islands House of Representatives'
+  post_credit: 'Video: Northern Mariana Islands House of Representatives (YouTube)'
+  logo: true
+  retention_days: 30
+  language: en
