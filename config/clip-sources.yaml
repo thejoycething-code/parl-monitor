@@ -1181,7 +1181,7 @@ pt:
   route: attached-file
   name: Assembleia da República
   credit: "Video: ARTV, Assembleia da República"
-  post_credit: "Video: ARTV, Assembleia da República (canal.parlamento.pt), used for reporting and comment."
+  post_credit: "Video: ARTV, Assembleia da República (its broadcast, as posted on YouTube by Parlapier Político), used for reporting and comment."
   logo: true
   retention_days: 30
   language: pt
@@ -1192,6 +1192,12 @@ pt:
     Speeches are collected from 21 October 2026 (tools/pt_chamber.py). Ask the
     Assembleia da República (Gabinete de Comunicação, Palácio de São Bento,
     1249-068 Lisboa). docs/clip-options.md (research, 4 December 2026).
+  # 5 December 2026: av.parlamento.pt is never fetched (its robots.txt), and ARTV's own YouTube streams don't
+  # play outside Portugal. "Parlapier Político" posts each plenary whole ("2026 12 04 - Reunião Plenária") with
+  # Portuguese captions: by name and day, the chair's "Senhor deputado Rui Rocha, faz favor"
+  # (src/es_youtube.py). A third party's relay: the picture and the credit are ARTV's.
+  fetch: youtube
+  channel: UCXJcA8ut8j4ynO2f5lDOFgQ
 
 ar:
   # "Argentina" with no chamber named: a request by name goes to the Senate or the Diputados by the national

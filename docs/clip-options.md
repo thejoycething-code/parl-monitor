@@ -599,9 +599,13 @@ and the post says the clip was edited and links the full session.
   two are aligned gap against gap (2 December: 51 of 54 speeches matched, each checked against the name the
   chair says). The speech is cut from its handover for its own length. Ask "clip Rétvári Bence in the
   Hungarian Parliament on 2 December".
-- **Portugal**: av.parlamento.pt's robots.txt disallows all but Google and Bing. canal.parlamento.pt (ARTV) has
-  no robots.txt, but its Plenário list is filled from the video host. Not built: it needs Chris's word to set
-  robots aside for av.parlamento.pt, as he did for the Council. Sent as a file.
+- **Portugal** (src/es_youtube.py `pt`, `es_yt_floor`): av.parlamento.pt's robots.txt disallows all but Google
+  and Bing: never fetched. ARTV's own YouTube streams ("Plenário | DIRETO") list from the Mini but don't play
+  outside Portugal ("This video is not available"; no proxy). "Parlapier Político", a third party, posts each
+  plenary whole the next day ("2026 12 04 - Reunião Plenária") with Portuguese captions; the chair's "Senhor
+  deputado Rui Rocha, faz favor" or "dou a palavra à senhora deputada Paula Santos" names the speaker (89
+  handovers in the plenary of 4 December). Credited to ARTV. Ask "clip Rui Rocha in the Portuguese Parliament
+  on 4 December".
 - **Croatia**: edoc.sabor.hr has no robots.txt. Each agenda item's "Snimka rasprave" (VideoTDR.aspx) plays the
   sitting's HLS (itv2.sabor.hr/HLSArchive/...) between start and end offsets; the transcript (FonogramView) lists
   the speeches in order but carries no times, so a speech would have to be found by hearing the item's sound

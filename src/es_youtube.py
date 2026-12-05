@@ -179,6 +179,15 @@ SK_CHANNELS = {
     "sk": ("UCQyZflelMIrwYVshNa-dUAw", "National Council of the Slovak Republic", "sk"),
 }
 CHANNELS.update(SK_CHANNELS)
+# Portugal's Assembleia da República (5 December 2026). av.parlamento.pt's robots.txt lets only Google and Bing
+# in, and ARTV's own YouTube streams ("Plenário | DIRETO") list but don't play outside Portugal ("This video is
+# not available"; no proxy). "Parlapier Político", a third party, posts each plenary whole the next day
+# ("2026 12 04 - Reunião Plenária"), with Portuguese captions. Its chairs: "Senhor deputado Rui Rocha, faz
+# favor", "Dou a palavra à senhora deputada Paula Santos".
+PT_CHANNELS = {
+    "pt": ("UCXJcA8ut8j4ynO2f5lDOFgQ", "Assembleia da República", "pt"),
+}
+CHANNELS.update(PT_CHANNELS)
 # Canadian provinces whose terms allow clips and who post every sitting on their own channel (5 December 2026):
 # Ontario ("2026-12-03 Question Period"), Alberta ("December 2nd, 2026 - Afternoon Session") and Manitoba
 # ("House Broadcast - November 23, 2026"). Their Speakers call a member by riding, not name ("I recognize the
@@ -206,7 +215,8 @@ SITTING = {"gb-lon": r"plenary|mayor's question time", "de": r"Sitzung des Bunde
            "cr": r"plenario legislativo", "uy-sen": r"sesi[oó]n de la c[aá]mara (de )?senadores|asamblea general",
            "bo-sen": r"sesi[oó]n (ordinaria|extraordinaria)", "ni": r"sesi[oó]n (plenaria|ordinaria)|plenary session",
            "ve": r"sesi[oó]n (ordinaria|especial|extraordinaria) de la asamblea nacional",
-           "eu": r".", "sk": r"N[aá]rodn[aá] rada Slovenskej republiky"}       # every stream is a debate; the channel's videos (explainers) come after them
+           "eu": r".", "sk": r"N[aá]rodn[aá] rada Slovenskej republiky",
+           "pt": r"Reuni[aã]o Plen[aá]ria"}       # every stream is a debate; the channel's videos (explainers) come after them
 # one channel for both chambers: a sitting's title says whose it is ("MS House Floor", "MS Senate Floor")
 SHARED = {cc: (r"\bsenate\b" if cc.endswith("-sen") else r"\b(house|assembly)\b")
           for cc, v in US_CHANNELS.items() if sum(1 for w in US_CHANNELS.values() if w[0] == v[0]) > 1}
@@ -284,6 +294,8 @@ def date_forms(day, cc=""):
     if cc in RIDING_CHANNELS:        # "December 2nd, 2026" too
         nth = {1: "st", 2: "nd", 3: "rd", 21: "st", 22: "nd", 23: "rd", 31: "st"}.get(day.day, "th")
         return us_date_forms(day) | {"%s %d%s, %d" % (MONTHS[day.month - 1], day.day, nth, day.year)}
+    if cc == "pt":                   # "2026 12 04 - Reunião Plenária"
+        return {day.strftime("%Y %m %d")}
     if cc == "br-senado":            # "7/12/26", "07/12/2026"
         return {"%d/%d/%02d" % (day.day, day.month, day.year % 100), day.strftime("%d/%m/%y"),
                 day.strftime("%d/%m/%Y"), "%d/%d/%d" % (day.day, day.month, day.year)}
@@ -449,6 +461,14 @@ def mark_paci(words, i):
     return (8, 4)
 
 
+def mark_favor(words, i):
+    """A Portuguese chair: "Senhor deputado Rui Rocha da Iniciativa Liberal, faz favor" (the name before), or
+    "Dou a palavra à senhora deputada Paula Santos" (after: the Brazilian Senate's marker)."""
+    if _w(words, i) == "favor" and _w(words, i - 1) == "faz":
+        return (10, 0)
+    return mark_palavra(words, i)
+
+
 def mark_change(words, i):
     """The European Parliament's chair: the member named just before the captions' change of speaker ("I give
     the floor to Mr Mincev. >>", "Thank you. Susanna Ceccardi. >>"), the speech after it."""
@@ -456,7 +476,7 @@ def mark_change(words, i):
 
 
 MARKERS = {"eu": mark_change, "gb-lon": mark_assembly_member, "gb-nir": mark_called, "de": mark_wort, "de-br": mark_wort, "pl-senat": mark_prosze,
-           "br-senado": mark_palavra, "sk": mark_paci}
+           "br-senado": mark_palavra, "sk": mark_paci, "pt": mark_favor}
 ONE_VOICE = {"gb-lon"}             # the Mayor answers a member without the Chair's handover
 CALLED = set(MARKERS)              # their chairs name the member around a handover word of their own
 

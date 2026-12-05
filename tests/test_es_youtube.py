@@ -710,3 +710,38 @@ class CutRetry(unittest.TestCase):
     def test_a_good_cut_is_not_repeated(self):
         cuts, waits, err = self.run_cut(0)
         self.assertEqual((1, [], None), (len(cuts), waits, err))
+
+
+class Portugal(unittest.TestCase):
+    """The Assembleia da República, from the whole plenaries "Parlapier Político" posts (5 December 2026): the
+    plenary of 4 December, captions trimmed to the stretches around each handover."""
+
+    def words(self):
+        import json
+        import os
+        path = os.path.join(os.path.dirname(__file__), "fixtures", "pt_youtube", "captions-EjMXZWEBuKM.json")
+        with open(path, encoding="utf-8") as fh:
+            return [tuple(w) for w in json.load(fh)]
+
+    def test_the_name_before_faz_favor(self):
+        rocha = yt.turns_en(self.words(), "Rui Rocha", marker=yt.MARKERS["pt"])
+        self.assertEqual([2943, 3156], [round(a) for a, _b in rocha])
+
+    def test_the_name_after_a_palavra(self):
+        words = said("Para o segundo pedido de esclarecimento, dou a palavra à senhora deputada Ana Isabel "
+                     "Ferreira. >> Obrigada, senhor presidente.", 0.0)
+        self.assertEqual(1, len(yt.turns_en(words, "Ana Isabel Ferreira", marker=yt.MARKERS["pt"])))
+
+    def test_the_plenary_by_its_dated_title(self):
+        listed = [("E", "2026 12 04 - Reunião Plenária"), ("q", "2026 12 03 - Reunião Plenária"),
+                  ("h", "12/04/2026 - Petitioners' Hearing «Portuguese Nationality»")]
+        got = yt.speeches("pt", datetime.date(2026, 12, 4), "Rui Rocha", list_fn=lambda _c: listed,
+                          captions_fn=lambda v, *_a: self.words() if v == "E" else [],
+                          facts_fn=lambda *_a: (None, None))
+        self.assertEqual({"E"}, {g["video"] for g in got})
+
+    def test_named_and_credited_as_artvs(self):
+        self.assertEqual("pt", fc.named_country("clip Rui Rocha in the Portuguese Parliament on 4 December"))
+        src = fc.sources()["pt"]
+        self.assertEqual(src["channel"], yt.CHANNELS["pt"][0])
+        self.assertIn("ARTV", src["credit"])
