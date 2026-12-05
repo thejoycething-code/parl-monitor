@@ -195,8 +195,11 @@ def fetch_window(manifest_url, start_s, end_s, out_path, ffmpeg, get=_get, margi
         if log:
             log("  HouseLive: %d %s segment(s) from %.0fs" % (len(segs), "video" if kind == "v" else "audio",
                                                               seg_first))
-    subprocess.run([ffmpeg, "-y", "-loglevel", "error", "-i", parts["v"], "-i", parts["a"], "-map", "0:v:0",
-                    "-map", "1:a:0", "-c", "copy", "-movflags", "+faststart", out_path],
+    # on the streams' own timestamps (5 December 2026): without -copyts each part's start is zeroed apart,
+    # and a sound fragment that begins a little before or after the picture's lands that much off it
+    subprocess.run([ffmpeg, "-y", "-loglevel", "error", "-copyts", "-i", parts["v"], "-copyts", "-i", parts["a"],
+                    "-map", "0:v:0", "-map", "1:a:0", "-c", "copy", "-muxpreload", "0", "-muxdelay", "0",
+                    "-movflags", "+faststart", out_path],
                    check=True, capture_output=True, stdin=subprocess.DEVNULL)
     for p in parts.values():
         os.remove(p)
