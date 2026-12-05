@@ -1518,10 +1518,10 @@ ON_DEMAND = {
                       "reads a refused or failed morning run left empty; a week "
                       "the morning run was not refused publishes nothing, so no "
                       "cadence is expected; mini_run.sh DMs its failures.",
-    "Mexico Senate backfill": "run by hand on the Mac Mini (jobs/mx-senate-backfill.sh, "
-                              "25 November 2026): the Senate's roll calls from Gobernación's "
-                              "SIL, 2009 onwards; runs only when asked, so no cadence is "
-                              "expected.",
+    "Mexico Senate backfill": "Mac Mini only (jobs/mx-senate-backfill.sh, nightly 23:30 "
+                              "since 5 December 2026): the Senate's roll calls from "
+                              "Gobernación's SIL, 2009 onwards; SIL's block page ends a night "
+                              "early and the rest stays owed, so no cadence is expected.",
     "Mexico history": "dispatched by the Mac Mini by hand (jobs/mx-history-backfill.sh "
                       "-> .github/workflows/mx-history.yml, 13 November 2026): "
                       "the Chamber of Deputies' LXV and LXIV, on GitHub because "
