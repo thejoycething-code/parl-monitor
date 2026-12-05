@@ -9,6 +9,7 @@ sync to within the measure (under 20 ms). Every cut that seeks into a file
 moves its start onto that file's frames with `on_frame` first.
 """
 
+import os
 import subprocess
 
 DEFAULT_FRAME = 0.04          # 25 fps: Parliament TV, Oireachtas TV, our renders
@@ -71,3 +72,68 @@ def on_frame(ff, path, t, grid=None):
     nearest frame start of its picture."""
     offset, step = grid or frame_grid(ff, path)
     return max(0.0, offset + round((max(0.0, t) - offset) / step) * step)
+
+
+def cut_renditions(ff, video, audio, lo, hi, out_path, video_args=None, margin=4.0, timeout=1800, log=None):
+    """[lo, hi] seconds (on the player's clock) of a recording whose picture and sound are separate
+    renditions (UN Web TV's Kaltura HLS, YouTube's DASH formats), sound on picture, re-encoded.
+
+    5 December 2026 (Chris: "Dame Sarah MacIntosh voice and mouth are also off"). UN Web TV's picture
+    rendition starts 66.7 ms after its sound rendition (start_time 0.1677 against 0.101); seeking each input
+    to the same second on its own clock, as the UN and YouTube fetchers did, put the sound 67 ms early.
+    Here both inputs keep their own timestamps (-copyts), which share one clock, and both streams are
+    trimmed at the same instants on that clock, the start moved onto a frame of the picture: aligned by
+    PTS, trimmed once, as src/hlsfetch.py does for Parliament TV."""
+    import re
+    pre = max(0.0, lo - margin)
+    starts = [s for s in (file_start(ff, video), file_start(ff, audio) if audio else None) if s is not None]
+    zero = min(starts) if starts else 0.0                   # the player's 0: the earliest stream's start
+    packets = _first_packets(ff, video, "v", 12)
+    first_v = min((p for p, _d in packets), default=zero)
+    step = min((d for _p, d in packets if 0.005 < d < 0.2), default=DEFAULT_FRAME)
+    a = first_v + round((zero + max(0.0, lo) - first_v) / step) * step
+    b = a + (hi - max(0.0, lo))
+    cmd = [ff, "-y", "-loglevel", "error", "-copyts", "-ss", "%.3f" % pre, "-i", video]
+    if audio and audio != video:
+        cmd += ["-ss", "%.3f" % pre, "-i", audio]
+    sound = "1:a:0" if audio and audio != video else "0:a:0"
+    graph = ("[0:v:0]trim=start={a:.4f}:end={b:.4f},setpts=PTS-{a:.4f}/TB[v];"
+             "[{s}]atrim=start={a:.4f}:end={b:.4f},asetpts=PTS-{a:.4f}/TB[a]").format(a=a, b=b, s=sound)
+    video_args = video_args or ["-c:v", "libx264", "-preset", "veryfast", "-crf", "18"]
+    subprocess.run(cmd + ["-filter_complex", graph, "-map", "[v]", "-map", "[a]", "-fps_mode", "passthrough"]
+                   + video_args + ["-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart",
+                                   out_path],
+                   check=True, capture_output=True, stdin=subprocess.DEVNULL, timeout=timeout)
+    if log:
+        log("  cut on one clock: picture from %.3f s, sound from %.3f s on the source's timestamps" % (a, a))
+    return out_path
+
+
+def stream_offset(ff, path):
+    """Where the sound starts against the picture in a file, seconds (positive: the sound starts later),
+    from the first packets; 0.0 when unreadable."""
+    v = _first_packets(ff, path, "v", 4)
+    a = _first_packets(ff, path, "a", 4)
+    if not v or not a:
+        return 0.0
+    return min(p for p, _d in a) - min(p for p, _d in v)
+
+
+def even_starts(ff, path, log=None, limit=0.04):
+    """The check after a render: when the sound and picture of `path` start more than `limit` apart, the
+    file is written again with both starting at 0 (silence before a late sound, or the picture's first
+    frame held before a late picture), keeping their relation. Returns the offset found."""
+    off = stream_offset(ff, path)
+    if abs(off) <= limit:
+        return off
+    if log:
+        log("  A/V check: %s's sound starts %+d ms from its picture; evening the starts" % (
+            os.path.basename(path), int(round(off * 1000))))
+    tmp = path + ".even.mp4"
+    subprocess.run([ff, "-y", "-loglevel", "error", "-i", path, "-af", "aresample=async=1:first_pts=0",
+                    "-vf", "tpad=start_mode=clone:start_duration=%.3f" % max(0.0, -off) if off < 0 else "null",
+                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-c:a", "aac", "-b:a", "160k",
+                    "-movflags", "+faststart", tmp],
+                   check=True, capture_output=True, stdin=subprocess.DEVNULL, timeout=1800)
+    os.replace(tmp, path)
+    return off

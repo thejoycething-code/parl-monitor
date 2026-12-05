@@ -19,7 +19,6 @@ import html
 import json
 import os
 import re
-import subprocess
 
 from src import es_youtube as yt
 
@@ -125,16 +124,13 @@ def kaltura(entry):
 
 
 def fetch_stretch(entry, lo, hi, out_path, ffmpeg, height=720):
-    """[lo, hi] seconds of the meeting: the picture and the floor sound ("Original"), re-encoded."""
+    """[lo, hi] seconds of the meeting: the picture and the floor sound ("Original"), re-encoded, the two
+    renditions cut on their shared clock (src/avsync.cut_renditions: the picture starts 67 ms after the
+    sound, and seeking each apart put the sound early; Chris, 5 December 2026)."""
+    from src import avsync
     urls = yt._run(["-g", "-f", "bv*[height<=%d]+ba[language=ia]/bv*[height<=%d]+ba/b" % (height, height),
                     kaltura(entry)]).split()
-    cmd = [ffmpeg, "-y", "-loglevel", "error"]
-    for u in urls[:2]:
-        cmd += ["-ss", "%.2f" % max(0.0, lo), "-i", u]
-    cmd += ["-t", "%.2f" % (hi - max(0.0, lo)), "-map", "0:v:0", "-map", "%d:a:0" % (1 if len(urls) > 1 else 0),
-            "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-c:a", "aac", "-b:a", "160k",
-            "-movflags", "+faststart", out_path]
-    subprocess.run(cmd, check=True, capture_output=True, stdin=subprocess.DEVNULL, timeout=1800)
+    avsync.cut_renditions(ffmpeg, urls[0], urls[1] if len(urls) > 1 else None, lo, hi, out_path)
 
 
 def english_words(entry, folder, ffmpeg, log=print):
