@@ -196,7 +196,12 @@ RIDING_CHANNELS = {
     "ca-on": ("UCTj8uOe-T0TQmbe6Y3LuAXw", "Legislative Assembly of Ontario", "en"),
     "ca-ab": ("UCJI0dlZn0CiOjnS8MuKLFVA", "Legislative Assembly of Alberta", "en"),
     "ca-mb": ("UCHMLIqXccBvj2zH2g3WwXpw", "Legislative Assembly of Manitoba", "en"),
+    # "Queensland Parliament Live", the Parliament's own channel: each sitting whole, in parts ("Legislative
+    # Assembly Live - Thursday 3rd December 2026 - Morning Sitting"); the Speaker calls members by seat
+    # (src/au_qld.py)
+    "au-qld": ("UC5trk-kQZAcl_Jj-7U7OzIQ", "Queensland Legislative Assembly", "en"),
 }
+SEARCH_ALL = {"au-qld"}             # a day's sitting is posted in parts: each is searched
 CHANNELS.update(RIDING_CHANNELS)
 # the whole sitting's video, where a channel also posts its parts (the Bundestag's agenda items) or other
 # events: only these are searched, by the date in the title or else the video's own date
@@ -216,7 +221,7 @@ SITTING = {"gb-lon": r"plenary|mayor's question time", "de": r"Sitzung des Bunde
            "bo-sen": r"sesi[oó]n (ordinaria|extraordinaria)", "ni": r"sesi[oó]n (plenaria|ordinaria)|plenary session",
            "ve": r"sesi[oó]n (ordinaria|especial|extraordinaria) de la asamblea nacional",
            "eu": r".", "sk": r"N[aá]rodn[aá] rada Slovenskej republiky",
-           "pt": r"Reuni[aã]o Plen[aá]ria"}       # every stream is a debate; the channel's videos (explainers) come after them
+           "pt": r"Reuni[aã]o Plen[aá]ria", "au-qld": r"Legislative Assembly Live"}       # every stream is a debate; the channel's videos (explainers) come after them
 # one channel for both chambers: a sitting's title says whose it is ("MS House Floor", "MS Senate Floor")
 SHARED = {cc: (r"\bsenate\b" if cc.endswith("-sen") else r"\b(house|assembly)\b")
           for cc, v in US_CHANNELS.items() if sum(1 for w in US_CHANNELS.values() if w[0] == v[0]) > 1}
@@ -291,8 +296,10 @@ def date_forms(day, cc=""):
         return us_date_forms(day)
     if str(cc).startswith("gb-"):
         return uk_date_forms(day)
+    nth = {1: "st", 2: "nd", 3: "rd", 21: "st", 22: "nd", 23: "rd", 31: "st"}.get(day.day, "th")
+    if str(cc).startswith("au-"):    # "Thursday 3rd December 2026", "Thursday 19th Nov 2026"
+        return {"%d%s %s %d" % (day.day, nth, m, day.year) for m in (MONTHS[day.month - 1], MONTHS[day.month - 1][:3])}
     if cc in RIDING_CHANNELS:        # "December 2nd, 2026" too
-        nth = {1: "st", 2: "nd", 3: "rd", 21: "st", 22: "nd", 23: "rd", 31: "st"}.get(day.day, "th")
         return us_date_forms(day) | {"%s %d%s, %d" % (MONTHS[day.month - 1], day.day, nth, day.year)}
     if cc == "pt":                   # "2026 12 04 - Reunião Plenária"
         return {day.strftime("%Y %m %d")}
@@ -544,14 +551,21 @@ def riding_score(heard, riding):
     return (sum(got) - 0.5 * sum(1 for g in got if not g), sum(got) / len(want)) if want else (-1.0, 0.0)
 
 
-def turns_riding(words, riding, ridings=()):
+def turns_riding(words, riding, ridings=(), called_only=False):
     """A member's turns where the Speaker calls them by riding ("I recognize the member for Hamilton Mountain.
     >>") to the next handover: the next call, or a minister's ("Minister of Education. >>"). The riding heard
-    must be theirs more than any other on the roster ("Hamilton Mountain", not "Hamilton Centre")."""
+    must be theirs more than any other on the roster ("Hamilton Mountain", not "Hamilton Centre").
+    `called_only` (Queensland): only the Speaker's "I call the member for Redlands" gives the floor, since
+    members name each other's seats in debate ("the member for Springwood had very different priorities"),
+    and every other "I call" (the Premier, a minister, the Clerk) ends a turn."""
     marks = []
     for i in range(1, len(words)):
-        if _w(words, i) == "for" and _w(words, i - 1) == "member":
-            marks.append((i, True))
+        if _w(words, i) in (("for", "from") if called_only else ("for",)) and _w(words, i - 1) == "member":
+            if not called_only or any(_w(words, k) == "call" for k in range(max(0, i - 5), i - 1)):
+                marks.append((i, True))
+        elif called_only and _w(words, i) == "call" and _w(words, i - 1) == "i" and not any(
+                _w(words, k) == "member" for k in range(i + 1, i + 4)):
+            marks.append((i, False))
         elif words[i][1] == ">>" and any(_w(words, k) in HANDOVER_TITLES for k in range(i + 1, i + 4)):
             marks.append((i, False))
     found = set()
@@ -632,12 +646,12 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
     with tempfile.TemporaryDirectory() as folder:
         for video, title in days:
             heard = captions_fn(video, lang, folder)
-            got = (turns_riding(heard, riding, ridings) if cc in RIDING_CHANNELS
+            got = (turns_riding(heard, riding, ridings, called_only=cc in SEARCH_ALL) if cc in RIDING_CHANNELS
                    else turns_en(heard, name, marker=MARKERS[cc], one_voice=cc in ONE_VOICE) if cc in MARKERS
                    else turns_en(heard, name) if lang == "en" else turns(heard, name, after=name_after(cc)))
             for a, b in got:
                 out.append({"video": video, "title": title, "at": a, "end": b})
-            if out and (cc in CALLED or cc in RIDING_CHANNELS):
+            if out and (cc in CALLED or cc in RIDING_CHANNELS) and cc not in SEARCH_ALL:
                 break        # the plenary heard first holds the turn; its committees and excerpts aren't asked
     # a turn the next handover ends before one only guessed at (the sitting's last: often the closing)
     return sorted(out, key=lambda k: (abs(k["end"] - k["at"] - OPEN_END) < 0.01, -(k["end"] - k["at"])))

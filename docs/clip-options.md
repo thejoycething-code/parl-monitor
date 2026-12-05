@@ -610,4 +610,9 @@ and the post says the clip was edited and links the full session.
   sitting's HLS (itv2.sabor.hr/HLSArchive/...) between start and end offsets; the transcript (FonogramView) lists
   the speeches in order but carries no times, so a speech would have to be found by hearing the item's sound
   (as for Holyrood). Not yet built; sent as a file.
-- **The Australian states**: not yet built; sent as a file, played as broadcast.
+- **The Australian states**: sent as a file, played as broadcast. **Queensland** is built (5 December 2026):
+  "Queensland Parliament Live", the Parliament's own YouTube channel, streams every sitting whole with
+  captions; by name and day, the Speaker's "I call the member for Redlands", the seat from Wikipedia's list of
+  members (www.parliament.qld.gov.au answers 403); `au-qld`, played as broadcast. Ministers called by office
+  ("I call the Minister for Health") are not found yet. The other states have no whole sittings on YouTube
+  that we found: Victoria and Tasmania post Question Time only, NSW, WA, SA, the ACT and NT nothing official.

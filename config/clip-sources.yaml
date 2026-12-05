@@ -176,6 +176,35 @@ au:
   retention_days: 30
   language: en
 
+au-qld:
+  # Chris, 5 December 2026 (11:42): "Clip all under fair dealing: The Australian states, ... The Australian
+  # states would still play as broadcast". Chris's decision: clips rest on UK fair dealing (CDPA s.30:
+  # criticism or review, and reporting current events, with sufficient acknowledgement): short, in context,
+  # credited, for reporting and comment. Queensland's terms are those read for au-states (a breach of its
+  # Parliament's terms is a contempt there): kept as read.
+  status: manual
+  basis: fair-dealing
+  route: attached-file
+  name: Queensland Legislative Assembly
+  edits: playback         # as broadcast: no logo, captions, name plate or crop
+  logo: false
+  credit: "Video: Queensland Parliament"
+  post_credit: "Video: Queensland Parliament (its broadcast, Queensland Parliament Live on YouTube), played as broadcast, used for reporting and comment."
+  retention_days: 30
+  language: en
+  crop: false            # Chris's Australia rule (3 December 2026): as broadcast, letterboxed
+  source: "Queensland Parliament Live, the Parliament's own YouTube channel: every sitting whole"
+  how: >-
+    By name and day ("clip Rebecca Young in the Queensland Parliament on 3 December"): the
+    Speaker's "I call the member for Redlands" in the sitting's captions, the seat from the
+    roster (src/au_qld.py, Wikipedia's list: www.parliament.qld.gov.au answers 403). Ministers
+    called by office ("I call the Minister for Health") are not found yet: send a link with times.
+  terms: >-
+    Reuse tied to fair and accurate reports; political advertising and satire barred; a breach
+    is a contempt (2018 precedent). See au-states.
+  fetch: youtube
+  channel: UC5trk-kQZAcl_Jj-7U7OzIQ
+
 au-states:
   # Chris, 5 December 2026 (11:42): "Clip all under fair dealing: The Australian states, Croatia, Slovakia,
   # Italy, Portugal, Hungary and Belgium". Chris's decision: clips rest on UK fair dealing (CDPA s.30:

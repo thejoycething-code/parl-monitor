@@ -55,6 +55,7 @@ NAMED = [
     ("br-senado", r"\b(senado federal|brazilian senate|tv senado)\b"),
     ("de-br", r"\b(bundesrat(es)?|german federal council)\b"),
     ("de", r"\b(bundestag|german parliament|germany|german)\b"),
+    ("au-qld", r"\b(queensland|qld)\b"),
     ("au-states", r"\b(new south wales|nsw parliament|parliament of victoria|victorian parliament|queensland|"
                   r"western australia|south australia|tasmania|tasmanian|northern territory|"
                   r"act legislative assembly)\b"),
@@ -124,7 +125,7 @@ NAMED = [
            r"capitol hill)\b|\bu\.?s\.? (house|senate|congress|representative|senator)\b"),
 ]
 
-NAMES = {"un": "the United Nations", "au-states": "Australia's state and territory parliaments", "ca-on": "Ontario", "ca-qc": "Quebec", "ca-ab": "Alberta", "ca-nl": "Newfoundland and Labrador",
+NAMES = {"un": "the United Nations", "au-qld": "Queensland", "au-states": "Australia's state and territory parliaments", "ca-on": "Ontario", "ca-qc": "Quebec", "ca-ab": "Alberta", "ca-nl": "Newfoundland and Labrador",
          "ca-nb": "New Brunswick", "ca-mb": "Manitoba", "ca-bc": "British Columbia", "ca-ns": "Nova Scotia",
          "ca-pe": "Prince Edward Island", "ca-sk": "Saskatchewan", "ca-terr": "the territories",
          "eu": "the European Parliament", "eu-ebs": "the EU's chambers (EbS)", "eu-council": "the Council of the EU", "it-sen": "the Italian Senate", "nl-ek": "the Eerste Kamer", "gb-sct": "the Scottish Parliament",
@@ -818,6 +819,16 @@ def _prov_ridings(conn, cc):
         return []
 
 
+def _au_ridings(cc, roster=None):
+    """[(name, seat)] and {name: party} of a state Assembly's sitting members (src/au_qld.py: Queensland)."""
+    from src import au_qld
+    try:
+        rows = (roster or au_qld.roster)()
+    except OSError:
+        return [], {}
+    return [(n, seat) for n, seat, _p in rows], {n: p for n, _seat, p in rows}
+
+
 def esm_match(rows, name):
     """[(listed name, value)] and an asked name -> the one listed person's value, else None."""
     from src import esr_members as esm
@@ -991,7 +1002,7 @@ def es_link_floor(tag, conn, today=None, src=None, get=None):
     return req
 
 
-def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None):
+def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None, roster=None):
     """A speech in a Spanish chamber whose sittings are on its own YouTube channel (src/es_youtube.py): by
     name and day, found by the chair's "tiene la palabra" in the captions, or from a YouTube link of that
     channel with the times -> the request, or None when the message is about neither."""
@@ -1011,6 +1022,7 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None)
     if link is None and cc not in yt.CHANNELS:
         return None
     today = today or datetime.date.today()
+    au_party = None
     if link is not None:
         video, lo, hi = link
         try:
@@ -1031,8 +1043,9 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None)
             raise ValueError("Which day? Give the sitting's date (\"clip %s on 11 November, %s\")." % (name, house))
         extra = {}
         if cc in yt.RIDING_CHANNELS:                # called by riding: the provincial roster's
-            ridings = _prov_ridings(conn, cc)
+            ridings, parties = _au_ridings(cc, roster) if cc.startswith("au-") else (_prov_ridings(conn, cc), {})
             riding = esm_match(ridings, name)
+            au_party = esm_match(sorted(parties.items()), name)
             if not riding:
                 raise ValueError("I couldn't find %s among the sitting members of the %s, whose Speaker calls them "
                                  "by riding. Give their full name as the Assembly lists it." % (name, house))
@@ -1052,7 +1065,8 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None)
             name, house, last.strftime("%-d %B %Y"), title, turn["at"] // 60, turn["at"] % 60,
             turn["end"] // 60, turn["end"] % 60, " (%d turns that day: the longest)" % len(got) if len(got) > 1 else "")
     house = yt.CHANNELS[cc][1]
-    member = {"id": "", "name": name, "party": _yt_party(conn, cc, name), "seat": "", "house": house, "x": ""}
+    party = au_party if str(cc).startswith("au-") else _yt_party(conn, cc, name)
+    member = {"id": "", "name": name, "party": party, "seat": "", "house": house, "x": ""}
     req = {"kind": "es-youtube", "country": cc, "name": name, "member": member, "video": video,
            "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,
            "topics": cd.topic_words(text), "shapes": cd.shapes(text),

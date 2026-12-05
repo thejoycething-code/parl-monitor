@@ -81,9 +81,6 @@ class Requests(unittest.TestCase):
         self.assertEqual(fc.named_country("clip X on 3 December, Castilla-La Mancha"), "es-cm")
 
 
-if __name__ == "__main__":
-    unittest.main()
-
 
 # Argentina, 5 December 2026: the chair names the member after "tiene la palabra" (the Legislatura del
 # Neuquén's sitting of 3 December 2026, as its captions read)
@@ -745,3 +742,69 @@ class Portugal(unittest.TestCase):
         src = fc.sources()["pt"]
         self.assertEqual(src["channel"], yt.CHANNELS["pt"][0])
         self.assertIn("ARTV", src["credit"])
+
+class Queensland(unittest.TestCase):
+    """Queensland's Legislative Assembly, from "Queensland Parliament Live" (5 December 2026): the Speaker's
+    "I call the member for Redlands" in the morning sitting of 3 December, captions trimmed to four stretches,
+    and the seats from Wikipedia's list of members as read that day."""
+
+    HERE = __import__("os").path.join(__import__("os").path.dirname(__file__), "fixtures", "au_qld")
+
+    def words(self):
+        import json
+        import os
+        with open(os.path.join(self.HERE, "captions-VxT8z-XthO4.json"), encoding="utf-8") as fh:
+            return [tuple(w) for w in json.load(fh)]
+
+    def roster(self):
+        import os
+        from src import au_qld
+        with open(os.path.join(self.HERE, "wikipedia-members-2026-12-05.html"), encoding="utf-8") as fh:
+            return au_qld.parse(fh.read())
+
+    def test_the_roster(self):
+        got = self.roster()
+        self.assertEqual(93, len(got))
+        self.assertIn(("Rebecca Young", "Redlands", "LNP"), got)
+        self.assertIn(("David Crisafulli", "Broadwater", "LNP"), got)
+
+    def test_only_the_speakers_call_gives_the_floor(self):
+        seats = [s for _n, s, _p in self.roster()]
+        young = yt.turns_riding(self.words(), "Redlands", seats, called_only=True)
+        # the condolence (to "I call the member from Rochdale"), a question, her speech on the bill; not the
+        # Premier's "his leadership as the member for Redlands"
+        self.assertEqual([(514, 742), (4128, 4342), (9644, 10146)], [(round(a), round(b)) for a, b in young])
+        self.assertEqual([(6020, 6054)], [(round(a), round(b)) for a, b in
+                                          yt.turns_riding(self.words(), "Lockyer", seats, called_only=True)])
+
+    def test_a_days_sittings_by_their_titles(self):
+        listed = [("a", "Queensland Parliament - Legislative Assembly Live - Thursday 3rd December 2026 - Afternoon Sitting"),
+                  ("m", "Queensland Parliament - Legislative Assembly Live - Thursday 3rd December 2026 - Morning Sitting"),
+                  ("n", "Queensland Parliament - Legislative Assembly Live - Thursday 19th Nov 2026 - Morning"),
+                  ("x", "Queensland Parliament - Legislative Assembly Live")]
+        self.assertEqual({"a", "m"}, {i for i, _t in yt.on_day(listed, datetime.date(2026, 12, 3), "au-qld")})
+        self.assertEqual(["n"], [i for i, _t in yt.on_day(listed, datetime.date(2026, 11, 19), "au-qld")])
+        seats = [s for _n, s, _p in self.roster()]
+        got = yt.speeches("au-qld", datetime.date(2026, 12, 3), "Rebecca Young", list_fn=lambda _c: listed,
+                          captions_fn=lambda v, *_a: self.words() if v == "m" else [],
+                          facts_fn=lambda *_a: (None, None), riding="Redlands", ridings=seats)
+        self.assertEqual(("m", 9644), (got[0]["video"], round(got[0]["at"])))
+
+    def test_the_request_plays_as_broadcast(self):
+        self.assertEqual("au-qld", fc.named_country("clip Rebecca Young in the Queensland Parliament on 3 December"))
+        asked = []
+        req = fc.es_yt_floor({"text": "clip Rebecca Young in the Queensland Parliament on 3 December"}, None,
+                             today=datetime.date(2026, 12, 5), roster=self.roster,
+                             speeches=lambda cc, d, n, **kw: asked.append((cc, kw["riding"])) or [
+                                 {"video": "VxT8z-XthO4", "title": "Morning Sitting", "at": 9644.0, "end": 10146.0}])
+        self.assertEqual([("au-qld", "Redlands")], asked)
+        self.assertEqual(("es-youtube", "au-qld", "LNP"), (req["kind"], req["country"], req["member"]["party"]))
+        self.assertEqual(("playback", False, False), (req["settings"]["edits"], req["settings"]["crop"],
+                                                       req["settings"]["logo"]))
+        with self.assertRaises(ValueError):
+            fc.es_yt_floor({"text": "clip Nobody Here in the Queensland Parliament on 3 December"}, None,
+                           today=datetime.date(2026, 12, 5), roster=self.roster, speeches=lambda *a, **k: [])
+
+
+if __name__ == "__main__":
+    unittest.main()
