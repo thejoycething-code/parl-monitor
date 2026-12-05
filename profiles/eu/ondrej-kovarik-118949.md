@@ -20,22 +20,22 @@ Party spells, as the source dates them: ANO 2011 (16 July 2024 to 30 July 2025).
 ## 5CA placement
 
 - Column: **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off.
-- The grid's comment: AUTOMATIC (8 with, 7 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- The grid's comment: AUTOMATIC (11 with, 8 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (143)
 
 Recorded positions (143): “favor” 69, “against” 49, “abstention” 25.
 By area (every vote): abortion: “favor” 15, “abstention” 8, “against” 8; conversion practices: “abstention” 1, “favor” 1; sex-based rights: “favor” 5, “against” 4, “abstention” 2; parental rights and education: “favor” 9, “abstention” 4, “against” 3; free speech and civil liberties: “favor” 36, “against” 35, “abstention” 11; religious freedom: “favor” 3; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 118 vote(s): with their party's majority 71, against it 47.
-With us or against us, on the 15 recorded vote(s) with a verdict: with us 8, against us 7 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 19 recorded vote(s) with a verdict: with us 11, against us 8 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 18 Jun 2025 | against | PfE (on the day, dated spells) | [The Commission’s 2024 Rule of Law report - A10-0100/2025 - Ana Catarina Mendes - Motion for a resolution (text as a whole); on: The Commiss…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-06-18-RCV_EN.html) | free speech and civil liberties, tier 2 |
-| 18 Jun 2025 | favor | PfE (on the day, dated spells) | [The Commission’s 2024 Rule of Law report - A10-0100/2025 - Ana Catarina Mendes - After recital A - Am 5; on: The Commission’s 2024 Rule of…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-06-18-RCV_EN.html) | free speech and civil liberties, tier 1 |
+| 18 Jun 2025 | favor | PfE (on the day, dated spells) | [The Commission’s 2024 Rule of Law report - A10-0100/2025 - Ana Catarina Mendes - After recital A - Am 5; on: The Commission’s 2024 Rule of…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-06-18-RCV_EN.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 1 |
 | 18 Jun 2025 | favor | PfE (on the day, dated spells) | [The Commission’s 2024 Rule of Law report - A10-0100/2025 - Ana Catarina Mendes - After recital A - Am 4; on: The Commission’s 2024 Rule of…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-06-18-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 18 Jun 2025 | against | PfE (on the day, dated spells) | [The Commission’s 2024 Rule of Law report - A10-0100/2025 - Ana Catarina Mendes - § 99/2: the words ‘reiterates the proposal to create a per…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-06-18-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 18 Jun 2025 | favor | PfE (on the day, dated spells) | [The Commission’s 2024 Rule of Law report - A10-0100/2025 - Ana Catarina Mendes - After § 89 - Am 17; on: The Commission’s 2024 Rule of Law…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-06-18-RCV_EN.html) | free speech and civil liberties, tier 2 |

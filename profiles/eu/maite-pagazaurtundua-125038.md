@@ -16,9 +16,9 @@ Group spells, as the source dates them: ALDE (1 July 2014 to 1 July 2019); Renew
 
 ## 5CA placement
 
-- Column: **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off.
-- The grid's comment: AUTOMATIC (1 with, 4 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- Column: **+** (with us): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
+- The grid's comment: SPEECH READING: placed by a question reading (stance pass, automatic, not signed off), 2022-07-05; thin (only 1 evidence item on record). 2022-07-05 QUESTION Protection of freedom of expression: "Protection of freedom of expression" [stance pass +1: Title only: positively framed defence of freedom of expression; direction leans towards free speech.; automatic, not signed off].
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (58)
 
@@ -53,6 +53,12 @@ The latest 20:
 | 28 Feb 2024 | favor | Renew (on the day, dated spells) | [Report on the Commission’s 2023 Rule of Law report - A9-0025/2024 - Sophia in 't Veld - § 67/2: ‘and rights’; on: Report on the Commission’…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-02-28-RCV_EN.html) | free speech and civil liberties, tier 2 |
 
 38 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 5 Jul 2022 | [Protection of freedom of expression](https://www.europarl.europa.eu/doceo/document/E-9-2022-002434_EN.html) | E-9-2022-002434 | written question | free speech and civil liberties |
 
 ## Notes
 

@@ -18,7 +18,7 @@ Group spells, as the source dates them: S&D (2 July 2019 to 15 July 2024).
 
 - Column: **-** (against us): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2023-10-17; thin (only 1 evidence item on record). 2023-10-17 SPEECH (passage) Situation of Ukrainian women refugees, including access to S: "Madam President, I'm sorry. Commissioner, I'm sorry. Friends and colleagues! Russia’s invasion of Uk" [stance pass -1: Criticises restrictive reproductive health rules for refugee women, implying support for wider access including abortion; automatic, not signed off]; 2021-07-05 SPEECH (passage) Old continent growing older - possibilities and challenges r: "Madam President, I'm sorry. We are dealing with a report which, as Mrs Szydło rightly said, raises t" [stance pass +0: Discusses ageing policy; the rapporteur passage is truncated, so direction is unclear.; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (90)
 
@@ -53,6 +53,12 @@ The latest 20:
 | 11 Apr 2024 | against | S&D (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 12; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
 70 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 17 Feb 2022 | [Disinformation campaign by state-owned energy companies to blame the EU for energy price increases in Poland](https://www.europarl.europa.eu/doceo/document/E-9-2022-000691_EN.html) | E-9-2022-000691 | written question | free speech and civil liberties |
 
 ## Notes
 

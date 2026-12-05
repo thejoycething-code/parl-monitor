@@ -18,7 +18,7 @@ Group spells, as the source dates them: ID (2 July 2019 to 15 July 2024).
 
 - Column: **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off.
 - The grid's comment: AUTOMATIC (4 with, 0 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (46)
 
@@ -53,6 +53,12 @@ The latest 20:
 | 28 Feb 2024 | abstention | ID (on the day, dated spells) | [Report on the Commission’s 2023 Rule of Law report - A9-0025/2024 - Sophia in 't Veld - § 57 - Am 14; on: Report on the Commission’s 2023 R…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-02-28-RCV_EN.html) | free speech and civil liberties, tier 2 |
 
 26 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 10 Nov 2021 | [‘Men Having Babies’ surrogacy conference](https://www.europarl.europa.eu/doceo/document/E-9-2021-005063_EN.html) | E-9-2021-005063 | written question | surrogacy and embryology |
 
 ## Notes
 

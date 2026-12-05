@@ -21,14 +21,14 @@ Party spells, as the source dates them: Fianna Fáil Party (FF) (16 July 2024 to
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on Nigeria: persecution of Christians resolution, ePrivacy derogation: exclude end-to-end encryption (Am 30); against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: final rejection proposal (Rule 68(4)). Placed by the majority of votes; latest on that side ePrivacy derogation: final rejection proposal (Rule 68(4)) (2026-07-09): read the acts, not the column; against us, defying their group, on ePrivacy scanning derogation: fast-track request; against us, defying their group, on ePrivacy derogation: rejection proposal (Left, Greens, ESN); against us, defying their group, on ePrivacy derogation: final rejection proposal (Rule 68(4)).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (555)
 
 Recorded positions (555): “favor” 297, “against” 254, “abstention” 4.
 By area (every vote): abortion: “favor” 101, “against” 49; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 2; sex-based rights: “against” 52, “favor” 50; parental rights and education: “favor” 13, “against” 3; free speech and civil liberties: “against” 183, “favor” 173, “abstention” 3; religious freedom: “against” 86, “favor” 69, “abstention” 1; marriage and family: “favor” 10, “against” 5; prostitution and trafficking: “favor” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 551 vote(s): with their party's majority 524, against it 27.
-With us or against us, on the 41 recorded vote(s) with a verdict: with us 11, against us 30 (34 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 56 recorded vote(s) with a verdict: with us 18, against us 38 (49 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

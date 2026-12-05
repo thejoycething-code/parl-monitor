@@ -21,14 +21,14 @@ Party spells, as the source dates them: Mouvement Réformateur (MR) (16 July 202
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, European Democracy Shield: special committee report. Placed by the majority of votes; latest on that side European Democracy Shield: special committee report (2026-09-15): read the acts, not the column; SHIFTING? their most recent vote (2026-10-08) went with us, after 6 of 6 earlier votes against; the column still follows the whole record; against us, defying their group, on ePrivacy scanning derogation: fast-track request.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (802)
 
 Recorded positions (802): “against” 404, “favor” 396, “abstention” 2.
 By area (every vote): abortion: “favor” 140, “against” 65; conversion practices: “favor” 50, “against” 3; sex-based rights: “favor” 67, “against” 19; parental rights and education: “favor” 58, “against” 6; free speech and civil liberties: “against” 323, “favor” 295, “abstention” 1; religious freedom: “against” 105, “favor” 48, “abstention” 1; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 1; organ donation: “against” 15, “favor” 8.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 800 vote(s): with their party's majority 776, against it 24.
-With us or against us, on the 77 recorded vote(s) with a verdict: with us 14, against us 63 (70 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 86 recorded vote(s) with a verdict: with us 18, against us 68 (79 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,10 +57,9 @@ The latest 20:
 
 782 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (5)
+## Committees and groups (1)
 
-- **Committees:** Civil Liberties, Justice and Home Affairs (LIBE) (Member, since 19 July 2024); Industry, Research and Energy (ITRE) (Substitute, since 19 July 2024).
-- **Cross-party groups:** **Intergroup on LGBTIQ+ (Member, since 31 January 2025)** (on our ground: the Intergroup on LGBTIQ+); Intergroup on Cancer and Rare Diseases (Member, since 27 January 2025); Intergroup on Sustainable Livestock (Member, since 31 January 2025).
+- **Committees:** Industry, Research and Energy (ITRE) (Substitute, since 19 July 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -18,7 +18,7 @@ Group spells, as the source dates them: ECR (2 July 2019 to 15 July 2024).
 
 - Column: **++** (with us, strongly): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2022-01-19; thin (only 1 evidence item on record). 2022-01-19 SPEECH (passage) Digital Services Act (continuation of debate): "Mr President, Madam and Commissioner, ladies and gentlemen, the Commission’s proposal for a Digital " [stance pass +2: Attacks DSA content removal pressure and insists on restoring freedom of expression for lawful speech.; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (62)
 
@@ -53,6 +53,13 @@ The latest 20:
 | 11 Apr 2024 | favor | ECR (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 12; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
 42 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 18 Nov 2021 | [Losses in revenue and customers for small and medium‑sized enterprises caused by the Digital Services Act](https://www.europarl.europa.eu/doceo/document/E-9-2021-005205_EN.html) | E-9-2021-005205 | written question | free speech and civil liberties |
+| 18 Nov 2021 | [Impact of the Digital Services Act on SMEs](https://www.europarl.europa.eu/doceo/document/E-9-2021-005204_EN.html) | E-9-2021-005204 | written question | free speech and civil liberties |
 
 ## Notes
 

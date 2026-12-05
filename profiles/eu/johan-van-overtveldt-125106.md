@@ -21,15 +21,15 @@ Party spells, as the source dates them: Nieuw-Vlaamse Alliantie (N-VA) (16 July 
 ## 5CA placement
 
 - Column: **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off.
-- The grid's comment: AUTOMATIC (33 with, 12 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only; MIXED RECORD: with us on SDG resolution (2026 High-Level Political Forum), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3). Split evenly, so 0: read the acts, not the column; SHIFTING? their most recent vote (2026-10-08) went with us, after 3 of 5 earlier votes against; the column still follows the whole record; against us, defying their group, on ePrivacy scanning derogation: fast-track request.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- The grid's comment: AUTOMATIC (39 with, 14 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only; MIXED RECORD: with us on SDG resolution (2026 High-Level Political Forum), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3). Split evenly, so 0: read the acts, not the column; SHIFTING? their most recent vote (2026-10-08) went with us, after 3 of 5 earlier votes against; the column still follows the whole record; against us, defying their group, on ePrivacy scanning derogation: fast-track request.
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (773)
 
 Recorded positions (773): “favor” 366, “against” 227, “abstention” 180.
 By area (every vote): abortion: “favor” 25, “abstention” 14, “against” 9; assisted dying: “abstention” 3; conversion practices: “abstention” 2; sex-based rights: “favor” 65, “against” 20, “abstention” 19; parental rights and education: “favor” 14, “abstention” 10, “against” 3; free speech and civil liberties: “favor” 300, “against” 193, “abstention” 146; religious freedom: “favor” 65, “abstention” 29, “against” 28; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 2; organ donation: “against” 16, “favor” 7.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 592 vote(s): with their party's majority 490, against it 102.
-With us or against us, on the 51 recorded vote(s) with a verdict: with us 36, against us 15 (45 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 59 recorded vote(s) with a verdict: with us 42, against us 17 (53 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

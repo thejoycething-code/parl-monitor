@@ -21,14 +21,14 @@ Party spells, as the source dates them: Mi Hazánk Mozgalom (MHM) (16 July 2024 
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: NOT A CHAMPION: ++ needs 3 speeches, questions or motions/bills of their own on our side; this member has 0, so +; with us AGAINST their group on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor (4 of 22 Europe of Sovereign Nations Group).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (1026)
 
 Recorded positions (1026): “favor” 460, “against” 427, “abstention” 139.
 By area (every vote): abortion: “against” 102, “favor” 59, “abstention” 27; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 51, “favor” 4; sex-based rights: “against” 87, “favor” 59, “abstention” 10; parental rights and education: “against” 64, “favor” 11, “abstention” 10; free speech and civil liberties: “favor” 367, “against” 354, “abstention” 86; religious freedom: “favor” 110, “against” 59, “abstention” 45; marriage and family: “favor” 9, “abstention” 3, “against” 3; surrogacy and embryology: “against” 1; prostitution and trafficking: “favor” 1; organ donation: “favor” 17, “abstention” 5, “against” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 882 vote(s): with their party's majority 850, against it 32.
-With us or against us, on the 90 recorded vote(s) with a verdict: with us 76, against us 14 (77 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 103 recorded vote(s) with a verdict: with us 83, against us 20 (90 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

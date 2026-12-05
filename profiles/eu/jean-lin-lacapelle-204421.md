@@ -18,7 +18,7 @@ Group spells, as the source dates them: ID (1 February 2020 to 15 July 2024).
 
 - Column: **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off.
 - The grid's comment: AUTOMATIC (6 with, 1 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (77)
 
@@ -54,11 +54,12 @@ The latest 20:
 
 57 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (1)
+## Questions on our ground (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 9 May 2023 | [The European institution’s support of Islamist associations in connection with the Muslim Brotherhood](https://www.europarl.europa.eu/doceo/document/P-9-2023-001534_EN.html) | P-9-2023-001534 | priority question | free speech and civil liberties |
+| 23 Aug 2022 | [EU grants to organisations promoting Islamist propaganda and its dissemination via EU information channels](https://www.europarl.europa.eu/doceo/document/E-9-2022-002840_EN.html) | E-9-2022-002840 | written question | free speech and civil liberties |
 
 ## Notes
 

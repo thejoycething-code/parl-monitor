@@ -20,15 +20,15 @@ Party spells, as the source dates them: La France Insoumise (LFI) (16 July 2024 
 ## 5CA placement
 
 - Column: **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off.
-- The grid's comment: AUTOMATIC (20 with, 46 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only; MIXED RECORD: with us on ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report; against us on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Split evenly, so 0: read the acts, not the column; SHIFTING? their most recent vote (2026-09-17) went against us, after 4 of 7 earlier votes with; the column still follows the whole record.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- The grid's comment: AUTOMATIC (26 with, 53 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only; MIXED RECORD: with us on ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report; against us on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Split evenly, so 0: read the acts, not the column; SHIFTING? their most recent vote (2026-09-17) went against us, after 4 of 7 earlier votes with; the column still follows the whole record.
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (725)
 
 Recorded positions (725): “favor” 347, “against” 323, “abstention” 55.
 By area (every vote): abortion: “favor” 119, “against” 60, “abstention” 4; conversion practices: “favor” 2; sex-based rights: “against” 44, “favor” 42, “abstention” 18; parental rights and education: “favor” 16, “against” 6, “abstention” 1; free speech and civil liberties: “against” 248, “favor” 204, “abstention” 50; religious freedom: “against” 97, “favor” 65, “abstention” 19; marriage and family: “favor” 8, “against” 6; surrogacy and embryology: “against” 1, “favor” 1; prostitution and trafficking: “against” 1, “favor” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 670 vote(s): with their party's majority 660, against it 10.
-With us or against us, on the 74 recorded vote(s) with a verdict: with us 24, against us 50 (66 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 87 recorded vote(s) with a verdict: with us 30, against us 57 (79 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,9 +57,16 @@ The latest 20:
 
 705 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (3)
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 7 Dec 2022 | [Big tech layoffs and compliance with the Digital Services Act](https://www.europarl.europa.eu/doceo/document/E-9-2022-004006_EN.html) | E-9-2022-004006 | written question | free speech and civil liberties |
+
+## Committees and groups (7)
 
 - **Committees:** Civil Liberties, Justice and Home Affairs (LIBE) (Member, since 19 July 2024); Development (DEVE) (Substitute, since 19 July 2024); Petitions (PETI) (Member, since 19 July 2024).
+- **Cross-party groups:** **Intergroup on Children’s Rights (Member, since 19 February 2025)** (on our ground: the Intergroup on Children's Rights); Intergroup on Anti-Racism and Diversity (Chair co, since 14 February 2025); Intergroup on Fighting against Poverty (Member, since 24 January 2025); Intergroup on Trade Unions (Member, since 31 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

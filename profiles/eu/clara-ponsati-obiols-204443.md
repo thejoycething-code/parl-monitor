@@ -17,8 +17,8 @@ Group spells, as the source dates them: NI (1 February 2020 to 15 July 2024).
 ## 5CA placement
 
 - Column: **+** (with us): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
-- The grid's comment: SPEECH READING: placed by a question reading (stance pass, automatic, not signed off), 2023-10-17; thin (only 1 evidence item on record). 2023-10-17 QUESTION Political persecution of the Catalan people by Spain omitted: "Political persecution of the Catalan people by Spain omitted from 2023 Rule of Law Report" [stance pass +1: Alleges political persecution omitted from a Rule of Law report, leaning towards defending political expression and righ; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- The grid's comment: SPEECH READING: placed by a question reading (stance pass, automatic, not signed off), 2023-10-17; thin (only 1 evidence item on record). 2023-10-17 QUESTION Political persecution of the Catalan people by Spain omitted: "Political persecution of the Catalan people by Spain omitted from 2023 Rule of Law Report" [stance pass +1: Alleges political persecution omitted from a Rule of Law report, leaning towards defending political expression and righ; automatic, not signed off]; 2023-02-28 QUESTION Commercialisation of disinformation and electoral interferen: "Commercialisation of disinformation and electoral interference services in the EU" [stance pass +0: Title on disinformation-for-hire services in the EU; neutral, no clear free speech direction.; automatic, not signed off]; 2022-06-30 QUESTION LGBTIQ rights during the FIFA Qatar World Cup: "LGBTIQ rights during the FIFA Qatar World Cup" [stance pass +0: Information-seeking question on LGBTIQ rights at a sporting event; no clear direction shown.; automatic, not signed off].
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (30)
 
@@ -52,6 +52,13 @@ The latest 20:
 | 8 Feb 2024 | favor | NI (on the day, dated spells) | [Implementation report on the EU LGBTIQ Equality Strategy 2020-2025 - A9-0030/2024 - José Gusmão - Motion for a resolution (text as a whole)…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-02-08-RCV_EN.html) · **against their party's majority** (derived from the roll call) | sex-based rights, tier 1 |
 
 10 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 28 Feb 2023 | [Commercialisation of disinformation and electoral interference services in the EU](https://www.europarl.europa.eu/doceo/document/E-9-2023-000670_EN.html) | E-9-2023-000670 | written question | free speech and civil liberties |
+| 30 Jun 2022 | [LGBTIQ rights during the FIFA Qatar World Cup](https://www.europarl.europa.eu/doceo/document/E-9-2022-002376_EN.html) | E-9-2022-002376 | written question | sex-based rights |
 
 ## Notes
 

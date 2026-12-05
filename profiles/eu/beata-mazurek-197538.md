@@ -18,7 +18,7 @@ Group spells, as the source dates them: ECR (2 July 2019 to 15 July 2024).
 
 - Column: **+** (with us): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2023-01-17; thin (only 1 evidence item on record). 2023-01-17 SPEECH (passage) Consumer protection in online video games: a European Single: "Mr President, thank you very much. Ladies and Gentlemen, On 10 November last year, a resolution on e" [stance pass +1: Opposes EU age and identity verification for video games as violating privacy, and backs parents' PEGI-based choices.; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (89)
 

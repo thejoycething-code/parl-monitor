@@ -4,7 +4,6 @@ European Union, European Parliament. From the parliamentary monitor's store; pos
 
 - **Party:** Group of the Progressive Alliance of Socialists and Democrats in the European Parliament; the MEP's current political group, as listed, not party at the vote, X6
 - **Constituency or region:** Latvia
-- **National party:** "Saskaņa" sociāldemokrātiskā partija (Saskaņa SDP)
 - **Status:** sitting, on the source's current list
 - **Source id:** `197810`
 
@@ -15,20 +14,20 @@ European Union, European Parliament. From the parliamentary monitor's store; pos
 
 Group spells, as the source dates them: S&D (2 July 2019 to now).
 
-Party spells, as the source dates them: "Saskaņa" sociāldemokrātiskā partija (Saskaņa SDP) (16 July 2024 to now).
+Party spells, as the source dates them: "Saskaņa" sociāldemokrātiskā partija (Saskaņa SDP) (16 July 2024 to 30 November 2026).
 
 ## 5CA placement
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on ePrivacy scanning derogation: fast-track request, Nigeria: persecution of Christians resolution, Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, ePrivacy derogation: exclude end-to-end encryption (Am 30), European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed by the majority of votes; latest on that side Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column; SHIFTING? their most recent vote (2026-10-08) went with us, after 7 of 9 earlier votes against; the column still follows the whole record; with us AGAINST their group on ePrivacy scanning derogation: fast-track request (39 of 119 Group of the Progressive Alliance of Socialists and Democrats in the European Parliament); against us, defying their group, on ePrivacy derogation: exclude end-to-end encryption (Am 30); with us AGAINST their group on Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2 of 86 Group of the Progressive Alliance of Socialists and Democrats in the European Parliament).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (932)
 
 Recorded positions (932): “against” 502, “favor” 416, “abstention” 14.
 By area (every vote): abortion: “favor” 130, “against” 61, “abstention” 3; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 39, “against” 2; sex-based rights: “favor” 79, “against” 54, “abstention” 4; parental rights and education: “favor” 52, “against” 7; free speech and civil liberties: “against” 430, “favor” 291, “abstention” 6; religious freedom: “against” 116, “favor” 66, “abstention” 3; marriage and family: “favor” 9, “against” 6; surrogacy and embryology: “favor” 2; prostitution and trafficking: “favor” 2; organ donation: “against” 10, “favor” 8, “abstention” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 917 vote(s): with their party's majority 803, against it 114.
-With us or against us, on the 89 recorded vote(s) with a verdict: with us 26, against us 63 (79 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 93 recorded vote(s) with a verdict: with us 27, against us 66 (83 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,10 +56,9 @@ The latest 20:
 
 912 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (4)
+## Committees and groups (3)
 
 - **Committees:** Budgets (BUDG) (Member, since 19 July 2024); Petitions (PETI) (Vice-Chair, since 23 July 2024); Transport and Tourism (TRAN) (Substitute, since 19 July 2024).
-- **Cross-party groups:** Intergroup on Traditional Minorities, National Communities and Languages (Member, since 29 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

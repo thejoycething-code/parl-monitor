@@ -17,8 +17,8 @@ Group spells, as the source dates them: PPE (2 July 2019 to 15 July 2024).
 ## 5CA placement
 
 - Column: **--** (against us, strongly): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
-- The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2022-07-04; conflicting (1 item point the other way). 2023-06-14 SPEECH (passage) Surrogacy in the EU - risks of exploitation and commercialis: "Madam President, Commissioner, ladies and gentlemen, few countries allow surrogacy in Europe, and th" [stance pass +2: Opposes exploitative and commercial surrogacy, urging EU action against women's exploitation by criminal networks.; automatic, not signed off]; 2022-07-04 SPEECH (passage) US Supreme Court decision to overturn abortion rights in the: "Madam President, Commissioner, a week ago, the US Supreme Court put an end to the almost 50-year-old" [stance pass -2: Calls the US ruling a serious regression for women's rights and urges EU action on abortion.; automatic, not signed off]; 2022-01-20 SPEECH (passage) Sexual and Reproductive Health and Rights in the European Un: "Madam President, Madam Vice-President, Minister, Simone Veil, first woman President of the European " [stance pass -1: Pushes for wider contraception access and criticises Poland's restrictions, though abortion is not mentioned.; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2022-07-04; conflicting (1 item point the other way). 2023-06-14 SPEECH (passage) Surrogacy in the EU - risks of exploitation and commercialis: "Madam President, Commissioner, ladies and gentlemen, few countries allow surrogacy in Europe, and th" [stance pass +2: Opposes exploitative and commercial surrogacy, urging EU action against women's exploitation by criminal networks.; automatic, not signed off]; 2022-07-04 SPEECH (passage) US Supreme Court decision to overturn abortion rights in the: "Madam President, Commissioner, a week ago, the US Supreme Court put an end to the almost 50-year-old" [stance pass -2: Calls the US ruling a serious regression for women's rights and urges EU action on abortion.; automatic, not signed off]; 2022-06-27 QUESTION Inclusion of the right to abortion in the Charter of Fundame: "Inclusion of the right to abortion in the Charter of Fundamental Rights" [stance pass -1: Asks about enshrining an abortion right in the EU Charter, leaning against the pro-life position.; automatic, not signed off].
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (26)
 
@@ -53,6 +53,12 @@ The latest 20:
 | 18 Jan 2024 | abstention | PPE (on the day, dated spells) | [Extending the list of EU crimes to hate speech and hate crime - A9-0377/2023 - Maite Pagazaurtundúa - After § 9 - Am 9; on: Extending the l…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-01-18-RCV_EN.html) | free speech and civil liberties, tier 2 |
 
 6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 27 Jun 2022 | [Inclusion of the right to abortion in the Charter of Fundamental Rights](https://www.europarl.europa.eu/doceo/document/E-9-2022-002301_EN.html) | E-9-2022-002301 | written question | abortion |
 
 ## Notes
 

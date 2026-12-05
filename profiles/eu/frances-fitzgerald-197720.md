@@ -18,7 +18,7 @@ Group spells, as the source dates them: PPE (2 July 2019 to 15 July 2024).
 
 - Column: **-** (against us): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2023-03-15; thin (only 1 evidence item on record). 2023-03-15 SPEECH (passage) Women activism - human rights defenders related to sexual an: "Madam President, human rights defenders should never be a target. Their work day in and day out is i" [stance pass -1: Champions sexual and reproductive health rights as human rights; leans against pro-life positions.; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (80)
 
@@ -53,6 +53,12 @@ The latest 20:
 | 11 Apr 2024 | against | PPE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 12; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
 60 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 12 Jul 2021 | [Violence against LGBTIQ persons during Tbilisi Pride and the ineffective response from the Georgian authorities](https://www.europarl.europa.eu/doceo/document/E-9-2021-003521_EN.html) | E-9-2021-003521 | written question | sex-based rights |
 
 ## Notes
 

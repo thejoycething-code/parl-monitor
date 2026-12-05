@@ -21,14 +21,14 @@ Party spells, as the source dates them: Nea Demokratia (N.D.) (16 July 2024 to n
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution; against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report. Placed by the majority of votes; latest on that side European Democracy Shield: special committee report (2026-09-15): read the acts, not the column.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (837)
 
 Recorded positions (837): “against” 428, “favor” 380, “abstention” 29.
 By area (every vote): abortion: “favor” 89, “against” 73, “abstention” 10; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 31, “against” 13, “abstention” 10; sex-based rights: “favor” 72, “against” 69, “abstention” 13; parental rights and education: “favor” 47, “against” 18, “abstention” 12; free speech and civil liberties: “against” 337, “favor” 298, “abstention” 23; religious freedom: “against” 115, “favor” 66, “abstention” 6; marriage and family: “against” 7, “favor” 6, “abstention” 2; prostitution and trafficking: “favor” 1; organ donation: “against” 16, “favor” 7.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 808 vote(s): with their party's majority 771, against it 37.
-With us or against us, on the 73 recorded vote(s) with a verdict: with us 18, against us 55 (63 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 84 recorded vote(s) with a verdict: with us 26, against us 58 (74 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,10 +57,9 @@ The latest 20:
 
 817 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (6)
+## Committees and groups (4)
 
 - **Committees:** Budgetary Control (CONT) (Member, since 19 July 2024); Budgets (BUDG) (Member, since 19 July 2024); Economic and Monetary Affairs (ECON) (Member, since 19 July 2024); Special Committee on the Housing Crisis in the European Union (HOUS) (Substitute, since 23 January 2025).
-- **Cross-party groups:** Intergroup on Seas, Rivers, Islands and Coastal Areas (SEARICA) (Member, since 4 February 2025); Intergroup on the Future of Education and Skills for a Competitive Europe (Member, since 29 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

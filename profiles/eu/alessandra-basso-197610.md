@@ -18,7 +18,7 @@ Group spells, as the source dates them: ID (2 July 2019 to 15 July 2024).
 
 - Column: **++** (with us, strongly): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2023-05-09; thin (only 1 evidence item on record). 2023-05-09 SPEECH (passage) Council of Europe Convention on preventing and combating vio: "I hope I understood your French well because there was no translation here. However, gender ideology" [stance pass +2: Says gender ideology and LGBT ideas must not be introduced into schools, aligning with CitizenGO's parental rights posit; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (69)
 

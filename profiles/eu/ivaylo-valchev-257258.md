@@ -21,14 +21,14 @@ Party spells, as the source dates them: There Is Such a People (ITN) (16 July 20
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), European Democracy Shield: special committee report, Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2), Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3). Placed by the majority of votes; latest on that side Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2026-10-08): read the acts, not the column.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (1001)
 
 Recorded positions (1001): “favor” 496, “against” 396, “abstention” 109.
 By area (every vote): abortion: “against” 79, “favor” 69, “abstention” 48; assisted dying: “favor” 2, “abstention” 1; conversion practices: “against” 29, “abstention” 15, “favor” 7; sex-based rights: “favor” 71, “against” 56, “abstention” 26; parental rights and education: “against” 41, “abstention” 20, “favor” 20; free speech and civil liberties: “favor” 393, “against” 305, “abstention” 74; religious freedom: “favor” 126, “against” 68, “abstention” 20; marriage and family: “against” 8, “favor” 7; prostitution and trafficking: “favor” 1; organ donation: “against” 16, “favor” 7.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 890 vote(s): with their party's majority 851, against it 39.
-With us or against us, on the 76 recorded vote(s) with a verdict: with us 58, against us 18 (65 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 891 vote(s): with their party's majority 851, against it 40.
+With us or against us, on the 91 recorded vote(s) with a verdict: with us 65, against us 26 (80 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

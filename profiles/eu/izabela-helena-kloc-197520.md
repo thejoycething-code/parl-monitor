@@ -18,7 +18,7 @@ Group spells, as the source dates them: ECR (2 July 2019 to 15 July 2024).
 
 - Column: **++** (with us, strongly): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2021-10-07; thin (only 1 evidence item on record). 2021-10-07 SPEECH (passage) Human rights situation in Myanmar, including the situation o: "Mr President, thank you very much. Commissioner, I'm sorry. The ongoing civil war in Myanmar is caus" [stance pass +2: Highlights persecution of Christians in Myanmar and criticises EU delay on religious freedom envoy.; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (85)
 
@@ -53,6 +53,12 @@ The latest 20:
 | 11 Apr 2024 | favor | ECR (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 11; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
 65 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 5 May 2021 | [The inclusion of abortion in the post-Cotonou partnership agreement](https://www.europarl.europa.eu/doceo/document/P-9-2021-002433_EN.html) | P-9-2021-002433 | priority question | abortion |
 
 ## Notes
 

@@ -16,9 +16,9 @@ Group spells, as the source dates them: Verts/ALE (2 July 2019 to 15 July 2024).
 
 ## 5CA placement
 
-- Column: **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off.
-- The grid's comment: AUTOMATIC (3 with, 9 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- Column: **-** (against us): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
+- The grid's comment: SPEECH READING: placed by a question reading (stance pass, automatic, not signed off), 2022-10-17; thin (only 1 evidence item on record). 2022-10-17 QUESTION Legal protection for rainbow families exercising free moveme: "Legal protection for rainbow families exercising free movement, in particular the Baby Sara case" [stance pass -1: Seeks legal protection for rainbow families under free movement, leaning against marriage and family positions.; automatic, not signed off].
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (90)
 
@@ -53,6 +53,12 @@ The latest 20:
 | 11 Apr 2024 | against | Verts/ALE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 12; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
 70 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 17 Oct 2022 | [Legal protection for rainbow families exercising free movement, in particular the Baby Sara case](https://www.europarl.europa.eu/doceo/document/O-9-2022-000045_EN.html) | O-9-2022-000045 | oral question | marriage and family |
 
 ## Notes
 

@@ -21,14 +21,14 @@ Party spells, as the source dates them: Rassemblement national (RN) (16 July 202
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report, Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3). Placed by the majority of votes; latest on that side Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2026-10-08): read the acts, not the column.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (1106)
 
 Recorded positions (1106): “favor” 616, “against” 355, “abstention” 135.
 By area (every vote): abortion: “favor” 132, “against” 64, “abstention” 40; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 25, “abstention” 15, “against” 15; sex-based rights: “favor” 98, “against” 46, “abstention” 24; parental rights and education: “favor” 42, “abstention” 24, “against” 20; free speech and civil liberties: “favor” 445, “against” 281, “abstention” 97; religious freedom: “favor” 147, “against” 48, “abstention” 21; marriage and family: “favor” 10, “against” 4, “abstention” 1; surrogacy and embryology: “abstention” 1, “against” 1; prostitution and trafficking: “favor” 2; organ donation: “favor” 14, “against” 6, “abstention” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 969 vote(s): with their party's majority 920, against it 49.
-With us or against us, on the 89 recorded vote(s) with a verdict: with us 68, against us 21 (80 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 105 recorded vote(s) with a verdict: with us 78, against us 27 (96 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,13 +57,14 @@ The latest 20:
 
 1086 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (3)
+## Questions on our ground (4)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 1 Sep 2026 | [Publication of government censorship requests on social media](https://www.europarl.europa.eu/doceo/document/E-10-2026-003424_EN.html) | E-10-2026-003424 | written question | free speech and civil liberties |
 | 27 Aug 2026 | [Summer 2026: the summer of cultural censorship by far-left extremists](https://www.europarl.europa.eu/doceo/document/E-10-2026-003356_EN.html) | E-10-2026-003356 | written question | free speech and civil liberties |
 | 20 Apr 2023 | [Funding of an Islamist association under the Erasmus+ programme](https://www.europarl.europa.eu/doceo/document/E-9-2023-001304_EN.html) | E-9-2023-001304 | written question | free speech and civil liberties |
+| 27 May 2021 | [Commission funding for Islamist association](https://www.europarl.europa.eu/doceo/document/E-9-2021-002816_EN.html) | E-9-2021-002816 | written question | free speech and civil liberties |
 
 ## Committees and groups (2)
 

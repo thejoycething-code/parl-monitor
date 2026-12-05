@@ -18,7 +18,7 @@ Group spells, as the source dates them: S&D (2 July 2019 to 15 July 2024).
 
 - Column: **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off.
 - The grid's comment: AUTOMATIC (1 with, 1 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (21)
 
@@ -53,6 +53,12 @@ The latest 20:
 | 18 Jan 2024 | favor | S&D (on the day, dated spells) | [Extending the list of EU crimes to hate speech and hate crime - A9-0377/2023 - Maite Pagazaurtundúa - Motion for a resolution (text as a wh…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-01-18-RCV_EN.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 
 1 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 1 Sep 2021 | [2021 Rule of Law Report on Bulgaria](https://www.europarl.europa.eu/doceo/document/E-9-2021-004018_EN.html) | E-9-2021-004018 | written question | free speech and civil liberties |
 
 ## Notes
 

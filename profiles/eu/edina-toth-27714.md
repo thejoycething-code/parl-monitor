@@ -18,7 +18,7 @@ Group spells, as the source dates them: PPE (2 July 2019 to 4 March 2021); NI (5
 
 - Column: **++** (with us, strongly): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2022-02-15; thin (only 1 evidence item on record). 2022-02-15 SPEECH (passage) Tackling non-tariff and non-tax barriers in the single marke: "Mr. President, please. The title of the report on the elimination of non-tariff and non-tax barriers" [stance pass +2: Defends Hungary's child protection law and opposes gender ideology pushed into EU single-market report.; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (90)
 

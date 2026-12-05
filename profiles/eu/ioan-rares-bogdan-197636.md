@@ -21,14 +21,14 @@ Party spells, as the source dates them: Partidul Naţional Liberal (PNL) (16 Jul
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution; against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report. Placed by the majority of votes; latest on that side European Democracy Shield: special committee report (2026-09-15): read the acts, not the column.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (734)
 
 Recorded positions (734): “against” 408, “favor” 303, “abstention” 23.
 By area (every vote): abortion: “favor” 85, “against” 81, “abstention” 15; conversion practices: “favor” 30, “against” 13, “abstention” 11; sex-based rights: “against” 81, “favor” 62, “abstention” 12; parental rights and education: “favor” 44, “against” 15, “abstention” 11; free speech and civil liberties: “against” 311, “favor” 222, “abstention” 19; religious freedom: “against” 113, “favor” 38; marriage and family: “against” 3, “favor” 2; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 1; organ donation: “against” 16, “favor” 7.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 711 vote(s): with their party's majority 686, against it 25.
-With us or against us, on the 74 recorded vote(s) with a verdict: with us 17, against us 57 (66 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 84 recorded vote(s) with a verdict: with us 23, against us 61 (76 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,17 +57,17 @@ The latest 20:
 
 714 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (2)
+## Questions on our ground (3)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 2 Oct 2026 | [Clarifications on child protection measures in the proposed KIDS Act](https://www.europarl.europa.eu/doceo/document/E-10-2026-003981_EN.html) | E-10-2026-003981 | written question | parental rights and education |
 | 11 Aug 2026 | [Shortcomings in the application of the Digital Services Act in cases where disinformation goes viral pose a risk to citizens’ safety](https://www.europarl.europa.eu/doceo/document/E-10-2026-003251_EN.html) | E-10-2026-003251 | written question | free speech and civil liberties |
+| 9 Jan 2023 | [Measures to combat disinformation](https://www.europarl.europa.eu/doceo/document/E-9-2023-000032_EN.html) | E-9-2023-000032 | written question | free speech and civil liberties |
 
-## Committees and groups (7)
+## Committees and groups (6)
 
 - **Committees:** Civil Liberties, Justice and Home Affairs (LIBE) (Member, since 19 July 2024); Culture and Education (CULT) (Substitute, since 19 July 2024); Environment, Climate and Food Safety (ENVI) (Member, since 27 April 2026); Foreign Affairs (AFET) (Vice-Chair, since 23 July 2024); Petitions (PETI) (Substitute, since 19 July 2024); Special Committee on the European Democracy Shield (EUDS) (Member, since 23 January 2025).
-- **Cross-party groups:** **Intergroup on Children’s Rights (Member, since 19 February 2025)** (on our ground: the Intergroup on Children's Rights).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

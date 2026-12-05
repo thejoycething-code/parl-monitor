@@ -18,7 +18,7 @@ Group spells, as the source dates them: PPE-DE (20 July 2004 to 13 July 2009); P
 
 - Column: **++** (with us, strongly): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2022-10-03; thin (only 1 evidence item on record). 2022-10-03 SPEECH (passage) The EU's actions in the field of freedom of religion or beli: "Madam President, I'm sorry. Commissioner, I'm sorry. Mr. Secretary of State! Today we are talking ab" [stance pass +2: Criticises EU declarations lacking concrete action on religious freedom violations; urges reporting and accountability.; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (74)
 

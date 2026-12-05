@@ -21,14 +21,14 @@ Party spells, as the source dates them: Socijaldemokratska partija Hrvatske (SDP
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on ePrivacy scanning derogation: fast-track request, Nigeria: persecution of Christians resolution, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30); against us on SDG resolution (2026 High-Level Political Forum), Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, European Democracy Shield: special committee report, Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte). Placed by the majority of votes; latest on that side Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2026-10-08): read the acts, not the column; with us AGAINST their group on ePrivacy scanning derogation: fast-track request (39 of 119 Group of the Progressive Alliance of Socialists and Democrats in the European Parliament); with us AGAINST their group on ePrivacy derogation: rejection proposal (Left, Greens, ESN) (32 of 95 Group of the Progressive Alliance of Socialists and Democrats in the European Parliament).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (811)
 
 Recorded positions (811): “favor” 437, “against” 349, “abstention” 25.
 By area (every vote): abortion: “favor” 60, “against” 14, “abstention” 1; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 32, “against” 3; sex-based rights: “favor” 71, “against” 46, “abstention” 9; parental rights and education: “favor” 53, “against” 6; free speech and civil liberties: “favor” 353, “against” 309, “abstention” 20; religious freedom: “against” 91, “favor” 37, “abstention” 6; marriage and family: “favor” 9, “against” 6; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 1; organ donation: “favor” 15, “abstention” 4, “against” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 785 vote(s): with their party's majority 752, against it 33.
-With us or against us, on the 78 recorded vote(s) with a verdict: with us 20, against us 58 (68 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 92 recorded vote(s) with a verdict: with us 27, against us 65 (82 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

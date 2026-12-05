@@ -18,7 +18,7 @@ Group spells, as the source dates them: Renew (2 July 2019 to 15 July 2024).
 
 - Column: **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off.
 - The grid's comment: AUTOMATIC (2 with, 7 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (62)
 
@@ -54,11 +54,13 @@ The latest 20:
 
 42 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (1)
+## Questions on our ground (3)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 22 Sep 2023 | [Illegal use of artificial intelligence to create deepfakes depicting sexual content of minors](https://www.europarl.europa.eu/doceo/document/E-9-2023-002788_EN.html) | E-9-2023-002788 | written question | free speech and civil liberties |
+| 12 May 2021 | [Infringement of freedom of expression by social media channel Facebook](https://www.europarl.europa.eu/doceo/document/E-9-2021-002547_EN.html) | E-9-2021-002547 | written question | free speech and civil liberties |
+| 20 Apr 2021 | [Freedom of expression in Venezuela: the <em>El Nacional</em> ruling](https://www.europarl.europa.eu/doceo/document/E-9-2021-002141_EN.html) | E-9-2021-002141 | written question | free speech and civil liberties |
 
 ## Notes
 

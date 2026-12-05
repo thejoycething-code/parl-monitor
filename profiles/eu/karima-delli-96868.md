@@ -18,7 +18,7 @@ Group spells, as the source dates them: Verts/ALE (14 July 2009 to 15 July 2024)
 
 - Column: **-** (against us): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2023-06-14; thin (only 1 evidence item on record). 2023-06-14 SPEECH (passage) Surrogacy in the EU - risks of exploitation and commercialis: "Madam President, ladies and gentlemen, I will tell you as I think: The European Parliament is the pl" [stance pass -1: Defends surrogacy as a family-building right for LGBT families and criticises ECR's opposition.; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (55)
 

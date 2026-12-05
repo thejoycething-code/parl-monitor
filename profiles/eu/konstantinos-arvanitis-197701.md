@@ -21,14 +21,14 @@ Party spells, as the source dates them: Coalition of the Radical Left (SYRIZA) (
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: NOT A CHAMPION: ++ needs 3 speeches, questions or motions/bills of their own on our side; this member has 0, so +.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (722)
 
 Recorded positions (722): “favor” 381, “against” 307, “abstention” 34.
 By area (every vote): abortion: “favor” 128, “against” 45, “abstention” 3; assisted dying: “abstention” 1, “against” 1, “favor” 1; conversion practices: “favor” 48, “against” 4; sex-based rights: “favor” 74, “against” 43, “abstention” 12; parental rights and education: “favor” 68, “against” 6, “abstention” 1; free speech and civil liberties: “favor” 255, “against” 251, “abstention” 29; religious freedom: “against” 100, “favor” 57, “abstention” 12; marriage and family: “against” 5, “favor” 5; surrogacy and embryology: “against” 1; prostitution and trafficking: “against” 1; organ donation: “favor” 19, “against” 3, “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 688 vote(s): with their party's majority 682, against it 6.
-With us or against us, on the 57 recorded vote(s) with a verdict: with us 12, against us 45 (56 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 67 recorded vote(s) with a verdict: with us 17, against us 50 (66 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

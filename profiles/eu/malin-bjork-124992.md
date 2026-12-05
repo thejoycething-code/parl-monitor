@@ -18,7 +18,7 @@ Group spells, as the source dates them: GUE/NGL (1 July 2014 to 17 December 2020
 
 - Column: **++** (with us, strongly): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2023-06-14; conflicting (2 items point the other way). 2023-06-14 SPEECH (passage) Surrogacy in the EU - risks of exploitation and commercialis: "Madam President, first of all, let me be clear, there are many ways to make a family and have kids: " [stance pass +2: Denounces the surrogacy industry as commodification of women and children, clearly opposing commercial surrogacy.; automatic, not signed off]; 2022-06-08 SPEECH (passage) Global threats to abortion rights: the possible overturn of : "Madam President, if unwanted pregnancies was something that happened to men, we would have an aborti" [stance pass -2: Opposes abortion bans in US, Poland and Malta, framing them as control of women's lives.; automatic, not signed off]; 2022-01-20 SPEECH (passage) Sexual and Reproductive Health and Rights in the European Un: "Madam President, electing an EPP Chair that has a poor voting track record on sexual and reproductiv" [stance pass -2: Criticises EPP's record on abortion rights and backs women's right to decide over their bodies.; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (80)
 

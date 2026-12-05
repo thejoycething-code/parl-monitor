@@ -21,14 +21,14 @@ Party spells, as the source dates them: VOX (16 July 2024 to now).
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: NOT A CHAMPION: ++ needs 3 speeches, questions or motions/bills of their own on our side; this member has 0, so +; with us AGAINST their group on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2) (26 of 61 Patriots for Europe Group); with us AGAINST their group on Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3) (20 of 58 Patriots for Europe Group).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (1030)
 
 Recorded positions (1030): “favor” 488, “against” 451, “abstention” 91.
 By area (every vote): abortion: “against” 122, “favor” 59, “abstention” 21; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 43, “abstention” 6, “favor” 6; sex-based rights: “against” 69, “favor” 63, “abstention” 20; parental rights and education: “against” 60, “favor” 15, “abstention” 10; free speech and civil liberties: “favor” 397, “against” 338, “abstention” 60; religious freedom: “favor” 132, “against” 69, “abstention” 11; marriage and family: “favor” 10, “against” 4, “abstention” 1; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “favor” 1; organ donation: “abstention” 10, “against” 9, “favor” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 937 vote(s): with their party's majority 867, against it 70.
-With us or against us, on the 96 recorded vote(s) with a verdict: with us 84, against us 12 (85 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 111 recorded vote(s) with a verdict: with us 94, against us 17 (100 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

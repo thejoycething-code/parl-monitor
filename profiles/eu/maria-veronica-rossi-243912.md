@@ -18,7 +18,7 @@ Group spells, as the source dates them: ID (6 April 2023 to 28 April 2024); NI (
 
 - Column: **++** (with us, strongly): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2024-01-17; thin (only 1 evidence item on record). 2024-01-17 SPEECH (passage) Gender aspects of the rising cost of living and the impact o: "Madam President, ladies and gentlemen, we all recognise the gravity of the situation, but I would li" [stance pass +2: Rejects gender ideology in an EU report and opposes a proposed European Gender Coordinator post.; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (51)
 

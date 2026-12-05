@@ -21,14 +21,14 @@ Party spells, as the source dates them: Se Acabó la Fiesta (SALF) (16 July 2024
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: NOT A CHAMPION: ++ needs 3 speeches, questions or motions/bills of their own on our side; this member has 0, so +; with us AGAINST their group on ePrivacy derogation: final rejection proposal (Rule 68(4)) (28 of 58 European Conservatives and Reformists Group).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (1032)
 
 Recorded positions (1032): “favor” 504, “against” 420, “abstention” 108.
 By area (every vote): abortion: “against” 104, “favor” 67, “abstention” 32; assisted dying: “favor” 2, “abstention” 1; conversion practices: “against” 38, “abstention” 9, “favor” 7; sex-based rights: “favor” 65, “against” 62, “abstention” 28; parental rights and education: “against” 51, “favor” 17, “abstention” 14; free speech and civil liberties: “favor” 403, “against” 318, “abstention” 81; religious freedom: “favor” 124, “against” 70, “abstention” 20; marriage and family: “against” 8, “favor” 7; prostitution and trafficking: “favor” 1; organ donation: “against” 15, “favor” 8.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 923 vote(s): with their party's majority 883, against it 40.
-With us or against us, on the 90 recorded vote(s) with a verdict: with us 73, against us 17 (81 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 106 recorded vote(s) with a verdict: with us 80, against us 26 (97 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

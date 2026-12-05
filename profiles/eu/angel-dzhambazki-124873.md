@@ -17,8 +17,8 @@ Group spells, as the source dates them: ECR (1 July 2014 to 15 July 2024).
 ## 5CA placement
 
 - Column: **++** (with us, strongly): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
-- The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2023-05-10; consistent (2 items). 2023-05-10 SPEECH (passage) Council of Europe Convention on preventing and combating vio: "Madam President, I voted very strongly against this report, which must, and after the vote of the Eu" [stance pass +2: Votes strongly against Istanbul Convention, rejecting gender ideology imposed under the guise of women's rights.; automatic, not signed off]; 2023-02-14 SPEECH (passage) Council of Europe Convention on preventing and combating vio: "Mr President, the Istanbul Convention does not solve the problems of violence against women. Violenc" [stance pass +2: Opposes the Istanbul Convention as gender ideology; defends single-sex sports and changing rooms.; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2023-05-10; consistent (2 items). 2023-05-10 SPEECH (passage) Council of Europe Convention on preventing and combating vio: "Madam President, I voted very strongly against this report, which must, and after the vote of the Eu" [stance pass +2: Votes strongly against Istanbul Convention, rejecting gender ideology imposed under the guise of women's rights.; automatic, not signed off]; 2023-02-14 SPEECH (passage) Council of Europe Convention on preventing and combating vio: "Mr President, the Istanbul Convention does not solve the problems of violence against women. Violenc" [stance pass +2: Opposes the Istanbul Convention as gender ideology; defends single-sex sports and changing rooms.; automatic, not signed off]; 2022-07-05 QUESTION Hate speech from members of the Levitsa political party: "Hate speech from members of the Levitsa political party" [stance pass +0: Title only: concerns hate speech by a party's members; framing shows no clear free speech direction.; automatic, not signed off].
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (79)
 
@@ -53,6 +53,18 @@ The latest 20:
 | 11 Apr 2024 | favor | ECR (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 12; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
 59 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (7)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 5 Jul 2022 | [Hate speech from members of the Levitsa political party](https://www.europarl.europa.eu/doceo/document/E-9-2022-002445_EN.html) | E-9-2022-002445 | written question | free speech and civil liberties |
+| 22 Apr 2022 | [Hate speech by North Macedonia state officials](https://www.europarl.europa.eu/doceo/document/E-9-2022-001548_EN.html) | E-9-2022-001548 | written question | free speech and civil liberties |
+| 22 Apr 2022 | [Hate speech targeting Bulgarians at the opening of a Bulgarian cultural centre in the town of Bitola](https://www.europarl.europa.eu/doceo/document/E-9-2022-001547_EN.html) | E-9-2022-001547 | written question | free speech and civil liberties |
+| 15 Mar 2022 | [Hate speech in the Skopje media - article entitled ‘Bulgarian Bug∗ers’ published on an Internet portal](https://www.europarl.europa.eu/doceo/document/E-9-2022-001030_EN.html) | E-9-2022-001030 | written question | free speech and civil liberties |
+| 8 Nov 2021 | [Hate speech against Bulgaria and the Bulgarian community during local election campaigning in the Republic of North Macedonia](https://www.europarl.europa.eu/doceo/document/E-9-2021-005016_EN.html) | E-9-2021-005016 | written question | free speech and civil liberties |
+| 22 Jul 2021 | [Hate crime against the Bulgarian community in the Republic of North Macedonia](https://www.europarl.europa.eu/doceo/document/E-9-2021-003707_EN.html) | E-9-2021-003707 | written question | free speech and civil liberties |
+| 12 Jan 2021 | [Censorship and restriction of freedom of speech](https://www.europarl.europa.eu/doceo/document/P-9-2021-000128_EN.html) | P-9-2021-000128 | priority question | free speech and civil liberties |
 
 ## Notes
 

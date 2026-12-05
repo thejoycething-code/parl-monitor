@@ -5583,7 +5583,7 @@
       "sha256": "055ff9aa3327e3dac896e50c0eeb2114f6584e488e1c70ddb41cf7f1cdd0c8ad"
     },
     "2026-12-05": {
-      "bytes": 144892302,
+      "bytes": 146304838,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -5643,6 +5643,8 @@
         "es-regions",
         "es-rollcalls",
         "esr-members",
+        "eu-amendment-text",
+        "eu-ministers",
         "fr-chamber",
         "fr-rollcalls",
         "hn-rollcalls",
@@ -5690,11 +5692,11 @@
         "us-senate-record",
         "uy-rollcalls"
       ],
-      "files": 12670,
-      "parts": 16,
+      "files": 13282,
+      "parts": 17,
       "published_by": "local",
-      "published_utc": "2026-12-05T10:24:18Z",
-      "sha256": "51b11a6fece96257102f2d31fd42efebaee96f9be019190ad473a3af95a9ec44"
+      "published_utc": "2026-12-05T12:06:07Z",
+      "sha256": "63eb5a7380ad50d9678e036a15bae05e9d6132a8e78a465bdd71ddeb3225c1f5"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

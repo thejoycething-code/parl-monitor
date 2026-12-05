@@ -18,7 +18,7 @@ Group spells, as the source dates them: ECR (2 July 2019 to 19 May 2021); Renew 
 
 - Column: **--** (against us, strongly): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2023-02-14; thin (only 1 evidence item on record). 2023-02-14 SPEECH (passage) Council of Europe Convention on preventing and combating vio: "Madam President, we are flying to the moon and we are about to make Mars a holiday destination. Toda" [stance pass -2: Mocks gender-ideology opponents and urges EU action against countries that rejected the Istanbul Convention.; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (49)
 
@@ -53,6 +53,12 @@ The latest 20:
 | 28 Feb 2024 | favor | Renew (on the day, dated spells) | [Report on the Commission’s 2023 Rule of Law report - A9-0025/2024 - Sophia in 't Veld - § 67/3: ‘believes that the right to safe and legal…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-02-28-RCV_EN.html) | free speech and civil liberties, tier 2 |
 
 29 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 10 Nov 2021 | [Addressing online child sexual abuse and end-to-end encryption](https://www.europarl.europa.eu/doceo/document/P-9-2021-005062_EN.html) | P-9-2021-005062 | priority question | parental rights and education, free speech and civil liberties |
 
 ## Notes
 

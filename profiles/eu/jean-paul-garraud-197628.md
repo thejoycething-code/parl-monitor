@@ -21,14 +21,14 @@ Party spells, as the source dates them: Rassemblement national (RN) (16 July 202
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report, Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3). Placed by the majority of votes; latest on that side Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2026-10-08): read the acts, not the column.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (976)
 
 Recorded positions (976): “favor” 537, “against” 326, “abstention” 113.
 By area (every vote): abortion: “favor” 109, “against” 59, “abstention” 36; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 25, “against” 15, “abstention” 14; sex-based rights: “favor” 98, “against” 46, “abstention” 23; parental rights and education: “favor” 37, “abstention” 20, “against” 19; free speech and civil liberties: “favor” 403, “against” 260, “abstention” 83; religious freedom: “favor” 136, “against” 47, “abstention” 19; marriage and family: “favor” 10, “against” 4, “abstention” 1; surrogacy and embryology: “abstention” 1, “against” 1; prostitution and trafficking: “favor” 2; organ donation: “favor” 14, “against” 6, “abstention” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 861 vote(s): with their party's majority 819, against it 42.
-With us or against us, on the 81 recorded vote(s) with a verdict: with us 64, against us 17 (72 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 95 recorded vote(s) with a verdict: with us 73, against us 22 (86 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,7 +57,7 @@ The latest 20:
 
 956 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (6)
+## Questions on our ground (11)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -67,6 +67,11 @@ The latest 20:
 | 3 Jul 2023 | [Special Envoy for the promotion of freedom of religion or belief outside the EU](https://www.europarl.europa.eu/doceo/document/E-9-2023-002093_EN.html) | E-9-2023-002093 | written question | religious freedom |
 | 20 Apr 2023 | [Recognition by the Council of Europe’s rapid rate of demographic change](https://www.europarl.europa.eu/doceo/document/E-9-2023-001309_EN.html) | E-9-2023-001309 | written question | marriage and family |
 | 31 Jan 2023 | [How does the Commission intend to revive European birth rates?](https://www.europarl.europa.eu/doceo/document/P-9-2023-000288_EN.html) | P-9-2023-000288 | priority question | marriage and family |
+| 25 Oct 2022 | [Will the Commission stop financing the European Muslim Union, an NGO with Islamist ties?](https://www.europarl.europa.eu/doceo/document/E-9-2022-003493_EN.html) | E-9-2022-003493 | written question | free speech and civil liberties |
+| 16 Mar 2022 | [Surge in anti-Christian hate crime in Europe and in France](https://www.europarl.europa.eu/doceo/document/E-9-2022-001070_EN.html) | E-9-2022-001070 | written question | free speech and civil liberties |
+| 14 Dec 2021 | [Surge in anti-Christian hate crime in Europe and in France](https://www.europarl.europa.eu/doceo/document/E-9-2021-005548_EN.html) | E-9-2021-005548 | written question | free speech and civil liberties |
+| 17 Jun 2021 | [Suppressing the freedom of expression on the origins of COVID-19](https://www.europarl.europa.eu/doceo/document/E-9-2021-003193_EN.html) | E-9-2021-003193 | written question | free speech and civil liberties |
+| 7 May 2021 | [European Parliamentary Forum for Sexual & Reproductive Rights (EPF)](https://www.europarl.europa.eu/doceo/document/E-9-2021-002461_EN.html) | E-9-2021-002461 | written question | abortion |
 
 ## Committees and groups (1)
 

@@ -21,14 +21,14 @@ Party spells, as the source dates them: Partij voor de Vrijheid (PVV) (16 July 2
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: NOT A CHAMPION: ++ needs 3 speeches, questions or motions/bills of their own on our side; this member has 1, so +.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (1031)
 
 Recorded positions (1031): “against” 483, “favor” 471, “abstention” 77.
 By area (every vote): abortion: “against” 122, “favor” 57, “abstention” 21; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 49, “favor” 4; sex-based rights: “against” 84, “favor” 61, “abstention” 9; parental rights and education: “against” 64, “favor” 16, “abstention” 3; free speech and civil liberties: “against” 383, “favor” 361, “abstention” 53; religious freedom: “favor” 124, “against” 74, “abstention” 11; marriage and family: “against” 7, “favor” 6, “abstention” 2; surrogacy and embryology: “against” 1; prostitution and trafficking: “favor” 1; organ donation: “favor” 20, “abstention” 2, “against” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 953 vote(s): with their party's majority 876, against it 77.
-With us or against us, on the 94 recorded vote(s) with a verdict: with us 84, against us 10 (83 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 109 recorded vote(s) with a verdict: with us 93, against us 16 (98 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

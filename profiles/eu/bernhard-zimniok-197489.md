@@ -18,7 +18,7 @@ Group spells, as the source dates them: ID (2 July 2019 to 22 May 2024); NI (23 
 
 - Column: **++** (with us, strongly): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2024-02-07; thin (only 1 evidence item on record). 2024-02-07 SPEECH (passage) The fight against hate speech and disinformation: responsibi: "Mr President! During Corona, we saw clearly how dissenting opinions from the mainstream were defamed" [stance pass +2: Defends free expression and warns against state censorship of dissenting views on social media.; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (86)
 

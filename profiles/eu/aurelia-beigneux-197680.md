@@ -18,7 +18,7 @@ Group spells, as the source dates them: ID (2 July 2019 to 15 July 2024).
 
 - Column: **+** (with us): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
 - The grid's comment: SPEECH READING: placed by a question reading (stance pass, automatic, not signed off), 2023-05-30; thin (only 1 evidence item on record). 2023-05-30 QUESTION Pornography - a scourge for adolescents: "Pornography - a scourge for adolescents" [stance pass +1: Calls pornography a scourge for adolescents; protective concern for minors that leans towards family-values positions.; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (60)
 
@@ -54,11 +54,12 @@ The latest 20:
 
 40 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (1)
+## Questions on our ground (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 30 May 2023 | [Pornography - a scourge for adolescents](https://www.europarl.europa.eu/doceo/document/E-9-2023-001719_EN.html) | E-9-2023-001719 | written question | free speech and civil liberties |
+| 11 Mar 2021 | [Human trafficking in Libya: the European Union is encouraging slavery](https://www.europarl.europa.eu/doceo/document/E-9-2021-001391_EN.html) | E-9-2021-001391 | written question | prostitution and trafficking |
 
 ## Notes
 

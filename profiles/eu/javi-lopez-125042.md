@@ -21,14 +21,14 @@ Party spells, as the source dates them: Partit dels Socialistes de Catalunya (PS
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on Nigeria: persecution of Christians resolution; against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2), Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte). Placed by the majority of votes; latest on that side Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2026-10-08): read the acts, not the column; against us, defying their group, on ePrivacy derogation: exclude end-to-end encryption (Am 30).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (814)
 
 Recorded positions (814): “favor” 429, “against” 367, “abstention” 18.
 By area (every vote): abortion: “favor” 74, “against” 12; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 47, “against” 2; sex-based rights: “favor” 68, “against” 11; parental rights and education: “favor” 74, “against” 6; free speech and civil liberties: “favor” 336, “against” 318, “abstention” 12; religious freedom: “against” 66, “favor” 35, “abstention” 5; marriage and family: “favor” 9, “against” 6; surrogacy and embryology: “favor” 2; prostitution and trafficking: “favor” 2; organ donation: “against” 8, “favor” 8, “abstention” 6.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 796 vote(s): with their party's majority 779, against it 17.
-With us or against us, on the 89 recorded vote(s) with a verdict: with us 18, against us 71 (76 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 103 recorded vote(s) with a verdict: with us 26, against us 77 (90 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,6 +56,13 @@ The latest 20:
 | 25 Nov 2026 | against | S&D (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 8, al…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
 794 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 23 Jan 2023 | [Rights of trans people and rainbow families in Poland](https://www.europarl.europa.eu/doceo/document/E-9-2023-000189_EN.html) | E-9-2023-000189 | written question | marriage and family |
+| 25 Jun 2021 | [‘Parental pin’ - veto of LGBTIQ educational content at schools in Murcia (Spain)](https://www.europarl.europa.eu/doceo/document/P-9-2021-003328_EN.html) | P-9-2021-003328 | priority question | sex-based rights |
 
 ## Committees and groups (3)
 

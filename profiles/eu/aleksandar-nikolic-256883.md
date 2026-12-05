@@ -21,14 +21,14 @@ Party spells, as the source dates them: Rassemblement national (RN) (16 July 202
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on European Democracy Shield: special committee report, Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on ePrivacy scanning derogation: fast-track request. Placed by the majority of votes; latest on that side Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2026-10-08): read the acts, not the column; against us, defying their group, on ePrivacy scanning derogation: fast-track request.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (885)
 
 Recorded positions (885): “favor” 474, “against” 298, “abstention” 113.
 By area (every vote): abortion: “favor” 103, “against” 48, “abstention” 34; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 24, “abstention” 15, “against” 14; sex-based rights: “favor” 74, “against” 36, “abstention” 24; parental rights and education: “favor” 32, “abstention” 23, “against” 16; free speech and civil liberties: “favor” 362, “against” 249, “abstention” 84; religious freedom: “favor” 132, “against” 45, “abstention” 19; marriage and family: “favor” 5, “against” 4, “abstention” 1; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “favor” 1; organ donation: “favor” 14, “against” 6, “abstention” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 770 vote(s): with their party's majority 723, against it 47.
-With us or against us, on the 66 recorded vote(s) with a verdict: with us 50, against us 16 (63 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 79 recorded vote(s) with a verdict: with us 59, against us 20 (76 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

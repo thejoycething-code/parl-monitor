@@ -21,14 +21,14 @@ Party spells, as the source dates them: Independent (Ind.) (16 July 2024 to 21 O
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution, Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed by the majority of votes; latest on that side Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column; SHIFTING? their most recent vote (2026-10-08) went with us, after 10 of 12 earlier votes against; the column still follows the whole record.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (928)
 
 Recorded positions (928): “against” 503, “favor” 377, “abstention” 48.
 By area (every vote): abortion: “favor” 100, “against” 64, “abstention” 36; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 40, “abstention” 7, “against” 6; sex-based rights: “favor” 77, “against” 69, “abstention” 7; parental rights and education: “favor” 59, “against” 8, “abstention” 7; free speech and civil liberties: “against” 408, “favor” 280, “abstention” 16; religious freedom: “against” 143, “favor” 55, “abstention” 16; marriage and family: “abstention” 2, “against” 2, “favor” 1; prostitution and trafficking: “favor” 1; organ donation: “against” 16, “favor” 7.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 880 vote(s): with their party's majority 863, against it 17.
-With us or against us, on the 88 recorded vote(s) with a verdict: with us 24, against us 64 (75 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 102 recorded vote(s) with a verdict: with us 32, against us 70 (89 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,10 +57,9 @@ The latest 20:
 
 908 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (7)
+## Committees and groups (5)
 
 - **Committees:** Constitutional Affairs (AFCO) (Substitute, since 19 July 2024); Foreign Affairs (AFET) (Member, since 19 July 2024); Human Rights (DROI) (Substitute, since 19 July 2024); Internal Market and Consumer Protection (IMCO) (Substitute, since 19 July 2024); Special Committee on the Housing Crisis in the European Union (HOUS) (Member, since 23 January 2025).
-- **Cross-party groups:** Intergroup on European Cultural Heritage, Ways of Saint James and other European Cultural Routes (Member, since 29 January 2025); Intergroup on Resilience, Disaster Management and Civil Protection (Member, since 17 March 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

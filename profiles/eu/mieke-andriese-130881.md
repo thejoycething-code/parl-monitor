@@ -21,14 +21,14 @@ Party spells, as the source dates them: Partij voor de Vrijheid (PVV) (20 Novemb
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: NOT A CHAMPION: ++ needs 3 speeches, questions or motions/bills of their own on our side; this member has 0, so +.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (723)
 
 Recorded positions (723): “favor” 344, “against” 327, “abstention” 52.
 By area (every vote): abortion: “against” 124, “favor” 60, “abstention” 22; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 48, “favor” 4, “abstention” 1; sex-based rights: “against” 82, “favor” 62, “abstention” 10; parental rights and education: “against” 58, “favor” 10, “abstention” 3; free speech and civil liberties: “favor” 249, “against” 236, “abstention” 30; religious freedom: “favor” 117, “against” 70, “abstention” 9; marriage and family: “against” 7, “favor” 6, “abstention” 2; surrogacy and embryology: “against” 1; organ donation: “favor” 20, “abstention” 2, “against” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 670 vote(s): with their party's majority 602, against it 68.
-With us or against us, on the 57 recorded vote(s) with a verdict: with us 53, against us 4 (48 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 62 recorded vote(s) with a verdict: with us 55, against us 7 (53 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,6 +56,12 @@ The latest 20:
 | 25 Nov 2026 | against | PfE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
 703 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 22 Apr 2026 | [EU age verification app](https://www.europarl.europa.eu/doceo/document/E-10-2026-001659_EN.html) | E-10-2026-001659 | written question | free speech and civil liberties |
 
 ## Committees and groups (4)
 

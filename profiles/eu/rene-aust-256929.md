@@ -21,14 +21,14 @@ Party spells, as the source dates them: Alternative für Deutschland (AfD) (16 J
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: NOT A CHAMPION: ++ needs 3 speeches, questions or motions/bills of their own on our side; this member has 0, so +.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (972)
 
 Recorded positions (972): “against” 455, “favor” 433, “abstention” 84.
 By area (every vote): abortion: “against” 133, “favor” 47, “abstention” 11; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 48, “favor” 3; sex-based rights: “against” 88, “favor” 47, “abstention” 10; parental rights and education: “against” 60, “abstention” 7, “favor” 7; free speech and civil liberties: “favor” 351, “against” 347, “abstention” 61; religious freedom: “favor” 117, “against” 67, “abstention” 16; marriage and family: “against” 6, “favor” 6, “abstention” 1; surrogacy and embryology: “against” 1; organ donation: “favor” 15, “abstention” 5, “against” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 888 vote(s): with their party's majority 883, against it 5.
-With us or against us, on the 86 recorded vote(s) with a verdict: with us 76, against us 10 (76 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 99 recorded vote(s) with a verdict: with us 84, against us 15 (89 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

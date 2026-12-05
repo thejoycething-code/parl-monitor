@@ -20,14 +20,14 @@ Party spells, as the source dates them: PASOK-KINAL (KINAL) (16 July 2024 to now
 ## 5CA placement
 
 - Column: **--** (against us, strongly): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (630)
 
 Recorded positions (630): “favor” 332, “against” 278, “abstention” 20.
 By area (every vote): abortion: “favor” 80, “against” 10; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 52, “against” 3; sex-based rights: “favor” 93, “against” 30, “abstention” 6; parental rights and education: “favor” 64, “against” 6; free speech and civil liberties: “favor” 256, “against” 254, “abstention” 17; religious freedom: “against” 67, “favor” 38, “abstention” 6; prostitution and trafficking: “favor” 1; organ donation: “favor” 19, “abstention” 3, “against” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 610 vote(s): with their party's majority 585, against it 25.
-With us or against us, on the 63 recorded vote(s) with a verdict: with us 14, against us 49 (58 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 76 recorded vote(s) with a verdict: with us 21, against us 55 (71 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

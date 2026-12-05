@@ -20,15 +20,15 @@ Party spells, as the source dates them: Bündnis 90/Die Grünen (GRÜNE.) (16 Ju
 ## 5CA placement
 
 - Column: **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off.
-- The grid's comment: AUTOMATIC (23 with, 64 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only; MIXED RECORD: with us on ePrivacy scanning derogation: fast-track request, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)); against us on SDG resolution (2026 High-Level Political Forum), European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Split evenly, so 0: read the acts, not the column; SHIFTING? their most recent vote (2026-09-17) went against us, after 4 of 7 earlier votes with; the column still follows the whole record.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- The grid's comment: AUTOMATIC (31 with, 72 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only; MIXED RECORD: with us on ePrivacy scanning derogation: fast-track request, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)); against us on SDG resolution (2026 High-Level Political Forum), European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Split evenly, so 0: read the acts, not the column; SHIFTING? their most recent vote (2026-09-17) went against us, after 4 of 7 earlier votes with; the column still follows the whole record.
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (921)
 
 Recorded positions (921): “favor” 511, “against” 396, “abstention” 14.
 By area (every vote): abortion: “favor” 154, “against” 58, “abstention” 3; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 51, “against” 2; sex-based rights: “favor” 92, “against” 50, “abstention” 2; parental rights and education: “favor” 75, “against” 10; free speech and civil liberties: “favor” 345, “against” 304, “abstention” 10; religious freedom: “against” 117, “favor” 78, “abstention” 9; marriage and family: “favor” 9, “against” 5, “abstention” 1; surrogacy and embryology: “favor” 1; prostitution and trafficking: “against” 1, “favor” 1; organ donation: “favor” 19, “against” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 905 vote(s): with their party's majority 895, against it 10.
-With us or against us, on the 95 recorded vote(s) with a verdict: with us 27, against us 68 (87 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 111 recorded vote(s) with a verdict: with us 35, against us 76 (103 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

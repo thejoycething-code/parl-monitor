@@ -21,14 +21,14 @@ Party spells, as the source dates them: Rassemblement national (RN) (27 Septembe
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: NOT A CHAMPION: ++ needs 3 speeches, questions or motions/bills of their own on our side; this member has 0, so +.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (886)
 
 Recorded positions (886): “favor” 482, “against” 289, “abstention” 115.
 By area (every vote): abortion: “favor” 102, “against” 50, “abstention” 34; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 25, “abstention” 15, “against” 15; sex-based rights: “favor” 75, “against” 37, “abstention” 24; parental rights and education: “favor” 40, “abstention” 24, “against” 20; free speech and civil liberties: “favor” 362, “against” 235, “abstention” 85; religious freedom: “favor” 134, “against” 43, “abstention” 19; marriage and family: “favor” 5, “against” 4, “abstention” 1; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “favor” 1; organ donation: “favor” 14, “against” 6, “abstention” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 769 vote(s): with their party's majority 726, against it 43.
-With us or against us, on the 63 recorded vote(s) with a verdict: with us 48, against us 15 (61 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 79 recorded vote(s) with a verdict: with us 58, against us 21 (77 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

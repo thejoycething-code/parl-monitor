@@ -21,14 +21,14 @@ Party spells, as the source dates them: Občanská demokratická strana (ODS) (1
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: NOT A CHAMPION: ++ needs 3 speeches, questions or motions/bills of their own on our side; this member has 0, so +.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (891)
 
 Recorded positions (891): “favor” 432, “against” 372, “abstention” 87.
 By area (every vote): abortion: “against” 117, “favor” 72, “abstention” 26; assisted dying: “favor” 2, “against” 1; conversion practices: “against” 40, “favor” 10, “abstention” 5; sex-based rights: “favor” 69, “against” 61, “abstention” 15; parental rights and education: “against” 45, “favor” 17, “abstention” 9; free speech and civil liberties: “favor” 329, “against” 264, “abstention” 65; religious freedom: “favor” 116, “against” 68, “abstention” 12; marriage and family: “favor” 6, “abstention” 2, “against” 2; surrogacy and embryology: “abstention” 1, “favor” 1; prostitution and trafficking: “favor” 2; organ donation: “against” 18, “favor” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 802 vote(s): with their party's majority 733, against it 69.
-With us or against us, on the 79 recorded vote(s) with a verdict: with us 66, against us 13 (77 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 92 recorded vote(s) with a verdict: with us 75, against us 17 (90 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

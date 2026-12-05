@@ -21,14 +21,14 @@ Party spells, as the source dates them: Prawo i Sprawiedliwość (PiS) (16 July 
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: NOT A CHAMPION: ++ needs 3 speeches, questions or motions/bills of their own on our side; this member has 0, so +; with us AGAINST their group on ePrivacy derogation: final rejection proposal (Rule 68(4)) (28 of 58 European Conservatives and Reformists Group).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (793)
 
 Recorded positions (793): “favor” 386, “against” 360, “abstention” 47.
 By area (every vote): abortion: “against” 103, “favor” 59, “abstention” 13; conversion practices: “against” 33, “favor” 7, “abstention” 1; sex-based rights: “against” 40, “favor” 21, “abstention” 9; parental rights and education: “against” 53, “favor” 16, “abstention” 1; free speech and civil liberties: “favor” 288, “against” 264, “abstention” 37; religious freedom: “favor” 92, “against” 61, “abstention” 7; marriage and family: “against” 4, “favor” 1; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 1; organ donation: “favor” 18, “against” 2, “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 746 vote(s): with their party's majority 700, against it 46.
-With us or against us, on the 77 recorded vote(s) with a verdict: with us 63, against us 14 (67 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 92 recorded vote(s) with a verdict: with us 72, against us 20 (82 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

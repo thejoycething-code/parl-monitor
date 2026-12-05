@@ -18,7 +18,7 @@ Group spells, as the source dates them: EFDD (1 July 2014 to 15 October 2014); N
 
 - Column: **+** (with us): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
 - The grid's comment: SPEECH READING: placed by a question reading (stance pass, automatic, not signed off), 2023-04-27; thin (only 1 evidence item on record). 2023-04-27 QUESTION Vice-President’s Jourová’s statements on free speech: "Vice-President’s Jourová’s statements on free speech" [stance pass +1: Questions Commission statements on free speech, leaning towards scrutiny of EU speech regulation.; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (61)
 

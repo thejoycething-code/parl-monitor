@@ -21,14 +21,14 @@ Party spells, as the source dates them: PARTEI MENSCH KLIMA TIERSCHUTZ (Die Tier
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: NOT A CHAMPION: ++ needs 3 speeches, questions or motions/bills of their own on our side; this member has 0, so +; with us AGAINST their group on Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (1 of 36 The Left group in the European Parliament - GUE/NGL).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (317)
 
 Recorded positions (317): “favor” 179, “against” 116, “abstention” 22.
 By area (every vote): parental rights and education: “favor” 8, “abstention” 1; free speech and civil liberties: “favor” 151, “against” 112, “abstention” 21; religious freedom: “against” 33, “abstention” 13, “favor” 13; surrogacy and embryology: “against” 1; organ donation: “favor” 20, “against” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 295 vote(s): with their party's majority 278, against it 17.
-With us or against us, on the 16 recorded vote(s) with a verdict: with us 9, against us 7 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 17 recorded vote(s) with a verdict: with us 10, against us 7 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

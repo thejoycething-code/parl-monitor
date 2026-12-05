@@ -18,7 +18,7 @@ Group spells, as the source dates them: Verts/ALE (2 July 2019 to 15 July 2024).
 
 - Column: **-** (against us): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2023-05-09; thin (only 1 evidence item on record). 2023-05-09 SPEECH (passage) Council of Europe Convention on preventing and combating vio: "Madam President, the Istanbul Convention is the first instrument in Europe to establish legal standa" [stance pass -1: Welcomes EU ratification of the Istanbul Convention, endorsing its gender-based framework against violence against women; automatic, not signed off]; 2022-05-05 SPEECH (passage) The impact of the war against Ukraine on women (debate): "Mr President, Commissioner, the Russian offensive in Ukraine and besieged cities has put millions of" [stance pass +0: Highlights sexual violence and trafficking against Ukrainian refugee women; no clear migration-policy direction.; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (90)
 

@@ -17,8 +17,8 @@ Group spells, as the source dates them: GUE/NGL (2 July 2019 to 17 December 2020
 ## 5CA placement
 
 - Column: **--** (against us, strongly): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
-- The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2021-11-25; thin (only 1 evidence item on record). 2021-11-25 SPEECH (passage) The International Day of Elimination of Violence Against Wom: "Mr President, unfortunately, domestic violence remains a widespread phenomenon in Europe. One in fiv" [stance pass -2: Dismisses critics of Istanbul Convention ratification as 'virtual patriarchy' and urges states to ratify it.; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2021-11-25; thin (only 1 evidence item on record). 2022-07-11 QUESTION Abortion law in Malta: "Abortion law in Malta" [stance pass +0: Title only: asks about Malta's abortion law with no framing showing a position; information-seeking.; automatic, not signed off]; 2021-11-25 SPEECH (passage) The International Day of Elimination of Violence Against Wom: "Mr President, unfortunately, domestic violence remains a widespread phenomenon in Europe. One in fiv" [stance pass -2: Dismisses critics of Istanbul Convention ratification as 'virtual patriarchy' and urges states to ratify it.; automatic, not signed off].
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (47)
 
@@ -53,6 +53,12 @@ The latest 20:
 | 28 Feb 2024 | favor | The Left (on the day, dated spells) | [Report on the Commission’s 2023 Rule of Law report - A9-0025/2024 - Sophia in 't Veld - § 24/1: the text without the words ‘notes, with gre…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-02-28-RCV_EN.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 
 27 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 11 Jul 2022 | [Abortion law in Malta](https://www.europarl.europa.eu/doceo/document/E-9-2022-002522_EN.html) | E-9-2022-002522 | written question | abortion |
 
 ## Notes
 

@@ -18,7 +18,7 @@ Group spells, as the source dates them: PPE (1 July 2014 to 15 July 2024).
 
 - Column: **++** (with us, strongly): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2022-04-06; thin (only 1 evidence item on record). 2022-04-06 SPEECH (passage) Human rights situation in North Korea, including the persecu: "Mr President, Commissioner, we see staggering war crimes in Ukraine and we should not forget, howeve" [stance pass +2: Condemns North Korea's killing of religious minorities and insists there can be no religious freedom there.; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (59)
 
