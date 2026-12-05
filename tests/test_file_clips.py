@@ -213,6 +213,42 @@ class SlackRoute(unittest.TestCase):
         self.assertEqual(sent[2], "I couldn't download the video you attached.")
 
 
+    def test_a_new_request_by_name_in_a_clip_thread_goes_to_the_fetched_chambers(self):
+        """5 December 2026: "clip Senator Perez on 4 December, Guam Legislature" in a clip thread read as a new
+        request of its own, skipped the fetched chambers and went to the Commons reader."""
+        lc = live_clip()
+        with tempfile.TemporaryDirectory() as tmp:
+            lc.LIVE = tmp
+            box = os.path.join(tmp, "inbox")
+            os.makedirs(box)
+            threads = os.path.join(tmp, "threads.json")
+            with open(threads, "w") as fh:
+                json.dump({"D1/100.0": {"kind": "file", "country": "gb-sct", "name": "Heather Anderson"}}, fh)
+            with open(os.path.join(box, "1.json"), "w") as fh:
+                json.dump({"channel": "D1", "ts": "300.0", "thread_ts": "100.0",
+                           "text": "<@U0CLE85KQEQ> clip Senator Perez on 4 December, Guam Legislature"}, fh)
+            cuts, asked = [], []
+
+            def fetched(tag, conn, **kw):
+                asked.append(tag["text"])
+                return {"kind": "es-youtube", "country": "us-gu", "name": "Perez", "member": {"name": "Perez"},
+                        "link": "https://www.youtube.com/watch?v=v&t=10s", "found": "Perez in the Guam Legislature"}
+
+            def cut(req, *a, **k):
+                cuts.append(req)
+                return {"seconds": 62, "member": req["member"], "local_only": True, "files": {}, "link": req["link"]}
+            real = fc.fetched
+            fc.fetched = fetched
+            try:
+                lc.slack_requests({"token": None, "channels": [], "mention_ids": [], "inbox": box, "polls": False},
+                                  {}, None, None, store(), send=lambda ch, ts, text: None, cut=cut,
+                                  attach=lambda ch, ts, text, paths: True, log=lambda *a: None, threads_path=threads)
+            finally:
+                fc.fetched = real
+        self.assertEqual(len(asked), 1)
+        self.assertEqual([c["kind"] for c in cuts], ["es-youtube"])
+
+
 class Cutting(unittest.TestCase):
     """cut_file on a real (synthetic) video: the speech found by its words, the shapes rendered."""
 

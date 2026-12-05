@@ -1366,8 +1366,10 @@ def slack_requests(slack, cfg, yt, ff, conn, get=None, send=None, cut=None, find
         if prev:
             # a reply in a clip thread: the thread's request again, changed (sc.follow_up)
             req, change = sc.follow_up(tag["text"], prev)
-            if req is None and change:
+            if req is None and not (tag.get("files") or tag.get("file_error")):
                 # not a change to this thread's clip: a new speech asked for by name in the same thread?
+                # (also when it reads as a new request of its own: "clip Senator Perez on 4 December, Guam
+                # Legislature" went to the Commons reader, 5 December 2026)
                 from src import file_clips as fc
                 try:
                     fresh = (fc.fetched(tag, conn) if fc.named_country(tag["text"]) or fc.links_ours(tag["text"])
