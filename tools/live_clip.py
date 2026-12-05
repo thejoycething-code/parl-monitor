@@ -466,6 +466,13 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
             "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", out]
         outs[k] = out
     run(cmd, timeout=max(600, int(dur * 6)))
+    # the A/V check (Chris, 5 December 2026: "voice and mouth are also off"): every file's sound and picture
+    # start together, or the file is evened, their relation kept (src/avsync.even_starts; over 40 ms)
+    for k in keys:
+        try:
+            avsync.even_starts(ff, outs[k], log=log)
+        except Exception as e:                              # noqa: BLE001 - the clip as cut, said in the log
+            log("  %s: A/V check on %s failed (%s)" % (cid, k, e))
     # the check: a face near the centre of every cropped shape, else that shape again, wider
     if filled and not wide and not panel:
         off = [k for k in filled if not speakercrop.check_centred(ff, outs[k], log=log)]
