@@ -33,6 +33,11 @@ LINK = re.compile(r"https?://audiovisual\.ec\.europa\.eu/(?:[a-z]{2}/)?(?:media/
 RAW = os.path.join("data", "raw", "ebs")
 LONGEST_TURN = 900
 OPEN_END = 180
+# The transcript is the interpreter's, a second or two behind the floor: a turn starts a second early (not to
+# lose the member's first word) and ends two seconds before the interpreter starts the chair's next
+# sentence (Mularczyk on 24 November ran into "On behalf of the Commission, the floor goes to ...").
+LEAD = 1.0
+LAG = 2.0
 
 # what a message calls the body -> the portal's institution name
 BODIES = {
@@ -204,6 +209,14 @@ def _names(text_words, lo, hi, want):
     return False
 
 
+def _sentence_start(words_, i):
+    """The first word of the sentence that holds words_[i]."""
+    k = i
+    while k > 0 and words_[k - 1][1].rstrip()[-1:] not in ".?!" and i - k < 40:
+        k -= 1
+    return k
+
+
 def turns(words_, name):
     """The asked one's turns: from the end of the chair's handover that names them to the next handover,
     longest first."""
@@ -243,7 +256,17 @@ def turns(words_, name):
         stop = next((k for k in range(named_at, min(named_at + 14, len(words_)))
                      if words_[k][1].rstrip()[-1:] in ".:!?" and _clean(words_[k][1]) not in TITLES), None)
         start = words_[min(stop + 1, len(words_) - 1)][0] if stop is not None else words_[named_at][0] + 3.0
-        end = min(words_[nxt][0] if nxt < len(words_) else start + OPEN_END, start + LONGEST_TURN)
+        start = max(0.0, start - LEAD)
+        if nxt < len(words_):
+            k = _sentence_start(words_, nxt)
+            # and the chair's "Thank you very much." before it
+            before = _sentence_start(words_, k - 1) if k > 0 else k
+            if k - before <= 4 and any(_clean(w) == "thank" for _t, w in words_[before:k]):
+                k = before
+            end = words_[k][0] - LAG
+        else:
+            end = start + OPEN_END
+        end = min(end, start + LONGEST_TURN)
         if end - start > 15 and not any(abs(start - a) < 20 for a, _b in found):
             found.append((start, end))
     return sorted(found, key=lambda t: t[0] - t[1])
