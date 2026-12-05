@@ -5583,7 +5583,7 @@
       "sha256": "055ff9aa3327e3dac896e50c0eeb2114f6584e488e1c70ddb41cf7f1cdd0c8ad"
     },
     "2026-12-05": {
-      "bytes": 25515235,
+      "bytes": 25550365,
       "feeds": [
         "at-agenda",
         "at-chamber",
@@ -5595,6 +5595,7 @@
         "at-regional-agenda",
         "at-ris",
         "at-rollcalls",
+        "au-tas-wayback",
         "be-agenda",
         "be-chamber",
         "be-govdocs-health",
@@ -5628,11 +5629,11 @@
         "member-intel",
         "member-service"
       ],
-      "files": 2416,
-      "parts": 4,
+      "files": 2420,
+      "parts": 5,
       "published_by": "local",
-      "published_utc": "2026-12-05T03:19:10Z",
-      "sha256": "ee2f1e2b7b2873025cd26f5d068da034a8ca95350b35e3648e7dfad22d5d8879"
+      "published_utc": "2026-12-05T03:47:40Z",
+      "sha256": "5f94b0c3458283a0da89c8e270c5ff50f8128b2debe6ec2822c8bdd43b028f1f"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
