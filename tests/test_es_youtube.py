@@ -577,6 +577,39 @@ class RestOfLatinAmerica(unittest.TestCase):
             self.assertEqual(yt.on_day(listed, day, cc), [("v", " ".join(title.split()))], cc)
 
 
+class LatinAmericasLast(unittest.TestCase):
+    """Costa Rica, the Uruguayan and Bolivian senates, Nicaragua and Venezuela (5 December 2026)."""
+
+    def test_named(self):
+        for text, cc in (("clip X on 3 December, Costa Rica", "cr"), ("clip X on 2 December, Senado del Uruguay", "uy-sen"),
+                         ("clip X on 2 December, Uruguay", "uy"), ("clip X, Senado de Bolivia, 1 December", "bo-sen"),
+                         ("clip X on 20 May, Nicaragua", "ni"), ("clip X on 3 December, Venezuela", "ve")):
+            self.assertEqual(fc.named_country(text), cc, text)
+            self.assertIn(cc, yt.CHANNELS)
+            self.assertTrue(yt.name_after(cc))
+            self.assertIn(cc, fc.sources())
+
+    def test_titles_dated(self):
+        import datetime
+        cases = (("cr", "Plenario Legislativo, Sesión Ordinaria #104, 03 Diciembre 2026", datetime.date(2026, 12, 3)),
+                 ("cr", "Plenario Legislativo, Sesión Ordinaria #67, 17 Setiembre 2026", datetime.date(2026, 9, 17)),
+                 ("uy-sen", "Sesión de la Cámara de Senadores | 2/12/2026 | República Oriental del Uruguay",
+                  datetime.date(2026, 12, 2)),
+                 ("ni", "SESIÓN PLENARIA MIÉRCOLES 20 DE MAYO 2026", datetime.date(2026, 5, 20)),
+                 ("ve", "Sesión Ordinaria de la Asamblea Nacional de Venezuela - Jueves 03 de diciembre de 2026",
+                  datetime.date(2026, 12, 3)))
+        for cc, title, day in cases:
+            listed = [(i, t) for i, t in [("v", title)] if re.search(yt.SITTING[cc], t, re.I)]
+            self.assertEqual(yt.on_day(listed, day, cc), [("v", " ".join(title.split()))], cc)
+
+    def test_committees_and_news_are_not_sittings(self):
+        for cc, title in (("cr", "Comisión Permanente Ordinaria de Asuntos Hacendarios, 02 Diciembre 2026"),
+                          ("ni", "Noticias Asamblea TV - Viernes 04 de Diciembre 2026"),
+                          ("ve", "ASÍ LO VEMOS PODCAST EP #15")):
+            self.assertIsNone(re.search(yt.SITTING[cc], title, re.I), title)
+        self.assertIn("bo-sen", yt.UNDATED)          # "16ª sesion ordinaria": the video's own date
+
+
 class DevolvedRoles(unittest.TestCase):
 
     def test_msp_and_ms(self):

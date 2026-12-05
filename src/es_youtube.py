@@ -149,6 +149,15 @@ LATAM_CHANNELS = {
     "bo": ("UCqdy6912wyJdrBjUx77PHhA", "Cámara de Diputados de Bolivia", "es"),
     "py-sen": ("UCMXLvWR4z1Z4P4JvubxMQtg", "Cámara de Senadores del Paraguay", "es"),
     "py-dip": ("UCMXLvWR4z1Z4P4JvubxMQtg", "Cámara de Diputados del Paraguay", "es"),
+    # and the rest (5 December 2026): Costa Rica ("Plenario Legislativo, Sesión Ordinaria #104, 03 Diciembre
+    # 2026"), the Uruguayan and Bolivian senates ("Sesión de la Cámara de Senadores | 2/12/2026", "16ª sesion
+    # ordinaria"), Nicaragua ("SESIÓN PLENARIA MIÉRCOLES 20 DE MAYO 2026") and Venezuela ("Sesión Ordinaria de
+    # la Asamblea Nacional de Venezuela - Jueves 03 de diciembre de 2026")
+    "cr": ("UCWN0rIWneMdqRmZ4yHs5GuA", "Asamblea Legislativa de Costa Rica", "es"),
+    "uy-sen": ("UCyM7oro5NhR5oPyMEFB_rUA", "Cámara de Senadores del Uruguay", "es"),
+    "bo-sen": ("UCLPWAY7_UfAmQu1FbJhBh_Q", "Cámara de Senadores de Bolivia", "es"),
+    "ni": ("UC-HfoNoaBRBYKTnPaNsncYA", "Asamblea Nacional de Nicaragua", "es"),
+    "ve": ("UCpqNgxhtBcCk4mVIqz26W2w", "Asamblea Nacional de Venezuela", "es"),
 }
 CHANNELS.update(LATAM_CHANNELS)
 # The European Parliament's own channel streams its main plenary and committee debates whole, one debate a
@@ -184,6 +193,9 @@ SITTING = {"gb-lon": r"plenary|mayor's question time", "de": r"Sitzung des Bunde
            "pa": r"pleno de la asamblea", "sv": r"sesi[oó]n plenaria|plenary session", "uy": r"\bsesi[oó]n\b",
            "bo": r"\bsesi[oó]n\b", "py-sen": r"sesi[oó]n.*(senadores|sala del congreso)",
            "py-dip": r"sesi[oó]n.*diputados",
+           "cr": r"plenario legislativo", "uy-sen": r"sesi[oó]n de la c[aá]mara (de )?senadores|asamblea general",
+           "bo-sen": r"sesi[oó]n (ordinaria|extraordinaria)", "ni": r"sesi[oó]n (plenaria|ordinaria)|plenary session",
+           "ve": r"sesi[oó]n (ordinaria|especial|extraordinaria) de la asamblea nacional",
            "eu": r"."}       # every stream is a debate; the channel's videos (explainers) come after them
 # one channel for both chambers: a sitting's title says whose it is ("MS House Floor", "MS Senate Floor")
 SHARED = {cc: (r"\bsenate\b" if cc.endswith("-sen") else r"\b(house|assembly)\b")
@@ -193,7 +205,7 @@ MONTHS = ("January", "February", "March", "April", "May", "June", "July", "Augus
 RECOGNISED = re.compile(r"recogni[sz](e|ed|es|ing)$")
 # channels whose sitting titles carry no date ("19ª Sesión Ordinaria"): the day is the video's own date
 UNDATED = {"ar-k-dip", "ar-h", "ar-w-dip", "ar-w-sen", "ar-e-sen", "ar-f", "ar-z", "ar-s-sen", "ar-a-dip", "ar-a-sen",
-           "ar-c", "ar-b-sen"}
+           "ar-c", "ar-b-sen", "bo-sen"}
 UNDATED_LOOKS = 8                   # newest sitting videos whose own date is asked for
 NOT_THEM = {"presidente", "presidenta", "president", "consejero", "consejera", "conseller", "consellera",
             "vicepresidente", "vicepresidenta", "vicepresident", "vicepresidenta", "ministro", "ministra"}
@@ -266,6 +278,12 @@ def date_forms(day, cc=""):
         return {"%d/%d/%02d" % (day.day, day.month, day.year % 100), day.strftime("%d/%m/%y"),
                 day.strftime("%d/%m/%Y"), "%d/%d/%d" % (day.day, day.month, day.year)}
     mes = MESES[day.month - 1]
+    if cc == "cr":                   # "03 Diciembre 2026", and Costa Rica's "Setiembre"
+        forms = set()
+        for m in {mes, mes.replace("septiembre", "setiembre")}:
+            forms |= {"%02d %s %d" % (day.day, m, day.year), "%d %s %d" % (day.day, m, day.year),
+                      "%02d de %s %d" % (day.day, m, day.year), "%d de %s de %d" % (day.day, m, day.year)}
+        return forms | date_forms(day)
     if cc in ("pe", "uy"):           # "04 DE DICIEMBRE", "Miércoles 02 de diciembre": no year
         return date_forms(day) | {"%02d de %s" % (day.day, mes), "%d de %s" % (day.day, mes)}
     return {"%d %s %d" % (day.day, mes, day.year),           # Chile's "Miércoles 4 noviembre 2026"

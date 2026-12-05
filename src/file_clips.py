@@ -102,8 +102,13 @@ NAMED = [
     ("hn", r"\b(honduras|honduran|hondure[nñ]o|hondure[nñ]a)\b"),
     ("pa", r"\b(panam[aá]|panamanian|paname[nñ]o|paname[nñ]a)\b"),
     ("sv", r"\b(el salvador|salvadoran|salvadore[nñ]o|salvadore[nñ]a)\b"),
+    ("uy-sen", r"\b(senado (de|del) uruguay|uruguayan senate|senate of uruguay|c[aá]mara de senadores del uruguay)\b"),
     ("uy", r"\b(uruguay|uruguayan|uruguayo|uruguaya)\b"),
+    ("bo-sen", r"\b(senado (de|del) bolivia|bolivian senate|senate of bolivia|c[aá]mara de senadores de bolivia)\b"),
     ("bo", r"\b(bolivia|bolivian|boliviano|boliviana)\b"),
+    ("cr", r"\b(costa rica|costa rican|costarricense)\b"),
+    ("ni", r"\b(nicaragua|nicaraguan|nicarag[uü]ense)\b"),
+    ("ve", r"\b(venezuela|venezuelan|venezolano|venezolana)\b"),
     ("py-sen", r"\b(senado (de|del) paraguay|paraguayan senate|senate of paraguay)\b"),
     ("py-dip", r"\b(paraguay|paraguayan|paraguayo|paraguaya)\b"),
     ("gt", r"\b(guatemala|guatemalan|guatemalteco)\b"),
@@ -131,7 +136,10 @@ NAMES = {"un": "the United Nations", "au-states": "Australia's state and territo
          "es-ib": "the Parlament de les Illes Balears", "es-ct": "the Parlament de Catalunya",
          "es-cm": "the Cortes de Castilla-La Mancha", "es-md": "the Asamblea de Madrid", "es-pv": "the Parlamento Vasco", "pt": "Portugal", "mx": "Mexico", "br": "Brazil", "pl": "Poland", "hu": "Hungary",
          "sk": "Slovakia", "hr": "Croatia", "ar": "Argentina", "ar-dip": "the Cámara de Diputados de la Nación", "ar-sen": "the Senado de la Nación", "ar-c": "the Legislatura de la Ciudad de Buenos Aires", "ar-b-dip": "the Cámara de Diputados de la Provincia de Buenos Aires", "ar-b-sen": "the Senado de la Provincia de Buenos Aires", "ar-k-dip": "the Cámara de Diputados de Catamarca", "ar-h": "the Cámara de Diputados del Chaco", "ar-u": "the Legislatura del Chubut", "ar-x": "the Legislatura de Córdoba", "ar-w-dip": "the Cámara de Diputados de Corrientes", "ar-w-sen": "the Senado de Corrientes", "ar-e-sen": "the Senado de Entre Ríos", "ar-p": "the Legislatura de Formosa", "ar-f": "the Legislatura de La Rioja", "ar-m-sen": "the Senado de Mendoza", "ar-n": "the Cámara de Representantes de Misiones", "ar-q": "the Legislatura del Neuquén", "ar-r": "the Legislatura de Río Negro", "ar-a-dip": "the Cámara de Diputados de Salta", "ar-a-sen": "the Senado de Salta", "ar-j": "the Cámara de Diputados de San Juan", "ar-d-dip": "the Cámara de Diputados de San Luis", "ar-z": "the Legislatura de Santa Cruz", "ar-s-sen": "the Senado de Santa Fe", "ar-v": "the Legislatura de Tierra del Fuego", "ar-t": "the Legislatura de Tucumán", "ar-y": "the Legislatura de Jujuy", "ar-l": "the Cámara de Diputados de La Pampa", "ar-g": "the Cámara de Diputados de Santiago del Estero", "ar-k-sen": "the Senado de Catamarca", "ar-d-sen": "the Senado de San Luis", "ar-s-dip": "the Cámara de Diputados de Santa Fe", "ar-e-dip": "the Cámara de Diputados de Entre Ríos", "ar-m-dip": "the Cámara de Diputados de Mendoza", "ch": "Switzerland", "at": "Austria",
-         "us": "the United States", "fr": "France", "ie": "Ireland", "do": "the Dominican Republic", "gt": "Guatemala"}
+         "us": "the United States", "fr": "France", "ie": "Ireland", "do": "the Dominican Republic", "gt": "Guatemala",
+         "cr": "the Asamblea Legislativa de Costa Rica", "uy-sen": "the Cámara de Senadores del Uruguay",
+         "bo-sen": "the Cámara de Senadores de Bolivia", "ni": "the Asamblea Nacional de Nicaragua",
+         "ve": "the Asamblea Nacional de Venezuela"}
 
 # Why a parliament can't be cut from a file, in words staff read.
 WHY = {

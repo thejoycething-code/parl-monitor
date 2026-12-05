@@ -3366,3 +3366,61 @@ us-mp-house:
   logo: true
   retention_days: 30
   language: en
+
+# The rest of Latin America on its chambers' own YouTube channels (5 December 2026, "Keep going on all
+# legislatures in all countries we operate"), as Uruguay's and Bolivia's deputies: src/es_youtube.py.
+cr:
+  name: Asamblea Legislativa de Costa Rica
+  status: manual
+  route: attached-file
+  fetch: youtube
+  channel: UCWN0rIWneMdqRmZ4yHs5GuA
+  credit: "Video: Asamblea Legislativa de Costa Rica"
+  post_credit: "Video: Asamblea Legislativa de Costa Rica (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+uy-sen:
+  name: Cámara de Senadores del Uruguay
+  status: manual
+  route: attached-file
+  fetch: youtube
+  channel: UCyM7oro5NhR5oPyMEFB_rUA
+  credit: "Video: Cámara de Senadores del Uruguay"
+  post_credit: "Video: Cámara de Senadores del Uruguay (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+bo-sen:
+  name: Cámara de Senadores de Bolivia
+  status: manual
+  route: attached-file
+  fetch: youtube
+  channel: UCLPWAY7_UfAmQu1FbJhBh_Q
+  credit: "Video: Cámara de Senadores de Bolivia"
+  post_credit: "Video: Cámara de Senadores de Bolivia (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+ni:
+  name: Asamblea Nacional de Nicaragua
+  status: manual
+  route: attached-file
+  fetch: youtube
+  channel: UC-HfoNoaBRBYKTnPaNsncYA
+  credit: "Video: Asamblea Nacional de Nicaragua"
+  post_credit: "Video: Asamblea Nacional de Nicaragua (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+ve:
+  name: Asamblea Nacional de Venezuela
+  status: manual
+  route: attached-file
+  fetch: youtube
+  channel: UCpqNgxhtBcCk4mVIqz26W2w
+  credit: "Video: Asamblea Nacional de Venezuela"
+  post_credit: "Video: Asamblea Nacional de Venezuela (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
