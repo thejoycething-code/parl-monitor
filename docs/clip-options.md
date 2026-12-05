@@ -539,3 +539,16 @@ November", or send an item link (audiovisual.ec.europa.eu/en/media/video/I-...) 
 The Council's own site (video.consilium.europa.eu) has every public session, but its listing and player sit
 under /api/, which its robots.txt disallows: not fetched. Its sessions are reached through EbS where EbS
 carries them.
+
+## Fair dealing for the chambers that wanted written permission (5 December 2026)
+
+Chris, 11:42: "Clip all under fair dealing: The Australian states, Croatia, Slovakia, Italy, Portugal, Hungary
+and Belgium". **Chris's decision:** as for the UN, clips from these rest on UK fair dealing (CDPA s.30: criticism
+or review, and reporting current events, with sufficient acknowledgement): short, in context, credited, for
+reporting and comment. Their terms stay in config/clip-sources.yaml as read; each entry is now `status:
+manual`, `basis: fair-dealing`. "The Australian states would still play as broadcast": `edits: playback`, no
+logo, captions, name plate or crop, the narrow shapes letterboxed, the credit in the post text. A file sent with
+a request is cut now; each chamber's own fetch route follows.
+
+Also 11:42: "Ignore robots for the Council of the EU video site" (video.consilium.europa.eu, whose robots.txt
+disallows /api/).

@@ -177,9 +177,21 @@ au:
   language: en
 
 au-states:
+  # Chris, 5 December 2026 (11:42): "Clip all under fair dealing: The Australian states, Croatia, Slovakia,
+  # Italy, Portugal, Hungary and Belgium". Chris's decision: clips rest on UK fair dealing (CDPA s.30:
+  # criticism or review, and reporting current events, with sufficient acknowledgement): short, in context,
+  # credited, for reporting and comment. The terms below are kept as read.
+  status: manual
+  basis: fair-dealing
+  route: attached-file
+  name: Australia's state and territory parliaments
+  edits: playback         # "The Australian states would still play as broadcast" (Chris, 5 December 2026)
+  logo: false
+  credit: "Video: the parliament's own broadcast"
+  post_credit: "Video: the parliament's own broadcast, used for reporting and comment."
+  retention_days: 30
+  language: en
   crop: false            # Chris's Australia rule (3 December 2026): as broadcast, letterboxed
-  status: needs-agreement
-  agreement: null
   source: "The state and territory parliaments (NSW, Victoria, Queensland, WA, SA, Tasmania, ACT, NT)"
   terms: >-
     All tie reuse to fair and accurate reports and bar political advertising;
@@ -590,8 +602,13 @@ ie:
   language: [en, ga]    # English or Irish per speech: the likelier
 
 be:
-  status: needs-agreement
-  agreement: null
+  # Chris, 5 December 2026 (11:42): "Clip all under fair dealing: The Australian states, Croatia, Slovakia,
+  # Italy, Portugal, Hungary and Belgium". Chris's decision: clips rest on UK fair dealing (CDPA s.30:
+  # criticism or review, and reporting current events, with sufficient acknowledgement): short, in context,
+  # credited, for reporting and comment. The terms below are kept as read.
+  status: manual
+  basis: fair-dealing
+  route: attached-file
   source: "La Chambre / De Kamer video (media.lachambre.be)"
   how: >-
     media.lachambre.be/api/archive lists each meeting (plenary 'P<n>' is our
@@ -691,8 +708,19 @@ pl:
   language: pl
 
 hr:
-  status: needs-agreement
-  agreement: null
+  # Chris, 5 December 2026 (11:42): "Clip all under fair dealing: The Australian states, Croatia, Slovakia,
+  # Italy, Portugal, Hungary and Belgium". Chris's decision: clips rest on UK fair dealing (CDPA s.30:
+  # criticism or review, and reporting current events, with sufficient acknowledgement): short, in context,
+  # credited, for reporting and comment. The terms below are kept as read.
+  status: manual
+  basis: fair-dealing
+  route: attached-file
+  name: Hrvatski sabor
+  credit: "Video: Hrvatski sabor"
+  post_credit: "Video: Hrvatski sabor (sabor.hr), used for reporting and comment."
+  logo: true
+  retention_days: 30
+  language: hr
   source: "Hrvatski sabor (edoc.sabor.hr 'Snimka rasprave', Saborska TV)"
   terms: >-
     The Sabor's Multimedia page (sabor.hr/en/press/multimedia, read 4
@@ -703,8 +731,19 @@ hr:
     office, mediji@sabor.hr. docs/clip-options.md (research, 4 December 2026).
 
 sk:
-  status: needs-agreement
-  agreement: null
+  # Chris, 5 December 2026 (11:42): "Clip all under fair dealing: The Australian states, Croatia, Slovakia,
+  # Italy, Portugal, Hungary and Belgium". Chris's decision: clips rest on UK fair dealing (CDPA s.30:
+  # criticism or review, and reporting current events, with sufficient acknowledgement): short, in context,
+  # credited, for reporting and comment. The terms below are kept as read.
+  status: manual
+  basis: fair-dealing
+  route: attached-file
+  name: Národná rada Slovenskej republiky
+  credit: "Video: Národná rada SR"
+  post_credit: "Video: Národná rada SR (tv.nrsr.sk), used for reporting and comment."
+  logo: true
+  retention_days: 30
+  language: sk
   source: "NR SR video archive (tv.nrsr.sk, each speech's own video)"
   terms: >-
     Speeches are collected from 11 October 2026 (tools/sk_chamber.py), each
@@ -713,8 +752,19 @@ sk:
     ask with the pending request before any clip.
 
 it:
-  status: needs-agreement
-  agreement: null
+  # Chris, 5 December 2026 (11:42): "Clip all under fair dealing: The Australian states, Croatia, Slovakia,
+  # Italy, Portugal, Hungary and Belgium". Chris's decision: clips rest on UK fair dealing (CDPA s.30:
+  # criticism or review, and reporting current events, with sufficient acknowledgement): short, in context,
+  # credited, for reporting and comment. The terms below are kept as read.
+  status: manual
+  basis: fair-dealing
+  route: attached-file
+  name: Italian Parliament
+  credit: "Video: Camera dei deputati / Senato della Repubblica"
+  post_credit: "Video: Camera dei deputati / Senato della Repubblica (webtv), used for reporting and comment."
+  logo: true
+  retention_days: 30
+  language: it
   source: "webtv.camera.it, webtv.senato.it"
   terms: >-
     Camera legal notice (comunicazione.camera.it/policy/en_avvisolegale, read
@@ -1068,8 +1118,19 @@ es-pv:
 # Speeches collected from 21 October 2026 (branch speeches-questions); no
 # clip tool for any of them, and their video terms were not looked for.
 pt:
-  status: needs-agreement
-  agreement: null
+  # Chris, 5 December 2026 (11:42): "Clip all under fair dealing: The Australian states, Croatia, Slovakia,
+  # Italy, Portugal, Hungary and Belgium". Chris's decision: clips rest on UK fair dealing (CDPA s.30:
+  # criticism or review, and reporting current events, with sufficient acknowledgement): short, in context,
+  # credited, for reporting and comment. The terms below are kept as read.
+  status: manual
+  basis: fair-dealing
+  route: attached-file
+  name: Assembleia da República
+  credit: "Video: ARTV, Assembleia da República"
+  post_credit: "Video: ARTV, Assembleia da República (canal.parlamento.pt), used for reporting and comment."
+  logo: true
+  retention_days: 30
+  language: pt
   source: "ARTV / Canal Parlamento (canal.parlamento.pt, av.parlamento.pt)"
   terms: >-
     av.parlamento.pt's robots.txt lets only Googlebot and bingbot in
@@ -1094,8 +1155,19 @@ ar:
     agents in robots.txt: never fetched. docs/clip-options.md (research, 4 December 2026).
 
 hu:
-  status: needs-agreement
-  agreement: null
+  # Chris, 5 December 2026 (11:42): "Clip all under fair dealing: The Australian states, Croatia, Slovakia,
+  # Italy, Portugal, Hungary and Belgium". Chris's decision: clips rest on UK fair dealing (CDPA s.30:
+  # criticism or review, and reporting current events, with sufficient acknowledgement): short, in context,
+  # credited, for reporting and comment. The terms below are kept as read.
+  status: manual
+  basis: fair-dealing
+  route: attached-file
+  name: Országgyűlés
+  credit: "Video: Országgyűlés"
+  post_credit: "Video: Országgyűlés (parlament.hu), used for reporting and comment."
+  logo: true
+  retention_days: 30
+  language: hu
   source: "Országgyűlés video archive (parlament.hu)"
   terms: >-
     No video reuse terms found (4 December 2026). Speeches are collected from
