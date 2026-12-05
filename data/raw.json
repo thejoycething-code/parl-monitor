@@ -5583,7 +5583,7 @@
       "sha256": "055ff9aa3327e3dac896e50c0eeb2114f6584e488e1c70ddb41cf7f1cdd0c8ad"
     },
     "2026-12-05": {
-      "bytes": 105748391,
+      "bytes": 106478498,
       "feeds": [
         "at-agenda",
         "at-chamber",
@@ -5632,13 +5632,16 @@
         "member-intel",
         "member-service",
         "pl-chamber",
-        "pt-dar"
+        "pt-dar",
+        "us-division-brief",
+        "us-record",
+        "us-senate-record"
       ],
-      "files": 11248,
-      "parts": 8,
+      "files": 11303,
+      "parts": 9,
       "published_by": "local",
-      "published_utc": "2026-12-05T04:53:58Z",
-      "sha256": "60b7439fe247ec0750d6234fc72a241d38ecb5474147ecbfc92402cc793f92f5"
+      "published_utc": "2026-12-05T06:20:31Z",
+      "sha256": "11a898a4ff236e96b25d9f2c0911d05f18cd096925ea6f499f53548cfe666e45"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
