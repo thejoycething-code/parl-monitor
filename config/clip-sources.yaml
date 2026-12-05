@@ -407,6 +407,37 @@ eu:
   channel: UCvU4p_w08osQsrNi_I4ZtDA
   post_credit: "© European Union, {year} – Source: European Parliament (YouTube)"
 
+un:
+  name: United Nations
+  # Chris, 5 December 2026: "Find alternatives for reusing the UN. We have fair use laws here allowing democratic
+  # clipping". Chris's decision: UN clips rest on UK fair dealing (CDPA s.30: criticism or review, and reporting
+  # current events, with sufficient acknowledgement), not on the UN's terms of use, which allow only "personal,
+  # non-commercial use, without any right to resell or redistribute them or to compile or create derivative
+  # works" (www.un.org/en/about-us/terms-of-use, read 5 December 2026). So: short clips, in context, credited to
+  # UN Web TV with the link to the whole meeting, and no UN emblem or anything implying the UN endorses them.
+  status: manual
+  basis: fair-dealing
+  route: attached-file
+  fetch: un-webtv        # by name or country and day, or a UN Web TV link with times (src/un_webtv.py)
+  source: "UN Web TV (webtv.un.org; the video is Kaltura's HLS, the floor sound kept)"
+  how: >-
+    The day's schedule page lists the body's meetings; each meeting page names
+    its Kaltura entry; the English interpretation track is heard (faster-whisper,
+    cached per meeting) for the chair's "I give the floor to ..." naming the
+    speaker or their country; only the stretch is fetched, with the floor sound.
+    UN Web TV's own captions and transcripts sit behind a terms click-through,
+    which is not clicked. Kaltura's robots.txt disallows its API for all agents
+    (no agent named): the clip-video rule, as for the other chambers' video.
+  terms: >-
+    UN terms of use: personal, non-commercial use only, no redistribution or
+    derivative works. Used under fair dealing on Chris's decision above.
+  terms_url: "https://www.un.org/en/about-us/terms-of-use"
+  credit: "UN Web TV"
+  post_credit: "Video: UN Web TV, United Nations (webtv.un.org), used for reporting and comment."
+  logo: true             # ours, never the UN's emblem
+  retention_days: 30
+  language: en
+
 ch:
   status: open
   source: "Parlament video archive (par-pcache.simplex.tv), linked from the Amtliches Bulletin"

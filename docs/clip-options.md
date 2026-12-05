@@ -301,10 +301,30 @@ Not built, with why:
   index found, so nothing to find a minister by name. File route only.
 - The Commission's EbS (audiovisual.ec.europa.eu): robots allow; not yet looked at.
 - PACE: no robots file answered; not yet looked at.
-- The UN (webtv.un.org, Kaltura): the GA, the Security Council and the HRC are all there, but the UN's terms of
-  use allow "personal, non-commercial use, without any right to resell or redistribute them or to compile or
-  create derivative works", and the captions and transcripts sit behind a terms click-through. Needs Chris's
-  decision before anything is built.
+- The UN: built the same day, on Chris's decision below.
+
+## The United Nations under fair dealing (5 December 2026)
+
+Chris, 5 December 2026: "Find alternatives for reusing the UN. We have fair use laws here allowing democratic
+clipping". **Chris's decision:** UN clips rest on UK fair dealing (CDPA s.30: criticism or review, and reporting
+current events, with sufficient acknowledgement), not on the UN's terms of use, which allow only "personal,
+non-commercial use" with no redistribution or derivative works. So the clips are short and in context, credited
+"UN Web TV" with the link to the whole meeting, carry our logo and never the UN's emblem, and claim no UN
+endorsement. Recorded in config/clip-sources.yaml (`un`, `basis: fair-dealing`).
+
+How (src/un_webtv.py): ask "clip the United Kingdom at the Security Council on 3 December", "clip Barbara
+Woodward, Security Council, 3 December", or send a UN Web TV link with the times. The day's schedule page lists
+the body's meetings (the Security Council, the UN General Assembly, the Human Rights Council; not press
+conferences or side events); each meeting page names its Kaltura entry; the meeting's English interpretation
+track is fetched (40 seconds for three hours, concurrent fragments) and heard once (faster-whisper base.en, cached
+per meeting) for the chair's "I give the floor to ...". The chair mostly names the country ("the representative
+of the United Kingdom"), so asking by country finds more than by name. The clip keeps the floor sound. UN Web
+TV's own captions and transcripts sit behind a terms click-through that is not clicked. Kaltura's robots.txt
+disallows its API to all agents (none named): the clip-video rule, as for other chambers.
+
+Alternatives looked at: the UN's own YouTube channel streams the General Debate and some events but not the
+Security Council's meetings; the verbatim records (S/PV, A/PV) give the order of speakers but no times, and
+documents.un.org disallows /doc to all agents.
 
 ## London: the London Assembly by name (5 December 2026)
 

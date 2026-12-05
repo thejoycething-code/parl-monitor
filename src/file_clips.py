@@ -35,6 +35,7 @@ Nothing is fetched from the parliament: the file is the person's.
 import datetime
 import os
 import re
+import subprocess
 
 import yaml
 
@@ -1020,6 +1021,65 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None)
     return req
 
 
+def un_floor(tag, conn, today=None, src=None, speeches=None, page=None, folder=None, ffmpeg=None):
+    """A speech at the UN (the Security Council, the General Assembly, the Human Rights Council) from UN Web TV
+    (src/un_webtv.py): by name or country and day, heard in the meeting's English track, or from a UN Web TV
+    link with the times -> the request, or None when the message is about neither."""
+    from src import clip_describe as cd
+    from src import un_webtv as un
+    text = tag.get("text") or ""
+    body = un.body_of(text)
+    link = un.linked(text)                  # a UN Web TV link without times asks which stretch
+    if link is None and body is None:
+        return None
+    today = today or datetime.date.today()
+    name = un.asked(text) or _asked_name(text)
+    if link is not None:
+        asset, lo, hi = link
+        facts = un.page_facts((page or un._get)(asset))
+        if not facts["entry"]:
+            raise ValueError("UN Web TV's page didn't name its video. Attach the video instead.")
+        entry, title = facts["entry"], facts["title"]
+        sitting = datetime.date.fromisoformat(facts["day"]) if facts["day"] else today
+        house = next((un.BODY_NAMES[b] for b in un.BODIES if re.search(un.BODIES[b][1], title, re.I)), "the UN")
+        found = "%s, %d:%02d to %d:%02d into the meeting" % (title, lo // 60, lo % 60, hi // 60, hi % 60)
+        whole = True
+    else:
+        house = un.BODY_NAMES[body]
+        if not name:
+            raise ValueError("Whose speech? Name the speaker or their country (\"clip the United Kingdom at the "
+                             "Security Council on 3 December\").")
+        first, last = cd.when(text, today)
+        if first != last:
+            raise ValueError("Which day? Give the meeting's date (\"clip %s at %s on 3 December\")." % (name, house))
+        if ffmpeg is None:
+            import imageio_ffmpeg
+            ffmpeg = imageio_ffmpeg.get_ffmpeg_exe()
+        folder = folder or os.path.join("data", "live", "un-heard")
+        try:
+            got = (speeches or un.speeches)(body, last, name, folder, ffmpeg)
+        except (OSError, subprocess.SubprocessError) as e:
+            raise ValueError("UN Web TV didn't answer for %s (%s)." % (house, e))
+        if not got:
+            raise ValueError("I couldn't hear %s given the floor in %s's meetings of %s. The chair often names the "
+                             "country, not the person: try the country, or send the UN Web TV link with the times."
+                             % (name, house, last.strftime("%-d %B")))
+        turn = got[0]
+        entry, title, asset, lo, hi, sitting = turn["entry"], turn["title"], turn["asset"], turn["at"], turn["end"], last
+        found = "%s at %s, %s (%s), %d:%02d to %d:%02d into the meeting%s" % (
+            name, house, last.strftime("%-d %B %Y"), title, lo // 60, lo % 60, hi // 60, hi % 60,
+            " (%d turns: the longest)" % len(got) if len(got) > 1 else "")
+        whole = cd.whole(text)
+    member = {"id": "", "name": name or "", "party": "", "seat": "", "house": house, "x": ""}
+    cfg = (src if src is not None else sources()).get("un") or {}
+    req = {"kind": "un-webtv", "country": "un", "name": name, "member": member, "entry": entry,
+           "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0, "topics": cd.topic_words(text),
+           "shapes": cd.shapes(text), "whole": whole, "clean": cd.clean(text), "settings": settings("un", cfg),
+           "link": asset, "date": sitting.isoformat()}
+    req["found"] = found + warned(terms_warning(cfg))
+    return req
+
+
 def msps(conn):
     """Current MSPs as members ("Constance, Angela" read as "Angela Constance")."""
     try:
@@ -1132,7 +1192,7 @@ def wls_floor(tag, conn, today=None, find_member=None, get=None, src=None):
 
 # Chambers whose video James Bot fetches itself when a speech is asked for by name, in order.
 FETCHERS = ("es_link_floor", "sct_floor", "wls_floor", "us_floor", "ca_floor", "mx_floor", "pl_floor", "nl_ek_floor", "es_floor", "es_cb_floor", "es_reg_floor",
-            "us_state_floor", "es_yt_floor")
+            "un_floor", "us_state_floor", "es_yt_floor")
 
 
 def fetched(tag, conn, **kw):

@@ -1,0 +1,182 @@
+"""United Nations meetings from UN Web TV (webtv.un.org): the General Assembly, the Security Council, the Human
+Rights Council and the UN's other public meetings, for clips.
+
+Chris, 5 December 2026: "Find alternatives for reusing the UN. We have fair use laws here allowing democratic
+clipping". The UN's terms of use allow only personal, non-commercial use; the clips rest instead on UK fair
+dealing (CDPA s.30: criticism or review, and reporting current events, with sufficient acknowledgement): short,
+in context, credited "UN Web TV" with the link to the whole meeting, and no logo of the UN's.
+
+UN Web TV's pages (robots.txt allows them) carry each meeting's Kaltura entry; the video is Kaltura's HLS (yt-dlp's
+Kaltura extractor), with the floor sound ("Original") and the six interpretations as separate audio tracks. The
+captions and transcripts sit behind a terms click-through, which is not clicked: a speech asked for by name is
+found by hearing the English track (faster-whisper) for the chair's handover ("I now give the floor to the
+representative of the United Kingdom", "I give the floor to Ms. Woodward").
+"""
+
+from __future__ import annotations
+
+import html
+import json
+import os
+import re
+import subprocess
+
+from src import es_youtube as yt
+
+PARTNER = 2503451
+SITE = "https://webtv.un.org"
+ASSET = re.compile(r"https?://webtv\.un\.org/(?:[a-z]{2}/)?asset/(k\w{2})/(k\w+)[^\s|>]*")
+BODIES = {                       # what a message calls the body -> how UN Web TV titles its meetings
+    "sc": (r"\bsecurity council\b", r"security council"),
+    # not a US state's "General Assembly": the UN's is named as such
+    "ga": (r"\b(un|u\.n\.|united nations)\b.{0,30}\bgeneral assembly\b|\bunga\b|general assembly of the united nations",
+           r"general assembly"),
+    "hrc": (r"\bhuman rights council\b|\bhrc\b", r"human rights council|\bhrc\b"),
+}
+BODY_NAMES = {"sc": "the Security Council", "ga": "the General Assembly", "hrc": "the Human Rights Council"}
+NAMED = r"\b(united nations|un web ?tv|webtv\.un\.org|security council|unga|human rights council)\b"
+LONGEST_TURN = 900
+FLOOR = r"\b(give|giving|gave)\s+the\s+floor\s+to\b|\bfloor\s+is\s+(now\s+)?(given|yours)\b|\bi\s+(now\s+)?call\s+(on|upon)\b"
+
+
+def asked(text):
+    """Who the message asks for: "clip the United Kingdom at the Security Council on 3 December" -> "the United
+    Kingdom"; "clip Barbara Woodward, Security Council, 3 December" -> "Barbara Woodward"."""
+    m = re.search(r"\bclip\s+(.+?)(?:\s+(?:at|in|to|before|from)\s+the\b|\s+on\s+\d|,|\s+at\s+(?:un|unga)\b|$)",
+                  re.sub(r"<@\w+>", "", text or ""), re.I)
+    got = m.group(1).strip() if m else ""
+    return "" if re.search(NAMED, got, re.I) else got
+
+
+def body_of(text):
+    """'sc', 'ga', 'hrc' as the message names it, else None."""
+    return next((b for b, (asked, _t) in BODIES.items() if re.search(asked, text or "", re.I)), None)
+
+
+def linked(text):
+    """A UN Web TV link with times -> (asset url, from_s, to_s), None without a link; ValueError without times."""
+    m = ASSET.search(text or "")
+    if not m:
+        return None
+    rest = (text[:m.start()] + " " + text[m.end():]).replace("|", " ")
+    times = [yt.ev.offset(t) for t in re.findall(r"(?<![\d:])(\d{1,2}:\d\d(?::\d\d)?)(?![\d:])", rest)]
+    if len(times) < 2:
+        raise ValueError("Which stretch? Give the times into the meeting's video (\"clip <link> from 1:15:30 to "
+                         "1:18:00\").")
+    lo, hi = times[0], times[1]
+    if not 0 < hi - lo <= 1800:
+        raise ValueError("The end has to come after the start, and within half an hour of it.")
+    return "%s/en/asset/%s/%s" % (SITE, m.group(1), m.group(2)), lo, hi
+
+
+def page_facts(page):
+    """An asset page -> {"entry", "title", "day"} (the Kaltura entry its player plays)."""
+    entry = re.search(r"const kentryID = '([01]_\w+)'", page)
+    title = re.search(r"<title>(.*?)</title>", page, re.S)
+    day = re.search(r"Production Date.{0,200}?<time datetime=\"(\d{4}-\d\d-\d\d)", page, re.S)
+    return {"entry": entry.group(1) if entry else None,
+            "title": html.unescape(re.sub(r"\s*\|\s*UN Web TV\s*$", "", " ".join(title.group(1).split())))
+            if title else "", "day": day.group(1) if day else ""}
+
+
+def schedule(page):
+    """A day's schedule page -> [(asset url, title)], in its order."""
+    out, seen = [], set()
+    for m in re.finditer(r'href="(/en/asset/k\w{2}/k\w+)"[^>]*>(.*?)</a>', page, re.S):
+        text = html.unescape(" ".join(re.sub(r"<[^>]+>", " ", m.group(2)).split()))
+        if not text or re.fullmatch(r"[\d:]+", text) or m.group(1) in seen:
+            continue
+        seen.add(m.group(1))
+        out.append((SITE + m.group(1), text))
+    return out
+
+
+def meetings(listed, body):
+    """The day's meetings of the body (its formal meetings, not press conferences or side events)."""
+    want = BODIES[body][1]
+    return [(u, t) for u, t in listed if re.search(want, t, re.I)
+            and not re.search(r"press (conference|briefing)|stakeout|side event", t, re.I)]
+
+
+def _get(url):
+    from src import es_video as ev
+    return ev._get(url).decode("utf-8", "replace")
+
+
+def speeches(body, day, name, folder, ffmpeg, get=_get, words_fn=None, log=print):
+    """The one asked for's turns in the body's meetings on `day` -> [{"asset", "entry", "title", "at", "end"}],
+    longest first; the first meeting that has them answers."""
+    listed = meetings(schedule(get("%s/en/schedule/%s" % (SITE, day.isoformat()))), body)
+    for asset, title in listed:
+        facts = page_facts(get(asset))
+        if not facts["entry"]:
+            continue
+        words = (words_fn or english_words)(facts["entry"], folder, ffmpeg, log=log)
+        got = turns(words, name)
+        if got:
+            return [{"asset": asset, "entry": facts["entry"], "title": facts["title"] or title, "at": a, "end": b}
+                    for a, b in got]
+    return []
+
+
+def kaltura(entry):
+    return "kaltura:%d:%s" % (PARTNER, entry)
+
+
+def fetch_stretch(entry, lo, hi, out_path, ffmpeg, height=720):
+    """[lo, hi] seconds of the meeting: the picture and the floor sound ("Original"), re-encoded."""
+    urls = yt._run(["-g", "-f", "bv*[height<=%d]+ba[language=ia]/bv*[height<=%d]+ba/b" % (height, height),
+                    kaltura(entry)]).split()
+    cmd = [ffmpeg, "-y", "-loglevel", "error"]
+    for u in urls[:2]:
+        cmd += ["-ss", "%.2f" % max(0.0, lo), "-i", u]
+    cmd += ["-t", "%.2f" % (hi - max(0.0, lo)), "-map", "0:v:0", "-map", "%d:a:0" % (1 if len(urls) > 1 else 0),
+            "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-c:a", "aac", "-b:a", "160k",
+            "-movflags", "+faststart", out_path]
+    subprocess.run(cmd, check=True, capture_output=True, stdin=subprocess.DEVNULL, timeout=1800)
+
+
+def english_words(entry, folder, ffmpeg, log=print):
+    """The meeting's English track heard -> [(seconds, word)], cached in `folder` by entry."""
+    from src import alignclip
+    os.makedirs(folder, exist_ok=True)
+    cache = os.path.join(folder, "%s.words.json" % entry)
+    if os.path.exists(cache):
+        return [tuple(w) for w in json.load(open(cache))]
+    url = yt._run(["-g", "-f", "ba[language=en]/ba", kaltura(entry)]).split()[0]
+    wav = os.path.join(folder, "%s.wav" % entry)
+    heard = alignclip.transcribe(url, wav, ffmpeg, model_size="base.en", log=log)
+    words = [(a, w) for w, a, _b in heard]
+    json.dump(words, open(cache, "w"))
+    os.remove(wav)
+    return words
+
+
+def turns(words, name):
+    """The turns of the one asked for ("Barbara Woodward" or "the United Kingdom"): from the chair's handover
+    that names them within a dozen words to the next handover."""
+    text = [yt._w(words, k) for k in range(len(words))]
+    marks = []
+    for i in range(len(words)):
+        window = " ".join(text[i:i + 5])
+        if re.match(FLOOR, window):
+            marks.append(i)
+    want = [w for w in yt.ev.fold(name).replace("-", " ").split() if len(w) > 2 and w not in ("the", "and", "of")]
+    if not want:
+        return []
+    key = set(want[-1:]) if len(want) > 1 and not re.search(r"\b(united|republic|kingdom|states)\b", name, re.I) \
+        else set(want)
+    found = []
+    for n, i in enumerate(marks):
+        stop = marks[n + 1] if n + 1 < len(marks) else len(words)
+        near = set(text[i:min(i + 16, stop)])
+        if not (key <= near):
+            continue
+        # the speech starts after the handover's sentence: the first full stop after the name, else 4 seconds on
+        named = max(k for k in range(i, min(i + 16, stop)) if text[k] in key)
+        end_of = next((k for k in range(named, min(named + 12, stop)) if words[k][1].rstrip()[-1:] in ".:"), named)
+        start = words[min(end_of + 1, len(words) - 1)][0]
+        end = min(words[stop][0] if stop < len(words) else start + yt.OPEN_END, start + LONGEST_TURN)
+        if end - start > 10:
+            found.append((start, end))
+    return sorted(found, key=lambda t: t[0] - t[1])
