@@ -1,9 +1,4 @@
 {
-  "feed:be_members": {
-    "first": "2026-11-26",
-    "reported": "2026-12-03",
-    "reported_age": 19
-  },
   "feed:ch_rulings": {
     "first": "2026-12-03",
     "reported": "2026-12-03",
@@ -18,10 +13,5 @@
     "first": "2026-11-26",
     "reported": "2026-12-03",
     "reported_age": 43
-  },
-  "lost:Belgium weekly:be_members": {
-    "first": "2026-11-28",
-    "reported": "2026-11-28",
-    "reported_age": 14
   }
 }
