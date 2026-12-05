@@ -74,6 +74,17 @@ class UnWebTv(unittest.TestCase):
         self.assertIsNone(fc.un_floor({"text": "clip Tom Smith in the Georgia General Assembly on 3 December"},
                                       sqlite3.connect(":memory:")))
 
+    def test_no_ffmpeg_given_needs_no_imageio(self):
+        import sys
+        from unittest import mock
+        with mock.patch.dict(sys.modules, {"imageio_ffmpeg": None}):
+            req = fc.un_floor({"text": "clip the United Kingdom at the Security Council on 3 December"},
+                              sqlite3.connect(":memory:"), today=datetime.date(2026, 12, 5),
+                              speeches=lambda b, d, n, f, ff: [{"asset": "https://webtv.un.org/en/asset/k1x/k1x3l3tn91",
+                                                                "entry": "1_x3l3tn91", "title": "Maritime security",
+                                                                "at": 1500.0, "end": 1800.0}])
+        self.assertEqual(req["entry"], "1_x3l3tn91")
+
     def test_named_so_a_thread_takes_it_as_a_new_request(self):
         self.assertEqual(fc.named_country("clip the United Kingdom at the Security Council on 3 December"), "un")
         self.assertEqual(fc.named_country("clip Spain at the UN General Assembly on 3 December"), "un")

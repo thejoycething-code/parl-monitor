@@ -1090,8 +1090,9 @@ def un_floor(tag, conn, today=None, src=None, speeches=None, page=None, folder=N
         if first != last:
             raise ValueError("Which day? Give the meeting's date (\"clip %s at %s on 3 December\")." % (name, house))
         if ffmpeg is None:
-            import imageio_ffmpeg
-            ffmpeg = imageio_ffmpeg.get_ffmpeg_exe()
+            # any ffmpeg will do for hearing the track; the lane's venv has no imageio-ffmpeg
+            from src import ffmpegpick
+            ffmpeg = ffmpegpick.find_ffmpeg(check=lambda _ff: True) or "ffmpeg"
         folder = folder or os.path.join("data", "live", "un-heard")
         try:
             got = (speeches or un.speeches)(body, last, name, folder, ffmpeg)
