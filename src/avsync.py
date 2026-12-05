@@ -120,20 +120,26 @@ def stream_offset(ff, path):
 
 
 def even_starts(ff, path, log=None, limit=0.04):
-    """The check after a render: when the sound and picture of `path` start more than `limit` apart, the
-    file is written again with both starting at 0 (silence before a late sound, or the picture's first
-    frame held before a late picture), keeping their relation. Returns the offset found."""
+    """The check after a render. When the sound starts more than `limit` after the picture, the file is
+    written again with silence before the sound so both start at 0, their relation kept (a player or a
+    platform that ignores the file's start times would otherwise play the sound late). A sound that starts
+    before the picture is logged and left: the render keeps the source's own relation, and padding the
+    picture in front was measured to move it (5 December 2026). Returns the offset found."""
     off = stream_offset(ff, path)
     if abs(off) <= limit:
         return off
+    name = os.path.basename(path)
+    if off < 0:
+        if log:
+            log("  A/V check: %s's sound starts %d ms before its picture (as in the source); kept"
+                % (name, int(round(-off * 1000))))
+        return off
     if log:
-        log("  A/V check: %s's sound starts %+d ms from its picture; evening the starts" % (
-            os.path.basename(path), int(round(off * 1000))))
+        log("  A/V check: %s's sound starts %d ms after its picture; silence put before it" % (
+            name, int(round(off * 1000))))
     tmp = path + ".even.mp4"
     subprocess.run([ff, "-y", "-loglevel", "error", "-i", path, "-af", "aresample=async=1:first_pts=0",
-                    "-vf", "tpad=start_mode=clone:start_duration=%.3f" % max(0.0, -off) if off < 0 else "null",
-                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-c:a", "aac", "-b:a", "160k",
-                    "-movflags", "+faststart", tmp],
+                    "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", tmp],
                    check=True, capture_output=True, stdin=subprocess.DEVNULL, timeout=1800)
     os.replace(tmp, path)
     return off

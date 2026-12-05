@@ -298,3 +298,18 @@ class TheStartCheck(unittest.TestCase):
             self.assertLess(abs(avsync.stream_offset(FF, fixed)), FRAME)
             after = skews(fixed)
             self.assertTrue(all(abs(s) <= FRAME for s in after), (before, after))
+
+    def test_a_sound_that_starts_first_is_left_as_the_source_has_it(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            src = os.path.join(tmp, "src.mp4")
+            source(src, 8)
+            v = hls(src, tmp, "v", "v", 0.101, vf="trim=start_frame=3")
+            a = hls(src, tmp, "a", "a", 0.101)
+            f = os.path.join(tmp, "first.mp4")
+            run([FF, "-y", "-v", "error", "-copyts", "-i", v, "-copyts", "-i", a, "-map", "0:v:0", "-map", "1:a:0",
+                 "-c", "copy", "-muxpreload", "0", "-muxdelay", "0", f])
+            before, logs = open(f, "rb").read(), []
+            off = avsync.even_starts(FF, f, log=logs.append)
+            self.assertLess(off, -0.04)
+            self.assertEqual(open(f, "rb").read(), before)
+            self.assertIn("kept", logs[0])
