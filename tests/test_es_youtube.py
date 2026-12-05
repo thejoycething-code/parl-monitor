@@ -487,3 +487,54 @@ class EuropeanParliament(unittest.TestCase):
                                                          "at": 1540.0, "end": 1616.0}])
         self.assertEqual(req["settings"]["credit"], "© European Union, 2026 – Source: European Parliament")
         self.assertNotIn("{year}", req["settings"]["post_credit"])
+
+
+class CanadianProvinces(unittest.TestCase):
+    """Ontario, Alberta and Manitoba on their own channels, the Speaker's call by riding (5 December 2026)."""
+
+    RIDINGS = ["Hamilton Mountain", "Hamilton Centre", "Hamilton West—Ancaster—Dundas", "Milton",
+               "Ottawa West—Nepean", "Ottawa Centre", "Brampton West", "Waterloo"]
+
+    def test_the_riding_heard_is_theirs_more_than_any_other(self):
+        words = (said("Thank you. >> Recognize the member for Hamilton West, Hester Dundas. Uh last week we", 0.0)
+                 + said("voted this down. >> Minister of Health. >> Thank you, Speaker.", 60.0)
+                 + said("I recognize the member for Ottawa West Virginia. >> This is a serious issue,", 120.0)
+                 + said("Member for Waterl. [applause] >> Thank you very much, Madam Speaker.", 180.0))
+        shaw = yt.turns_riding(words, "Hamilton West—Ancaster—Dundas", self.RIDINGS)
+        self.assertEqual(len(shaw), 1)
+        self.assertLess(shaw[0][1], 62.0)                      # to the Speaker's "Minister of Health."
+        self.assertEqual(yt.turns_riding(words, "Milton", self.RIDINGS), [])
+        self.assertEqual(len(yt.turns_riding(words, "Ottawa West—Nepean", self.RIDINGS)), 1)
+        self.assertEqual(yt.turns_riding(words, "Ottawa Centre", self.RIDINGS), [])
+        self.assertEqual(yt.turns_riding(words, "Brampton West", self.RIDINGS), [])
+        self.assertEqual(len(yt.turns_riding(words, "Waterloo", self.RIDINGS)), 1)
+
+    def test_titles_dated_three_ways(self):
+        import datetime
+        listed = [("a", "2026-12-03 Question Period"), ("b", "December 2nd, 2026 - Afternoon Session"),
+                  ("c", "House Broadcast - November 23, 2026")]
+        self.assertEqual(yt.on_day(listed, datetime.date(2026, 12, 3), "ca-on"), [listed[0]])
+        self.assertEqual(yt.on_day(listed, datetime.date(2026, 12, 2), "ca-ab"), [listed[1]])
+        self.assertEqual(yt.on_day(listed, datetime.date(2026, 11, 23), "ca-mb"), [listed[2]])
+
+    def test_the_member_is_found_on_the_roster(self):
+        import datetime
+        import sqlite3
+        from src import livewatch as lw
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE prov_members (prov TEXT, member_key TEXT, name TEXT, riding TEXT, party TEXT, "
+                     "sitting INTEGER)")
+        conn.executemany("INSERT INTO prov_members VALUES ('on', ?, ?, ?, ?, 1)",
+                         [("1", "Sandy Shaw", "Hamilton West—Ancaster—Dundas", "NDP"),
+                          ("2", "Monica Ciriello", "Hamilton Mountain", "PC")])
+        asked = []
+        req = fc.es_yt_floor({"text": "clip Sandy Shaw on 3 December, Ontario"}, conn, today=datetime.date(2026, 12, 5),
+                             speeches=lambda cc, d, n, **kw: asked.append(kw) or [
+                                 {"video": "TdrMcV21pzY", "title": "2026-12-03 Question Period", "at": 2225.0,
+                                  "end": 2327.0}])
+        self.assertEqual(asked[0]["riding"], "Hamilton West—Ancaster—Dundas")
+        self.assertEqual(req["member"]["party"], "NDP")
+        self.assertEqual(lw.who_of(req["member"]), "NDP MPP Sandy Shaw")
+        with self.assertRaises(ValueError):
+            fc.es_yt_floor({"text": "clip Doug Ford on 3 December, Ontario"}, conn, today=datetime.date(2026, 12, 5),
+                           speeches=lambda cc, d, n, **kw: [])

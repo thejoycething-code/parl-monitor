@@ -21,6 +21,7 @@ stays on the picture (not --download-sections, whose copied sound ran late: src/
 """
 
 import datetime
+import difflib
 import glob
 import json
 import os
@@ -145,6 +146,16 @@ EU_CHANNELS = {
     "eu": ("UCvU4p_w08osQsrNi_I4ZtDA", "European Parliament", "en"),
 }
 CHANNELS.update(EU_CHANNELS)
+# Canadian provinces whose terms allow clips and who post every sitting on their own channel (5 December 2026):
+# Ontario ("2026-12-03 Question Period"), Alberta ("December 2nd, 2026 - Afternoon Session") and Manitoba
+# ("House Broadcast - November 23, 2026"). Their Speakers call a member by riding, not name ("I recognize the
+# member for Parkdale-High Park", "The hon. Member for Calgary-Varsity"): the riding is the provincial roster's.
+RIDING_CHANNELS = {
+    "ca-on": ("UCTj8uOe-T0TQmbe6Y3LuAXw", "Legislative Assembly of Ontario", "en"),
+    "ca-ab": ("UCJI0dlZn0CiOjnS8MuKLFVA", "Legislative Assembly of Alberta", "en"),
+    "ca-mb": ("UCHMLIqXccBvj2zH2g3WwXpw", "Legislative Assembly of Manitoba", "en"),
+}
+CHANNELS.update(RIDING_CHANNELS)
 # the whole sitting's video, where a channel also posts its parts (the Bundestag's agenda items) or other
 # events: only these are searched, by the date in the title or else the video's own date
 SITTING = {"gb-lon": r"plenary|mayor's question time", "de": r"Sitzung des Bundestages", "de-br": r"Plenarsitzung des Bundesrates",
@@ -228,6 +239,9 @@ def date_forms(day, cc=""):
         return us_date_forms(day)
     if str(cc).startswith("gb-"):
         return uk_date_forms(day)
+    if cc in RIDING_CHANNELS:        # "December 2nd, 2026" too
+        nth = {1: "st", 2: "nd", 3: "rd", 21: "st", 22: "nd", 23: "rd", 31: "st"}.get(day.day, "th")
+        return us_date_forms(day) | {"%s %d%s, %d" % (MONTHS[day.month - 1], day.day, nth, day.year)}
     if cc == "br-senado":            # "7/12/26", "07/12/2026"
         return {"%d/%d/%02d" % (day.day, day.month, day.year % 100), day.strftime("%d/%m/%y"),
                 day.strftime("%d/%m/%Y"), "%d/%d/%d" % (day.day, day.month, day.year)}
@@ -419,6 +433,63 @@ def turns_en(words, name, back=8, ahead=10, called=False, marker=None):
     return sorted(found)
 
 
+RIDING_SKIP = {"and", "the", "of", "st", "ste", "de", "la", "le", "du", "des"}
+HANDOVER_TITLES = {"minister", "premier", "attorney", "solicitor", "associate", "leader"}
+
+
+def riding_words(riding):
+    plain = re.sub("[-\u2010-\u2015]", " ", riding or "")
+    return [w for w in ev.fold(plain).split() if len(w) > 2 and w not in RIDING_SKIP]
+
+
+def _like(a, b):
+    """How near two words are: 1 the same, down to 0.8 for a mishearing ("waterl", "waterloo"), else 0."""
+    if a == b:
+        return 1.0
+    r = difflib.SequenceMatcher(None, a, b).ratio() if min(len(a), len(b)) >= 4 else 0.0
+    return r if r >= 0.8 else 0.0
+
+
+def riding_score(heard, riding):
+    """How well the words heard name the riding -> (the riding's words heard, each by how near, less half a
+    word for each not heard; that as a share of its words). The captions mishear ridings ("Lakes Shore" for
+    Lakeshore, "Waterl" for Waterloo, "Hester" for Ancaster), so near spellings and two words run together
+    count, for less than the word itself, and a riding of three words mostly heard beats one heard nearly."""
+    want = riding_words(riding)
+    near = heard + [heard[k] + heard[k + 1] for k in range(len(heard) - 1)]
+    got = [max([_like(w, h) for h in near] or [0.0]) for w in want]
+    return (sum(got) - 0.5 * sum(1 for g in got if not g), sum(got) / len(want)) if want else (-1.0, 0.0)
+
+
+def turns_riding(words, riding, ridings=()):
+    """A member's turns where the Speaker calls them by riding ("I recognize the member for Hamilton Mountain.
+    >>") to the next handover: the next call, or a minister's ("Minister of Education. >>"). The riding heard
+    must be theirs more than any other on the roster ("Hamilton Mountain", not "Hamilton Centre")."""
+    marks = []
+    for i in range(1, len(words)):
+        if _w(words, i) == "for" and _w(words, i - 1) == "member":
+            marks.append((i, True))
+        elif words[i][1] == ">>" and any(_w(words, k) in HANDOVER_TITLES for k in range(i + 1, i + 4)):
+            marks.append((i, False))
+    found = set()
+    for n, (i, call) in enumerate(marks):
+        if not call:
+            continue
+        stop = marks[n + 1][0] if n + 1 < len(marks) else len(words)
+        after = next((k for k in range(i + 1, min(i + 10, stop)) if words[k][1] == ">>"), None)
+        heard = [_w(words, k) for k in range(i + 1, min(after if after is not None else i + 8, stop))]
+        mine = riding_score(heard, riding)
+        if mine[1] < 0.5 or any(riding_score(heard, r)[0] >= mine[0] for r in ridings if r != riding):
+            continue
+        first = after + 1 if after is not None else i + 1 + len(heard)
+        start = words[min(first, len(words) - 1)][0] + 0.5
+        end = words[stop][0] if stop < len(words) else start + OPEN_END
+        end = min(end, start + LONGEST_TURN)
+        if end - start > 5:
+            found.add((start, end))
+    return sorted(found)
+
+
 def captions(video, lang, folder):
     _run(["--skip-download", "--write-auto-subs", "--sub-langs", "%s-orig,%s" % (lang, lang), "--sub-format", "json3",
           "-o", os.path.join(folder, "%(id)s.%(ext)s"), "https://www.youtube.com/watch?v=%s" % video])
@@ -449,9 +520,10 @@ def own_video(listed, name):
     return None
 
 
-def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=video_facts):
+def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=video_facts, riding=None, ridings=()):
     """The member's turns on `day` on the chamber's channel -> [{"video", "title", "at", "end"}], longest first.
-    A video of their speech alone that day is the whole of it; else the sittings' captions are searched."""
+    A video of their speech alone that day is the whole of it; else the sittings' captions are searched (by
+    `riding` among `ridings` where the Speaker calls members by riding)."""
     channel, _house, lang = CHANNELS[cc]
     listed = list_fn(channel, lang) if list_fn is listing else list_fn(channel)
     if cc in SITTING:
@@ -468,11 +540,12 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
     with tempfile.TemporaryDirectory() as folder:
         for video, title in days:
             heard = captions_fn(video, lang, folder)
-            got = (turns_en(heard, name, marker=MARKERS[cc]) if cc in MARKERS
+            got = (turns_riding(heard, riding, ridings) if cc in RIDING_CHANNELS
+                   else turns_en(heard, name, marker=MARKERS[cc]) if cc in MARKERS
                    else turns_en(heard, name) if lang == "en" else turns(heard, name, after=name_after(cc)))
             for a, b in got:
                 out.append({"video": video, "title": title, "at": a, "end": b})
-            if out and cc in CALLED:
+            if out and (cc in CALLED or cc in RIDING_CHANNELS):
                 break        # the plenary heard first holds the turn; its committees and excerpts aren't asked
     # a turn the next handover ends before one only guessed at (the sitting's last: often the closing)
     return sorted(out, key=lambda k: (abs(k["end"] - k["at"] - OPEN_END) < 0.01, -(k["end"] - k["at"])))

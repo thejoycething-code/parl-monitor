@@ -273,6 +273,18 @@ Still to do by this route, once a chamber's own channel is confirmed: Croatia's 
 (UCZPtjvmbCqm2Wbl2FCsXb4Q) posts every sitting day ("1 12 2026 - 13. sjednica") but without captions, so it
 needs the Sabor's own timed record instead.
 
+## Ontario, Alberta and Manitoba by name (5 December 2026)
+
+Each posts every sitting on its own YouTube channel, with captions: Ontario (UCTj8uOe-T0TQmbe6Y3LuAXw, "2026-12-03
+Question Period"), Alberta (UCJI0dlZn0CiOjnS8MuKLFVA, "December 2nd, 2026 - Afternoon Session") and Manitoba
+(UCHMLIqXccBvj2zH2g3WwXpw, "House Broadcast - November 23, 2026"). Their Speakers call members by riding ("I
+recognize the member for Parkdale-High Park"), so the member's riding comes from the provincial roster
+(prov_members) and the turn runs to the next call or a minister's ("Minister of Education."). The captions
+mishear ridings ("Ottawa West Virginia", "Hester Dundas"), so the riding heard must fit the member's better than
+any other riding on the roster. A test on one sitting each found 10 Ontario, 13 Alberta and 24 Manitoba members.
+Ministers answering, whom the Speaker calls by portfolio, aren't found by name yet. Terms as before: Alberta and
+Manitoba trim-only, Ontario crediting the Assembly.
+
 ## The European Parliament by name; the Council, the Commission, PACE and the UN (5 December 2026)
 
 The Parliament's own YouTube channel (UCvU4p_w08osQsrNi_I4ZtDA) streams two or three of each week's plenary and

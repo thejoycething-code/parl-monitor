@@ -229,6 +229,11 @@ ca-on:
   terms_url: "https://www.ola.org/en/office-assembly/copyright-privacy"
   credit: "Video: Legislative Assembly of Ontario"
   logo: true
+  # By name and day as well (5 December 2026): every sitting on the Assembly's own YouTube channel, the
+  # Speaker's call by riding ("the member for ...") matched to the provincial roster (src/es_youtube.py)
+  fetch: youtube
+  channel: UCTj8uOe-T0TQmbe6Y3LuAXw
+  post_credit: "Video: Legislative Assembly of Ontario (YouTube)"
   retention_days: 30
   language: en
 
@@ -263,6 +268,11 @@ ca-ab:
   credit: "Video: Legislative Assembly of Alberta"
   edits: trim-only
   logo: false
+  # By name and day as well (5 December 2026): every sitting on the Assembly's own YouTube channel, the
+  # Speaker's call by riding ("the member for ...") matched to the provincial roster (src/es_youtube.py)
+  fetch: youtube
+  channel: UCJI0dlZn0CiOjnS8MuKLFVA
+  post_credit: "Video: Legislative Assembly of Alberta (YouTube)"
   retention_days: 30
   language: en
 
@@ -307,6 +317,11 @@ ca-mb:
   credit: "Video: Legislative Assembly of Manitoba"
   edits: trim-only
   logo: false
+  # By name and day as well (5 December 2026): every sitting on the Assembly's own YouTube channel, the
+  # Speaker's call by riding ("the member for ...") matched to the provincial roster (src/es_youtube.py)
+  fetch: youtube
+  channel: UCHMLIqXccBvj2zH2g3WwXpw
+  post_credit: "Video: Legislative Assembly of Manitoba (YouTube)"
   retention_days: 30
   language: en
 

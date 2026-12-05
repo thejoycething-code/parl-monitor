@@ -418,7 +418,8 @@ PARTY_SHORT = {"Labour (Co-op)": "Labour", "Liberal Democrat": "Lib Dem", "Scott
 HOUSE_ROLES = ((r"european parliament", "MEP"), (r"northern ireland assembly", "MLA"), (r"london assembly", "AM"), (r"bundestag", "MdB"), (r"bundesrat", "member"),
                (r"senat\b|senado|senate|guam legislature", "Senator"), (r"house of delegates", "Delegate"),
                (r"house of representatives|c[aá]mara de representantes", "Representative"),
-               (r"council of the district", "Councilmember"), (r"\bassembly\b", "Assemblymember"),
+               (r"council of the district", "Councilmember"), (r"assembly of ontario", "MPP"),
+               (r"legislative assembly of (alberta|manitoba)", "MLA"), (r"\bassembly\b", "Assemblymember"),
                (r"diputados|congreso de la rep", "deputy"), (r"legislatur", "legislator"))
 NO_PARTY = ("", "Bishops", "Speaker", "Lord Speaker", "niez.")      # niez.: the Sejm's unaffiliated MPs
 

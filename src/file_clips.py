@@ -763,7 +763,28 @@ def _ar_member(conn, chamber, name):
     return esm.match_party([(esm.given_first(n), "x") for (n,) in got], name) == "x"
 
 
+def _prov_ridings(conn, cc):
+    """[(name, riding)] of a province's sitting members (prov_members), [] without the roster."""
+    try:
+        return conn.execute("SELECT name, riding FROM prov_members WHERE prov = ? AND sitting = 1 AND riding <> ''",
+                            (cc.split("-", 1)[1],)).fetchall()
+    except Exception:                                       # noqa: BLE001 - a store without the roster
+        return []
+
+
+def esm_match(rows, name):
+    """[(listed name, value)] and an asked name -> the one listed person's value, else None."""
+    from src import esr_members as esm
+    return esm.match_party(rows, name) if rows else None
+
+
 def _yt_party(conn, cc, name):
+    if cc in ("ca-on", "ca-ab", "ca-mb"):
+        try:
+            return esm_match(conn.execute("SELECT name, party FROM prov_members WHERE prov = ? AND sitting = 1",
+                                          (cc.split("-", 1)[1],)).fetchall(), name)
+        except Exception:                                   # noqa: BLE001 - a store without the roster
+            return None
     if cc == "gb-nir":
         return _ni_party(conn, name)
     if cc == "de":
@@ -962,8 +983,16 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None)
         first, last = cd.when(text, today)
         if first != last:
             raise ValueError("Which day? Give the sitting's date (\"clip %s on 11 November, %s\")." % (name, house))
+        extra = {}
+        if cc in yt.RIDING_CHANNELS:                # called by riding: the provincial roster's
+            ridings = _prov_ridings(conn, cc)
+            riding = esm_match(ridings, name)
+            if not riding:
+                raise ValueError("I couldn't find %s among the sitting members of the %s, whose Speaker calls them "
+                                 "by riding. Give their full name as the Assembly lists it." % (name, house))
+            extra = {"riding": riding, "ridings": [r for _n, r in ridings]}
         try:
-            got = (speeches or yt.speeches)(cc, last, name)
+            got = (speeches or yt.speeches)(cc, last, name, **extra)
         except OSError as e:
             raise ValueError("YouTube didn't answer for the %s (%s)." % (house, e))
         if not got:
