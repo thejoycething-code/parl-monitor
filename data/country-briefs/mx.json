@@ -1,4 +1,26 @@
 {
+ "mx-de-la-comision-de-derechos-humanos-a-la-cuarta-r-conv-2026-12-08-32eebc529a": {
+  "changelog": [
+   "2026-12-05 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "f90175773bd696280b6e4f7fbb4cdb6955f6faab260c61b464c8cacebf345fa5",
+  "generated": "2026-12-05",
+  "key": "conv-2026-12-08-32eebc529a",
+  "ready": false,
+  "sha": "8535a7939686d3ee71d6cccdebc5ae87fb27020aea0e86646ae3c82a86708fd0",
+  "title": "De la Comisión de Derechos Humanos, a la cuarta reunión ordinaria, que tendrá lugar el martes 8 de diciembre, a las 18:00 horas"
+ },
+ "mx-de-la-comision-de-derechos-humanos-a-la-cuarta-r-conv-2026-12-08-ee58679dba": {
+  "changelog": [
+   "2026-12-05 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "2f8321e21fc4eba029493413cdb31f85d74962133954935842f0985409f77c40",
+  "generated": "2026-12-05",
+  "key": "conv-2026-12-08-ee58679dba",
+  "ready": false,
+  "sha": "229b08893ed2afb841c154036442ec5c2a3a4f24d0da2bd4cdf19a7bbe26f67e",
+  "title": "De la Comisión de Derechos Humanos, a la cuarta reunión de junta directiva, que tendrá lugar el martes 8 de diciembre, a las 17:00 horas"
+ },
  "mx-de-la-comision-de-derechos-humanos-a-la-tercera-conv-2026-11-10-5b3b90399b": {
   "changelog": [
    "2026-11-07 tools/country_briefs.py drafted every cell"
@@ -317,6 +339,17 @@
   "sha": "035ae54f3086509a45a9d33b19b5f629ff5b14ed72b91deb97ff31b4191df8c3",
   "title": "Que reforma el artículo 312 del Código Penal Federal, en materia del derecho a una muerte digna y eutanasia."
  },
+ "mx-que-reforma-el-articulo-35-de-la-de-la-ley-gener-66-p-20261201-ii-6-html-iniciativa3": {
+  "changelog": [
+   "2026-12-05 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "a00915d12efca7c3c985782c24e5ebe0b522724c60e00322309fba1563eb87b4",
+  "generated": "2026-12-05",
+  "key": "66/p/20261201-II-6.html#Iniciativa3",
+  "ready": false,
+  "sha": "97a8f0fcbbdaa64f16b75b6eee4ccf0d1e92d09fb315f2e99347999622a176a4",
+  "title": "Que reforma el artículo 35 de la de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencias, en materia de orientación sexual, expresión de género e identidad de género."
+ },
  "mx-que-reforma-el-articulo-46-de-la-ley-general-de-66-7437": {
   "changelog": [
    "2026-10-24 tools/country_briefs.py drafted every cell",
@@ -340,6 +373,17 @@
   "ready": false,
   "sha": "f47f5d118ee155c6e57b7a1b740da763d792dc060593d9dc70d7d9770201e479",
   "title": "Que reforma el artículo 9o. de la Ley General de Cultura y Derechos Culturales, en materia de orientación sexual, expresión de género e identidad de género."
+ },
+ "mx-que-reforma-la-fraccion-vii-del-articulo-47-y-ad-66-8570": {
+  "changelog": [
+   "2026-12-05 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "53765eaacf199dd558d22271ff45327167b656970a16d512bb2a065a34a81798",
+  "generated": "2026-12-05",
+  "key": "66/8570",
+  "ready": false,
+  "sha": "74f9cc424660246be338785b65b69d128ec58c1aab7fe4700a0f0019a06355dd",
+  "title": "Que reforma la fracción VII del artículo 47 y adiciona los artículos 101 Bis 4 y 101 Bis 5 a la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de prevención del reclutamiento delictivo en entornos digitales."
  },
  "mx-que-reforma-los-articulos-85-y-89-de-la-ley-gene-66-p-20261027-ii-1-html-iniciativa3": {
   "changelog": [
@@ -460,6 +504,39 @@
   "ready": false,
   "sha": "ba717af58a8de60a4ef767fee96c18f7a9b11636022eca73d378c55b3b8d7a26",
   "title": "Que reforma y adiciona diversas disposiciones de la Ley General para prevenir, sancionar y erradicar los Delitos en materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, de la Ley Federal contra la Delincuencia Organizada, de la Ley General de los Derechos de Niñas, Niños y Adolescentes y del Código Penal Federal."
+ },
+ "mx-que-reforma-y-adiciona-diversas-disposiciones-de-66-8596": {
+  "changelog": [
+   "2026-12-05 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "ed1b04f5095f5a075f37b3999b9f8b83ed122d2ce452385a9c5f7c57673ac4c1",
+  "generated": "2026-12-05",
+  "key": "66/8596",
+  "ready": false,
+  "sha": "494b8bca9e4fff4b40d3accec16be0ef11e71dd7342e87a3f9da4420035469ea",
+  "title": "Que reforma y adiciona diversas disposiciones de la Ley Federal del Trabajo y de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional, en materia de licencias laborales por interrupción del embarazo y por tratamientos de reproducción humana asistida."
+ },
+ "mx-que-reforma-y-adiciona-diversas-disposiciones-de-66-8600": {
+  "changelog": [
+   "2026-12-05 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "f6f54c841abaa664794b4a1abf90f4f6bf50f77960e5fd9ea20510724c91596d",
+  "generated": "2026-12-05",
+  "key": "66/8600",
+  "ready": false,
+  "sha": "a653b5321334c2ff9eac20859c87838bc268dc8d92d4e53d51138e51e7e8ca19",
+  "title": "Que reforma y adiciona diversas disposiciones del Código Penal Federal y de la Ley General de Cultura y Derechos Culturales, en materia de despenalización de la apología del delito y protección de la libertad de expresión artística."
+ },
+ "mx-que-reforma-y-adiciona-diversas-disposiciones-de-66-8650": {
+  "changelog": [
+   "2026-12-05 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "e1fd88247899e4e8e19cd800a792e9ad6e20d6d631a4195c93a0287fb5e29d0a",
+  "generated": "2026-12-05",
+  "key": "66/8650",
+  "ready": false,
+  "sha": "3d6b5e0715d7448ee4238e20e8623c610220601c6f9ba8ae70160c11b41d7b5c",
+  "title": "Que reforma y adiciona diversas disposiciones de la Ley Federal del Trabajo, de la Ley General para prevenir, sancionar y erradicar los Delitos en materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, y del Código Penal Federal, en materia de prohibición de ofertas laborales falsas o engañosas en plataformas digitales."
  },
  "mx-que-reforma-y-adiciona-diversas-disposiciones-de-66-p-20260922-ii-1-2-pdf-page-69": {
   "changelog": [
@@ -588,6 +665,17 @@
   "ready": false,
   "sha": "106bbb6bf2bc4191d8f516829d93ed4df5e835c9f8554b58b483add2d2507a70",
   "title": "Que reforma y adiciona diversas disposiciones de la Ley de Asistencia Social, en materia de reconocimiento, protección y atención integral de la diversidad familiar."
+ },
+ "mx-que-reforma-y-deroga-diversas-disposiciones-de-l-66-p-20261202-ii-4-1-pdf-page-2": {
+  "changelog": [
+   "2026-12-05 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "3192a8aed6cd9762243cd430db591be87cc4fdd29ba5c92e749d5eb89a3b5a24",
+  "generated": "2026-12-05",
+  "key": "66/p/20261202-II-4-1.pdf#page=2",
+  "ready": false,
+  "sha": "5b1243b4fff9b2989e3a73ac6fa623afb2d780bd465a3d761ce57c6bc4489198",
+  "title": "Que reforma y deroga diversas disposiciones de la Ley General para prevenir, sancionar y erradicar los Delitos en materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, en materia de prohibición de la gestación subrogada."
  },
  "mx-que-reforma-y-deroga-diversas-disposiciones-del-66-7467": {
   "changelog": [

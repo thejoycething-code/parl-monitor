@@ -1,0 +1,52 @@
+# Torre Canales María del Pilar
+
+Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Mexico members](index.md).
+
+- **Party:** PNA; latest seen in the member list
+- **Source id:** `61/n:torre-canales-maria-del-pilar`
+
+## Length of service
+
+- Not in the service source read (mx-sitl, 5 December 2026: the legislatures the store has read from SITL; the day a deputy who took the seat mid-term was sworn in, from the Gaceta's actas): nothing is said about this member's service.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/mx-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: PNA (first 20 October 2009, last 30 April 2012).
+
+## Votes on our ground (18)
+
+Recorded positions (18): “A favor” 12, “Ausente” 6.
+By area (every vote): sex-based rights: “A favor” 4, “Ausente” 3; free speech and civil liberties: “Ausente” 2; religious freedom: “A favor” 1; prostitution and trafficking: “A favor” 7, “Ausente” 2; organ donation: “A favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 11 vote(s): with their party's majority 11, against it 0.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 30 Apr 2012 | A favor | PNA (at the vote) | De la Comisión de Justicia, con proyecto de decreto por el que se reforman y adicionan diversas disposiciones del Código Penal Federal, de… | sex-based rights, prostitution and trafficking, tier 2 |
+| 27 Apr 2012 | A favor | PNA (at the vote) | De las Comisiones Unidas de Derechos Humanos y de Justicia, con proyecto de decreto que expide la Ley General para prevenir, sancionar y er… · their vote meant: voting yes approved the General Law against human trafficking, with victim protection, and related reforms to federal criminal legislation (read by the free session judge) | prostitution and trafficking, tier 1 |
+| 28 Mar 2012 | Ausente | PNA (at the vote) | De la Comisión de Equidad y Género, con proyecto de decreto que adiciona la fracción VII al artículo 36, con lo que se recorre el orden de… | sex-based rights, tier 2 |
+| 15 Mar 2012 | A favor | PNA (at the vote) | De las Comisiones Unidas de Derechos Humanos, y de Justicia, con proyecto de decreto que expide la Ley General para prevenir, sancionar y e… · their vote meant: voting yes approved the General Law against human trafficking, with victim protection, and related reforms to federal criminal legislation (read by the free session judge) | prostitution and trafficking, tier 1 |
+| 15 Mar 2012 | A favor | PNA (at the vote) | De las Comisiones Unidas de Derechos Humanos, y de Justicia, con proyecto de decreto que expide la Ley General para prevenir, sancionar y e… · their vote meant: voting yes approved the General Law against human trafficking, with victim protection, and related reforms to federal criminal legislation (read by the free session judge) | prostitution and trafficking, tier 1 |
+| 25 Oct 2011 | Ausente | PNA (at the vote) | De las Comisiones Unidas de Justicia, y de Equidad y Género, con proyecto de decreto que reforma y adiciona diversas disposiciones del Códi… | sex-based rights, prostitution and trafficking, tier 2 |
+| 25 Oct 2011 | Ausente | PNA (at the vote) | De la Comisión de Derechos Humanos, con proyecto de decreto que deroga el último párrafo del artículo 6 de la Ley para prevenir y sancionar… | prostitution and trafficking, tier 1 |
+| 25 Oct 2011 | A favor | PNA (at the vote) | De la Comisión de Equidad y Género, con proyecto de decreto que reforma los artículos 28 y 29 de la Ley General de Acceso de las Mujeres a… | sex-based rights, tier 2 |
+| 25 Oct 2011 | Ausente | PNA (at the vote) | De las Comisiones Unidas de Puntos Constitucionales, y de Justicia, con proyecto de decreto que adiciona el párrafo segundo de la fracción… | free speech and civil liberties, tier 1 |
+| 29 Sep 2011 | A favor | PNA (at the vote) | De la Comisión de Derechos Humanos, con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley para prevenir y sancion… · their vote meant: to approve the text “De la Comisión de Derechos Humanos, con proyecto de decreto que reforma y adiciona…” in general and in its articles, in one vote (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 20 Sep 2011 | Ausente | PNA (at the vote) | De la Comisión de Equidad y Género, con proyecto de decreto que reforma y adiciona diversas disposiciones de las Leyes Generales de Acceso… | sex-based rights, tier 2 |
+| 8 Sep 2011 | A favor | PNA (at the vote) | De la Comisión de Justicia, con proyecto de decreto que reforma el artículo 203 del Código Penal Federal, en materia de delitos sexuales co… | prostitution and trafficking, tier 2 |
+| 29 Apr 2011 | A favor | PNA (at the vote) | De las Comisiones Unidas de Población, Fronteras y Asuntos Migratorios y de Justicia, con proyecto de decreto que expide la Ley de Migració… · their vote meant: voting to approve the committee report recommending the new Migration Law and changes to several related laws (read by the free session judge) | religious freedom, tier 1 |
+| 28 Apr 2011 | A favor | PNA (at the vote) | De la Comisión de Salud, con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley General de Salud, en materia de do… · their vote meant: to approve the text “De la Comisión de Salud, con proyecto de decreto que reforma y adiciona diversas…” in general and in its articles, in one vote (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
+| 26 Apr 2011 | A favor | PNA (at the vote) | De la Comisión de Equidad y Género, con proyecto de decreto que adiciona la fracción VII al artículo 36 y el 46 Bis a la Ley General de Acc… | sex-based rights, tier 2 |
+| 15 Mar 2011 | A favor | PNA (at the vote) | De la Comisión de Derechos Humanos, con proyecto de decreto que adiciona diversas disposiciones de la Ley para prevenir y sancionar la Trat… · their vote meant: to approve the text “De la Comisión de Derechos Humanos, con proyecto de decreto que adiciona diversas…” in general and in its articles, in one vote (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 7 Feb 2011 | Ausente | PNA (at the vote) | De la Comisión de Régimen, Reglamentos y Prácticas Parlamentarias, con proyecto de decreto que reforma, adiciona y deroga diversas disposic… | free speech and civil liberties, tier 2 |
+| 21 Apr 2010 | A favor | PNA (at the vote) | De la Comisión de Equidad y Género, con proyecto de decreto por el que se reforman y adicionan diversas disposiciones de la Ley General de… | sex-based rights, tier 2 |
+
+## Notes
+
+- Party: The party the vote table names at each vote (SITL for deputies, Gobernación's SIL for senators). A Senate vote marked * has one senator's vote unknown (SIL's list one short of its tally; the names listed trusted). Initiatives name their presenter in a sentence, not linked to a member: authorship is not shown.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

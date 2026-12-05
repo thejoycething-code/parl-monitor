@@ -1,0 +1,39 @@
+# Zurroza Barrera Oscar Carlos
+
+Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Mexico members](index.md).
+
+- **Party:** not given by the source
+- **Source id:** `64/963`
+
+## Length of service
+
+- Not in the service source read (mx-sitl, 5 December 2026: the legislatures the store has read from SITL; the day a deputy who took the seat mid-term was sworn in, from the Gaceta's actas): nothing is said about this member's service.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/mx-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: PAN (first 7 April 2021, last 30 April 2021).
+
+## Votes on our ground (5)
+
+Recorded positions (5): “A favor” 5.
+By area (every vote): assisted dying: “A favor” 1; sex-based rights: “A favor” 2; free speech and civil liberties: “A favor” 1; organ donation: “A favor” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 29 Apr 2021 | A favor | PAN (at the vote) | DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES A LA LEY GENERAL DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA Y AL CÓDIGO… | sex-based rights, tier 2 |
+| 29 Apr 2021 | A favor | PAN (at the vote) | DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES A LA LEY GENERAL DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA Y AL CÓDIGO… | sex-based rights, free speech and civil liberties, tier 2 |
+| 21 Apr 2021 | A favor | PAN (at the vote) | DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE SALUD, EN MATERIA DE CUIDADOS PALIATIVOS (EN LO GENE… | assisted dying, tier 2 |
+| 13 Apr 2021 | A favor | PAN (at the vote) | DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE SALUD, EN MATERIA DE DONACIÓN Y TRASPLANTE DE ÓRGANO… · their vote meant: voting yes approved reserved article 333 of the General Health Law on organ donation and transplants, worded as the committee report proposed (read by the free session judge) | organ donation, tier 1 |
+| 13 Apr 2021 | A favor | PAN (at the vote) | DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE SALUD, EN MATERIA DE DONACIÓN Y TRASPLANTE DE ÓRGANO… · their vote meant: voting yes approved the decree reforming the General Health Law on organ donation and transplants, both in general and in its unreserved articles (read by the free session judge) | organ donation, tier 1 |
+
+## Notes
+
+- Party: The party the vote table names at each vote (SITL for deputies, Gobernación's SIL for senators). A Senate vote marked * has one senator's vote unknown (SIL's list one short of its tally; the names listed trusted). Initiatives name their presenter in a sentence, not linked to a member: authorship is not shown.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

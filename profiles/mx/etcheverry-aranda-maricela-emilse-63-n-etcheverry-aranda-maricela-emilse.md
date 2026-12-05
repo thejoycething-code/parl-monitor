@@ -1,0 +1,39 @@
+# Etcheverry Aranda Maricela Emilse
+
+Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Mexico members](index.md).
+
+- **Party:** PRI; latest seen in the member list
+- **Source id:** `63/n:etcheverry-aranda-maricela-emilse`
+
+## Length of service
+
+- Not in the service source read (mx-sitl, 5 December 2026: the legislatures the store has read from SITL; the day a deputy who took the seat mid-term was sworn in, from the Gaceta's actas): nothing is said about this member's service.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/mx-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: PRI (first 15 October 2015, last 14 June 2016).
+
+## Votes on our ground (5)
+
+Recorded positions (5): “Ausente” 3, “A favor” 2.
+By area (every vote): sex-based rights: “A favor” 2, “Ausente” 2; prostitution and trafficking: “Ausente” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 27 Apr 2016 | A favor | PRI (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se reforman y adicionan diversas disposiciones de la Ley General d… | sex-based rights, tier 2 |
+| 27 Apr 2016 | A favor | PRI (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se adicionan diversas disposiciones a la Ley General para la Igual… | sex-based rights, tier 2 |
+| 10 Mar 2016 | Ausente | PRI (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se reforman y adicionan diversas disposiciones de la Ley General d… | sex-based rights, tier 2 |
+| 8 Mar 2016 | Ausente | PRI (at the vote) | De las Comisiones Unidas de Igualdad de Género, y de Cultura y Cinematografía, con proyecto de decreto por el que se reforman y adicionan d… | sex-based rights, tier 2 |
+| 14 Dec 2015 | Ausente | PRI (at the vote) | De la Comisión de Derechos de la Niñez, con proyecto de decreto por el que se declara el 19 de noviembre de cada año, Día Nacional contra e… | prostitution and trafficking, tier 2 |
+
+## Notes
+
+- Party: The party the vote table names at each vote (SITL for deputies, Gobernación's SIL for senators). A Senate vote marked * has one senator's vote unknown (SIL's list one short of its tally; the names listed trusted). Initiatives name their presenter in a sentence, not linked to a member: authorship is not shown.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).
