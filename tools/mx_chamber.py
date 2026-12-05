@@ -111,6 +111,17 @@ LXVI_FROM = "2024-09-01"
 # the same Ve<dd><mon><yyyy> form; the LXIV's (2018-21) are not in it. Each
 # speaker is matched to the deputies of the sitting's own legislature.
 HISTORY_FROM = "2021-09-01"
+# The LXIV (2018-21) is not in /hoy.html: the Crónica's index (/indice.html,
+# probe of 5 December 2026) links "Versiones estenográficas" at
+# /Estenografia/index.html and "Diario de los Debates Versiones HTML" at
+# /DDebates/index.html. Those are walked once (breadth first, at most
+# LXIV_INDEX_PAGES pages each) and the dated documents they list from
+# LXIV_FROM to HISTORY_FROM are remembered in the state file; the backlog then
+# reaches them after the LXV, newest first. A layout the reader does not know
+# shows as a 'layout not recognised' gap, never a silent skip.
+LXIV_FROM = "2018-09-01"
+LXIV_INDEXES = (CRONICA + "Estenografia/index.html", CRONICA + "DDebates/index.html")
+LXIV_INDEX_PAGES = 12
 RECENT_DAYS = 60       # a listing page with a sitting this recent ends the walk
 HOST_DELAY = 1.0        # one a second per host, as the Chamber's other readers (no 429 met)
 SAMPLE_MAX = 20
@@ -601,6 +612,35 @@ def find_documents(run, state):
     return docs
 
 
+def lxiv_documents(run, state):
+    """{url: date} of the LXIV's sitting documents, walked once from
+    LXIV_INDEXES and remembered (state['lxiv_docs']); {} when none found, and
+    the walk is tried again next run."""
+    if state.get("lxiv_docs"):
+        return dict(state["lxiv_docs"])
+
+    def get(url, slug):
+        return _get(run, url, slug, "a Crónica history index page")
+
+    docs = {}
+    for i, start in enumerate(LXIV_INDEXES):
+        page = get(start, "lxiv-index-{0}".format(i))
+        if page is None:
+            continue
+        _asked, got = discover(get, page, start, limit=LXIV_INDEX_PAGES)
+        got.update(document_links(page, start))
+        docs.update({u: d for u, d in got.items() if LXIV_FROM <= d < HISTORY_FROM})
+    if docs:
+        state["lxiv_docs"] = docs
+        run.log("mx-chamber: {0} LXIV sitting document(s) found in the history indexes, "
+                "{1} to {2}".format(len(docs), min(docs.values()), max(docs.values())))
+    else:
+        run.gap("the Crónica's history indexes ({0}) list no LXIV sitting document; layout "
+                "not recognised (the pages are in the raw archive)".format(", ".join(LXIV_INDEXES)),
+                permanent=False)
+    return docs
+
+
 def read_sitting(run, url, date, members, parties):
     mg = _mx_gaceta()
     page = _get(run, url, "doc-" + date, "the record of " + date)
@@ -634,8 +674,11 @@ def read_sitting(run, url, date, members, parties):
 
 def collect(run, state):
     docs = find_documents(run, state)
+    if docs:
+        for u, d in lxiv_documents(run, state).items():
+            docs.setdefault(u, d)
     unread = [(d, u) for u, d in docs.items()
-              if d >= HISTORY_FROM and cs.read_state(run.conn, CC, doc_id(u))[1] != "read"]
+              if d >= LXIV_FROM and cs.read_state(run.conn, CC, doc_id(u))[1] != "read"]
     window = sorted((d, u) for d, u in unread if d >= run.since)
     backlog = sorted(((d, u) for d, u in unread if d < run.since), reverse=True)
     todo = window + backlog
@@ -656,7 +699,7 @@ def collect(run, state):
             done += 1
     print("mx-chamber: {0} sitting document(s) listed, {1} to read since {2} and {3} older "
           "unread since {4}, {5} read this run{6}".format(
-              len(docs), len(window), run.since, len(backlog), HISTORY_FROM, done,
+              len(docs), len(window), run.since, len(backlog), LXIV_FROM, done,
               "; the rest next run" if len(todo) > done else ""))
     state["last_run"] = run.today
     state["listed"] = len(docs)
