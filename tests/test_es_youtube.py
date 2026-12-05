@@ -575,3 +575,13 @@ class RestOfLatinAmerica(unittest.TestCase):
         for cc, title, day in cases:
             listed = [(i, t) for i, t in [("v", title)] if re.search(yt.SITTING[cc], t, re.I)]
             self.assertEqual(yt.on_day(listed, day, cc), [("v", " ".join(title.split()))], cc)
+
+
+class DevolvedRoles(unittest.TestCase):
+
+    def test_msp_and_ms(self):
+        from src import livewatch as lw
+        self.assertEqual(lw.who_of({"name": "Heather Anderson", "party": "SNP", "house": "Scottish Parliament"}),
+                         "SNP MSP Heather Anderson")
+        self.assertEqual(lw.who_of({"name": "Rhun ap Iorwerth", "party": "Plaid Cymru", "house": "Senedd"}),
+                         "Plaid Cymru MS Rhun ap Iorwerth")
