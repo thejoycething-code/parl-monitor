@@ -658,3 +658,18 @@ class Slovakia(unittest.TestCase):
         src = fc.sources()["sk"]
         self.assertEqual(src["channel"], yt.CHANNELS["sk"][0])
         self.assertEqual("Video: Národná rada SR", src["credit"])
+
+
+class ScheduledStreams(unittest.TestCase):
+    def test_a_stream_not_yet_started_is_passed_over(self):
+        listed = [("L", "LIVE: Národná rada Slovenskej republiky NRSR"),
+                  ("U", "Záznam: Národná rada Slovenskej republiky NRSR")]
+
+        def facts(video, _lang=None):
+            if video == "L":
+                raise OSError("ERROR: [youtube] L: Tento priamy prenos sa začne o 2 dni.")
+            return datetime.date(2026, 12, 4), None
+        got = yt.speeches("sk", datetime.date(2026, 12, 4), "Jozef Vančo", list_fn=lambda _c: listed,
+                          captions_fn=lambda v, *_a: said("Pán poslanec Vančo, nech sa páči. Ďakujem za slovo.", 0.0),
+                          facts_fn=facts)
+        self.assertEqual({"U"}, {g["video"] for g in got})

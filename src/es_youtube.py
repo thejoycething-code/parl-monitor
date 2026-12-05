@@ -582,6 +582,15 @@ def own_video(listed, name):
     return None
 
 
+def _day_of(facts_fn, video, lang):
+    """A video's own date, or None when YouTube won't give it (5 December 2026: a stream only scheduled, "Tento
+    priamy prenos sa začne o 2 dni", stopped the Slovak search)."""
+    try:
+        return facts_fn(video, lang)[0]
+    except OSError:
+        return None
+
+
 def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=video_facts, riding=None, ridings=()):
     """The member's turns on `day` on the chamber's channel -> [{"video", "title", "at", "end"}], longest first.
     A video of their speech alone that day is the whole of it; else the sittings' captions are searched (by
@@ -593,7 +602,7 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
     days = on_day(listed, day, cc)
     if not days and (cc in UNDATED or cc in SITTING):
         looks = [(i, t) for i, t in listed if re.search(SITTING.get(cc, r"sesi[oó]n"), t, re.I)][:UNDATED_LOOKS]
-        days = [(i, t) for i, t in looks if facts_fn(i, lang)[0] == day]
+        days = [(i, t) for i, t in looks if _day_of(facts_fn, i, lang) == day]
     alone = own_video(days, name)
     if alone:
         secs = facts_fn(alone[0], lang)[1] or 600.0
