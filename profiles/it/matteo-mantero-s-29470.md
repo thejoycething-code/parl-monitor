@@ -11,8 +11,9 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## 5CA placement
 
+- assisted dying (Senato): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 years ago; neutral (spoke, no stance)).
 - religious freedom (Senato): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-09-09; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/it-5ca-*.csv).
+- From the sheets (data/5ca/it-5ca-*.csv): 1 of these 2 rest on speech readings.
 
 ## Party history
 

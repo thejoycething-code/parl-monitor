@@ -14,11 +14,12 @@ Group spells, as the source dates them: ALLEANZA NAZIONALE (4 June 2001 to 27 Ap
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
+- religious freedom (Camera): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; neutral (spoke, no stance)).
+- From the sheets (data/5ca/it-5ca-*.csv): 1 of these 1 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: FDI (first 10 November 2022, last 26 November 2026).
+- Recorded at votes in the store: FDI (first 10 November 2022, last 2 December 2026).
 
 ## Votes on our ground (443)
 
@@ -61,9 +62,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 102 of 5524 recorded vote(s) (3156 absent, 2266 excused or on leave), 2025-11-26 to 2026-11-26.
+- **Plenary votes** (derived): cast a vote in 102 of 5484 recorded vote(s) (2923 absent, 2459 excused or on leave), 2025-12-02 to 2026-12-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-26. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

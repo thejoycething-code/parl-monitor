@@ -14,11 +14,16 @@ Group spells, as the source dates them: ALLEANZA NAZIONALE (3 May 2006 to 28 Apr
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
+- abortion (Camera): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 years ago; consistent (2 items)).
+- marriage and family (Camera): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 years ago; consistent (2 items)).
+- prostitution and trafficking (Camera): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; consistent (2 items)).
+- religious freedom (Camera): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 years ago; thin (only 1 evidence item on record)).
+- surrogacy and embryology (Camera): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 years ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/it-5ca-*.csv): 5 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: FDI (first 10 November 2022, last 26 November 2026).
+- Recorded at votes in the store: FDI (first 10 November 2022, last 2 December 2026).
 
 ## Votes on our ground (443)
 
@@ -60,9 +65,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 0 of 5524 recorded vote(s) (3158 absent, 2366 excused or on leave), 2025-11-26 to 2026-11-26.
+- **Plenary votes** (derived): cast a vote in 0 of 5484 recorded vote(s) (2925 absent, 2559 excused or on leave), 2025-12-02 to 2026-12-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-26. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

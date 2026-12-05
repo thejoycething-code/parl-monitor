@@ -5582,6 +5582,27 @@
       "published_utc": "2026-12-04T22:14:42Z",
       "sha256": "055ff9aa3327e3dac896e50c0eeb2114f6584e488e1c70ddb41cf7f1cdd0c8ad"
     },
+    "2026-12-05": {
+      "bytes": 9265332,
+      "feeds": [
+        "it-agenda",
+        "it-chamber",
+        "it-courts",
+        "it-govdocs",
+        "it-ministers",
+        "it-petitions",
+        "it-pq-answers",
+        "it-regional-agenda",
+        "it-regions",
+        "it-rollcalls",
+        "it-secleg",
+        "member-intel"
+      ],
+      "files": 1314,
+      "published_by": "local",
+      "published_utc": "2026-12-05T01:55:43Z",
+      "sha256": "1ff2e0de49e95bbdf53aafc7b199348470a86bb337218afa63f5cf667e0bd320"
+    },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
       "feeds": [

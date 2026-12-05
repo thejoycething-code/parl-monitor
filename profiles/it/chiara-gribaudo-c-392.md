@@ -24,14 +24,14 @@ Group spells, as the source dates them: PARTITO DEMOCRATICO (19 March 2013 to 22
 
 ## Party history
 
-- Recorded at votes in the store: PD-IDP (first 10 November 2022, last 26 November 2026).
+- Recorded at votes in the store: PD-IDP (first 10 November 2022, last 2 December 2026).
 
 ## Votes on our ground (443)
 
 Recorded positions (443): “mission” 317, “aye” 77, “absent” 42, “no” 6, “abstain” 1.
 By area (every vote): abortion: “aye” 10, “mission” 4, “absent” 2; assisted dying: “mission” 14, “aye” 4, “absent” 2; gender medicine and children: “mission” 1; sex-based rights: “mission” 115, “aye” 16, “absent” 2; parental rights and education: “mission” 69, “aye” 19, “absent” 11, “abstain” 1; free speech and civil liberties: “absent” 19, “aye” 8, “mission” 7, “no” 1; religious freedom: “mission” 23, “aye” 4; marriage and family: “mission” 61, “aye” 16, “no” 5, “absent” 4, “abstain” 1; surrogacy and embryology: “mission” 42, “aye” 3; prostitution and trafficking: “aye” 12, “mission” 7, “absent” 3, “abstain” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 83 vote(s): with their party's majority 83, against it 0.
-With us or against us, on the 32 recorded vote(s) with a verdict: with us 6, against us 26 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 33 recorded vote(s) with a verdict: with us 6, against us 27 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -49,13 +49,13 @@ The latest 20:
 | 17 Nov 2026 | absent | PD-IDP (at the vote) | [EM 1.1001 - Votazione; on: Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione operativa di antisemitismo](https://www.camera.it/leg19/126?leg=19&idDocumento=2830) · bill's areas | free speech and civil liberties, tier 1 |
 | 17 Nov 2026 | absent | PD-IDP (at the vote) | [EM 1.2 - Votazione; on: Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione operativa di antisemitismo](https://www.camera.it/leg19/126?leg=19&idDocumento=2830) · bill's areas | sex-based rights, tier 1 |
 | 17 Nov 2026 | absent | PD-IDP (at the vote) | [PDL 2830 E ABB - EM 1.1002 - Votazione; on: Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione operativa di…](https://www.camera.it/leg19/126?leg=19&idDocumento=2830) · bill's areas | free speech and civil liberties, tier 1 |
-| 11 Nov 2026 | aye | PD-IDP (at the vote) | [ODG 9/3121-A/31 - Votazione Ordine del giorno 9/3121-A/31; on: Conversione in legge del decreto-legge 29 settembre 2026, n. 168, recante mi…](https://www.camera.it/leg19/126?leg=19&idDocumento=3121) · bill's areas · their vote meant: to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 29 settembre 2026, n. 168, recante misure urgenti…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 11 Nov 2026 | aye | PD-IDP (at the vote) | [ODG 9/3121-A/31 - Votazione Ordine del giorno 9/3121-A/31; on: Conversione in legge del decreto-legge 29 settembre 2026, n. 168, recante mi…](https://www.camera.it/leg19/126?leg=19&idDocumento=3121) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes supported non-binding order of the day 9/3121-A/31 on the decree on urgent justice measures and Interior Ministry functions (read by the free session judge) | parental rights and education, tier 1 |
 | 28 Oct 2026 | absent | PD-IDP (at the vote) | [ODG 9/2700-A/34 - Votazione Ordine del giorno 9/2700-A/34; on: Delega al Governo in materia di professioni sanitarie e disposizioni relativ…](https://www.camera.it/leg19/126?leg=19&idDocumento=2700) · bill's areas | free speech and civil liberties, tier 1 |
 | 27 Oct 2026 | absent | PD-IDP (at the vote) | [EM 3.52 - Votazione; on: Delega al Governo in materia di professioni sanitarie e disposizioni relative alla responsabilità professionale de…](https://www.camera.it/leg19/126?leg=19&idDocumento=2700) · bill's areas | free speech and civil liberties, tier 1 |
 | 27 Oct 2026 | absent | PD-IDP (at the vote) | [EM 3.16 - Votazione; on: Delega al Governo in materia di professioni sanitarie e disposizioni relative alla responsabilità professionale de…](https://www.camera.it/leg19/126?leg=19&idDocumento=2700) · bill's areas | free speech and civil liberties, tier 1 |
 | 14 Oct 2026 | no | PD-IDP (at the vote) | Risoluzione n. 6-00300 ZIELLO EDOARDO (M-FNVF) ed altri - Votazione Risoluzione 6\_00300 · bill's areas | marriage and family, tier 1 |
-| 13 Oct 2026 | aye | PD-IDP (at the vote) | [Articolo aggiuntivo 12.01000 SPORTIELLO GILDA (M5S) - Votazione Emendamento 12.01000 DDL n. 2789; on: Riconoscimento e tutela delle persone…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 12.01000 to the text “Riconoscimento e tutela delle persone che assistono e si prendono cura dei propri cari” (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 13 Oct 2026 | aye | PD-IDP (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas · their vote meant: to adopt amendment 2.11 to the text “Riconoscimento e tutela delle persone che assistono e si prendono cura dei propri cari” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 13 Oct 2026 | aye | PD-IDP (at the vote) | [Articolo aggiuntivo 12.01000 SPORTIELLO GILDA (M5S) - Votazione Emendamento 12.01000 DDL n. 2789; on: Riconoscimento e tutela delle persone…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote was a vote to add additional article 12.01000 to the bill on recognising and protecting people who care for their relatives (read by the free session judge) | assisted dying, tier 1 |
+| 13 Oct 2026 | aye | PD-IDP (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas · their vote meant: a Yes vote was a vote to adopt amendment 2.11 to the bill on recognising and protecting people who care for their relatives (read by the free session judge) | marriage and family, tier 1 |
 | 1 Oct 2026 | mission | PD-IDP (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas | assisted dying, tier 1 |
 
 423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
@@ -70,9 +70,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1946 of 5524 recorded vote(s) (2377 absent, 1201 excused or on leave), 2025-11-26 to 2026-11-26.
+- **Plenary votes** (derived): cast a vote in 1841 of 5484 recorded vote(s) (2276 absent, 1367 excused or on leave), 2025-12-02 to 2026-12-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-26. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

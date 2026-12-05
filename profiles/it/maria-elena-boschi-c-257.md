@@ -15,24 +15,24 @@ Group spells, as the source dates them: PARTITO DEMOCRATICO (19 March 2013 to 22
 ## 5CA placement
 
 - abortion (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, signed reading)).
-- marriage and family (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-26; weak (automatic verdict, not signed off)).
+- marriage and family (Camera): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; thin (only 1 evidence item on record)).
 - parental rights and education (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - religious freedom (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - sex-based rights (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-26; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/it-5ca-*.csv).
+- From the sheets (data/5ca/it-5ca-*.csv): 1 of these 7 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: AZ-PER-RE (first 10 November 2022, last 7 November 2023); IV-C-RE (first 19 December 2023, last 12 November 2026); IVICRE (first 16 January 2025, last 16 April 2026); IV-CR (first 13 October 2026, last 26 November 2026).
+- Recorded at votes in the store: AZ-PER-RE (first 10 November 2022, last 7 November 2023); IV-C-RE (first 19 December 2023, last 2 December 2026); IVICRE (first 17 December 2024, last 16 April 2026); IV-CR (first 13 October 2026, last 1 December 2026).
 
 ## Votes on our ground (443)
 
 Recorded positions (443): “mission” 174, “absent” 127, “aye” 112, “no” 17, “abstain” 13.
 By area (every vote): abortion: “absent” 13, “no” 2, “aye” 1; assisted dying: “absent” 13, “aye” 5, “mission” 1, “no” 1; gender medicine and children: “aye” 1; sex-based rights: “mission” 46, “absent” 42, “aye” 40, “abstain” 5; parental rights and education: “mission” 57, “absent” 24, “aye” 15, “no” 3, “abstain” 1; free speech and civil liberties: “absent” 25, “aye” 4, “mission” 3, “no” 3; religious freedom: “mission” 26, “aye” 1; marriage and family: “mission” 50, “absent” 15, “aye” 14, “abstain” 4, “no” 4; surrogacy and embryology: “aye” 35, “no” 5, “abstain” 3, “absent” 2; prostitution and trafficking: “absent” 10, “aye” 8, “mission” 3, “abstain” 1, “no” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 126 vote(s): with their party's majority 119, against it 7.
-With us or against us, on the 54 recorded vote(s) with a verdict: with us 6, against us 48 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 55 recorded vote(s) with a verdict: with us 6, against us 49 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -43,7 +43,7 @@ The latest 20:
 | 25 Nov 2026 | no | IV-CR (at the vote) | MOZ 1-619 CPV 39 DISP - Votazione · bill's areas | free speech and civil liberties, tier 1 |
 | 25 Nov 2026 | no | IV-CR (at the vote) | MOZ 1-619 CPV 38 DISP - Votazione · bill's areas | parental rights and education, tier 1 |
 | 25 Nov 2026 | no | IV-CR (at the vote) | MOZ 1-619 CPV 7 DISP - Votazione · bill's areas | marriage and family, tier 1 |
-| 25 Nov 2026 | aye | IV-CR (at the vote) | MOZ 1-611 CPV 1 DISP - Votazione · bill's areas | parental rights and education, tier 1 |
+| 25 Nov 2026 | aye | IV-CR (at the vote) | MOZ 1-611 CPV 1 DISP - Votazione · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | parental rights and education, tier 1 |
 | 25 Nov 2026 | aye | IV-CR (at the vote) | MOZ 1-611 NO CPV 1 DISP - Votazione · bill's areas | prostitution and trafficking, tier 1 |
 | 17 Nov 2026 | absent | IV-CR (at the vote) | [ODG 9/2830 E ABB/10 - Votazione Ordine del giorno 9/2830 E ABB/10; on: Disposizioni per il contrasto all'antisemitismo e per l'adozione del…](https://www.camera.it/leg19/126?leg=19&idDocumento=2830) · bill's areas | free speech and civil liberties, tier 1 |
 | 17 Nov 2026 | absent | IV-CR (at the vote) | [ODG 9/2830 E ABB/5 - Votazione Ordine del giorno 9/2830 E ABB/5; on: Disposizioni per il contrasto all'antisemitismo e per l'adozione della…](https://www.camera.it/leg19/126?leg=19&idDocumento=2830) · bill's areas | free speech and civil liberties, tier 1 |
@@ -70,9 +70,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 133 of 5524 recorded vote(s) (3133 absent, 2258 excused or on leave), 2025-11-26 to 2026-11-26.
+- **Plenary votes** (derived): cast a vote in 154 of 5484 recorded vote(s) (2879 absent, 2451 excused or on leave), 2025-12-02 to 2026-12-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-26. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

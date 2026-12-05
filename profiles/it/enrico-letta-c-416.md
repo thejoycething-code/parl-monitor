@@ -22,7 +22,7 @@ Group spells, as the source dates them: MARGHERITA, DL-L'ULIVO (4 June 2001 to 1
 
 ## Party history
 
-- Recorded at votes in the store: PD-IDP (first 10 November 2022, last 27 November 2024).
+- Recorded at votes in the store: PD-IDP (first 10 November 2022, last 20 December 2024).
 
 ## Votes on our ground (200)
 

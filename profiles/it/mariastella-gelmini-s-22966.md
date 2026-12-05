@@ -22,7 +22,7 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 - IV-CR: 19 October 2022 to 8 November 2023 (the Senate's group spells)
 - Misto: 9 November 2023 to 29 October 2024 (the Senate's group spells)
 - Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP-SCN: 30 October 2024 to now (the Senate's group spells)
-- Recorded at votes in the store: IV-CR (first 1 February 2023, last 1 February 2023); Misto (first 22 November 2023, last 16 October 2024); Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP-SCN (first 15 January 2025, last 26 November 2026); Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP (first 11 February 2025, last 19 November 2026).
+- Recorded at votes in the store: IV-CR (first 1 February 2023, last 1 February 2023); Misto (first 22 November 2023, last 16 October 2024); Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP-SCN (first 11 December 2024, last 26 November 2026); Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP (first 11 February 2025, last 19 November 2026).
 
 ## Votes on our ground (69)
 
@@ -66,9 +66,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 552 of 703 recorded vote(s) (5 excused or on leave, 146 present, not voting), 2025-11-26 to 2026-11-26.
+- **Plenary votes** (derived): cast a vote in 550 of 701 recorded vote(s) (5 excused or on leave, 146 present, not voting), 2025-12-03 to 2026-11-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-26. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 
