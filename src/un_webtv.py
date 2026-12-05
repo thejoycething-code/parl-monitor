@@ -36,6 +36,7 @@ BODIES = {                       # what a message calls the body -> how UN Web T
 BODY_NAMES = {"sc": "the Security Council", "ga": "the General Assembly", "hrc": "the Human Rights Council"}
 NAMED = r"\b(united nations|un web ?tv|webtv\.un\.org|security council|unga|human rights council)\b"
 LONGEST_TURN = 900
+TITLES = {"mr", "ms", "mrs", "dr", "st", "h.e", "he"}
 FLOOR = r"\b(give|giving|gave)\s+the\s+floor\s+to\b|\bfloor\s+is\s+(now\s+)?(given|yours)\b|\bi\s+(now\s+)?call\s+(on|upon)\b"
 
 
@@ -169,11 +170,15 @@ def turns(words, name):
     found = []
     for n, i in enumerate(marks):
         stop = marks[n + 1] if n + 1 < len(marks) else len(words)
-        near = set(text[i:min(i + 16, stop)])
+        # the chair's sentence only ("... to the representative of China."), not the speech's first words
+        # ("China commends Liberia ..."); "Mr." and "Ms." end no sentence
+        said_to = next((k + 1 for k in range(i + 3, min(i + 16, stop))
+                        if words[k][1].rstrip()[-1:] in ".:" and text[k] not in TITLES), min(i + 16, stop))
+        near = set(text[i:said_to])
         if not (key <= near):
             continue
         # the speech starts after the handover's sentence: the first full stop after the name, else 4 seconds on
-        named = max(k for k in range(i, min(i + 16, stop)) if text[k] in key)
+        named = max(k for k in range(i, said_to) if text[k] in key)
         end_of = next((k for k in range(named, min(named + 12, stop)) if words[k][1].rstrip()[-1:] in ".:"), named)
         start = words[min(end_of + 1, len(words) - 1)][0]
         end = min(words[stop][0] if stop < len(words) else start + yt.OPEN_END, start + LONGEST_TURN)
